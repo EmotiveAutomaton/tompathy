@@ -1,0 +1,28 @@
+{
+  "job": "Q35",
+  "purpose": "Need-mark coverage before paired reader agreement",
+  "sourceReceiptPin": "661ca33cdecd3b52b5d2dc428a8c0f5f4915b5ed48a966d8aa6253c150b5774e",
+  "protocolPin": "91949226d8123729edfeade9262cbd7df6a23e58f2b8a9898a3cbc0ac47c5cfc",
+  "inputPin": "f9e2393a2b11e2a673bb4e1edec0ccfb867bc4334beca6e054be99a44b53543c",
+  "modelPin": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+  "promptPin": "acd1af23e954fddb9e348e65fe7e0a86bd34631a3b0548e4b2d607ece523c9fb",
+  "rows": 31450,
+  "valid": 31433,
+  "invalid": 17,
+  "panels": {
+    "ed": {
+      "rows": 24850,
+      "valid": 24836,
+      "invalid": 14
+    },
+    "envent": {
+      "rows": 6600,
+      "valid": 6597,
+      "invalid": 3
+    }
+  },
+  "activeSeconds": 11440.305279098917,
+  "first100Seconds": 37.09332377591636,
+  "verifiedFiles": 31460,
+  "limit": "Coverage measures response format. TP88 requires paired agreement."
+}

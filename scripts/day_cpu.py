@@ -96,8 +96,8 @@ def run_builds(card, out, guard_card):
         return run(out, guard_card, plan.get("preserved"))
 
     recovery = card == "TP86-confirm"
-    independent = card == "TP86-independent"
-    surprise = card in ("TP86", "TP86-confirm", "TP86-independent")
+    independent = card in ("TP86-independent", "TP86-check")
+    surprise = card in ("TP86", "TP86-confirm") or independent
     if card in ("TP83", "TP85-short") or surprise:
         if card == "TP83":
             from day_doing_a import build as first
@@ -312,7 +312,7 @@ def main():
             while True:
                 check(card)
                 state = capacity()
-                if card == "TP86-independent":
+                if card in ("TP86-independent", "TP86-check"):
                     # The previous worker coincided with a 5.58 GiB GPU reload.
                     # Demand two eligible samples a minute apart for the final attempt.
                     stamp = time.monotonic()

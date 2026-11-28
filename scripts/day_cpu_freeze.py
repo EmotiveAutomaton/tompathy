@@ -129,7 +129,12 @@ def main():
                 "panel-a-envent.json.tmp",
             )
         }
-    if card == "TP86-independent":
+    if card in ("TP86-independent", "TP86-check"):
+        if card == "TP86-check":
+            unused = day / "TP86-independent-a"
+            if {p.name for p in unused.iterdir()} != {"STOP"}:
+                raise ValueError("The superseded observer admitted a worker")
+            cfg["supersededObserverPlan"] = pin(day / "TP86-independent-plan.json")
         stopped = day / "TP86-confirm-a"
         proof = json.loads((stopped / "exit-verification.json").read_bytes())
         if (

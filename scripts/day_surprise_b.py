@@ -1,9 +1,28 @@
 """TP86 rebuild using direct report weights, a separate logistic solver and ordinal ranks."""
 
 import numpy as np
-from rapid_blend import estimate
 from scipy.optimize import minimize
 from scipy.special import expit
+
+
+def estimate(values):
+    """The source estimate is followed by whole-writer bootstrap replicates."""
+    point = values[0]
+    valid = values[1:][np.isfinite(values[1:])]
+    result = {
+        "value": float(point) if np.isfinite(point) else None,
+        "validDraws": len(valid),
+        "interval": np.percentile(valid, [2.5, 97.5]).tolist() if len(valid) else None,
+    }
+    if len(valid) > 1:
+        se = float(np.std(valid, ddof=1))
+        result.update(
+            standardError=se,
+            nearBar=min(abs(v) for v in result["interval"]) <= se,
+            pAboveBar=(1 + int(np.count_nonzero(valid - point >= point)))
+            / (1 + len(valid)),
+        )
+    return result
 
 
 def fitted_weights(a, b):
