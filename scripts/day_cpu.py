@@ -96,7 +96,8 @@ def run_builds(card, out, guard_card):
         return run(out, guard_card, plan.get("preserved"))
 
     recovery = card == "TP86-confirm"
-    surprise = card in ("TP86", "TP86-confirm")
+    independent = card == "TP86-independent"
+    surprise = card in ("TP86", "TP86-confirm", "TP86-independent")
     if card in ("TP83", "TP85-short") or surprise:
         if card == "TP83":
             from day_doing_a import build as first
@@ -116,6 +117,15 @@ def run_builds(card, out, guard_card):
                 read(inbox / "receipt.json")["source"],
                 intakeReceiptPin=confirmed(inbox),
             )
+            if independent:
+                prior = DAY / "TP86-confirm-a"
+                cfg = read(DAY / (card + "-plan.json"))
+                if (
+                    cfg["priorPlan"] != pin(DAY / "TP86-confirm-plan.json")
+                    or any(pin(prior / k) != h for k, h in cfg["preserved"].items())
+                    or read(prior / "input.json") != source
+                ):
+                    raise ValueError("Completed first analysis changed")
             if recovery:
                 original = DAY / "TP86-a"
                 cfg = read(DAY / (card + "-plan.json"))
@@ -154,6 +164,11 @@ def run_builds(card, out, guard_card):
     write(out / "input.json", source)
     results = []
     for label, build in zip(("a", "b"), builds, strict=True):
+        if independent and label == "a":
+            for name in ("build-a.json", "panel-a-ed.json", "panel-a-envent.json"):
+                (out / name).write_bytes((prior / name).read_bytes())
+            results.append(read(out / "build-a.json"))
+            continue
         tables = {}
         for panel, (file, expected) in files.items():
             guard_card()
@@ -293,11 +308,27 @@ def main():
             while not predecessor():
                 check(card)
                 time.sleep(60)
+            ready_since = None
             while True:
                 check(card)
                 state = capacity()
+                if card == "TP86-independent":
+                    # The previous worker coincided with a 5.58 GiB GPU reload.
+                    # Demand two eligible samples a minute apart for the final attempt.
+                    stamp = time.monotonic()
+                    ready_since = (
+                        (stamp if ready_since is None else ready_since)
+                        if state["eligible"]
+                        else None
+                    )
+                    state["continuouslySampledReadySeconds"] = (
+                        0 if ready_since is None else stamp - ready_since
+                    )
                 write(ctl / "capacity.json", state)
-                if state["eligible"]:
+                if (
+                    state["eligible"]
+                    and state.get("continuouslySampledReadySeconds", 60) >= 60
+                ):
                     break
                 time.sleep(60)
             subprocess.run(

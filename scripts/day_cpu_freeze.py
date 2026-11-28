@@ -129,6 +129,41 @@ def main():
                 "panel-a-envent.json.tmp",
             )
         }
+    if card == "TP86-independent":
+        stopped = day / "TP86-confirm-a"
+        proof = json.loads((stopped / "exit-verification.json").read_bytes())
+        if (
+            not all(
+                proof.get(k) is True
+                for k in (
+                    "nativeExited",
+                    "releaseMatches",
+                    "sharedLeaseAbsent",
+                    "localLeaseAbsent",
+                )
+            )
+            or list(stopped.glob("panel-b-*"))
+            or (stopped / "complete.json").exists()
+            or "Resource gate"
+            not in json.loads((stopped / "failed.json").read_bytes())["reason"]
+        ):
+            raise ValueError(
+                "Expected a released resource stop with no completed B panels"
+            )
+        cfg["priorPlan"] = pin(day / "TP86-confirm-plan.json")
+        cfg["preserved"] = {
+            k: pin(stopped / k)
+            for k in (
+                "build-a.json",
+                "panel-a-ed.json",
+                "panel-a-envent.json",
+                "input.json",
+                "failed.json",
+                "exit-verification.json",
+                "owner.json",
+                "released.json",
+            )
+        }
     dst.write_text(
         json.dumps(cfg, sort_keys=True) + "\n", encoding="utf8", newline="\n"
     )

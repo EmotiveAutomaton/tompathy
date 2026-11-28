@@ -12,7 +12,7 @@ LIMIT = (
 
 
 def land():
-    source, receipt, panels = verified("TP86-confirm")
+    source, receipt, panels = verified("TP86-independent")
     if receipt["source"]["intakeReceiptPin"] != verified("TP86-inputs-b")[0]:
         raise ValueError("Source preparation differs")
     file = PUBLIC / "readers-tp86-surprise-2026-11.json"
