@@ -1,4 +1,4 @@
-November 28, 12:38 PT. Spark Q30 is scoring sentences after 2,779 valid whole-story readings. Workstation G12r last reported a memory-floor wait at 12:29 PT after 2 hours 47 minutes of cumulative waits. The CPU queue finished TP87’s original ten-channel associations at 12:37 PT. Its next comparison uses the topic-held author means.
+November 28, 12:45 PT. Spark Q30 is reading sentences after 2,779 valid whole-story readings. Workstation G12r was waiting for memory at its 12:29 PT observation, with 2 hours 47 minutes of cumulative waits. The CPU queue has filed the original TP87 channel table. Its next job, preparation of the topic-held author means, is waiting for memory: 9.70 GiB of commit headroom against 16.13 GiB required. The orientation comparisons are registered to follow automatically after preparation and fresh admission.
 
 # Round 38 engine return
 
