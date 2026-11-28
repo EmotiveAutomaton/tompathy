@@ -3,7 +3,7 @@
 from itertools import combinations
 
 import numpy as np
-from rapid_blend import estimate
+from day_surprise_b import estimate
 
 
 def calculate(data, panel, check, compare=True):

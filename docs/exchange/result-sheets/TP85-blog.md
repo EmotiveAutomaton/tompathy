@@ -1,0 +1,9 @@
+# TP85 · Window order in longer blog posts
+
+Use all 1,054 original Q31 loss decisions and their recorded post and window keys. Each post has at least six ordered windows. Bind those keys to Q20's frozen forecasts and the original author joins. Preserve repeated windows at their original positions.
+
+Compare all six pairs and four single-channel positions from TP85. Match controls to the exact number of windows in each loss post. Report unmatched lengths, the number of matched loss posts, and the number of usable draws for every contrast. Draw whole writers 2,000 times. Both calculations use the same fixed draws and original inputs. They must agree to 0.001 on numbers and exactly on verdicts.
+
+A full link needs both a positive pair difference and an earlier position for the first channel, with both intervals clear of zero. When only the second channel shifts later and the pair clears zero, report the weaker reading. The full chain requires both links in full.
+
+Limit: Reader B classified loss from the opening of each post. The workstation panel supplies no independent loss mark. These estimates describe where readings occur in the written narrative. Elapsed time in the writer’s life is unknown.

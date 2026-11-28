@@ -1,0 +1,454 @@
+{
+  "card": "TP86",
+  "ledger": "E-TP86-20261128",
+  "sourceReceiptPin": "454d3f9b2ce40f868d407e243eca1e81368d5ddaef5316c83e56da99ce6e3cb9",
+  "registrationPin": "e9f5b64f188658c8e3010e4acb5d65a45cb441e373ee08a659afb1f190255c08",
+  "source": {
+    "forecastReceipt": "3363ef0882b8fa35f4a28fd9000fe439eea61aa778c56bd5fed02169e78831ce",
+    "intakeReceiptPin": "f4bb88955725e44843c0c1bccb49d4ed9f557ed49cd532424e9a9b6acafefeb8",
+    "panelType": "source intake only",
+    "panels": {
+      "ed": {
+        "forecastPin": "6238e876d185637c9683e9ac8305581b3c834cabfcfd1111e193a55b8d459a2f",
+        "pin": "bba885127124ef15ad9692a228d82f33cf43e2af952f7421589f56524339edd5",
+        "rating": "4e51baa2c9ccbc281b35067dd7cb4ce629293cae21b12874f51d1c2bea0cd89b"
+      },
+      "envent": {
+        "forecastPin": "ef1fbe3648cddf0e05d3cde2bc085235ee8ad66ba3b2ae7b2f62f1f39cc882ed",
+        "pin": "2a89decb7001ac576a706ca54f94d8441fa7ec1106d3f38cf074384149315a54",
+        "rating": "7c5f8d44e34a0cb34def2fd86987044df80f163d1d97d89cb4de61e428ec08c1"
+      }
+    },
+    "sentenceReceipt": "2785c2963d8abe38f2b9ea1002fa7084f92baf70714f559d56222e6ad3ea6dc1"
+  },
+  "draws": 2000,
+  "buildAPin": "ec0211bc07f7550324707bd9279b209edbd142c752c0458cf5b057e40e166eee",
+  "buildBPin": "f688aa69b83e05d22dde5ab921a11901820fce292f9f997f4567def8b0f69d95",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "tables": {
+    "ed": {
+      "auc": {
+        "reader": {
+          "difference": {
+            "interval": [
+              -0.006357587435645806,
+              0.03110971208648996
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.10444777611194403,
+            "standardError": 0.00956708184534934,
+            "validDraws": 2000,
+            "value": 0.011945062824678554
+          },
+          "reports": 24850,
+          "suddenness": {
+            "interval": [
+              0.7819060962692256,
+              0.822963178623378
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010632682360482017,
+            "validDraws": 2000,
+            "value": 0.802613145339108
+          },
+          "ten": {
+            "interval": [
+              0.7706760673883998,
+              0.8113088357899317
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010380792355443485,
+            "validDraws": 2000,
+            "value": 0.7906680825144294
+          }
+        }
+      },
+      "correlation": null,
+      "laterPosition": true,
+      "matchedTimingTarget": 637,
+      "nearest": {
+        "interval": [
+          0.13047184649370966,
+          0.25470265236495737
+        ],
+        "nearBar": false,
+        "pAboveBar": 0.0004997501249375312,
+        "standardError": 0.0325003430996562,
+        "validDraws": 2000,
+        "value": 0.19586545839526417
+      },
+      "nearestPositive": true,
+      "nearestWords": [
+        {
+          "distance": 0.5695285640874694,
+          "word": "trusting"
+        },
+        {
+          "distance": 0.7802491648831343,
+          "word": "nostalgic"
+        },
+        {
+          "distance": 0.7890961170354932,
+          "word": "prepared"
+        }
+      ],
+      "pairedRatings": 0,
+      "profile": {
+        "CARE": {
+          "interval": [
+            -0.383093405659139,
+            -0.30544452000368966
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0201633519921248,
+          "validDraws": 2000,
+          "value": -0.34595966064374717
+        },
+        "DISGUST": {
+          "interval": [
+            -0.18448877017605975,
+            -0.08675550393891178
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.024321303057129495,
+          "validDraws": 2000,
+          "value": -0.13695752933246869
+        },
+        "FEAR": {
+          "interval": [
+            -0.2405086572370264,
+            -0.1158114178690142
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.032275663925754636,
+          "validDraws": 2000,
+          "value": -0.18583809507438417
+        },
+        "LUST": {
+          "interval": [
+            -0.2873923861486551,
+            -0.22023357723914072
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.017424391360867816,
+          "validDraws": 2000,
+          "value": -0.24651436618390268
+        },
+        "PANIC/GRIEF": {
+          "interval": [
+            -0.28190102711992326,
+            -0.2013270127066244
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.020423230346232512,
+          "validDraws": 2000,
+          "value": -0.24317985605298448
+        },
+        "PLAY": {
+          "interval": [
+            -0.024453877425723643,
+            0.13289386742973391
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.12093953023488256,
+          "standardError": 0.04047389285079617,
+          "validDraws": 2000,
+          "value": 0.04731672010588814
+        },
+        "PRIDE": {
+          "interval": [
+            -0.1586406923570302,
+            -0.05316013250943299
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.02689453361215154,
+          "validDraws": 2000,
+          "value": -0.10933365738954906
+        },
+        "RAGE": {
+          "interval": [
+            -0.24330874229231433,
+            -0.15331045766573706
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.02375789352339059,
+          "validDraws": 2000,
+          "value": -0.1976383840881427
+        },
+        "SEEKING": {
+          "interval": [
+            -0.1305353058618143,
+            -0.04792765873356235
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.020643278260569282,
+          "validDraws": 2000,
+          "value": -0.09321436669229391
+        },
+        "SHAME": {
+          "interval": [
+            -0.11298230243620473,
+            -0.002474351684769168
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.9950024987506247,
+          "standardError": 0.027333805035183394,
+          "validDraws": 2000,
+          "value": -0.06318564176751075
+        }
+      },
+      "seekingPosition": {
+        "interval": [
+          0.016581715056420143,
+          0.11777091732965178
+        ],
+        "nearBar": true,
+        "pAboveBar": 0.0069965017491254375,
+        "standardError": 0.025019787465796813,
+        "validDraws": 2000,
+        "value": 0.06504706817692975
+      },
+      "threeNearest": {
+        "interval": [
+          -0.15295271080949688,
+          0.1559419987561349
+        ],
+        "nearBar": false,
+        "pAboveBar": 0.9965017491254373,
+        "standardError": 0.10667319609169894,
+        "validDraws": 2000,
+        "value": -0.09654979878526508
+      }
+    },
+    "envent": {
+      "auc": {
+        "human": {
+          "difference": {
+            "interval": [
+              -0.028772452071499022,
+              0.03382851703178631
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.4172913543228386,
+            "standardError": 0.01616614580485214,
+            "validDraws": 2000,
+            "value": 0.003127422990232942
+          },
+          "reports": 6600,
+          "suddenness": {
+            "interval": [
+              0.6619826580756081,
+              0.7020918515439086
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010282188994144563,
+            "validDraws": 2000,
+            "value": 0.6825893313298272
+          },
+          "ten": {
+            "interval": [
+              0.6566134617491743,
+              0.702158104829654
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.011801065942349304,
+            "validDraws": 2000,
+            "value": 0.6794619083395943
+          }
+        },
+        "reader": {
+          "difference": {
+            "interval": [
+              -0.0018453071459340414,
+              0.05779674690649344
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.0399800099950025,
+            "standardError": 0.015777460151463307,
+            "validDraws": 2000,
+            "value": 0.027764988730277995
+          },
+          "reports": 6600,
+          "suddenness": {
+            "interval": [
+              0.6871500376224503,
+              0.7269862625091912
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009996442857648563,
+            "validDraws": 2000,
+            "value": 0.7072268970698723
+          },
+          "ten": {
+            "interval": [
+              0.6566134617491743,
+              0.702158104829654
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.011801065942349304,
+            "validDraws": 2000,
+            "value": 0.6794619083395943
+          }
+        }
+      },
+      "correlation": {
+        "interval": [
+          0.5043708584961655,
+          0.5411800652902526
+        ],
+        "nearBar": false,
+        "pAboveBar": 0.0004997501249375312,
+        "standardError": 0.009500905428691706,
+        "validDraws": 2000,
+        "value": 0.5221634592378538
+      },
+      "laterPosition": false,
+      "matchedTimingTarget": 214,
+      "nearest": {
+        "interval": null,
+        "validDraws": 0,
+        "value": null
+      },
+      "nearestPositive": null,
+      "nearestWords": [],
+      "pairedRatings": 6600,
+      "profile": {
+        "CARE": {
+          "interval": [
+            -0.2947954772158696,
+            -0.16083870493971741
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.034169618976041066,
+          "validDraws": 2000,
+          "value": -0.23080506658680333
+        },
+        "DISGUST": {
+          "interval": [
+            -0.18926627795547846,
+            -0.09811508495706549
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.022855400357157423,
+          "validDraws": 2000,
+          "value": -0.14608484067073066
+        },
+        "FEAR": {
+          "interval": [
+            -0.22994322381171978,
+            -0.026345547915131547
+          ],
+          "nearBar": true,
+          "pAboveBar": 1.0,
+          "standardError": 0.05342421246691169,
+          "validDraws": 2000,
+          "value": -0.13699201821987708
+        },
+        "LUST": {
+          "interval": [
+            -0.046895640702617494,
+            0.14630899023235192
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.25487256371814093,
+          "standardError": 0.049839886539882694,
+          "validDraws": 2000,
+          "value": 0.034355005199129075
+        },
+        "PANIC/GRIEF": {
+          "interval": [
+            -0.3486116908620532,
+            -0.24155808431223658
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.02806124853829435,
+          "validDraws": 2000,
+          "value": -0.29867761885460137
+        },
+        "PLAY": {
+          "interval": [
+            -0.06097676798592819,
+            0.029842428467185315
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.8425787106446777,
+          "standardError": 0.02352992550406674,
+          "validDraws": 2000,
+          "value": -0.021829244193611125
+        },
+        "PRIDE": {
+          "interval": [
+            -0.06467529158612681,
+            0.0947800624284336
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.3658170914542729,
+          "standardError": 0.040429091082071184,
+          "validDraws": 2000,
+          "value": 0.012717079134515443
+        },
+        "RAGE": {
+          "interval": [
+            -0.34912940272913207,
+            -0.20634957902799236
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.03717241505139216,
+          "validDraws": 2000,
+          "value": -0.28511023525104606
+        },
+        "SEEKING": {
+          "interval": [
+            0.2872081283540897,
+            0.48990561830209495
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.051302237913015226,
+          "validDraws": 2000,
+          "value": 0.3850092130371492
+        },
+        "SHAME": {
+          "interval": null,
+          "validDraws": 0,
+          "value": null
+        }
+      },
+      "seekingPosition": {
+        "interval": [
+          -0.010253993921194391,
+          0.07474825855825011
+        ],
+        "nearBar": true,
+        "pAboveBar": 0.06240563663814796,
+        "standardError": 0.02220943074693973,
+        "validDraws": 1986,
+        "value": 0.033362164119622464
+      },
+      "threeNearest": {
+        "interval": null,
+        "validDraws": 0,
+        "value": null
+      }
+    }
+  },
+  "limit": "Reader B assesses suddenness from the same words the channels read. Chat surprise is often pleasant. None of the channel heads was trained on a surprise label."
+}
