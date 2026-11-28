@@ -33,7 +33,7 @@ def weighted_counts(data, check):
     return result
 
 
-def direct_counts(data, check):
+def direct_counts(data, check, save=None):
     """Directly select complete writer records and recalculate each trait pair."""
     writer = data["person"]
     n = np.bincount(writer)
@@ -65,6 +65,9 @@ def direct_counts(data, check):
             item = 2 * correlation / (1 + correlation) if correlation > 0 else 0
             count += int(np.count_nonzero(np.sqrt(item * reliable) < 0.2))
         result.append(count)
+        if save and (len(result) % 50 == 0 or i == len(data["draws"])):
+            start = ((len(result) - 1) // 50) * 50
+            save(start, result[start:])
     return result
 
 
@@ -82,7 +85,7 @@ def summarize(counts):
     }
 
 
-def run(out, check):
+def run(out, check, preserved=None):
     from day_cpu import DAY
     from rapid_cpu_dispatch import confirmed
     from word_table_lane import pin, read, write
@@ -100,6 +103,31 @@ def run(out, check):
     ):
         raise ValueError("Public result or fixed private inputs changed")
     source = {"sourceReceiptPin": receipt_pin, "inputPin": original["source"]["pin"]}
+    if preserved:
+        import shutil
+
+        previous = DAY / "TP81-family-a"
+        for name, expected in preserved.items():
+            if pin(previous / name) != expected:
+                raise ValueError("Stopped attempt changed: " + name)
+        if read(previous / "input.json") != source:
+            raise ValueError("Previous draw roster differs")
+        proof = read(previous / "exit-verification.json")
+        if not all(
+            proof.get(k) is True
+            for k in (
+                "nativeExited",
+                "releaseMatches",
+                "sharedLeaseAbsent",
+                "localLeaseAbsent",
+            )
+        ):
+            raise ValueError("Missing stopped-attempt release")
+        for name in ("counts-a.json", "build-a.json"):
+            shutil.copyfile(previous / name, out / name)
+            if pin(out / name) != preserved[name]:
+                raise ValueError("Retained build A differs")
+        source["preserved"] = preserved
     write(out / "input.json", source)
     with np.load(path, allow_pickle=False) as saved:
         data = {
@@ -108,7 +136,20 @@ def run(out, check):
         }
     results = []
     for label, calculate in (("a", weighted_counts), ("b", direct_counts)):
-        counts = calculate(data, check)
+        if preserved and label == "a":
+            results.append(read(out / "build-a.json"))
+            continue
+        if preserved:
+            (out / "counts-b-parts").mkdir()
+            counts = direct_counts(
+                data,
+                check,
+                lambda start, part: write(
+                    out / "counts-b-parts" / f"{start:05d}.json", part
+                ),
+            )
+        else:
+            counts = calculate(data, check)
         if (
             len(counts) != 2001
             or counts[0] != published["tables"]["grids"]["items"]["belowPointTwo"]

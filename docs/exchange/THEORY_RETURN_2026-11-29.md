@@ -1,4 +1,4 @@
-November 28, 09:59 PT. Both GPUs are scoring. Spark Q35 has saved 24,520 of 31,450 replies. Workstation G12r has saved 2,013 beyond its original 27,214. TP83 has landed. TP81’s supplemental count interval is waiting for CPU admission (9.04 GiB available, 16.30 required). TP85 short-text preparation is underway.
+November 28, 10:08:35 PT. Spark Q35 is scoring, with 26,040 of 31,450 replies saved. Workstation G12r has saved 29,795 rows and has waited nine seconds at its memory floor (7.95 GiB available at pause). TP85’s short-text comparison has landed. The CPU queue is between cards while the missing independent TP81 count check is prepared for admission. TP86 is the next new card.
 
 # Round 38 engine return
 
@@ -21,6 +21,8 @@ G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (2
 **TP83 landed.** Outside the original PRIDE fit, own responsibility had a standardized coefficient of 0.149 [0.116, 0.184] across 4,624 recalled events from 1,702 writers. This supports the curator’s own-doing clause and the analyst’s prediction. The interval excludes the thread’s ±0.05 range. Standing was also positive, 0.201 [0.166, 0.237], so both predictors fit the published account descriptively. Agreement on the standing mark limits that claim under CW. The interaction interval included zero. [Seven-part report and all estimates](r48/TP83.md)
 
 The Spark handoff for Q33 and Q30 is armed behind Q36. The observer verified all nine committed source files, both model manifests, the prompts, local data paths and the Q24b yield. Q33 and Q30 have yet to score a row. [Registered order and source counts](result-sheets/Q30-Q33.md)
+
+**TP85 short sources landed.** Both builds reproduced the five carried comparisons on both sources. The new SEEKING-before-RAGE contrast was 0.054 [0.003, 0.108] on chat and 0.017 [−0.069, 0.100] on events. On chat RAGE moved later. On events SADNESS moved later. Neither short source supported the full sequence. Both longer sources remain open. [Seven-part report](r48/TP85-short.md)
 
 ## Earlier Round 37 checkpoints
 

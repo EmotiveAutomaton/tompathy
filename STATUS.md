@@ -1,6 +1,6 @@
 # ToMpathy status
 
-**November 28 · Round 38.** At 09:59 PT, Q35 and G12r were scoring. TP81 found 56 of 145 low reliability ceilings. TP83 found a positive PRIDE coefficient for own responsibility outside the original fit, 0.149 [0.116, 0.184]. Q33 and Q30 are armed after Q36. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP81](docs/exchange/r48/TP81.md) · [TP83](docs/exchange/r48/TP83.md)
+**November 28 · Round 38.** At 10:08 PT Spark was scoring Q35 and G12r was waiting at its memory floor. Two independent builds agreed for TP81, TP83 and TP85’s short texts. Neither short source supported the full SEEKING → RAGE → SADNESS sequence. The longer comparisons remain open. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP81](docs/exchange/r48/TP81.md) · [TP83](docs/exchange/r48/TP83.md) · [TP85 short texts](docs/exchange/r48/TP85-short.md)
 
 **November 28 · TP61.** At five openings per half, the trained heads repeated at r = 0.319. Their top-ten matching gain was 3.7% [2.0%, 5.3%], inside the rotated control band [2.9%, 5.4%]. [E-TP61-DATE-MATCHING-20261128](docs/exchange/result-sheets/TP61.md)
 

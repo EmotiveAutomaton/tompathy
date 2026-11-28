@@ -101,7 +101,7 @@ class Report:
     def render(self):
         links = " · ".join(f"[{Path(p).name}](../../../{p})" for p in self.files)
         limit_label = "**5. Limit.**"
-        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|83|89)", self.code):
+        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|83|85-short|89)", self.code):
             limit_label += "\n\nLimit:"
         return f"""# {self.code} · {self.question}
 
@@ -1173,6 +1173,59 @@ def doing_report(s):
     )
 
 
+def short_order_report(s):
+    stem = "readers-tp85-short"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    rows = []
+    for name, panel in r["tables"].items():
+        for label, v in panel["comparisons"].items():
+            rows.append(
+                [
+                    name,
+                    label,
+                    measured(v["loss"]),
+                    measured(v["lengthMatchedOther"]),
+                    measured(v["difference"]),
+                    v["difference"]["validDraws"],
+                    panel["links"].get(label, "—"),
+                ]
+            )
+    yield Report(
+        "TP85-short",
+        "2026-11-28",
+        "Does SEEKING come earlier in short written accounts of loss?",
+        "The curator predicted SEEKING before RAGE before SADNESS. The theory thread predicted RAGE before SADNESS. The results thread added FEAR before SADNESS. The analyst expected no earlier SEEKING centre.",
+        "Crowd-enVENT (CC BY 4.0) and EmpatheticDialogues (CC BY-NC 4.0, research use).",
+        "216 loss texts among 2,247 recalled events and 1,700 among 13,286 chat situations, each at least two sentences long.",
+        "A positive pair contrast means the first output comes earlier relative to the second in loss texts than in other texts of the same length. For a single output a negative contrast means it moves earlier. Intervals use 2,000 whole-writer draws.\n\n"
+        + table(
+            [
+                "Source",
+                "Output or order",
+                "Loss [95% interval]",
+                "Matched other [95% interval]",
+                "Difference [95% interval]",
+                "Valid draws",
+                "Link verdict",
+            ],
+            rows,
+        )
+        + "\n\nThe three single-channel RAGE, FEAR and SADNESS rows and the two pairs ending in SADNESS from RAGE or FEAR reproduce TP66. They count once. SEEKING itself had an interval spanning zero on both sources. This leaves its absolute timing unresolved.",
+        "full chain missed on both short sources",
+        "On chat RAGE moved later. On recalled events SADNESS moved later. Neither source showed a clear earlier shift in SEEKING itself.",
+        r["limit"],
+        "Both short panels are filed in full. The blog windows and longer recalled stories await separate comparisons.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP85-short.md",
+            "scripts/day_order_a.py",
+            "scripts/day_order_b.py",
+        ],
+    )
+
+
 def build(s):
     from day_history import reports as history_reports
 
@@ -1192,6 +1245,7 @@ def build(s):
             *dated_matching_report(s),
             *ceiling_report(s),
             *doing_report(s),
+            *short_order_report(s),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),

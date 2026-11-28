@@ -12,7 +12,9 @@ from pathlib import Path
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--card", choices=("TP81", "TP83", "TP81-family", "TP85-short"), default="TP81"
+        "--card",
+        choices=("TP81", "TP83", "TP81-family", "TP85-short", "TP81-family-confirm"),
+        default="TP81",
     )
     card = parser.parse_args().card
     day = Path(".local/day-20261128")
@@ -49,14 +51,35 @@ def main():
         "code": pins,
         "packetPin": pin("TOMPATHY_0.3_ENGINE_ONE_DAY_PACKET_2026-11-28.md"),
         "card": card,
-        "protocolPin": pin(f"docs/exchange/result-sheets/{card}.md"),
+        "protocolPin": pin(
+            f"docs/exchange/result-sheets/{card.removesuffix('-confirm')}.md"
+        ),
         "cutoffUnix": 1795968000,
     }
-    prior = {"TP83": "TP81", "TP81-family": "TP83", "TP85-short": "TP83"}.get(
-        card
-    )
+    prior = {
+        "TP83": "TP81",
+        "TP81-family": "TP83",
+        "TP85-short": "TP83",
+        "TP81-family-confirm": "TP85-short",
+    }.get(card)
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card == "TP81-family-confirm":
+        stopped = day / "TP81-family-a"
+        if (stopped / "complete.json").exists() or (stopped / "counts-b.json").exists():
+            raise ValueError("Completed count work must be preserved")
+        cfg["preserved"] = {
+            name: pin(stopped / name)
+            for name in (
+                "counts-a.json",
+                "build-a.json",
+                "input.json",
+                "failed.json",
+                "owner.json",
+                "released.json",
+                "exit-verification.json",
+            )
+        }
     dst.write_text(
         json.dumps(cfg, sort_keys=True) + "\n", encoding="utf8", newline="\n"
     )

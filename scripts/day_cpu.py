@@ -74,10 +74,11 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
-    if card == "TP81-family":
+    if card in ("TP81-family", "TP81-family-confirm"):
         from day_ceiling_family import run
 
-        return run(out, guard_card)
+        plan = read(DAY / (card + "-plan.json"))
+        return run(out, guard_card, plan.get("preserved"))
 
     if card in ("TP83", "TP85-short"):
         if card == "TP83":
@@ -175,7 +176,9 @@ def main():
     p.add_argument("action", choices=("serve", "work"))
     p.add_argument("plan")
     p.add_argument(
-        "--card", choices=("TP81", "TP83", "TP81-family", "TP85-short"), default="TP81"
+        "--card",
+        choices=("TP81", "TP83", "TP81-family", "TP85-short", "TP81-family-confirm"),
+        default="TP81",
     )
     args = p.parse_args()
     from rapid_cpu_dispatch import capacity
@@ -202,6 +205,7 @@ def main():
             "TP83": "TP81",
             "TP81-family": "TP83",
             "TP85-short": "TP83",
+            "TP81-family-confirm": "TP85-short",
         }.get(card)
         if prior_card is None:
             return True

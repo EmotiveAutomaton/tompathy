@@ -17,6 +17,8 @@ REGISTRATIONS = {
     **dict.fromkeys(("Q26", "Q34", "Q34-b", "Q27", "Q28", "Q32"), "registration.json"),
     "Q29": "Q29-registration.json",
     "Q31": "Q31-registration.json",
+    "Q35": "spark.json",
+    "Q36": "spark.json",
 }
 
 
@@ -69,6 +71,7 @@ def archive(job, registration):
         or release["exitCode"] != 0
         or not release["sharedLeaseReacquired"]
         or not release["childWaited"]
+        or (job in ("Q35", "Q36") and release.get("nativeExited") is not True)
         or Path("/proc/sys/kernel/random/boot_id").read_text().strip()
         != owner["bootId"]
     ):
@@ -115,10 +118,10 @@ def collect(job, remote_script):
     marker = LOCAL / (job + "-transfer.json")
     if marker.exists():
         return read(marker)
-    if not re.fullmatch(
-        r"/home/agent/tompathy-open/rapid-20261127/tools/[0-9a-f]{40}/rapid_collect\.py",
-        remote_script,
-    ):
+    tool_pattern = (
+        re.escape(REMOTE.as_posix()) + r"/tools/[0-9a-f]{40}/rapid_collect\.py"
+    )
+    if not re.fullmatch(tool_pattern, remote_script):
         raise ValueError("Committed remote tool required")
     registration = digest(LOCAL / REGISTRATIONS[job])
     response = subprocess.check_output(
@@ -193,4 +196,7 @@ if __name__ == "__main__":
     p.add_argument("job", choices=tuple(REGISTRATIONS))
     p.add_argument("binding")
     a = p.parse_args()
+    if a.job in ("Q35", "Q36"):
+        LOCAL = LOCAL.parent / "day-20261128"
+        REMOTE = REMOTE.parent / "day-20261128"
     print(json.dumps((archive if a.action == "archive" else collect)(a.job, a.binding)))

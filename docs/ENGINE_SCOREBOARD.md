@@ -1,5 +1,7 @@
 # Engine scoreboard
 
+**November 28 · TP85 short sources.** Neither chat nor recalled events supported the full SEEKING → RAGE → SADNESS sequence. On chat RAGE moved later, while on recalled events SADNESS moved later. SEEKING’s own shift was uncertain in both. [E-TP85-SHORT-20261128](exchange/r48/TP85-short.md)
+
 **November 28 · TP83.** Across 4,624 recalled events from 1,702 writers outside the original fit, the standardized PRIDE coefficient was 0.149 [0.116, 0.184] for own responsibility and 0.201 [0.166, 0.237] for standing. Standing remains descriptive under CW. [E-TP83-20261128](exchange/r48/TP83.md)
 
 **November 28 · TP81.** Both independent builds found 56 of 145 item-based ceilings below 0.20. The thread predicted at least 73 and the analyst more than 100. The corrected upper bound was below 0.30 in 86 cells. [E-TP81-20261128](exchange/r48/TP81.md)

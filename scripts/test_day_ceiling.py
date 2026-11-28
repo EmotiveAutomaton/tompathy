@@ -50,6 +50,10 @@ def test_unbalanced_known_trait_and_independent_rebuild():
     json.dumps(a, allow_nan=False)
     json.dumps(b, allow_nan=False)
     multiplicities = weighted_counts(d, lambda: None)
-    assert multiplicities == direct_counts(d, lambda: None)
+    parts = {}
+    assert multiplicities == direct_counts(
+        d, lambda: None, lambda i, v: parts.update({i: v})
+    )
+    assert [v for i in sorted(parts) for v in parts[i]] == multiplicities
     assert multiplicities[0] == a["grids"]["items"]["belowPointTwo"]
     assert len(set(multiplicities)) > 1

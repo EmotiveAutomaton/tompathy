@@ -9,7 +9,14 @@ from word_table_lane import pin, read, write
 
 
 def main():
-    source, receipt, tests = verified("TP81-family")
+    from day_cpu import DAY
+
+    card = (
+        "TP81-family-confirm"
+        if (DAY / "TP81-family-confirm-plan.json").exists()
+        else "TP81-family"
+    )
+    source, receipt, tests = verified(card)
     parent = read(PUBLIC / "readers-tp81-ceilings-2026-11.json")
     if receipt["source"]["sourceReceiptPin"] != parent["sourceReceiptPin"]:
         raise ValueError("Previous TP81 public result is different")

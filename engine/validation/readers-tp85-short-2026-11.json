@@ -1,0 +1,992 @@
+{
+  "card": "TP85-short",
+  "ledger": "E-TP85-SHORT-20261128",
+  "sourceReceiptPin": "680291eabf413b994a64519a5ed3cf8426cf065e002c7e69d01d8a7af718d704",
+  "source": {
+    "TP66ReceiptPin": "7cf9657d616e081766fe32bc76165df01ada453fb18017c58340f42de5146a05",
+    "baselinePin": "d3217b57e9fda98266383bb25b2913b2eedbb46391d73f6a870afe629c5ac429",
+    "inputReceiptPin": "2785c2963d8abe38f2b9ea1002fa7084f92baf70714f559d56222e6ad3ea6dc1",
+    "panels": {
+      "ed": {
+        "lossTexts": 1700,
+        "pin": "2e5454ab6df294f1ac793260a626662999d2330ffabffdc8b7092bf7d63670bb",
+        "sentences": 29652,
+        "texts": 13286,
+        "writers": 605
+      },
+      "envent": {
+        "lossTexts": 216,
+        "pin": "9149e3309643a7dcb5d0769f194d23efda74ad2e930ba9759cc5f7fa1b0edfc7",
+        "sentences": 6538,
+        "texts": 2247,
+        "writers": 1011
+      }
+    }
+  },
+  "registrationPin": "95eb1c9261d60f8469d08a0e4796446ac077aa499b2968ed1aff154ba69ec1e6",
+  "buildAPin": "83a32b304d92a263f8a9d8c0d427340bed0329eb08f222a0017247f5fa710726",
+  "buildBPin": "ae0dbe44dd9ce16d624c89dc0a95e6a593e237d630b52d3821518a4e6a90e681",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "draws": 2000,
+  "tables": {
+    "ed": {
+      "comparisons": {
+        "FEAR": {
+          "difference": {
+            "interval": [
+              -0.0005417702663407102,
+              0.05974285908836235
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.048153034300791556,
+            "standardError": 0.015307925735197654,
+            "validDraws": 1515,
+            "value": 0.02797187731774553
+          },
+          "earlier": {
+            "interval": [
+              -0.05974285908836236,
+              0.0005417702663407007
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9525065963060686,
+            "standardError": 0.015307925735197654,
+            "validDraws": 1515,
+            "value": -0.02797187731774553
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.4479381318002282,
+              0.47165223551899005
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0006596306068601583,
+            "standardError": 0.005963004439021817,
+            "validDraws": 1515,
+            "value": 0.46022478814078416
+          },
+          "loss": {
+            "interval": [
+              0.4614556453459746,
+              0.5171243224313358
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.014050671440121738,
+            "validDraws": 2000,
+            "value": 0.4881966654585297
+          }
+        },
+        "FEAR before SADNESS": {
+          "difference": {
+            "interval": [
+              -0.05813959907633297,
+              0.03206943021703284
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.7381266490765171,
+            "standardError": 0.02314763337947095,
+            "validDraws": 1515,
+            "value": -0.014397450987054191
+          },
+          "earlier": {
+            "interval": [
+              -0.03206943021703285,
+              0.05813959907633295
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.262532981530343,
+            "standardError": 0.02314763337947095,
+            "validDraws": 1515,
+            "value": 0.014397450987054191
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.016239723391089134,
+              0.053982746665521976
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0006596306068601583,
+            "standardError": 0.009517977683953956,
+            "validDraws": 1515,
+            "value": 0.035064707348402564
+          },
+          "loss": {
+            "interval": [
+              -0.030472833007047277,
+              0.07423321195419968
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.21739130434782608,
+            "standardError": 0.026421948209574986,
+            "validDraws": 2000,
+            "value": 0.020667256361348373
+          }
+        },
+        "RAGE": {
+          "difference": {
+            "interval": [
+              0.016303786916653122,
+              0.08369480732661944
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.00395778364116095,
+            "standardError": 0.017130812184044313,
+            "validDraws": 1515,
+            "value": 0.047951594202580994
+          },
+          "earlier": {
+            "interval": [
+              -0.08369480732661948,
+              -0.016303786916653133
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9967018469656992,
+            "standardError": 0.017130812184044313,
+            "validDraws": 1515,
+            "value": -0.047951594202580994
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.3862789329456339,
+              0.41823685103328817
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0006596306068601583,
+            "standardError": 0.007993377625196744,
+            "validDraws": 1515,
+            "value": 0.40353015778850726
+          },
+          "loss": {
+            "interval": [
+              0.42305317020633904,
+              0.4797960426946596
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.014129597614634785,
+            "validDraws": 2000,
+            "value": 0.45148175199108825
+          }
+        },
+        "RAGE before FEAR": {
+          "difference": {
+            "interval": [
+              -0.05342715856262858,
+              0.013825059768655697
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.8707124010554089,
+            "standardError": 0.017243681907730766,
+            "validDraws": 1515,
+            "value": -0.01997971688483547
+          },
+          "earlier": {
+            "interval": [
+              -0.013825059768655702,
+              0.05342715856262856
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.1299472295514512,
+            "standardError": 0.017243681907730766,
+            "validDraws": 1515,
+            "value": 0.01997971688483547
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.03928093476193202,
+              0.07413749027430416
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0006596306068601583,
+            "standardError": 0.008932461259420732,
+            "validDraws": 1515,
+            "value": 0.056694630352276905
+          },
+          "loss": {
+            "interval": [
+              0.0024967533574477858,
+              0.07285368678141817
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.02498750624687656,
+            "standardError": 0.018270498732184785,
+            "validDraws": 2000,
+            "value": 0.036714913467441435
+          }
+        },
+        "RAGE before SADNESS": {
+          "difference": {
+            "interval": [
+              -0.08086851865630018,
+              0.01299256178890604
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9300791556728232,
+            "standardError": 0.0236555105939248,
+            "validDraws": 1515,
+            "value": -0.034377167871889686
+          },
+          "earlier": {
+            "interval": [
+              -0.012992561788906056,
+              0.08086851865630015
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.07058047493403694,
+            "standardError": 0.0236555105939248,
+            "validDraws": 1515,
+            "value": 0.034377167871889686
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.06676612825075265,
+              0.12113234655564686
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0006596306068601583,
+            "standardError": 0.013857758132621559,
+            "validDraws": 1515,
+            "value": 0.09175933770067948
+          },
+          "loss": {
+            "interval": [
+              0.0040047428100081165,
+              0.11255575175411398
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.020989505247376312,
+            "standardError": 0.02745331822461224,
+            "validDraws": 2000,
+            "value": 0.0573821698287898
+          }
+        },
+        "SADNESS": {
+          "difference": {
+            "interval": [
+              -0.03463485008308406,
+              0.06185428245809507
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.3080474934036939,
+            "standardError": 0.024528499448630173,
+            "validDraws": 1515,
+            "value": 0.013574426330691336
+          },
+          "earlier": {
+            "interval": [
+              -0.061854282458095086,
+              0.03463485008308397
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.6926121372031663,
+            "standardError": 0.024528499448630173,
+            "validDraws": 1515,
+            "value": -0.013574426330691336
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.47584906596691584,
+              0.5148638788264225
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0006596306068601583,
+            "standardError": 0.009952329091569673,
+            "validDraws": 1515,
+            "value": 0.4952894954891867
+          },
+          "loss": {
+            "interval": [
+              0.4507934811015638,
+              0.5672391714706716
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.029178169632089867,
+            "validDraws": 2000,
+            "value": 0.508863921819878
+          }
+        },
+        "SEEKING": {
+          "difference": {
+            "interval": [
+              -0.043605190260441726,
+              0.030505650870063506
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.604221635883905,
+            "standardError": 0.019398863692289166,
+            "validDraws": 1515,
+            "value": -0.005582480421594482
+          },
+          "earlier": {
+            "interval": [
+              -0.030505650870063544,
+              0.04360519026044156
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.39643799472295516,
+            "standardError": 0.019398863692289166,
+            "validDraws": 1515,
+            "value": 0.005582480421594482
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.5601175446043265,
+              0.5953048055400249
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0006596306068601583,
+            "standardError": 0.008919850852923331,
+            "validDraws": 1515,
+            "value": 0.5768996584390997
+          },
+          "loss": {
+            "interval": [
+              0.5352166466906964,
+              0.6036598738739078
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.01764429876926234,
+            "validDraws": 2000,
+            "value": 0.5713171780175053
+          }
+        },
+        "SEEKING before FEAR": {
+          "difference": {
+            "interval": [
+              -0.01740510043059659,
+              0.08456859702614801
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.10620052770448549,
+            "standardError": 0.025898788883079202,
+            "validDraws": 1515,
+            "value": 0.03355435773933982
+          },
+          "earlier": {
+            "interval": [
+              -0.08456859702614807,
+              0.017405100430596582
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.8944591029023746,
+            "standardError": 0.025898788883079202,
+            "validDraws": 1515,
+            "value": -0.03355435773933982
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.14329609546436345,
+              -0.09223215930419747
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.013113625390424951,
+            "validDraws": 1515,
+            "value": -0.11667487029831541
+          },
+          "loss": {
+            "interval": [
+              -0.125174678307977,
+              -0.038051632480611434
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.021869114457232865,
+            "validDraws": 2000,
+            "value": -0.0831205125589756
+          }
+        },
+        "SEEKING before RAGE": {
+          "difference": {
+            "interval": [
+              0.0030581287892639322,
+              0.1083567468576546
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.029023746701846966,
+            "standardError": 0.026776888840898832,
+            "validDraws": 1515,
+            "value": 0.053534074624175254
+          },
+          "earlier": {
+            "interval": [
+              -0.10835674685765469,
+              -0.0030581287892639487
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9716358839050132,
+            "standardError": 0.026776888840898832,
+            "validDraws": 1515,
+            "value": -0.053534074624175254
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.20132414736809134,
+              -0.14852233323037298
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.01341906314855529,
+            "validDraws": 1515,
+            "value": -0.17336950065059228
+          },
+          "loss": {
+            "interval": [
+              -0.16419475096762562,
+              -0.07111823446558342
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.023870937258451966,
+            "validDraws": 2000,
+            "value": -0.11983542602641703
+          }
+        },
+        "SEEKING before SADNESS": {
+          "difference": {
+            "interval": [
+              -0.055171899093144634,
+              0.09800210874446284
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.3258575197889182,
+            "standardError": 0.03887374288805098,
+            "validDraws": 1515,
+            "value": 0.01915690675228561
+          },
+          "earlier": {
+            "interval": [
+              -0.09800210874446284,
+              0.0551718990931446
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.674802110817942,
+            "standardError": 0.03887374288805098,
+            "validDraws": 1515,
+            "value": -0.01915690675228561
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.11262974099092331,
+              -0.05226936612661181
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.01596953835485188,
+            "validDraws": 1515,
+            "value": -0.08161016294991284
+          },
+          "loss": {
+            "interval": [
+              -0.1416999123147636,
+              0.019290955025888217
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9475262368815592,
+            "standardError": 0.040745704128150234,
+            "validDraws": 2000,
+            "value": -0.06245325619762723
+          }
+        }
+      },
+      "links": {
+        "FEAR before SADNESS": "unclear",
+        "RAGE before FEAR": "unclear",
+        "RAGE before SADNESS": "unclear",
+        "SEEKING before FEAR": "unclear",
+        "SEEKING before RAGE": "RAGE is late",
+        "SEEKING before SADNESS": "unclear",
+        "fullSeekingRageSadnessChain": false
+      },
+      "matchedLossTexts": 1700,
+      "unmatchedLengths": [
+        7
+      ]
+    },
+    "envent": {
+      "comparisons": {
+        "FEAR": {
+          "difference": {
+            "interval": [
+              -0.07919622432441943,
+              0.015829881044657775
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9089989888776542,
+            "standardError": 0.024780262400392227,
+            "validDraws": 1977,
+            "value": -0.0327467442409205
+          },
+          "earlier": {
+            "interval": [
+              -0.0158298810446578,
+              0.07919622432441938
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.09150657229524772,
+            "standardError": 0.024780262400392227,
+            "validDraws": 1977,
+            "value": 0.0327467442409205
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.28536898268892147,
+              0.3289657366824135
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.010961258478339252,
+            "validDraws": 1977,
+            "value": 0.307051259444827
+          },
+          "loss": {
+            "interval": [
+              0.22638058881485645,
+              0.3236919748467267
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.025458650215654046,
+            "validDraws": 2000,
+            "value": 0.2743045152039065
+          }
+        },
+        "FEAR before SADNESS": {
+          "difference": {
+            "interval": [
+              0.1840176598217986,
+              0.3516030792441322
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.042267129761091454,
+            "validDraws": 1977,
+            "value": 0.26782692674152797
+          },
+          "earlier": {
+            "interval": [
+              -0.3516030792441322,
+              -0.18401765982179863
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.042267129761091454,
+            "validDraws": 1977,
+            "value": -0.26782692674152797
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.03405226473620982,
+              0.011151555356867687
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.8468149646107179,
+            "standardError": 0.011501631860617846,
+            "validDraws": 1977,
+            "value": -0.011972065323089856
+          },
+          "loss": {
+            "interval": [
+              0.17528926667930872,
+              0.33472323445486946
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.04078799761941235,
+            "validDraws": 2000,
+            "value": 0.2558548614184381
+          }
+        },
+        "RAGE": {
+          "difference": {
+            "interval": [
+              -0.07209288505250777,
+              0.04514576674567699
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.6723963599595552,
+            "standardError": 0.03004254914046557,
+            "validDraws": 1977,
+            "value": -0.011651633211321288
+          },
+          "earlier": {
+            "interval": [
+              -0.04514576674567702,
+              0.07209288505250774
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.3281092012133468,
+            "standardError": 0.03004254914046557,
+            "validDraws": 1977,
+            "value": 0.011651633211321288
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.38593141877311654,
+              0.42171315057511927
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.009260011419381785,
+            "validDraws": 1977,
+            "value": 0.403857046013894
+          },
+          "loss": {
+            "interval": [
+              0.33806743917512694,
+              0.44938168957143104
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.028731636218007138,
+            "validDraws": 2000,
+            "value": 0.3922054128025727
+          }
+        },
+        "RAGE before FEAR": {
+          "difference": {
+            "interval": [
+              -0.09166051166416538,
+              0.054455672454969614
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.6971688574317493,
+            "standardError": 0.03659834217113051,
+            "validDraws": 1977,
+            "value": -0.021095111029599156
+          },
+          "earlier": {
+            "interval": [
+              -0.0544556724549697,
+              0.09166051166416538
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.3033367037411527,
+            "standardError": 0.03659834217113051,
+            "validDraws": 1977,
+            "value": 0.021095111029599156
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.12458192190226064,
+              -0.06966690652742132
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.013955563572765124,
+            "validDraws": 1977,
+            "value": -0.09680578656906703
+          },
+          "loss": {
+            "interval": [
+              -0.18720974086353373,
+              -0.04581463741927782
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.03575985870235536,
+            "validDraws": 2000,
+            "value": -0.11790089759866619
+          }
+        },
+        "RAGE before SADNESS": {
+          "difference": {
+            "interval": [
+              0.15889132542538034,
+              0.3363205672625192
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.044907138615605705,
+            "validDraws": 1977,
+            "value": 0.24673181571192876
+          },
+          "earlier": {
+            "interval": [
+              -0.3363205672625193,
+              -0.15889132542538037
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.044907138615605705,
+            "validDraws": 1977,
+            "value": -0.24673181571192876
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.1340628624126095,
+              -0.08559184233473285
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.012409433117824312,
+            "validDraws": 1977,
+            "value": -0.1087778518921569
+          },
+          "loss": {
+            "interval": [
+              0.05616501307668828,
+              0.21752428152882197
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0014992503748125937,
+            "standardError": 0.04148228631893526,
+            "validDraws": 2000,
+            "value": 0.13795396381977185
+          }
+        },
+        "SADNESS": {
+          "difference": {
+            "interval": [
+              0.17144006373144358,
+              0.2976743012703892
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.03264130446800022,
+            "validDraws": 1977,
+            "value": 0.23508018250060753
+          },
+          "earlier": {
+            "interval": [
+              -0.29767430127038924,
+              -0.1714400637314436
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.03264130446800022,
+            "validDraws": 1977,
+            "value": -0.23508018250060753
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.27462104583319374,
+              0.31517297717919146
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.010152404422815902,
+            "validDraws": 1977,
+            "value": 0.29507919412173705
+          },
+          "loss": {
+            "interval": [
+              0.47323375583533234,
+              0.5864078812723784
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.02934269483544719,
+            "validDraws": 2000,
+            "value": 0.5301593766223446
+          }
+        },
+        "SEEKING": {
+          "difference": {
+            "interval": [
+              -0.07611018664204157,
+              0.021241406517898142
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.8731041456016178,
+            "standardError": 0.024380272258010906,
+            "validDraws": 1977,
+            "value": -0.028504395412423444
+          },
+          "earlier": {
+            "interval": [
+              -0.021241406517898163,
+              0.07611018664204154
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.12740141557128412,
+            "standardError": 0.024380272258010906,
+            "validDraws": 1977,
+            "value": 0.028504395412423444
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              0.7322203778585742,
+              0.7771669320144831
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.011403459567880424,
+            "validDraws": 1977,
+            "value": 0.7545355335299777
+          },
+          "loss": {
+            "interval": [
+              0.6747240404362134,
+              0.7731958656272115
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.02447531736882805,
+            "validDraws": 2000,
+            "value": 0.7260311381175543
+          }
+        },
+        "SEEKING before FEAR": {
+          "difference": {
+            "interval": [
+              -0.07651016855684527,
+              0.07334560227088834
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.5455005055611729,
+            "standardError": 0.03844401088195249,
+            "validDraws": 1977,
+            "value": -0.004242348828497
+          },
+          "earlier": {
+            "interval": [
+              -0.07334560227088838,
+              0.07651016855684524
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.455005055611729,
+            "standardError": 0.03844401088195249,
+            "validDraws": 1977,
+            "value": 0.004242348828497
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.4859916525248071,
+              -0.4091871381775717
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.019840839720497244,
+            "validDraws": 1977,
+            "value": -0.44748427408515074
+          },
+          "loss": {
+            "interval": [
+              -0.5307665422453899,
+              -0.3674336701884011
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.04059997371483603,
+            "validDraws": 2000,
+            "value": -0.45172662291364774
+          }
+        },
+        "SEEKING before RAGE": {
+          "difference": {
+            "interval": [
+              -0.06895049479042117,
+              0.09958787721886966
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.3609706774519717,
+            "standardError": 0.042802659742705446,
+            "validDraws": 1977,
+            "value": 0.016852762201102156
+          },
+          "earlier": {
+            "interval": [
+              -0.09958787721886977,
+              0.06895049479042116
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.6395348837209303,
+            "standardError": 0.042802659742705446,
+            "validDraws": 1977,
+            "value": -0.016852762201102156
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.38176437448784967,
+              -0.3199344910634073
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.015770739203068526,
+            "validDraws": 1977,
+            "value": -0.35067848751608366
+          },
+          "loss": {
+            "interval": [
+              -0.4178835530721615,
+              -0.24728988418751788
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.04276204693625131,
+            "validDraws": 2000,
+            "value": -0.3338257253149815
+          }
+        },
+        "SEEKING before SADNESS": {
+          "difference": {
+            "interval": [
+              0.18155723251271796,
+              0.34875897160752006
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0005055611729019212,
+            "standardError": 0.04368996101404409,
+            "validDraws": 1977,
+            "value": 0.2635845779130308
+          },
+          "earlier": {
+            "interval": [
+              -0.34875897160752006,
+              -0.18155723251271802
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.04368996101404409,
+            "validDraws": 1977,
+            "value": -0.2635845779130308
+          },
+          "lengthMatchedOther": {
+            "interval": [
+              -0.4970640546230386,
+              -0.42205349694751065
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.019201839408296548,
+            "validDraws": 1977,
+            "value": -0.45945633940824054
+          },
+          "loss": {
+            "interval": [
+              -0.2682572090958688,
+              -0.11591256232182333
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.039204798808943876,
+            "validDraws": 2000,
+            "value": -0.1958717614952097
+          }
+        }
+      },
+      "links": {
+        "FEAR before SADNESS": "SADNESS is late",
+        "RAGE before FEAR": "unclear",
+        "RAGE before SADNESS": "SADNESS is late",
+        "SEEKING before FEAR": "unclear",
+        "SEEKING before RAGE": "unclear",
+        "SEEKING before SADNESS": "SADNESS is late",
+        "fullSeekingRageSadnessChain": false
+      },
+      "matchedLossTexts": 216,
+      "unmatchedLengths": [
+        9,
+        11,
+        13,
+        14,
+        24
+      ]
+    }
+  },
+  "limit": "Position in these short accounts follows narrative order. The proposed grief sequence concerns weeks or months. The longer sources require separate loss-window comparisons."
+}
