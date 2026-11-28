@@ -22,9 +22,12 @@ ARCHIVE = ("Q33", "Q30")
 def check(root, old):
     gpu.check_stop(old)
     if (root / "STOP").exists() or (
-        root.name in {"late", "archive"} and (root.parent / "STOP").exists()
+        root.name in {"late", "archive", "archive-b"}
+        and (root.parent / "STOP").exists()
     ):
         raise RuntimeError("Round 38 STOP")
+    if root.name == "archive-b" and (root.parent / "archive/STOP").exists():
+        raise RuntimeError("Original archive queue STOP")
 
 
 def need_rows(old, manifest):
@@ -174,8 +177,14 @@ def await_predecessor(root, old, cfg):
         return
     machine = "workstation" if os.name == "nt" else "spark"
     expected = ("late", "G14r") if machine == "workstation" else ("archive", "Q36")
-    if (root.name, job["name"]) != expected:
+    if (root.name, job["name"]) != expected and not (
+        machine == "spark" and root.name == "archive-b" and job["name"] == "Q36"
+    ):
         raise ValueError("Unexpected continuation host or predecessor")
+    if root.name == "archive-b":
+        from day_archive_jobs import verify_first_attempt
+
+        verify_first_attempt(root, cfg)
     previous = root.parent / "jobs" / job["name"]
     gpu.require_pin(root.parent / (machine + ".json"), job["registration"])
     while not (previous / "released.json").is_file():

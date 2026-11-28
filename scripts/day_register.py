@@ -18,9 +18,11 @@ def protocol():
     return {kind: rapid_marks.protocol(kind) for kind in ("need", "need2", "need3")}
 
 
-def freeze(machine, late=False, archive=False):
+def freeze(machine, late=False, archive=False, retry=False):
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     root = ROOT / "archive" if archive else ROOT / "late" if late else ROOT
+    if retry:
+        root = ROOT / "archive-b"
     folder = root / "code" / commit
     folder.mkdir(parents=True, exist_ok=True)
     names = [
@@ -104,6 +106,13 @@ def freeze(machine, late=False, archive=False):
             "name": "Q36",
             "registration": lane.pin(ROOT / "spark.json"),
         }
+    if retry:
+        cfg["firstAttempt"] = {
+            "registration": "aea3ca1e07a0b0962b764f70b1b8c7a6b7f9a317137e4e9d8c09bed4ba9f82d1",
+            "failed": "9ba34c2fe1a18f495d0fcf45fcce62d4726fe0328608e7ba0a5135342f8a2793",
+            "released": "991f1e42de793c1e27326959c77296367c9e23049b8171c67db135c914ea6c5b",
+            "owner": "6a5fde51647558a1497f2fcee3489c850c7cd1ede2be3718834def6d46646257",
+        }
     dest = root / (machine + ".json")
     if dest.exists() and lane.read(dest) != cfg:
         raise ValueError("Registration path already belongs to a different snapshot")
@@ -125,5 +134,7 @@ if __name__ == "__main__":
         freeze("workstation", late=True)
     elif mode == "archive":
         freeze("spark", archive=True)
+    elif mode == "archive-b":
+        freeze("spark", archive=True, retry=True)
     else:
         sys.exit("Expected protocol, spark or workstation")

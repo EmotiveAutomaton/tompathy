@@ -23,6 +23,44 @@ FILES = {
 }
 
 
+def verify_first_attempt(root, cfg):
+    prior = root.parent / "archive"
+    original = prior / "jobs/Q33"
+    names = {
+        "owner.json",
+        "released.json",
+        "failed.json",
+        "heartbeat.json",
+        "thermal.jsonl",
+    }
+    if {p.name for p in original.iterdir()} != names:
+        raise ValueError("Original Q33 has additional saved work")
+    proof = cfg["firstAttempt"]
+    gpu.require_pin(prior / "spark.json", proof["registration"])
+    for key in ("owner", "released", "failed"):
+        gpu.require_pin(original / (key + ".json"), proof[key])
+    owner = lane.read(original / "owner.json")
+    release = lane.read(original / "released.json")
+    failure = lane.read(original / "failed.json")
+    if (
+        release["owner"] != owner
+        or failure["owner"] != owner
+        or owner["registration"] != proof["registration"]
+        or owner["job"] != "Q33"
+        or release["exitCode"] != 1
+        or not (
+            release["nativeExited"]
+            and release["childWaited"]
+            and release["sharedLeaseReacquired"]
+        )
+        or failure["error"] != "No module named 'scipy'"
+    ):
+        raise ValueError("Unexpected initial Q33 failure or release")
+    secret = prior / "Q33-private-salt"
+    if secret.stat().st_size != 32:
+        raise ValueError("Original Q33 opaque-key salt differs")
+
+
 def opaque(secret, field, value):
     if value is None or str(value) == "":
         raise ValueError("Missing source identifier")
@@ -227,9 +265,14 @@ def run(root, old, job, out, guard, cfg):
     path = AREA / filename
     gpu.require_pin(path, FILES[filename])
     secret_file = root / (job + "-private-salt")
-    with secret_file.open("xb") as stream:
-        secret = secrets.token_bytes(32)
-        stream.write(secret)
+    if job == "Q33" and "firstAttempt" in cfg:
+        secret = (root.parent / "archive/Q33-private-salt").read_bytes()
+        if len(secret) != 32:
+            raise ValueError("Wrong original salt length")
+    else:
+        with secret_file.open("xb") as stream:
+            secret = secrets.token_bytes(32)
+            stream.write(secret)
     if job == "Q33":
         return {
             "sourcePin": FILES[WIKI],
