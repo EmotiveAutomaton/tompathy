@@ -82,7 +82,7 @@ def run_builds(card, out, guard_card):
 
         return stage(out, guard_card)
 
-    if card == "TP87-held-orientations":
+    if card == "TP87-held-controls":
         from day_group_held import bank
 
         return bank(out, guard_card)
@@ -97,10 +97,10 @@ def run_builds(card, out, guard_card):
 
         return run(out, guard_card, continued=card.endswith("-confirm"))
 
-    if card == "TP87-links":
+    if card in ("TP87-links", "TP87-linear-map"):
         from day_group_links import run
 
-        return run(out, guard_card)
+        return run(out, guard_card, map_only=card == "TP87-linear-map")
 
     if card == "TP80-confirm":
         from day_topic_resume import resume

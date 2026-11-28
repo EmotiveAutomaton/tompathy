@@ -1,6 +1,8 @@
-November 28, 12:45 PT. Spark Q30 is reading sentences after 2,779 valid whole-story readings. Workstation G12r was waiting for memory at its 12:29 PT observation, with 2 hours 47 minutes of cumulative waits. The CPU queue has filed the original TP87 channel table. Its next job, preparation of the topic-held author means, is waiting for memory: 9.70 GiB of commit headroom against 16.13 GiB required. The orientation comparisons are registered to follow automatically after preparation and fresh admission.
+November 28, 13:13 PT. Both GPUs were scoring. Spark Q30 had saved 9,080 of 49,395 sentences, all valid. Workstation G12r had reached position 41,075 of 43,021 after resuming at 12:40 PT. TP87’s CPU preparation was waiting for 15.72 GiB of commit headroom, with 8.96 GiB available.
 
 # Round 38 engine return
+
+**TP87 method correction.** The map-group columns in the first channel table used standardized tag ranks. Their numbers are preserved as a sensitivity analysis. A separate comparison uses standardized linear tag scores as specified in section 1. The original component results stand. The topic-held controls also require TP87 in their seed. The superseded TP70-seeded observer stopped before any orientation ran. [Registered linear scores](result-sheets/TP87-linear-map.md) · [Topic-held controls](result-sheets/TP87-held.md)
 
 **TP87 channel associations.** Across 5,426 authors, CARE correlated most with the contact component (Spearman r = 0.428) and map group N3 (r = 0.400). Both ranked first in all 2,000 whole-author draws. The full table reports all ten channels, including negative associations and how often each group ranked first. The topic-held comparison is still pending. [Channel table](r48/TP87-links.md)
 

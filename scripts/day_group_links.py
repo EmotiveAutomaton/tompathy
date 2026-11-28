@@ -110,14 +110,15 @@ def count(matrix, votes, denom, br):
             denom[j, kind] += 1
 
 
-def first(tags, corr, load, groups, ch, names, anchors, check, draws):
+def first(tags, corr, load, groups, ch, names, anchors, check, draws, *, linear=False):
     from collections import Counter
 
     z = rankdata(tags, axis=0)
     z = (z - z.mean(0)) / z.std(0)
     comp = z @ np.linalg.solve(corr, load)
     g = sorted(groups)
-    ref = np.column_stack([comp, *[z[:, groups[k]].mean(1) for k in g]])
+    group_values = (tags - tags.mean(0)) / tags.std(0) if linear else z
+    ref = np.column_stack([comp, *[group_values[:, groups[k]].mean(1) for k in g]])
     panel = np.column_stack([ch, np.round(ref, 12)])
 
     def coefficients(x):
@@ -141,10 +142,25 @@ def first(tags, corr, load, groups, ch, names, anchors, check, draws):
     return report(point, votes, valid, names, anchors + g, len(anchors))
 
 
-def run(out, check):
+def run(out, check, *, map_only=False):
     from day_group_links_check import independent
 
     source, *args = columns()
+    if map_only:
+        area = Path(".local/day-20261128/TP87-links-a")
+        original = confirmed(area)
+        if (
+            original
+            != "249654868a84b28fb7362102690fbcecae49eb5c7e7c0b8a43455c584af965bb"
+        ):
+            raise ValueError("Original rank-based comparison changed")
+        source = {
+            **source,
+            "originalLinkReceipt": original,
+            "groupInput": "standardized linear tag scores",
+        }
+        args[2] = np.empty((len(args[1]), 0))
+        args[6] = []
     write(out / "input.json", source)
     result = []
     for label, fn in (("a", first), ("b", independent)):
@@ -152,8 +168,12 @@ def run(out, check):
         tables = {
             "authors": source["authors"],
             "draws": 2000,
-            "channels": fn(*args, check, 2000),
+            "channels": fn(*args, check, 2000, linear=map_only),
         }
+        if map_only:
+            tables["channels"] = {
+                k: {"mapGroups": v["mapGroups"]} for k, v in tables["channels"].items()
+            }
         write(out / f"build-{label}.json", tables)
         result.append(tables)
     return source, result

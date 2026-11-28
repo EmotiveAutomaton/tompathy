@@ -1520,8 +1520,9 @@ def component_report(s):
     )
 
 
-def group_links_report(s):
-    stem = "readers-tp87-links"
+def group_links_report(s, linear=False):
+    card = "TP87-linear-map" if linear else "TP87-links"
+    stem = "readers-" + card.lower()
     if aggregate(stem) not in s.files(VALID):
         return
     r = s.tables(stem)
@@ -1541,10 +1542,31 @@ def group_links_report(s):
                         "yes" if name in data["highest"] else "—",
                     ]
                 )
+    changes = ""
+    if linear:
+        changes = "\n\n" + table(
+            [
+                "Channel",
+                "Highest using ranks",
+                "Highest using linear scores",
+                "Changed",
+            ],
+            [
+                [
+                    name,
+                    ", ".join(v["rankBased"]),
+                    ", ".join(v["linear"]),
+                    "yes" if v["changed"] else "no",
+                ]
+                for name, v in r["highestComparison"].items()
+            ],
+        )
     yield Report(
-        "TP87-links",
+        card,
         "2026-11-28",
-        "Which groups and components correlate most with each channel?",
+        "Which registered linear map groups correlate most with each channel?"
+        if linear
+        else "Which groups and components correlate most with each channel?",
         "Ask 3 is descriptive. The analyst’s forecast concerns the separate topic-held grouping comparison.",
         "Blog Authorship Corpus, using original Q20 and Q21 opening scores and the TP70 blog cohort.",
         "5,426 authors and 372,842 opening occurrences.",
@@ -1558,14 +1580,17 @@ def group_links_report(s):
                 "Highest",
             ],
             rows,
-        ),
+        )
+        + changes,
         "descriptive",
-        "Ten channels compared with the retained components and mapped groups over 2,000 author draws.",
+        "Map scores average standardized linear tag scores. The comparison table identifies changes from the earlier rank-based description."
+        if linear
+        else "Ten channels compared with the retained components and means of standardized tag ranks over 2,000 author draws. The map-group columns use a rank-based sensitivity.",
         r["limit"],
         "The table contains aggregate correlations and bootstrap proportions. Individual openings and author profiles remain private.",
         [
             aggregate(stem),
-            "docs/exchange/result-sheets/TP87-links.md",
+            f"docs/exchange/result-sheets/{card}.md",
             "scripts/day_group_links.py",
             "scripts/day_group_links_check.py",
         ],
@@ -1598,6 +1623,7 @@ def build(s):
             *need_agreement_report(s),
             *component_report(s),
             *group_links_report(s),
+            *group_links_report(s, linear=True),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),

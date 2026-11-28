@@ -1,10 +1,25 @@
 """Independent TP87 author bootstrap using empirical midranks for each unique value."""
 
+import hashlib
 import itertools
 
 import numpy as np
 from scipy.linalg import eigh
 from tompathy_engine.packs.trigger import TAG_MAP_V2, TAGS
+
+
+def control(weights, family, index):
+    key = hashlib.sha256(f"TP87:{family}:{index}".encode("ascii")).digest()
+    rng = np.random.default_rng(int.from_bytes(key[:8], byteorder="big"))
+    if family == "rot":
+        ortho, upper = np.linalg.qr(
+            rng.standard_normal((weights.shape[1], weights.shape[1]))
+        )
+        return weights @ (ortho * np.sign(np.diag(upper)))
+    if family == "iso":
+        vectors = rng.standard_normal(weights.shape)
+        return vectors / np.sqrt(np.einsum("ij,ij->i", vectors, vectors))[:, None]
+    raise ValueError("Unknown TP87 control")
 
 
 def pair_masks():

@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · TP87 method correction.** The published CARE–contact component association is 0.428. The original map-group table used standardized tag ranks. Its N3 correlation of 0.400 is a sensitivity result. The registered linear map-group comparison is pending. [Methods](docs/exchange/result-sheets/TP87-linear-map.md)
+
 **November 28 · TP87 channel associations.** Both calculations agreed across 5,426 authors. CARE correlated most with the contact component (r = 0.428) and map group N3 (r = 0.400). Both led in all 2,000 resamples. The topic-held margin remains open. [All ten channels](docs/exchange/r48/TP87-links.md)
 
 **November 28 · TP87, original groups.** The three tag components anchored by contact, curiosity and status reproduced across independent halves of 5,426 blog authors. All three congruences exceeded 0.997 against the 0.85 naming bar. The topic-held comparison and channel associations remain open. [Component table](docs/exchange/r48/TP87-components.md)

@@ -1,4 +1,5 @@
 import numpy as np
+import pytest
 from day_cpu import differences
 from day_group_components import align, first
 from day_group_components_check import best, independent
@@ -93,3 +94,29 @@ def test_channel_resume_copies_and_binds_each_saved_block(tmp_path):
     block.write_bytes(b"changed")
     with pytest.raises(ValueError):
         restore(target, v, lambda: None)
+
+
+def test_map_only_uses_linear_standardization_with_nonlinear_margins():
+    from day_group_links import first
+    from day_group_links_check import independent
+
+    rng = np.random.default_rng(47)
+    t = np.exp(rng.normal(size=(75, 4)) * [2, 0.1, 1, 0.4])
+    z = (t - t.mean(0)) / t.std(0)
+    chan = z[:, :2].mean(1)[:, None]
+    args = (
+        t,
+        spearmanr(t).statistic,
+        np.empty((4, 0)),
+        {"a": [0, 1], "b": [2, 3]},
+        chan,
+        ["test"],
+        [],
+        lambda: None,
+        31,
+    )
+    a = first(*args, linear=True)
+    b = independent(*args, linear=True)
+    assert differences(a, b) == []
+    assert a["test"]["mapGroups"]["correlations"]["a"] == pytest.approx(1.0)
+    assert first(*args)["test"]["mapGroups"]["correlations"]["a"] < 0.99

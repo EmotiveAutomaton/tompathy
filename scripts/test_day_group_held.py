@@ -5,6 +5,17 @@ from day_group_held_check import independent
 from rapid_blind_groups import score_set
 
 
+def test_both_control_families_use_tp87_seed():
+    from day_group_held_check import control
+    from rapid_nulls import heads
+
+    w = np.arange(1.0, 31.0).reshape(3, 10)
+    for family in ("iso", "rot"):
+        h = control(w, family, 3)
+        np.testing.assert_allclose(h, heads(w, "TP87", family, 3), atol=1e-12)
+        assert not np.allclose(h, heads(w, "TP70", family, 3))
+
+
 def test_topic_fold_and_missing_openings():
     fold = np.array([1, 0, 1])
     counts = np.array([2, 3, 0])

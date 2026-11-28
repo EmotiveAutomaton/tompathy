@@ -138,7 +138,7 @@ def prepare(out, check):
 def bank(out, check):
     import time
 
-    from day_group_held_check import independent
+    from day_group_held_check import control, independent
 
     seed = int.from_bytes(hashlib.sha256(b"TP70:resamples:blog").digest()[:8], "big")
     folder = DAY / "TP87-held-inputs-a"
@@ -163,6 +163,7 @@ def bank(out, check):
         "rotations": 1000,
         "isotropic": 1000,
         "authorResamples": 100,
+        "controlSeedCard": "TP87",
     }
     write(out / "bound-inputs.json", source)
     starts = time.monotonic()
@@ -172,14 +173,17 @@ def bank(out, check):
         *((k, j) for j in range(1000) for k in ("rot", "iso")),
     ]:
         check()
-        direction = w if family == "trained" else heads(w, "TP70", family, j)
+        direction = w if family == "trained" else heads(w, "TP87", family, j)
+        other = w if family == "trained" else control(w, family, j)
+        if not np.allclose(direction, other, atol=1e-12, rtol=0):
+            raise ValueError("Independent TP87 direction generation disagrees")
         a, corr = score_set(x, np.arange(n), direction, draws, check)
         file = out / f"a-{family}-{j:04d}.npz"
         with file.open("xb") as f:
             np.savez_compressed(
                 f, stats=a, **({"corr": corr} if family == "trained" else {})
             )
-        b, bcorr = independent(x, direction, draws, check)
+        b, bcorr = independent(x, other, draws, check)
         second = out / f"b-{family}-{j:04d}.npz"
         with second.open("xb") as f:
             np.savez_compressed(

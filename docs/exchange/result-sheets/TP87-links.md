@@ -11,3 +11,5 @@ Round computed component and group coordinates to twelve decimals before assigni
 The first preparation stopped at the 8 GiB commit floor after 4,800 of 10,027 paired source shards. Its exact exit and both releases were verified. The continuation binds and restores all 48 saved blocks before continuing at shard 4,801. This preparation reads saved forecasts only.
 
 Both calculations agreed at the registered tolerance across 5,426 authors. Preparation verified 10,027 paired shards, covering 372,842 original opening occurrences. CARE’s highest component association was contact (r = 0.428), and its highest map-group association was N3 (r = 0.400). Both led in all 2,000 whole-author draws. [All correlations and winner shares](../r48/TP87-links.md)
+
+**Method correction, November 28.** The component results stand. The six map-group columns above used standardized tag ranks. Section 1 calls for standardized linear scores. The original numeric receipt is preserved as a sensitivity analysis. A separate registration binds the same roster and channel means, and reports which highest-group results change. [Registered comparison](TP87-linear-map.md)

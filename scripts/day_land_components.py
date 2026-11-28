@@ -57,10 +57,11 @@ def land():
     print(path, h)
 
 
-def land_links():
+def land_links(linear=False):
     from day_group_links import COMPONENT
 
-    h, receipt, tables = verified("TP87-links")
+    card = "TP87-linear-map" if linear else "TP87-links"
+    h, receipt, tables = verified(card)
     src = receipt["source"]
     if (
         src["componentReceipt"] != COMPONENT
@@ -69,13 +70,31 @@ def land_links():
         or len(tables["channels"]) != 10
     ):
         raise ValueError("Wrong TP87 association sources or bootstrap")
-    ledger = "E-TP87-LINKS-20261128"
-    path = PUBLIC / "readers-tp87-links-2026-11.json"
+    ledger = "E-TP87-LINEAR-MAP-20261128" if linear else "E-TP87-LINKS-20261128"
+    path = PUBLIC / f"readers-{card.lower()}-2026-11.json"
+    extra = {}
+    if linear:
+        import json
+
+        previous = json.loads((PUBLIC / "readers-tp87-links-2026-11.json").read_bytes())
+        if previous["sourceReceiptPin"] != src["originalLinkReceipt"]:
+            raise ValueError("Rank-based table source differs")
+        changes = {}
+        for name, row in tables["channels"].items():
+            before = previous["tables"]["channels"][name]["mapGroups"]["highest"]
+            after = row["mapGroups"]["highest"]
+            changes[name] = {
+                "rankBased": before,
+                "linear": after,
+                "changed": before != after,
+            }
+        extra["highestComparison"] = changes
     limit = "The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available."
     put(
         path,
         {
-            "card": "TP87-links",
+            "card": card,
+            **extra,
             "sourceReceiptPin": h,
             "registrationPin": receipt["registration"],
             "buildAPin": receipt["buildA"],
@@ -94,12 +113,16 @@ def land_links():
             "date": "2026-11-28",
             "family": "Round 38 reader measurements",
             "claims": ["P2"],
-            "question": "Which author-level components and groups correlate most with the ten channel readings?",
+            "question": "Which standardized linear map groups correlate most with the ten channel readings?"
+            if linear
+            else "Which author-level components and groups correlate most with the ten channel readings?",
             "data": path.as_posix(),
             "estimate": {"authors": 5426, "draws": 2000, "sourceReceiptPin": h},
             "interval": "Fraction of whole-author bootstrap samples retaining each highest signed rank correlation.",
             "bar": "Descriptive comparison with no admission threshold.",
-            "verdict": "Original channel associations filed.",
+            "verdict": "Registered linear map scores filed."
+            if linear
+            else "Original channel associations filed.",
             "limit": limit,
         },
     )
@@ -111,7 +134,9 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser()
     parser.add_argument("--links", action="store_true")
-    if parser.parse_args().links:
-        land_links()
+    parser.add_argument("--linear-map", action="store_true")
+    opts = parser.parse_args()
+    if opts.links or opts.linear_map:
+        land_links(linear=opts.linear_map)
     else:
         land()

@@ -24,6 +24,8 @@ PREVIOUS = {
     "TP87-links": "TP87-channel-inputs-confirm",
     "TP87-held-inputs": "TP87-links",
     "TP87-held-orientations": "TP87-held-inputs",
+    "TP87-linear-map": "TP87-held-inputs",
+    "TP87-held-controls": "TP87-linear-map",
 }
 
 
