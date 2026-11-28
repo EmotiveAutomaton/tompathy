@@ -1,6 +1,6 @@
 # ToMpathy status
 
-**November 28 · Round 38.** At 09:38 PT both GPUs were scoring. Q35 had saved 21,120 need-mark replies. G12r had resumed and added 480 to its verified prefix of 27,214. TP81 awaits memory and TP83 is registered behind it. The Q33 and Q30 source counts are verified. TP89 filed the 19 earlier reports. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP89](docs/exchange/result-sheets/TP89.md)
+**November 28 · Round 38.** At 09:51 PT, both GPUs were scoring. Q35 had saved 23,140 replies and G12r had added 1,468. TP81 found 56 of 145 low reliability ceilings. Both predictions called for more. TP83 awaits memory. Q33 and Q30 are armed after Q36. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP81 tables](docs/exchange/r48/TP81.md)
 
 **November 28 · TP61.** At five openings per half, the trained heads repeated at r = 0.319. Their top-ten matching gain was 3.7% [2.0%, 5.3%], inside the rotated control band [2.9%, 5.4%]. [E-TP61-DATE-MATCHING-20261128](docs/exchange/result-sheets/TP61.md)
 

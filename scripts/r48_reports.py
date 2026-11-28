@@ -101,7 +101,7 @@ class Report:
     def render(self):
         links = " · ".join(f"[{Path(p).name}](../../../{p})" for p in self.files)
         limit_label = "**5. Limit.**"
-        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|89)", self.code):
+        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|89)", self.code):
             limit_label += "\n\nLimit:"
         return f"""# {self.code} · {self.question}
 
@@ -975,6 +975,102 @@ def dated_matching_report(s):
     )
 
 
+def ceiling_report(s):
+    stem = "readers-tp81-ceilings"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    t = r["tables"]
+    grids = t["grids"]
+    primary = grids["items"]
+    total = len(t["outputs"]) * len(t["traits"])
+    below, excluded = primary["belowPointTwo"], primary["nullStands"]
+    rotation = [*t["rotatedBands"], None]
+    quantities = [
+        table(
+            [
+                "Trait reliability assumption",
+                "Ceiling below .20",
+                "Bound below .30",
+                "Bound .30 or higher",
+            ],
+            [
+                [k, g["belowPointTwo"], g["nullStands"], total - g["nullStands"]]
+                for k, g in grids.items()
+            ],
+        ),
+        "Retest assumptions are low .62, mean .72 and high .77. A bound below .30 rules out an absolute latent association of .30 under that correction.",
+        table(
+            ["Trait", "Writers", "Reflected item correlation", "Two-item reliability"],
+            zip(
+                t["traits"],
+                t["traitWriters"],
+                t["itemCorrelation"],
+                t["itemReliability"],
+                strict=True,
+            ),
+        ),
+        "The table below gives reliability for one report and for a writer’s mean. Intervals use 2,000 whole-writer draws. The split-half column averages 50 splits. The last column gives the 2.5th, 50th and 97.5th percentiles across 200 rotated head sets. Worry uses a separate encoder.",
+        table(
+            [
+                "Output",
+                "One report (ICC)",
+                "Writer mean",
+                "95% interval",
+                "Split half",
+                "Plain ANOVA diagnostic",
+                "Rotated band",
+            ],
+            zip(
+                t["outputs"],
+                t["icc"],
+                t["reliability"],
+                t["writerInterval"],
+                t["splitHalf"],
+                t["plain"],
+                rotation,
+                strict=True,
+            ),
+        ),
+        "Each cell below gives the item-based ceiling, the corrected bound on the absolute association and the number of reports per writer needed for a ceiling of .30. The linked aggregate gives these three quantities under all four trait assumptions.",
+        table(
+            ["Output", *t["traits"]],
+            [
+                [
+                    name,
+                    *[
+                        " / ".join(
+                            fmt(primary[k][i][j])
+                            for k in ("ceilings", "bounds", "reportsNeeded")
+                        )
+                        for j in range(len(t["traits"]))
+                    ],
+                ]
+                for i, name in enumerate(t["outputs"])
+            ],
+        ),
+    ]
+    yield Report(
+        "TP81",
+        "2026-11-28",
+        "How much could measurement noise hide in the trait comparisons?",
+        "The thread predicted at least 73 low ceilings. The analyst predicted more than 100.",
+        "Crowd-enVENT (CC BY 4.0), using the reports and trait items retained for TP63.",
+        f"{t['reports']:,} reports from {t['writers']:,} writers. {t['oneReport']:,} supplied one report and {t['splitWriters']:,} supplied at least two.",
+        "\n\n".join(quantities),
+        "both point predictions missed",
+        f"{below} of {total} item-based ceilings were under .20. The corrected bound was below .30 in {excluded} cells and left .30 open in {total - excluded}.",
+        r["limit"],
+        "Aggregate quantities are reported in full. Individual answers and writer-level arrays stay local.",
+        [
+            aggregate(stem),
+            "scripts/day_ceiling_a.py",
+            "scripts/day_ceiling_b.py",
+            "docs/exchange/result-sheets/TP81.md",
+        ],
+    )
+
+
 def build(s):
     from day_history import reports as history_reports
 
@@ -992,6 +1088,7 @@ def build(s):
             *paired_report(s),
             *highest_report(s),
             *dated_matching_report(s),
+            *ceiling_report(s),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),

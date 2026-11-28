@@ -1,5 +1,7 @@
 # Engine scoreboard
 
+**November 28 · TP81.** Both independent builds found 56 of 145 item-based ceilings below 0.20. The thread predicted at least 73 and the analyst more than 100. The corrected upper bound was below 0.30 in 86 cells. [E-TP81-20261128](exchange/r48/TP81.md)
+
 **November 28 · TP89.** All 19 earlier cards now have seven-part reports. The audit checked ten channel estimates and six predictions that ran against their registered direction. Pending rows retain their original status. [E-TP89-20261128](exchange/result-sheets/TP89.md)
 
 **November 28 · TP61.** At five openings per half, the trained heads repeated at r = 0.319. Their top-ten matching gain was 3.7% [2.0%, 5.3%], inside the rotated control band [2.9%, 5.4%]. [E-TP61-DATE-MATCHING-20261128](exchange/result-sheets/TP61.md)

@@ -1,4 +1,4 @@
-Nov 28, 09:38 PT. Both GPUs are running. Spark has saved 21,120 of 31,450 Q35 replies. G12r resumed on the workstation after 1 hour 59 minutes and saved 480 new replies. The TP81 card is waiting for memory, with 9.00 GiB free against a counted start requirement of 16.18 GiB.
+November 28, 09:51 PT. Both GPUs are scoring. Spark Q35 has saved 23,140 of 31,450 replies. Workstation G12r has saved 1,468 new replies beyond its verified prefix of 27,214. TP81 has landed. The next CPU card, TP83, is waiting for memory. Its last admission check found 8.72 GiB available against 16.22 GiB required.
 
 # Round 38 engine return
 
@@ -16,11 +16,11 @@ G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (2
 
 **TP89 landed.** Nineteen seven-part reports now cover TP61 through TP79, including pending measurements. An independent check verified all ten TP65 transcriptions and six crossed prediction rows. [TP89 report](result-sheets/TP89.md) · [Report index](HELD_RESULTS_DIGEST.md)
 
-**TP81 is ready for counted admission.** Two independent calculations use the same source rows and resampling draws. They must agree to 0.001 on every number and exactly on verdicts before filing. The check passed on a constructed example. A measured verdict is pending. [TP81 protocol](result-sheets/TP81.md)
+**TP81 landed.** Of 145 output–trait pairs, 56 had an estimated ceiling below 0.20. Both guesses (at least 73 and more than 100) missed on the point estimate. Under the item-agreement correction, 86 pairs ruled out an absolute latent correlation of 0.30 and 59 left it open. The independent calculations agreed on every verdict and within 0.001 on every number. [Seven-part report and cell tables](r48/TP81.md)
 
-**TP83 is prepared behind TP81.** The two implementations recovered a planted own-responsibility effect after removing an overlapping tag direction. The chat source contains 24,850 saved ratings and three corresponding positive-feeling labels. TP83 waits for a verified TP81 exit and its own memory admission. [TP83 protocol](result-sheets/TP83.md)
+**TP83 is awaiting memory.** Its TP81 predecessor exited and released both leases. The admission observer will start TP83 when capacity permits. [TP83 protocol](result-sheets/TP83.md)
 
-The Spark account verified both newly supplied corpus hashes in place. Q30 uses the recalled-only source; Q33 uses the talk-page archive. Their runners and scoring remain pending. The Q24b yield remains set.
+The Spark handoff for Q33 and Q30 is armed behind Q36. The observer verified all nine committed source files, both model manifests, the prompts, local data paths and the Q24b yield. Q33 and Q30 have yet to score a row. [Registered order and source counts](result-sheets/Q30-Q33.md)
 
 ## Earlier Round 37 checkpoints
 
