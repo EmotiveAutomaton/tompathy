@@ -1,0 +1,423 @@
+{
+  "card": "TP87-links",
+  "sourceReceiptPin": "249654868a84b28fb7362102690fbcecae49eb5c7e7c0b8a43455c584af965bb",
+  "registrationPin": "3b03886492ae618794a82dca1d9f233dd45f5ddae2a1612bdd8bbff3b3cdc7ce",
+  "buildAPin": "ea81998a12ad52c46e06ab6ce327f08a2b464ace2229cfbab37555e0006373bd",
+  "buildBPin": "ea81998a12ad52c46e06ab6ce327f08a2b464ace2229cfbab37555e0006373bd",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "ledger": "E-TP87-LINKS-20261128",
+  "source": {
+    "authors": 5426,
+    "channelInputsReceipt": "dfe1bfb5e950bca707b59ff6de1079623819ae87d213fa52b9e078ac2f76a5fa",
+    "componentReceipt": "180ff5826d13122f17f94383f90ea962e595b8e54c87866a6a7b02b3fd135a7f",
+    "privateMeansPin": "af97f6b9b092d2c22b3c7f2359d3fdeeb948cd3e6d0b23770ae1b2466cd5e6af",
+    "sourceRoster": "325e50a56fd4d84da7d58321c39a88567e5907770bdaaa1b7ba064442710eff2"
+  },
+  "tables": {
+    "authors": 5426,
+    "channels": {
+      "CARE": {
+        "components": {
+          "correlations": {
+            "contact": 0.42842096932612417,
+            "curiosity": -0.057261395965584425,
+            "status": -0.1802627001842197
+          },
+          "highest": [
+            "contact"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 1.0,
+            "curiosity": 0.0,
+            "status": 0.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.14098507453571552,
+            "N2": -0.09501046134351496,
+            "N3": 0.4003908891094586,
+            "N4": -0.18819821876966303,
+            "N5": -0.016109307363555096,
+            "N6": 0.1994617430487503
+          },
+          "highest": [
+            "N3"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 1.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "DISGUST": {
+        "components": {
+          "correlations": {
+            "contact": -0.32306530950891427,
+            "curiosity": -0.1891688499338471,
+            "status": 0.06741325480931795
+          },
+          "highest": [
+            "status"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 0.0,
+            "curiosity": 0.0,
+            "status": 1.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.12169236080058404,
+            "N2": 0.01016693819971085,
+            "N3": -0.3156501402451394,
+            "N4": 0.05633928205901137,
+            "N5": -0.053932770735767,
+            "N6": 0.11335001202802908
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0055,
+            "N5": 0.0,
+            "N6": 0.9945
+          }
+        }
+      },
+      "FEAR": {
+        "components": {
+          "correlations": {
+            "contact": -0.12522393668047602,
+            "curiosity": -0.2683035607566109,
+            "status": -0.20697466356024713
+          },
+          "highest": [
+            "contact"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 1.0,
+            "curiosity": 0.0,
+            "status": 0.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.1379121602605115,
+            "N2": 0.18290738702758585,
+            "N3": -0.09148342907931961,
+            "N4": -0.18545492443577916,
+            "N5": 0.05555752877579521,
+            "N6": 0.33901667689250337
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 1.0
+          }
+        }
+      },
+      "LUST": {
+        "components": {
+          "correlations": {
+            "contact": -0.005407491695035207,
+            "curiosity": 0.04404219334151932,
+            "status": -0.0788625792559059
+          },
+          "highest": [
+            "curiosity"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 0.005,
+            "curiosity": 0.995,
+            "status": 0.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": 0.07007495039542647,
+            "N2": 0.07901519581440988,
+            "N3": -0.009232750651492838,
+            "N4": -0.02028086086478535,
+            "N5": 0.0074926284356394,
+            "N6": 0.01637875814037899
+          },
+          "highest": [
+            "N2"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.326,
+            "N2": 0.674,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "PLAY": {
+        "components": {
+          "correlations": {
+            "contact": 0.5054812488811554,
+            "curiosity": -0.006582711043648713,
+            "status": 0.10754958134872798
+          },
+          "highest": [
+            "contact"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 1.0,
+            "curiosity": 0.0,
+            "status": 0.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.028208589318011356,
+            "N2": -0.2834393490573054,
+            "N3": 0.3873472631529564,
+            "N4": 0.08172768263391558,
+            "N5": -0.31316376815288816,
+            "N6": 0.1950186986045382
+          },
+          "highest": [
+            "N3"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 1.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "PRIDE": {
+        "components": {
+          "correlations": {
+            "contact": 0.035953449924405204,
+            "curiosity": 0.05795069505653889,
+            "status": 0.18744080924299203
+          },
+          "highest": [
+            "status"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 0.0,
+            "curiosity": 0.0,
+            "status": 1.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": 0.11692449189902183,
+            "N2": 0.06807207122033082,
+            "N3": 0.150978115595726,
+            "N4": 0.2178491627804297,
+            "N5": 0.1381161031214085,
+            "N6": -0.0806074282500385
+          },
+          "highest": [
+            "N4"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0015,
+            "N4": 0.9985,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "RAGE": {
+        "components": {
+          "correlations": {
+            "contact": -0.011219231413498582,
+            "curiosity": -0.41874545036053196,
+            "status": 0.12442709275430619
+          },
+          "highest": [
+            "status"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 0.0,
+            "curiosity": 0.0,
+            "status": 1.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.3494792087244328,
+            "N2": 0.07853270924992056,
+            "N3": -0.04987573854584208,
+            "N4": 0.08341484219007952,
+            "N5": 0.008822226466759519,
+            "N6": 0.3123281101580374
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 1.0
+          }
+        }
+      },
+      "SADNESS": {
+        "components": {
+          "correlations": {
+            "contact": 0.4175600656228776,
+            "curiosity": -0.1671261191650155,
+            "status": -0.31086018660320025
+          },
+          "highest": [
+            "contact"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 1.0,
+            "curiosity": 0.0,
+            "status": 0.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.2782465582106053,
+            "N2": 0.009135470189061978,
+            "N3": 0.3560034530296638,
+            "N4": -0.322600456143303,
+            "N5": -0.02816673790860853,
+            "N6": 0.31449791474066746
+          },
+          "highest": [
+            "N3"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.9935,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0065
+          }
+        }
+      },
+      "SEEKING": {
+        "components": {
+          "correlations": {
+            "contact": -0.08912858953791727,
+            "curiosity": 0.24670575256618177,
+            "status": -0.004182488134158449
+          },
+          "highest": [
+            "curiosity"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 0.0,
+            "curiosity": 1.0,
+            "status": 0.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": 0.20856460486724254,
+            "N2": -0.04211733517511574,
+            "N3": -0.10736381756185515,
+            "N4": 0.037518148927190124,
+            "N5": -0.19044426963867217,
+            "N6": -0.23733940357942773
+          },
+          "highest": [
+            "N1"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 1.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "SHAME": {
+        "components": {
+          "correlations": {
+            "contact": 0.12670220721897507,
+            "curiosity": -0.23677247238415627,
+            "status": -0.0884523550656083
+          },
+          "highest": [
+            "contact"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "contact": 1.0,
+            "curiosity": 0.0,
+            "status": 0.0
+          }
+        },
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.23332531609283863,
+            "N2": 0.15962350935324926,
+            "N3": 0.13079848864992738,
+            "N4": -0.07339354783697018,
+            "N5": -0.03843296858575511,
+            "N6": 0.28311099805266926
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 1.0
+          }
+        }
+      }
+    },
+    "draws": 2000
+  },
+  "limit": "The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available."
+}

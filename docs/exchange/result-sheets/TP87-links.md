@@ -9,3 +9,5 @@ Limit: These are associations among outputs read from the same blog openings. Th
 Round computed component and group coordinates to twelve decimals before assigning ranks so numerical noise does not split tied scores. Use channel probabilities at their saved precision.
 
 The first preparation stopped at the 8 GiB commit floor after 4,800 of 10,027 paired source shards. Its exact exit and both releases were verified. The continuation binds and restores all 48 saved blocks before continuing at shard 4,801. This preparation reads saved forecasts only.
+
+Both calculations agreed at the registered tolerance across 5,426 authors. Preparation verified 10,027 paired shards, covering 372,842 original opening occurrences. CARE’s highest component association was contact (r = 0.428), and its highest map-group association was N3 (r = 0.400). Both led in all 2,000 whole-author draws. [All correlations and winner shares](../r48/TP87-links.md)

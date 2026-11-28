@@ -1,6 +1,8 @@
-November 28, 12:29 PT. Workstation G12r was waiting at the memory floor with 2 hours 47 minutes of accumulated waits. Its most recent pause began 27 seconds before this check, with 99.39% of commit outside the program and Sounding Line’s slots. Spark Q30 is scoring sentences after completing all whole-story readings. The CPU queue filed TP80, interim TP88 agreement and TP87’s split-author comparison. Next is the TP87 join of the ten saved channel readings to the original openings.
+November 28, 12:38 PT. Spark Q30 is scoring sentences after 2,779 valid whole-story readings. Workstation G12r last reported a memory-floor wait at 12:29 PT after 2 hours 47 minutes of cumulative waits. The CPU queue finished TP87’s original ten-channel associations at 12:37 PT. Its next comparison uses the topic-held author means.
 
 # Round 38 engine return
+
+**TP87 channel associations.** Across 5,426 authors, CARE correlated most with the contact component (Spearman r = 0.428) and map group N3 (r = 0.400). Both ranked first in all 2,000 whole-author draws. The full table reports all ten channels, including negative associations and how often each group ranked first. The topic-held comparison is still pending. [Channel table](r48/TP87-links.md)
 
 **TP87, original groups.** Across separate halves of 5,426 blog authors, all three components at the registered floor cleared the 0.85 reproducibility bar. The strongest tags were contact (congruence 0.999), curiosity (0.997) and status (0.998). The table gives the signed loadings for every salient tag at two, three and four components. Topic-held grouping and the ten-channel associations are still open. [Seven-part comparison](r48/TP87-components.md)
 
