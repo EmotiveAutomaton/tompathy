@@ -28,6 +28,8 @@ PREVIOUS = {
     "TP87-held-controls": "TP87-linear-map",
     "TP87-held-tables": "TP87-held-controls",
     "TP90": "TP87-held-tables",
+    "TP82-tag-inputs": "TP90",
+    "TP82-short-tags": "TP82-tag-inputs",
 }
 
 

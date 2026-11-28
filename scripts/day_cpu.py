@@ -97,6 +97,16 @@ def run_builds(card, out, guard_card):
 
         return run(out, guard_card)
 
+    if card == "TP82-tag-inputs":
+        from day_keys_inputs import prepare
+
+        return prepare(out, guard_card)
+
+    if card == "TP82-short-tags":
+        from day_keys_cells import run
+
+        return run(out, guard_card)
+
     if card == "TP87-components":
         from day_group_components import run
 

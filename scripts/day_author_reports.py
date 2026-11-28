@@ -3,6 +3,66 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-tp82-short-tags"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        rows = []
+        summary = []
+        for key, source in (("ed", "Chat"), ("envent", "Recalled events")):
+            data = r["tables"][key]
+            for name, v in data.items():
+                rows.append(
+                    [
+                        source,
+                        name,
+                        v["r"],
+                        v["interval"],
+                        v["validDraws"],
+                        v["rot"]["band"],
+                        v["rot"]["percentile"],
+                        v["rot"]["validSets"],
+                        v["iso"]["band"],
+                        v["iso"]["percentile"],
+                        v["iso"]["validSets"],
+                    ]
+                )
+            savings = data["savings/difference"]
+            summary.append(f"{source}: {fmt(savings['r'])} {fmt(savings['interval'])}.")
+        yield Report(
+            "TP82-short-tags",
+            "2026-11-28",
+            "Which channel readings correlate with the six need groups within feeling words?",
+            "The curator expected savings to associate more with Respect than with order and serenity. The packet treats these comparisons as descriptive.",
+            "EmpatheticDialogues situations (CC BY-NC 4.0) and enVENT recalled events. Original Q21 channel probabilities and fixed need-tag heads.",
+            "24,850 chat situations from 810 writers and 6,600 events from 2,379 writers. Whole-writer intervals use 2,000 draws. Each orientation family uses 1,000 sets.",
+            table(
+                [
+                    "Source",
+                    "Cell",
+                    "Estimate",
+                    "Writer interval",
+                    "Valid draws",
+                    "Rotated band",
+                    "Rotated percentile",
+                    "Valid rotations",
+                    "Isotropic band",
+                    "Isotropic percentile",
+                    "Valid isotropic sets",
+                ],
+                rows,
+            ),
+            "Descriptive",
+            "Savings correlation with Respect minus its correlation with order and serenity. "
+            + " ".join(summary),
+            r["limit"],
+            "Aggregate statistics only. Research-only handling applies to EmpatheticDialogues.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP82-short-tags.md",
+                "scripts/day_keys_cells.py",
+                "scripts/day_keys_cells_check.py",
+            ],
+        )
     stem = "readers-tp87-held-tables"
     if aggregate(stem) in files:
         r = store.tables(stem)

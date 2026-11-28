@@ -1,4 +1,4 @@
-"""Land the two registered Round 38 author comparisons after verified DZ agreement."""
+"""Land registered Round 38 comparisons after verifying both independent builds."""
 
 import argparse
 
@@ -10,6 +10,7 @@ from tompathy_engine.eval.evidence import append
 def land(card):
     h, receipt, tables = verified(card)
     src = receipt["source"]
+    verdict = tables.get("verdict")
     if card == "TP87-held-tables":
         if (
             src["k"],
@@ -31,7 +32,7 @@ def land(card):
         interval = "The TP70 grouping method uses 100 whole-author draws with paired orientation bands. The channel links use 2,000 whole-author draws."
         gate = "The map statistic must exceed the rotated upper band. An interval crossing zero or close to the boundary leaves the margin unresolved."
         limit = "Removing shared topics cannot remove every topic specific to one writer. Rotations and the chosen dimension affect the component labels."
-    else:
+    elif card == "TP90":
         if (src["authors"], tables["setsPerFamily"], tables["writerDraws"]) != (
             5409,
             1000,
@@ -43,6 +44,35 @@ def land(card):
         interval = "2,000 whole-author draws preserving each writer's two halves."
         gate = "The point estimate of median channel repeat is compared with the central 95% band of 1,000 jointly rotated head sets."
         limit = "Repeat across two halves of one blog establishes that something persisted. It cannot identify what persisted."
+    elif card == "TP82-short-tags":
+        from day_keys_inputs import TP83
+
+        if (src["rosterReceipt"], src["sets"], src["writerDraws"]) != (
+            TP83,
+            1000,
+            2000,
+        ):
+            raise ValueError("Different TP82 roster or control counts")
+        expected = {"ed": (24850, 810, 10), "envent": (6600, 2379, 9)}
+        if set(tables) != set(expected):
+            raise ValueError("Unexpected TP82 source panels")
+        for panel, (rows, writers, channels) in expected.items():
+            info = src["panels"][panel]
+            if (
+                info["rows"],
+                info["writers"],
+                len(info["channels"]),
+                len(tables[panel]),
+            ) != (rows, writers, channels, 16 * channels + 3):
+                raise ValueError("Unexpected TP82 panel coverage")
+        question = "How do plain and tag-span-removed channel readings correlate with the need tags within assigned feelings?"
+        estimate = {key: tables[key]["savings/difference"] for key in expected}
+        interval = "2,000 whole-writer draws per panel. Both control families contain 1,000 sets."
+        gate = "Descriptive cells and paired savings contrast. Reader marks carry the registered need verdicts."
+        verdict = "Descriptive"
+        limit = "The channel and tag heads share report vectors. These correlations cannot establish which need a text describes. SHAME is constant in recalled events."
+    else:
+        raise ValueError("Unknown card")
     tag = card.upper()
     ledger = f"E-{tag}-20261128"
     public = PUBLIC / f"readers-{card.lower()}-2026-11.json"
@@ -73,7 +103,7 @@ def land(card):
             "estimate": {**estimate, "sourceReceiptPin": h},
             "interval": interval,
             "bar": gate,
-            "verdict": tables["verdict"],
+            "verdict": verdict,
             "limit": limit,
         },
     )
@@ -82,5 +112,5 @@ def land(card):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("card", choices=["TP87-held-tables", "TP90"])
+    parser.add_argument("card", choices=["TP87-held-tables", "TP90", "TP82-short-tags"])
     land(parser.parse_args().card)
