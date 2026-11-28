@@ -26,6 +26,8 @@ PREVIOUS = {
     "TP87-held-orientations": "TP87-held-inputs",
     "TP87-linear-map": "TP87-held-inputs",
     "TP87-held-controls": "TP87-linear-map",
+    "TP87-held-tables": "TP87-held-controls",
+    "TP90": "TP87-held-tables",
 }
 
 

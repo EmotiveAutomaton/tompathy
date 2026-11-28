@@ -68,6 +68,9 @@ def inputs():
 
 
 def loadings(matrix, n):
+    if n == 1:
+        values, vectors = np.linalg.eigh(matrix)
+        return vectors[:, -1:] * np.sqrt(values[-1])
     rows = rotation(matrix, n)["tags"]
     return np.array([rows[tag]["loadings"] for tag in DISPLAY])
 
@@ -86,8 +89,11 @@ def first(scores, half, original, floor, check):
     if not np.allclose(matrices[0], original, rtol=0, atol=1e-8):
         raise ValueError("TP70 full-panel rank matrix did not reproduce")
     result = {}
-    for k in (floor - 1, floor, floor + 1):
+    for k in range(max(0, floor - 1), min(len(DISPLAY), floor + 1) + 1):
         check()
+        if k == 0:
+            result["0"] = []
+            continue
         full, left, right = (loadings(m, k) for m in matrices)
         left_order, _ = align(full, left)
         _, congruence = align(left[:, left_order], right)

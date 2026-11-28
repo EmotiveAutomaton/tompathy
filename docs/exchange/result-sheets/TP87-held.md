@@ -7,3 +7,7 @@ Reuse TP70’s nineteen trained directions and 100 blog whole-author resamples. 
 The trained matrix and each control’s eigenvalues also feed the component counts. The component and channel tables follow the registered floor. Per-author vectors and per-orientation results stay private.
 
 Limit: Removing topics shared between writers cannot remove every topic specific to one writer.
+
+For the held tables, apply the ten original linear channel directions to each author’s topic-held, length-adjusted mean vector. Averaging a linear score commutes with subtracting its topic mean. These coefficients are reported on the linear scale. The earlier original-author channel table averaged saved probabilities, so a difference between the two coefficients cannot isolate the effect of removing topic. Use standardized linear tag scores for map groups. Regression scores for components use the rank matrix from their fit. Keep negative correlations and split tied wins.
+
+The full-rank matrix decides the map’s margin. The analysis also reports sensitivity to removing its leading component, the three named groupings, the original Meaning contrast, and the standardized excess differences from TP70. The registered 100 author draws reproduce the grouping interval procedure. An interval crossing zero or with an endpoint within one standard error of zero leaves the margin unresolved. The component table spans one fewer and one more than the rotated floor where those dimensions exist. A floor of zero retains no component for naming.

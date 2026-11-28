@@ -1,0 +1,183 @@
+"""R48 reports for final topic-held groups and dated channel repeat."""
+
+
+def reports(store, Report, table, fmt, aggregate, valid):
+    files = store.files(valid)
+    stem = "readers-tp87-held-tables"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        t = r["tables"]
+        rows = []
+        comparisons = []
+        for condition in ("full", "firstRemoved"):
+            cell = t[condition]
+            for group, v in cell["groups"].items():
+                for family in ("rot", "iso"):
+                    b = v[family]
+                    rows.append(
+                        [
+                            condition,
+                            group,
+                            family,
+                            v["trained"]["value"],
+                            v["trained"]["interval"],
+                            [b["lower"], b["upper"]],
+                            b["percentile"],
+                            b["marginAboveBand"]["value"],
+                            b["marginAboveBand"]["interval"],
+                            b["orientationP"],
+                        ]
+                    )
+            for name, v in cell["excessComparisons"].items():
+                comparisons.append(
+                    [condition, name, v["value"], v["interval"], v["orientationP"]]
+                )
+        quantities = table(
+            [
+                "Panel",
+                "Grouping",
+                "Controls",
+                "Statistic",
+                "Author interval",
+                "Control band",
+                "Percentile",
+                "Upper-band margin",
+                "Margin interval",
+                "Orientation p",
+            ],
+            rows,
+        )
+        quantities += "\n\n" + table(
+            [
+                "Panel",
+                "Difference of standardized excess",
+                "Difference",
+                "Author interval",
+                "Orientation p",
+            ],
+            comparisons,
+        )
+        quantities += "\n\n" + table(
+            ["Panel", "Control", "Component floor", "Resampled interval"],
+            [
+                [key, fam, v["count"], v["resampleInterval"]]
+                for key in ("full", "firstRemoved")
+                for fam, v in t[key]["floors"].items()
+            ],
+        )
+        quantities += "\n\n" + table(
+            [
+                "Dimension",
+                "Anchor",
+                "Half-to-half congruence",
+                "Eligible",
+                "Signed loadings of at least 0.40 in magnitude",
+            ],
+            [
+                [
+                    k,
+                    c["anchor"],
+                    c["halfCongruence"],
+                    "yes" if c["keptForNaming"] else "no",
+                    ", ".join(
+                        f"{tag} ({c['loadings'][tag]:+.3f})" for tag in c["salient"]
+                    )
+                    or "none",
+                ]
+                for k, cc in t["components"]["components"].items()
+                for c in cc
+            ],
+        )
+        quantities += "\n\n" + table(
+            [
+                "Linear channel",
+                "Comparison",
+                "Anchor or group",
+                "Spearman r",
+                "Highest",
+                "Share of wins",
+            ],
+            [
+                [
+                    ch,
+                    kind,
+                    tag,
+                    v,
+                    "yes" if tag in group["highest"] else "no",
+                    group["winnerShare"][tag],
+                ]
+                for ch, g in t["channels"].items()
+                for kind, group in g.items()
+                for tag, v in group["correlations"].items()
+            ],
+        )
+        v = t["full"]["groups"]["map"]["rot"]["marginAboveBand"]
+        yield Report(
+            "TP87-held-tables",
+            "2026-11-28",
+            "Which groups of tags recur after holding topics constant?",
+            "The analyst predicted a positive map margin over the upper rotated band.",
+            "Blog Authorship Corpus. TP80’s unplanted, 100-topic held-author outputs and the TP70 opening-length adjustment.",
+            "5,426 authors, 372,842 opening occurrences. The grouping comparison used 100 paired author draws and 1,000 sets in each control family. Channel associations used 2,000 author draws.",
+            quantities,
+            t["verdict"],
+            f"The map’s margin over the upper rotated band was {fmt(v['value'])}, with author interval {fmt(v['interval'])}.",
+            r["limit"],
+            "Aggregate groupings, loadings and correlations are reported. Author vectors and resampled records remain private.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP87-held.md",
+                "scripts/day_group_held_summary.py",
+                "scripts/day_group_held_summary_check.py",
+            ],
+        )
+    stem = "readers-tp90"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        t = r["tables"]
+        rows = []
+        for name, reading in t["readings"].items():
+            for family in ("rot", "iso"):
+                ref = reading[family]
+                rows.append(
+                    [
+                        name,
+                        reading["r"],
+                        reading["writerInterval"],
+                        family,
+                        [ref["low"], ref["high"]],
+                        ref["trainedPercentile"],
+                        ref["position"],
+                    ]
+                )
+        median = t["readings"]["median"]
+        yield Report(
+            "TP90",
+            "2026-11-28",
+            "How repeatable are the ten channel readings between the two dated halves?",
+            "The analyst predicted that median repeat would exceed its rotated reference band.",
+            "Blog Authorship Corpus. Verified TP61 dated author means and the ten original linear heads.",
+            "5,409 authors with both date halves, 2,000 paired author draws and 1,000 reference sets per family.",
+            table(
+                [
+                    "Reading",
+                    "Repeat r",
+                    "Author interval",
+                    "Controls",
+                    "Control band",
+                    "Percentile",
+                    "Position",
+                ],
+                rows,
+            ),
+            t["verdict"],
+            f"Median channel repeat was {fmt(median['r'])}. The rotated band was {fmt([median['rot']['low'], median['rot']['high']])}.",
+            r["limit"],
+            "The report contains aggregate correlations. Author profiles and weights remain private.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP90.md",
+                "scripts/day_channel_repeat.py",
+                "scripts/day_channel_repeat_check.py",
+            ],
+        )

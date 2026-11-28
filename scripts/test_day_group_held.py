@@ -37,3 +37,36 @@ def test_two_group_calculations_with_ties_and_resampling():
     b, d = independent(x, np.eye(19), draws, lambda: None)
     np.testing.assert_allclose(a, b, atol=1e-11)
     np.testing.assert_allclose(c, d, atol=1e-11)
+
+
+def test_final_band_floors_gaps_and_verdict_reproduce():
+    from day_cpu import differences
+    from day_group_held_summary import verdict
+    from day_group_held_summary_check import cell_check
+    from day_group_held_summary_check import verdict as checked_verdict
+    from rapid_group_return import cell
+
+    rng = np.random.default_rng(101)
+    a, b = rng.normal(size=(2, 37, 25, 23))
+    trained = rng.normal(size=(25, 23))
+    trained[:, 19] = 12 + rng.normal(size=25)
+    first, second = cell(trained, a, b), cell_check(trained, a, b)
+    assert differences(first, second) == []
+    assert verdict(first) == checked_verdict(second) == "above the rotated band"
+    first["groups"]["map"]["rot"]["marginAboveBand"]["interval"] = [-0.4, 0.8]
+    assert verdict(first) == checked_verdict(first) == "unresolved"
+
+
+@pytest.mark.parametrize("floor", [0, 1])
+def test_component_floor_zero_or_one(floor):
+    from day_cpu import differences
+    from day_group_components import first
+    from day_group_components_check import independent
+    from scipy.stats import spearmanr
+
+    rng = np.random.default_rng(29)
+    tags = rng.normal(size=(250, 19))
+    args = (tags, np.arange(250) % 2, spearmanr(tags).statistic, floor, lambda: None)
+    a, b = first(*args), independent(*args)
+    assert differences(a, b) == []
+    assert a["components"]["0"] == []

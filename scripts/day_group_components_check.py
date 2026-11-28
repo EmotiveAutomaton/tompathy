@@ -28,6 +28,11 @@ def best(left, right):
         return abs(np.dot(a, b)) / np.sqrt(np.dot(a, a) * np.dot(b, b))
 
     sims = [[float(cosine(a, b)) for b in right] for a in left]
+    if len(left) > 6:
+        from scipy.optimize import linear_sum_assignment
+
+        row, col = linear_sum_assignment(np.array(sims), maximize=True)
+        return col.tolist(), [sims[i][j] for i, j in zip(row, col, strict=True)]
     chosen = max(
         itertools.permutations(range(len(left))),
         key=lambda v: sum(sims[i][j] for i, j in enumerate(v)),
@@ -43,8 +48,11 @@ def independent(scores, half, original, floor, check):
     if np.max(np.abs(corr[0] - original)) > 1e-8:
         raise ValueError("Independent full matrix differs from the original")
     sets = {}
-    for count in range(floor - 1, floor + 2):
+    for count in range(max(0, floor - 1), min(scores.shape[1], floor + 1) + 1):
         check()
+        if count == 0:
+            sets["0"] = []
+            continue
         full, a, b = [rotate(c, count) for c in corr]
         perm, _ = best(full, a)
         _, matches = best(a[perm], b)

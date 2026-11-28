@@ -1598,6 +1598,7 @@ def group_links_report(s, linear=False):
 
 
 def build(s):
+    from day_author_reports import reports as author_reports
     from day_history import reports as history_reports
 
     seed = {
@@ -1624,6 +1625,7 @@ def build(s):
             *component_report(s),
             *group_links_report(s),
             *group_links_report(s, linear=True),
+            *author_reports(s, Report, table, fmt, aggregate, VALID),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),

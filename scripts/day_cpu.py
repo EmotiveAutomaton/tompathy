@@ -87,6 +87,16 @@ def run_builds(card, out, guard_card):
 
         return bank(out, guard_card)
 
+    if card == "TP87-held-tables":
+        from day_group_held_summary import run
+
+        return run(out, guard_card)
+
+    if card == "TP90":
+        from day_channel_repeat import run
+
+        return run(out, guard_card)
+
     if card == "TP87-components":
         from day_group_components import run
 
