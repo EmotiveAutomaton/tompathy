@@ -5,6 +5,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from day_transfer_rows import row_reader
 from rapid_channel_words import DATA, OUTPUTS
 from rapid_cpu_dispatch import ROOT, confirmed
 from rapid_event_features import Q28
@@ -40,7 +41,11 @@ def source_ratings(name, original, check):
         frame, info = ed_situations(DATA / "empathetic-dialogues")
         if info != original["sources"]["ed"]:
             raise ValueError("Chat intake differs")
-        values, source_pin = q6_features(frame, Path(".local/word-table"), check)
+        base = Path(".local/word-table")
+        audit = read(base / "Q6-transfer-a.json")
+        archive = base / ("transfer-Q6-" + audit["archivePin"] + ".tgz")
+        with row_reader(archive, audit["archivePin"], "B/row-") as take:
+            values, source_pin = q6_features(frame, base, check, read_row=take)
         return (
             frame.id.to_numpy(str),
             frame.writer.to_numpy(str),
@@ -72,16 +77,18 @@ def source_ratings(name, original, check):
     folder = Path(transfer["mirror"])
     rec = read(bound(folder / "receipt.json", Q28))
     bound(folder / "B/protocol.json", rec["result"]["protocolPin"])
-    values, _ = ratings(
-        folder,
-        "B",
-        [key(name, k) for k in ids],
-        len(ids),
-        read(bound(ROOT / "registration.json", REG)),
-        check,
-        rec["artifacts"],
-        field="suddenness",
-    )
+    with row_reader(ROOT / transfer["file"], transfer["sha256"], "B/from-") as take:
+        values, _ = ratings(
+            folder,
+            "B",
+            [key(name, k) for k in ids],
+            len(ids),
+            read(bound(ROOT / "registration.json", REG)),
+            check,
+            rec["artifacts"],
+            field="suddenness",
+            read_row=take,
+        )
     if np.isfinite(values).sum() != rec["result"]["valid"]:
         raise ValueError("Reader B count differs from its original receipt")
     return ids, f.prolific_id.to_numpy(str), f.emotion.to_numpy(str), values, hu, Q28

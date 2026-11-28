@@ -10,6 +10,8 @@ import sys
 import time
 from pathlib import Path
 
+from day_cpu_cards import PREVIOUS
+
 ROOT = Path.cwd()
 DAY = ROOT / ".local/day-20261128"
 PACKET = ROOT / "TOMPATHY_0.3_ENGINE_ONE_DAY_PACKET_2026-11-28.md"
@@ -74,9 +76,16 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
-    if card == "TP86-inputs":
+    if card in ("TP86-inputs", "TP86-inputs-b"):
         from day_surprise_inputs import stage
 
+        if card == "TP86-inputs-b":
+            stopped = DAY / "TP86-inputs-a"
+            plan = read(DAY / (card + "-plan.json"))
+            if any(
+                pin(stopped / k) != h for k, h in plan["firstAttempt"].items()
+            ) or list(stopped.glob("*-raw.npz")):
+                raise ValueError("Original intake attempt changed")
         return stage(out, guard_card)
 
     if card in ("TP81-family", "TP81-family-confirm"):
@@ -85,19 +94,29 @@ def run_builds(card, out, guard_card):
         plan = read(DAY / (card + "-plan.json"))
         return run(out, guard_card, plan.get("preserved"))
 
-    if card in ("TP83", "TP85-short"):
+    if card in ("TP83", "TP85-short", "TP86"):
         if card == "TP83":
             from day_doing_a import build as first
             from day_doing_b import calculate as second
             from day_doing_inputs import prepare
-        else:
+        elif card == "TP85-short":
             from day_order_a import build as first
             from day_order_b import calculate as second
             from day_order_inputs import prepare
-
-        source = prepare(out, guard_card)
+        else:
+            from day_surprise_a import build as first
+            from day_surprise_b import calculate as second
+            from rapid_cpu_dispatch import confirmed
+        inbox = DAY / "TP86-inputs-b-a" if card == "TP86" else out
+        if card == "TP86":
+            source = dict(
+                read(inbox / "receipt.json")["source"],
+                intakeReceiptPin=confirmed(inbox),
+            )
+        else:
+            source = prepare(out, guard_card)
         files = {
-            k: (out / (k + "-raw.npz"), v["pin"]) for k, v in source["panels"].items()
+            k: (inbox / (k + "-raw.npz"), v["pin"]) for k, v in source["panels"].items()
         }
         builds = (first, second)
     else:
@@ -122,6 +141,8 @@ def run_builds(card, out, guard_card):
                     if panel
                     else build(dict(data), guard_card)
                 )
+            if card == "TP86":
+                write(out / f"panel-{label}-{panel}.json", tables[panel])
         result = tables.get("", tables)
         write(out / ("build-" + label + ".json"), result)
         results.append(result)
@@ -182,14 +203,7 @@ def main():
     p.add_argument("plan")
     p.add_argument(
         "--card",
-        choices=(
-            "TP81",
-            "TP83",
-            "TP81-family",
-            "TP85-short",
-            "TP81-family-confirm",
-            "TP86-inputs",
-        ),
+        choices=tuple(PREVIOUS),
         default="TP81",
     )
     args = p.parse_args()
@@ -213,13 +227,7 @@ def main():
     out = DAY / (card + "-a")
 
     def predecessor():
-        prior_card = {
-            "TP83": "TP81",
-            "TP81-family": "TP83",
-            "TP85-short": "TP83",
-            "TP81-family-confirm": "TP85-short",
-            "TP86-inputs": "TP85-short",
-        }.get(card)
+        prior_card = PREVIOUS[card]
         if prior_card is None:
             return True
         from rapid_cpu_dispatch import confirmed

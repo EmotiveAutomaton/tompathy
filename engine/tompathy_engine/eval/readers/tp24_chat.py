@@ -51,7 +51,7 @@ def assess(labels, scores):
         'accuracyOnAllEligible':int(right.sum())/total if total else None,'byChannel':rows}
 
 
-def prefix(base, boundary, items, check, *, full_terminal=False):
+def prefix(base, boundary, items, check, *, full_terminal=False, read_row=None):
     if boundary.get('job')=='Q6' and 'archivePin' in boundary:
         folder = base.parent/'person-teacher/prefix'
         identity = 'fbd6719f76631b4304a93c34972ead5334a7090b2ed7a3e342dc5d10ccd823a5'
@@ -105,7 +105,7 @@ def prefix(base, boundary, items, check, *, full_terminal=False):
     for i, name in enumerate(names[:count]):
         if i%64==0:
             check()
-        row = pinned(mirror/name,inventory[name])
+        row = pinned(mirror/name,inventory[name]) if read_row is None else read_row(name, inventory[name])
         if row['id']!=items[i]['id'] or row['index']!=i or row['binding']!=binding:
             raise ValueError('Q6 saved response ID or model, prompt and option binding differs')
         try:

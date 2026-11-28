@@ -8,19 +8,14 @@ import subprocess
 import zipfile
 from pathlib import Path
 
+from day_cpu_cards import PREVIOUS, protocol
+
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--card",
-        choices=(
-            "TP81",
-            "TP83",
-            "TP81-family",
-            "TP85-short",
-            "TP81-family-confirm",
-            "TP86-inputs",
-        ),
+        choices=tuple(PREVIOUS),
         default="TP81",
     )
     card = parser.parse_args().card
@@ -58,20 +53,36 @@ def main():
         "code": pins,
         "packetPin": pin("TOMPATHY_0.3_ENGINE_ONE_DAY_PACKET_2026-11-28.md"),
         "card": card,
-        "protocolPin": pin(
-            f"docs/exchange/result-sheets/{card.removesuffix('-confirm').removesuffix('-inputs')}.md"
-        ),
+        "protocolPin": pin(f"docs/exchange/result-sheets/{protocol(card)}.md"),
         "cutoffUnix": 1795968000,
     }
-    prior = {
-        "TP83": "TP81",
-        "TP81-family": "TP83",
-        "TP85-short": "TP83",
-        "TP81-family-confirm": "TP85-short",
-        "TP86-inputs": "TP85-short",
-    }.get(card)
+    prior = PREVIOUS[card]
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card == "TP86-inputs-b":
+        stopped = day / "TP86-inputs-a"
+        proof = json.loads((stopped / "exit-verification.json").read_bytes())
+        if not all(
+            proof.get(k) is True
+            for k in (
+                "nativeExited",
+                "releaseMatches",
+                "sharedLeaseAbsent",
+                "localLeaseAbsent",
+            )
+        ):
+            raise ValueError("Missing original intake release")
+        if list(stopped.glob("*-raw.npz")) or (stopped / "receipt.json").exists():
+            raise ValueError("Preserve completed intake work")
+        cfg["firstAttempt"] = {
+            k: pin(stopped / k)
+            for k in (
+                "failed.json",
+                "owner.json",
+                "released.json",
+                "exit-verification.json",
+            )
+        }
     if card == "TP81-family-confirm":
         stopped = day / "TP81-family-a"
         if (stopped / "complete.json").exists() or (stopped / "counts-b.json").exists():

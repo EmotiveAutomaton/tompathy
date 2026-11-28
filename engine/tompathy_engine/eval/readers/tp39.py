@@ -25,7 +25,7 @@ def saved(folder, item, receipt):
     return folder/item
 
 
-def q6_features(frame, base, check):
+def q6_features(frame, base, check, *, read_row=None):
     extension = pinned(base/'remaining-extension-a/extension.json', EXTENSION)
     items = pinned(base/'remaining-extension-a/inputs/Q6.json', extension['files']['inputs/Q6.json'])
     audit = read(base/'Q6-transfer-a.json')
@@ -38,7 +38,7 @@ def q6_features(frame, base, check):
         raise ValueError('Q6 requires exactly the original text for every ED row')
     # Terminal verification has its own contract; TP24's owner-turn time pertains only to its prefix.
     boundary = {'terminalStudy': 'TP39', 'owner': audit['owner'], 'durableRows': len(frame)}
-    q, receipt_pin, count = prefix(base, boundary, items, check, full_terminal=True)
+    q, receipt_pin, count = prefix(base, boundary, items, check, full_terminal=True, read_row=read_row)
     if count != len(frame):
         raise ValueError('Incomplete Q6 roster')
     return q[np.argsort(ix)], receipt_pin

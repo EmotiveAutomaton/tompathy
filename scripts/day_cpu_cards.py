@@ -1,0 +1,18 @@
+"""Serial handoffs for the Round 38 workstation. Source preparation has no scientific verdict."""
+
+PREVIOUS = {
+    "TP81": None,
+    "TP83": "TP81",
+    "TP81-family": "TP83",
+    "TP85-short": "TP83",
+    "TP81-family-confirm": "TP85-short",
+    "TP86-inputs": "TP85-short",
+    "TP86-inputs-b": "TP85-short",
+    "TP86": "TP86-inputs-b",
+}
+
+
+def protocol(card):
+    if card.startswith("TP86"):
+        return "TP86"
+    return card.removesuffix("-confirm")

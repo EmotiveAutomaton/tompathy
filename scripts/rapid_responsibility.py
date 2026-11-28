@@ -22,7 +22,18 @@ RELEASE = "4014a51add3281982cdd459e230c7d0e0488ae3f4b0489e74f827617cde7e923"
 FIELD = "self_responsblt"
 
 
-def ratings(folder, role, ids, count, registered, check, artifacts=None, *, field=FIELD):
+def ratings(
+    folder,
+    role,
+    ids,
+    count,
+    registered,
+    check,
+    artifacts=None,
+    *,
+    field=FIELD,
+    read_row=None,
+):
     protocol = read(folder / role / "protocol.json")
     if (
         protocol["schema"]["required"] != list(core.FEATURES)
@@ -40,11 +51,15 @@ def ratings(folder, role, ids, count, registered, check, artifacts=None, *, fiel
             check()
         name = f"{role}/from-{i:06d}.json"
         path = folder / name
-        h = pin(path)
-        if artifacts and h != artifacts[name]:
-            raise ValueError("A returned feature file changed")
+        if read_row is None:
+            h = pin(path)
+            if artifacts and h != artifacts[name]:
+                raise ValueError("A returned feature file changed")
+            (row,) = read(path)
+        else:
+            h = artifacts[name]
+            (row,) = read_row(name, h)
         hashes.update(bytes.fromhex(h))
-        (row,) = read(path)
         if row["id"] != ids[i]:
             raise ValueError("Event rating order differs")
         v = row["values"]
