@@ -129,7 +129,8 @@ def calculate(d, panel, check, draw_count=2000):
             ],
             axis=1,
         )
-        z = (means - global_mean[:, None, :]) / sd[:, None, :]
+        scale = np.where(sd > 0, sd, np.nan)
+        z = (means - global_mean[:, None, :]) / scale[:, None, :]
         dist = np.sqrt(
             np.sum((z[:, :, kept] - z[:, focal : focal + 1, kept]) ** 2, axis=2)
         )
@@ -140,19 +141,24 @@ def calculate(d, panel, check, draw_count=2000):
             observed = [
                 {"word": str(labels[j]), "distance": float(dist[0, j])}
                 for j in nearest[0]
+                if np.isfinite(dist[0, j])
             ]
         lift = (
             means[:, focal] - (w[:, ~y] @ score[~y]) / w[:, ~y].sum(1)[:, None]
-        ) / sd
+        ) / scale
         raw = []
         for i, choices in enumerate(nearest):
             groups = nrows[i, choices]
             av = means[i, choices, seek]
             raw.append(
                 [
-                    (means[i, focal, seek] - av[0]) / sd[i, seek],
+                    (means[i, focal, seek] - av[0]) / scale[i, seek]
+                    if np.isfinite(dist[i, choices[0]])
+                    else np.nan,
                     (means[i, focal, seek] - np.average(av, weights=groups))
-                    / sd[i, seek],
+                    / scale[i, seek]
+                    if np.isfinite(dist[i, choices[-1]])
+                    else np.nan,
                 ]
             )
         delta = np.zeros(len(w))
@@ -217,6 +223,6 @@ def calculate(d, panel, check, draw_count=2000):
                 )
             },
         }
-    a["nearestPositive"] = bool(min(a["nearest"]["interval"]) > 0)
+    a["nearestPositive"] = bool(min(a["nearest"]["interval"]) > 0) if observed else None
     a["laterPosition"] = bool(min(a["seekingPosition"]["interval"]) > 0)
     return a

@@ -44,7 +44,7 @@ def rankcorr(ordinal, weight):
     return ratios(cov, np.sqrt((a * x * x).sum(1) * (b * y * y).sum(1)))
 
 
-def build(d, panel, check, draw_count=2000):
+def build(d, panel, check, draw_count=2000, saved_ratings=None):
     x, words, owner = d["score"], d["word"], d["writer"]
     labels, code = np.unique(words, return_inverse=True)
     target = "surprised" if panel == "ed" else "surprise"
@@ -89,11 +89,12 @@ def build(d, panel, check, draw_count=2000):
                 )
             )
     predictions = {}
-    for name in ("reader", "human") if panel == "envent" else ("reader",):
+    rating_arms = ("reader", "human") if panel == "envent" else ("reader",)
+    for name in rating_arms if saved_ratings is None else ():
         take = np.isfinite(d[name])
         predictions[name] = (take, fixed_scores(x[take], y[take], d["fold"][take]))
     both = np.isfinite(d["reader"]) & np.isfinite(d["human"])
-    if both.any():
+    if both.any() and saved_ratings is None:
         cell = (
             (d["reader"][both].astype(int) - 1) * 5 + d["human"][both].astype(int) - 1
         )
@@ -119,21 +120,24 @@ def build(d, panel, check, draw_count=2000):
         t = mu[:, focal]
         othermean = ratios(pooled - g[:, focal], (total - n[:, focal])[:, None])
         lift = ratios(t - othermean, sd)
-        dist = np.linalg.norm(
-            ((mu - t[:, None, :]) / sd[:, None, :])[:, :, other_dims], axis=2
-        )
+        scaled = ratios(mu - t[:, None, :], sd[:, None, :])
+        dist = np.linalg.norm(scaled[:, :, other_dims], axis=2)
         dist[:, focal] = np.inf
         dist[~np.isfinite(dist)] = np.inf
         near = np.argsort(dist, axis=1, kind="stable")[:, :3]
         if nearest_names is None:
             nearest_names = [
-                {"word": str(labels[i]), "distance": float(dist[0, i])} for i in near[0]
+                {"word": str(labels[i]), "distance": float(dist[0, i])}
+                for i in near[0]
+                if np.isfinite(dist[0, i])
             ]
         row = np.arange(len(w))
         totals = g[row[:, None], near, seek].sum(1)
         sizes = n[row[:, None], near].sum(1)
         single = ratios(t[:, seek] - mu[row, near[:, 0], seek], sd[:, seek])
         three = ratios(t[:, seek] - ratios(totals, sizes), sd[:, seek])
+        single[~np.isfinite(dist[row, near[:, 0]])] = np.nan
+        three[~np.isfinite(dist[row, near[:, -1]])] = np.nan
         shift = np.zeros(len(w))
         counts = np.zeros(len(w))
         for block in strata:
@@ -145,7 +149,7 @@ def build(d, panel, check, draw_count=2000):
             a = concordance(y[take], d[name][take], owner[take], w)
             b = concordance(y[take], fitted, owner[take], w)
             auc[name].append(np.column_stack((a, b, a - b)))
-        if both.any():
+        if both.any() and saved_ratings is None:
             cor.extend(rankcorr(frequencies, w))
     z = np.vstack(chunks)
     out = {
@@ -168,6 +172,10 @@ def build(d, panel, check, draw_count=2000):
                 for j, key in enumerate(("suddenness", "ten", "difference"))
             },
         }
-    out["nearestPositive"] = out["nearest"]["interval"][0] > 0
+    if saved_ratings is not None:
+        out.update(saved_ratings)
+    out["nearestPositive"] = (
+        out["nearest"]["interval"][0] > 0 if nearest_names else None
+    )
     out["laterPosition"] = out["seekingPosition"]["interval"][0] > 0
     return out

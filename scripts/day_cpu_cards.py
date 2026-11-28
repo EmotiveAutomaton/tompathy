@@ -9,6 +9,7 @@ PREVIOUS = {
     "TP86-inputs": "TP85-short",
     "TP86-inputs-b": "TP85-short",
     "TP86": "TP86-inputs-b",
+    "TP86-confirm": "TP86-inputs-b",
 }
 
 

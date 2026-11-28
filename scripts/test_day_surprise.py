@@ -2,6 +2,7 @@
 
 import hashlib
 import io
+import json
 import tarfile
 
 import numpy as np
@@ -12,7 +13,8 @@ from day_surprise_b import calculate
 from day_transfer_rows import row_reader
 
 
-def test_two_surprise_calculations_with_ties_and_incomplete_ratings():
+@pytest.mark.parametrize("constant", [False, True])
+def test_two_surprise_calculations_with_ties_and_incomplete_ratings(constant):
     rng = np.random.default_rng(75)
     n = 800
     kw = np.array(["joy", "pride", "anger", "surprise", "fear"])
@@ -22,6 +24,8 @@ def test_two_surprise_calculations_with_ties_and_incomplete_ratings():
     target = group == 3
     scores = rng.normal(size=(n, 10)) + rng.normal(size=(5, 10))[group] * 0.35
     scores[:, 0] += 2 * target
+    if constant:
+        scores[:, 8] = 0
     lens = rng.integers(0, 5, n)
     rating = np.clip(np.rint(2 + 2 * target + rng.normal(size=n)), 1, 5)
     human = np.clip(np.rint(rating + rng.normal(size=n)), 1, 5)
@@ -44,7 +48,16 @@ def test_two_surprise_calculations_with_ties_and_incomplete_ratings():
     a = build(d, "envent", lambda: None, 45)
     b = calculate(d, "envent", lambda: None, 45)
     assert not differences(a, b)
-    assert a["nearestPositive"] and a["laterPosition"]
+    json.dumps([a, b], allow_nan=False)
+    assert a["laterPosition"]
+    if constant:
+        assert a["nearestPositive"] is None and a["nearestWords"] == []
+        assert a["nearest"]["value"] is None and a["threeNearest"]["interval"] is None
+        assert a["profile"]["c7"]["value"] is None
+        kept = {k: a[k] for k in ("auc", "correlation")}
+        assert build(d, "envent", lambda: None, 45, saved_ratings=kept) == a
+    else:
+        assert a["nearestPositive"]
     assert a["auc"]["reader"]["suddenness"]["value"] > 0.80
     assert a["pairedRatings"] == int(np.isfinite(human).sum())
 

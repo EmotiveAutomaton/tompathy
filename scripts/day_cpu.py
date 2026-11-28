@@ -2,6 +2,7 @@
 
 import argparse
 import importlib.util
+import json
 import math
 import numbers
 import os
@@ -94,7 +95,9 @@ def run_builds(card, out, guard_card):
         plan = read(DAY / (card + "-plan.json"))
         return run(out, guard_card, plan.get("preserved"))
 
-    if card in ("TP83", "TP85-short", "TP86"):
+    recovery = card == "TP86-confirm"
+    surprise = card in ("TP86", "TP86-confirm")
+    if card in ("TP83", "TP85-short") or surprise:
         if card == "TP83":
             from day_doing_a import build as first
             from day_doing_b import calculate as second
@@ -107,12 +110,33 @@ def run_builds(card, out, guard_card):
             from day_surprise_a import build as first
             from day_surprise_b import calculate as second
             from rapid_cpu_dispatch import confirmed
-        inbox = DAY / "TP86-inputs-b-a" if card == "TP86" else out
-        if card == "TP86":
+        inbox = DAY / "TP86-inputs-b-a" if surprise else out
+        if surprise:
             source = dict(
                 read(inbox / "receipt.json")["source"],
                 intakeReceiptPin=confirmed(inbox),
             )
+            if recovery:
+                original = DAY / "TP86-a"
+                cfg = read(DAY / (card + "-plan.json"))
+                if (
+                    pin(DAY / "TP86-plan.json") != cfg["originalPlan"]
+                    or any(pin(original / k) != h for k, h in cfg["preserved"].items())
+                    or read(original / "input.json") != source
+                ):
+                    raise ValueError("Saved TP86 source or partial outputs changed")
+                # These are the first two complete members in the interrupted sorted JSON.
+                partial = (original / "panel-a-envent.json.tmp").read_text("utf8")
+                saved_ratings = {}
+                for prefix, field in (
+                    ('{"auc": ', "auc"),
+                    (', "correlation": ', "correlation"),
+                ):
+                    if not partial.startswith(prefix):
+                        raise ValueError("Unexpected incomplete TP86 record layout")
+                    value, end = json.JSONDecoder().raw_decode(partial[len(prefix) :])
+                    saved_ratings[field] = value
+                    partial = partial[len(prefix) + end :]
         else:
             source = prepare(out, guard_card)
         files = {
@@ -135,13 +159,23 @@ def run_builds(card, out, guard_card):
             guard_card()
             if pin(file) != expected:
                 raise ValueError("Shared inputs changed")
+            if recovery and label == "a" and panel == "ed":
+                saved = original / "panel-a-ed.json"
+                (out / "panel-a-ed.json").write_bytes(saved.read_bytes())
+                tables[panel] = read(saved)
+                continue
             with np.load(file, allow_pickle=False) as data:
-                tables[panel] = (
-                    build(dict(data), panel, guard_card)
-                    if panel
-                    else build(dict(data), guard_card)
-                )
-            if card == "TP86":
+                if recovery and label == "a" and panel == "envent":
+                    tables[panel] = build(
+                        dict(data), panel, guard_card, saved_ratings=saved_ratings
+                    )
+                else:
+                    tables[panel] = (
+                        build(dict(data), panel, guard_card)
+                        if panel
+                        else build(dict(data), guard_card)
+                    )
+            if surprise:
                 write(out / f"panel-{label}-{panel}.json", tables[panel])
         result = tables.get("", tables)
         write(out / ("build-" + label + ".json"), result)

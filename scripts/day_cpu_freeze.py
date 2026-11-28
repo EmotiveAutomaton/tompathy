@@ -99,6 +99,36 @@ def main():
                 "exit-verification.json",
             )
         }
+    if card == "TP86-confirm":
+        stopped = day / "TP86-a"
+        proof = json.loads((stopped / "exit-verification.json").read_bytes())
+        if (
+            not all(
+                proof.get(k) is True
+                for k in (
+                    "nativeExited",
+                    "releaseMatches",
+                    "sharedLeaseAbsent",
+                    "localLeaseAbsent",
+                )
+            )
+            or (stopped / "complete.json").exists()
+            or (stopped / "build-b.json").exists()
+        ):
+            raise ValueError("Expected a released partial analysis")
+        cfg["originalPlan"] = pin(day / "TP86-plan.json")
+        cfg["preserved"] = {
+            k: pin(stopped / k)
+            for k in (
+                "input.json",
+                "owner.json",
+                "released.json",
+                "exit-verification.json",
+                "failed.json",
+                "panel-a-ed.json",
+                "panel-a-envent.json.tmp",
+            )
+        }
     dst.write_text(
         json.dumps(cfg, sort_keys=True) + "\n", encoding="utf8", newline="\n"
     )

@@ -1239,8 +1239,15 @@ def surprise_report(s):
             if v[k] is not None:
                 rows.append((k, measured(v[k])))
         lines += [
-            f"**{panel}**. The nearest words by the other nine outputs were "
-            + ", ".join(f"{w['word']} ({w['distance']:.3f})" for w in v["nearestWords"])
+            f"**{panel}**. "
+            + (
+                "The nearest words by the other nine outputs were "
+                + ", ".join(
+                    f"{w['word']} ({w['distance']:.3f})" for w in v["nearestWords"]
+                )
+                if v["nearestWords"]
+                else "SHAME was zero throughout this panel. The registered nine-output distance and nearest-word comparisons are undefined"
+            )
             + f". {v['matchedTimingTarget']} target texts contributed to timing and {v['pairedRatings']} had a paired human and reader rating.",
             table(["Contrast or channel", "Estimate [95% interval]"], rows),
             table(
