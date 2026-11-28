@@ -57,5 +57,61 @@ def land():
     print(path, h)
 
 
+def land_links():
+    from day_group_links import COMPONENT
+
+    h, receipt, tables = verified("TP87-links")
+    src = receipt["source"]
+    if (
+        src["componentReceipt"] != COMPONENT
+        or tables["authors"] != 5426
+        or tables["draws"] != 2000
+        or len(tables["channels"]) != 10
+    ):
+        raise ValueError("Wrong TP87 association sources or bootstrap")
+    ledger = "E-TP87-LINKS-20261128"
+    path = PUBLIC / "readers-tp87-links-2026-11.json"
+    limit = "The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available."
+    put(
+        path,
+        {
+            "card": "TP87-links",
+            "sourceReceiptPin": h,
+            "registrationPin": receipt["registration"],
+            "buildAPin": receipt["buildA"],
+            "buildBPin": receipt["buildB"],
+            "comparisonPin": receipt["comparison"],
+            "ledger": ledger,
+            "source": src,
+            "tables": tables,
+            "limit": limit,
+        },
+    )
+    append(
+        PUBLIC / "EVIDENCE_LEDGER.jsonl",
+        {
+            "id": ledger,
+            "date": "2026-11-28",
+            "family": "Round 38 reader measurements",
+            "claims": ["P2"],
+            "question": "Which author-level components and groups correlate most with the ten channel readings?",
+            "data": path.as_posix(),
+            "estimate": {"authors": 5426, "draws": 2000, "sourceReceiptPin": h},
+            "interval": "Fraction of whole-author bootstrap samples retaining each highest signed rank correlation.",
+            "bar": "Descriptive comparison with no admission threshold.",
+            "verdict": "Original channel associations filed.",
+            "limit": limit,
+        },
+    )
+    print(path, h)
+
+
 if __name__ == "__main__":
-    land()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--links", action="store_true")
+    if parser.parse_args().links:
+        land_links()
+    else:
+        land()

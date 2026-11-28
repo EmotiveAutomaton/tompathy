@@ -71,7 +71,39 @@ def means(values, people, openings, counts):
     return first, second
 
 
-def run(out, check):
+def restore(out, values, check):
+    day = out.parent
+    old = day / "TP87-channel-inputs-a"
+    plan = read(day / "TP87-channel-inputs-confirm-plan.json")
+    if plan["originalPlan"] != pin(day / "TP87-channel-inputs-plan.json"):
+        raise ValueError("Original channel join registration differs")
+    for name, h in plan["preserved"].items():
+        check()
+        p = bound(old / name, h)
+        if not name.startswith("shards-"):
+            continue
+        into = out / name
+        with into.open("xb") as f:
+            f.write(p.read_bytes())
+        with np.load(bound(into, h), allow_pickle=False) as f:
+            ix = f["positions"]
+            v = f["scores"]
+            if (
+                ix.dtype.kind not in "iu"
+                or ix.ndim != 1
+                or v.shape != (len(ix), 10)
+                or len(set(ix)) != len(ix)
+                or np.any((ix < 0) | (ix >= len(values)))
+                or not np.isfinite(v).all()
+                or np.any((v < 0) | (v > 1))
+                or np.isfinite(values[ix]).any()
+            ):
+                raise ValueError("Invalid or overlapping saved channel shard")
+            values[ix] = v
+    return read(old / "progress.json")["verifiedShards"]
+
+
+def run(out, check, continued=False):
     ix, people, openings, counts = roster(check)
     old, r20, m20 = transfer("Q20", Q20)
     new, r21, m21 = transfer("Q21", Q21)
@@ -81,7 +113,8 @@ def run(out, check):
     }:
         raise ValueError("Q20 and Q21 shard rosters differ")
     values = np.full((len(ix), 10), np.nan)
-    for start in range(0, len(shards), 100):
+    start_at = restore(out, values, check) if continued else 0
+    for start in range(start_at, len(shards), 100):
         positions = []
         batch = []
         for s in shards[start : start + 100]:

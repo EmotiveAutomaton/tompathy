@@ -82,8 +82,13 @@ def run_builds(card, out, guard_card):
 
         return run(out, guard_card)
 
-    if card == "TP87-channel-inputs":
+    if card in ("TP87-channel-inputs", "TP87-channel-inputs-confirm"):
         from day_group_channel_inputs import run
+
+        return run(out, guard_card, continued=card.endswith("-confirm"))
+
+    if card == "TP87-links":
+        from day_group_links import run
 
         return run(out, guard_card)
 
@@ -247,6 +252,8 @@ def work(out, plan, card):
         check(card)
         if card == "TP80-confirm":
             check("TP80")
+        if card == "TP87-channel-inputs-confirm":
+            check("TP87-channel-inputs")
         guard()
 
     spec = importlib.util.spec_from_file_location(
@@ -360,6 +367,8 @@ def main():
                     "TP85-blog-confirm",
                     "TP80-confirm",
                     "TP88-agreement-confirm",
+                    "TP87-channel-inputs-confirm",
+                    "TP87-links",
                 ):
                     # The previous worker coincided with a 5.58 GiB GPU reload.
                     # Demand two eligible samples a minute apart for the final attempt.

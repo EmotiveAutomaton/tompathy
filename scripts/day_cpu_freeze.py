@@ -63,6 +63,41 @@ def main():
         from day_topic_resume import preservation
 
         cfg.update(preservation(day))
+    if card == "TP87-channel-inputs-confirm":
+        path = day / "TP87-channel-inputs-a"
+        names = {f"shards-{i:05d}.npz" for i in range(0, 4800, 100)}
+        names.update(
+            (
+                "progress.json",
+                "failed.json",
+                "owner.json",
+                "released.json",
+                "exit-verification.json",
+            )
+        )
+
+        def grab(name):
+            return json.loads((path / name).read_bytes())
+
+        proof = grab("exit-verification.json")
+        if (
+            {p.name for p in path.iterdir()} != names
+            or not all(
+                proof.get(k) is True
+                for k in (
+                    "nativeExited",
+                    "releaseMatches",
+                    "localLeaseAbsent",
+                    "sharedLeaseAbsent",
+                )
+            )
+            or "Resource gate" not in grab("failed.json")["reason"]
+            or grab("progress.json")["verifiedShards"] != 4800
+            or pin(path / "shards-04700.npz") != grab("progress.json")["latestPin"]
+        ):
+            raise ValueError("Different released channel intake or saved prefix")
+        cfg["originalPlan"] = pin(day / "TP87-channel-inputs-plan.json")
+        cfg["preserved"] = {n: pin(path / n) for n in sorted(names)}
     if card == "TP88-agreement-confirm":
         old = day / "TP88-agreement-a"
         if {p.name for p in old.iterdir()} != {"STOP"} or not (

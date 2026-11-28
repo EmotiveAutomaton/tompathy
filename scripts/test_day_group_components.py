@@ -37,3 +37,59 @@ def test_channel_means_keep_duplicate_opening_occurrences():
     )
     np.testing.assert_allclose(a, [[1 / 3, 0.6], [1.0, 0.8]])
     np.testing.assert_array_equal(a, b)
+
+
+def test_exact_bootstrap_links_and_constant_output():
+    from day_group_links import first
+    from day_group_links_check import independent
+
+    rng = np.random.default_rng(444)
+    tags = rng.integers(0, 40, (90, 5)).astype(float)
+    corr = spearmanr(tags).statistic
+    ch = np.column_stack([tags[:, 0], np.ones(len(tags))])
+    args = (
+        tags,
+        corr,
+        corr[:, :2],
+        {"N1": [0], "N2": [2, 3]},
+        ch,
+        ["varying", "constant"],
+        ["a", "b"],
+        lambda: None,
+        50,
+    )
+    a = first(*args)
+    b = independent(*args)
+    assert differences(a, b) == []
+    assert a["varying"]["components"]["highest"] == ["a"]
+    assert a["varying"]["mapGroups"]["winnerShare"]["N1"] == 1.0
+    assert a["constant"]["components"]["usableDraws"] == 0
+
+
+def test_channel_resume_copies_and_binds_each_saved_block(tmp_path):
+    import json
+
+    import pytest
+    from day_group_channel_inputs import pin, restore
+
+    old = tmp_path / "TP87-channel-inputs-a"
+    old.mkdir()
+    block = old / "shards-00000.npz"
+    np.savez(block, positions=np.array([2]), scores=np.full((1, 10), 0.5))
+    (old / "progress.json").write_text('{"verifiedShards":100}')
+    orig = tmp_path / "TP87-channel-inputs-plan.json"
+    orig.write_text("{}")
+    cfg = {
+        "originalPlan": pin(orig),
+        "preserved": {p.name: pin(p) for p in old.iterdir()},
+    }
+    (tmp_path / "TP87-channel-inputs-confirm-plan.json").write_text(json.dumps(cfg))
+    target = tmp_path / "fresh"
+    target.mkdir()
+    v = np.full((3, 10), np.nan)
+    assert restore(target, v, lambda: None) == 100
+    assert np.isnan(v[:2]).all() and (v[2] == 0.5).all()
+    assert (target / block.name).read_bytes() == block.read_bytes()
+    block.write_bytes(b"changed")
+    with pytest.raises(ValueError):
+        restore(target, v, lambda: None)

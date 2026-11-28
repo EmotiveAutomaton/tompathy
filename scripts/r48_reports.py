@@ -1520,6 +1520,58 @@ def component_report(s):
     )
 
 
+def group_links_report(s):
+    stem = "readers-tp87-links"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    rows = []
+    for channel, comparisons in r["tables"]["channels"].items():
+        for kind, data in comparisons.items():
+            for name, value in data["correlations"].items():
+                rows.append(
+                    [
+                        channel,
+                        kind,
+                        name,
+                        fmt(value) if value is not None else "unavailable",
+                        fmt(data["winnerShare"][name])
+                        if data["winnerShare"][name] is not None
+                        else "unavailable",
+                        "yes" if name in data["highest"] else "—",
+                    ]
+                )
+    yield Report(
+        "TP87-links",
+        "2026-11-28",
+        "Which groups and components correlate most with each channel?",
+        "Ask 3 is descriptive. The analyst’s forecast concerns the separate topic-held grouping comparison.",
+        "Blog Authorship Corpus, using original Q20 and Q21 opening scores and the TP70 blog cohort.",
+        "5,426 authors and 372,842 opening occurrences.",
+        table(
+            [
+                "Channel",
+                "Comparison",
+                "Group or anchor",
+                "Spearman r",
+                "Winner share",
+                "Highest",
+            ],
+            rows,
+        ),
+        "descriptive",
+        "Ten channels compared with the retained components and mapped groups over 2,000 author draws.",
+        r["limit"],
+        "The table contains aggregate correlations and bootstrap proportions. Individual openings and author profiles remain private.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP87-links.md",
+            "scripts/day_group_links.py",
+            "scripts/day_group_links_check.py",
+        ],
+    )
+
+
 def build(s):
     from day_history import reports as history_reports
 
@@ -1545,6 +1597,7 @@ def build(s):
             *topic_report(s),
             *need_agreement_report(s),
             *component_report(s),
+            *group_links_report(s),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),
