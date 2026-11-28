@@ -1,0 +1,34 @@
+{
+  "job": "Q33",
+  "sourceReceiptPin": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+  "sourceArchivePin": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41",
+  "verifiedFiles": 3922,
+  "coverage": {
+    "rows": 391294,
+    "orderedPin": "ede5ffec8440971471b990c4d852fbe25a6bc996e8121707820ea2bf41300edb",
+    "seconds": 680.4819715659833,
+    "speakerCount": 38462,
+    "conversationCount": 125292,
+    "blankMessages": 6578,
+    "first100": {
+      "arm": "frozen",
+      "at": "2026-11-28T19:31:44.819891+00:00",
+      "job": "Q33",
+      "projectedHours": 0.6093965159729324,
+      "rows": 100,
+      "seconds": 0.5606596210272983,
+      "total": 391294
+    }
+  },
+  "first1000": {
+    "arm": "frozen",
+    "at": "2026-11-28T19:31:46.397674+00:00",
+    "job": "Q33",
+    "projectedHours": 0.23243332576170714,
+    "rows": 1000,
+    "seconds": 2.1384431469487026,
+    "total": 391294
+  },
+  "source": "ConvoKit Wikipedia Talk Pages, CC BY-SA 4.0",
+  "limit": "Scoring coverage only. Blank messages have no interpretation as expressed anger. The TP79 comparison remains separate."
+}

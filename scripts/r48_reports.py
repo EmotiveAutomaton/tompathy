@@ -1349,6 +1349,126 @@ def surprise_report(s):
     )
 
 
+def topic_report(s):
+    stem = "readers-tp80-topic"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    data = r["tables"]
+    rows = []
+    for k in ("100", "30", "300"):
+        z = data["settings"][k]
+        band = z["rotatedBand"]
+        rows.append(
+            [
+                k,
+                fmt(z["survivorSlope"]),
+                fmt(z["trainedMedian"]),
+                fmt([band["low"], band["high"]]),
+                fmt(band["median"]),
+                fmt(z["fractionOfRawLead"]),
+                z["verdict"],
+            ]
+        )
+    top = data["highestGroup"]
+    yield Report(
+        "TP80",
+        "2026-11-28",
+        "Does the trained tag repeat survive holding shared topics constant?",
+        "The results thread predicted that the trained median would enter the rotated band. The analyst predicted that it would remain above while losing over half its lead.",
+        "Blog Authorship Corpus, TP61 opening vectors and the original TP52 halves.",
+        "372,842 opening occurrences across 5,426 writers. Median repeat uses 2,527 writers and highest-group matching uses 5,409.",
+        table(
+            [
+                "K",
+                "Survivor slope",
+                "Median tag repeat",
+                "Rotated 95% band",
+                "Rotated median",
+                "Fraction of original lead",
+                "Decision",
+            ],
+            rows,
+        )
+        + "\n\nHighest-group description at K = 100:\n\n"
+        + table(
+            ["Quantity", "Estimate [95% writer interval]", "Rotated band"],
+            [
+                [
+                    name,
+                    measured(v),
+                    fmt([v["rotatedBand"]["low"], v["rotatedBand"]["high"]]),
+                ]
+                for name, v in top.items()
+            ],
+        ),
+        data["settings"]["100"]["verdict"],
+        "The primary comparison is K = 100. K = 30 and K = 300 are sensitivity checks. The highest-group comparison is descriptive.",
+        r["limit"],
+        "The aggregate includes all per-tag repeats, calibration moments and cluster counts. Author-level means stay private.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP80.md",
+            "scripts/day_topic_results.py",
+            "scripts/day_topic_verify.py",
+        ],
+    )
+
+
+def need_agreement_report(s):
+    stem = "readers-tp88-need-agreement"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    rows = [
+        [
+            panel,
+            pair,
+            field,
+            t["selected"],
+            t[field]["n"],
+            t[field]["writers"],
+            measured(t[field]["kappa"]),
+            t[field]["tier"],
+        ]
+        for panel, pairs in r["tables"].items()
+        for pair, t in pairs.items()
+        for field in ("need", "change")
+    ]
+    primary = r["tables"]["combined"]["B-C"]
+    yield Report(
+        "TP88-agreement",
+        "2026-11-28",
+        "Can the two readers reproduce the need mark?",
+        "Interim qualification uses original B and C on the registered sample. B's alternate wordings measure sensitivity.",
+        "EmpatheticDialogues (CC BY-NC 4.0, research use) and Crowd-enVENT (CC BY 4.0).",
+        "Reader C was assigned 1,000 chat situations and 500 recalled events. Two alternate B wordings used the same selected 1,000-report subset.",
+        table(
+            [
+                "Source",
+                "Pair",
+                "Field",
+                "Selected",
+                "Jointly valid",
+                "Writers",
+                "Kappa [95% interval]",
+                "Tier at point estimate",
+            ],
+            rows,
+        ),
+        f"need {primary['need']['tier']}, change {primary['change']['tier']}",
+        "Only the combined B/C comparison supplies the interim DX tier. The confusion matrices and validity counts for every pairing are in the aggregate. The B/W comparison follows G16.",
+        r["limit"],
+        "Only aggregate counts and comparisons are released. Raw replies stay private.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP88-agreement.md",
+            "scripts/day_need_agreement.py",
+            "scripts/day_need_agreement_check.py",
+        ],
+    )
+
+
 def build(s):
     from day_history import reports as history_reports
 
@@ -1371,6 +1491,8 @@ def build(s):
             *short_order_report(s),
             *blog_order_report(s),
             *surprise_report(s),
+            *topic_report(s),
+            *need_agreement_report(s),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),

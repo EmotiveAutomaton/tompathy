@@ -1,6 +1,8 @@
-November 28, 11:32 PT. Both GPUs are scoring. Spark Q33 reached 16,100 of 391,294 talk-page messages after its import failure was repaired. Workstation G12r resumed at 11:32 with 34,922 positions already saved. The card queue has filed the TP85 blog comparison and is building the two TP80 analyses from the verified Spark return.
+November 28, 11:48 PT. Spark Q30 is reading recalled stories. Workstation G12r had saved 35,632 of 43,021 positions at 11:44. The CPU card queue is waiting for memory. At 11:48, TP80 had 10.03 GiB of free commit against 16.67 GiB required. Its admission observer is armed, with the need-mark agreement calculation queued behind it.
 
 # Round 38 engine return
+
+**Q33 finished and Q30 started.** The Spark scored all 391,294 Wikipedia talk-page messages in 680.48 seconds. Its worker exited and released the GPU at 11:43 PT. All 3,922 artifacts verified in place. The roster includes 6,578 blank messages, which are excluded from TP79’s text comparison. TP79’s result is still pending. Q30 then took the GPU and saved 120 valid whole-story loss readings in its first 120 recalled stories. Its sentence readings follow. [Q33 coverage](../../engine/validation/readers-q33-wiki-coverage-2026-11.json) · [Job record](result-sheets/Q30-Q33.md)
 
 **TP85 blog landed.** On 1,054 posts from 623 writers, reader B marked 276 openings as loss. Across 8,273 windows, both links ran against the proposed order. SEEKING-before-RAGE was −0.060 [−0.091, −0.026] and RAGE-before-SADNESS was −0.057 [−0.087, −0.027]. SEEKING shifted later. SADNESS shifted earlier. These comparisons describe the order of the writing. Both builds agreed and the longer recalled-story arm awaits Q30. [Seven-part report](r48/TP85-blog.md)
 
