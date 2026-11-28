@@ -1,6 +1,6 @@
 # ToMpathy status
 
-**November 28 · Round 38.** Q35 saved 7,360 need marks on Spark. G12r verified 27,214 existing workstation replies and is waiting for memory. TP89 filed the 19 earlier reports. TP81 is ready for admission and both TP83 calculations are prepared behind it. All 84,442 original Q31 files passed recovery verification after its final summary failed. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP89](docs/exchange/result-sheets/TP89.md)
+**November 28 · Round 38.** At 09:38 PT both GPUs were scoring. Q35 had saved 21,120 need-mark replies. G12r had resumed and added 480 to its verified prefix of 27,214. TP81 awaits memory and TP83 is registered behind it. The Q33 and Q30 source counts are verified. TP89 filed the 19 earlier reports. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP89](docs/exchange/result-sheets/TP89.md)
 
 **November 28 · TP61.** At five openings per half, the trained heads repeated at r = 0.319. Their top-ten matching gain was 3.7% [2.0%, 5.3%], inside the rotated control band [2.9%, 5.4%]. [E-TP61-DATE-MATCHING-20261128](docs/exchange/result-sheets/TP61.md)
 

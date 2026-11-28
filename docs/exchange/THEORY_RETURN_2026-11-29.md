@@ -1,4 +1,4 @@
-Nov 28, 08:13 PT. Spark is running Q35 (7,360 of 31,450 texts saved). The workstation GPU has waited about 40 minutes for memory. The TP81 card is also waiting for memory, with 12.83 GiB of free commit against its 14 GiB start requirement.
+Nov 28, 09:38 PT. Both GPUs are running. Spark has saved 21,120 of 31,450 Q35 replies. G12r resumed on the workstation after 1 hour 59 minutes and saved 480 new replies. The TP81 card is waiting for memory, with 9.00 GiB free against a counted start requirement of 16.18 GiB.
 
 # Round 38 engine return
 
@@ -6,11 +6,11 @@ At 07:19 Pacific on November 28 the Spark filler had yielded. Q31 exited with an
 
 The registered need prompt and its two alternate wordings are filed together in [R38-need-protocol.json](result-sheets/R38-need-protocol.json). The packet and R38 handoff match the supplied files. The preflight archive is filed under `docs/exchange/PREFLIGHT_2026-11-28.zip` with SHA-256 `5ecb569bb9efd5bbab15623a3bd292a0a47774547d436f0faf58b34d158cd4fa`. Its simulations describe constructed worlds.
 
-Spark can read the hash-verified recalled-only story table for Q30 and the talk-page archive for Q33. Both follow Q36 and precede the filler. Their study-specific intake and launch are pending. The cutoff is November 29 at 08:00 Pacific.
+Spark intake verified 2,779 recalled stories from 2,662 writers and 49,395 sentences for Q30. This is the full recalled-only file supplied by the archive. For Q33 it verified all 391,294 talk-page messages, 38,462 speakers and 125,292 conversations. All reply pointers have a parent where specified. There are 6,578 empty messages. The original queue calls for Q33 between jobs once readable. It takes the first slot after Q36, followed by Q30, then the filler. The cutoff is November 29 at 08:00 Pacific. [Archive job definitions](result-sheets/Q30-Q33.md)
 
-Q35 saved 7,360 positions with 7,358 valid replies at 08:13 PT. Its worker still held the shared GPU lock. The first 100 took 37.09 seconds after loading, projecting 3.24 hours for 31,450 texts against the packet estimate of 5.8 hours. Q36 follows automatically on a verified release. Validity here means that a reply meets the answer format. Need-mark agreement awaits the second reader.
+Q35 saved 21,120 positions with 21,107 valid replies at 09:38 PT. Its worker still held the shared GPU lock. The first 100 took 37.09 seconds after loading, projecting 3.24 hours for 31,450 texts against the packet estimate of 5.8 hours. Q36 follows automatically on a verified release. Validity here means that a reply meets the answer format. Need-mark agreement awaits the second reader.
 
-G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (22,016 valid) and 2,364 events (2,344 valid). The first unfinished zero-based ordinal is 27,214. At 07:33:55 PT, free commit was 7.31 GiB. Program and Sounding Line slot processes held 0.079 GiB and the remainder was 93.709 GiB. The minute check resumes W above 13.583 GiB. The subsequent workstation order is G16, G14r, then G13r. The G15 filler remains last.
+G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (22,016 valid) and 2,364 events (2,344 valid). The memory wait lasted from 07:33:55 to 09:32:56 PT. Free commit rose from 7.31 to 19.23 GiB, above the 13.58 GiB restart requirement. Processing resumed at ordinal 27,214. At 09:38 the next ordinal was 27,694, with 393 valid replies among the 480 new ones. The first 100 took 71.67 seconds of active work, projecting 3.15 active hours for the remainder against 2.9 estimated. Future memory waits can extend elapsed time. The subsequent workstation order is G16, G14r, then G13r. The G15 filler remains last.
 
 **Against, and clear.** On chat, six channel outputs decreased on change sentences and RAGE increased. The prediction that all ten would rise missed. The specified TP64, TP65 and TP70 misses and the earlier TP61 miss are recorded in [TP78](result-sheets/TP78.md).
 

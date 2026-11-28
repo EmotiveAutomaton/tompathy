@@ -18,9 +18,9 @@ def protocol():
     return {kind: rapid_marks.protocol(kind) for kind in ("need", "need2", "need3")}
 
 
-def freeze(machine, late=False):
+def freeze(machine, late=False, archive=False):
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-    root = ROOT / "late" if late else ROOT
+    root = ROOT / "archive" if archive else ROOT / "late" if late else ROOT
     folder = root / "code" / commit
     folder.mkdir(parents=True, exist_ok=True)
     names = [
@@ -35,8 +35,10 @@ def freeze(machine, late=False):
         names.extend(
             ["day_resume", "rapid_windows_follow", "rapid_sentences", "rapid_blog_gpu"]
         )
+    if archive:
+        names.extend(["day_archive_jobs", "week_spark"])
     sources = {n + ".py": "scripts/" + n + ".py" for n in names}
-    if machine == "workstation":
+    if machine == "workstation" or archive:
         sources["tp31_teacher.py"] = (
             "engine/tompathy_engine/eval/readers/tp31_teacher.py"
         )
@@ -83,6 +85,25 @@ def freeze(machine, late=False):
             "name": "G14r",
             "registration": lane.pin(ROOT / "workstation.json"),
         }
+    if archive:
+        from day_archive_jobs import FILES
+        from rapid_head_check import bound
+
+        prior = lane.read(
+            bound(
+                OLD / "Q31-registration.json",
+                "6aa593aedf27e353db6751c652a166e0a76955e89185708866f45e0e51e31096",
+            )
+        )
+        cfg.update(
+            {k: prior[k] for k in ("weekRegistration", "pridePin", "q21ReceiptPin")}
+        )
+        cfg["storyPrompts"] = {k: prior["prompts"][k] for k in ("loss", "sentence")}
+        cfg["archives"] = FILES
+        cfg["predecessor"] = {
+            "name": "Q36",
+            "registration": lane.pin(ROOT / "spark.json"),
+        }
     dest = root / (machine + ".json")
     if dest.exists() and lane.read(dest) != cfg:
         raise ValueError("Registration path already belongs to a different snapshot")
@@ -102,5 +123,7 @@ if __name__ == "__main__":
         freeze(mode)
     elif mode == "late":
         freeze("workstation", late=True)
+    elif mode == "archive":
+        freeze("spark", archive=True)
     else:
         sys.exit("Expected protocol, spark or workstation")

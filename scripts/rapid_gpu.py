@@ -35,6 +35,7 @@ HOURS = {
     "Q29": 3,
     "G13-Q29": None,
     "Q31": 9.8,
+    "Q30": 9.9,
     "G13-Q31": None,
     "G15": 21.6,
 }
@@ -184,7 +185,7 @@ def reader_arm(
             value = parse(json.loads(response))
         except (TypeError, ValueError):
             value = None
-        return {
+        row = {
             "id": item["id"],
             "response": response,
             "values": value,
@@ -192,6 +193,16 @@ def reader_arm(
             "doneReason": raw.get("done_reason"),
             "inputTokens": raw.get("prompt_eval_count"),
         }
+        if job == "Q30":
+            # Only the fixed categories may persist. An invalid reply could echo
+            # the held story; keep its digest and missing position in the ledger.
+            row["responsePin"] = marks.digest(response)
+            row["response"] = (
+                None if value is None else json.dumps(value, sort_keys=True)
+            )
+            if row["doneReason"] not in ("stop", "length", None):
+                row["doneReason"] = "other"
+        return row
 
     rows = []
     owned = False

@@ -16,11 +16,14 @@ import word_table_lane as lane
 MANIFEST = "83534f034bd19546448fad6e0437ecd4d4397ebb0b576ec9ddd3ee2ace331ce2"
 SPARK = ("Q35", "Q36")
 WINDOWS = ("G12r", "G16", "G14r", "G13r")
+ARCHIVE = ("Q33", "Q30")
 
 
 def check(root, old):
     gpu.check_stop(old)
-    if (root / "STOP").exists() or (root.name == "late" and (root.parent / "STOP").exists()):
+    if (root / "STOP").exists() or (
+        root.name in {"late", "archive"} and (root.parent / "STOP").exists()
+    ):
         raise RuntimeError("Round 38 STOP")
 
 
@@ -81,6 +84,7 @@ def verified(out, registration):
     if (
         released["exitCode"]
         or not released["childWaited"]
+        or not released["nativeExited"]
         or not released["sharedLeaseReacquired"]
         or released["owner"] != owner
         or owner["registration"] != registration
@@ -122,7 +126,13 @@ def run(root, old, job, registration, cfg):
                         lane.Checks(old, out, thermal).check()
 
                 guard = Guard()
-                if job in SPARK:
+                if job in ARCHIVE:
+                    from day_archive_jobs import run as run_archive
+
+                    if job == "Q30":
+                        verified(root / "jobs/Q33", registration)
+                    result = run_archive(root, old, job, out, guard, cfg)
+                elif job in SPARK:
                     guard.check()
                     groups = need_rows(old, lane.read(old / "inputs/inputs.json"))
                     result = spark_work(root, old, job, out, guard, groups)
@@ -162,15 +172,17 @@ def await_predecessor(root, old, cfg):
     job = cfg.get("predecessor")
     if job is None:
         return
-    if os.name != "nt" or root.name != "late" or job["name"] != "G14r":
+    machine = "workstation" if os.name == "nt" else "spark"
+    expected = ("late", "G14r") if machine == "workstation" else ("archive", "Q36")
+    if (root.name, job["name"]) != expected:
         raise ValueError("Unexpected continuation host or predecessor")
     previous = root.parent / "jobs" / job["name"]
-    gpu.require_pin(root.parent / "workstation.json", job["registration"])
+    gpu.require_pin(root.parent / (machine + ".json"), job["registration"])
     while not (previous / "released.json").is_file():
         check(root, old)
-        for name in ("G12r", "G16", "G14r"):
+        for name in ("G12r", "G16", "G14r") if machine == "workstation" else SPARK:
             if (root.parent / "jobs" / name / "failed.json").is_file():
-                raise ValueError("Earlier workstation job needs an exit review")
+                raise ValueError("Earlier GPU job needs an exit review")
         time.sleep(60)
     verified(previous, job["registration"])
 
@@ -273,7 +285,7 @@ if __name__ == "__main__":
         gpu.require_pin(folder / name, digest)
     queue = WINDOWS if os.name == "nt" else SPARK
     if cfg.get("predecessor"):
-        queue = ("G13r",)
+        queue = ("G13r",) if os.name == "nt" else ARCHIVE
     if args.action == "serve":
         serve(root, old, args.registration, queue, cfg)
     elif args.action in queue:
