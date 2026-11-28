@@ -18,6 +18,7 @@ PREVIOUS = {
     "TP80-confirm": "TP85-blog-confirm",
     "TP88-agreement": "TP80",
     "TP88-agreement-confirm": "TP80-confirm",
+    "TP87-components": "TP88-agreement-confirm",
 }
 
 

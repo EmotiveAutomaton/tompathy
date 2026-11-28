@@ -1469,6 +1469,57 @@ def need_agreement_report(s):
     )
 
 
+def component_report(s):
+    stem = "readers-tp87-components"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    rows = []
+    for k, components in r["tables"]["components"].items():
+        for component in components:
+            salient = ", ".join(
+                f"{t} ({component['loadings'][t]:+.3f})" for t in component["salient"]
+            )
+            rows.append(
+                [
+                    k,
+                    component["anchor"],
+                    fmt(component["halfCongruence"]),
+                    "yes" if component["keptForNaming"] else "no",
+                    salient or "none",
+                ]
+            )
+    n = r["stableCounts"]["3"]
+    yield Report(
+        "TP87-components",
+        "2026-11-28",
+        "Which tag components recur across blog author halves?",
+        "TP87 asks whether the full-panel components recur in separate sets of writers. This comparison is descriptive.",
+        "Blog Authorship Corpus. The original TP70 length-adjusted author means and rotated component floor.",
+        f"5,426 authors split into {r['source']['halfCounts'][0]:,} and {r['source']['halfCounts'][1]:,}.",
+        table(
+            [
+                "Dimension",
+                "Anchor",
+                "Half congruence",
+                "Eligible for naming",
+                "Tags and signed loadings",
+            ],
+            rows,
+        ),
+        "descriptive",
+        f"{n} of three components cleared 0.85 at the original rotated floor.",
+        r["limit"],
+        "Only aggregate loadings and counts are public. No author IDs or scores leave the private study area.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP87-components.md",
+            "scripts/day_group_components.py",
+            "scripts/day_group_components_check.py",
+        ],
+    )
+
+
 def build(s):
     from day_history import reports as history_reports
 
@@ -1493,6 +1544,7 @@ def build(s):
             *surprise_report(s),
             *topic_report(s),
             *need_agreement_report(s),
+            *component_report(s),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),

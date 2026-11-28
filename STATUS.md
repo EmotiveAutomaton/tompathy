@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · TP80 and TP88.** Holding shared topics constant brought trained tag repeat inside the rotated control band, 0.311 [band 0.293–0.337]. The planted writer signal survived with slope 0.999. On 1,495 paired reports, readers B and C cleared the interim agreement bar for need (κ = 0.648) and change (κ = 0.752). G16 supplies the outstanding W comparison. [Topic result](docs/exchange/r48/TP80.md) · [Agreement result](docs/exchange/r48/TP88-agreement.md)
+
 **November 28 · 11:48 PT.** Q33 scored 391,294 Wikipedia talk-page messages and passed its in-place artifact check. Spark then started Q30 on 2,779 recalled stories. The workstation continues G12r. TP80’s two independent topic comparisons are ready and waiting for memory. The paired TP88 need-mark agreement check is queued behind TP80. [Q33 coverage](engine/validation/readers-q33-wiki-coverage-2026-11.json) · [Q36 coverage](engine/validation/readers-q36-need-coverage-2026-11.json) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 28 · 11:32 PT.** The longer TP85 blog arm found both links of the proposed order reversed across 276 loss-marked posts. Spark completed Q36 and restarted Q33 after a missing SciPy search path stopped its first attempt before inference. Q33 reached 16,100 of 391,294 talk-page messages. The workstation continues G12r under its memory rule. [Blog result](docs/exchange/r48/TP85-blog.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)

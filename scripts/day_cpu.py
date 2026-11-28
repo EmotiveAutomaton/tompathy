@@ -77,6 +77,11 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card == "TP87-components":
+        from day_group_components import run
+
+        return run(out, guard_card)
+
     if card == "TP80-confirm":
         from day_topic_resume import resume
 

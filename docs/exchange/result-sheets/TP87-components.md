@@ -1,0 +1,9 @@
+# TP87 · Which blog-author components recur across authors?
+
+The first table uses the 5,426 author means already adjusted for opening length in TP70. Its rotated control retained three components. Both calculations must independently reproduce the full nineteen-tag Spearman matrix in the original receipt before comparing the two author halves. The two halves use the low bit of the first SHA-256 byte of `TP87:fold:` followed by each original author key.
+
+Fit orthogonal varimax to the full panel and to each half with two, three and four components. Match components one to one to maximize total absolute Tucker congruence. First match the full panel to half zero, then match the two halves directly. Report a component in the full panel with its largest absolute loading oriented positive. Retain every tag whose absolute loading reaches 0.40, with its sign. A half-to-half congruence of at least 0.85 makes the component eligible for naming. List its tags rather than assigning a psychological name by inspection. The first build uses the TP70 rotation and linear assignment. The second calculates the rotations separately and tries every possible matching.
+
+TP70 already reports the three named group comparisons on these authors, including their rotated reference bands and whole-author intervals. Keep those comparisons as prior results. The Story Commonsense material documents separate Maslow and Reiss annotations. A correspondence assigning the nineteen Reiss tags to five groups still needs a source before that additional comparison can be made. The ten-channel author associations and the topic-held comparisons require separate tables. Only the topic-held comparison decides the analyst’s forecast. [TP70 result](TP70.md)
+
+Limit: Topics can account for tag correlations across writers. The retained components depend on the number fitted and the rotation. A reproducible set of loadings still requires an interpretation.

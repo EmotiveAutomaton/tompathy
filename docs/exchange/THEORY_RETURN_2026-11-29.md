@@ -1,6 +1,10 @@
-November 28, 11:48 PT. Spark Q30 is reading recalled stories. Workstation G12r had saved 35,632 of 43,021 positions at 11:44. The CPU card queue is waiting for memory. At 11:48, TP80 had 10.03 GiB of free commit against 16.67 GiB required. Its admission observer is armed, with the need-mark agreement calculation queued behind it.
+November 28, 12:22 PT. Spark Q30 finished the whole-story question and is scoring sentences. Workstation G12r had saved 38,072 of 43,021 positions. At the 12:14 check it had spent 26 seconds in its latest memory wait. The CPU queue finished TP80 and the interim TP88 agreement check. TP87’s independent component calculations are ready for counted admission.
 
 # Round 38 engine return
+
+**TP80.** After subtracting topics shared across blog writers, the trained tags’ median repeat was 0.311 across 2,527 writers. This falls inside the rotated reference band [0.293, 0.337] at the registered 100 topics. The procedure preserved the planted author offset with slope 0.999, above the 0.90 requirement. These data support an explanation based on shared writing topics. They cannot distinguish a writer from topics unique to that person. The continuation reused the full first calculation and 700 saved independent rotations. Both completed builds agreed. [Seven-part result](r48/TP80.md)
+
+**TP88 agreement.** On 1,495 jointly valid reports from 676 writers, B and C agreed on the need at κ = 0.648 [0.618, 0.676] and its direction of change at κ = 0.752 [0.723, 0.779]. Both clear the 0.60 interim bar. W’s comparison remains due from G16, and the map’s ability to distinguish needs still needs its own test. [Agreement and wording comparisons](r48/TP88-agreement.md)
 
 **Q33 finished and Q30 started.** The Spark scored all 391,294 Wikipedia talk-page messages in 680.48 seconds. Its worker exited and released the GPU at 11:43 PT. All 3,922 artifacts verified in place. The roster includes 6,578 blank messages, which are excluded from TP79’s text comparison. TP79’s result is still pending. Q30 then took the GPU and saved 120 valid whole-story loss readings in its first 120 recalled stories. Its sentence readings follow. [Q33 coverage](../../engine/validation/readers-q33-wiki-coverage-2026-11.json) · [Job record](result-sheets/Q30-Q33.md)
 
@@ -107,8 +111,8 @@ Pilot times are wall seconds after loading. Observed totals include job startup 
 | Q32 · Third reader and rewordings | 2.0 | C 151.87, B 64.33 / 63.41 | — | Reader C returned 1,492 valid responses on 1,500 texts. B returned 939 and 934 on the same 1,000 texts under two rewordings. All 3,516 files and the native release were verified. |
 | Q29 · Sentences | 3.0 | 42.41 | 4.60 for B ratings | Completed in 4.54 hours. All 39,002 B marks were valid, and ten frozen channel scores were saved per sentence. The native release and all 39,405 returned files were verified. |
 | Q31 · Blog loss and timing | 9.8 | 42.19 for sentences | 9.67 for sentences | B returned 1,054 valid loss ratings in 542.35 seconds. Sentence scoring is running on the 82,548 sentences from the sampled openings. |
-| Q30 · Long stories | 9.9 | — | — | In-place Spark source unavailable. |
-| Q33 · Talk pages | First 1,000 to size | — | — | In-place Spark source unavailable. |
+| Q30 · Long stories | 9.9 | First 100 sentences, 42.7 | 5.85 for sentences | All 2,779 whole-story readings valid in 1,553 seconds. At 12:14 PT the sentence arm had saved 760 of 49,395. Frozen encoders follow. |
+| Q33 · Talk pages | First 1,000 to size | 0.56 | 0.232 from the first 1,000 | Completed 391,294 messages in 680.48 seconds. First 1,000 took 2.14 seconds. |
 | G12 · Standing | 4–6 | 66.58 | 7.96 | Memory stop. 27,214 single-response files are durable. The last progress count covers 27,200. |
 | G14 · Event features | <1 | 120.60 | 2.21 | Stopped at the 8 GiB commit floor. Saved 928 single-response files. The last progress report recorded 920 valid out of 920. The full roster was 6,600. Native exit and release verified. |
 | G13 · Sentence and loss comparisons | First 100 to size | 51.03 forum/ISEAR, 49.21 blog | 5.53 and 11.28 for the respective sentence panels | Forum/ISEAR stopped at 17,124 saved forum sentences. The independent blog run stopped at 00:46 PT on November 28 with 11,179 valid saved sentence marks and no W loss readings. Both workers exited at the 8 GiB commit floor and released their leases. |
