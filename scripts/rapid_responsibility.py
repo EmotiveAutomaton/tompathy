@@ -22,7 +22,7 @@ RELEASE = "4014a51add3281982cdd459e230c7d0e0488ae3f4b0489e74f827617cde7e923"
 FIELD = "self_responsblt"
 
 
-def ratings(folder, role, ids, count, registered, check, artifacts=None):
+def ratings(folder, role, ids, count, registered, check, artifacts=None, *, field=FIELD):
     protocol = read(folder / role / "protocol.json")
     if (
         protocol["schema"]["required"] != list(core.FEATURES)
@@ -33,7 +33,7 @@ def ratings(folder, role, ids, count, registered, check, artifacts=None):
     ):
         raise ValueError("Feature order, model, prompt or roster differs")
     values = np.full(count, np.nan)
-    index = list(core.FEATURES).index(FIELD)
+    index = list(core.FEATURES).index(field)
     hashes = hashlib.sha256()
     for i in range(count):
         if i % 100 == 0:

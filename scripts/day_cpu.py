@@ -74,6 +74,11 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card == "TP86-inputs":
+        from day_surprise_inputs import stage
+
+        return stage(out, guard_card)
+
     if card in ("TP81-family", "TP81-family-confirm"):
         from day_ceiling_family import run
 
@@ -177,7 +182,14 @@ def main():
     p.add_argument("plan")
     p.add_argument(
         "--card",
-        choices=("TP81", "TP83", "TP81-family", "TP85-short", "TP81-family-confirm"),
+        choices=(
+            "TP81",
+            "TP83",
+            "TP81-family",
+            "TP85-short",
+            "TP81-family-confirm",
+            "TP86-inputs",
+        ),
         default="TP81",
     )
     args = p.parse_args()
@@ -206,6 +218,7 @@ def main():
             "TP81-family": "TP83",
             "TP85-short": "TP83",
             "TP81-family-confirm": "TP85-short",
+            "TP86-inputs": "TP85-short",
         }.get(card)
         if prior_card is None:
             return True

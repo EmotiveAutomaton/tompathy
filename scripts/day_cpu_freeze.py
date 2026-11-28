@@ -13,7 +13,14 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--card",
-        choices=("TP81", "TP83", "TP81-family", "TP85-short", "TP81-family-confirm"),
+        choices=(
+            "TP81",
+            "TP83",
+            "TP81-family",
+            "TP85-short",
+            "TP81-family-confirm",
+            "TP86-inputs",
+        ),
         default="TP81",
     )
     card = parser.parse_args().card
@@ -52,7 +59,7 @@ def main():
         "packetPin": pin("TOMPATHY_0.3_ENGINE_ONE_DAY_PACKET_2026-11-28.md"),
         "card": card,
         "protocolPin": pin(
-            f"docs/exchange/result-sheets/{card.removesuffix('-confirm')}.md"
+            f"docs/exchange/result-sheets/{card.removesuffix('-confirm').removesuffix('-inputs')}.md"
         ),
         "cutoffUnix": 1795968000,
     }
@@ -61,6 +68,7 @@ def main():
         "TP81-family": "TP83",
         "TP85-short": "TP83",
         "TP81-family-confirm": "TP85-short",
+        "TP86-inputs": "TP85-short",
     }.get(card)
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
