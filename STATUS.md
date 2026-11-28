@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · G12r complete.** Reader W returned 37,736 valid standing answers across 43,021 reports. All 15,816 continuation artifacts and the GPU release were verified. G16 started at 13:34 PT and saved 120 valid need marks in its first 120 reports. Spark continues Q30. TP87’s CPU work is waiting for memory. [Coverage by source](engine/validation/readers-g12r-standing-coverage-2026-11.json) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 28 · TP87 method correction.** The published CARE–contact component association is 0.428. The original map-group table used standardized tag ranks. Its N3 correlation of 0.400 is a sensitivity result. The registered linear map-group comparison is pending. [Methods](docs/exchange/result-sheets/TP87-linear-map.md)
 
 **November 28 · TP87 channel associations.** Both calculations agreed across 5,426 authors. CARE correlated most with the contact component (r = 0.428) and map group N3 (r = 0.400). Both led in all 2,000 resamples. The topic-held margin remains open. [All ten channels](docs/exchange/r48/TP87-links.md)
