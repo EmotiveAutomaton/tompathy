@@ -58,12 +58,12 @@ def differences(first, second, path="result"):
     return [path]
 
 
-def check():
+def check(card="TP81"):
     if time.time() >= LIMIT or any(
         (p / "STOP").is_file()
         for p in (
             DAY,
-            DAY / "TP81-a",
+            DAY / (card + "-a"),
             ROOT / ".local/rapid-20261127",
             ROOT / ".local/week-20261122",
         )
@@ -71,13 +71,54 @@ def check():
         raise RuntimeError("Owner stop or cutoff")
 
 
-def work(out, plan):
+def run_builds(card, out, guard_card):
+    import numpy as np
+
+    if card == "TP83":
+        import day_doing_a
+        import day_doing_b
+        from day_doing_inputs import prepare
+
+        source = prepare(out, guard_card)
+        files = {
+            k: (out / (k + "-raw.npz"), v["pin"]) for k, v in source["panels"].items()
+        }
+        builds = (day_doing_a.build, day_doing_b.calculate)
+    else:
+        import day_ceiling_a
+        import day_ceiling_b
+        from day_ceiling_inputs import prepare
+
+        source = prepare(out, guard_card)
+        files = {"": (out / "TP81-inputs.npz", source["pin"])}
+        builds = (day_ceiling_a.build, day_ceiling_b.analyze)
+    write(out / "input.json", source)
+    results = []
+    for label, build in zip(("a", "b"), builds, strict=True):
+        tables = {}
+        for panel, (file, expected) in files.items():
+            guard_card()
+            if pin(file) != expected:
+                raise ValueError("Shared inputs changed")
+            with np.load(file, allow_pickle=False) as data:
+                tables[panel] = (
+                    build(dict(data), panel, guard_card)
+                    if panel
+                    else build(dict(data), guard_card)
+                )
+        result = tables if card == "TP83" else tables[""]
+        write(out / ("build-" + label + ".json"), result)
+        results.append(result)
+    return source, results
+
+
+def work(out, plan, card):
     from tompathy_engine.eval.back_half.resources import benchmark_priority, guard
 
     benchmark_priority(2)
 
     def guard_card():
-        check()
+        check(card)
         guard()
 
     spec = importlib.util.spec_from_file_location(
@@ -90,28 +131,10 @@ def work(out, plan):
     out.mkdir()
     try:
         with counted.lease(
-            ROOT.parent / "SoundingLine/sounding-line", out, card="ToMpathy-TP81"
+            ROOT.parent / "SoundingLine/sounding-line", out, card="ToMpathy-" + card
         ):
             guard_card()
-            import day_ceiling_a
-            import day_ceiling_b
-            import numpy as np
-            from day_ceiling_inputs import prepare
-
-            source = prepare(out, guard_card)
-            write(out / "input.json", source)
-            file = out / "TP81-inputs.npz"
-            results = []
-            for label, build in (
-                ("a", day_ceiling_a.build),
-                ("b", day_ceiling_b.analyze),
-            ):
-                if pin(file) != source["pin"]:
-                    raise ValueError("Shared inputs changed")
-                with np.load(file, allow_pickle=False) as data:
-                    result = build(dict(data), guard_card)
-                write(out / ("build-" + label + ".json"), result)
-                results.append(result)
+            source, results = run_builds(card, out, guard_card)
             delta = differences(*results)
             write(out / "comparison.json", {"tolerance": 0.001, "differences": delta})
             if delta:
@@ -120,7 +143,7 @@ def work(out, plan):
             write(
                 out / "receipt.json",
                 {
-                    "card": "TP81",
+                    "card": card,
                     "at": now(),
                     "source": source,
                     "registration": plan,
@@ -141,41 +164,69 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("action", choices=("serve", "work"))
     p.add_argument("plan")
+    p.add_argument("--card", choices=("TP81", "TP83"), default="TP81")
     args = p.parse_args()
     from rapid_cpu_dispatch import capacity
     from tompathy_engine.eval.back_half.resources import benchmark_priority
 
     benchmark_priority(2)
-    source = DAY / "TP81-plan.json"
+    card = args.card
+    source = DAY / (card + "-plan.json")
     if pin(source) != args.plan:
         raise ValueError("Registration changed")
     cfg = read(source)
+    if cfg.get("card", "TP81") != card:
+        raise ValueError("Registration is for another card")
     script = Path(__file__).resolve()
     if script.parents[1].name != cfg["commit"] or pin(PACKET) != cfg["packetPin"]:
         raise ValueError("Wrong snapshot or study packet")
     for name, expected in cfg["code"].items():
         if pin(script.parents[1] / name) != expected:
             raise ValueError("Pinned CPU dependency differs: " + name)
-    out = DAY / "TP81-a"
+    out = DAY / (card + "-a")
+
+    def predecessor():
+        if card != "TP83":
+            return True
+        from rapid_cpu_dispatch import confirmed
+
+        receipt = DAY / "TP81-admission/complete.json"
+        if not receipt.exists():
+            return False
+        prior = DAY / "TP81-a"
+        if (
+            confirmed(prior) != read(receipt)["receiptPin"]
+            or read(prior / "receipt.json")["registration"] != cfg["predecessorPlan"]
+            or read(prior / "comparison.json")["differences"]
+        ):
+            raise ValueError("TP81 source or independent verification differs")
+        return True
+
     if args.action == "work":
-        work(out, args.plan)
+        if not predecessor():
+            raise ValueError("Waiting for the TP81 exit witness")
+        work(out, args.plan, card)
         return
-    ctl = DAY / "TP81-admission"
+    ctl = DAY / (card + "-admission")
     ctl.mkdir(exist_ok=True)
     with lease(ctl / "observer.lock"):
         if out.exists() or (ctl / "armed.json").exists():
             raise ValueError("An admission observer or job has already been recorded")
         write(ctl / "armed.json", {"owner": identity(), "at": now(), "plan": args.plan})
         try:
+            while not predecessor():
+                check(card)
+                time.sleep(60)
             while True:
-                check()
+                check(card)
                 state = capacity()
                 write(ctl / "capacity.json", state)
                 if state["eligible"]:
                     break
                 time.sleep(60)
             subprocess.run(
-                [sys.executable, "-B", str(script), "work", args.plan], check=True
+                [sys.executable, "-B", str(script), "work", args.plan, "--card", card],
+                check=True,
             )
             subprocess.run(
                 [

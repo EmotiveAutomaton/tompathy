@@ -1,5 +1,6 @@
 """Make a source-only TP81 snapshot. Never copy a corpus or an existing run directory."""
 
+import argparse
 import hashlib
 import io
 import json
@@ -9,8 +10,11 @@ from pathlib import Path
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--card", choices=("TP81", "TP83"), default="TP81")
+    card = parser.parse_args().card
     day = Path(".local/day-20261128")
-    dst = day / "TP81-plan.json"
+    dst = day / (card + "-plan.json")
     if dst.exists():
         raise FileExistsError("Preserve the registered plan")
     rev = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
@@ -27,8 +31,12 @@ def main():
             file = root / name
             file.parent.mkdir(exist_ok=True, parents=True)
             raw = bundle.read(item)
-            with file.open("xb") as f:
-                f.write(raw)
+            if file.exists():
+                if file.read_bytes() != raw:
+                    raise ValueError("Existing source snapshot differs")
+            else:
+                with file.open("xb") as f:
+                    f.write(raw)
             pins[name.as_posix()] = hashlib.sha256(raw).hexdigest()
 
     def pin(p):
@@ -38,9 +46,12 @@ def main():
         "commit": rev,
         "code": pins,
         "packetPin": pin("TOMPATHY_0.3_ENGINE_ONE_DAY_PACKET_2026-11-28.md"),
-        "protocolPin": pin("docs/exchange/result-sheets/TP81.md"),
+        "card": card,
+        "protocolPin": pin(f"docs/exchange/result-sheets/{card}.md"),
         "cutoffUnix": 1795968000,
     }
+    if card == "TP83":
+        cfg["predecessorPlan"] = pin(day / "TP81-plan.json")
     dst.write_text(
         json.dumps(cfg, sort_keys=True) + "\n", encoding="utf8", newline="\n"
     )

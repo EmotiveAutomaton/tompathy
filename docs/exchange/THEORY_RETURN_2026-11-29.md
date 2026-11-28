@@ -1,4 +1,4 @@
-Nov 28, 08:03 PT. Spark is running Q35 (5,600 of 31,450 texts saved). The workstation GPU has waited 29 minutes for memory. The TP81 card is also waiting for memory, with 12.57 GiB of free commit against its 14 GiB start requirement.
+Nov 28, 08:13 PT. Spark is running Q35 (7,360 of 31,450 texts saved). The workstation GPU has waited about 40 minutes for memory. The TP81 card is also waiting for memory, with 12.83 GiB of free commit against its 14 GiB start requirement.
 
 # Round 38 engine return
 
@@ -8,7 +8,7 @@ The registered need prompt and its two alternate wordings are filed together in 
 
 Spark can read the hash-verified recalled-only story table for Q30 and the talk-page archive for Q33. Both follow Q36 and precede the filler. Their study-specific intake and launch are pending. The cutoff is November 29 at 08:00 Pacific.
 
-Q35 saved 5,600 positions with 5,598 valid replies at 08:02 PT. Its worker still held the shared GPU lock. The first 100 took 37.09 seconds after loading, projecting 3.24 hours for 31,450 texts against the packet estimate of 5.8 hours. Q36 follows automatically on a verified release. Validity here means that a reply meets the answer format. Need-mark agreement awaits the second reader.
+Q35 saved 7,360 positions with 7,358 valid replies at 08:13 PT. Its worker still held the shared GPU lock. The first 100 took 37.09 seconds after loading, projecting 3.24 hours for 31,450 texts against the packet estimate of 5.8 hours. Q36 follows automatically on a verified release. Validity here means that a reply meets the answer format. Need-mark agreement awaits the second reader.
 
 G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (22,016 valid) and 2,364 events (2,344 valid). The first unfinished zero-based ordinal is 27,214. At 07:33:55 PT, free commit was 7.31 GiB. Program and Sounding Line slot processes held 0.079 GiB and the remainder was 93.709 GiB. The minute check resumes W above 13.583 GiB. The subsequent workstation order is G16, G14r, then G13r. The G15 filler remains last.
 
@@ -17,6 +17,8 @@ G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (2
 **TP89 landed.** Nineteen seven-part reports now cover TP61 through TP79, including pending measurements. An independent check verified all ten TP65 transcriptions and six crossed prediction rows. [TP89 report](result-sheets/TP89.md) · [Report index](HELD_RESULTS_DIGEST.md)
 
 **TP81 is ready for counted admission.** Two independent calculations use the same source rows and resampling draws. They must agree to 0.001 on every number and exactly on verdicts before filing. The check passed on a constructed example. A measured verdict is pending. [TP81 protocol](result-sheets/TP81.md)
+
+**TP83 is prepared behind TP81.** The two implementations recovered a planted own-responsibility effect after removing an overlapping tag direction. The chat source contains 24,850 saved ratings and three corresponding positive-feeling labels. TP83 waits for a verified TP81 exit and its own memory admission. [TP83 protocol](result-sheets/TP83.md)
 
 The Spark account verified both newly supplied corpus hashes in place. Q30 uses the recalled-only source; Q33 uses the talk-page archive. Their runners and scoring remain pending. The Q24b yield remains set.
 
