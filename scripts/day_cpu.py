@@ -79,16 +79,21 @@ def run_builds(card, out, guard_card):
 
         return run(out, guard_card)
 
-    if card == "TP83":
-        import day_doing_a
-        import day_doing_b
-        from day_doing_inputs import prepare
+    if card in ("TP83", "TP85-short"):
+        if card == "TP83":
+            from day_doing_a import build as first
+            from day_doing_b import calculate as second
+            from day_doing_inputs import prepare
+        else:
+            from day_order_a import build as first
+            from day_order_b import calculate as second
+            from day_order_inputs import prepare
 
         source = prepare(out, guard_card)
         files = {
             k: (out / (k + "-raw.npz"), v["pin"]) for k, v in source["panels"].items()
         }
-        builds = (day_doing_a.build, day_doing_b.calculate)
+        builds = (first, second)
     else:
         import day_ceiling_a
         import day_ceiling_b
@@ -111,7 +116,7 @@ def run_builds(card, out, guard_card):
                     if panel
                     else build(dict(data), guard_card)
                 )
-        result = tables if card == "TP83" else tables[""]
+        result = tables.get("", tables)
         write(out / ("build-" + label + ".json"), result)
         results.append(result)
     return source, results
@@ -169,7 +174,9 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("action", choices=("serve", "work"))
     p.add_argument("plan")
-    p.add_argument("--card", choices=("TP81", "TP83", "TP81-family"), default="TP81")
+    p.add_argument(
+        "--card", choices=("TP81", "TP83", "TP81-family", "TP85-short"), default="TP81"
+    )
     args = p.parse_args()
     from rapid_cpu_dispatch import capacity
     from tompathy_engine.eval.back_half.resources import benchmark_priority
@@ -191,7 +198,11 @@ def main():
     out = DAY / (card + "-a")
 
     def predecessor():
-        prior_card = {"TP83": "TP81", "TP81-family": "TP83"}.get(card)
+        prior_card = {
+            "TP83": "TP81",
+            "TP81-family": "TP83",
+            "TP85-short": "TP83",
+        }.get(card)
         if prior_card is None:
             return True
         from rapid_cpu_dispatch import confirmed
