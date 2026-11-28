@@ -1,0 +1,34 @@
+{
+  "card": "TP81",
+  "ledger": "E-TP81-FAMILY-20261128",
+  "sourceReceiptPin": "a9e621c4dd6a15ba32879bd88d8f16f34142e2554a3fc0fe7a485810160e52b0",
+  "originalReceiptPin": "96fa34a2ae77d400f7c4a7578c38b35efbb9d599152c85d12d77ae609345054c",
+  "buildAPin": "387f090cd6458e16a71f8dbf107cbdaf640f36b2127f62b1d50c3b2bd2a664da",
+  "buildBPin": "387f090cd6458e16a71f8dbf107cbdaf640f36b2127f62b1d50c3b2bd2a664da",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "registrationPin": "8632b056577434d4fa8a7ca5e1e0c991102d250e6c4e676c8c41a801c58bbeae",
+  "tests": {
+    "analyst": {
+      "interval": [
+        41.0,
+        68.0
+      ],
+      "nearBar": false,
+      "pAboveBar": 1.0,
+      "standardError": 6.848994386919588,
+      "validDraws": 2000,
+      "value": 56.0
+    },
+    "thread": {
+      "interval": [
+        41.0,
+        68.0
+      ],
+      "nearBar": true,
+      "pAboveBar": 0.9905047476261869,
+      "standardError": 6.848994386919588,
+      "validDraws": 2000,
+      "value": 56.0
+    }
+  }
+}

@@ -1,4 +1,4 @@
-November 28, 10:08:35 PT. Spark Q35 is scoring, with 26,040 of 31,450 replies saved. Workstation G12r has saved 29,795 rows and has waited nine seconds at its memory floor (7.95 GiB available at pause). TP85’s short-text comparison has landed. The CPU queue is between cards while the missing independent TP81 count check is prepared for admission. TP86 is the next new card.
+November 28, 10:12 PT. Both GPUs are scoring. Spark Q35 has saved 26,680 of 31,450 replies and workstation G12r has saved 29,942 of 43,021. The last CPU job finished and released its slot. TP86, the surprise comparison, is in preparation.
 
 # Round 38 engine return
 
@@ -23,6 +23,8 @@ G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (2
 The Spark handoff for Q33 and Q30 is armed behind Q36. The observer verified all nine committed source files, both model manifests, the prompts, local data paths and the Q24b yield. Q33 and Q30 have yet to score a row. [Registered order and source counts](result-sheets/Q30-Q33.md)
 
 **TP85 short sources landed.** Both builds reproduced the five carried comparisons on both sources. The new SEEKING-before-RAGE contrast was 0.054 [0.003, 0.108] on chat and 0.017 [−0.069, 0.100] on events. On chat RAGE moved later. On events SADNESS moved later. Neither short source supported the full sequence. Both longer sources remain open. [Seven-part report](r48/TP85-short.md)
+
+**TP81 count uncertainty landed.** The 95% whole-writer interval for the count of 56 low ceilings was 41–68. The upper endpoint was within one standard error (6.85) of 73, so the thread’s prediction is unresolved under the packet’s near-bar rule. The analyst’s prediction of more than 100 missed. Both builds agreed on all 2,000 resampled counts. Build A survived a memory-floor stop and was reused byte for byte. [Count table](r48/TP81.md) · [Prediction table](result-sheets/TP78.md)
 
 ## Earlier Round 37 checkpoints
 
