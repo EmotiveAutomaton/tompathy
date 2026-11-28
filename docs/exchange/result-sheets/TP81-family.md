@@ -1,0 +1,5 @@
+# TP81 · Whole-writer uncertainty for the count of low ceilings
+
+TP81 filed the point count and its per-output intervals. The two family rows require the uncertainty of the count itself. Use the same saved 2,000 writer draws in their original order. Recalculate the writer-output and two-item trait reliabilities on each joint draw and count the cells with a ceiling strictly below 0.20. The assigned-feeling means are held as in TP81.
+
+Two implementations must match on the original point count and every resampled count before release. Use the project's existing one-sided centered bootstrap test of a count above the registered bars (73 and 100), with a plus-one correction, and the percentile interval. For the inclusive 73 prediction, using 73 as the boundary is the conservative choice. Apply TP78's existing near-bar rule and false discovery correction. Publication of the point result precedes this supplemental uncertainty calculation. The existing CPU queue gives the already armed TP83 card first use of an eligible slot.

@@ -5,6 +5,7 @@ import json
 import numpy as np
 from day_ceiling_a import build
 from day_ceiling_b import analyze
+from day_ceiling_family import direct_counts, weighted_counts
 from day_cpu import differences
 
 
@@ -48,3 +49,7 @@ def test_unbalanced_known_trait_and_independent_rebuild():
     )
     json.dumps(a, allow_nan=False)
     json.dumps(b, allow_nan=False)
+    multiplicities = weighted_counts(d, lambda: None)
+    assert multiplicities == direct_counts(d, lambda: None)
+    assert multiplicities[0] == a["grids"]["items"]["belowPointTwo"]
+    assert len(set(multiplicities)) > 1

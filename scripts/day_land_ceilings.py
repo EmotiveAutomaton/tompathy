@@ -12,31 +12,36 @@ LIMIT = (
 )
 
 
-def land():
-    out = DAY / "TP81-a"
+def verified(card):
+    out = DAY / (card + "-a")
     receipt_pin = confirmed(out)
     receipt = read(out / "receipt.json")
-    plan = DAY / "TP81-plan.json"
+    plan = DAY / (card + "-plan.json")
     if (
-        receipt["card"] != "TP81"
+        receipt["card"] != card
         or pin(plan) != receipt["registration"]
-        or receipt_pin != read(DAY / "TP81-admission/complete.json")["receiptPin"]
+        or receipt_pin != read(DAY / (card + "-admission/complete.json"))["receiptPin"]
         or read(out / "input.json") != receipt["source"]
     ):
-        raise ValueError("TP81 release, source or registration differs")
+        raise ValueError(f"{card} release, source or registration differs")
     for field, file in (
         ("buildA", "build-a"),
         ("buildB", "build-b"),
         ("comparison", "comparison"),
     ):
         if pin(out / (file + ".json")) != receipt[field]:
-            raise ValueError("Changed TP81 aggregate: " + file)
+            raise ValueError(f"Changed {card} aggregate: " + file)
     first, second = (read(out / name) for name in ("build-a.json", "build-b.json"))
     if read(out / "comparison.json") != {
         "tolerance": 0.001,
         "differences": [],
     } or differences(first, second):
         raise ValueError("Independent calculations disagree")
+    return receipt_pin, receipt, first
+
+
+def land():
+    receipt_pin, receipt, first = verified("TP81")
     n = len(first["outputs"]) * len(first["traits"])
     low = first["grids"]["items"]["belowPointTwo"]
     excluded = first["grids"]["items"]["nullStands"]
@@ -48,7 +53,7 @@ def land():
             "card": "TP81",
             "ledger": ledger,
             "sourceReceiptPin": receipt_pin,
-            "registrationPin": pin(plan),
+            "registrationPin": receipt["registration"],
             "source": receipt["source"],
             "buildAPin": receipt["buildA"],
             "buildBPin": receipt["buildB"],

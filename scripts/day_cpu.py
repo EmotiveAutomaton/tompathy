@@ -74,6 +74,11 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card == "TP81-family":
+        from day_ceiling_family import run
+
+        return run(out, guard_card)
+
     if card == "TP83":
         import day_doing_a
         import day_doing_b
@@ -164,7 +169,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("action", choices=("serve", "work"))
     p.add_argument("plan")
-    p.add_argument("--card", choices=("TP81", "TP83"), default="TP81")
+    p.add_argument("--card", choices=("TP81", "TP83", "TP81-family"), default="TP81")
     args = p.parse_args()
     from rapid_cpu_dispatch import capacity
     from tompathy_engine.eval.back_half.resources import benchmark_priority
@@ -186,25 +191,26 @@ def main():
     out = DAY / (card + "-a")
 
     def predecessor():
-        if card != "TP83":
+        prior_card = {"TP83": "TP81", "TP81-family": "TP83"}.get(card)
+        if prior_card is None:
             return True
         from rapid_cpu_dispatch import confirmed
 
-        receipt = DAY / "TP81-admission/complete.json"
+        receipt = DAY / (prior_card + "-admission/complete.json")
         if not receipt.exists():
             return False
-        prior = DAY / "TP81-a"
+        prior = DAY / (prior_card + "-a")
         if (
             confirmed(prior) != read(receipt)["receiptPin"]
             or read(prior / "receipt.json")["registration"] != cfg["predecessorPlan"]
             or read(prior / "comparison.json")["differences"]
         ):
-            raise ValueError("TP81 source or independent verification differs")
+            raise ValueError(f"{prior_card} source or independent verification differs")
         return True
 
     if args.action == "work":
         if not predecessor():
-            raise ValueError("Waiting for the TP81 exit witness")
+            raise ValueError("Waiting for the predecessor's exit witness")
         work(out, args.plan, card)
         return
     ctl = DAY / (card + "-admission")

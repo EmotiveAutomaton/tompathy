@@ -11,7 +11,9 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--card", choices=("TP81", "TP83"), default="TP81")
+    parser.add_argument(
+        "--card", choices=("TP81", "TP83", "TP81-family"), default="TP81"
+    )
     card = parser.parse_args().card
     day = Path(".local/day-20261128")
     dst = day / (card + "-plan.json")
@@ -50,8 +52,9 @@ def main():
         "protocolPin": pin(f"docs/exchange/result-sheets/{card}.md"),
         "cutoffUnix": 1795968000,
     }
-    if card == "TP83":
-        cfg["predecessorPlan"] = pin(day / "TP81-plan.json")
+    prior = {"TP83": "TP81", "TP81-family": "TP83"}.get(card)
+    if prior:
+        cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
     dst.write_text(
         json.dumps(cfg, sort_keys=True) + "\n", encoding="utf8", newline="\n"
     )

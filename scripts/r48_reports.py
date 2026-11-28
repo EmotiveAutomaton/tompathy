@@ -1050,6 +1050,36 @@ def ceiling_report(s):
             ],
         ),
     ]
+    family_file = aggregate("readers-tp81-family")
+    family_files = []
+    if family_file in s.files(VALID):
+        supplement = s.tables("readers-tp81-family")
+        if supplement["originalReceiptPin"] != r["sourceReceiptPin"]:
+            raise ValueError("TP81 count interval uses a different source")
+        family_files.append(family_file)
+        quantities.append(
+            table(
+                [
+                    "Prediction",
+                    "Observed count",
+                    "95% writer interval",
+                    "Draws",
+                    "One-sided p",
+                    "Near bar",
+                ],
+                [
+                    [
+                        who,
+                        item["value"],
+                        item["interval"],
+                        item["validDraws"],
+                        item["pAboveBar"],
+                        item["nearBar"],
+                    ]
+                    for who, item in supplement["tests"].items()
+                ],
+            )
+        )
     yield Report(
         "TP81",
         "2026-11-28",
@@ -1067,6 +1097,7 @@ def ceiling_report(s):
             "scripts/day_ceiling_a.py",
             "scripts/day_ceiling_b.py",
             "docs/exchange/result-sheets/TP81.md",
+            *family_files,
         ],
     )
 
