@@ -15,6 +15,7 @@ PREVIOUS = {
     "TP85-blog": "TP86-check",
     "TP85-blog-confirm": "TP86-check",
     "TP80": "TP85-blog-confirm",
+    "TP88-agreement": "TP80",
 }
 
 

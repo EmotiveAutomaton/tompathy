@@ -1,0 +1,7 @@
+# TP88 · Agreement on the need mark
+
+Use the original Q35 marks, the 1,500 Q36 reader-C reports and both alternate reader-B wordings on the fixed 1,000-report subset. Verify each answer against its original raw reply, model, prompt, ordered member list and receipt. Keep both invalid and unselected positions identifiable in the private input. File the confusion matrix, validity on each side, jointly valid pairs, nominal Cohen’s kappa and a 95% whole-writer interval for need and change separately. Keep the two source cohorts identifiable when resampling writers.
+
+Use the pooled B/C sample for the interim DX check and file each corpus separately. The lower endpoint of each range is inclusive. Kappa at least 0.60 qualifies that field for use, 0.40 through below 0.60 supports description, and below 0.40 withholds it. An undefined kappa is unavailable. The three paired comparisons among B's wordings describe wording sensitivity. G16 will supply the registered B/W check when available. The source-bound tag and rotation comparisons are a separate part of TP88.
+
+Limit: Agreement measures consistency between readers of the same text. It does not establish what the writer actually needed.

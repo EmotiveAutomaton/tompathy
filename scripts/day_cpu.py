@@ -82,6 +82,11 @@ def run_builds(card, out, guard_card):
 
         return run(out, guard_card)
 
+    if card == "TP88-agreement":
+        from day_need_agreement import run
+
+        return run(out, guard_card)
+
     if card in ("TP86-inputs", "TP86-inputs-b"):
         from day_surprise_inputs import stage
 
