@@ -77,6 +77,11 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card == "TP80":
+        from day_topic_results import run
+
+        return run(out, guard_card)
+
     if card in ("TP86-inputs", "TP86-inputs-b"):
         from day_surprise_inputs import stage
 
