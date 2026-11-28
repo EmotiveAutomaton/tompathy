@@ -1,0 +1,463 @@
+{
+  "card": "TP83",
+  "ledger": "E-TP83-20261128",
+  "sourceReceiptPin": "897803ce804808966b576fab7263f4537f9755a33e1a19e32fb970738589e0d1",
+  "registrationPin": "b1cf2ccf6d5c10c26571b2bde7595a3d3af8c93c3d12db1e468e8efd8abd67e7",
+  "buildAPin": "781205cdbb737257f2e5044ee9cf05ae831b81e50e5d1ffe7366e87bc8cf212e",
+  "buildBPin": "6cccb0e032de6d23f285ba61b71ac1d36d70ee4c062113481041105c3161aa23",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "source": {
+    "panels": {
+      "ed": {
+        "fitReports": 0,
+        "ownValid": 24850,
+        "pin": "a13ff5435ee40d00bc3a02d42f5eaad7258671bcbe78f7beae93f21efdc85da7",
+        "reports": 24850,
+        "standingValid": 22044,
+        "writers": 810
+      },
+      "envent": {
+        "fitReports": 1199,
+        "ownValid": 6600,
+        "pin": "31b89c691add4663ff36bc1214633ac0e05594268b22c16099f1349ef4a61697",
+        "reports": 6600,
+        "standingValid": 5647,
+        "writers": 2379
+      }
+    },
+    "sourcePins": {
+      "Q21": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "Q27": "0df9eaea92fb4757dac8c9d04ccccf8986a2f96916a3081c6e1b159e4fbdcd9e",
+      "Q6": "4e51baa2c9ccbc281b35067dd7cb4ce629293cae21b12874f51d1c2bea0cd89b",
+      "TP28": "1bd4094c39de11b271796da1a4b4140c491dd86e483c346982327c51ba3dd56f",
+      "TP69": "33b33438c2bf95017dc3fcb8b58183011c14f09427c71a0a1e93e0a579a0e525",
+      "original": "d04658e1c84ef10e0c95847947359b24da91b79368bd91b3fa22da2d70c3e250",
+      "prideWeights": "b28a4354eb385122d2733087318b814271d52af29db976b06a321114fca1973b",
+      "standingProtocol": "3eeb4b1e6506a9d14165a08bf89d324b57192ffcbafcf0efc6966a3f520e8d4b",
+      "tagWeights": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae"
+    }
+  },
+  "draws": 2000,
+  "tables": {
+    "ed": {
+      "all": {
+        "estimates": {
+          "highOther": {
+            "interval": [
+              0.019692493016009168,
+              0.14603765690155823
+            ],
+            "validDraws": 2000,
+            "value": 0.09102319023193925
+          },
+          "highRose": {
+            "interval": [
+              0.41144637184107546,
+              0.7053872370847669
+            ],
+            "validDraws": 2000,
+            "value": 0.5580062814243676
+          },
+          "interaction": {
+            "interval": [
+              -0.03658879471282037,
+              -0.0019810714893084775
+            ],
+            "validDraws": 2000,
+            "value": -0.019407308869286866
+          },
+          "lowOther": {
+            "interval": [
+              -0.321488692940469,
+              -0.21119912440652308
+            ],
+            "validDraws": 2000,
+            "value": -0.25908155796579707
+          },
+          "lowRose": {
+            "interval": [
+              0.2285181366581216,
+              0.49854010548298283
+            ],
+            "validDraws": 2000,
+            "value": 0.39588898052760796
+          },
+          "own": {
+            "interval": [
+              0.14508362196451013,
+              0.18883114143654658
+            ],
+            "validDraws": 2000,
+            "value": 0.16813266475919042
+          },
+          "standing": {
+            "interval": [
+              0.19158883061657092,
+              0.23834806793473937
+            ],
+            "validDraws": 2000,
+            "value": 0.21569979523814822
+          }
+        },
+        "feelings": [
+          "afraid",
+          "angry",
+          "annoyed",
+          "anticipating",
+          "anxious",
+          "apprehensive",
+          "ashamed",
+          "caring",
+          "confident",
+          "content",
+          "devastated",
+          "disappointed",
+          "disgusted",
+          "embarrassed",
+          "excited",
+          "faithful",
+          "furious",
+          "grateful",
+          "guilty",
+          "hopeful",
+          "impressed",
+          "jealous",
+          "joyful",
+          "lonely",
+          "nostalgic",
+          "prepared",
+          "proud",
+          "sad",
+          "sentimental",
+          "surprised",
+          "terrified",
+          "trusting"
+        ],
+        "omittedCellFeelings": [
+          "ashamed",
+          "disgusted"
+        ],
+        "reports": 22044,
+        "writers": 783
+      },
+      "plainTags": {
+        "estimates": {
+          "interaction": {
+            "interval": [
+              0.07414902670915774,
+              0.1197626280749817
+            ],
+            "validDraws": 2000,
+            "value": 0.0966612056853537
+          },
+          "own": {
+            "interval": [
+              0.08859871258970455,
+              0.1315535427751568
+            ],
+            "validDraws": 2000,
+            "value": 0.10975931392167579
+          },
+          "standing": {
+            "interval": [
+              0.33751278188968037,
+              0.4007179062085525
+            ],
+            "validDraws": 2000,
+            "value": 0.3680366916786543
+          }
+        },
+        "feelings": [
+          "afraid",
+          "angry",
+          "annoyed",
+          "anticipating",
+          "anxious",
+          "apprehensive",
+          "ashamed",
+          "caring",
+          "confident",
+          "content",
+          "devastated",
+          "disappointed",
+          "disgusted",
+          "embarrassed",
+          "excited",
+          "faithful",
+          "furious",
+          "grateful",
+          "guilty",
+          "hopeful",
+          "impressed",
+          "jealous",
+          "joyful",
+          "lonely",
+          "nostalgic",
+          "prepared",
+          "proud",
+          "sad",
+          "sentimental",
+          "surprised",
+          "terrified",
+          "trusting"
+        ],
+        "omittedCellFeelings": [],
+        "reports": 24850,
+        "writers": 810
+      },
+      "positive": {
+        "estimates": {
+          "interaction": {
+            "interval": [
+              -0.09839974616860561,
+              -0.010777900466822556
+            ],
+            "validDraws": 2000,
+            "value": -0.054180592579381105
+          },
+          "own": {
+            "interval": [
+              0.04567561632760845,
+              0.14411205122894527
+            ],
+            "validDraws": 2000,
+            "value": 0.09539986431821139
+          },
+          "standing": {
+            "interval": [
+              0.1692276097545527,
+              0.2875902965368158
+            ],
+            "validDraws": 2000,
+            "value": 0.23131270317751385
+          }
+        },
+        "feelings": [
+          "joyful",
+          "proud",
+          "trusting"
+        ],
+        "omittedCellFeelings": [],
+        "reports": 2132,
+        "writers": 429
+      }
+    },
+    "envent": {
+      "all": {
+        "estimates": {
+          "highOther": {
+            "interval": [
+              -0.10715690656783534,
+              0.05114428617248524
+            ],
+            "validDraws": 2000,
+            "value": -0.01521319953339965
+          },
+          "highRose": {
+            "interval": [
+              0.4721014214606275,
+              0.7854462291300283
+            ],
+            "validDraws": 2000,
+            "value": 0.6884153645192326
+          },
+          "interaction": {
+            "interval": [
+              0.009160338035959935,
+              0.06583176493289726
+            ],
+            "validDraws": 2000,
+            "value": 0.03880777177992849
+          },
+          "lowOther": {
+            "interval": [
+              -0.33894569056813684,
+              -0.19781486459760636
+            ],
+            "validDraws": 2000,
+            "value": -0.252626351831019
+          },
+          "lowRose": {
+            "interval": [
+              0.014670984322579683,
+              0.3111530312729606
+            ],
+            "validDraws": 2000,
+            "value": 0.18053993527146253
+          },
+          "own": {
+            "interval": [
+              0.12729898866774284,
+              0.18863451464591416
+            ],
+            "validDraws": 2000,
+            "value": 0.15804563672934016
+          },
+          "standing": {
+            "interval": [
+              0.1581406459187582,
+              0.22489563150895975
+            ],
+            "validDraws": 2000,
+            "value": 0.19117977263449273
+          }
+        },
+        "feelings": [
+          "anger",
+          "boredom",
+          "disgust",
+          "fear",
+          "guilt",
+          "joy",
+          "no-emotion",
+          "pride",
+          "relief",
+          "sadness",
+          "shame",
+          "surprise",
+          "trust"
+        ],
+        "omittedCellFeelings": [
+          "boredom"
+        ],
+        "reports": 5647,
+        "writers": 2216
+      },
+      "outsideFit": {
+        "estimates": {
+          "interaction": {
+            "interval": [
+              -0.009867504646767618,
+              0.053211757981704036
+            ],
+            "validDraws": 2000,
+            "value": 0.022558147399197245
+          },
+          "own": {
+            "interval": [
+              0.11584927981371515,
+              0.18355362530217412
+            ],
+            "validDraws": 2000,
+            "value": 0.14926107766043623
+          },
+          "standing": {
+            "interval": [
+              0.16613685111010243,
+              0.23697629216035204
+            ],
+            "validDraws": 2000,
+            "value": 0.20115687121758427
+          }
+        },
+        "feelings": [
+          "anger",
+          "boredom",
+          "disgust",
+          "fear",
+          "guilt",
+          "joy",
+          "no-emotion",
+          "pride",
+          "relief",
+          "sadness",
+          "shame",
+          "surprise",
+          "trust"
+        ],
+        "omittedCellFeelings": [],
+        "reports": 4624,
+        "writers": 1702
+      },
+      "plainTags": {
+        "estimates": {
+          "interaction": {
+            "interval": [
+              0.13409582617243163,
+              0.19735117490183895
+            ],
+            "validDraws": 2000,
+            "value": 0.16519310034188586
+          },
+          "own": {
+            "interval": [
+              0.08243877027900966,
+              0.12976952153029261
+            ],
+            "validDraws": 2000,
+            "value": 0.10576102433284079
+          },
+          "standing": {
+            "interval": [
+              0.38235569263369706,
+              0.43922846082625805
+            ],
+            "validDraws": 2000,
+            "value": 0.41129358265656984
+          }
+        },
+        "feelings": [
+          "anger",
+          "boredom",
+          "disgust",
+          "fear",
+          "guilt",
+          "joy",
+          "no-emotion",
+          "pride",
+          "relief",
+          "sadness",
+          "shame",
+          "surprise",
+          "trust"
+        ],
+        "omittedCellFeelings": [],
+        "reports": 6600,
+        "writers": 2379
+      },
+      "positive": {
+        "estimates": {
+          "interaction": {
+            "interval": [
+              -6.251058472284704e-05,
+              0.08597657031470572
+            ],
+            "validDraws": 2000,
+            "value": 0.043039323890635035
+          },
+          "own": {
+            "interval": [
+              0.14084798420806646,
+              0.22780537389235606
+            ],
+            "validDraws": 2000,
+            "value": 0.18405419440402393
+          },
+          "standing": {
+            "interval": [
+              0.12907726334043015,
+              0.21721095214042876
+            ],
+            "validDraws": 2000,
+            "value": 0.1731893577942019
+          }
+        },
+        "feelings": [
+          "joy",
+          "pride",
+          "relief",
+          "trust"
+        ],
+        "omittedCellFeelings": [],
+        "reports": 2167,
+        "writers": 1222
+      },
+      "verdict": {
+        "bothPositiveDescriptive": true,
+        "ownInsideMargin": false,
+        "ownPositive": true
+      }
+    }
+  },
+  "limit": "Writers rated whole events written to assigned feelings. A reader judged whether standing rose. Chat uses reader ratings for responsibility as well. Standing is descriptive under CW."
+}

@@ -101,7 +101,7 @@ class Report:
     def render(self):
         links = " · ".join(f"[{Path(p).name}](../../../{p})" for p in self.files)
         limit_label = "**5. Limit.**"
-        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|89)", self.code):
+        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|83|89)", self.code):
             limit_label += "\n\nLimit:"
         return f"""# {self.code} · {self.question}
 
@@ -1102,6 +1102,77 @@ def ceiling_report(s):
     )
 
 
+def doing_report(s):
+    stem = "readers-tp83-own-doing"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    result = s.tables(stem)
+    panels = result["tables"]
+    coefficients, cells, omissions = [], [], []
+    for panel, arms in panels.items():
+        for arm, values in arms.items():
+            if arm == "verdict":
+                continue
+            for term, row in values["estimates"].items():
+                dest = (
+                    coefficients
+                    if term in ("own", "standing", "interaction")
+                    else cells
+                )
+                dest.append(
+                    [
+                        panel,
+                        arm,
+                        values["reports"],
+                        values["writers"],
+                        term,
+                        row["value"],
+                        row["interval"],
+                        row["validDraws"],
+                    ]
+                )
+            if arm == "all":
+                omissions.append(
+                    panel + ": " + (", ".join(values["omittedCellFeelings"]) or "none")
+                )
+    heads = [
+        "Source",
+        "Arm",
+        "Reports",
+        "Writers",
+        "Term or cell",
+        "Estimate (SD)",
+        "95% writer interval",
+        "Valid draws",
+    ]
+    primary = panels["envent"]["outsideFit"]
+    own = primary["estimates"]["own"]
+    yield Report(
+        "TP83",
+        "2026-11-28",
+        "Does reported responsibility for an event predict the PRIDE reading?",
+        "The curator predicted own responsibility alone, the results thread predicted standing alone, and the published account predicted both. The analyst predicted positive own responsibility outside the original fit.",
+        "Crowd-enVENT (CC BY 4.0) and EmpatheticDialogues (CC BY-NC 4.0, research use).",
+        f"The primary comparison used {primary['reports']:,} events from {primary['writers']:,} writers. The full source panels contained 6,600 events and 24,850 chat situations.",
+        "Each coefficient expresses change in standard deviations. All main fits remove the 19 tag directions from the fixed PRIDE head and account for assigned feeling. The plainTags arm uses the original PRIDE output with the mean of six standing tags. The positive chat arm contains proud, joyful and trusting.\n\n"
+        + table(heads, coefficients)
+        + "\n\nThe four cells cross low (1–2) or high (4–5) responsibility with standing rising or otherwise. Means combine eligible assigned feelings by their cell sample sizes. Feelings with a missing cell were omitted. "
+        + " · ".join(omissions)
+        + ".\n\n"
+        + table(heads, cells),
+        "own responsibility positive",
+        f"Own responsibility coefficient {own['value']:.3f} [{own['interval'][0]:.3f}, {own['interval'][1]:.3f}]. The interval excludes the ±0.05 equivalence range. Both coefficients are positive, with standing descriptive under CW.",
+        result["limit"],
+        "All aggregate estimates and intervals are filed. Individual texts, ratings, forecasts and fitted arrays stay private.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP83.md",
+            "scripts/day_doing_a.py",
+            "scripts/day_doing_b.py",
+        ],
+    )
+
+
 def build(s):
     from day_history import reports as history_reports
 
@@ -1120,6 +1191,7 @@ def build(s):
             *highest_report(s),
             *dated_matching_report(s),
             *ceiling_report(s),
+            *doing_report(s),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),

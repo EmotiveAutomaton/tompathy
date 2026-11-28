@@ -1,5 +1,7 @@
 # Engine scoreboard
 
+**November 28 · TP83.** Across 4,624 recalled events from 1,702 writers outside the original fit, the standardized PRIDE coefficient was 0.149 [0.116, 0.184] for own responsibility and 0.201 [0.166, 0.237] for standing. Standing remains descriptive under CW. [E-TP83-20261128](exchange/r48/TP83.md)
+
 **November 28 · TP81.** Both independent builds found 56 of 145 item-based ceilings below 0.20. The thread predicted at least 73 and the analyst more than 100. The corrected upper bound was below 0.30 in 86 cells. [E-TP81-20261128](exchange/r48/TP81.md)
 
 **November 28 · TP89.** All 19 earlier cards now have seven-part reports. The audit checked ten channel estimates and six predictions that ran against their registered direction. Pending rows retain their original status. [E-TP89-20261128](exchange/result-sheets/TP89.md)

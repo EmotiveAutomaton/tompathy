@@ -1,4 +1,4 @@
-November 28, 09:51 PT. Both GPUs are scoring. Spark Q35 has saved 23,140 of 31,450 replies. Workstation G12r has saved 1,468 new replies beyond its verified prefix of 27,214. TP81 has landed. The next CPU card, TP83, is waiting for memory. Its last admission check found 8.72 GiB available against 16.22 GiB required.
+November 28, 09:59 PT. Both GPUs are scoring. Spark Q35 has saved 24,520 of 31,450 replies. Workstation G12r has saved 2,013 beyond its original 27,214. TP83 has landed. TP81’s supplemental count interval is waiting for CPU admission (9.04 GiB available, 16.30 required). TP85 short-text preparation is underway.
 
 # Round 38 engine return
 
@@ -18,7 +18,7 @@ G12r verified and hashed all 27,214 stopped rows, including 24,850 chat texts (2
 
 **TP81 landed.** Of 145 output–trait pairs, 56 had an estimated ceiling below 0.20. Both guesses (at least 73 and more than 100) missed on the point estimate. Under the item-agreement correction, 86 pairs ruled out an absolute latent correlation of 0.30 and 59 left it open. The independent calculations agreed on every verdict and within 0.001 on every number. [Seven-part report and cell tables](r48/TP81.md)
 
-**TP83 is awaiting memory.** Its TP81 predecessor exited and released both leases. The admission observer will start TP83 when capacity permits. [TP83 protocol](result-sheets/TP83.md)
+**TP83 landed.** Outside the original PRIDE fit, own responsibility had a standardized coefficient of 0.149 [0.116, 0.184] across 4,624 recalled events from 1,702 writers. This supports the curator’s own-doing clause and the analyst’s prediction. The interval excludes the thread’s ±0.05 range. Standing was also positive, 0.201 [0.166, 0.237], so both predictors fit the published account descriptively. Agreement on the standing mark limits that claim under CW. The interaction interval included zero. [Seven-part report and all estimates](r48/TP83.md)
 
 The Spark handoff for Q33 and Q30 is armed behind Q36. The observer verified all nine committed source files, both model manifests, the prompts, local data paths and the Q24b yield. Q33 and Q30 have yet to score a row. [Registered order and source counts](result-sheets/Q30-Q33.md)
 
