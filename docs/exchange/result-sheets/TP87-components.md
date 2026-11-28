@@ -7,3 +7,7 @@ Fit orthogonal varimax to the full panel and to each half with two, three and fo
 TP70 already reports the three named group comparisons on these authors, including their rotated reference bands and whole-author intervals. Keep those comparisons as prior results. The Story Commonsense material documents separate Maslow and Reiss annotations. A correspondence assigning the nineteen Reiss tags to five groups still needs a source before that additional comparison can be made. The ten-channel author associations and the topic-held comparisons require separate tables. Only the topic-held comparison decides the analyst’s forecast. [TP70 result](TP70.md)
 
 Limit: Topics can account for tag correlations across writers. The retained components depend on the number fitted and the rotation. A reproducible set of loadings still requires an interpretation.
+
+Both calculations reproduced the original blog correlation matrix. The three components at the registered floor were anchored by contact, curiosity and status. Their half-to-half congruences were 0.999, 0.997 and 0.998. [Loadings and alternate dimensions](../r48/TP87-components.md)
+
+For the ten-channel table, join the original Q20 nine-column score shard to the Q21 PRIDE shard made from that same numbered vector batch. Use the original TP61 order and count every opening occurrence, including repeated wording. Two calculations must reproduce the ten per-author means. Save intermediate batches privately. The join alone supplies no channel–group association.

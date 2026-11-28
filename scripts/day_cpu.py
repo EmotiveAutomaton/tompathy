@@ -82,6 +82,11 @@ def run_builds(card, out, guard_card):
 
         return run(out, guard_card)
 
+    if card == "TP87-channel-inputs":
+        from day_group_channel_inputs import run
+
+        return run(out, guard_card)
+
     if card == "TP80-confirm":
         from day_topic_resume import resume
 

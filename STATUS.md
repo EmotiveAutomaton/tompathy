@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · TP87, original groups.** The three tag components anchored by contact, curiosity and status reproduced across independent halves of 5,426 blog authors. All three congruences exceeded 0.997 against the 0.85 naming bar. The topic-held comparison and channel associations remain open. [Component table](docs/exchange/r48/TP87-components.md)
+
 **November 28 · TP80 and TP88.** Holding shared topics constant brought trained tag repeat inside the rotated control band, 0.311 [band 0.293–0.337]. The planted writer signal survived with slope 0.999. On 1,495 paired reports, readers B and C cleared the interim agreement bar for need (κ = 0.648) and change (κ = 0.752). G16 supplies the outstanding W comparison. [Topic result](docs/exchange/r48/TP80.md) · [Agreement result](docs/exchange/r48/TP88-agreement.md)
 
 **November 28 · 11:48 PT.** Q33 scored 391,294 Wikipedia talk-page messages and passed its in-place artifact check. Spark then started Q30 on 2,779 recalled stories. The workstation continues G12r. TP80’s two independent topic comparisons are ready and waiting for memory. The paired TP88 need-mark agreement check is queued behind TP80. [Q33 coverage](engine/validation/readers-q33-wiki-coverage-2026-11.json) · [Q36 coverage](engine/validation/readers-q36-need-coverage-2026-11.json) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)

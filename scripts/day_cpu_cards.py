@@ -19,10 +19,13 @@ PREVIOUS = {
     "TP88-agreement": "TP80",
     "TP88-agreement-confirm": "TP80-confirm",
     "TP87-components": "TP88-agreement-confirm",
+    "TP87-channel-inputs": "TP87-components",
 }
 
 
 def protocol(card):
+    if card == "TP87-channel-inputs":
+        return "TP87-components"
     if card.startswith("TP86"):
         return "TP86"
     return card.removesuffix("-confirm")

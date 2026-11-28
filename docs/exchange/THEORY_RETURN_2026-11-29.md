@@ -1,6 +1,8 @@
-November 28, 12:22 PT. Spark Q30 finished the whole-story question and is scoring sentences. Workstation G12r had saved 38,072 of 43,021 positions. At the 12:14 check it had spent 26 seconds in its latest memory wait. The CPU queue finished TP80 and the interim TP88 agreement check. TP87’s independent component calculations are ready for counted admission.
+November 28, 12:29 PT. Workstation G12r was waiting at the memory floor with 2 hours 47 minutes of accumulated waits. Its most recent pause began 27 seconds before this check, with 99.39% of commit outside the program and Sounding Line’s slots. Spark Q30 is scoring sentences after completing all whole-story readings. The CPU queue filed TP80, interim TP88 agreement and TP87’s split-author comparison. Next is the TP87 join of the ten saved channel readings to the original openings.
 
 # Round 38 engine return
+
+**TP87, original groups.** Across separate halves of 5,426 blog authors, all three components at the registered floor cleared the 0.85 reproducibility bar. The strongest tags were contact (congruence 0.999), curiosity (0.997) and status (0.998). The table gives the signed loadings for every salient tag at two, three and four components. Topic-held grouping and the ten-channel associations are still open. [Seven-part comparison](r48/TP87-components.md)
 
 **TP80.** After subtracting topics shared across blog writers, the trained tags’ median repeat was 0.311 across 2,527 writers. This falls inside the rotated reference band [0.293, 0.337] at the registered 100 topics. The procedure preserved the planted author offset with slope 0.999, above the 0.90 requirement. These data support an explanation based on shared writing topics. They cannot distinguish a writer from topics unique to that person. The continuation reused the full first calculation and 700 saved independent rotations. Both completed builds agreed. [Seven-part result](r48/TP80.md)
 

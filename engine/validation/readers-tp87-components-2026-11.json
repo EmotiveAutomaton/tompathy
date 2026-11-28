@@ -1,0 +1,347 @@
+{
+  "card": "TP87-components",
+  "sourceReceiptPin": "180ff5826d13122f17f94383f90ea962e595b8e54c87866a6a7b02b3fd135a7f",
+  "registrationPin": "326029c4cedd5c41b4cb51f0b645c15eb93096199a1cff82c4859f849330090e",
+  "buildAPin": "c05dffd80a600273c5d31d1ebdc9171a6e189488719d15ae91f137ca163b1850",
+  "buildBPin": "d880f88c5c05247aca35095b3013e8fe8e7611230008d18197da6fae2156d1f0",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "ledger": "E-TP87-COMPONENTS-20261128",
+  "source": {
+    "authorVectors": "258d14c8405973cb7db874895a18a46e054241c3638e89d39bf73aef7941f02d",
+    "authors": 5426,
+    "designReceipt": "f89c4cf876b2ce4f4a4b04684423a591c450f6f7bcf939b59c0cf0ccb03b5036",
+    "halfCounts": [
+      2708,
+      2718
+    ],
+    "lengthAdjustedAuthorFile": "3f45bfcedff86a47c5782474a226c0c511066fdd14a65a9e7604687940a5507c",
+    "roster": "325e50a56fd4d84da7d58321c39a88567e5907770bdaaa1b7ba064442710eff2",
+    "tagHead": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+    "tp70Aggregate": "84c2cdd1d4ffa45c2b02f918ff725436054c6ca145e61b35a5cde8f87337a2d6"
+  },
+  "tables": {
+    "components": {
+      "2": [
+        {
+          "anchor": "competition",
+          "halfCongruence": 0.9986971880663696,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.2585658303471708,
+            "approval": 0.5443683406792887,
+            "competition": 0.730376439350489,
+            "contact": -0.0045401880542944185,
+            "curiosity": 0.5446723746063329,
+            "family": -0.33247623458501324,
+            "food": -0.4830649267371506,
+            "health": -0.5735827756119019,
+            "honor": 0.33156028625236644,
+            "idealism": -0.03819488821099017,
+            "indep": 0.40862522784842387,
+            "order": -0.4257300474435608,
+            "power": 0.44384733614769994,
+            "rest": -0.363720357868741,
+            "romance": -0.24431183834400286,
+            "savings": 0.06375748849795454,
+            "serenity": -0.38745684542985387,
+            "status": 0.7148393779571618,
+            "tranquility": -0.5729038699467679
+          },
+          "salient": [
+            "order",
+            "status",
+            "approval",
+            "curiosity",
+            "tranquility",
+            "competition",
+            "indep",
+            "food",
+            "health",
+            "power"
+          ]
+        },
+        {
+          "anchor": "contact",
+          "halfCongruence": 0.9986267802272903,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.7031409714542749,
+            "approval": 0.2872009346557419,
+            "competition": -0.09380833003715701,
+            "contact": 0.8497053354830928,
+            "curiosity": -0.07704792040957265,
+            "family": 0.5926149156269042,
+            "food": 0.3598453360623155,
+            "health": 0.03798096390452124,
+            "honor": 0.21933919360183232,
+            "idealism": -0.3306800927396804,
+            "indep": 0.040107857647426096,
+            "order": -0.45664732962099,
+            "power": -0.29723366637549015,
+            "rest": 0.5411084247654446,
+            "romance": 0.7556178119308508,
+            "savings": -0.6462024516057203,
+            "serenity": 0.4074628592516985,
+            "status": -0.31483822592498134,
+            "tranquility": -0.20125420524168985
+          },
+          "salient": [
+            "contact",
+            "order",
+            "family",
+            "savings",
+            "romance",
+            "serenity",
+            "rest",
+            "acceptance"
+          ]
+        }
+      ],
+      "3": [
+        {
+          "anchor": "contact",
+          "halfCongruence": 0.9986715600916874,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.7147960242291115,
+            "approval": 0.3259958135643022,
+            "competition": -0.09119657395943974,
+            "contact": 0.8541983244922268,
+            "curiosity": -0.16614292146950327,
+            "family": 0.5930867844449147,
+            "food": 0.3935708145478758,
+            "health": 0.1040437179719317,
+            "honor": 0.27982446732220206,
+            "idealism": -0.29202371448424186,
+            "indep": -0.03408188805871013,
+            "order": -0.39702297458004343,
+            "power": -0.2501521127333851,
+            "rest": 0.5651233629001898,
+            "romance": 0.7696451604895643,
+            "savings": -0.6376445066650068,
+            "serenity": 0.37769645711536554,
+            "status": -0.3036980032249591,
+            "tranquility": -0.14475228214615155
+          },
+          "salient": [
+            "contact",
+            "family",
+            "savings",
+            "romance",
+            "rest",
+            "acceptance"
+          ]
+        },
+        {
+          "anchor": "curiosity",
+          "halfCongruence": 0.9972718516203696,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.10039410359316256,
+            "approval": 0.049851485544132546,
+            "competition": 0.32936159155874806,
+            "contact": 0.025932159191906397,
+            "curiosity": 0.7853924042866302,
+            "family": -0.1243354528705691,
+            "food": -0.4090109142203607,
+            "health": -0.6651314890597169,
+            "honor": -0.18547265254418524,
+            "idealism": -0.2690469058883292,
+            "indep": 0.6391361853257175,
+            "order": -0.5877768933578127,
+            "power": -0.08528909792788505,
+            "rest": -0.28236707315447035,
+            "romance": -0.15190541131556637,
+            "savings": -0.06180502264370094,
+            "serenity": 0.016742370017030703,
+            "status": 0.2570423904011434,
+            "tranquility": -0.6234947604257205
+          },
+          "salient": [
+            "order",
+            "curiosity",
+            "tranquility",
+            "indep",
+            "food",
+            "health"
+          ]
+        },
+        {
+          "anchor": "status",
+          "halfCongruence": 0.9981745163054064,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.2916596559512792,
+            "approval": 0.7096880085135888,
+            "competition": 0.68622974175338,
+            "contact": 0.008526497707197465,
+            "curiosity": 0.009531920509448503,
+            "family": -0.3110447763101201,
+            "food": -0.2624979402040994,
+            "health": -0.1625937272468445,
+            "honor": 0.634971245255156,
+            "idealism": 0.18292713119121806,
+            "indep": -0.034788477767488266,
+            "order": -0.05534757120131176,
+            "power": 0.6714500529753724,
+            "rest": -0.20909702416375872,
+            "romance": -0.15763924329329224,
+            "savings": 0.11494536583430051,
+            "serenity": -0.5257180667321926,
+            "status": 0.7221680248415236,
+            "tranquility": -0.2113160331091769
+          },
+          "salient": [
+            "status",
+            "approval",
+            "competition",
+            "power",
+            "honor",
+            "serenity"
+          ]
+        }
+      ],
+      "4": [
+        {
+          "anchor": "approval",
+          "halfCongruence": 0.9982472863146166,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.3321780107716121,
+            "approval": 0.7303279701991099,
+            "competition": 0.7057688516564946,
+            "contact": 0.0403194157163516,
+            "curiosity": 0.0313009454039682,
+            "family": -0.25513554582291503,
+            "food": -0.28991391636120706,
+            "health": -0.10621970470341335,
+            "honor": 0.6435042376480968,
+            "idealism": 0.22260734192138665,
+            "indep": 0.04141500818851116,
+            "order": -0.009041446728701677,
+            "power": 0.6909420963710561,
+            "rest": -0.17846066427337665,
+            "romance": -0.13927386499413338,
+            "savings": 0.06890439285923117,
+            "serenity": -0.4090066129601151,
+            "status": 0.679720374686523,
+            "tranquility": -0.09938835753685892
+          },
+          "salient": [
+            "status",
+            "approval",
+            "competition",
+            "power",
+            "honor",
+            "serenity"
+          ]
+        },
+        {
+          "anchor": "contact",
+          "halfCongruence": 0.9982716497006734,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.7043495624981849,
+            "approval": 0.2948131980757289,
+            "competition": -0.09954331085251386,
+            "contact": 0.842071130538078,
+            "curiosity": -0.1316089538343564,
+            "family": 0.6310958459211924,
+            "food": 0.3580793902966084,
+            "health": 0.1547962991515156,
+            "honor": 0.24128416340043793,
+            "idealism": -0.2514706683988027,
+            "indep": 0.046333084897953736,
+            "order": -0.33586230181456866,
+            "power": -0.25335199336923814,
+            "rest": 0.5743566249568377,
+            "romance": 0.7557779568076974,
+            "savings": -0.6559691925778826,
+            "serenity": 0.495366112131091,
+            "status": -0.3624483301466694,
+            "tranquility": -0.026649890652519725
+          },
+          "salient": [
+            "contact",
+            "family",
+            "savings",
+            "romance",
+            "serenity",
+            "rest",
+            "acceptance"
+          ]
+        },
+        {
+          "anchor": "indep",
+          "halfCongruence": 0.9962089192063631,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": 0.05533791061914753,
+            "approval": 0.016691538313330433,
+            "competition": 0.343301798252757,
+            "contact": -0.061116754139497645,
+            "curiosity": 0.7722357976400573,
+            "family": -0.02707585844809368,
+            "food": -0.523069430697696,
+            "health": -0.3678988900124042,
+            "honor": -0.21028925202138324,
+            "idealism": -0.018421637965435663,
+            "indep": 0.8193085797410071,
+            "order": -0.22749489518106117,
+            "power": 0.034814462186493846,
+            "rest": -0.24782598732348254,
+            "romance": -0.23293305016774002,
+            "savings": -0.07512468661603652,
+            "serenity": 0.3691781047263174,
+            "status": 0.1054613983948683,
+            "tranquility": -0.07160125431495584
+          },
+          "salient": [
+            "curiosity",
+            "indep",
+            "food"
+          ]
+        },
+        {
+          "anchor": "tranquility",
+          "halfCongruence": 0.9952562486136246,
+          "keptForNaming": true,
+          "loadings": {
+            "acceptance": -0.11380521344038456,
+            "approval": -0.08661789394360751,
+            "competition": -0.12870804318696533,
+            "contact": -0.12721380656791223,
+            "curiosity": -0.30759418089625207,
+            "family": 0.15494227244169828,
+            "food": 0.024597222432364025,
+            "health": 0.5915843610945112,
+            "honor": 0.014942035889841589,
+            "idealism": 0.38653422837866974,
+            "indep": -0.03406602221533105,
+            "order": 0.6412964842768526,
+            "power": 0.1520624920276805,
+            "rest": 0.1404331660569786,
+            "romance": -0.0461432386324893,
+            "savings": 0.017968550080019685,
+            "serenity": 0.4035135628590152,
+            "status": -0.2862940685684581,
+            "tranquility": 0.8723186780298021
+          },
+          "salient": [
+            "order",
+            "tranquility",
+            "health",
+            "serenity"
+          ]
+        }
+      ]
+    },
+    "rotatedFloor": 3
+  },
+  "stableCounts": {
+    "2": 2,
+    "3": 3,
+    "4": 4
+  },
+  "limit": "Topics can account for tag correlations across authors. Component names depend on the chosen dimension and rotation."
+}

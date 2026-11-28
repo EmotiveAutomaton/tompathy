@@ -26,3 +26,14 @@ def test_matching_is_invariant_to_sign_and_order():
     assert list(i) == j == [1, 3, 0, 2]
     np.testing.assert_allclose(abs(c), v)
     np.testing.assert_allclose(v, 1)
+
+
+def test_channel_means_keep_duplicate_opening_occurrences():
+    from day_group_channel_inputs import means
+
+    values = np.array([[0.0, 0.5], [1.0, 0.8]])
+    a, b = means(
+        values, np.array([0, 0, 0, 2]), np.array([0, 1, 0, 1]), np.array([3, 0, 1])
+    )
+    np.testing.assert_allclose(a, [[1 / 3, 0.6], [1.0, 0.8]])
+    np.testing.assert_array_equal(a, b)
