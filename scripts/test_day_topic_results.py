@@ -82,3 +82,15 @@ def test_independent_topic_tables_with_known_slope(tmp_path):
     b = second.rebuild(*args)
     assert differences(a, b) == []
     assert abs(a["settings"]["100"]["survivorSlope"] - 1.2) < 1e-10
+    with np.load(tmp_path / "rot-b-0000.npz", allow_pickle=False) as saved:
+        restored = second.rebuild(*args, saved_blocks={0: saved["rows"]})
+    assert restored == b
+
+
+def test_streaming_writer_draws_preserve_registered_order():
+    n = 37
+    p = np.full(n, 1 / n)
+    original = np.random.default_rng(23).multinomial(n, p, size=2000)
+    rng = np.random.default_rng(23)
+    streamed = np.concatenate([rng.multinomial(n, p, size=50) for _ in range(40)])
+    np.testing.assert_array_equal(original, streamed)

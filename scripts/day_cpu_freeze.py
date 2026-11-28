@@ -59,6 +59,19 @@ def main():
     prior = PREVIOUS[card]
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card == "TP80-confirm":
+        from day_topic_resume import preservation
+
+        cfg.update(preservation(day))
+    if card == "TP88-agreement-confirm":
+        old = day / "TP88-agreement-a"
+        if {p.name for p in old.iterdir()} != {"STOP"} or not (
+            day / "TP88-agreement-admission/stopped.json"
+        ).is_file():
+            raise ValueError(
+                "Original agreement observer has not stood down before admission"
+            )
+        cfg["supersededObserverPlan"] = pin(day / "TP88-agreement-plan.json")
     if card == "TP85-blog-confirm":
         stopped = day / "TP85-blog-a"
         proof = json.loads((stopped / "exit-verification.json").read_bytes())

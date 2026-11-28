@@ -70,7 +70,18 @@ def decision(slope_value, band, fraction):
     return "above", "supported" if fraction < 0.5 else "miss"
 
 
-def rebuild(out, check, source, panels, clusters, offset, weight, raw_lead, sets):
+def rebuild(
+    out,
+    check,
+    source,
+    panels,
+    clusters,
+    offset,
+    weight,
+    raw_lead,
+    sets,
+    saved_blocks=None,
+):
     import hashlib
 
     from week_need_losses import GROUPS, TAGS
@@ -94,19 +105,26 @@ def rebuild(out, check, source, panels, clusters, offset, weight, raw_lead, sets
     equal = np.ones(dates.shape[1])
     actual = winners(dates, covariance, weight, group)
     point = highest(actual, equal)
-    sample = np.random.default_rng(23).multinomial(
-        len(equal), np.full(len(equal), 1 / len(equal)), size=2000
-    )
+    sampler = np.random.default_rng(23)
+    probabilities = np.full(len(equal), 1 / len(equal))
     draws = []
-    for start in range(0, len(sample), 50):
+    for _ in range(40):
         check()
-        draws.extend(highest(actual, sample[start : start + 50]))
+        sample = sampler.multinomial(len(equal), probabilities, size=50)
+        draws.extend(highest(actual, sample))
     lo, hi = np.percentile(draws, [2.5, 97.5], axis=0)
     ordered = ("100", "30", "300")
     halves = {k: (panels[k]["worry0"], panels[k]["worry1"]) for k in ordered}
     medians = {k: [] for k in ordered}
     topnull = []
     for start in range(0, sets, 25):
+        if saved_blocks is not None and start in saved_blocks:
+            check()
+            block = saved_blocks[start]
+            for column, k in enumerate(ordered):
+                medians[k].extend(block[:, column])
+            topnull.extend(block[:, len(ordered) :])
+            continue
         shard = []
         for i in range(start, min(start + 25, sets)):
             check()

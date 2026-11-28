@@ -7,8 +7,10 @@ from rapid_land import PUBLIC, put
 from tompathy_engine.eval.evidence import append
 
 
-def land(card):
-    h, receipt, tables = verified(card)
+def land(card, attempt=None):
+    if attempt not in (None, card, card + "-confirm"):
+        raise ValueError("Attempt belongs to a different registered card")
+    h, receipt, tables = verified(attempt or card)
     if card == "TP80":
         key = "readers-tp80-topic"
         source = receipt["source"]
@@ -86,4 +88,6 @@ def land(card):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("card", choices=("TP80", "TP88-agreement"))
-    land(parser.parse_args().card)
+    parser.add_argument("--attempt")
+    args = parser.parse_args()
+    land(args.card, args.attempt)

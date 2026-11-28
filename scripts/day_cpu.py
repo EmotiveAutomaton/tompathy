@@ -77,12 +77,17 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card == "TP80-confirm":
+        from day_topic_resume import resume
+
+        return resume(out, guard_card)
+
     if card == "TP80":
         from day_topic_results import run
 
         return run(out, guard_card)
 
-    if card == "TP88-agreement":
+    if card in ("TP88-agreement", "TP88-agreement-confirm"):
         from day_need_agreement import run
 
         return run(out, guard_card)
@@ -230,6 +235,8 @@ def work(out, plan, card):
 
     def guard_card():
         check(card)
+        if card == "TP80-confirm":
+            check("TP80")
         guard()
 
     spec = importlib.util.spec_from_file_location(
@@ -337,7 +344,13 @@ def main():
             while True:
                 check(card)
                 state = capacity()
-                if card in ("TP86-independent", "TP86-check", "TP85-blog-confirm"):
+                if card in (
+                    "TP86-independent",
+                    "TP86-check",
+                    "TP85-blog-confirm",
+                    "TP80-confirm",
+                    "TP88-agreement-confirm",
+                ):
                     # The previous worker coincided with a 5.58 GiB GPU reload.
                     # Demand two eligible samples a minute apart for the final attempt.
                     stamp = time.monotonic()
