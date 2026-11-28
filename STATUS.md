@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · 11:32 PT.** The longer TP85 blog arm found both links of the proposed order reversed across 276 loss-marked posts. Spark completed Q36 and restarted Q33 after a missing SciPy search path stopped its first attempt before inference. Q33 reached 16,100 of 391,294 talk-page messages. The workstation continues G12r under its memory rule. [Blog result](docs/exchange/r48/TP85-blog.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 28 · 11:15 PT.** Spark Q36 completed reader C’s 1,500 reports (1,495 valid) and moved to the two reader-B wordings. All 17 files from TP80’s Spark topic preparation passed transfer verification. G12r is continuing under the workstation memory rule. The longer TP85 comparison stopped while reading its inputs at 7.997 GiB free commit. The retry preserves that attempt and records each verified input shard. [Queue and return](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 28 · TP86.** In chat, surprise situations scored 0.196 SD higher on SEEKING than the closest word, “trusting” [0.130, 0.255]. SEEKING also appeared later in chat. For recalled events, timing was inconclusive and a constant SHAME output made the nearest-word comparison unavailable. Both independent builds agreed. [TP86 report](docs/exchange/r48/TP86.md)
