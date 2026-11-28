@@ -1,6 +1,6 @@
 # ToMpathy status
 
-**November 28 · Round 38.** At 10:12 PT Spark Q35 and workstation G12r were scoring. TP81 found 56 low ceilings [41, 68]. TP83 found a positive association with reported responsibility. Neither TP85 short source supported the full SEEKING → RAGE → SADNESS sequence. The longer comparisons remain open. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP81](docs/exchange/r48/TP81.md) · [TP83](docs/exchange/r48/TP83.md) · [TP85 short texts](docs/exchange/r48/TP85-short.md)
+**November 28 · Round 38.** At 10:26 PT Spark Q35 and workstation G12r were scoring. TP86’s intake and two independent analyses are armed. TP81 found 56 low ceilings [41, 68]. TP83 found a positive association with reported responsibility. Neither TP85 short source supported the full SEEKING → RAGE → SADNESS sequence. The longer comparisons remain open. [Current return](docs/exchange/THEORY_RETURN_2026-11-29.md) · [TP81](docs/exchange/r48/TP81.md) · [TP83](docs/exchange/r48/TP83.md) · [TP85 short texts](docs/exchange/r48/TP85-short.md)
 
 **November 28 · TP61.** At five openings per half, the trained heads repeated at r = 0.319. Their top-ten matching gain was 3.7% [2.0%, 5.3%], inside the rotated control band [2.9%, 5.4%]. [E-TP61-DATE-MATCHING-20261128](docs/exchange/result-sheets/TP61.md)
 

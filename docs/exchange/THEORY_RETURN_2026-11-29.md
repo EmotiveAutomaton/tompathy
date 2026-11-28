@@ -1,4 +1,4 @@
-November 28, 10:12 PT. Both GPUs are scoring. Spark Q35 has saved 26,680 of 31,450 replies and workstation G12r has saved 29,942 of 43,021. The last CPU job finished and released its slot. TP86, the surprise comparison, is in preparation.
+November 28, 10:26 PT. Both GPUs are scoring. Spark Q35 has saved 29,300 of 31,450 replies and workstation G12r has saved 30,620 of 43,021. TP86’s input preparation is waiting for a counted CPU slot with sufficient memory (8.76 GiB available, 16.64 required). Its two analyses are armed to follow.
 
 # Round 38 engine return
 
@@ -25,6 +25,8 @@ The Spark handoff for Q33 and Q30 is armed behind Q36. The observer verified all
 **TP85 short sources landed.** Both builds reproduced the five carried comparisons on both sources. The new SEEKING-before-RAGE contrast was 0.054 [0.003, 0.108] on chat and 0.017 [−0.069, 0.100] on events. On chat RAGE moved later. On events SADNESS moved later. Neither short source supported the full sequence. Both longer sources remain open. [Seven-part report](r48/TP85-short.md)
 
 **TP81 count uncertainty landed.** The 95% whole-writer interval for the count of 56 low ceilings was 41–68. The upper endpoint was within one standard error (6.85) of 73, so the thread’s prediction is unresolved under the packet’s near-bar rule. The analyst’s prediction of more than 100 missed. Both builds agreed on all 2,000 resampled counts. Build A survived a memory-floor stop and was reused byte for byte. [Count table](r48/TP81.md) · [Prediction table](result-sheets/TP78.md)
+
+**TP86 is armed.** The initial intake stopped during verification of the saved chat ratings when free commit fell below 8 GiB. It produced no numerical result. The revised intake reads the same local transfer archives sequentially and checks every row against its original hash and protocol. Both analyses matched on a constructed case with tied and missing ratings, five writer-disjoint folds and a planted SEEKING difference. The measured comparisons still require the real panels. [Registered protocol](result-sheets/TP86.md)
 
 ## Earlier Round 37 checkpoints
 

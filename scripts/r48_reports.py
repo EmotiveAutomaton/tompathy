@@ -101,7 +101,7 @@ class Report:
     def render(self):
         links = " · ".join(f"[{Path(p).name}](../../../{p})" for p in self.files)
         limit_label = "**5. Limit.**"
-        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|83|85-short|89)", self.code):
+        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|83|85-short|86|89)", self.code):
             limit_label += "\n\nLimit:"
         return f"""# {self.code} · {self.question}
 
@@ -1226,6 +1226,67 @@ def short_order_report(s):
     )
 
 
+def surprise_report(s):
+    stem = "readers-tp86-surprise"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    lines = []
+    headline = []
+    for panel, v in r["tables"].items():
+        rows = [(k, measured(t)) for k, t in v["profile"].items()]
+        for k in ("nearest", "threeNearest", "seekingPosition", "correlation"):
+            if v[k] is not None:
+                rows.append((k, measured(v[k])))
+        lines += [
+            f"**{panel}**. The nearest words by the other nine outputs were "
+            + ", ".join(f"{w['word']} ({w['distance']:.3f})" for w in v["nearestWords"])
+            + f". {v['matchedTimingTarget']} target texts contributed to timing and {v['pairedRatings']} had a paired human and reader rating.",
+            table(["Contrast or channel", "Estimate [95% interval]"], rows),
+            table(
+                [
+                    "Rating arm",
+                    "Reports",
+                    "Suddenness AUC",
+                    "Ten-output AUC",
+                    "Difference",
+                ],
+                [
+                    [
+                        name,
+                        a["reports"],
+                        measured(a["suddenness"]),
+                        measured(a["ten"]),
+                        measured(a["difference"]),
+                    ]
+                    for name, a in v["auc"].items()
+                ],
+            ),
+        ]
+        headline.append(
+            f"{panel} SEEKING versus its nearest word {measured(v['nearest'])}, timing {measured(v['seekingPosition'])}"
+        )
+    yield Report(
+        "TP86",
+        "2026-11-28",
+        "Does SEEKING distinguish surprise from its nearest feeling?",
+        "The published account predicts elevated SEEKING. The thread predicts later SEEKING and stronger discrimination by suddenness.",
+        "EmpatheticDialogues (CC BY-NC 4.0, research use) and Crowd-enVENT (CC BY 4.0).",
+        "1,279 of 24,850 chat situations and 550 of 6,600 events were assigned surprise.",
+        "\n\n".join(lines),
+        "source-specific",
+        ". ".join(headline) + ".",
+        r["limit"],
+        "Aggregate profiles, estimates, intervals and fit sizes are public. Per-report ratings and forecasts stay local.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP86.md",
+            "scripts/day_surprise_a.py",
+            "scripts/day_surprise_b.py",
+        ],
+    )
+
+
 def build(s):
     from day_history import reports as history_reports
 
@@ -1246,6 +1307,7 @@ def build(s):
             *ceiling_report(s),
             *doing_report(s),
             *short_order_report(s),
+            *surprise_report(s),
             *history_reports(s),
             *blog_sentence_report(s),
             feature_delivery(s),
