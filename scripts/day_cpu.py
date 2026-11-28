@@ -98,17 +98,26 @@ def run_builds(card, out, guard_card):
     recovery = card == "TP86-confirm"
     independent = card in ("TP86-independent", "TP86-check")
     surprise = card in ("TP86", "TP86-confirm") or independent
-    if card in ("TP83", "TP85-short", "TP85-blog") or surprise:
+    blog = card in ("TP85-blog", "TP85-blog-confirm")
+    if card in ("TP83", "TP85-short") or blog or surprise:
         if card == "TP83":
             from day_doing_a import build as first
             from day_doing_b import calculate as second
             from day_doing_inputs import prepare
-        elif card in ("TP85-short", "TP85-blog"):
+        elif card == "TP85-short" or blog:
             from day_order_a import build as first
             from day_order_b import calculate as second
 
-            if card == "TP85-blog":
+            if blog:
                 from day_blog_order_inputs import prepare
+
+                if card == "TP85-blog-confirm":
+                    prior = DAY / "TP85-blog-a"
+                    plan = read(DAY / (card + "-plan.json"))
+                    if pin(DAY / "TP85-blog-plan.json") != plan["originalPlan"] or any(
+                        pin(prior / k) != h for k, h in plan["preserved"].items()
+                    ):
+                        raise ValueError("Initial blog intake or release changed")
             else:
                 from day_order_inputs import prepare
         else:
@@ -184,7 +193,7 @@ def run_builds(card, out, guard_card):
                 tables[panel] = read(saved)
                 continue
             with np.load(file, allow_pickle=False) as data:
-                if card == "TP85-blog":
+                if blog:
                     tables[panel] = build(dict(data), panel, guard_card, compare=False)
                 elif recovery and label == "a" and panel == "envent":
                     tables[panel] = build(
@@ -318,7 +327,7 @@ def main():
             while True:
                 check(card)
                 state = capacity()
-                if card in ("TP86-independent", "TP86-check"):
+                if card in ("TP86-independent", "TP86-check", "TP85-blog-confirm"):
                     # The previous worker coincided with a 5.58 GiB GPU reload.
                     # Demand two eligible samples a minute apart for the final attempt.
                     stamp = time.monotonic()

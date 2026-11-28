@@ -7,3 +7,5 @@ Compare all six pairs and four single-channel positions from TP85. Match control
 A full link needs both a positive pair difference and an earlier position for the first channel, with both intervals clear of zero. When only the second channel shifts later and the pair clears zero, report the weaker reading. The full chain requires both links in full.
 
 Limit: Reader B classified loss from the opening of each post. The workstation panel supplies no independent loss mark. These estimates describe where readings occur in the written narrative. Elapsed time in the writer’s life is unknown.
+
+The first preparation stopped during the original Q20 shard scan when free commit fell to 7.997 GiB. It had saved no scores or fits. Native exit and both lease releases were verified. The first bounded continuation waits for two eligible memory checks a minute apart. As it reads each verified shard it records its identity, selected window count and the hash of any selected scores saved locally.

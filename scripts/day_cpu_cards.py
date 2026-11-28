@@ -13,6 +13,7 @@ PREVIOUS = {
     "TP86-independent": "TP86-inputs-b",
     "TP86-check": "TP86-inputs-b",
     "TP85-blog": "TP86-check",
+    "TP85-blog-confirm": "TP86-check",
 }
 
 

@@ -59,6 +59,29 @@ def main():
     prior = PREVIOUS[card]
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card == "TP85-blog-confirm":
+        stopped = day / "TP85-blog-a"
+        proof = json.loads((stopped / "exit-verification.json").read_bytes())
+        names = ("failed.json", "owner.json", "released.json", "exit-verification.json")
+        if {p.name for p in stopped.iterdir()} != set(names) or not all(
+            proof.get(k) is True
+            for k in (
+                "nativeExited",
+                "releaseMatches",
+                "sharedLeaseAbsent",
+                "localLeaseAbsent",
+            )
+        ):
+            raise ValueError(
+                "Preserve prior blog inputs and results before a continuation"
+            )
+        if (
+            "Resource gate"
+            not in json.loads((stopped / "failed.json").read_bytes())["reason"]
+        ):
+            raise ValueError("Expected the recorded headroom stop")
+        cfg["originalPlan"] = pin(day / "TP85-blog-plan.json")
+        cfg["preserved"] = {name: pin(stopped / name) for name in names}
     if card == "TP86-inputs-b":
         stopped = day / "TP86-inputs-a"
         proof = json.loads((stopped / "exit-verification.json").read_bytes())

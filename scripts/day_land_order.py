@@ -1,4 +1,6 @@
-"""File TP85's two registered short sources and their carried TP66 comparisons."""
+"""File one verified TP85 source arm and its registered position comparisons."""
+
+import argparse
 
 from day_land_ceilings import verified
 from rapid_land import PUBLIC, put
@@ -11,14 +13,35 @@ LIMIT = (
 )
 
 
-def main():
-    h, receipt, tables = verified("TP85-short")
-    path = PUBLIC / "readers-tp85-short-2026-11.json"
-    ledger = "E-TP85-SHORT-20261128"
+def main(card="TP85-short", attempt=None):
+    if attempt is not None and (card, attempt) != ("TP85-blog", "TP85-blog-confirm"):
+        raise ValueError("Unexpected continuation for this arm")
+    h, receipt, tables = verified(attempt or card)
+    path = PUBLIC / f"readers-{card.lower()}-2026-11.json"
+    ledger = f"E-{card.upper()}-20261128"
+    limit = LIMIT
+    interval = "2,000 whole-writer resamples, with controls matched on exact sentence count in each source."
+    verdict = "Neither short source meets the full chain. RAGE is later on chat and SADNESS is later in recalled events."
+    if card == "TP85-blog":
+        if (
+            set(tables) != {"blog"}
+            or receipt["source"]["panels"]["blog"]["texts"] != 1054
+        ):
+            raise ValueError("Unexpected registered Q31 blog panel")
+        links = tables["blog"]["links"]
+        verdict = (
+            f"SEEKING before RAGE: {links['SEEKING before RAGE']}. "
+            f"RAGE before SADNESS: {links['RAGE before SADNESS']}. "
+            f"Full chain: {links['fullSeekingRageSadnessChain']}."
+        )
+        interval = (
+            "2,000 whole-writer resamples, with controls matched on exact window count."
+        )
+        limit = "Reader B marked loss from the blog opening. There is no independent W loss label. The positions describe written order, with no measurement of elapsed life time."
     put(
         path,
         {
-            "card": "TP85-short",
+            "card": card,
             "ledger": ledger,
             "sourceReceiptPin": h,
             "source": receipt["source"],
@@ -28,7 +51,7 @@ def main():
             "comparisonPin": receipt["comparison"],
             "draws": 2000,
             "tables": tables,
-            "limit": LIMIT,
+            "limit": limit,
         },
     )
     append(
@@ -47,14 +70,20 @@ def main():
                 },
                 "sourceReceiptPin": h,
             },
-            "interval": "2,000 whole-writer resamples, with controls matched on exact sentence count in each source.",
+            "interval": interval,
             "bar": "Both pair and earlier first-channel position must clear zero for a full link. Both links required for the chain.",
-            "verdict": "Neither short source meets the full chain. RAGE is later on chat and SADNESS is later in recalled events.",
-            "limit": LIMIT,
+            "verdict": verdict,
+            "limit": limit,
         },
     )
     print(path.as_posix(), pin(path), h)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--card", choices=("TP85-short", "TP85-blog"), default="TP85-short"
+    )
+    parser.add_argument("--attempt", choices=("TP85-blog-confirm",))
+    args = parser.parse_args()
+    main(args.card, args.attempt)

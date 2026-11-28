@@ -1226,6 +1226,61 @@ def short_order_report(s):
     )
 
 
+def blog_order_report(s):
+    stem = "readers-tp85-blog"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    source = r["source"]["panels"]["blog"]
+    result = r["tables"]["blog"]
+    links = result["links"]
+    rows = [
+        [
+            name,
+            measured(v["loss"]),
+            measured(v["lengthMatchedOther"]),
+            measured(v["difference"]),
+            v["difference"]["validDraws"],
+            links.get(name, "—"),
+        ]
+        for name, v in result["comparisons"].items()
+    ]
+    yield Report(
+        "TP85-blog",
+        "2026-11-28",
+        "Do the four outputs change order within longer accounts of loss?",
+        "The curator predicted SEEKING before RAGE before SADNESS. The two threads predicted RAGE before SADNESS, with one also placing FEAR first. The analyst expected no earlier SEEKING centre.",
+        "Blog Authorship Corpus, original Q20 windows and Q31 opening-level loss judgments.",
+        f"{source['texts']:,} posts by {source['writers']:,} writers, with {source['windows']:,} windows. Reader B marked {source['lossTexts']:,} loss posts. {result['matchedLossTexts']:,} had a control of the same length.",
+        table(
+            [
+                "Position or pair",
+                "Loss [95% interval]",
+                "Matched other [95% interval]",
+                "Difference [95% interval]",
+                "Valid writer draws",
+                "Link verdict",
+            ],
+            rows,
+        )
+        + "\n\nWindow counts without both groups: "
+        + (", ".join(map(str, result["unmatchedLengths"])) or "none")
+        + ".",
+        "full chain supported"
+        if links["fullSeekingRageSadnessChain"]
+        else "full chain missed",
+        f"SEEKING before RAGE: {links['SEEKING before RAGE']}. RAGE before SADNESS: {links['RAGE before SADNESS']}. FEAR before SADNESS: {links['FEAR before SADNESS']}.",
+        r["limit"],
+        "Aggregate window summaries and counts only.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP85-blog.md",
+            "scripts/day_order_a.py",
+            "scripts/day_order_b.py",
+        ],
+    )
+
+
 def surprise_report(s):
     stem = "readers-tp86-surprise"
     if aggregate(stem) not in s.files(VALID):
@@ -1314,6 +1369,7 @@ def build(s):
             *ceiling_report(s),
             *doing_report(s),
             *short_order_report(s),
+            *blog_order_report(s),
             *surprise_report(s),
             *history_reports(s),
             *blog_sentence_report(s),

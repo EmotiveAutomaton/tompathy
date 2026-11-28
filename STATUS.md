@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · 11:15 PT.** Spark Q36 completed reader C’s 1,500 reports (1,495 valid) and moved to the two reader-B wordings. All 17 files from TP80’s Spark topic preparation passed transfer verification. G12r is continuing under the workstation memory rule. The longer TP85 comparison stopped while reading its inputs at 7.997 GiB free commit. The retry preserves that attempt and records each verified input shard. [Queue and return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 28 · TP86.** In chat, surprise situations scored 0.196 SD higher on SEEKING than the closest word, “trusting” [0.130, 0.255]. SEEKING also appeared later in chat. For recalled events, timing was inconclusive and a constant SHAME output made the nearest-word comparison unavailable. Both independent builds agreed. [TP86 report](docs/exchange/r48/TP86.md)
 
 **November 28 · 10:56 PT.** Spark completed Q35 and handed the GPU to Q36. Of 31,450 saved responses, 31,433 passed the answer-format check. Reader C and workstation G12r are scoring. TP86’s independent check is waiting for memory after its first analysis completed. TP80’s Spark CPU preparation is queued behind C. [Return and source counts](docs/exchange/THEORY_RETURN_2026-11-29.md)

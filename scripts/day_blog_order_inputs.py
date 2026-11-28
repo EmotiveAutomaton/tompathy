@@ -92,6 +92,10 @@ def prepare(out, check):
     wanted = {w for _, _, ws in join_rows for w in ws}
     values = {}
     columns = [CHANNELS.index(k) for k in ("SEEKING", "RAGE", "FEAR", "PANIC/GRIEF")]
+    fragments = out / "selected-shards"
+    fragments.mkdir()
+    journal = out / "intake-progress.jsonl"
+    journal.touch(exist_ok=False)
     for name, h in original["outputs"].items():
         if not name.startswith("scores-"):
             continue
@@ -101,12 +105,25 @@ def prepare(out, check):
             take = [i for i, k in enumerate(ids) if k in wanted]
             if take:
                 scores = f["channels"][take][:, columns]
+                part = fragments / Path(name).name
+                with part.open("xb") as dest:
+                    np.savez_compressed(dest, ids=ids[take], channels=scores)
+                entry = {
+                    "shard": name,
+                    "source": h,
+                    "selected": pin(part),
+                    "rows": len(take),
+                }
                 for k, x in zip(ids[take], scores, strict=True):
                     if k in values or not np.isfinite(x).all():
                         raise ValueError(
                             "Duplicate or nonfinite selected window forecast"
                         )
                     values[k] = x
+            else:
+                entry = {"shard": name, "source": h, "rows": 0}
+            with journal.open("a", encoding="utf8", newline="\n") as log:
+                log.write(json.dumps(entry) + "\n")
     if set(values) != wanted:
         raise ValueError("Not every enrolled window has its original forecast")
     windows = np.stack([values[k] for _, _, group in join_rows for k in group])
