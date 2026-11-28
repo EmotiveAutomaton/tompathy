@@ -77,6 +77,16 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card == "TP87-held-inputs":
+        from day_group_held import stage
+
+        return stage(out, guard_card)
+
+    if card == "TP87-held-orientations":
+        from day_group_held import bank
+
+        return bank(out, guard_card)
+
     if card == "TP87-components":
         from day_group_components import run
 

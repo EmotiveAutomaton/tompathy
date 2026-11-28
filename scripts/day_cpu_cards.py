@@ -22,10 +22,14 @@ PREVIOUS = {
     "TP87-channel-inputs": "TP87-components",
     "TP87-channel-inputs-confirm": "TP87-components",
     "TP87-links": "TP87-channel-inputs-confirm",
+    "TP87-held-inputs": "TP87-links",
+    "TP87-held-orientations": "TP87-held-inputs",
 }
 
 
 def protocol(card):
+    if card.startswith("TP87-held-"):
+        return "TP87-held"
     if card.startswith("TP87-channel-inputs"):
         return "TP87-components"
     if card.startswith("TP86"):
