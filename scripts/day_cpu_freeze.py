@@ -59,6 +59,11 @@ def main():
     prior = PREVIOUS[card]
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card == "TP88-bw":
+        cfg["verifiedWBinding"] = pin(day / "G16-verification/binding.json")
+        cfg["verifiedWCoverage"] = pin(
+            "engine/validation/readers-g16-need-coverage-2026-11.json"
+        )
     if card in RECOVERY:
         from day_held_recovery import registrations
 

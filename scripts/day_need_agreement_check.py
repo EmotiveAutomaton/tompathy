@@ -1,5 +1,7 @@
 """Independent nominal agreement from per-writer marginals and numbers of matches."""
 
+from fractions import Fraction
+
 import numpy as np
 
 
@@ -46,3 +48,24 @@ def verify(a, b, writer, size, check):
             "validDraws": len(kept),
         },
     }
+
+
+def verify_bw(a, b, writer, size, check):
+    result = verify(a, b, writer, size, check)
+    n = len(a)
+    expected = sum(
+        Fraction(int(np.sum(a == level)), n) * Fraction(int(np.sum(b == level)), n)
+        for level in range(size)
+    )
+    if expected == 1:
+        result["tier"] = "unavailable"
+    else:
+        k = (Fraction(int(np.count_nonzero(a == b)), n) - expected) / (1 - expected)
+        result["tier"] = (
+            "unused"
+            if k < Fraction(2, 5)
+            else "descriptive"
+            if k < Fraction(3, 5)
+            else "usable"
+        )
+    return result

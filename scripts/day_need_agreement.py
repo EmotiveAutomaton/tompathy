@@ -87,3 +87,22 @@ def run(out, check):
             write(out / f"build-{tag}.json", tables)
             results.append(tables)
     return source, results
+
+
+def calculate_bw(a, b, writer, size, check):
+    row = calculate(a, b, writer, size, check)
+    cells = np.asarray(row["confusion"], dtype=np.int64)
+    n = int(cells.sum())
+    chance = int(cells.sum(0) @ cells.sum(1))
+    numerator = n * int(cells.trace()) - chance
+    denominator = n * n - chance
+    row["tier"] = (
+        "unavailable"
+        if denominator == 0
+        else "usable"
+        if 5 * numerator >= 3 * denominator
+        else "descriptive"
+        if 5 * numerator >= 2 * denominator
+        else "unused"
+    )
+    return row

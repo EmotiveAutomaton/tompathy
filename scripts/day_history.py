@@ -100,13 +100,13 @@ DATA = {
     79: (
         "Does returned anger differ by relative rank?",
         "Wikipedia talk-page corpus, CC BY-SA 4.0.",
-        "38,462 speakers and 391,294 messages in the source inventory. Eligible directed replies await Q33.",
+        "38,462 speakers and 391,294 messages in the scored source inventory. The directed-reply cohort awaits the comparison.",
     ),
 }
 PENDING = {
     74: "The chat prefix is eligible under DU. Jointly valid groups and their intervals await computation.",
     75: "Q31 saved its marks and failed during final timing aggregation. The verified derived return and agreement check precede analysis.",
-    79: "The archive supplied the talk-page file on Spark. Q33 intake, scoring and the directed-reply comparison remain pending.",
+    79: "Q33 completed all 391,294 messages. The directed-reply comparison remains pending.",
 }
 
 
@@ -156,7 +156,7 @@ def reports(store):
             )
         if text:
             files.append(sheet)
-        if n in PENDING:
+        if n in PENDING and not rows:
             verdict, headline = "pending", PENDING[n]
             held = headline
         elif n == 78:

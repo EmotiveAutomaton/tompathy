@@ -85,6 +85,18 @@ def run_builds(card, out, guard_card):
         from day_agency_prefix import run
 
         return run(out, guard_card)
+    if card == "TP74-chat-prefix":
+        from day_earned import run
+
+        return run(out, guard_card)
+    if card == "TP77-standing-extension":
+        from day_standing_extension import run
+
+        return run(out, guard_card)
+    if card == "TP88-bw":
+        from day_need_bw import run
+
+        return run(out, guard_card, read(DAY / (card + "-plan.json")))
 
     if card in RECOVERY:
         if RECOVERY[card] == "TP87-held-controls":

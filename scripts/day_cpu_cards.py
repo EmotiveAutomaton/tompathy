@@ -49,11 +49,16 @@ PREVIOUS["TP82-blog"] = "TP82-blog-inputs"
 PREVIOUS["TP84-tag"] = "TP82-blog"
 PREVIOUS["DU-standing-inputs"] = "TP84-tag"
 PREVIOUS["TP67-agency-prefix"] = "DU-standing-inputs"
+PREVIOUS["TP74-chat-prefix"] = "TP67-agency-prefix"
+PREVIOUS["TP77-standing-extension"] = "TP74-chat-prefix"
+PREVIOUS["TP88-bw"] = "TP77-standing-extension"
 
 
 def protocol(card):
     if card in ("DU-standing-inputs", "TP67-agency-prefix"):
         return "DU-standing-chat"
+    if card == "TP88-bw":
+        return "TP88-agreement"
     card = RECOVERY.get(card, card)
     if card.startswith("TP87-held-"):
         return "TP87-held"

@@ -1,9 +1,31 @@
+import hashlib
+import json
+
 import numpy as np
 import pytest
 from day_cpu import differences
+from day_standing_extension import tail
 from day_standing_prefix_check import agreement, direct
 from rapid_pride_agency import compare
 from rapid_standing_agreement import table
+
+
+def test_new_source_starts_inside_an_original_batch(tmp_path):
+    ids = list("abcde")
+    value = {"whose": "own", "standing": "rose", "earned": "yes", "known": "yes"}
+    hashes = {}
+    for start in (0, 4):
+        rows = [
+            {"id": i, "values": value, "response": json.dumps(value)}
+            for i in ids[start : start + 4]
+        ]
+        p = tmp_path / f"from-{start:06d}.json"
+        p.write_text(json.dumps(rows))
+        hashes[p.name] = hashlib.sha256(p.read_bytes()).hexdigest()
+    a = tail(tmp_path, hashes, str, 4, 2, 5, ids, lambda: None)
+    np.testing.assert_array_equal(a, np.zeros((3, 4)))
+    with pytest.raises(ValueError, match="ordinal"):
+        tail(tmp_path, hashes, str, 4, 2, 5, ids[::-1], lambda: None)
 
 
 def test_missing_and_disagreement_counts():
