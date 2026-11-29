@@ -11,3 +11,9 @@ For each registered prediction, the group's own AUC must exceed its upper rotate
 The first calculation uses within-word rank sums. The independent calculation sorts each group score and counts same-word case–control wins with ties. Both calculate the trained scores, 1,000 rotation rows and verdicts from the same bound inputs.
 
 Limit: The yardstick is one reader's judgment of a short text. It is not a score from the writer.
+
+### November 28 memory stop and continuation
+
+At 20:52 Pacific, free commit fell to 7.985 GiB against the 8 GiB floor. The original worker exited and released its leases. The rank-sum calculation saved the trained scores and all 1,000 chat rotations, plus the trained event scores and 459 event rotations. Its independent calculation had yet to begin. No comparison verdict was available.
+
+The fresh registration binds all 1,461 saved score files, the original sources and the release record. It restores those scores, calculates the remaining 541 event rotations and runs the independent calculation against every original or newly calculated orientation. The admission check reserves space for a paused GPU reader to reload. The original floor and Sunday cutoff apply throughout.

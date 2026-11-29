@@ -90,3 +90,43 @@ def test_no_comparable_pairs_and_exact_identifier_alignment():
             "pairs": 0,
             "scores": {},
         }
+
+
+def test_resume_reuses_the_trained_and_saved_rotations(monkeypatch):
+    import day_need_discrimination as primary
+
+    rng = np.random.default_rng(31)
+    args = (
+        rng.normal(size=(80, 8)),
+        rng.normal(size=(19, 8)),
+        np.arange(80) % 3,
+        np.arange(80) % 8,
+        lambda: None,
+    )
+    saved = {}
+    expected = measure(*args, lambda i, v: saved.update({i: v}), rotations=4, minimum=4)
+    head = primary.heads
+    calculated = []
+
+    def remaining(tag, card, family, index):
+        assert index >= 2
+        calculated.append(index)
+        return head(tag, card, family, index)
+
+    monkeypatch.setattr(primary, "heads", remaining)
+    result = measure(
+        *args,
+        lambda *_: None,
+        rotations=4,
+        minimum=4,
+        restored={k: v for k, v in saved.items() if k < 2}.get,
+    )
+    assert result == expected and calculated == [2, 3]
+    with pytest.raises(ValueError, match="Saved orientation"):
+        measure(
+            *args,
+            lambda *_: None,
+            rotations=1,
+            minimum=4,
+            restored=lambda _: {"competence": np.array([float("nan")])},
+        )

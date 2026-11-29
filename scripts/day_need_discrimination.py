@@ -33,7 +33,9 @@ def ranks(scores, strata, cells):
     return values
 
 
-def measure(x, tag, word, target, check, emit, rotations=1000, minimum=200):
+def measure(
+    x, tag, word, target, check, emit, rotations=1000, minimum=200, restored=None
+):
     names = [
         "competence",
         "meaning",
@@ -54,14 +56,25 @@ def measure(x, tag, word, target, check, emit, rotations=1000, minimum=200):
     bank = {k: [] for k in cells}
     for index in range(-1, rotations):
         check()
-        weight = tag if index < 0 else heads(tag, "TP88", "rot", index)
-        linear = x @ weight.T
-        std = linear.std(axis=0)
-        if not np.isfinite(std).all() or np.any(std <= 0):
-            raise ValueError("Undefined source tag scale")
-        scaled = (linear - linear.mean(axis=0)) / std
-        scores = np.column_stack([scaled[:, ix].mean(axis=1) for ix in groups])
-        rows = ranks(scores[valid], strata, cells)
+        rows = restored(index) if restored is not None else None
+        if rows is None:
+            weight = tag if index < 0 else heads(tag, "TP88", "rot", index)
+            linear = x @ weight.T
+            std = linear.std(axis=0)
+            if not np.isfinite(std).all() or np.any(std <= 0):
+                raise ValueError("Undefined source tag scale")
+            scaled = (linear - linear.mean(axis=0)) / std
+            scores = np.column_stack([scaled[:, ix].mean(axis=1) for ix in groups])
+            rows = ranks(scores[valid], strata, cells)
+        elif set(rows) != {k for k, cell in cells.items() if cell[2]} or any(
+            value.shape != (len(names),)
+            or not np.isfinite(value).all()
+            or np.any((value < 0) | (value > 1))
+            for value in rows.values()
+        ):
+            raise ValueError(
+                "Saved orientation has different cells, dimensions or AUCs"
+            )
         for k, values in rows.items():
             if index < 0:
                 points[k] = values

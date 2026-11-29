@@ -194,6 +194,7 @@ def record(card, source, tables):
 
 def land(card):
     h, r, t = verified(card)
+    card = card.removesuffix("-resume")
     name, q, estimate, bar, verdict, limit = record(card, r["source"], t)
     path = PUBLIC / f"readers-{name.lower()}-2026-11.json"
     day = (
@@ -247,6 +248,8 @@ if __name__ == "__main__":
         "card",
         choices=(
             "TP82-marks",
+            "TP82-marks-resume",
+            "TP88-discrimination-resume",
             "TP88-discrimination",
             "TP67-agency-prefix",
             "TP74-chat-prefix",

@@ -55,8 +55,13 @@ PREVIOUS["TP88-bw"] = "TP77-standing-extension"
 PREVIOUS["TP88-discrimination"] = "TP88-bw"
 PREVIOUS["TP82-marks"] = "TP88-discrimination"
 
+PREVIOUS["TP88-discrimination-resume"] = "TP88-bw"
+PREVIOUS["TP82-marks-resume"] = "TP88-discrimination-resume"
+
 
 def protocol(card):
+    if card in ("TP88-discrimination-resume", "TP82-marks-resume"):
+        return card.removesuffix("-resume")
     if card in ("DU-standing-inputs", "TP67-agency-prefix"):
         return "DU-standing-chat"
     if card == "TP88-bw":

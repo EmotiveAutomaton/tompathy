@@ -97,11 +97,15 @@ def run_builds(card, out, guard_card):
         from day_need_bw import run
 
         return run(out, guard_card, read(DAY / (card + "-plan.json")))
+    if card == "TP88-discrimination-resume":
+        from day_need_discrimination_inputs import run
+
+        return run(out, guard_card, read(DAY / (card + "-plan.json")))
     if card == "TP88-discrimination":
         from day_need_discrimination_inputs import run
 
         return run(out, guard_card)
-    if card == "TP82-marks":
+    if card in ("TP82-marks", "TP82-marks-resume"):
         from day_mark_cells_inputs import run
 
         return run(out, guard_card)
@@ -451,11 +455,16 @@ def main():
             while True:
                 check(card)
                 state = capacity()
-                if card in RECOVERY:
+                if card in RECOVERY or card in (
+                    "TP88-discrimination-resume",
+                    "TP82-marks-resume",
+                ):
                     from day_held_recovery import reserve_pending_reload
 
                     reserve_pending_reload(state, DAY / "workstation-memory.jsonl")
                 if card in RECOVERY or card in (
+                    "TP88-discrimination-resume",
+                    "TP82-marks-resume",
                     "TP86-independent",
                     "TP86-check",
                     "TP85-blog-confirm",

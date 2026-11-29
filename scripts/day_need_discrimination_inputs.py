@@ -130,11 +130,18 @@ def inputs(check, *, both_fields=False):
     return source, panels
 
 
-def run(out, check):
+def run(out, check, recovery=None):
     from day_need_discrimination import measure
     from day_need_discrimination_check import measure as independent
 
     source, panels = inputs(check)
+    restored = {}
+    if recovery is not None:
+        from day_need_rotation_resume import load_prefix
+
+        restored = load_prefix(DAY, recovery, source, check)
+        source["carriedRows"] = {panel: len(rows) for panel, rows in restored.items()}
+        source["originalRegistration"] = recovery["originalPlan"]
     write(out / "input.json", source)
     results = []
     for version, compute in (("a", measure), ("b", independent)):
@@ -164,7 +171,10 @@ def run(out, check):
                         },
                     )
 
-            result["panels"][panel] = compute(*args, check, save)
+            options = (
+                {"restored": restored[panel].get} if restored and version == "a" else {}
+            )
+            result["panels"][panel] = compute(*args, check, save, **options)
         write(out / f"build-{version}.json", result)
         results.append(result)
     return source, results

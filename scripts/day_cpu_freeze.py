@@ -59,6 +59,14 @@ def main():
     prior = PREVIOUS[card]
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card == "TP88-discrimination-resume":
+        from day_need_rotation_resume import register
+
+        cfg.update(register(day))
+    if card == "TP82-marks-resume":
+        from day_held_recovery import registrations
+
+        cfg.update(registrations(day, "TP82-marks"))
     if card == "TP88-bw":
         cfg["verifiedWBinding"] = pin(day / "G16-verification/binding.json")
         cfg["verifiedWCoverage"] = pin(
