@@ -35,11 +35,13 @@ PEAK = "TP66-stories"
 PEAK_PLAN = "1cb97bdfc15d44c3ce882462d2f9158b016ae87f435804790bbd76c795ee70e7"
 TIMING = "TP65-stories"
 OPENNESS = "TP76-openness"
+INDEPENDENT = "TP65-76-independent"
 STORY_PLANS = {
     JOB: PLAN,
     PEAK: PEAK_PLAN,
     TIMING: "82f726e85298095cf79d55aa71805e8088278b28b557f0ca67cc268fedab94bb",
     OPENNESS: "39f21891d089ccff9b999672678721c5b2a31d5b30a080b9901619bd99b422a9",
+    INDEPENDENT: "7f8364eaeabdb813854f73967ba3dbbd92d97e320560013180420052f9cbea3a",
 }
 REPLY_PLAN = "396ae30c1925c02b2dcb6af2186f7a31c0a8a8b52078ff48aa7c5adc35677390"
 REPLY_SOURCE = "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4"
@@ -48,6 +50,8 @@ REPLY_FILES = (FILES - TABLES) | REPLY_TABLES | {"progress.json"}
 
 
 def returned_files(job):
+    if job == INDEPENDENT:
+        return (FILES - TABLES) | {"timing.json", "openness.json"}
     if job == OPENNESS:
         return FILES | {"pilot.json", "progress.json"}
     return REPLY_FILES if job == REPLY else FILES
@@ -94,6 +98,10 @@ def verify(job=JOB):
         files = returned_files(job)
         tables = TABLES | {"pilot.json", "progress.json"}
         expected = files | {"need-blocks"}
+    if job == INDEPENDENT:
+        files = returned_files(job)
+        expected = files
+        tables = {"timing.json", "openness.json"}
     if {f.name for f in area.iterdir()} != expected or sha(
         DAY / (job + ".json")
     ) != plan:
