@@ -1,0 +1,357 @@
+{
+  "card": "TP87-linear-map",
+  "highestComparison": {
+    "CARE": {
+      "rankBased": [
+        "N3"
+      ],
+      "linear": [
+        "N3"
+      ],
+      "changed": false
+    },
+    "DISGUST": {
+      "rankBased": [
+        "N6"
+      ],
+      "linear": [
+        "N6"
+      ],
+      "changed": false
+    },
+    "FEAR": {
+      "rankBased": [
+        "N6"
+      ],
+      "linear": [
+        "N6"
+      ],
+      "changed": false
+    },
+    "LUST": {
+      "rankBased": [
+        "N2"
+      ],
+      "linear": [
+        "N2"
+      ],
+      "changed": false
+    },
+    "PLAY": {
+      "rankBased": [
+        "N3"
+      ],
+      "linear": [
+        "N3"
+      ],
+      "changed": false
+    },
+    "PRIDE": {
+      "rankBased": [
+        "N4"
+      ],
+      "linear": [
+        "N4"
+      ],
+      "changed": false
+    },
+    "RAGE": {
+      "rankBased": [
+        "N6"
+      ],
+      "linear": [
+        "N6"
+      ],
+      "changed": false
+    },
+    "SADNESS": {
+      "rankBased": [
+        "N3"
+      ],
+      "linear": [
+        "N3"
+      ],
+      "changed": false
+    },
+    "SEEKING": {
+      "rankBased": [
+        "N1"
+      ],
+      "linear": [
+        "N1"
+      ],
+      "changed": false
+    },
+    "SHAME": {
+      "rankBased": [
+        "N6"
+      ],
+      "linear": [
+        "N6"
+      ],
+      "changed": false
+    }
+  },
+  "sourceReceiptPin": "db84548f0911add8b905b768e04c46307ba9153cf9ad06915be33b9f04890cdd",
+  "registrationPin": "b75580e6bb054620c6aa9828b1dcf2c7cea7ee92e084bac52bda076ee6dbc88e",
+  "buildAPin": "9d2d071c8bcd51defd22cdebb622004cddce458905253828edbd890494ed7c79",
+  "buildBPin": "9d2d071c8bcd51defd22cdebb622004cddce458905253828edbd890494ed7c79",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "ledger": "E-TP87-LINEAR-MAP-20261128",
+  "source": {
+    "authors": 5426,
+    "channelInputsReceipt": "dfe1bfb5e950bca707b59ff6de1079623819ae87d213fa52b9e078ac2f76a5fa",
+    "componentReceipt": "180ff5826d13122f17f94383f90ea962e595b8e54c87866a6a7b02b3fd135a7f",
+    "groupInput": "standardized linear tag scores",
+    "originalLinkReceipt": "249654868a84b28fb7362102690fbcecae49eb5c7e7c0b8a43455c584af965bb",
+    "privateMeansPin": "af97f6b9b092d2c22b3c7f2359d3fdeeb948cd3e6d0b23770ae1b2466cd5e6af",
+    "sourceRoster": "325e50a56fd4d84da7d58321c39a88567e5907770bdaaa1b7ba064442710eff2"
+  },
+  "tables": {
+    "authors": 5426,
+    "channels": {
+      "CARE": {
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.14098507453571552,
+            "N2": -0.08539659069833905,
+            "N3": 0.4009721126125545,
+            "N4": -0.18547858399851463,
+            "N5": -0.016109307363555096,
+            "N6": 0.19389401039450008
+          },
+          "highest": [
+            "N3"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 1.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "DISGUST": {
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.12169236080058404,
+            "N2": -0.002193785608354079,
+            "N3": -0.3139069749777704,
+            "N4": 0.05641283993466835,
+            "N5": -0.053932770735767,
+            "N6": 0.09679497003282142
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0365,
+            "N5": 0.0,
+            "N6": 0.9635
+          }
+        }
+      },
+      "FEAR": {
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.1379121602605115,
+            "N2": 0.18456940348158823,
+            "N3": -0.09396242613033402,
+            "N4": -0.18447996587372584,
+            "N5": 0.05555752877579521,
+            "N6": 0.339535100207241
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 1.0
+          }
+        }
+      },
+      "LUST": {
+        "mapGroups": {
+          "correlations": {
+            "N1": 0.07007495039542647,
+            "N2": 0.07952278693050732,
+            "N3": -0.00958113142273145,
+            "N4": -0.024814198060118812,
+            "N5": 0.0074926284356394,
+            "N6": 0.014324024291692574
+          },
+          "highest": [
+            "N2"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.3185,
+            "N2": 0.6815,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "PLAY": {
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.028208589318011356,
+            "N2": -0.2789169647896897,
+            "N3": 0.37949871976040606,
+            "N4": 0.08178335600806255,
+            "N5": -0.31316376815288816,
+            "N6": 0.18552157938206515
+          },
+          "highest": [
+            "N3"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 1.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "PRIDE": {
+        "mapGroups": {
+          "correlations": {
+            "N1": 0.11692449189902183,
+            "N2": 0.07351722937395067,
+            "N3": 0.14760758397779475,
+            "N4": 0.22470196604033063,
+            "N5": 0.13811610312140854,
+            "N6": -0.07779885888691401
+          },
+          "highest": [
+            "N4"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 1.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "RAGE": {
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.3494792087244328,
+            "N2": 0.06900870781722246,
+            "N3": -0.050780070009453324,
+            "N4": 0.08515654369716634,
+            "N5": 0.008822226466759519,
+            "N6": 0.30493902820798435
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 1.0
+          }
+        }
+      },
+      "SADNESS": {
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.2782465582106053,
+            "N2": 0.020194160530643643,
+            "N3": 0.3531446129849277,
+            "N4": -0.3246282465136122,
+            "N5": -0.02816673790860853,
+            "N6": 0.31268625659944893
+          },
+          "highest": [
+            "N3"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.9905,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0095
+          }
+        }
+      },
+      "SEEKING": {
+        "mapGroups": {
+          "correlations": {
+            "N1": 0.20856460486724254,
+            "N2": -0.0489349073529803,
+            "N3": -0.10755593083305073,
+            "N4": 0.04206281073518873,
+            "N5": -0.19044426963867217,
+            "N6": -0.23591903376299994
+          },
+          "highest": [
+            "N1"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 1.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 0.0
+          }
+        }
+      },
+      "SHAME": {
+        "mapGroups": {
+          "correlations": {
+            "N1": -0.23332531609283863,
+            "N2": 0.16087081313135992,
+            "N3": 0.12346247610214503,
+            "N4": -0.06733534722091136,
+            "N5": -0.03843296858575511,
+            "N6": 0.27371783540351696
+          },
+          "highest": [
+            "N6"
+          ],
+          "usableDraws": 2000,
+          "winnerShare": {
+            "N1": 0.0,
+            "N2": 0.0,
+            "N3": 0.0,
+            "N4": 0.0,
+            "N5": 0.0,
+            "N6": 1.0
+          }
+        }
+      }
+    },
+    "draws": 2000
+  },
+  "limit": "The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available."
+}
