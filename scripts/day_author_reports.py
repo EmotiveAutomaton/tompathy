@@ -3,6 +3,67 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-tp84-marks"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        panels = r["tables"]["panels"]
+        rows = []
+        for name, panel in panels.items():
+            for outcome, y in panel.get("outcomes", {}).items():
+                for need, cell in y["groups"].items():
+                    rows.append(
+                        [
+                            name,
+                            outcome,
+                            need,
+                            panel["leaders"][need],
+                            y["validReports"],
+                            panel["writers"],
+                            cell["difference"],
+                            cell["interval"],
+                            cell.get("standardError"),
+                            cell["validDraws"],
+                        ]
+                    )
+        date = r["ledger"][-8:]
+        yield Report(
+            "TP84-marks",
+            f"{date[:4]}-{date[4:6]}-{date[6:]}",
+            "Which need has the strongest SADNESS reading on reports of loss?",
+            "The curator predicted no difference. The thread predicted Belonging first.",
+            "EmpatheticDialogues (CC BY-NC 4.0); Crowd-enVENT (CC BY 4.0).",
+            "The source roster comprised 3,153 assigned chat loss situations and 550 assigned sadness events. The already-happened panel has its own roster. Paired reader coverage and each comparison's denominator appear in the tables.",
+            table(
+                [
+                    "Panel",
+                    "Outcome",
+                    "Need",
+                    "Leading reports",
+                    "Outcome present",
+                    "Writers",
+                    "Difference (SD)",
+                    "95% interval",
+                    "Bootstrap SE",
+                    "Defined draws",
+                ],
+                rows,
+            )
+            if rows
+            else "Reader-mark comparison withheld.",
+            panels.get("ed/assignedLoss/pooled", {}).get(
+                "verdict", "Use the registered tag table."
+            ),
+            "Only the assigned-loss chat comparison can decide a lead. Event outcomes, the plain SADNESS reading and the additional roster are descriptive.",
+            r["limit"],
+            "Report-level readings and writer resamples stay private. Group differences are within assigned feeling word.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP84-marks.md",
+                "scripts/day_loss_marks.py",
+                "scripts/day_loss_need.py",
+                "scripts/day_loss_need_check.py",
+            ],
+        )
     stem = "readers-tp82-marks"
     if aggregate(stem) in files:
         r = store.tables(stem)

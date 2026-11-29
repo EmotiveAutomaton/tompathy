@@ -10,6 +10,25 @@ from tompathy_engine.eval.evidence import append
 
 
 def record(card, source, tables):
+    if card == "TP84-marks":
+        if source["draws"] != 2000 or source["DX"] != tables["useTier"]:
+            raise ValueError("Unexpected TP84 reader use or draws")
+        chat = tables["panels"].get("ed/assignedLoss/pooled", {})
+        return (
+            card,
+            "Which need has the strongest SADNESS reading on losses?",
+            {
+                "useTier": source["DX"],
+                "assignedChatReports": chat.get("reports"),
+                "belonging": chat.get("outcomes", {})
+                .get("perpendicular", {})
+                .get("groups", {})
+                .get("belonging"),
+            },
+            "Primary chat Belonging difference must clear zero under CX and be uniquely largest.",
+            chat.get("verdict", "Use the registered tag table."),
+            "Closeness to the training pattern can raise a SADNESS score. Each event has one independent writer intensity rating.",
+        )
     if card == "TP82-marks":
         if (
             source["cellFamily"] != 70
@@ -249,6 +268,7 @@ if __name__ == "__main__":
         choices=(
             "TP82-marks",
             "TP82-marks-resume",
+            "TP84-marks",
             "TP88-discrimination-resume",
             "TP88-discrimination",
             "TP67-agency-prefix",

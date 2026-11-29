@@ -14,18 +14,23 @@ def leading(scores):
 def table(d, check):
     tags = d["tags"]
     x = d["x"].astype(float)
-    z = x @ tags.T
-    z = (z - z.mean(0)) / z.std(0)
-    groups = sorted(set(TAG_MAP_V2.values()))
-    group = leading(
-        np.stack(
-            [
-                z[:, [i for i, t in enumerate(TAGS) if TAG_MAP_V2.get(t) == g]].mean(1)
-                for g in groups
-            ],
-            axis=1,
+    if "needLabels" in d:
+        groups, group = d["needLabels"], d["needCodes"]
+    else:
+        z = x @ tags.T
+        z = (z - z.mean(0)) / z.std(0)
+        groups = sorted(set(TAG_MAP_V2.values()))
+        group = leading(
+            np.stack(
+                [
+                    z[
+                        :, [i for i, t in enumerate(TAGS) if TAG_MAP_V2.get(t) == g]
+                    ].mean(1)
+                    for g in groups
+                ],
+                axis=1,
+            )
         )
-    )
     _, s, vt = np.linalg.svd(tags, full_matrices=False)
     basis = vt[s > s[0] * max(tags.shape) * np.finfo(float).eps]
     residual = d["sad"] - basis.T @ (basis @ d["sad"])
@@ -88,6 +93,10 @@ def table(d, check):
                 else [None, None],
                 "validDraws": len(boot),
             }
+            if "needLabels" in d:
+                cols[g]["standardError"] = (
+                    float(np.std(boot, ddof=1)) if len(boot) > 1 else None
+                )
         result["outcomes"][name] = {"validReports": int(valid.sum()), "groups": cols}
     return result
 

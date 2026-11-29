@@ -16,7 +16,7 @@ from week_pride_inputs import FROZEN, SOURCE
 from word_table_lane import read
 
 
-def panels(check):
+def panels(check, *, full_roster=False):
     root = Path(".local/day-20261128")
     prep, keys, _ = verified("TP82-tag-inputs-resume")
     align, old, _ = verified("TP83")
@@ -63,6 +63,8 @@ def panels(check):
         take = np.isin(labels, WORDS[panel])
         if take.sum() != total:
             raise ValueError("Assigned loss roster differs from registration")
+        if full_roster:
+            take = np.ones(len(labels), dtype=bool)
         _, who = np.unique(features["writer"][take], return_inverse=True)
         wordnames, word = np.unique(labels[take], return_inverse=True)
         dim = info["channels"].index("SADNESS")
@@ -77,13 +79,15 @@ def panels(check):
             "tags": features["tagHeads"],
             "sad": features["channelHeads"][dim],
             "plain": features["channelOutputs"][take, dim],
-            "draws": np.random.default_rng(seed).integers(0, n, (2000, n)),
+            "draws": None
+            if full_roster
+            else np.random.default_rng(seed).integers(0, n, (2000, n)),
         }
         meta = {
             "keys": info["inputPin"],
             "words": wordnames.tolist(),
             "counts": np.bincount(word).tolist(),
-            "reports": total,
+            "reports": int(take.sum()),
             "writers": n,
         }
         if panel == "envent":

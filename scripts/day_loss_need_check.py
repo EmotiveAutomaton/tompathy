@@ -8,24 +8,27 @@ from tompathy_engine.packs.trigger import TAG_MAP_V2, TAGS
 def table(d, check):
     x = d["x"].astype(float)
     heads = d["tags"]
-    logits = x @ heads.T
-    categories = sorted(set(TAG_MAP_V2.values()))
-    cols = []
-    for g in categories:
-        ids = [j for j, key in enumerate(TAGS) if TAG_MAP_V2.get(key) == g]
-        cols.append(
-            np.mean(
-                [
-                    (logits[:, j] - np.mean(logits[:, j])) / np.std(logits[:, j])
-                    for j in ids
-                ],
-                axis=0,
+    if "needLabels" in d:
+        categories, winners = d["needLabels"], d["needCodes"]
+    else:
+        logits = x @ heads.T
+        categories = sorted(set(TAG_MAP_V2.values()))
+        cols = []
+        for g in categories:
+            ids = [j for j, key in enumerate(TAGS) if TAG_MAP_V2.get(key) == g]
+            cols.append(
+                np.mean(
+                    [
+                        (logits[:, j] - np.mean(logits[:, j])) / np.std(logits[:, j])
+                        for j in ids
+                    ],
+                    axis=0,
+                )
             )
-        )
-    values = np.column_stack(cols)
-    winners = values.argmax(axis=1)
-    highest = np.sort(values, axis=1)[:, -2:]
-    winners[(highest[:, 1] - highest[:, 0]) < 0.25] = len(categories)
+        values = np.column_stack(cols)
+        winners = values.argmax(axis=1)
+        highest = np.sort(values, axis=1)[:, -2:]
+        winners[(highest[:, 1] - highest[:, 0]) < 0.25] = len(categories)
     h = d["sad"] - heads.T @ lstsq(heads.T, d["sad"], lapack_driver="gelsd")[0]
     if np.linalg.norm(h) <= 1e-12 * np.linalg.norm(d["sad"]):
         h[:] = 0
@@ -88,6 +91,10 @@ def table(d, check):
                 if usable.size
                 else [None, None],
             }
+            if "needLabels" in d:
+                cells[g]["standardError"] = (
+                    float(np.std(usable, ddof=1)) if len(usable) > 1 else None
+                )
         result["outcomes"][kind] = {
             "validReports": int(eligible.sum()),
             "groups": cells,
