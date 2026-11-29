@@ -34,8 +34,8 @@ DATA = {
     ),
     65: (
         "How do readings differ across sentence-change timings?",
-        f"{ED} {EVENT} {GO} ISEAR, noncommercial research.",
-        "The original roster has 51,557 sentences. The paired forum extension covers 11,157 complete comments.",
+        f"{ED} {EVENT} {GO} ISEAR, noncommercial research. Hippocorpus V3, no stated licence.",
+        "The original roster has 51,557 sentences. The paired forum extension covers 11,157 complete comments. Q30 adds 49,395 sentences in 2,779 recalled stories from 2,662 writers.",
     ),
     66: (
         "Does FEAR precede SADNESS within a loss?",

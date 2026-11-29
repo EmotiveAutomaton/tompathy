@@ -1,0 +1,494 @@
+{
+  "card": "TP65-stories",
+  "sourceReceiptPin": "eeab79777e5730dd6c1c85966e2db815f8445a7c4e940ca04b2ee14191fee4b0",
+  "Q30": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+  "registrationPin": "82f726e85298095cf79d55aa71805e8088278b28b557f0ca67cc268fedab94bb",
+  "buildAPin": "15656eaa32391bf1943b9d4fe7ab978cabb9eaad5331100ceac11a2c64062ea1",
+  "buildBPin": "e4fb0783df583d1c6b7a1b09a4fd5521855609bd3608f97ac2ac8b083db22820",
+  "census": {
+    "classes": {
+      "ahead": 3218,
+      "already": 19819,
+      "none": 23485,
+      "ongoing": 2873
+    },
+    "stories": 2779,
+    "writers": 2662
+  },
+  "tables": {
+    "aheadMinusLanded": {
+      "outputs": {
+        "CARE": {
+          "interval": [
+            0.012298838318223025,
+            0.015958932316626664
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0009423119773539654,
+          "validDraws": 2000,
+          "value": 0.014097518905106705
+        },
+        "DISGUST": {
+          "interval": [
+            -0.007672909598775744,
+            -0.005122684185287567
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0006455586459406747,
+          "validDraws": 2000,
+          "value": -0.006441481941740305
+        },
+        "FEAR": {
+          "interval": [
+            -0.011079751442365842,
+            -0.0025415239769086984
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.002201226517459325,
+          "validDraws": 2000,
+          "value": -0.006912035458843021
+        },
+        "LUST": {
+          "interval": [
+            0.015409962316732731,
+            0.01897501276154504
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0009241490530133166,
+          "validDraws": 2000,
+          "value": 0.01711153108679163
+        },
+        "PLAY": {
+          "interval": [
+            -3.226020979031615e-05,
+            0.0013879263924252527
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.02848575712143928,
+          "standardError": 0.0003552225332376699,
+          "validDraws": 2000,
+          "value": 0.0006840870932003549
+        },
+        "PRIDE": {
+          "interval": [
+            -0.02502532833391095,
+            -0.016897844928211593
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0021105211291787486,
+          "validDraws": 2000,
+          "value": -0.02098277097480889
+        },
+        "RAGE": {
+          "interval": [
+            -0.011605808523521556,
+            -0.0072575774678343965
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0011307607472914377,
+          "validDraws": 2000,
+          "value": -0.009448473130049935
+        },
+        "SADNESS": {
+          "interval": [
+            -0.03272103350637239,
+            -0.021967162493658862
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.002741137333643243,
+          "validDraws": 2000,
+          "value": -0.027169365780232005
+        },
+        "SEEKING": {
+          "interval": [
+            0.010631498479558691,
+            0.013750482772120369
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0008000516224298985,
+          "validDraws": 2000,
+          "value": 0.012151440339334478
+        },
+        "SHAME": {
+          "interval": [
+            -0.0058833570232336985,
+            -0.0030812810799755396
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0007193107805374081,
+          "validDraws": 2000,
+          "value": -0.00451879148890574
+        }
+      },
+      "sentences": 23037,
+      "stories": 2768,
+      "storiesWithBoth": 1719,
+      "writersWithBoth": 1677
+    },
+    "aheadMinusNeither": {
+      "outputs": {
+        "CARE": {
+          "interval": [
+            -0.006347416157831251,
+            -0.001465564622447341
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0012495122692061879,
+          "validDraws": 2000,
+          "value": -0.003882071654378396
+        },
+        "DISGUST": {
+          "interval": [
+            -0.0075503640682897865,
+            -0.004819909252321289
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0006875796596959705,
+          "validDraws": 2000,
+          "value": -0.006150757825863934
+        },
+        "FEAR": {
+          "interval": [
+            -0.00720158856985987,
+            0.0012792301213179116
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.9185407296351824,
+          "standardError": 0.0021255149060586116,
+          "validDraws": 2000,
+          "value": -0.0028942737417170837
+        },
+        "LUST": {
+          "interval": [
+            0.009727895272617887,
+            0.013585566484185383
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.001017022421488665,
+          "validDraws": 2000,
+          "value": 0.011628956507129806
+        },
+        "PLAY": {
+          "interval": [
+            -0.0028999687562020235,
+            -0.0012230320157205678
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.000419264053895232,
+          "validDraws": 2000,
+          "value": -0.0020312531639556323
+        },
+        "PRIDE": {
+          "interval": [
+            -0.018983239759419315,
+            -0.010913495176738987
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.002024276133739815,
+          "validDraws": 2000,
+          "value": -0.014990741599206934
+        },
+        "RAGE": {
+          "interval": [
+            -0.0010119282994797269,
+            0.002603942813200739
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.20339830084957522,
+          "standardError": 0.0009274296166193189,
+          "validDraws": 2000,
+          "value": 0.0007838683457248494
+        },
+        "SADNESS": {
+          "interval": [
+            -0.0073020306244682325,
+            0.0026677126854584366
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.7976011994002998,
+          "standardError": 0.002603758413528482,
+          "validDraws": 2000,
+          "value": -0.0022833145901896557
+        },
+        "SEEKING": {
+          "interval": [
+            0.0013858989694168463,
+            0.005364961472249897
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.001003624680169421,
+          "validDraws": 2000,
+          "value": 0.0033555510374542927
+        },
+        "SHAME": {
+          "interval": [
+            -0.002664653150598921,
+            -0.00014879292797188287
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.9920039980009995,
+          "standardError": 0.000639493890418001,
+          "validDraws": 2000,
+          "value": -0.0014083510506427037
+        }
+      },
+      "sentences": 26703,
+      "stories": 2778,
+      "storiesWithBoth": 1724,
+      "writersWithBoth": 1682
+    },
+    "changeMinusNeither": {
+      "outputs": {
+        "CARE": {
+          "interval": [
+            -0.01456854207477449,
+            -0.012355329444192516
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.000570560114142734,
+          "validDraws": 2000,
+          "value": -0.013446893517556657
+        },
+        "DISGUST": {
+          "interval": [
+            -0.001517930777439424,
+            0.00022894792433778013
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.9155422288855573,
+          "standardError": 0.00044646261302976276,
+          "validDraws": 2000,
+          "value": -0.0006190975292788045
+        },
+        "FEAR": {
+          "interval": [
+            0.003696945309121597,
+            0.00809318417742973
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0011332436878172822,
+          "validDraws": 2000,
+          "value": 0.005851403662889513
+        },
+        "LUST": {
+          "interval": [
+            -0.002429624239436051,
+            -0.001356550300293713
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0002729888549046398,
+          "validDraws": 2000,
+          "value": -0.0018969060818664766
+        },
+        "PLAY": {
+          "interval": [
+            -0.0030089807470196164,
+            -0.002070976681681225
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0002406629867365735,
+          "validDraws": 2000,
+          "value": -0.0025191271074337836
+        },
+        "PRIDE": {
+          "interval": [
+            0.0020806840135721098,
+            0.00693200896699289
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0012406364559183697,
+          "validDraws": 2000,
+          "value": 0.004569090297610621
+        },
+        "RAGE": {
+          "interval": [
+            0.007333251709553972,
+            0.00953020824170786
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0005521382912729803,
+          "validDraws": 2000,
+          "value": 0.008394229080223513
+        },
+        "SADNESS": {
+          "interval": [
+            0.019890979466229714,
+            0.02562705909471069
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0015023099408826995,
+          "validDraws": 2000,
+          "value": 0.022731355192694525
+        },
+        "SEEKING": {
+          "interval": [
+            -0.008024972323669355,
+            -0.0063926282243186245
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0004158354347874671,
+          "validDraws": 2000,
+          "value": -0.007190872828452858
+        },
+        "SHAME": {
+          "interval": [
+            0.00138635911355341,
+            0.002694060572332829
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0003335872979251106,
+          "validDraws": 2000,
+          "value": 0.0020489096517237303
+        }
+      },
+      "sentences": 46522,
+      "stories": 2779,
+      "storiesWithBoth": 2763,
+      "writersWithBoth": 2646
+    },
+    "landedMinusNeither": {
+      "outputs": {
+        "CARE": {
+          "interval": [
+            -0.01625740912646789,
+            -0.014085625436585156
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0005582992997098651,
+          "validDraws": 2000,
+          "value": -0.015142662189296847
+        },
+        "DISGUST": {
+          "interval": [
+            -0.0006893144391819925,
+            0.00114848899826051
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.2868565717141429,
+          "standardError": 0.00046898476367334915,
+          "validDraws": 2000,
+          "value": 0.0002578807001924822
+        },
+        "FEAR": {
+          "interval": [
+            0.004793053129700844,
+            0.009431208567978118
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0011975566268761406,
+          "validDraws": 2000,
+          "value": 0.007089511030441661
+        },
+        "LUST": {
+          "interval": [
+            -0.0049213382290103705,
+            -0.004030578913396311
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0002275718699186358,
+          "validDraws": 2000,
+          "value": -0.004458885953799222
+        },
+        "PLAY": {
+          "interval": [
+            -0.003030124175785608,
+            -0.002089865456175901
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0002453927284204643,
+          "validDraws": 2000,
+          "value": -0.002562230004616116
+        },
+        "PRIDE": {
+          "interval": [
+            0.005134440419735043,
+            0.010311766728986985
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0013133149490487373,
+          "validDraws": 2000,
+          "value": 0.007736921986809547
+        },
+        "RAGE": {
+          "interval": [
+            0.008609907583171407,
+            0.011026644295931087
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0006016178122450987,
+          "validDraws": 2000,
+          "value": 0.009792969041923257
+        },
+        "SADNESS": {
+          "interval": [
+            0.02348346543121872,
+            0.029500450895232948
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0015886259011951452,
+          "validDraws": 2000,
+          "value": 0.02645720988491096
+        },
+        "SEEKING": {
+          "interval": [
+            -0.009957614297306067,
+            -0.008385965783454364
+          ],
+          "nearBar": false,
+          "pAboveBar": 1.0,
+          "standardError": 0.0003976478958151767,
+          "validDraws": 2000,
+          "value": -0.009168357462128662
+        },
+        "SHAME": {
+          "interval": [
+            0.001974884187097563,
+            0.0033880699868775567
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0003602486060209642,
+          "validDraws": 2000,
+          "value": 0.0026998104050144616
+        }
+      },
+      "sentences": 43304,
+      "stories": 2779,
+      "storiesWithBoth": 2754,
+      "writersWithBoth": 2637
+    }
+  },
+  "ledger": "E-TP65-STORIES-20261129",
+  "limit": "Reader B supplied the timing labels. These scores describe written accounts. The recalled-story roster has no W timing check, worry readings or independent sentence-level timing labels."
+}

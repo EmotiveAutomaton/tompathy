@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 29 · 02:18 PT.** In 49,395 recalled-story sentences, the frozen FEAR score averaged 0.0069 lower on look-ahead than on already-landed sentences after adjusting for story and position (95% writer interval [−0.0111, −0.0025]). SEEKING and LUST were higher ahead. SADNESS, RAGE and PRIDE were higher on landed sentences. Four channels were lower on change than on no change. Both calculations agreed across all 40 estimates. [Full table](docs/exchange/r48/TP65.md) The TP82 marked-need comparison stopped at its commit floor.
+
 **November 28 · 22:35 PT.** FEAR peaked first and SADNESS last in 11.70% of recalled loss stories versus 13.59% in length-matched controls (difference −1.89 percentage points, 95% writer interval [−4.66, 0.87]). Both independent calculations agreed on the peaks and shuffle. [TP66 results](docs/exchange/r48/TP66.md)
 
 **November 28 · 22:27 PT.** TP79 verified 90,905 held-out Wikipedia reply pairs. High-RAGE replies were 17–21 percentage points more frequent after high-RAGE messages. Messages from below received 6.87 points more replies from the addressee [4.11, 9.59]. Equal rank did not lead. All 600 control tables agreed across both calculations. [Counts and limits](docs/exchange/r48/TP79.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)

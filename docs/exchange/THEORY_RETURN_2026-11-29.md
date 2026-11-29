@@ -1,6 +1,10 @@
-November 28, 22:35 PT. G13r reached 14,703 of 82,548 blog sentences at 22:30 after finishing the forum panel. Spark Q24b was scoring at its last verified check. The Spark CPU finished the TP66 story peaks. The workstation CPU briefly reached its memory threshold but did not sustain it; at 22:35 it had 8.11 GiB available against 14.00 required.
+November 29, 02:18 PT. G13r was scoring blogs (25,480 of 82,548 sentences at 02:06). Spark Q24b was adding rows to its next author after 224,882 openings from 3,323 complete authors. The independent Spark CPU finished the recalled-story timing comparison. The workstation CPU is waiting for memory after TP82 stopped below its floor.
 
 # Round 38 engine return
+
+In 49,395 recalled-story sentences, the frozen FEAR score averaged 0.0069 lower on look-ahead than on already-landed sentences after adjusting for story and position (95% writer interval [−0.0111, −0.0025]). SEEKING and LUST were higher ahead. SADNESS, RAGE and PRIDE were higher on landed sentences. Four channels were lower on change than on no change. Both calculations agreed across all 40 estimates. [Full table](r48/TP65.md)
+
+The TP82 reader-mark run stopped at 7.80 GiB of commit headroom before saving estimates. TP84’s loss rosters and TP77’s appraisal comparison have independent inputs. Their replacement registrations preserve the original card order, leases and memory floors. [TP82 stop](result-sheets/TP82-marks.md)
 
 **The predicted FEAR-first/SADNESS-last peaks showed no clear difference in recalled loss stories.** FEAR peaked in the first third and SADNESS in the last in 11.70% of the 701 recalled loss stories, versus 13.59% in exact-length controls. The difference was −1.89 percentage points [−4.66, 0.87]. The RAGE-first comparison was also inconclusive. In 100 within-story shuffles the FEAR-first/SADNESS-last share averaged 10.58%, ranging from 6.42% to 13.69%. Both builds agreed. [Peak and shuffle table](r48/TP66.md)
 

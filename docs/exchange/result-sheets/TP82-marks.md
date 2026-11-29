@@ -11,3 +11,5 @@ Calculate PRIDE’s Competence-minus-Respect difference on paired samples. For S
 The first calculation uses weighted totals by writer and marked need. The second applies bootstrap frequencies to individual reports and calculates conditional means directly. Keep each build’s estimates and paired contrasts. The two-sided, 70-cell adjustment covers the registered cell family. The contrast estimates and their intervals are filed separately.
 
 Limit: A need mark is another reader's interpretation of the same text. A channel difference does not establish the writer’s actual need.
+
+The workstation admitted this run at 17.17 GiB of commit headroom. It stopped eight seconds later at 7.80 GiB, below the 8 GiB floor. The source manifest survived. Neither build saved a panel estimate. The native exit and both lease releases were verified. The earlier tag comparisons retain their own results.
