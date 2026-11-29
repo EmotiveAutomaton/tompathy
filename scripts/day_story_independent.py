@@ -5,7 +5,8 @@ import sys
 from itertools import groupby
 
 import numpy as np
-from scipy.stats import rankdata
+
+JOB = "TP65-76-independent-b"
 
 
 def writer_weights(n):
@@ -63,9 +64,13 @@ def timing(data, check):
 
 
 def correlation(x, y):
-    a, b = rankdata(x), rankdata(y)
-    a -= a.mean()
-    b -= b.mean()
+    def centered_ranks(values):
+        levels, counts = np.unique(values, return_counts=True)
+        right = np.cumsum(counts)
+        # Midpoint of each occupied rank interval, centred on the whole panel.
+        return (right - (counts - 1) / 2 - (len(values) + 1) / 2)[np.searchsorted(levels, values)]
+
+    a, b = centered_ranks(x), centered_ranks(y)
     return float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b)))
 
 
@@ -160,7 +165,7 @@ def run(check):
     from day_topic_spark import DAY
     from word_table_lane import pin, write
 
-    out = DAY / "TP65-76-independent-a"
+    out = DAY / (JOB + "-a")
 
     def guard():
         check()
@@ -176,4 +181,4 @@ def run(check):
 if __name__ == "__main__":
     from day_story_order import main
 
-    sys.exit(main("TP65-76-independent", run, __file__))
+    sys.exit(main(JOB, run, __file__))
