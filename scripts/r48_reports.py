@@ -837,6 +837,25 @@ def new_sentence_reports(s):
         [aggregate(stem), "scripts/rapid_q29_agreement.py"],
     )
 
+    full_stem = "readers-tp77-forum-sentences"
+    if aggregate(full_stem) in s.files(VALID):
+        full = s.tables(full_stem)
+        panels = full["tables"]
+        rows = [[k, v["jointlyValid"], v["BOnly"], v["WOnly"], v["bothMissing"],
+                 measured(v), v["CW"]] for k, v in panels.items()]
+        quantities = table(["Field", "Both valid", "B only", "W only", "Neither", "Kappa [95%]", "Use"], rows)
+        for k, v in panels.items():
+            quantities += "\n\n" + table([k + " (B rows / W columns)", *v["levels"]],
+                                         [[name, *counts] for name, counts in zip(v["levels"], v["contingency"], strict=True)])
+        yield Report(
+            "TP77-forum-sentences", date.fromisoformat(full["ledger"][-8:]).isoformat(),
+            "How well do B and W agree across the full held-out forum sentence panel?",
+            "Timing was predicted to be usable at kappa 0.60.", "GoEmotions held-out forum comments (Apache 2.0).",
+            f"{full['source']['forumSentences']:,} sentences from {full['source']['writers']:,} author clusters, including 631 additional W answers.",
+            quantities, panels["when"]["CW"], "Timing kappa " + measured(panels["when"]) + ".",
+            full["limit"], "The prior prefix table is retained. All group counts are reported.",
+            [aggregate(full_stem), "docs/exchange/result-sheets/TP77-forum-sentences.md"],
+        )
     stem = "readers-tp65-q29"
     if aggregate(stem) not in s.files(VALID):
         return

@@ -63,6 +63,7 @@ PREVIOUS["TP77-event-ratings"] = "TP84-marks"
 PREVIOUS["TP84-mark-rosters-late"] = "TP82-marks-resume"
 PREVIOUS["TP84-marks-late"] = "TP84-mark-rosters-late"
 PREVIOUS["TP77-event-ratings-late"] = "TP84-marks-late"
+PREVIOUS["TP77-forum-sentences"] = "TP77-event-ratings-late"
 
 
 def protocol(card):

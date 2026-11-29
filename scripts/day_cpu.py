@@ -105,6 +105,10 @@ def run_builds(card, out, guard_card):
         from day_event_agreement import run
 
         return run(out, guard_card)
+    if card == "TP77-forum-sentences":
+        from day_forum_agreement import run
+
+        return run(out, guard_card)
     if card in ("TP84-mark-rosters", "TP84-mark-rosters-late"):
         from day_loss_rosters import run
 
@@ -438,6 +442,10 @@ def main():
 
         receipt = DAY / (prior_card + "-admission/complete.json")
         if not receipt.exists():
+            if card == "TP77-forum-sentences":
+                from day_resource_transition import resource_stop
+
+                return resource_stop(DAY, prior_card, cfg["predecessorPlan"]) is not None
             if card.endswith("-late"):
                 from day_resource_transition import ready_after_stop
 
@@ -472,6 +480,7 @@ def main():
                 check(card)
                 state = capacity()
                 if card in RECOVERY or card in (
+                    "TP77-forum-sentences",
                     "TP88-discrimination-resume",
                     "TP82-marks-resume",
                 ) or card.endswith("-late"):
@@ -481,6 +490,7 @@ def main():
                 if card in RECOVERY or card in (
                     "TP88-discrimination-resume",
                     "TP82-marks-resume",
+                    "TP77-forum-sentences",
                     "TP86-independent",
                     "TP86-check",
                     "TP85-blog-confirm",

@@ -10,6 +10,15 @@ from tompathy_engine.eval.evidence import append
 
 
 def record(card, source, tables):
+    if card == "TP77-forum-sentences":
+        if (source["forumSentences"] != 17755 or set(tables) != {"change", "when", "whose"}
+                or any(v["roster"] != 17755 or v["clusters"] != source["writers"] for v in tables.values())):
+            raise ValueError("Different full forum census or fields")
+        return (card, "Do readers B and W agree on change, timing and agency over the full held-out forum?",
+                {k: v["value"] for k, v in tables.items()},
+                "CW permits use at kappa 0.60 and description from 0.40 to below 0.60.",
+                "Full forum panel: " + ", ".join(f"{k} {v['CW']}" for k, v in tables.items()) + ".",
+                "Reader agreement measures consistency on these comments. B and W can share mistakes. The ISEAR source has no paired W arm.")
     if card == "TP77-event-ratings":
         fields = tables["fields"]
         if (
@@ -292,6 +301,7 @@ if __name__ == "__main__":
             "TP84-marks-late",
             "TP77-event-ratings",
             "TP77-event-ratings-late",
+            "TP77-forum-sentences",
             "TP88-discrimination-resume",
             "TP88-discrimination",
             "TP67-agency-prefix",
