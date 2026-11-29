@@ -1,0 +1,261 @@
+{
+  "card": "TP90",
+  "sourceReceiptPin": "f8225cd893efbc3868c09112a775930461d0b8bc32c9e2b06f9416f7b05cd7a1",
+  "registrationPin": "6a18fcb2a1e990e73395b46821a8ca28323768d8e403f4509a600b3373780045",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "be5996f221a195cea17d7faaee99f72c57513833dd31ced3c8c1c05426dd42c4",
+  "buildBPin": "4d91997d2580b8b32f7266b0d9232a2977e1e3e953def6f930f2d7b66a9f0d4e",
+  "ledger": "E-TP90-20261128",
+  "source": {
+    "authorVectorReceipt": "258d14c8405973cb7db874895a18a46e054241c3638e89d39bf73aef7941f02d",
+    "authors": 5409,
+    "channelHead": "0280d3b4739466b020e91ab0f21ce2c7ad17435ff8cbfe000c8f497d32b0c9a1",
+    "files": {
+      "author-index.npz": "91fc481efa20f26e37629a9c0ec64e81e93a28c41a8b6e40c37b84b67431e436",
+      "mean-date0.npz": "7e360d85f23cae44e270c1161adc2f5d46f133f1b4e5bb479c6a9ee83b6e279d",
+      "mean-date1.npz": "dad8a38708a16bac029ec3a9828c2605ee84ce290e778345324d46d94067b257"
+    },
+    "prideHead": "b28a4354eb385122d2733087318b814271d52af29db976b06a321114fca1973b",
+    "roster": "325e50a56fd4d84da7d58321c39a88567e5907770bdaaa1b7ba064442710eff2",
+    "tenHeadCheck": "46a53c5cc6b421febcb5888063e3325e2bcd662ae10fd390b4d7c9f058f57a75"
+  },
+  "tables": {
+    "readings": {
+      "CARE": {
+        "iso": {
+          "high": 0.6628765318725865,
+          "low": 0.4264312316355832,
+          "median": 0.531176952410644,
+          "position": "inside",
+          "trainedPercentile": 83.7
+        },
+        "r": 0.5930933796292184,
+        "rot": {
+          "high": 0.6724893520525224,
+          "low": 0.43440178866355034,
+          "median": 0.5289146067179451,
+          "position": "inside",
+          "trainedPercentile": 82.3
+        },
+        "writerInterval": [
+          0.5712744105670498,
+          0.6154098377384918
+        ]
+      },
+      "DISGUST": {
+        "iso": {
+          "high": 0.6668811598375286,
+          "low": 0.4254868470064952,
+          "median": 0.5267563101924506,
+          "position": "inside",
+          "trainedPercentile": 96.7
+        },
+        "r": 0.6638721489199035,
+        "rot": {
+          "high": 0.6597743128615742,
+          "low": 0.42798123306592895,
+          "median": 0.528728088803825,
+          "position": "above",
+          "trainedPercentile": 98.0
+        },
+        "writerInterval": [
+          0.6455006366319525,
+          0.6814596431811907
+        ]
+      },
+      "FEAR": {
+        "iso": {
+          "high": 0.6628164085228536,
+          "low": 0.4236624604475795,
+          "median": 0.5284022399668795,
+          "position": "inside",
+          "trainedPercentile": 41.5
+        },
+        "r": 0.5168015987917701,
+        "rot": {
+          "high": 0.6646323733149379,
+          "low": 0.4283644461079588,
+          "median": 0.5301373517132804,
+          "position": "inside",
+          "trainedPercentile": 40.0
+        },
+        "writerInterval": [
+          0.49280985553156936,
+          0.5402982307656143
+        ]
+      },
+      "LUST": {
+        "iso": {
+          "high": 0.6557309875994733,
+          "low": 0.4277766509389291,
+          "median": 0.5286787999921218,
+          "position": "inside",
+          "trainedPercentile": 14.000000000000002
+        },
+        "r": 0.4681474317899758,
+        "rot": {
+          "high": 0.6663704084597457,
+          "low": 0.4296638851919821,
+          "median": 0.5293099752726367,
+          "position": "inside",
+          "trainedPercentile": 13.200000000000001
+        },
+        "writerInterval": [
+          0.43948772628330657,
+          0.4949394764464196
+        ]
+      },
+      "PLAY": {
+        "iso": {
+          "high": 0.6567380045176585,
+          "low": 0.42805565692630965,
+          "median": 0.5277472364344409,
+          "position": "above",
+          "trainedPercentile": 100.0
+        },
+        "r": 0.7509721734459898,
+        "rot": {
+          "high": 0.6644054168025396,
+          "low": 0.43031381645053396,
+          "median": 0.5304798817873408,
+          "position": "above",
+          "trainedPercentile": 100.0
+        },
+        "writerInterval": [
+          0.7360839426541624,
+          0.7649809466048959
+        ]
+      },
+      "PRIDE": {
+        "iso": {
+          "high": 0.6743932397997425,
+          "low": 0.43080568893055804,
+          "median": 0.5316565033859137,
+          "position": "inside",
+          "trainedPercentile": 45.9
+        },
+        "r": 0.5230175751401691,
+        "rot": {
+          "high": 0.6658489719204181,
+          "low": 0.43164556266431575,
+          "median": 0.5270315178692826,
+          "position": "inside",
+          "trainedPercentile": 47.4
+        },
+        "writerInterval": [
+          0.49703162214726787,
+          0.5475202426515675
+        ]
+      },
+      "RAGE": {
+        "iso": {
+          "high": 0.6671857634262047,
+          "low": 0.43112480590839275,
+          "median": 0.5298084828800164,
+          "position": "inside",
+          "trainedPercentile": 30.2
+        },
+        "r": 0.5023733329543955,
+        "rot": {
+          "high": 0.6547121942629733,
+          "low": 0.4349898313829301,
+          "median": 0.5247751310794374,
+          "position": "inside",
+          "trainedPercentile": 34.5
+        },
+        "writerInterval": [
+          0.47784928052848646,
+          0.5267911176565095
+        ]
+      },
+      "SADNESS": {
+        "iso": {
+          "high": 0.6702833674107226,
+          "low": 0.4300470373497323,
+          "median": 0.5351842773135137,
+          "position": "inside",
+          "trainedPercentile": 90.10000000000001
+        },
+        "r": 0.6244835650039726,
+        "rot": {
+          "high": 0.668827113206238,
+          "low": 0.42859007304055274,
+          "median": 0.531718213996276,
+          "position": "inside",
+          "trainedPercentile": 91.3
+        },
+        "writerInterval": [
+          0.6036416887346983,
+          0.6441256208755901
+        ]
+      },
+      "SEEKING": {
+        "iso": {
+          "high": 0.662208372612696,
+          "low": 0.4343870313257984,
+          "median": 0.5344973683901048,
+          "position": "inside",
+          "trainedPercentile": 86.1
+        },
+        "r": 0.6033458752420142,
+        "rot": {
+          "high": 0.6721883157065995,
+          "low": 0.4285069587187023,
+          "median": 0.5305937228673123,
+          "position": "inside",
+          "trainedPercentile": 86.2
+        },
+        "writerInterval": [
+          0.5811988766576527,
+          0.6242067913833101
+        ]
+      },
+      "SHAME": {
+        "iso": {
+          "high": 0.6581199281166602,
+          "low": 0.4276617493695063,
+          "median": 0.5271084533014871,
+          "position": "inside",
+          "trainedPercentile": 89.60000000000001
+        },
+        "r": 0.6094418485915782,
+        "rot": {
+          "high": 0.6519403622599277,
+          "low": 0.4343246848931912,
+          "median": 0.5266562268796802,
+          "position": "inside",
+          "trainedPercentile": 90.8
+        },
+        "writerInterval": [
+          0.5889893832936364,
+          0.6291320743153934
+        ]
+      },
+      "median": {
+        "iso": {
+          "high": 0.5742394877102986,
+          "low": 0.4892122238940662,
+          "median": 0.5308971831579042,
+          "position": "above",
+          "trainedPercentile": 99.9
+        },
+        "r": 0.5982196274356163,
+        "rot": {
+          "high": 0.5761582356307121,
+          "low": 0.4869506167370799,
+          "median": 0.5290931218745414,
+          "position": "above",
+          "trainedPercentile": 99.7
+        },
+        "writerInterval": [
+          0.581766537265766,
+          0.6115534006226621
+        ]
+      }
+    },
+    "setsPerFamily": 1000,
+    "verdict": "above",
+    "writerDraws": 2000
+  },
+  "limit": "Repeat across two halves of one blog establishes that something persisted. It cannot identify what persisted."
+}

@@ -7,3 +7,5 @@ For the null comparison, hold channel directions fixed. Generate 1,000 joint rot
 For a plain channel cell, use its original saved probability. For a span-removed cell, use the residual linear head applied to the report vector. File the 95% interval, rotated and isotropic bands and percentiles. A constant reading has no correlation. The blog paragraph requires a separate within-author analysis. The reader-mark verdicts come later under DX and CX.
 
 Limit: Trained directions on one vector can correlate even when no need is keyed. These descriptive cells supply no independent measure of need.
+
+**November 28 landing.** The verified figures, intervals, source and interpretation are in [TP82-short-tags](../r48/TP82-short-tags.md).

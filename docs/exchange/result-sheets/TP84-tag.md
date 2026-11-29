@@ -7,3 +7,5 @@ On each loss panel, standardize each of the nineteen linear tag scores and avera
 The primary reading uses the SADNESS direction remaining outside the trained tag span. Report the plain saved probability alongside it. On recalled events, also report independent writer-rated intensity. One calculation uses writer-level moments within word and group. The other computes weighted contrasts directly on individual reports. The chat tag form can carry the packet’s interpretation only under TP88’s fallback rule. The event rows are descriptive. The landed-loss reader cohort has a separate registration.
 
 Limit: Stories about losing someone resemble material used to train the SADNESS head. The writer’s own intensity is one retrospective rating per event.
+
+**November 28 landing.** The verified figures, intervals, source and interpretation are in [TP84-tag](../r48/TP84-tag.md).

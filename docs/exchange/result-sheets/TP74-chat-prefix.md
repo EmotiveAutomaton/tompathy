@@ -9,3 +9,5 @@ File each comparison across chat and inside each assigned word. The packet leave
 Each comparison uses the weaker of its relevant chat agreement ratings from TP77. All require the standing field. The rises also require earned, the agency fall requires whose, and the visibility fall requires known. A field below 0.40 permits counts only. A field from 0.40 to below 0.60 permits descriptive differences only. Keep the two-category earned agreement on joint rises as a sensitivity measurement. Strong evidence for a flat stand-in would require an equivalence margin, which this card leaves unspecified.
 
 The analyst’s prediction requires earned above unearned and unearned above no rise on both PRIDE and Respect. Report the four pooled contrasts and their intervals before interpreting the word tables. The event and forum arms require their separate roster and field checks. Chat situations are from EmpatheticDialogues, CC BY-NC 4.0.
+
+**November 28 landing.** The verified figures, intervals, source and interpretation are in [TP74-chat](../r48/TP74-chat.md).

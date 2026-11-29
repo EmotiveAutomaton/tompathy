@@ -1,0 +1,340 @@
+{
+  "card": "TP84-tag",
+  "sourceReceiptPin": "cf190fa1ee680e8546a96322eb0256cba245659351e558fbf9c26a20985579af",
+  "registrationPin": "93d01d0c5a6c590570bc39c59132b3a33b639fe123c7b8fb461ab78bd63c1b53",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "fb605f0196b31bb55cb46b5413e321a015096f3b53edcc3bd1cddbe33228239d",
+  "buildBPin": "1c1aaef6fcf3342ad1da9efec5fb0e765a5744e9668287e62ccce42dcae2cc3b",
+  "ledger": "E-TP84-TAG-20261128",
+  "source": {
+    "alignedReceipt": "897803ce804808966b576fab7263f4537f9755a33e1a19e32fb970738589e0d1",
+    "keysReceipt": "b81e8c4e1d2c3ed3ea386e06802e0fa5380916f84d18cf7e2d28001bd57c6e41",
+    "panels": {
+      "ed": {
+        "counts": [
+          712,
+          770,
+          814,
+          857
+        ],
+        "keys": "a179ea3ec8a423fc1038e3ede42808213c22a6725513ce369ed73058405943be",
+        "reports": 3153,
+        "words": [
+          "devastated",
+          "disappointed",
+          "lonely",
+          "sad"
+        ],
+        "writers": 412
+      },
+      "envent": {
+        "counts": [
+          550
+        ],
+        "generationPin": "3d2536b555ac7005080c2cd35aadb4d570992bca70d2017e4d8939525fa3a86b",
+        "intensityPresent": true,
+        "intensityValid": 550,
+        "keys": "98952eabfcb44455220e4da8b59906ab6984bb85233b06882881dc0f91e043b0",
+        "reports": 550,
+        "words": [
+          "sadness"
+        ],
+        "writers": 493
+      }
+    }
+  },
+  "tables": {
+    "ed": {
+      "leaders": {
+        "N1": 456,
+        "N2": 205,
+        "N3": 372,
+        "N4": 269,
+        "N5": 503,
+        "N6": 288,
+        "mixed": 1060
+      },
+      "outcomes": {
+        "perpendicular": {
+          "groups": {
+            "N1": {
+              "difference": -0.4145024864235325,
+              "interval": [
+                -0.5473738066251949,
+                -0.28265994015624946
+              ],
+              "validDraws": 2000
+            },
+            "N2": {
+              "difference": -0.453929986524529,
+              "interval": [
+                -0.5944714049850478,
+                -0.31588806327110563
+              ],
+              "validDraws": 2000
+            },
+            "N3": {
+              "difference": 0.7132598055494248,
+              "interval": [
+                0.574351909864221,
+                0.8429204909468982
+              ],
+              "validDraws": 2000
+            },
+            "N4": {
+              "difference": 0.1013676204666763,
+              "interval": [
+                -0.16942687164591175,
+                0.3852136594294765
+              ],
+              "validDraws": 1913
+            },
+            "N5": {
+              "difference": 0.3221888495752308,
+              "interval": [
+                0.17837115533390321,
+                0.46377342403408717
+              ],
+              "validDraws": 2000
+            },
+            "N6": {
+              "difference": -0.5675513344851411,
+              "interval": [
+                -0.6999067597693659,
+                -0.4290322475354148
+              ],
+              "validDraws": 2000
+            }
+          },
+          "validReports": 3153
+        },
+        "plain": {
+          "groups": {
+            "N1": {
+              "difference": -0.42182208413061045,
+              "interval": [
+                -0.5537610241909854,
+                -0.28883171139533415
+              ],
+              "validDraws": 2000
+            },
+            "N2": {
+              "difference": -0.44458555128101523,
+              "interval": [
+                -0.5732214630742902,
+                -0.3139725578982774
+              ],
+              "validDraws": 2000
+            },
+            "N3": {
+              "difference": 0.7263375278359325,
+              "interval": [
+                0.5624575295579448,
+                0.8859082956789989
+              ],
+              "validDraws": 2000
+            },
+            "N4": {
+              "difference": -0.14789909399171453,
+              "interval": [
+                -0.4965620032348461,
+                0.21536206119538367
+              ],
+              "validDraws": 1913
+            },
+            "N5": {
+              "difference": 0.392571499444091,
+              "interval": [
+                0.24552901076726097,
+                0.5395613486522353
+              ],
+              "validDraws": 2000
+            },
+            "N6": {
+              "difference": -0.4061309320155388,
+              "interval": [
+                -0.5203355120120251,
+                -0.28248648949123384
+              ],
+              "validDraws": 2000
+            }
+          },
+          "validReports": 3153
+        }
+      }
+    },
+    "envent": {
+      "leaders": {
+        "N1": 84,
+        "N2": 35,
+        "N3": 51,
+        "N4": 36,
+        "N5": 88,
+        "N6": 48,
+        "mixed": 208
+      },
+      "outcomes": {
+        "intensity": {
+          "groups": {
+            "N1": {
+              "difference": -0.2799385343496015,
+              "interval": [
+                -0.5501597984666656,
+                -0.019293254788237547
+              ],
+              "validDraws": 2000
+            },
+            "N2": {
+              "difference": -0.0815160753813044,
+              "interval": [
+                -0.4441039889984906,
+                0.2615729334626112
+              ],
+              "validDraws": 2000
+            },
+            "N3": {
+              "difference": 0.007290492883155371,
+              "interval": [
+                -0.2829077225714182,
+                0.2789316557348568
+              ],
+              "validDraws": 2000
+            },
+            "N4": {
+              "difference": -0.2588775910384735,
+              "interval": [
+                -0.6478188231527037,
+                0.101535010416174
+              ],
+              "validDraws": 2000
+            },
+            "N5": {
+              "difference": 0.32098118479624976,
+              "interval": [
+                0.08333828426719822,
+                0.550067079180358
+              ],
+              "validDraws": 2000
+            },
+            "N6": {
+              "difference": 0.1779863975220969,
+              "interval": [
+                -0.06528668986945595,
+                0.41066321129323524
+              ],
+              "validDraws": 2000
+            }
+          },
+          "validReports": 550
+        },
+        "perpendicular": {
+          "groups": {
+            "N1": {
+              "difference": -0.10063629313513538,
+              "interval": [
+                -0.34988772711178545,
+                0.18585475313616698
+              ],
+              "validDraws": 2000
+            },
+            "N2": {
+              "difference": -0.5320696165228194,
+              "interval": [
+                -0.7569369763293471,
+                -0.3077218720861504
+              ],
+              "validDraws": 2000
+            },
+            "N3": {
+              "difference": 0.2001106694429045,
+              "interval": [
+                -0.09738980193770104,
+                0.5195480579253
+              ],
+              "validDraws": 2000
+            },
+            "N4": {
+              "difference": -0.2761486001480495,
+              "interval": [
+                -0.5828957614340761,
+                0.030488214078882282
+              ],
+              "validDraws": 2000
+            },
+            "N5": {
+              "difference": 0.38742728809959565,
+              "interval": [
+                0.12099432807631057,
+                0.6431832018229253
+              ],
+              "validDraws": 2000
+            },
+            "N6": {
+              "difference": -0.048858165760420465,
+              "interval": [
+                -0.30115763280385827,
+                0.18997914335062607
+              ],
+              "validDraws": 2000
+            }
+          },
+          "validReports": 550
+        },
+        "plain": {
+          "groups": {
+            "N1": {
+              "difference": -0.012551171059725712,
+              "interval": [
+                -0.25292197040078906,
+                0.2644336440111311
+              ],
+              "validDraws": 2000
+            },
+            "N2": {
+              "difference": -0.6858355094345712,
+              "interval": [
+                -0.8168940761703126,
+                -0.547195130932938
+              ],
+              "validDraws": 2000
+            },
+            "N3": {
+              "difference": 0.20716172694746474,
+              "interval": [
+                -0.1005862808656397,
+                0.526929306916869
+              ],
+              "validDraws": 2000
+            },
+            "N4": {
+              "difference": -0.3683538190286762,
+              "interval": [
+                -0.6141353499195341,
+                -0.09234421214055141
+              ],
+              "validDraws": 2000
+            },
+            "N5": {
+              "difference": 0.47729317599941645,
+              "interval": [
+                0.21049597691569802,
+                0.7368268092100846
+              ],
+              "validDraws": 2000
+            },
+            "N6": {
+              "difference": -0.14483043233174248,
+              "interval": [
+                -0.3874675653718688,
+                0.1078074553406226
+              ],
+              "validDraws": 2000
+            }
+          },
+          "validReports": 550
+        }
+      }
+    }
+  },
+  "limit": "Losses involving people may resemble the SADNESS head’s training situations. Writer-rated intensity is a separate retrospective measure."
+}

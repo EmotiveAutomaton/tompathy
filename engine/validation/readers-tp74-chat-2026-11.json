@@ -1,0 +1,4228 @@
+{
+  "card": "TP74-chat",
+  "sourceReceiptPin": "57f011d845f7306e55b34b8a108921360a410cfa15554a438820e575f0301bf0",
+  "registrationPin": "d3815b23af80ddc85cc3d86c0a6c482fceb12e5eff449f6190d4f3bc0d875a23",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "8626367259c985741e20a9e9e7e5a41f3c9a17b827b679475532a3ff219b46e6",
+  "buildBPin": "00abec1e1dcb7584bfd725c415004f288ea0f6d4659fae769b740b4b504f7b8e",
+  "source": {
+    "Q21": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+    "Q21ChatScores": "49ad09f9ce5377aa004aa595cb8fba94221cd9b8c24cb3faac65ecbee5a610c7",
+    "Q6": "4e51baa2c9ccbc281b35067dd7cb4ce629293cae21b12874f51d1c2bea0cd89b",
+    "draws": 2000,
+    "fieldUsability": {
+      "earned": "usable",
+      "known": "not used",
+      "standing": "weak",
+      "whose": "weak"
+    },
+    "intakePin": "dbc8e8faec17897f67b3cef9f26a031786bcc8c78f709475e5f8103f47a3e8ec",
+    "originalAlignment": "897803ce804808966b576fab7263f4537f9755a33e1a19e32fb970738589e0d1",
+    "originalForecasts": "a13ff5435ee40d00bc3a02d42f5eaad7258671bcbe78f7beae93f21efdc85da7",
+    "panel": "ed",
+    "privateAlignmentPin": "1b9cef7a0287f587798b4b3ba410d7aa68e5c323cc4c2669ba7f1063ad2bcd23",
+    "readerReceipts": {
+      "B": "0df9eaea92fb4757dac8c9d04ccccf8986a2f96916a3081c6e1b159e4fbdcd9e",
+      "W": "3d8aaa461d3ac1c333d2aa099d4aecad16c0a15b5843300087ef0ed3108427be"
+    },
+    "reports": 24850,
+    "standingReceipt": "49d2a5e58dd7f0bc8601a7e4693c6c4b3197d7aa5997a41326b0ea30eadfe33a",
+    "validCompetence": 24850,
+    "writers": 810
+  },
+  "tables": {
+    "afraid": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 16,
+            "right": 4,
+            "writers": 15
+          },
+          "PRIDE": {
+            "left": 16,
+            "right": 4,
+            "writers": 15
+          },
+          "Respect": {
+            "left": 16,
+            "right": 4,
+            "writers": 15
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 43,
+            "right": 3,
+            "writers": 34
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 42,
+            "right": 4,
+            "writers": 34
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 4,
+            "right": 735,
+            "writers": 238
+          },
+          "PRIDE": {
+            "left": 4,
+            "right": 735,
+            "writers": 238
+          },
+          "Respect": {
+            "left": 4,
+            "right": 735,
+            "writers": 238
+          }
+        }
+      }
+    },
+    "all": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.3593193327217445,
+                0.43232029149952683
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.018122071312556953,
+              "validDraws": 2000,
+              "value": 0.3972960425879549
+            },
+            "left": 2755,
+            "leftMean": {
+              "interval": [
+                0.42179466929294623,
+                0.48480626647377895
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.016114534450607464,
+              "validDraws": 2000,
+              "value": 0.45231148590904585
+            },
+            "right": 1819,
+            "rightMean": {
+              "interval": [
+                0.026736471757637863,
+                0.08465826793750678
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0009995002498750624,
+              "standardError": 0.014517888348726842,
+              "validDraws": 2000,
+              "value": 0.055015443321090915
+            },
+            "writers": 492
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.09829472817755608,
+                0.13691543349585067
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.00997983896391361,
+              "validDraws": 2000,
+              "value": 0.11814618701512505
+            },
+            "left": 2755,
+            "leftMean": {
+              "interval": [
+                0.23104422753030027,
+                0.26722557890932364
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.009457526365748127,
+              "validDraws": 2000,
+              "value": 0.24928647526606093
+            },
+            "right": 1819,
+            "rightMean": {
+              "interval": [
+                0.1179017223624527,
+                0.14553108085364277
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.00696910768510373,
+              "validDraws": 2000,
+              "value": 0.13114028825093588
+            },
+            "writers": 492
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.07767613301107339,
+                0.11849671104618854
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01069771361048051,
+              "validDraws": 2000,
+              "value": 0.09836706795713357
+            },
+            "left": 2755,
+            "leftMean": {
+              "interval": [
+                0.4631087106590169,
+                0.4999276702416908
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.00960623503823374,
+              "validDraws": 2000,
+              "value": 0.4818421184232191
+            },
+            "right": 1819,
+            "rightMean": {
+              "interval": [
+                0.36570106115646767,
+                0.4019883496256814
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.009441821922745383,
+              "validDraws": 2000,
+              "value": 0.38347505046608554
+            },
+            "writers": 492
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "difference": {
+              "interval": [
+                0.016460091828972463,
+                0.035176528107428724
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.004741045879792744,
+              "validDraws": 2000,
+              "value": 0.025960344926022547
+            },
+            "left": 1632,
+            "leftMean": {
+              "interval": [
+                0.04720287364804845,
+                0.060772739848720864
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0034197375042124317,
+              "validDraws": 2000,
+              "value": 0.053558944795461465
+            },
+            "right": 253,
+            "rightMean": {
+              "interval": [
+                0.020638676057371356,
+                0.035360347201035314
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.003784332848467538,
+              "validDraws": 2000,
+              "value": 0.027598599869438918
+            },
+            "writers": 339
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 1659,
+            "right": 229,
+            "writers": 340
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.11617658422709398,
+                0.17701958730724965
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.015578284208614325,
+              "validDraws": 2000,
+              "value": 0.14719369534901436
+            },
+            "left": 1819,
+            "leftMean": {
+              "interval": [
+                0.025510770281517724,
+                0.08492956234896022
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.014936932260726869,
+              "validDraws": 2000,
+              "value": 0.05501544332109092
+            },
+            "right": 17470,
+            "rightMean": {
+              "interval": [
+                -0.10776947784265567,
+                -0.07624084226018307
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.00818153944043063,
+              "validDraws": 2000,
+              "value": -0.09217825202792344
+            },
+            "writers": 733
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.0778526251829686,
+                0.10327298033004749
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.006611169669530261,
+              "validDraws": 2000,
+              "value": 0.0893825082155795
+            },
+            "left": 1819,
+            "leftMean": {
+              "interval": [
+                0.1186121313005792,
+                0.145548599144967
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.006887080806975013,
+              "validDraws": 2000,
+              "value": 0.13114028825093585
+            },
+            "right": 17470,
+            "rightMean": {
+              "interval": [
+                0.039265547304923876,
+                0.04441974360230291
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.001302243624557336,
+              "validDraws": 2000,
+              "value": 0.041757780035356344
+            },
+            "writers": 733
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.1383292862676392,
+                0.17069433827045072
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.008432008017303615,
+              "validDraws": 2000,
+              "value": 0.15391026308334188
+            },
+            "left": 1819,
+            "leftMean": {
+              "interval": [
+                0.3652713025966952,
+                0.40256042319633334
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.00969724104631837,
+              "validDraws": 2000,
+              "value": 0.38347505046608554
+            },
+            "right": 17470,
+            "rightMean": {
+              "interval": [
+                0.22194517805058414,
+                0.23697385987733982
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0038346578468851623,
+              "validDraws": 2000,
+              "value": 0.22956478738274366
+            },
+            "writers": 733
+          }
+        }
+      }
+    },
+    "angry": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 4,
+            "right": 3,
+            "writers": 7
+          },
+          "PRIDE": {
+            "left": 4,
+            "right": 3,
+            "writers": 7
+          },
+          "Respect": {
+            "left": 4,
+            "right": 3,
+            "writers": 7
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 86,
+            "right": 17,
+            "writers": 62
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 91,
+            "right": 12,
+            "writers": 62
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 3,
+            "right": 651,
+            "writers": 211
+          },
+          "PRIDE": {
+            "left": 3,
+            "right": 651,
+            "writers": 211
+          },
+          "Respect": {
+            "left": 3,
+            "right": 651,
+            "writers": 211
+          }
+        }
+      }
+    },
+    "annoyed": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 3,
+            "right": 3,
+            "writers": 6
+          },
+          "PRIDE": {
+            "left": 3,
+            "right": 3,
+            "writers": 6
+          },
+          "Respect": {
+            "left": 3,
+            "right": 3,
+            "writers": 6
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 42,
+            "right": 11,
+            "writers": 43
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 53,
+            "right": 0,
+            "writers": 43
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 3,
+            "right": 776,
+            "writers": 230
+          },
+          "PRIDE": {
+            "left": 3,
+            "right": 776,
+            "writers": 230
+          },
+          "Respect": {
+            "left": 3,
+            "right": 776,
+            "writers": 230
+          }
+        }
+      }
+    },
+    "anticipating": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 43,
+            "right": 44,
+            "writers": 58
+          },
+          "PRIDE": {
+            "left": 43,
+            "right": 44,
+            "writers": 58
+          },
+          "Respect": {
+            "left": 43,
+            "right": 44,
+            "writers": 58
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 3,
+            "right": 0,
+            "writers": 3
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 3,
+            "right": 0,
+            "writers": 3
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 44,
+            "right": 634,
+            "writers": 247
+          },
+          "PRIDE": {
+            "left": 44,
+            "right": 634,
+            "writers": 247
+          },
+          "Respect": {
+            "left": 44,
+            "right": 634,
+            "writers": 247
+          }
+        }
+      }
+    },
+    "anxious": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 15,
+            "right": 19,
+            "writers": 23
+          },
+          "PRIDE": {
+            "left": 15,
+            "right": 19,
+            "writers": 23
+          },
+          "Respect": {
+            "left": 15,
+            "right": 19,
+            "writers": 23
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 28,
+            "right": 2,
+            "writers": 23
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 24,
+            "right": 6,
+            "writers": 23
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 19,
+            "right": 705,
+            "writers": 236
+          },
+          "PRIDE": {
+            "left": 19,
+            "right": 705,
+            "writers": 236
+          },
+          "Respect": {
+            "left": 19,
+            "right": 705,
+            "writers": 236
+          }
+        }
+      }
+    },
+    "apprehensive": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 21,
+            "right": 9,
+            "writers": 24
+          },
+          "PRIDE": {
+            "left": 21,
+            "right": 9,
+            "writers": 24
+          },
+          "Respect": {
+            "left": 21,
+            "right": 9,
+            "writers": 24
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 19,
+            "right": 2,
+            "writers": 17
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 19,
+            "right": 2,
+            "writers": 17
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 9,
+            "right": 559,
+            "writers": 258
+          },
+          "PRIDE": {
+            "left": 9,
+            "right": 559,
+            "writers": 258
+          },
+          "Respect": {
+            "left": 9,
+            "right": 559,
+            "writers": 258
+          }
+        }
+      }
+    },
+    "ashamed": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 6,
+            "right": 2,
+            "writers": 8
+          },
+          "PRIDE": {
+            "left": 6,
+            "right": 2,
+            "writers": 8
+          },
+          "Respect": {
+            "left": 6,
+            "right": 2,
+            "writers": 8
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 136,
+            "right": 15,
+            "writers": 108
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 128,
+            "right": 23,
+            "writers": 108
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 2,
+            "right": 304,
+            "writers": 187
+          },
+          "PRIDE": {
+            "left": 2,
+            "right": 304,
+            "writers": 187
+          },
+          "Respect": {
+            "left": 2,
+            "right": 304,
+            "writers": 187
+          }
+        }
+      }
+    },
+    "caring": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 85,
+            "right": 26,
+            "writers": 83
+          },
+          "PRIDE": {
+            "left": 85,
+            "right": 26,
+            "writers": 83
+          },
+          "Respect": {
+            "left": 85,
+            "right": 26,
+            "writers": 83
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 3,
+            "right": 1,
+            "writers": 4
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 4,
+            "right": 0,
+            "writers": 4
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 26,
+            "right": 564,
+            "writers": 251
+          },
+          "PRIDE": {
+            "left": 26,
+            "right": 564,
+            "writers": 251
+          },
+          "Respect": {
+            "left": 26,
+            "right": 564,
+            "writers": 251
+          }
+        }
+      }
+    },
+    "confident": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.13376414895115812,
+                0.27228743238211395
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03530405481345812,
+              "validDraws": 2000,
+              "value": 0.19908442623107225
+            },
+            "left": 409,
+            "leftMean": {
+              "interval": [
+                0.6298380941423721,
+                0.7064341316649927
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.019271379840487882,
+              "validDraws": 2000,
+              "value": 0.667281479884089
+            },
+            "right": 154,
+            "rightMean": {
+              "interval": [
+                0.3995191990348337,
+                0.530056967262621
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03368593911367391,
+              "validDraws": 2000,
+              "value": 0.4681970536530168
+            },
+            "writers": 219
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.06661085361147044,
+                0.14933199259729432
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.021020862190369527,
+              "validDraws": 2000,
+              "value": 0.1093716939934879
+            },
+            "left": 409,
+            "leftMean": {
+              "interval": [
+                0.24827714662539893,
+                0.30954323078097923
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.015634332881117062,
+              "validDraws": 2000,
+              "value": 0.2776610756561529
+            },
+            "right": 154,
+            "rightMean": {
+              "interval": [
+                0.13738452383672511,
+                0.20621855923871837
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.017667092339723866,
+              "validDraws": 2000,
+              "value": 0.168289381662665
+            },
+            "writers": 219
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                -0.013282506714987444,
+                0.08521594287982151
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.06696651674162919,
+              "standardError": 0.025214161557793432,
+              "validDraws": 2000,
+              "value": 0.0375113674419586
+            },
+            "left": 409,
+            "leftMean": {
+              "interval": [
+                0.5876356911162884,
+                0.6514570778461394
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.016172810483379554,
+              "validDraws": 2000,
+              "value": 0.6197646665711128
+            },
+            "right": 154,
+            "rightMean": {
+              "interval": [
+                0.5416512750848197,
+                0.6258127854303341
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.022047573011563876,
+              "validDraws": 2000,
+              "value": 0.5822532991291542
+            },
+            "writers": 219
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 3,
+            "right": 0,
+            "writers": 3
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 3,
+            "right": 0,
+            "writers": 3
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.08825250106505086,
+                0.12755632497134028
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.32233883058470764,
+              "standardError": 0.05360909329243496,
+              "validDraws": 2000,
+              "value": 0.021195397573945618
+            },
+            "left": 154,
+            "leftMean": {
+              "interval": [
+                0.3991539915597561,
+                0.5302830628684205
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03370550867001583,
+              "validDraws": 2000,
+              "value": 0.46819705365301684
+            },
+            "right": 197,
+            "rightMean": {
+              "interval": [
+                0.35689640146067136,
+                0.5425507000431977
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.046677187000083706,
+              "validDraws": 2000,
+              "value": 0.4470016560790712
+            },
+            "writers": 151
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                -0.030606293419541908,
+                0.055098575009362424
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.2813593203398301,
+              "standardError": 0.02123915881596565,
+              "validDraws": 2000,
+              "value": 0.011352434397185723
+            },
+            "left": 154,
+            "leftMean": {
+              "interval": [
+                0.13714879889378542,
+                0.20675753815114323
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0178565825124552,
+              "validDraws": 2000,
+              "value": 0.168289381662665
+            },
+            "right": 197,
+            "rightMean": {
+              "interval": [
+                0.126696234710247,
+                0.19112824090325747
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.016605207222437645,
+              "validDraws": 2000,
+              "value": 0.15693694726547927
+            },
+            "writers": 151
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.04307627273241072,
+                0.15495766498400607
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0009995002498750624,
+              "standardError": 0.028356990740650366,
+              "validDraws": 2000,
+              "value": 0.09945477238355344
+            },
+            "left": 154,
+            "leftMean": {
+              "interval": [
+                0.5402025224572352,
+                0.62412171318291
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02212403984579279,
+              "validDraws": 2000,
+              "value": 0.5822532991291542
+            },
+            "right": 197,
+            "rightMean": {
+              "interval": [
+                0.440374533829645,
+                0.5266915868086572
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.022511453842472922,
+              "validDraws": 2000,
+              "value": 0.4827985267456008
+            },
+            "writers": 151
+          }
+        }
+      }
+    },
+    "content": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.21087780312174897,
+                0.426384512788242
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.05438347195106196,
+              "validDraws": 2000,
+              "value": 0.31772270577212924
+            },
+            "left": 155,
+            "leftMean": {
+              "interval": [
+                0.42613060995073865,
+                0.5862948230549737
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.041032590662120005,
+              "validDraws": 2000,
+              "value": 0.506313333628767
+            },
+            "right": 68,
+            "rightMean": {
+              "interval": [
+                0.09680127647202634,
+                0.2902681630790588
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.049723966506412066,
+              "validDraws": 2000,
+              "value": 0.1885906278566377
+            },
+            "writers": 129
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                -0.043133328599480415,
+                0.06083240920084408
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.41179410294852575,
+              "standardError": 0.02651531859312915,
+              "validDraws": 2000,
+              "value": 0.005640847006781635
+            },
+            "left": 155,
+            "leftMean": {
+              "interval": [
+                0.09535478553330175,
+                0.16563789857030223
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01791057472264568,
+              "validDraws": 2000,
+              "value": 0.12620318343817902
+            },
+            "right": 68,
+            "rightMean": {
+              "interval": [
+                0.08603916472547127,
+                0.15794635641470312
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.018474442826302187,
+              "validDraws": 2000,
+              "value": 0.12056233643139738
+            },
+            "writers": 129
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                -0.0030301867956032636,
+                0.115229810474271
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.031484257871064465,
+              "standardError": 0.029819844602421354,
+              "validDraws": 2000,
+              "value": 0.056070616447792376
+            },
+            "left": 155,
+            "leftMean": {
+              "interval": [
+                0.29815948338723675,
+                0.36725718753617403
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.018036121698031232,
+              "validDraws": 2000,
+              "value": 0.33031666994755066
+            },
+            "right": 68,
+            "rightMean": {
+              "interval": [
+                0.22464428257578992,
+                0.3298887001477652
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02685416176513971,
+              "validDraws": 2000,
+              "value": 0.2742460534997583
+            },
+            "writers": 129
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 5,
+            "right": 0,
+            "writers": 4
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 4,
+            "right": 1,
+            "writers": 4
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.10011178656268087,
+                0.08819496505729177
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.5637181409295352,
+              "standardError": 0.04837164575858667,
+              "validDraws": 2000,
+              "value": -0.007744600579870725
+            },
+            "left": 68,
+            "leftMean": {
+              "interval": [
+                0.09402675949260905,
+                0.29175275593093475
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0009995002498750624,
+              "standardError": 0.04994540796190139,
+              "validDraws": 2000,
+              "value": 0.1885906278566377
+            },
+            "right": 457,
+            "rightMean": {
+              "interval": [
+                0.1512044295774461,
+                0.23847511133995866
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02244350301679016,
+              "validDraws": 2000,
+              "value": 0.1963352284365084
+            },
+            "writers": 217
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.026557100031055964,
+                0.09900202426243107
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0014992503748125937,
+              "standardError": 0.018887220230333672,
+              "validDraws": 2000,
+              "value": 0.061943988954834196
+            },
+            "left": 68,
+            "leftMean": {
+              "interval": [
+                0.08568172690537797,
+                0.15739636867826018
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.018593626954624954,
+              "validDraws": 2000,
+              "value": 0.12056233643139735
+            },
+            "right": 457,
+            "rightMean": {
+              "interval": [
+                0.0446457803150632,
+                0.07363041627546504
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.007500682982562524,
+              "validDraws": 2000,
+              "value": 0.05861834747656316
+            },
+            "writers": 217
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.01997413060224878,
+                0.1318286463895266
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.0069965017491254375,
+              "standardError": 0.028309114990881713,
+              "validDraws": 2000,
+              "value": 0.07451513026361578
+            },
+            "left": 68,
+            "leftMean": {
+              "interval": [
+                0.22452889123080713,
+                0.32703723082103564
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02593321909909559,
+              "validDraws": 2000,
+              "value": 0.27424605349975834
+            },
+            "right": 457,
+            "rightMean": {
+              "interval": [
+                0.1759068521776442,
+                0.22744711690682634
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.013752713461206998,
+              "validDraws": 2000,
+              "value": 0.19973092323614255
+            },
+            "writers": 217
+          }
+        }
+      }
+    },
+    "devastated": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 7,
+            "right": 3,
+            "writers": 10
+          },
+          "PRIDE": {
+            "left": 7,
+            "right": 3,
+            "writers": 10
+          },
+          "Respect": {
+            "left": 7,
+            "right": 3,
+            "writers": 10
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 186,
+            "right": 22,
+            "writers": 110
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 194,
+            "right": 14,
+            "writers": 110
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 3,
+            "right": 554,
+            "writers": 236
+          },
+          "PRIDE": {
+            "left": 3,
+            "right": 554,
+            "writers": 236
+          },
+          "Respect": {
+            "left": 3,
+            "right": 554,
+            "writers": 236
+          }
+        }
+      }
+    },
+    "disappointed": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 7,
+            "right": 1,
+            "writers": 8
+          },
+          "PRIDE": {
+            "left": 7,
+            "right": 1,
+            "writers": 8
+          },
+          "Respect": {
+            "left": 7,
+            "right": 1,
+            "writers": 8
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 170,
+            "right": 33,
+            "writers": 122
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 163,
+            "right": 41,
+            "writers": 122
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 1,
+            "right": 533,
+            "writers": 215
+          },
+          "PRIDE": {
+            "left": 1,
+            "right": 533,
+            "writers": 215
+          },
+          "Respect": {
+            "left": 1,
+            "right": 533,
+            "writers": 215
+          }
+        }
+      }
+    },
+    "disgusted": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 1,
+            "right": 0,
+            "writers": 1
+          },
+          "PRIDE": {
+            "left": 1,
+            "right": 0,
+            "writers": 1
+          },
+          "Respect": {
+            "left": 1,
+            "right": 0,
+            "writers": 1
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 26,
+            "right": 6,
+            "writers": 25
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 31,
+            "right": 1,
+            "writers": 25
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 0,
+            "right": 676,
+            "writers": 229
+          },
+          "PRIDE": {
+            "left": 0,
+            "right": 676,
+            "writers": 229
+          },
+          "Respect": {
+            "left": 0,
+            "right": 676,
+            "writers": 229
+          }
+        }
+      }
+    },
+    "embarrassed": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 1,
+            "right": 5,
+            "writers": 5
+          },
+          "PRIDE": {
+            "left": 1,
+            "right": 5,
+            "writers": 5
+          },
+          "Respect": {
+            "left": 1,
+            "right": 5,
+            "writers": 5
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 190,
+            "right": 11,
+            "writers": 120
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 192,
+            "right": 9,
+            "writers": 120
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 5,
+            "right": 439,
+            "writers": 220
+          },
+          "PRIDE": {
+            "left": 5,
+            "right": 439,
+            "writers": 220
+          },
+          "Respect": {
+            "left": 5,
+            "right": 439,
+            "writers": 220
+          }
+        }
+      }
+    },
+    "excited": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.14903265852999065,
+                0.32861810813692516
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.04601354772589056,
+              "validDraws": 2000,
+              "value": 0.236891166686211
+            },
+            "left": 122,
+            "leftMean": {
+              "interval": [
+                0.3217968627425112,
+                0.46776975141108856
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03626286810073901,
+              "validDraws": 2000,
+              "value": 0.39048489560575667
+            },
+            "right": 149,
+            "rightMean": {
+              "interval": [
+                0.1024196314429316,
+                0.21211268278839038
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0280796460544954,
+              "validDraws": 2000,
+              "value": 0.15359372891954567
+            },
+            "writers": 144
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.02744556135133014,
+                0.10318268807531793
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.019209328276378466,
+              "validDraws": 2000,
+              "value": 0.06411897075045718
+            },
+            "left": 122,
+            "leftMean": {
+              "interval": [
+                0.11873120561657001,
+                0.1891856729162693
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01799918694519842,
+              "validDraws": 2000,
+              "value": 0.15106141524520159
+            },
+            "right": 149,
+            "rightMean": {
+              "interval": [
+                0.06477009060352504,
+                0.11396873946277852
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01280892543173753,
+              "validDraws": 2000,
+              "value": 0.0869424444947444
+            },
+            "writers": 144
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.010391519514252424,
+                0.10957522641188916
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.011494252873563218,
+              "standardError": 0.025639164463011378,
+              "validDraws": 2000,
+              "value": 0.05880694583399593
+            },
+            "left": 122,
+            "leftMean": {
+              "interval": [
+                0.35196474612958056,
+                0.43072799233527265
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02088636744471228,
+              "validDraws": 2000,
+              "value": 0.3896768720267638
+            },
+            "right": 149,
+            "rightMean": {
+              "interval": [
+                0.2953086353948362,
+                0.3685558750893847
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01838012651009563,
+              "validDraws": 2000,
+              "value": 0.3308699261927679
+            },
+            "writers": 144
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 1,
+            "right": 0,
+            "writers": 1
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 1,
+            "right": 0,
+            "writers": 1
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.0014932063079387801,
+                0.13873689909823947
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.030484757621189407,
+              "standardError": 0.034223506706005984,
+              "validDraws": 2000,
+              "value": 0.06709872940586842
+            },
+            "left": 149,
+            "leftMean": {
+              "interval": [
+                0.10344007820735542,
+                0.2107311340376035
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.027811010523270684,
+              "validDraws": 2000,
+              "value": 0.15359372891954567
+            },
+            "right": 623,
+            "rightMean": {
+              "interval": [
+                0.039321225719530714,
+                0.13350132564901912
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02351452302867398,
+              "validDraws": 2000,
+              "value": 0.08649499951367726
+            },
+            "writers": 232
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.027686237272231167,
+                0.08156017980189659
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01333626272196514,
+              "validDraws": 2000,
+              "value": 0.05110622723941525
+            },
+            "left": 149,
+            "leftMean": {
+              "interval": [
+                0.06398343129961132,
+                0.11678289437567148
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.013220664062632014,
+              "validDraws": 2000,
+              "value": 0.08694244449474439
+            },
+            "right": 623,
+            "rightMean": {
+              "interval": [
+                0.03045826247645399,
+                0.04221214070570715
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0030432384232394233,
+              "validDraws": 2000,
+              "value": 0.03583621725532914
+            },
+            "writers": 232
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.04785649127381064,
+                0.13111476751174472
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.020661955148161205,
+              "validDraws": 2000,
+              "value": 0.08837513642002073
+            },
+            "left": 149,
+            "leftMean": {
+              "interval": [
+                0.29559333898006274,
+                0.36774163884547256
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.018478340834157697,
+              "validDraws": 2000,
+              "value": 0.3308699261927679
+            },
+            "right": 623,
+            "rightMean": {
+              "interval": [
+                0.21884505144552033,
+                0.26715512664688845
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.012246171426744529,
+              "validDraws": 2000,
+              "value": 0.24249478977274716
+            },
+            "writers": 232
+          }
+        }
+      }
+    },
+    "faithful": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 72,
+            "right": 25,
+            "writers": 76
+          },
+          "PRIDE": {
+            "left": 72,
+            "right": 25,
+            "writers": 76
+          },
+          "Respect": {
+            "left": 72,
+            "right": 25,
+            "writers": 76
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 0,
+            "right": 0,
+            "writers": 0
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 0,
+            "right": 0,
+            "writers": 0
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 25,
+            "right": 376,
+            "writers": 241
+          },
+          "PRIDE": {
+            "left": 25,
+            "right": 376,
+            "writers": 241
+          },
+          "Respect": {
+            "left": 25,
+            "right": 376,
+            "writers": 241
+          }
+        }
+      }
+    },
+    "furious": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 9,
+            "right": 2,
+            "writers": 10
+          },
+          "PRIDE": {
+            "left": 9,
+            "right": 2,
+            "writers": 10
+          },
+          "Respect": {
+            "left": 9,
+            "right": 2,
+            "writers": 10
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 78,
+            "right": 20,
+            "writers": 69
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 94,
+            "right": 4,
+            "writers": 69
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 2,
+            "right": 560,
+            "writers": 203
+          },
+          "PRIDE": {
+            "left": 2,
+            "right": 560,
+            "writers": 203
+          },
+          "Respect": {
+            "left": 2,
+            "right": 560,
+            "writers": 203
+          }
+        }
+      }
+    },
+    "grateful": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.40435442153898493,
+                0.6326874483970709
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.05907085579204041,
+              "validDraws": 2000,
+              "value": 0.5220962121072392
+            },
+            "left": 109,
+            "leftMean": {
+              "interval": [
+                0.34426760835312886,
+                0.5666977743609242
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.057807305568782774,
+              "validDraws": 2000,
+              "value": 0.4585318981945371
+            },
+            "right": 215,
+            "rightMean": {
+              "interval": [
+                -0.1114320785455467,
+                -0.012538201949098304
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.9975012493753124,
+              "standardError": 0.02539827338532306,
+              "validDraws": 2000,
+              "value": -0.06356431391270215
+            },
+            "writers": 157
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                -0.013855673778012367,
+                0.07570737821756861
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.11494252873563218,
+              "standardError": 0.022461942269391053,
+              "validDraws": 2000,
+              "value": 0.02739104272213308
+            },
+            "left": 109,
+            "leftMean": {
+              "interval": [
+                0.12244355702675518,
+                0.20443451631587795
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02109540714898135,
+              "validDraws": 2000,
+              "value": 0.16163066139988877
+            },
+            "right": 215,
+            "rightMean": {
+              "interval": [
+                0.10925964212287757,
+                0.1599730902838843
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.012793763742659026,
+              "validDraws": 2000,
+              "value": 0.1342396186777557
+            },
+            "writers": 157
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                -0.023424640212581872,
+                0.07152039443256838
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.1619190404797601,
+              "standardError": 0.024158495922574373,
+              "validDraws": 2000,
+              "value": 0.02388058536055021
+            },
+            "left": 109,
+            "leftMean": {
+              "interval": [
+                0.33082355970576544,
+                0.41442872286705434
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.020869418066956663,
+              "validDraws": 2000,
+              "value": 0.3722428247002762
+            },
+            "right": 215,
+            "rightMean": {
+              "interval": [
+                0.3215207385715938,
+                0.37349644865896353
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.013541272367671595,
+              "validDraws": 2000,
+              "value": 0.348362239339726
+            },
+            "writers": 157
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 9,
+            "right": 0,
+            "writers": 8
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 9,
+            "right": 0,
+            "writers": 8
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.040956047469977865,
+                0.07652355091214721
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.26286856571714146,
+              "standardError": 0.02937832707788323,
+              "validDraws": 2000,
+              "value": 0.018445298058808776
+            },
+            "left": 215,
+            "leftMean": {
+              "interval": [
+                -0.11162871232648723,
+                -0.012951264949798888
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.9950024987506247,
+              "standardError": 0.025622267098534785,
+              "validDraws": 2000,
+              "value": -0.06356431391270215
+            },
+            "right": 463,
+            "rightMean": {
+              "interval": [
+                -0.11956623636531012,
+                -0.0431958898287843
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.019527482813880444,
+              "validDraws": 2000,
+              "value": -0.08200961197151092
+            },
+            "writers": 222
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.011895018887043175,
+                0.061626217954398974
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.0024987506246876563,
+              "standardError": 0.012676022606155286,
+              "validDraws": 2000,
+              "value": 0.0361124740641655
+            },
+            "left": 215,
+            "leftMean": {
+              "interval": [
+                0.1098414714069715,
+                0.1604811736929881
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01298998399046118,
+              "validDraws": 2000,
+              "value": 0.1342396186777557
+            },
+            "right": 463,
+            "rightMean": {
+              "interval": [
+                0.0804236652630871,
+                0.11919801506915673
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.010006869578161964,
+              "validDraws": 2000,
+              "value": 0.09812714461359019
+            },
+            "writers": 222
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.0655984732168036,
+                0.1238693983892219
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.014855607853497951,
+              "validDraws": 2000,
+              "value": 0.09376122008423754
+            },
+            "left": 215,
+            "leftMean": {
+              "interval": [
+                0.32278683927804874,
+                0.37458758454155666
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.013632530084300052,
+              "validDraws": 2000,
+              "value": 0.34836223933972593
+            },
+            "right": 463,
+            "rightMean": {
+              "interval": [
+                0.24036286240841584,
+                0.2682663149658596
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0071116372875250095,
+              "validDraws": 2000,
+              "value": 0.2546010192554884
+            },
+            "writers": 222
+          }
+        }
+      }
+    },
+    "guilty": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 15,
+            "right": 3,
+            "writers": 18
+          },
+          "PRIDE": {
+            "left": 15,
+            "right": 3,
+            "writers": 18
+          },
+          "Respect": {
+            "left": 15,
+            "right": 3,
+            "writers": 18
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 106,
+            "right": 10,
+            "writers": 71
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 77,
+            "right": 39,
+            "writers": 71
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 3,
+            "right": 364,
+            "writers": 169
+          },
+          "PRIDE": {
+            "left": 3,
+            "right": 364,
+            "writers": 169
+          },
+          "Respect": {
+            "left": 3,
+            "right": 364,
+            "writers": 169
+          }
+        }
+      }
+    },
+    "hopeful": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.15044831075673917,
+                0.42120500081902923
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.06760314080851439,
+              "validDraws": 2000,
+              "value": 0.28330596906752714
+            },
+            "left": 130,
+            "leftMean": {
+              "interval": [
+                0.47090394239526234,
+                0.6448861026243468
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.04375516759201694,
+              "validDraws": 2000,
+              "value": 0.553228593579855
+            },
+            "right": 83,
+            "rightMean": {
+              "interval": [
+                0.17288768568775933,
+                0.3661116408003883
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.049650637065594826,
+              "validDraws": 2000,
+              "value": 0.26992262451232785
+            },
+            "writers": 120
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                -0.0021774454035305623,
+                0.07931828309330864
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.026986506746626688,
+              "standardError": 0.020783682717109304,
+              "validDraws": 2000,
+              "value": 0.03931810406875533
+            },
+            "left": 130,
+            "leftMean": {
+              "interval": [
+                0.12615199637096308,
+                0.19185361668785
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01658942930534339,
+              "validDraws": 2000,
+              "value": 0.1585984693909144
+            },
+            "right": 83,
+            "rightMean": {
+              "interval": [
+                0.08770407798528926,
+                0.15231950349772658
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.016616658918628374,
+              "validDraws": 2000,
+              "value": 0.11928036532215908
+            },
+            "writers": 120
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                -0.08257537719269045,
+                0.03908740534341859
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.7311344327836082,
+              "standardError": 0.03223209591364584,
+              "validDraws": 2000,
+              "value": -0.019674963596262085
+            },
+            "left": 130,
+            "leftMean": {
+              "interval": [
+                0.4451017726148036,
+                0.520488813897342
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.019228557018540322,
+              "validDraws": 2000,
+              "value": 0.48428881441234706
+            },
+            "right": 83,
+            "rightMean": {
+              "interval": [
+                0.45129606861589067,
+                0.5598195320111814
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0276349755953997,
+              "validDraws": 2000,
+              "value": 0.5039637780086091
+            },
+            "writers": 120
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 5,
+            "right": 2,
+            "writers": 6
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 6,
+            "right": 1,
+            "writers": 6
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.038192221850894256,
+                0.19471458316885207
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.06796601699150424,
+              "standardError": 0.05914040659053754,
+              "validDraws": 2000,
+              "value": 0.08489394701149941
+            },
+            "left": 83,
+            "leftMean": {
+              "interval": [
+                0.16337069797104464,
+                0.3686004478267121
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.05231945285036316,
+              "validDraws": 2000,
+              "value": 0.2699226245123278
+            },
+            "right": 535,
+            "rightMean": {
+              "interval": [
+                0.1210189595128127,
+                0.25075881215500634
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03420001998312095,
+              "validDraws": 2000,
+              "value": 0.18502867750082838
+            },
+            "writers": 223
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.018203472313468028,
+                0.08095144838622291
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.00399800099950025,
+              "standardError": 0.01635984283031508,
+              "validDraws": 2000,
+              "value": 0.04966690822932179
+            },
+            "left": 83,
+            "leftMean": {
+              "interval": [
+                0.0892838830823869,
+                0.1524479618488861
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01635477621067224,
+              "validDraws": 2000,
+              "value": 0.11928036532215909
+            },
+            "right": 535,
+            "rightMean": {
+              "interval": [
+                0.05779224687262726,
+                0.08330294932477918
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.006614321113686761,
+              "validDraws": 2000,
+              "value": 0.0696134570928373
+            },
+            "writers": 223
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.07143433489299941,
+                0.181414849484612
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.028299150959551374,
+              "validDraws": 2000,
+              "value": 0.1284842954681964
+            },
+            "left": 83,
+            "leftMean": {
+              "interval": [
+                0.4453442881320614,
+                0.5588526369374212
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02820733485339122,
+              "validDraws": 2000,
+              "value": 0.5039637780086091
+            },
+            "right": 535,
+            "rightMean": {
+              "interval": [
+                0.3446959704396831,
+                0.4066643452178574
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.016369465328077586,
+              "validDraws": 2000,
+              "value": 0.37547948254041275
+            },
+            "writers": 223
+          }
+        }
+      }
+    },
+    "impressed": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.01383647791484019,
+                0.1881843366121553
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.04047976011994003,
+              "standardError": 0.05209981474586429,
+              "validDraws": 2000,
+              "value": 0.08784744112167636
+            },
+            "left": 289,
+            "leftMean": {
+              "interval": [
+                -0.04283922324112606,
+                0.10593256068361236
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.19590204897551225,
+              "standardError": 0.03786775309530743,
+              "validDraws": 2000,
+              "value": 0.03225017644262776
+            },
+            "right": 116,
+            "rightMean": {
+              "interval": [
+                -0.1341218912996954,
+                0.028410467253828335
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.9235382308845578,
+              "standardError": 0.041219896580886706,
+              "validDraws": 2000,
+              "value": -0.055597264679048596
+            },
+            "writers": 165
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.052258892577202704,
+                0.1815212338513283
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0009995002498750624,
+              "standardError": 0.03381732111205503,
+              "validDraws": 2000,
+              "value": 0.11919617995867676
+            },
+            "left": 289,
+            "leftMean": {
+              "interval": [
+                0.2831305795241454,
+                0.3613322170896344
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.020109073032017918,
+              "validDraws": 2000,
+              "value": 0.32220452119359355
+            },
+            "right": 116,
+            "rightMean": {
+              "interval": [
+                0.14689689161485195,
+                0.26762586837022867
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03139901556962294,
+              "validDraws": 2000,
+              "value": 0.2030083412349168
+            },
+            "writers": 165
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.033391827598057706,
+                0.1613773417935039
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0029985007496251873,
+              "standardError": 0.03325337933070488,
+              "validDraws": 2000,
+              "value": 0.09593671248040447
+            },
+            "left": 289,
+            "leftMean": {
+              "interval": [
+                0.516928854347654,
+                0.5792987475803849
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.015716323365151833,
+              "validDraws": 2000,
+              "value": 0.5464871566109918
+            },
+            "right": 116,
+            "rightMean": {
+              "interval": [
+                0.38084159552679603,
+                0.5140953263451068
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.033845226121235715,
+              "validDraws": 2000,
+              "value": 0.4505504441305873
+            },
+            "writers": 165
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 0,
+            "right": 2,
+            "writers": 2
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 2,
+            "right": 0,
+            "writers": 2
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.15189173868623684,
+                0.3215636096161011
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.04292159062468125,
+              "validDraws": 2000,
+              "value": 0.23323111416378914
+            },
+            "left": 116,
+            "leftMean": {
+              "interval": [
+                -0.1322261080281381,
+                0.024693239770578766
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.9315342328835582,
+              "standardError": 0.03996946058248407,
+              "validDraws": 2000,
+              "value": -0.0555972646790486
+            },
+            "right": 377,
+            "rightMean": {
+              "interval": [
+                -0.32778164189495196,
+                -0.24647364282094156
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.02072207161648662,
+              "validDraws": 2000,
+              "value": -0.28882837884283774
+            },
+            "writers": 195
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.046906065187588254,
+                0.17055258332179674
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.004997501249375313,
+              "standardError": 0.03196172546261092,
+              "validDraws": 2000,
+              "value": 0.10238898455525491
+            },
+            "left": 116,
+            "leftMean": {
+              "interval": [
+                0.14463410056925713,
+                0.27089672617515326
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.032398126483024245,
+              "validDraws": 2000,
+              "value": 0.20300834123491682
+            },
+            "right": 377,
+            "rightMean": {
+              "interval": [
+                0.08309898206018193,
+                0.12180351700491804
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.00971204177430705,
+              "validDraws": 2000,
+              "value": 0.1006193566796619
+            },
+            "writers": 195
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.01481947988844365,
+                0.15573915786519807
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.006496751624187906,
+              "standardError": 0.035621349581426515,
+              "validDraws": 2000,
+              "value": 0.08908076435752976
+            },
+            "left": 116,
+            "leftMean": {
+              "interval": [
+                0.3826879435734859,
+                0.515904401669677
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.033749567700705314,
+              "validDraws": 2000,
+              "value": 0.4505504441305873
+            },
+            "right": 377,
+            "rightMean": {
+              "interval": [
+                0.33027896600966916,
+                0.3973604770128407
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01687456846288209,
+              "validDraws": 2000,
+              "value": 0.36146967977305755
+            },
+            "writers": 195
+          }
+        }
+      }
+    },
+    "jealous": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 30,
+            "right": 61,
+            "writers": 70
+          },
+          "PRIDE": {
+            "left": 30,
+            "right": 61,
+            "writers": 70
+          },
+          "Respect": {
+            "left": 30,
+            "right": 61,
+            "writers": 70
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "difference": {
+              "interval": [
+                -0.0024557242058484267,
+                0.016164115780379486
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.10794602698650675,
+              "standardError": 0.004726243371046419,
+              "validDraws": 2000,
+              "value": 0.005959863612239432
+            },
+            "left": 87,
+            "leftMean": {
+              "interval": [
+                0.00927102484225586,
+                0.026568903824700365
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0009995002498750624,
+              "standardError": 0.004424903376748529,
+              "validDraws": 2000,
+              "value": 0.01688950017442183
+            },
+            "right": 72,
+            "rightMean": {
+              "interval": [
+                0.00730370225246544,
+                0.015236584851620685
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0020045594189485264,
+              "validDraws": 2000,
+              "value": 0.010929636562182397
+            },
+            "writers": 102
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 142,
+            "right": 17,
+            "writers": 102
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.13905478073650743,
+                0.044469305409761475
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.8505747126436781,
+              "standardError": 0.04555185222118059,
+              "validDraws": 2000,
+              "value": -0.04412761206125432
+            },
+            "left": 61,
+            "leftMean": {
+              "interval": [
+                -0.46385951895906646,
+                -0.28840435047963137
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.04348333280745191,
+              "validDraws": 2000,
+              "value": -0.3735134753808993
+            },
+            "right": 604,
+            "rightMean": {
+              "interval": [
+                -0.3638689687651048,
+                -0.2965799701809289
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.017325042780924758,
+              "validDraws": 2000,
+              "value": -0.329385863319645
+            },
+            "writers": 242
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.014082268149667123,
+                0.0934352921123026
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.0079960019990005,
+              "standardError": 0.020550090729236484,
+              "validDraws": 2000,
+              "value": 0.05239792974459245
+            },
+            "left": 61,
+            "leftMean": {
+              "interval": [
+                0.07105226843629334,
+                0.1486871197196727
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.020299819678366516,
+              "validDraws": 2000,
+              "value": 0.10823056145626413
+            },
+            "right": 604,
+            "rightMean": {
+              "interval": [
+                0.04749629280265767,
+                0.06504293393415432
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.004510079028035794,
+              "validDraws": 2000,
+              "value": 0.055832631711671674
+            },
+            "writers": 242
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.07043482409314981,
+                0.21150348515186432
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03553373999392261,
+              "validDraws": 2000,
+              "value": 0.14422513248418367
+            },
+            "left": 61,
+            "leftMean": {
+              "interval": [
+                0.39099002913050296,
+                0.528712483868292
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03504876067028403,
+              "validDraws": 2000,
+              "value": 0.4605784931905238
+            },
+            "right": 604,
+            "rightMean": {
+              "interval": [
+                0.2915219676149005,
+                0.3423741502998804
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.012730728825450151,
+              "validDraws": 2000,
+              "value": 0.3163533607063401
+            },
+            "writers": 242
+          }
+        }
+      }
+    },
+    "joyful": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.2383428729254829,
+                0.4368098854275746
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.051859211032939924,
+              "validDraws": 2000,
+              "value": 0.3388893851917672
+            },
+            "left": 171,
+            "leftMean": {
+              "interval": [
+                0.2976556190351176,
+                0.4669839505066705
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.04372667092740875,
+              "validDraws": 2000,
+              "value": 0.3806305998492532
+            },
+            "right": 188,
+            "rightMean": {
+              "interval": [
+                -0.0034947673535667616,
+                0.0983125941342471
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.06346826586706647,
+              "standardError": 0.02597234524534194,
+              "validDraws": 2000,
+              "value": 0.041741214657486
+            },
+            "writers": 151
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.08668434276693866,
+                0.1590320405682018
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0187630736933116,
+              "validDraws": 2000,
+              "value": 0.12238130093068542
+            },
+            "left": 171,
+            "leftMean": {
+              "interval": [
+                0.16599474049053792,
+                0.23860746796688792
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.018442497100983682,
+              "validDraws": 2000,
+              "value": 0.20204870228778674
+            },
+            "right": 188,
+            "rightMean": {
+              "interval": [
+                0.06519684620736195,
+                0.09632235207946155
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.007845354325149977,
+              "validDraws": 2000,
+              "value": 0.07966740135710132
+            },
+            "writers": 151
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.03669191044015551,
+                0.1295173476425614
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.024271610189132858,
+              "validDraws": 2000,
+              "value": 0.08312167653800273
+            },
+            "left": 171,
+            "leftMean": {
+              "interval": [
+                0.3541233113595263,
+                0.43476538679982785
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.020669964018499215,
+              "validDraws": 2000,
+              "value": 0.3946372128342687
+            },
+            "right": 188,
+            "rightMean": {
+              "interval": [
+                0.2843789418589434,
+                0.3420820172639079
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.014695027961965859,
+              "validDraws": 2000,
+              "value": 0.311515536296266
+            },
+            "writers": 151
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 1,
+            "right": 0,
+            "writers": 1
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 0,
+            "right": 1,
+            "writers": 1
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.054043648457285806,
+                0.0640517837766802
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.42628685657171417,
+              "standardError": 0.030119029447981806,
+              "validDraws": 2000,
+              "value": 0.004685708403967502
+            },
+            "left": 188,
+            "leftMean": {
+              "interval": [
+                -0.0034961635123852025,
+                0.09446383344862415
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.0559720139930035,
+              "standardError": 0.024976380906006887,
+              "validDraws": 2000,
+              "value": 0.041741214657486016
+            },
+            "right": 355,
+            "rightMean": {
+              "interval": [
+                0.0032126875711386226,
+                0.07430925332723737
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.026486756621689155,
+              "standardError": 0.01823991009744366,
+              "validDraws": 2000,
+              "value": 0.037055506253518514
+            },
+            "writers": 207
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                -0.010795638213593965,
+                0.024932505940640132
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.21239380309845077,
+              "standardError": 0.009127188095558446,
+              "validDraws": 2000,
+              "value": 0.007338815928803394
+            },
+            "left": 188,
+            "leftMean": {
+              "interval": [
+                0.06528174200247829,
+                0.09587765287242685
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.007753416973461061,
+              "validDraws": 2000,
+              "value": 0.07966740135710129
+            },
+            "right": 355,
+            "rightMean": {
+              "interval": [
+                0.058959533860161145,
+                0.08756335282540627
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.00727741239188854,
+              "validDraws": 2000,
+              "value": 0.0723285854282979
+            },
+            "writers": 207
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.06793118193225825,
+                0.13675122428304656
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01758920931084947,
+              "validDraws": 2000,
+              "value": 0.1013966272268991
+            },
+            "left": 188,
+            "leftMean": {
+              "interval": [
+                0.28430990514178855,
+                0.34094276049674627
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.014353155304332418,
+              "validDraws": 2000,
+              "value": 0.311515536296266
+            },
+            "right": 355,
+            "rightMean": {
+              "interval": [
+                0.18886096635741537,
+                0.23174037063280264
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.010824376637583918,
+              "validDraws": 2000,
+              "value": 0.2101189090693669
+            },
+            "writers": 207
+          }
+        }
+      }
+    },
+    "lonely": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 4,
+            "right": 14,
+            "writers": 8
+          },
+          "PRIDE": {
+            "left": 4,
+            "right": 14,
+            "writers": 8
+          },
+          "Respect": {
+            "left": 4,
+            "right": 14,
+            "writers": 8
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 172,
+            "right": 1,
+            "writers": 94
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 148,
+            "right": 25,
+            "writers": 94
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 14,
+            "right": 728,
+            "writers": 238
+          },
+          "PRIDE": {
+            "left": 14,
+            "right": 728,
+            "writers": 238
+          },
+          "Respect": {
+            "left": 14,
+            "right": 728,
+            "writers": 238
+          }
+        }
+      }
+    },
+    "nostalgic": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 4,
+            "right": 5,
+            "writers": 8
+          },
+          "PRIDE": {
+            "left": 4,
+            "right": 5,
+            "writers": 8
+          },
+          "Respect": {
+            "left": 4,
+            "right": 5,
+            "writers": 8
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 13,
+            "right": 0,
+            "writers": 10
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 7,
+            "right": 7,
+            "writers": 11
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 5,
+            "right": 744,
+            "writers": 253
+          },
+          "PRIDE": {
+            "left": 5,
+            "right": 744,
+            "writers": 253
+          },
+          "Respect": {
+            "left": 5,
+            "right": 744,
+            "writers": 253
+          }
+        }
+      }
+    },
+    "prepared": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 231,
+            "right": 39,
+            "writers": 148
+          },
+          "PRIDE": {
+            "left": 231,
+            "right": 39,
+            "writers": 148
+          },
+          "Respect": {
+            "left": 231,
+            "right": 39,
+            "writers": 148
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 3,
+            "right": 0,
+            "writers": 3
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 3,
+            "right": 0,
+            "writers": 3
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 39,
+            "right": 485,
+            "writers": 214
+          },
+          "PRIDE": {
+            "left": 39,
+            "right": 485,
+            "writers": 214
+          },
+          "Respect": {
+            "left": 39,
+            "right": 485,
+            "writers": 214
+          }
+        }
+      }
+    },
+    "proud": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.14657240704215502,
+                0.38008131069502515
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.059412272901967815,
+              "validDraws": 2000,
+              "value": 0.27194553006845235
+            },
+            "left": 584,
+            "leftMean": {
+              "interval": [
+                0.37717536687457004,
+                0.5250413969085022
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03738064921651456,
+              "validDraws": 2000,
+              "value": 0.4532884254204499
+            },
+            "right": 137,
+            "rightMean": {
+              "interval": [
+                0.08835478374175562,
+                0.2921813243974987
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0014992503748125937,
+              "standardError": 0.05196513341597415,
+              "validDraws": 2000,
+              "value": 0.18134289535199757
+            },
+            "writers": 239
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                -0.022325980784085056,
+                0.11029029129542332
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.10744627686156921,
+              "standardError": 0.0339609776501031,
+              "validDraws": 2000,
+              "value": 0.042100665555950545
+            },
+            "left": 584,
+            "leftMean": {
+              "interval": [
+                0.392696565046263,
+                0.465811524130628
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01858830414092377,
+              "validDraws": 2000,
+              "value": 0.4282100281801461
+            },
+            "right": 137,
+            "rightMean": {
+              "interval": [
+                0.32130988763543483,
+                0.44875018447797227
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.032302281344848534,
+              "validDraws": 2000,
+              "value": 0.38610936262419554
+            },
+            "writers": 239
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                -0.04463263551827478,
+                0.05701592996641174
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.4622688655672164,
+              "standardError": 0.02610218200633426,
+              "validDraws": 2000,
+              "value": 0.0031586939853887053
+            },
+            "left": 584,
+            "leftMean": {
+              "interval": [
+                0.5519274585517421,
+                0.606536972319406
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.013948780100003711,
+              "validDraws": 2000,
+              "value": 0.5793185566531318
+            },
+            "right": 137,
+            "rightMean": {
+              "interval": [
+                0.5219361619095108,
+                0.6224246641358412
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.026181782240764513,
+              "validDraws": 2000,
+              "value": 0.5761598626677431
+            },
+            "writers": 239
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 0,
+            "right": 0,
+            "writers": 0
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 0,
+            "right": 0,
+            "writers": 0
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                -0.010833697548429265,
+                0.2993563898627214
+              ],
+              "nearBar": true,
+              "pAboveBar": 0.034482758620689655,
+              "standardError": 0.07804467118177884,
+              "validDraws": 2000,
+              "value": 0.14440463432890693
+            },
+            "left": 137,
+            "leftMean": {
+              "interval": [
+                0.08947831096569976,
+                0.29387835383994765
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0009995002498750624,
+              "standardError": 0.052675941155364676,
+              "validDraws": 2000,
+              "value": 0.18134289535199757
+            },
+            "right": 114,
+            "rightMean": {
+              "interval": [
+                -0.07544035114338525,
+                0.1658382130364629
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.2988505747126437,
+              "standardError": 0.06342249901800566,
+              "validDraws": 2000,
+              "value": 0.03693826102309063
+            },
+            "writers": 118
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.10220128916645124,
+                0.27261364174801433
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.04417927907540466,
+              "validDraws": 2000,
+              "value": 0.1893561104915599
+            },
+            "left": 137,
+            "leftMean": {
+              "interval": [
+                0.3200955375206306,
+                0.4444056527544796
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03164868162896706,
+              "validDraws": 2000,
+              "value": 0.38610936262419554
+            },
+            "right": 114,
+            "rightMean": {
+              "interval": [
+                0.13852069465755953,
+                0.2594786705075811
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.0312994776418648,
+              "validDraws": 2000,
+              "value": 0.19675325213263564
+            },
+            "writers": 118
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.17494106442283333,
+                0.309242980110439
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.03397147754398863,
+              "validDraws": 2000,
+              "value": 0.24136066515717264
+            },
+            "left": 137,
+            "leftMean": {
+              "interval": [
+                0.5238777029570332,
+                0.6226372122661998
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.02563664013806175,
+              "validDraws": 2000,
+              "value": 0.5761598626677431
+            },
+            "right": 114,
+            "rightMean": {
+              "interval": [
+                0.2814760254651581,
+                0.38286237716844174
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.026470749168728634,
+              "validDraws": 2000,
+              "value": 0.33479919751057047
+            },
+            "writers": 118
+          }
+        }
+      }
+    },
+    "sad": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 3,
+            "right": 4,
+            "writers": 5
+          },
+          "PRIDE": {
+            "left": 3,
+            "right": 4,
+            "writers": 5
+          },
+          "Respect": {
+            "left": 3,
+            "right": 4,
+            "writers": 5
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 160,
+            "right": 17,
+            "writers": 85
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 160,
+            "right": 17,
+            "writers": 85
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 4,
+            "right": 753,
+            "writers": 224
+          },
+          "PRIDE": {
+            "left": 4,
+            "right": 753,
+            "writers": 224
+          },
+          "Respect": {
+            "left": 4,
+            "right": 753,
+            "writers": 224
+          }
+        }
+      }
+    },
+    "sentimental": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 18,
+            "right": 14,
+            "writers": 30
+          },
+          "PRIDE": {
+            "left": 18,
+            "right": 14,
+            "writers": 30
+          },
+          "Respect": {
+            "left": 18,
+            "right": 14,
+            "writers": 30
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 7,
+            "right": 1,
+            "writers": 8
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 7,
+            "right": 1,
+            "writers": 8
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 14,
+            "right": 657,
+            "writers": 269
+          },
+          "PRIDE": {
+            "left": 14,
+            "right": 657,
+            "writers": 269
+          },
+          "Respect": {
+            "left": 14,
+            "right": 657,
+            "writers": 269
+          }
+        }
+      }
+    },
+    "surprised": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.2869791533224213,
+                0.4954889791023272
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.053298536093431055,
+              "validDraws": 2000,
+              "value": 0.3823699632470222
+            },
+            "left": 122,
+            "leftMean": {
+              "interval": [
+                0.13935474554749971,
+                0.3355217361629514
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0009995002498750624,
+              "standardError": 0.0494761174134642,
+              "validDraws": 2000,
+              "value": 0.226774167668038
+            },
+            "right": 384,
+            "rightMean": {
+              "interval": [
+                -0.19546914256181086,
+                -0.11135394112389886
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.02166354255289864,
+              "validDraws": 2000,
+              "value": -0.15559579557898418
+            },
+            "writers": 198
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.024157200124317307,
+                0.10534124574551847
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0024987506246876563,
+              "standardError": 0.019767982942207902,
+              "validDraws": 2000,
+              "value": 0.0601196090918039
+            },
+            "left": 122,
+            "leftMean": {
+              "interval": [
+                0.10202533682899984,
+                0.18078417835403066
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.019610788896099983,
+              "validDraws": 2000,
+              "value": 0.13847165577535744
+            },
+            "right": 384,
+            "rightMean": {
+              "interval": [
+                0.06420082997600647,
+                0.09349205159291189
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.007397582358941467,
+              "validDraws": 2000,
+              "value": 0.07835204668355354
+            },
+            "writers": 198
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.03553688276086246,
+                0.14216100572883927
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.001999000499750125,
+              "standardError": 0.026991917611153524,
+              "validDraws": 2000,
+              "value": 0.08876265171164027
+            },
+            "left": 122,
+            "leftMean": {
+              "interval": [
+                0.3578099615674338,
+                0.4575492154294707
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.025423914330603453,
+              "validDraws": 2000,
+              "value": 0.4077251592538603
+            },
+            "right": 384,
+            "rightMean": {
+              "interval": [
+                0.29865192267928875,
+                0.33925774046678264
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.010277927517002228,
+              "validDraws": 2000,
+              "value": 0.31896250754222005
+            },
+            "writers": 198
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 11,
+            "right": 4,
+            "writers": 13
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 15,
+            "right": 1,
+            "writers": 13
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "difference": {
+              "interval": [
+                0.145938782510511,
+                0.25189636404428645
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.026821447517168386,
+              "validDraws": 2000,
+              "value": 0.19811541737793362
+            },
+            "left": 384,
+            "leftMean": {
+              "interval": [
+                -0.1952532233060452,
+                -0.11378078676223702
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.02108913196491183,
+              "validDraws": 2000,
+              "value": -0.1555957955789842
+            },
+            "right": 730,
+            "rightMean": {
+              "interval": [
+                -0.3858550262779835,
+                -0.3168803178214658
+              ],
+              "nearBar": false,
+              "pAboveBar": 1.0,
+              "standardError": 0.017597438458930626,
+              "validDraws": 2000,
+              "value": -0.3537112129569178
+            },
+            "writers": 281
+          },
+          "PRIDE": {
+            "difference": {
+              "interval": [
+                0.03344837041178325,
+                0.06178921334393582
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.007535156961576651,
+              "validDraws": 2000,
+              "value": 0.04691337357772174
+            },
+            "left": 384,
+            "leftMean": {
+              "interval": [
+                0.06486237004285374,
+                0.09432731007373196
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.007518587291691531,
+              "validDraws": 2000,
+              "value": 0.07835204668355354
+            },
+            "right": 730,
+            "rightMean": {
+              "interval": [
+                0.026327299429046148,
+                0.03724069808862755
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.002723580931771421,
+              "validDraws": 2000,
+              "value": 0.0314386731058318
+            },
+            "writers": 281
+          },
+          "Respect": {
+            "difference": {
+              "interval": [
+                0.08713549125100829,
+                0.1321333006705211
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.011505778333297256,
+              "validDraws": 2000,
+              "value": 0.1098193163286518
+            },
+            "left": 384,
+            "leftMean": {
+              "interval": [
+                0.2983798646145166,
+                0.3403668869809656
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.01051727595034985,
+              "validDraws": 2000,
+              "value": 0.31896250754222005
+            },
+            "right": 730,
+            "rightMean": {
+              "interval": [
+                0.1955983111707773,
+                0.22399923050475196
+              ],
+              "nearBar": false,
+              "pAboveBar": 0.0004997501249375312,
+              "standardError": 0.00723636751828936,
+              "validDraws": 2000,
+              "value": 0.20914319121356825
+            },
+            "writers": 281
+          }
+        }
+      }
+    },
+    "terrified": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 8,
+            "right": 0,
+            "writers": 8
+          },
+          "PRIDE": {
+            "left": 8,
+            "right": 0,
+            "writers": 8
+          },
+          "Respect": {
+            "left": 8,
+            "right": 0,
+            "writers": 8
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 31,
+            "right": 0,
+            "writers": 25
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 28,
+            "right": 3,
+            "writers": 25
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 0,
+            "right": 735,
+            "writers": 240
+          },
+          "PRIDE": {
+            "left": 0,
+            "right": 735,
+            "writers": 240
+          },
+          "Respect": {
+            "left": 0,
+            "right": 735,
+            "writers": 240
+          }
+        }
+      }
+    },
+    "trusting": {
+      "earned-minus-unearned": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 61,
+            "right": 39,
+            "writers": 79
+          },
+          "PRIDE": {
+            "left": 61,
+            "right": 39,
+            "writers": 79
+          },
+          "Respect": {
+            "left": 61,
+            "right": 39,
+            "writers": 79
+          }
+        }
+      },
+      "own-minus-others-fall": {
+        "CW": "weak",
+        "outcomes": {
+          "SHAME": {
+            "left": 8,
+            "right": 1,
+            "writers": 9
+          }
+        }
+      },
+      "seen-minus-unseen-fall": {
+        "CW": "not used",
+        "outcomes": {
+          "SHAME": {
+            "left": 9,
+            "right": 0,
+            "writers": 9
+          }
+        }
+      },
+      "unearned-minus-no-rise": {
+        "CW": "weak",
+        "outcomes": {
+          "Competence": {
+            "left": 39,
+            "right": 483,
+            "writers": 291
+          },
+          "PRIDE": {
+            "left": 39,
+            "right": 483,
+            "writers": 291
+          },
+          "Respect": {
+            "left": 39,
+            "right": 483,
+            "writers": 291
+          }
+        }
+      }
+    }
+  },
+  "ledger": "E-TP74-CHAT-20261128",
+  "limit": "A reader judges earning and visibility from a short situation. The two remaining sources require separate comparisons."
+}

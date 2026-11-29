@@ -1,0 +1,497 @@
+{
+  "card": "TP67-agency-chat",
+  "sourceReceiptPin": "304ed712269103841b8590fdd8c9c0ea28308b5a9eccbe7448f9b33ac198312c",
+  "registrationPin": "c92bb73058cac4d25394b589c97df014b3110e8272efcba4641c32297a54e0d6",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "cd332740c3b263cd78319387b38a2020806f66d9fff2002e46edaae05d28a611",
+  "buildBPin": "fe393124ba225a29640bfe6d73f157d348a811db4942f31818a7690200db5230",
+  "source": {
+    "agencyCW": "weak",
+    "agencyKappa": 0.5030674460130499,
+    "bridgeReceipt": "33b33438c2bf95017dc3fcb8b58183011c14f09427c71a0a1e93e0a579a0e525",
+    "draws": 2000,
+    "orderedPin": "46cb994f465a51a606117ea01c63f2a37c76c1acb67714b0b0eb3268d47c16b3",
+    "originalComparisonReceipt": "5052d0057a5a0bb3b0e2cc32ead33f4baa8139de9415a864fc7572bc8001656b",
+    "prideForecastPin": "b13801d4ba8bd97b859f7cba971f5b5245580d568907bc78e58c8048d2aeffc4",
+    "privateAlignmentPin": "1b9cef7a0287f587798b4b3ba410d7aa68e5c323cc4c2669ba7f1063ad2bcd23",
+    "readerReceipts": {
+      "B": "0df9eaea92fb4757dac8c9d04ccccf8986a2f96916a3081c6e1b159e4fbdcd9e",
+      "W": "3d8aaa461d3ac1c333d2aa099d4aecad16c0a15b5843300087ef0ed3108427be"
+    },
+    "roster": 24850,
+    "standingInputReceipt": "49d2a5e58dd7f0bc8601a7e4693c6c4b3197d7aa5997a41326b0ea30eadfe33a"
+  },
+  "tables": {
+    "confident": {
+      "counts": {
+        "close": 19,
+        "invalid": 25,
+        "no_one": 9,
+        "other": 13,
+        "own": 719
+      },
+      "pairs": {
+        "close-other": {
+          "reason": "Fewer than 50 reports on at least one side."
+        },
+        "own-close": {
+          "reason": "Fewer than 50 reports on at least one side."
+        },
+        "own-other": {
+          "reason": "Fewer than 50 reports on at least one side."
+        }
+      },
+      "reports": 785
+    },
+    "grateful": {
+      "counts": {
+        "close": 117,
+        "invalid": 28,
+        "no_one": 3,
+        "other": 106,
+        "own": 561
+      },
+      "pairs": {
+        "close-other": {
+          "belowOneFifthSD": {
+            "interval": [
+              -0.43390777411166137,
+              0.06351171952685898
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9725137431284357,
+            "standardError": 0.12336483142260012,
+            "validDraws": 2000,
+            "value": -0.21182182515488301
+          },
+          "difference": {
+            "interval": [
+              0.018055981810981624,
+              0.0933038556048731
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.001999000499750125,
+            "standardError": 0.019041337762227228,
+            "validDraws": 2000,
+            "value": 0.05787195640314456
+          },
+          "differenceInSD": {
+            "interval": [
+              0.13648828047314096,
+              0.6339077741116614
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.12336483142260012,
+            "validDraws": 2000,
+            "value": 0.411821825154883
+          },
+          "firstMean": {
+            "interval": [
+              0.10473716968150557,
+              0.17989230834507228
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.019391334503693153,
+            "validDraws": 2000,
+            "value": 0.14138685492257347
+          },
+          "secondMean": {
+            "interval": [
+              0.06288612374917821,
+              0.11108667139859597
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.012449207005813477,
+            "validDraws": 2000,
+            "value": 0.0835148985194289
+          },
+          "writers": 120
+        },
+        "own-close": {
+          "belowOneFifthSD": {
+            "interval": [
+              0.11662827682656336,
+              0.5588986826893321
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0009995002498750624,
+            "standardError": 0.11261853436262528,
+            "validDraws": 2000,
+            "value": 0.34417479354552327
+          },
+          "difference": {
+            "interval": [
+              -0.05740466363253952,
+              0.012621370213499633
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.904047976011994,
+            "standardError": 0.017919273009893478,
+            "validDraws": 2000,
+            "value": -0.022871676365009905
+          },
+          "differenceInSD": {
+            "interval": [
+              -0.358898682689332,
+              0.08337172317343663
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9070464767616192,
+            "standardError": 0.11261853436262528,
+            "validDraws": 2000,
+            "value": -0.1441747935455233
+          },
+          "firstMean": {
+            "interval": [
+              0.10186322020749362,
+              0.13681902836910853
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.008822686767732225,
+            "validDraws": 2000,
+            "value": 0.11851517855756354
+          },
+          "secondMean": {
+            "interval": [
+              0.10555535980408992,
+              0.17712002315144648
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.018792049505032826,
+            "validDraws": 2000,
+            "value": 0.14138685492257344
+          },
+          "writers": 228
+        },
+        "own-other": {
+          "belowOneFifthSD": {
+            "interval": [
+              -0.18289468418567284,
+              0.1558200777699147
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.6201899050474763,
+            "standardError": 0.08607568722393105,
+            "validDraws": 2000,
+            "value": -0.027697048919797768
+          },
+          "difference": {
+            "interval": [
+              0.006864598018586824,
+              0.06031093451572707
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.0034982508745627187,
+            "standardError": 0.013580274819232675,
+            "validDraws": 2000,
+            "value": 0.03500028003813464
+          },
+          "differenceInSD": {
+            "interval": [
+              0.04417992223008519,
+              0.3828946841856727
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.0009995002498750624,
+            "standardError": 0.08607568722393104,
+            "validDraws": 2000,
+            "value": 0.22769704891979778
+          },
+          "firstMean": {
+            "interval": [
+              0.10265913977268956,
+              0.1356395977032808
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.008613951714972035,
+            "validDraws": 2000,
+            "value": 0.11851517855756356
+          },
+          "secondMean": {
+            "interval": [
+              0.06270963154824695,
+              0.11200237354305326
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.012714614009517605,
+            "validDraws": 2000,
+            "value": 0.08351489851942892
+          },
+          "writers": 227
+        }
+      },
+      "reports": 815
+    },
+    "impressed": {
+      "counts": {
+        "close": 236,
+        "invalid": 23,
+        "no_one": 23,
+        "other": 305,
+        "own": 218
+      },
+      "pairs": {
+        "close-other": {
+          "belowOneFifthSD": {
+            "interval": [
+              -0.7082015942957514,
+              -0.3643509849558337
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.08622522281683406,
+            "validDraws": 2000,
+            "value": -0.5323073032848193
+          },
+          "difference": {
+            "interval": [
+              0.1353331702995706,
+              0.23077799740631386
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.023582272469223495,
+            "validDraws": 2000,
+            "value": 0.18007056725860304
+          },
+          "differenceInSD": {
+            "interval": [
+              0.5643509849558336,
+              0.9082015942957513
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.08622522281683406,
+            "validDraws": 2000,
+            "value": 0.7323073032848194
+          },
+          "firstMean": {
+            "interval": [
+              0.2784969266523521,
+              0.3626455948929244
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.021818102656080328,
+            "validDraws": 2000,
+            "value": 0.31698480396610096
+          },
+          "secondMean": {
+            "interval": [
+              0.11323475116830961,
+              0.16345547959924614
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.012913510176587394,
+            "validDraws": 2000,
+            "value": 0.13691423670749792
+          },
+          "writers": 203
+        },
+        "own-close": {
+          "belowOneFifthSD": {
+            "interval": [
+              0.5066217045515724,
+              1.01286699900423
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.13098353984873096,
+            "validDraws": 2000,
+            "value": 0.7580008947910113
+          },
+          "difference": {
+            "interval": [
+              -0.21345454510407216,
+              -0.08323809205742613
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.03338552935663291,
+            "validDraws": 2000,
+            "value": -0.1485898881143629
+          },
+          "differenceInSD": {
+            "interval": [
+              -0.8128669990042302,
+              -0.30662170455157284
+            ],
+            "nearBar": false,
+            "pAboveBar": 1.0,
+            "standardError": 0.13098353984873096,
+            "validDraws": 2000,
+            "value": -0.5580008947910112
+          },
+          "firstMean": {
+            "interval": [
+              0.12085888669772266,
+              0.22406521253633763
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.02673298969049141,
+            "validDraws": 2000,
+            "value": 0.168394915851738
+          },
+          "secondMean": {
+            "interval": [
+              0.27701722545463536,
+              0.36421295935328246
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.02208806796181518,
+            "validDraws": 2000,
+            "value": 0.3169848039661009
+          },
+          "writers": 184
+        },
+        "own-other": {
+          "belowOneFifthSD": {
+            "interval": [
+              -0.18373726588349282,
+              0.29961251562555197
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.36731634182908546,
+            "standardError": 0.1231296146315125,
+            "validDraws": 2000,
+            "value": 0.048889447553131155
+          },
+          "difference": {
+            "interval": [
+              -0.019114081080103068,
+              0.08810118541593416
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.13493253373313344,
+            "standardError": 0.027209525635501993,
+            "validDraws": 2000,
+            "value": 0.03148067914424005
+          },
+          "differenceInSD": {
+            "interval": [
+              -0.09961251562555226,
+              0.3837372658834925
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.10644677661169415,
+            "standardError": 0.1231296146315125,
+            "validDraws": 2000,
+            "value": 0.15111055244686886
+          },
+          "firstMean": {
+            "interval": [
+              0.12289561950469308,
+              0.2235877671418494
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.026147896326747456,
+            "validDraws": 2000,
+            "value": 0.16839491585173796
+          },
+          "secondMean": {
+            "interval": [
+              0.11441372059940874,
+              0.1632951239936455
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.012450343310580345,
+            "validDraws": 2000,
+            "value": 0.13691423670749792
+          },
+          "writers": 197
+        }
+      },
+      "reports": 805
+    },
+    "proud": {
+      "counts": {
+        "close": 386,
+        "invalid": 32,
+        "no_one": 4,
+        "other": 26,
+        "own": 419
+      },
+      "pairs": {
+        "close-other": {
+          "reason": "Fewer than 50 reports on at least one side."
+        },
+        "own-close": {
+          "belowOneFifthSD": {
+            "interval": [
+              0.27726964885510724,
+              0.6180904843240974
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.0870382970055391,
+            "validDraws": 2000,
+            "value": 0.4575448432795759
+          },
+          "difference": {
+            "interval": [
+              -0.12420321766069936,
+              -0.022217706498050608
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.9980009995002499,
+            "standardError": 0.02591582788756249,
+            "validDraws": 2000,
+            "value": -0.07557824035400634
+          },
+          "differenceInSD": {
+            "interval": [
+              -0.4180904843240974,
+              -0.07726964885510731
+            ],
+            "nearBar": true,
+            "pAboveBar": 0.999000499750125,
+            "standardError": 0.0870382970055391,
+            "validDraws": 2000,
+            "value": -0.2575448432795759
+          },
+          "firstMean": {
+            "interval": [
+              0.3239690597986168,
+              0.39874772843772305
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.0189345395394178,
+            "validDraws": 2000,
+            "value": 0.35866398900966256
+          },
+          "secondMean": {
+            "interval": [
+              0.38909562943247733,
+              0.48340284311902565
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.024074175180617503,
+            "validDraws": 2000,
+            "value": 0.4342422293636689
+          },
+          "writers": 246
+        },
+        "own-other": {
+          "reason": "Fewer than 50 reports on at least one side."
+        }
+      },
+      "reports": 867
+    }
+  },
+  "ledger": "E-TP67-AGENCY-CHAT-20261128",
+  "limit": "The division rests on a reader’s attribution. The word proud can describe someone else."
+}

@@ -1,0 +1,234 @@
+{
+  "card": "TP77-standing-chat",
+  "sourceReceiptPin": "49d2a5e58dd7f0bc8601a7e4693c6c4b3197d7aa5997a41326b0ea30eadfe33a",
+  "registrationPin": "416cc4d1cf4db0e18d384e266d690733e5b09170913f806610d1507cfb28f8f8",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "c5a4c019b630caeb542eb8e062daca3c5caf154bc9cfb9bd667a20228a5d40b0",
+  "buildBPin": "c5a4c019b630caeb542eb8e062daca3c5caf154bc9cfb9bd667a20228a5d40b0",
+  "source": {
+    "counts": {
+      "ed": 24850
+    },
+    "fields": [
+      "whose",
+      "standing",
+      "known",
+      "earned"
+    ],
+    "nativeReturnPin": "88fcca4a29fe0612069caff1403f27d309d71d77c4b7d488f2cdce55280a2b90",
+    "nextOrdinal": 27214,
+    "privateAlignmentPin": "1b9cef7a0287f587798b4b3ba410d7aa68e5c323cc4c2669ba7f1063ad2bcd23",
+    "privateTablePin": "11e087fc445af0ddc604f4aa185dba1bc6cbf8448ac9b4a205d4a19e199505fc",
+    "protocols": {
+      "B": "3eeb4b1e6506a9d14165a08bf89d324b57192ffcbafcf0efc6966a3f520e8d4b",
+      "W": "773bfc7bb0e5034b95549692ceb0d1b5544de5634c51559f74f3693e0ca2b116"
+    },
+    "readerReceipts": {
+      "B": "0df9eaea92fb4757dac8c9d04ccccf8986a2f96916a3081c6e1b159e4fbdcd9e",
+      "W": "3d8aaa461d3ac1c333d2aa099d4aecad16c0a15b5843300087ef0ed3108427be"
+    }
+  },
+  "tables": {
+    "earned": {
+      "BOnly": 2687,
+      "CW": "usable",
+      "WOnly": 2659,
+      "atOrAboveUsable": 1.0,
+      "atOrBelowUsable": 0.0004997501249375312,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.011295555121808885,
+      "bothMissing": 147,
+      "clusters": 810,
+      "contingency": [
+        [
+          2059,
+          6,
+          213
+        ],
+        [
+          535,
+          16,
+          238
+        ],
+        [
+          1071,
+          21,
+          15198
+        ]
+      ],
+      "interval": [
+        0.6164414472760169,
+        0.659227198196267
+      ],
+      "jointlyValid": 19357,
+      "levels": [
+        "yes",
+        "no",
+        "no_rise"
+      ],
+      "roster": 24850,
+      "validDraws": 2000,
+      "value": 0.6378440413054705
+    },
+    "earnedAmongJointRises": {
+      "BOnly": 0,
+      "CW": "not used",
+      "WOnly": 0,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 1.0,
+      "bootstrapSE": 0.013482975626498701,
+      "bothMissing": 0,
+      "clusters": 412,
+      "contingency": [
+        [
+          2059,
+          6
+        ],
+        [
+          535,
+          16
+        ]
+      ],
+      "interval": [
+        0.015744170963598706,
+        0.06928645589611208
+      ],
+      "jointlyValid": 2616,
+      "levels": [
+        "yes",
+        "no"
+      ],
+      "roster": 2616,
+      "validDraws": 2000,
+      "value": 0.040324833663790645
+    },
+    "known": {
+      "BOnly": 2687,
+      "CW": "not used",
+      "WOnly": 2659,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 1.0,
+      "bootstrapSE": 0.006278014128751023,
+      "bothMissing": 147,
+      "clusters": 810,
+      "contingency": [
+        [
+          2322,
+          9454
+        ],
+        [
+          365,
+          7216
+        ]
+      ],
+      "interval": [
+        0.11085582144167513,
+        0.13564735889421178
+      ],
+      "jointlyValid": 19357,
+      "levels": [
+        "yes",
+        "no"
+      ],
+      "roster": 24850,
+      "validDraws": 2000,
+      "value": 0.12280859796112138
+    },
+    "standing": {
+      "BOnly": 2687,
+      "CW": "weak",
+      "WOnly": 2659,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.008636358881026557,
+      "bothMissing": 147,
+      "clusters": 810,
+      "contingency": [
+        [
+          2616,
+          81,
+          370
+        ],
+        [
+          31,
+          1640,
+          196
+        ],
+        [
+          1061,
+          2993,
+          10369
+        ]
+      ],
+      "interval": [
+        0.5179550380231581,
+        0.5519676892355664
+      ],
+      "jointlyValid": 19357,
+      "levels": [
+        "rose",
+        "fell",
+        "neither"
+      ],
+      "roster": 24850,
+      "validDraws": 2000,
+      "value": 0.5345770144346823
+    },
+    "whose": {
+      "BOnly": 2687,
+      "CW": "weak",
+      "WOnly": 2659,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.007938624782130668,
+      "bothMissing": 147,
+      "clusters": 810,
+      "contingency": [
+        [
+          12417,
+          1763,
+          523,
+          122
+        ],
+        [
+          94,
+          1773,
+          3,
+          0
+        ],
+        [
+          194,
+          1219,
+          606,
+          8
+        ],
+        [
+          202,
+          56,
+          217,
+          160
+        ]
+      ],
+      "interval": [
+        0.486514890220357,
+        0.5171201968843944
+      ],
+      "jointlyValid": 19357,
+      "levels": [
+        "own",
+        "close",
+        "other",
+        "no_one"
+      ],
+      "roster": 24850,
+      "validDraws": 2000,
+      "value": 0.5030674460130499
+    }
+  },
+  "ledger": "E-TP77-STANDING-CHAT-20261128",
+  "limit": "Readers can agree on an incorrect interpretation. Earning a rise also has a conditional two-category table."
+}

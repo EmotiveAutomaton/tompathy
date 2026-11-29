@@ -1,6 +1,14 @@
-November 28, 19:14 PT. Both GPUs are scoring. Workstation G14r reached 1,768 of 6,600 event reports, including its 928 verified earlier rows. Spark Q24b had reached 209,986 of 372,842 openings at 18:54. TP90 is waiting for counted CPU admission, with 12.04 GiB of free commit against 15.79 GiB required at 19:13.
+November 28, 20:44 PT. Both GPUs are scoring. Workstation G14r reached 6,075 of 6,600 event reports. Spark Q24b reached 214,228 of 372,842 openings. The CPU finished seven registered comparisons and two input preparations. The full standing-panel comparison is waiting for memory, with 12.88 GiB of free commit against 14.00 GiB required.
 
 # Round 38 engine return
+
+**Blog channels repeated across dates.** Among 5,409 authors, the median correlation across ten channel scores was 0.598 [0.582, 0.612], above the rotated band [0.487, 0.576]. PLAY and DISGUST exceeded their own rotated bands. The finding identifies persistence in the writing without identifying its cause. [TP90](r48/TP90.md)
+
+**Savings and RAGE.** Savings correlated more with order and serenity than with Respect in chat and blogs. The event estimate pointed the same way and its interval crossed zero. The full reports cover the channel–tag cells and controls, including power and order for RAGE. These are descriptive comparisons. [Chat and event results](r48/TP82-short-tags.md) · [Within-author blog results](r48/TP82-blog.md)
+
+**SADNESS by the leading tag group.** In 3,153 chat loss situations, the Belonging difference was +0.713 SD [0.574, 0.843] after removing the tag directions. Across 550 recalled sadness events, the difference in writers’ own rated intensity was +0.007 SD [−0.283, 0.279]. The final chat interpretation depends on the reader-mark analysis. [TP84](r48/TP84-tag.md)
+
+**Whose doing and earned rises.** Chat reader agreement on whose doing was involved was κ = 0.503 and on standing change κ = 0.535. PRIDE was highest for a close person’s doing in the grateful and impressed groups. Earned and unearned rises had an observed PRIDE difference of +0.118 [0.098, 0.137]. Interpretation is descriptive. Earned agreement fell from κ = 0.638 across all answers to 0.040 among the 2,616 jointly marked rises. [Agency contrasts](r48/TP67-agency-chat.md) · [Earned rises](r48/TP74-chat.md) · [Standing agreement](r48/TP77-standing-chat.md)
 
 **TP87 · The map’s grouping survived adjustment for shared topics.** Across 5,426 blog authors the trained statistic was 0.247, above the rotated upper bound of 0.170. The margin was 0.077 [0.069, 0.087]. Removing the leading component put the statistic inside its rotated band. Topics unique to an individual writer can still contribute. [Full results](r48/TP87-held-tables.md)
 
