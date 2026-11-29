@@ -161,13 +161,14 @@ def calculate(check):
     }
 
 
-def main():
+def main(job=JOB, calculation=calculate, script=__file__):
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("serve", "work"))
     parser.add_argument("registration")
     args = parser.parse_args()
-    plan = lane.read(host.bound(host.DAY / (JOB + ".json"), args.registration))
-    folder = Path(__file__).resolve().parent
+    out = host.DAY / (job + "-a")
+    plan = lane.read(host.bound(host.DAY / (job + ".json"), args.registration))
+    folder = Path(script).resolve().parent
     if (
         plan["commit"] != folder.name
         or plan["cutoff"] != host.END
@@ -178,10 +179,10 @@ def main():
         host.bound(folder / name, digest)
     try:
         if args.mode == "serve":
-            return host.serve(args.registration, out=OUT, job=JOB, script=__file__)
-        return host.work(args.registration, out=OUT, job=JOB, calculate=calculate)
+            return host.serve(args.registration, out=out, job=job, script=script)
+        return host.work(args.registration, out=out, job=job, calculate=calculation)
     except lane.Busy:
-        if args.mode == "work" and not OUT.exists():
+        if args.mode == "work" and not out.exists():
             return 75
         raise
 
