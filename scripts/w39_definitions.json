@@ -1,0 +1,126 @@
+{
+  "sources": [
+    "src/core/drive-systems.ts",
+    "engine/tompathy_engine/packs/trigger.py",
+    "docs/exchange/result-sheets/TP71.md"
+  ],
+  "choice": "Definitions paraphrase the display and catalog. Positive codes denote appetitive label meanings, including the desired states named by tags. Negative codes denote aversive channels. The legacy belonging head is displayed as acceptance.",
+  "definitions": {
+    "SEEKING": {
+      "text": "Exploring possibilities, looking for opportunities and pursuing resources.",
+      "valence": 1
+    },
+    "PLAY": {
+      "text": "Trying things out freely or playing with others.",
+      "valence": 1
+    },
+    "LUST": {
+      "text": "Sexual attraction and the desire for an intimate partner.",
+      "valence": 1
+    },
+    "CARE": {
+      "text": "Nurturing or protecting someone who needs help.",
+      "valence": 1
+    },
+    "SADNESS": {
+      "text": "Distress at losing someone or something important.",
+      "valence": -1
+    },
+    "RAGE": {
+      "text": "Anger and resistance when a goal is blocked or a boundary crossed.",
+      "valence": -1
+    },
+    "FEAR": {
+      "text": "Anticipating danger and preparing to escape or avoid it.",
+      "valence": -1
+    },
+    "DISGUST": {
+      "text": "Revulsion and the impulse to reject something offensive.",
+      "valence": -1
+    },
+    "SHAME": {
+      "text": "Painful self-consciousness about failing a personal or social standard.",
+      "valence": -1
+    },
+    "PRIDE": {
+      "text": "Pleasure in achievement and a rise in standing.",
+      "valence": 1
+    },
+    "contact": {
+      "text": "Seeking social contact and companionship.",
+      "valence": 1
+    },
+    "order": {
+      "text": "Wanting structure, organization and predictability.",
+      "valence": 1
+    },
+    "status": {
+      "text": "Wanting recognized standing among other people.",
+      "valence": 1
+    },
+    "family": {
+      "text": "Wanting closeness to and involvement with one's family.",
+      "valence": 1
+    },
+    "approval": {
+      "text": "Wanting others' favorable judgment.",
+      "valence": 1
+    },
+    "curiosity": {
+      "text": "Wanting to explore, learn or understand.",
+      "valence": 1
+    },
+    "tranquility": {
+      "text": "Wanting physical safety and freedom from danger.",
+      "valence": 1
+    },
+    "competition": {
+      "text": "Wanting to compete and prevail over rivals.",
+      "valence": 1
+    },
+    "savings": {
+      "text": "Wanting to keep and conserve material resources.",
+      "valence": 1
+    },
+    "indep": {
+      "text": "Wanting to make one's own choices.",
+      "valence": 1
+    },
+    "food": {
+      "text": "Wanting nourishment and enjoyment of eating.",
+      "valence": 1
+    },
+    "health": {
+      "text": "Wanting to maintain physical health.",
+      "valence": 1
+    },
+    "power": {
+      "text": "Wanting influence over decisions and events.",
+      "valence": 1
+    },
+    "romance": {
+      "text": "Wanting romantic connection with a partner.",
+      "valence": 1
+    },
+    "honor": {
+      "text": "Wanting to live by a code of honor and uphold obligations.",
+      "valence": 1
+    },
+    "serenity": {
+      "text": "Wanting a calm, orderly state of mind.",
+      "valence": 1
+    },
+    "idealism": {
+      "text": "Wanting to act on ideals for the good of others.",
+      "valence": 1
+    },
+    "rest": {
+      "text": "Wanting sleep or recovery from exertion.",
+      "valence": 1
+    },
+    "acceptance": {
+      "text": "Wanting to feel accepted and included by other people.",
+      "valence": 1
+    }
+  }
+}

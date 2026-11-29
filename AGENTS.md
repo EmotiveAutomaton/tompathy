@@ -28,3 +28,16 @@ cross-project changes, background scheduling or process ownership.
 - Shared research runs take priority over disposable verification. Use targeted
   serial checks, one test browser, and ownership-checked cleanup. Do not access
   a private corpus to run a new study merely because an adapter is implemented.
+
+## Standing amendments, 29 November (ruling R52)
+
+- The week runs in six-hour blocks (packet of 29 November, section 2). At a wake: close the
+  last block, build and arm the next, push one return, stop. Do not act again until the block's
+  queue is done, six hours have passed, or a safety stop.
+- An armed block meets "Never idle while concrete commissioned work is implementable".
+  Do not stay in session to watch a job, and do not push at each landing.
+- The curator grants, under the packet of 29 November only: one runner a lane for an armed block,
+  and one watcher that asks for one wake on those three triggers. No other background scheduling
+  or process ownership is granted.
+- Repair and rerun up to twice stands inside a session. Across blocks a failed unit gets one
+  retry in the next block and is then closed with its disposition.
