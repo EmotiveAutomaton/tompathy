@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 29 · TP76.** Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [Openness results](docs/exchange/r48/TP76.md)
+
 **November 29 · 02:18 PT.** In 49,395 recalled-story sentences, the frozen FEAR score averaged 0.0069 lower on look-ahead than on already-landed sentences after adjusting for story and position (95% writer interval [−0.0111, −0.0025]). SEEKING and LUST were higher ahead. SADNESS, RAGE and PRIDE were higher on landed sentences. Four channels were lower on change than on no change. Both calculations agreed across all 40 estimates. [Full table](docs/exchange/r48/TP65.md) The TP82 marked-need comparison stopped at its commit floor.
 
 **November 28 · 22:35 PT.** FEAR peaked first and SADNESS last in 11.70% of recalled loss stories versus 13.59% in length-matched controls (difference −1.89 percentage points, 95% writer interval [−4.66, 0.87]). Both independent calculations agreed on the peaks and shuffle. [TP66 results](docs/exchange/r48/TP66.md)

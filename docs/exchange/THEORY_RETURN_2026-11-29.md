@@ -1,6 +1,8 @@
-November 29, 02:18 PT. G13r was scoring blogs (25,480 of 82,548 sentences at 02:06). Spark Q24b was adding rows to its next author after 224,882 openings from 3,323 complete authors. The independent Spark CPU finished the recalled-story timing comparison. The workstation CPU is waiting for memory after TP82 stopped below its floor.
+November 29, 02:32 PT. The workstation GPU was scoring blogs (26,771 of 82,548 sentences at 02:30). Spark Q24b last reported 3,323 complete authors and was saving its next author. The independent Spark CPU completed and released the openness comparison. The workstation CPU queue was waiting for sustained memory headroom.
 
 # Round 38 engine return
+
+Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [Full openness comparison](r48/TP76.md)
 
 In 49,395 recalled-story sentences, the frozen FEAR score averaged 0.0069 lower on look-ahead than on already-landed sentences after adjusting for story and position (95% writer interval [−0.0111, −0.0025]). SEEKING and LUST were higher ahead. SADNESS, RAGE and PRIDE were higher on landed sentences. Four channels were lower on change than on no change. Both calculations agreed across all 40 estimates. [Full table](r48/TP65.md)
 
@@ -146,7 +148,7 @@ The table covers 35 registered predictions. TP62 met both directional criteria o
 | TP73 · Whole authors | Q24 returned 2,993 whole authors. Both curiosity predictions missed. B fell below the rotated individual-head band in 2 of 16 feature-by-size comparisons. Across 432 authors and 8,640 openings, B/W agreement on author means was 0.955 [0.943, 0.965] for unpleasantness and 0.382 [0.283, 0.475] for social norms. | [TP73 · E-TP73-PAIRED-20261128](result-sheets/TP73.md) |
 | TP74 · Earned standing | Depends on Q27 and the agreement of the relevant fields. | Section 4 |
 | TP75 · Worry and time direction | The input runner is ready. Its observer is attached to the original Q31 receiver and will check agreement and counted CPU admission before pairing the timing shares with worry. | [TP75 method](result-sheets/TP75.md) |
-| TP76 · Long recalled stories | Q30 is complete. The four-channel loss-order comparison is filed. The sentence-third and shuffle comparisons are also filed. Timing and openness remain open. | [Loss order](r48/TP85-stories.md) |
+| TP76 · Long recalled stories | Q30 is complete. The timing, loss-order, peak, shuffle and writer-openness results are filed. The predicted positive curiosity association was unsupported. | [Complete story report](r48/TP76.md) |
 | TP78 · Family table | Open. Includes registered predictions with no measurement yet. | [TP78](result-sheets/TP78.md) |
 | TP79 · Anger answered by rank | 90,905 held-out reply pairs. Returned high scores increased at every rank; from below the addressee answered more often. The optional court comparison is unrun. | [TP79](r48/TP79.md) |
 

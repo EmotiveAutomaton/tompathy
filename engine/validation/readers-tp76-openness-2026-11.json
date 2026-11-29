@@ -1,0 +1,87 @@
+{
+  "card": "TP76-openness",
+  "sourceReceiptPin": "c7e3d2bbaf6c2ad67b0971559c32f5ca7c132ab1f42127fbdee79b2b8c692da1",
+  "Q30": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+  "registrationPin": "39f21891d089ccff9b999672678721c5b2a31d5b30a080b9901619bd99b422a9",
+  "buildAPin": "eb2ed6bdef1fcd2e984c05d03e3cb915a5ba20f4ef37749d53bd95ca5d1c4de7",
+  "buildBPin": "02fd8d5c4b2505f7196bd74eef7098f9296b8ce1bcf8f40c13ee1d2e5ca9b428",
+  "census": {
+    "conflictingOrInvalidRatings": 73,
+    "eligible": 2589,
+    "privateManifest": "42cce5101772d7cc73e7ecaee61732985549728cb0fca3e2f5e144fc52a30a16",
+    "privateVectorFiles": 494,
+    "probabilityGaps": {
+      "SEEKING": 1.942890293094024e-16,
+      "curiosity": 7.181078631735005e-07
+    },
+    "sentences": 49395,
+    "stories": 2779,
+    "writers": 2662
+  },
+  "tables": {
+    "bands": {
+      "iso": {
+        "cell975": 0.05670565786671905,
+        "family95": 0.05631398395563869,
+        "percentiles": {
+          "SEEKING": 0.196,
+          "curiosity": 0.283
+        },
+        "sets": 1000
+      },
+      "rot": {
+        "cell975": 0.05913832771280204,
+        "family95": 0.05912622297685516,
+        "percentiles": {
+          "SEEKING": 0.185,
+          "curiosity": 0.283
+        },
+        "sets": 1000
+      }
+    },
+    "trained": {
+      "SEEKING": {
+        "interval": [
+          -0.03212748017911158,
+          0.04667168795408013
+        ],
+        "nearBar": false,
+        "pAboveBar": 0.3583208395802099,
+        "standardError": 0.01992318211143176,
+        "validDraws": 2000,
+        "value": 0.006105052532876706
+      },
+      "curiosity": {
+        "interval": [
+          -0.04845571871654528,
+          0.030406267618073635
+        ],
+        "nearBar": false,
+        "pAboveBar": 0.672663668165917,
+        "standardError": 0.019891842757225022,
+        "validDraws": 2000,
+        "value": -0.008936948179523552
+      }
+    }
+  },
+  "decisions": {
+    "curiosity": {
+      "positiveInterval": false,
+      "exceedsRotFamily": false,
+      "exceedsRotCell": false,
+      "nearZero": false,
+      "nearRotBar": true
+    },
+    "SEEKING": {
+      "positiveInterval": false,
+      "exceedsRotFamily": false,
+      "exceedsRotCell": false,
+      "nearZero": false,
+      "nearRotBar": true
+    }
+  },
+  "curiosityPass": false,
+  "verdict": "Curiosity did not clear the registered positive-association checks.",
+  "limit": "Openness is the writer’s released self-rating. The comparison applies to recalled stories. Individual ratings, vectors and narratives stay at source.",
+  "ledger": "E-TP76-OPENNESS-20261129"
+}

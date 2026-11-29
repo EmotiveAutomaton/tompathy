@@ -1,5 +1,7 @@
 # Engine scoreboard
 
+**November 29 · TP76.** Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [E-TP76-OPENNESS-20261129](exchange/r48/TP76.md)
+
 **November 28 · TP81 uncertainty.** The 95% whole-writer interval for 56 low ceilings was 41–68. Both calculations matched on every draw. The thread’s bar is within one standard error of the interval endpoint. The analyst’s bar is well above it. [E-TP81-FAMILY-20261128](exchange/r48/TP81.md)
 
 **November 28 · TP85 short sources.** Neither chat nor recalled events supported the full SEEKING → RAGE → SADNESS sequence. On chat RAGE moved later, while on recalled events SADNESS moved later. SEEKING’s own shift was uncertain in both. [E-TP85-SHORT-20261128](exchange/r48/TP85-short.md)

@@ -653,20 +653,32 @@ def other_reports(s):
         "Only aggregate counts, timings and hashes leave the source. Imagined stories were excluded.",
         [aggregate(coverage_stem), "scripts/day_q30_coverage.py"],
     )
+    openness_stem = "readers-tp76-openness"
+    openness = s.tables(openness_stem)
+    ranked = openness["tables"]
+    bands = ranked["bands"]
     yield Report(
         "TP76",
-        "2026-11-28",
+        "2026-11-29",
         "Do curiosity and SEEKING track openness in long recalled stories?",
         "Curiosity should increase with self-rated openness. Report the timing operators and random-head comparison alongside it.",
         source,
-        size,
-        "Q30 completed both reader arms and the frozen sentence scores. The author-openness comparison, sentence timing operators and random-head controls remain pending.",
-        "pending",
-        "TP85 and TP66 filed the order and peak comparisons. The association with self-rated openness is still unmeasured.",
-        "The available Spark table contains recalled accounts. The study excludes imagined accounts.",
-        "R48 permits full aggregate figures when the comparison lands. Stories remain at source.",
-        [aggregate(coverage_stem), aggregate("readers-tp85-stories"), aggregate("readers-tp66-stories")],
-        "pending comparison",
+        f"{size} {openness['census']['eligible']:,} writers had one consistent finite openness score. "
+        f"{openness['census']['conflictingOrInvalidRatings']} were excluded for conflicting or missing ratings.",
+        table(["Score", "Spearman rho [95% writer interval]", "ISO percentile (absolute)", "ROT percentile (absolute)"],
+              [[k, measured(v), bands["iso"]["percentiles"][k], bands["rot"]["percentiles"][k]]
+               for k, v in ranked["trained"].items()])
+        + "\n\n" + table(["Control", "Sets", "95th percentile of the family maximum", "Pooled 97.5th percentile"],
+                         [[k.upper(), v["sets"], v["family95"], v["cell975"]] for k, v in bands.items()])
+        + "\n\nThe two independent calculations agreed. The earlier timing, order and peak results are in the "
+          "[sentence timing](TP65.md), [loss order](TP85-stories.md) and [loss peak](TP66.md) reports.",
+        "supported" if openness["curiosityPass"] else "unsupported",
+        openness["verdict"] + " SEEKING was descriptive.",
+        openness["limit"],
+        "R48 permits all aggregate figures. The stories stay at source.",
+        [aggregate(openness_stem), aggregate(coverage_stem), aggregate("readers-tp65-stories"),
+         aggregate("readers-tp85-stories"), aggregate("readers-tp66-stories"),
+         "docs/exchange/result-sheets/TP76-openness.md", "scripts/day_open_stats.py"],
     )
     centres = s.tables("readers-tp85-stories")["tables"]["comparisons"]
     peaks = s.tables("readers-tp66-stories")["results"]
