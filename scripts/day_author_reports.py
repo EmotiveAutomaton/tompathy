@@ -3,6 +3,67 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-tp88-discrimination"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        t = r["tables"]
+        counts, scores = [], []
+        for panel, needs in t["panels"].items():
+            for need, row in needs.items():
+                counts.append(
+                    [
+                        panel,
+                        need,
+                        row["named"],
+                        row["eligible"],
+                        row["pairs"],
+                        ", ".join(row.get("highest", [])) or "—",
+                        row.get("ownLeadsAbove"),
+                    ]
+                )
+                for group, cell in row["scores"].items():
+                    scores.append(
+                        [panel, need, group, cell["auc"], cell["band"], cell["above"]]
+                    )
+        yield Report(
+            "TP88-discrimination",
+            "2026-11-28",
+            "Can mapped tags distinguish reader B’s need within an assigned feeling word?",
+            "The analyst predicted that Belonging, Respect and Body each lead their own row above the rotated band.",
+            "EmpatheticDialogues (CC BY-NC 4.0) and Crowd-enVENT (CC BY 4.0).",
+            "The registered source rosters contain 24,850 chat situations and 6,600 recalled events. Eligibility requires 200 named reports per source.",
+            (
+                table(
+                    [
+                        "Source",
+                        "Need",
+                        "Named",
+                        "Eligible",
+                        "Within-word pairs",
+                        "Highest groups",
+                        "Predicted group leads above band",
+                    ],
+                    counts,
+                )
+                + "\n\n"
+                + table(
+                    ["Source", "Need", "Score", "AUC", "Rotated band", "Above band"],
+                    scores,
+                )
+            )
+            if counts
+            else "The B/W need gate withheld the discrimination comparison.",
+            t["DX"],
+            "Eligibility and interpretation follow the complete B/W need comparison.",
+            r["limit"],
+            "Only aggregate counts and comparisons are released. No report text or individual judgment is reproduced.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP88-discrimination.md",
+                "scripts/day_need_discrimination.py",
+                "scripts/day_need_discrimination_check.py",
+            ],
+        )
     stem = "readers-g16-need-coverage"
     if aggregate(stem) in files:
         r = store.tables(stem)

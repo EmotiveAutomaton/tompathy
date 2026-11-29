@@ -97,6 +97,10 @@ def run_builds(card, out, guard_card):
         from day_need_bw import run
 
         return run(out, guard_card, read(DAY / (card + "-plan.json")))
+    if card == "TP88-discrimination":
+        from day_need_discrimination_inputs import run
+
+        return run(out, guard_card)
 
     if card in RECOVERY:
         if RECOVERY[card] == "TP87-held-controls":

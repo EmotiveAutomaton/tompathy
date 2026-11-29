@@ -52,6 +52,7 @@ PREVIOUS["TP67-agency-prefix"] = "DU-standing-inputs"
 PREVIOUS["TP74-chat-prefix"] = "TP67-agency-prefix"
 PREVIOUS["TP77-standing-extension"] = "TP74-chat-prefix"
 PREVIOUS["TP88-bw"] = "TP77-standing-extension"
+PREVIOUS["TP88-discrimination"] = "TP88-bw"
 
 
 def protocol(card):

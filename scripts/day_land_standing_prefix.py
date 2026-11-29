@@ -10,6 +10,32 @@ from tompathy_engine.eval.evidence import append
 
 
 def record(card, source, tables):
+    if card == "TP88-discrimination":
+        tier = source["DX"]
+        if tier != tables["DX"] or set(tables["panels"]) != (
+            {"ed", "envent"} if tier in ("usable", "descriptive") else set()
+        ):
+            raise ValueError("Measured discrimination disagrees with the B/W gate")
+        evidence = {
+            src: {
+                g: by_need[g].get("ownLeadsAbove")
+                for g in ("belonging", "respect", "body")
+            }
+            for src, by_need in tables["panels"].items()
+        }
+        return (
+            card,
+            "Can mapped tags distinguish reader B’s need within the assigned feeling word?",
+            {"DX": tier, "predictionsBySource": evidence},
+            "At least 200 named reports per source. The own group must lead all other map groups and exceed its rotated upper band.",
+            f"B/W use: {tier}. "
+            + (
+                "See the source-specific verdicts."
+                if evidence
+                else "Comparison withheld."
+            ),
+            "The yardstick is one reader’s judgment of a short text. Writer need ratings were unavailable.",
+        )
     if card == "TP88-bw":
         if (
             tables["combined"]["reports"],
@@ -177,7 +203,11 @@ def land(card):
             "question": q,
             "data": path.as_posix(),
             "estimate": {**estimate, "sourceReceiptPin": h},
-            "interval": "2,000 whole-writer resamples of the saved readings. Eligibility and missing intervals are shown in the tables.",
+            "interval": (
+                "Central 95% reference band of 1,000 joint rotations for each eligible measured cell."
+                if card == "TP88-discrimination"
+                else "2,000 whole-writer resamples of the saved readings. Eligibility and missing intervals are shown in the tables."
+            ),
             "bar": bar,
             "verdict": verdict,
             "limit": limit,
@@ -191,6 +221,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "card",
         choices=(
+            "TP88-discrimination",
             "TP67-agency-prefix",
             "TP74-chat-prefix",
             "DU-standing-inputs",
