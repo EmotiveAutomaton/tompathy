@@ -1312,6 +1312,67 @@ def blog_order_report(s):
     )
 
 
+def story_order_report(s):
+    stem = "readers-tp85-stories"
+    if aggregate(stem) not in s.files(VALID):
+        return
+    r = s.tables(stem)
+    t = r["tables"]
+    links = t["links"]
+    census = [
+        [group, length, cell["texts"], cell["writers"]]
+        for group, group_counts in r["census"].items()
+        for length, cell in group_counts.items()
+    ]
+    rows = [
+        [
+            name,
+            measured(v["loss"]),
+            measured(v["lengthMatchedOther"]),
+            measured(v["difference"]),
+            v["difference"]["validDraws"],
+            links.get(name, "—"),
+        ]
+        for name, v in t["comparisons"].items()
+    ]
+    yield Report(
+        "TP85-stories",
+        "2026-11-28",
+        "Does SEEKING precede RAGE and SADNESS in recalled loss stories?",
+        "The curator predicted SEEKING before RAGE before SADNESS. The theory thread predicted RAGE before SADNESS. The results thread also placed FEAR before SADNESS. The analyst expected no earlier SEEKING centre.",
+        "Hippocorpus V3, recalled-only release. The held release states no dataset licence. R48 permits aggregate reporting.",
+        f"{r['stories']:,} recalled stories from {r['writers']:,} writers and {r['sentences']:,} saved sentence readings. {t['matchedLossTexts']:,} loss stories had an exact-length control.",
+        table(["Group", "Sentence count", "Stories", "Distinct writers"], census)
+        + "\n\n"
+        + table(
+            [
+                "Channel or pair",
+                "Loss [95% interval]",
+                "Matched other [95% interval]",
+                "Difference [95% interval]",
+                "Valid writer draws",
+                "Link verdict",
+            ],
+            rows,
+        )
+        + "\n\nSentence counts without both groups: "
+        + (", ".join(map(str, t["unmatchedLengths"])) or "none")
+        + ". A resample can lose every comparison story at a represented loss length; its contrast is then unavailable.",
+        "Full chain supported"
+        if links["fullSeekingRageSadnessChain"]
+        else "Full chain missed",
+        f"SEEKING before RAGE: {links['SEEKING before RAGE']}. RAGE before SADNESS: {links['RAGE before SADNESS']}. FEAR before SADNESS: {links['FEAR before SADNESS']}.",
+        r["limit"],
+        "Aggregate counts and numerical estimates. All wording and per-story results stayed on Spark.",
+        [
+            aggregate(stem),
+            "docs/exchange/result-sheets/TP85-stories.md",
+            "scripts/day_order_a.py",
+            "scripts/day_order_b.py",
+        ],
+    )
+
+
 def surprise_report(s):
     stem = "readers-tp86-surprise"
     if aggregate(stem) not in s.files(VALID):
@@ -1651,6 +1712,7 @@ def build(s):
             *doing_report(s),
             *short_order_report(s),
             *blog_order_report(s),
+            *story_order_report(s),
             *surprise_report(s),
             *topic_report(s),
             *need_agreement_report(s),

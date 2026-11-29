@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · 22:14 PT.** The proposed SEEKING → RAGE → SADNESS sequence missed in the long recalled stories. Reader B marked 701 of 2,779 stories as losses. The RAGE-before-SADNESS contrast reversed (−0.016, 95% writer interval [−0.030, −0.004]). Exact-length controls survived in 1,321 of 2,000 writer draws. TP77’s full eight-field event comparison is armed behind TP84. [Story result](docs/exchange/r48/TP85-stories.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 28 · 21:56 PT.** Belonging, Respect and Body each ranked first and cleared its rotated control in chat and recalled events. Both TP88 calculations agreed after the saved 1,461 score sets were restored. The workstation finished the forum arm and is scoring blogs. Spark continues Q24b. [TP88 results](docs/exchange/r48/TP88-discrimination.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 28 · 21:10 PT.** G14r verified all eight W ratings on all 6,600 recalled events. Its native exit and GPU release were verified. G13r acquired the workstation GPU 11 seconds later for forum and blog sentences. Spark continues Q24b. The TP84 loss rosters and both calculations are armed behind the counted CPU queue. [Event coverage](docs/exchange/r48/G14r-coverage.md) · [Timing](docs/exchange/result-sheets/G14r-timing.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)

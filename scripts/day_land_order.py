@@ -13,7 +13,88 @@ LIMIT = (
 )
 
 
+def stories():
+    from pathlib import Path
+
+    from day_cpu import DAY, differences
+    from day_story_return import FILES, PLAN, SOURCE, read, sha
+
+    audit = read(DAY / "TP85-stories-transfer.json")
+    area = Path(audit["mirror"])
+    if (
+        not audit["nativeExited"]
+        or not audit["cpuLeaseReacquired"]
+        or set(audit["files"]) != FILES
+        or any(sha(area / k) != h for k, h in audit["files"].items())
+    ):
+        raise ValueError("Story transfer differs")
+    h = sha(area / "receipt.json")
+    rec = read(area / "receipt.json")
+    if (
+        rec["result"]["Q30"] != SOURCE
+        or rec["owner"]["registration"] != PLAN
+        or audit["sourceReceiptPin"] != h
+        or read(area / "complete.json") != {"sourceReceiptPin": h}
+    ):
+        raise ValueError("Different registered story result")
+    a, b = (read(area / k) for k in ("build-a.json", "build-b.json"))
+    diff = differences(a, b)
+    if diff:
+        raise ValueError("Story builds disagree: " + ", ".join(diff))
+    census = read(area / "census.json")
+    ledger = "E-TP85-STORIES-20261128"
+    path = PUBLIC / "readers-tp85-stories-2026-11.json"
+    limit = "Reader B assigned loss from the narrative. Positions in the writing do not measure the order of the writer’s emotions during the original experience."
+    links = a["links"]
+    put(
+        path,
+        {
+            "card": "TP85-stories",
+            "ledger": ledger,
+            "sourceReceiptPin": h,
+            "Q30": SOURCE,
+            "registrationPin": PLAN,
+            "buildAPin": audit["files"]["build-a.json"],
+            "buildBPin": audit["files"]["build-b.json"],
+            "census": census,
+            "writers": rec["result"]["writers"],
+            "sentences": rec["result"]["scores"],
+            "stories": rec["result"]["stories"],
+            "draws": 2000,
+            "tables": a,
+            "limit": limit,
+        },
+    )
+    append(
+        PUBLIC / "EVIDENCE_LEDGER.jsonl",
+        {
+            "id": ledger,
+            "date": "2026-11-28",
+            "family": "Round 38 reader measurements",
+            "claims": ["P5", "S3"],
+            "question": "Does SEEKING come first in the written sequence of a loss?",
+            "data": path.as_posix(),
+            "estimate": {
+                "seekingBeforeRage": a["comparisons"]["SEEKING before RAGE"][
+                    "difference"
+                ],
+                "rageBeforeSadness": a["comparisons"]["RAGE before SADNESS"][
+                    "difference"
+                ],
+                "sourceReceiptPin": h,
+            },
+            "interval": "2,000 whole-writer resamples, matching on exact sentence count. Report the number of estimable draws.",
+            "bar": "Both the pair and the earlier first centre must clear zero on each link.",
+            "verdict": f"SEEKING before RAGE: {links['SEEKING before RAGE']}. RAGE before SADNESS: {links['RAGE before SADNESS']}. Full chain: {links['fullSeekingRageSadnessChain']}.",
+            "limit": limit,
+        },
+    )
+    print(path.as_posix(), pin(path), h)
+
+
 def main(card="TP85-short", attempt=None):
+    if card == "TP85-stories" and attempt is None:
+        return stories()
     if attempt is not None and (card, attempt) != ("TP85-blog", "TP85-blog-confirm"):
         raise ValueError("Unexpected continuation for this arm")
     h, receipt, tables = verified(attempt or card)
@@ -82,7 +163,9 @@ def main(card="TP85-short", attempt=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--card", choices=("TP85-short", "TP85-blog"), default="TP85-short"
+        "--card",
+        choices=("TP85-short", "TP85-blog", "TP85-stories"),
+        default="TP85-short",
     )
     parser.add_argument("--attempt", choices=("TP85-blog-confirm",))
     args = parser.parse_args()

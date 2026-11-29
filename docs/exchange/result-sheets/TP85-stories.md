@@ -7,3 +7,7 @@ Count loss and other stories and their distinct writers at one, two, three and f
 One calculation pools writer sums by length. The other weights stories directly. Every verdict and numerical comparison must agree under DZ. A full link requires both the pair contrast and the first channel's own earlier centre. A late second channel alone can support only the weak reading. The sentence-third peak and shuffle comparison belongs to the outstanding TP66 arm. Openness and timing belong to TP76.
 
 Limit: Reader B assigned the loss groups. These estimates describe the order of scores within recalled narratives. They do not establish the order of emotions in the original experiences.
+
+## Result
+
+Both builds agreed on all ten contrasts and all six link decisions. All 701 loss stories had an exact-length control. The SEEKING-before-RAGE link was inconclusive, and the RAGE-before-SADNESS contrast favoured the opposite order. The [full report](../r48/TP85-stories.md) gives the story and writer counts, intervals and resample coverage.

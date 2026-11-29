@@ -1,6 +1,8 @@
-November 28, 21:56 PT. Both GPUs are scoring. G13r completed all 17,755 forum sentences and reached 13,012 of 82,548 blog sentences. Spark Q24b reached 216,952 of 372,842 openings. The CPU finished the TP88 comparison. TP82 is waiting for memory, with 8.33 GiB of free commit against 14.00 GiB required.
+November 28, 22:14 PT. Both GPUs were scoring at the 21:56 check. G13r finished all 17,755 forum sentences and was working through blogs. Spark Q24b continues its openings. The Spark CPU finished the recalled-story order comparison at 22:11. The workstation CPU is waiting for memory (8.63 GiB available, 14.00 required).
 
 # Round 38 engine return
+
+**The long recalled stories did not support SEEKING → RAGE → SADNESS.** Among 2,779 stories, B marked 701 as losses. The SEEKING-before-RAGE contrast was −0.011 [−0.025, 0.004]. The RAGE-before-SADNESS contrast went the other way, −0.016 [−0.030, −0.004]. SEEKING itself shifted later by 0.015 [0.006, 0.024] of the story length. All 701 loss stories had an exact-length comparison. Of 2,000 writer resamples, 1,321 retained every needed comparison. Both calculations agreed. [All centres, pairs, counts and limits](r48/TP85-stories.md)
 
 **Belonging, Respect and Body distinguished the reports B assigned to them.** For two reports assigned the same feeling word, the corresponding tag group tended to score the report where B named that need higher. In chat the AUCs were 0.829 for Belonging, 0.728 for Respect and 0.799 for Body. In recalled events they were 0.814, 0.736 and 0.797. In all six comparisons the matching tag group ranked first and exceeded its upper rotated bound. These comparisons use reader B’s interpretation as the reference. [All counts, AUCs and rotated bands](r48/TP88-discrimination.md)
 
@@ -136,9 +138,9 @@ The table covers 35 registered predictions. TP62 met both directional criteria o
 | TP73 · Whole authors | Q24 returned 2,993 whole authors. Both curiosity predictions missed. B fell below the rotated individual-head band in 2 of 16 feature-by-size comparisons. Across 432 authors and 8,640 openings, B/W agreement on author means was 0.955 [0.943, 0.965] for unpleasantness and 0.382 [0.283, 0.475] for social norms. | [TP73 · E-TP73-PAIRED-20261128](result-sheets/TP73.md) |
 | TP74 · Earned standing | Depends on Q27 and the agreement of the relevant fields. | Section 4 |
 | TP75 · Worry and time direction | The input runner is ready. Its observer is attached to the original Q31 receiver and will check agreement and counted CPU admission before pairing the timing shares with worry. | [TP75 method](result-sheets/TP75.md) |
-| TP76 · Long recalled stories | The V3 header is readable on the workstation. Spark cannot read the table at its held location. No story has entered this job. | Section 4 |
+| TP76 · Long recalled stories | Q30 is complete. The four-channel loss-order comparison is filed. The sentence-third, timing and openness analyses remain open. | [Loss order](r48/TP85-stories.md) |
 | TP78 · Family table | Open. Includes registered predictions with no measurement yet. | [TP78](result-sheets/TP78.md) |
-| TP79 · Anger answered by rank | The workstation opened the held archive directory and its member index. Q33 needs Spark access in place. | Section 4 |
+| TP79 · Anger answered by rank | Q33 scored all 391,294 messages. The rank-by-reply and control tables remain open. | [Q33 coverage](result-sheets/Q30-Q33.md) |
 
 ## GPU jobs
 
@@ -153,7 +155,7 @@ Pilot times are wall seconds after loading. Observed totals include job startup 
 | Q32 · Third reader and rewordings | 2.0 | C 151.87, B 64.33 / 63.41 | — | Reader C returned 1,492 valid responses on 1,500 texts. B returned 939 and 934 on the same 1,000 texts under two rewordings. All 3,516 files and the native release were verified. |
 | Q29 · Sentences | 3.0 | 42.41 | 4.60 for B ratings | Completed in 4.54 hours. All 39,002 B marks were valid, and ten frozen channel scores were saved per sentence. The native release and all 39,405 returned files were verified. |
 | Q31 · Blog loss and timing | 9.8 | 42.19 for sentences | 9.67 for sentences | B returned 1,054 valid loss ratings in 542.35 seconds. Sentence scoring is running on the 82,548 sentences from the sampled openings. |
-| Q30 · Long stories | 9.9 | First 100 sentences, 42.7 | 5.85 for sentences | All 2,779 whole-story readings valid in 1,553 seconds. At 12:14 PT the sentence arm had saved 760 of 49,395. Frozen encoders follow. |
+| Q30 · Long stories | 9.9 | First 100 sentences, 42.7 | 5.85 for sentences | All 2,779 whole-story and 49,395 sentence marks were valid. Q30 also saved 49,395 frozen sentence forecasts. Released at 17:59 PT. |
 | Q33 · Talk pages | First 1,000 to size | 0.56 | 0.232 from the first 1,000 | Completed 391,294 messages in 680.48 seconds. First 1,000 took 2.14 seconds. |
 | G12 · Standing | 4–6 | 66.58 | 7.96 | Memory stop. 27,214 single-response files are durable. The last progress count covers 27,200. |
 | G14 · Event features | <1 | 120.60 | 2.21 | Stopped at the 8 GiB commit floor. Saved 928 single-response files. The last progress report recorded 920 valid out of 920. The full roster was 6,600. Native exit and release verified. |
