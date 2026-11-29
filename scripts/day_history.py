@@ -100,13 +100,13 @@ DATA = {
     79: (
         "Does returned anger differ by relative rank?",
         "Wikipedia talk-page corpus, CC BY-SA 4.0.",
-        "38,462 speakers and 391,294 messages in the scored source inventory. The directed-reply cohort awaits the comparison.",
+        "38,462 speakers and 391,294 messages in the scored source inventory. The held-out tables cover 90,905 eligible reply edges from 62,646 conversations in the evaluation half.",
     ),
 }
 PENDING = {
     74: "The chat prefix is eligible under DU. Jointly valid groups and their intervals await computation.",
     75: "Q31 saved its marks and failed during final timing aggregation. The verified derived return and agreement check precede analysis.",
-    79: "Q33 completed all 391,294 messages. The directed-reply comparison remains pending.",
+    79: "The directed comparison requires verified held-out reply tables.",
 }
 
 

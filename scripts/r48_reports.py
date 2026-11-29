@@ -1822,7 +1822,7 @@ def build(s):
         "[Readers return](THEORY_RETURN_READERS.md) · [Scoreboard](../ENGINE_SCOREBOARD.md)\n"
         + "- The en/de bilingual recall releases in R29, sacredness in R35 and the newly located Hansard temporal labels have no engine "
         "estimate in the surveyed returns. Original ISEAR in TP44 and TP54 is a separate release. DreamBank has no engine card here. "
-        "Talk-page CP1 has a stated CC BY-SA licence. The archive supplied a Spark route on November 28. TP79 awaits Q33.\n"
+        "Talk-page CP1 has a stated CC BY-SA licence. Q33 scored all 391,294 messages, and TP79 reports the held-out comparison. [TP79](r48/TP79.md)\n"
         + "- TP59's personally supplied reference workbook was used to match feeling names. The engine computed no pooled human "
         "estimate or rater accuracy. Individual scores remain private. Its public, source-specific model estimates and intervals "
         "are already in the [TP59 numerical table](result-sheets/TP59-by-source.csv). Theory owns any pooling.\n"

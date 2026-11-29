@@ -1,6 +1,8 @@
-November 28, 22:14 PT. Both GPUs were scoring at the 21:56 check. G13r finished all 17,755 forum sentences and was working through blogs. Spark Q24b continues its openings. The Spark CPU finished the recalled-story order comparison at 22:11. The workstation CPU is waiting for memory (8.63 GiB available, 14.00 required).
+November 28, 22:27 PT. At the last verified GPU check, G13r was scoring blog sentences and Q24b was scoring openings. Spark’s CPU finished TP79 at 22:26. The workstation CPU queue is waiting for memory (8.19 GiB available, 14.00 required).
 
 # Round 38 engine return
+
+**On the talk pages, a high RAGE score was followed by another more often at every rank.** Across 90,905 held-out reply pairs, the increases were 17.26 percentage points from above, 21.48 from below and 19.78 between equals. From below, the addressee answered 6.87 points more often after a high-scoring message [4.11, 9.59]. None of the differences between ranks cleared both controls that redistributed administrator flags. These are scores on messages. The archive has no human anger or yielding label. [Counts and controls](r48/TP79.md)
 
 **The long recalled stories did not support SEEKING → RAGE → SADNESS.** Among 2,779 stories, B marked 701 as losses. The SEEKING-before-RAGE contrast was −0.011 [−0.025, 0.004]. The RAGE-before-SADNESS contrast was −0.016 [−0.030, −0.004]. Its interval favoured the opposite order, but its endpoint lay within one standard error of zero, leaving that direction unresolved under CX. SEEKING itself shifted later by 0.015 [0.006, 0.024] of the story length. All 701 loss stories had an exact-length comparison. Of 2,000 writer resamples, 1,321 retained every needed comparison. Both calculations agreed. [All centres, pairs, counts and limits](r48/TP85-stories.md)
 
@@ -140,7 +142,7 @@ The table covers 35 registered predictions. TP62 met both directional criteria o
 | TP75 · Worry and time direction | The input runner is ready. Its observer is attached to the original Q31 receiver and will check agreement and counted CPU admission before pairing the timing shares with worry. | [TP75 method](result-sheets/TP75.md) |
 | TP76 · Long recalled stories | Q30 is complete. The four-channel loss-order comparison is filed. The sentence-third, timing and openness analyses remain open. | [Loss order](r48/TP85-stories.md) |
 | TP78 · Family table | Open. Includes registered predictions with no measurement yet. | [TP78](result-sheets/TP78.md) |
-| TP79 · Anger answered by rank | Q33 scored all 391,294 messages. The rank-by-reply and control tables remain open. | [Q33 coverage](result-sheets/Q30-Q33.md) |
+| TP79 · Anger answered by rank | 90,905 held-out reply pairs. Returned high scores increased at every rank; from below the addressee answered more often. The optional court comparison is unrun. | [TP79](r48/TP79.md) |
 
 ## GPU jobs
 
