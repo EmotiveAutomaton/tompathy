@@ -12,6 +12,22 @@ sys.modules[spec.name] = reports
 spec.loader.exec_module(reports)
 
 
+def test_week_opening_rejects_unreviewed_aggregate():
+    import week_block_reports as week
+
+    class ChangedStore(reports.Store):
+        def read(self, name):
+            raw = super().read(name)
+            if name == week.SOURCE:
+                data = json.loads(raw)
+                data["unregistered"] = [1]
+                return json.dumps(data).encode()
+            return raw
+
+    with pytest.raises(ValueError, match="Unreviewed R39 opening aggregate"):
+        list(week.reports(ChangedStore(), reports.Report))
+
+
 def test_generated_digest_and_pages_match():
     store = reports.Store()
     for name, content in reports.build(store).items():

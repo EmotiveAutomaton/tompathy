@@ -101,7 +101,7 @@ class Report:
     def render(self):
         links = " · ".join(f"[{Path(p).name}](../../../{p})" for p in self.files)
         limit_label = "**5. Limit.**"
-        if re.fullmatch(
+        if self.code.startswith("R39-") or re.fullmatch(
             r"TP(?:6[1-9]|[78][0-9]|9[01])(?:-[\w-]+)?|(?:G14r|G16|Q30)-coverage",
             self.code,
         ):
@@ -1738,6 +1738,7 @@ def build(s):
     from day_author_reports import reports as author_reports
     from day_history import reports as history_reports
     from day_standing_reports import reports as standing_reports
+    from week_block_reports import reports as week_reports
 
     seed = {
         r["id"]: r
@@ -1767,6 +1768,7 @@ def build(s):
             *author_reports(s, Report, table, fmt, aggregate, VALID),
             *standing_reports(s, Report, table, aggregate, VALID),
             *history_reports(s),
+            *week_reports(s, Report),
             *blog_sentence_report(s),
             feature_delivery(s),
         ],
@@ -1817,7 +1819,10 @@ def build(s):
             else "Public numerical tables already existed for this research source."
         )
         next_step = "Rebuilt from the linked aggregate. No inference is needed."
-        if r.code == "EV4":
+        if r.code.startswith("R39-"):
+            hold = "Opening census or source binding for the November 29 block."
+            next_step = r.held
+        elif r.code == "EV4":
             hold = "The feature handoff used dictionary hashes pending the corpus terms check."
             next_step = "All received statistical quantities are releasable. Source-owned dictionary arrays were outside the delivery."
         elif r.code.startswith("TP77-"):

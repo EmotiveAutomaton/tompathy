@@ -1,29 +1,19 @@
-# Need-support source binding
+# R39-source-foundational-need-support · Does the pooled need-support table reproduce its registered columns?
 
-**1. Question and prediction**
+**1. Question and prediction.** Does the pooled need-support table reproduce its registered columns? The registered inputs are pooled Studies 1a–1c and pooled Studies 2a–2b.
 
-Can the staged bytes be mapped to the registered units? The registration selects the pooled Studies 1a–1c and 2a–2b once each.
+**2. Source and size.** Class P. Foundational Tests of the Need-Support Model, OSF uxneu, CC0. The worker produced no eligible roster.
 
-**2. Source and size**
+**3. Registered quantities.**
 
-Foundational Tests of the Need-Support Model, OSF uxneu, Class P, CC0.
+The first pooled study table has rows with a different column count from its header. The worker exited with code 1. This is a census or a binding check. Sampling intervals and null bands do not apply.
 
-**3. Quantities**
+**4. Verdict.** **binding fault.** The first pooled study table has rows with a different column count from its header.
 
-The first pooled study table has rows with a different column count from its header. The source worker exited with code 1 before producing an eligible roster. Counts needed for the analysis and its effect estimates are unavailable. This is a census or a binding check. Sampling intervals and null bands do not apply.
+**5. Limit.**
 
-**4. Verdict**
+Limit: The source discrepancy prevents an estimate of the registered scientific quantity.
 
-Binding fault.
+**6. Withholding and release.** Raw rows and identifiers stay private. The next block can apply the single registered retry after source reconciliation.
 
-**5. Limit**
-
-Limit: This is an input check. It supplies no evidence about the scientific prediction.
-
-**6. Restricted material**
-
-Raw rows and identifiers stay private. The next block can use the single registered retry after resolving the source discrepancy.
-
-**7. Evidence**
-
-[Aggregate table](../r39/block-01/startup-aggregates.json) · [Registered implementation](../../../scripts/w39_source.py)
+**7. Tables and code.** [startup-aggregates.json](../../../docs/exchange/r39/block-01/startup-aggregates.json) · [w39_source.py](../../../scripts/w39_source.py) · [week_block_reports.py](../../../scripts/week_block_reports.py) · [Report builder](../../../scripts/r48_reports.py)

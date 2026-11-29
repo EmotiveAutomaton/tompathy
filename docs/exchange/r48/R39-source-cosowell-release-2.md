@@ -1,29 +1,19 @@
-# CoSoWELL source census
+# R39-source-cosowell-release-2 · Does the full CoSoWELL narrative census reproduce?
 
-**1. Question and prediction**
+**1. Question and prediction.** Does the full CoSoWELL narrative census reproduce? The registration expects 11,775 narratives from 1,506 writers.
 
-Does the staged full release reproduce the narrative and writer counts? The registration expected 11,775 narratives by 1,506 writers.
+**2. Source and size.** Class P. CoSoWELL release 2, CC BY-NC-SA 4.0. 11,775 narratives from 1,506 writers.
 
-**2. Source and size**
+**3. Registered quantities.**
 
-CoSoWELL release 2, Class P, CC BY-NC-SA 4.0.
+Past 2,944, yesterday 2,944, future 2,944 and cookie descriptions 2,943. The derived roster matched the source-card hash. This is a census or a binding check. Sampling intervals and null bands do not apply.
 
-**3. Quantities**
+**4. Verdict.** **bound.** The narrative and writer counts reproduced.
 
-The registered input contains 1,506 writers and 11,775 narratives. Past, yesterday and future each contribute 2,944 narratives. The cookie description contributes 2,943. The saved roster hash and count matched the source receipt. This is a census or a binding check. Sampling intervals and null bands do not apply.
+**5. Limit.**
 
-**4. Verdict**
+Limit: The survey join and its relationship to narrative readings await TP97.
 
-Bound.
+**6. Withholding and release.** Narratives, opaque writer keys and row-level outputs stay private.
 
-**5. Limit**
-
-Limit: Narrative coverage is established. The survey joins and their relationships with the narrative readings await TP97.
-
-**6. Restricted material**
-
-Narratives, hashes that identify writers, and row-level outputs stay private.
-
-**7. Evidence**
-
-[Aggregate table](../r39/block-01/startup-aggregates.json) · [Registered implementation](../../../scripts/w39_source.py)
+**7. Tables and code.** [startup-aggregates.json](../../../docs/exchange/r39/block-01/startup-aggregates.json) · [w39_source.py](../../../scripts/w39_source.py) · [week_block_reports.py](../../../scripts/week_block_reports.py) · [Report builder](../../../scripts/r48_reports.py)

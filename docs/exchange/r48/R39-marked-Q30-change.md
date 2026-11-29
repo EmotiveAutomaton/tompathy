@@ -1,29 +1,19 @@
-# Sentences selected for Q43 and G20
+# R39-marked-Q30-change · How many sentences did B mark as changed?
 
-**1. Question and prediction**
+**1. Question and prediction.** How many sentences did B mark as changed? Selection uses the saved valid change mark.
 
-How many recalled-story sentences did reader B mark as changed in its saved Q30 run? Selection used the original valid change mark.
+**2. Source and size.** Class P. Hippocorpus V3, recalled stories. The held release states no dataset licence. 49,395 sentences across 2,779 stories from 2,662 writers.
 
-**2. Source and size**
+**3. Registered quantities.**
 
-Hippocorpus V3, Class P. The held release states no dataset licence. Q30 covered 49,395 sentences from 2,779 recalled stories by 2,662 writers.
+The private selection contained 25,910 sentences and matched its transfer manifest. This is a census or a binding check. Sampling intervals and null bands do not apply.
 
-**3. Quantities**
+**4. Verdict.** **prepared.** 25,910 sentences met the selection rule.
 
-The Spark transfer manifest identifies 25,910 selected sentences. The private transfer file matched its SHA-256 and row count. This is a census or a binding check. Sampling intervals and null bands do not apply.
+**5. Limit.**
 
-**4. Verdict**
+Limit: The selection depends on reader B. Its repeatability requires an independent reader.
 
-Prepared.
+**6. Withholding and release.** Only the approved machines receive sentence text and opaque keys.
 
-**5. Limit**
-
-Limit: Selection depends on reader B. The count says nothing about how reliably a second reader recognizes change.
-
-**6. Restricted material**
-
-Sentence text and opaque keys stay on the two approved machines.
-
-**7. Evidence**
-
-[Aggregate table](../r39/block-01/startup-aggregates.json) · [Registered implementation](../../../scripts/w39_rosters.py)
+**7. Tables and code.** [startup-aggregates.json](../../../docs/exchange/r39/block-01/startup-aggregates.json) · [w39_rosters.py](../../../scripts/w39_rosters.py) · [week_block_reports.py](../../../scripts/week_block_reports.py) · [Report builder](../../../scripts/r48_reports.py)

@@ -1,29 +1,19 @@
-# Need diary source census
+# R39-source-emotion-need-diary-bwr2a · Can the diary cohort and response codes be bound?
 
-**1. Question and prediction**
+**1. Question and prediction.** Can the diary cohort and response codes be bound? The packet describes 177 eligible participants.
 
-Can the staged diary identify its analysis cohort and give the direction, range and missing codes of each required item? The packet described 177 participants.
+**2. Source and size.** Class P. Emotion Need Diary Study, OSF bwr2a, CC BY 4.0. 337 distinct nonempty ID values across 8 files.
 
-**2. Source and size**
+**3. Registered quantities.**
 
-Emotion Need Diary Study, OSF bwr2a, Class P, CC BY 4.0.
+The source card exported 0 texts. The 177-person analysis cohort remains unreconciled. This is a census or a binding check. Sampling intervals and null bands do not apply.
 
-**3. Quantities**
+**4. Verdict.** **waiting.** TP93 requires a reconciled cohort and a usable response key.
 
-The source card visited 8 tables and counted 337 distinct nonempty ID values across the files. The analysis cohort of 177 has yet to be reproduced. The source card exported 0 texts. This is a census or a binding check. Sampling intervals and null bands do not apply.
+**5. Limit.**
 
-**4. Verdict**
+Limit: Counting distinct IDs across files cannot establish the eligible participant count.
 
-Waiting.
+**6. Withholding and release.** Diary answers, identities and free text stay private. The release export key must specify answer direction, range and missing codes.
 
-**5. Limit**
-
-Limit: Distinct IDs across files cannot establish the eligible participant count. Item direction and missing codes require the release key.
-
-**6. Restricted material**
-
-Diary answers, free text and identities stay private. TP93 waits for the usable source export key and a reconciled cohort.
-
-**7. Evidence**
-
-[Aggregate table](../r39/block-01/startup-aggregates.json) · [Registered implementation](../../../scripts/w39_source.py)
+**7. Tables and code.** [startup-aggregates.json](../../../docs/exchange/r39/block-01/startup-aggregates.json) · [w39_source.py](../../../scripts/w39_source.py) · [week_block_reports.py](../../../scripts/week_block_reports.py) · [Report builder](../../../scripts/r48_reports.py)

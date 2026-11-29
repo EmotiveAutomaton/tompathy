@@ -1,29 +1,19 @@
-# Pride item source binding
+# R39-source-sznycer-pride-shame-si · Does each registered pride item keep its wording across countries?
 
-**1. Question and prediction**
+**1. Question and prediction.** Does each registered pride item keep its wording across countries? The registration expects 400 published pride rows with 25 repeated items in 16 countries.
 
-Can the staged bytes be mapped to the registered units? The registration requires 400 pride rows covering the same 25 items across 16 countries.
+**2. Source and size.** Class P. Sznycer and colleagues' public supplementary item statistics. The worker produced no eligible roster.
 
-**2. Source and size**
+**3. Registered quantities.**
 
-Sznycer and colleagues’ public supplementary tables, Class P. The study uses the numerical tables subject to the source terms.
+The source table did not match the required 400 rows and consistent wording for 25 repeated pride items. The failing subcheck has not been isolated. The worker exited with code 1. This is a census or a binding check. Sampling intervals and null bands do not apply.
 
-**3. Quantities**
+**4. Verdict.** **binding fault.** The source table did not match the required 400 rows and consistent wording for 25 repeated pride items. The failing subcheck has not been isolated.
 
-The source table did not match the required 400 rows and consistent wording for 25 repeated pride items. The failing subcheck has not been isolated. The source worker exited with code 1 before producing an eligible roster. Counts needed for the analysis and its effect estimates are unavailable. This is a census or a binding check. Sampling intervals and null bands do not apply.
+**5. Limit.**
 
-**4. Verdict**
+Limit: The source discrepancy prevents an estimate of the registered scientific quantity.
 
-Binding fault.
+**6. Withholding and release.** Raw rows and identifiers stay private. The next block can apply the single registered retry after source reconciliation.
 
-**5. Limit**
-
-Limit: This is an input check. It supplies no evidence about the scientific prediction.
-
-**6. Restricted material**
-
-Raw rows and identifiers stay private. The next block can use the single registered retry after resolving the source discrepancy.
-
-**7. Evidence**
-
-[Aggregate table](../r39/block-01/startup-aggregates.json) · [Registered implementation](../../../scripts/w39_source.py)
+**7. Tables and code.** [startup-aggregates.json](../../../docs/exchange/r39/block-01/startup-aggregates.json) · [w39_source.py](../../../scripts/w39_source.py) · [week_block_reports.py](../../../scripts/week_block_reports.py) · [Report builder](../../../scripts/r48_reports.py)
