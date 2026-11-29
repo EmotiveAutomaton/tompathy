@@ -31,6 +31,8 @@ def sha(path):
 
 
 REPLY = "TP79-directed"
+PEAK = "TP66-stories"
+PEAK_PLAN = "1cb97bdfc15d44c3ce882462d2f9158b016ae87f435804790bbd76c795ee70e7"
 REPLY_PLAN = "396ae30c1925c02b2dcb6af2186f7a31c0a8a8b52078ff48aa7c5adc35677390"
 REPLY_SOURCE = "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4"
 REPLY_TABLES = {"trained.json", "census.json", "control-counts.jsonl", "controls.json"}
@@ -45,7 +47,7 @@ def verify(job=JOB):
     plan, source, key, tables, files = (
         (REPLY_PLAN, REPLY_SOURCE, "Q33", REPLY_TABLES, REPLY_FILES)
         if reply
-        else (PLAN, SOURCE, "Q30", TABLES, FILES)
+        else (PEAK_PLAN if job == PEAK else PLAN, SOURCE, "Q30", TABLES, FILES)
     )
     expected = files | ({"private-designs"} if reply else set())
     if {f.name for f in area.iterdir()} != expected or sha(
@@ -173,6 +175,6 @@ def receive(job=JOB):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=("verify", "receive"))
-    parser.add_argument("--job", choices=(JOB, REPLY), default=JOB)
+    parser.add_argument("--job", choices=(JOB, REPLY, PEAK), default=JOB)
     args = parser.parse_args()
     print(json.dumps((verify if args.action == "verify" else receive)(args.job)))
