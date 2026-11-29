@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 29 · Final cutoff.** Both commissioned GPU lanes and the card queue are idle. The November 29 08:00 Pacific cutoff ended Spark Q24b and workstation G13r. Native exits and lease releases were verified. TP73 verified 529 additional complete authors. The workstation preserved 52,145 blog sentence answers. TP84’s marked-loss verdict remains open. [Final return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 29 · TP77.** On all 17,755 forum sentences, B/W agreement on timing was weak (kappa 0.523, 95% author interval [0.505, 0.540]). Both builds also completed the eight appraisal comparisons on all 6,600 events. [Forum results](docs/exchange/r48/TP77-forum-sentences.md) · [Event results](docs/exchange/r48/TP77-event-ratings.md)
 
 **November 29 · TP76.** Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [Openness results](docs/exchange/r48/TP76.md)

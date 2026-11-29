@@ -1,5 +1,7 @@
 # Engine scoreboard
 
+**November 29 · Final cutoff.** Both commissioned GPU lanes and the card queue are idle. The November 29 08:00 Pacific cutoff ended Spark Q24b and workstation G13r. Native exits and lease releases were verified. TP73 verified 529 additional complete authors. The workstation preserved 52,145 blog sentence answers. TP84’s marked-loss verdict remains open. [Final return](exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 29 · TP77.** On all 17,755 forum sentences, B/W agreement on timing was weak (kappa 0.523, 95% author interval [0.505, 0.540]). Both builds also completed the eight appraisal comparisons on all 6,600 events. [Forum results](exchange/r48/TP77-forum-sentences.md) · [Event results](exchange/r48/TP77-event-ratings.md)
 
 **November 29 · TP65 recalled stories.** Ahead-minus-landed FEAR was −0.0069 [−0.0111, −0.0025], opposite the prediction. SEEKING and LUST were higher ahead. An independent implementation also reproduced all 40 timing estimates, their intervals and both openness tables. [E-TP65-STORIES-20261129](exchange/r48/TP65.md) · [Independent verification](../engine/validation/readers-tp65-76-independent-2026-11.json)

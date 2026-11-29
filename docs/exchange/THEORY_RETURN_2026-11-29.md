@@ -1,6 +1,17 @@
-November 29, 04:27 PT. Spark Q24b was scoring (232,604 openings, 3,405 complete authors). The workstation GPU worker was alive and paused at its memory floor after 31,476 blog sentences. The CPU queue finished its two reader-agreement comparisons. TP84 marked losses stopped at 7.47 GiB with build A saved and the independent comparison unfinished.
+Both commissioned GPU lanes and the card queue are idle. The November 29 08:00 Pacific cutoff ended Spark Q24b and workstation G13r. Native exits and lease releases were verified.
 
 # Round 38 engine return
+
+Spark returned 33,047 valid additional opening ratings from 529 complete authors. Combined with the original return, TP73 has 240,842 openings from 3,522 complete authors. The partial next author stayed on Spark. The exported suffix has no new efficacy estimate. [TP73](result-sheets/TP73.md)
+
+G13r saved 52,145 of 82,548 blog sentence answers, including its 11,179 originals. The forum finished at 17,755 of 17,755. Seven durable blog answers followed the last progress counter. The remaining 30,403 blog positions and a fresh G15 run were unreached. [Final memory and timing record](result-sheets/G13r-cutoff.md)
+
+TP82 stopped before estimates. TP84 finished the marked-loss rosters and saved build A before stopping at 7.47 GiB. The marked-loss verdict remains unconfirmed. Both TP77 comparisons completed and were pushed. [Full forum](r48/TP77-forum-sentences.md) · [Event appraisals](r48/TP77-event-ratings.md) · [Final display review table](result-sheets/TP91.md) · [Prediction table](result-sheets/TP78.md)
+
+## Earlier checkpoints and study records
+
+The entries below retain the state observed at each checkpoint. The cutoff figures above supersede earlier queue and coverage estimates.
+
 
 On all 17,755 forum sentences, B/W agreement on timing was weak (kappa 0.523, 95% author interval [0.505, 0.540]). Both builds also completed the eight appraisal comparisons on all 6,600 events. [Forum results](r48/TP77-forum-sentences.md) · [Event results](r48/TP77-event-ratings.md)
 
