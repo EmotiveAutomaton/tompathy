@@ -10,4 +10,4 @@ Limit: Reader B assigned the loss groups. These estimates describe the order of 
 
 ## Result
 
-Both builds agreed on all ten contrasts and all six link decisions. All 701 loss stories had an exact-length control. The SEEKING-before-RAGE link was inconclusive, and the RAGE-before-SADNESS contrast favoured the opposite order. The [full report](../r48/TP85-stories.md) gives the story and writer counts, intervals and resample coverage.
+Both builds agreed on all ten contrasts and all six link decisions. All 701 loss stories had an exact-length control. The SEEKING-before-RAGE link was inconclusive, and the RAGE-before-SADNESS interval favoured the opposite order. Its nearest endpoint was within one standard error of zero, leaving the direction unresolved under CX. The [full report](../r48/TP85-stories.md) gives the story and writer counts, intervals and resample coverage.

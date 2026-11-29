@@ -1332,6 +1332,9 @@ def story_order_report(s):
             measured(v["difference"]),
             v["difference"]["validDraws"],
             links.get(name, "—"),
+            "unresolved near zero"
+            if v["difference"].get("nearBar")
+            else "outside the one-SE margin",
         ]
         for name, v in t["comparisons"].items()
     ]
@@ -1351,13 +1354,14 @@ def story_order_report(s):
                 "Matched other [95% interval]",
                 "Difference [95% interval]",
                 "Valid writer draws",
-                "Link verdict",
+                "TP85 interval rule",
+                "CX for difference",
             ],
             rows,
         )
         + "\n\nSentence counts without both groups: "
         + (", ".join(map(str, t["unmatchedLengths"])) or "none")
-        + ". A resample can lose every comparison story at a represented loss length; its contrast is then unavailable.",
+        + ". A resample can lose every comparison story at a represented loss length; its contrast is then unavailable. The RAGE-before-SADNESS interval favours the opposite order, but its nearest endpoint is 0.0036 from zero, inside one standard error (0.0069). That direction is unresolved under CX.",
         "Full chain supported"
         if links["fullSeekingRageSadnessChain"]
         else "Full chain missed",
