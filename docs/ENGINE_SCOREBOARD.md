@@ -1,5 +1,7 @@
 # Engine scoreboard
 
+**November 29 · TP77.** On all 17,755 forum sentences, B/W agreement on timing was weak (kappa 0.523, 95% author interval [0.505, 0.540]). Both builds also completed the eight appraisal comparisons on all 6,600 events. [Forum results](exchange/r48/TP77-forum-sentences.md) · [Event results](exchange/r48/TP77-event-ratings.md)
+
 **November 29 · TP65 recalled stories.** Ahead-minus-landed FEAR was −0.0069 [−0.0111, −0.0025], opposite the prediction. SEEKING and LUST were higher ahead. An independent implementation also reproduced all 40 timing estimates, their intervals and both openness tables. [E-TP65-STORIES-20261129](exchange/r48/TP65.md) · [Independent verification](../engine/validation/readers-tp65-76-independent-2026-11.json)
 
 **November 29 · TP76.** Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [E-TP76-OPENNESS-20261129](exchange/r48/TP76.md)

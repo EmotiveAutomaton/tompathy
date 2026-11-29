@@ -1,6 +1,8 @@
-November 29, 02:42 PT. G13r was scoring blogs (26,771 of 82,548 sentences at 02:30). Spark Q24b was saving the next author after 224,882 openings from 3,323 complete authors. The Spark CPU released the independent story verification at 02:41. The workstation CPU queue was waiting for sustained memory headroom.
+November 29, 04:27 PT. Spark Q24b was scoring (232,604 openings, 3,405 complete authors). The workstation GPU worker was alive and paused at its memory floor after 31,476 blog sentences. The CPU queue finished its two reader-agreement comparisons. TP84 marked losses stopped at 7.47 GiB with build A saved and the independent comparison unfinished.
 
 # Round 38 engine return
+
+On all 17,755 forum sentences, B/W agreement on timing was weak (kappa 0.523, 95% author interval [0.505, 0.540]). Both builds also completed the eight appraisal comparisons on all 6,600 events. [Forum results](r48/TP77-forum-sentences.md) · [Event results](r48/TP77-event-ratings.md)
 
 A separate numerical implementation reproduced every reported timing and openness statistic within 0.001 and agreed on every verdict. It used the 494 saved vector blocks and original channel readings. The initial two calculations had shared some statistical helpers. One verification launcher stopped before acquiring a lease because SciPy was unavailable. Its replacement calculated tied ranks directly. [Verification receipt](../../engine/validation/readers-tp65-76-independent-2026-11.json)
 

@@ -1,0 +1,152 @@
+{
+  "card": "TP77-forum-sentences",
+  "sourceReceiptPin": "67ab743c241a7a1404c1a7ac38ce4b73597b8e4a889f33f12fc0bc133e22448d",
+  "registrationPin": "4ebf6a8b302654f9093d3230a49d1d43c97d1e7c39bd94420b6bc1829c58d5c9",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "d0237df3b918f49c6418cf66b27349674f10661e459af43ed0ad128ba14d07a0",
+  "buildBPin": "d0237df3b918f49c6418cf66b27349674f10661e459af43ed0ad128ba14d07a0",
+  "source": {
+    "BReceipt": "87208aafd6bc6345d6a8a3babf98e648d323b93823289b617d01cceb7c66653e",
+    "addedRows": 631,
+    "alignmentPin": "76701ad32c43fb019929ce5ba3bb8d25eadbe4ceb984b8e60c99467cfd793446",
+    "completeArmPin": "dac8225e0340b56222db69ed09757a6061481aac71458a145d4ae82c6f3e5b81",
+    "draws": 2000,
+    "forumSentences": 17755,
+    "inputPin": "0e950a23542143892f315b68644f90694b4715b6a1750ae61898cd9cc4cc7c0e",
+    "joinedPin": "6b9327ff7fdb89019da769134c5c40d42d446834bd8e8ef737e6101d37d6771f",
+    "originalRows": 17124,
+    "prefixComparisonReceipt": "820b8b5012480e1a0061474fcb138b81c56613f53f8b3ea3056b554182d25b4d",
+    "prefixPin": "1dbbe71bac7943546ce1832cab53872dd5c08b299ed944cdae9d754c750a82d5",
+    "suffixPin": "690657c23c9370de51de1a5cc35e3ba2339c35f97490b84849cc6df04514daa3",
+    "writers": 10048
+  },
+  "tables": {
+    "change": {
+      "BOnly": 0,
+      "CW": "weak",
+      "WOnly": 0,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.009640851115251228,
+      "bothMissing": 0,
+      "clusters": 10048,
+      "contingency": [
+        [
+          14681,
+          368
+        ],
+        [
+          1365,
+          1341
+        ]
+      ],
+      "interval": [
+        0.5350294129910906,
+        0.5722900702414778
+      ],
+      "jointlyValid": 17755,
+      "levels": [
+        "no change",
+        "change"
+      ],
+      "roster": 17755,
+      "validDraws": 2000,
+      "value": 0.5549643699320459
+    },
+    "when": {
+      "BOnly": 0,
+      "CW": "weak",
+      "WOnly": 0,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.009151266390395813,
+      "bothMissing": 0,
+      "clusters": 10048,
+      "contingency": [
+        [
+          14681,
+          256,
+          102,
+          10
+        ],
+        [
+          232,
+          356,
+          22,
+          4
+        ],
+        [
+          801,
+          32,
+          739,
+          1
+        ],
+        [
+          332,
+          31,
+          105,
+          51
+        ]
+      ],
+      "interval": [
+        0.5046084812959963,
+        0.5397558735273323
+      ],
+      "jointlyValid": 17755,
+      "levels": [
+        "none",
+        "ahead",
+        "already",
+        "ongoing"
+      ],
+      "roster": 17755,
+      "validDraws": 2000,
+      "value": 0.5231857610337963
+    },
+    "whose": {
+      "BOnly": 0,
+      "CW": "weak",
+      "WOnly": 0,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.008817750305127034,
+      "bothMissing": 0,
+      "clusters": 10048,
+      "contingency": [
+        [
+          14681,
+          122,
+          246
+        ],
+        [
+          243,
+          172,
+          5
+        ],
+        [
+          1122,
+          410,
+          754
+        ]
+      ],
+      "interval": [
+        0.4461590942943127,
+        0.48068592550797573
+      ],
+      "jointlyValid": 17755,
+      "levels": [
+        "nobody",
+        "writer",
+        "someone_else"
+      ],
+      "roster": 17755,
+      "validDraws": 2000,
+      "value": 0.46413677400017406
+    }
+  },
+  "ledger": "E-TP77-FORUM-SENTENCES-20261129",
+  "limit": "Reader agreement measures consistency on these comments. B and W can share mistakes. The ISEAR source has no paired W arm."
+}

@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 29 · TP77.** On all 17,755 forum sentences, B/W agreement on timing was weak (kappa 0.523, 95% author interval [0.505, 0.540]). Both builds also completed the eight appraisal comparisons on all 6,600 events. [Forum results](docs/exchange/r48/TP77-forum-sentences.md) · [Event results](docs/exchange/r48/TP77-event-ratings.md)
+
 **November 29 · TP76.** Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [Openness results](docs/exchange/r48/TP76.md)
 
 **November 29 · 02:18 PT.** In 49,395 recalled-story sentences, the frozen FEAR score averaged 0.0069 lower on look-ahead than on already-landed sentences after adjusting for story and position (95% writer interval [−0.0111, −0.0025]). SEEKING and LUST were higher ahead. SADNESS, RAGE and PRIDE were higher on landed sentences. Four channels were lower on change than on no change. Both calculations agreed across all 40 estimates. [Full table](docs/exchange/r48/TP65.md) The TP82 marked-need comparison stopped at its commit floor.
