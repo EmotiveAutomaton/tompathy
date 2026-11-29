@@ -34,15 +34,49 @@ REPLY = "TP79-directed"
 PEAK = "TP66-stories"
 PEAK_PLAN = "1cb97bdfc15d44c3ce882462d2f9158b016ae87f435804790bbd76c795ee70e7"
 TIMING = "TP65-stories"
+OPENNESS = "TP76-openness"
 STORY_PLANS = {
     JOB: PLAN,
     PEAK: PEAK_PLAN,
     TIMING: "82f726e85298095cf79d55aa71805e8088278b28b557f0ca67cc268fedab94bb",
+    OPENNESS: "39f21891d089ccff9b999672678721c5b2a31d5b30a080b9901619bd99b422a9",
 }
 REPLY_PLAN = "396ae30c1925c02b2dcb6af2186f7a31c0a8a8b52078ff48aa7c5adc35677390"
 REPLY_SOURCE = "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4"
 REPLY_TABLES = {"trained.json", "census.json", "control-counts.jsonl", "controls.json"}
 REPLY_FILES = (FILES - TABLES) | REPLY_TABLES | {"progress.json"}
+
+
+def returned_files(job):
+    if job == OPENNESS:
+        return FILES | {"pilot.json", "progress.json"}
+    return REPLY_FILES if job == REPLY else FILES
+
+
+def verify_vector_blocks(area):
+    folder = area / "need-blocks"
+    names = {f"from-{i:06d}.npz" for i in range(0, 49395, 100)}
+    if folder.is_symlink() or {p.name for p in folder.iterdir()} != names:
+        raise ValueError("Recovered vector inventory differs")
+    manifest = hashlib.sha256()
+    for name in sorted(names):
+        p = folder / name
+        if p.is_symlink() or not p.is_file() or not 0 < p.stat().st_size <= 512_000:
+            raise ValueError("Unexpected private vector block")
+        manifest.update(name.encode() + bytes.fromhex(sha(p)))
+    census = read(area / "census.json")
+    pilot = read(area / "pilot.json")
+    progress = read(area / "progress.json")
+    gaps = pilot["probabilityGaps"]
+    if not (
+        census["privateManifest"] == manifest.hexdigest()
+        and census["privateVectorFiles"] == len(names)
+        and progress["total"] == progress["rows"] == census["sentences"] == 49395
+        and pilot["rows"] == 100 and set(gaps) == {"curiosity", "SEEKING"}
+        and gaps == census["probabilityGaps"] and all(0 <= x <= 1e-5 for x in gaps.values())
+    ):
+        raise ValueError("Unbound vectors, incomplete census or unmatched first 100")
+    return {"privateVectorCount": len(names), "privateManifestPin": manifest.hexdigest()}
 
 
 def verify(job=JOB):
@@ -56,6 +90,10 @@ def verify(job=JOB):
         else (STORY_PLANS[job], SOURCE, "Q30", TABLES, FILES)
     )
     expected = files | ({"private-designs"} if reply else set())
+    if job == OPENNESS:
+        files = returned_files(job)
+        tables = TABLES | {"pilot.json", "progress.json"}
+        expected = files | {"need-blocks"}
     if {f.name for f in area.iterdir()} != expected or sha(
         DAY / (job + ".json")
     ) != plan:
@@ -94,7 +132,7 @@ def verify(job=JOB):
             "sourceReceiptPin": pins["receipt.json"]
         } or rec["result"]["files"] != {f: pins[f] for f in tables}:
             raise ValueError("Unbound output")
-        opaque = {}
+        opaque = verify_vector_blocks(area) if job == OPENNESS else {}
         if reply:
             folder = area / "private-designs"
             names = {"trained.npz"} | {
@@ -125,7 +163,7 @@ def verify(job=JOB):
 
 
 def receive(job=JOB):
-    files = REPLY_FILES if job == REPLY else FILES
+    files = returned_files(job)
     script = Path(__file__).resolve()
     raw = subprocess.check_output(["git", "show", "HEAD:scripts/day_story_return.py"])
     if raw != script.read_bytes().replace(b"\r\n", b"\n"):
