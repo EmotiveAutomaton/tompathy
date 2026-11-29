@@ -30,11 +30,27 @@ def sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def verify():
+REPLY = "TP79-directed"
+REPLY_PLAN = "396ae30c1925c02b2dcb6af2186f7a31c0a8a8b52078ff48aa7c5adc35677390"
+REPLY_SOURCE = "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4"
+REPLY_TABLES = {"trained.json", "census.json", "control-counts.jsonl", "controls.json"}
+REPLY_FILES = (FILES - TABLES) | REPLY_TABLES | {"progress.json"}
+
+
+def verify(job=JOB):
     import fcntl
 
-    area = DAY / (JOB + "-a")
-    if {f.name for f in area.iterdir()} != FILES or sha(DAY / (JOB + ".json")) != PLAN:
+    area = DAY / (job + "-a")
+    reply = job == REPLY
+    plan, source, key, tables, files = (
+        (REPLY_PLAN, REPLY_SOURCE, "Q33", REPLY_TABLES, REPLY_FILES)
+        if reply
+        else (PLAN, SOURCE, "Q30", TABLES, FILES)
+    )
+    expected = files | ({"private-designs"} if reply else set())
+    if {f.name for f in area.iterdir()} != expected or sha(
+        DAY / (job + ".json")
+    ) != plan:
         raise ValueError("Unexpected source registration or result inventory")
     owner, release, rec = (
         read(area / f"{k}.json") for k in ("owner", "released", "receipt")
@@ -42,12 +58,12 @@ def verify():
     if (
         owner != rec["owner"]
         or owner != release["owner"]
-        or owner["job"] != JOB
-        or owner["registration"] != PLAN
+        or owner["job"] != job
+        or owner["registration"] != plan
         or release["exitCode"] != 0
         or not release["nativeExited"]
         or not release["cpuLeaseReacquired"]
-        or rec["result"]["Q30"] != SOURCE
+        or rec["result"][key] != source
         or owner["bootId"]
         != Path("/proc/sys/kernel/random/boot_id").read_text().strip()
     ):
@@ -62,15 +78,36 @@ def verify():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if any(
             (area / f).is_symlink() or not 0 < (area / f).stat().st_size <= 2_000_000
-            for f in FILES
+            for f in files
         ):
             raise ValueError("Unregistered link or size")
-        pins = {f: sha(area / f) for f in sorted(FILES)}
+        pins = {f: sha(area / f) for f in sorted(files)}
         if read(area / "complete.json") != {
             "sourceReceiptPin": pins["receipt.json"]
-        } or rec["result"]["files"] != {f: pins[f] for f in TABLES}:
+        } or rec["result"]["files"] != {f: pins[f] for f in tables}:
             raise ValueError("Unbound output")
+        opaque = {}
+        if reply:
+            folder = area / "private-designs"
+            names = {"trained.npz"} | {
+                f"{k}-{i:03d}.npz"
+                for k in ("allSpeakers", "editFifths", "rotated")
+                for i in range(200)
+            }
+            if folder.is_symlink() or {p.name for p in folder.iterdir()} != names:
+                raise ValueError("Private design inventory differs")
+            manifest = hashlib.sha256()
+            for name in sorted(names):
+                p = folder / name
+                if p.is_symlink() or not 0 < p.stat().st_size < 200_000:
+                    raise ValueError("Invalid private deck")
+                manifest.update(name.encode() + bytes.fromhex(sha(p)))
+            opaque = {
+                "privateDesignCount": len(names),
+                "privateManifestPin": manifest.hexdigest(),
+            }
         return {
+            **opaque,
             "files": pins,
             "sourceReceiptPin": pins["receipt.json"],
             "owner": owner,
@@ -79,30 +116,42 @@ def verify():
         }
 
 
-def receive():
+def receive(job=JOB):
+    files = REPLY_FILES if job == REPLY else FILES
     script = Path(__file__).resolve()
     raw = subprocess.check_output(["git", "show", "HEAD:scripts/day_story_return.py"])
     if raw != script.read_bytes().replace(b"\r\n", b"\n"):
         raise ValueError("Commit the reviewed verifier before use on Spark")
     audit = json.loads(
         subprocess.check_output(
-            ["ssh", "-o", "BatchMode=yes", "spark", "python3", "-B", "-", "verify"],
+            [
+                "ssh",
+                "-o",
+                "BatchMode=yes",
+                "spark",
+                "python3",
+                "-B",
+                "-",
+                "verify",
+                "--job",
+                job,
+            ],
             input=raw,
         )
     )
-    if set(audit["files"]) != FILES:
+    if set(audit["files"]) != files:
         raise ValueError("Unexpected returned names")
     root = Path(".local/day-20261128")
-    dest = root / ("verified-TP85-stories-" + audit["sourceReceiptPin"][:12])
+    dest = root / ("verified-" + job + "-" + audit["sourceReceiptPin"][:12])
     dest.mkdir(exist_ok=True)
-    if {p.name for p in dest.iterdir()} - FILES:
+    if {p.name for p in dest.iterdir()} - files:
         raise ValueError("Unexpected file in private result directory")
     for name, h in audit["files"].items():
         path = dest / name
         if not path.exists():
             tmp = path.with_suffix(path.suffix + ".partial")
             subprocess.run(
-                ["scp", "-B", f"spark:{DAY.as_posix()}/{JOB}-a/{name}", str(tmp)],
+                ["scp", "-B", f"spark:{DAY.as_posix()}/{job}-a/{name}", str(tmp)],
                 check=True,
             )
             if sha(tmp) != h:
@@ -111,17 +160,19 @@ def receive():
         if sha(path) != h:
             raise ValueError("Different existing file")
     audit.update(mirror=dest.as_posix(), collectorPin=hashlib.sha256(raw).hexdigest())
-    marker = root / (JOB + "-transfer.json")
+    marker = root / (job + "-transfer.json")
     if marker.exists():
         if read(marker) != audit:
             raise ValueError("Preserve prior audit")
     else:
         with marker.open("x", encoding="utf8") as stream:
             json.dump(audit, stream, indent=2)
-    return {"files": len(FILES), "sourceReceiptPin": audit["sourceReceiptPin"]}
+    return {"files": len(files), "sourceReceiptPin": audit["sourceReceiptPin"]}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=("verify", "receive"))
-    print(json.dumps((verify if parser.parse_args().action == "verify" else receive)()))
+    parser.add_argument("--job", choices=(JOB, REPLY), default=JOB)
+    args = parser.parse_args()
+    print(json.dumps((verify if args.action == "verify" else receive)(args.job)))
