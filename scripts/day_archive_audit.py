@@ -61,7 +61,7 @@ def audit(job):
     if read(area / "complete.json") != {"sourceReceiptPin": source}:
         raise ValueError("Wrong completion hash")
     result = rec["result"]["frozen"]
-    return {
+    report = {
         "job": job,
         "sourceReceiptPin": source,
         "sourceArchivePin": rec["result"]["sourcePin"],
@@ -82,6 +82,44 @@ def audit(job):
         },
         "first1000": result.get("first1000"),
         "scope": "Verification in place. Only counts, timings and binding hashes returned.",
+    }
+    if job == "Q30":
+        report.update(story_coverage(area, rec))
+    return report
+
+
+def story_coverage(area, rec):
+    result = rec["result"]
+    if (
+        result["stories"],
+        result["sentences"],
+        result["writers"],
+        result["frozen"]["rows"],
+    ) != (2779, 49395, 2662, 49395):
+        raise ValueError("Different recalled-story census")
+    arms = {}
+    for name, count in (("loss", 2779), ("sentence", 49395)):
+        summary = read(area / name / "complete.json")
+        protocol = area / name / "protocol.json"
+        if (
+            summary != result[name]
+            or summary["rows"] != count
+            or not 0 <= summary["valid"] <= count
+            or summary["seconds"] <= 0
+            or summary["protocolPin"] != sha(protocol)
+            or read(protocol)["inputPin"] != summary["inputPin"]
+        ):
+            raise ValueError("Incomplete Q30 reader arm")
+        arms[name] = {
+            k: summary[k]
+            for k in ("rows", "valid", "seconds", "protocolPin", "inputPin")
+        }
+    return {
+        "stories": result["stories"],
+        "sentences": result["sentences"],
+        "writers": result["writers"],
+        "readerArms": arms,
+        "combinedFirst100": result["combinedFirst100"],
     }
 
 
