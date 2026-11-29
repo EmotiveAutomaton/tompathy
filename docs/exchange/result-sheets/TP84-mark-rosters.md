@@ -1,0 +1,7 @@
+# TP84 · Loss rosters for the reader-mark comparison
+
+Keep two panels in each source. The assigned-word panel takes the registered 3,153 chat loss situations and 550 recalled sadness events, retaining reports where B named a need and marked a loss. The additional panel takes every report with a named loss and at least one sentence that B marked as a change that had already happened. Keep the source's original assigned word for within-word comparisons. Report the overlap. Each source stays separate.
+
+Join on unique original identifiers. Verify assigned words and row order against the original event and chat forecasts, the retained TP83 vectors, the TP82 tag directions and the Q35 response order. In the sentence panel, distinguish reports outside its original roster, reports with no valid B sentence answer, reports with valid answers but no observed change that had already happened, and reports with such a change. Where some answers are missing, only an observed positive can qualify the report. Save the two membership arrays privately. Count membership independently by array masks and sets of report positions. The input receipt records the source and membership hashes.
+
+Use both fields only at the level supported by the complete B/W comparison. The source preparation measures coverage. It supplies no SADNESS contrast or display verdict; those require the separate paired calculations and event intensity binding.

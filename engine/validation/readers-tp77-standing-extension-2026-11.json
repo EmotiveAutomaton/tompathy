@@ -1,0 +1,636 @@
+{
+  "card": "TP77-standing-extension",
+  "sourceReceiptPin": "6562a7a5d0985eee47a3b16303cac5ad6e86dda56014a3cae789de689fa8e6a9",
+  "registrationPin": "de73dc018cc054fef5594a050f6587b02ea9fa61bb1870de347824e4ffe1c023",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "7d97b88b6dd0f13f194682a81a8eae79014b2ad65fd6a5596bdcad1da12011f9",
+  "buildBPin": "7d97b88b6dd0f13f194682a81a8eae79014b2ad65fd6a5596bdcad1da12011f9",
+  "source": {
+    "BReceipt": "0df9eaea92fb4757dac8c9d04ccccf8986a2f96916a3081c6e1b159e4fbdcd9e",
+    "WReceipt": "86eb2432af1b6983148d9e4b0f7f68039b82401ecc6c73c051fdbf20b9833221",
+    "counts": {
+      "ed": 24850,
+      "envent": 6600,
+      "go": 11571
+    },
+    "draws": 2000,
+    "fields": [
+      "whose",
+      "standing",
+      "known",
+      "earned"
+    ],
+    "inputPin": "9d531edd2128cdfa0985c00113503b29bc28999b7830b3d4c28189682a954434",
+    "originalWPrefix": "3d8aaa461d3ac1c333d2aa099d4aecad16c0a15b5843300087ef0ed3108427be",
+    "privateAlignmentPin": "f8e1ba896436d7f7c7dfe1473f10cfaffb80ae5eecac79651472aa4aac8c7359",
+    "retainedChatReceipt": "49d2a5e58dd7f0bc8601a7e4693c6c4b3197d7aa5997a41326b0ea30eadfe33a",
+    "unknownForumWritersAsSingleComments": 222
+  },
+  "tables": {
+    "all": {
+      "earned": {
+        "BOnly": 5086,
+        "CW": "usable",
+        "WOnly": 4620,
+        "atOrAboveUsable": 0.993503248375812,
+        "atOrBelowUsable": 0.0069965017491254375,
+        "atOrBelowWeakFloor": 0.0004997501249375312,
+        "bootstrapSE": 0.007716089868670416,
+        "bothMissing": 199,
+        "clusters": 13237,
+        "contingency": [
+          [
+            3164,
+            10,
+            407
+          ],
+          [
+            848,
+            31,
+            480
+          ],
+          [
+            1765,
+            34,
+            26377
+          ]
+        ],
+        "interval": [
+          0.6042712141875469,
+          0.6339715635664868
+        ],
+        "jointlyValid": 33116,
+        "levels": [
+          "yes",
+          "no",
+          "no_rise"
+        ],
+        "roster": 43021,
+        "validDraws": 2000,
+        "value": 0.6185665925757718
+      },
+      "earnedAmongJointRises": {
+        "BOnly": 0,
+        "CW": "not used",
+        "WOnly": 0,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 1.0,
+        "bootstrapSE": 0.010384639761183971,
+        "bothMissing": 0,
+        "clusters": 1590,
+        "contingency": [
+          [
+            3164,
+            10
+          ],
+          [
+            848,
+            31
+          ]
+        ],
+        "interval": [
+          0.03017242230715982,
+          0.0700997403237438
+        ],
+        "jointlyValid": 4053,
+        "levels": [
+          "yes",
+          "no"
+        ],
+        "roster": 4053,
+        "validDraws": 2000,
+        "value": 0.04900836331953394
+      },
+      "known": {
+        "BOnly": 5086,
+        "CW": "not used",
+        "WOnly": 4620,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 1.0,
+        "bootstrapSE": 0.0046386032544469494,
+        "bothMissing": 199,
+        "clusters": 13237,
+        "contingency": [
+          [
+            4155,
+            15637
+          ],
+          [
+            768,
+            12556
+          ]
+        ],
+        "interval": [
+          0.1202697510449523,
+          0.13789841151277246
+        ],
+        "jointlyValid": 33116,
+        "levels": [
+          "yes",
+          "no"
+        ],
+        "roster": 43021,
+        "validDraws": 2000,
+        "value": 0.12880568939547365
+      },
+      "standing": {
+        "BOnly": 5086,
+        "CW": "weak",
+        "WOnly": 4620,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 0.0004997501249375312,
+        "bootstrapSE": 0.0066292267663259396,
+        "bothMissing": 199,
+        "clusters": 13237,
+        "contingency": [
+          [
+            4053,
+            193,
+            694
+          ],
+          [
+            40,
+            2081,
+            227
+          ],
+          [
+            1759,
+            5607,
+            18462
+          ]
+        ],
+        "interval": [
+          0.473063253596209,
+          0.4988321887792441
+        ],
+        "jointlyValid": 33116,
+        "levels": [
+          "rose",
+          "fell",
+          "neither"
+        ],
+        "roster": 43021,
+        "validDraws": 2000,
+        "value": 0.48572378216807327
+      },
+      "whose": {
+        "BOnly": 5086,
+        "CW": "weak",
+        "WOnly": 4620,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 0.0004997501249375312,
+        "bootstrapSE": 0.004554231629152399,
+        "bothMissing": 199,
+        "clusters": 13237,
+        "contingency": [
+          [
+            17784,
+            2425,
+            835,
+            315
+          ],
+          [
+            135,
+            2314,
+            14,
+            0
+          ],
+          [
+            795,
+            2158,
+            3138,
+            348
+          ],
+          [
+            686,
+            107,
+            900,
+            1162
+          ]
+        ],
+        "interval": [
+          0.5312632773089496,
+          0.5494005084518301
+        ],
+        "jointlyValid": 33116,
+        "levels": [
+          "own",
+          "close",
+          "other",
+          "no_one"
+        ],
+        "roster": 43021,
+        "validDraws": 2000,
+        "value": 0.5405534591222193
+      }
+    },
+    "envent": {
+      "earned": {
+        "BOnly": 620,
+        "CW": "usable",
+        "WOnly": 942,
+        "atOrAboveUsable": 1.0,
+        "atOrBelowUsable": 0.0004997501249375312,
+        "atOrBelowWeakFloor": 0.0004997501249375312,
+        "bootstrapSE": 0.011559821779015565,
+        "bothMissing": 11,
+        "clusters": 2379,
+        "contingency": [
+          [
+            800,
+            2,
+            121
+          ],
+          [
+            142,
+            8,
+            102
+          ],
+          [
+            207,
+            5,
+            3640
+          ]
+        ],
+        "interval": [
+          0.6647816677250028,
+          0.7105042378899441
+        ],
+        "jointlyValid": 5027,
+        "levels": [
+          "yes",
+          "no",
+          "no_rise"
+        ],
+        "roster": 6600,
+        "validDraws": 2000,
+        "value": 0.6879061297131741
+      },
+      "earnedAmongJointRises": {
+        "BOnly": 0,
+        "CW": "not used",
+        "WOnly": 0,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 1.0,
+        "bootstrapSE": 0.028660341000163327,
+        "bothMissing": 0,
+        "clusters": 701,
+        "contingency": [
+          [
+            800,
+            2
+          ],
+          [
+            142,
+            8
+          ]
+        ],
+        "interval": [
+          0.02899687091559352,
+          0.14097224478886014
+        ],
+        "jointlyValid": 952,
+        "levels": [
+          "yes",
+          "no"
+        ],
+        "roster": 952,
+        "validDraws": 2000,
+        "value": 0.08191802839539244
+      },
+      "known": {
+        "BOnly": 620,
+        "CW": "not used",
+        "WOnly": 942,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 1.0,
+        "bootstrapSE": 0.010311475734506852,
+        "bothMissing": 11,
+        "clusters": 2379,
+        "contingency": [
+          [
+            766,
+            1867
+          ],
+          [
+            186,
+            2208
+          ]
+        ],
+        "interval": [
+          0.1865374044507502,
+          0.22727420204532078
+        ],
+        "jointlyValid": 5027,
+        "levels": [
+          "yes",
+          "no"
+        ],
+        "roster": 6600,
+        "validDraws": 2000,
+        "value": 0.20664327028281296
+      },
+      "standing": {
+        "BOnly": 620,
+        "CW": "weak",
+        "WOnly": 942,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 0.0004997501249375312,
+        "bootstrapSE": 0.010172164701430505,
+        "bothMissing": 11,
+        "clusters": 2379,
+        "contingency": [
+          [
+            952,
+            27,
+            196
+          ],
+          [
+            5,
+            275,
+            11
+          ],
+          [
+            207,
+            952,
+            2402
+          ]
+        ],
+        "interval": [
+          0.48649475852593815,
+          0.5264872168824396
+        ],
+        "jointlyValid": 5027,
+        "levels": [
+          "rose",
+          "fell",
+          "neither"
+        ],
+        "roster": 6600,
+        "validDraws": 2000,
+        "value": 0.5067371278513667
+      },
+      "whose": {
+        "BOnly": 620,
+        "CW": "weak",
+        "WOnly": 942,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 0.0004997501249375312,
+        "bootstrapSE": 0.010575761071581685,
+        "bothMissing": 11,
+        "clusters": 2379,
+        "contingency": [
+          [
+            3100,
+            507,
+            65,
+            19
+          ],
+          [
+            27,
+            477,
+            2,
+            0
+          ],
+          [
+            76,
+            351,
+            211,
+            6
+          ],
+          [
+            56,
+            31,
+            54,
+            45
+          ]
+        ],
+        "interval": [
+          0.49186650015505184,
+          0.5327372223189308
+        ],
+        "jointlyValid": 5027,
+        "levels": [
+          "own",
+          "close",
+          "other",
+          "no_one"
+        ],
+        "roster": 6600,
+        "validDraws": 2000,
+        "value": 0.5129530525483506
+      }
+    },
+    "go": {
+      "earned": {
+        "BOnly": 1779,
+        "CW": "weak",
+        "WOnly": 1019,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 0.006496751624187906,
+        "bootstrapSE": 0.013815956979559407,
+        "bothMissing": 41,
+        "clusters": 10048,
+        "contingency": [
+          [
+            305,
+            2,
+            73
+          ],
+          [
+            171,
+            7,
+            140
+          ],
+          [
+            487,
+            8,
+            7539
+          ]
+        ],
+        "interval": [
+          0.40623673175962605,
+          0.46160812675013196
+        ],
+        "jointlyValid": 8732,
+        "levels": [
+          "yes",
+          "no",
+          "no_rise"
+        ],
+        "roster": 11571,
+        "validDraws": 2000,
+        "value": 0.43421762738739905
+      },
+      "earnedAmongJointRises": {
+        "BOnly": 0,
+        "CW": "not used",
+        "WOnly": 0,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 1.0,
+        "bootstrapSE": 0.01890596066142882,
+        "bothMissing": 0,
+        "clusters": 477,
+        "contingency": [
+          [
+            305,
+            2
+          ],
+          [
+            171,
+            7
+          ]
+        ],
+        "interval": [
+          0.0071342774063109975,
+          0.0799119800698885
+        ],
+        "jointlyValid": 485,
+        "levels": [
+          "yes",
+          "no"
+        ],
+        "roster": 485,
+        "validDraws": 2000,
+        "value": 0.04098707295607548
+      },
+      "known": {
+        "BOnly": 1779,
+        "CW": "not used",
+        "WOnly": 1019,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 1.0,
+        "bootstrapSE": 0.0058364609934725715,
+        "bothMissing": 41,
+        "clusters": 10048,
+        "contingency": [
+          [
+            1067,
+            4316
+          ],
+          [
+            217,
+            3132
+          ]
+        ],
+        "interval": [
+          0.09643679116094787,
+          0.12004640440984751
+        ],
+        "jointlyValid": 8732,
+        "levels": [
+          "yes",
+          "no"
+        ],
+        "roster": 11571,
+        "validDraws": 2000,
+        "value": 0.10836340209088431
+      },
+      "standing": {
+        "BOnly": 1779,
+        "CW": "not used",
+        "WOnly": 1019,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 1.0,
+        "bootstrapSE": 0.00957793869673381,
+        "bothMissing": 41,
+        "clusters": 10048,
+        "contingency": [
+          [
+            485,
+            85,
+            128
+          ],
+          [
+            4,
+            166,
+            20
+          ],
+          [
+            491,
+            1662,
+            5691
+          ]
+        ],
+        "interval": [
+          0.27083251661744834,
+          0.30815343864000655
+        ],
+        "jointlyValid": 8732,
+        "levels": [
+          "rose",
+          "fell",
+          "neither"
+        ],
+        "roster": 11571,
+        "validDraws": 2000,
+        "value": 0.29013437713504975
+      },
+      "whose": {
+        "BOnly": 1779,
+        "CW": "weak",
+        "WOnly": 1019,
+        "atOrAboveUsable": 0.0004997501249375312,
+        "atOrBelowUsable": 1.0,
+        "atOrBelowWeakFloor": 0.0004997501249375312,
+        "bootstrapSE": 0.007176010240542607,
+        "bothMissing": 41,
+        "clusters": 10048,
+        "contingency": [
+          [
+            2267,
+            155,
+            247,
+            174
+          ],
+          [
+            14,
+            64,
+            9,
+            0
+          ],
+          [
+            525,
+            588,
+            2321,
+            334
+          ],
+          [
+            428,
+            20,
+            629,
+            957
+          ]
+        ],
+        "interval": [
+          0.4609315245226737,
+          0.4889569763833919
+        ],
+        "jointlyValid": 8732,
+        "levels": [
+          "own",
+          "close",
+          "other",
+          "no_one"
+        ],
+        "roster": 11571,
+        "validDraws": 2000,
+        "value": 0.4747843166220144
+      }
+    }
+  },
+  "ledger": "E-TP77-STANDING-EXTENSION-20261128",
+  "limit": "The pooled estimate combines different sources. Some unidentified forum authors have one comment per cluster."
+}

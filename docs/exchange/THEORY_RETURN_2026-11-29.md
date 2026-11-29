@@ -1,6 +1,10 @@
-November 28, 20:44 PT. Both GPUs are scoring. Workstation G14r reached 6,075 of 6,600 event reports. Spark Q24b reached 214,228 of 372,842 openings. The CPU finished seven registered comparisons and two input preparations. The full standing-panel comparison is waiting for memory, with 12.88 GiB of free commit against 14.00 GiB required.
+November 28, 21:01 PT. Both GPUs are scoring. G14r last reported 6,386 of 6,600 events and Spark Q24b last reported 214,228 of 372,842 openings. The CPU is waiting for memory. TP88 saved 1,461 sets of scores before free commit fell to 7.985 GiB. Its continuation is armed. Admission measured 8.85 GiB against 14 GiB required.
 
 # Round 38 engine return
+
+**Need and change passed the full reader comparison.** On 31,433 paired reports across 3,189 writers, B and W agreed on the named need at κ = 0.624 [0.613, 0.634] and its change at κ = 0.700 [0.687, 0.713]. Both clear 0.60. These results qualify the two fields for the registered comparisons. The tag discrimination test retained the trained chat and event rows, all 1,000 chat rotations and 459 event rotations at its memory stop. [Agreement by source](r48/TP88-BW.md) · [Continuation](result-sheets/TP88-discrimination.md)
+
+**Standing across chat, recalled events and forum comments.** Across 43,021 reports, agreement on earned status was κ = 0.619 overall. On jointly identified rises it was 0.049. The latter gives little support for distinguishing earned from unearned rises. Agreement on whose doing (0.541) and standing change (0.486) supports descriptive comparisons. Visibility (0.129) falls below the use threshold. [Source-specific estimates and missing answers](r48/TP77-standing-extension.md)
 
 **Blog channels repeated across dates.** Among 5,409 authors, the median correlation across ten channel scores was 0.598 [0.582, 0.612], above the rotated band [0.487, 0.576]. PLAY and DISGUST exceeded their own rotated bands. The finding identifies persistence in the writing without identifying its cause. [TP90](r48/TP90.md)
 

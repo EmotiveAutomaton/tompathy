@@ -97,6 +97,10 @@ def run_builds(card, out, guard_card):
         from day_need_bw import run
 
         return run(out, guard_card, read(DAY / (card + "-plan.json")))
+    if card == "TP84-mark-rosters":
+        from day_loss_rosters import run
+
+        return run(out, guard_card)
     if card == "TP88-discrimination-resume":
         from day_need_discrimination_inputs import run
 

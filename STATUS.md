@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · 21:01 PT.** Reader B and W agreement cleared the registered 0.60 threshold for need (κ = 0.624) and change (0.700) on 31,433 paired reports. The separate standing comparison found little agreement on earning among jointly identified rises (0.049). The CPU rotation study preserved 1,461 score sets at its memory floor. A counted continuation is armed. [Need and change](docs/exchange/r48/TP88-BW.md) · [Standing](docs/exchange/r48/TP77-standing-extension.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 28 · 20:44 PT.** Across 5,409 blog authors, median channel repeat was 0.598, above the rotated upper bound of 0.576. Seven comparisons are verified. Chat agreement on whether a rise was earned was 0.040 among jointly identified rises. Both GPUs continue. [Dated repeat](docs/exchange/r48/TP90.md) · [Chat agreement](docs/exchange/r48/TP77-standing-chat.md) · [All seven results](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 28 · 19:05 PT.** The map grouping cleared its rotated reference after shared topics were removed across 5,426 blog authors (margin 0.077, 95% interval [0.069, 0.087]). W completed all 31,450 need answers. G14r and Spark Q24b are scoring. TP90 is next in the counted CPU queue. [TP87 results](docs/exchange/r48/TP87-held-tables.md) · [G16 coverage](docs/exchange/r48/G16-coverage.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
