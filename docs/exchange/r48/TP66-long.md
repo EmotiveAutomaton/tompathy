@@ -2,16 +2,16 @@
 
 **1. Question and prediction.** Does FEAR precede SADNESS within long recalled losses? Loss should shift SADNESS later relative to FEAR against length-matched stories.
 
-**2. Source and size.** Class P. Hippocorpus V3. The held public release states no dataset licence. No analytical cohort or sample size yet.
+**2. Source and size.** Class P. Hippocorpus V3. The held public release states no dataset licence. 2,779 recalled stories from 2,662 writers, comprising 49,395 sentences.
 
 **3. Registered quantities.**
 
-The access check read 0 data rows and made 0 copies. There is no effect estimate, interval or null band.
+Q30 completed both reader arms and the frozen sentence scores. The downstream analytical cohort, estimate, interval and null band await this card’s comparison.
 
-**4. Verdict.** **pending.** No Q30 measurements. Analytical size and interval unavailable.
+**4. Verdict.** **pending.** Q30 coverage is verified. The scientific comparison is pending.
 
 **5. Limit.** The available Spark table contains recalled accounts. The study excludes imagined accounts.
 
-**6. Withholding and release.** The archive supplied a recalled-only Spark table on November 28. Q30 intake and scoring precede the full figures. Stories stay at source, without copies or quotations.
+**6. Withholding and release.** R48 permits full aggregate figures when the comparison lands. Stories remain at source.
 
-**7. Tables and code.** [r48-legacy-2026-11.json](../../../engine/validation/r48-legacy-2026-11.json) · [Report builder](../../../scripts/r48_reports.py)
+**7. Tables and code.** [readers-q30-recalled-coverage-2026-11.json](../../../engine/validation/readers-q30-recalled-coverage-2026-11.json) · [r48-legacy-2026-11.json](../../../engine/validation/r48-legacy-2026-11.json) · [Report builder](../../../scripts/r48_reports.py)

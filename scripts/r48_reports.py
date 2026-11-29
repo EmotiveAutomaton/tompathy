@@ -622,6 +622,34 @@ def other_reports(s):
         raise ValueError(
             "Held source access changed: reconcile Q30 and any registered aggregate before reporting"
         )
+    coverage_stem = "readers-q30-recalled-coverage"
+    coverage = s.tables(coverage_stem)
+    story_arm = coverage["readerArms"]["loss"]
+    sentence_arm = coverage["readerArms"]["sentence"]
+    size = f"{coverage['stories']:,} recalled stories from {coverage['writers']:,} writers, comprising {coverage['sentences']:,} sentences."
+    source = "Hippocorpus V3. The held public release states no dataset licence."
+    coverage_table = table(
+        ["Reading", "Scored", "Valid answers"],
+        [
+            ["Whole-story loss", story_arm["rows"], story_arm["valid"]],
+            ["Sentence marks", sentence_arm["rows"], sentence_arm["valid"]],
+            ["Frozen sentence scores", coverage["frozenSentences"]["rows"], "—"],
+        ],
+    )
+    yield Report(
+        "Q30-coverage",
+        "2026-11-28",
+        "How many recalled stories and sentences received readings?",
+        "The scoring job registered a census of the available recalled-only source.",
+        source,
+        size,
+        coverage_table,
+        "complete",
+        f"All {coverage['verifiedFiles']:,} terminal artifacts passed verification in place.",
+        "Validity measures answer format. Accuracy, ordering and openness require their own comparisons.",
+        "Only aggregate counts, timings and hashes leave the source. Imagined stories were excluded.",
+        [aggregate(coverage_stem), "scripts/day_q30_coverage.py"],
+    )
     for code, question, pred in [
         (
             "TP76",
@@ -636,18 +664,18 @@ def other_reports(s):
     ]:
         yield Report(
             code,
-            "2026-11-27",
+            "2026-11-28",
             question,
             pred,
-            "Hippocorpus V3. The held public release states no dataset licence.",
-            "No analytical cohort or sample size yet.",
-            f"The access check read {access['sourceRowsRead']} data rows and made {access['rawCopies']} copies. There is no effect estimate, interval or null band.",
+            source,
+            size,
+            "Q30 completed both reader arms and the frozen sentence scores. The downstream analytical cohort, estimate, interval and null band await this card’s comparison.",
             "pending",
-            "No Q30 measurements. Analytical size and interval unavailable.",
+            "Q30 coverage is verified. The scientific comparison is pending.",
             "The available Spark table contains recalled accounts. The study excludes imagined accounts.",
-            "The archive supplied a recalled-only Spark table on November 28. Q30 intake and scoring precede the full figures. Stories stay at source, without copies or quotations.",
-            [aggregate("r48-legacy")],
-            "withheld: Q30 source access pending",
+            "R48 permits full aggregate figures when the comparison lands. Stories remain at source.",
+            [aggregate(coverage_stem), aggregate("r48-legacy")],
+            "pending comparison",
         )
     stem = "r48-tmp2-source"
     raw = s.read(aggregate(stem))

@@ -6,6 +6,7 @@ from pathlib import Path
 from day_archive_audit import REG
 from rapid_head_check import bound, read
 from rapid_land import PUBLIC, put
+from tompathy_engine.eval.evidence import append
 
 PLAN = "2327a7f8bdc5e1006831ce860b0870aa90e4b5e9a1f71a1191df827dd822fc36"
 
@@ -98,5 +99,32 @@ if __name__ == "__main__":
     plan = read(bound(directory / "plan.json", PLAN))
     audit = read(directory / "q30-verified.json")
     output = PUBLIC / "readers-q30-recalled-coverage-2026-11.json"
-    put(output, aggregate(plan, audit))
+    result = aggregate(plan, audit)
+    put(output, result)
+    append(
+        PUBLIC / "EVIDENCE_LEDGER.jsonl",
+        {
+            "id": "E-Q30-COVERAGE-20261128",
+            "date": "2026-11-28",
+            "family": "Round 38 source coverage",
+            "claims": ["P2"],
+            "question": "How many recalled stories and sentences received readings?",
+            "data": output.as_posix(),
+            "estimate": {
+                k: result[k]
+                for k in (
+                    "sourceReceiptPin",
+                    "stories",
+                    "sentences",
+                    "writers",
+                    "readerArms",
+                    "verifiedFiles",
+                )
+            },
+            "interval": "Census of the recalled-only source supplied for this run.",
+            "bar": "Full registered roster and verified terminal release.",
+            "verdict": "Coverage complete.",
+            "limit": result["limit"],
+        },
+    )
     print(output, audit["sourceReceiptPin"])

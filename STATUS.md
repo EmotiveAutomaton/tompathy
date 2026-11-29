@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · 18:06 PT.** Spark finished both Q30 reader arms with valid answers for all 2,779 recalled stories and all 49,395 sentences. Q24b resumed on Spark. Workstation G16 reached 24,406 of 31,450 positions. TP87 recovered its full control bank, and the comparison table is waiting for memory. [Q30 coverage](docs/exchange/r48/Q30-coverage.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 28 · TP87 linear groups verified.** All ten channels kept the same highest group after the map calculation was corrected. CARE’s correlation with Belonging was 0.401 across 5,426 authors and ranked first in all 2,000 resamples. The topic-held controls stopped at the 8 GiB floor after saving 81 paired results. [Corrected table](docs/exchange/r48/TP87-linear-map.md) · [Queue](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 28 · G12r complete.** Reader W returned 37,736 valid standing answers across 43,021 reports. All 15,816 continuation artifacts and the GPU release were verified. G16 started at 13:34 PT and saved 120 valid need marks in its first 120 reports. Spark continues Q30. TP87’s CPU work is waiting for memory. [Coverage by source](engine/validation/readers-g12r-standing-coverage-2026-11.json) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
