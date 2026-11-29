@@ -1,6 +1,10 @@
-November 28, 21:10 PT. Both GPUs have active jobs. G14r completed on the workstation and G13r acquired its GPU at 21:08:41 PT and saved new forum answers after its 17,124 verified original rows. Spark Q24b was scoring at its last check, with 214,228 of 372,842 openings. The CPU is waiting for counted admission to finish TP88. The 21:10 sample showed 9.39 GiB free against 14.00 GiB required.
+November 28, 21:56 PT. Both GPUs are scoring. G13r completed all 17,755 forum sentences and reached 13,012 of 82,548 blog sentences. Spark Q24b reached 216,952 of 372,842 openings. The CPU finished the TP88 comparison. TP82 is waiting for memory, with 8.33 GiB of free commit against 14.00 GiB required.
 
 # Round 38 engine return
+
+**Belonging, Respect and Body distinguished the reports B assigned to them.** For two reports assigned the same feeling word, the corresponding tag group tended to score the report where B named that need higher. In chat the AUCs were 0.829 for Belonging, 0.728 for Respect and 0.799 for Body. In recalled events they were 0.814, 0.736 and 0.797. In all six comparisons the matching tag group ranked first and exceeded its upper rotated bound. These comparisons use reader B’s interpretation as the reference. [All counts, AUCs and rotated bands](r48/TP88-discrimination.md)
+
+**G13r finished its forum arm.** W supplied valid sentence marks for all 17,755 forum sentences, including its 17,124 preserved originals. The first 100 added forum answers took 106.13 seconds. The blog arm retained 11,179 original sentences. Its first 100 new answers took 108.27 seconds, projecting 21.46 active hours for the blog suffix. At that pace the blog roster will be partial at Sunday’s 08:00 Pacific cutoff. [Timing and source coverage](result-sheets/G13r-timing.md)
 
 **G14r completed the event ratings.** W supplied all eight appraisal ratings for every one of the 6,600 events. The verification matched 928 original answers, 5,672 new answers, all 5,681 recorded artifacts and the native GPU release. Four memory waits totaled 4 min 1 s. Reader-to-reader and reader-to-writer agreement on these eight ratings still require separate comparisons. G13r now owns the workstation GPU for the forum and blog sentence continuation. [Coverage](r48/G14r-coverage.md) · [Timing and memory waits](result-sheets/G14r-timing.md)
 

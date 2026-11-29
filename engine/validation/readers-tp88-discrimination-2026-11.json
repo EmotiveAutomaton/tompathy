@@ -1,0 +1,785 @@
+{
+  "card": "TP88-discrimination",
+  "sourceReceiptPin": "40c0bf783fe370168024fbf9018954d545f5dd2d5c9de484bd91930b14963a15",
+  "registrationPin": "855ca698b7023e88b7802b1abf22873c0b768ad63b29d55519d08c3c67f2508a",
+  "comparisonPin": "d5cf002fa3c14302d16c512de717942980ae94c6ade22de68cbea050f18fd694",
+  "buildAPin": "d3663dbf859ee13fe371f56b933f92e0e2dc1ce8c02758a4287ce6c38319e595",
+  "buildBPin": "d3663dbf859ee13fe371f56b933f92e0e2dc1ce8c02758a4287ce6c38319e595",
+  "source": {
+    "BReceipt": "661ca33cdecd3b52b5d2dc428a8c0f5f4915b5ed48a966d8aa6253c150b5774e",
+    "DX": "usable",
+    "agreementReceipt": "980d9a3076b966635ed445022c4e8ed2939a23f6235a79fc2192f055859ea440",
+    "carriedRows": {
+      "ed": 1001,
+      "envent": 460
+    },
+    "eligibilityPerSource": 200,
+    "inputPin": "f9e2393a2b11e2a673bb4e1edec0ccfb867bc4334beca6e054be99a44b53543c",
+    "markPanel": "a1a2ffc2a34b4f866a632307400b7e4ec8ffac51e3c42daf8ad1f6ef73e04063",
+    "originalRegistration": "d04f23983dc310d7940a3ad1c3cda7c45fe16814878bba761d94718e0deefc51",
+    "panels": {
+      "ed": {
+        "alignedVectorPin": "a13ff5435ee40d00bc3a02d42f5eaad7258671bcbe78f7beae93f21efdc85da7",
+        "rows": 24850,
+        "valid": 24836
+      },
+      "envent": {
+        "alignedVectorPin": "31b89c691add4663ff36bc1214633ac0e05594268b22c16099f1349ef4a61697",
+        "rows": 6600,
+        "valid": 6597
+      }
+    },
+    "rotatedSets": 1000,
+    "tagHead": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+    "vectorReceipt": "897803ce804808966b576fab7263f4537f9755a33e1a19e32fb970738589e0d1"
+  },
+  "tables": {
+    "DX": "usable",
+    "panels": {
+      "ed": {
+        "belonging": {
+          "eligible": true,
+          "highest": [
+            "belonging"
+          ],
+          "named": 3764,
+          "ownLeadsAbove": true,
+          "pairs": 2117854,
+          "scores": {
+            "belonging": {
+              "above": true,
+              "auc": 0.82882531090434,
+              "band": [
+                0.36593721757968206,
+                0.6332835384308833
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.43136495716890777,
+              "band": [
+                0.3677404344208808,
+                0.6325595862604315
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.475287720494425,
+              "band": [
+                0.375089772477234,
+                0.6365612077130907
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.3577125713103925,
+              "band": [
+                0.36258294953287623,
+                0.6269547381453112
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.41762463323722976,
+              "band": [
+                0.3690833622147702,
+                0.6289946686598793
+              ]
+            }
+          }
+        },
+        "body": {
+          "eligible": true,
+          "highest": [
+            "body"
+          ],
+          "named": 7520,
+          "ownLeadsAbove": true,
+          "pairs": 3260897,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.4034820787041112,
+              "band": [
+                0.3913787295336222,
+                0.602296162681618
+              ]
+            },
+            "body": {
+              "above": true,
+              "auc": 0.7988797254252434,
+              "band": [
+                0.39349575438905304,
+                0.6119822015230778
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.369156247498771,
+              "band": [
+                0.3963146490060864,
+                0.612735406852777
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.4681621345292415,
+              "band": [
+                0.39657364216042396,
+                0.6074320578049537
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.36469336504648875,
+              "band": [
+                0.39659586764010024,
+                0.6115601090742824
+              ]
+            }
+          }
+        },
+        "competence": {
+          "eligible": true,
+          "highest": [
+            "competence"
+          ],
+          "named": 3440,
+          "pairs": 1903387,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.43763853593620217,
+              "band": [
+                0.37427014317109447,
+                0.6165380582088666
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.3815453714877742,
+              "band": [
+                0.3725763336620456,
+                0.6251888475648936
+              ]
+            },
+            "competence": {
+              "above": true,
+              "auc": 0.7089070693453302,
+              "band": [
+                0.37802659154444157,
+                0.6226595537323728
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.5681737345059097,
+              "band": [
+                0.3783242188792925,
+                0.6201685600458551
+              ]
+            },
+            "respect": {
+              "above": true,
+              "auc": 0.6651629437418665,
+              "band": [
+                0.3810664095110453,
+                0.6159977450723367
+              ]
+            }
+          }
+        },
+        "meaning": {
+          "eligible": true,
+          "highest": [
+            "competence"
+          ],
+          "named": 1328,
+          "pairs": 887608,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.4785028976755505,
+              "band": [
+                0.39504592680552675,
+                0.6152958851204586
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.4278893385368316,
+              "band": [
+                0.3859627786139827,
+                0.6012658177934403
+              ]
+            },
+            "competence": {
+              "above": true,
+              "auc": 0.6153099115825905,
+              "band": [
+                0.3862067770907878,
+                0.60627667281052
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.5123804652504259,
+              "band": [
+                0.38768245667006157,
+                0.6024025245378591
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.5056376238159187,
+              "band": [
+                0.39393431559877784,
+                0.6085992352479923
+              ]
+            }
+          }
+        },
+        "money": {
+          "eligible": true,
+          "highest": [
+            "meaning"
+          ],
+          "named": 2764,
+          "pairs": 1864260,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.22905925139197322,
+              "band": [
+                0.32344780234516646,
+                0.6788538481756836
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.40549547809854847,
+              "band": [
+                0.31990354081512234,
+                0.6695901993284198
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.49315760677158765,
+              "band": [
+                0.32574485318571444,
+                0.6631232633860082
+              ]
+            },
+            "meaning": {
+              "above": true,
+              "auc": 0.7732317380622874,
+              "band": [
+                0.32510332517996415,
+                0.6862668163239033
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.5418428759936919,
+              "band": [
+                0.32074878235868387,
+                0.6665501593125422
+              ]
+            },
+            "savings": {
+              "above": true,
+              "auc": 0.9103542424339952,
+              "band": [
+                0.32738251370516985,
+                0.6755955714331692
+              ]
+            }
+          }
+        },
+        "respect": {
+          "eligible": true,
+          "highest": [
+            "respect"
+          ],
+          "named": 2266,
+          "ownLeadsAbove": true,
+          "pairs": 1410023,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.6007284987549848,
+              "band": [
+                0.3918840508275397,
+                0.609611722645659
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.3432802159964767,
+              "band": [
+                0.3972852038583768,
+                0.6056229224629669
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.47977160656244616,
+              "band": [
+                0.3884862339124964,
+                0.6097891665596944
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.5023038631284737,
+              "band": [
+                0.3961859664700505,
+                0.6125466215799317
+              ]
+            },
+            "respect": {
+              "above": true,
+              "auc": 0.7282916661643108,
+              "band": [
+                0.3953755896180417,
+                0.6066317003339662
+              ]
+            }
+          }
+        },
+        "romance": {
+          "eligible": true,
+          "highest": [
+            "belonging"
+          ],
+          "named": 1368,
+          "pairs": 959923,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.6350623956296495,
+              "band": [
+                0.30858857950064744,
+                0.695220033273502
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.40404386601842024,
+              "band": [
+                0.31215962113627865,
+                0.7018445750336225
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.3556139398680936,
+              "band": [
+                0.2948235691821115,
+                0.6795787787145428
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.36389168714573983,
+              "band": [
+                0.28777727484391974,
+                0.7019535941945344
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.37988672008067315,
+              "band": [
+                0.30352108971240405,
+                0.6892198645099659
+              ]
+            },
+            "romance": {
+              "above": true,
+              "auc": 0.9392920057129582,
+              "band": [
+                0.3146825318280737,
+                0.6940083475445427
+              ]
+            }
+          }
+        }
+      },
+      "envent": {
+        "belonging": {
+          "eligible": true,
+          "highest": [
+            "belonging"
+          ],
+          "named": 970,
+          "ownLeadsAbove": true,
+          "pairs": 407740,
+          "scores": {
+            "belonging": {
+              "above": true,
+              "auc": 0.8144356697895718,
+              "band": [
+                0.3634951807524403,
+                0.6363546622847893
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.4930911855594251,
+              "band": [
+                0.3664997302202384,
+                0.636473365379899
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.44394957571001126,
+              "band": [
+                0.3618847795163585,
+                0.6431191445529013
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.41942414283612106,
+              "band": [
+                0.3596596483052926,
+                0.6344591528915485
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.37941335164565654,
+              "band": [
+                0.3642929317702458,
+                0.6366100946681709
+              ]
+            }
+          }
+        },
+        "body": {
+          "eligible": true,
+          "highest": [
+            "body"
+          ],
+          "named": 1920,
+          "ownLeadsAbove": true,
+          "pairs": 595466,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.39750380374362265,
+              "band": [
+                0.37543428172221416,
+                0.6135844867717049
+              ]
+            },
+            "body": {
+              "above": true,
+              "auc": 0.7965492572203955,
+              "band": [
+                0.37861741896262757,
+                0.6194344429404869
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.37547567787245617,
+              "band": [
+                0.3782570709326813,
+                0.6381777884883436
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.4345134734812735,
+              "band": [
+                0.38302934172564007,
+                0.618791081270803
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.3564687152583019,
+              "band": [
+                0.37940176265311537,
+                0.6316636046390558
+              ]
+            }
+          }
+        },
+        "competence": {
+          "eligible": true,
+          "highest": [
+            "competence"
+          ],
+          "named": 1039,
+          "pairs": 427864,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.37299001551894995,
+              "band": [
+                0.3577547421610605,
+                0.6346632925415552
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.34804517323261597,
+              "band": [
+                0.3471766729615018,
+                0.6436245512592786
+              ]
+            },
+            "competence": {
+              "above": true,
+              "auc": 0.7263639848176056,
+              "band": [
+                0.3482311552268945,
+                0.6476302049249294
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.5867542022698802,
+              "band": [
+                0.3614796991567414,
+                0.6364927289979992
+              ]
+            },
+            "respect": {
+              "above": true,
+              "auc": 0.7192028308060505,
+              "band": [
+                0.359730895798665,
+                0.6340637445543443
+              ]
+            }
+          }
+        },
+        "meaning": {
+          "eligible": true,
+          "highest": [
+            "competence"
+          ],
+          "named": 248,
+          "pairs": 122450,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.5247121273989384,
+              "band": [
+                0.36874499795835036,
+                0.638286035116374
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.4301919150673744,
+              "band": [
+                0.36558513679052673,
+                0.6231984483462638
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.5930910575745202,
+              "band": [
+                0.37044058799510005,
+                0.6235079624336464
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.4812739893834218,
+              "band": [
+                0.364980400163332,
+                0.6323425888117599
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.43556553695385875,
+              "band": [
+                0.36761576153532055,
+                0.6320347080440997
+              ]
+            }
+          }
+        },
+        "money": {
+          "eligible": true,
+          "highest": [
+            "meaning"
+          ],
+          "named": 484,
+          "pairs": 229887,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.2214653286179732,
+              "band": [
+                0.303587632184508,
+                0.6917357223331463
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.383109962720815,
+              "band": [
+                0.30272720945508014,
+                0.6829323754714273
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.5167234336869854,
+              "band": [
+                0.3127968306167813,
+                0.6782536637565412
+              ]
+            },
+            "meaning": {
+              "above": true,
+              "auc": 0.822926046274909,
+              "band": [
+                0.31143246464567376,
+                0.6959112520499201
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.5629591929948192,
+              "band": [
+                0.2971721976449299,
+                0.6821431833901003
+              ]
+            },
+            "savings": {
+              "above": true,
+              "auc": 0.9364383370960515,
+              "band": [
+                0.30975511881924594,
+                0.6929211960658932
+              ]
+            }
+          }
+        },
+        "respect": {
+          "eligible": true,
+          "highest": [
+            "respect"
+          ],
+          "named": 814,
+          "ownLeadsAbove": true,
+          "pairs": 329693,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.5727146163248841,
+              "band": [
+                0.37853867082406967,
+                0.6191517563308896
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.3333677087472285,
+              "band": [
+                0.3797892281607435,
+                0.6207603740449448
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.4510832805064105,
+              "band": [
+                0.37285474668858604,
+                0.6221442372146209
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.5250338951691422,
+              "band": [
+                0.3795966247387721,
+                0.6206055330261788
+              ]
+            },
+            "respect": {
+              "above": true,
+              "auc": 0.7359270594158809,
+              "band": [
+                0.3745688413160122,
+                0.6223152296227097
+              ]
+            }
+          }
+        },
+        "romance": {
+          "eligible": true,
+          "highest": [
+            "belonging"
+          ],
+          "named": 577,
+          "pairs": 264699,
+          "scores": {
+            "belonging": {
+              "above": false,
+              "auc": 0.5709126215059369,
+              "band": [
+                0.301355029675216,
+                0.7114863486450647
+              ]
+            },
+            "body": {
+              "above": false,
+              "auc": 0.4509235017888243,
+              "band": [
+                0.29926841431210544,
+                0.706103536469726
+              ]
+            },
+            "competence": {
+              "above": false,
+              "auc": 0.39899281825771915,
+              "band": [
+                0.29165552193245914,
+                0.6985083056603917
+              ]
+            },
+            "meaning": {
+              "above": false,
+              "auc": 0.39760255988877935,
+              "band": [
+                0.28939975217133423,
+                0.6992334689590818
+              ]
+            },
+            "respect": {
+              "above": false,
+              "auc": 0.36549061386707166,
+              "band": [
+                0.2967399763504962,
+                0.6961963399937288
+              ]
+            },
+            "romance": {
+              "above": true,
+              "auc": 0.9334036018269808,
+              "band": [
+                0.30790227768144196,
+                0.6983643685846943
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "ledger": "E-TP88-DISCRIMINATION-20261128",
+  "limit": "The yardstick is one reader’s judgment of a short text. Writer need ratings were unavailable."
+}
