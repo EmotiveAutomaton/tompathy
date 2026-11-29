@@ -1,5 +1,7 @@
 # Engine scoreboard
 
+**November 29 · TP65 recalled stories.** Ahead-minus-landed FEAR was −0.0069 [−0.0111, −0.0025], opposite the prediction. SEEKING and LUST were higher ahead. An independent implementation also reproduced all 40 timing estimates, their intervals and both openness tables. [E-TP65-STORIES-20261129](exchange/r48/TP65.md) · [Independent verification](../engine/validation/readers-tp65-76-independent-2026-11.json)
+
 **November 29 · TP76.** Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [E-TP76-OPENNESS-20261129](exchange/r48/TP76.md)
 
 **November 28 · TP81 uncertainty.** The 95% whole-writer interval for 56 low ceilings was 41–68. Both calculations matched on every draw. The thread’s bar is within one standard error of the interval endpoint. The analyst’s bar is well above it. [E-TP81-FAMILY-20261128](exchange/r48/TP81.md)

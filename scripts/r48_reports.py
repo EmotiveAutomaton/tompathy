@@ -676,7 +676,7 @@ def other_reports(s):
         openness["verdict"] + " SEEKING was descriptive.",
         openness["limit"],
         "R48 permits all aggregate figures. The stories stay at source.",
-        [aggregate(openness_stem), aggregate(coverage_stem), aggregate("readers-tp65-stories"),
+        [aggregate(openness_stem), aggregate("readers-tp65-76-independent"), aggregate(coverage_stem), aggregate("readers-tp65-stories"),
          aggregate("readers-tp85-stories"), aggregate("readers-tp66-stories"),
          "docs/exchange/result-sheets/TP76-openness.md", "scripts/day_open_stats.py"],
     )

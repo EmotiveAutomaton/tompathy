@@ -1,6 +1,10 @@
-November 29, 02:32 PT. The workstation GPU was scoring blogs (26,771 of 82,548 sentences at 02:30). Spark Q24b last reported 3,323 complete authors and was saving its next author. The independent Spark CPU completed and released the openness comparison. The workstation CPU queue was waiting for sustained memory headroom.
+November 29, 02:42 PT. G13r was scoring blogs (26,771 of 82,548 sentences at 02:30). Spark Q24b was saving the next author after 224,882 openings from 3,323 complete authors. The Spark CPU released the independent story verification at 02:41. The workstation CPU queue was waiting for sustained memory headroom.
 
 # Round 38 engine return
+
+A separate numerical implementation reproduced every reported timing and openness statistic within 0.001 and agreed on every verdict. It used the 494 saved vector blocks and original channel readings. The initial two calculations had shared some statistical helpers. One verification launcher stopped before acquiring a lease because SciPy was unavailable. Its replacement calculated tied ranks directly. [Verification receipt](../../engine/validation/readers-tp65-76-independent-2026-11.json)
+
+The full forum agreement comparison is registered behind the event comparison. It joins 631 additional W answers to the original panel of 17,124 and has its own counted admission observer. [Full forum protocol](result-sheets/TP77-forum-sentences.md)
 
 Among 2,589 writers with consistent openness ratings, curiosity in their recalled stories had a rank correlation of −0.0089 with self-rated openness (95% writer interval [−0.0485, 0.0304]). SEEKING was also near zero, 0.0061 [−0.0321, 0.0467]. Both estimates fell inside the rotated controls. Seventy-three writers lacked a consistent finite rating. Both calculations agreed. [Full openness comparison](r48/TP76.md)
 
