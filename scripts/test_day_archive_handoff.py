@@ -4,6 +4,7 @@ import json
 import day_after_q30 as handoff
 import pytest
 from day_archive_audit import story_coverage
+from day_q30_coverage import REG, aggregate
 
 
 def test_marker_change_holds_filler(tmp_path, monkeypatch):
@@ -55,3 +56,69 @@ def test_q30_audit_checks_both_reader_arms(tmp_path):
     result["loss"]["valid"] = 9000
     with pytest.raises(ValueError, match="Incomplete Q30"):
         story_coverage(tmp_path, {"result": result})
+
+
+def test_q30_public_coverage_requires_release_and_drops_private_fields():
+    owner = {"registration": REG, "pid": 123}
+    release = {
+        "owner": owner,
+        "exitCode": 0,
+        "nativeExited": True,
+        "childWaited": True,
+        "sharedLeaseReacquired": True,
+    }
+    arms = {
+        key: {
+            "rows": n,
+            "valid": n - 1,
+            "inputPin": "i",
+            "protocolPin": "p",
+            "seconds": 120,
+            "private": "omit",
+        }
+        for key, n in (("loss", 2779), ("sentence", 49395))
+    }
+    first = {
+        "job": "Q30",
+        "arm": "frozen",
+        "rows": 100,
+        "total": 49395,
+        "seconds": 2,
+        "projectedHours": 0.28,
+        "private": "omit",
+    }
+    audit = {
+        "job": "Q30",
+        "owner": owner,
+        "release": release,
+        "files": 22,
+        "stories": 2779,
+        "sentences": 49395,
+        "writers": 2662,
+        "readerArms": arms,
+        "sourceReceiptPin": "r",
+        "sourceArchivePin": "s",
+        "coverage": {
+            "rows": 49395,
+            "seconds": 980,
+            "orderedPin": "o",
+            "first100": first,
+        },
+        "combinedFirst100": {
+            "projectedHours": 6.2,
+            "packetHours": 9.9,
+            "overThreeTimes": False,
+            "private": "omit",
+        },
+    }
+    plan = {"q30": owner, "storyPin": "s"}
+    out = aggregate(plan, audit)
+    assert out["readerArms"]["loss"]["valid"] == 2778
+    assert out["sourceReceiptPin"] == "r"
+    assert "omit" not in json.dumps(out)
+    arms["sentence"]["seconds"] = float("nan")
+    with pytest.raises(ValueError, match="reader-arm"):
+        aggregate(plan, audit)
+    release["nativeExited"] = False
+    with pytest.raises(ValueError, match="release"):
+        aggregate(plan, audit)

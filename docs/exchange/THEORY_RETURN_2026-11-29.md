@@ -1,4 +1,4 @@
-November 28, 16:55 PT. Both GPUs were scoring at their 16:42 checks. Spark Q30 had 38,620 valid sentence readings from 38,620 completed, out of 49,395 planned. Workstation G16 had reached 12,246 of 31,450 reports. The CPU queue is waiting for memory. TP87’s continuation had 17.74 GiB of commit headroom against 20.15 GiB required at 16:51. Its first attempt stopped at 7.54 GiB against the 8 GiB floor after saving the trained result and 40 paired controls from each family.
+November 28, 16:59 PT. Both GPUs were scoring at their 16:42 checks. Spark Q30 had 38,620 valid sentence readings from 38,620 completed, out of 49,395 planned. Workstation G16 had reached 12,246 of 31,450 reports. The CPU queue is waiting for memory. TP87’s continuation had 16.70 GiB of commit headroom against 20.13 GiB required at 16:59. Its first attempt stopped at 7.54 GiB against the 8 GiB floor after saving the trained result and 40 paired controls from each family.
 
 # Round 38 engine return
 
