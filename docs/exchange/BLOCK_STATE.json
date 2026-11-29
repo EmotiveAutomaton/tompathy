@@ -1,0 +1,2019 @@
+{
+  "week": "2026-11-29 through 2026-12-04",
+  "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+  "policy": "R52, R53; EA–EJ",
+  "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+  "handoffPin": "cf7e7ae03781f7baca09e323ea5b673114d3a5c5fafd36b849aa91f9692054c2",
+  "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+  "timeLockModule": "scripts/w39_lock.py",
+  "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
+  "closingWakePacific": "2026-12-04T03:00:00-08:00",
+  "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
+  "currentBlock": 1,
+  "blocks": [
+    {
+      "block": 1,
+      "registrationCommit": "844aa3eaf9cd3588153a43baf37556758135ad6e",
+      "armedPacific": "2026-11-29T11:19:25-08:00",
+      "reviewDuePacific": "2026-11-29T17:19:25-08:00",
+      "trigger": "curator's first wake",
+      "scheduler": "One existing-chat desktop heartbeat at six-hour intervals. No supported completion or safety event delivery was available at setup. Worker safety stops and completion markers are local.",
+      "lanes": {
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-01/spark_cpu.json",
+          "sha256": "54a1b2824b544cc6038543d0e2e49bcdc9bdbe602a52cfaa762f34aa2a8e6ad2",
+          "nativeRunnerVerified": true,
+          "observedUTC": "2026-11-29T19:20:57.070220+00:00",
+          "startedUTC": "2026-11-29T19:19:50.756511+00:00",
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/1/spark_cpu/status.json",
+          "statusCounts": {
+            "pending": 29,
+            "done": 3,
+            "running": 1,
+            "failed": 3
+          },
+          "activeAtObservation": [
+            "replay-own_cross"
+          ],
+          "listedHours": null,
+          "fillerHours": null,
+          "secondsFromArmToRunner": 25.757,
+          "rateEvidence": {
+            "currentBlockRate": null
+          },
+          "units": [
+            {
+              "id": "source-foundational-need-support",
+              "state": "failed",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "source",
+                "foundational-need-support"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/.local/share/sounding-line-archive/20261129-r39/foundational-need-support/STAGED.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-source-foundational-need-support.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "source-real-world-worry-waves",
+              "state": "failed",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "source",
+                "real-world-worry-waves"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/.local/share/sounding-line-archive/20261129-r39/real-world-worry-waves/STAGED.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-source-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "source-cosowell-release-2",
+              "state": "done",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "source",
+                "cosowell-release-2"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/.local/share/sounding-line-archive/20261129-r39/cosowell-release-2/STAGED.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-source-cosowell-release-2.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "source-sznycer-pride-shame-si",
+              "state": "failed",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "source",
+                "sznycer-pride-shame-si"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/.local/share/sounding-line-archive/20261129-r39/sznycer-pride-shame-si/STAGED.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/sources/sznycer-pride-shame-si.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-source-sznycer-pride-shame-si.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "source-emotion-need-diary-bwr2a",
+              "state": "done",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "source",
+                "emotion-need-diary-bwr2a"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/.local/share/sounding-line-archive/20261129-r39/emotion-need-diary-bwr2a/STAGED.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/sources/emotion-need-diary-bwr2a.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-source-emotion-need-diary-bwr2a.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "marked-Q30-change",
+              "state": "done",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "marked",
+                "Q30-change"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/copies/Q30-change.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-marked-Q30-change.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-own_cross",
+              "state": "running",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "own_cross"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-own_cross.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-cell_contrast",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "cell_contrast"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-cell_contrast.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-cell_contrast_chat",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "cell_contrast_chat"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/cell_contrast_chat.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-cell_contrast_chat.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-waves",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "waves"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/waves.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-waves.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-mantel",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "mantel"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/mantel.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-mantel.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-keys_carry",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "keys_carry"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/keys_carry.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-keys_carry.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-keys_carry_chat",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "keys_carry_chat"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/keys_carry_chat.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-keys_carry_chat.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-shape",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "shape"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/shape.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-shape.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-slopes",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "slopes"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/slopes.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-slopes.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-slopes_ext",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "slopes_ext"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/slopes_ext.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-slopes_ext.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-settings",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "settings"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/settings.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-settings.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-settings_ext",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "settings_ext"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/settings_ext.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-settings_ext.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-tworates",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "tworates"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/tworates.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-tworates.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-crosslag",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "crosslag"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/crosslag.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-crosslag.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-leadlag",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "leadlag"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/leadlag.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-leadlag.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-taught",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "taught"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/taught.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-taught.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-band",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "band"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/band.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-band.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-mix",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "mix"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/mix.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-mix.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "replay-model_compare",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "replay",
+                "model_compare"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/replay/model_compare.ok"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-replay-model_compare.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP95",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP95"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [
+                "replay-own_cross"
+              ],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/events.json",
+                "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP95/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP95.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP96",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP96"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [
+                "replay-own_cross"
+              ],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/events.json",
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+                "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP96/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP96.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP103a",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP103a"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [
+                "replay-cell_contrast"
+              ],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/events.json",
+                "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP103a/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP103a.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP103b",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP103b"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [
+                "replay-own_cross"
+              ],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/events.json",
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+                "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP103b/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP103b.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP104a",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP104a"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [
+                "replay-own_cross"
+              ],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37s/done.json",
+                "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP104a/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP104a.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP104b",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP104b"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [
+                "replay-cell_contrast"
+              ],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37s/done.json",
+                "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP104b/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP104b.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP104c",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP104c"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37s/done.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP104c/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP104c.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP99",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP99"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [
+                "replay-mantel"
+              ],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q38-embeddings/definitions-done.json",
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+                "/home/agent/tompathy-open/week-20261129/replay/mantel.ok"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP99/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP99.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP82",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP82"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP82/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP82.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP84",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP84"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP84/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP84.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "card-TP101",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP101"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q38/done.json",
+                "/home/agent/tompathy-open/week-20261129/jobs/G17/done.json",
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP101/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-card-TP101.md",
+              "filler": false,
+              "sizedHours": null
+            }
+          ]
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-01/spark_gpu.json",
+          "sha256": "313f3fb62c7ece19407c8900b9850befd15db4403efd05b784f4bcdb38f113a6",
+          "nativeRunnerVerified": true,
+          "observedUTC": "2026-11-29T19:20:57.070220+00:00",
+          "startedUTC": "2026-11-29T19:19:50.750167+00:00",
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/1/spark_gpu/status.json",
+          "statusCounts": {
+            "pending": 14,
+            "done": 1,
+            "running": 1
+          },
+          "activeAtObservation": [
+            "Q38"
+          ],
+          "listedHours": 20.47,
+          "fillerHours": 96.9,
+          "secondsFromArmToRunner": 25.75,
+          "rateEvidence": {
+            "Q37sFirst100Seconds": 0.29767045797780156,
+            "BSecondsPer100Prior": [
+              36.4,
+              55.9,
+              152
+            ],
+            "CSecondsPer100Prior": 124.2
+          },
+          "units": [
+            {
+              "id": "Q37s",
+              "state": "done",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q37s"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37s/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q37s.md",
+              "filler": false,
+              "sizedHours": 0.1
+            },
+            {
+              "id": "Q38",
+              "state": "running",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q38"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q38/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q38.md",
+              "filler": false,
+              "sizedHours": 1.1
+            },
+            {
+              "id": "Q38-embeddings",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q38-embeddings"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q38-embeddings/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q38-embeddings.md",
+              "filler": false,
+              "sizedHours": 0.02
+            },
+            {
+              "id": "Q43",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q43"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/Q30-change.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q43/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q43.md",
+              "filler": false,
+              "sizedHours": 5
+            },
+            {
+              "id": "Q37-foundational-need-support",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q37",
+                "foundational-need-support"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37/foundational-need-support/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q37-foundational-need-support.md",
+              "filler": false,
+              "sizedHours": 0.03333333333333333,
+              "reason": "The pooled Studies 1a–1c table has a row-width mismatch."
+            },
+            {
+              "id": "Q37-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q37",
+                "real-world-worry-waves"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q37-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": 0.03333333333333333,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "Q37-cosowell-release-2",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q37",
+                "cosowell-release-2"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q37-cosowell-release-2.md",
+              "filler": false,
+              "sizedHours": 0.03333333333333333
+            },
+            {
+              "id": "Q39-foundational-need-support",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q39",
+                "foundational-need-support"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q39/foundational-need-support/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q39-foundational-need-support.md",
+              "filler": false,
+              "sizedHours": 1.0666666666666667,
+              "reason": "The pooled Studies 1a–1c table has a row-width mismatch."
+            },
+            {
+              "id": "Q39-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q39",
+                "real-world-worry-waves"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q39/real-world-worry-waves/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q39-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": 1.0666666666666667,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "Q39-cosowell-release-2",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q39",
+                "cosowell-release-2"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q39/cosowell-release-2/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q39-cosowell-release-2.md",
+              "filler": false,
+              "sizedHours": 1.0666666666666667
+            },
+            {
+              "id": "Q41-foundational-need-support",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q41",
+                "foundational-need-support"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q41/foundational-need-support/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q41-foundational-need-support.md",
+              "filler": false,
+              "sizedHours": 0.7,
+              "reason": "The pooled Studies 1a–1c table has a row-width mismatch."
+            },
+            {
+              "id": "Q41-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q41",
+                "real-world-worry-waves"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q41/real-world-worry-waves/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q41-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": 0.7,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "Q40-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q40",
+                "real-world-worry-waves"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q40/real-world-worry-waves/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q40-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": 9.5,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "Q44-sznycer-pride-shame-si",
+              "state": "waiting on failed source binding",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q44",
+                "sznycer-pride-shame-si"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/sources/sznycer-pride-shame-si.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q44/sznycer-pride-shame-si/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q44-sznycer-pride-shame-si.md",
+              "filler": false,
+              "sizedHours": 0.05,
+              "reason": "The row-count and repeated-wording check did not reproduce."
+            },
+            {
+              "id": "Q45",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q45"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/copies/blog-order.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q45/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q45.md",
+              "filler": true,
+              "sizedHours": 37.7
+            },
+            {
+              "id": "Q24b",
+              "state": "queued",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_gpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "Q24b"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-01-spark",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q24b/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-Q24b.md",
+              "filler": true,
+              "sizedHours": 59.2
+            }
+          ]
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-01/workstation_cpu.json",
+          "sha256": "34ba9d6c502c697b149f95b3c4929625443210af6ff82edee5bb453e3bf4d9a7",
+          "nativeRunnerVerified": true,
+          "observedUTC": "2026-11-29T19:21:17.707395+00:00",
+          "startedUTC": "2026-11-29T19:20:06.069345+00:00",
+          "privateStatus": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/1/workstation_cpu/status.json",
+          "statusCounts": {
+            "retry_wait": 4,
+            "pending": 13,
+            "running": 1
+          },
+          "activeAtObservation": [
+            "prepare-events"
+          ],
+          "listedHours": null,
+          "fillerHours": null,
+          "secondsFromArmToRunner": 41.069,
+          "rateEvidence": {
+            "currentBlockRate": null
+          },
+          "units": [
+            {
+              "id": "fetch-Q30-change",
+              "state": "waiting for source copy",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "fetch",
+                "Q30-change"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/Q30-change.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-fetch-Q30-change.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "fetch-foundational-need-support",
+              "state": "waiting for source copy",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "fetch",
+                "foundational-need-support"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/foundational-need-support.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-fetch-foundational-need-support.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "fetch-real-world-worry-waves",
+              "state": "waiting for source copy",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "fetch",
+                "real-world-worry-waves"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/real-world-worry-waves.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-fetch-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "fetch-cosowell-release-2",
+              "state": "waiting for source copy",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "fetch",
+                "cosowell-release-2"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/cosowell-release-2.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-fetch-cosowell-release-2.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "prepare-events",
+              "state": "running",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "prepare",
+                "events"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/events.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-prepare-events.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "upload-events",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "events"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [
+                "prepare-events"
+              ],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/events.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/events-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-events.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "prepare-blog-order",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "prepare",
+                "blog-order"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/blog-order.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-prepare-blog-order.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "upload-blog-order",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "blog-order"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [
+                "prepare-blog-order"
+              ],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/blog-order.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/blog-order-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-blog-order.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "prepare-carry",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "prepare",
+                "carry"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/carry/manifest.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-prepare-carry.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "upload-carry",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "carry"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [
+                "prepare-carry"
+              ],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/carry/manifest.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/carry-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-carry.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "upload-G17",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G17"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G17/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G17-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G17.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "upload-G20",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G20"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G20/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G20-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G20.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "upload-G18-foundational-need-support",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G18/foundational-need-support"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/foundational-need-support/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G18/foundational-need-support-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G18/foundational-need-support.md",
+              "filler": false,
+              "sizedHours": null,
+              "reason": "The pooled Studies 1a–1c table has a row-width mismatch."
+            },
+            {
+              "id": "upload-G18-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G18/real-world-worry-waves"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/real-world-worry-waves/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G18/real-world-worry-waves-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G18/real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": null,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "upload-G18-cosowell-release-2",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G18/cosowell-release-2"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/cosowell-release-2/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G18/cosowell-release-2-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G18/cosowell-release-2.md",
+              "filler": false,
+              "sizedHours": null
+            },
+            {
+              "id": "upload-G22-foundational-need-support",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G22/foundational-need-support"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G22/foundational-need-support/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G22/foundational-need-support-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G22/foundational-need-support.md",
+              "filler": false,
+              "sizedHours": null,
+              "reason": "The pooled Studies 1a–1c table has a row-width mismatch."
+            },
+            {
+              "id": "upload-G22-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G22/real-world-worry-waves"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G22/real-world-worry-waves/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G22/real-world-worry-waves-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G22/real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": null,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "upload-G21-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G21/real-world-worry-waves"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G21/real-world-worry-waves/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G21/real-world-worry-waves-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-upload-G21/real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": null,
+              "reason": "The derived writer key repeats."
+            }
+          ]
+        },
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-01/workstation_gpu.json",
+          "sha256": "6070c2d5bf006ba21802b058cf00778f7ecf5074a36bf367e58beb2f1143e3f9",
+          "nativeRunnerVerified": true,
+          "observedUTC": "2026-11-29T19:21:17.707395+00:00",
+          "startedUTC": "2026-11-29T19:20:06.071496+00:00",
+          "privateStatus": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/1/workstation_gpu/status.json",
+          "statusCounts": {
+            "pending": 8,
+            "running": 1
+          },
+          "activeAtObservation": [
+            "G17"
+          ],
+          "listedHours": 15.7,
+          "fillerHours": 9.146,
+          "secondsFromArmToRunner": 41.071,
+          "rateEvidence": {
+            "WSecondsPer100Prior": [
+              43,
+              135,
+              108.3
+            ],
+            "earlierElapsedFloorWaitFraction": 0.34
+          },
+          "units": [
+            {
+              "id": "G17",
+              "state": "running",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G17"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G17/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G17.md",
+              "filler": false,
+              "sizedHours": 0.7
+            },
+            {
+              "id": "G20",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G20"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/Q30-change.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G20/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G20.md",
+              "filler": false,
+              "sizedHours": 5.9
+            },
+            {
+              "id": "G18-foundational-need-support",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G18",
+                "foundational-need-support"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/foundational-need-support.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/foundational-need-support/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G18-foundational-need-support.md",
+              "filler": false,
+              "sizedHours": 1.2666666666666666,
+              "reason": "The pooled Studies 1a–1c table has a row-width mismatch."
+            },
+            {
+              "id": "G18-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G18",
+                "real-world-worry-waves"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/real-world-worry-waves.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/real-world-worry-waves/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G18-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": 1.2666666666666666,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "G18-cosowell-release-2",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G18",
+                "cosowell-release-2"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/cosowell-release-2.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/cosowell-release-2/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G18-cosowell-release-2.md",
+              "filler": false,
+              "sizedHours": 1.2666666666666666
+            },
+            {
+              "id": "G22-foundational-need-support",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G22",
+                "foundational-need-support"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/foundational-need-support.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G22/foundational-need-support/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G22-foundational-need-support.md",
+              "filler": false,
+              "sizedHours": 0.65,
+              "reason": "The pooled Studies 1a–1c table has a row-width mismatch."
+            },
+            {
+              "id": "G22-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G22",
+                "real-world-worry-waves"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/real-world-worry-waves.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G22/real-world-worry-waves/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G22-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": 0.65,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "G21-real-world-worry-waves",
+              "state": "waiting on failed source binding",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G21",
+                "real-world-worry-waves"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/real-world-worry-waves.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G21/real-world-worry-waves/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G21-real-world-worry-waves.md",
+              "filler": false,
+              "sizedHours": 4.0,
+              "reason": "The derived writer key repeats."
+            },
+            {
+              "id": "G13r",
+              "state": "queued",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G13r"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-01-workstation",
+              "needs": [],
+              "needsFiles": [],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G13r/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "plannedReport": "docs/exchange/r48/R39-G13r.md",
+              "filler": true,
+              "sizedHours": 9.146235833333334
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "onNextWake": [
+    "Read each lane status once and verify new terminal artifacts before landing.",
+    "Resolve the three source binding faults from staged data and source documentation. Each has one cross-block retry. Preserve original inputs and failed logs. Do not deduplicate writers or relabel items without evidence.",
+    "Check the two pilots and TP101's gate. Build Q42 and G19 only for its accepted fields. Verify causal order and R48 reports before releasing any claims.",
+    "Apply the packet's priority and drop order. The unbuilt ready arms are TP105(b) and the carried TP75, TP67, TP74, TP65, TP66 and TP73 extensions. Preserve old completed arms.",
+    "Retire or transfer ownership of the four old lanes before arming their successors. Reuse the single timer, publish one block return and stop.",
+    "On the penultimate block, bring the single review forward to the fixed Friday 03:00 Pacific closing wake if that is sooner than the six-hour boundary."
+  ],
+  "section5AtOpening": {
+    "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
+    "real-world-worry-waves": "The derived writer key repeats.",
+    "sznycer-pride-shame-si": "The row-count and repeated-wording check did not reproduce.",
+    "emotion-need-diary-bwr2a": "Cohort and response coding are unresolved. TP93 is waiting.",
+    "TP98/Q50": "Waiting for the three carded classifier folders.",
+    "TP111": "Waiting for Sounding Line's aggregate SET2–SET6 return."
+  }
+}

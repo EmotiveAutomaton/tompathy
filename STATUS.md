@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 29 · New weekly block.** Block 1 was armed at 11:19 Pacific. Spark advanced from the frozen worry scores to Q38. The workstation started G17. Both CPU runners passed native ownership checks. CoSoWELL supplied 11,775 narratives from 1,506 writers. The need-support, Worry Waves and pride source checks stopped before admission. The diary awaits usable response codes and cohort reconciliation. The desktop’s single six-hour heartbeat is active. [Opening return](docs/exchange/THEORY_RETURN_2026-12-04.md) · [TP112](docs/exchange/result-sheets/TP112.md)
+
 **November 29 · Final cutoff.** Both commissioned GPU lanes and the card queue are idle. The November 29 08:00 Pacific cutoff ended Spark Q24b and workstation G13r. Native exits and lease releases were verified. TP73 verified 529 additional complete authors. The workstation preserved 52,145 blog sentence answers. TP84’s marked-loss verdict remains open. [Final return](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 29 · TP77.** On all 17,755 forum sentences, B/W agreement on timing was weak (kappa 0.523, 95% author interval [0.505, 0.540]). Both builds also completed the eight appraisal comparisons on all 6,600 events. [Forum results](docs/exchange/r48/TP77-forum-sentences.md) · [Event results](docs/exchange/r48/TP77-event-ratings.md)

@@ -1,0 +1,59 @@
+{
+  "block": 1,
+  "asOfUTC": "2026-11-29T19:22:37.870467+00:00",
+  "completed": {
+    "Q37s": {
+      "pin": "918a1fd879a8f9ddce3888283a66b3f39ad0d2334f9d94b3490a619a2a39ab25",
+      "batches": 522,
+      "finiteUnique": 52174,
+      "stories": 2779,
+      "sentences": 49395,
+      "nativeExit": true,
+      "at": "2026-11-29T19:20:11.226647+00:00",
+      "first100": {
+        "projectedHours": 0.04314079913824098,
+        "seconds": 0.29767045797780156,
+        "texts": 100
+      }
+    },
+    "cosowell-release-2": {
+      "pin": "f47e302ce3b998233945deffabc44ff93fed4ea32267b2f0a2394afdcdfbd81c",
+      "texts": 11775,
+      "writers": 1506,
+      "counts": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "fileCount": 1
+    },
+    "emotion-need-diary-bwr2a": {
+      "pin": "a5e34586bf637e0e99db717c9d078ffbc480083bec3747cf5af4bbf0af8f1f44",
+      "texts": 0,
+      "writers": 337,
+      "counts": {},
+      "fileCount": 8
+    },
+    "Q30-change": {
+      "filePin": "ce2a46fc5c6bc64ac7f701f33c6522c1e873b052f7e39c0cf7806516ea42a595",
+      "receiptPin": "9401d8fcf06e8ba03d1c708fcc7e4f2e354822bae6c762970a61cde477b01bfc",
+      "rows": 25910
+    }
+  },
+  "sourceErrors": {
+    "source-foundational-need-support": {
+      "exit": 1,
+      "reason": "The first pooled study table has rows with a different column count from its header."
+    },
+    "source-real-world-worry-waves": {
+      "exit": 1,
+      "reason": "The derived writer key repeats. The expected writer-to-wave relationship is unresolved."
+    },
+    "source-sznycer-pride-shame-si": {
+      "exit": 1,
+      "reason": "The source table did not match the required 400 rows and consistent wording for 25 repeated pride items. The failing subcheck has not been isolated."
+    }
+  },
+  "scientificVerdictsAtArm": []
+}
