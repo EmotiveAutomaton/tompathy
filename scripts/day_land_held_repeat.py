@@ -7,8 +7,8 @@ from rapid_land import PUBLIC, put
 from tompathy_engine.eval.evidence import append
 
 
-def land(card):
-    h, receipt, tables = verified(card)
+def land(card, resumed=False):
+    h, receipt, tables = verified(card + "-resume" if resumed else card)
     src = receipt["source"]
     verdict = tables.get("verdict")
     if card == "TP87-held-tables":
@@ -113,4 +113,6 @@ def land(card):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("card", choices=["TP87-held-tables", "TP90", "TP82-short-tags"])
-    land(parser.parse_args().card)
+    parser.add_argument("--resumed", action="store_true")
+    args = parser.parse_args()
+    land(args.card, args.resumed)

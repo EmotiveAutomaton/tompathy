@@ -8,7 +8,7 @@ import subprocess
 import zipfile
 from pathlib import Path
 
-from day_cpu_cards import PREVIOUS, protocol
+from day_cpu_cards import PREVIOUS, RECOVERY, protocol
 
 
 def main():
@@ -59,6 +59,10 @@ def main():
     prior = PREVIOUS[card]
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card in RECOVERY:
+        from day_held_recovery import registrations
+
+        cfg.update(registrations(day, RECOVERY[card]))
     if card == "TP80-confirm":
         from day_topic_resume import preservation
 

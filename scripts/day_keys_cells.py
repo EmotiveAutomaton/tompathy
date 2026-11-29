@@ -152,7 +152,7 @@ def summarize(data, names):
     return result
 
 
-def run(out, check):
+def run(out, check, card="TP82-tag-inputs"):
     from pathlib import Path
 
     from day_keys_cells_check import independent, table
@@ -160,8 +160,8 @@ def run(out, check):
     from rapid_head_check import bound
     from word_table_lane import write
 
-    receipt, rec, _ = verified("TP82-tag-inputs")
-    root = Path(".local/day-20261128/TP82-tag-inputs-a")
+    receipt, rec, _ = verified(card)
+    root = Path(".local/day-20261128") / (card + "-a")
     src = {"preparation": receipt, **rec["source"], "sets": 1000, "writerDraws": 2000}
     write(out / "input.json", src)
     results = [{}, {}]

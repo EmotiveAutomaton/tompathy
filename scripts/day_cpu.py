@@ -11,7 +11,7 @@ import sys
 import time
 from pathlib import Path
 
-from day_cpu_cards import PREVIOUS
+from day_cpu_cards import PREVIOUS, RECOVERY
 
 ROOT = Path.cwd()
 DAY = ROOT / ".local/day-20261128"
@@ -77,6 +77,20 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card in RECOVERY:
+        if RECOVERY[card] == "TP87-held-controls":
+            from day_group_held import bank
+
+            return bank(out, guard_card, read(DAY / (card + "-plan.json")))
+        if RECOVERY[card] == "TP87-held-tables":
+            from day_group_held_summary import run
+
+            return run(out, guard_card, PREVIOUS[card])
+        if RECOVERY[card] == "TP82-short-tags":
+            from day_keys_cells import run
+
+            return run(out, guard_card, PREVIOUS[card])
+        card = RECOVERY[card]
     if card == "TP87-held-inputs":
         from day_group_held import stage
 
@@ -280,6 +294,8 @@ def work(out, plan, card):
 
     def guard_card():
         check(card)
+        if card == "TP87-held-controls-resume":
+            check("TP87-held-controls")
         if card == "TP80-confirm":
             check("TP80")
         if card == "TP87-channel-inputs-confirm":
@@ -391,7 +407,11 @@ def main():
             while True:
                 check(card)
                 state = capacity()
-                if card in (
+                if card in RECOVERY:
+                    from day_held_recovery import reserve_pending_reload
+
+                    reserve_pending_reload(state, DAY / "workstation-memory.jsonl")
+                if card in RECOVERY or card in (
                     "TP86-independent",
                     "TP86-check",
                     "TP85-blog-confirm",

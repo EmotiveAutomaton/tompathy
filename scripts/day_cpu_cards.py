@@ -32,8 +32,21 @@ PREVIOUS = {
     "TP82-short-tags": "TP82-tag-inputs",
 }
 
+HELD_CHAIN = (
+    "TP87-held-controls",
+    "TP87-held-tables",
+    "TP90",
+    "TP82-tag-inputs",
+    "TP82-short-tags",
+)
+RECOVERY = {original + "-resume": original for original in HELD_CHAIN}
+for attempt, original in RECOVERY.items():
+    parent = PREVIOUS[original]
+    PREVIOUS[attempt] = parent + "-resume" if parent in HELD_CHAIN else parent
+
 
 def protocol(card):
+    card = RECOVERY.get(card, card)
     if card.startswith("TP87-held-"):
         return "TP87-held"
     if card.startswith("TP87-channel-inputs"):

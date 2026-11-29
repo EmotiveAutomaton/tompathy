@@ -135,7 +135,7 @@ def prepare(out, check):
     return src
 
 
-def bank(out, check):
+def bank(out, check, recovery=None):
     import time
 
     from day_group_held_check import control, independent
@@ -165,6 +165,22 @@ def bank(out, check):
         "authorResamples": 100,
         "controlSeedCard": "TP87",
     }
+    saved = {}
+    if recovery is not None:
+        from day_held_recovery import registrations, restore_pair
+
+        original = DAY / "TP87-held-controls-a"
+        actual = registrations(DAY, "TP87-held-controls")
+        if any(recovery[k] != v for k, v in actual.items()) or source != read(
+            original / "bound-inputs.json"
+        ):
+            raise ValueError("TP87 continuation or bound inputs differ")
+        saved = recovery["prefixFiles"]
+        source["preservation"] = {
+            "originalPlan": recovery["originalPlan"],
+            "sourceFailure": recovery["metadata"]["failed.json"],
+            "savedPairs": len(saved) // 2,
+        }
     write(out / "bound-inputs.json", source)
     starts = time.monotonic()
     manifest = {}
@@ -173,6 +189,11 @@ def bank(out, check):
         *((k, j) for j in range(1000) for k in ("rot", "iso")),
     ]:
         check()
+        names = [f"{label}-{family}-{j:04d}.npz" for label in "ab"]
+        if names[0] in saved:
+            restore_pair(original, out, names, saved, family == "trained")
+            manifest.update({name: saved[name] for name in names})
+            continue
         direction = w if family == "trained" else heads(w, "TP87", family, j)
         other = w if family == "trained" else control(w, family, j)
         if not np.allclose(direction, other, atol=1e-12, rtol=0):

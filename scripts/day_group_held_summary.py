@@ -45,7 +45,7 @@ def verdict(result):
     )
 
 
-def run(out, check):
+def run(out, check, card="TP87-held-controls"):
     from day_group_components import first as fit
     from day_group_components_check import independent as match
     from day_group_held_summary_check import cell_check
@@ -53,7 +53,6 @@ def run(out, check):
     from day_group_links import first as links
     from day_group_links_check import independent as other_links
 
-    card = "TP87-held-controls"
     bank_source, rec, counts = verified(card)
     folder = DAY / (card + "-a")
     src = rec["source"]
