@@ -30,7 +30,7 @@ def positions(original, registered):
     return np.asarray([by_key[k] for k in original], dtype=np.intp)
 
 
-def inputs(check):
+def inputs(check, *, both_fields=False):
     bw_pin, bw, agreement = verified("TP88-bw")
     scope = agreement["combined"]["need"]["tier"]
     if scope not in ("usable", "descriptive", "unused", "unavailable"):
@@ -41,6 +41,8 @@ def inputs(check):
         "BReceipt": Q35,
         "inputPin": INPUT,
     }
+    if both_fields:
+        source["changeDX"] = agreement["combined"]["change"]["tier"]
     if scope in ("unused", "unavailable"):
         return source, {}
     previous, marks, _ = verified("TP88-agreement-confirm")
@@ -89,7 +91,8 @@ def inputs(check):
                 x, tag, words, who = (
                     f[k] for k in ("x", "tagWeights", "word", "writer")
                 )
-            values = marks_file[panel + "B"][ix, 0]
+            marks = marks_file[panel + "B"][ix]
+            values = marks[:, 0]
             if (
                 x.shape != (total, 384)
                 or tag.shape != (19, 384)
@@ -107,7 +110,7 @@ def inputs(check):
                 x.astype(float),
                 tag,
                 np.unique(words, return_inverse=True)[1],
-                values,
+                marks if both_fields else values,
             )
             meta[panel] = {
                 "rows": total,

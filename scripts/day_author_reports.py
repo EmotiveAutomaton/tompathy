@@ -3,6 +3,87 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-tp82-marks"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        t = r["tables"]
+        cells, contrasts = [], []
+        for panel, part in t["panels"].items():
+            for key, v in part["cells"].items():
+                cells.append(
+                    [
+                        panel,
+                        key,
+                        v["named"],
+                        v["value"],
+                        v["interval"],
+                        v["validDraws"],
+                        v["adjusted"],
+                        v["keyed"],
+                    ]
+                )
+            for key, v in part["contrasts"].items():
+                contrasts.append(
+                    [
+                        panel,
+                        key,
+                        v["value"],
+                        v["interval"],
+                        v["validDraws"],
+                        v["pPositive"],
+                        v["pNegative"],
+                    ]
+                )
+        yield Report(
+            "TP82-marks",
+            r["ledger"][-8:][:4] + "-" + r["ledger"][-4:-2] + "-" + r["ledger"][-2:],
+            "Which channel readings rise with the need named in a report?",
+            "The curator predicted Competence for SEEKING and PRIDE. The thread predicted Respect for PRIDE, Belonging for SADNESS on losses and Body for FEAR, DISGUST and SHAME.",
+            "EmpatheticDialogues (CC BY-NC 4.0) and Crowd-enVENT (CC BY 4.0).",
+            "The registered rosters contain 24,850 chat situations and 6,600 recalled events. Each available estimate uses up to 2,000 whole-writer draws.",
+            (
+                table(
+                    [
+                        "Panel",
+                        "Channel/need",
+                        "Marked reports",
+                        "Difference (SD)",
+                        "Interval",
+                        "Defined draws",
+                        "Adjusted p",
+                        "Keyed",
+                    ],
+                    cells,
+                )
+                + "\n\n"
+                + table(
+                    [
+                        "Panel",
+                        "Paired contrast",
+                        "Difference",
+                        "Interval",
+                        "Defined draws",
+                        "One-sided p, positive",
+                        "One-sided p, negative",
+                    ],
+                    contrasts,
+                )
+            )
+            if cells
+            else "The final need-agreement tier withheld the comparison.",
+            t["DX"],
+            "The loss-restricted comparison has use tier "
+            + t["lossTier"]
+            + ". Highest qualifying needs are listed in the aggregate.",
+            r["limit"],
+            "Chat has ten eligible channels. SHAME is constant on events. Individual readings remain private.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP82-marks.md",
+                "scripts/day_mark_cells.py",
+                "scripts/day_mark_cells_check.py",
+            ],
+        )
     stem = "readers-g14r-event-coverage"
     if aggregate(stem) in files:
         r = store.tables(stem)

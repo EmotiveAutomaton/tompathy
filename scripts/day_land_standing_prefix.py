@@ -10,6 +10,31 @@ from tompathy_engine.eval.evidence import append
 
 
 def record(card, source, tables):
+    if card == "TP82-marks":
+        if (
+            source["cellFamily"] != 70
+            or source["writerDraws"] != 2000
+            or tables["DX"] != source["DX"]
+        ):
+            raise ValueError("Different TP82 need comparison or use tier")
+        return (
+            card,
+            "Which channel readings rise with reader B’s named need within an assigned word?",
+            {
+                "needTier": tables["DX"],
+                "lossTier": tables["lossTier"],
+                "highestByPanel": {
+                    k: v["highest"] for k, v in tables["panels"].items()
+                },
+            },
+            "Positive cells must clear zero, the CX near-bar rule and the 0.10 false discovery adjustment over 70 places.",
+            "Reader need use: "
+            + tables["DX"]
+            + ". Loss-subset use: "
+            + tables["lossTier"]
+            + ".",
+            "Both the channel and the need mark read the same report. The null simulations occasionally called a lone key.",
+        )
     if card == "TP88-discrimination":
         tier = source["DX"]
         if tier != tables["DX"] or set(tables["panels"]) != (
@@ -221,6 +246,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "card",
         choices=(
+            "TP82-marks",
             "TP88-discrimination",
             "TP67-agency-prefix",
             "TP74-chat-prefix",

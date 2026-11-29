@@ -101,6 +101,10 @@ def run_builds(card, out, guard_card):
         from day_need_discrimination_inputs import run
 
         return run(out, guard_card)
+    if card == "TP82-marks":
+        from day_mark_cells_inputs import run
+
+        return run(out, guard_card)
 
     if card in RECOVERY:
         if RECOVERY[card] == "TP87-held-controls":
