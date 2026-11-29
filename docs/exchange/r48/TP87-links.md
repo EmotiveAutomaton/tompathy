@@ -101,7 +101,9 @@
 
 **4. Verdict.** **descriptive.** Ten channels compared with the retained components and means of standardized tag ranks over 2,000 author draws. The map-group columns use a rank-based sensitivity.
 
-**5. Limit.** The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available.
+**5. Limit.**
+
+Limit: The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available.
 
 **6. Withholding and release.** The table contains aggregate correlations and bootstrap proportions. Individual openings and author profiles remain private.
 

@@ -14,7 +14,9 @@
 
 **4. Verdict.** **complete.** All 52,683 terminal artifacts passed verification in place.
 
-**5. Limit.** Validity measures answer format. Accuracy, ordering and openness require their own comparisons.
+**5. Limit.**
+
+Limit: Validity measures answer format. Accuracy, ordering and openness require their own comparisons.
 
 **6. Withholding and release.** Only aggregate counts, timings and hashes leave the source. Imagined stories were excluded.
 

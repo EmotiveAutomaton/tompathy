@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · 19:05 PT.** The map grouping cleared its rotated reference after shared topics were removed across 5,426 blog authors (margin 0.077, 95% interval [0.069, 0.087]). W completed all 31,450 need answers. G14r and Spark Q24b are scoring. TP90 is next in the counted CPU queue. [TP87 results](docs/exchange/r48/TP87-held-tables.md) · [G16 coverage](docs/exchange/r48/G16-coverage.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
+
 **November 28 · 18:06 PT.** Spark finished both Q30 reader arms with valid answers for all 2,779 recalled stories and all 49,395 sentences. Q24b resumed on Spark. Workstation G16 reached 24,406 of 31,450 positions. TP87 recovered its full control bank, and the comparison table is waiting for memory. [Q30 coverage](docs/exchange/r48/Q30-coverage.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 28 · TP87 linear groups verified.** All ten channels kept the same highest group after the map calculation was corrected. CARE’s correlation with Belonging was 0.401 across 5,426 authors and ranked first in all 2,000 resamples. The topic-held controls stopped at the 8 GiB floor after saving 81 paired results. [Corrected table](docs/exchange/r48/TP87-linear-map.md) · [Queue](docs/exchange/THEORY_RETURN_2026-11-29.md)

@@ -33,7 +33,9 @@ The intervals use 2,000 whole-writer draws. Each control band uses 1,000 sets.
 
 **4. Verdict.** **descriptive.** At five openings per half, the trained heads repeated at r = 0.319. Their top-ten matching gain was 3.7% [2.0%, 5.3%], inside the rotated control band [2.9%, 5.4%].
 
-**5. Limit.** Matching identifies an author within the original candidate fold. Persistent style and topic can also distinguish writers.
+**5. Limit.**
+
+Limit: Matching identifies an author within the original candidate fold. Persistent style and topic can also distinguish writers.
 
 **6. Withholding and release.** The public table includes each estimate, control median, band and percentile. Private writer-level outputs stay local.
 

@@ -3,6 +3,32 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-g16-need-coverage"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        panels = [
+            [
+                name,
+                r["panels"][k]["rows"],
+                r["panels"][k]["valid"],
+                r["panels"][k]["invalid"],
+            ]
+            for k, name in (("ed", "Chat situations"), ("envent", "Recalled events"))
+        ]
+        yield Report(
+            "G16-coverage",
+            "2026-11-28",
+            "How many registered reports received a valid need and change answer from W?",
+            "The scoring job registered all reports in the original Q35 roster.",
+            "EmpatheticDialogues (CC BY-NC 4.0) and Crowd-enVENT (CC BY 4.0).",
+            f"{r['rows']:,} reports in the original B reader’s order.",
+            table(["Source", "Reports", "Valid", "Invalid"], panels),
+            "complete",
+            f"{r['valid']:,} valid answers. All {r['verifiedArtifacts']:,} recorded artifacts passed verification.",
+            "Validity measures answer format. TP88 measures whether B and W agreed on need and change.",
+            "Only aggregate coverage is released. Report IDs, responses and ordinal-aligned marks stay private.",
+            [aggregate(stem), "scripts/day_g16_coverage.py"],
+        )
     stem = "readers-tp84-tag"
     if aggregate(stem) in files:
         r = store.tables(stem)

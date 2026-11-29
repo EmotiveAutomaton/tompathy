@@ -23,7 +23,9 @@ Window counts without both groups: 18.
 
 **4. Verdict.** **full chain missed.** SEEKING before RAGE: against. RAGE before SADNESS: against. FEAR before SADNESS: against.
 
-**5. Limit.** Reader B marked loss from the blog opening. There is no independent W loss label. The positions describe written order, with no measurement of elapsed life time.
+**5. Limit.**
+
+Limit: Reader B marked loss from the blog opening. There is no independent W loss label. The positions describe written order, with no measurement of elapsed life time.
 
 **6. Withholding and release.** Aggregate window summaries and counts only.
 

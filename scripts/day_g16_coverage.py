@@ -12,6 +12,7 @@ from day_need import CHANGE, NEEDS, validate
 from day_standing_coverage import DAY, REG
 from rapid_head_check import bound
 from rapid_land import PUBLIC, put
+from tompathy_engine.eval.evidence import append
 from word_table_lane import W, pin, read
 
 Q35 = "661ca33cdecd3b52b5d2dc428a8c0f5f4915b5ed48a966d8aa6253c150b5774e"
@@ -160,7 +161,48 @@ def coverage():
     }
 
 
+def record_coverage():
+    path = PUBLIC / "readers-g16-need-coverage-2026-11.json"
+    r = read(path)
+    binding = read(DAY / "G16-verification/binding.json")
+    if (
+        r["sourceReceiptPin"] != binding["sourceReceiptPin"]
+        or r["sourceReceiptPin"] != pin(DAY / "jobs/G16/receipt.json")
+        or r["inputPin"] != binding["orderedInputPin"]
+        or r["inputPin"] != INPUT
+        or r["registrationPin"] != REG
+    ):
+        raise ValueError("G16 coverage and its verified source differ")
+    append(
+        PUBLIC / "EVIDENCE_LEDGER.jsonl",
+        {
+            "id": "E-G16-COVERAGE-20261128",
+            "date": "2026-11-28",
+            "family": "Round 38 source coverage",
+            "claims": ["P2"],
+            "question": "How many registered reports received a valid need and change answer from W?",
+            "data": path.as_posix(),
+            "estimate": {
+                k: r[k]
+                for k in (
+                    "sourceReceiptPin",
+                    "rows",
+                    "valid",
+                    "invalid",
+                    "panels",
+                    "verifiedArtifacts",
+                )
+            },
+            "interval": "Census of the registered chat and recalled-event roster.",
+            "bar": "Verify the terminal release, saved responses and their exact order against Q35.",
+            "verdict": "Coverage complete.",
+            "limit": r["limit"],
+        },
+    )
+
+
 if __name__ == "__main__":
     report = coverage()
     put(PUBLIC / "readers-g16-need-coverage-2026-11.json", report)
+    record_coverage()
     print(json.dumps(report))

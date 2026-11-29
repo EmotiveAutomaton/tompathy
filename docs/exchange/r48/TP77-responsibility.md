@@ -17,7 +17,9 @@ Each interval uses 2,000 whole-writer resamples. The aggregate includes every ce
 
 **4. Verdict.** **descriptive.** B and writer rank correlation 0.6142661 [0.5975712, 0.6318888]. Exact agreement 43.2%.
 
-**5. Limit.** The comparison measures agreement with self-reports of who caused an event. W’s saved source-order prefix covers 928 events. Its results are descriptive for that subset.
+**5. Limit.**
+
+Limit: The comparison measures agreement with self-reports of who caused an event. W’s saved source-order prefix covers 928 events. Its results are descriptive for that subset.
 
 **6. Withholding and release.** W reached only the original source-order prefix before its memory stop. The full W estimate has no paired data beyond that prefix. Individual answers remain private.
 

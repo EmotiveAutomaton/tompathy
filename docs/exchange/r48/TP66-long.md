@@ -10,7 +10,9 @@ Q30 completed both reader arms and the frozen sentence scores. The downstream an
 
 **4. Verdict.** **pending.** Q30 coverage is verified. The scientific comparison is pending.
 
-**5. Limit.** The available Spark table contains recalled accounts. The study excludes imagined accounts.
+**5. Limit.**
+
+Limit: The available Spark table contains recalled accounts. The study excludes imagined accounts.
 
 **6. Withholding and release.** R48 permits full aggregate figures when the comparison lands. Stories remain at source.
 

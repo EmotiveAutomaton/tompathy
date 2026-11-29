@@ -1,6 +1,10 @@
-November 28, 18:06 PT. Both GPUs are scoring. Spark completed Q30 at 17:59 PT and the original Q24b filler resumed, reaching 208,036 of 372,842 openings by 18:05. Workstation G16 reached 24,406 of 31,450 positions. TP87 completed all 2,001 paired control calculations. Its comparison table is waiting for CPU admission, with 13.00 GiB of commit headroom against 15.77 GiB required at 18:06.
+November 28, 19:05 PT. Both GPUs are scoring. Workstation G14r took over at 18:56 PT and passed its first 100 new reports. Spark Q24b had reached 209,986 of 372,842 openings at 18:54. TP87’s topic-held comparison landed. TP90 is waiting for CPU memory, with 13.12 GiB of free commit against 15.76 GiB required at 19:05.
 
 # Round 38 engine return
+
+**TP87 · The map’s grouping survived adjustment for shared topics.** Across 5,426 blog authors the trained statistic was 0.247, above the rotated upper bound of 0.170. The margin was 0.077 [0.069, 0.087]. Removing the leading component put the statistic inside its rotated band. Topics unique to an individual writer can still contribute. [Full results](r48/TP87-held-tables.md)
+
+**G16 · W completed the need roster.** All 24,850 chat situations and 6,600 recalled events received valid need and change answers. All 31,458 terminal artifacts and the original Q35 order verified. The B/W agreement comparison is registered behind the earlier CPU cards. G14r kept its 928 valid earlier reports and took 120.99 seconds for the next 100. At that pace the resumed work takes 1.91 active hours, compared with the packet’s 1.9 hours. [G16 coverage](r48/G16-coverage.md) · [Timing and all 91 waits](result-sheets/G16-timing.md)
 
 **Recalled-story scoring completed.** Reader B returned valid loss answers for all 2,779 stories and valid marks for all 49,395 sentences from 2,662 writers. Frozen outputs cover the same 49,395 sentences. All 52,683 terminal artifacts verified in place. The whole-story and sentence rates measure answer format. The timing, loss-order and openness comparisons remain open. [Coverage and source binding](r48/Q30-coverage.md)
 

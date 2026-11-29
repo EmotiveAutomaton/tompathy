@@ -101,7 +101,10 @@ class Report:
     def render(self):
         links = " · ".join(f"[{Path(p).name}](../../../{p})" for p in self.files)
         limit_label = "**5. Limit.**"
-        if re.fullmatch(r"TP(?:6[1-9]|7[0-9]|81|83|85-short|86|89)", self.code):
+        if re.fullmatch(
+            r"TP(?:6[1-9]|[78][0-9]|9[01])(?:-[\w-]+)?|G16-coverage|Q30-coverage",
+            self.code,
+        ):
             limit_label += "\n\nLimit:"
         return f"""# {self.code} · {self.question}
 

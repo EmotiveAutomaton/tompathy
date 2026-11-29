@@ -16,7 +16,9 @@ Intervals use 2,000 whole-writer resamples. Each band uses 1,000 complete sets.
 
 **4. Verdict.** **outside predicted band on point estimate, unresolved under CX.** The same group ranked highest for 45.4% of 5,409 writers, against 15.7% under random dealing. The excess was 29.7% [28.3%, 30.9%], above the rotated band [21.0%, 27.8%].
 
-**5. Limit.** The registered inside-band prediction missed on the point estimate. The lower writer interval is within one bootstrap standard error of the upper rotated threshold, leaving the comparison unresolved under CX. Repetition can reflect stable differences in writing style or subject matter.
+**5. Limit.**
+
+Limit: The registered inside-band prediction missed on the point estimate. The lower writer interval is within one bootstrap standard error of the upper rotated threshold, leaving the comparison unresolved under CX. Repetition can reflect stable differences in writing style or subject matter.
 
 **6. Withholding and release.** All group estimates are released. Individual openings, author scores and weights stay private.
 

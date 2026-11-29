@@ -84,7 +84,9 @@
 
 **4. Verdict.** **descriptive.** Map scores average standardized linear tag scores. The comparison table identifies changes from the earlier rank-based description.
 
-**5. Limit.** The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available.
+**5. Limit.**
+
+Limit: The channels and tag groups describe readings of the same blog openings. No external trait or need rating is available.
 
 **6. Withholding and release.** The table contains aggregate correlations and bootstrap proportions. Individual openings and author profiles remain private.
 

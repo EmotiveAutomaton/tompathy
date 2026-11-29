@@ -20,7 +20,9 @@
 
 **4. Verdict.** **descriptive.** 3 of three components cleared 0.85 at the original rotated floor.
 
-**5. Limit.** Topics can account for tag correlations across authors. Component names depend on the chosen dimension and rotation.
+**5. Limit.**
+
+Limit: Topics can account for tag correlations across authors. Component names depend on the chosen dimension and rotation.
 
 **6. Withholding and release.** Only aggregate loadings and counts are public. No author IDs or scores leave the private study area.
 

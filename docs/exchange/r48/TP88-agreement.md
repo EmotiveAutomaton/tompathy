@@ -35,7 +35,9 @@
 
 **4. Verdict.** **need usable, change usable.** Only the combined B/C comparison supplies the interim DX tier. The confusion matrices and validity counts for every pairing are in the aggregate. The B/W comparison follows G16.
 
-**5. Limit.** The readers interpret the same words. Agreement is not a rating by the writer.
+**5. Limit.**
+
+Limit: The readers interpret the same words. Agreement is not a rating by the writer.
 
 **6. Withholding and release.** Only aggregate counts and comparisons are released. Raw replies stay private.
 
