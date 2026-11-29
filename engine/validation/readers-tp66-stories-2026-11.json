@@ -1,0 +1,95 @@
+{
+  "card": "TP66-stories",
+  "ledger": "E-TP66-STORIES-20261128",
+  "sourceReceiptPin": "9a8396cb3b0a1563526f10bd317b0044951ef262c55ce3594cea0fe8ff8cf594",
+  "registrationPin": "1cb97bdfc15d44c3ce882462d2f9158b016ae87f435804790bbd76c795ee70e7",
+  "q30": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+  "centreTablePin": "11906815d8356f6554d4ecf85c52f5848107ef96c05a561c4a67b820db0549b2",
+  "buildAPin": "68a8961a98644648c26c87b7469750730aad9328065b4936902666f216aa26f0",
+  "buildBPin": "64cc363ba058beb9ec4ff33351356c709b82c3ee6a905eca5e2533eeaffa97ca",
+  "results": {
+    "matched": 701,
+    "peaks": {
+      "fearEarlySadnessLate": {
+        "difference": {
+          "interval": [
+            -0.046646180357510295,
+            0.008735310121305684
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.8986384266263238,
+          "standardError": 0.014285771742481104,
+          "validDraws": 1321,
+          "value": -0.018929744752295016
+        },
+        "loss": {
+          "interval": [
+            0.09333180428134558,
+            0.1407433489827856
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.012100864511323705,
+          "validDraws": 2000,
+          "value": 0.11697574893009986
+        },
+        "other": {
+          "interval": [
+            0.1200641834443067,
+            0.15239719241001815
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0007564296520423601,
+          "standardError": 0.00814766979717793,
+          "validDraws": 1321,
+          "value": 0.13590549368239488
+        }
+      },
+      "rageEarlySadnessLate": {
+        "difference": {
+          "interval": [
+            -0.04412292916293996,
+            0.006543205001181843
+          ],
+          "nearBar": true,
+          "pAboveBar": 0.897125567322239,
+          "standardError": 0.013313198074175994,
+          "validDraws": 1321,
+          "value": -0.018034417024006086
+        },
+        "loss": {
+          "interval": [
+            0.08075403017681164,
+            0.12314261055030566
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.011255042378276117,
+          "validDraws": 2000,
+          "value": 0.10128388017118402
+        },
+        "other": {
+          "interval": [
+            0.10487421263544806,
+            0.13435807654956028
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0007564296520423601,
+          "standardError": 0.007388469255748738,
+          "validDraws": 1321,
+          "value": 0.1193182971951901
+        }
+      }
+    },
+    "shuffle": {
+      "draws": 100,
+      "lossStories": 701,
+      "mean": 0.10583452211126962,
+      "range": [
+        0.06419400855920114,
+        0.1369472182596291
+      ]
+    }
+  },
+  "limit": "B classified loss. A peak in a third of the written narrative does not date the writer’s feelings in life."
+}

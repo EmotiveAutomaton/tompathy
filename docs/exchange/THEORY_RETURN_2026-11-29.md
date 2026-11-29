@@ -1,6 +1,8 @@
-November 28, 22:27 PT. At the last verified GPU check, G13r was scoring blog sentences and Q24b was scoring openings. Spark’s CPU finished TP79 at 22:26. The workstation CPU queue is waiting for memory (8.19 GiB available, 14.00 required).
+November 28, 22:35 PT. G13r reached 14,703 of 82,548 blog sentences at 22:30 after finishing the forum panel. Spark Q24b was scoring at its last verified check. The Spark CPU finished the TP66 story peaks. The workstation CPU briefly reached its memory threshold but did not sustain it; at 22:35 it had 8.11 GiB available against 14.00 required.
 
 # Round 38 engine return
+
+**The predicted FEAR-first/SADNESS-last peaks showed no clear difference in recalled loss stories.** FEAR peaked in the first third and SADNESS in the last in 11.70% of the 701 recalled loss stories, versus 13.59% in exact-length controls. The difference was −1.89 percentage points [−4.66, 0.87]. The RAGE-first comparison was also inconclusive. In 100 within-story shuffles the FEAR-first/SADNESS-last share averaged 10.58%, ranging from 6.42% to 13.69%. Both builds agreed. [Peak and shuffle table](r48/TP66.md)
 
 **On the talk pages, a high RAGE score was followed by another more often at every rank.** Across 90,905 held-out reply pairs, the increases were 17.26 percentage points from above, 21.48 from below and 19.78 between equals. From below, the addressee answered 6.87 points more often after a high-scoring message [4.11, 9.59]. None of the differences between ranks cleared both controls that redistributed administrator flags. These are scores on messages. The archive has no human anger or yielding label. [Counts and controls](r48/TP79.md)
 
@@ -140,7 +142,7 @@ The table covers 35 registered predictions. TP62 met both directional criteria o
 | TP73 · Whole authors | Q24 returned 2,993 whole authors. Both curiosity predictions missed. B fell below the rotated individual-head band in 2 of 16 feature-by-size comparisons. Across 432 authors and 8,640 openings, B/W agreement on author means was 0.955 [0.943, 0.965] for unpleasantness and 0.382 [0.283, 0.475] for social norms. | [TP73 · E-TP73-PAIRED-20261128](result-sheets/TP73.md) |
 | TP74 · Earned standing | Depends on Q27 and the agreement of the relevant fields. | Section 4 |
 | TP75 · Worry and time direction | The input runner is ready. Its observer is attached to the original Q31 receiver and will check agreement and counted CPU admission before pairing the timing shares with worry. | [TP75 method](result-sheets/TP75.md) |
-| TP76 · Long recalled stories | Q30 is complete. The four-channel loss-order comparison is filed. The sentence-third, timing and openness analyses remain open. | [Loss order](r48/TP85-stories.md) |
+| TP76 · Long recalled stories | Q30 is complete. The four-channel loss-order comparison is filed. The sentence-third and shuffle comparisons are also filed. Timing and openness remain open. | [Loss order](r48/TP85-stories.md) |
 | TP78 · Family table | Open. Includes registered predictions with no measurement yet. | [TP78](result-sheets/TP78.md) |
 | TP79 · Anger answered by rank | 90,905 held-out reply pairs. Returned high scores increased at every rank; from below the addressee answered more often. The optional court comparison is unrun. | [TP79](r48/TP79.md) |
 

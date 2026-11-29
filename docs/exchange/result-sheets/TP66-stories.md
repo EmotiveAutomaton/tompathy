@@ -7,3 +7,5 @@ Split normalized sentence positions into first (below one third), middle (includ
 Shuffle sentence order 100 times inside each loss story and file the mean and range of the FEAR-first/SADNESS-last share as a description. Within each length use seed components 23, the sentence count and the new story panel index 2. Both calculations count peaks independently. Word order, emotion trajectories and any causal sequence in life are different measurements.
 
 Limit: These are frozen reader scores at positions in a remembered narrative. B supplied the loss judgment. No independent assessment timed the underlying experiences.
+
+The two calculations agreed on all 701 matched loss stories. The FEAR-first/SADNESS-last difference was −1.89 percentage points, with a 95% writer interval of [−4.66, 0.87]. [Full peak and shuffle results](TP66.md)

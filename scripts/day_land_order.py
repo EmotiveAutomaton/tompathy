@@ -92,7 +92,81 @@ def stories():
     print(path.as_posix(), pin(path), h)
 
 
+def story_peaks():
+    from pathlib import Path
+
+    from day_cpu import DAY, differences
+    from day_story_return import FILES, PEAK_PLAN, SOURCE, read, sha
+
+    transfer = read(DAY / "TP66-stories-transfer.json")
+    area = Path(transfer["mirror"])
+    if not (
+        transfer["nativeExited"]
+        and transfer["cpuLeaseReacquired"]
+        and set(transfer["files"]) == FILES
+        and all(sha(area / k) == v for k, v in transfer["files"].items())
+    ):
+        raise ValueError("Unverified peak return")
+    h = sha(area / "receipt.json")
+    r = read(area / "receipt.json")
+    a, b = (read(area / f"build-{k}.json") for k in "ab")
+    prior = PUBLIC / "readers-tp85-stories-2026-11.json"
+    centres = read(prior)
+    if (
+        r["result"]["Q30"] != SOURCE
+        or transfer["sourceReceiptPin"] != h
+        or r["owner"]["registration"] != PEAK_PLAN
+        or differences(a, b)
+        or centres["Q30"] != SOURCE
+        or read(area / "census.json") != centres["census"]
+    ):
+        raise ValueError("Peak calculations or original source disagree")
+    path = PUBLIC / "readers-tp66-stories-2026-11.json"
+    ledger = "E-TP66-STORIES-20261128"
+    limit = "B classified loss. A peak in a third of the written narrative does not date the writer’s feelings in life."
+    put(
+        path,
+        {
+            "card": "TP66-stories",
+            "ledger": ledger,
+            "sourceReceiptPin": h,
+            "registrationPin": PEAK_PLAN,
+            "q30": SOURCE,
+            "centreTablePin": sha(prior),
+            "buildAPin": transfer["files"]["build-a.json"],
+            "buildBPin": transfer["files"]["build-b.json"],
+            "results": a,
+            "limit": limit,
+        },
+    )
+    intervals = [v["difference"]["interval"] for v in a["peaks"].values()]
+    if not all(low <= 0 <= high for low, high in intervals):
+        raise ValueError("Review peak verdicts")
+    append(
+        PUBLIC / "EVIDENCE_LEDGER.jsonl",
+        {
+            "id": ledger,
+            "date": "2026-11-28",
+            "family": "Round 37 reader measurements",
+            "claims": ["T2", "T3"],
+            "question": "Do recalled loss stories show more FEAR-first and SADNESS-last peaks than same-length stories?",
+            "data": path.as_posix(),
+            "estimate": {
+                "difference": a["peaks"]["fearEarlySadnessLate"]["difference"],
+                "sourceReceiptPin": h,
+            },
+            "interval": "2,000 whole-writer draws; only estimable exact-length contrasts enter the interval.",
+            "bar": "The loss-minus-other difference clears zero in the predicted positive direction.",
+            "verdict": "Neither the FEAR-first nor RAGE-first comparison cleared zero in long recalled stories.",
+            "limit": limit,
+        },
+    )
+    print(path, sha(path))
+
+
 def main(card="TP85-short", attempt=None):
+    if card == "TP66-stories" and attempt is None:
+        return story_peaks()
     if card == "TP85-stories" and attempt is None:
         return stories()
     if attempt is not None and (card, attempt) != ("TP85-blog", "TP85-blog-confirm"):
@@ -164,7 +238,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--card",
-        choices=("TP85-short", "TP85-blog", "TP85-stories"),
+        choices=("TP85-short", "TP85-blog", "TP85-stories", "TP66-stories"),
         default="TP85-short",
     )
     parser.add_argument("--attempt", choices=("TP85-blog-confirm",))

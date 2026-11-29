@@ -40,7 +40,7 @@ DATA = {
     66: (
         "Does FEAR precede SADNESS within a loss?",
         f"{ED} {EVENT} Hippocorpus V3, no stated licence.",
-        "The multisentence short arm includes 1,700 chat texts and 216 events.",
+        "The short loss arm includes 1,700 chat situations and 216 recalled events. Q30 added 701 loss stories from a 2,779-story panel.",
     ),
     67: (
         "Does PRIDE vary with who brought about the rise?",

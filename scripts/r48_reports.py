@@ -653,33 +653,43 @@ def other_reports(s):
         "Only aggregate counts, timings and hashes leave the source. Imagined stories were excluded.",
         [aggregate(coverage_stem), "scripts/day_q30_coverage.py"],
     )
-    for code, question, pred in [
-        (
-            "TP76",
-            "Do curiosity and SEEKING track openness in long recalled stories?",
-            "Curiosity should increase with self-rated openness. Report the timing operators and random-head comparison alongside it.",
+    yield Report(
+        "TP76",
+        "2026-11-28",
+        "Do curiosity and SEEKING track openness in long recalled stories?",
+        "Curiosity should increase with self-rated openness. Report the timing operators and random-head comparison alongside it.",
+        source,
+        size,
+        "Q30 completed both reader arms and the frozen sentence scores. The author-openness comparison, sentence timing operators and random-head controls remain pending.",
+        "pending",
+        "TP85 and TP66 filed the order and peak comparisons. The association with self-rated openness is still unmeasured.",
+        "The available Spark table contains recalled accounts. The study excludes imagined accounts.",
+        "R48 permits full aggregate figures when the comparison lands. Stories remain at source.",
+        [aggregate(coverage_stem), aggregate("readers-tp85-stories"), aggregate("readers-tp66-stories")],
+        "pending comparison",
+    )
+    centres = s.tables("readers-tp85-stories")["tables"]["comparisons"]
+    peaks = s.tables("readers-tp66-stories")["results"]
+    yield Report(
+        "TP66-long",
+        "2026-11-28",
+        "Does FEAR precede SADNESS within long recalled losses?",
+        "Loss should shift SADNESS later relative to FEAR against length-matched stories.",
+        source,
+        f"{size} {peaks['matched']} loss stories had an exact-length comparison.",
+        table(
+            ["Loss minus matched other", "Estimate [95% writer interval]"],
+            [
+                ["SADNESS minus FEAR centre (fraction of story length)", measured(centres["FEAR before SADNESS"]["difference"])],
+                ["FEAR first, SADNESS last (share)", measured(peaks["peaks"]["fearEarlySadnessLate"]["difference"])],
+            ],
         ),
-        (
-            "TP66-long",
-            "Does FEAR precede SADNESS within long recalled losses?",
-            "Loss should shift SADNESS later relative to FEAR against length-matched stories.",
-        ),
-    ]:
-        yield Report(
-            code,
-            "2026-11-28",
-            question,
-            pred,
-            source,
-            size,
-            "Q30 completed both reader arms and the frozen sentence scores. The downstream analytical cohort, estimate, interval and null band await this card’s comparison.",
-            "pending",
-            "Q30 coverage is verified. The scientific comparison is pending.",
-            "The available Spark table contains recalled accounts. The study excludes imagined accounts.",
-            "R48 permits full aggregate figures when the comparison lands. Stories remain at source.",
-            [aggregate(coverage_stem), aggregate("r48-legacy")],
-            "pending comparison",
-        )
+        "inconclusive",
+        "Both intervals include zero. The predicted shift was unresolved.",
+        "Reader B identified loss. Positions measure the order of the written account.",
+        "Aggregate estimates are released. The recalled accounts stay at source.",
+        [aggregate("readers-tp85-stories"), aggregate("readers-tp66-stories"), "docs/exchange/result-sheets/TP66.md"],
+    )
     stem = "r48-tmp2-source"
     raw = s.read(aggregate(stem))
     # Fixed released status only. Adding an eligible sealed table requires its own reviewed

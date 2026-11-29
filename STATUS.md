@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**November 28 · 22:35 PT.** FEAR peaked first and SADNESS last in 11.70% of recalled loss stories versus 13.59% in length-matched controls (difference −1.89 percentage points, 95% writer interval [−4.66, 0.87]). Both independent calculations agreed on the peaks and shuffle. [TP66 results](docs/exchange/r48/TP66.md)
+
 **November 28 · 22:27 PT.** TP79 verified 90,905 held-out Wikipedia reply pairs. High-RAGE replies were 17–21 percentage points more frequent after high-RAGE messages. Messages from below received 6.87 points more replies from the addressee [4.11, 9.59]. Equal rank did not lead. All 600 control tables agreed across both calculations. [Counts and limits](docs/exchange/r48/TP79.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
 
 **November 28 · 22:14 PT.** The proposed SEEKING → RAGE → SADNESS sequence missed in the long recalled stories. Reader B marked 701 of 2,779 stories as losses. The RAGE-before-SADNESS estimate was negative (−0.016, 95% writer interval [−0.030, −0.004]). The direction remains unresolved under CX’s near-zero rule. Exact-length controls survived in 1,321 of 2,000 writer draws. TP77’s full eight-field event comparison is armed behind TP84. [Story result](docs/exchange/r48/TP85-stories.md) · [Theory return](docs/exchange/THEORY_RETURN_2026-11-29.md)
