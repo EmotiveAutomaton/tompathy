@@ -1,8 +1,6 @@
 """TP86 rebuild using direct report weights, a separate logistic solver and ordinal ranks."""
 
 import numpy as np
-from scipy.optimize import minimize
-from scipy.special import expit
 
 
 def estimate(values):
@@ -26,6 +24,9 @@ def estimate(values):
 
 
 def fitted_weights(a, b):
+    from scipy.optimize import minimize
+    from scipy.special import expit
+
     penalty = np.r_[np.ones(a.shape[1] - 1), 0.0]
 
     def objective(theta):

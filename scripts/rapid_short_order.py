@@ -1,6 +1,7 @@
 """TP66 short arm. Compare within-text output order at the same exact sentence counts."""
 
 import numpy as np
+from day_order_math import centres
 from rapid_blend import estimate
 from rapid_cpu_dispatch import ROOT, confirmed
 from rapid_head_check import bound, read
@@ -18,17 +19,6 @@ COLUMNS = (
     "fearEarlySadnessLate",
     "rageEarlySadnessLate",
 )
-
-
-def centres(scores, position):
-    weights = scores - scores.min(1, keepdims=True)
-    total = weights.sum(1)
-    return np.divide(
-        (weights * position[None, :, None]).sum(1),
-        total,
-        out=np.full_like(total, 0.5),
-        where=total > 0,
-    )
 
 
 def peaks(scores, position):

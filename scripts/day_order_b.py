@@ -7,7 +7,6 @@ from day_surprise_b import estimate
 
 
 def calculate(data, panel, check, compare=True):
-    from day_order_inputs import verified_overlap
 
     channels = ("SEEKING", "RAGE", "FEAR", "SADNESS")
     length = data["length"]
@@ -71,12 +70,15 @@ def calculate(data, panel, check, compare=True):
         for j, name in enumerate(keys)
     }
     if compare:
+        from day_order_inputs import verified_overlap
+
         verified_overlap(table, panel)
     links = {}
     for i, j in pair:
         first, second = channels[i], channels[j]
         name = first + " before " + second
-        lo, hi = table[name]["difference"]["interval"]
+        bounds = table[name]["difference"]["interval"]
+        lo, hi = bounds if bounds else (None, None)
         one = table[first]["difference"]["interval"]
         two = table[second]["difference"]["interval"]
         if lo is None or hi is None:

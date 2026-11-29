@@ -31,11 +31,11 @@ def bound(path, expected):
     return path
 
 
-def guard():
+def guard(out=OUT):
     if time.time() >= END or any(
         (p / "STOP").exists()
         for p in (
-            OUT,
+            out,
             DAY,
             OLD,
             ROOT / "week-20261122",
@@ -201,11 +201,11 @@ def build(check):
     }
 
 
-def work(registration):
+def work(registration, *, out=OUT, job="TP80-spark", calculate=build):
     os.setpriority(os.PRIO_PROCESS, 0, 15)
     os.sched_setaffinity(0, {max(os.sched_getaffinity(0))})
     with lane.lease(LOCK):
-        guard()
+        guard(out)
         if (
             c_resident()
             or available() < 14
@@ -229,20 +229,18 @@ def work(registration):
             or len(list(Path("/proc/self/task").iterdir())) != 1
         ):
             raise ValueError("One native numerical thread required")
-        OUT.mkdir()
-        owner = dict(
-            lane.identity(), registration=registration, job="TP80-spark", at=lane.now()
-        )
-        lane.write(OUT / "owner.json", owner)
+        out.mkdir()
+        owner = dict(lane.identity(), registration=registration, job=job, at=lane.now())
+        lane.write(out / "owner.json", owner)
         try:
             with lane.core.Guard(
-                OUT, 24, deadline=time.monotonic() + END - time.time()
+                out, 24, deadline=time.monotonic() + END - time.time()
             ) as thermal:
                 last = 0
 
                 def check():
                     nonlocal last
-                    guard()
+                    guard(out)
                     thermal.check()
                     if time.monotonic() - last > 5:
                         if available() < 8 or c_resident():
@@ -252,30 +250,30 @@ def work(registration):
                         last = time.monotonic()
 
                 check()
-                result = build(check)
+                result = calculate(check)
                 check()
             lane.write(
-                OUT / "receipt.json",
+                out / "receipt.json",
                 {"owner": owner, "at": lane.now(), "result": result},
             )
             lane.write(
-                OUT / "complete.json",
-                {"sourceReceiptPin": lane.pin(OUT / "receipt.json")},
+                out / "complete.json",
+                {"sourceReceiptPin": lane.pin(out / "receipt.json")},
             )
         except Exception as exc:
             lane.write(
-                OUT / "failed.json",
+                out / "failed.json",
                 {"owner": owner, "at": lane.now(), "error": str(exc)},
             )
             raise
     return 0
 
 
-def serve(registration):
-    ctl = DAY / "TP80-spark-admission"
+def serve(registration, *, out=OUT, job="TP80-spark", script=__file__):
+    ctl = DAY / (job + "-admission")
     ctl.mkdir(exist_ok=True)
     with lane.lease(ctl / "observer.lock"):
-        if (ctl / "armed.json").exists() or OUT.exists():
+        if (ctl / "armed.json").exists() or out.exists():
             raise ValueError("Existing observer or run")
         lane.write(
             ctl / "armed.json",
@@ -283,7 +281,7 @@ def serve(registration):
         )
         try:
             while True:
-                guard()
+                guard(out)
                 prior_finished = (
                     (DAY / "jobs/Q36/C/complete.json").exists()
                     or (DAY / "jobs/Q36/C/skipped.json").exists()
@@ -291,11 +289,11 @@ def serve(registration):
                 )
                 if prior_finished and not c_resident() and available() >= 14:
                     p = subprocess.run(
-                        [sys.executable, "-B", __file__, "work", registration],
+                        [sys.executable, "-B", script, "work", registration],
                         check=False,
                     )
-                    if OUT.exists():
-                        owner = lane.read(OUT / "owner.json")
+                    if out.exists():
+                        owner = lane.read(out / "owner.json")
                         stat = Path("/proc") / str(owner["pid"]) / "stat"
                         if (
                             stat.exists()
@@ -305,7 +303,7 @@ def serve(registration):
                             raise RuntimeError("Original native worker still lives")
                         with lane.lease(LOCK):
                             lane.write(
-                                OUT / "released.json",
+                                out / "released.json",
                                 {
                                     "owner": owner,
                                     "exitCode": p.returncode,

@@ -2,8 +2,7 @@
 
 import numpy as np
 from day_order_inputs import COLUMNS, PAIRS, decisions, summarize, verified_overlap
-from rapid_short_order import centres
-from rapid_word_contrasts import ratios
+from day_order_math import centres, ratios
 
 
 def build(data, panel, check, compare=True):

@@ -3,13 +3,6 @@
 from itertools import combinations
 
 import numpy as np
-from day_cpu import DAY
-from rapid_cpu_dispatch import ROOT, confirmed
-from rapid_head_check import bound
-from rapid_short_order import WORDS
-from rapid_word_contrasts import draws
-from tompathy_engine.eval.readers.tp30 import CHANNELS
-from word_table_lane import pin, read
 
 NAMES = ("SEEKING", "RAGE", "FEAR", "SADNESS")
 PAIRS = tuple(combinations(range(4), 2))
@@ -24,6 +17,14 @@ PREVIOUS = {
 
 
 def prepare(out, check):
+    from day_cpu import DAY
+    from rapid_cpu_dispatch import ROOT, confirmed
+    from rapid_head_check import bound
+    from rapid_short_order import WORDS
+    from rapid_word_contrasts import draws
+    from tompathy_engine.eval.readers.tp30 import CHANNELS
+    from word_table_lane import pin, read
+
     folder = ROOT / "TP65-inputs-a"
     source = confirmed(folder)
     original = DAY.parents[1] / "engine/validation/readers-tp66-short-2026-11.json"
@@ -84,7 +85,7 @@ def prepare(out, check):
 
 
 def summarize(a, b):
-    from rapid_blend import estimate
+    from day_order_math import estimate
 
     results = {}
     for i, name in enumerate(COLUMNS):
@@ -99,7 +100,10 @@ def summarize(a, b):
 
 
 def direction(row):
-    lo, hi = row["difference"]["interval"]
+    interval = row["difference"]["interval"]
+    if interval is None:
+        return "unavailable"
+    lo, hi = interval
     if lo is None or hi is None:
         return "unavailable"
     return "positive" if lo > 0 else "negative" if hi < 0 else "unclear"
@@ -130,7 +134,8 @@ def decisions(table):
 
 
 def verified_overlap(table, panel):
-    from day_cpu import differences
+    from day_cpu import DAY, differences
+    from word_table_lane import read
 
     path = DAY.parents[1] / "engine/validation/readers-tp66-short-2026-11.json"
     old = read(path)["sources"][panel]["comparisons"]

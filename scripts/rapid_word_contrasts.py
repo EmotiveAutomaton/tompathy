@@ -3,6 +3,7 @@
 from pathlib import Path
 
 import numpy as np
+from day_order_math import draws, ratios
 from rapid_blend import estimate, fixed
 from rapid_content import Q21, WEEK
 from rapid_cpu_dispatch import ROOT, confirmed
@@ -18,24 +19,6 @@ from word_table_lane import write
 
 RESPECT = ("status", "approval", "competition", "honor")
 COLS = ("Competence", "Respect", "acceptance", "goal support")
-
-
-def draws(n):
-    return np.vstack(
-        (
-            np.ones(n),
-            np.random.default_rng(23).multinomial(n, np.full(n, 1 / n), size=2000),
-        )
-    )
-
-
-def ratios(numerator, denominator):
-    return np.divide(
-        numerator,
-        denominator,
-        out=np.full_like(numerator, np.nan, dtype=float),
-        where=denominator > 0,
-    )
 
 
 def profiles(values, label, writer, words, weight, check):
