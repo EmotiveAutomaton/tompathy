@@ -1,6 +1,8 @@
-November 28, 21:01 PT. Both GPUs are scoring. G14r last reported 6,386 of 6,600 events and Spark Q24b last reported 214,228 of 372,842 openings. The CPU is waiting for memory. TP88 saved 1,461 sets of scores before free commit fell to 7.985 GiB. Its continuation is armed. Admission measured 8.85 GiB against 14 GiB required.
+November 28, 21:10 PT. Both GPUs have active jobs. G14r completed on the workstation and G13r acquired its GPU at 21:08:41 PT and saved new forum answers after its 17,124 verified original rows. Spark Q24b was scoring at its last check, with 214,228 of 372,842 openings. The CPU is waiting for counted admission to finish TP88. The 21:10 sample showed 9.39 GiB free against 14.00 GiB required.
 
 # Round 38 engine return
+
+**G14r completed the event ratings.** W supplied all eight appraisal ratings for every one of the 6,600 events. The verification matched 928 original answers, 5,672 new answers, all 5,681 recorded artifacts and the native GPU release. Four memory waits totaled 4 min 1 s. Reader-to-reader and reader-to-writer agreement on these eight ratings still require separate comparisons. G13r now owns the workstation GPU for the forum and blog sentence continuation. [Coverage](r48/G14r-coverage.md) · [Timing and memory waits](result-sheets/G14r-timing.md)
 
 **Need and change passed the full reader comparison.** On 31,433 paired reports across 3,189 writers, B and W agreed on the named need at κ = 0.624 [0.613, 0.634] and its change at κ = 0.700 [0.687, 0.713]. Both clear 0.60. These results qualify the two fields for the registered comparisons. The tag discrimination test retained the trained chat and event rows, all 1,000 chat rotations and 459 event rotations at its memory stop. [Agreement by source](r48/TP88-BW.md) · [Continuation](result-sheets/TP88-discrimination.md)
 
