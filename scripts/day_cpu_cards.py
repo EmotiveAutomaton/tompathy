@@ -44,6 +44,9 @@ for attempt, original in RECOVERY.items():
     parent = PREVIOUS[original]
     PREVIOUS[attempt] = parent + "-resume" if parent in HELD_CHAIN else parent
 
+PREVIOUS["TP82-blog-inputs"] = "TP82-short-tags-resume"
+PREVIOUS["TP82-blog"] = "TP82-blog-inputs"
+
 
 def protocol(card):
     card = RECOVERY.get(card, card)

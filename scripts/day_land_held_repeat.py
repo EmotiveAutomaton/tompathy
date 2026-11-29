@@ -44,6 +44,27 @@ def land(card, resumed=False):
         interval = "2,000 whole-author draws preserving each writer's two halves."
         gate = "The point estimate of median channel repeat is compared with the central 95% band of 1,000 jointly rotated head sets."
         limit = "Repeat across two halves of one blog establishes that something persisted. It cannot identify what persisted."
+    elif card == "TP82-blog":
+        from rapid_content import Q21
+        from rapid_head_check import Q20
+        from rapid_worry_repeat import ROSTER
+
+        if (
+            src["q20"],
+            src["q21"],
+            src["roster"],
+            src["authors"],
+            src["occurrences"],
+            src["draws"],
+            len(tables),
+        ) != (Q20, Q21, ROSTER, 5426, 372842, 2000, 63):
+            raise ValueError("Different blog source or table coverage")
+        question = "How do the six need-group readings vary with channel outputs within a blog writer?"
+        estimate = {"savingsDifference": tables["savings/difference"], "authors": 5426}
+        interval = "95% percentile intervals from 2,000 whole-writer draws."
+        gate = "The packet registers the plain blog cells as descriptions."
+        verdict = "Descriptive"
+        limit = "Both sets of readings are produced from the same openings. Their association does not validate an independently reported need."
     elif card == "TP82-short-tags":
         from day_keys_inputs import TP83
 
@@ -112,7 +133,9 @@ def land(card, resumed=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("card", choices=["TP87-held-tables", "TP90", "TP82-short-tags"])
+    parser.add_argument(
+        "card", choices=["TP87-held-tables", "TP90", "TP82-short-tags", "TP82-blog"]
+    )
     parser.add_argument("--resumed", action="store_true")
     args = parser.parse_args()
     land(args.card, args.resumed)

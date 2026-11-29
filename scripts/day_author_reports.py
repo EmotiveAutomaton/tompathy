@@ -3,6 +3,36 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-tp82-blog"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        t = r["tables"]
+        diff = t["savings/difference"]
+        yield Report(
+            "TP82-blog",
+            "2026-11-28",
+            "How do need tags and channels vary together within one writer’s blog?",
+            "The curator expected savings to associate more closely with Respect than with order and serenity.",
+            "Blog Authorship Corpus. Original Q20 need tags and nine channels, and Q21’s PRIDE supplement.",
+            "372,842 opening occurrences from 5,426 blog writers. Each of the 2,000 draws resamples whole writers.",
+            table(
+                ["Within-writer cell", "Estimate", "Writer interval", "Defined draws"],
+                [
+                    [cell, v["r"], v["interval"], v["validDraws"]]
+                    for cell, v in t.items()
+                ],
+            ),
+            "Descriptive",
+            f"The within-writer savings correlation with Respect minus its correlation with order and serenity was {fmt(diff['r'])}, interval {fmt(diff['interval'])}.",
+            r["limit"],
+            "Only aggregate associations leave the private opening roster.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP82-blog.md",
+                "scripts/day_blog_keys.py",
+                "scripts/day_blog_keys_check.py",
+            ],
+        )
     stem = "readers-tp82-short-tags"
     if aggregate(stem) in files:
         r = store.tables(stem)

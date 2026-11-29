@@ -116,6 +116,16 @@ def run_builds(card, out, guard_card):
 
         return prepare(out, guard_card)
 
+    if card == "TP82-blog-inputs":
+        from day_blog_keys_inputs import run
+
+        return run(out, guard_card)
+
+    if card == "TP82-blog":
+        from day_blog_keys import run
+
+        return run(out, guard_card)
+
     if card == "TP82-short-tags":
         from day_keys_cells import run
 
