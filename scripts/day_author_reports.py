@@ -3,6 +3,30 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-g14r-event-coverage"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        yield Report(
+            "G14r-coverage",
+            r["date"],
+            "How many recalled events received all eight appraisal ratings from W?",
+            "The continuation registered the missing suffix of the original 6,600-event roster.",
+            "Crowd-enVENT (CC BY 4.0).",
+            f"{r['rows']:,} recalled events.",
+            table(
+                ["Stage", "Events", "Valid answers"],
+                [
+                    ["Original saved prefix", r["prefixRows"], r["prefixValid"]],
+                    ["Continuation", r["suffixRows"], r["suffixValid"]],
+                    ["Whole roster", r["rows"], r["valid"]],
+                ],
+            ),
+            "complete",
+            f"The original prefix and all {r['verifiedArtifacts']:,} continuation artifacts verified.",
+            r["limit"],
+            "Only counts and provenance hashes are released. Individual ratings and reports remain private.",
+            [aggregate(stem), "scripts/day_g14_coverage.py"],
+        )
     stem = "readers-tp88-discrimination"
     if aggregate(stem) in files:
         r = store.tables(stem)
