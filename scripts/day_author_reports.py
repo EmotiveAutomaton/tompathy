@@ -3,6 +3,81 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-tp77-event-ratings"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        t = r["tables"]
+        parts = {
+            **{"B/W " + k: v for k, v in t["fields"].items()},
+            "B/writer responsibility (previously filed)": t["B-writer"],
+            "W/writer responsibility": t["W-writer"],
+        }
+        rows, counts = [], []
+        for name, cell in parts.items():
+            rows.append(
+                [
+                    name,
+                    cell["submitted"],
+                    cell["paired"],
+                    cell["writers"],
+                    cell["exactAgreement"],
+                    cell["kappa"]["value"],
+                    cell["kappa"]["interval"],
+                    cell["rank"]["value"],
+                    cell["rank"]["interval"],
+                    cell.get("CW", "descriptive"),
+                ]
+            )
+            counts.extend(
+                [[name, i + 1, *line] for i, line in enumerate(cell["counts"])]
+            )
+        date = r["ledger"][-8:]
+        yield Report(
+            "TP77-event-ratings",
+            f"{date[:4]}-{date[4:6]}-{date[6:]}",
+            "Can W and B agree on event appraisals and recover writers’ self-rated responsibility?",
+            "Each reader field has a registered agreement bar. No writer-agreement bar was specified.",
+            "Crowd-enVENT, CC BY 4.0.",
+            "6,600 events from 2,379 writers; 2,000 whole-writer resamples.",
+            table(
+                [
+                    "Comparison",
+                    "Reports",
+                    "Paired",
+                    "Writers",
+                    "Exact agreement",
+                    "Kappa",
+                    "95% interval",
+                    "Rank correlation",
+                    "95% interval",
+                    "CW",
+                ],
+                rows,
+            )
+            + "\n\n"
+            + table(
+                [
+                    "Comparison",
+                    "First rating",
+                    "Second 1",
+                    "Second 2",
+                    "Second 3",
+                    "Second 4",
+                    "Second 5",
+                ],
+                counts,
+            ),
+            "Each B/W field uses its own unweighted kappa.",
+            "The complete W ratings extend the previously filed 928-event prefix.",
+            r["limit"],
+            "Counts and aggregate estimates only.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP77-event-ratings.md",
+                "scripts/day_event_agreement.py",
+                "scripts/day_event_agreement_check.py",
+            ],
+        )
     stem = "readers-tp84-marks"
     if aggregate(stem) in files:
         r = store.tables(stem)

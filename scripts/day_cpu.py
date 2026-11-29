@@ -101,6 +101,10 @@ def run_builds(card, out, guard_card):
         from day_loss_marks import run
 
         return run(out, guard_card)
+    if card == "TP77-event-ratings":
+        from day_event_agreement import run
+
+        return run(out, guard_card)
     if card == "TP84-mark-rosters":
         from day_loss_rosters import run
 

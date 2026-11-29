@@ -10,6 +10,26 @@ from tompathy_engine.eval.evidence import append
 
 
 def record(card, source, tables):
+    if card == "TP77-event-ratings":
+        fields = tables["fields"]
+        if (
+            len(fields) != 8
+            or list(source["fields"]) != list(dict.fromkeys(source["fields"]))
+            or set(fields) != set(source["fields"])
+            or any(v["paired"] != 6600 for v in fields.values())
+        ):
+            raise ValueError("Different event reader census or fields")
+        return (
+            card,
+            "How well do the readers agree on event appraisals, and how well does W read the writer’s own responsibility?",
+            {
+                "readerKappas": {k: v["kappa"]["value"] for k, v in fields.items()},
+                "writerResponsibilityRank": tables["W-writer"]["rank"],
+            },
+            "Unweighted B/W kappa of at least 0.60 permits use, and 0.40 to below 0.60 permits description.",
+            "Source-specific reader agreement measured on the complete event roster.",
+            "Reader agreement can reflect shared errors. The human comparison covers only responsibility and uses one self-rating per event.",
+        )
     if card == "TP84-marks":
         if source["draws"] != 2000 or source["DX"] != tables["useTier"]:
             raise ValueError("Unexpected TP84 reader use or draws")
@@ -269,6 +289,7 @@ if __name__ == "__main__":
             "TP82-marks",
             "TP82-marks-resume",
             "TP84-marks",
+            "TP77-event-ratings",
             "TP88-discrimination-resume",
             "TP88-discrimination",
             "TP67-agency-prefix",
