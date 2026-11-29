@@ -77,6 +77,15 @@ def check(card="TP81"):
 def run_builds(card, out, guard_card):
     import numpy as np
 
+    if card == "DU-standing-inputs":
+        from day_standing_prefix import run
+
+        return run(out, guard_card)
+    if card == "TP67-agency-prefix":
+        from day_agency_prefix import run
+
+        return run(out, guard_card)
+
     if card in RECOVERY:
         if RECOVERY[card] == "TP87-held-controls":
             from day_group_held import bank
