@@ -46,6 +46,7 @@ for attempt, original in RECOVERY.items():
 
 PREVIOUS["TP82-blog-inputs"] = "TP82-short-tags-resume"
 PREVIOUS["TP82-blog"] = "TP82-blog-inputs"
+PREVIOUS["TP84-tag"] = "TP82-blog"
 
 
 def protocol(card):

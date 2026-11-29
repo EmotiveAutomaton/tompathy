@@ -3,6 +3,62 @@
 
 def reports(store, Report, table, fmt, aggregate, valid):
     files = store.files(valid)
+    stem = "readers-tp84-tag"
+    if aggregate(stem) in files:
+        r = store.tables(stem)
+        label = {"ed": "Chat", "envent": "Recalled events"}
+        rows = []
+        census = []
+        for k, panel in r["tables"].items():
+            for g, count in panel["leaders"].items():
+                census.append([label[k], g, count])
+            for outcome, arm in panel["outcomes"].items():
+                for g, cell in arm["groups"].items():
+                    rows.append(
+                        [
+                            label[k],
+                            outcome,
+                            arm["validReports"],
+                            g,
+                            cell["difference"],
+                            cell["interval"],
+                            cell["validDraws"],
+                        ]
+                    )
+        chat = r["tables"]["ed"]["outcomes"]["perpendicular"]["groups"]["N3"]
+        rated = r["source"]["panels"]["envent"].get("intensityValid")
+        yield Report(
+            "TP84-tag",
+            "2026-11-28",
+            "Is SADNESS higher when a loss concerns Belonging?",
+            "The curator predicted no group difference. The results thread predicted a Belonging lead.",
+            "EmpatheticDialogues (CC BY-NC 4.0) and Crowd-enVENT (CC BY 4.0).",
+            f"3,153 assigned-loss chat situations and 550 recalled sadness events. Valid writer intensity ratings: {rated if rated is not None else 'unavailable'}. Each source used 2,000 writer draws.",
+            table(["Source", "Leader", "Reports"], census)
+            + "\n\n"
+            + table(
+                [
+                    "Source",
+                    "Outcome",
+                    "Eligible reports",
+                    "Group",
+                    "Difference (SD)",
+                    "Interval",
+                    "Defined draws",
+                ],
+                rows,
+            ),
+            "Chat tag form filed. The availability of the reader-mark route determines the final interpretation. Event comparisons are descriptive.",
+            f"Chat’s residual SADNESS difference for Belonging versus other nonmixed reports was {fmt(chat['difference'])}, interval {fmt(chat['interval'])}.",
+            r["limit"],
+            "Only aggregate contrasts and counts are released. EmpatheticDialogues remains research-only.",
+            [
+                aggregate(stem),
+                "docs/exchange/result-sheets/TP84-tag.md",
+                "scripts/day_loss_need.py",
+                "scripts/day_loss_need_check.py",
+            ],
+        )
     stem = "readers-tp82-blog"
     if aggregate(stem) in files:
         r = store.tables(stem)

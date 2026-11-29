@@ -44,6 +44,20 @@ def land(card, resumed=False):
         interval = "2,000 whole-author draws preserving each writer's two halves."
         gate = "The point estimate of median channel repeat is compared with the central 95% band of 1,000 jointly rotated head sets."
         limit = "Repeat across two halves of one blog establishes that something persisted. It cannot identify what persisted."
+    elif card == "TP84-tag":
+        if (src["panels"]["ed"]["reports"], src["panels"]["envent"]["reports"]) != (
+            3153,
+            550,
+        ) or set(tables) != {"ed", "envent"}:
+            raise ValueError("The assigned-loss word panels differ")
+        question = "Does the residual SADNESS reading differ by the tag group leading an assigned-loss report?"
+        estimate = {
+            k: v["outcomes"]["perpendicular"]["groups"]["N3"] for k, v in tables.items()
+        }
+        interval = "2,000 whole-writer draws. Mixed reports contribute to word sizes and scale and are set aside in the group contrasts."
+        gate = "Only chat can carry a verdict, with this tag form contingent on the independent reader-mark agreement rule."
+        verdict = "Tag-form comparison filed; final chat interpretation depends on the registered reader-mark route."
+        limit = "Losses involving people may resemble the SADNESS head’s training situations. Writer-rated intensity is a separate retrospective measure."
     elif card == "TP82-blog":
         from rapid_content import Q21
         from rapid_head_check import Q20
@@ -134,7 +148,14 @@ def land(card, resumed=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "card", choices=["TP87-held-tables", "TP90", "TP82-short-tags", "TP82-blog"]
+        "card",
+        choices=[
+            "TP87-held-tables",
+            "TP90",
+            "TP82-short-tags",
+            "TP82-blog",
+            "TP84-tag",
+        ],
     )
     parser.add_argument("--resumed", action="store_true")
     args = parser.parse_args()
