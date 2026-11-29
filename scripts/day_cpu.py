@@ -97,15 +97,15 @@ def run_builds(card, out, guard_card):
         from day_need_bw import run
 
         return run(out, guard_card, read(DAY / (card + "-plan.json")))
-    if card == "TP84-marks":
+    if card in ("TP84-marks", "TP84-marks-late"):
         from day_loss_marks import run
 
-        return run(out, guard_card)
-    if card == "TP77-event-ratings":
+        return run(out, guard_card, PREVIOUS[card])
+    if card in ("TP77-event-ratings", "TP77-event-ratings-late"):
         from day_event_agreement import run
 
         return run(out, guard_card)
-    if card == "TP84-mark-rosters":
+    if card in ("TP84-mark-rosters", "TP84-mark-rosters-late"):
         from day_loss_rosters import run
 
         return run(out, guard_card)
@@ -438,6 +438,10 @@ def main():
 
         receipt = DAY / (prior_card + "-admission/complete.json")
         if not receipt.exists():
+            if card.endswith("-late"):
+                from day_resource_transition import ready_after_stop
+
+                return ready_after_stop(DAY, card, cfg, args.action == "serve")
             return False
         prior = DAY / (prior_card + "-a")
         if (
@@ -470,7 +474,7 @@ def main():
                 if card in RECOVERY or card in (
                     "TP88-discrimination-resume",
                     "TP82-marks-resume",
-                ):
+                ) or card.endswith("-late"):
                     from day_held_recovery import reserve_pending_reload
 
                     reserve_pending_reload(state, DAY / "workstation-memory.jsonl")
@@ -484,7 +488,7 @@ def main():
                     "TP88-agreement-confirm",
                     "TP87-channel-inputs-confirm",
                     "TP87-links",
-                ):
+                ) or card.endswith("-late"):
                     # The previous worker coincided with a 5.58 GiB GPU reload.
                     # Demand two eligible samples a minute apart for the final attempt.
                     stamp = time.monotonic()
@@ -522,6 +526,13 @@ def main():
                 {"at": now(), "receiptPin": pin(out / "receipt.json")},
             )
         except Exception as exc:
+            if card.endswith("-late") and (out / "failed.json").is_file() and (
+                out / "released.json"
+            ).is_file() and not (out / "exit-verification.json").exists():
+                subprocess.run(
+                    [sys.executable, "-B", str(ROOT / ".local/readers/verify-job.py"), str(out), "--exit"],
+                    check=True,
+                )
             write(ctl / "stopped.json", {"at": now(), "error": str(exc)})
             raise
 

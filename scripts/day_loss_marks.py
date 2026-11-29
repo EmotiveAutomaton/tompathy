@@ -52,8 +52,8 @@ def subset(d, mask, needs, seed):
     return args, words
 
 
-def run(out, check):
-    prep, roster, census = verified("TP84-mark-rosters")
+def run(out, check, preparation="TP84-mark-rosters"):
+    prep, roster, census = verified(preparation)
     src = roster["source"]
     scope = min(
         (src["need"]["DX"], src["need"]["changeDX"]),
@@ -72,7 +72,7 @@ def run(out, check):
     for build, compute in (("a", table), ("b", independent)):
         results = {"useTier": scope, "panels": {}}
         for panel, d in data.items():
-            path = DAY / "TP84-mark-rosters-a" / (panel + "-loss-rosters.npz")
+            path = DAY / (preparation + "-a") / (panel + "-loss-rosters.npz")
             if base["panels"][panel]["keys"] != src["panels"][panel]["keyPin"]:
                 raise ValueError("TP84 roster and outcome keys differ")
             with np.load(

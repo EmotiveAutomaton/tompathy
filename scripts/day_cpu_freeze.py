@@ -59,6 +59,17 @@ def main():
     prior = PREVIOUS[card]
     if prior:
         cfg["predecessorPlan"] = pin(day / (prior + "-plan.json"))
+    if card.endswith("-late"):
+        from day_held_recovery import registrations
+
+        cfg.update(registrations(day, card.removesuffix("-late")))
+        if card == "TP84-mark-rosters-late":
+            from day_resource_transition import resource_stop
+
+            proof = resource_stop(day, prior, cfg["predecessorPlan"])
+            if proof is None:
+                raise ValueError("TP82 lacks a verified resource stop")
+            cfg["releasedPredecessor"] = proof
     if card == "TP88-discrimination-resume":
         from day_need_rotation_resume import register
 

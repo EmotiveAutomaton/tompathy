@@ -60,9 +60,14 @@ PREVIOUS["TP82-marks-resume"] = "TP88-discrimination-resume"
 PREVIOUS["TP84-mark-rosters"] = "TP82-marks-resume"
 PREVIOUS["TP84-marks"] = "TP84-mark-rosters"
 PREVIOUS["TP77-event-ratings"] = "TP84-marks"
+PREVIOUS["TP84-mark-rosters-late"] = "TP82-marks-resume"
+PREVIOUS["TP84-marks-late"] = "TP84-mark-rosters-late"
+PREVIOUS["TP77-event-ratings-late"] = "TP84-marks-late"
 
 
 def protocol(card):
+    if card.endswith("-late"):
+        return card.removesuffix("-late")
     if card in ("TP88-discrimination-resume", "TP82-marks-resume"):
         return card.removesuffix("-resume")
     if card in ("DU-standing-inputs", "TP67-agency-prefix"):
