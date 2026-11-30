@@ -1,0 +1,29 @@
+"""Compute one registered CPU result while its parent retains the counted lease and guards."""
+
+import os
+import resource
+import sys
+from pathlib import Path
+
+import word_table_lane as lane
+from w39_lock import check
+
+
+def run(week, card, output):
+    block = Path(os.environ["W39_BLOCK_DIR"])
+    if output.parent.resolve() != (block / ("card-" + card + "-audit")).resolve():
+        raise ValueError("Worker output is outside its registered attempt")
+    sys.path.insert(0,str(week / "bundle/ops"))
+    if card in ("TP94a","TP94bcde"):
+        from w39_waves import measure
+    elif card in ("TP107a","TP107b","TP107c"):
+        from w39_taught import measure
+    else:
+        raise ValueError("Unexpected supervised card")
+    result = measure(week, card, lambda:check(week,block))
+    check(week,block)
+    lane.write(output, dict(result=result, peakGiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024**2))
+
+
+if __name__ == "__main__":
+    run(Path(sys.argv[1]),sys.argv[2],Path(sys.argv[3]))

@@ -1,0 +1,271 @@
+{
+  "checks": {
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "peakGiB": 0.20843887329101562,
+    "seconds": 3.5458131049526855
+  },
+  "result": {
+    "card": "TP92d",
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "limit": "These are assigned recalled episodes. Ratings are the writer's retrospective report. Each writer supplies one text.",
+    "sourcePins": {
+      "frozen": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+      "source": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+    },
+    "tables": {
+      "bad": {
+        "readingOrder": [
+          "SADNESS",
+          "FEAR",
+          "RAGE"
+        ],
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.2725177177599532,
+              "j": 0,
+              "lo": 0.08162318656713861,
+              "n": 396,
+              "q": 0,
+              "rho": 0.1745730729315055
+            },
+            {
+              "hi": 0.19689172620373904,
+              "j": 0,
+              "lo": 0.0023222157965842216,
+              "n": 396,
+              "q": 1,
+              "rho": 0.09959819242120622
+            },
+            {
+              "hi": 0.20994783143230228,
+              "j": 0,
+              "lo": 0.011462830986884182,
+              "n": 396,
+              "q": 2,
+              "rho": 0.11094472879929748
+            },
+            {
+              "hi": 0.21661780999723915,
+              "j": 1,
+              "lo": 0.018121263406547763,
+              "n": 396,
+              "q": 0,
+              "rho": 0.11701029711738303
+            },
+            {
+              "hi": 0.16038939408842018,
+              "j": 1,
+              "lo": -0.03225889176502169,
+              "n": 396,
+              "q": 1,
+              "rho": 0.062029244997864844
+            },
+            {
+              "hi": 0.22810872254096176,
+              "j": 1,
+              "lo": 0.039313258073955366,
+              "n": 396,
+              "q": 2,
+              "rho": 0.13477899584766953
+            },
+            {
+              "hi": 0.26039956546365306,
+              "j": 2,
+              "lo": 0.06499612221676086,
+              "n": 396,
+              "q": 0,
+              "rho": 0.16529182467743417
+            },
+            {
+              "hi": 0.19099133841897778,
+              "j": 2,
+              "lo": 0.0069271751438764705,
+              "n": 396,
+              "q": 1,
+              "rho": 0.09868860494587976
+            },
+            {
+              "hi": 0.2081417726486893,
+              "j": 2,
+              "lo": 0.018930965933436666,
+              "n": 396,
+              "q": 2,
+              "rho": 0.11527086829594192
+            }
+          ],
+          "k": 3,
+          "m": 3,
+          "n_clusters": 1104,
+          "n_units": 1104,
+          "pairs": [
+            {
+              "band_hi": 0.1490921425836427,
+              "band_lo": -0.1345839156136921,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": 0.1411510608974086,
+              "cross_row": 0.10527146061025186,
+              "j": 0,
+              "margin_col": 0.03342201203409692,
+              "margin_col_hi": 0.13251146410570036,
+              "margin_col_lo": -0.06741157815876082,
+              "margin_row": 0.06930161232125365,
+              "margin_row_hi": 0.12931883229481914,
+              "margin_row_lo": 0.011028241377073495,
+              "n": 396,
+              "n_rot": 200,
+              "own": 0.1745730729315055,
+              "own_hi": 0.2725177177599532,
+              "own_lo": 0.08162318656713861,
+              "pct": 0.99,
+              "q": 0
+            },
+            {
+              "band_hi": 0.12982053775361901,
+              "band_lo": -0.13757970167272193,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": 0.099143398683543,
+              "cross_row": 0.1258946464825263,
+              "j": 1,
+              "margin_col": -0.03711415368567815,
+              "margin_col_hi": 0.08078148339499788,
+              "margin_col_lo": -0.14751575929233993,
+              "margin_row": -0.06386540148466145,
+              "margin_row_hi": 0.0013373251167428314,
+              "margin_row_lo": -0.1301482785958803,
+              "n": 396,
+              "n_rot": 200,
+              "own": 0.062029244997864844,
+              "own_hi": 0.16038939408842018,
+              "own_lo": -0.03225889176502169,
+              "pct": 0.8,
+              "q": 1
+            },
+            {
+              "band_hi": 0.12504180866008802,
+              "band_lo": -0.10864604459034888,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": 0.1228618623234835,
+              "cross_row": 0.13199021481165696,
+              "j": 2,
+              "margin_col": -0.007590994027541584,
+              "margin_col_hi": 0.09936826896412355,
+              "margin_col_lo": -0.11008042591623529,
+              "margin_row": -0.016719346515715036,
+              "margin_row_hi": 0.04196195700578628,
+              "margin_row_lo": -0.07312420476832199,
+              "n": 396,
+              "n_rot": 200,
+              "own": 0.11527086829594192,
+              "own_hi": 0.2081417726486893,
+              "own_lo": 0.018930965933436666,
+              "pct": 0.96,
+              "q": 2
+            }
+          ],
+          "partial": false,
+          "person_level": false
+        },
+        "verdict": {
+          "FEAR": {
+            "reason": "band used",
+            "verdict": "undecided"
+          },
+          "RAGE": {
+            "reason": "band used",
+            "verdict": "undecided"
+          },
+          "SADNESS": {
+            "reason": "band used",
+            "verdict": "met"
+          }
+        }
+      },
+      "good": {
+        "readingOrder": [
+          "PLAY"
+        ],
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.1895646552157635,
+              "j": 0,
+              "lo": -0.003504241653295185,
+              "n": 396,
+              "q": 0,
+              "rho": 0.09512535566359759
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1104,
+          "n_units": 1104,
+          "pairs": [
+            {
+              "band_hi": 0.12362932765227036,
+              "band_lo": -0.17442742422176735,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 396,
+              "n_rot": 200,
+              "own": 0.09512535566359759,
+              "own_hi": 0.1895646552157635,
+              "own_lo": -0.003504241653295185,
+              "pct": 0.925,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": false
+        },
+        "verdict": {
+          "PLAY": false
+        }
+      }
+    }
+  }
+}

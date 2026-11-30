@@ -1,0 +1,26 @@
+{
+  "dispatcher": {
+    "at": "2026-11-30T01:35:03.522566+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "pid": 2686621,
+    "startTicks": "96268327"
+  },
+  "disposition": "Retain the original dispatcher for Q40, Q44 and its registered fillers. This queue is a reference and must not be launched again.",
+  "observedUTC": "2026-11-30T07:37:49.164245+00:00",
+  "originalQueue": "docs/exchange/r39/block-02/spark_gpu.json",
+  "reader": {
+    "at": "2026-11-30T03:05:28.487432+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "job": "Q40",
+    "pid": 2758023,
+    "script": "8a82b80aee52fd14189b0d0d1aea6b5e4bb15c00e09f6c5cf8f17b26ae500410",
+    "startTicks": "96810820"
+  },
+  "remaining": [
+    "Q40-real-world-worry-waves",
+    "Q44-sznycer-pride-shame-si",
+    "Q45",
+    "Q24b"
+  ],
+  "sha256": "e7e801cef59b8cc2d52f82e6efdd86c06c288eaf432d02ac4a0793535ba81009"
+}

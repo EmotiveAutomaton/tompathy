@@ -145,6 +145,10 @@ def run(queue, arm):
                     save()
                     continue
                 e = state[unit["id"]]
+                if any(lane.pin(Path(path)) != digest for path, digest in unit.get("inputPins", {}).items()):
+                    e.update(state="failed", reason="Registered input receipt changed", ended=lane.now())
+                    save()
+                    continue
                 e.update(state="running", tries=e["tries"] + 1, started=lane.now())
                 park = sd / (unit["id"] + "-park-" + str(e["tries"]))
                 env = {
@@ -152,6 +156,7 @@ def run(queue, arm):
                     **plan.get("environment", {}),
                     "W39_PARK": str(park),
                     "W39_BLOCK_DIR": str(sd),
+                    "W39_FETCH_MARKER_PIN": unit.get("transferReceiptPin", ""),
                 }
                 with (sd / (unit["id"] + ".log")).open("ab") as log:
                     proc = subprocess.Popen(

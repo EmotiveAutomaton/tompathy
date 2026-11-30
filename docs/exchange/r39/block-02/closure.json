@@ -1,0 +1,423 @@
+{
+  "block": 2,
+  "cards": {
+    "TP75-prefix": {
+      "aggregatePin": "3602bf867984852e695dbf1f035a10e19a78537d9c0296ac6200dfe8e71f3ede",
+      "sourceReceiptPin": "8078b20347ee90549bfba17093450b029102dce3bc57556930eb06bb88223f74"
+    },
+    "TP82": {
+      "aggregatePin": "f28a988fce19a912ed8072264efb7987c841c5730e9a26a12244e6b540f8194a",
+      "sourceChecksPin": "fb82e25e9e55ea1f03eb6930be250fe14da4ceb86017d393a31e07fdc197c5e5",
+      "sourceReceiptPin": "5d42d7d0c9f516de69859effa40282d8f293b3a34dc2b0f14e04f57cb8a64915",
+      "sourceTablePin": "781d83417c8d48af1fcc704f36ad114527610f213c93fb9b07df421b991ac3a9"
+    },
+    "TP84": {
+      "aggregatePin": "9a0e671b07e2b1dab193e8a137b19e13ad11f65ad10aa889b9cbfa201a016bfb",
+      "sourceChecksPin": "18487ee433c5a584b5cdadec648848f7eeebfd5d48d180554f5e35508e818b8d",
+      "sourceReceiptPin": "e0e27c72eb03b3b3686d8a01e3b2171632c1b825372e1ebc7bbc54ab34c44b21",
+      "sourceTablePin": "2e1f35370b075bf1b2704f87b0996ca2c0bca210a308e7bba85fcf05130529ec"
+    },
+    "TP92a": {
+      "aggregatePin": "ed5536deb37f36e855829ad33b5bc52495c7a363c1232b779fb5cdf8c9c19438",
+      "sourceChecksPin": "2154699435d70d7db09d5273ca5bbe9e34db7e88349c4c73be3c3c31d98c10a5",
+      "sourceReceiptPin": "2117a3013937f9606a8d3fbd43e58d64ad8c5b0e61b4694abae70d23197ef23a",
+      "sourceTablePin": "e0f0a89df1c2cc08e24eb50998b1f66cfdeccede2983666cb1133c0cc301f8d8"
+    },
+    "TP92c": {
+      "aggregatePin": "0d5eda72e1144584bb17066691f2d470f864b670276be98bf35f01b2c47d6f4d",
+      "sourceChecksPin": "583bb9b85d254a01d73ee3284584e1b1e28f08dd41e129dcba27d8369cd30e00",
+      "sourceReceiptPin": "bb80fb4c8d82769aaf61fb4561a3baa1a82429de70b79e4dd07980f7481b97e1",
+      "sourceTablePin": "d70f2eec23d37b4ee991819e6487d2012f4f26781a0de0ac04beb2838b8e3b2c"
+    },
+    "TP92d": {
+      "aggregatePin": "36f22afc99f4ee331314f88ac1042d53c10aa94a7a87be51dae42621fab58222",
+      "sourceChecksPin": "f8398b9a6700edf066beee43f998a0b1ef4ecc4cb9beee9e8741c9d5b6752352",
+      "sourceReceiptPin": "ea25ee4a0cad7fcf153ce5ed3c6f3ffaab77756e883275187b8332dd825ed5e7",
+      "sourceTablePin": "6cf43e71ea8db58c7986e7794fda3da78b13f1a0406895a7a423a8bcb9bc3181"
+    }
+  },
+  "continuingGPU": {
+    "nativeVerified": true,
+    "progress": {
+      "B-direct": {
+        "at": "2026-11-30T05:04:51.880943+00:00",
+        "rows": 6693,
+        "total": 6693,
+        "valid": 6692
+      },
+      "C-direct": {
+        "at": "2026-11-30T07:36:57.399431+00:00",
+        "rows": 2621,
+        "total": 3456,
+        "valid": 2620
+      }
+    },
+    "thermalC": 58.0,
+    "unit": "Q40-real-world-worry-waves"
+  },
+  "errors": {
+    "card-TP101": "ModuleNotFoundError: No module named 'pandas'",
+    "card-TP103b": "ValueError: Binding fault: PLAY/pleasantness control",
+    "card-TP96": "ValueError: Binding fault: PLAY/pleasantness control",
+    "replay-settings": "differs: 49 cells out of tolerance; the largest difference is 14.6151 (row 341, mean_ess)",
+    "replay-settings_ext": "differs: 6 cells that are not numbers changed",
+    "replay-slopes": "differs: 1 cells out of tolerance; the largest difference is 0.0333 (row 217, share_repeats_met)"
+  },
+  "jobs": {
+    "Q37-foundational-need-support": {
+      "batches": 12,
+      "registration": "22e90646c03230dd8c00fe1cb98ff38149adc445467fd11c8050916ca8fcfbb9",
+      "rows": 1104,
+      "sourceReceiptPin": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036"
+    },
+    "Q37-real-world-worry-waves": {
+      "batches": 73,
+      "registration": "22e90646c03230dd8c00fe1cb98ff38149adc445467fd11c8050916ca8fcfbb9",
+      "rows": 7299,
+      "sourceReceiptPin": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e"
+    },
+    "Q39-foundational-need-support": {
+      "arms": {
+        "B-need": {
+          "activeSeconds": 392.60105349472724,
+          "protocolPin": "8ade7a49b2884e71c8704744d0faef5742f96f36c13e1b5a713af9ef1b1e5afb",
+          "rows": 1104,
+          "rowsPin": "7955310284d5f8951cc0f37aa3073fac822f49cd978f7b04a26976b78ad9c2f1",
+          "valid": 1104
+        }
+      },
+      "rows": 1104,
+      "rowsPin": "5c2e8f812ca6bfe1edc2c746f8f855b183f4b5faec6b2737883f0c1dec74afc5",
+      "sourceReceiptPin": "452630985bad378dfee39970e084d2d31ab24322913f467433fa73d2b509e1bc"
+    },
+    "Q39-real-world-worry-waves": {
+      "arms": {
+        "B-need": {
+          "activeSeconds": 2847.7580318377586,
+          "protocolPin": "110e3d86109e88d89e3351bb8bec8a0fc04983bb7af583606a1f131c7f2904ed",
+          "rows": 7299,
+          "rowsPin": "788322d894d9c1f3905d94939f7b1b2575f51a91a750ed3793fa97d30b700038",
+          "valid": 7292
+        }
+      },
+      "rows": 7299,
+      "rowsPin": "50419d43c353f5bc5aad562830997b90bee33845336370416bc2b72fbb16454b",
+      "sourceReceiptPin": "6e7dc20e1e0c13b4df1baedf1a924f7d366071dacd76c9c6d1250a600f9c4fbf"
+    },
+    "Q41-foundational-need-support": {
+      "arms": {
+        "B-features": {
+          "activeSeconds": 1309.890738288639,
+          "protocolPin": "2b3c18629068a7621ca8fddf5099ff0bf7fbdf156f9e418a6932b1898ac2004c",
+          "rows": 1104,
+          "rowsPin": "fd6547650f8383eabc24449036f329b0dd55b132ac89815c078e8c09435fcb60",
+          "valid": 1104
+        }
+      },
+      "rows": 1104,
+      "rowsPin": "028c30279681435bc596464ad35952e029b23f33907c16ebbb2e18e3b5731a42",
+      "sourceReceiptPin": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f"
+    },
+    "Q41-real-world-worry-waves": {
+      "arms": {
+        "B-features": {
+          "activeSeconds": 681.5939918680815,
+          "protocolPin": "532d7e12a79e11e84832fbba0f8248b1252b46119b87371d077d088b425814ec",
+          "rows": 606,
+          "rowsPin": "e2826e9c99d04bfdde804af7ff2ac67b4a94cebeb9c36f83cc886b4585bc9d15",
+          "valid": 606
+        }
+      },
+      "rows": 606,
+      "rowsPin": "087dbc4b6b88622f70dace83edd4dafca2f2594268b59f176cf88644a74b6842",
+      "sourceReceiptPin": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+    }
+  },
+  "lanes": {
+    "spark_cpu": {
+      "idleSeconds": 0.0,
+      "live": false,
+      "ownerVerified": true,
+      "queuePin": "a53bf82a02069eab5eb4fe2fefc558dbb27bf1b81399a48841a6017638cd3bd5",
+      "units": {
+        "card-TP101": {
+          "ended": "2026-11-30T01:39:01.810458+00:00",
+          "exit": 1,
+          "seconds": 1.000380516052246,
+          "started": "2026-11-30T01:39:00.805093+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "card-TP103b": {
+          "ended": "2026-11-30T01:38:20.739132+00:00",
+          "exit": 1,
+          "seconds": 2.0004379749298096,
+          "started": "2026-11-30T01:38:18.732821+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "card-TP82": {
+          "ended": "2026-11-30T01:38:29.762964+00:00",
+          "exit": 0,
+          "seconds": 9.002290725708008,
+          "started": "2026-11-30T01:38:20.753942+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP84": {
+          "ended": "2026-11-30T01:39:00.790152+00:00",
+          "exit": 0,
+          "seconds": 31.00675129890442,
+          "started": "2026-11-30T01:38:29.777397+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP92a": {
+          "ended": "2026-11-30T01:38:09.673485+00:00",
+          "exit": 0,
+          "seconds": 8.002166986465454,
+          "started": "2026-11-30T01:38:01.666952+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP92c": {
+          "ended": "2026-11-30T01:38:11.694391+00:00",
+          "exit": 0,
+          "seconds": 2.0008087158203125,
+          "started": "2026-11-30T01:38:09.688359+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP92d": {
+          "ended": "2026-11-30T01:38:16.715840+00:00",
+          "exit": 0,
+          "seconds": 5.0014424324035645,
+          "started": "2026-11-30T01:38:11.709865+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP96": {
+          "ended": "2026-11-30T01:38:18.727665+00:00",
+          "exit": 1,
+          "seconds": 2.0005288124084473,
+          "started": "2026-11-30T01:38:16.721034+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "replay-settings": {
+          "ended": "2026-11-30T01:55:40.042463+00:00",
+          "exit": 1,
+          "seconds": 998.213014125824,
+          "started": "2026-11-30T01:39:01.824489+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "replay-settings_ext": {
+          "ended": "2026-11-30T02:00:59.137632+00:00",
+          "exit": 1,
+          "seconds": 319.0761489868164,
+          "started": "2026-11-30T01:55:40.057043+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "replay-slopes": {
+          "ended": "2026-11-30T01:38:01.650748+00:00",
+          "exit": 1,
+          "seconds": 174.0433008670807,
+          "started": "2026-11-30T01:35:07.603153+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "source-foundational-need-support": {
+          "ended": "2026-11-30T01:35:04.548745+00:00",
+          "exit": 0,
+          "seconds": 1.0002267360687256,
+          "started": "2026-11-30T01:35:03.544222+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "source-real-world-worry-waves": {
+          "ended": "2026-11-30T01:35:06.568774+00:00",
+          "exit": 0,
+          "seconds": 2.000441074371338,
+          "started": "2026-11-30T01:35:04.561965+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "source-sznycer-pride-shame-si": {
+          "ended": "2026-11-30T01:35:07.589578+00:00",
+          "exit": 0,
+          "seconds": 1.0003297328948975,
+          "started": "2026-11-30T01:35:06.585015+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      }
+    },
+    "spark_gpu": {
+      "idleSeconds": 0.0,
+      "live": true,
+      "ownerVerified": true,
+      "queuePin": "e7e801cef59b8cc2d52f82e6efdd86c06c288eaf432d02ac4a0793535ba81009",
+      "units": {
+        "Q24b": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q37-foundational-need-support": {
+          "ended": "2026-11-30T01:35:13.556962+00:00",
+          "exit": 0,
+          "seconds": 8.001875400543213,
+          "started": "2026-11-30T01:35:05.550006+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q37-real-world-worry-waves": {
+          "ended": "2026-11-30T01:35:36.579465+00:00",
+          "exit": 0,
+          "seconds": 23.004554271697998,
+          "started": "2026-11-30T01:35:13.569978+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q39-foundational-need-support": {
+          "ended": "2026-11-30T01:42:29.699751+00:00",
+          "exit": 0,
+          "seconds": 413.10260033607483,
+          "started": "2026-11-30T01:35:36.592488+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q39-real-world-worry-waves": {
+          "ended": "2026-11-30T02:31:40.708081+00:00",
+          "exit": 0,
+          "seconds": 2950.9900081157684,
+          "started": "2026-11-30T01:42:29.713846+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q40-real-world-worry-waves": {
+          "seconds": 0,
+          "started": "2026-11-30T03:05:28.411750+00:00",
+          "state": "running",
+          "tries": 1
+        },
+        "Q41-foundational-need-support": {
+          "ended": "2026-11-30T02:53:52.158808+00:00",
+          "exit": 0,
+          "seconds": 1331.4396314620972,
+          "started": "2026-11-30T02:31:40.713850+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q41-real-world-worry-waves": {
+          "ended": "2026-11-30T03:05:28.396615+00:00",
+          "exit": 0,
+          "seconds": 696.2198157310486,
+          "started": "2026-11-30T02:53:52.172052+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q44-sznycer-pride-shame-si": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q45": {
+          "ended": "2026-11-30T01:35:05.537068+00:00",
+          "exit": 76,
+          "seconds": 2.0008575916290283,
+          "started": "2026-11-30T01:35:03.531014+00:00",
+          "state": "pending",
+          "tries": 1
+        }
+      }
+    },
+    "workstation_cpu": {
+      "idleSeconds": 0.0,
+      "live": false,
+      "ownerVerified": true,
+      "queuePin": "7319683f65067dc122147fb3cd59276427edd9026494ae6849cb0083396409ca",
+      "units": {
+        "prepare-TP75-blog-agreement": {
+          "ended": "2026-11-30T01:38:46.981170+00:00",
+          "exit": 0,
+          "seconds": 158.05099081993103,
+          "started": "2026-11-30T01:36:08.917993+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "prepare-carry": {
+          "ended": "2026-11-30T01:35:43.879823+00:00",
+          "exit": 0,
+          "seconds": 23.007381916046143,
+          "started": "2026-11-30T01:35:20.864310+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-carry": {
+          "ended": "2026-11-30T01:36:08.911839+00:00",
+          "exit": 0,
+          "seconds": 25.007468938827515,
+          "started": "2026-11-30T01:35:43.893076+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      }
+    }
+  },
+  "observedUTC": "2026-11-30T07:37:49.164245+00:00",
+  "replays": {},
+  "sources": {
+    "source-foundational-need-support": {
+      "counts": {
+        "episode": 1104
+      },
+      "missing": {},
+      "receiptPin": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360",
+      "referenceCounts": "about 1104 texts",
+      "rowsPin": "ae7dda11e6b53a64fe7c97df63a51f5cad6a020a1bd9460bdfd684e74695e2b5",
+      "slug": "foundational-need-support",
+      "stagePin": "3590752f9b830ae3d8af8ce3fba1e2ee7b7b4089217490a131c0b71d99ce6966",
+      "texts": 1104,
+      "writers": 1104
+    },
+    "source-real-world-worry-waves": {
+      "counts": {
+        "completeBeforeLanguage": 1152,
+        "event": 606,
+        "excludedLanguageOrMissing": 219,
+        "long": 3456,
+        "missing:event": 1698,
+        "releasedStudyKeyUsed": 1152,
+        "short": 3237
+      },
+      "missing": {},
+      "receiptPin": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+      "referenceCounts": "1152 with six texts before language exclusions",
+      "rowsPin": "419ba63fc03a4ebda5c107d0c28d2637643dfa1dbe074a2ff12da903d1150d01",
+      "slug": "real-world-worry-waves",
+      "stagePin": "1cd2f26ce3d1d07f14b38c0b03f255058c2e579d0be6874cf3b35f667da18bc0",
+      "texts": 7299,
+      "writers": 1152
+    },
+    "source-sznycer-pride-shame-si": {
+      "counts": {
+        "pride2017": 400
+      },
+      "missing": {},
+      "receiptPin": "3ab9f2032772aeb6e2f251f05cc6faad05bc238558b0542c406932fe9a780567",
+      "referenceCounts": "989 rows, 400 in pride 2017",
+      "rowsPin": "1f66df921b1b8260d775c417844c5936f93f3af3e922c702189a261e0ea5ccfb",
+      "slug": "sznycer-pride-shame-si",
+      "stagePin": "1e8bc5d0e2b117299abc2a19d257d9daa4c3dd3a0344d3ab1518b9ffe7040cac",
+      "texts": 25,
+      "writers": 0
+    }
+  },
+  "transfer": {
+    "manifest": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+    "verifiedFiles": 10
+  }
+}

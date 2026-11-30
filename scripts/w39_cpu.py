@@ -43,6 +43,9 @@ def fetch(week, name):
         ["scp", "-q", "-o", "BatchMode=yes", src, str(dst)], check=True
     )
     scp("spark:" + remote + marker, tmp)
+    registered = os.environ.get("W39_FETCH_MARKER_PIN")
+    if registered and lane.pin(tmp) != registered:
+        raise ValueError("Transfer marker differs from registration")
     rec = lane.read(tmp)
     expected = name + ".jsonl.gz"
     if rec["file"] != expected:
@@ -276,7 +279,17 @@ def work(week, kind, name):
                 else:
                     from w39_cards import measure
                 t = time.monotonic()
-                result = measure(week, name, check_cpu)
+                peak = 0.0
+                if name in ("TP94a","TP94bcde","TP107a","TP107b","TP107c"):
+                    saved = attempt / "worker-result.json"
+                    code = guarded_child([sys.executable,"-B",str(Path(__file__).with_name("w39_study_worker.py")),
+                                          str(week),name,str(saved)],check_cpu)
+                    if code:
+                        return code
+                    completed = lane.read(saved)
+                    result, peak = completed["result"], completed["peakGiB"]
+                else:
+                    result = measure(week, name, check_cpu)
                 out = week / "cards" / name
                 out.mkdir(exist_ok=True, parents=True)
                 check_cpu()
@@ -285,8 +298,7 @@ def work(week, kind, name):
                     {
                         "counts": result["counts"],
                         "control": result["control"],
-                        "peakGiB": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
-                        / 1024**2,
+                        "peakGiB": max(peak, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024**2),
                         "seconds": time.monotonic() - t,
                     },
                 )

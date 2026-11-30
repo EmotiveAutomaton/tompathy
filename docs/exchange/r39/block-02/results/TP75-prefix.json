@@ -1,0 +1,144 @@
+{
+  "WContinuation": {
+    "appendedRows": 20297,
+    "availableRows": 52145,
+    "cutoffPin": "db39a54ceb4a110c7dad8c90969b0618f81137d280cb665dc5e65a233dc11429",
+    "orderedFileHashesPin": "1c1dc5b4e8c4ae9026def9b8981be1ad79739f26b4671dddad96cabc5300c97a",
+    "originalRows": 11179,
+    "protocolPin": "e556a7c8dbe7557d5cfeaba6a08f3070bb658f811a0d15fd2ccf254e946584b7",
+    "usedRows": 31476
+  },
+  "WSaved": 31476,
+  "alignedPin": "3c172c9caf75be05f21b62fc650f58cfe4ce23ea042eb86ccdf4de9d16236600",
+  "authors": 500,
+  "draws": 2000,
+  "openings": 10000,
+  "sentences": 82548,
+  "tables": {
+    "change": {
+      "BOnly": 0,
+      "CW": "usable",
+      "WOnly": 1,
+      "atOrAboveUsable": 0.9550224887556222,
+      "atOrBelowUsable": 0.04547726136931534,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.005774039534964893,
+      "bothMissing": 0,
+      "clusters": 195,
+      "contingency": [
+        [
+          21640,
+          870
+        ],
+        [
+          3663,
+          5302
+        ]
+      ],
+      "interval": [
+        0.5985197386917284,
+        0.6213836110028215
+      ],
+      "jointlyValid": 31475,
+      "levels": [
+        "no change",
+        "change"
+      ],
+      "roster": 31476,
+      "validDraws": 2000,
+      "value": 0.6099325807474942
+    },
+    "when": {
+      "BOnly": 0,
+      "CW": "weak",
+      "WOnly": 1,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.005487484412989675,
+      "bothMissing": 0,
+      "clusters": 195,
+      "contingency": [
+        [
+          21640,
+          498,
+          346,
+          26
+        ],
+        [
+          616,
+          1446,
+          67,
+          10
+        ],
+        [
+          2137,
+          237,
+          2787,
+          16
+        ],
+        [
+          910,
+          157,
+          363,
+          219
+        ]
+      ],
+      "interval": [
+        0.5625488130151189,
+        0.584264510959366
+      ],
+      "jointlyValid": 31475,
+      "levels": [
+        "none",
+        "ahead",
+        "already",
+        "ongoing"
+      ],
+      "roster": 31476,
+      "validDraws": 2000,
+      "value": 0.5734517011806275
+    },
+    "whose": {
+      "BOnly": 0,
+      "CW": "weak",
+      "WOnly": 1,
+      "atOrAboveUsable": 0.0004997501249375312,
+      "atOrBelowUsable": 1.0,
+      "atOrBelowWeakFloor": 0.0004997501249375312,
+      "bootstrapSE": 0.005849134266677981,
+      "bothMissing": 0,
+      "clusters": 195,
+      "contingency": [
+        [
+          21640,
+          427,
+          443
+        ],
+        [
+          1163,
+          1382,
+          11
+        ],
+        [
+          2500,
+          1949,
+          1960
+        ]
+      ],
+      "interval": [
+        0.47300035439218613,
+        0.4953211075716865
+      ],
+      "jointlyValid": 31475,
+      "levels": [
+        "nobody",
+        "writer",
+        "someone_else"
+      ],
+      "roster": 31476,
+      "validDraws": 2000,
+      "value": 0.483958181364509
+    }
+  }
+}

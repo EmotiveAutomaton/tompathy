@@ -4,7 +4,6 @@ import re
 from collections import Counter
 
 import numpy as np
-import pandas as pd
 
 FORMS = re.compile(r"[^\W_]+(?:['’][^\W_]+)*", re.UNICODE)
 
@@ -48,6 +47,8 @@ def split(writers, ids, minimum=8):
 
 
 def half_departures(values, words, writers, owner, half):
+    import pandas as pd
+
     data = pd.DataFrame(np.asarray(values, dtype=float))
     labels = [pd.Series(words).reset_index(drop=True), pd.Series(writers).reset_index(drop=True)]
     population = data.groupby(labels[0], sort=False)
