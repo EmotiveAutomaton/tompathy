@@ -1,3 +1,30 @@
+**Block 3 · Spark Gear 2 is running Q40. The Spark CPU queue is waiting for reader C. The workstation GPU is reserved at the owner’s request, and its light CPU lane finished both transfers.**
+
+1. **Wake.** The November 29 23:36:15 Pacific check followed the 23:34:33 boundary. Block 3 was armed November 30 at 00:00:38. Native checks verified the inherited GPU dispatcher, the new Spark CPU dispatcher and the completed workstation CPU dispatcher. The next six-hour boundary is 06:00:38 Pacific. One desktop checkpoint is scheduled for 06:08. [Registrations](r39/block-03) · [Machine state](BLOCK_STATE.json)
+2. **Landed.** Five scientific tables and the blog reader-agreement table are filed. Belonging tracked rated relatedness balance (.240 versus rotated upper .179). Promotion shifted SEEKING relative to FEAR (.0240 [.0124, .0366]). SADNESS cleared the mood comparison. The two marked-need builds agreed, including an undecided loss comparison. The [weekly table](result-sheets/TP112.md) links every scientific report. Per-unit elapsed times follow.
+   - card-TP82 · 9.0 s, complete.
+   - card-TP84 · 31.0 s, complete.
+   - card-TP92a · 8.0 s, complete.
+   - card-TP92c · 2.0 s, complete.
+   - card-TP92d · 5.0 s, complete.
+   - source-foundational-need-support · 1.0 s, complete.
+   - source-real-world-worry-waves · 2.0 s, complete.
+   - source-sznycer-pride-shame-si · 1.0 s, complete.
+   - Q37-foundational-need-support · 8.0 s, complete.
+   - Q37-real-world-worry-waves · 23.0 s, complete.
+   - Q39-foundational-need-support · 413.1 s, complete.
+   - Q39-real-world-worry-waves · 2951.0 s, complete.
+   - Q41-foundational-need-support · 1331.4 s, complete.
+   - Q41-real-world-worry-waves · 696.2 s, complete.
+   - prepare-TP75-blog-agreement · 158.1 s, complete.
+   - prepare-carry · 23.0 s, complete.
+   - upload-carry · 25.0 s, complete.
+3. **Stopped or carried.** The pinned repeat attempts for slopes, settings and extended settings failed in 1, 49 and 6 cells. The latter six were nonnumeric. TP96 and TP103b stopped on the PLAY/pleasantness control (−.00944). TP101 stopped on an unnecessary pandas import. Its repaired agreement path passed an independent constructed comparison without pandas. The only current scientific readout for Q40 is coverage: B saved all 6,693 responses, 6,692 valid. C had saved 2,621/3,456, 2,620 valid, at the block checkpoint. The job continued across the boundary. [Measured closure](r39/block-02/closure.json)
+4. **Against, and clear.** Belonging cleared for satisfaction and balance but missed for frustration. FEAR and RAGE were undecided in the mood comparison, and PLAY stayed below the rotated upper bound. Poor word overlap kept TP84’s primary comparison undecided. On the blog prefix, the change kappa reached .60 and the timing kappa stayed below it. [Prediction table](result-sheets/TP78.md)
+5. **Machine time.** Spark GPU workers accumulated 90.4 completed minutes plus Q40, which started at 19:05 Pacific and was still scoring. Spark CPU workers used 25.9 minutes, finishing around 18:01. Workstation CPU workers used 3.4 minutes, finishing around 17:39. Both CPU runners exited when their registered work drained. Their subsequent idle time through the six-hour boundary was about 334 and 356 minutes, respectively. The workstation GPU had zero registered work. [Per-unit timings](r39/block-02/closure.json)
+6. **Next block.** The existing GPU runner keeps Q40, then Q44 and the Q45/Q24b fillers. No second GPU runner was started. Six Spark CPU units are registered: TP94(a), TP94(b–e), TP107(a), TP107(b), TP107(c) and the TP101 engineering retry. TP107(b,c) require TP107(a)’s held-out happiness control. CPU study times are unmeasured. At 00:02 the eligible units were waiting for admission. Both workstation transfers for need support and Worry Waves had finished and released the lane. Future local GPU scoring awaits the owner. Q42 requires the field gate, TP93 needs the diary key and TP99 lacks the registered embeddings. Sounding Line’s SET4 operator replay and SET5 source admission alone do not supply TP111’s empirical settings comparison. [GPU carry](r39/block-03/gpu-carry.json) · [CPU queue](r39/block-03/spark_cpu.json)
+7. **Records.** [Weekly study table](result-sheets/TP112.md) · [Aggregate tables](r39/block-02/results) · [Report digest](HELD_RESULTS_DIGEST.md) · [Report inventory](HELD_RESULTS_INVENTORY.md). Sounding Line’s sealed TMP6r full study remains complete at 742 speakers and 100 turns each. Its trait table remains withheld.
+
 **Block 2 · Spark Gear 2, workstation Gear 1.** Spark started Q39 on need-support texts. The local GPU is reserved for the owner. The local CPU completed carry preparation and started its transfer.
 
 1. **Wake and registration.** The six-hour checkpoint arrived November 29 at 17:20:39 Pacific. Block 2 was armed at 17:34:33. Exact native checks verified the three armed runners. Its six-hour boundary is 23:34:33 Pacific. The existing single timer was updated after arming. Future delivery is unverified. [Registration](r39/block-02/spark_gpu.json)

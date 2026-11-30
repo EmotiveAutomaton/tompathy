@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 2,
+  "currentBlock": 3,
   "blocks": [
     {
       "block": 1,
@@ -2240,16 +2240,194 @@
           "units": [],
           "reason": "Owner GPU reservation. No GPU runner was armed."
         }
+      },
+      "closure": "docs/exchange/r39/block-02/closure.json",
+      "closureVerified": true,
+      "closurePin": "607362bad573587c27886e8215841befc31f5df677231324c384ee00df0c250d",
+      "carryGPU": "docs/exchange/r39/block-03/gpu-carry.json"
+    },
+    {
+      "block": 3,
+      "armedPacific": "2026-11-30T00:00:38-08:00",
+      "reviewDuePacific": "2026-11-30T06:00:38-08:00",
+      "trigger": "The 23:36:15 Pacific delivery followed the signed Block 2 boundary at 23:34:33.",
+      "registrationCommit": "6c1ab917a3917178269b33cb79fc46498271ddfb",
+      "scheduler": "Single active six-hour Pacific checkpoint, next planned 06:08 on November 30. Exact boundary 06:00:38. Earlier completion and safety delivery have no verified route.",
+      "lanes": {
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-03/spark_cpu.json",
+          "sha256": "d2f5eee522e77b0aab155766eec951eefd3f249d3335254c89f39be32c7cdd6f",
+          "nativeRunnerVerified": true,
+          "activeAtObservation": [],
+          "observedUTC": "2026-11-30T08:02:21.4589569+00:00",
+          "statusCounts": {
+            "retry_wait": 4,
+            "pending": 2
+          },
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/3/spark_cpu/status.json",
+          "units": [
+            {
+              "id": "card-TP94a",
+              "state": "retry_wait",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP94bcde",
+              "state": "retry_wait",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP107a",
+              "state": "retry_wait",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP107b",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP107c",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP101",
+              "state": "retry_wait",
+              "estimatedHours": null,
+              "filler": false
+            }
+          ],
+          "reason": "Four units returned the admission-wait code while reader C occupied Spark. Two further units depend on the TP107a control."
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-03/spark_gpu.json",
+          "sha256": "e7e801cef59b8cc2d52f82e6efdd86c06c288eaf432d02ac4a0793535ba81009",
+          "nativeRunnerVerified": true,
+          "activeAtObservation": [
+            "Q40-real-world-worry-waves"
+          ],
+          "observedUTC": "2026-11-30T08:02:21.4589569+00:00",
+          "statusCounts": {
+            "pending": 3,
+            "done": 6,
+            "running": 1
+          },
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/2/spark_gpu/status.json",
+          "units": [
+            {
+              "id": "Q37-foundational-need-support",
+              "state": "done",
+              "estimatedHours": 0.03333333333333333,
+              "filler": false
+            },
+            {
+              "id": "Q37-real-world-worry-waves",
+              "state": "done",
+              "estimatedHours": 0.03333333333333333,
+              "filler": false
+            },
+            {
+              "id": "Q39-foundational-need-support",
+              "state": "done",
+              "estimatedHours": 1.0666666666666667,
+              "filler": false
+            },
+            {
+              "id": "Q39-real-world-worry-waves",
+              "state": "done",
+              "estimatedHours": 1.0666666666666667,
+              "filler": false
+            },
+            {
+              "id": "Q41-foundational-need-support",
+              "state": "done",
+              "estimatedHours": 0.7,
+              "filler": false
+            },
+            {
+              "id": "Q41-real-world-worry-waves",
+              "state": "done",
+              "estimatedHours": 0.7,
+              "filler": false
+            },
+            {
+              "id": "Q40-real-world-worry-waves",
+              "state": "running",
+              "estimatedHours": 9.5,
+              "filler": false
+            },
+            {
+              "id": "Q44-sznycer-pride-shame-si",
+              "state": "pending",
+              "estimatedHours": 0.05,
+              "filler": false
+            },
+            {
+              "id": "Q45",
+              "state": "pending",
+              "estimatedHours": 37.7,
+              "filler": true
+            },
+            {
+              "id": "Q24b",
+              "state": "pending",
+              "estimatedHours": 59.2,
+              "filler": true
+            }
+          ],
+          "reason": "Carried dispatcher and signed Block 2 queue. Q40 continued under the original native identity. Q44 and the two fillers follow."
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-03/workstation_cpu.json",
+          "sha256": "7719863962150c6d6db857d9ba8cd8cc59924c211632aacb834fc9bb3b707c05",
+          "nativeRunnerVerified": true,
+          "activeAtObservation": [],
+          "observedUTC": "2026-11-30T08:02:21.4589569+00:00",
+          "statusCounts": {
+            "done": 2
+          },
+          "privateStatus": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/3/workstation_cpu/status.json",
+          "units": [
+            {
+              "id": "fetch-foundational-need-support",
+              "state": "done",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "fetch-real-world-worry-waves",
+              "state": "done",
+              "estimatedHours": null,
+              "filler": false
+            }
+          ],
+          "reason": "Both hash-bound input transfers completed. Native exit and matching owner release verified."
+        },
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-03/workstation_gpu.json",
+          "sha256": "a618f5f0abec628843a3af95b32abb998213de3ad32c6e1e73a1028f2705e30d",
+          "nativeRunnerVerified": false,
+          "activeAtObservation": [],
+          "observedUTC": "2026-11-30T08:02:21.4589569+00:00",
+          "statusCounts": {},
+          "privateStatus": null,
+          "units": [],
+          "reason": "Reserved for the owner. No dispatcher. G18 retains 8,770 durable responses."
+        }
       }
     }
   ],
   "onNextWake": [
-    "Preserve the workstation GPU hold until explicit resumption. Use one light CPU lane. Spark remains in Gear 2.",
-    "Close the registered Block 2 units once using exact owners, source bindings, and released receipts. Reconcile the three successful staging retries, Q37 need-support and Worry Waves, and local carry preparation from their saved outputs before filing the final per-unit reports. No new ownership for sealed work.",
-    "Preserve all 8,770 local G18 rows, the full TMP6r return, and existing Q45 prefix. Resume only eligible registered Spark jobs. The original Q38 field responses have been preserved. The reader B embedding endpoint returned HTTP 501. TP99 primary awaits a genuinely available registered embedding interface.",
-    "The second block registers TP92(a,c,d). Check the TP92(a) band for the TP97 branch when available. TP93 awaits an analysis-ready export key and reconciled cohort. TP111 waits for a settings result from SET2–SET6. SET2 and SET3 were held and SET4/SET5 implementation or source checks supply no human settings verdict.",
-    "Only TP101 passing fields can arm Q42. Keep G19 parked. Register remaining source-dependent cards and TP75/TP105(b) as the eligible queue allows. Keep the listed GPU sizing within the next six-hour budget and carry forward longer units by measured boundaries.",
-    "Register eligible lanes before arming. Retain one timer and one return per block. Friday closing wake 03:00 Pacific. Table due 04:00 Pacific."
+    "Read Block 3 CPU receipts and the inherited Block 2 Spark GPU state. Verify new outputs and exact releases. Keep the workstation GPU reserved.",
+    "File the completed local transfers. Preserve running listed Spark work. When replacing an idle/filler dispatcher, retire the exact owner cooperatively and verify saved rows before the successor starts.",
+    "Reconcile TP101 and gate-eligible Q42 before registering its parameters. Keep the three closed replay failures and the two unresolved event binding holds. No scores are reclassified.",
+    "Use section 6 priority. TP97a needs the survey fields, TP93 needs its source export key and cohort, TP99 lacks reader B embeddings, and TP111 awaits an empirical settings comparison."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
