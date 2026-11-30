@@ -172,6 +172,10 @@ def run(week, job, name):
             guard = Guard()
 
             def work():
+                if job in ("Q42", "G19"):
+                    from w39_selected_field import run as selected
+
+                    return selected(week, out, name, "B" if job == "Q42" else "W", guard)
                 if job == "Q38-embeddings":
                     return {"definitionEmbeddings": embeds(out, guard)}
                 if job in {"Q37s", "Q37"}:

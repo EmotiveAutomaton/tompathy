@@ -1,0 +1,331 @@
+{
+  "block": 4,
+  "code": {
+    "code.json": "8eb6533177856c367a8181083bee407ebfd609d1923c2b4ac7ed810f95c9b6a4",
+    "scripts/w39_blog_prefix.py": "a4dd3a7dbf3730e5efa0dbb1b7130ece0984139fb235825e686994f75d10520f",
+    "scripts/w39_cpu.py": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+    "scripts/w39_lock.py": "d9403ddab0ee142d73d94656d4ca19846f3bb795c9eb4f50c8e06ea77f48c9e5",
+    "scripts/w39_runner.py": "c9b0ee60b684760e2dd9b9d16389e75e4fa70f92c43af16627e471b4ea917dd7"
+  },
+  "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+  "deadline_unix": 1796486400,
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation/scripts;E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation/engine",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "workstation_cpu",
+  "state_dir": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/4/workstation_cpu",
+  "units": [
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G18/cosowell-release-2"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G18/cosowell-release-2-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G18-cosowell-release-2",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/cosowell-release-2/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G18-cosowell-release-2.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G18/foundational-need-support"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G18/foundational-need-support-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G18-foundational-need-support",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/foundational-need-support/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G18-foundational-need-support.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G18/real-world-worry-waves"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G18/real-world-worry-waves-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G18-real-world-worry-waves",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G18/real-world-worry-waves/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G18-real-world-worry-waves.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G22/foundational-need-support"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G22/foundational-need-support-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G22-foundational-need-support",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G22/foundational-need-support/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G22-foundational-need-support.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G22/real-world-worry-waves"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G22/real-world-worry-waves-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G22-real-world-worry-waves",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G22/real-world-worry-waves/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G22-real-world-worry-waves.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G21/real-world-worry-waves"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G21/real-world-worry-waves-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G21-real-world-worry-waves",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G21/real-world-worry-waves/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G21-real-world-worry-waves.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G19/ed"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G19/ed-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G19-ed",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G19/ed/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G19-ed.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G19/envent"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G19/envent-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G19-envent",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G19/envent/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G19-envent.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G19/Q30-change"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G19/Q30-change-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G19-Q30-change",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G19/Q30-change/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G19-Q30-change.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G19/foundational-need-support"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G19/foundational-need-support-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G19-foundational-need-support",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G19/foundational-need-support/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G19-foundational-need-support.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G19/real-world-worry-waves"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-04-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G19/real-world-worry-waves-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G19-real-world-worry-waves",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G19/real-world-worry-waves/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-G19-real-world-worry-waves.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    }
+  ],
+  "week": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129"
+}

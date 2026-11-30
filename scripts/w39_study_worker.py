@@ -18,6 +18,8 @@ def run(week, card, output):
         from w39_waves import measure
     elif card in ("TP107a","TP107b","TP107c"):
         from w39_taught import measure
+    elif card in ("TP97a", "TP97b", "TP97c", "TP97d"):
+        from w39_social import measure
     else:
         raise ValueError("Unexpected supervised card")
     result = measure(week, card, lambda:check(week,block))

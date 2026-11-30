@@ -274,13 +274,15 @@ def work(week, kind, name):
                 sys.path.insert(0, str(week / "bundle/ops"))
                 if name in ("TP95", "TP103a"):
                     from w39_event import measure
-                elif name in ("TP92a", "TP92c", "TP92d"):
+                elif name in ("TP92a", "TP92b", "TP92c", "TP92d", "TP92e"):
                     from w39_episodes import measure
+                elif name == "TP94h":
+                    from w39_waves import measure
                 else:
                     from w39_cards import measure
                 t = time.monotonic()
                 peak = 0.0
-                if name in ("TP94a","TP94bcde","TP107a","TP107b","TP107c"):
+                if name in ("TP94a","TP94bcde","TP107a","TP107b","TP107c","TP97a","TP97b","TP97c","TP97d"):
                     saved = attempt / "worker-result.json"
                     code = guarded_child([sys.executable,"-B",str(Path(__file__).with_name("w39_study_worker.py")),
                                           str(week),name,str(saved)],check_cpu)

@@ -127,6 +127,36 @@ def cross_section(a, y, rot, check):
 
 def measure(week, name, check):
     import op_waves as op
+    if name == "TP94h":
+        import json
+        import op_own_cross as own
+        rows, data = frozen(week, WAVES, ("ten",), check)
+        events = [(i,r) for i,r in enumerate(rows) if r["kind"] == "event"]
+        folder = week / "jobs/Q41" / WAVES
+        proof = lane.read(folder / "done.json")
+        require_pin(folder / "rows.jsonl", proof["rowsPin"])
+        ratings, vectors, feature, writers = [], [], [], []
+        with (folder / "rows.jsonl").open(encoding="utf8") as stream:
+            for (i,r),rec in zip(events,map(json.loads,stream),strict=True):
+                if r["id"] != rec["id"]:
+                    raise ValueError("Life-event feature roster differs")
+                value = rec["values"]["B-features"]
+                keys=list(lane.core.FEATURES)
+                feature.append(np.nan if value is None else value[keys.index("pleasantness")]-value[keys.index("unpleasantness")])
+                vectors.append(data["ten"][i,CHANNELS.index("PLAY")]-data["ten"][i,CHANNELS.index("SADNESS")])
+                try:
+                    impact=float(r["impact"])
+                except (TypeError,ValueError):
+                    impact=np.nan
+                if np.isfinite(impact) and not -10<=impact<=10:
+                    raise ValueError("Impact outside released scale")
+                ratings.append(impact)
+                writers.append(r["writer"])
+        result=own.run(np.column_stack((feature,vectors)),np.array(ratings)[:,None],
+                       [(0,0),(1,0)],np.array(writers),B=2000,seed=23)
+        return dict(card=name,counts=dict(events=len(events),writers=len(set(writers)),validImpact=int(np.isfinite(ratings).sum())),
+                    control=dict(orderedSourceAndFeaturesMatch=True),tables=dict(result=result,order=["B pleasantness less unpleasantness","PLAY less SADNESS"]),
+                    limit="Impact and text describe the same reported life event. This is a descriptive comparison.")
     rows, data = frozen(week, WAVES, ("x","worry","ten"), check)
     people, index, per_rating, per_reading, x = per_text(rows, data)
     if len(people) != 1152 or not all(r["complete"] for r in rows if r["kind"] in ("long","short")):

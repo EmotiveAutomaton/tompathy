@@ -1,0 +1,292 @@
+{
+  "block": 4,
+  "code": {
+    "code.json": "80a8204e5f189d477feeb64da58591295452018333f1b322650b7928ab288661",
+    "scripts/w39_age.py": "41584971b6f7fd91296f2dbe9437f25f51d17056d06248d3f4ee5eeaa3aa1961",
+    "scripts/w39_cards.py": "0c7cf6d72e110b4dfc68c669e087efbafc5942022f2818e4ac41ac6a146a205b",
+    "scripts/w39_carry.py": "69a370396cc2125f3f25d17f7ee5d9ac6cc6a9688e9d5d886f5e31ba61134cf5",
+    "scripts/w39_cpu.py": "96215ca4e2a9a5f37ae918c15a602a95ad871a6c727cd8fa5bfde09354e836f0",
+    "scripts/w39_episodes.py": "82969aaef7446fee034f58aee9404a1cbbdb15d02e6f6b7428b8632bf003806d",
+    "scripts/w39_event.py": "bd21a8037bd4625742403f54ec7bf80bc2ea9bc7078d1627226380594eaa111f",
+    "scripts/w39_field_gate.py": "db9b451e8752333e5853d56836ae7801f602277225c30f0046a6fa15869b8ca0",
+    "scripts/w39_lock.py": "d9403ddab0ee142d73d94656d4ca19846f3bb795c9eb4f50c8e06ea77f48c9e5",
+    "scripts/w39_loss_comparison.py": "80f87fd9d302074e8decceb9bcc676211f1d8edb296571d7d81cc5c6773b8a58",
+    "scripts/w39_meaning.py": "34f43d62a009e90e0d7235beb835f2cd8e69e08a32707200b5dd404f858ee7cd",
+    "scripts/w39_rosters.py": "aed48fb8189abab58a98896e58ea7f882fea156639205e555db8e7aceb2d645f",
+    "scripts/w39_runner.py": "c9b0ee60b684760e2dd9b9d16389e75e4fa70f92c43af16627e471b4ea917dd7",
+    "scripts/w39_social.py": "1abc961c0b13fc68ac2be0f0e7362be59bdc7eaab0926109a3f78c65f8f72451",
+    "scripts/w39_source.py": "0e291f64a40b53c1ba74e1c0ec981b4a1d54ff43e90ddd03eb563fa4fac98301",
+    "scripts/w39_story.py": "ed801bc5b2d175300e468314e26221ab13680f5b499a833be516360bda9bd47a",
+    "scripts/w39_waves.py": "cc064176c254afda759e8a358851933b94bdd8ce88d31773dd085c95af11e18c"
+  },
+  "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+  "deadline_unix": 1796486400,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/agent/tompathy-open/week-20261129/block-04-spark/scripts:/home/agent/tompathy-open/week-20261129/block-04-spark/engine:/home/agent/tompathy-open/week-20261129/block-04-spark/engine/tompathy_engine/eval/readers:/home/agent/tompathy-open/week-20261122/deps",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "spark_cpu",
+  "state_dir": "/home/agent/tompathy-open/week-20261129/blocks/4/spark_cpu",
+  "units": [
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP97a"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP97a/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP97a",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP92a/result.json": "2117a3013937f9606a8d3fbd43e58d64ad8c5b0e61b4694abae70d23197ef23a",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q39/cosowell-release-2/done.json": "71d33e7c68c2db1052408df5f468e2dc43426d191ea3f69d604f505510c71c94",
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json": "f47e302ce3b998233945deffabc44ff93fed4ea32267b2f0a2394afdcdfbd81c"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP92a/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q39/cosowell-release-2/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G18/cosowell-release-2/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-card-TP97a.md",
+      "script": "scripts/w39_social.py",
+      "scriptPin": "1abc961c0b13fc68ac2be0f0e7362be59bdc7eaab0926109a3f78c65f8f72451",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP97b"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP97b/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP97b",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok": "463868b806ffdd243abe1e0094e9d037ded3c28619c239d9cca5732a25b4884b",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json": "f47e302ce3b998233945deffabc44ff93fed4ea32267b2f0a2394afdcdfbd81c"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-card-TP97b.md",
+      "script": "scripts/w39_social.py",
+      "scriptPin": "1abc961c0b13fc68ac2be0f0e7362be59bdc7eaab0926109a3f78c65f8f72451",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP97c"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP97c/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP97c",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP92a/result.json": "2117a3013937f9606a8d3fbd43e58d64ad8c5b0e61b4694abae70d23197ef23a",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q39/cosowell-release-2/done.json": "71d33e7c68c2db1052408df5f468e2dc43426d191ea3f69d604f505510c71c94",
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json": "f47e302ce3b998233945deffabc44ff93fed4ea32267b2f0a2394afdcdfbd81c"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP92a/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q39/cosowell-release-2/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G18/cosowell-release-2/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-card-TP97c.md",
+      "script": "scripts/w39_social.py",
+      "scriptPin": "1abc961c0b13fc68ac2be0f0e7362be59bdc7eaab0926109a3f78c65f8f72451",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP97d"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP97d/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP97d",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok": "463868b806ffdd243abe1e0094e9d037ded3c28619c239d9cca5732a25b4884b",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json": "f47e302ce3b998233945deffabc44ff93fed4ea32267b2f0a2394afdcdfbd81c"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-card-TP97d.md",
+      "script": "scripts/w39_social.py",
+      "scriptPin": "1abc961c0b13fc68ac2be0f0e7362be59bdc7eaab0926109a3f78c65f8f72451",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP92b"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP92b/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP92b",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/foundational-need-support/done.json": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q39/foundational-need-support/done.json": "452630985bad378dfee39970e084d2d31ab24322913f467433fa73d2b509e1bc",
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc",
+        "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok",
+        "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/foundational-need-support/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q39/foundational-need-support/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G18/foundational-need-support/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-card-TP92b.md",
+      "script": "scripts/w39_episodes.py",
+      "scriptPin": "82969aaef7446fee034f58aee9404a1cbbdb15d02e6f6b7428b8632bf003806d",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP92e"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP92e/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP92e",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/foundational-need-support/done.json": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/foundational-need-support/done.json": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f",
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc",
+        "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok",
+        "/home/agent/tompathy-open/week-20261129/sources/foundational-need-support.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/foundational-need-support/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/foundational-need-support/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G22/foundational-need-support/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-card-TP92e.md",
+      "script": "scripts/w39_episodes.py",
+      "scriptPin": "82969aaef7446fee034f58aee9404a1cbbdb15d02e6f6b7428b8632bf003806d",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP94h"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-04-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP94h/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP94h",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP94a/result.json": "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/real-world-worry-waves/done.json": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296",
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc",
+        "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok",
+        "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP94a/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/real-world-worry-waves/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-card-TP94h.md",
+      "script": "scripts/w39_waves.py",
+      "scriptPin": "cc064176c254afda759e8a358851933b94bdd8ce88d31773dd085c95af11e18c",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    }
+  ],
+  "week": "/home/agent/tompathy-open/week-20261129"
+}

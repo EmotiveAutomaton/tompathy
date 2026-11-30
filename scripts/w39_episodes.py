@@ -1,6 +1,7 @@
 """TP92 registered comparisons on the two nonoverlapping pooled writing studies."""
 
 import numpy as np
+import json
 from scipy.stats import spearmanr
 
 import week_spark as fit
@@ -87,6 +88,37 @@ def measure(week, card, check):
                control=dict(highMinusLow=float(delta), playMinusSadness=float(control)),
                sourcePins=dict(source=lane.pin(week / "sources" / (SUPPORT + ".json")), frozen=lane.pin(folder / "done.json")),
                tables={}, limit="These are assigned recalled episodes. Ratings are the writer's retrospective report. Each writer supplies one text.")
+    if card in ("TP92b", "TP92e"):
+        marked = card == "TP92b"
+        answers = {}
+        for job, role in (("Q39","B"),("G18","W")) if marked else (("Q41","B"),("G22","W")):
+            folder = week / "jobs" / job / SUPPORT
+            saved = lane.read(folder / "done.json")
+            require_pin(folder / "rows.jsonl", saved["rowsPin"])
+            out["sourcePins"][job] = lane.pin(folder / "done.json")
+            with (folder / "rows.jsonl").open(encoding="utf8") as stream:
+                values = []
+                for row, rec in zip(rows, map(json.loads,stream), strict=True):
+                    if rec["id"] != row["id"]:
+                        raise ValueError("Need-support reader order differs")
+                    values.append(rec["values"][role + ("-need" if marked else "-features")])
+                answers[role] = values
+        if marked:
+            answers["agreed"] = [a if a==b else None for a,b in zip(answers["B"],answers["W"],strict=True)]
+        for role, values in answers.items():
+            if marked:
+                r = np.array([[np.nan if v is None else ({"gain":1,"loss":-1,"neither":0}[v["change"]] if v["need"]==word else 0)
+                              for word in ("belonging","competence")] for v in values])
+                pairs = [(0,2),(1,1)]
+                for key,y in (("balance",balance),("satisfaction",sat),("frustration",fru)):
+                    res = own.run(r,y,pairs,people,covariates=cov,B=2000,seed=23)
+                    out["tables"][role+"/"+key] = dict(result=res,verdicts=[own.verdict(res,p,"above") for p in pairs])
+            else:
+                features = list(lane.core.FEATURES)
+                a,b = features.index("pleasantness"),features.index("unpleasantness")
+                r = np.array([np.nan if v is None else v[a]-v[b] for v in values])
+                out["tables"][role] = own.run(r[:,None],support_sum[:,None],[(0,0)],people,B=2000,seed=23)
+        return out
     if card == "TP92c":
         values = dict(zip(CHANNELS + GROUPS, np.column_stack((ten, groups)).T, strict=True))
         for label, codes in (("highMinusLow", support), ("promotionMinusPrevention", focus)):
