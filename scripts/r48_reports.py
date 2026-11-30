@@ -1820,7 +1820,7 @@ def build(s):
         )
         next_step = "Rebuilt from the linked aggregate. No inference is needed."
         if r.code.startswith("R39-"):
-            hold = "Opening census or source binding for the November 29 block."
+            hold = "Weekly source, coverage or scientific result filed under the November 29 registration."
             next_step = r.held
         elif r.code == "EV4":
             hold = "The feature handoff used dictionary hashes pending the corpus terms check."

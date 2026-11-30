@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 1,
+  "currentBlock": 2,
   "blocks": [
     {
       "block": 1,
@@ -1997,16 +1997,259 @@
             }
           ]
         }
+      },
+      "closure": "docs/exchange/r39/block-01/closure.json",
+      "closureVerified": true
+    },
+    {
+      "block": 2,
+      "armedPacific": "2026-11-29T17:34:33-08:00",
+      "reviewDuePacific": "2026-11-29T23:34:33-08:00",
+      "trigger": "Delivered six-hour heartbeat at 17:20:39 Pacific on November 29.",
+      "registrationCommit": "d353ca4f37a3ee82a71a6a5b8f956a077f1ebe6f",
+      "scheduler": "The existing single six-hour heartbeat was updated. An earlier aggregate completion or safety wake has no verified delivery route.",
+      "lanes": {
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-02/spark_cpu.json",
+          "sha256": "a53bf82a02069eab5eb4fe2fefc558dbb27bf1b81399a48841a6017638cd3bd5",
+          "nativeRunnerVerified": true,
+          "activeAtObservation": [
+            "replay-slopes"
+          ],
+          "observedUTC": "2026-11-30T01:35:54.000371+00:00",
+          "statusCounts": {
+            "pending": 10,
+            "running": 1,
+            "done": 3
+          },
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/2/spark_cpu/status.json",
+          "listedHours": null,
+          "units": [
+            {
+              "id": "source-foundational-need-support",
+              "state": "done",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "source-real-world-worry-waves",
+              "state": "done",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "source-sznycer-pride-shame-si",
+              "state": "done",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP92a",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP92c",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP92d",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP96",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP103b",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP82",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP84",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP101",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "replay-slopes",
+              "state": "running",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "replay-settings",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "replay-settings_ext",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            }
+          ],
+          "reason": "Verified against the registered queue and host-visible native owner."
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-02/spark_gpu.json",
+          "sha256": "e7e801cef59b8cc2d52f82e6efdd86c06c288eaf432d02ac4a0793535ba81009",
+          "nativeRunnerVerified": true,
+          "activeAtObservation": [
+            "Q39-foundational-need-support"
+          ],
+          "observedUTC": "2026-11-30T01:35:54.000371+00:00",
+          "statusCounts": {
+            "pending": 7,
+            "done": 2,
+            "running": 1
+          },
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/2/spark_gpu/status.json",
+          "listedHours": 13.15,
+          "units": [
+            {
+              "id": "Q37-foundational-need-support",
+              "state": "done",
+              "estimatedHours": 0.03333333333333333,
+              "filler": false
+            },
+            {
+              "id": "Q37-real-world-worry-waves",
+              "state": "done",
+              "estimatedHours": 0.03333333333333333,
+              "filler": false
+            },
+            {
+              "id": "Q39-foundational-need-support",
+              "state": "running",
+              "estimatedHours": 1.0666666666666667,
+              "filler": false
+            },
+            {
+              "id": "Q39-real-world-worry-waves",
+              "state": "pending",
+              "estimatedHours": 1.0666666666666667,
+              "filler": false
+            },
+            {
+              "id": "Q41-foundational-need-support",
+              "state": "pending",
+              "estimatedHours": 0.7,
+              "filler": false
+            },
+            {
+              "id": "Q41-real-world-worry-waves",
+              "state": "pending",
+              "estimatedHours": 0.7,
+              "filler": false
+            },
+            {
+              "id": "Q40-real-world-worry-waves",
+              "state": "pending",
+              "estimatedHours": 9.5,
+              "filler": false
+            },
+            {
+              "id": "Q44-sznycer-pride-shame-si",
+              "state": "pending",
+              "estimatedHours": 0.05,
+              "filler": false
+            },
+            {
+              "id": "Q45",
+              "state": "pending",
+              "estimatedHours": 37.7,
+              "filler": true
+            },
+            {
+              "id": "Q24b",
+              "state": "pending",
+              "estimatedHours": 59.2,
+              "filler": true
+            }
+          ],
+          "reason": "Verified against the registered queue and host-visible native owner."
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-02/workstation_cpu.json",
+          "sha256": "7319683f65067dc122147fb3cd59276427edd9026494ae6849cb0083396409ca",
+          "nativeRunnerVerified": true,
+          "activeAtObservation": [
+            "upload-carry"
+          ],
+          "observedUTC": "2026-11-29T17:35:51.9657624-08:00",
+          "statusCounts": {
+            "pending": 1,
+            "done": 1,
+            "running": 1
+          },
+          "privateStatus": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/2/workstation_cpu/status.json",
+          "listedHours": null,
+          "units": [
+            {
+              "id": "prepare-carry",
+              "state": "done",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "upload-carry",
+              "state": "running",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "prepare-TP75-blog-agreement",
+              "state": "pending",
+              "estimatedHours": null,
+              "filler": false
+            }
+          ],
+          "reason": "Verified against the registered queue and host-visible native owner."
+        },
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-02/workstation_gpu.json",
+          "sha256": "4186822b16d3407f198a2a7ae71c5a432a8b5ddfbb01f3cc7fbde5cd862d4090",
+          "nativeRunnerVerified": false,
+          "activeAtObservation": [],
+          "observedUTC": "2026-11-29T17:35:51.9657624-08:00",
+          "statusCounts": {},
+          "privateStatus": null,
+          "listedHours": 0,
+          "units": [],
+          "reason": "Owner GPU reservation. No GPU runner was armed."
+        }
       }
     }
   ],
   "onNextWake": [
-    "Read each lane status once and verify new terminal artifacts before landing.",
-    "Resolve the three source binding faults from staged data and source documentation. Each has one cross-block retry. Preserve original inputs and failed logs. Do not deduplicate writers or relabel items without evidence.",
-    "Check the two pilots and TP101's gate. Build Q42 and G19 only for its accepted fields. Verify causal order and R48 reports before releasing any claims.",
-    "Apply the packet's priority and drop order. The unbuilt ready arms are TP105(b) and the carried TP75, TP67, TP74, TP65, TP66 and TP73 extensions. Preserve old completed arms.",
-    "Retire or transfer ownership of the four old lanes before arming their successors. Reuse the single timer, publish one block return and stop.",
-    "On the penultimate block, bring the single review forward to the fixed Friday 03:00 Pacific closing wake if that is sooner than the six-hour boundary."
+    "Preserve the workstation GPU hold until explicit resumption. Use one light CPU lane. Spark remains in Gear 2.",
+    "Close the registered Block 2 units once using exact owners, source bindings, and released receipts. Reconcile the three successful staging retries, Q37 need-support and Worry Waves, and local carry preparation from their saved outputs before filing the final per-unit reports. No new ownership for sealed work.",
+    "Preserve all 8,770 local G18 rows, the full TMP6r return, and existing Q45 prefix. Resume only eligible registered Spark jobs. The original Q38 field responses have been preserved. The reader B embedding endpoint returned HTTP 501. TP99 primary awaits a genuinely available registered embedding interface.",
+    "The second block registers TP92(a,c,d). Check the TP92(a) band for the TP97 branch when available. TP93 awaits an analysis-ready export key and reconciled cohort. TP111 waits for a settings result from SET2–SET6. SET2 and SET3 were held and SET4/SET5 implementation or source checks supply no human settings verdict.",
+    "Only TP101 passing fields can arm Q42. Keep G19 parked. Register remaining source-dependent cards and TP75/TP105(b) as the eligible queue allows. Keep the listed GPU sizing within the next six-hour budget and carry forward longer units by measured boundaries.",
+    "Register eligible lanes before arming. Retain one timer and one return per block. Friday closing wake 03:00 Pacific. Table due 04:00 Pacific."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -2015,5 +2258,28 @@
     "emotion-need-diary-bwr2a": "Cohort and response coding are unresolved. TP93 is waiting.",
     "TP98/Q50": "Waiting for the three carded classifier folders.",
     "TP111": "Waiting for Sounding Line's aggregate SET2–SET6 return."
+  },
+  "gearOverride": {
+    "workstationGear": 1,
+    "gpu": "reserved for owner until explicit resume",
+    "sparkGear": 2,
+    "checkedUTC": "2026-11-30T00:03:09.785505+00:00",
+    "job": "G18-cosowell-release-2",
+    "durable": 8770,
+    "valid": 8710,
+    "eligible": 8832,
+    "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+    "rowsPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
+    "nativeExit": 76,
+    "runnerExit": {
+      "at": "2026-11-29T23:58:40.890678+00:00",
+      "owner": {
+        "at": "2026-11-29T19:20:06.071496+00:00",
+        "createdTicks": 134404536056931667,
+        "pid": 9432
+      },
+      "wall": 16714.82592368126
+    },
+    "localOllamaModelsAfterPark": 0
   }
 }

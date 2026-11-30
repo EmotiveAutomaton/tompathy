@@ -1,0 +1,660 @@
+{
+  "block": 1,
+  "cards": {
+    "TP103a": {
+      "file": "TP103a.json",
+      "filePin": "6c06b0b5d7e045791346f0a21a9a289f62b12fee1f6adb317c9140295e1dc7d8",
+      "sourceChecksPin": "facec42544d35b90985e731ac13b998b5cbedf46ed82d2d70a6caf591cdfa0c9",
+      "sourceReceiptPin": "6e19a66f176c90f180dfedfb6d501d68f081ae1583f4939a97e98680a431fc8c",
+      "sourceTablePin": "de0a7c46d85ee23f657d63da8ffc5936c64e9d347da8631e2a6a9a8bf94c7b24"
+    },
+    "TP104a": {
+      "file": "TP104a.json",
+      "filePin": "0db46539d4fdd20dd464cc28fac5a7b128b595a1ec003cd10daaa6d12223ead8",
+      "sourceChecksPin": "6a8e6daafbd96a24af0e276e169d61e56bf2d1953d1ffa815526cce7f7e40473",
+      "sourceReceiptPin": "65e0986e9179a43a12d76ddd9ce87952dc8e8edc9fff82c044de1e4dcb638b45",
+      "sourceTablePin": "8a4b5c3b9a1e5e561e3ed87d4473abf9ac2c3d46e0456cb63f62871178ce3633"
+    },
+    "TP104b": {
+      "file": "TP104b.json",
+      "filePin": "742cae83835d4716e173b446b544ada28002c5c81078337ccadc99e767450aa0",
+      "sourceChecksPin": "8ed0f485ec1a87e0b0f1bc657786991b2d102472163deaf57bacc518cc8343d4",
+      "sourceReceiptPin": "1ce537192d6c993803004734021723663a8a1477f7ed5a736624e44fbc9315e0",
+      "sourceTablePin": "e6d2f167a13ed5c8ddf7424fc22eebfed71b19af57239d55e8fb5c03d5b34931"
+    },
+    "TP104c": {
+      "file": "TP104c.json",
+      "filePin": "01ffdd18701ca45315be8838e1f6f4808a96ec6e3312c78c274f053da5bdea07",
+      "sourceChecksPin": "11e84106f974e92a8b3dc67d4e5cfa93a8f11a2de279d352042e1fdc8e5410b8",
+      "sourceReceiptPin": "4b50e635a691f5c8eb86726b87b42ac33f58683d2f8fd48493a50e9f3237c295",
+      "sourceTablePin": "a2908693dce3ae620f211bbb524d60b65f77a3575718095d4eebf7c457b217ec"
+    },
+    "TP95": {
+      "file": "TP95.json",
+      "filePin": "944855230e79df51f78df664dd1a9e67e3d468eb5426118faebe55ab1e9ac6cb",
+      "sourceChecksPin": "038a3b9cf5c94fccf26ddf9ce7f7dede9737e6b653e920b2ebb70a2867813b33",
+      "sourceReceiptPin": "4a9bbcaf68e799255c36c9c4b7d729f39caacda2418d01ce763c5aac12f84837",
+      "sourceTablePin": "3f6d639456ccbeaa0bd6a522bb2d922664acc4f4d8b6444d5eee39553441c1b8"
+    }
+  },
+  "jobs": {
+    "G17": {
+      "arms": {
+        "W-audience": {
+          "activeSeconds": 349.9927780000098,
+          "protocolPin": "e92ca52bfa1459ec9303f8636d9db289879f436bd3c57dc458d4c1ee4902b7a2",
+          "rows": 1500,
+          "rowsPin": "9d6447e6ccd806a30d89b2541061e38e9282385b87aafb7f706a8fef7d77fc26",
+          "valid": 1500
+        },
+        "W-joint": {
+          "activeSeconds": 1014.2215148999999,
+          "protocolPin": "d4831de43f6b2793d53d85732f004e10b8e95d68170d3c12be504307eafc2fc5",
+          "rows": 1500,
+          "rowsPin": "f18558681c36a46ceada94aca7fd684aef2fa663a37f85ecc9a9958ef312ad0f",
+          "valid": 1500
+        },
+        "W-loss_named": {
+          "activeSeconds": 483.84420859999864,
+          "protocolPin": "fb1ec6d8c210ee9d1ed8dccc279879bd9ab667587a60ae2bee3f95b32cefe581",
+          "rows": 1500,
+          "rowsPin": "3db97fc0c22e00df935edfdd49565b5ae76e780c4f4847c01fddf1ae126865ac",
+          "valid": 1500
+        },
+        "W-own_choice": {
+          "activeSeconds": 550.4709352999762,
+          "protocolPin": "3aa0d40b525919e6c6856ef4b7abf24d03cb1ac750a8213ccc0126f9d3b044d7",
+          "rows": 1500,
+          "rowsPin": "742d194b93bd33aece8effc81f97e6357da811c909db080386db341d3b0a6161",
+          "valid": 1500
+        }
+      },
+      "pin": "f2669f62fadb555cca02f2db0555f07a51bff7ff5f1aca32634795c94b7c2486",
+      "rows": 1500,
+      "rowsPin": "3bc0a7e24f1803b3af437fa4e6818a17512590014090a99224d407f3a76e23f5"
+    },
+    "G18-prefix": {
+      "durable": 8770,
+      "eligible": 8832,
+      "nativeExit": 76,
+      "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+      "rowsPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
+      "valid": 8710
+    },
+    "G20": {
+      "arms": {
+        "W-need": {
+          "activeSeconds": 10277.167987999816,
+          "protocolPin": "5daeb26ee5c7add7c778d2a82c2e7c4a0e9dc0b167c150aac2b27c9fded94d46",
+          "rows": 25910,
+          "rowsPin": "ceccc05aab880fbb029236ccdf86fe129b35d230ddec918c41fe2b39a276e65c",
+          "valid": 25906
+        }
+      },
+      "pin": "d714188ecb61e34d9315e475ebe9d2aaffe69a3ef3cc35312ca48e8e0a38548a",
+      "rows": 25910,
+      "rowsPin": "61bff164f8da1b1098819bbd3dbb5bd97f881798b2080d83cef9b5af102bb15d"
+    },
+    "Q37/cosowell-release-2": {
+      "batches": 118,
+      "pin": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+      "rows": 11775
+    },
+    "Q38": {
+      "arms": {
+        "B-audience": {
+          "activeSeconds": 416.77458567218855,
+          "protocolPin": "08cb9b56bea52cf82b847a5e01fbb965fe04fedb23249df030eb20b22929d99e",
+          "rows": 1500,
+          "rowsPin": "435e22a10b37bbb860bb28ea5fa3b4213f15d064da22cd6d9ad38e724c53c505",
+          "valid": 1500
+        },
+        "B-joint": {
+          "activeSeconds": 940.2915758929448,
+          "protocolPin": "73d147046bffc9e135b044751eb3b87c164ddcdc7f404675681341346b10f21c",
+          "rows": 1500,
+          "rowsPin": "d01ee4216fb533057bb443cc85101d7d3f14d908ab59cf0f6348013f0920e25f",
+          "valid": 1500
+        },
+        "B-loss_named": {
+          "activeSeconds": 435.4651556388708,
+          "protocolPin": "9754069d613d7b04b2252ad4ff736ec130a7cae897ce0f348c4c890f8f463f31",
+          "rows": 1500,
+          "rowsPin": "6493e5f66fa2e64812d64840d3f003f9699f69b706cb00d30b4a320842377d1f",
+          "valid": 1500
+        },
+        "B-own_choice": {
+          "activeSeconds": 442.93915908271447,
+          "protocolPin": "282b5d6d7538a3c399103df1cd31d6811d8a8f299126bdfb892a318584f71830",
+          "rows": 1500,
+          "rowsPin": "9e52dbfa0a97963df43785e782d1045ddadf8753444b384899742c4a98856bfc",
+          "valid": 1500
+        },
+        "C-joint": {
+          "activeSeconds": 2015.0169228743762,
+          "protocolPin": "57b7fac2ad89e499e8fd5d3f711ea3a4f6598358c8ea47a34eb95f608e0f5dda",
+          "rows": 1500,
+          "rowsPin": "3fa4049baaaf10dfede64baaea8610844cdc176b46f8a02690b83a5c1c084e47",
+          "valid": 1500
+        }
+      },
+      "pin": "14393fdbc39df692acec79ec6c6509348490f93cc3845a749020614d51dc1dbf",
+      "rows": 1500
+    },
+    "Q39/cosowell-release-2": {
+      "arms": {
+        "B-need": {
+          "activeSeconds": 3587.132032064139,
+          "protocolPin": "3e18784aa0ceb3624cd927bea30ab5c75fef238ca27103117159212f6d73c37d",
+          "rows": 8832,
+          "rowsPin": "21104d085299c0ae39eaf6e180034cb37c3041053cf86c73eb40a149fe8219b1",
+          "valid": 8770
+        }
+      },
+      "pin": "71d33e7c68c2db1052408df5f468e2dc43426d191ea3f69d604f505510c71c94",
+      "rows": 8832
+    },
+    "Q43": {
+      "arms": {
+        "B-need": {
+          "activeSeconds": 9299.223501871573,
+          "protocolPin": "33aa64c185838a20e0712c142376eba88647e77cde6b355b84225bdb1983f004",
+          "rows": 25910,
+          "rowsPin": "e4ef478a574715662d634e56075de5f4e92e7b0ba292b9c0f1392b3adb96809d",
+          "valid": 25889
+        }
+      },
+      "pin": "82962f6bf701fe79c491e56060ae60be0056808eb196718ee90cef588ef0c8fb",
+      "rows": 25910
+    },
+    "Q45": {
+      "orderFilePin": "e11fd8c64bc579495271a3d7096fa26a5ed53ed56ab931a5b275e60e3f531785",
+      "protocolPin": "58a0283ed5d9d5416436df64207d061ba9750825c0adb155f52761fd5390d626",
+      "releaseVerified": true,
+      "rosterPin": "65900f60064434b6b4e3bdac2a97192b8e82abd0c980b0cd759ea03ce70c8a8b",
+      "rows": 8856,
+      "rowsPin": "f56ae3fd8cc267dfc3bbe6a5e3b687dac4179453b0e88ea4efc3c25c9c327707",
+      "valid": 8856
+    }
+  },
+  "lanes": {
+    "spark_cpu": {
+      "exitUTC": "2026-11-30T01:19:25.400323+00:00",
+      "idleSeconds": 16980.390098810196,
+      "queuePin": "54a1b2824b544cc6038543d0e2e49bcdc9bdbe602a52cfaa762f34aa2a8e6ad2",
+      "units": {
+        "card-TP101": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "card-TP103a": {
+          "exit": 0,
+          "seconds": 2.0007970333099365,
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP103b": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "card-TP104a": {
+          "exit": 0,
+          "seconds": 28.007086753845215,
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP104b": {
+          "exit": 0,
+          "seconds": 10.002621412277222,
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP104c": {
+          "exit": 0,
+          "seconds": 14.003565311431885,
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP82": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "card-TP84": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "card-TP95": {
+          "exit": 0,
+          "seconds": 18.00501775741577,
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP96": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "card-TP99": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "marked-Q30-change": {
+          "exit": 0,
+          "seconds": 7.001422643661499,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-band": {
+          "exit": 0,
+          "seconds": 61.01676630973816,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-cell_contrast": {
+          "exit": 0,
+          "seconds": 291.05847215652466,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-cell_contrast_chat": {
+          "exit": 0,
+          "seconds": 79.01560044288635,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-crosslag": {
+          "exit": 0,
+          "seconds": 72.01954817771912,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-keys_carry": {
+          "exit": 0,
+          "seconds": 299.07258915901184,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-keys_carry_chat": {
+          "exit": 0,
+          "seconds": 202.0475730895996,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-leadlag": {
+          "exit": 0,
+          "seconds": 62.01537227630615,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-mantel": {
+          "exit": 0,
+          "seconds": 267.05122685432434,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-mix": {
+          "exit": 0,
+          "seconds": 48.012690782547,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-model_compare": {
+          "exit": 0,
+          "seconds": 26.007339477539062,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-own_cross": {
+          "exit": 0,
+          "seconds": 444.08750081062317,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-settings": {
+          "exit": 1,
+          "seconds": 1019.2776343822479,
+          "state": "failed",
+          "tries": 1
+        },
+        "replay-settings_ext": {
+          "exit": 1,
+          "seconds": 346.08930921554565,
+          "state": "failed",
+          "tries": 1
+        },
+        "replay-shape": {
+          "exit": 0,
+          "seconds": 132.03319144248962,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-slopes": {
+          "exit": 1,
+          "seconds": 170.03825497627258,
+          "state": "failed",
+          "tries": 1
+        },
+        "replay-slopes_ext": {
+          "exit": 0,
+          "seconds": 44.00984477996826,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-taught": {
+          "exit": 0,
+          "seconds": 381.0983498096466,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-tworates": {
+          "exit": 0,
+          "seconds": 126.03137826919556,
+          "state": "done",
+          "tries": 1
+        },
+        "replay-waves": {
+          "exit": 0,
+          "seconds": 399.0805149078369,
+          "state": "done",
+          "tries": 1
+        },
+        "source-cosowell-release-2": {
+          "exit": 0,
+          "seconds": 26.00389528274536,
+          "state": "done",
+          "tries": 1
+        },
+        "source-emotion-need-diary-bwr2a": {
+          "exit": 0,
+          "seconds": 1.0002057552337646,
+          "state": "done",
+          "tries": 1
+        },
+        "source-foundational-need-support": {
+          "exit": 1,
+          "seconds": 1.0005483627319336,
+          "state": "failed",
+          "tries": 1
+        },
+        "source-real-world-worry-waves": {
+          "exit": 1,
+          "seconds": 1.0006358623504639,
+          "state": "failed",
+          "tries": 1
+        },
+        "source-sznycer-pride-shame-si": {
+          "exit": 1,
+          "seconds": 1.0003135204315186,
+          "state": "failed",
+          "tries": 1
+        }
+      },
+      "wallSeconds": 21574.643929719925
+    },
+    "spark_gpu": {
+      "exitUTC": "2026-11-30T01:22:14.675062+00:00",
+      "idleSeconds": 0.0,
+      "queuePin": "313f3fb62c7ece19407c8900b9850befd15db4403efd05b784f4bcdb38f113a6",
+      "units": {
+        "Q24b": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q37-cosowell-release-2": {
+          "exit": 0,
+          "seconds": 39.01604390144348,
+          "state": "done",
+          "tries": 1
+        },
+        "Q37-foundational-need-support": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q37-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q37s": {
+          "exit": 0,
+          "seconds": 21.003759622573853,
+          "state": "done",
+          "tries": 1
+        },
+        "Q38": {
+          "exit": 0,
+          "seconds": 4385.545418977737,
+          "state": "done",
+          "tries": 2
+        },
+        "Q38-embeddings": {
+          "exit": 1,
+          "seconds": 7.002179145812988,
+          "state": "failed",
+          "tries": 1
+        },
+        "Q39-cosowell-release-2": {
+          "exit": 0,
+          "seconds": 3710.3109838962555,
+          "state": "done",
+          "tries": 1
+        },
+        "Q39-foundational-need-support": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q39-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q40-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q41-foundational-need-support": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q41-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q43": {
+          "exit": 0,
+          "seconds": 9642.227650165558,
+          "state": "done",
+          "tries": 1
+        },
+        "Q44-sznycer-pride-shame-si": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q45": {
+          "exit": 76,
+          "seconds": 3938.6517634391785,
+          "state": "pending",
+          "tries": 1
+        }
+      },
+      "wallSeconds": 21743.92500281334
+    },
+    "workstation_cpu": {
+      "exitUTC": "2026-11-30T01:19:27.757470+00:00",
+      "idleSeconds": 20730.42845249176,
+      "queuePin": "34ba9d6c502c697b149f95b3c4929625443210af6ff82edee5bb453e3bf4d9a7",
+      "units": {
+        "fetch-Q30-change": {
+          "exit": 0,
+          "seconds": 4.002094030380249,
+          "state": "done",
+          "tries": 2
+        },
+        "fetch-cosowell-release-2": {
+          "exit": 0,
+          "seconds": 3.0013110637664795,
+          "state": "done",
+          "tries": 2
+        },
+        "fetch-foundational-need-support": {
+          "exit": 75,
+          "seconds": 349.1374168395996,
+          "state": "waiting",
+          "tries": 347
+        },
+        "fetch-real-world-worry-waves": {
+          "exit": 75,
+          "seconds": 347.13916635513306,
+          "state": "waiting",
+          "tries": 347
+        },
+        "prepare-blog-order": {
+          "exit": 0,
+          "seconds": 5.0017783641815186,
+          "state": "done",
+          "tries": 1
+        },
+        "prepare-carry": {
+          "exit": 1,
+          "seconds": 22.00600576400757,
+          "state": "failed",
+          "tries": 1
+        },
+        "prepare-events": {
+          "exit": 0,
+          "seconds": 67.02172613143921,
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G17": {
+          "exit": 0,
+          "seconds": 5.001380443572998,
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G18-cosowell-release-2": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G18-foundational-need-support": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G18-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G20": {
+          "exit": 0,
+          "seconds": 5.00136137008667,
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G21-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G22-foundational-need-support": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G22-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-blog-order": {
+          "exit": 0,
+          "seconds": 5.002241373062134,
+          "state": "done",
+          "tries": 1
+        },
+        "upload-carry": {
+          "seconds": 0,
+          "state": "blocked",
+          "tries": 0
+        },
+        "upload-events": {
+          "exit": 0,
+          "seconds": 5.001582145690918,
+          "state": "done",
+          "tries": 1
+        }
+      },
+      "wallSeconds": 21561.69293141365
+    },
+    "workstation_gpu": {
+      "exitUTC": "2026-11-29T23:58:40.890678+00:00",
+      "idleSeconds": 0.0,
+      "queuePin": "6070c2d5bf006ba21802b058cf00778f7ecf5074a36bf367e58beb2f1143e3f9",
+      "units": {
+        "G13r": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G17": {
+          "exit": 0,
+          "seconds": 2474.175371646881,
+          "state": "done",
+          "tries": 1
+        },
+        "G18-cosowell-release-2": {
+          "exit": 76,
+          "seconds": 3831.2406742572784,
+          "state": "pending",
+          "tries": 1
+        },
+        "G18-foundational-need-support": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G18-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G20": {
+          "exit": 0,
+          "seconds": 10409.34949183464,
+          "state": "done",
+          "tries": 1
+        },
+        "G21-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G22-foundational-need-support": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G22-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        }
+      },
+      "wallSeconds": 16714.82592368126
+    }
+  }
+}

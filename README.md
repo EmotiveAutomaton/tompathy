@@ -1,6 +1,6 @@
 # ToMpathy
 
-The [November 29–December 4 study return](docs/exchange/THEORY_RETURN_2026-12-04.md) tracks the week’s six-hour blocks. The first block opened with both machines running the field-agreement pilots and 52,174 frozen worry scores verified. [Weekly study table](docs/exchange/result-sheets/TP112.md)
+The [November 29–December 4 study return](docs/exchange/THEORY_RETURN_2026-12-04.md) tracks the week’s six-hour blocks. Block 2 has Spark running the need-support reader. The workstation is on light CPU duty with its GPU reserved for the owner. Five scientific results and the full equal-turn conversation study are recorded. [Weekly study table](docs/exchange/result-sheets/TP112.md)
 
 The November 27–29 [engine return](docs/exchange/THEORY_RETURN_2026-11-29.md) tracks the two GPU queues, the reliability of their marks and the evidence for each proposed display change. The first change names the legacy belonging tag **acceptance**. [TP71](docs/exchange/result-sheets/TP71.md)
 

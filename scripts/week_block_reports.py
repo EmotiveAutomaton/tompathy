@@ -140,3 +140,67 @@ def reports(store, report):
             "Raw rows and identifiers stay private. The next block can apply the single registered retry after source reconciliation.",
             "w39_source.py",
         )
+    yield from closed_first_block(store, report)
+
+
+def closed_first_block(store, report):
+    source = FOLDER + "closure.json"
+    if source not in store.files(FOLDER):
+        return
+    raw = store.read(source).replace(b"\r\n", b"\n")
+    if hashlib.sha256(raw).hexdigest() != "0c97ec4b4c9cd40c8a91863e4f75147036155223ce7c60a55fb78d4ae0545b30":
+        raise ValueError("Block 1 closure differs from the verified receipts")
+    record = json.loads(raw)
+    event = "Crowd-enVENT, CC BY 4.0."
+    texts = "6,600 events from 2,379 writers."
+    cards = {
+        "TP95": ("Which event appraisals do both readers recover?", "Pleasantness and own responsibility should lead suddenness and social norms.", event, texts, "met",
+                 "Pleasantness correlations were .7652 [.7507, .7790] for B and .7344 [.7188, .7486] for W. Own responsibility reached .6143 [.5968, .6304] and .6037 [.5862, .6197]. Both readers cleared all four ordered interval comparisons. Six fields met the settings eligibility rule.", "w39_event.py"),
+        "TP103a": ("Do bad feelings last longer at equal reported intensity?", "The curator predicted longer duration for bad feelings. Sadness was predicted to rank highest.", event, texts, "undecided",
+                   "The intensity-adjusted bad-minus-good difference was 15.41 duration-rank positions [−70.18, 109.24]. Sadness had the highest mean duration rank, 4,585.47.", "w39_event.py"),
+        "TP104a": ("How do readings of recalled stories relate to their writers’ ratings?", "FEAR and worry should track reported stress. SADNESS should track return frequency.", STORIES, "2,779 recalled stories from 2,662 writers.", "mixed",
+                   "FEAR correlated .1926 [.1553, .2283] with stress, above its rotated upper bound of .1630. Worry correlated .2211 [.1838, .2567]. The scalar has no rotated band. SADNESS and return frequency correlated .0053 [−.0309, .0429].", "w39_story.py"),
+        "TP104b": ("Does the named surprising moment carry a change in the story?", "The reader should mark change more often there, and the sum of the channel readings should be higher.", STORIES, "1,591 matched stories from 1,553 writers, covering 28,138 sentences. The match rule excluded 1,188 stories and resolved 307 tied best matches by first occurrence.", "met",
+                   "At the matched sentence, the adjusted change-mark rate rose .1598 [.1376, .1832] and the summed channel reading rose .1824 [.0376, .3293].", "w39_cards.py"),
+        "TP104c": ("Do older recalled events read fainter across reported stress groups?", "Older events were predicted to read fainter. Group differences are descriptive.", STORIES, "2,507 stories from 2,414 writers supplied usable ratings. The higher-stress group had 661 stories and the remainder had 1,846.", "descriptive",
+                   "The high-stress-minus-remainder differences in the elapsed-time correlations, holding importance and story length fixed, were .0090 [−.0816, .0978] for the sum, .0497 [−.0398, .1338] for SADNESS and −.0162 [−.1000, .0733] for PLAY. All three intervals include zero.", "w39_age.py"),
+    }
+    held = "Only aggregate results are released. Individual responses, texts and writer keys remain private."
+    for key, (question, prediction, origin, size, verdict, headline, script) in cards.items():
+        meta = record["cards"][key]
+        path = FOLDER + "results/" + meta["file"]
+        raw = store.read(path).replace(b"\r\n", b"\n")
+        if hashlib.sha256(raw).hexdigest() != meta["filePin"]:
+            raise ValueError("Released aggregate differs for " + key)
+        data = json.loads(raw)
+        quantities = headline + "\n\nThe linked aggregate contains every registered cell, interval, control and available comparison band. Intervals use 2,000 whole-writer resamples. The source receipt SHA-256 is `" + meta["sourceReceiptPin"] + "`."
+        yield report("R39-" + key, "2026-11-29", question, prediction, origin, size, quantities,
+                     verdict, headline, data["result"]["limit"], held, [path, source, "scripts/" + script])
+    for key in ("Q38", "G17", "Q43", "G20", "Q37/cosowell-release-2", "Q39/cosowell-release-2", "G18-prefix", "Q45"):
+        job = record["jobs"][key]
+        if key in ("Q38", "G17"):
+            origin, size = "Q36's registered chat and recalled-event panel.", "1,000 chat texts and 500 recalled events."
+        elif key in ("Q43", "G20"):
+            origin, size = STORIES, "25,910 sentences selected by Q30."
+        elif key == "Q45":
+            origin, size = "Blog Authorship Corpus, registered author order and opening prefix.", "8,856 saved openings."
+        else:
+            origin, size = "CoSoWELL release 2, CC BY-NC-SA 4.0.", "11,775 narratives in the frozen job or 8,832 eligible past, yesterday and future narratives in the marking job."
+        if "arms" in job:
+            counts = [f"{arm} returned {v['valid']:,} valid of {v['rows']:,} in {v['activeSeconds']:.1f} active seconds." for arm, v in job["arms"].items()]
+        elif "batches" in job:
+            counts = [f"{job['rows']:,} narratives in {job['batches']} verified batches."]
+        elif key == "Q45":
+            counts = ["All 8,856 saved marks were valid at the cooperative handoff."]
+        else:
+            counts = ["G18 preserved 8,770 responses, including 8,710 valid, before releasing the workstation GPU."]
+        verdict = "parked" if key in ("G18-prefix", "Q45") else "completed"
+        yield report("R39-" + key.replace("/", "-"), "2026-11-29", "What coverage did " + key + " deliver?",
+                     "Coverage is counted on the registered roster.", origin, size, " ".join(counts),
+                     verdict, counts[0], "Validity counts measure usable responses. Agreement and scientific prediction have separate checks.",
+                     held, [source, "scripts/w39_frozen.py" if key.startswith("Q37") else "scripts/w39_gpu.py"])
+    yield report("R39-TP99-embedding", "2026-11-29", "Could reader B embed the registered definitions?",
+                 "The primary head comparison requires embeddings from reader B.", "Registered label definitions.", "29 definitions planned.",
+                 "The registered embedding endpoint returned HTTP 501. Zero usable definition matrices were produced.", "blocked",
+                 "The primary comparison has no estimate.", "A different encoder would change the registered measurement.",
+                 "No definition embeddings or similarity estimates were released.", [source, "scripts/w39_meaning.py"])

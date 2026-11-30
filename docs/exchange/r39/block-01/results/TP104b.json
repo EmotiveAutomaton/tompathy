@@ -1,0 +1,383 @@
+{
+  "checks": {
+    "control": {
+      "oneMarkedSentencePerIncludedStory": true
+    },
+    "counts": {
+      "excluded": 1188,
+      "included": 1591,
+      "sentences": 28138,
+      "stories": 2779,
+      "tiedBest": 307,
+      "writers": 1553
+    },
+    "peakGiB": 0.206024169921875,
+    "seconds": 7.957451916998252
+  },
+  "result": {
+    "card": "TP104",
+    "control": {
+      "oneMarkedSentencePerIncludedStory": true
+    },
+    "counts": {
+      "excluded": 1188,
+      "included": 1591,
+      "sentences": 28138,
+      "stories": 2779,
+      "tiedBest": 307,
+      "writers": 1553
+    },
+    "limit": "Matching uses the fraction of unique words in the named moment present in a sentence. Ties take the first sentence.",
+    "part": "b",
+    "tables": {
+      "CARE": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": -0.008244432301325239,
+          "raw_hi": -0.006163315978342149,
+          "raw_lo": -0.010083830554604808,
+          "reason": "",
+          "strat": -0.007638584789060594,
+          "strat_hi": -0.005609096041019113,
+          "strat_lo": -0.009507172164253274,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "missed"
+        }
+      },
+      "DISGUST": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.0044199903670692,
+          "raw_hi": 0.006927388733901717,
+          "raw_lo": 0.0018214638723048253,
+          "reason": "",
+          "strat": 0.004337522709533865,
+          "strat_hi": 0.00685461292498309,
+          "strat_lo": 0.0017297441939431123,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "FEAR": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.012415439314376657,
+          "raw_hi": 0.01852740058113581,
+          "raw_lo": 0.006132257501100173,
+          "reason": "",
+          "strat": 0.011852690933724284,
+          "strat_hi": 0.01805195219335623,
+          "strat_lo": 0.005744808471979781,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "LUST": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": -0.0037106157190469327,
+          "raw_hi": -0.002993345222699266,
+          "raw_lo": -0.004394428646285268,
+          "reason": "",
+          "strat": -0.003469217952621993,
+          "strat_hi": -0.002749788352548804,
+          "strat_lo": -0.004156854090234948,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "missed"
+        }
+      },
+      "PLAY": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.0011509062910657506,
+          "raw_hi": 0.002777079095840266,
+          "raw_lo": -0.0001178362027685518,
+          "reason": "",
+          "strat": 0.0011768168102732207,
+          "strat_hi": 0.0027859144944619514,
+          "strat_lo": -9.058098330882375e-05,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "undecided"
+        }
+      },
+      "PRIDE": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.00037791290041767206,
+          "raw_hi": 0.006128550343193235,
+          "raw_lo": -0.005364071826327734,
+          "reason": "",
+          "strat": 0.00040142858150507316,
+          "strat_hi": 0.006145811123118323,
+          "strat_lo": -0.005292946974635609,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "undecided"
+        }
+      },
+      "RAGE": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.011359731568329104,
+          "raw_hi": 0.01514549152160445,
+          "raw_lo": 0.007826706109353427,
+          "reason": "",
+          "strat": 0.011239491346144059,
+          "strat_hi": 0.01505919078976807,
+          "strat_lo": 0.007708723492086876,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.003656588929818988,
+          "raw_hi": 0.010350261254147257,
+          "raw_lo": -0.002612997080235371,
+          "reason": "",
+          "strat": 0.003701954969086387,
+          "strat_hi": 0.010333531914325062,
+          "strat_lo": -0.0025124750603884123,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "undecided"
+        }
+      },
+      "SEEKING": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": -0.0043737031159926144,
+          "raw_hi": -0.0027929079866290457,
+          "raw_lo": -0.00579954115212174,
+          "reason": "",
+          "strat": -0.004355033537870281,
+          "strat_hi": -0.0027453338799531307,
+          "strat_lo": -0.0057747116329670695,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "missed"
+        }
+      },
+      "SHAME": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.0029558205720911883,
+          "raw_hi": 0.00470715694364254,
+          "raw_lo": 0.0011234030646624365,
+          "reason": "",
+          "strat": 0.0028746459147260413,
+          "strat_hi": 0.004637894578540485,
+          "strat_lo": 0.00106131363213935,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "channelSum": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.17263131275499194,
+          "raw_hi": 0.3205258015394148,
+          "raw_lo": 0.028404458531833637,
+          "reason": "",
+          "strat": 0.18236643630275812,
+          "strat_hi": 0.3292890298602601,
+          "strat_lo": 0.03756149623119966,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "readerChange": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1591,
+          "n_a_all": 1591,
+          "n_b": 26547,
+          "n_b_all": 26547,
+          "n_clusters": 1553,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 28138,
+          "pct": null,
+          "raw": 0.16097990833803844,
+          "raw_hi": 0.18443646055201723,
+          "raw_lo": 0.13848194576965436,
+          "reason": "",
+          "strat": 0.1598274532074511,
+          "strat_hi": 0.18315888823990298,
+          "strat_lo": 0.13760197635458668,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      }
+    }
+  }
+}
