@@ -28,7 +28,7 @@ def pilot(week):
 
 def stories(week):
     import day_archive_jobs as arch
-    from tp31_teacher import sentences
+    from tompathy_engine.eval.readers.tp31_teacher import sentences
 
     root = week.parent / DAY / "archive-b"
     q30 = root / "jobs/Q30"
@@ -110,7 +110,7 @@ def staged(week, name):
 
 def changed_g13(week, check):
     from rapid_blog_gpu import calendar
-    from tp31_teacher import sentences
+    from tompathy_engine.eval.readers.tp31_teacher import sentences
 
     old = week.parent / OLD
     prev = week.parent / DAY / "late/jobs/G13r"

@@ -45,7 +45,31 @@ def present(value):
     return bool(value) and value.strip().lower() not in MISSING
 
 
-def take(path, columns, stats):
+def episode_records(stream, names):
+    """The two pooled TSVs contain unquoted line breaks inside the write field."""
+    write = names.index("write")
+    width = len(names)
+    for line in stream:
+        start = line.rstrip("\r\n")
+        fields = start.split("\t")
+        if len(fields) == width:
+            yield fields
+            continue
+        if len(fields) != write + 1:
+            raise ValueError("Unexpected pooled episode record boundary")
+        for line in stream:
+            tail = line.rstrip("\r\n").split("\t")
+            if len(tail) not in (1, width - write):
+                raise ValueError("Unexpected pooled episode continuation")
+            fields[-1] += "\n" + tail[0]
+            if len(tail) > 1:
+                yield fields + tail[1:]
+                break
+        else:
+            raise ValueError("Truncated pooled episode record")
+
+
+def take(path, columns, stats, *, pooled_episode=False):
     opener = gzip.open if path.suffix == ".gz" else open
     with opener(
         path, "rt", encoding="utf-8-sig", newline="", errors="strict"
@@ -58,7 +82,10 @@ def take(path, columns, stats):
             "columnsUsed": [k for _, k in used],
             "rows": 0,
         }
-        for values in csv.reader(stream, delimiter=delim):
+        if pooled_episode and (delim != "\t" or names.count("write") != 1):
+            raise ValueError("Unbound pooled episode field")
+        records = episode_records(stream, names) if pooled_episode else csv.reader(stream, delimiter=delim)
+        for values in records:
             if not values:
                 continue
             if len(values) != len(names):
@@ -215,7 +242,7 @@ def source(week, name, check):
             ],
         }
         for family, file in enumerate(pattern, 1):
-            for i, row in enumerate(take(raw / file, columns.__contains__, stats)):
+            for i, row in enumerate(take(raw / file, columns.__contains__, stats, pooled_episode=True)):
                 writer = opaque(f"family{family}:row{i}")
                 put(writer, "episode", "episode", row.pop("write"), measures=row)
         stats["range"] = "18 episode items, 1 to 7; missing items stay missing"
@@ -242,11 +269,14 @@ def source(week, name, check):
             )
 
         for row in take(raw / "real_world_worry_waves_dataset.csv", permitted, stats):
-            w = opaque(
-                row["prolific_id"]
-                if present(row["prolific_id"])
-                else "release:" + row["id"]
-            )
+            platform = row["prolific_id"]
+            if present(platform) and platform.casefold() != "removed":
+                w = opaque(platform)
+            else:
+                if not present(row["id"]):
+                    raise ValueError("Missing released study key")
+                w = opaque("release:" + row["id"])
+                counts["releasedStudyKeyUsed"] += 1
             if w in writers:
                 raise ValueError("Duplicate Worry Waves writer")
             writers.add(w)
@@ -333,7 +363,7 @@ def source(week, name, check):
         for row in take(
             root / "pride-shame-item-statistics.csv", keep.__contains__, stats
         ):
-            if "2017" in row["source"] and row["emotion"].lower() == "pride":
+            if row["source"] == "10.1073/pnas.1614389114" and row["emotion"].lower() == "pride":
                 labels[row["item_number"]].add(row["item_label"])
                 counts["pride2017"] += 1
         if (

@@ -153,7 +153,7 @@ def work(week, kind, name):
         if kind == "upload":
             upload(week, name)
             return 0
-        if kind != "prepare" or name not in ("events", "blog-order", "carry"):
+        if kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement"):
             raise ValueError("Unexpected workstation unit")
         repo = week.parent.parent
         spec = importlib.util.spec_from_file_location(
@@ -177,6 +177,8 @@ def work(week, kind, name):
                     from w39_event import prepare
                 elif name == "blog-order":
                     from w39_rosters import prepare_order as prepare
+                elif name == "TP75-blog-agreement":
+                    from w39_blog_prefix import prepare
                 else:
                     from w39_carry import prepare
                 prepare(week, cpu_guard)
@@ -240,14 +242,20 @@ def work(week, kind, name):
                 ok = folder / (name + ".ok")
                 if not ok.is_file():
                     dest = folder / (name + ".candidate")
+                    interpreter = sys.executable
+                    replay_name = name
+                    if os.environ.get("W39_PINNED_REPLAY") == "1" and name in ("slopes", "settings", "settings_ext"):
+                        interpreter = str(week / "replay-pins/bin/python")
+                        replay_name = name + "-pinned-retry"
+                        subprocess.run([interpreter, "-c", "import numpy,scipy; assert (numpy.__version__,scipy.__version__)==('2.5.3','1.18.1')"], check=True)
                     code = guarded_child(
                         [
-                            sys.executable,
+                            interpreter,
                             "-B",
                             str(bundle / "tools39/replay.py"),
                             name,
                             "--keep",
-                            str(folder / (name + ".tsv")),
+                            str(folder / (replay_name + ".tsv")),
                             "--ok",
                             str(dest),
                         ],
@@ -263,6 +271,8 @@ def work(week, kind, name):
                 sys.path.insert(0, str(week / "bundle/ops"))
                 if name in ("TP95", "TP103a"):
                     from w39_event import measure
+                elif name in ("TP92a", "TP92c", "TP92d"):
+                    from w39_episodes import measure
                 else:
                     from w39_cards import measure
                 t = time.monotonic()

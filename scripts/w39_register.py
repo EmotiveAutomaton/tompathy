@@ -70,7 +70,7 @@ def dump(path, obj):
     )
 
 
-def freeze():
+def freeze(block=1, destination=PUBLIC, hosts=("workstation", "spark"), draft=False):
     tracked = subprocess.check_output(
         ["git", "ls-files", "scripts", "engine/tompathy_engine"], cwd=ROOT, text=True
     ).splitlines()
@@ -94,11 +94,12 @@ def freeze():
         )
     )
     for tag, files in (("workstation", all_names), ("spark", sorted(remote_codes))):
-        dest = WEEK / ("block-01-" + tag)
-        pins = {}
-        for name in files:
-            data = (ROOT / name).read_bytes().replace(b"\r\n", b"\n")
-            pins[name] = sha(data)
+        if tag not in hosts:
+            continue
+        blobs = {name: (ROOT / name).read_bytes().replace(b"\r\n", b"\n") for name in files}
+        pins = {name: sha(data) for name, data in blobs.items()}
+        dest = WEEK / snapshot_name(block, tag, pins, draft)
+        for name, data in blobs.items():
             copy = dest / name
             copy.parent.mkdir(parents=True, exist_ok=True)
             if (
@@ -107,36 +108,47 @@ def freeze():
                 and (WEEK / "armed.json").exists()
             ):
                 raise ValueError("Refusing to change an armed snapshot")
-            copy.write_bytes(data)
-        dump(PUBLIC / (tag + "-code.json"), pins)
+            if not copy.exists() or copy.read_bytes() != data:
+                copy.write_bytes(data)
+        dump(destination / (tag + "-code.json"), pins)
         dump(dest / "code.json", pins)
     return sha((ROOT / PACKET).read_bytes()), sha((ROOT / ZIP).read_bytes())
 
 
-def build(lane, packet, bundle):
+def snapshot_name(block, host, pins, draft):
+    name = f"block-{block:02d}-{host}"
+    if draft:
+        return "draft-" + name + "-" + sha(json.dumps(pins, sort_keys=True).encode())[:16]
+    return name
+
+
+def build(lane, packet, bundle, block=1, destination=PUBLIC, draft=False):
     host, device = lane.split("_")
     remote = host == "spark"
     week = REMOTE if remote else WEEK.as_posix()
-    code = week + "/block-01-" + host
+    pins = json.loads((destination / (host + "-code.json")).read_bytes())
+    code = week + "/" + snapshot_name(block, host, pins, draft)
     exe = (
         "/home/agent/venvs/engine/bin/python"
         if remote
         else (ROOT / ".local/readers-venv/Scripts/python.exe").as_posix()
     )
-    pins = json.loads((PUBLIC / (host + "-code.json")).read_bytes())
-    sd = week + "/blocks/1/" + lane
+    sd = week + f"/blocks/{block}/" + lane
     pythonpath = [
         code + "/scripts",
         code + "/engine",
-        code + "/engine/tompathy_engine/eval/readers",
     ]
     if remote:
+        # Legacy standalone archive helpers on Spark import tp31_teacher by name.
+        pythonpath.append(code + "/engine/tompathy_engine/eval/readers")
         pythonpath.append("/home/agent/tompathy-open/week-20261122/deps")
     env = {
         "PYTHONPATH": (":" if remote else ";").join(pythonpath),
         "PYTHONUTF8": "1",
         "PYTHONDONTWRITEBYTECODE": "1",
     }
+    if lane == "workstation_cpu":
+        env["CUDA_VISIBLE_DEVICES"] = "-1"
     job = DRIVERS[device]
     u = []
 
@@ -212,6 +224,8 @@ def build(lane, packet, bundle):
                 gpu(job_, s, hours / len(sets), files=["sources/" + s + ".json"])
         gpu("Q45", hours=37.7, filler=True, files=["copies/blog-order.json"])
         gpu("Q24b", hours=59.2, filler=True)
+    elif lane == "workstation_gpu" and (WEEK / "workstation-gpu-hold.json").exists():
+        pass  # The owner's hold survives block turnover.
     elif lane == "workstation_gpu":
         gpu("G17", hours=0.7)
         gpu("G20", hours=5.9, files=["copies/Q30-change.json"])
@@ -248,6 +262,9 @@ def build(lane, packet, bundle):
                 (WEEK / "bundle" / ("pf_" + r + ".py")).read_bytes()
             )
         for card, replay, required, module in (
+            *((card, operator, ["jobs/Q37/" + SUPPORT + "/done.json", "sources/" + SUPPORT + ".json"], "w39_episodes")
+              for card, operator in (("TP92a", "own_cross"), ("TP92c", "cell_contrast"), ("TP92d", "own_cross"))
+              if block >= 2),
             ("TP95", "own_cross", ["copies/events.json"], "w39_event"),
             (
                 "TP96",
@@ -297,6 +314,9 @@ def build(lane, packet, bundle):
                 module="scripts/" + module + ".py",
             )
     else:
+        if block >= 2:
+            cpp("prepare", "TP75-blog-agreement", "cards/TP75-blog-agreement/table.json",
+                module="scripts/w39_blog_prefix.py")
         for s in ["Q30-change", SUPPORT, WAVES, COSO]:
             cpp("fetch", s, "copies/" + s + ".json")
         for s, ext in (
@@ -338,14 +358,14 @@ def build(lane, packet, bundle):
                 )
                 u[-1]["id"] = u[-1]["id"].replace("/", "-")
     return {
-        "block": 1,
+        "block": block,
         "lane": lane,
         "week": week,
         "cwd": code,
         "state_dir": sd,
         "deadline_unix": END,
         "code": {
-            "code.json": sha((PUBLIC / (host + "-code.json")).read_bytes()),
+            "code.json": sha((destination / (host + "-code.json")).read_bytes()),
             **{
                 n: pins[n]
                 for n in {x["script"] for x in u}
@@ -358,6 +378,13 @@ def build(lane, packet, bundle):
 
 
 def main():
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--prepare-local-block-two", action="store_true")
+    if parser.parse_args().prepare_local_block_two:
+        prepare_local_block_two()
+        return
     packet, bundle = freeze()
     for device in ("spark_gpu", "spark_cpu", "workstation_gpu", "workstation_cpu"):
         plan = build(device, packet, bundle)
@@ -375,6 +402,33 @@ def main():
             "schemaPin": sha(json.dumps(schema, sort_keys=True).encode()),
         }
     dump(PUBLIC / "questions.json", questions)
+
+
+def prepare_local_block_two():
+    """Prepare the CPU carry retry separately from either block's armed registration."""
+    from w39_runner import verify
+
+    if not (WEEK / "workstation-gpu-hold.json").is_file():
+        raise ValueError("This draft requires the owner's workstation GPU hold")
+    previous = json.loads((WEEK / "blocks/1/workstation_cpu/status.json").read_bytes())
+    if previous["units"]["prepare-carry"]["state"] != "failed":
+        raise ValueError("The first attempt must have a recorded failure")
+    dest = WEEK / "drafts/block-02-local"
+    packet, bundle = freeze(2, dest, hosts=("workstation",), draft=True)
+    cpu = build("workstation_cpu", packet, bundle, 2, dest, draft=True)
+    chosen = ["prepare-carry", "upload-carry", "prepare-TP75-blog-agreement"]
+    available = {u["id"]: u for u in cpu["units"]}
+    cpu["units"] = [available[key] for key in chosen]
+    if any(Path(p).exists() for u in cpu["units"] for p in u["expected"]):
+        raise ValueError("Reconcile existing output before registering the draft")
+    verify(cpu)
+    dump(dest / "workstation_cpu.json", cpu)
+    gpu = build("workstation_gpu", packet, bundle, 2, dest, draft=True)
+    if gpu["units"]:
+        raise ValueError("Workstation GPU hold was lost")
+    verify(gpu)
+    dump(dest / "workstation_gpu.json", gpu)
+    print("Prepared and verified carry preparation, transfer and the TP75 agreement check. GPU queue empty. Draft only.")
 
 
 if __name__ == "__main__":

@@ -72,9 +72,11 @@ def run(week, out, name, guard):
             }
             if not only_worry:
                 x = base(texts)
-                linear = need(texts) @ tw.T + tb
+                need_x = need(texts)
+                linear = need_x @ tw.T + tb
                 arrays.update(
                     x=x,
+                    needX=need_x,
                     tagLogits=linear,
                     tags=expit(linear),
                     ten=np.column_stack(

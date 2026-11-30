@@ -91,7 +91,7 @@ def batches(
         yield from rows
 
 
-def prepare(out, check):
+def prepare(out, check, extend_prefix=None):
     recovery = ROOT.parent / "day-20261128/Q31-recovery"
     if (
         not (ROOT / "Q31-transfer.json").exists()
@@ -116,11 +116,11 @@ def prepare(out, check):
         with zipfile.ZipFile(
             bound(recovery / "original.zip", proof["archivePin"])
         ) as z:
-            return _prepare(out, check, (derived, proof["sourcePin"], z))
-    return _prepare(out, check, None)
+            return _prepare(out, check, (derived, proof["sourcePin"], z), extend_prefix)
+    return _prepare(out, check, None, extend_prefix)
 
 
-def _prepare(out, check, recovered):
+def _prepare(out, check, recovered, extend_prefix=None):
     cfg = read(bound(ROOT / "Q31-registration.json", REG))
     sel = ROOT / "Q31-inputs-a"
     if confirmed(sel) != cfg["selectionReceiptPin"]:
@@ -231,6 +231,9 @@ def _prepare(out, check, recovered):
         loss[value["kind"] if value else "missing"] += 1
     if sum(loss.values()) - loss["missing"] != brec["result"]["loss"]["valid"]:
         raise ValueError("Loss valid count differs")
+    extension = None
+    if extend_prefix is not None:
+        prefix, extension = extend_prefix(other, ids, prefix, check)
     x, y = labels[:prefix], other[:prefix]
     tables = {
         name: table(left, right, authors[parent[:prefix]], levels, check)
@@ -270,5 +273,7 @@ def _prepare(out, check, recovered):
             BReceiptKind="verified outputs after original summary failure",
             BOriginalExit=1,
         )
+    if extension is not None:
+        result["WContinuation"] = extension
     write(out / "table.json", result)
     return result

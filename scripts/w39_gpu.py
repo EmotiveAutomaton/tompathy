@@ -133,6 +133,8 @@ def embeds(out, guard):
 
 
 def run(week, job, name):
+    if os.name == "nt" and (week / "workstation-gpu-hold.json").exists():
+        raise Park("Workstation GPU reserved for the owner")
     gpu.END = END
     if gpu.END != END:
         raise RuntimeError("Wrong inherited cutoff")
