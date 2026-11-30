@@ -1,0 +1,364 @@
+{
+  "checks": {
+    "control": {
+      "independentTablesAgree": true
+    },
+    "counts": {
+      "texts": 1500,
+      "writers": 677
+    },
+    "peakGiB": 0.14248275756835938,
+    "seconds": 2.1359503789572045
+  },
+  "result": {
+    "card": "TP101",
+    "control": {
+      "independentTablesAgree": true
+    },
+    "counts": {
+      "texts": 1500,
+      "writers": 677
+    },
+    "limit": "Agreement measures repeatability of the questions. Accuracy requires an independent answer key.",
+    "parameters": {
+      "audience": {
+        "ask": false,
+        "kappa": 0.3699452639948096,
+        "tier": "unused",
+        "wording": 2
+      },
+      "loss_named": {
+        "ask": true,
+        "kappa": 0.7389304057836956,
+        "tier": "usable",
+        "wording": 2
+      },
+      "own_choice": {
+        "ask": false,
+        "kappa": 0.30502091386029384,
+        "tier": "unused",
+        "wording": 2
+      }
+    },
+    "results": {
+      "audience/BC/joint/folded": {
+        "confusion": [
+          [
+            1452,
+            20
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.30925962048826283,
+            0.6368713579681476
+          ],
+          "validDraws": 2000,
+          "value": 0.4892747701736462
+        },
+        "n": 1500,
+        "tier": "descriptive",
+        "writers": 677
+      },
+      "audience/BC/joint/full": {
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            11,
+            5,
+            12
+          ],
+          [
+            3,
+            17,
+            1452
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.19018534496505543,
+            0.4287674822066918
+          ],
+          "validDraws": 2000,
+          "value": 0.3165635331016358
+        },
+        "n": 1500,
+        "tier": "unused",
+        "writers": 677
+      },
+      "audience/BW/audience/folded": {
+        "confusion": [
+          [
+            1205,
+            78
+          ],
+          [
+            116,
+            101
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.36326299913189314,
+            0.5037091758706932
+          ],
+          "validDraws": 2000,
+          "value": 0.43638948391870047
+        },
+        "n": 1500,
+        "tier": "descriptive",
+        "writers": 677
+      },
+      "audience/BW/audience/full": {
+        "confusion": [
+          [
+            61,
+            8,
+            69
+          ],
+          [
+            22,
+            10,
+            47
+          ],
+          [
+            48,
+            30,
+            1205
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.30875542172212206,
+            0.43015677923107054
+          ],
+          "validDraws": 2000,
+          "value": 0.3699452639948096
+        },
+        "n": 1500,
+        "tier": "unused",
+        "writers": 677
+      },
+      "audience/BW/joint/folded": {
+        "confusion": [
+          [
+            1125,
+            347
+          ],
+          [
+            6,
+            22
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.04315683541104552,
+            0.11407960047489848
+          ],
+          "validDraws": 2000,
+          "value": 0.07886771183433172
+        },
+        "n": 1500,
+        "tier": "unused",
+        "writers": 677
+      },
+      "audience/BW/joint/full": {
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            22,
+            6
+          ],
+          [
+            0,
+            347,
+            1125
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.04315683541104552,
+            0.11407960047489848
+          ],
+          "validDraws": 2000,
+          "value": 0.07886771183433172
+        },
+        "n": 1500,
+        "tier": "unused",
+        "writers": 677
+      },
+      "loss_named/BC/joint/full": {
+        "confusion": [
+          [
+            352,
+            87
+          ],
+          [
+            69,
+            992
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.7088040205873473,
+            0.7780251783644149
+          ],
+          "validDraws": 2000,
+          "value": 0.7457522148893587
+        },
+        "n": 1500,
+        "tier": "usable",
+        "writers": 677
+      },
+      "loss_named/BW/joint/full": {
+        "confusion": [
+          [
+            222,
+            217
+          ],
+          [
+            16,
+            1045
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.5183815013458057,
+            0.6137520892596768
+          ],
+          "validDraws": 2000,
+          "value": 0.5666653441383893
+        },
+        "n": 1500,
+        "tier": "descriptive",
+        "writers": 677
+      },
+      "loss_named/BW/loss_named/full": {
+        "confusion": [
+          [
+            289,
+            76
+          ],
+          [
+            67,
+            1068
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.699244908072546,
+            0.7781201386853676
+          ],
+          "validDraws": 2000,
+          "value": 0.7389304057836956
+        },
+        "n": 1500,
+        "tier": "usable",
+        "writers": 677
+      },
+      "own_choice/BC/joint/full": {
+        "confusion": [
+          [
+            346,
+            63,
+            238
+          ],
+          [
+            1,
+            59,
+            26
+          ],
+          [
+            3,
+            105,
+            659
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.4579852215016551,
+            0.5309624220841023
+          ],
+          "validDraws": 2000,
+          "value": 0.4954042436966037
+        },
+        "n": 1500,
+        "tier": "descriptive",
+        "writers": 677
+      },
+      "own_choice/BW/joint/full": {
+        "confusion": [
+          [
+            170,
+            150,
+            327
+          ],
+          [
+            3,
+            40,
+            43
+          ],
+          [
+            5,
+            104,
+            658
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.25071961096942824,
+            0.3140882219601633
+          ],
+          "validDraws": 2000,
+          "value": 0.2824020456083459
+        },
+        "n": 1500,
+        "tier": "unused",
+        "writers": 677
+      },
+      "own_choice/BW/own_choice/full": {
+        "confusion": [
+          [
+            3,
+            121,
+            50
+          ],
+          [
+            0,
+            134,
+            252
+          ],
+          [
+            0,
+            44,
+            896
+          ]
+        ],
+        "kappa": {
+          "interval": [
+            0.26292470957202685,
+            0.3448140408348386
+          ],
+          "validDraws": 2000,
+          "value": 0.30502091386029384
+        },
+        "n": 1500,
+        "tier": "unused",
+        "writers": 677
+      }
+    }
+  }
+}

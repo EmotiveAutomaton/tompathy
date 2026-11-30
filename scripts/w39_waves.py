@@ -19,10 +19,12 @@ PAIRS = (("FEAR", "fear"), ("SADNESS", "sadness"), ("RAGE", "anger"),
          ("FEAR", "anxiety"), ("SADNESS", "anxiety"))
 
 
-def frozen(week, source, keys, check):
+def frozen(week, source, keys, check, *, job="Q37", original_pin=None):
     rows = staged(week, source)
-    folder = week / "jobs/Q37" / source
+    folder = week / "jobs" / job / source
     receipt = lane.read(folder / "done.json")
+    if original_pin is not None and receipt.get("originalReceiptPin") != original_pin:
+        raise ValueError("The supplemental vectors belong to different original scores")
     if receipt["registration"] != REG or receipt["source"] != source or receipt["rows"] != len(rows):
         raise ValueError("Q37 and source roster differ")
     parts = {key: [] for key in keys}

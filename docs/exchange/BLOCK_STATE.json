@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 3,
+  "currentBlock": 4,
   "blocks": [
     {
       "block": 1,
@@ -2420,14 +2420,131 @@
           "units": [],
           "reason": "Reserved for the owner. No dispatcher. G18 retains 8,770 durable responses."
         }
+      },
+      "closure": {
+        "file": "docs/exchange/r39/block-03/closure.json",
+        "sha256": "c16a0709fbbd4217c3c290b36840e2a0f9e1b97d9d67898283aeb413974551e2",
+        "disposition": "Six CPU units and both input transfers completed. Q40/Q44 completed, and Q45 preserved its prefix at handoff."
       }
+    },
+    {
+      "block": 4,
+      "armedPacific": "2026-11-30T06:09:33-08:00",
+      "reviewDuePacific": "2026-11-30T12:09:33-08:00",
+      "registrationCommit": "d284226d13b1c70047b3b76e93169ea0547240a0",
+      "trigger": "Owner released the workstation GPU after the third block drained its listed work. The previous six-hour boundary was 06:00:38 Pacific.",
+      "scheduler": "One existing desktop Pacific checkpoint, at 00:10, 06:10, 12:10 and 18:10. The next scheduled review is 12:10 on November 30. Early event delivery has no verified route.",
+      "lanes": {
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-04/spark_cpu.json",
+          "sha256": "e874997bd33734ab491fcc4746016d86401add3b18cda4a4838fc616f5eca4cc",
+          "nativeRunnerVerified": true,
+          "owner": {
+            "at": "2026-11-30T06:10:22.744509-08:00",
+            "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+            "pid": 3362545,
+            "startTicks": "100800247"
+          },
+          "startupUnits": {
+            "card-TP92b": "pending",
+            "card-TP92e": "pending",
+            "card-TP94h": "done",
+            "card-TP97a": "pending",
+            "card-TP97b": "failed",
+            "card-TP97c": "pending",
+            "card-TP97d": "failed"
+          },
+          "estimatedListedHours": 0,
+          "fillerIds": []
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-04/spark_gpu.json",
+          "sha256": "893d1a2fd1986f627ab325186215224bb0ad0db0b9bef09dc0f45ae5898bd519",
+          "nativeRunnerVerified": true,
+          "owner": {
+            "at": "2026-11-30T06:10:22.725109-08:00",
+            "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+            "pid": 3362544,
+            "startTicks": "100800247"
+          },
+          "startupUnits": {
+            "Q24b": "pending",
+            "Q42-Q30-change": "pending",
+            "Q42-ed": "running",
+            "Q42-envent": "pending",
+            "Q42-foundational-need-support": "pending",
+            "Q42-real-world-worry-waves": "pending",
+            "Q45": "pending"
+          },
+          "estimatedListedHours": 6.244653785326275,
+          "fillerIds": [
+            "Q45",
+            "Q24b"
+          ]
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-04/workstation_cpu.json",
+          "sha256": "9c8617eb8106b57245a6ab60104358a95912b8cf8a59df98d733217fba5fb917",
+          "nativeRunnerVerified": true,
+          "owner": {
+            "at": "2026-11-30T06:09:54.569276-08:00",
+            "createdTicks": 134405213941942245,
+            "pid": 115216
+          },
+          "startupUnits": {
+            "upload-G22-real-world-worry-waves": "pending",
+            "upload-G18-real-world-worry-waves": "pending",
+            "upload-G19-ed": "pending",
+            "upload-G18-cosowell-release-2": "done",
+            "upload-G21-real-world-worry-waves": "pending",
+            "upload-G22-foundational-need-support": "pending",
+            "upload-G19-real-world-worry-waves": "pending",
+            "upload-G19-Q30-change": "pending",
+            "upload-G18-foundational-need-support": "pending",
+            "upload-G19-foundational-need-support": "pending",
+            "upload-G19-envent": "pending"
+          },
+          "estimatedListedHours": 0,
+          "fillerIds": []
+        },
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-04/workstation_gpu.json",
+          "sha256": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c",
+          "nativeRunnerVerified": true,
+          "owner": {
+            "at": "2026-11-30T06:09:54.569624-08:00",
+            "createdTicks": 134405213941808781,
+            "pid": 110448
+          },
+          "startupUnits": {
+            "G21-real-world-worry-waves": "pending",
+            "G19-foundational-need-support": "pending",
+            "G19-Q30-change": "pending",
+            "G13r": "pending",
+            "G19-envent": "pending",
+            "G22-foundational-need-support": "pending",
+            "G18-real-world-worry-waves": "pending",
+            "G22-real-world-worry-waves": "pending",
+            "G19-real-world-worry-waves": "pending",
+            "G18-foundational-need-support": "running",
+            "G18-cosowell-release-2": "done",
+            "G19-ed": "pending"
+          },
+          "estimatedListedHours": 16.480045382658325,
+          "fillerIds": [
+            "G13r"
+          ]
+        }
+      },
+      "startup": "docs/exchange/r39/block-04/startup.json",
+      "startupSha256": "99bb2ed48ad23ab3facc9ef609a5763cb40db01cb465e8410552adfdc22e8e3a"
     }
   ],
   "onNextWake": [
-    "Read Block 3 CPU receipts and the inherited Block 2 Spark GPU state. Verify new outputs and exact releases. Keep the workstation GPU reserved.",
-    "File the completed local transfers. Preserve running listed Spark work. When replacing an idle/filler dispatcher, retire the exact owner cooperatively and verify saved rows before the successor starts.",
-    "Reconcile TP101 and gate-eligible Q42 before registering its parameters. Keep the three closed replay failures and the two unresolved event binding holds. No scores are reclassified.",
-    "Use section 6 priority. TP97a needs the survey fields, TP93 needs its source export key and cohort, TP99 lacks reader B embeddings, and TP111 awaits an empirical settings comparison."
+    "Read the four signed Block 4 queues and their native owners in blocks/4. Preserve listed work still running, especially Q42 and G18, across the boundary.",
+    "Land completed degrees of coverage and scientific results once. TP94h, TP92b, G18 CoSoWELL and G18 need-support have early terminal receipts. Verify all other outputs at the wake.",
+    "Preserve the four TP97 exit-1 audits. Next block, retry TP97b/d from the saved channel table. Register the supplemental Q37-coso-vectors ahead of TP97a/c with the original Q37 receipt pinned. Verify all 118 batches against the 19 original logits and their ordered IDs; no tag or channel refits. Use fresh attempt paths. Across-block retry cap is one.",
+    "Continue section 6 order. TP100 needs its original three-way timing roster and compatible event columns. TP94g needs its item mapping frozen before scoring. TP93, TP99 and TP111 retain their existing dependencies."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -2438,26 +2555,49 @@
     "TP111": "Waiting for Sounding Line's aggregate SET2–SET6 return."
   },
   "gearOverride": {
-    "workstationGear": 1,
-    "gpu": "reserved for owner until explicit resume",
+    "workstationGear": 2,
     "sparkGear": 2,
-    "checkedUTC": "2026-11-30T00:03:09.785505+00:00",
-    "job": "G18-cosowell-release-2",
-    "durable": 8770,
-    "valid": 8710,
-    "eligible": 8832,
-    "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
-    "rowsPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
-    "nativeExit": 76,
-    "runnerExit": {
-      "at": "2026-11-29T23:58:40.890678+00:00",
-      "owner": {
-        "at": "2026-11-29T19:20:06.071496+00:00",
-        "createdTicks": 134404536056931667,
-        "pid": 9432
+    "effectivePacific": "2026-11-30T06:09:33-08:00",
+    "ownerReleasedWorkstation": true,
+    "cosowellResume": {
+      "additional": 62,
+      "additionalValid": 60,
+      "arm": {
+        "activeSeconds": 3796.410314199835,
+        "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+        "rows": 8832,
+        "rowsPin": "510545202975e324504408396a7a777ceaab91c8befa41af5a38ecd8611cce1b",
+        "valid": 8770
       },
-      "wall": 16714.82592368126
-    },
-    "localOllamaModelsAfterPark": 0
-  }
+      "endedUTC": "2026-11-30T14:10:30.395118+00:00",
+      "prefixPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
+      "preservedRows": 8770,
+      "sourceReceiptPin": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430"
+    }
+  },
+  "gearHistory": [
+    {
+      "workstationGear": 1,
+      "gpu": "reserved for owner until explicit resume",
+      "sparkGear": 2,
+      "checkedUTC": "2026-11-30T00:03:09.785505+00:00",
+      "job": "G18-cosowell-release-2",
+      "durable": 8770,
+      "valid": 8710,
+      "eligible": 8832,
+      "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+      "rowsPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
+      "nativeExit": 76,
+      "runnerExit": {
+        "at": "2026-11-29T23:58:40.890678+00:00",
+        "owner": {
+          "at": "2026-11-29T19:20:06.071496+00:00",
+          "createdTicks": 134404536056931667,
+          "pid": 9432
+        },
+        "wall": 16714.82592368126
+      },
+      "localOllamaModelsAfterPark": 0
+    }
+  ]
 }

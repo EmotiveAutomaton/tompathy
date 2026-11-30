@@ -1,0 +1,259 @@
+{
+  "arm": {
+    "block": 4,
+    "armed_unix": 1796047773,
+    "block_end_unix": 1796069373,
+    "registeredCommit": "d284226d13b1c70047b3b76e93169ea0547240a0",
+    "queues": {
+      "spark_cpu": "e874997bd33734ab491fcc4746016d86401add3b18cda4a4838fc616f5eca4cc",
+      "spark_gpu": "893d1a2fd1986f627ab325186215224bb0ad0db0b9bef09dc0f45ae5898bd519",
+      "workstation_cpu": "9c8617eb8106b57245a6ab60104358a95912b8cf8a59df98d733217fba5fb917",
+      "workstation_gpu": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c"
+    }
+  },
+  "at": "2026-11-30T14:10:57.5833012+00:00",
+  "lanes": {
+    "spark_cpu": {
+      "queue": "docs/exchange/r39/block-04/spark_cpu.json",
+      "sha256": "e874997bd33734ab491fcc4746016d86401add3b18cda4a4838fc616f5eca4cc",
+      "nativeRunnerVerified": true,
+      "owner": {
+        "at": "2026-11-30T06:10:22.744509-08:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 3362545,
+        "startTicks": "100800247"
+      },
+      "startupUnits": {
+        "card-TP92b": "pending",
+        "card-TP92e": "pending",
+        "card-TP94h": "done",
+        "card-TP97a": "pending",
+        "card-TP97b": "failed",
+        "card-TP97c": "pending",
+        "card-TP97d": "failed"
+      },
+      "estimatedListedHours": 0,
+      "fillerIds": []
+    },
+    "spark_gpu": {
+      "queue": "docs/exchange/r39/block-04/spark_gpu.json",
+      "sha256": "893d1a2fd1986f627ab325186215224bb0ad0db0b9bef09dc0f45ae5898bd519",
+      "nativeRunnerVerified": true,
+      "owner": {
+        "at": "2026-11-30T06:10:22.725109-08:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 3362544,
+        "startTicks": "100800247"
+      },
+      "startupUnits": {
+        "Q24b": "pending",
+        "Q42-Q30-change": "pending",
+        "Q42-ed": "running",
+        "Q42-envent": "pending",
+        "Q42-foundational-need-support": "pending",
+        "Q42-real-world-worry-waves": "pending",
+        "Q45": "pending"
+      },
+      "estimatedListedHours": 6.244653785326275,
+      "fillerIds": [
+        "Q45",
+        "Q24b"
+      ]
+    },
+    "workstation_cpu": {
+      "queue": "docs/exchange/r39/block-04/workstation_cpu.json",
+      "sha256": "9c8617eb8106b57245a6ab60104358a95912b8cf8a59df98d733217fba5fb917",
+      "nativeRunnerVerified": true,
+      "owner": {
+        "at": "2026-11-30T06:09:54.569276-08:00",
+        "createdTicks": 134405213941942245,
+        "pid": 115216
+      },
+      "startupUnits": {
+        "upload-G22-real-world-worry-waves": "pending",
+        "upload-G18-real-world-worry-waves": "pending",
+        "upload-G19-ed": "pending",
+        "upload-G18-cosowell-release-2": "done",
+        "upload-G21-real-world-worry-waves": "pending",
+        "upload-G22-foundational-need-support": "pending",
+        "upload-G19-real-world-worry-waves": "pending",
+        "upload-G19-Q30-change": "pending",
+        "upload-G18-foundational-need-support": "pending",
+        "upload-G19-foundational-need-support": "pending",
+        "upload-G19-envent": "pending"
+      },
+      "estimatedListedHours": 0,
+      "fillerIds": []
+    },
+    "workstation_gpu": {
+      "queue": "docs/exchange/r39/block-04/workstation_gpu.json",
+      "sha256": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c",
+      "nativeRunnerVerified": true,
+      "owner": {
+        "at": "2026-11-30T06:09:54.569624-08:00",
+        "createdTicks": 134405213941808781,
+        "pid": 110448
+      },
+      "startupUnits": {
+        "G21-real-world-worry-waves": "pending",
+        "G19-foundational-need-support": "pending",
+        "G19-Q30-change": "pending",
+        "G13r": "pending",
+        "G19-envent": "pending",
+        "G22-foundational-need-support": "pending",
+        "G18-real-world-worry-waves": "pending",
+        "G22-real-world-worry-waves": "pending",
+        "G19-real-world-worry-waves": "pending",
+        "G18-foundational-need-support": "running",
+        "G18-cosowell-release-2": "done",
+        "G19-ed": "pending"
+      },
+      "estimatedListedHours": 16.480045382658325,
+      "fillerIds": [
+        "G13r"
+      ]
+    }
+  },
+  "sparkReader": {
+    "unit": "Q42-ed",
+    "owner": {
+      "at": "2026-11-30T06:10:22.804224-08:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q42",
+      "pid": 3362552,
+      "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+      "startTicks": "100800253"
+    },
+    "progress": {
+      "at": "2026-11-30T06:10:52.873442-08:00",
+      "residentBytes": 21392869292,
+      "rows": 81,
+      "total": 23850,
+      "valid": 81
+    },
+    "models": [
+      "qwen3.5:35b"
+    ],
+    "nativeVerified": true
+  },
+  "workstationReader": {
+    "checked": "2026-11-30T14:21:35.3440060+00:00",
+    "unit": "G18-real-world-worry-waves",
+    "owner": {
+      "at": "2026-11-30T06:18:20.135506-08:00",
+      "createdTicks": 134405218997909226,
+      "job": "G18",
+      "pid": 114588,
+      "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+    },
+    "nativeVerified": true,
+    "models": {
+      "name": "qwen3.5:9b",
+      "size_vram": 5994383931,
+      "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7"
+    },
+    "progress": {
+      "at": "2026-11-30T06:21:34.849209-08:00",
+      "residentBytes": 5994383931,
+      "rows": 461,
+      "total": 7299,
+      "valid": 460
+    }
+  },
+  "cosowellResume": {
+    "additional": 62,
+    "additionalValid": 60,
+    "arm": {
+      "activeSeconds": 3796.410314199835,
+      "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+      "rows": 8832,
+      "rowsPin": "510545202975e324504408396a7a777ceaab91c8befa41af5a38ecd8611cce1b",
+      "valid": 8770
+    },
+    "endedUTC": "2026-11-30T14:10:30.395118+00:00",
+    "prefixPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
+    "preservedRows": 8770,
+    "sourceReceiptPin": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430"
+  },
+  "workstationNeedSupport": {
+    "receiptPin": "1c02795bc0a100903ca3cde2569248d95a2f5bb430f593f1f50b681dba427653",
+    "arms": {
+      "W-need": {
+        "activeSeconds": 458.6363678000489,
+        "protocolPin": "2bcec4c528eacea451b544a63b92f8ab488335e9d9b253ed1cf0b9a11e93b8b1",
+        "rows": 1104,
+        "rowsPin": "0badc7ba0063ec4d1d729c8a892d4fcaaec7a81a72ac2a75d7ebf22ddeb3b1b5",
+        "valid": 1104
+      }
+    }
+  },
+  "sparkCpuAfterStartup": {
+    "observed": "2026-11-30T14:19:53.288553+00:00",
+    "units": {
+      "card-TP92b": {
+        "state": "done",
+        "exit": 0,
+        "nativeExited": true,
+        "reason": null,
+        "logPin": null
+      },
+      "card-TP92e": {
+        "state": "pending",
+        "exit": null,
+        "nativeExited": null,
+        "reason": null,
+        "logPin": null
+      },
+      "card-TP94h": {
+        "state": "done",
+        "exit": 0,
+        "nativeExited": true,
+        "reason": null,
+        "logPin": null
+      },
+      "card-TP97a": {
+        "state": "failed",
+        "exit": 1,
+        "nativeExited": true,
+        "reason": "KeyError: 'needX is not a file in the archive'",
+        "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb"
+      },
+      "card-TP97b": {
+        "state": "failed",
+        "exit": 1,
+        "nativeExited": true,
+        "reason": "KeyError: 'needX is not a file in the archive'",
+        "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb"
+      },
+      "card-TP97c": {
+        "state": "failed",
+        "exit": 1,
+        "nativeExited": true,
+        "reason": "KeyError: 'needX is not a file in the archive'",
+        "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb"
+      },
+      "card-TP97d": {
+        "state": "failed",
+        "exit": 1,
+        "nativeExited": true,
+        "reason": "KeyError: 'needX is not a file in the archive'",
+        "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb"
+      }
+    }
+  },
+  "coSoWELLRepair": {
+    "exit": 1,
+    "originalBatchCount": 118,
+    "missingColumn": "needX",
+    "attempt": "Block 4 exits preserved; new code prepared for the single next-block retry.",
+    "channelsOnly": [
+      "TP97b",
+      "TP97d"
+    ],
+    "requireSupplement": [
+      "TP97a",
+      "TP97c"
+    ],
+    "supplement": "Q37-coso-vectors, same pinned need encoder and original tag-logit reproduction in every batch."
+  }
+}

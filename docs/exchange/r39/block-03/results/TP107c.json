@@ -1,0 +1,883 @@
+{
+  "checks": {
+    "control": {
+      "happinessControl": "bound to TP107a"
+    },
+    "counts": {
+      "missingTargets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "texts": 6600,
+      "writers": 2379
+    },
+    "peakGiB": 4.813274383544922,
+    "seconds": 72.42852138297167
+  },
+  "result": {
+    "card": "TP107c",
+    "control": {
+      "happinessControl": "bound to TP107a"
+    },
+    "counts": {
+      "missingTargets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "texts": 6600,
+      "writers": 2379
+    },
+    "limit": "A head can learn a dataset's prompt. These held-out-writer results do not establish transfer to another source.",
+    "ratings": [
+      "suddenness",
+      "familiarity",
+      "predict_event",
+      "pleasantness",
+      "unpleasantness",
+      "goal_relevance",
+      "chance_responsblt",
+      "self_responsblt",
+      "other_responsblt",
+      "predict_conseq",
+      "goal_support",
+      "urgency",
+      "self_control",
+      "other_control",
+      "chance_control",
+      "accept_conseq",
+      "standards",
+      "social_norms",
+      "attention",
+      "not_consider",
+      "effort",
+      "intensity"
+    ],
+    "tables": {
+      "B": 2000,
+      "alphas": [
+        0.1,
+        1.0,
+        10.0,
+        100.0,
+        1000.0
+      ],
+      "columns": [
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.045023765992233955,
+          "band_lo": -0.023549984337003796,
+          "column": 0,
+          "gain": -0.027734766725378335,
+          "gain_hi": -0.00909838934395859,
+          "gain_lo": -0.047643338113314906,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.5221634592378538,
+          "r_fixed_hi": 0.5400947399717475,
+          "r_fixed_lo": 0.5042104617219573,
+          "r_taught": 0.49442869251247545,
+          "r_taught_common": 0.49442869251247545,
+          "r_taught_hi": 0.5128761908346834,
+          "r_taught_lo": 0.47628357303999214
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.04731513418414928,
+          "band_lo": -0.02353749486798339,
+          "column": 1,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.42096038704768035,
+          "r_taught_common": null,
+          "r_taught_hi": 0.4420783912298448,
+          "r_taught_lo": 0.39876033459410454
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.04379890389207564,
+          "band_lo": -0.021832633017452637,
+          "column": 2,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.4010015600948776,
+          "r_taught_common": null,
+          "r_taught_hi": 0.4240300630122186,
+          "r_taught_lo": 0.37914699668691687
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.08550918082400386,
+          "band_lo": 0.012520652825810188,
+          "column": 3,
+          "gain": -0.12403401944935732,
+          "gain_hi": -0.10899560639127945,
+          "gain_lo": -0.13949457702095616,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.7651835987870974,
+          "r_fixed_hi": 0.7792348185080334,
+          "r_fixed_lo": 0.7514287993405051,
+          "r_taught": 0.6411495793377401,
+          "r_taught_common": 0.6411495793377401,
+          "r_taught_hi": 0.655561027219006,
+          "r_taught_lo": 0.6264259071965241
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.07440953671190537,
+          "band_lo": 0.008679388376532515,
+          "column": 4,
+          "gain": -0.11262301070427427,
+          "gain_hi": -0.09713957800293695,
+          "gain_lo": -0.1293355185662626,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.7337376831843294,
+          "r_fixed_hi": 0.7484866482284843,
+          "r_fixed_lo": 0.7186601326848335,
+          "r_taught": 0.6211146724800551,
+          "r_taught_common": 0.6211146724800551,
+          "r_taught_hi": 0.637197911654281,
+          "r_taught_lo": 0.6047210289305335
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.05960663258102863,
+          "band_lo": -0.008498695914191473,
+          "column": 5,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.46630440748339114,
+          "r_taught_common": null,
+          "r_taught_hi": 0.4861857196324465,
+          "r_taught_lo": 0.4446991550058156
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.03197867513619823,
+          "band_lo": -0.029134215101267343,
+          "column": 6,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.3501203773664907,
+          "r_taught_common": null,
+          "r_taught_hi": 0.37257532005888555,
+          "r_taught_lo": 0.32788874838586934
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.045032947575715604,
+          "band_lo": -0.02118736477231275,
+          "column": 7,
+          "gain": -0.06349466572709683,
+          "gain_hi": -0.04441740398612556,
+          "gain_lo": -0.08252216651570005,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.6142660736298009,
+          "r_fixed_hi": 0.6311457388891097,
+          "r_fixed_lo": 0.5965239220142824,
+          "r_taught": 0.5507714079027041,
+          "r_taught_common": 0.5507714079027041,
+          "r_taught_hi": 0.5687067014510873,
+          "r_taught_lo": 0.5331200609474478
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.03680286315971546,
+          "band_lo": -0.02610444796315033,
+          "column": 8,
+          "gain": -0.015847939350287277,
+          "gain_hi": 0.004366405279707071,
+          "gain_lo": -0.03603076536622375,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.5211778834994355,
+          "r_fixed_hi": 0.5400442968356226,
+          "r_fixed_lo": 0.502101423097,
+          "r_taught": 0.5053299441491482,
+          "r_taught_common": 0.5053299441491482,
+          "r_taught_hi": 0.524306764670639,
+          "r_taught_lo": 0.4862398605242817
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            100.0,
+            10.0,
+            100.0,
+            100.0
+          ],
+          "band_hi": 0.039841482979272515,
+          "band_lo": -0.028317919403508484,
+          "column": 9,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.23927905397477348,
+          "r_taught_common": null,
+          "r_taught_hi": 0.26241425462448964,
+          "r_taught_lo": 0.21484834851179163
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.06704649657151371,
+          "band_lo": -0.0021851164357804416,
+          "column": 10,
+          "gain": -0.037082463978236446,
+          "gain_hi": -0.018241382117317934,
+          "gain_lo": -0.054852272655361654,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.6008446507625924,
+          "r_fixed_hi": 0.6198568298701955,
+          "r_fixed_lo": 0.5828200883866594,
+          "r_taught": 0.563762186784356,
+          "r_taught_common": 0.563762186784356,
+          "r_taught_hi": 0.5810237641113783,
+          "r_taught_lo": 0.5458360664406353
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.036991065318684076,
+          "band_lo": -0.025415742949608387,
+          "column": 11,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.3313691287029353,
+          "r_taught_common": null,
+          "r_taught_hi": 0.35498189914517897,
+          "r_taught_lo": 0.3078000491460892
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.0333066286362951,
+          "band_lo": -0.025021376175094902,
+          "column": 12,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.41306508323082236,
+          "r_taught_common": null,
+          "r_taught_hi": 0.43319173293155133,
+          "r_taught_lo": 0.3926473402036406
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.040341298968236176,
+          "band_lo": -0.02332253455804806,
+          "column": 13,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.41412454770788104,
+          "r_taught_common": null,
+          "r_taught_hi": 0.43525950385049994,
+          "r_taught_lo": 0.39337527332567057
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            100.0,
+            10.0
+          ],
+          "band_hi": 0.04209074921081885,
+          "band_lo": -0.02539608584260133,
+          "column": 14,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.36796614865365707,
+          "r_taught_common": null,
+          "r_taught_hi": 0.39252749596175496,
+          "r_taught_lo": 0.3445416984847171
+        },
+        {
+          "alpha_by_fold": [
+            100.0,
+            100.0,
+            100.0,
+            10.0,
+            100.0
+          ],
+          "band_hi": 0.0353937901740742,
+          "band_lo": -0.034703013603069856,
+          "column": 15,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.23297327910887752,
+          "r_taught_common": null,
+          "r_taught_hi": 0.25801754911264174,
+          "r_taught_lo": 0.2067421675919461
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.07077254712314153,
+          "band_lo": -0.0010080559208946478,
+          "column": 16,
+          "gain": 0.06536109844012133,
+          "gain_hi": 0.08772623947140606,
+          "gain_lo": 0.04343225483529086,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.44846711210699003,
+          "r_fixed_hi": 0.4702330382466482,
+          "r_fixed_lo": 0.42701661074579483,
+          "r_taught": 0.5138282105471114,
+          "r_taught_common": 0.5138282105471114,
+          "r_taught_hi": 0.5329703626812713,
+          "r_taught_lo": 0.4930748525725278
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            100.0,
+            10.0
+          ],
+          "band_hi": 0.05404236870445823,
+          "band_lo": -0.01087743149409116,
+          "column": 17,
+          "gain": 0.07040796865440019,
+          "gain_hi": 0.09508216427887002,
+          "gain_lo": 0.046309084067217385,
+          "n": 6600,
+          "n_common": 6600,
+          "n_writers": 2379,
+          "r_fixed": 0.39206423480758623,
+          "r_fixed_hi": 0.4171754547497695,
+          "r_fixed_lo": 0.3667196394501951,
+          "r_taught": 0.4624722034619864,
+          "r_taught_common": 0.4624722034619864,
+          "r_taught_hi": 0.48331065286934094,
+          "r_taught_lo": 0.4408366454596379
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.031871520867765554,
+          "band_lo": -0.028044495303816273,
+          "column": 18,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.31029482012353127,
+          "r_taught_common": null,
+          "r_taught_hi": 0.3320435481868298,
+          "r_taught_lo": 0.2890995026804262
+        },
+        {
+          "alpha_by_fold": [
+            100.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.05233653998801717,
+          "band_lo": -0.013206824652746935,
+          "column": 19,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.46536515638231174,
+          "r_taught_common": null,
+          "r_taught_hi": 0.4866730717460165,
+          "r_taught_lo": 0.44461814496044594
+        },
+        {
+          "alpha_by_fold": [
+            100.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.0362512955833764,
+          "band_lo": -0.024236013631647315,
+          "column": 20,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.3713565703821055,
+          "r_taught_common": null,
+          "r_taught_hi": 0.39451832999194414,
+          "r_taught_lo": 0.347627633768035
+        },
+        {
+          "alpha_by_fold": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "band_hi": 0.03827731239673385,
+          "band_lo": -0.02211222634463899,
+          "column": 21,
+          "gain": null,
+          "gain_hi": null,
+          "gain_lo": null,
+          "n": 6600,
+          "n_common": 0,
+          "n_writers": 2379,
+          "r_fixed": null,
+          "r_fixed_hi": null,
+          "r_fixed_lo": null,
+          "r_taught": 0.3843716019597505,
+          "r_taught_common": null,
+          "r_taught_hi": 0.40730859522721335,
+          "r_taught_lo": 0.3611260471726175
+        }
+      ],
+      "n_folds": 5,
+      "n_perm": 200,
+      "strata_used": false
+    },
+    "verdicts": {
+      "accept_conseq": {
+        "readable": {
+          "reason": "r_taught lower end 0.207 above band_hi 0.035 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "attention": {
+        "readable": {
+          "reason": "r_taught lower end 0.289 above band_hi 0.032 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "chance_control": {
+        "readable": {
+          "reason": "r_taught lower end 0.345 above band_hi 0.042 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "chance_responsblt": {
+        "readable": {
+          "reason": "r_taught lower end 0.328 above band_hi 0.032 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "effort": {
+        "readable": {
+          "reason": "r_taught lower end 0.348 above band_hi 0.036 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "familiarity": {
+        "readable": {
+          "reason": "r_taught lower end 0.399 above band_hi 0.047 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "goal_relevance": {
+        "readable": {
+          "reason": "r_taught lower end 0.445 above band_hi 0.060 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "goal_support": {
+        "readable": {
+          "reason": "r_taught lower end 0.546 above band_hi 0.067 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [-0.055, -0.018] below zero",
+          "verdict": "missed"
+        }
+      },
+      "intensity": {
+        "readable": {
+          "reason": "r_taught lower end 0.361 above band_hi 0.038 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "not_consider": {
+        "readable": {
+          "reason": "r_taught lower end 0.445 above band_hi 0.052 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "other_control": {
+        "readable": {
+          "reason": "r_taught lower end 0.393 above band_hi 0.040 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "other_responsblt": {
+        "readable": {
+          "reason": "r_taught lower end 0.486 above band_hi 0.037 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [-0.036, 0.004] holds zero",
+          "verdict": "undecided"
+        }
+      },
+      "pleasantness": {
+        "readable": {
+          "reason": "r_taught lower end 0.626 above band_hi 0.086 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [-0.139, -0.109] below zero",
+          "verdict": "missed"
+        }
+      },
+      "predict_conseq": {
+        "readable": {
+          "reason": "r_taught lower end 0.215 above band_hi 0.040 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "predict_event": {
+        "readable": {
+          "reason": "r_taught lower end 0.379 above band_hi 0.044 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "self_control": {
+        "readable": {
+          "reason": "r_taught lower end 0.393 above band_hi 0.033 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      },
+      "self_responsblt": {
+        "readable": {
+          "reason": "r_taught lower end 0.533 above band_hi 0.045 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [-0.083, -0.044] below zero",
+          "verdict": "missed"
+        }
+      },
+      "social_norms": {
+        "readable": {
+          "reason": "r_taught lower end 0.441 above band_hi 0.054 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [0.046, 0.095] above zero",
+          "verdict": "met"
+        }
+      },
+      "standards": {
+        "readable": {
+          "reason": "r_taught lower end 0.493 above band_hi 0.071 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [0.043, 0.088] above zero",
+          "verdict": "met"
+        }
+      },
+      "suddenness": {
+        "readable": {
+          "reason": "r_taught lower end 0.476 above band_hi 0.045 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [-0.048, -0.009] below zero",
+          "verdict": "missed"
+        }
+      },
+      "unpleasantness": {
+        "readable": {
+          "reason": "r_taught lower end 0.605 above band_hi 0.074 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain interval [-0.129, -0.097] below zero",
+          "verdict": "missed"
+        }
+      },
+      "urgency": {
+        "readable": {
+          "reason": "r_taught lower end 0.308 above band_hi 0.037 and zero",
+          "verdict": "met"
+        },
+        "taught_beats_fixed": {
+          "reason": "gain missing (no fixed reading given)",
+          "verdict": "void"
+        }
+      }
+    }
+  }
+}

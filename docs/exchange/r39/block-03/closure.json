@@ -1,0 +1,298 @@
+{
+  "block": 3,
+  "cards": {
+    "TP101": {
+      "aggregatePin": "02fa8b4e3cd7b8ddd233f5ca8a8a1df7ce1886479f47ec16c0665ed29c13da4d",
+      "sourceChecksPin": "ffa1b5935bc2fbf2f176388ae601a1a3f31c774292cde8875d37baf75097f535",
+      "sourceReceiptPin": "9aa9c264960409dfac05cec3f0c6e3aa5c50f5c77cdf0fa842f0a26d659b8ef2",
+      "sourceTablePin": "432acf05d4cf71fe16a2dd903951e435cdeed008b3d4fd0b5669fc372ba79b53"
+    },
+    "TP107a": {
+      "aggregatePin": "a12eb401dea11d5b7821a5eba5c63f44eddd38155fedd1c83b5f776b8f3142d4",
+      "sourceChecksPin": "30c9b520c51d61c435cc1935f4f6838892e5370e256ef804b161bfabfbdc34ae",
+      "sourceReceiptPin": "e95b4b3003216a3413877486ba646df97955aef7e145bcd6c967b0190df77d1c",
+      "sourceTablePin": "35c2c4b0a071a2005eb1b81e28e9104d2debbd49fb88e5692178d0f9e1460539"
+    },
+    "TP107b": {
+      "aggregatePin": "675133efaf3cd02be7da941ac6c80d32169cadcfafaa8fea9d8622d39c221f67",
+      "sourceChecksPin": "5aef047c6a296eabb70c8d4cdd8377e8bb45fcc1b607d81a75a1ef92f4d84e00",
+      "sourceReceiptPin": "fe01ead956046d77fef77104095315daa96714fce3226cef01c739a7661da791",
+      "sourceTablePin": "af1e88f59b34e9136dc0f993c3ac1dbf74aadd6818136a900bea0f23cc090f4b"
+    },
+    "TP107c": {
+      "aggregatePin": "a4b7c9748b22ef62ddd327e5a81f66ba9fbdcddbfd8a3c32cc4c9f66f7249eed",
+      "sourceChecksPin": "fcc40fdb8868a12c659d2e3da6d5a098e238222e8eacdeb6376287bb82c870f1",
+      "sourceReceiptPin": "fabf3de62cebf999ea12e2a0783efea1fab7b83b9fd29f88ac4e1345f551fe4d",
+      "sourceTablePin": "58feebd2236c7bf42b74543c933025e66955704e3202390dbfba908572adca3f"
+    },
+    "TP94a": {
+      "aggregatePin": "7061236087e9021703554f753cb127f17844136e329606ea16c207057a279a2e",
+      "sourceChecksPin": "89dc43661a27ca16ecf1ad4f2bb24f95fc3948ada3af68a3d47f13be57be2784",
+      "sourceReceiptPin": "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6",
+      "sourceTablePin": "d46594b5b8fb46157b4861dc82d716292b38641606a41fc06db59f214310ec75"
+    },
+    "TP94bcde": {
+      "aggregatePin": "206685ff50c78e69581570ae2dedaa887fb064a57637ae085e7621c52de362e3",
+      "sourceChecksPin": "f966669405af8b7b9adab257e478662e95b23c4e971f111a0db57907369543f1",
+      "sourceReceiptPin": "9c7e88e8d790c51b4d708f5f2ab17af32e750b377f1b7dfa0874ff687a5ff48d",
+      "sourceTablePin": "3f6bdf63deb111b57d53c1a4ef4a243576278fec094270b4d788393a04d9204d"
+    }
+  },
+  "gatePin": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+  "jobs": {
+    "Q40": {
+      "arms": {
+        "B-direct": {
+          "activeSeconds": 7067.638318528538,
+          "protocolPin": "ee8c88e3c42be6982dfc4aa97501ce6c0bf898c70c5b0b6d55e9ddfa3a8f46dd",
+          "rows": 6693,
+          "rowsPin": "784ec93679f2baf11173fd4ac696bec674946614baa00e5d4869764b6ae542a9",
+          "valid": 6692
+        },
+        "C-direct": {
+          "activeSeconds": 11975.841177410446,
+          "protocolPin": "aaf2ac80e53679c5dc37a1e9d497bfd4d38e09abec137d71b8914593ed21d8ec",
+          "rows": 3456,
+          "rowsPin": "4151dc36a3b462852b7b3e3db34a72c656c4121ba8990918450556fa1d924b3b",
+          "valid": 3455
+        }
+      },
+      "at": "2026-11-30T08:25:27.414358+00:00",
+      "rows": 6693,
+      "sourceReceiptPin": "bb533b61fb4e08bffe28ad36dee68f3c7587435ee2129185828be269a284354f"
+    },
+    "Q44": {
+      "arms": {
+        "B-skill": {
+          "activeSeconds": 6.504280580789782,
+          "protocolPin": "aaf67bf7decd7b48eab0e992a6b434d8559608315e6237331db2910bcd12bacc",
+          "rows": 25,
+          "rowsPin": "43e693376567a2c6391fb392bb6dc31cc885e08ecdfba8194b82ed6391453abb",
+          "valid": 25
+        },
+        "C-skill": {
+          "activeSeconds": 17.323845803854056,
+          "protocolPin": "56846ecbf7433db5f2faea98d4c47e9875d9e6d32533d555de3eeda989412a08",
+          "rows": 25,
+          "rowsPin": "3ac143f2d6cdfcf2789b89bc22da452f25172ad0d2701578704e124852a0315b",
+          "valid": 25
+        }
+      },
+      "at": "2026-11-30T08:26:11.625500+00:00",
+      "rows": 25,
+      "sourceReceiptPin": "89188bd9d9fed326e7f17aee6c47c3cdc881b9b576add544fd2d8be21be4e605"
+    }
+  },
+  "lanes": {
+    "spark_cpu": {
+      "idleSeconds": 1440.0329959392548,
+      "lane": "spark_cpu",
+      "owner": {
+        "at": "2026-11-30T08:01:09.831260+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 3014097,
+        "startTicks": "98584956"
+      },
+      "queuePin": "d2f5eee522e77b0aab155766eec951eefd3f249d3335254c89f39be32c7cdd6f",
+      "units": {
+        "card-TP101": {
+          "after": 1796027209.2392282,
+          "ended": "2026-11-30T08:29:48.434425+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3064700,
+          "seconds": 28.012447595596313,
+          "started": "2026-11-30T08:29:44.427737+00:00",
+          "state": "done",
+          "tries": 25
+        },
+        "card-TP107a": {
+          "after": 1796027208.2272558,
+          "ended": "2026-11-30T08:28:22.364459+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3064320,
+          "seconds": 57.01943230628967,
+          "started": "2026-11-30T08:27:49.352388+00:00",
+          "state": "done",
+          "tries": 25
+        },
+        "card-TP107b": {
+          "ended": "2026-11-30T08:28:30.378132+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3064430,
+          "seconds": 8.002155303955078,
+          "started": "2026-11-30T08:28:22.370077+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP107c": {
+          "ended": "2026-11-30T08:29:44.413287+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3064464,
+          "seconds": 74.01488971710205,
+          "started": "2026-11-30T08:28:30.392807+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP94a": {
+          "after": 1796027206.1958804,
+          "ended": "2026-11-30T08:27:01.320354+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3064116,
+          "seconds": 36.01479911804199,
+          "started": "2026-11-30T08:26:49.312636+00:00",
+          "state": "done",
+          "tries": 25
+        },
+        "card-TP94bcde": {
+          "after": 1796027207.215316,
+          "ended": "2026-11-30T08:27:49.338496+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3064161,
+          "seconds": 72.02234292030334,
+          "started": "2026-11-30T08:27:01.324840+00:00",
+          "state": "done",
+          "tries": 25
+        }
+      },
+      "updated": "2026-11-30T08:29:48.455765+00:00"
+    },
+    "spark_gpu": {
+      "idleSeconds": 0.0,
+      "lane": "spark_gpu",
+      "owner": {
+        "at": "2026-11-30T01:35:03.522566+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 2686621,
+        "startTicks": "96268327"
+      },
+      "queuePin": "e7e801cef59b8cc2d52f82e6efdd86c06c288eaf432d02ac4a0793535ba81009",
+      "units": {
+        "Q40-real-world-worry-waves": {
+          "ended": "2026-11-30T08:25:27.860777+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2758023,
+          "seconds": 19199.444174051285,
+          "started": "2026-11-30T03:05:28.411750+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q44-sznycer-pride-shame-si": {
+          "ended": "2026-11-30T08:26:11.904493+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3063759,
+          "seconds": 44.02363157272339,
+          "started": "2026-11-30T08:25:27.876440+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q45": {
+          "after": 0,
+          "ended": "2026-11-30T01:35:05.537068+00:00",
+          "exit": 76,
+          "nativeExited": true,
+          "pid": 3063974,
+          "seconds": 2.0008575916290283,
+          "started": "2026-11-30T08:26:11.929140+00:00",
+          "state": "running",
+          "tries": 2
+        }
+      },
+      "updated": "2026-11-30T08:26:11.929953+00:00"
+    },
+    "workstation_cpu": {
+      "idleSeconds": 0.0,
+      "lane": "workstation_cpu",
+      "owner": {
+        "at": "2026-11-30T08:01:09.048265+00:00",
+        "createdTicks": 134404992686577404,
+        "pid": 104900
+      },
+      "queuePin": "7719863962150c6d6db857d9ba8cd8cc59924c211632aacb834fc9bb3b707c05",
+      "runnerExit": {
+        "at": "2026-11-30T08:01:13.088205+00:00",
+        "owner": {
+          "at": "2026-11-30T08:01:09.048265+00:00",
+          "createdTicks": 134404992686577404,
+          "pid": 104900
+        },
+        "wall": 4.046835899353027
+      },
+      "units": {
+        "fetch-foundational-need-support": {
+          "ended": "2026-11-30T08:01:11.062229+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 5284,
+          "seconds": 2.0007104873657227,
+          "started": "2026-11-30T08:01:09.052999+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "fetch-real-world-worry-waves": {
+          "ended": "2026-11-30T08:01:13.078057+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 108240,
+          "seconds": 2.001128911972046,
+          "started": "2026-11-30T08:01:11.067565+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      },
+      "updated": "2026-11-30T08:01:13.086727+00:00"
+    },
+    "workstation_gpu": {
+      "reason": "The owner released the reservation for Block 4.",
+      "state": "reserved",
+      "units": {}
+    }
+  },
+  "observationUTC": "2026-11-30T13:59:28.385061+00:00",
+  "park": {
+    "exit": 76,
+    "protocolPin": "58a0283ed5d9d5416436df64207d061ba9750825c0adb155f52761fd5390d626",
+    "released": true,
+    "rows": 55558,
+    "rowsPin": "0f39b9be857fd9186e6e53d297bd2d3fbd2650fdecfff4c5c35fe4425bc58974",
+    "runner": {
+      "at": "2026-11-29T17:35:03.522566-08:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 2686621,
+      "startTicks": "96268327"
+    },
+    "worker": {
+      "at": "2026-11-30T00:26:12.661645-08:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q45",
+      "pid": 3063974,
+      "script": "8a82b80aee52fd14189b0d0d1aea6b5e4bb15c00e09f6c5cf8f17b26ae500410",
+      "startTicks": "98735172"
+    }
+  },
+  "transfers": {
+    "foundational-need-support.json": "30636e4aa635dda150afdf598b284d6bec9cb76bee07dfc8f2c80d8cb98ef30e",
+    "real-world-worry-waves.json": "197f9b473857ae6dace8696820cc7a46e660361195db0b180a846b9e7965abd5"
+  },
+  "upstream": {
+    "copies/Q30-change.json": "9401d8fcf06e8ba03d1c708fcc7e4f2e354822bae6c762970a61cde477b01bfc",
+    "copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+    "copies/events.json": "fc7525d427e87c5d212c0899392cf2d2e233c84b9c947987372c5c48a75a0228",
+    "copies/foundational-need-support.json": "30636e4aa635dda150afdf598b284d6bec9cb76bee07dfc8f2c80d8cb98ef30e",
+    "copies/real-world-worry-waves.json": "197f9b473857ae6dace8696820cc7a46e660361195db0b180a846b9e7965abd5",
+    "jobs/G17/done.json": "f2669f62fadb555cca02f2db0555f07a51bff7ff5f1aca32634795c94b7c2486",
+    "jobs/Q38/done.json": "14393fdbc39df692acec79ec6c6509348490f93cc3845a749020614d51dc1dbf",
+    "replay/cell_contrast.ok": "463868b806ffdd243abe1e0094e9d037ded3c28619c239d9cca5732a25b4884b",
+    "replay/model_compare.ok": "9d3029884d10d84a61f1057541b5152ea41e0af78c8ac6a4c649ac77cefb50ce",
+    "replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc",
+    "sources/foundational-need-support.json": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360",
+    "sources/real-world-worry-waves.json": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00"
+  }
+}

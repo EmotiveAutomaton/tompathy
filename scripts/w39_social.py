@@ -112,7 +112,14 @@ def paired(x,y,check):
 
 def measure(week, card, check):
     import op_cell_contrast as contrast
-    rows,d=frozen(week,COSO,("ten","tagLogits","needX"),check)
+    contrast_only = card in ("TP97b", "TP97d")
+    keys = ("ten",) if contrast_only else ("ten", "tagLogits")
+    rows,d=frozen(week,COSO,keys,check)
+    if not contrast_only:
+        from w39_coso_vectors import ORIGINAL
+
+        _, vectors = frozen(week, COSO, ("needX",), check, job="Q37-coso-vectors", original_pin=ORIGINAL)
+        d.update(vectors)
     people,idx=np.unique([r["writer"] for r in rows],return_inverse=True)
     kind=np.array([r["kind"] for r in rows])
     session=np.array([r["session"] for r in rows])

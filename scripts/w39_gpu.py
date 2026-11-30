@@ -172,6 +172,10 @@ def run(week, job, name):
             guard = Guard()
 
             def work():
+                if job == "Q37-coso-vectors":
+                    from w39_coso_vectors import run as coso_vectors
+
+                    return coso_vectors(week, out, name, guard)
                 if job in ("Q42", "G19"):
                     from w39_selected_field import run as selected
 
