@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 6,
+  "currentBlock": 7,
   "blocks": [
     {
       "block": 1,
@@ -3485,14 +3485,48 @@
       "startup": "docs/exchange/r39/block-06/startup.json",
       "startupSha256": "ef3fb5f52612e67cafaf226cd058018f5fdca6a0891b353bc5a924d9b43e137e",
       "workstationGearChange": "docs/exchange/r39/block-06/workstation-gear-one.json",
-      "workstationGearChangeSha256": "012ef64c4f53cb952692ccbf1917365deb229c3b3f555d9168cfa9f67a01885f"
+      "workstationGearChangeSha256": "012ef64c4f53cb952692ccbf1917365deb229c3b3f555d9168cfa9f67a01885f",
+      "closure": "docs/exchange/r39/block-06/closure.json",
+      "closureSha256": "5b6df04d3f9752b83435806bac225b66822760e0840d954327adbb9d0972df51"
+    },
+    {
+      "block": 7,
+      "armedPacific": "2026-12-01T01:44:09-08:00",
+      "reviewDuePacific": "2026-12-01T07:44:09-08:00",
+      "registrationCommit": "367e0ca27d55a8a6e2a462f7748485a9932df2db",
+      "trigger": "six-hour desktop checkpoint",
+      "scheduler": "One desktop checkpoint scheduled at 07:45 Pacific.",
+      "lanes": {
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-07/spark_cpu.json",
+          "sha256": "07b3111fc23e8b080d2c49cb3806664ac7ea10d6a6a649f569f2b2ca93504f64",
+          "nativeBlock": 7
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-07/spark_gpu.json",
+          "sha256": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+          "nativeBlock": 5
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-07/workstation_cpu.json",
+          "sha256": "6dd29fc00ada940335ab6abf25ca80121a44d70dd979dcf20c87cc222c1b137c",
+          "nativeBlock": 7
+        },
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-07/workstation_gpu.json",
+          "sha256": "76b79868ab4a5e92fd4f2650e0d391149d3872d63e432dbb9632434ece0f64ae",
+          "nativeBlock": 7
+        }
+      },
+      "startup": "docs/exchange/r39/block-07/startup.json",
+      "startupSha256": "58dcc1ee6db191d7919e0de03cde0fc95e397eacd694d636a1e3da7f44ead200"
     }
   ],
   "onNextWake": [
-    "Use the Block 6 startup and later Gear 1 receipt. Leave the workstation GPU reserved until explicit owner release, including G13r-resume and G23. The local CPU finished both units.",
-    "Spark GPU is the exact Block 5 carried dispatcher on Q45 then Q24b. Spark CPU is Block 6. Verify new terminal outputs, worker exits and locks, preserve the timers and source bindings, and write full aggregate reports for the next return.",
-    "Follow the registered timing inclusion rule, separate B and W, and retain the missing event SHAME head, named-loss-only gate and TP108 observed-only scope. Size the next available lanes using measured work.",
-    "Prepare the next commissioned units in packet order. Keep one six-hour checkpoint, subject to the Friday closing review and machine cutoff."
+    "Retain the owner’s workstation GPU hold. No G13r or G23 launch until release. Both Block 7 workstation lanes have zero units.",
+    "Inspect the original Block 5 Spark GPU dispatcher and Block 7 CPU runner. Verify and file all new aggregate results with source pins and exact releases.",
+    "Label TP100 story results descriptive and separate their ten heads from the nine available event heads. Preserve the original event control and missing SHAME comparison. The TP109 panels cover subsets of the sources and have no final BH mark. TP113 is an independent registered sensitivity comparison.",
+    "Continue section 6 order, including remaining source atlas, companions and sensitivity work. Keep only one six-hour checkpoint and retain the Friday closing review."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -3560,14 +3594,14 @@
     }
   ],
   "latestReview": {
-    "deliveredUTC": "2026-12-01T02:26:03.766Z",
+    "deliveredUTC": "2026-12-01T08:53:09.997Z",
     "gear": {
       "workstation": 1,
       "spark": 2
     },
-    "nextScheduledPacific": "2026-12-01T00:52:00-08:00",
-    "reportCount": 180,
-    "completedScientificUnits": 7,
-    "currentBlock": 6
+    "nextScheduledPacific": "2026-12-01T07:45:00-08:00",
+    "reportCount": 188,
+    "completedScientificUnits": 5,
+    "currentBlock": 7
   }
 }

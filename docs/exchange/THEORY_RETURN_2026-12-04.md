@@ -1,3 +1,28 @@
+**Block 7 · Spark’s GPU is scoring blog openings and its CPU is running the recalled-story transfer study. The workstation GPU is reserved for the owner at Gear 1. The workstation CPU finished its preparation and transfer.**
+
+1. **Boundary.** The six-hour checkpoint arrived at 00:53:09 Pacific on December 1. Block 6 had been armed at 18:51:31 the previous evening. Block 7 was armed at 01:44:09 Pacific and checked at 01:44:44. The next six-hour boundary is 07:44:09, with one desktop checkpoint scheduled for 07:45. [Startup](r39/block-07/startup.json)
+
+2. **Landed units.** Five study units and three input units are verified. Each link gives the source, counts, controls and limits.
+
+   - [TP100 events](r48/R39-TP100-events.md) · Mixed. Seven of nine channels improved for B and all nine for W.
+   - [TP102c chat](r48/R39-TP102c-chat.md) · Mixed. Named loss distinguished SADNESS, while the assigned-word SADNESS comparison was undecided.
+   - [TP102c events](r48/R39-TP102c-events.md) · Met for both readers on the high anxious trait-rating subset.
+   - [TP106 pride items](r48/R39-TP106.md) · Descriptive. Both skill intervals included zero after accounting for valuation.
+   - [TP108a observed](r48/R39-TP108a-observed.md) · Descriptive. Respect was negatively associated with both measures of site standing. The rotation test remains open.
+   - [Timing preparation](r48/R39-prepare-key-timing.md) · Completed on the registered 31,450-report roster.
+   - [Timing transfer](r48/R39-upload-key-timing.md) · Completed. Both numeric input files matched their source hashes.
+   - [Standing preparation](r48/R39-prepare-TP108-inputs.md) · Completed. All 391,294 original messages matched the saved order.
+
+3. **Stopped units.** The workstation GPU remains held after its owner-requested exit 76. Its 56,357 saved blog answers are preserved and G23 has zero attempts. Every listed Block 6 CPU unit exited successfully. [Release](r39/block-06/workstation-gear-one.json) · [Closure](r39/block-06/closure.json)
+
+4. **Against, and clear.** The rival prediction put the improvement for PLAY, CARE and DISGUST below .02. On recalled events, adding needs improved PLAY by .056 [.040, .070] for B and .092 [.074, .111] for W. The lower bounds for CARE and DISGUST also exceeded .02 for both readers. B and W differed on RAGE and SADNESS, which limits the all-channel claim. [Channel table](r39/block-06/results/TP100-events.json)
+
+5. **Machines.** Across the six-hour review interval Spark kept its Q45 GPU worker and lease, recording 171,421 of 304,365 openings by the new startup, 171,415 valid. The registered full-roster estimates for Q45 and its Q24b successor were 37.7 and 59.2 hours. The six Block 6 CPU units had no prior duration estimate and used 214 seconds in total, leaving about 358 minutes idle through the scheduled check. The workstation GPU ran for about three minutes before the owner’s reservation, then was idle for about 358 minutes. Its registered G13r and G23 rows remain parked. No new memory-floor wait was recorded. The two workstation CPU units used 31 seconds and left about 361 minutes idle. [Receipts](r39/block-06/closure.json)
+
+6. **Block 7 queues.** Spark keeps Q45 and Q24b. Its CPU runs TP100 on marked recalled-story sentences, two partial TP109 atlas tables for the nine Worry Waves scales and the nine need-support scores, then the TP113 sensitivity check with tag directions retained. These new studies have no measured full runtime. The event transfer and the unchanged bundle operator supply the controls. The atlas tables carry 1,000 rotations and writer-resampled intervals. Source-wide false-discovery marks await the remaining ratings. Both empty workstation lanes registered zero units and exited. Remaining implementation includes the other atlas cells, companions and sensitivity arms. TP104d waits for Q49 and TP107e for Q52 and G28. [Registered queues](r39/block-07)
+
+7. **Records.** [Block state](BLOCK_STATE.json) · [Weekly study table](result-sheets/TP112.md) · [Prediction table](result-sheets/TP78.md) · [Report digest](HELD_RESULTS_DIGEST.md)
+
 **Block 6 · Spark is running in Gear 2. Its GPU is scoring blog openings and its CPU is fitting the chat-to-event timing study. The workstation is in Gear 1 at the owner’s request. Its GPU is free and its CPU finished both assigned units.**
 
 1. **Boundary.** All four Block 5 lanes had finished their listed units by 18:19:23 Pacific on November 30. The desktop delivered a check at 18:26:03. Both GPU fillers were still active. Block 6 was armed at 18:51:31 after its registrations were committed. Its six-hour boundary is 00:51:31 Pacific on December 1. The existing desktop checkpoint is scheduled for 00:52. [Block 5 closure](r39/block-05/closure.json) · [Block 6 launch](r39/block-06/startup.json)

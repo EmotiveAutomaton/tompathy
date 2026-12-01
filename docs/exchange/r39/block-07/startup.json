@@ -1,0 +1,95 @@
+{
+  "arm": {
+    "armed_unix": 1796118249,
+    "block": 7,
+    "block_end_unix": 1796139849,
+    "queues": {
+      "spark_cpu": "07b3111fc23e8b080d2c49cb3806664ac7ea10d6a6a649f569f2b2ca93504f64",
+      "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+      "workstation_cpu": "6dd29fc00ada940335ab6abf25ca80121a44d70dd979dcf20c87cc222c1b137c",
+      "workstation_gpu": "76b79868ab4a5e92fd4f2650e0d391149d3872d63e432dbb9632434ece0f64ae"
+    },
+    "registeredCommit": "367e0ca27d55a8a6e2a462f7748485a9932df2db"
+  },
+  "at": "2026-12-01T09:44:50.557209+00:00",
+  "cpuLockHeld": true,
+  "cpuStatus": {
+    "idleSeconds": 0.0,
+    "lane": "spark_cpu",
+    "owner": {
+      "at": "2026-12-01T09:44:09.829489+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 360253,
+      "startTicks": "107842957"
+    },
+    "queuePin": "07b3111fc23e8b080d2c49cb3806664ac7ea10d6a6a649f569f2b2ca93504f64",
+    "units": {
+      "card-TP100-stories": {
+        "pid": 360261,
+        "seconds": 0,
+        "started": "2026-12-01T09:44:09.836778+00:00",
+        "state": "running",
+        "tries": 1
+      },
+      "card-TP109-support-balances": {
+        "seconds": 0,
+        "state": "pending",
+        "tries": 0
+      },
+      "card-TP109-waves-scales": {
+        "seconds": 0,
+        "state": "pending",
+        "tries": 0
+      },
+      "card-TP113-TP100-tags-in": {
+        "seconds": 0,
+        "state": "pending",
+        "tries": 0
+      }
+    },
+    "updated": "2026-12-01T09:44:09.837190+00:00"
+  },
+  "gpuOwner": {
+    "at": "2026-12-01T02:15:56.840672+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "job": "Q45",
+    "pid": 4137970,
+    "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+    "startTicks": "105153655"
+  },
+  "gpuProgress": {
+    "at": "2026-12-01T09:44:44.459911+00:00",
+    "residentBytes": 21392869292,
+    "rows": 171421,
+    "total": 304365,
+    "valid": 171415
+  },
+  "gpuRunner": {
+    "at": "2026-12-01T02:15:41.718690+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "pid": 4132682,
+    "startTicks": "105152145"
+  },
+  "localLanes": {
+    "workstation_cpu": {
+      "listed": 0,
+      "owner": {
+        "at": "2026-12-01T09:44:25.539968+00:00",
+        "createdTicks": 134405918649850892,
+        "pid": 172240
+      },
+      "released": true
+    },
+    "workstation_gpu": {
+      "listed": 0,
+      "owner": {
+        "at": "2026-12-01T09:44:26.156678+00:00",
+        "createdTicks": 134405918656128205,
+        "pid": 185100
+      },
+      "released": true
+    }
+  },
+  "sharedGpuLockHeld": true,
+  "stop": false
+}

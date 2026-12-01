@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 1 · Block 7.** Five study results and three preparation reports are filed. Spark continues Q45 in Gear 2 and started the recalled-story transfer study. The workstation GPU remains reserved at Gear 1 with 56,357 blog answers saved. The next checkpoint is scheduled for 07:45 Pacific. [Return](docs/exchange/THEORY_RETURN_2026-12-04.md) · [Verified startup](docs/exchange/r39/block-07/startup.json)
+
 **November 30 · Block 6, local Gear 1 and Spark Gear 2.** The workstation GPU is reserved for the owner. ToMpathy parked after 56,357 of 82,548 blog sentences, verified its saved prefix and released both locks. Its CPU completed the timing preparation and transfer. Spark continued Q45 and started the next study queue. Seven Block 5 studies are filed. The next scheduled check is 00:52 Pacific on December 1. [Return](docs/exchange/THEORY_RETURN_2026-12-04.md) · [Local release](docs/exchange/r39/block-06/workstation-gear-one.json)
 
 **November 30 · Evening six-hour checkpoint.** Both ToMpathy GPUs are in Gear 2. Spark finished the CoSoWELL supplement and resumed Q45. After completing G19, the workstation’s filler stopped at intake. Its repaired attempt matched the original 82,548-sentence roster and resumed after all 52,145 saved answers. The first 61 new answers were valid. Spark CPU is running its registered studies, and the workstation CPU finished all six units. One wake is scheduled for 00:18 Pacific on December 1. [Return](docs/exchange/THEORY_RETURN_2026-12-04.md) · [Verified startup](docs/exchange/r39/block-05/startup.json)
