@@ -1,3 +1,69 @@
+**Block 5 · Both ToMpathy GPUs are running in Gear 2. Spark is scoring blog openings with reader B. The workstation is scoring the remaining blog sentences with reader W. Spark CPU is processing the study queue. The workstation CPU finished its six assigned units.**
+
+1. **Wake and arm.** The desktop delivered the November 30 checkpoint at 18:08:03 Pacific. Block 5 was armed at 18:15:05. Its four registered queues were committed before launch. Startup checks bound all four native runner identities, including the workstation CPU runner’s exit. The next six-hour boundary is 00:15:05 Pacific on December 1, with one wake scheduled for 00:18. [Startup evidence](r39/block-05/startup.json)
+
+2. **Landed since noon.** Reader W completed its remaining four named-loss panels. The complete five-panel G19 roster has 61,919 valid answers out of 61,920. The saved pilot answers were included once.
+
+   - [G19-Q30-change](r48/R39-G19-Q30-change.md) · complete, 25,910/25,910 valid. The worker used 9456 seconds across the full panel.
+   - [G19-envent](r48/R39-G19-envent.md) · complete, 6,600/6,600 valid. The worker used 2315 seconds across the full panel.
+   - [G19-foundational-need-support](r48/R39-G19-foundational-need-support.md) · complete, 1,104/1,104 valid. The worker used 403 seconds across the full panel.
+   - [G19-real-world-worry-waves](r48/R39-G19-real-world-worry-waves.md) · complete, 3,455/3,456 valid. The worker used 1401 seconds across the full panel.
+   - [Q45](r48/R39-Q45-block4-park.md) · parked on request, 110,792 saved and 110,788 valid. Both the 55,558-row and 110,792-row prefixes matched after restart.
+
+3. **Stopped.** [G13r](r48/R39-G13r-block4-stop.md) · exit 1 before inference. The loader looked for the selection hash in the predecessor receipt. It now follows that receipt to the original Q31 registration. The repair reproduced all 82,548 ordered sentences, the model settings and the boundary after the first 52,145 saved answers. The single next-block attempt started in a fresh private directory with 30,403 sentences remaining. [Aggregate verification](r39/block-04/evening-handover.json)
+
+4. **Against, and clear.** These four completions establish coverage. Their comparisons against the study predictions are pending. The three scientific results from the noon return retain their recorded verdicts.
+
+5. **Machines.** Across the 5.93 hours between delivered reviews, Spark’s GPU ran Q45 throughout. The workstation GPU ran about 3.15 hours, then stood idle for about 166 minutes after G13r stopped at 15:21 Pacific. Both CPU dispatchers had completed their earlier queues and were idle during this interval. The original Block 4 GPU queues listed 6.24 hours on Spark and 16.48 on the workstation. The workstation recorded zero memory-floor waits. After Block 5 launch, the workstation had 61/61 new valid sentence answers. Spark had resumed Q45 at 110,881 saved and 110,877 valid. [Ownership, GPU residency and queue states](r39/block-05/startup.json)
+
+6. **Block 5 queues.** Spark GPU completed the CoSoWELL vector supplement in 15 seconds, covering 11,775 narratives in 118 hash-verified batches, then resumed Q45. The Q45/Q24b full-roster estimates were 37.7/59.2 hours. The workstation G13r suffix had a prior estimate of 9.15 hours. Spark CPU has four single-retry CoSoWELL analyses and three new analyses of concern marks, direct reader ratings and transfer. TP97b/d and TP94g had terminal receipts at startup. TP94f was running. The other units and their scientific verdicts will be reconciled at the next boundary. Workstation CPU prepared the two numeric event targets and finished all five transfers. All ten destination files matched their source hashes. The new CPU studies lack measured full durations at registration. TP100 still needs its chat timing criterion. TP102 and later cards remain to build. [Committed queues](r39/block-05/registered) · [Preparation and carryover](r39/block-05/preparation.json)
+
+7. **Records.** [Block state](BLOCK_STATE.json) · [TP112 weekly table](result-sheets/TP112.md) · [TP78 prediction table](result-sheets/TP78.md) · [Report digest](HELD_RESULTS_DIGEST.md)
+
+**November 30, 12:12 Pacific · Both ToMpathy GPUs were busy in Gear 2. Spark had finished Q42 and resumed Q45. The workstation was running G19. Both CPU dispatchers had exited. Block 5 is prepared locally and awaits committed registration.**
+
+
+1. **Boundary.** The block was armed at 06:09:33 Pacific and reached its six-hour boundary at 12:09:33. The desktop delivered one wake at 12:12:27. Native identities, GPU model digests, terminal receipts, transfer hashes and safety state were checked at 12:13. The next scheduled wake is 18:10 Pacific. [Boundary evidence](r39/block-04/closure.json)
+
+2. **Three completed studies.** Across 1,104 writers, both readers’ signed belonging marks cleared the comparison with rated relatedness. Competence balance was undecided for both. Pleasantness minus unpleasantness correlated .665 for B and .673 for W with total rated need balance. On 603 life events with impact ratings, reader B’s pleasantness minus unpleasantness correlated .789 [.751, .821] with the writer’s account of its impact. PLAY minus SADNESS correlated .540 [.481, .599]. Both correlations use the writer’s rating of the event described in that text. [TP92b](r48/R39-TP92b.md) · [TP92e](r48/R39-TP92e.md) · [TP94h](r48/R39-TP94h.md)
+
+   - [G18-cosowell-release-2](r48/R39-G18-cosowell-release-2.md) · complete, 8,770/8,832 valid, 36 s in block.
+   - [G18-foundational-need-support](r48/R39-G18-foundational-need-support.md) · complete, 1,104/1,104 valid, 469 s in block.
+   - [G18-real-world-worry-waves](r48/R39-G18-real-world-worry-waves.md) · complete, 7,298/7,299 valid, 2878 s in block.
+   - [G19-ed](r48/R39-G19-ed.md) · complete, 24,850/24,850 valid, 8002 s in block.
+   - [G21-real-world-worry-waves](r48/R39-G21-real-world-worry-waves.md) · complete, 6,692/6,693 valid, 6170 s in block.
+   - [G22-foundational-need-support](r48/R39-G22-foundational-need-support.md) · complete, 1,104/1,104 valid, 1292 s in block.
+   - [G22-real-world-worry-waves](r48/R39-G22-real-world-worry-waves.md) · complete, 606/606 valid, 686 s in block.
+   - [Q42-Q30-change](r48/R39-Q42-Q30-change.md) · complete, 25,910/25,910 valid, 7768 s in block.
+   - [Q42-ed](r48/R39-Q42-ed.md) · complete, 24,850/24,850 valid, 7234 s in block.
+   - [Q42-envent](r48/R39-Q42-envent.md) · complete, 6,600/6,600 valid, 1873 s in block.
+   - [Q42-foundational-need-support](r48/R39-Q42-foundational-need-support.md) · complete, 1,104/1,104 valid, 359 s in block.
+   - [Q42-real-world-worry-waves](r48/R39-Q42-real-world-worry-waves.md) · complete, 3,455/3,456 valid, 1356 s in block.
+   - [upload-G18-cosowell-release-2](r48/R39-upload-G18-cosowell-release-2.md) · verified at both ends, 2 files, 5 s.
+   - [upload-G18-foundational-need-support](r48/R39-upload-G18-foundational-need-support.md) · verified at both ends, 2 files, 5 s.
+   - [upload-G18-real-world-worry-waves](r48/R39-upload-G18-real-world-worry-waves.md) · verified at both ends, 2 files, 5 s.
+   - [upload-G19-ed](r48/R39-upload-G19-ed.md) · verified at both ends, 2 files, 5 s.
+   - [upload-G21-real-world-worry-waves](r48/R39-upload-G21-real-world-worry-waves.md) · verified at both ends, 2 files, 5 s.
+   - [upload-G22-foundational-need-support](r48/R39-upload-G22-foundational-need-support.md) · verified at both ends, 2 files, 5 s.
+   - [upload-G22-real-world-worry-waves](r48/R39-upload-G22-real-world-worry-waves.md) · verified at both ends, 2 files, 5 s.
+
+3. **GPU work.** Q42 returned valid named-loss answers on 61,919 of 61,920 reports across the five panels, including its saved pilot. Spark’s 35B reader had 62,561 Q45 answers saved, 62,558 valid. Workstation reader W finished G18 on all three sources, G22 on both its panels, G21 on the direct-rating panel and G19 on all 24,850 ED situations. G19 then saved 6,041 of 6,100 new Crowd-enVENT answers at the check. Each completed unit has a separate report with counts, limits and source hashes. [Q42 reports](r48/R39-Q42-ed.md) · [G18](r48/R39-G18-cosowell-release-2.md) · [G22](r48/R39-G22-real-world-worry-waves.md) · [G21](r48/R39-G21-real-world-worry-waves.md) · [G19](r48/R39-G19-ed.md) · [All unit reports](r48)
+
+4. **Against, and clear.** No new registered prediction was clearly reversed. Competence balance was undecided on its comparison with other needs.
+
+   **Machine time and transfers.** Spark spent 5.16 worker-hours on Q42 and switched to Q45 at 11:20 Pacific. The workstation completed 5.43 worker-hours across its seven terminal GPU units before the ongoing G19 panel. Seven CPU transfers were verified at both ends. The four remaining G19 transfers were waiting for their source files when the workstation CPU queue closed at 12:09. Spark CPU waited 77.5 minutes for inputs and closed at 07:28. The workstation CPU dispatcher spent 359 minutes waiting. Spark CPU was idle for another 285 minutes between its verified exit and inspection. Both GPU dispatchers recorded zero idle seconds, and the workstation registered zero memory-floor waits. The original GPU queues listed 6.24 estimated hours on Spark and 16.48 on the workstation. The new CPU cards and CoSoWELL supplement have no measured duration yet. The carried filler estimates are 37.7 hours for the full Q45 roster and 59.2 for Q24b. [Per-unit seconds, ownership and releases](r39/block-04/closure.json)
+
+5. **Four engineering stops.** The first attempts at TP97a–d stopped loading a missing CoSoWELL intermediate. They produced no study estimates. The next queue gives each one retry. Parts b/d read the saved ten-channel array. Parts a/c wait for the missing encoder vectors, verified against the original 19 tag logits in every batch. [First-stop reports](r48/R39-TP97a-block4-stop.md) · [Recovery code](../../scripts/w39_coso_vectors.py)
+
+   - [TP97a](r48/R39-TP97a-block4-stop.md) · exit 1, missing saved need-encoder vectors, one next-block retry.
+   - [TP97b](r48/R39-TP97b-block4-stop.md) · exit 1, missing saved need-encoder vectors, one next-block retry.
+   - [TP97c](r48/R39-TP97c-block4-stop.md) · exit 1, missing saved need-encoder vectors, one next-block retry.
+   - [TP97d](r48/R39-TP97d-block4-stop.md) · exit 1, missing saved need-encoder vectors, one next-block retry.
+
+6. **Next block.** Three fresh queues are prepared. The fourth carries the running workstation dispatcher and its original queue. Spark’s GPU starts with the CoSoWELL supplement, then resumes Q45 from its durable prefix. CPU work includes the four repairs, the reader-rating and concern tables, and taught-head transfer. The twelve-item concern mapping assigns three unambiguous source items before scoring. For transfer, Crowd-enVENT’s anxious and calm ratings are personality self-descriptions. They cannot validate an emotion during a particular event. TP100 remains open: TP86 saved the sentence position of SEEKING and TP84 saved an already-happened indicator. Neither gives the chat’s three-category timing criterion. The carried event array supplies nine channel directions. TP102 and later CPU cards are pending implementation. TP93, TP99 and TP111 retain their recorded source or input dependencies. [Prepared queues](r39/block-05) · [Concern mapping](../../scripts/w39_concern_map.json) · [TP86](result-sheets/TP86.md)
+
+7. **Records.** The digest verifies 160 seven-part reports, including the three new studies, twelve GPU units, seven transfers and four original errors. The next dispatcher launch requires a committed registration and verified release of its predecessor. [Block state](BLOCK_STATE.json) · [Weekly table](result-sheets/TP112.md) · [Predictions](result-sheets/TP78.md)
+
 **Block 4 · Both GPUs are in Gear 2. The workstation is reading Worry Waves and Spark is reading named losses. Spark’s CPU lane has finished two studies and awaits another input. Four CoSoWELL analyses stopped at intake.**
 
 1. **Wake and arm.** The owner released the workstation during the Block 3 handoff. Its six-hour boundary was 06:00:38 Pacific on November 30. Block 4 was armed at 06:09:33. All four native runners matched their signed queues. At 06:21 the workstation had saved 461/7,299 Worry Waves answers, 460 valid. At the 06:10 Spark check Q42 had saved 81/81 valid new answers. The next six-hour boundary is 12:09:33, with one desktop wake scheduled for 12:10 Pacific. Early delivery on completion or a safety stop has no verified route.

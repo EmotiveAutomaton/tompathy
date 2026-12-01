@@ -1,6 +1,6 @@
 # ToMpathy
 
-Both GPUs are running the November 29–December 4 study block. The workstation resumed all saved CoSoWELL answers and moved to Worry Waves. Spark is expanding the named-loss question after it cleared the agreement check. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md) · [Study table](docs/exchange/result-sheets/TP112.md)
+Both ToMpathy GPUs were running in Gear 2 at the November 30 evening check. Spark resumed scoring blog openings and the workstation resumed the blog sentence reader from its saved answers. The named-loss panels are complete on both machines. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md) · [Study table](docs/exchange/result-sheets/TP112.md)
 
 The November 27–29 [engine return](docs/exchange/THEORY_RETURN_2026-11-29.md) tracks the two GPU queues, the reliability of their marks and the evidence for each proposed display change. The first change names the legacy belonging tag **acceptance**. [TP71](docs/exchange/result-sheets/TP71.md)
 

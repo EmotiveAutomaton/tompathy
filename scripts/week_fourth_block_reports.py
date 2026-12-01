@@ -149,3 +149,49 @@ def reports(store, report):
             "The original batches lack the intermediate need vectors requested at intake.",
             "No scientific estimate was produced. The channel-only comparisons can use the saved ten columns. The rotation comparisons require verified supplemental vectors.",
         )
+
+    yield from evening_handover(store, report)
+
+
+def evening_handover(store, report):
+    end_file = FOLDER + "evening-handover.json"
+    if end_file not in store.files(FOLDER):
+        return
+    end = reviewed(store, end_file, "5544a9d1f712d196a09f12b762386a215fa020ad742c9925b37d89b3324674aa")
+    for key, row in end["jobs"].items():
+        source = key.removeprefix("G19-")
+        arm = row["arms"]["W-loss_named"]
+        yield report(
+            "R39-" + key, "2026-11-30", "How many registered named-loss answers did reader W supply?",
+            "Retain every position in the panel and reuse the saved pilot answers.",
+            SOURCE_NAMES[source], f"{row['rows']:,} registered items.",
+            f"W supplied {arm['valid']:,} valid answers across {arm['rows']:,} new items, with "
+            f"{arm['activeSeconds']:.1f} scoring seconds. The combined panel included {row['reused']:,} "
+            f"pilot answers. Source receipt SHA-256 {row['sourceReceiptPin']}.",
+            "complete", f"{row['valid']:,} of {row['rows']:,} combined answers were valid.",
+            "This count establishes coverage. Agreement and scientific prediction require separate comparisons.",
+            PRIVATE, [end_file],
+        )
+    failed = end["failedFiller"]
+    yield report(
+        "R39-G13r-block4-stop", "2026-11-30", "Could the filler recover the registered blog sentence roster?",
+        "Resume after the 52,145 saved answers under the original model, settings and item order.",
+        "Blog Authorship Corpus, bound opening sentences.", "82,548 registered sentence positions.",
+        f"Worker exit {failed['exit']}. Added {failed['rowsAdded']} rows. "
+        f"Error log SHA-256 {failed['logPin']}.", "stopped",
+        "The loader tried to read the selection hash from the predecessor receipt. The original Q31 registration holds it.",
+        "This was an intake failure before inference. The 52,145 earlier sentence answers remain available.",
+        PRIVATE, [end_file],
+    )
+    startup_file = "docs/exchange/r39/block-05/startup.json"
+    if startup_file not in store.files("docs/exchange/r39/block-05/"):
+        return
+    startup = reviewed(store, startup_file, "23552c5f8604602ab7d2b6e5ebe006f801dfc90fb3830392c420f223822130eb")
+    park = startup["sparkPark"]
+    yield report(
+        "R39-Q45-block4-park", "2026-11-30", "How many blog answers survived the Spark handoff?",
+        "Park cooperatively and preserve every complete response.", "Blog Authorship Corpus, bound openings.",
+        f"{park['rows']:,} saved answers.", f"{park['valid']:,} valid. Prefix SHA-256 {park['rowsPin']}.",
+        "parked", "The original 55,558-row prefix and the new parked prefix both matched after resumption.",
+        "Counts describe coverage on the ordered filler roster.", PRIVATE, [startup_file],
+    )

@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 4,
+  "currentBlock": 5,
   "blocks": [
     {
       "block": 1,
@@ -2455,7 +2455,97 @@
             "card-TP97d": "failed"
           },
           "estimatedListedHours": 0,
-          "fillerIds": []
+          "fillerIds": [],
+          "boundaryObservedUTC": "2026-11-30T20:13:36.560460+00:00",
+          "boundaryQueuePin": "e874997bd33734ab491fcc4746016d86401add3b18cda4a4838fc616f5eca4cc",
+          "boundaryUnits": {
+            "card-TP92b": {
+              "ended": "2026-11-30T14:18:53.234850+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3415895,
+              "seconds": 5.001187801361084,
+              "started": "2026-11-30T14:18:48.229056+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "card-TP92e": {
+              "ended": "2026-11-30T15:28:13.822585+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3483400,
+              "seconds": 2.000546932220459,
+              "started": "2026-11-30T15:28:11.818127+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "card-TP94h": {
+              "ended": "2026-11-30T14:10:28.788349+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3362625,
+              "seconds": 2.000434637069702,
+              "started": "2026-11-30T14:10:26.781628+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "card-TP97a": {
+              "ended": "2026-11-30T14:11:00.816408+00:00",
+              "exit": 1,
+              "nativeExited": true,
+              "pid": 3372870,
+              "reason": "Worker exit 1",
+              "seconds": 2.0002920627593994,
+              "started": "2026-11-30T14:10:58.812541+00:00",
+              "state": "failed",
+              "tries": 1
+            },
+            "card-TP97b": {
+              "ended": "2026-11-30T14:10:24.757166+00:00",
+              "exit": 1,
+              "nativeExited": true,
+              "pid": 3362553,
+              "reason": "Worker exit 1",
+              "seconds": 2.0004518032073975,
+              "started": "2026-11-30T14:10:22.752545+00:00",
+              "state": "failed",
+              "tries": 1
+            },
+            "card-TP97c": {
+              "ended": "2026-11-30T14:11:02.833414+00:00",
+              "exit": 1,
+              "nativeExited": true,
+              "pid": 3374468,
+              "reason": "Worker exit 1",
+              "seconds": 2.0003061294555664,
+              "started": "2026-11-30T14:11:00.829983+00:00",
+              "state": "failed",
+              "tries": 1
+            },
+            "card-TP97d": {
+              "ended": "2026-11-30T14:10:26.775664+00:00",
+              "exit": 1,
+              "nativeExited": true,
+              "pid": 3362620,
+              "reason": "Worker exit 1",
+              "seconds": 2.00032377243042,
+              "started": "2026-11-30T14:10:24.770020+00:00",
+              "state": "failed",
+              "tries": 1
+            }
+          },
+          "dispatcherIdleSeconds": 4650.113596439362,
+          "listedEndedUTC": "2026-11-30T15:28:13.841967+00:00",
+          "runnerExit": {
+            "at": "2026-11-30T15:28:13.850723+00:00",
+            "owner": {
+              "at": "2026-11-30T14:10:22.744509+00:00",
+              "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+              "pid": 3362545,
+              "startTicks": "100800247"
+            },
+            "wall": 4671.106343269348
+          }
         },
         "spark_gpu": {
           "queue": "docs/exchange/r39/block-04/spark_gpu.json",
@@ -2480,7 +2570,118 @@
           "fillerIds": [
             "Q45",
             "Q24b"
-          ]
+          ],
+          "boundaryObservedUTC": "2026-11-30T20:13:36.560460+00:00",
+          "boundaryQueuePin": "893d1a2fd1986f627ab325186215224bb0ad0db0b9bef09dc0f45ae5898bd519",
+          "boundaryUnits": {
+            "Q24b": {
+              "seconds": 0,
+              "state": "pending",
+              "tries": 0
+            },
+            "Q42-Q30-change": {
+              "ended": "2026-11-30T18:51:37.402329+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3549503,
+              "seconds": 7767.981009483337,
+              "started": "2026-11-30T16:42:09.417197+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "Q42-ed": {
+              "ended": "2026-11-30T16:10:56.572492+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3362552,
+              "seconds": 7233.826775789261,
+              "started": "2026-11-30T14:10:22.741698+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "Q42-envent": {
+              "ended": "2026-11-30T16:42:09.403363+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3501799,
+              "seconds": 1872.8124570846558,
+              "started": "2026-11-30T16:10:56.586091+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "Q42-foundational-need-support": {
+              "ended": "2026-11-30T18:57:36.563261+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3675853,
+              "seconds": 359.14170122146606,
+              "started": "2026-11-30T18:51:37.416337+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "Q42-real-world-worry-waves": {
+              "ended": "2026-11-30T19:20:12.149662+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 3677232,
+              "seconds": 1355.576768875122,
+              "started": "2026-11-30T18:57:36.568461+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "Q45": {
+              "pid": 3728381,
+              "seconds": 0,
+              "started": "2026-11-30T19:20:12.175565+00:00",
+              "state": "running",
+              "tries": 1
+            }
+          },
+          "dispatcherIdleSeconds": 0.0,
+          "listedEndedUTC": "2026-11-30T19:20:12.170077+00:00",
+          "runnerExit": null,
+          "measuredReaderRates": {
+            "Q42-Q30-change": {
+              "B-loss_named": {
+                "scoredRows": 25910,
+                "validRows": 25910,
+                "activeSeconds": 7409.282789835939,
+                "secondsPer100": 28.596228443982785
+              }
+            },
+            "Q42-ed": {
+              "B-loss_named": {
+                "scoredRows": 23850,
+                "validRows": 23850,
+                "activeSeconds": 6905.819833583315,
+                "secondsPer100": 28.955219428022286
+              }
+            },
+            "Q42-envent": {
+              "B-loss_named": {
+                "scoredRows": 6100,
+                "validRows": 6100,
+                "activeSeconds": 1783.3630836984375,
+                "secondsPer100": 29.235460388498975
+              }
+            },
+            "Q42-foundational-need-support": {
+              "B-loss_named": {
+                "scoredRows": 1104,
+                "validRows": 1104,
+                "activeSeconds": 338.4328501431737,
+                "secondsPer100": 30.65514946949037
+              }
+            },
+            "Q42-real-world-worry-waves": {
+              "B-loss_named": {
+                "scoredRows": 3456,
+                "validRows": 3455,
+                "activeSeconds": 1301.7371979278978,
+                "secondsPer100": 37.666006884487786
+              }
+            }
+          }
         },
         "workstation_cpu": {
           "queue": "docs/exchange/r39/block-04/workstation_cpu.json",
@@ -2505,7 +2706,116 @@
             "upload-G19-envent": "pending"
           },
           "estimatedListedHours": 0,
-          "fillerIds": []
+          "fillerIds": [],
+          "boundaryObservedUTC": "2026-11-30T20:13:47.235855+00:00",
+          "boundaryQueuePin": "9c8617eb8106b57245a6ab60104358a95912b8cf8a59df98d733217fba5fb917",
+          "boundaryUnits": {
+            "upload-G18-cosowell-release-2": {
+              "ended": "2026-11-30T14:10:44.608733+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 104100,
+              "seconds": 5.001530647277832,
+              "started": "2026-11-30T14:10:39.598024+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "upload-G18-foundational-need-support": {
+              "ended": "2026-11-30T14:18:34.788314+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 117084,
+              "seconds": 5.00183892250061,
+              "started": "2026-11-30T14:18:29.776917+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "upload-G18-real-world-worry-waves": {
+              "ended": "2026-11-30T15:06:25.603999+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 122016,
+              "seconds": 5.0020318031311035,
+              "started": "2026-11-30T15:06:20.586602+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "upload-G19-Q30-change": {
+              "reason": "File or admission unavailable at block end",
+              "seconds": 0,
+              "state": "waiting",
+              "tries": 0
+            },
+            "upload-G19-ed": {
+              "ended": "2026-11-30T19:35:36.123931+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 147204,
+              "seconds": 5.001920461654663,
+              "started": "2026-11-30T19:35:31.113586+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "upload-G19-envent": {
+              "reason": "File or admission unavailable at block end",
+              "seconds": 0,
+              "state": "waiting",
+              "tries": 0
+            },
+            "upload-G19-foundational-need-support": {
+              "reason": "File or admission unavailable at block end",
+              "seconds": 0,
+              "state": "waiting",
+              "tries": 0
+            },
+            "upload-G19-real-world-worry-waves": {
+              "reason": "File or admission unavailable at block end",
+              "seconds": 0,
+              "state": "waiting",
+              "tries": 0
+            },
+            "upload-G21-real-world-worry-waves": {
+              "ended": "2026-11-30T17:22:14.095211+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 134660,
+              "seconds": 5.001585483551025,
+              "started": "2026-11-30T17:22:09.084813+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "upload-G22-foundational-need-support": {
+              "ended": "2026-11-30T15:28:01.240159+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 120928,
+              "seconds": 5.001605272293091,
+              "started": "2026-11-30T15:27:56.230419+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "upload-G22-real-world-worry-waves": {
+              "ended": "2026-11-30T15:39:21.500511+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 124776,
+              "seconds": 5.001762390136719,
+              "started": "2026-11-30T15:39:16.490190+00:00",
+              "state": "done",
+              "tries": 1
+            }
+          },
+          "dispatcherIdleSeconds": 21540.440435409546,
+          "listedEndedUTC": "2026-11-30T20:09:36.704958+00:00",
+          "runnerExit": {
+            "at": "2026-11-30T20:09:36.707760+00:00",
+            "owner": {
+              "at": "2026-11-30T14:09:54.569276+00:00",
+              "createdTicks": 134405213941942245,
+              "pid": 115216
+            },
+            "wall": 21582.14482998848
+          }
         },
         "workstation_gpu": {
           "queue": "docs/exchange/r39/block-04/workstation_gpu.json",
@@ -2533,18 +2843,599 @@
           "estimatedListedHours": 16.480045382658325,
           "fillerIds": [
             "G13r"
-          ]
+          ],
+          "boundaryObservedUTC": "2026-11-30T20:13:47.235855+00:00",
+          "boundaryQueuePin": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c",
+          "boundaryUnits": {
+            "G13r": {
+              "seconds": 0,
+              "state": "pending",
+              "tries": 0
+            },
+            "G18-cosowell-release-2": {
+              "ended": "2026-11-30T14:10:30.596657+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 114360,
+              "seconds": 36.011046171188354,
+              "started": "2026-11-30T14:09:54.577136+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "G18-foundational-need-support": {
+              "ended": "2026-11-30T14:18:19.761175+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 107092,
+              "seconds": 469.1477415561676,
+              "started": "2026-11-30T14:10:30.599468+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "G18-real-world-worry-waves": {
+              "ended": "2026-11-30T15:06:17.706615+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 118580,
+              "seconds": 2877.923845052719,
+              "started": "2026-11-30T14:18:19.767122+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "G19-Q30-change": {
+              "seconds": 0,
+              "state": "pending",
+              "tries": 0
+            },
+            "G19-ed": {
+              "ended": "2026-11-30T19:35:27.928232+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 135000,
+              "seconds": 8001.596892118454,
+              "started": "2026-11-30T17:22:06.317904+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "G19-envent": {
+              "pid": 45804,
+              "seconds": 0,
+              "started": "2026-11-30T19:35:27.949178+00:00",
+              "state": "running",
+              "tries": 1
+            },
+            "G19-foundational-need-support": {
+              "seconds": 0,
+              "state": "pending",
+              "tries": 0
+            },
+            "G19-real-world-worry-waves": {
+              "seconds": 0,
+              "state": "pending",
+              "tries": 0
+            },
+            "G21-real-world-worry-waves": {
+              "ended": "2026-11-30T17:22:06.314982+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 123824,
+              "seconds": 6169.953362226486,
+              "started": "2026-11-30T15:39:16.353480+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "G22-foundational-need-support": {
+              "ended": "2026-11-30T15:27:50.120406+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 78404,
+              "seconds": 1292.403564453125,
+              "started": "2026-11-30T15:06:17.709171+00:00",
+              "state": "done",
+              "tries": 1
+            },
+            "G22-real-world-worry-waves": {
+              "ended": "2026-11-30T15:39:16.351026+00:00",
+              "exit": 0,
+              "nativeExited": true,
+              "pid": 124872,
+              "seconds": 686.2150044441223,
+              "started": "2026-11-30T15:27:50.126577+00:00",
+              "state": "done",
+              "tries": 1
+            }
+          },
+          "dispatcherIdleSeconds": 0.0,
+          "listedEndedUTC": null,
+          "runnerExit": null,
+          "measuredReaderRates": {
+            "G18-cosowell-release-2": {
+              "W-need": {
+                "scoredRows": 8832,
+                "validRows": 8770,
+                "activeSeconds": 3796.410314199835,
+                "secondsPer100": 42.98471823142929
+              }
+            },
+            "G18-foundational-need-support": {
+              "W-need": {
+                "scoredRows": 1104,
+                "validRows": 1104,
+                "activeSeconds": 458.6363678000489,
+                "secondsPer100": 41.5431492572508
+              }
+            },
+            "G18-real-world-worry-waves": {
+              "W-need": {
+                "scoredRows": 7299,
+                "validRows": 7298,
+                "activeSeconds": 2835.7520893997716,
+                "secondsPer100": 38.85124112069834
+              }
+            },
+            "G19-ed": {
+              "W-loss_named": {
+                "scoredRows": 23850,
+                "validRows": 23850,
+                "activeSeconds": 7896.227540199325,
+                "secondsPer100": 33.107872285951046
+              }
+            },
+            "G21-real-world-worry-waves": {
+              "W-direct": {
+                "scoredRows": 6693,
+                "validRows": 6692,
+                "activeSeconds": 6116.987925100082,
+                "secondsPer100": 91.39381331391128
+              }
+            },
+            "G22-foundational-need-support": {
+              "W-features": {
+                "scoredRows": 1104,
+                "validRows": 1104,
+                "activeSeconds": 1279.5483971999784,
+                "secondsPer100": 115.90112293478064
+              }
+            },
+            "G22-real-world-worry-waves": {
+              "W-features": {
+                "scoredRows": 606,
+                "validRows": 606,
+                "activeSeconds": 676.9603929001169,
+                "secondsPer100": 111.7096357920985
+              }
+            },
+            "G19-Q30-change": {
+              "W-loss_named": {
+                "scoredRows": 25910,
+                "validRows": 25910,
+                "activeSeconds": 9336.233247399068,
+                "secondsPer100": 36.03332013662319
+              }
+            },
+            "G19-envent": {
+              "W-loss_named": {
+                "scoredRows": 6100,
+                "validRows": 6100,
+                "activeSeconds": 2276.1221377003676,
+                "secondsPer100": 37.31347766721914
+              }
+            },
+            "G19-foundational-need-support": {
+              "W-loss_named": {
+                "scoredRows": 1104,
+                "validRows": 1104,
+                "activeSeconds": 392.24103779991856,
+                "secondsPer100": 35.52907951086219
+              }
+            },
+            "G19-real-world-worry-waves": {
+              "W-loss_named": {
+                "scoredRows": 3456,
+                "validRows": 3455,
+                "activeSeconds": 1376.1382285999716,
+                "secondsPer100": 39.81881448495288
+              }
+            }
+          }
         }
       },
       "startup": "docs/exchange/r39/block-04/startup.json",
-      "startupSha256": "99bb2ed48ad23ab3facc9ef609a5763cb40db01cb465e8410552adfdc22e8e3a"
+      "startupSha256": "99bb2ed48ad23ab3facc9ef609a5763cb40db01cb465e8410552adfdc22e8e3a",
+      "closure": "docs/exchange/r39/block-04/closure.json",
+      "closureSha256": "f0ed72548a4a356fb882121c0b7bce7fb0015f88c2a8505c229a3c425370e083",
+      "reviewDeliveredUTC": "2026-11-30T20:12:27.535Z",
+      "additionalClosure": {
+        "path": "docs/exchange/r39/block-04/evening-handover.json",
+        "sha256": "5544a9d1f712d196a09f12b762386a215fa020ad742c9925b37d89b3324674aa",
+        "deliveredUTC": "2026-12-01T02:08:03.584Z",
+        "g13rFirstAttempt": "exit 1 at intake, no new responses",
+        "gpuDispatchersBothReleased": true
+      },
+      "supersededNoonPreparation": {
+        "block": 5,
+        "state": "prepared locally, unarmed",
+        "queues": {
+          "spark_cpu": {
+            "path": "docs/exchange/r39/block-05/spark_cpu.json",
+            "sha256": "078205aa701460f8f1632b2fc87dd5a6c7a8fb6d436f708ee8d864d874d9699a",
+            "sourceBlock": 5
+          },
+          "spark_gpu": {
+            "path": "docs/exchange/r39/block-05/spark_gpu.json",
+            "sha256": "1a9612904dc52728cfa6a7c749f88df9badaeed1dbca7e6f421dccbc43b1cf0a",
+            "sourceBlock": 5
+          },
+          "workstation_cpu": {
+            "path": "docs/exchange/r39/block-05/workstation_cpu.json",
+            "sha256": "cc18674663996bd6957be929db7b21364c8f9857a9b39e848c465871d2122b00",
+            "sourceBlock": 5
+          },
+          "workstation_gpu": {
+            "path": "docs/exchange/r39/block-05/workstation_gpu.json",
+            "sha256": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c",
+            "sourceBlock": 4
+          }
+        },
+        "workstationGpuCarry": "docs/exchange/r39/block-05/workstation-gpu-carry.json",
+        "newDispatchers": [
+          "spark_gpu",
+          "spark_cpu",
+          "workstation_cpu"
+        ],
+        "map": {
+          "path": "scripts/w39_concern_map.json",
+          "sha256": "13c32cd30b4a67c50434864ffbf6a93e172e0e458bbe81396a073b346e626aac"
+        },
+        "deployment": "Pending committed registration and verified ownership handover. Existing Gear 2 GPU queues continue.",
+        "verification": {
+          "path": "docs/exchange/r39/block-05/preparation.json",
+          "sha256": "40e55c49d1cfc82040f63eeb22c53f585c9779b3c9efb710a3e8ddd5ee77ec2e"
+        }
+      },
+      "noonReview": {
+        "deliveredUTC": "2026-11-30T20:12:27.535Z",
+        "gear": {
+          "spark": 2,
+          "workstation": 2
+        },
+        "nextScheduledPacific": "2026-11-30T18:10:00-08:00",
+        "completedCards": [
+          "TP92b",
+          "TP92e",
+          "TP94h"
+        ],
+        "nativeGpuAtBoundary": {
+          "spark_gpu": {
+            "model": {
+              "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+              "name": "qwen3.5:35b",
+              "size_vram": 21392869292
+            },
+            "nativeVerified": true,
+            "owner": {
+              "at": "2026-11-30T19:20:12.252308+00:00",
+              "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+              "job": "Q45",
+              "pid": 3728381,
+              "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+              "startTicks": "102659196"
+            },
+            "progress": {
+              "B-need": {
+                "at": "2026-11-30T20:13:34.423202+00:00",
+                "residentBytes": 21392869292,
+                "rows": 62561,
+                "total": 304365,
+                "valid": 62558
+              }
+            },
+            "unit": "Q45"
+          },
+          "workstation_gpu": {
+            "model": {
+              "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+              "name": "qwen3.5:9b",
+              "size_vram": 5994383931
+            },
+            "nativeVerified": true,
+            "owner": {
+              "at": "2026-11-30T19:35:28.348787+00:00",
+              "createdTicks": 134405409280042367,
+              "job": "G19",
+              "pid": 144288,
+              "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+            },
+            "progress": {
+              "W-loss_named": {
+                "at": "2026-11-30T20:13:40.617084+00:00",
+                "residentBytes": 5994383931,
+                "rows": 6041,
+                "total": 6100,
+                "valid": 6041
+              }
+            },
+            "unit": "G19-envent"
+          }
+        },
+        "cpuDispatchers": "Both released. Seven transfers verified. Four remaining workstation transfers wait for a new registered dispatcher.",
+        "reportsVerified": 160
+      }
+    },
+    {
+      "block": 5,
+      "armedPacific": "2026-11-30T18:15:05-08:00",
+      "reviewDuePacific": "2026-12-01T00:15:05-08:00",
+      "registrationCommit": "0a7ac5b7b204e02df4debafa6326b7e7f528a079",
+      "trigger": "2026-12-01T02:08:03.584Z",
+      "scheduler": "One six-hour desktop checkpoint at minute 18. Completion and safety markers are local. Early delivery has no verified route.",
+      "lanes": {
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-05/registered/spark_cpu.json",
+          "sha256": "00aedf29d09784849f351c607f3e24b5a195d635a1f38823d5a1ea7c1e32a18f",
+          "owner": {
+            "at": "2026-12-01T02:15:41.708430+00:00",
+            "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+            "pid": 4132683,
+            "startTicks": "105152145"
+          },
+          "nativeStatusAtStartup": "running",
+          "unitsAtStartup": {
+            "card-TP107d": {
+              "seconds": 0,
+              "state": "pending"
+            },
+            "card-TP94f": {
+              "pid": 4135442,
+              "seconds": 0,
+              "started": "2026-12-01T02:15:50.759420+00:00",
+              "state": "running"
+            },
+            "card-TP94g": {
+              "ended": "2026-12-01T02:15:50.754249+00:00",
+              "exit": 0,
+              "pid": 4134715,
+              "seconds": 3.000537872314453,
+              "started": "2026-12-01T02:15:47.749462+00:00",
+              "state": "done"
+            },
+            "card-TP97a": {
+              "seconds": 0,
+              "state": "pending"
+            },
+            "card-TP97b": {
+              "ended": "2026-12-01T02:15:44.734676+00:00",
+              "exit": 0,
+              "pid": 4132690,
+              "seconds": 3.0004971027374268,
+              "started": "2026-12-01T02:15:41.727932+00:00",
+              "state": "done"
+            },
+            "card-TP97c": {
+              "seconds": 0,
+              "state": "pending"
+            },
+            "card-TP97d": {
+              "ended": "2026-12-01T02:15:47.743602+00:00",
+              "exit": 0,
+              "pid": 4133178,
+              "seconds": 3.0003888607025146,
+              "started": "2026-12-01T02:15:44.739762+00:00",
+              "state": "done"
+            }
+          },
+          "guardedReaderAtStartup": null,
+          "residentModelsAtStartup": null,
+          "observedUTC": "2026-12-01T02:16:45.643032+00:00",
+          "knownHours": {
+            "card-TP97a": null,
+            "card-TP97b": null,
+            "card-TP97c": null,
+            "card-TP97d": null,
+            "card-TP94g": null,
+            "card-TP94f": null,
+            "card-TP107d": null
+          },
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/5/spark_cpu/status.json"
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-05/registered/spark_gpu.json",
+          "sha256": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+          "owner": {
+            "at": "2026-12-01T02:15:41.718690+00:00",
+            "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+            "pid": 4132682,
+            "startTicks": "105152145"
+          },
+          "nativeStatusAtStartup": "running",
+          "unitsAtStartup": {
+            "Q24b": {
+              "seconds": 0,
+              "state": "pending"
+            },
+            "Q37-coso-vectors": {
+              "ended": "2026-12-01T02:15:56.739375+00:00",
+              "exit": 0,
+              "pid": 4132691,
+              "seconds": 15.002761125564575,
+              "started": "2026-12-01T02:15:41.730969+00:00",
+              "state": "done"
+            },
+            "Q45": {
+              "pid": 4137970,
+              "seconds": 0,
+              "started": "2026-12-01T02:15:56.760655+00:00",
+              "state": "running"
+            }
+          },
+          "guardedReaderAtStartup": {
+            "nativeActive": true,
+            "owner": {
+              "at": "2026-12-01T02:15:56.840672+00:00",
+              "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+              "job": "Q45",
+              "pid": 4137970,
+              "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+              "startTicks": "105153655"
+            },
+            "progress": {
+              "B-need": {
+                "at": "2026-12-01T02:16:45.051545+00:00",
+                "residentBytes": 21392869292,
+                "rows": 110881,
+                "total": 304365,
+                "valid": 110877
+              }
+            },
+            "unit": "Q45"
+          },
+          "residentModelsAtStartup": [
+            {
+              "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+              "name": "qwen3.5:35b",
+              "size_vram": 21392869292
+            }
+          ],
+          "observedUTC": "2026-12-01T02:16:45.643032+00:00",
+          "knownHours": {
+            "Q37-coso-vectors": null,
+            "Q45": 37.7,
+            "Q24b": 59.2
+          },
+          "privateStatus": "/home/agent/tompathy-open/week-20261129/blocks/5/spark_gpu/status.json"
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-05/registered/workstation_cpu.json",
+          "sha256": "e18a76cf898f8761b146c0f22fb4d394c0d18d3f98f35cf55a3e50b312ac5aaf",
+          "owner": {
+            "at": "2026-12-01T02:15:41.599467+00:00",
+            "createdTicks": 134405649411834969,
+            "pid": 161188
+          },
+          "nativeStatusAtStartup": "exited, exact owner release verified",
+          "unitsAtStartup": {
+            "prepare-event-targets": {
+              "ended": "2026-12-01T02:15:43.620934+00:00",
+              "exit": 0,
+              "pid": 177388,
+              "seconds": 2.000591278076172,
+              "started": "2026-12-01T02:15:41.605389+00:00",
+              "state": "done"
+            },
+            "upload-G19-Q30-change": {
+              "ended": "2026-12-01T02:15:58.679288+00:00",
+              "exit": 0,
+              "pid": 176752,
+              "seconds": 5.001510143280029,
+              "started": "2026-12-01T02:15:53.668999+00:00",
+              "state": "done"
+            },
+            "upload-G19-envent": {
+              "ended": "2026-12-01T02:15:53.666408+00:00",
+              "exit": 0,
+              "pid": 161596,
+              "seconds": 5.001722097396851,
+              "started": "2026-12-01T02:15:48.655105+00:00",
+              "state": "done"
+            },
+            "upload-G19-foundational-need-support": {
+              "ended": "2026-12-01T02:16:03.695551+00:00",
+              "exit": 0,
+              "pid": 175244,
+              "seconds": 5.001440763473511,
+              "started": "2026-12-01T02:15:58.685374+00:00",
+              "state": "done"
+            },
+            "upload-G19-real-world-worry-waves": {
+              "ended": "2026-12-01T02:16:08.719192+00:00",
+              "exit": 0,
+              "pid": 163324,
+              "seconds": 5.00202202796936,
+              "started": "2026-12-01T02:16:03.707560+00:00",
+              "state": "done"
+            },
+            "upload-event-targets": {
+              "ended": "2026-12-01T02:15:48.642671+00:00",
+              "exit": 0,
+              "pid": 174904,
+              "seconds": 5.001349210739136,
+              "started": "2026-12-01T02:15:43.632456+00:00",
+              "state": "done"
+            }
+          },
+          "guardedReaderAtStartup": null,
+          "residentModelsAtStartup": null,
+          "observedUTC": "2026-12-01T02:16:26.580632+00:00",
+          "knownHours": {
+            "prepare-event-targets": null,
+            "upload-event-targets": null,
+            "upload-G19-envent": null,
+            "upload-G19-Q30-change": null,
+            "upload-G19-foundational-need-support": null,
+            "upload-G19-real-world-worry-waves": null
+          },
+          "privateStatus": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/5/workstation_cpu/status.json"
+        },
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-05/registered/workstation_gpu.json",
+          "sha256": "cecc63f202445e6eba121b3082481ac3e59ebae2994d7135540095b7c3965103",
+          "owner": {
+            "at": "2026-12-01T02:15:41.596263+00:00",
+            "createdTicks": 134405649411720223,
+            "pid": 173752
+          },
+          "nativeStatusAtStartup": "running",
+          "unitsAtStartup": {
+            "G13r": {
+              "pid": 141972,
+              "seconds": 0,
+              "started": "2026-12-01T02:15:41.608130+00:00",
+              "state": "running"
+            }
+          },
+          "guardedReaderAtStartup": {
+            "nativeActive": true,
+            "owner": {
+              "at": "2026-12-01T02:15:41.876963+00:00",
+              "createdTicks": 134405649416273140,
+              "job": "G13r",
+              "pid": 178116,
+              "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4"
+            },
+            "progress": {
+              "W-sentence": {
+                "at": "2026-12-01T02:16:23.309685+00:00",
+                "residentBytes": 5994383931,
+                "rows": 61,
+                "total": 30403,
+                "valid": 61
+              }
+            },
+            "unit": "G13r"
+          },
+          "residentModelsAtStartup": [
+            {
+              "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+              "name": "qwen3.5:9b",
+              "size_vram": 5994383931
+            }
+          ],
+          "observedUTC": "2026-12-01T02:16:26.580632+00:00",
+          "knownHours": {
+            "G13r": 9.146235833333334
+          },
+          "privateStatus": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/5/workstation_gpu/status.json"
+        }
+      },
+      "startup": "docs/exchange/r39/block-05/startup.json",
+      "startupSha256": "23552c5f8604602ab7d2b6e5ebe006f801dfc90fb3830392c420f223822130eb"
     }
   ],
   "onNextWake": [
-    "Read the four signed Block 4 queues and their native owners in blocks/4. Preserve listed work still running, especially Q42 and G18, across the boundary.",
-    "Land completed degrees of coverage and scientific results once. TP94h, TP92b, G18 CoSoWELL and G18 need-support have early terminal receipts. Verify all other outputs at the wake.",
-    "Preserve the four TP97 exit-1 audits. Next block, retry TP97b/d from the saved channel table. Register the supplemental Q37-coso-vectors ahead of TP97a/c with the original Q37 receipt pinned. Verify all 118 batches against the 19 original logits and their ordered IDs; no tag or channel refits. Use fresh attempt paths. Across-block retry cap is one.",
-    "Continue section 6 order. TP100 needs its original three-way timing roster and compatible event columns. TP94g needs its item mapping frozen before scoring. TP93, TP99 and TP111 retain their existing dependencies."
+    "Use block-05/registered, its original commit, startup.json and the actual four lane states. Inspect once. The workstation's fresh G13r attempt is jobs/G13r-resume. Original G13r files and 52,145 earlier answers remain in place. Spark Q45's parked 110,792-row prefix was verified after resume.",
+    "Verify all finished Block 5 units before reporting results, including Q37-coso-vectors, TP97b/d, TP94g and the finished workstation preparation and five transfers. Check TP97a/c, TP94f and TP107d against their own terminal records. No measured verdict follows just from a zero exit. All four TP97 parts had one prior engineering stop. A failure of their registered next-block attempt is terminal under R52.",
+    "Compare fixed source bindings, native exits, leases, private artifact hashes and logged waits. Finish each aggregate report and its weekly table and digest entry. Carry live listed work or park only this project's filler upon the next committed handoff.",
+    "Proceed in section 6 order. TP100 still needs the chat's three-way timing reference. TP102 can use the one eligible named-loss field and its independent assigned-word form. Preserve missing inputs, prior scientific decisions and source restrictions. Use the actual measured local G13r rate to size the next workstation queue. Keep a single six-hour wake and the separate Friday closing time."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -2599,5 +3490,20 @@
       },
       "localOllamaModelsAfterPark": 0
     }
-  ]
+  ],
+  "latestReview": {
+    "deliveredUTC": "2026-12-01T02:08:03.584Z",
+    "gear": {
+      "workstation": 2,
+      "spark": 2
+    },
+    "nextScheduledPacific": "2026-12-01T00:18:00-08:00",
+    "reportCount": 166,
+    "g19": {
+      "valid": 61919,
+      "registered": 61920,
+      "panels": 5
+    },
+    "unboundScience": "Newly terminal Block 5 CPU estimates receive their scientific and source checks at the next boundary."
+  }
 }
