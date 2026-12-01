@@ -1,0 +1,233 @@
+{
+  "checks": {
+    "control": {
+      "lossMinusGainSadnessSD": {
+        "B": 0.7714222850341506,
+        "W": 0.810496195810485
+      }
+    },
+    "counts": {
+      "anxious": 1382,
+      "missingNamedLoss": {
+        "B": 0,
+        "W": 0
+      },
+      "missingNeedOrDirection": {
+        "B": 14,
+        "W": 0
+      },
+      "missingTarget": 0,
+      "texts": 24850,
+      "writers": 810
+    },
+    "peakGiB": 0.2881927490234375,
+    "seconds": 8.826379277044907
+  },
+  "hashes": {
+    "checks.json": "f772071d84b6191f133d7e1799e3483cfecc3f12d13364f4e248ab37b3b0c774",
+    "result.json": "df2de13ae3fb2e5bf462a37e3612c71446c23d3ae30e6bdba579f171f06fc324",
+    "table.tsv": "1c77ad5b6c8b49be9054a826d69e7875776e19e2183994c00466fb6bd438e7be"
+  },
+  "result": {
+    "card": "TP102c-chat",
+    "control": {
+      "lossMinusGainSadnessSD": {
+        "B": 0.7714222850341506,
+        "W": 0.810496195810485
+      }
+    },
+    "counts": {
+      "anxious": 1382,
+      "missingNamedLoss": {
+        "B": 0,
+        "W": 0
+      },
+      "missingNeedOrDirection": {
+        "B": 14,
+        "W": 0
+      },
+      "missingTarget": 0,
+      "texts": 24850,
+      "writers": 810
+    },
+    "limit": "The channel and named-loss readers use the same words. The Crowd-enVENT anxious field is a personality self-description.",
+    "scope": "Each reader supplies its own need, direction and named-loss marks. Assigned-word comparisons also use each reader's matching strata separately.",
+    "tables": {
+      "B/assigned-word/FEAR": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.6128437851913837,
+          "band_lo": -0.5908983148583282,
+          "n_a": 1200,
+          "n_a_all": 1382,
+          "n_b": 1562,
+          "n_b_all": 1579,
+          "n_clusters": 810,
+          "n_rot": 200,
+          "n_strata_used": 12,
+          "n_texts": 24850,
+          "pct": 4.0,
+          "raw": -0.8680070048135057,
+          "raw_hi": -0.7285819996273692,
+          "raw_lo": -1.04862226452403,
+          "reason": "",
+          "strat": -0.5524633707475298,
+          "strat_hi": -0.4282694254672325,
+          "strat_lo": -0.6926617369323478,
+          "void": false
+        },
+        "verdict": {
+          "kind": "no_higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "B/assigned-word/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.4863117264329533,
+          "band_lo": -0.5491751348583055,
+          "n_a": 1200,
+          "n_a_all": 1382,
+          "n_b": 1562,
+          "n_b_all": 1579,
+          "n_clusters": 810,
+          "n_rot": 200,
+          "n_strata_used": 12,
+          "n_texts": 24850,
+          "pct": 47.0,
+          "raw": -0.07186999187688276,
+          "raw_hi": -2.7459933389799952e-05,
+          "raw_lo": -0.1450416950039761,
+          "reason": "",
+          "strat": -0.012868589066802272,
+          "strat_hi": 0.06153295816423401,
+          "strat_lo": -0.0917250886877023,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "undecided"
+        }
+      },
+      "B/named-loss/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.4787763554248773,
+          "band_lo": -0.4533775724477496,
+          "n_a": 92,
+          "n_a_all": 100,
+          "n_b": 1038,
+          "n_b_all": 1282,
+          "n_clusters": 810,
+          "n_rot": 200,
+          "n_strata_used": 4,
+          "n_texts": 24850,
+          "pct": 99.5,
+          "raw": 0.6244468922616622,
+          "raw_hi": 0.8067832657569842,
+          "raw_lo": 0.44223199812415925,
+          "reason": "",
+          "strat": 0.5998070413984519,
+          "strat_hi": 0.7986255656673037,
+          "strat_lo": 0.4030673578716583,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "W/assigned-word/FEAR": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.6506130944317463,
+          "band_lo": -0.6447937594351569,
+          "n_a": 1220,
+          "n_a_all": 1382,
+          "n_b": 1570,
+          "n_b_all": 1579,
+          "n_clusters": 810,
+          "n_rot": 200,
+          "n_strata_used": 13,
+          "n_texts": 24850,
+          "pct": 4.5,
+          "raw": -0.8680070048135057,
+          "raw_hi": -0.7285819996273692,
+          "raw_lo": -1.04862226452403,
+          "reason": "",
+          "strat": -0.5842266991405874,
+          "strat_hi": -0.4595847484344939,
+          "strat_lo": -0.731455378520224,
+          "void": false
+        },
+        "verdict": {
+          "kind": "no_higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "W/assigned-word/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.5170220791778125,
+          "band_lo": -0.6252795579464498,
+          "n_a": 1220,
+          "n_a_all": 1382,
+          "n_b": 1570,
+          "n_b_all": 1579,
+          "n_clusters": 810,
+          "n_rot": 200,
+          "n_strata_used": 13,
+          "n_texts": 24850,
+          "pct": 48.0,
+          "raw": -0.07186999187688276,
+          "raw_hi": -2.7459933389856158e-05,
+          "raw_lo": -0.1450416950039761,
+          "reason": "",
+          "strat": 0.0036306734783923427,
+          "strat_hi": 0.07073772233728393,
+          "strat_lo": -0.06871933143080348,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "undecided"
+        }
+      },
+      "W/named-loss/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.4526379602957371,
+          "band_lo": -0.4548952907136997,
+          "n_a": 96,
+          "n_a_all": 107,
+          "n_b": 926,
+          "n_b_all": 1275,
+          "n_clusters": 810,
+          "n_rot": 200,
+          "n_strata_used": 3,
+          "n_texts": 24850,
+          "pct": 99.5,
+          "raw": 0.6325505596389368,
+          "raw_hi": 0.7912806502025744,
+          "raw_lo": 0.46113868684385373,
+          "reason": "",
+          "strat": 0.6338059516329185,
+          "strat_hi": 0.8053180102841403,
+          "strat_lo": 0.4459178150758214,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      }
+    }
+  },
+  "workerReceiptPin": "3e45bfed4dc469e6216f141f1176237db7135678ac600e54710ca38b2508d712"
+}

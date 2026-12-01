@@ -1,0 +1,266 @@
+{
+  "checks": {
+    "control": {
+      "independentRegression": true,
+      "itemRosterBound": true,
+      "valuationPrideCorrelation": 0.807921878276412
+    },
+    "counts": {
+      "countryItems": 400,
+      "items": 25,
+      "publishedRowsPerItem": 16
+    },
+    "peakGiB": 0.09428024291992188,
+    "seconds": 0.7181059569120407
+  },
+  "hashes": {
+    "checks.json": "dba5eb8a9ad6b18a854bcc689c4d29aaadf391fb820eddbf4c8fbc070bf5d31a",
+    "result.json": "b5593082a68754eb86574a48e3efff15ee44c284582d471e653b7dcb417c4139",
+    "table.tsv": "b58f0f077e2ffa806e27291d85b600a90f92ae7ba2429e8a8b7c0dee61cde5f1"
+  },
+  "result": {
+    "card": "TP106",
+    "control": {
+      "independentRegression": true,
+      "itemRosterBound": true,
+      "valuationPrideCorrelation": 0.807921878276412
+    },
+    "counts": {
+      "countryItems": 400,
+      "items": 25,
+      "publishedRowsPerItem": 16
+    },
+    "limit": "Descriptive. The 25 published items were not selected to separate skill from valuation. Each reader is reported independently.",
+    "tables": {
+      "columnOrder": [
+        "intercept",
+        "valuation",
+        "skill"
+      ],
+      "itemMeans": [
+        {
+          "B": 4,
+          "C": 3,
+          "item": 1,
+          "pride": 4.724375,
+          "valuation": 4.705
+        },
+        {
+          "B": 6,
+          "C": 6,
+          "item": 2,
+          "pride": 5.75625,
+          "valuation": 5.469374999999999
+        },
+        {
+          "B": 3,
+          "C": 2,
+          "item": 3,
+          "pride": 5.022500000000001,
+          "valuation": 4.83125
+        },
+        {
+          "B": 6,
+          "C": 7,
+          "item": 4,
+          "pride": 5.899375,
+          "valuation": 6.270625000000001
+        },
+        {
+          "B": 6,
+          "C": 6,
+          "item": 5,
+          "pride": 5.675625,
+          "valuation": 5.724375
+        },
+        {
+          "B": 7,
+          "C": 6,
+          "item": 6,
+          "pride": 5.175625,
+          "valuation": 5.036875
+        },
+        {
+          "B": 2,
+          "C": 1,
+          "item": 7,
+          "pride": 4.095000000000001,
+          "valuation": 4.123749999999999
+        },
+        {
+          "B": 6,
+          "C": 4,
+          "item": 8,
+          "pride": 5.6693750000000005,
+          "valuation": 5.699999999999999
+        },
+        {
+          "B": 6,
+          "C": 6,
+          "item": 9,
+          "pride": 4.634375,
+          "valuation": 5.1475
+        },
+        {
+          "B": 6,
+          "C": 7,
+          "item": 10,
+          "pride": 4.785625,
+          "valuation": 5.585
+        },
+        {
+          "B": 7,
+          "C": 7,
+          "item": 11,
+          "pride": 3.300625,
+          "valuation": 2.7199999999999998
+        },
+        {
+          "B": 2,
+          "C": 2,
+          "item": 12,
+          "pride": 5.15625,
+          "valuation": 4.86
+        },
+        {
+          "B": 4,
+          "C": 4,
+          "item": 13,
+          "pride": 4.321250000000001,
+          "valuation": 4.32625
+        },
+        {
+          "B": 6,
+          "C": 6,
+          "item": 14,
+          "pride": 5.327500000000001,
+          "valuation": 6.086874999999999
+        },
+        {
+          "B": 6,
+          "C": 6,
+          "item": 15,
+          "pride": 4.854375,
+          "valuation": 5.141249999999999
+        },
+        {
+          "B": 7,
+          "C": 7,
+          "item": 16,
+          "pride": 5.7231250000000005,
+          "valuation": 5.7275
+        },
+        {
+          "B": 6,
+          "C": 4,
+          "item": 17,
+          "pride": 5.43375,
+          "valuation": 5.5649999999999995
+        },
+        {
+          "B": 6,
+          "C": 6,
+          "item": 18,
+          "pride": 6.051875000000001,
+          "valuation": 6.39625
+        },
+        {
+          "B": 6,
+          "C": 7,
+          "item": 19,
+          "pride": 5.264375,
+          "valuation": 5.859375
+        },
+        {
+          "B": 2,
+          "C": 1,
+          "item": 20,
+          "pride": 5.175,
+          "valuation": 4.499375000000001
+        },
+        {
+          "B": 1,
+          "C": 1,
+          "item": 21,
+          "pride": 3.3475,
+          "valuation": 4.17375
+        },
+        {
+          "B": 6,
+          "C": 6,
+          "item": 22,
+          "pride": 5.518750000000001,
+          "valuation": 5.654999999999999
+        },
+        {
+          "B": 6,
+          "C": 7,
+          "item": 23,
+          "pride": 3.4524999999999997,
+          "valuation": 4.055624999999999
+        },
+        {
+          "B": 6,
+          "C": 7,
+          "item": 24,
+          "pride": 5.775625,
+          "valuation": 5.325
+        },
+        {
+          "B": 4,
+          "C": 6,
+          "item": 25,
+          "pride": 5.220000000000001,
+          "valuation": 5.5112499999999995
+        }
+      ],
+      "regressions": {
+        "B": {
+          "attemptedDraws": 2000,
+          "available": true,
+          "coefficients": [
+            0.671691665920407,
+            0.8412107530589726,
+            0.0037472923168173646
+          ],
+          "items": 25,
+          "lower": [
+            -0.5266529549878965,
+            0.7147151495920394,
+            -0.13350983358731225
+          ],
+          "rows": 400,
+          "upper": [
+            1.695177592364171,
+            1.0934529727340294,
+            0.11486820183361478
+          ],
+          "usableDraws": 2000
+        },
+        "C": {
+          "attemptedDraws": 2000,
+          "available": true,
+          "coefficients": [
+            0.7068602469466395,
+            0.8655262603716566,
+            -0.028222079263579804
+          ],
+          "items": 25,
+          "lower": [
+            -0.6120026922482201,
+            0.7228165982978276,
+            -0.129836168307103
+          ],
+          "rows": 400,
+          "upper": [
+            1.6642905972725006,
+            1.1274416694920109,
+            0.0652405182005535
+          ],
+          "usableDraws": 2000
+        }
+      }
+    }
+  },
+  "workerReceiptPin": "76c802af91027c21b05cc3785f70abee14e967fd3df23c529fb43fd583256513"
+}

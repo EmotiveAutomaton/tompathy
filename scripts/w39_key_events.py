@@ -33,7 +33,8 @@ def intercept(x, weight, scores):
 def measure(week, card, check):
     import op_keys_carry as op
 
-    if card != "TP100-events":
+    sensitivity = card == "TP113-TP100-tags-in"
+    if not sensitivity and card not in ("TP100-events", "TP100-stories"):
         raise ValueError("Unexpected transfer unit")
     root, source = load(week)
     meta = lane.read(week / "copies/key-timing.json")
@@ -41,7 +42,7 @@ def measure(week, card, check):
     require_pin(file, meta["pin"])
     panels, counts = [], {}
     with np.load(file, allow_pickle=False) as timing:
-        for panel in ("ed", "envent"):
+        for panel in ("ed", "envent") if card != "TP100-stories" else ("ed",):
             ids = np.load(root / (panel + "-ids.npy"), allow_pickle=False)
             if not np.array_equal(ids, timing[panel + "Ids"]):
                 raise ValueError("Timing was prepared in another order")
@@ -58,7 +59,7 @@ def measure(week, card, check):
             }
             for w, s in zip(weights, scores.T, strict=True):
                 intercept(x, w, s)
-            residual = outside_tags(weights, tags)
+            residual = weights if sensitivity else outside_tags(weights, tags)
             panels.append(
                 {
                     "x": x,
@@ -77,6 +78,11 @@ def measure(week, card, check):
                     for role, k in keys.items()
                 },
             )
+    if card == "TP100-stories":
+        from w39_story_keys import held_panel
+
+        story, counts["stories"] = held_panel(week, check)
+        panels.append(story)
     ed, ev = panels
     labels = ["SADNESS", "PRIDE"] + [
         k for k in ev["labels"] if k not in ("SADNESS", "PRIDE")
@@ -135,12 +141,28 @@ def measure(week, card, check):
                 if v["several_not_above_none"]["word"] == "met"
                 else "undecided"
             )
+    if sensitivity:
+        original = lane.read(week / "cards/TP100-events/result.json")["tables"]
+        for key, row in tables.items():
+            row["primaryDisposition"] = original[key]["disposition"]
+            row["turnedOver"] = row["disposition"] != original[key]["disposition"]
+    if card == "TP100-stories":
+        events = lane.read(week / "cards/TP100-events/result.json")
+        for key, row in tables.items():
+            comparison = events["tables"].get(key)
+            row["eventDisposition"] = comparison["disposition"] if comparison else None
+            row["differentFromEvent"] = (
+                row["disposition"] != comparison["disposition"] if comparison else None
+            )
+            row["scope"] = "Descriptive story-sentence comparison"
     return {
         "card": card,
         "counts": counts,
         "control": controls,
         "tables": tables,
-        "timingRule": meta["rule"],
+        "timingRule": meta["rule"]
+        if card != "TP100-stories"
+        else "Chat uses unanimous timing. Each changed story sentence uses its original Q30 timing.",
         "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",
         "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
     }

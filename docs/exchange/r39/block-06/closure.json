@@ -1,0 +1,167 @@
+{
+  "aggregatePins": {
+    "TP100-events": "c05d5eee83acf1ed37fa8391016e34799f3e081606af8dcf6d8df7e52ba54d4f",
+    "TP102c-chat": "af56cd3e327cb7e469ab359c9f9f8944f9085d943c3133631231eaf531542528",
+    "TP102c-events": "f1e1d0ee934ae7fe0f33fa793e92433267e3fb14d08a47aefed5887fb95a15cc",
+    "TP106": "d1a451f566564a73d6730d62699e21ec85a0f3ab81cc27e86935ce6bf9a5f78f",
+    "TP108a-observed": "e391a457debe0aacb0a27c3ebdb4a913629bcf82449e3b08613a1935dbf838cc"
+  },
+  "at": "2026-12-01T09:13:12.746269+00:00",
+  "block": 6,
+  "cards": {
+    "TP100-events": {
+      "checks.json": "e4db7cdd9ec8bbdfaca152264c39bc292bef03643a93952bb1df50e34a099fa5",
+      "result.json": "460368f1930b4aca1428e587434540662270f4420ba1241ae54407e5dc4d28e5",
+      "table.tsv": "815334ded78dc7e6ed9959658f0ee7f2a07b2b12d92f25cc54c70de9b6dc9b4a"
+    },
+    "TP102c-chat": {
+      "checks.json": "f772071d84b6191f133d7e1799e3483cfecc3f12d13364f4e248ab37b3b0c774",
+      "result.json": "df2de13ae3fb2e5bf462a37e3612c71446c23d3ae30e6bdba579f171f06fc324",
+      "table.tsv": "1c77ad5b6c8b49be9054a826d69e7875776e19e2183994c00466fb6bd438e7be"
+    },
+    "TP102c-events": {
+      "checks.json": "b2361c56afbfd5f0f4a6c4f61669b76e12fe221d76b892e91a5e3d82654b8662",
+      "result.json": "18d1369458c452045354a11d41772b7c4cd4eaac061aa58c14a3b3c35fe207ef",
+      "table.tsv": "07c803fd4e19f778a430cbb12fdeae8520546aa7acd345f7ed3f8e107f89ac71"
+    },
+    "TP106": {
+      "checks.json": "dba5eb8a9ad6b18a854bcc689c4d29aaadf391fb820eddbf4c8fbc070bf5d31a",
+      "result.json": "b5593082a68754eb86574a48e3efff15ee44c284582d471e653b7dcb417c4139",
+      "table.tsv": "b58f0f077e2ffa806e27291d85b600a90f92ae7ba2429e8a8b7c0dee61cde5f1"
+    },
+    "TP108a-observed": {
+      "checks.json": "6def4e24a3360a60658a53fde6c810337898eea97e37a44e9a5206b23e48632e",
+      "result.json": "77c7fee1660cd8dc2b1663ada4b0e0ba1ffb84a0daee2965540d2845c3b30fb4",
+      "table.tsv": "a4a49c3b7e30baf6433d0bd40d13a79f239baf76aaddd74d50a9282818653995"
+    }
+  },
+  "gpuDispatcher": {
+    "at": "2026-12-01T02:15:41.718690+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "pid": 4132682,
+    "startTicks": "105152145"
+  },
+  "gpuOwner": {
+    "at": "2026-12-01T02:15:56.840672+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "job": "Q45",
+    "pid": 4137970,
+    "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+    "startTicks": "105153655"
+  },
+  "inputs": {
+    "cards/TP100-events/result.json": "460368f1930b4aca1428e587434540662270f4420ba1241ae54407e5dc4d28e5",
+    "cards/TP107a/result.json": "e95b4b3003216a3413877486ba646df97955aef7e145bcd6c967b0190df77d1c",
+    "copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+    "copies/key-timing.json": "6a3945ad489d5ceedf536e5c83868fa1e5b701a5d07dcad9bacae08fb72de2bc",
+    "jobs/G20/done.json": "d714188ecb61e34d9315e475ebe9d2aaffe69a3ef3cc35312ca48e8e0a38548a",
+    "jobs/G21/real-world-worry-waves/done.json": "d678014ed550645b62dbe53ba4383a360cafab02ef5b402a8523d337ee9779f7",
+    "jobs/Q37/real-world-worry-waves/done.json": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+    "jobs/Q37s/done.json": "918a1fd879a8f9ddce3888283a66b3f39ad0d2334f9d94b3490a619a2a39ab25",
+    "jobs/Q40/real-world-worry-waves/done.json": "bb533b61fb4e08bffe28ad36dee68f3c7587435ee2129185828be269a284354f",
+    "jobs/Q43/done.json": "82962f6bf701fe79c491e56060ae60be0056808eb196718ee90cef588ef0c8fb",
+    "replay/keys_carry.ok": "701dc2752a86f7339844ecf75dba95a06718e79d6a34ba0b558dc2200687fb73",
+    "replay/keys_carry_chat.ok": "da26a94a48ffe6b2bc480cbf7eddf34f7c0a8b91f5a6017230ec22f09ef8a5fc",
+    "replay/taught.ok": "fbdce6b42129715996c225592c6a76ce34ea554b794e0e79e331a50f524ca6d5"
+  },
+  "localCpu": {
+    "prepare-key-timing": {
+      "ended": "2026-12-01T02:52:22.120714+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 185420,
+      "seconds": 26.00792956352234,
+      "started": "2026-12-01T02:51:56.103706+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "upload-key-timing": {
+      "ended": "2026-12-01T02:52:27.137251+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 186156,
+      "seconds": 5.001868724822998,
+      "started": "2026-12-01T02:52:22.124070+00:00",
+      "state": "done",
+      "tries": 1
+    }
+  },
+  "localCpuReleased": true,
+  "localGpu": "Gear 1, both verified native identities exited",
+  "owner": {
+    "at": "2026-12-01T02:52:01.826283+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "pid": 4151653,
+    "startTicks": "105370156"
+  },
+  "progress": {
+    "at": "2026-12-01T09:13:05.664501+00:00",
+    "residentBytes": 21392869292,
+    "rows": 167121,
+    "total": 304365,
+    "valid": 167115
+  },
+  "released": true,
+  "units": {
+    "card-TP100-events": {
+      "ended": "2026-12-01T02:55:17.952622+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4153847,
+      "seconds": 130.0429344177246,
+      "started": "2026-12-01T02:53:07.904588+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "card-TP102c-chat": {
+      "ended": "2026-12-01T02:55:27.978010+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4154827,
+      "seconds": 10.00481128692627,
+      "started": "2026-12-01T02:55:17.967339+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "card-TP102c-events": {
+      "ended": "2026-12-01T02:55:33.999866+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4154861,
+      "seconds": 6.001846075057983,
+      "started": "2026-12-01T02:55:27.993056+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "card-TP106": {
+      "ended": "2026-12-01T02:55:36.019674+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4154883,
+      "seconds": 2.0013270378112793,
+      "started": "2026-12-01T02:55:34.014906+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "card-TP108a-observed": {
+      "ended": "2026-12-01T02:53:07.889958+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4152986,
+      "seconds": 43.013012409210205,
+      "started": "2026-12-01T02:52:24.872792+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "prepare-TP108-inputs": {
+      "ended": "2026-12-01T02:52:24.858812+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4151660,
+      "seconds": 23.006701231002808,
+      "started": "2026-12-01T02:52:01.843838+00:00",
+      "state": "done",
+      "tries": 1
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "checks": {
+    "control": {
+      "groupCount": 6,
+      "sourceBound": true
+    },
+    "counts": {
+      "conversations": 125292,
+      "emptyMessages": 6578,
+      "includedMessages": 325402,
+      "messages": 391294,
+      "missingEditCountMessages": 28943,
+      "missingEditsSpeakers": 12358,
+      "mixedAdministratorSpeakers": 1296,
+      "noOtherSpeaker": 2092,
+      "speakers": 38462
+    },
+    "peakGiB": 0.4952392578125,
+    "seconds": 41.15443131607026
+  },
+  "hashes": {
+    "checks.json": "6def4e24a3360a60658a53fde6c810337898eea97e37a44e9a5206b23e48632e",
+    "result.json": "77c7fee1660cd8dc2b1663ada4b0e0ba1ffb84a0daee2965540d2845c3b30fb4",
+    "table.tsv": "a4a49c3b7e30baf6433d0bd40d13a79f239baf76aaddd74d50a9282818653995"
+  },
+  "result": {
+    "card": "TP108a-observed",
+    "control": {
+      "groupCount": 6,
+      "sourceBound": true
+    },
+    "counts": {
+      "conversations": 125292,
+      "emptyMessages": 6578,
+      "includedMessages": 325402,
+      "messages": 391294,
+      "missingEditCountMessages": 28943,
+      "missingEditsSpeakers": 12358,
+      "mixedAdministratorSpeakers": 1296,
+      "noOtherSpeaker": 2092,
+      "speakers": 38462
+    },
+    "disposition": "Descriptive observed arm. The registered above verdict requires a separate 200-rotation band.",
+    "limit": "Administrators with changing status are excluded from the flag comparison. Each speaker is averaged over messages having another speaker in the conversation. Site role and edit count may reflect register.",
+    "tables": {
+      "allCells": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.02002257816675812,
+            "j": 0,
+            "lo": 0.0048924329511301195,
+            "n": 35076,
+            "q": 0,
+            "rho": 0.01246046535894629
+          },
+          {
+            "hi": 0.04999083255687379,
+            "j": 0,
+            "lo": 0.024976983962154496,
+            "n": 24260,
+            "q": 1,
+            "rho": 0.03722137555339471
+          },
+          {
+            "hi": 0.015758772256973065,
+            "j": 1,
+            "lo": 0.0012045821347693008,
+            "n": 35076,
+            "q": 0,
+            "rho": 0.008360200048995205
+          },
+          {
+            "hi": 0.04345988130186131,
+            "j": 1,
+            "lo": 0.016839397027106687,
+            "n": 24260,
+            "q": 1,
+            "rho": 0.030164653068489585
+          },
+          {
+            "hi": 0.0020085717053996326,
+            "j": 2,
+            "lo": -0.013691658970808603,
+            "n": 35076,
+            "q": 0,
+            "rho": -0.005745904663861237
+          },
+          {
+            "hi": -0.017779047794393026,
+            "j": 2,
+            "lo": -0.04365359151957199,
+            "n": 24260,
+            "q": 1,
+            "rho": -0.030351994596446278
+          },
+          {
+            "hi": -0.018310752732487102,
+            "j": 3,
+            "lo": -0.03326908775403388,
+            "n": 35076,
+            "q": 0,
+            "rho": -0.025854950784633863
+          },
+          {
+            "hi": -0.06972747872149573,
+            "j": 3,
+            "lo": -0.09539662263395943,
+            "n": 24260,
+            "q": 1,
+            "rho": -0.08284477324852323
+          },
+          {
+            "hi": 0.016181274083473304,
+            "j": 4,
+            "lo": 0.001288873428893392,
+            "n": 35076,
+            "q": 0,
+            "rho": 0.008997074152333083
+          },
+          {
+            "hi": 0.07001191448683525,
+            "j": 4,
+            "lo": 0.044065523176473984,
+            "n": 24260,
+            "q": 1,
+            "rho": 0.05715084764290019
+          },
+          {
+            "hi": 0.0005304041706623356,
+            "j": 5,
+            "lo": -0.015079178701683255,
+            "n": 35076,
+            "q": 0,
+            "rho": -0.007077422736648416
+          },
+          {
+            "hi": -0.004712941939210723,
+            "j": 5,
+            "lo": -0.03018788806351446,
+            "n": 24260,
+            "q": 1,
+            "rho": -0.017857392259402232
+          }
+        ],
+        "k": 6,
+        "m": 2,
+        "n_clusters": 38462,
+        "n_units": 38462,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": 0.003398882431952985,
+            "cross_row": -0.08284477324852323,
+            "j": 3,
+            "margin_col": -0.02925383321658685,
+            "margin_col_hi": -0.021421536758490303,
+            "margin_col_lo": -0.037128100020031404,
+            "margin_row": 0.05698982246388937,
+            "margin_row_hi": 0.07075291951322472,
+            "margin_row_lo": 0.042629530116432654,
+            "n": 35076,
+            "n_rot": 0,
+            "own": -0.025854950784633863,
+            "own_hi": -0.018310752732487102,
+            "own_lo": -0.03326908775403388,
+            "pct": null,
+            "q": 0
+          },
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": 0.015265497881787196,
+            "cross_row": -0.025854950784633863,
+            "j": 3,
+            "margin_col": -0.09811027113031043,
+            "margin_col_hi": -0.0840684597579337,
+            "margin_col_lo": -0.11231479504012468,
+            "margin_row": -0.05698982246388937,
+            "margin_row_hi": -0.042629530116432654,
+            "margin_row_lo": -0.07075291951322474,
+            "n": 24260,
+            "n_rot": 0,
+            "own": -0.08284477324852323,
+            "own_hi": -0.06972747872149573,
+            "own_lo": -0.09539662263395943,
+            "pct": null,
+            "q": 1
+          }
+        ],
+        "partial": true,
+        "person_level": true
+      },
+      "groups": [
+        "Competence",
+        "Meaning",
+        "Belonging",
+        "Respect",
+        "Compassion",
+        "Body"
+      ],
+      "respectMinusBelonging": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": -0.018310752732487102,
+            "j": 0,
+            "lo": -0.03326908775403388,
+            "n": 35076,
+            "q": 0,
+            "rho": -0.025854950784633863
+          },
+          {
+            "hi": -0.06972747872149573,
+            "j": 0,
+            "lo": -0.09539662263395943,
+            "n": 24260,
+            "q": 1,
+            "rho": -0.08284477324852323
+          },
+          {
+            "hi": 0.0020085717053996326,
+            "j": 1,
+            "lo": -0.013691658970808603,
+            "n": 35076,
+            "q": 0,
+            "rho": -0.005745904663861237
+          },
+          {
+            "hi": -0.017779047794393026,
+            "j": 1,
+            "lo": -0.04365359151957199,
+            "n": 24260,
+            "q": 1,
+            "rho": -0.030351994596446278
+          }
+        ],
+        "k": 2,
+        "m": 2,
+        "n_clusters": 38462,
+        "n_units": 38462,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": -0.005745904663861237,
+            "cross_row": -0.08284477324852323,
+            "j": 0,
+            "margin_col": -0.020109046120772626,
+            "margin_col_hi": -0.011117775957337529,
+            "margin_col_lo": -0.029408952662925647,
+            "margin_row": 0.05698982246388937,
+            "margin_row_hi": 0.07075291951322472,
+            "margin_row_lo": 0.042629530116432654,
+            "n": 35076,
+            "n_rot": 0,
+            "own": -0.025854950784633863,
+            "own_hi": -0.018310752732487102,
+            "own_lo": -0.03326908775403388,
+            "pct": null,
+            "q": 0
+          },
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": -0.030351994596446278,
+            "cross_row": -0.025854950784633863,
+            "j": 0,
+            "margin_col": -0.05249277865207695,
+            "margin_col_hi": -0.03720094300742496,
+            "margin_col_lo": -0.068787355441772,
+            "margin_row": -0.05698982246388937,
+            "margin_row_hi": -0.042629530116432654,
+            "margin_row_lo": -0.07075291951322474,
+            "n": 24260,
+            "n_rot": 0,
+            "own": -0.08284477324852323,
+            "own_hi": -0.06972747872149573,
+            "own_lo": -0.09539662263395943,
+            "pct": null,
+            "q": 1
+          }
+        ],
+        "partial": true,
+        "person_level": true
+      },
+      "targets": [
+        "administrator",
+        "log1pEdits"
+      ]
+    }
+  },
+  "workerReceiptPin": "240547e5313adf4b4893e704092114e31f7796752446e146b68995d014ca20ef"
+}

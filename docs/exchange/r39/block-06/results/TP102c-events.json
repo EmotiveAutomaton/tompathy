@@ -1,0 +1,117 @@
+{
+  "checks": {
+    "control": {
+      "lossMinusGainSadnessSD": {
+        "B": 0.7801774856327397,
+        "W": 0.8256276789848371
+      }
+    },
+    "counts": {
+      "anxious": 2401,
+      "missingNamedLoss": {
+        "B": 0,
+        "W": 0
+      },
+      "missingNeedOrDirection": {
+        "B": 3,
+        "W": 0
+      },
+      "missingTarget": 0,
+      "texts": 6600,
+      "writers": 2379
+    },
+    "peakGiB": 0.11297607421875,
+    "seconds": 4.270028312923387
+  },
+  "hashes": {
+    "checks.json": "b2361c56afbfd5f0f4a6c4f61669b76e12fe221d76b892e91a5e3d82654b8662",
+    "result.json": "18d1369458c452045354a11d41772b7c4cd4eaac061aa58c14a3b3c35fe207ef",
+    "table.tsv": "07c803fd4e19f778a430cbb12fdeae8520546aa7acd345f7ed3f8e107f89ac71"
+  },
+  "result": {
+    "card": "TP102c-events",
+    "control": {
+      "lossMinusGainSadnessSD": {
+        "B": 0.7801774856327397,
+        "W": 0.8256276789848371
+      }
+    },
+    "counts": {
+      "anxious": 2401,
+      "missingNamedLoss": {
+        "B": 0,
+        "W": 0
+      },
+      "missingNeedOrDirection": {
+        "B": 3,
+        "W": 0
+      },
+      "missingTarget": 0,
+      "texts": 6600,
+      "writers": 2379
+    },
+    "limit": "The channel and named-loss readers use the same words. The Crowd-enVENT anxious field is a personality self-description.",
+    "scope": "Each reader supplies its own need, direction and named-loss marks. Assigned-word comparisons also use each reader's matching strata separately.",
+    "tables": {
+      "B/named-loss/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.3460625259308523,
+          "band_lo": -0.3653978438570016,
+          "n_a": 620,
+          "n_a_all": 620,
+          "n_b": 1780,
+          "n_b_all": 1780,
+          "n_clusters": 2379,
+          "n_rot": 200,
+          "n_strata_used": 8,
+          "n_texts": 6600,
+          "pct": 100.0,
+          "raw": 0.8384781963235236,
+          "raw_hi": 0.9315708803032252,
+          "raw_lo": 0.7391053879092183,
+          "reason": "",
+          "strat": 0.8058178302257195,
+          "strat_hi": 0.898773230076749,
+          "strat_lo": 0.7072417521125238,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "W/named-loss/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": 0.37262563835169843,
+          "band_lo": -0.35067105808107074,
+          "n_a": 561,
+          "n_a_all": 561,
+          "n_b": 1828,
+          "n_b_all": 1840,
+          "n_clusters": 2379,
+          "n_rot": 200,
+          "n_strata_used": 7,
+          "n_texts": 6600,
+          "pct": 100.0,
+          "raw": 0.951455954089416,
+          "raw_hi": 1.0428895835459473,
+          "raw_lo": 0.8548876442761413,
+          "reason": "",
+          "strat": 0.9125784935072582,
+          "strat_hi": 1.0063542774210423,
+          "strat_lo": 0.8203579822292402,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      }
+    }
+  },
+  "workerReceiptPin": "5e211e3b674eea35ffd84ebd3f2a69eaf087b102e9c3c925692240ead563dac3"
+}
