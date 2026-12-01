@@ -1,0 +1,181 @@
+"""TP102(c): named loss and assigned emotion words on the two registered anxiety panels."""
+
+import json
+
+import numpy as np
+import word_table_lane as lane
+from day_need import CHANGE, NEEDS
+from rapid_gpu import require_pin
+from rapid_nulls import heads
+from w39_carry import load
+from w39_selected_field import GATE
+
+
+def standardized(values):
+    sd = values.std(axis=0)
+    if not np.isfinite(values).all() or np.any(sd <= 0):
+        raise ValueError("A channel contrast has no finite scale")
+    return (values - values.mean(axis=0)) / sd
+
+
+def outside_tags(weights, tags):
+    """Projection commutes with a shared orthogonal rotation of the channel and tag heads."""
+    basis = np.linalg.svd(tags, full_matrices=False)
+    directions = basis[2][
+        basis[1] > basis[1][0] * max(tags.shape) * np.finfo(float).eps
+    ]
+    return weights - weights @ directions.T @ directions
+
+
+def named(week, panel, job, role, ids):
+    folder = week / "jobs" / job / panel
+    rec = lane.read(folder / "done.json")
+    if rec["gatePin"] != GATE:
+        raise ValueError("Reader used another field gate")
+    require_pin(folder / "rows.jsonl", rec["rowsPin"])
+    with (folder / "rows.jsonl").open(encoding="utf8") as stream:
+        answers = {
+            r["id"]: r["values"][role + "-loss_named"] for r in map(json.loads, stream)
+        }
+    if (
+        len(answers) != rec["rows"]
+        or len(set(ids)) != len(ids)
+        or set(answers) != set(ids)
+    ):
+        raise ValueError(
+            "Named-loss predictions and held-out features do not share a unique roster"
+        )
+    values = np.array(
+        [
+            -1 if answers[i] is None else ("no", "yes").index(answers[i]["loss_named"])
+            for i in ids
+        ]
+    )
+    if int((values >= 0).sum()) != rec["valid"]:
+        raise ValueError("Named-loss valid-count binding failed")
+    return values
+
+
+def measure(week, card, check):
+    import op_cell_contrast as contrast
+
+    panel = {"TP102c-chat": "ed", "TP102c-events": "envent"}[card]
+    require_pin(week / "cards/TP101/gate/gate.json", GATE)
+    root, source = load(week)
+    ids = np.load(root / (panel + "-ids.npy"), allow_pickle=False)
+    with np.load(root / (panel + "-mark.npz"), allow_pickle=False) as data:
+        x, tags, channel, marks, writer = (
+            data[k] for k in ("x", "tags", "channels", "mark", "writer")
+        )
+    channels = source["panels"][panel]["channels"]
+    labels = ["SADNESS", "FEAR"] if panel == "ed" else ["SADNESS"]
+    residual = outside_tags(channel[[channels.index(k) for k in labels]], tags)
+    y = standardized(x @ residual.T)
+    ref = lane.read(week / "copies/key-timing.json")
+    require_pin(week / "copies" / ref["file"], ref["pin"])
+    with np.load(week / "copies" / ref["file"], allow_pickle=False) as timing:
+        if not np.array_equal(ids, timing[panel + "Ids"]):
+            raise ValueError("Workstation need marks have a different original order")
+        by_role = {"B": marks, "W": timing[panel + "WNeed"]}
+    if panel == "ed":
+        labels_word = source["TP84"]["outcomes"]["panels"][panel]["words"]
+        with np.load(root / (panel + "-loss.npz"), allow_pickle=False) as d:
+            words = np.array(labels_word)[d["word"]]
+        anxious = np.isin(words, ["anxious", "apprehensive"])
+        afraid = np.isin(words, ["afraid", "terrified"])
+        missing_target = 0
+    else:
+        ref = lane.read(week / "copies/event-targets.json")
+        require_pin(week / "copies" / ref["file"], ref["pin"])
+        with np.load(week / "copies" / ref["file"], allow_pickle=False) as data:
+            lookup = dict(
+                zip(
+                    data["id"],
+                    data["values"][:, ref["targets"].index("anxious")],
+                    strict=True,
+                )
+            )
+        if len(lookup) != len(ids) or set(lookup) != set(ids):
+            raise ValueError("Event self-description roster differs")
+        rating = np.array([lookup[i] for i in ids])
+        anxious = rating >= 6
+        missing_target = int((~np.isfinite(rating)).sum())
+    controls = {}
+    missing_marks = {}
+    for role, mark in by_role.items():
+        need, direction = mark.T
+        if np.any(need >= len(NEEDS)) or np.any(direction >= len(CHANGE)):
+            raise ValueError("Unknown need or change code")
+        valid = (need >= 0) & (direction >= 0)
+        loss = direction == list(CHANGE).index("loss")
+        gain = direction == list(CHANGE).index("gain")
+        controls[role] = float(y[valid & loss, 0].mean() - y[valid & gain, 0].mean())
+        if not controls[role] > 0:
+            raise ValueError("Binding fault: loss must read sadder than gain")
+        missing_marks[role] = int((~valid).sum())
+    selected = {
+        role: named(week, panel, job, role, ids)
+        for role, job in (("B", "Q42"), ("W", "G19"))
+    }
+    out = {
+        "card": card,
+        "counts": {
+            "texts": len(ids),
+            "writers": len(np.unique(writer)),
+            "anxious": int(anxious.sum()),
+            "missingTarget": missing_target,
+            "missingNeedOrDirection": missing_marks,
+            "missingNamedLoss": {k: int((v < 0).sum()) for k, v in selected.items()},
+        },
+        "control": {"lossMinusGainSadnessSD": controls},
+        "tables": {},
+        "scope": "Each reader supplies its own need, direction and named-loss marks. Assigned-word comparisons also use each reader's matching strata separately.",
+        "limit": "The channel and named-loss readers use the same words. The Crowd-enVENT anxious field is a personality self-description.",
+    }
+    rotations = np.empty((200, len(x), len(labels)), dtype=np.float64)
+    for index in range(200):
+        check()
+        rotations[index] = standardized(x @ heads(residual, "TP102", "rot", index).T)
+
+    def compare(key, index, cell_a, cell_b, strata, kind):
+        check()
+        v = contrast.run(
+            y[:, index],
+            cell_a,
+            cell_b,
+            strata,
+            writer,
+            y_rot=rotations[:, :, index],
+            B=2000,
+            seed=23,
+        )
+        out["tables"][key] = {
+            "result": v,
+            "verdict": contrast.verdict(
+                v, kind, m=0.10 if kind == "no_higher" else None
+            ),
+        }
+
+    for role, mark in selected.items():
+        need, direction = by_role[role].T
+        valid = (need >= 0) & (direction >= 0)
+        use = anxious & (need >= 0)
+        compare(
+            role + "/named-loss/SADNESS",
+            0,
+            use & (mark == 1),
+            use & (mark == 0),
+            need,
+            "higher",
+        )
+        if panel == "ed":
+            for index, label in enumerate(labels):
+                compare(
+                    role + "/assigned-word/" + label,
+                    index,
+                    anxious & valid,
+                    afraid & valid,
+                    need * len(CHANGE) + direction,
+                    "higher" if label == "SADNESS" else "no_higher",
+                )
+    return out

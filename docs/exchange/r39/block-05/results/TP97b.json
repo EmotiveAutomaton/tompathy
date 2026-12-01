@@ -1,0 +1,298 @@
+{
+  "checks": {
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "texts": 11775,
+      "writers": 1506
+    },
+    "peakGiB": 0.11963653564453125,
+    "seconds": 1.570233159000054
+  },
+  "result": {
+    "card": "TP97b",
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "texts": 11775,
+      "writers": 1506
+    },
+    "limit": "These results describe the staged older-adult writing cohort. A narrative can reflect its prompt and social circumstances.",
+    "tables": {
+      "futureMinusPast/CARE": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": 0.041010082352894314,
+          "raw_hi": 0.04306947853870667,
+          "raw_lo": 0.03903589757080259,
+          "reason": "",
+          "strat": 0.041010082352894224,
+          "strat_hi": 0.043069478538706636,
+          "strat_lo": 0.039035897570802586,
+          "void": false
+        }
+      },
+      "futureMinusPast/DISGUST": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": -0.017753340796150797,
+          "raw_hi": -0.01580524870576071,
+          "raw_lo": -0.019903472547670564,
+          "reason": "",
+          "strat": -0.01775334079615077,
+          "strat_hi": -0.015805248705760708,
+          "strat_lo": -0.019903472547670574,
+          "void": false
+        }
+      },
+      "futureMinusPast/FEAR": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": -0.07257492577658614,
+          "raw_hi": -0.06461650475016832,
+          "raw_lo": -0.08019482701610876,
+          "reason": "",
+          "strat": -0.07257492577658609,
+          "strat_hi": -0.06461650475016839,
+          "strat_lo": -0.08019482701610865,
+          "void": false
+        }
+      },
+      "futureMinusPast/LUST": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": 0.027951415520478796,
+          "raw_hi": 0.03009057894367687,
+          "raw_lo": 0.026013321946683064,
+          "reason": "",
+          "strat": 0.0279514155204788,
+          "strat_hi": 0.030090578943676827,
+          "strat_lo": 0.02601332194668306,
+          "void": false
+        }
+      },
+      "futureMinusPast/PLAY": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": 0.002030856928251435,
+          "raw_hi": 0.0026649572600438466,
+          "raw_lo": 0.0013307226716730367,
+          "reason": "",
+          "strat": 0.002030856928251434,
+          "strat_hi": 0.0026649572600438405,
+          "strat_lo": 0.0013307226716730274,
+          "void": false
+        }
+      },
+      "futureMinusPast/RAGE": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": -0.05527636904979673,
+          "raw_hi": -0.05053402158492324,
+          "raw_lo": -0.05991183785642141,
+          "reason": "",
+          "strat": -0.055276369049796645,
+          "strat_hi": -0.05053402158492318,
+          "strat_lo": -0.05991183785642134,
+          "void": false
+        }
+      },
+      "futureMinusPast/SEEKING": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": 0.07847393934573269,
+          "raw_hi": 0.0819294316289654,
+          "raw_lo": 0.07515872284270936,
+          "reason": "",
+          "strat": 0.0784739393457326,
+          "strat_hi": 0.08192943162896539,
+          "strat_lo": 0.07515872284270947,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "futureMinusPast/SHAME": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": -0.03771702963207763,
+          "raw_hi": -0.03439372967062574,
+          "raw_lo": -0.0410517458248911,
+          "reason": "",
+          "strat": -0.037717029632077625,
+          "strat_hi": -0.034393729670625664,
+          "strat_lo": -0.04105174582489109,
+          "void": false
+        }
+      },
+      "pastMinusFuture/PRIDE": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": 0.02381008722886454,
+          "raw_hi": 0.029989641163600783,
+          "raw_lo": 0.01759454468701071,
+          "reason": "",
+          "strat": 0.02381008722886452,
+          "strat_hi": 0.02998964116360076,
+          "strat_lo": 0.01759454468701062,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "pastMinusFuture/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 2944,
+          "n_a_all": 2944,
+          "n_b": 2944,
+          "n_b_all": 2944,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 8,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": 0.07725100728927255,
+          "raw_hi": 0.08726210065001087,
+          "raw_lo": 0.067948573148568,
+          "reason": "",
+          "strat": 0.07725100728927249,
+          "strat_hi": 0.08726210065001087,
+          "strat_lo": 0.06794857314856786,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      }
+    }
+  },
+  "sourceChecksPin": "8a3fa0db9bd6182706efec8708f507f1c7591d8287a09c326c047bb84af2d298",
+  "sourceReceiptPin": "7768c57030c09771b87da8c52898a5e89626048e1203375f931e0b213647d59f",
+  "sourceTablePin": "1ca7361700417a936b58c4fb39bbc4ad3a42b04a8235b4ca25de6f00551860c7"
+}

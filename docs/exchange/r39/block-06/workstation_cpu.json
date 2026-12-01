@@ -1,0 +1,88 @@
+{
+  "block": 6,
+  "code": {
+    "code.json": "e04180abe23c8499498c769f1a7eac99d5cd0a064163f5e62730bd08a2c19f2c",
+    "scripts/w39_blog_prefix.py": "a4dd3a7dbf3730e5efa0dbb1b7130ece0984139fb235825e686994f75d10520f",
+    "scripts/w39_cpu.py": "52782a2b08fcb4d1548356c04a53597b79797293e7248b7f75e15d45e2feb9fe",
+    "scripts/w39_key_timing.py": "e13aa24d4ed9a7215bfa81a277e602648c7897b0938a3f4837b6d80b260b753b",
+    "scripts/w39_lock.py": "d9403ddab0ee142d73d94656d4ca19846f3bb795c9eb4f50c8e06ea77f48c9e5",
+    "scripts/w39_runner.py": "c9b0ee60b684760e2dd9b9d16389e75e4fa70f92c43af16627e471b4ea917dd7"
+  },
+  "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-06-workstation",
+  "deadline_unix": 1796486400,
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-06-workstation/scripts;E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-06-workstation/engine",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "workstation_cpu",
+  "state_dir": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/6/workstation_cpu",
+  "units": [
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "prepare",
+        "key-timing"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-06-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/key-timing.json"
+      ],
+      "filler": false,
+      "id": "prepare-key-timing",
+      "inputPins": {
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../day-20261128/G16-verification/binding.json": "968afa401541b899aa3a32808df1a8cc31406a7baf0d67b943bf9608c62d8c1d",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/TP65-inputs-a/receipt.json": "2785c2963d8abe38f2b9ea1002fa7084f92baf70714f559d56222e6ad3ea6dc1",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9"
+      },
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/carry/manifest.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/TP65-inputs-a/receipt.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../day-20261128/G16-verification/binding.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-prepare-key-timing.md",
+      "script": "scripts/w39_key_timing.py",
+      "scriptPin": "e13aa24d4ed9a7215bfa81a277e602648c7897b0938a3f4837b6d80b260b753b",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "key-timing"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-06-workstation",
+      "estimatedHours": null,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/key-timing-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-key-timing",
+      "inputPins": {},
+      "needs": [
+        "prepare-key-timing"
+      ],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/key-timing.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-upload-key-timing.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "52782a2b08fcb4d1548356c04a53597b79797293e7248b7f75e15d45e2feb9fe",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    }
+  ],
+  "week": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129"
+}

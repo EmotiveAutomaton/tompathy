@@ -1,0 +1,1860 @@
+{
+  "checks": {
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "confideColumnsIdentical": true,
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "matchedPeople": 1264,
+      "matchedSessions": 1437,
+      "personKeyOverlap": 1356,
+      "sessionsPerMatchedPerson": {
+        "1": 1091,
+        "2": 173
+      },
+      "texts": 11775,
+      "usableByScore": {
+        "contact": 1261,
+        "loneliness": 1260,
+        "network": 1259
+      },
+      "writers": 1506
+    },
+    "peakGiB": 0.2772560119628906,
+    "seconds": 16.48489622119814
+  },
+  "result": {
+    "card": "TP97c",
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "confideColumnsIdentical": true,
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "matchedPeople": 1264,
+      "matchedSessions": 1437,
+      "personKeyOverlap": 1356,
+      "sessionsPerMatchedPerson": {
+        "1": 1091,
+        "2": 173
+      },
+      "texts": 11775,
+      "usableByScore": {
+        "contact": 1261,
+        "loneliness": 1260,
+        "network": 1259
+      },
+      "writers": 1506
+    },
+    "limit": "These results describe the staged older-adult writing cohort. A narrative can reflect its prompt and social circumstances.",
+    "surveyRule": "Exact writer/session matches. Average repeated surveys within writer, standardize each contact/network component across writers, and require every component. Count the three identical confide columns once.",
+    "tables": {
+      "B/contact": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.1950783965763314,
+              "j": 0,
+              "lo": 0.09193559960526991,
+              "n": 1261,
+              "q": 0,
+              "rho": 0.14424605510257701
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1261,
+              "n_rot": 0,
+              "own": 0.14424605510257701,
+              "own_hi": 0.1950783965763314,
+              "own_lo": 0.09193559960526991,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "B/loneliness": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": -0.01260601310333437,
+              "j": 0,
+              "lo": -0.12312371612609163,
+              "n": 1260,
+              "q": 0,
+              "rho": -0.06871237792304927
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1260,
+              "n_rot": 0,
+              "own": -0.06871237792304927,
+              "own_hi": -0.01260601310333437,
+              "own_lo": -0.12312371612609163,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "B/network": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.16006624445868803,
+              "j": 0,
+              "lo": 0.05512226564740079,
+              "n": 1259,
+              "q": 0,
+              "rho": 0.10841182338468572
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1259,
+              "n_rot": 0,
+              "own": 0.10841182338468572,
+              "own_hi": 0.16006624445868803,
+              "own_lo": 0.05512226564740079,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "W/contact": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.14480421455209977,
+              "j": 0,
+              "lo": 0.035408241196780876,
+              "n": 1261,
+              "q": 0,
+              "rho": 0.08843378433210752
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1261,
+              "n_rot": 0,
+              "own": 0.08843378433210752,
+              "own_hi": 0.14480421455209977,
+              "own_lo": 0.035408241196780876,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "W/loneliness": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": -0.0021847253720629492,
+              "j": 0,
+              "lo": -0.11752899342226546,
+              "n": 1260,
+              "q": 0,
+              "rho": -0.05897047801772179
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1260,
+              "n_rot": 0,
+              "own": -0.05897047801772179,
+              "own_hi": -0.0021847253720629492,
+              "own_lo": -0.11752899342226546,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "W/network": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.12720031141168295,
+              "j": 0,
+              "lo": 0.021151748204711107,
+              "n": 1259,
+              "q": 0,
+              "rho": 0.07455586849743699
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1259,
+              "n_rot": 0,
+              "own": 0.07455586849743699,
+              "own_hi": 0.12720031141168295,
+              "own_lo": 0.021151748204711107,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "frozen/contact": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.20524130284498115,
+              "j": 0,
+              "lo": 0.0975990964161012,
+              "n": 1261,
+              "q": 0,
+              "rho": 0.15371404924411639
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": 0.10166974204953849,
+              "band_lo": -0.09059500751388619,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1261,
+              "n_rot": 200,
+              "own": 0.15371404924411639,
+              "own_hi": 0.20524130284498115,
+              "own_lo": 0.0975990964161012,
+              "pct": 1.0,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "frozen/loneliness": {
+        "clears": false,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": -0.006086655456466447,
+              "j": 0,
+              "lo": -0.11791196936637824,
+              "n": 1260,
+              "q": 0,
+              "rho": -0.061758717075184315
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": 0.08301027806020789,
+              "band_lo": -0.08765024029201963,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1260,
+              "n_rot": 200,
+              "own": -0.061758717075184315,
+              "own_hi": -0.006086655456466447,
+              "own_lo": -0.11791196936637824,
+              "pct": 0.095,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "frozen/network": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.217629495926939,
+              "j": 0,
+              "lo": 0.11038980996571374,
+              "n": 1259,
+              "q": 0,
+              "rho": 0.16613508613134162
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": 0.1320074904573237,
+              "band_lo": -0.12187639015250097,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1259,
+              "n_rot": 200,
+              "own": 0.16613508613134162,
+              "own_hi": 0.217629495926939,
+              "own_lo": 0.11038980996571374,
+              "pct": 0.995,
+              "q": 0
+            }
+          ],
+          "partial": true,
+          "person_level": true
+        }
+      },
+      "past/future/Belonging": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.16506736924663265,
+            "j": 0,
+            "lo": 0.06318508763227981,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.11321758118539244
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.11321758118539244,
+            "own_hi": 0.16506736924663265,
+            "own_lo": 0.06318508763227981,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/Body": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.15113840069798304,
+            "j": 0,
+            "lo": 0.049619947083516316,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.09917291207553987
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.09917291207553987,
+            "own_hi": 0.15113840069798304,
+            "own_lo": 0.049619947083516316,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/CARE": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.13166338642612876,
+            "j": 0,
+            "lo": 0.031060632446024413,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.08177564881688627
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.08177564881688627,
+            "own_hi": 0.13166338642612876,
+            "own_lo": 0.031060632446024413,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/Compassion": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.1651723630192013,
+            "j": 0,
+            "lo": 0.06336936953964585,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.11464461111047303
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.11464461111047303,
+            "own_hi": 0.1651723630192013,
+            "own_lo": 0.06336936953964585,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/Competence": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.17820291755800866,
+            "j": 0,
+            "lo": 0.07939912676332235,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.12800114043646849
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.12800114043646849,
+            "own_hi": 0.17820291755800866,
+            "own_lo": 0.07939912676332235,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/DISGUST": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.1808484531404486,
+            "j": 0,
+            "lo": 0.07953624612418368,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.1288609980973236
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.1288609980973236,
+            "own_hi": 0.1808484531404486,
+            "own_lo": 0.07953624612418368,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/FEAR": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.08593273483171793,
+            "j": 0,
+            "lo": -0.021024170649504854,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.03259033508497425
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.03259033508497425,
+            "own_hi": 0.08593273483171793,
+            "own_lo": -0.021024170649504854,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/LUST": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.08353437747798316,
+            "j": 0,
+            "lo": -0.02387642523602831,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.03137239150292797
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.03137239150292797,
+            "own_hi": 0.08353437747798316,
+            "own_lo": -0.02387642523602831,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/Meaning": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.11059012425308476,
+            "j": 0,
+            "lo": 0.011023343053955385,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.06128994059909658
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.06128994059909658,
+            "own_hi": 0.11059012425308476,
+            "own_lo": 0.011023343053955385,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/PLAY": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.1894448804886423,
+            "j": 0,
+            "lo": 0.08924372734629163,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.13714665486369096
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.13714665486369096,
+            "own_hi": 0.1894448804886423,
+            "own_lo": 0.08924372734629163,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/PRIDE": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.17665871659417712,
+            "j": 0,
+            "lo": 0.07567399262285653,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.12691730912238974
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.12691730912238974,
+            "own_hi": 0.17665871659417712,
+            "own_lo": 0.07567399262285653,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/RAGE": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.14085923702432823,
+            "j": 0,
+            "lo": 0.04070299479423147,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.09010877282761189
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.09010877282761189,
+            "own_hi": 0.14085923702432823,
+            "own_lo": 0.04070299479423147,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/Respect": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.10418661528032151,
+            "j": 0,
+            "lo": -0.002437659369890729,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.05025042480236979
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.05025042480236979,
+            "own_hi": 0.10418661528032151,
+            "own_lo": -0.002437659369890729,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/SADNESS": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.19255818765067437,
+            "j": 0,
+            "lo": 0.09105469934851528,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.14370107994190548
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.14370107994190548,
+            "own_hi": 0.19255818765067437,
+            "own_lo": 0.09105469934851528,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/SEEKING": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.15629749561160017,
+            "j": 0,
+            "lo": 0.05360145489762789,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.1064869606191271
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.1064869606191271,
+            "own_hi": 0.15629749561160017,
+            "own_lo": 0.05360145489762789,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/future/SHAME": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.13596994475146498,
+            "j": 0,
+            "lo": 0.029569939584569292,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.08229460200563125
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.08229460200563125,
+            "own_hi": 0.13596994475146498,
+            "own_lo": 0.029569939584569292,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/Belonging": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.09212519543585493,
+            "j": 0,
+            "lo": -0.015214309433555362,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.0389556500091221
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.0389556500091221,
+            "own_hi": 0.09212519543585493,
+            "own_lo": -0.015214309433555362,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/Body": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.1285571416736177,
+            "j": 0,
+            "lo": 0.024829650524036018,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.07680673011114207
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.07680673011114207,
+            "own_hi": 0.1285571416736177,
+            "own_lo": 0.024829650524036018,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/CARE": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.07853601427337097,
+            "j": 0,
+            "lo": -0.025418918643845677,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.026409324125252393
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.026409324125252393,
+            "own_hi": 0.07853601427337097,
+            "own_lo": -0.025418918643845677,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/Compassion": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.11283636304996784,
+            "j": 0,
+            "lo": 0.010293842982185596,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.05898338941560202
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.05898338941560202,
+            "own_hi": 0.11283636304996784,
+            "own_lo": 0.010293842982185596,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/Competence": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.08134310177587527,
+            "j": 0,
+            "lo": -0.020878542619790795,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.029174302524687553
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.029174302524687553,
+            "own_hi": 0.08134310177587527,
+            "own_lo": -0.020878542619790795,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/DISGUST": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.0524935890283819,
+            "j": 0,
+            "lo": -0.04796023606955865,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.0017891859211260997
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.0017891859211260997,
+            "own_hi": 0.0524935890283819,
+            "own_lo": -0.04796023606955865,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/FEAR": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.12026819905349528,
+            "j": 0,
+            "lo": 0.0161980821944513,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.0697005769320154
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.0697005769320154,
+            "own_hi": 0.12026819905349528,
+            "own_lo": 0.0161980821944513,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/LUST": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.10827410951671035,
+            "j": 0,
+            "lo": 0.004296302464879034,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.056735186002141176
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.056735186002141176,
+            "own_hi": 0.10827410951671035,
+            "own_lo": 0.004296302464879034,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/Meaning": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.013454136657331962,
+            "j": 0,
+            "lo": -0.08935259920395273,
+            "n": 1506,
+            "q": 0,
+            "rho": -0.03668411523828532
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": -0.03668411523828532,
+            "own_hi": 0.013454136657331962,
+            "own_lo": -0.08935259920395273,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/PLAY": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.15358653911889528,
+            "j": 0,
+            "lo": 0.05698031864276434,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.10458954078541549
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.10458954078541549,
+            "own_hi": 0.15358653911889528,
+            "own_lo": 0.05698031864276434,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/PRIDE": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.07434343011379888,
+            "j": 0,
+            "lo": -0.03115776247828386,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.022549057771160102
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.022549057771160102,
+            "own_hi": 0.07434343011379888,
+            "own_lo": -0.03115776247828386,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/RAGE": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.08813352102757777,
+            "j": 0,
+            "lo": -0.01672029155832922,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.034409200740630946
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.034409200740630946,
+            "own_hi": 0.08813352102757777,
+            "own_lo": -0.01672029155832922,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/Respect": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.09906236041021636,
+            "j": 0,
+            "lo": -0.0033938581374725898,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.0481684129115542
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.0481684129115542,
+            "own_hi": 0.09906236041021636,
+            "own_lo": -0.0033938581374725898,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/SADNESS": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.11520310266180707,
+            "j": 0,
+            "lo": 0.015706852491662166,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.06546321281539008
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.06546321281539008,
+            "own_hi": 0.11520310266180707,
+            "own_lo": 0.015706852491662166,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/SEEKING": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.11895241399206687,
+            "j": 0,
+            "lo": 0.019257085187250715,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.06970452931524802
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.06970452931524802,
+            "own_hi": 0.11895241399206687,
+            "own_lo": 0.019257085187250715,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      },
+      "past/picture/SHAME": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.07899603438650413,
+            "j": 0,
+            "lo": -0.022220644826514955,
+            "n": 1506,
+            "q": 0,
+            "rho": 0.02798334932965297
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1506,
+        "n_units": 1506,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1506,
+            "n_rot": 0,
+            "own": 0.02798334932965297,
+            "own_hi": 0.07899603438650413,
+            "own_lo": -0.022220644826514955,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": true
+      }
+    }
+  },
+  "sourceChecksPin": "4c2506fa0843d3b834ab1bccee2dfd2bf665a5aaf370741ebb89ab916e8e49bb",
+  "sourceReceiptPin": "cd53d1f328045007fbba0c672f3d806c2f00363e26f5ad3ffb6773b6e03163de",
+  "sourceTablePin": "4732e2e39ffe3856d3bb6c5214ef29a828e1ae250050d243bce0931204ddd8b2"
+}

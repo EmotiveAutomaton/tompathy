@@ -1,0 +1,30 @@
+{
+  "instruction": "Keep the live dispatcher and its frozen queue.",
+  "originalBlock": 5,
+  "owner": {
+    "at": "2026-12-01T02:15:41.718690+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "pid": 4132682,
+    "startTicks": "105152145"
+  },
+  "queuePin": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+  "reader": {
+    "job": "Q45",
+    "owner": {
+      "at": "2026-12-01T02:15:56.840672+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q45",
+      "pid": 4137970,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "105153655"
+    },
+    "progress": {
+      "at": "2026-12-01T02:29:44.201698+00:00",
+      "residentBytes": 21392869292,
+      "rows": 112601,
+      "total": 304365,
+      "valid": 112597
+    },
+    "sharedLockHeld": true
+  }
+}

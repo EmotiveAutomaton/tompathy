@@ -1,0 +1,1477 @@
+{
+  "checks": {
+    "control": {
+      "independentRankAndResampleChecks": true,
+      "orderedInputs": true
+    },
+    "counts": {
+      "long": 3456,
+      "short": 3237,
+      "writers": 1152
+    },
+    "peakGiB": 0.15526199340820312,
+    "seconds": 161.59164445195347
+  },
+  "result": {
+    "card": "TP94f",
+    "control": {
+      "independentRankAndResampleChecks": true,
+      "orderedInputs": true
+    },
+    "counts": {
+      "long": 3456,
+      "short": 3237,
+      "writers": 1152
+    },
+    "limit": "Worry was outside the eight chosen-emotion options. Several emotions share FEAR; unmatched channels and reader ties are retained. C read only long texts. Short-text comparisons with C are unavailable.",
+    "tables": {
+      "long": {
+        "chosenEmotion": {
+          "B": {
+            "ambiguousWinners": 978,
+            "possibleHitRate": 0.4,
+            "possibleHits": 1382,
+            "uniqueHitRate": 0.19942112879884225,
+            "uniqueHits": 689,
+            "used": 3455
+          },
+          "BAmongEightOffered": {
+            "ambiguousWinners": 619,
+            "possibleHitRate": 0.4923299565846599,
+            "possibleHits": 1701,
+            "uniqueHitRate": 0.36816208393632416,
+            "uniqueHits": 1272,
+            "used": 3455
+          },
+          "C": {
+            "ambiguousWinners": 1785,
+            "possibleHitRate": 0.5224312590448625,
+            "possibleHits": 1805,
+            "uniqueHitRate": 0.16526772793053546,
+            "uniqueHits": 571,
+            "used": 3455
+          },
+          "CAmongEightOffered": {
+            "ambiguousWinners": 1038,
+            "possibleHitRate": 0.5771345875542692,
+            "possibleHits": 1994,
+            "uniqueHitRate": 0.3554269175108538,
+            "uniqueHits": 1228,
+            "used": 3455
+          },
+          "W": {
+            "ambiguousWinners": 810,
+            "possibleHitRate": 0.3192474674384949,
+            "possibleHits": 1103,
+            "uniqueHitRate": 0.14645441389290884,
+            "uniqueHits": 506,
+            "used": 3455
+          },
+          "WAmongEightOffered": {
+            "ambiguousWinners": 670,
+            "possibleHitRate": 0.4726483357452967,
+            "possibleHits": 1633,
+            "uniqueHitRate": 0.3377713458755427,
+            "uniqueHits": 1167,
+            "used": 3455
+          },
+          "frozen": {
+            "ambiguousWinners": 590,
+            "possibleHitRate": 0.1863425925925926,
+            "possibleHits": 644,
+            "uniqueHitRate": 0.061342592592592594,
+            "uniqueHits": 212,
+            "used": 3456
+          }
+        },
+        "correlations": {
+          "anger": {
+            "B": {
+              "estimate": 0.3854746683886756,
+              "interval": [
+                0.35188983645004823,
+                0.4191762775127078
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": 0.017222075679417415,
+              "interval": [
+                0.005102987302805862,
+                0.028538661676001893
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusfrozen": {
+              "estimate": 0.08327362803303301,
+              "interval": [
+                0.047426120321449695,
+                0.11700088420754494
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.40321247912614594,
+              "interval": [
+                0.3698846832650381,
+                0.43609368779228036
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.017737810737470328,
+              "interval": [
+                0.0074883478449622575,
+                0.028530602718719326
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.3682525927092582,
+              "interval": [
+                0.334159207388036,
+                0.40234747843810137
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "WMinusfrozen": {
+              "estimate": 0.0660515523536156,
+              "interval": [
+                0.030471163821721787,
+                0.0994568732574321
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "frozen": {
+              "estimate": 0.3025450526748031,
+              "interval": [
+                0.2711110243898133,
+                0.33334210177548584
+              ],
+              "rows": 3456,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "anxiety": {
+            "B": {
+              "estimate": 0.6125628038321193,
+              "interval": [
+                0.5887532223740924,
+                0.6349950664577003
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": 0.001488207109737072,
+              "interval": [
+                -0.010503879352921297,
+                0.014472942997272729
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusfrozen": {
+              "estimate": 0.2721405643101606,
+              "interval": [
+                0.2407949564258509,
+                0.30480146136674946
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.6291359291669678,
+              "interval": [
+                0.6054470717723137,
+                0.6525471689376542
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.01657312533484856,
+              "interval": [
+                0.006601003627182908,
+                0.026450885414215655
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.6110745967223822,
+              "interval": [
+                0.5868787290538523,
+                0.6333184394397754
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "WMinusfrozen": {
+              "estimate": 0.2706523572004235,
+              "interval": [
+                0.2397670449859214,
+                0.30325516906162214
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "frozen": {
+              "estimate": 0.3404422464370575,
+              "interval": [
+                0.3100747969225627,
+                0.3706972058130261
+              ],
+              "rows": 3456,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "desire": {
+            "B": {
+              "estimate": 0.1760598340450195,
+              "interval": [
+                0.1415549589035391,
+                0.21219038017166467
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": 0.06380453687783443,
+              "interval": [
+                0.033879990169524574,
+                0.09371392589672853
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.1595064006673367,
+              "interval": [
+                0.12263306825062731,
+                0.19594395511926327
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": -0.01655343337768278,
+              "interval": [
+                -0.043565673559146464,
+                0.009629575482245195
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.11225529716718506,
+              "interval": [
+                0.07761568638193335,
+                0.14568841972753477
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "disgust": {
+            "B": {
+              "estimate": 0.2711957837841993,
+              "interval": [
+                0.23508732956534256,
+                0.30948568020155554
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": -0.03961884751304834,
+              "interval": [
+                -0.06114561078353808,
+                -0.01896658524230238
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusfrozen": {
+              "estimate": 0.16652673325058154,
+              "interval": [
+                0.12750996145088878,
+                0.20561968589746213
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.3266427093881999,
+              "interval": [
+                0.2902923693539748,
+                0.36197742031203106
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.05544692560400061,
+              "interval": [
+                0.03366453087053112,
+                0.07565874882340703
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.3108146312972476,
+              "interval": [
+                0.2761983263604367,
+                0.3470980332886718
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "WMinusfrozen": {
+              "estimate": 0.20614558076362988,
+              "interval": [
+                0.16671611449374268,
+                0.2423582157211652
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "frozen": {
+              "estimate": 0.10454618573986758,
+              "interval": [
+                0.07011263149133509,
+                0.14181058185297948
+              ],
+              "rows": 3456,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "fear": {
+            "B": {
+              "estimate": 0.5762976097728794,
+              "interval": [
+                0.5501641798582259,
+                0.6007248075395067
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": -0.00226051402083427,
+              "interval": [
+                -0.015891036054359084,
+                0.011036573228055131
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusfrozen": {
+              "estimate": 0.25623840074648396,
+              "interval": [
+                0.2249705397331998,
+                0.2882444443089001
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.6140552440169584,
+              "interval": [
+                0.590374732330618,
+                0.6362478912321944
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.037757634244079075,
+              "interval": [
+                0.02639840512554397,
+                0.05005058716668323
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.5785581237937136,
+              "interval": [
+                0.5537126795233064,
+                0.6037764767729948
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "WMinusfrozen": {
+              "estimate": 0.25849891476731823,
+              "interval": [
+                0.22603041086110842,
+                0.29048808723069397
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "frozen": {
+              "estimate": 0.31995289980625663,
+              "interval": [
+                0.2902740651989563,
+                0.3500985859543995
+              ],
+              "rows": 3456,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "happiness": {
+            "B": {
+              "estimate": 0.36591283916027956,
+              "interval": [
+                0.33487906291438835,
+                0.3971532307184072
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": 0.007868191669834212,
+              "interval": [
+                -0.007206647420513641,
+                0.02267435695756772
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusfrozen": {
+              "estimate": 0.26820372206872706,
+              "interval": [
+                0.22470111166804227,
+                0.3134392034515503
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.37178115020434155,
+              "interval": [
+                0.34190382136544895,
+                0.402911918208311
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.005868311044061991,
+              "interval": [
+                -0.006609047841997469,
+                0.018002520557649396
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.35804464749044534,
+              "interval": [
+                0.3281722746401153,
+                0.3881079494554172
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "WMinusfrozen": {
+              "estimate": 0.26033553039889284,
+              "interval": [
+                0.21588216638472577,
+                0.30730136872202213
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "frozen": {
+              "estimate": 0.09765599358409079,
+              "interval": [
+                0.06261340192236513,
+                0.13207998984937927
+              ],
+              "rows": 3456,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "relaxation": {
+            "B": {
+              "estimate": 0.4696908330189655,
+              "interval": [
+                0.44283825601808974,
+                0.4966578686264843
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": 0.052471466672731004,
+              "interval": [
+                0.03481956750284158,
+                0.07029197791213151
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.47822812545625887,
+              "interval": [
+                0.45047181008056225,
+                0.5053784150837345
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.008537292437293342,
+              "interval": [
+                -0.0052165773663570255,
+                0.022928236641584165
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.4172193663462345,
+              "interval": [
+                0.38961692266268383,
+                0.44597529716551343
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "sadness": {
+            "B": {
+              "estimate": 0.5044246097497691,
+              "interval": [
+                0.4764549268342246,
+                0.5316389915796818
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": -0.002715268989616937,
+              "interval": [
+                -0.01733148431734128,
+                0.011820340819280066
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusfrozen": {
+              "estimate": 0.2574469168062133,
+              "interval": [
+                0.22342823966619532,
+                0.29136490719375285
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.5471891194139155,
+              "interval": [
+                0.5207425451505449,
+                0.5737900244819127
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.042764509664146355,
+              "interval": [
+                0.030643334558733467,
+                0.05484658755323858
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.507139878739386,
+              "interval": [
+                0.4789447410419728,
+                0.5336267676339317
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "WMinusfrozen": {
+              "estimate": 0.2601621857958302,
+              "interval": [
+                0.2274472191707726,
+                0.2929006092306883
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "frozen": {
+              "estimate": 0.24683218811248392,
+              "interval": [
+                0.2150354941950266,
+                0.27864946439244404
+              ],
+              "rows": 3456,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          },
+          "worry": {
+            "B": {
+              "estimate": 0.6297844526411918,
+              "interval": [
+                0.6063347854811678,
+                0.6527425292972818
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusW": {
+              "estimate": 0.017097804154919682,
+              "interval": [
+                0.003480339671778676,
+                0.030503266109659425
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "BMinusfrozen": {
+              "estimate": -0.002736684050942184,
+              "interval": [
+                -0.024981639223089512,
+                0.02050159168502341
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "C": {
+              "estimate": 0.6564666012909617,
+              "interval": [
+                0.6343706990157553,
+                0.677754405377539
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "CMinusB": {
+              "estimate": 0.02668214864976992,
+              "interval": [
+                0.0159182159223419,
+                0.038206938651837614
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "W": {
+              "estimate": 0.6126866484862721,
+              "interval": [
+                0.5884503180103706,
+                0.6366145720944665
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "WMinusfrozen": {
+              "estimate": -0.019834488205861867,
+              "interval": [
+                -0.0430621926518197,
+                0.003109302594047331
+              ],
+              "rows": 3455,
+              "validDraws": 2000,
+              "writers": 1152
+            },
+            "frozen": {
+              "estimate": 0.6322887350157365,
+              "interval": [
+                0.6101125257830106,
+                0.6545639716007766
+              ],
+              "rows": 3456,
+              "validDraws": 2000,
+              "writers": 1152
+            }
+          }
+        }
+      },
+      "short": {
+        "chosenEmotion": {
+          "B": {
+            "ambiguousWinners": 590,
+            "possibleHitRate": 0.2570281124497992,
+            "possibleHits": 832,
+            "uniqueHitRate": 0.13747296879827,
+            "uniqueHits": 445,
+            "used": 3237
+          },
+          "BAmongEightOffered": {
+            "ambiguousWinners": 418,
+            "possibleHitRate": 0.3215940685820204,
+            "possibleHits": 1041,
+            "uniqueHitRate": 0.23540315106580167,
+            "uniqueHits": 762,
+            "used": 3237
+          },
+          "C": {
+            "ambiguousWinners": 0,
+            "possibleHitRate": null,
+            "possibleHits": 0,
+            "uniqueHitRate": null,
+            "uniqueHits": 0,
+            "used": 0
+          },
+          "CAmongEightOffered": {
+            "ambiguousWinners": 0,
+            "possibleHitRate": null,
+            "possibleHits": 0,
+            "uniqueHitRate": null,
+            "uniqueHits": 0,
+            "used": 0
+          },
+          "W": {
+            "ambiguousWinners": 643,
+            "possibleHitRate": 0.2116156935434044,
+            "possibleHits": 685,
+            "uniqueHitRate": 0.08680877355576151,
+            "uniqueHits": 281,
+            "used": 3237
+          },
+          "WAmongEightOffered": {
+            "ambiguousWinners": 470,
+            "possibleHitRate": 0.35032437442076,
+            "possibleHits": 1134,
+            "uniqueHitRate": 0.25362990423231385,
+            "uniqueHits": 821,
+            "used": 3237
+          },
+          "frozen": {
+            "ambiguousWinners": 432,
+            "possibleHitRate": 0.13283904850169911,
+            "possibleHits": 430,
+            "uniqueHitRate": 0.04664813098548038,
+            "uniqueHits": 151,
+            "used": 3237
+          }
+        },
+        "correlations": {
+          "anger": {
+            "B": {
+              "estimate": 0.2786956461516383,
+              "interval": [
+                0.24176238731583208,
+                0.3166064814108889
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": 0.02135717617490901,
+              "interval": [
+                0.00488679295450732,
+                0.03827699950940518
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusfrozen": {
+              "estimate": 0.07066975930288563,
+              "interval": [
+                0.034000155834285395,
+                0.10644457674658411
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.25733846997672927,
+              "interval": [
+                0.2192198292470307,
+                0.29347535245816314
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "WMinusfrozen": {
+              "estimate": 0.04931258312797662,
+              "interval": [
+                0.010927964727109758,
+                0.08469442894169443
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "frozen": {
+              "estimate": 0.20802588684875264,
+              "interval": [
+                0.17429517214356569,
+                0.24272685060050922
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "anxiety": {
+            "B": {
+              "estimate": 0.40701276527949054,
+              "interval": [
+                0.37646349646496574,
+                0.4373857355286795
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": -0.006818544438227492,
+              "interval": [
+                -0.02782326178042828,
+                0.012251111987241606
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusfrozen": {
+              "estimate": 0.2205512425567307,
+              "interval": [
+                0.18389860560583077,
+                0.2567142547590158
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.41383130971771803,
+              "interval": [
+                0.3842127602799636,
+                0.4429092239690153
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "WMinusfrozen": {
+              "estimate": 0.2273697869949582,
+              "interval": [
+                0.191119215142482,
+                0.2629242368630972
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "frozen": {
+              "estimate": 0.18646152272275984,
+              "interval": [
+                0.152282495848512,
+                0.22148008750171094
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "desire": {
+            "B": {
+              "estimate": 0.09905850748130907,
+              "interval": [
+                0.06129581885833559,
+                0.13426836015913052
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": 0.04318080200654801,
+              "interval": [
+                0.006205477083788185,
+                0.07739384286571642
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.05587770547476106,
+              "interval": [
+                0.021998341812338888,
+                0.0925009672801214
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "disgust": {
+            "B": {
+              "estimate": 0.21748867601148214,
+              "interval": [
+                0.18018147230184436,
+                0.25212600216686937
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": 0.013448038770441678,
+              "interval": [
+                -0.009930388464686257,
+                0.03622272364571013
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusfrozen": {
+              "estimate": 0.1257046675944425,
+              "interval": [
+                0.08552543959654978,
+                0.1661055144071354
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.20404063724104046,
+              "interval": [
+                0.16530628917696352,
+                0.24077749590070716
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "WMinusfrozen": {
+              "estimate": 0.11225662882400082,
+              "interval": [
+                0.07132277064209601,
+                0.15138349021396938
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "frozen": {
+              "estimate": 0.09178400841703964,
+              "interval": [
+                0.057644706208223415,
+                0.1261376136912837
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "fear": {
+            "B": {
+              "estimate": 0.37510455420331806,
+              "interval": [
+                0.34239155071283206,
+                0.40482839566421536
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": -0.015255086740180723,
+              "interval": [
+                -0.03604181359015034,
+                0.006336997447576607
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusfrozen": {
+              "estimate": 0.18773039561034993,
+              "interval": [
+                0.15206804155988168,
+                0.22142361653846324
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.3903596409434988,
+              "interval": [
+                0.3585544682369547,
+                0.420793647665304
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "WMinusfrozen": {
+              "estimate": 0.20298548235053065,
+              "interval": [
+                0.16692337884206265,
+                0.23775168246897496
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "frozen": {
+              "estimate": 0.18737415859296813,
+              "interval": [
+                0.15348415792372122,
+                0.22483640774188698
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "happiness": {
+            "B": {
+              "estimate": 0.2680744781925556,
+              "interval": [
+                0.23570368432231867,
+                0.29970227042659636
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": 0.0013008102170326552,
+              "interval": [
+                -0.017610961668532772,
+                0.020305288857927817
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusfrozen": {
+              "estimate": 0.22931787382665286,
+              "interval": [
+                0.18281483312127586,
+                0.2736212239381512
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.26677366797552293,
+              "interval": [
+                0.23367647475054504,
+                0.29978231563674085
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "WMinusfrozen": {
+              "estimate": 0.2280170636096202,
+              "interval": [
+                0.17980103899773495,
+                0.27245313221702544
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "frozen": {
+              "estimate": 0.03875660436590272,
+              "interval": [
+                0.00107865073234431,
+                0.07402561321099883
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "relaxation": {
+            "B": {
+              "estimate": 0.3323168295101231,
+              "interval": [
+                0.300968999520556,
+                0.36301448758673266
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": 0.0005690364491911515,
+              "interval": [
+                -0.021460158222268995,
+                0.02275678813668363
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.33174779306093194,
+              "interval": [
+                0.30006098146979093,
+                0.36249750444634915
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "sadness": {
+            "B": {
+              "estimate": 0.32549530932419973,
+              "interval": [
+                0.29348262212034865,
+                0.3558455658964661
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": -0.023979272528170392,
+              "interval": [
+                -0.04494374630332322,
+                -0.003408245936336579
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusfrozen": {
+              "estimate": 0.20426567302176524,
+              "interval": [
+                0.1656034497588154,
+                0.24390331128975568
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.3494745818523701,
+              "interval": [
+                0.3170704587479693,
+                0.3807868528692074
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "WMinusfrozen": {
+              "estimate": 0.22824494554993563,
+              "interval": [
+                0.19153736788671674,
+                0.26692612454478837
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "frozen": {
+              "estimate": 0.1212296363024345,
+              "interval": [
+                0.08573810963036105,
+                0.1573588676564473
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          },
+          "worry": {
+            "B": {
+              "estimate": 0.4259808704425444,
+              "interval": [
+                0.3962330850214832,
+                0.4564102125385512
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusW": {
+              "estimate": 0.013916571098293085,
+              "interval": [
+                -0.006178766656367673,
+                0.03391648311996914
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "BMinusfrozen": {
+              "estimate": 0.06071474610066996,
+              "interval": [
+                0.02457906943673596,
+                0.09748485635871713
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "C": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "CMinusB": {
+              "estimate": null,
+              "interval": null,
+              "reason": "Insufficient paired variation",
+              "rows": 0,
+              "validDraws": 0,
+              "writers": 0
+            },
+            "W": {
+              "estimate": 0.4120642993442513,
+              "interval": [
+                0.38167132872417153,
+                0.4418360222586878
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "WMinusfrozen": {
+              "estimate": 0.046798175002376874,
+              "interval": [
+                0.011442040475980315,
+                0.08486890278890766
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            },
+            "frozen": {
+              "estimate": 0.36526612434187444,
+              "interval": [
+                0.3332519220565584,
+                0.39598843807615897
+              ],
+              "rows": 3237,
+              "validDraws": 2000,
+              "writers": 1150
+            }
+          }
+        }
+      }
+    }
+  },
+  "sourceChecksPin": "bae748a73a0c8ca2119f0ce2a93b10192b43419e2d3d6a7ce7632e48ca446a01",
+  "sourceReceiptPin": "a0f3cd004d770bb6ef93bb0f8831426261a686fee7a9d720cc87a102eb8398fd",
+  "sourceTablePin": "9feb89aacac7b8281a00ba30866c2f8cd1f361d7b786b6cd1033b37f1df53adf"
+}

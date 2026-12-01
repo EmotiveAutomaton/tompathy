@@ -1,0 +1,251 @@
+{
+  "block": 6,
+  "code": {
+    "code.json": "89e0f6de162f696c2314a1a54fdc1546530fdf3566d59566c61c0a0ad4e4d509",
+    "scripts/w39_age.py": "41584971b6f7fd91296f2dbe9437f25f51d17056d06248d3f4ee5eeaa3aa1961",
+    "scripts/w39_anxiety_loss.py": "ac4d19c70d7509891ebf8ede922a20060dde36d3c4478019cf39bb0f55a670f4",
+    "scripts/w39_cards.py": "0c7cf6d72e110b4dfc68c669e087efbafc5942022f2818e4ac41ac6a146a205b",
+    "scripts/w39_carry.py": "69a370396cc2125f3f25d17f7ee5d9ac6cc6a9688e9d5d886f5e31ba61134cf5",
+    "scripts/w39_cpu.py": "52782a2b08fcb4d1548356c04a53597b79797293e7248b7f75e15d45e2feb9fe",
+    "scripts/w39_episodes.py": "82969aaef7446fee034f58aee9404a1cbbdb15d02e6f6b7428b8632bf003806d",
+    "scripts/w39_event.py": "bd21a8037bd4625742403f54ec7bf80bc2ea9bc7078d1627226380594eaa111f",
+    "scripts/w39_field_gate.py": "db9b451e8752333e5853d56836ae7801f602277225c30f0046a6fa15869b8ca0",
+    "scripts/w39_key_events.py": "c12a975d3e7f154601c2ae428af24c245d45f3685898ee348b7cd55b1605df7c",
+    "scripts/w39_lock.py": "d9403ddab0ee142d73d94656d4ca19846f3bb795c9eb4f50c8e06ea77f48c9e5",
+    "scripts/w39_loss_comparison.py": "80f87fd9d302074e8decceb9bcc676211f1d8edb296571d7d81cc5c6773b8a58",
+    "scripts/w39_meaning.py": "34f43d62a009e90e0d7235beb835f2cd8e69e08a32707200b5dd404f858ee7cd",
+    "scripts/w39_pride_skill.py": "2cc28ce0704f18800be893ee8a59c67e61637ee726c9bda73cb21794c0299a1b",
+    "scripts/w39_rosters.py": "c05aca90375575e000b5c9676a407901993c09ea22831b1e279909994bb0f161",
+    "scripts/w39_runner.py": "c9b0ee60b684760e2dd9b9d16389e75e4fa70f92c43af16627e471b4ea917dd7",
+    "scripts/w39_source.py": "0e291f64a40b53c1ba74e1c0ec981b4a1d54ff43e90ddd03eb563fa4fac98301",
+    "scripts/w39_standing_inputs.py": "e73172e301cfe5d33464adb0b2a873bb727d3218829ac5d1fcfd07e1767b3442",
+    "scripts/w39_standing_observed.py": "c0fbcd029ca1bb7647e1604ba4ecad99db01b826ec1a027e3ebb42711cb7c7e4",
+    "scripts/w39_story.py": "ed801bc5b2d175300e468314e26221ab13680f5b499a833be516360bda9bd47a"
+  },
+  "cwd": "/home/agent/tompathy-open/week-20261129/block-06-spark",
+  "deadline_unix": 1796486400,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/agent/tompathy-open/week-20261129/block-06-spark/scripts:/home/agent/tompathy-open/week-20261129/block-06-spark/engine:/home/agent/tompathy-open/week-20261129/block-06-spark/engine/tompathy_engine/eval/readers:/home/agent/tompathy-open/week-20261122/deps",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "spark_cpu",
+  "state_dir": "/home/agent/tompathy-open/week-20261129/blocks/6/spark_cpu",
+  "units": [
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP100-events"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-06-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP100-events/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP100-events",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+        "/home/agent/tompathy-open/week-20261129/replay/keys_carry.ok": "701dc2752a86f7339844ecf75dba95a06718e79d6a34ba0b558dc2200687fb73",
+        "/home/agent/tompathy-open/week-20261129/replay/keys_carry_chat.ok": "da26a94a48ffe6b2bc480cbf7eddf34f7c0a8b91f5a6017230ec22f09ef8a5fc"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/replay/keys_carry.ok",
+        "/home/agent/tompathy-open/week-20261129/replay/keys_carry_chat.ok",
+        "/home/agent/tompathy-open/week-20261129/copies/key-timing.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-TP100-events.md",
+      "script": "scripts/w39_key_events.py",
+      "scriptPin": "c12a975d3e7f154601c2ae428af24c245d45f3685898ee348b7cd55b1605df7c",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP102c-chat"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-06-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP102c-chat/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP102c-chat",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP101/gate/gate.json": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+        "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+        "/home/agent/tompathy-open/week-20261129/jobs/G19/ed/done.json": "2d1cd9ad5cf0a00f12d0770772a00238e5e1c40e0e724a1581a166ccf70527c2",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q42/ed/done.json": "92b49fdfabdf85fabe536535c4517697de8301a1c04a65c3cc99a8009ce55374",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok": "463868b806ffdd243abe1e0094e9d037ded3c28619c239d9cca5732a25b4884b",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast_chat.ok": "4e7322749a8e7d4d0c0d863466c981fdf76e44abe72dd0592db818637735bb4d"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP101/gate/gate.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q42/ed/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G19/ed/done.json",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast_chat.ok",
+        "/home/agent/tompathy-open/week-20261129/copies/key-timing.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-TP102c-chat.md",
+      "script": "scripts/w39_anxiety_loss.py",
+      "scriptPin": "ac4d19c70d7509891ebf8ede922a20060dde36d3c4478019cf39bb0f55a670f4",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP102c-events"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-06-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP102c-events/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP102c-events",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP101/gate/gate.json": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+        "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+        "/home/agent/tompathy-open/week-20261129/copies/event-targets.json": "3cae2ae0ef9eeda51c23f8a38e01d434067101da153dd80226466f9618b5e11c",
+        "/home/agent/tompathy-open/week-20261129/jobs/G19/envent/done.json": "f1d9e8d4a444c6df52d0547e523d511cc0ccc8353905c41bb99bbac5b7194564",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q42/envent/done.json": "7284cee7c476152e14a1777fff1f9d19d6e1cba29b595e58a2d3139ba7819028",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok": "463868b806ffdd243abe1e0094e9d037ded3c28619c239d9cca5732a25b4884b",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast_chat.ok": "4e7322749a8e7d4d0c0d863466c981fdf76e44abe72dd0592db818637735bb4d"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP101/gate/gate.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q42/envent/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G19/envent/done.json",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast.ok",
+        "/home/agent/tompathy-open/week-20261129/replay/cell_contrast_chat.ok",
+        "/home/agent/tompathy-open/week-20261129/copies/event-targets.json",
+        "/home/agent/tompathy-open/week-20261129/copies/key-timing.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-TP102c-events.md",
+      "script": "scripts/w39_anxiety_loss.py",
+      "scriptPin": "ac4d19c70d7509891ebf8ede922a20060dde36d3c4478019cf39bb0f55a670f4",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "prepare",
+        "TP108-inputs"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-06-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/inputs.json"
+      ],
+      "filler": false,
+      "id": "prepare-TP108-inputs",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/../day-20261128/archive-b/jobs/Q33/receipt.json": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/../day-20261128/archive-b/jobs/Q33/receipt.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-prepare-TP108-inputs.md",
+      "script": "scripts/w39_standing_inputs.py",
+      "scriptPin": "e73172e301cfe5d33464adb0b2a873bb727d3218829ac5d1fcfd07e1767b3442",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP108a-observed"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-06-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP108a-observed/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP108a-observed",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc"
+      },
+      "needs": [
+        "prepare-TP108-inputs"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/replay/own_cross.ok",
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/inputs.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-TP108a-observed.md",
+      "script": "scripts/w39_standing_observed.py",
+      "scriptPin": "c0fbcd029ca1bb7647e1604ba4ecad99db01b826ec1a027e3ebb42711cb7c7e4",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    },
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card",
+        "TP106"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/block-06-spark",
+      "estimatedHours": null,
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP106/result.json"
+      ],
+      "filler": false,
+      "id": "card-TP106",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/jobs/Q44/sznycer-pride-shame-si/done.json": "89188bd9d9fed326e7f17aee6c47c3cdc881b9b576add544fd2d8be21be4e605",
+        "/home/agent/tompathy-open/week-20261129/sources/sznycer-pride-shame-si.json": "3ab9f2032772aeb6e2f251f05cc6faad05bc238558b0542c406932fe9a780567"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/sources/sznycer-pride-shame-si.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q44/sznycer-pride-shame-si/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-TP106.md",
+      "script": "scripts/w39_pride_skill.py",
+      "scriptPin": "2cc28ce0704f18800be893ee8a59c67e61637ee726c9bda73cb21794c0299a1b",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    }
+  ],
+  "week": "/home/agent/tompathy-open/week-20261129"
+}

@@ -1,0 +1,200 @@
+{
+  "checks": {
+    "control": {
+      "orderedEventTargets": true,
+      "writerDisjointTrainingControl": "TP107a"
+    },
+    "counts": {
+      "eventReports": 6600,
+      "eventWriters": 2379,
+      "moodReports": 396,
+      "trainingTexts": 6693,
+      "trainingWriters": 1152
+    },
+    "peakGiB": 0.5907707214355469,
+    "seconds": 7.683560544857755
+  },
+  "result": {
+    "card": "TP107d",
+    "control": {
+      "orderedEventTargets": true,
+      "writerDisjointTrainingControl": "TP107a"
+    },
+    "counts": {
+      "eventReports": 6600,
+      "eventWriters": 2379,
+      "moodReports": 396,
+      "trainingTexts": 6693,
+      "trainingWriters": 1152
+    },
+    "limit": "Crowd-enVENT's anxious and calm fields are 1–7 personality self-descriptions. The release averages answers across participations for some writers. Their transfer correlations cannot validate a feeling during a particular event. The need-support mood items refer to the recalled episode.",
+    "sourcePins": {
+      "eventTargets": "3cae2ae0ef9eeda51c23f8a38e01d434067101da153dd80226466f9618b5e11c"
+    },
+    "tables": {
+      "events": {
+        "ratings": [
+          "anxiety",
+          "relaxation"
+        ],
+        "result": {
+          "B": 2000,
+          "alphas": [
+            0.1,
+            1.0,
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "columns": [
+            {
+              "alpha": 10.0,
+              "band_hi": 0.03198405176219641,
+              "band_lo": -0.036248022372671745,
+              "column": 0,
+              "gain": null,
+              "gain_hi": null,
+              "gain_lo": null,
+              "n": 6600,
+              "n_common": null,
+              "n_writers": 2379,
+              "r_fixed": null,
+              "r_fixed_hi": null,
+              "r_fixed_lo": null,
+              "r_transfer": 0.043529444379865966,
+              "r_transfer_common": null,
+              "r_transfer_hi": 0.06949325482637742,
+              "r_transfer_lo": 0.015948630973680572
+            },
+            {
+              "alpha": 10.0,
+              "band_hi": 0.03889839747290428,
+              "band_lo": -0.03997051553867707,
+              "column": 1,
+              "gain": null,
+              "gain_hi": null,
+              "gain_lo": null,
+              "n": 6600,
+              "n_common": null,
+              "n_writers": 2379,
+              "r_fixed": null,
+              "r_fixed_hi": null,
+              "r_fixed_lo": null,
+              "r_transfer": 0.042882755481362604,
+              "r_transfer_common": null,
+              "r_transfer_hi": 0.06809108797726689,
+              "r_transfer_lo": 0.017769460906088677
+            }
+          ],
+          "n_perm": 200,
+          "strata_used": true
+        },
+        "verdicts": {
+          "anxiety": {
+            "reason": "r_transfer upper end 0.069 below bar 0.1",
+            "verdict": "missed"
+          },
+          "relaxation": {
+            "reason": "r_transfer upper end 0.068 below bar 0.1",
+            "verdict": "missed"
+          }
+        }
+      },
+      "needSupport": {
+        "ratings": [
+          "sadness",
+          "anger",
+          "happiness"
+        ],
+        "result": {
+          "B": 2000,
+          "alphas": [
+            0.1,
+            1.0,
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "columns": [
+            {
+              "alpha": 10.0,
+              "band_hi": 0.15582851885740492,
+              "band_lo": -0.1046667167967733,
+              "column": 0,
+              "gain": null,
+              "gain_hi": null,
+              "gain_lo": null,
+              "n": 396,
+              "n_common": null,
+              "n_writers": 396,
+              "r_fixed": null,
+              "r_fixed_hi": null,
+              "r_fixed_lo": null,
+              "r_transfer": 0.17283967463346503,
+              "r_transfer_common": null,
+              "r_transfer_hi": 0.2734191497001022,
+              "r_transfer_lo": 0.07196460327779337
+            },
+            {
+              "alpha": 10.0,
+              "band_hi": 0.1414956382810186,
+              "band_lo": -0.1314730871867921,
+              "column": 1,
+              "gain": null,
+              "gain_hi": null,
+              "gain_lo": null,
+              "n": 396,
+              "n_common": null,
+              "n_writers": 396,
+              "r_fixed": null,
+              "r_fixed_hi": null,
+              "r_fixed_lo": null,
+              "r_transfer": 0.12831220881941757,
+              "r_transfer_common": null,
+              "r_transfer_hi": 0.22649487167713944,
+              "r_transfer_lo": 0.03282019579699466
+            },
+            {
+              "alpha": 100.0,
+              "band_hi": 0.13845538803961593,
+              "band_lo": -0.1355631584708237,
+              "column": 2,
+              "gain": null,
+              "gain_hi": null,
+              "gain_lo": null,
+              "n": 396,
+              "n_common": null,
+              "n_writers": 396,
+              "r_fixed": null,
+              "r_fixed_hi": null,
+              "r_fixed_lo": null,
+              "r_transfer": 0.26489253560885584,
+              "r_transfer_common": null,
+              "r_transfer_hi": 0.3592138891921532,
+              "r_transfer_lo": 0.17381292734622802
+            }
+          ],
+          "n_perm": 200,
+          "strata_used": true
+        },
+        "verdicts": {
+          "anger": {
+            "reason": "r_transfer interval [0.033, 0.226], band_hi 0.141",
+            "verdict": "undecided"
+          },
+          "happiness": {
+            "reason": "r_transfer lower end 0.174 above band_hi 0.138 and zero",
+            "verdict": "met"
+          },
+          "sadness": {
+            "reason": "r_transfer interval [0.072, 0.273], band_hi 0.156",
+            "verdict": "undecided"
+          }
+        }
+      }
+    }
+  },
+  "sourceChecksPin": "7e7a3286ae3b48bc170915148541b30ba39918fe7dc452014d4290a3689db32b",
+  "sourceReceiptPin": "62f618da6dd801832d4d3a76a95efa29c9622ec6e1e1638692bb4930f1c2e53f",
+  "sourceTablePin": "9ed183f846e23ea13376d3956df5208c2ee96ca4438863e564305d211a56e355"
+}

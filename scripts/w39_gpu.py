@@ -195,6 +195,11 @@ def run(week, job, name):
                 elif job == "G13r":
                     items = changed_g13(week, guard.check)
                     roles = ["W"]
+                elif job == "G23":
+                    from w39_rosters import isear_sentences
+
+                    items = isear_sentences(week)
+                    roles = ["W"]
                 elif job in ("Q45", "Q24b"):
                     items = blogs(week, job, guard.check)
                     roles = ["B"]
@@ -221,7 +226,7 @@ def run(week, job, name):
                     else:
                         kinds = [
                             "sentence"
-                            if job == "G13r"
+                            if job in ("G13r", "G23")
                             else "features"
                             if job in ("Q41", "G22", "Q24b")
                             else "direct"

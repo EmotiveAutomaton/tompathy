@@ -108,6 +108,21 @@ def staged(week, name):
         return [json.loads(s) for s in f]
 
 
+def isear_sentences(week):
+    from rapid_sentences import ISEAR, split_source
+    from tompathy_engine.eval.readers.tp31_teacher import sentences
+
+    source = week.parent / "person-teacher/cb/isear.json"
+    old = week.parent / OLD / "Q29-inputs"
+    gpu.require_pin(source, ISEAR)
+    gpu.require_pin(old / "manifest.json", "0bcffa7b7210a67a9562303a9d8d50ea7c6315b8a263a218e502ae8b52e46453")
+    gpu.require_pin(old / "local-parent-joins.json", "04298592cfd6f45b981f50f5c25c3d414eb5e7a727f2c7e8e6848356bcd03b83")
+    rows, links, counts = split_source("isear", lane.read(source), sentences)
+    if counts != lane.read(old / "manifest.json")["counts"]["isear"] or links != lane.read(old / "local-parent-joins.json")["isear"]:
+        raise ValueError("ISEAR sentence roster differs from Q29")
+    return rows
+
+
 def changed_g13(week, check):
     from rapid_blog_gpu import calendar
     from tompathy_engine.eval.readers.tp31_teacher import sentences

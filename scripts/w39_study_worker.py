@@ -18,6 +18,14 @@ def run(week, card, output):
         from w39_waves import measure
     elif card in ("TP94f", "TP94g"):
         from w39_worry_followup import measure
+    elif card == "TP100-events":
+        from w39_key_events import measure
+    elif card in ("TP102c-chat", "TP102c-events"):
+        from w39_anxiety_loss import measure
+    elif card == "TP108a-observed":
+        from w39_standing_observed import measure
+    elif card == "TP106":
+        from w39_pride_skill import measure
     elif card == "TP107d":
         from w39_transfer import measure
     elif card in ("TP107a","TP107b","TP107c"):
@@ -28,7 +36,7 @@ def run(week, card, output):
         raise ValueError("Unexpected supervised card")
     result = measure(week, card, lambda:check(week,block))
     check(week,block)
-    lane.write(output, dict(result=result, peakGiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024**2))
+    lane.write(output, {"result": result, "peakGiB": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024**2})
 
 
 if __name__ == "__main__":

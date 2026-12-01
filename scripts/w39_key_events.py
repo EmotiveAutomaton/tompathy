@@ -1,0 +1,146 @@
+"""TP100: fit the registered key on chat and apply it without refitting to events."""
+
+import numpy as np
+import word_table_lane as lane
+from day_need import CHANGE, NEEDS
+from rapid_gpu import require_pin
+from rapid_nulls import heads
+from scipy.special import expit, logit
+from w39_anxiety_loss import outside_tags
+from w39_carry import load
+
+
+def arm_inputs(timing, marks):
+    change = marks[:, 1]
+    direction = np.full(len(change), -1)
+    for value, word in enumerate(("neither", "gain", "loss")):
+        direction[change == list(CHANGE).index(word)] = value
+    return {"need": marks[:, 0], "direction": direction, "timing": timing}
+
+
+def intercept(x, weight, scores):
+    result = np.median(
+        logit(scores[(scores > 0) & (scores < 1)])
+        - (x @ weight)[(scores > 0) & (scores < 1)]
+    )
+    if not np.isfinite(result) or not np.allclose(
+        scores, expit(x @ weight + result), atol=1e-5, rtol=0
+    ):
+        raise ValueError("Original channel probabilities do not reproduce")
+    return result
+
+
+def measure(week, card, check):
+    import op_keys_carry as op
+
+    if card != "TP100-events":
+        raise ValueError("Unexpected transfer unit")
+    root, source = load(week)
+    meta = lane.read(week / "copies/key-timing.json")
+    file = week / "copies" / meta["file"]
+    require_pin(file, meta["pin"])
+    panels, counts = [], {}
+    with np.load(file, allow_pickle=False) as timing:
+        for panel in ("ed", "envent"):
+            ids = np.load(root / (panel + "-ids.npy"), allow_pickle=False)
+            if not np.array_equal(ids, timing[panel + "Ids"]):
+                raise ValueError("Timing was prepared in another order")
+            with np.load(root / (panel + "-mark.npz"), allow_pickle=False) as f:
+                x, weights, scores, writer, bmark, tags = (
+                    f[k] for k in ("x", "channels", "scores", "writer", "mark", "tags")
+                )
+            labels = source["panels"][panel]["channels"]
+            keys = {
+                role: arm_inputs(timing[panel + "Timing"][:, j], m)
+                for j, (role, m) in enumerate(
+                    (("B", bmark), ("W", timing[panel + "WNeed"]))
+                )
+            }
+            for w, s in zip(weights, scores.T, strict=True):
+                intercept(x, w, s)
+            residual = outside_tags(weights, tags)
+            panels.append(
+                {
+                    "x": x,
+                    "w": residual,
+                    "y": x @ residual.T,
+                    "labels": labels,
+                    "keys": keys,
+                    "writer": writer,
+                }
+            )
+            counts[panel] = dict(
+                meta["counts"][panel],
+                writers=len(np.unique(writer)),
+                jointValid={
+                    role: int(np.logical_and.reduce([v >= 0 for v in k.values()]).sum())
+                    for role, k in keys.items()
+                },
+            )
+    ed, ev = panels
+    labels = ["SADNESS", "PRIDE"] + [
+        k for k in ev["labels"] if k not in ("SADNESS", "PRIDE")
+    ]
+    levels = list(range(list(NEEDS).index("none")))
+    tables, controls = {}, {}
+    for label in labels:
+        observed = []
+        null = []
+        for d in panels:
+            ix = d["labels"].index(label)
+            observed.append(d["y"][:, ix])
+            preds = np.empty((200, len(d["writer"])))
+            for j in range(200):
+                check()
+                rot = heads(d["w"][ix : ix + 1], "TP100", "rot", j)[0]
+                preds[j] = d["x"] @ rot
+            null.append(preds)
+        for role in ("B", "W"):
+            check()
+            r = op.run(
+                observed[0],
+                ed["keys"][role],
+                observed[1],
+                ev["keys"][role],
+                ev["writer"],
+                levels,
+                y_fit_rot=null[0],
+                y_new_rot=null[1],
+                B=2000,
+                seed=23,
+            )
+            v = {
+                k: op.verdict(r, k, m=0.02 if k == "several_not_above_none" else None)
+                for k in (
+                    "several_beats_none",
+                    "several_beats_one",
+                    "several_not_above_none",
+                )
+            }
+            tables[role + "/" + label] = {"result": r, "operatorVerdicts": v}
+            if label in ("SADNESS", "PRIDE"):
+                controls[role + "/" + label] = (
+                    r["skill_NONE_lo"] is not None and r["skill_NONE_lo"] > 0
+                )
+    for key, row in tables.items():
+        role = key.split("/")[0]
+        if not all(controls[role + "/" + label] for label in ("SADNESS", "PRIDE")):
+            row["disposition"] = "held by positive control"
+        else:
+            v = row["operatorVerdicts"]
+            row["disposition"] = (
+                "several needs"
+                if v["several_beats_none"]["word"] == "met"
+                else "no need shown"
+                if v["several_not_above_none"]["word"] == "met"
+                else "undecided"
+            )
+    return {
+        "card": card,
+        "counts": counts,
+        "control": controls,
+        "tables": tables,
+        "timingRule": meta["rule"],
+        "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",
+        "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+    }

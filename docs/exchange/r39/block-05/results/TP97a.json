@@ -1,0 +1,532 @@
+{
+  "checks": {
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "confideColumnsIdentical": true,
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "matchedPeople": 1264,
+      "matchedSessions": 1437,
+      "personKeyOverlap": 1356,
+      "sessionsPerMatchedPerson": {
+        "1": 1091,
+        "2": 173
+      },
+      "texts": 11775,
+      "usableByScore": {
+        "contact": 1261,
+        "loneliness": 1260,
+        "network": 1259
+      },
+      "writers": 1506
+    },
+    "peakGiB": 0.25479888916015625,
+    "seconds": 21.534538140054792
+  },
+  "result": {
+    "card": "TP97a",
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "confideColumnsIdentical": true,
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "matchedPeople": 1264,
+      "matchedSessions": 1437,
+      "personKeyOverlap": 1356,
+      "sessionsPerMatchedPerson": {
+        "1": 1091,
+        "2": 173
+      },
+      "texts": 11775,
+      "usableByScore": {
+        "contact": 1261,
+        "loneliness": 1260,
+        "network": 1259
+      },
+      "writers": 1506
+    },
+    "limit": "These results describe the staged older-adult writing cohort. A narrative can reflect its prompt and social circumstances.",
+    "surveyRule": "Exact writer/session matches. Average repeated surveys within writer, standardize each contact/network component across writers, and require every component. Count the three identical confide columns once.",
+    "tables": {
+      "B/contact": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.19503148015113406,
+              "j": 0,
+              "lo": 0.0923672219615674,
+              "n": 1261,
+              "q": 0,
+              "rho": 0.14442117198768423
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1261,
+              "n_rot": 0,
+              "own": 0.14442117198768423,
+              "own_hi": 0.19503148015113406,
+              "own_lo": 0.0923672219615674,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "B/contactMinusLoneliness": {
+        "difference": 0.2089268204561582,
+        "interval": [
+          0.11684018476944188,
+          0.3013184524159252
+        ],
+        "n": 1257
+      },
+      "B/loneliness": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": -0.012756491455201075,
+              "j": 0,
+              "lo": -0.12388799825684857,
+              "n": 1260,
+              "q": 0,
+              "rho": -0.06904585914887863
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1260,
+              "n_rot": 0,
+              "own": -0.06904585914887863,
+              "own_hi": -0.012756491455201075,
+              "own_lo": -0.12388799825684857,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "B/network": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.15912593030598632,
+              "j": 0,
+              "lo": 0.05455228864852596,
+              "n": 1259,
+              "q": 0,
+              "rho": 0.1073166621165944
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1259,
+              "n_rot": 0,
+              "own": 0.1073166621165944,
+              "own_hi": 0.15912593030598632,
+              "own_lo": 0.05455228864852596,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "B/networkMinusLoneliness": {
+        "difference": 0.17550150969268757,
+        "interval": [
+          0.08627646289807583,
+          0.2641630835429145
+        ],
+        "n": 1255
+      },
+      "W/contact": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.14459256049854743,
+              "j": 0,
+              "lo": 0.034837872786067925,
+              "n": 1261,
+              "q": 0,
+              "rho": 0.08852409645536613
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1261,
+              "n_rot": 0,
+              "own": 0.08852409645536613,
+              "own_hi": 0.14459256049854743,
+              "own_lo": 0.034837872786067925,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "W/contactMinusLoneliness": {
+        "difference": 0.1432318361208895,
+        "interval": [
+          0.055037888799848646,
+          0.23050661991515534
+        ],
+        "n": 1257
+      },
+      "W/loneliness": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": -0.002800786821102314,
+              "j": 0,
+              "lo": -0.11776720998691767,
+              "n": 1260,
+              "q": 0,
+              "rho": -0.05909387506897822
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1260,
+              "n_rot": 0,
+              "own": -0.05909387506897822,
+              "own_hi": -0.002800786821102314,
+              "own_lo": -0.11776720998691767,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "W/network": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.12658891588033055,
+              "j": 0,
+              "lo": 0.02098837062811436,
+              "n": 1259,
+              "q": 0,
+              "rho": 0.07407244316290672
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": null,
+              "band_lo": null,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1259,
+              "n_rot": 0,
+              "own": 0.07407244316290672,
+              "own_hi": 0.12658891588033055,
+              "own_lo": 0.02098837062811436,
+              "pct": null,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "W/networkMinusLoneliness": {
+        "difference": 0.13261682304412242,
+        "interval": [
+          0.04426031815445752,
+          0.21857264789559067
+        ],
+        "n": 1255
+      },
+      "frozen/contact": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.20501292372331362,
+              "j": 0,
+              "lo": 0.09677117923223226,
+              "n": 1261,
+              "q": 0,
+              "rho": 0.15322727470152278
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": 0.1016070802912009,
+              "band_lo": -0.09072272394143385,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1261,
+              "n_rot": 200,
+              "own": 0.15322727470152278,
+              "own_hi": 0.20501292372331362,
+              "own_lo": 0.09677117923223226,
+              "pct": 1.0,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "frozen/contactMinusLoneliness": {
+        "difference": 0.21016224349508728,
+        "interval": [
+          0.12083875340885986,
+          0.2984511911582766
+        ],
+        "n": 1257
+      },
+      "frozen/loneliness": {
+        "clears": false,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": -0.0048423933087661545,
+              "j": 0,
+              "lo": -0.11699448349136196,
+              "n": 1260,
+              "q": 0,
+              "rho": -0.061117155828851695
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": 0.08275734030405027,
+              "band_lo": -0.08761570731122903,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1260,
+              "n_rot": 200,
+              "own": -0.061117155828851695,
+              "own_hi": -0.0048423933087661545,
+              "own_lo": -0.11699448349136196,
+              "pct": 0.1,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "frozen/network": {
+        "clears": true,
+        "result": {
+          "B": 2000,
+          "cells": [
+            {
+              "hi": 0.21787440549640197,
+              "j": 0,
+              "lo": 0.11188522399866657,
+              "n": 1259,
+              "q": 0,
+              "rho": 0.16720672336958226
+            }
+          ],
+          "k": 1,
+          "m": 1,
+          "n_clusters": 1506,
+          "n_units": 1506,
+          "pairs": [
+            {
+              "band_hi": 0.13171952503351536,
+              "band_lo": -0.12188861817859603,
+              "bound": null,
+              "ceiling": null,
+              "cross_col": null,
+              "cross_row": null,
+              "j": 0,
+              "margin_col": null,
+              "margin_col_hi": null,
+              "margin_col_lo": null,
+              "margin_row": null,
+              "margin_row_hi": null,
+              "margin_row_lo": null,
+              "n": 1259,
+              "n_rot": 200,
+              "own": 0.16720672336958226,
+              "own_hi": 0.21787440549640197,
+              "own_lo": 0.11188522399866657,
+              "pct": 0.995,
+              "q": 0
+            }
+          ],
+          "partial": false,
+          "person_level": true
+        }
+      },
+      "frozen/networkMinusLoneliness": {
+        "difference": 0.22715398941546258,
+        "interval": [
+          0.14112633144535658,
+          0.3123599599208184
+        ],
+        "n": 1255
+      }
+    }
+  },
+  "sourceChecksPin": "a645b34f4d32f7f60bbcccc931d1fa3e956408ff2c63a5cd6ebf6e56f3ff0b0c",
+  "sourceReceiptPin": "78565ff121a346aa9aba07d2af5dc5e1a5ef660e6b30e0f6a1dff5fe3ff11909",
+  "sourceTablePin": "28c1b2b446152f5693d9bac73cee3345277c94736d91972936d8ea2c82b0d0e6"
+}

@@ -1,0 +1,159 @@
+{
+  "checks": {
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "texts": 11775,
+      "writers": 1506
+    },
+    "peakGiB": 0.119659423828125,
+    "seconds": 1.2688112151809037
+  },
+  "result": {
+    "card": "TP97d",
+    "control": {
+      "future": 0.8141983695652174,
+      "past": 0.21739130434782608
+    },
+    "counts": {
+      "kind": {
+        "cookie": 2943,
+        "future": 2944,
+        "past": 2944,
+        "yesterday": 2944
+      },
+      "texts": 11775,
+      "writers": 1506
+    },
+    "limit": "These results describe the staged older-adult writing cohort. A narrative can reflect its prompt and social circumstances.",
+    "tables": {
+      "distantPast/FEAR": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 528,
+          "n_a_all": 528,
+          "n_b": 212,
+          "n_b_all": 212,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 1,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": -0.010026632171740504,
+          "raw_hi": 0.017872673286426402,
+          "raw_lo": -0.038063964735415,
+          "reason": "",
+          "strat": -0.010026632171740504,
+          "strat_hi": 0.017872673286426402,
+          "strat_lo": -0.038063964735415,
+          "void": false
+        },
+        "verdict": {
+          "kind": "no_higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "distantPast/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 528,
+          "n_a_all": 528,
+          "n_b": 212,
+          "n_b_all": 212,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 1,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": -0.019470237847601615,
+          "raw_hi": 0.007771436145672367,
+          "raw_lo": -0.04914910571362334,
+          "reason": "",
+          "strat": -0.019470237847601615,
+          "strat_hi": 0.007771436145672367,
+          "strat_lo": -0.04914910571362334,
+          "void": false
+        },
+        "verdict": {
+          "kind": "no_higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "yesterdayAndFuture/FEAR": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1056,
+          "n_a_all": 1056,
+          "n_b": 424,
+          "n_b_all": 424,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 2,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": 0.01737408125589021,
+          "raw_hi": 0.027887064230700878,
+          "raw_lo": 0.006728078497249314,
+          "reason": "",
+          "strat": 0.017374081255890204,
+          "strat_hi": 0.027887064230700826,
+          "strat_lo": 0.006728078497249354,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "yesterdayAndFuture/SADNESS": {
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 1056,
+          "n_a_all": 1056,
+          "n_b": 424,
+          "n_b_all": 424,
+          "n_clusters": 1506,
+          "n_rot": 0,
+          "n_strata_used": 2,
+          "n_texts": 11775,
+          "pct": null,
+          "raw": -0.0028935353166021013,
+          "raw_hi": 0.008952345829069208,
+          "raw_lo": -0.016990870338332166,
+          "reason": "",
+          "strat": -0.002893535316602129,
+          "strat_hi": 0.008952345829069201,
+          "strat_lo": -0.016990870338332242,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "undecided"
+        }
+      }
+    }
+  },
+  "sourceChecksPin": "d493a7e59c0dfae9b01626a1af0b68edb005691132de6ff37241656f4c0bdc43",
+  "sourceReceiptPin": "4ff67aa8a9f722b42a29ffadf4d43cace801830c9b9e50c1f6fe93be00ab2f63",
+  "sourceTablePin": "99d3b5cc5f0fe68409e548e479008a22a4b58524255f90a415da2645beef2452"
+}
