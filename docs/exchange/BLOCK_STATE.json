@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 5,
+  "currentBlock": 6,
   "blocks": [
     {
       "block": 1,
@@ -3428,14 +3428,71 @@
         }
       },
       "startup": "docs/exchange/r39/block-05/startup.json",
-      "startupSha256": "23552c5f8604602ab7d2b6e5ebe006f801dfc90fb3830392c420f223822130eb"
+      "startupSha256": "23552c5f8604602ab7d2b6e5ebe006f801dfc90fb3830392c420f223822130eb",
+      "closure": "docs/exchange/r39/block-05/closure.json",
+      "closureSha256": "7005b49c0595ac02caf44ab24030fc665ea425fed19b3797c74cf21e5cb077ef"
+    },
+    {
+      "block": 6,
+      "armedPacific": "2026-11-30T18:51:31-08:00",
+      "reviewDuePacific": "2026-12-01T00:51:31-08:00",
+      "registrationCommit": "c69d11a403820f000b28c3cf15c641621c4f4c00",
+      "trigger": "All four Block 5 listed queues had completion markers before the delivered wake.",
+      "scheduler": "One six-hour desktop checkpoint. Next scheduled 00:52 Pacific December 1.",
+      "lanes": {
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-06/spark_cpu.json",
+          "sha256": "9faa4ac5b78a77caff2fc7678cbb69c3be2e3fe260b8f1c660793bb68f85c4bf",
+          "nativeBlock": 6,
+          "unitsAtStartup": {
+            "card-TP100-events": "running",
+            "card-TP102c-chat": "pending",
+            "card-TP102c-events": "pending",
+            "card-TP106": "pending",
+            "card-TP108a-observed": "done",
+            "prepare-TP108-inputs": "done"
+          }
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-06/spark_gpu.json",
+          "sha256": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+          "nativeBlock": 5,
+          "unitsAtStartup": {
+            "Q24b": "pending",
+            "Q37-coso-vectors": "done",
+            "Q45": "running"
+          }
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-06/workstation_cpu.json",
+          "sha256": "7362e6d532e3263fd9da1aab4ae646bc2188cbaa28d007302a9a8c9584f0a6c0",
+          "nativeBlock": 6,
+          "unitsAtStartup": {
+            "prepare-key-timing": "done",
+            "upload-key-timing": "done"
+          }
+        },
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-06/workstation_gpu.json",
+          "sha256": "01b05221d212166675fcf77d5621fdf497a528452d9ada4d0e2825f70266ad54",
+          "nativeBlock": 6,
+          "unitsAtStartup": {
+            "G13r": "running",
+            "G23": "pending"
+          }
+        }
+      },
+      "startup": "docs/exchange/r39/block-06/startup.json",
+      "startupSha256": "ef3fb5f52612e67cafaf226cd058018f5fdca6a0891b353bc5a924d9b43e137e",
+      "workstationGearChange": "docs/exchange/r39/block-06/workstation-gear-one.json",
+      "workstationGearChangeSha256": "012ef64c4f53cb952692ccbf1917365deb229c3b3f555d9168cfa9f67a01885f"
     }
   ],
   "onNextWake": [
-    "Use block-05/registered, its original commit, startup.json and the actual four lane states. Inspect once. The workstation's fresh G13r attempt is jobs/G13r-resume. Original G13r files and 52,145 earlier answers remain in place. Spark Q45's parked 110,792-row prefix was verified after resume.",
-    "Verify all finished Block 5 units before reporting results, including Q37-coso-vectors, TP97b/d, TP94g and the finished workstation preparation and five transfers. Check TP97a/c, TP94f and TP107d against their own terminal records. No measured verdict follows just from a zero exit. All four TP97 parts had one prior engineering stop. A failure of their registered next-block attempt is terminal under R52.",
-    "Compare fixed source bindings, native exits, leases, private artifact hashes and logged waits. Finish each aggregate report and its weekly table and digest entry. Carry live listed work or park only this project's filler upon the next committed handoff.",
-    "Proceed in section 6 order. TP100 still needs the chat's three-way timing reference. TP102 can use the one eligible named-loss field and its independent assigned-word form. Preserve missing inputs, prior scientific decisions and source restrictions. Use the actual measured local G13r rate to size the next workstation queue. Keep a single six-hour wake and the separate Friday closing time."
+    "Use the Block 6 startup and later Gear 1 receipt. Leave the workstation GPU reserved until explicit owner release, including G13r-resume and G23. The local CPU finished both units.",
+    "Spark GPU is the exact Block 5 carried dispatcher on Q45 then Q24b. Spark CPU is Block 6. Verify new terminal outputs, worker exits and locks, preserve the timers and source bindings, and write full aggregate reports for the next return.",
+    "Follow the registered timing inclusion rule, separate B and W, and retain the missing event SHAME head, named-loss-only gate and TP108 observed-only scope. Size the next available lanes using measured work.",
+    "Prepare the next commissioned units in packet order. Keep one six-hour checkpoint, subject to the Friday closing review and machine cutoff."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -3446,25 +3503,15 @@
     "TP111": "Waiting for Sounding Line's aggregate SET2–SET6 return."
   },
   "gearOverride": {
-    "workstationGear": 2,
+    "workstationGear": 1,
     "sparkGear": 2,
-    "effectivePacific": "2026-11-30T06:09:33-08:00",
-    "ownerReleasedWorkstation": true,
-    "cosowellResume": {
-      "additional": 62,
-      "additionalValid": 60,
-      "arm": {
-        "activeSeconds": 3796.410314199835,
-        "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
-        "rows": 8832,
-        "rowsPin": "510545202975e324504408396a7a777ceaab91c8befa41af5a38ecd8611cce1b",
-        "valid": 8770
-      },
-      "endedUTC": "2026-11-30T14:10:30.395118+00:00",
-      "prefixPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
-      "preservedRows": 8770,
-      "sourceReceiptPin": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430"
-    }
+    "effectivePacific": "2026-11-30T18:54:49.514627-08:00",
+    "gpu": "reserved for owner until explicit release",
+    "job": "G13r-resume",
+    "totalSaved": 56357,
+    "remaining": 26191,
+    "audit": "docs/exchange/r39/block-06/workstation-gear-one.json",
+    "sha256": "012ef64c4f53cb952692ccbf1917365deb229c3b3f555d9168cfa9f67a01885f"
   },
   "gearHistory": [
     {
@@ -3489,21 +3536,38 @@
         "wall": 16714.82592368126
       },
       "localOllamaModelsAfterPark": 0
+    },
+    {
+      "workstationGear": 2,
+      "sparkGear": 2,
+      "effectivePacific": "2026-11-30T06:09:33-08:00",
+      "ownerReleasedWorkstation": true,
+      "cosowellResume": {
+        "additional": 62,
+        "additionalValid": 60,
+        "arm": {
+          "activeSeconds": 3796.410314199835,
+          "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+          "rows": 8832,
+          "rowsPin": "510545202975e324504408396a7a777ceaab91c8befa41af5a38ecd8611cce1b",
+          "valid": 8770
+        },
+        "endedUTC": "2026-11-30T14:10:30.395118+00:00",
+        "prefixPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
+        "preservedRows": 8770,
+        "sourceReceiptPin": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430"
+      }
     }
   ],
   "latestReview": {
-    "deliveredUTC": "2026-12-01T02:08:03.584Z",
+    "deliveredUTC": "2026-12-01T02:26:03.766Z",
     "gear": {
-      "workstation": 2,
+      "workstation": 1,
       "spark": 2
     },
-    "nextScheduledPacific": "2026-12-01T00:18:00-08:00",
-    "reportCount": 166,
-    "g19": {
-      "valid": 61919,
-      "registered": 61920,
-      "panels": 5
-    },
-    "unboundScience": "Newly terminal Block 5 CPU estimates receive their scientific and source checks at the next boundary."
+    "nextScheduledPacific": "2026-12-01T00:52:00-08:00",
+    "reportCount": 180,
+    "completedScientificUnits": 7,
+    "currentBlock": 6
   }
 }

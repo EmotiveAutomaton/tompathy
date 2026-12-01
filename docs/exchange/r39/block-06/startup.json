@@ -1,0 +1,202 @@
+{
+  "armed": {
+    "armed_unix": 1796093491,
+    "block": 6,
+    "block_end_unix": 1796115091,
+    "queues": {
+      "spark_cpu": "9faa4ac5b78a77caff2fc7678cbb69c3be2e3fe260b8f1c660793bb68f85c4bf",
+      "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+      "workstation_cpu": "7362e6d532e3263fd9da1aab4ae646bc2188cbaa28d007302a9a8c9584f0a6c0",
+      "workstation_gpu": "01b05221d212166675fcf77d5621fdf497a528452d9ada4d0e2825f70266ad54"
+    },
+    "registeredCommit": "c69d11a403820f000b28c3cf15c641621c4f4c00"
+  },
+  "block": 6,
+  "lanes": {
+    "spark_cpu": {
+      "nativeActive": true,
+      "originalBlock": 6,
+      "owner": {
+        "at": "2026-12-01T02:52:01.826283+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 4151653,
+        "startTicks": "105370156"
+      },
+      "queuePin": "9faa4ac5b78a77caff2fc7678cbb69c3be2e3fe260b8f1c660793bb68f85c4bf",
+      "runnerLockReleased": false,
+      "runningChild": {
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 4153847,
+        "startTicks": 105376769,
+        "unit": "card-TP100-events"
+      },
+      "states": {
+        "card-TP100-events": "running",
+        "card-TP102c-chat": "pending",
+        "card-TP102c-events": "pending",
+        "card-TP106": "pending",
+        "card-TP108a-observed": "done",
+        "prepare-TP108-inputs": "done"
+      }
+    },
+    "spark_gpu": {
+      "job": "Q45",
+      "nativeActive": true,
+      "originalBlock": 5,
+      "owner": {
+        "at": "2026-12-01T02:15:41.718690+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 4132682,
+        "startTicks": "105152145"
+      },
+      "progress": {
+        "at": "2026-12-01T02:54:07.989472+00:00",
+        "residentBytes": 21392869292,
+        "rows": 115841,
+        "total": 304365,
+        "valid": 115837
+      },
+      "queuePin": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+      "reader": {
+        "at": "2026-12-01T02:15:56.840672+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "job": "Q45",
+        "pid": 4137970,
+        "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+        "startTicks": "105153655"
+      },
+      "residentModels": [
+        {
+          "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+          "name": "qwen3.5:35b",
+          "size_vram": 21392869292
+        }
+      ],
+      "runnerLockReleased": false,
+      "sharedLockHeld": true,
+      "states": {
+        "Q24b": "pending",
+        "Q37-coso-vectors": "done",
+        "Q45": "running"
+      }
+    },
+    "workstation_cpu": {
+      "countedRelease": {
+        "at": "2026-12-01T02:52:20.409408+00:00",
+        "native": {
+          "created_ticks": 134405671161212877,
+          "executable": "C:\\Python313\\python.exe",
+          "pid": 185432
+        }
+      },
+      "nativeActive": false,
+      "originalBlock": 6,
+      "owner": {
+        "at": "2026-12-01T02:51:56.098348+00:00",
+        "createdTicks": 134405671156283528,
+        "pid": 172360
+      },
+      "queuePin": "7362e6d532e3263fd9da1aab4ae646bc2188cbaa28d007302a9a8c9584f0a6c0",
+      "runnerLockReleased": true,
+      "states": {
+        "prepare-key-timing": "done",
+        "upload-key-timing": "done"
+      },
+      "timingCounts": {
+        "ed": {
+          "noSentenceRoster": 0,
+          "reports": 24850,
+          "usableB": 16752,
+          "usableW": 17092
+        },
+        "envent": {
+          "noSentenceRoster": 550,
+          "reports": 6600,
+          "usableB": 4470,
+          "usableW": 4730
+        }
+      },
+      "transfer": {
+        "at": "2026-12-01T02:52:26.437974+00:00",
+        "files": {
+          "key-timing.json": "6a3945ad489d5ceedf536e5c83868fa1e5b701a5d07dcad9bacae08fb72de2bc",
+          "key-timing.npz": "b4823554ba79aba3156f955a873dedd5a5076a996f2aaaa0f70ce1f752ad70de"
+        }
+      }
+    },
+    "workstation_gpu": {
+      "durableSuffix": {
+        "rows": 4212,
+        "valid": 4212
+      },
+      "job": "G13r-resume",
+      "nativeActive": true,
+      "originalBlock": 6,
+      "owner": {
+        "at": "2026-12-01T02:51:56.087308+00:00",
+        "createdTicks": 134405671156075767,
+        "pid": 173444
+      },
+      "prefix": {
+        "at": "2026-12-01T02:51:31.342784+00:00",
+        "dispatcher": {
+          "at": "2026-12-01T02:15:41.596263+00:00",
+          "createdTicks": 134405649411720223,
+          "pid": 173752
+        },
+        "nativeExit": 76,
+        "oldOwner": {
+          "at": "2026-12-01T02:15:41.876963+00:00",
+          "createdTicks": 134405649416273140,
+          "job": "G13r",
+          "pid": 178116,
+          "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4"
+        },
+        "originalRows": 52145,
+        "protocolPin": "a9fd2866a5ce99be625e329eeb58903ee748bad9828065f8bc5a7b2b1268486d",
+        "sharedAndLocalReleased": true,
+        "suffixBytes": 1539825,
+        "suffixPin": "e2c1edb16ab8749168bdea8a0e7c59bd3eef8d1ffe8e2255e1a96ea8212373a3",
+        "suffixRows": 4211,
+        "suffixValid": 4211
+      },
+      "progress": {
+        "at": "2026-12-01T02:50:57.858562+00:00",
+        "residentBytes": 5994383931,
+        "rows": 4201,
+        "total": 30403,
+        "valid": 4201
+      },
+      "queuePin": "01b05221d212166675fcf77d5621fdf497a528452d9ada4d0e2825f70266ad54",
+      "reader": {
+        "at": "2026-12-01T02:51:56.396697+00:00",
+        "createdTicks": 134405671161236141,
+        "job": "G13r",
+        "pid": 185444,
+        "script": "a3c3103960159f4e4a26a3133dc7c8310076d939e2644d160c98bce8c1b2b85d"
+      },
+      "residentModels": [
+        {
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "name": "qwen3.5:9b",
+          "size_vram": 5994383931
+        }
+      ],
+      "runnerLockReleased": false,
+      "sharedLockHeld": true,
+      "states": {
+        "G13r": "running",
+        "G23": "pending"
+      }
+    }
+  },
+  "observedUTC": {
+    "spark": "2026-12-01T02:54:09.051051+00:00",
+    "workstation": "2026-12-01T02:54:08.481545+00:00"
+  },
+  "registeredCommit": "c69d11a403820f000b28c3cf15c641621c4f4c00",
+  "verifiedTimingPins": {
+    "key-timing.json": "6a3945ad489d5ceedf536e5c83868fa1e5b701a5d07dcad9bacae08fb72de2bc",
+    "key-timing.npz": "b4823554ba79aba3156f955a873dedd5a5076a996f2aaaa0f70ce1f752ad70de"
+  }
+}
