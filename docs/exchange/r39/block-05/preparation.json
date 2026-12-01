@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "cosowellConstructedCases": 2,
+    "newCpuStudies": 3,
+    "nextBlockAcrossBlockRetries": 4,
+    "workstationTransfersCarried": 4,
+    "worryTransferConstructedCases": 6
+  },
+  "closureSha256": "f0ed72548a4a356fb882121c0b7bce7fb0015f88c2a8505c229a3c425370e083",
+  "lanes": {
+    "spark_cpu": {
+      "carriedRunner": false,
+      "queueSha256": "078205aa701460f8f1632b2fc87dd5a6c7a8fb6d436f708ee8d864d874d9699a",
+      "snapshotFilesVerified": 57,
+      "sourceBlock": 5,
+      "unitCount": 7
+    },
+    "spark_gpu": {
+      "carriedRunner": false,
+      "queueSha256": "1a9612904dc52728cfa6a7c749f88df9badaeed1dbca7e6f421dccbc43b1cf0a",
+      "snapshotFilesVerified": 57,
+      "sourceBlock": 5,
+      "unitCount": 3
+    },
+    "workstation_cpu": {
+      "carriedRunner": false,
+      "queueSha256": "cc18674663996bd6957be929db7b21364c8f9857a9b39e848c465871d2122b00",
+      "snapshotFilesVerified": 594,
+      "sourceBlock": 5,
+      "unitCount": 6
+    },
+    "workstation_gpu": {
+      "carriedRunner": true,
+      "queueSha256": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c",
+      "snapshotFilesVerified": 587,
+      "sourceBlock": 4,
+      "unitCount": 12
+    }
+  },
+  "scope": "Local verification of prospective queue bytes and all snapshot files. The prior workstation GPU queue is carried verbatim.",
+  "state": "prepared-unarmed"
+}

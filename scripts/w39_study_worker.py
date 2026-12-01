@@ -16,6 +16,10 @@ def run(week, card, output):
     sys.path.insert(0,str(week / "bundle/ops"))
     if card in ("TP94a","TP94bcde"):
         from w39_waves import measure
+    elif card in ("TP94f", "TP94g"):
+        from w39_worry_followup import measure
+    elif card == "TP107d":
+        from w39_transfer import measure
     elif card in ("TP107a","TP107b","TP107c"):
         from w39_taught import measure
     elif card in ("TP97a", "TP97b", "TP97c", "TP97d"):

@@ -1,0 +1,182 @@
+{
+  "cpuLanesBothExited": true,
+  "failedFiller": {
+    "ended": "2026-11-30T23:21:44.546668+00:00",
+    "exit": 1,
+    "files": {
+      "heartbeat.json": "95d78e2cacafbb06d8f3d06c525231158a1c59dc0ac72bf87f985d3cd98c64ce",
+      "owner.json": "884fd2c7a2c23a1877a5dfb690a594d76597190d2f8eebe5b0a3581ee51a8da5",
+      "thermal.jsonl": "90c9f7d597b1e6832de041ded688411007400b64f4cf2896ea746f37f38f2be4"
+    },
+    "logPin": "1df99f0b18a073fb28cb4983e1e6c2bd89095d6ba1281a100e2d5edc2b0b19a8",
+    "nativeExited": true,
+    "owner": {
+      "at": "2026-11-30T23:21:43.821181+00:00",
+      "createdTicks": 134405545035536594,
+      "job": "G13r",
+      "pid": 171812,
+      "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+    },
+    "reason": "KeyError: 'selectionPin'",
+    "rowsAdded": 0,
+    "seconds": 1.0003950595855713,
+    "unit": "G13r"
+  },
+  "jobs": {
+    "G19-Q30-change": {
+      "arms": {
+        "W-loss_named": {
+          "activeSeconds": 9336.233247399068,
+          "protocolPin": "57cf6c83a9eec5ba60ca768de6d74c0db915d93812b2a41801e79848ead7739f",
+          "rows": 25910,
+          "rowsPin": "10b6967dfbfaf45af83b2516cd01abd8d8266fbd0b4c037c3dec434a62494f65",
+          "valid": 25910
+        }
+      },
+      "at": "2026-11-30T22:51:38.610631+00:00",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T20:14:03.150163+00:00",
+        "createdTicks": 134405432427620815,
+        "job": "G19",
+        "pid": 154404,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": "f2669f62fadb555cca02f2db0555f07a51bff7ff5f1aca32634795c94b7c2486",
+      "reused": 0,
+      "rows": 25910,
+      "rowsPin": "73693249280455c7bcee87bdba5b95c002637b9dbf3a462c67525488b950cc18",
+      "seconds": 9456.124119997025,
+      "sourceReceiptPin": "ea9064dcad0a0ceea2199d2376a22194e863563ab59c3e13a5dcf71542ea1040",
+      "valid": 25910
+    },
+    "G19-envent": {
+      "arms": {
+        "W-loss_named": {
+          "activeSeconds": 2276.1221377003676,
+          "protocolPin": "3f2913a37c0fad6ea9a291e62beb54e83da4afca70090735c66ccb0390ecce1c",
+          "rows": 6100,
+          "rowsPin": "b7ae39abdefe92bdeff7425a3c494cd11fcf1dc79199330a0187c85f840bc20f",
+          "valid": 6100
+        }
+      },
+      "at": "2026-11-30T20:14:02.657346+00:00",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T19:35:28.348787+00:00",
+        "createdTicks": 134405409280042367,
+        "job": "G19",
+        "pid": 144288,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": "f2669f62fadb555cca02f2db0555f07a51bff7ff5f1aca32634795c94b7c2486",
+      "reused": 500,
+      "rows": 6600,
+      "rowsPin": "755a54b7bcfe50067da9421ef517e3e35761b9cb0aa6ec64979eff4c6ba4d340",
+      "seconds": 2314.745765209198,
+      "sourceReceiptPin": "f1d9e8d4a444c6df52d0547e523d511cc0ccc8353905c41bb99bbac5b7194564",
+      "valid": 6600
+    },
+    "G19-foundational-need-support": {
+      "arms": {
+        "W-loss_named": {
+          "activeSeconds": 392.24103779991856,
+          "protocolPin": "17129284d846fe4703ed00d3680f42657d361567f6fbc5b4ce8f55b4a6bd78fa",
+          "rows": 1104,
+          "rowsPin": "6c7e0109b1e2aa95d1e88329582f0b51406c2abd405f24b0074eca69cefdec46",
+          "valid": 1104
+        }
+      },
+      "at": "2026-11-30T22:58:21.186153+00:00",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T22:51:39.140148+00:00",
+        "createdTicks": 134405526989064494,
+        "job": "G19",
+        "pid": 169592,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": "f2669f62fadb555cca02f2db0555f07a51bff7ff5f1aca32634795c94b7c2486",
+      "reused": 0,
+      "rows": 1104,
+      "rowsPin": "517cb4c10c97ae4e5d48f108b8f5d9d22ea54a500db0301542507c9e478cb49e",
+      "seconds": 403.1301326751709,
+      "sourceReceiptPin": "0f385b67dc895263bc72c8b941110b72478eee0bab6609aaa5521a775cc51b33",
+      "valid": 1104
+    },
+    "G19-real-world-worry-waves": {
+      "arms": {
+        "W-loss_named": {
+          "activeSeconds": 1376.1382285999716,
+          "protocolPin": "04e8796b30ae817eb87b7f248439805e8b02f04b8949f5a200f6e9a69eb20914",
+          "rows": 3456,
+          "rowsPin": "4ced9895aa69c99fedd541001d16afdb28f8259678052980627f8c452119ef1f",
+          "valid": 3455
+        }
+      },
+      "at": "2026-11-30T23:21:43.333715+00:00",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T22:58:22.313004+00:00",
+        "createdTicks": 134405531020585210,
+        "job": "G19",
+        "pid": 169684,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": "f2669f62fadb555cca02f2db0555f07a51bff7ff5f1aca32634795c94b7c2486",
+      "reused": 0,
+      "rows": 3456,
+      "rowsPin": "c22dac626d6393d63c2551505f7741535defeb7c778294eb0f47ef1b5405fb93",
+      "seconds": 1401.4824948310852,
+      "sourceReceiptPin": "92ad6b636d0f71511ac59f7661244fefb387ed15cde625ff6d5cfd3d597c8830",
+      "valid": 3455
+    }
+  },
+  "localObservedUTC": "2026-12-01T02:08:52.922742+00:00",
+  "sparkGpu": {
+    "model": {
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "name": "qwen3.5:35b",
+      "size_vram": 21392869292
+    },
+    "nativeVerified": true,
+    "progress": {
+      "at": "2026-12-01T02:08:52.694916+00:00",
+      "residentBytes": 21392869292,
+      "rows": 110081,
+      "total": 304365,
+      "valid": 110077
+    },
+    "runner": {
+      "at": "2026-11-30T14:10:22.725109+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 3362544,
+      "startTicks": "100800247"
+    },
+    "worker": {
+      "at": "2026-11-30T19:20:12.252308+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q45",
+      "pid": 3728381,
+      "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+      "startTicks": "102659196"
+    }
+  },
+  "sparkObservedUTC": "2026-12-01T02:08:53.509879+00:00",
+  "triggerUTC": "2026-12-01T02:08:03.584Z",
+  "workstationGpu": {
+    "models": 0,
+    "nativeExited": true,
+    "queuePin": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c",
+    "runnerExit": {
+      "at": "2026-11-30T23:21:44.551217+00:00",
+      "owner": {
+        "at": "2026-11-30T14:09:54.569624+00:00",
+        "createdTicks": 134405213941808781,
+        "pid": 110448
+      },
+      "wall": 33109.9907579422
+    },
+    "sharedAndLocalReleased": true
+  }
+}

@@ -1,0 +1,960 @@
+{
+  "block": 4,
+  "cards": {
+    "TP92b": {
+      "aggregatePin": "d82d15eeb56a396b2134f06722b20600cc268fdd46247a2fe4bf9fa4db16ca55",
+      "sourceChecksPin": "ac6e5cf9c3a03fc2414e6d3a00487fc47d4dded2ece6af9d0ac02bcb4f49bba1",
+      "sourceReceiptPin": "dc17c9dce5058a299a393946e736b98101744aec0db4fbd18acabad330d9ced7",
+      "sourceTablePin": "10e74e1fa4088e9ab01f9d87b5f8f624895031fab27df7b3a0b4d803eb6daf10"
+    },
+    "TP92e": {
+      "aggregatePin": "3e2e9e1686021c6748eb4164a7515a768afdd3a6076c6d258edf0df1a8ec80b4",
+      "sourceChecksPin": "572bd1582593ad03ae39fab99e3cc83fc068f5c7363491331bfee712ec51f97f",
+      "sourceReceiptPin": "917a0bc6c766dfb479eb0310d83abe106a22944f7b60b0de43c2af088781f769",
+      "sourceTablePin": "3367c2950e745bd0d51ebbad6009049bcde981545e973ef64ddd2bd220554128"
+    },
+    "TP94h": {
+      "aggregatePin": "533f62d1b62976985131f1fe2f8bde6a88726c2dc75fd7dd2f3b0af7e7611940",
+      "sourceChecksPin": "d546c2d3f2f96cdbd9fb8cca9504f59bfd27c0cb768d82efd58883dbc323f2b7",
+      "sourceReceiptPin": "f33706e95bdd1987b6aaa335c0aa78b59cf15ceb882c073b2e2e3611052263af",
+      "sourceTablePin": "aaf405db8cf5cacd6674d76c53e25a33ae19996e911d016ebe2824413e12bfb3"
+    }
+  },
+  "failures": {
+    "card-TP97a": {
+      "exit": 1,
+      "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb",
+      "nativeExited": true,
+      "reason": "KeyError: 'needX is not a file in the archive'",
+      "state": "failed"
+    },
+    "card-TP97b": {
+      "exit": 1,
+      "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb",
+      "nativeExited": true,
+      "reason": "KeyError: 'needX is not a file in the archive'",
+      "state": "failed"
+    },
+    "card-TP97c": {
+      "exit": 1,
+      "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb",
+      "nativeExited": true,
+      "reason": "KeyError: 'needX is not a file in the archive'",
+      "state": "failed"
+    },
+    "card-TP97d": {
+      "exit": 1,
+      "logPin": "af2767ed08a3978b19ca0adadc56321023d4d2aa3aaf8f97b8d212e9947989fb",
+      "nativeExited": true,
+      "reason": "KeyError: 'needX is not a file in the archive'",
+      "state": "failed"
+    }
+  },
+  "guards": {
+    "spark": {
+      "RETIRE@4": false,
+      "SAFETY_STOP@week-20261129": false,
+      "STOP@4": false,
+      "STOP@week-20261129": false
+    },
+    "workstation": {
+      "RETIRE@4": false,
+      "SAFETY_STOP@week-20261129": false,
+      "STOP@4": false,
+      "STOP@week-20261129": false
+    }
+  },
+  "jobs": {
+    "G18-cosowell-release-2": {
+      "arms": {
+        "W-need": {
+          "activeSeconds": 3796.410314199835,
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "model": "qwen3.5:9b",
+          "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+          "rows": 8832,
+          "rowsPin": "510545202975e324504408396a7a777ceaab91c8befa41af5a38ecd8611cce1b",
+          "valid": 8770
+        }
+      },
+      "at": "2026-11-30T14:10:30.395118+00:00",
+      "gate": null,
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T14:09:54.843035+00:00",
+        "createdTicks": 134405213945902751,
+        "job": "G18",
+        "pid": 108708,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": null,
+      "reused": 0,
+      "rows": 8832,
+      "rowsPin": "b8a658ed7550559b0694e3226c109ff0bd906ee5c608232488e7f1838f97c9c7",
+      "sourceReceiptPin": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430",
+      "valid": 8770
+    },
+    "G18-foundational-need-support": {
+      "arms": {
+        "W-need": {
+          "activeSeconds": 458.6363678000489,
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "model": "qwen3.5:9b",
+          "protocolPin": "2bcec4c528eacea451b544a63b92f8ab488335e9d9b253ed1cf0b9a11e93b8b1",
+          "rows": 1104,
+          "rowsPin": "0badc7ba0063ec4d1d729c8a892d4fcaaec7a81a72ac2a75d7ebf22ddeb3b1b5",
+          "valid": 1104
+        }
+      },
+      "at": "2026-11-30T14:18:19.405501+00:00",
+      "gate": null,
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T14:10:30.890388+00:00",
+        "createdTicks": 134405214306180633,
+        "job": "G18",
+        "pid": 108712,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": null,
+      "reused": 0,
+      "rows": 1104,
+      "rowsPin": "e425ccac7ef1a051320830c43fbe30a5aa0d1498db7559a4ea26dfa110edd3d9",
+      "sourceReceiptPin": "d03afded4fed91914cbc1ead7d08b00e85d05d707b85502aedb2107d1912dca1",
+      "valid": 1104
+    },
+    "G18-real-world-worry-waves": {
+      "arms": {
+        "W-need": {
+          "activeSeconds": 2835.7520893997716,
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "model": "qwen3.5:9b",
+          "protocolPin": "b7f0d60da608d1c66a5625da55fdf5cc861b9b435cf8ca9ae0c22b8aa8ea1c6c",
+          "rows": 7299,
+          "rowsPin": "f94fc9b98be6da736422bfdd75e66e8eedf9aad2ada10ce1e45564d2bad97ef8",
+          "valid": 7298
+        }
+      },
+      "at": "2026-11-30T15:06:16.819502+00:00",
+      "gate": null,
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T14:18:20.135506+00:00",
+        "createdTicks": 134405218997909226,
+        "job": "G18",
+        "pid": 114588,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": null,
+      "reused": 0,
+      "rows": 7299,
+      "rowsPin": "05f3e81b35a040b6c6a0411439efa6761b8e0e044c4f7c4f69009938d0715d19",
+      "sourceReceiptPin": "ae8ed0756e8215a4bd5cb5750e2a8c3c37d79b5b286b9efbf940c504bfe645bd",
+      "valid": 7298
+    },
+    "G19-ed": {
+      "arms": {
+        "W-loss_named": {
+          "activeSeconds": 7896.227540199325,
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "model": "qwen3.5:9b",
+          "protocolPin": "8803a9fc86ddaf29622b150457d1e8bcbefb2ee663c19d35774d8947be09f0bc",
+          "rows": 23850,
+          "rowsPin": "5d5d5f0b00e352693caa27584d1f88ccef782ade2183262cbc6cba22d300aff0",
+          "valid": 23850
+        }
+      },
+      "at": "2026-11-30T19:35:27.261422+00:00",
+      "gate": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T17:22:06.598545+00:00",
+        "createdTicks": 134405329263390882,
+        "job": "G19",
+        "pid": 132692,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": "f2669f62fadb555cca02f2db0555f07a51bff7ff5f1aca32634795c94b7c2486",
+      "reused": 1000,
+      "rows": 24850,
+      "rowsPin": "49d3282fccec473ca2460f4ed6b296dae105dc81976060560a2de9e53bfe6bd1",
+      "sourceReceiptPin": "2d1cd9ad5cf0a00f12d0770772a00238e5e1c40e0e724a1581a166ccf70527c2",
+      "valid": 24850
+    },
+    "G21-real-world-worry-waves": {
+      "arms": {
+        "W-direct": {
+          "activeSeconds": 6116.987925100082,
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "model": "qwen3.5:9b",
+          "protocolPin": "851476f3202ebf956050849190967f088d24091917ed3b160b8dabfcf6bac8cb",
+          "rows": 6693,
+          "rowsPin": "df7d1de3fdb6b23005cb627817647ef233b6d58db0ee98d3b0b41b31e584717c",
+          "valid": 6692
+        }
+      },
+      "at": "2026-11-30T17:22:05.527871+00:00",
+      "gate": null,
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T15:39:16.597740+00:00",
+        "createdTicks": 134405267563678250,
+        "job": "G21",
+        "pid": 120364,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": null,
+      "reused": 0,
+      "rows": 6693,
+      "rowsPin": "b94f8d70a6ad8ce918bb8451de7132bede4d97c9843d14a69ae7211d10e21811",
+      "sourceReceiptPin": "d678014ed550645b62dbe53ba4383a360cafab02ef5b402a8523d337ee9779f7",
+      "valid": 6692
+    },
+    "G22-foundational-need-support": {
+      "arms": {
+        "W-features": {
+          "activeSeconds": 1279.5483971999784,
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "model": "qwen3.5:9b",
+          "protocolPin": "f9072eab1f51bb0a2b442f104da162cbf673fe363c2c4578e50c5bce7ec062c2",
+          "rows": 1104,
+          "rowsPin": "89a33298a265c10e64ac6b95dcac92791e0720cb279130e375809afab2be2645",
+          "valid": 1104
+        }
+      },
+      "at": "2026-11-30T15:27:49.720674+00:00",
+      "gate": null,
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T15:06:17.976036+00:00",
+        "createdTicks": 134405247777247242,
+        "job": "G22",
+        "pid": 118964,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": null,
+      "reused": 0,
+      "rows": 1104,
+      "rowsPin": "69b2c065d7d0ba0cf90e2b273d757eceef05aaea7234758e946ada5ffbc2b74b",
+      "sourceReceiptPin": "b3afbb21ee01ac12c8b585632b6905e0a525165cd103c5d08dd683b404f39766",
+      "valid": 1104
+    },
+    "G22-real-world-worry-waves": {
+      "arms": {
+        "W-features": {
+          "activeSeconds": 676.9603929001169,
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "model": "qwen3.5:9b",
+          "protocolPin": "f71c80d25ef861e54ac7f0b5f2fac39fd1907b35ec67e2d639452fbd97db4609",
+          "rows": 606,
+          "rowsPin": "2b3d630f3f926031565c15950189990267a531aee62eba2a8ddbe2acd8662daa",
+          "valid": 606
+        }
+      },
+      "at": "2026-11-30T15:39:16.180458+00:00",
+      "gate": null,
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T15:27:50.364780+00:00",
+        "createdTicks": 134405260701423171,
+        "job": "G22",
+        "pid": 101996,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+      },
+      "pilot": null,
+      "reused": 0,
+      "rows": 606,
+      "rowsPin": "9443910ce9c3791193dd003f742d8e854c6e570d9cd24d5728bee3a1e073c90c",
+      "sourceReceiptPin": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+      "valid": 606
+    },
+    "Q42-Q30-change": {
+      "arms": {
+        "B-loss_named": {
+          "activeSeconds": 7409.282789835939,
+          "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+          "model": "qwen3.5:35b",
+          "protocolPin": "7db5ca5400a08f5956559be7449cbdc8ebe90370a2ccb279f6e128667e7ba181",
+          "rows": 25910,
+          "rowsPin": "4be451cc937be42f269010cda1433c6766750305e41e27091d82455b644cdd67",
+          "valid": 25910
+        }
+      },
+      "at": "2026-11-30T18:51:36.702472+00:00",
+      "gate": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T16:42:09.501100+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "job": "Q42",
+        "pid": 3549503,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+        "startTicks": "101710921"
+      },
+      "pilot": "14393fdbc39df692acec79ec6c6509348490f93cc3845a749020614d51dc1dbf",
+      "reused": 0,
+      "rows": 25910,
+      "rowsPin": "eccdb5baf50eac3bbe4dd56d09e30929a6f4546389976cb3052441c30ee51e55",
+      "sourceReceiptPin": "05eb28f74a2b111108732f19b8abdb93aed5f80f4cf4f02b351412545430a10a",
+      "valid": 25910
+    },
+    "Q42-ed": {
+      "arms": {
+        "B-loss_named": {
+          "activeSeconds": 6905.819833583315,
+          "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+          "model": "qwen3.5:35b",
+          "protocolPin": "f549929df0f66bc5a3fef1aca364c81ae712397a4829322e396ea1871c776f18",
+          "rows": 23850,
+          "rowsPin": "3467fa77e8144df90474d100fb04aca24050389ff88da2b7ddd872f1502eea5b",
+          "valid": 23850
+        }
+      },
+      "at": "2026-11-30T16:10:55.548727+00:00",
+      "gate": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T14:10:22.804224+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "job": "Q42",
+        "pid": 3362552,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+        "startTicks": "100800253"
+      },
+      "pilot": "14393fdbc39df692acec79ec6c6509348490f93cc3845a749020614d51dc1dbf",
+      "reused": 1000,
+      "rows": 24850,
+      "rowsPin": "3c787306ed5e6e72aff119bf04bdaf9eda3c245e6c2bb2d3d637d9358792e219",
+      "sourceReceiptPin": "92b49fdfabdf85fabe536535c4517697de8301a1c04a65c3cc99a8009ce55374",
+      "valid": 24850
+    },
+    "Q42-envent": {
+      "arms": {
+        "B-loss_named": {
+          "activeSeconds": 1783.3630836984375,
+          "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+          "model": "qwen3.5:35b",
+          "protocolPin": "63367f7810eb2fde26a97ebb88062ae44a2cfbf28f177792bba028dae59e5e81",
+          "rows": 6100,
+          "rowsPin": "00cfc527e8e0f4bcdcca9fad619188c0f9469c0987ef0814524863a8dafe5ed1",
+          "valid": 6100
+        }
+      },
+      "at": "2026-11-30T16:42:08.598722+00:00",
+      "gate": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T16:10:56.664659+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "job": "Q42",
+        "pid": 3501799,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+        "startTicks": "101523638"
+      },
+      "pilot": "14393fdbc39df692acec79ec6c6509348490f93cc3845a749020614d51dc1dbf",
+      "reused": 500,
+      "rows": 6600,
+      "rowsPin": "311a16f738cb86a0e6927880d7727730f32eea32726cda912e5b8d3d5ee294ea",
+      "sourceReceiptPin": "7284cee7c476152e14a1777fff1f9d19d6e1cba29b595e58a2d3139ba7819028",
+      "valid": 6600
+    },
+    "Q42-foundational-need-support": {
+      "arms": {
+        "B-loss_named": {
+          "activeSeconds": 338.4328501431737,
+          "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+          "model": "qwen3.5:35b",
+          "protocolPin": "fc25436cfbd39a84e38629df7c6c6790a273d1bf7def73ce7d1682a2202a9b4c",
+          "rows": 1104,
+          "rowsPin": "ffb42be7875314721694c688d0a85821a9f42ebb8634a5ed7efd5f3be22f1e23",
+          "valid": 1104
+        }
+      },
+      "at": "2026-11-30T18:57:36.521462+00:00",
+      "gate": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T18:51:37.603688+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "job": "Q42",
+        "pid": 3675853,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+        "startTicks": "102487721"
+      },
+      "pilot": "14393fdbc39df692acec79ec6c6509348490f93cc3845a749020614d51dc1dbf",
+      "reused": 0,
+      "rows": 1104,
+      "rowsPin": "724399b7799b2ee77f304803dcc0fa7638a24b3c8e114d1e2504244b36eedbb7",
+      "sourceReceiptPin": "a2759e3cf66f8894dba013231f0fa97f4e090e3e97712788ae516a0a407e9752",
+      "valid": 1104
+    },
+    "Q42-real-world-worry-waves": {
+      "arms": {
+        "B-loss_named": {
+          "activeSeconds": 1301.7371979278978,
+          "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+          "model": "qwen3.5:35b",
+          "protocolPin": "8cedb4a66bdb8c6b37302acd08a30e6970367ab6a72a9fb06b0f650b758b72b4",
+          "rows": 3456,
+          "rowsPin": "c094bc7fa71e5a9f8d425bdc0fa7112fb0f5a0f3bc403cd022f38afac05f0296",
+          "valid": 3455
+        }
+      },
+      "at": "2026-11-30T19:20:11.253091+00:00",
+      "gate": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "nativeExited": true,
+      "owner": {
+        "at": "2026-11-30T18:57:37.410810+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "job": "Q42",
+        "pid": 3677232,
+        "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+        "startTicks": "102523636"
+      },
+      "pilot": "14393fdbc39df692acec79ec6c6509348490f93cc3845a749020614d51dc1dbf",
+      "reused": 0,
+      "rows": 3456,
+      "rowsPin": "64c82c18efde49fa72b607d39485771aaf0019dcbb865970aa93cab13558852c",
+      "sourceReceiptPin": "9e52bb6b338dbc7f40a10fb461f3ef565b4214a4e1bd251cfbaf259b4c1917bb",
+      "valid": 3455
+    }
+  },
+  "lanes": {
+    "spark_cpu": {
+      "idleSeconds": 4650.113596439362,
+      "listedEnded": "2026-11-30T15:28:13.841967+00:00",
+      "nativeActiveAtBoundary": false,
+      "observedUTC": "2026-11-30T20:13:36.560460+00:00",
+      "owner": {
+        "at": "2026-11-30T14:10:22.744509+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 3362545,
+        "startTicks": "100800247"
+      },
+      "queuePin": "e874997bd33734ab491fcc4746016d86401add3b18cda4a4838fc616f5eca4cc",
+      "runnerExit": {
+        "at": "2026-11-30T15:28:13.850723+00:00",
+        "owner": {
+          "at": "2026-11-30T14:10:22.744509+00:00",
+          "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+          "pid": 3362545,
+          "startTicks": "100800247"
+        },
+        "wall": 4671.106343269348
+      },
+      "units": {
+        "card-TP92b": {
+          "ended": "2026-11-30T14:18:53.234850+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3415895,
+          "seconds": 5.001187801361084,
+          "started": "2026-11-30T14:18:48.229056+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP92e": {
+          "ended": "2026-11-30T15:28:13.822585+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3483400,
+          "seconds": 2.000546932220459,
+          "started": "2026-11-30T15:28:11.818127+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP94h": {
+          "ended": "2026-11-30T14:10:28.788349+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3362625,
+          "seconds": 2.000434637069702,
+          "started": "2026-11-30T14:10:26.781628+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP97a": {
+          "ended": "2026-11-30T14:11:00.816408+00:00",
+          "exit": 1,
+          "nativeExited": true,
+          "pid": 3372870,
+          "reason": "Worker exit 1",
+          "seconds": 2.0002920627593994,
+          "started": "2026-11-30T14:10:58.812541+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "card-TP97b": {
+          "ended": "2026-11-30T14:10:24.757166+00:00",
+          "exit": 1,
+          "nativeExited": true,
+          "pid": 3362553,
+          "reason": "Worker exit 1",
+          "seconds": 2.0004518032073975,
+          "started": "2026-11-30T14:10:22.752545+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "card-TP97c": {
+          "ended": "2026-11-30T14:11:02.833414+00:00",
+          "exit": 1,
+          "nativeExited": true,
+          "pid": 3374468,
+          "reason": "Worker exit 1",
+          "seconds": 2.0003061294555664,
+          "started": "2026-11-30T14:11:00.829983+00:00",
+          "state": "failed",
+          "tries": 1
+        },
+        "card-TP97d": {
+          "ended": "2026-11-30T14:10:26.775664+00:00",
+          "exit": 1,
+          "nativeExited": true,
+          "pid": 3362620,
+          "reason": "Worker exit 1",
+          "seconds": 2.00032377243042,
+          "started": "2026-11-30T14:10:24.770020+00:00",
+          "state": "failed",
+          "tries": 1
+        }
+      }
+    },
+    "spark_gpu": {
+      "activeReader": {
+        "model": {
+          "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+          "name": "qwen3.5:35b",
+          "size_vram": 21392869292
+        },
+        "nativeVerified": true,
+        "owner": {
+          "at": "2026-11-30T19:20:12.252308+00:00",
+          "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+          "job": "Q45",
+          "pid": 3728381,
+          "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3",
+          "startTicks": "102659196"
+        },
+        "progress": {
+          "B-need": {
+            "at": "2026-11-30T20:13:34.423202+00:00",
+            "residentBytes": 21392869292,
+            "rows": 62561,
+            "total": 304365,
+            "valid": 62558
+          }
+        },
+        "unit": "Q45"
+      },
+      "idleSeconds": 0.0,
+      "listedEnded": "2026-11-30T19:20:12.170077+00:00",
+      "nativeActiveAtBoundary": true,
+      "observedUTC": "2026-11-30T20:13:36.560460+00:00",
+      "owner": {
+        "at": "2026-11-30T14:10:22.725109+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 3362544,
+        "startTicks": "100800247"
+      },
+      "queuePin": "893d1a2fd1986f627ab325186215224bb0ad0db0b9bef09dc0f45ae5898bd519",
+      "runnerExit": null,
+      "units": {
+        "Q24b": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "Q42-Q30-change": {
+          "ended": "2026-11-30T18:51:37.402329+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3549503,
+          "seconds": 7767.981009483337,
+          "started": "2026-11-30T16:42:09.417197+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q42-ed": {
+          "ended": "2026-11-30T16:10:56.572492+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3362552,
+          "seconds": 7233.826775789261,
+          "started": "2026-11-30T14:10:22.741698+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q42-envent": {
+          "ended": "2026-11-30T16:42:09.403363+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3501799,
+          "seconds": 1872.8124570846558,
+          "started": "2026-11-30T16:10:56.586091+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q42-foundational-need-support": {
+          "ended": "2026-11-30T18:57:36.563261+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3675853,
+          "seconds": 359.14170122146606,
+          "started": "2026-11-30T18:51:37.416337+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q42-real-world-worry-waves": {
+          "ended": "2026-11-30T19:20:12.149662+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 3677232,
+          "seconds": 1355.576768875122,
+          "started": "2026-11-30T18:57:36.568461+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "Q45": {
+          "pid": 3728381,
+          "seconds": 0,
+          "started": "2026-11-30T19:20:12.175565+00:00",
+          "state": "running",
+          "tries": 1
+        }
+      }
+    },
+    "workstation_cpu": {
+      "idleSeconds": 21540.440435409546,
+      "listedEnded": "2026-11-30T20:09:36.704958+00:00",
+      "nativeActiveAtBoundary": false,
+      "observedUTC": "2026-11-30T20:13:47.235855+00:00",
+      "owner": {
+        "at": "2026-11-30T14:09:54.569276+00:00",
+        "createdTicks": 134405213941942245,
+        "pid": 115216
+      },
+      "queuePin": "9c8617eb8106b57245a6ab60104358a95912b8cf8a59df98d733217fba5fb917",
+      "runnerExit": {
+        "at": "2026-11-30T20:09:36.707760+00:00",
+        "owner": {
+          "at": "2026-11-30T14:09:54.569276+00:00",
+          "createdTicks": 134405213941942245,
+          "pid": 115216
+        },
+        "wall": 21582.14482998848
+      },
+      "units": {
+        "upload-G18-cosowell-release-2": {
+          "ended": "2026-11-30T14:10:44.608733+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 104100,
+          "seconds": 5.001530647277832,
+          "started": "2026-11-30T14:10:39.598024+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G18-foundational-need-support": {
+          "ended": "2026-11-30T14:18:34.788314+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 117084,
+          "seconds": 5.00183892250061,
+          "started": "2026-11-30T14:18:29.776917+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G18-real-world-worry-waves": {
+          "ended": "2026-11-30T15:06:25.603999+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 122016,
+          "seconds": 5.0020318031311035,
+          "started": "2026-11-30T15:06:20.586602+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G19-Q30-change": {
+          "reason": "File or admission unavailable at block end",
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G19-ed": {
+          "ended": "2026-11-30T19:35:36.123931+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 147204,
+          "seconds": 5.001920461654663,
+          "started": "2026-11-30T19:35:31.113586+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G19-envent": {
+          "reason": "File or admission unavailable at block end",
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G19-foundational-need-support": {
+          "reason": "File or admission unavailable at block end",
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G19-real-world-worry-waves": {
+          "reason": "File or admission unavailable at block end",
+          "seconds": 0,
+          "state": "waiting",
+          "tries": 0
+        },
+        "upload-G21-real-world-worry-waves": {
+          "ended": "2026-11-30T17:22:14.095211+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 134660,
+          "seconds": 5.001585483551025,
+          "started": "2026-11-30T17:22:09.084813+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G22-foundational-need-support": {
+          "ended": "2026-11-30T15:28:01.240159+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 120928,
+          "seconds": 5.001605272293091,
+          "started": "2026-11-30T15:27:56.230419+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G22-real-world-worry-waves": {
+          "ended": "2026-11-30T15:39:21.500511+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 124776,
+          "seconds": 5.001762390136719,
+          "started": "2026-11-30T15:39:16.490190+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      }
+    },
+    "workstation_gpu": {
+      "activeReader": {
+        "model": {
+          "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+          "name": "qwen3.5:9b",
+          "size_vram": 5994383931
+        },
+        "nativeVerified": true,
+        "owner": {
+          "at": "2026-11-30T19:35:28.348787+00:00",
+          "createdTicks": 134405409280042367,
+          "job": "G19",
+          "pid": 144288,
+          "script": "b2c7ed5e956932752e9411219f91644f04bd63abd99e7ec71cf2555959f176e3"
+        },
+        "progress": {
+          "W-loss_named": {
+            "at": "2026-11-30T20:13:40.617084+00:00",
+            "residentBytes": 5994383931,
+            "rows": 6041,
+            "total": 6100,
+            "valid": 6041
+          }
+        },
+        "unit": "G19-envent"
+      },
+      "idleSeconds": 0.0,
+      "listedEnded": null,
+      "nativeActiveAtBoundary": true,
+      "observedUTC": "2026-11-30T20:13:47.235855+00:00",
+      "owner": {
+        "at": "2026-11-30T14:09:54.569624+00:00",
+        "createdTicks": 134405213941808781,
+        "pid": 110448
+      },
+      "queuePin": "a9c165244cc291a0f6c224fdbc37801353a7edf36783dd980fe4e47638cd356c",
+      "runnerExit": null,
+      "units": {
+        "G13r": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G18-cosowell-release-2": {
+          "ended": "2026-11-30T14:10:30.596657+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 114360,
+          "seconds": 36.011046171188354,
+          "started": "2026-11-30T14:09:54.577136+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "G18-foundational-need-support": {
+          "ended": "2026-11-30T14:18:19.761175+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 107092,
+          "seconds": 469.1477415561676,
+          "started": "2026-11-30T14:10:30.599468+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "G18-real-world-worry-waves": {
+          "ended": "2026-11-30T15:06:17.706615+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 118580,
+          "seconds": 2877.923845052719,
+          "started": "2026-11-30T14:18:19.767122+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "G19-Q30-change": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G19-ed": {
+          "ended": "2026-11-30T19:35:27.928232+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 135000,
+          "seconds": 8001.596892118454,
+          "started": "2026-11-30T17:22:06.317904+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "G19-envent": {
+          "pid": 45804,
+          "seconds": 0,
+          "started": "2026-11-30T19:35:27.949178+00:00",
+          "state": "running",
+          "tries": 1
+        },
+        "G19-foundational-need-support": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G19-real-world-worry-waves": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "G21-real-world-worry-waves": {
+          "ended": "2026-11-30T17:22:06.314982+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 123824,
+          "seconds": 6169.953362226486,
+          "started": "2026-11-30T15:39:16.353480+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "G22-foundational-need-support": {
+          "ended": "2026-11-30T15:27:50.120406+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 78404,
+          "seconds": 1292.403564453125,
+          "started": "2026-11-30T15:06:17.709171+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "G22-real-world-worry-waves": {
+          "ended": "2026-11-30T15:39:16.351026+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 124872,
+          "seconds": 686.2150044441223,
+          "started": "2026-11-30T15:27:50.126577+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      }
+    }
+  },
+  "receiptChecksUTC": [
+    "2026-11-30T20:16:04.057590+00:00",
+    "2026-11-30T20:16:09.792110+00:00"
+  ],
+  "transfers": {
+    "upload-G18-cosowell-release-2": {
+      "destinationReverified": true,
+      "files": {
+        "done.json": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430",
+        "rows.jsonl": "b8a658ed7550559b0694e3226c109ff0bd906ee5c608232488e7f1838f97c9c7"
+      },
+      "sourceReceiptPin": "930d106db884d00a9d54ef9e7130311af9c210614092cf3ac023f186449f1e97"
+    },
+    "upload-G18-foundational-need-support": {
+      "destinationReverified": true,
+      "files": {
+        "done.json": "d03afded4fed91914cbc1ead7d08b00e85d05d707b85502aedb2107d1912dca1",
+        "rows.jsonl": "e425ccac7ef1a051320830c43fbe30a5aa0d1498db7559a4ea26dfa110edd3d9"
+      },
+      "sourceReceiptPin": "7b60b96798d167c283952ed4b65b6bd278541dba38516bc1500319a6756053db"
+    },
+    "upload-G18-real-world-worry-waves": {
+      "destinationReverified": true,
+      "files": {
+        "done.json": "ae8ed0756e8215a4bd5cb5750e2a8c3c37d79b5b286b9efbf940c504bfe645bd",
+        "rows.jsonl": "05f3e81b35a040b6c6a0411439efa6761b8e0e044c4f7c4f69009938d0715d19"
+      },
+      "sourceReceiptPin": "42400b8429af9b0a2945364b0011abf7ed968df457afdb68b36f04f976a573c7"
+    },
+    "upload-G19-ed": {
+      "destinationReverified": true,
+      "files": {
+        "done.json": "2d1cd9ad5cf0a00f12d0770772a00238e5e1c40e0e724a1581a166ccf70527c2",
+        "rows.jsonl": "49d3282fccec473ca2460f4ed6b296dae105dc81976060560a2de9e53bfe6bd1"
+      },
+      "sourceReceiptPin": "b58f3a5585dab0cbac2af79e436faad85687725d32b2bdb68d4c9d5598c97fad"
+    },
+    "upload-G21-real-world-worry-waves": {
+      "destinationReverified": true,
+      "files": {
+        "done.json": "d678014ed550645b62dbe53ba4383a360cafab02ef5b402a8523d337ee9779f7",
+        "rows.jsonl": "b94f8d70a6ad8ce918bb8451de7132bede4d97c9843d14a69ae7211d10e21811"
+      },
+      "sourceReceiptPin": "b5e2f9968898ec0c587e5a97256e25dcd7640663d71bcfda9f564c501f425de3"
+    },
+    "upload-G22-foundational-need-support": {
+      "destinationReverified": true,
+      "files": {
+        "done.json": "b3afbb21ee01ac12c8b585632b6905e0a525165cd103c5d08dd683b404f39766",
+        "rows.jsonl": "69b2c065d7d0ba0cf90e2b273d757eceef05aaea7234758e946ada5ffbc2b74b"
+      },
+      "sourceReceiptPin": "b690c5c44c0fdd16d3108dce64e08ba75a1329b2c26ea5be6a203a3ecf2f7b63"
+    },
+    "upload-G22-real-world-worry-waves": {
+      "destinationReverified": true,
+      "files": {
+        "done.json": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "rows.jsonl": "9443910ce9c3791193dd003f742d8e854c6e570d9cd24d5728bee3a1e073c90c"
+      },
+      "sourceReceiptPin": "a421c4ee0a225c7e03967d1a6775c095bfd3d9f1bb11d0fcac51cca37fe8210f"
+    }
+  },
+  "triggerUTC": "2026-11-30T20:12:27.535Z",
+  "workstationMemoryEvents": [],
+  "workstationResume": {
+    "additional": 62,
+    "additionalValid": 60,
+    "arm": {
+      "activeSeconds": 3796.410314199835,
+      "protocolPin": "18e003ba3747b3a947a93c0feb935b2ed03f6869356af73c22ee3d9905eec322",
+      "rows": 8832,
+      "rowsPin": "510545202975e324504408396a7a777ceaab91c8befa41af5a38ecd8611cce1b",
+      "valid": 8770
+    },
+    "endedUTC": "2026-11-30T14:10:30.395118+00:00",
+    "prefixPin": "7307f1607e86a960f144caa952895896c48a6c3efbeeb7167931001aec8ef762",
+    "preservedRows": 8770,
+    "sourceReceiptPin": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430"
+  }
+}

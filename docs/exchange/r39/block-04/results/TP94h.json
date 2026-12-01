@@ -1,0 +1,105 @@
+{
+  "checks": {
+    "control": {
+      "orderedSourceAndFeaturesMatch": true
+    },
+    "counts": {
+      "events": 606,
+      "validImpact": 603,
+      "writers": 511
+    },
+    "peakGiB": 0.2136993408203125,
+    "seconds": 0.24409473105333745
+  },
+  "result": {
+    "card": "TP94h",
+    "control": {
+      "orderedSourceAndFeaturesMatch": true
+    },
+    "counts": {
+      "events": 606,
+      "validImpact": 603,
+      "writers": 511
+    },
+    "limit": "Impact and text describe the same reported life event. This is a descriptive comparison.",
+    "tables": {
+      "order": [
+        "B pleasantness less unpleasantness",
+        "PLAY less SADNESS"
+      ],
+      "result": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.8211416829175358,
+            "j": 0,
+            "lo": 0.7513616138902907,
+            "n": 603,
+            "q": 0,
+            "rho": 0.7887282709989385
+          },
+          {
+            "hi": 0.5990109285591569,
+            "j": 1,
+            "lo": 0.48105171953875614,
+            "n": 603,
+            "q": 0,
+            "rho": 0.5398693551863639
+          }
+        ],
+        "k": 2,
+        "m": 1,
+        "n_clusters": 511,
+        "n_units": 606,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": 0.5398693551863639,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": 0.24885891581257458,
+            "margin_col_hi": 0.30524196411622223,
+            "margin_col_lo": 0.19179373367982794,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 603,
+            "n_rot": 0,
+            "own": 0.7887282709989385,
+            "own_hi": 0.8211416829175358,
+            "own_lo": 0.7513616138902907,
+            "pct": null,
+            "q": 0
+          },
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": 0.7887282709989385,
+            "cross_row": null,
+            "j": 1,
+            "margin_col": -0.24885891581257458,
+            "margin_col_hi": -0.19179373367982797,
+            "margin_col_lo": -0.3052419641162223,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 603,
+            "n_rot": 0,
+            "own": 0.5398693551863639,
+            "own_hi": 0.5990109285591569,
+            "own_lo": 0.48105171953875614,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": false
+      }
+    }
+  }
+}

@@ -122,9 +122,11 @@ def changed_g13(week, check):
         prev / "sentence/protocol.json",
         "e556a7c8dbe7557d5cfeaba6a08f3070bb658f811a0d15fd2ccf254e946584b7",
     )
-    original = lane.read(week.parent / DAY / "late/workstation.json")["originals"][
-        "G13-Q31"
-    ]
+    previous_registration = week.parent / DAY / "late/workstation.json"
+    gpu.require_pin(previous_registration, "220a0b9539f7d6ce6ae55452ff3095723b407e80a47d9401aa92fe6b888e78b9")
+    registration = old / "Q31-registration.json"
+    gpu.require_pin(registration, lane.read(previous_registration)["originals"]["G13-Q31"]["registration"])
+    original = lane.read(registration)
     select = old / "Q31-selection.json"
     gpu.require_pin(select, original["selectionPin"])
     _, rows, census = calendar(

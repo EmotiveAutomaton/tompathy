@@ -141,7 +141,7 @@ def run(week, job, name):
     check(week)
     lane.settings()
     block = Path(os.environ["W39_BLOCK_DIR"])
-    out = week / "jobs" / job
+    out = week / "jobs" / ("G13r-resume" if job == "G13r" else job)
     if name:
         out = out / name
     out.mkdir(exist_ok=True, parents=True)

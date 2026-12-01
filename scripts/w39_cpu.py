@@ -62,7 +62,7 @@ def fetch(week, name):
 
 def upload(week, name):
     folder = week / "copies"
-    if name in ("events", "blog-order"):
+    if name in ("events", "blog-order", "event-targets"):
         meta = lane.read(folder / (name + ".json"))
         src = folder / meta["file"]
         if meta["pin"] != lane.pin(src):
@@ -156,7 +156,7 @@ def work(week, kind, name):
         if kind == "upload":
             upload(week, name)
             return 0
-        if kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement"):
+        if kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement", "event-targets"):
             raise ValueError("Unexpected workstation unit")
         repo = week.parent.parent
         spec = importlib.util.spec_from_file_location(
@@ -178,6 +178,8 @@ def work(week, kind, name):
             ):
                 if name == "events":
                     from w39_event import prepare
+                elif name == "event-targets":
+                    from w39_transfer import prepare
                 elif name == "blog-order":
                     from w39_rosters import prepare_order as prepare
                 elif name == "TP75-blog-agreement":
@@ -282,7 +284,7 @@ def work(week, kind, name):
                     from w39_cards import measure
                 t = time.monotonic()
                 peak = 0.0
-                if name in ("TP94a","TP94bcde","TP107a","TP107b","TP107c","TP97a","TP97b","TP97c","TP97d"):
+                if name in ("TP94a","TP94bcde","TP94f","TP94g","TP107a","TP107b","TP107c","TP107d","TP97a","TP97b","TP97c","TP97d"):
                     saved = attempt / "worker-result.json"
                     code = guarded_child([sys.executable,"-B",str(Path(__file__).with_name("w39_study_worker.py")),
                                           str(week),name,str(saved)],check_cpu)

@@ -1,0 +1,136 @@
+{
+  "checks": {
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "peakGiB": 0.20905303955078125,
+    "seconds": 0.27955700794700533
+  },
+  "result": {
+    "card": "TP92e",
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "limit": "These are assigned recalled episodes. Ratings are the writer's retrospective report. Each writer supplies one text.",
+    "sourcePins": {
+      "G22": "b3afbb21ee01ac12c8b585632b6905e0a525165cd103c5d08dd683b404f39766",
+      "Q41": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f",
+      "frozen": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+      "source": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+    },
+    "tables": {
+      "B": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.6986655484357778,
+            "j": 0,
+            "lo": 0.629270449659272,
+            "n": 1104,
+            "q": 0,
+            "rho": 0.6650309930379179
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1104,
+        "n_units": 1104,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1104,
+            "n_rot": 0,
+            "own": 0.6650309930379179,
+            "own_hi": 0.6986655484357778,
+            "own_lo": 0.629270449659272,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": false
+      },
+      "W": {
+        "B": 2000,
+        "cells": [
+          {
+            "hi": 0.7074949106507009,
+            "j": 0,
+            "lo": 0.6380099451439398,
+            "n": 1104,
+            "q": 0,
+            "rho": 0.6733262990210704
+          }
+        ],
+        "k": 1,
+        "m": 1,
+        "n_clusters": 1104,
+        "n_units": 1104,
+        "pairs": [
+          {
+            "band_hi": null,
+            "band_lo": null,
+            "bound": null,
+            "ceiling": null,
+            "cross_col": null,
+            "cross_row": null,
+            "j": 0,
+            "margin_col": null,
+            "margin_col_hi": null,
+            "margin_col_lo": null,
+            "margin_row": null,
+            "margin_row_hi": null,
+            "margin_row_lo": null,
+            "n": 1104,
+            "n_rot": 0,
+            "own": 0.6733262990210704,
+            "own_hi": 0.7074949106507009,
+            "own_lo": 0.6380099451439398,
+            "pct": null,
+            "q": 0
+          }
+        ],
+        "partial": false,
+        "person_level": false
+      }
+    }
+  }
+}
