@@ -1,6 +1,6 @@
 # ToMpathy
 
-The workstation is in Gear 1 with its GPU free and 56,357 blog sentences saved. Spark is in Gear 2, scoring blog openings and running the weekly studies. Five further studies on transfer, named loss, pride and site standing are filed. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md) · [Study table](docs/exchange/result-sheets/TP112.md)
+The workstation is in Gear 1 with its GPU reserved for the owner. Spark is in Gear 2 and running Q24b after Q45 finished. [Current status](STATUS.md) · [Weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md)
 
 The November 27–29 [engine return](docs/exchange/THEORY_RETURN_2026-11-29.md) tracks the two GPU queues, the reliability of their marks and the evidence for each proposed display change. The first change names the legacy belonging tag **acceptance**. [TP71](docs/exchange/result-sheets/TP71.md)
 

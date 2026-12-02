@@ -1,3 +1,44 @@
+**Block 8 · Spark’s GPU is running Q24b, Spark CPU is measuring the individual need-support items, and workstation CPU is preparing the ISEAR comparison. The workstation GPU is reserved in Gear 1.**
+
+1. **Boundary.** The six-hour checkpoint arrived December 1 at 19:44:57 Pacific. Block 8 was armed at 19:48:09 Pacific. Its six-hour boundary is 01:48:09 on December 2. [Verified startup](r39/block-08/startup.json)
+2. **Landed.** [Q45 · completed](r48/R39-Q45-complete.md). Reader B returned 304,346 valid answers across 304,365 registered blog openings from 5,426 writers. All 19 invalid answers remain in the coverage denominator.
+3. **Stopped.** Q45 exited normally at 17:11:37 Pacific. The original dispatcher started Q24b the same second. The workstation GPU reservation was recorded at 19:41 Pacific after its previous jobs had finished.
+4. **Against, and clear.** Q45 measured coverage. It had no directional prediction or agreement verdict.
+5. **Machines.** From the afternoon check to this wake, the Spark GPU ran fillers for approximately 6.05 hours, with no observed idle interval. At startup verification Q24b had saved 6,981 valid answers on its 131,703-row continuation. The other three lanes had zero listed hours and were idle for approximately 363 minutes awaiting the new registration. The workstation GPU recorded no floor wait.
+6. **Next block.** Spark GPU continues Q24b. Workstation CPU prepares and transfers numeric ISEAR inputs. Spark CPU has TP77 ISEAR agreement, TP109’s 27 support items and TP110’s agreed-reader event comparison. TP109 was admitted while TP77 waited for its input. CPU durations were unmeasured at registration. G24 and G25 are built and deferred until the owner releases the workstation GPU. Source-wide atlas comparisons and later sensitivity arms remain open. The single next checkpoint is scheduled for 01:48 Pacific.
+7. **Records.** [Block state](BLOCK_STATE.json) · [TP112](result-sheets/TP112.md) · [TP78](result-sheets/TP78.md) · [Report digest](HELD_RESULTS_DIGEST.md)
+
+**December 1 afternoon · Spark is running Q45 in Gear 2. The workstation finished G13r and G23. Its GPU and both CPU lanes are idle pending committed registration of the next queues.**
+
+1. **Boundary.** The scheduled checkpoint arrived at 13:41 Pacific. The workstation dispatcher and both workers exited and released their locks. Spark retained its original dispatcher and GPU lock. [Verification](r39/block-07/workstation-completion.json)
+2. **Landed units.** [G13r](r48/R39-G13r.md) finished the 82,548-sentence blog roster at 08:27 Pacific. All 30,403 resumed answers were valid. [G23](r48/R39-G23.md) followed and saved 21,247 valid answers across 7,666 ISEAR reports by 11:14 Pacific.
+3. **Stopped units.** Both workstation units finished normally. No memory wait was recorded.
+4. **Against, and clear.** Both results establish coverage. Reader agreement for the ISEAR change, timing and whose-situation fields awaits TP77. Constructed checks for three fields agreed across two implementations using 2,000 respondent resamples.
+5. **Machines.** Across roughly 357 minutes between checks, the Spark GPU worked throughout and had saved 273,421 of 304,365 openings, including 273,405 valid. The workstation GPU worked for about 3.5 hours and was idle for about 146 minutes after completion. Both CPU lanes were idle throughout.
+6. **Next block.** Spark carries Q45 then Q24b. G24 and G25 are prepared for the workstation GPU, estimated at 3.6 and 9.9 hours respectively. Workstation CPU can prepare and transfer the numeric TP77 input. Spark CPU has TP77 ISEAR, TP109 need-support items and TP110 agreed-reader events prepared. CPU durations are unmeasured. The successor queues await committed registration. The next scheduled check is 19:45 Pacific. [Draft verification](r39/block-08/afternoon-preparation.json)
+7. **Records.** The digest contains 194 reports. [Block state](BLOCK_STATE.json) · [Weekly table](result-sheets/TP112.md) · [Prediction table](result-sheets/TP78.md) · [Report digest](HELD_RESULTS_DIGEST.md)
+
+**December 1 morning · Both ToMpathy GPUs continued in Gear 2. Both CPU queues finished. The next two Spark CPU studies and the workstation GPU successor are prepared locally and await committed registration.**
+
+1. **Boundary.** Block 7 was armed at 01:44:09 Pacific. The six-hour wake arrived at 07:44:16. Native identities, held GPU locks, released CPU runners and the four sets of terminal artifacts were verified. [Closure](r39/block-07/closure.json)
+
+2. **Landed units.**
+
+   - [TP100 stories](r48/R39-TP100-stories.md) · Descriptive. Adding needs improved transfer on ten of ten story channels for B and nine of ten for W.
+   - [TP109 Worry Waves](r48/R39-TP109-waves-scales.md) · Descriptive. 153 reading–rating pairs on 6,693 texts from 1,152 writers. The worry score correlated .514 [.493, .534] with rated worry.
+   - [TP109 need support](r48/R39-TP109-support-balances.md) · Descriptive. 153 pairs on 1,104 episodes from 1,104 writers. The worry score correlated −.259 [−.314, −.201] with autonomy satisfaction. Both atlas panels await source-wide multiple-comparison marks.
+   - [TP113 tag directions](r48/R39-TP113-TP100-tags-in.md) · Sensitivity. Four of 18 event dispositions changed when tag directions were retained. RAGE and SADNESS gained a several-needs result for B. SEEKING lost it for both readers.
+
+3. **Stopped units.** All four Spark CPU units returned exit 0. The workstation CPU had an empty registration. Neither active reader had a safety stop at verification.
+
+4. **Against, and clear.** These four units carry descriptive or sensitivity readings. On stories, B’s RAGE and SADNESS moved from the event disposition to a several-needs result. W’s LUST gain was .0057 [−.0001, .0113], within the .02 no-gain margin. SHAME supplied a tenth story comparison and had no event counterpart.
+
+5. **Machines.** Over the six hours, Spark GPU spent approximately six hours on Q45 with no observed idle interval, saving 222,441 of 304,365 openings by verification, 222,434 valid. The workstation GPU was reserved for 189 minutes and ran for the remaining 2.86 hours. It had saved 77,586 of 82,548 sentences by verification, including 25,441 valid answers in the resumed segment. Its 100-row timing projected 4.13 active hours for that full segment. G23 was still queued. Neither GPU lane had listed units. The workstation recorded no memory-floor wait. Spark CPU ran four listed units in 657 seconds and was idle for about 349 minutes after they finished. Their total runtime had been unknown at registration. Workstation CPU had zero listed hours and was idle for the full block. [Workstation resumption](r39/block-07/gear-two-resume.json)
+
+6. **Next block.** Spark GPU carries Q45 then Q24b (original full-roster estimates 37.7 and 59.2 hours). Workstation GPU carries G13r then G23 (6.4 hours for G23). G24 is ready for later registration with its first 30,000 openings verified in order, estimated at 3.6 hours. Spark CPU has drafts for the 27 individual need and affect items and the agreed-reader event comparison. Their full durations are unmeasured. Workstation CPU has no eligible registered study. Remaining atlas, companion and sensitivity arms are partial. TP104d awaits Q49, TP105a retains its gates, and TP107e awaits Q52 and G28. No new block was armed at this boundary. The single next checkpoint is scheduled for 13:45 Pacific. [Preparation](r39/block-08/preparation.json)
+
+7. **Records.** [Block state](BLOCK_STATE.json) · [Weekly table](result-sheets/TP112.md) · [Prediction table](result-sheets/TP78.md) · [Report digest](HELD_RESULTS_DIGEST.md)
+
 **Block 7 · Spark’s GPU is scoring blog openings and its CPU is running the recalled-story transfer study. The workstation GPU is reserved for the owner at Gear 1. The workstation CPU finished its preparation and transfer.**
 
 1. **Boundary.** The six-hour checkpoint arrived at 00:53:09 Pacific on December 1. Block 6 had been armed at 18:51:31 the previous evening. Block 7 was armed at 01:44:09 Pacific and checked at 01:44:44. The next six-hour boundary is 07:44:09, with one desktop checkpoint scheduled for 07:45. [Startup](r39/block-07/startup.json)

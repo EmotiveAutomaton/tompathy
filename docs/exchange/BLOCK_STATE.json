@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 7,
+  "currentBlock": 8,
   "blocks": [
     {
       "block": 1,
@@ -3519,14 +3519,50 @@
         }
       },
       "startup": "docs/exchange/r39/block-07/startup.json",
-      "startupSha256": "58dcc1ee6db191d7919e0de03cde0fc95e397eacd694d636a1e3da7f44ead200"
+      "startupSha256": "58dcc1ee6db191d7919e0de03cde0fc95e397eacd694d636a1e3da7f44ead200",
+      "workstationGpuContinuation": {
+        "queue": "docs/exchange/r39/block-07/workstation-resume.json",
+        "sha256": "422cf98afd928c52e4d77510d488f51e5810d9e266a14ed34f38010a42c5393a",
+        "nativeStateDir": ".local/week-20261129/blocks/7/workstation_gpu_resume",
+        "startup": "docs/exchange/r39/block-07/gear-two-resume.json",
+        "startupSha256": "fc2009bd0fce9957f6f208442de3abcccff79e8c882fa12c7fa910f5159a8869",
+        "registrationCommit": "ae11308557baf0566669678623b1d8d03b2944c5"
+      },
+      "closure": "docs/exchange/r39/block-07/closure.json",
+      "closureSha256": "d304c9791f79d238d496c43ebb617862cacb9f40284c18da6c3c133737a5f3b5"
+    },
+    {
+      "block": 8,
+      "registrationCommit": "1e1dd0327745dd16a2953dd2dcc1290ae88a9d16",
+      "armedPacific": "2026-12-01T19:48:09-08:00",
+      "reviewDuePacific": "2026-12-02T01:48:09-08:00",
+      "trigger": "six-hour desktop checkpoint",
+      "startup": "docs/exchange/r39/block-08/startup.json",
+      "queues": {
+        "spark_cpu": "d02b232bfcc02067934cbecd80e3baa92fcef84737a85acd0e50a9d11684f510",
+        "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+        "workstation_cpu": "45bba4a2210f69331d56ff206bb9d297cc459f6cf27578a1d1b4dcf97626c4ac",
+        "workstation_gpu": "ec7ae1bbe473467d2872fc73711a9fba636433d31cbc520c6192d563bae3df14"
+      },
+      "lanes": {
+        "spark_gpu": "Block 5 dispatcher retained Q24b after Q45",
+        "workstation_gpu": "Gear 1 reservation, empty queue exited",
+        "workstation_cpu": [
+          "prepare-isear-agreement",
+          "upload-isear-agreement"
+        ],
+        "spark_cpu": [
+          "card-TP77-isear",
+          "card-TP109-support-items",
+          "card-TP110-TP100-agreed"
+        ]
+      }
     }
   ],
   "onNextWake": [
-    "Retain the owner’s workstation GPU hold. No G13r or G23 launch until release. Both Block 7 workstation lanes have zero units.",
-    "Inspect the original Block 5 Spark GPU dispatcher and Block 7 CPU runner. Verify and file all new aggregate results with source pins and exact releases.",
-    "Label TP100 story results descriptive and separate their ten heads from the nine available event heads. Preserve the original event control and missing SHAME comparison. The TP109 panels cover subsets of the sources and have no final BH mark. TP113 is an independent registered sensitivity comparison.",
-    "Continue section 6 order, including remaining source atlas, companions and sensitivity work. Keep only one six-hour checkpoint and retain the Friday closing review."
+    "Verify Block 8 CPU terminal outputs, source pins, worker exits and leases. File the corresponding R48 reports, intervals, comparisons, state and weekly tables. Preserve any blocked units and apply the packet retry rule.",
+    "Continue the original Block 5 Q24b GPU filler and the local Gear 1 reservation until explicit owner release. G24 and G25 remain prepared.",
+    "Build and register the next eligible six-hour block in packet order, with one scheduled return."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -3539,13 +3575,9 @@
   "gearOverride": {
     "workstationGear": 1,
     "sparkGear": 2,
-    "effectivePacific": "2026-11-30T18:54:49.514627-08:00",
-    "gpu": "reserved for owner until explicit release",
-    "job": "G13r-resume",
-    "totalSaved": 56357,
-    "remaining": 26191,
-    "audit": "docs/exchange/r39/block-06/workstation-gear-one.json",
-    "sha256": "012ef64c4f53cb952692ccbf1917365deb229c3b3f555d9168cfa9f67a01885f"
+    "effectiveUTC": "2026-12-02T03:41:55.6007423+00:00",
+    "audit": "docs/exchange/r39/block-08/workstation-reservation.json",
+    "standingRule": "Workstation GPU reserved until owner release. Workstation CPU remains eligible. Spark stays in Gear 2."
   },
   "gearHistory": [
     {
@@ -3591,17 +3623,38 @@
         "preservedRows": 8770,
         "sourceReceiptPin": "3a7d5081cbf2907532dfb9dc747c588bfa9ad0d82de953d6ce98eb4fa3cee430"
       }
+    },
+    {
+      "workstationGear": 1,
+      "sparkGear": 2,
+      "effectivePacific": "2026-11-30T18:54:49.514627-08:00",
+      "gpu": "reserved for owner until explicit release",
+      "job": "G13r-resume",
+      "totalSaved": 56357,
+      "remaining": 26191,
+      "audit": "docs/exchange/r39/block-06/workstation-gear-one.json",
+      "sha256": "012ef64c4f53cb952692ccbf1917365deb229c3b3f555d9168cfa9f67a01885f"
+    },
+    {
+      "workstationGear": 2,
+      "sparkGear": 2,
+      "ownerReleasedWorkstation": true,
+      "effectivePacific": "2026-12-01T04:54:12.597175-08:00",
+      "standingRule": "Gear 1 applies only to the workstation. Spark stays in Gear 2 within its existing safety and admission rules.",
+      "audit": "docs/exchange/r39/block-07/gear-two-resume.json",
+      "checkpointRows": 56357,
+      "totalSavedAtVerification": 56487
     }
   ],
   "latestReview": {
-    "deliveredUTC": "2026-12-01T08:53:09.997Z",
+    "deliveredUTC": "2026-12-02T03:44:57.811Z",
+    "lastArmedBlock": 8,
     "gear": {
       "workstation": 1,
       "spark": 2
     },
-    "nextScheduledPacific": "2026-12-01T07:45:00-08:00",
-    "reportCount": 188,
-    "completedScientificUnits": 5,
-    "currentBlock": 7
+    "reportCount": 195,
+    "nextScheduledPacific": "2026-12-02T01:48:00-08:00",
+    "source": "docs/exchange/r39/block-08/startup.json"
   }
 }

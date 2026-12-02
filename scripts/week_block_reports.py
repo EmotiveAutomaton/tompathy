@@ -156,6 +156,24 @@ def reports(store, report):
     from week_seventh_block_reports import reports as seventh_block
 
     yield from seventh_block(store, report)
+    path = "docs/exchange/r39/block-08/startup.json"
+    if path in store.files("docs/exchange/r39/block-08/"):
+        from week_second_block_reports import PRIVATE, reviewed
+
+        proof = reviewed(store, path, "d1cdbbadd1e0a1b2273ba5aba771da744111733f5dacb30a44d54b4aad01d72f")
+        q45 = proof["q45"]
+        rows, valid = q45["arm"]["rows"], q45["arm"]["valid"]
+        yield report(
+            "R39-Q45-complete", "2026-12-01", "Did reader B finish scoring the registered blog openings?",
+            "Check every saved position against the registered opening roster and count valid answers.",
+            "Blog Authorship Corpus, date-ordered opening roster.",
+            f"{rows:,} openings from {q45['writers']:,} writers.",
+            f"{valid:,} valid answers and {rows-valid:,} invalid answers. "
+            "All positions and saved values matched the registered order and combined output.",
+            "completed", "Reader B covered the full roster.",
+            "These counts establish coverage. Agreement with reader W requires the paired study.",
+            PRIVATE, [path, "scripts/w39_gpu.py"],
+        )
 
 
 def closed_first_block(store, report):

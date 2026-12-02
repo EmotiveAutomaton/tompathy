@@ -1,0 +1,146 @@
+{
+  "at": "2026-12-02T03:48:56.109139+00:00",
+  "q45": {
+    "sourceReceiptPin": "ac8c35a33a370e40ffad51eceeb55a28d7f4316d4d44d12fb669c9e09911fb23",
+    "modelPin": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+    "inputPin": "65900f60064434b6b4e3bdac2a97192b8e82abd0c980b0cd759ea03ce70c8a8b",
+    "rosterReceiptPin": "279324d0c42f716ab95b1c2fabc523c582cb6f85fbe577f317e75d131746197c",
+    "writers": 5426,
+    "combinedRowsPin": "139c356bc1a8c92db775b0ed8c4031b71e9bc7d2d5e0ae9bd1f308ff06ac46c7",
+    "arm": {
+      "activeSeconds": 127735.01006105426,
+      "protocolPin": "58a0283ed5d9d5416436df64207d061ba9750825c0adb155f52761fd5390d626",
+      "rows": 304365,
+      "rowsPin": "f748cad67d80704a119c09cde1f11136ac83f23b65337587ec0ea9772725670c",
+      "valid": 304346
+    },
+    "worker": {
+      "ended": "2026-12-02T01:11:37.351704+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4137970,
+      "seconds": 82540.5874452591,
+      "started": "2026-12-01T02:15:56.760655+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "nativeExited": true
+  },
+  "sparkGpu": {
+    "job": "Q24b",
+    "owner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "progress": {
+      "at": "2026-12-02T03:48:40.090682+00:00",
+      "residentBytes": 21392869292,
+      "rows": 6981,
+      "total": 131703,
+      "valid": 6981
+    },
+    "lockHeld": true
+  },
+  "sparkCpu": {
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "spark_cpu",
+      "owner": {
+        "at": "2026-12-02T03:48:09.119186+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 1385672,
+        "startTicks": "114346885"
+      },
+      "queuePin": "d02b232bfcc02067934cbecd80e3baa92fcef84737a85acd0e50a9d11684f510",
+      "units": {
+        "card-TP109-support-items": {
+          "pid": 1385679,
+          "seconds": 0,
+          "started": "2026-12-02T03:48:09.137584+00:00",
+          "state": "running",
+          "tries": 1
+        },
+        "card-TP110-TP100-agreed": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "card-TP77-isear": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        }
+      },
+      "updated": "2026-12-02T03:48:09.138754+00:00"
+    },
+    "active": true,
+    "lockHeld": true
+  },
+  "stop": false,
+  "arm": {
+    "block": 8,
+    "armed_unix": 1796183289,
+    "block_end_unix": 1796204889,
+    "registeredCommit": "1e1dd0327745dd16a2953dd2dcc1290ae88a9d16",
+    "queues": {
+      "spark_cpu": "d02b232bfcc02067934cbecd80e3baa92fcef84737a85acd0e50a9d11684f510",
+      "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+      "workstation_cpu": "45bba4a2210f69331d56ff206bb9d297cc459f6cf27578a1d1b4dcf97626c4ac",
+      "workstation_gpu": "ec7ae1bbe473467d2872fc73711a9fba636433d31cbc520c6192d563bae3df14"
+    }
+  },
+  "workstation_cpu": {
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "workstation_cpu",
+      "owner": {
+        "at": "2026-12-02T03:48:10.104590+00:00",
+        "createdTicks": 134406568896617400,
+        "pid": 235696
+      },
+      "queuePin": "45bba4a2210f69331d56ff206bb9d297cc459f6cf27578a1d1b4dcf97626c4ac",
+      "units": {
+        "prepare-isear-agreement": {
+          "pid": 230576,
+          "seconds": 0,
+          "started": "2026-12-02T03:48:10.113648+00:00",
+          "state": "running",
+          "tries": 1
+        },
+        "upload-isear-agreement": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        }
+      },
+      "updated": "2026-12-02T03:48:10.120134+00:00"
+    },
+    "active": true
+  },
+  "workstation_gpu": {
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "workstation_gpu",
+      "owner": {
+        "at": "2026-12-02T03:48:10.104564+00:00",
+        "createdTicks": 134406568896544908,
+        "pid": 230128
+      },
+      "queuePin": "ec7ae1bbe473467d2872fc73711a9fba636433d31cbc520c6192d563bae3df14",
+      "units": {},
+      "updated": "2026-12-02T03:48:10.118629+00:00"
+    },
+    "active": false
+  },
+  "workstationGpuReserved": true
+}
