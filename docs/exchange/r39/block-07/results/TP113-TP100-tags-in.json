@@ -1,0 +1,1196 @@
+{
+  "checks": {
+    "control": {
+      "B/PRIDE": true,
+      "B/SADNESS": true,
+      "W/PRIDE": true,
+      "W/SADNESS": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "B": 4467,
+          "W": 4730
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    },
+    "peakGiB": 0.2877006530761719,
+    "seconds": 126.42848234204575
+  },
+  "hashes": {
+    "checks.json": "7ac43d2f1940cb12a5779d509efd4efbb9da082280cd05172b1706d51c81d84a",
+    "result.json": "2dc1830ec80134a96c19d534a1eed0c50729864e29da598514afa1ff8d432827",
+    "table.tsv": "525e885930bb7c60e203f4c21d4d97375bda4e6743b26703544c17b44e4ea60d"
+  },
+  "result": {
+    "card": "TP113-TP100-tags-in",
+    "control": {
+      "B/PRIDE": true,
+      "B/SADNESS": true,
+      "W/PRIDE": true,
+      "W/SADNESS": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "B": 4467,
+          "W": 4730
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    },
+    "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+    "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",
+    "tables": {
+      "B/CARE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2542323977092992,
+          "band_lo": -0.0063077872780487034,
+          "chosen_need": 1,
+          "cv_skill": [
+            0.4044890637942811,
+            0.4164504859594514,
+            0.4095124974292057,
+            0.4095228619014339,
+            0.4042950839116391,
+            0.40337512059349334,
+            0.40591019224543473
+          ],
+          "diff_ONE_NONE": 0.031363100958543264,
+          "diff_ONE_NONE_hi": 0.04216832221190211,
+          "diff_ONE_NONE_lo": 0.021137770982478807,
+          "diff_SEV_NONE": 0.06147199169922281,
+          "diff_SEV_NONE_hi": 0.07847120749407276,
+          "diff_SEV_NONE_lo": 0.044748839445579586,
+          "diff_SEV_ONE": 0.030108890740679545,
+          "diff_SEV_ONE_hi": 0.04356969897897317,
+          "diff_SEV_ONE_lo": 0.017007731320635943,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 31.0,
+          "reason": "",
+          "skill_NONE": 0.10733012620219932,
+          "skill_NONE_hi": 0.13987108088105768,
+          "skill_NONE_lo": 0.07441340006360302,
+          "skill_ONE": 0.1386932271607426,
+          "skill_ONE_hi": 0.16907534989320588,
+          "skill_ONE_lo": 0.10536043513410193,
+          "skill_SEVERAL": 0.16880211790142213,
+          "skill_SEVERAL_hi": 0.19914034146012408,
+          "skill_SEVERAL_lo": 0.13742754456231832,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "B/DISGUST": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2035452481528492,
+          "band_lo": -0.09765522675929939,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4689377048346853,
+            0.46312194073222485,
+            0.48453425044565057,
+            0.45122165335221237,
+            0.4942498057787122,
+            0.44908067669629453,
+            0.4587705082266285
+          ],
+          "diff_ONE_NONE": 0.039753598016051606,
+          "diff_ONE_NONE_hi": 0.04972049534918794,
+          "diff_ONE_NONE_lo": 0.029895555884331973,
+          "diff_SEV_NONE": 0.07046355463064491,
+          "diff_SEV_NONE_hi": 0.08334844526960822,
+          "diff_SEV_NONE_lo": 0.05656455799185122,
+          "diff_SEV_ONE": 0.030709956614593303,
+          "diff_SEV_ONE_hi": 0.039915189221433965,
+          "diff_SEV_ONE_lo": 0.02149813736429653,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 61.5,
+          "reason": "",
+          "skill_NONE": 0.38941810689494505,
+          "skill_NONE_hi": 0.41415846975646675,
+          "skill_NONE_lo": 0.36292834656642237,
+          "skill_ONE": 0.42917170491099665,
+          "skill_ONE_hi": 0.4529246426568643,
+          "skill_ONE_lo": 0.4046957428210182,
+          "skill_SEVERAL": 0.45988166152558996,
+          "skill_SEVERAL_hi": 0.48313573750090744,
+          "skill_SEVERAL_lo": 0.4356842608887846,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "B/FEAR": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22873746828818223,
+          "band_lo": -0.11920259143444087,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.3279099344206872,
+            0.33137437224425376,
+            0.3545783978600039,
+            0.3168951956958385,
+            0.4003631013430214,
+            0.3480775661701049,
+            0.3272454792803554
+          ],
+          "diff_ONE_NONE": 0.11845572354222511,
+          "diff_ONE_NONE_hi": 0.13168268888310042,
+          "diff_ONE_NONE_lo": 0.10529415722481163,
+          "diff_SEV_NONE": 0.14263190703898893,
+          "diff_SEV_NONE_hi": 0.15986110031277734,
+          "diff_SEV_NONE_lo": 0.12383424715983189,
+          "diff_SEV_ONE": 0.024176183496763815,
+          "diff_SEV_ONE_hi": 0.0364740272430037,
+          "diff_SEV_ONE_lo": 0.010733400245169134,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 84.0,
+          "reason": "",
+          "skill_NONE": 0.3088340235970795,
+          "skill_NONE_hi": 0.3356222079161235,
+          "skill_NONE_lo": 0.28202535397375383,
+          "skill_ONE": 0.4272897471393046,
+          "skill_ONE_hi": 0.4524333309185434,
+          "skill_ONE_lo": 0.40204296404423323,
+          "skill_SEVERAL": 0.45146593063606844,
+          "skill_SEVERAL_hi": 0.47490713833395204,
+          "skill_SEVERAL_lo": 0.4270444881280513,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "B/LUST": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.3078762440744689,
+          "band_lo": 0.005550486845591556,
+          "chosen_need": 1,
+          "cv_skill": [
+            0.45666408421055155,
+            0.4639631638534146,
+            0.45998041266777684,
+            0.4568918370524239,
+            0.45744993104454496,
+            0.4524451401499294,
+            0.45273938617498094
+          ],
+          "diff_ONE_NONE": 0.04073154620659801,
+          "diff_ONE_NONE_hi": 0.049761846609434404,
+          "diff_ONE_NONE_lo": 0.03072165657438731,
+          "diff_SEV_NONE": 0.033823648032415124,
+          "diff_SEV_NONE_hi": 0.04783480408745084,
+          "diff_SEV_NONE_lo": 0.02004295102543446,
+          "diff_SEV_ONE": -0.006907898174182886,
+          "diff_SEV_ONE_hi": 0.0031625106845411125,
+          "diff_SEV_ONE_lo": -0.017140247299916398,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 10.0,
+          "reason": "",
+          "skill_NONE": 0.11992855233961998,
+          "skill_NONE_hi": 0.14922178247960888,
+          "skill_NONE_lo": 0.0896878150398344,
+          "skill_ONE": 0.160660098546218,
+          "skill_ONE_hi": 0.18958668506627635,
+          "skill_ONE_lo": 0.13131645712016007,
+          "skill_SEVERAL": 0.1537522003720351,
+          "skill_SEVERAL_hi": 0.1830416151142405,
+          "skill_SEVERAL_lo": 0.12332783429354281,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "B/PLAY": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2652892868407,
+          "band_lo": -0.008658038114493949,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.20265388998666933,
+            0.20653767670284348,
+            0.2242455080543944,
+            0.20524136983150867,
+            0.2311436662286387,
+            0.20025372140558007,
+            0.1976787416771027
+          ],
+          "diff_ONE_NONE": 0.09709878727079337,
+          "diff_ONE_NONE_hi": 0.11755598772664387,
+          "diff_ONE_NONE_lo": 0.07775564497333488,
+          "diff_SEV_NONE": 0.11860363316098775,
+          "diff_SEV_NONE_hi": 0.14314723137528226,
+          "diff_SEV_NONE_lo": 0.09367276494652557,
+          "diff_SEV_ONE": 0.021504845890194385,
+          "diff_SEV_ONE_hi": 0.03689699716828414,
+          "diff_SEV_ONE_lo": 0.004784701982193448,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 59.5,
+          "reason": "",
+          "skill_NONE": 0.06137995046909163,
+          "skill_NONE_hi": 0.09035288699665991,
+          "skill_NONE_lo": 0.03146220561873813,
+          "skill_ONE": 0.158478737739885,
+          "skill_ONE_hi": 0.18922017791938975,
+          "skill_ONE_lo": 0.1306102770437332,
+          "skill_SEVERAL": 0.17998358363007938,
+          "skill_SEVERAL_hi": 0.21009037258286117,
+          "skill_SEVERAL_lo": 0.15110235722135265,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "B/PRIDE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2374654424365399,
+          "band_lo": 0.003589601045235345,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.45932359944952134,
+            0.43605232600860006,
+            0.429080573719455,
+            0.4196532848106195,
+            0.4720000711218365,
+            0.4287776783233136,
+            0.4313773929284607
+          ],
+          "diff_ONE_NONE": 0.03889533260950001,
+          "diff_ONE_NONE_hi": 0.04956416493995338,
+          "diff_ONE_NONE_lo": 0.0286154859091551,
+          "diff_SEV_NONE": 0.08998713297849542,
+          "diff_SEV_NONE_hi": 0.1044938049321989,
+          "diff_SEV_NONE_lo": 0.07561120936698344,
+          "diff_SEV_ONE": 0.05109180036899541,
+          "diff_SEV_ONE_hi": 0.061294179286608554,
+          "diff_SEV_ONE_lo": 0.04049740412370741,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 40.0,
+          "reason": "",
+          "skill_NONE": 0.45198037208132863,
+          "skill_NONE_hi": 0.476718450635322,
+          "skill_NONE_lo": 0.4271268000814443,
+          "skill_ONE": 0.49087570469082864,
+          "skill_ONE_hi": 0.5145229425678254,
+          "skill_ONE_lo": 0.4679074264262576,
+          "skill_SEVERAL": 0.541967505059824,
+          "skill_SEVERAL_hi": 0.5638411399793213,
+          "skill_SEVERAL_lo": 0.5191254697990907,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "B/RAGE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDisposition": "no need shown",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.24537479481932853,
+          "band_lo": -0.0826833625034675,
+          "chosen_need": 1,
+          "cv_skill": [
+            0.4985000480871622,
+            0.5100385060893899,
+            0.5076725675533197,
+            0.5020866923091174,
+            0.5002877926569556,
+            0.4964521907307411,
+            0.5067659082597278
+          ],
+          "diff_ONE_NONE": 0.013433164867556247,
+          "diff_ONE_NONE_hi": 0.0209893998762461,
+          "diff_ONE_NONE_lo": 0.005240963313273235,
+          "diff_SEV_NONE": 0.023264478347846285,
+          "diff_SEV_NONE_hi": 0.036001441636598845,
+          "diff_SEV_NONE_lo": 0.010442329339040437,
+          "diff_SEV_ONE": 0.009831313480290038,
+          "diff_SEV_ONE_hi": 0.0198489703303478,
+          "diff_SEV_ONE_lo": -0.00018847587701949358,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 34.5,
+          "reason": "",
+          "skill_NONE": 0.4610247431754915,
+          "skill_NONE_hi": 0.4846280913279602,
+          "skill_NONE_lo": 0.4361695192868734,
+          "skill_ONE": 0.47445790804304777,
+          "skill_ONE_hi": 0.4974635915826193,
+          "skill_ONE_lo": 0.4499170599925665,
+          "skill_SEVERAL": 0.4842892215233378,
+          "skill_SEVERAL_hi": 0.5077985125207952,
+          "skill_SEVERAL_lo": 0.4605962610172973,
+          "void": false
+        },
+        "turnedOver": true
+      },
+      "B/SADNESS": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDisposition": "no need shown",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.23643791682860488,
+          "band_lo": -0.09722207100339118,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.4145830010540566,
+            0.3939999714373222,
+            0.4527452341423192,
+            0.3952479123277529,
+            0.4095794354345955,
+            0.39031367079907575,
+            0.3923753793233187
+          ],
+          "diff_ONE_NONE": -0.0028151728293240863,
+          "diff_ONE_NONE_hi": 0.009701344321817065,
+          "diff_ONE_NONE_lo": -0.015620122425069563,
+          "diff_SEV_NONE": 0.023268740186898507,
+          "diff_SEV_NONE_hi": 0.04102868027155433,
+          "diff_SEV_NONE_lo": 0.0049952838051751745,
+          "diff_SEV_ONE": 0.026083913016222593,
+          "diff_SEV_ONE_hi": 0.03857068421937,
+          "diff_SEV_ONE_lo": 0.013940161580373579,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 40.5,
+          "reason": "",
+          "skill_NONE": 0.41474378885058,
+          "skill_NONE_hi": 0.4402046389251751,
+          "skill_NONE_lo": 0.3873426057882237,
+          "skill_ONE": 0.4119286160212559,
+          "skill_ONE_hi": 0.4378238208375671,
+          "skill_ONE_lo": 0.38416604630554213,
+          "skill_SEVERAL": 0.4380125290374785,
+          "skill_SEVERAL_hi": 0.46230579419746076,
+          "skill_SEVERAL_lo": 0.41198555808517856,
+          "void": false
+        },
+        "turnedOver": true
+      },
+      "B/SEEKING": {
+        "disposition": "no need shown",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2562068540919613,
+          "band_lo": -0.028405112141227287,
+          "chosen_need": 1,
+          "cv_skill": [
+            0.4621210292499833,
+            0.47037524373272177,
+            0.4684843908034381,
+            0.4605047125370392,
+            0.4699773451511896,
+            0.4612416806372175,
+            0.4631109462895477
+          ],
+          "diff_ONE_NONE": 0.009004641711364614,
+          "diff_ONE_NONE_hi": 0.014588069671833874,
+          "diff_ONE_NONE_lo": 0.0037950738329208143,
+          "diff_SEV_NONE": 0.007293331136369208,
+          "diff_SEV_NONE_hi": 0.01783378983488657,
+          "diff_SEV_NONE_lo": -0.0030310869683877234,
+          "diff_SEV_ONE": -0.001711310574995406,
+          "diff_SEV_ONE_hi": 0.0076814961313461634,
+          "diff_SEV_ONE_lo": -0.01047501748179499,
+          "n_clusters_new": 1846,
+          "n_fit": 16739,
+          "n_new": 4467,
+          "n_rot": 200,
+          "pct": 10.5,
+          "reason": "",
+          "skill_NONE": 0.33151051870363857,
+          "skill_NONE_hi": 0.3579148759544839,
+          "skill_NONE_lo": 0.30500510752814325,
+          "skill_ONE": 0.3405151604150032,
+          "skill_ONE_hi": 0.36657704862554696,
+          "skill_ONE_lo": 0.3138021986461671,
+          "skill_SEVERAL": 0.3388038498400078,
+          "skill_SEVERAL_hi": 0.3657296824760857,
+          "skill_SEVERAL_lo": 0.3118985111953922,
+          "void": false
+        },
+        "turnedOver": true
+      },
+      "W/CARE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2390257820626242,
+          "band_lo": -0.017413645712453324,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.3633174843554267,
+            0.36129473258373407,
+            0.37067996104487166,
+            0.3588184721629904,
+            0.36506955531935964,
+            0.35889322460114853,
+            0.35908187156413235
+          ],
+          "diff_ONE_NONE": 0.004004814979836929,
+          "diff_ONE_NONE_hi": 0.010470444537668358,
+          "diff_ONE_NONE_lo": -0.002360576607897112,
+          "diff_SEV_NONE": 0.07471081391141626,
+          "diff_SEV_NONE_hi": 0.08939655720967189,
+          "diff_SEV_NONE_lo": 0.059428770488443465,
+          "diff_SEV_ONE": 0.07070599893157933,
+          "diff_SEV_ONE_hi": 0.08419727153356368,
+          "diff_SEV_ONE_lo": 0.05724070327153154,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 49.5,
+          "reason": "",
+          "skill_NONE": 0.06652163967322869,
+          "skill_NONE_hi": 0.09703336431496493,
+          "skill_NONE_lo": 0.034926830266454226,
+          "skill_ONE": 0.07052645465306562,
+          "skill_ONE_hi": 0.10120707218984247,
+          "skill_ONE_lo": 0.03874707606223949,
+          "skill_SEVERAL": 0.14123245358464495,
+          "skill_SEVERAL_hi": 0.17029695632440714,
+          "skill_SEVERAL_lo": 0.11051114333851028,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/DISGUST": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.20297339376731466,
+          "band_lo": -0.11462955638043557,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.49001135000552604,
+            0.46735252787719495,
+            0.49595638526995683,
+            0.46416201928283723,
+            0.5166168525271366,
+            0.4629232118463455,
+            0.47137873798998264
+          ],
+          "diff_ONE_NONE": 0.03014552980836216,
+          "diff_ONE_NONE_hi": 0.043697517083470715,
+          "diff_ONE_NONE_lo": 0.017366190825001765,
+          "diff_SEV_NONE": 0.06520204825612286,
+          "diff_SEV_NONE_hi": 0.08107796886520363,
+          "diff_SEV_NONE_lo": 0.05022422518654676,
+          "diff_SEV_ONE": 0.0350565184477607,
+          "diff_SEV_ONE_hi": 0.044619799592889114,
+          "diff_SEV_ONE_lo": 0.026148983309972014,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 64.5,
+          "reason": "",
+          "skill_NONE": 0.39573922470496314,
+          "skill_NONE_hi": 0.4187545123212481,
+          "skill_NONE_lo": 0.37184221678473217,
+          "skill_ONE": 0.4258847545133253,
+          "skill_ONE_hi": 0.4494059307652282,
+          "skill_ONE_lo": 0.40224428529722056,
+          "skill_SEVERAL": 0.460941272961086,
+          "skill_SEVERAL_hi": 0.4851518133472694,
+          "skill_SEVERAL_lo": 0.4373536902062538,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/FEAR": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "missed"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.19800896982166394,
+          "band_lo": -0.11722541391642392,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.33021714313469364,
+            0.346304010197655,
+            0.3792592849870388,
+            0.3304285558856946,
+            0.42738171324771923,
+            0.34902209642954896,
+            0.3352700945022522
+          ],
+          "diff_ONE_NONE": 0.12385960888027275,
+          "diff_ONE_NONE_hi": 0.14058403687213342,
+          "diff_ONE_NONE_lo": 0.10784504891903574,
+          "diff_SEV_NONE": 0.1079012327388904,
+          "diff_SEV_NONE_hi": 0.1259460914821707,
+          "diff_SEV_NONE_lo": 0.08987669467565246,
+          "diff_SEV_ONE": -0.015958376141382347,
+          "diff_SEV_ONE_hi": -0.007289109866255827,
+          "diff_SEV_ONE_lo": -0.02487445345889003,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 79.5,
+          "reason": "",
+          "skill_NONE": 0.32682923424590854,
+          "skill_NONE_hi": 0.354483685522935,
+          "skill_NONE_lo": 0.2992000446869107,
+          "skill_ONE": 0.4506888431261813,
+          "skill_ONE_hi": 0.47588733287900126,
+          "skill_ONE_lo": 0.4265091685059806,
+          "skill_SEVERAL": 0.43473046698479895,
+          "skill_SEVERAL_hi": 0.4593433169619308,
+          "skill_SEVERAL_lo": 0.40989983926188656,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/LUST": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.27055810390008894,
+          "band_lo": -0.016021915674402032,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.41925290936715315,
+            0.4260170151264584,
+            0.4305983203669759,
+            0.4235572301765238,
+            0.4313225953828892,
+            0.420833768763066,
+            0.41855102398593325
+          ],
+          "diff_ONE_NONE": 0.014553230869905384,
+          "diff_ONE_NONE_hi": 0.02219855942920433,
+          "diff_ONE_NONE_lo": 0.006942627976869622,
+          "diff_SEV_NONE": 0.05442094107685519,
+          "diff_SEV_NONE_hi": 0.06551300384975187,
+          "diff_SEV_NONE_lo": 0.04349563758830376,
+          "diff_SEV_ONE": 0.039867710206949805,
+          "diff_SEV_ONE_hi": 0.04857298395188207,
+          "diff_SEV_ONE_lo": 0.031510258417260094,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 25.5,
+          "reason": "",
+          "skill_NONE": 0.07963598916301429,
+          "skill_NONE_hi": 0.10691176450203017,
+          "skill_NONE_lo": 0.051437908364232614,
+          "skill_ONE": 0.09418922003291967,
+          "skill_ONE_hi": 0.12209757036977721,
+          "skill_ONE_lo": 0.06598225123544794,
+          "skill_SEVERAL": 0.13405693023986948,
+          "skill_SEVERAL_hi": 0.1611668096625653,
+          "skill_SEVERAL_lo": 0.10663356470027366,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/PLAY": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2503112621884801,
+          "band_lo": -0.0145096811034788,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.19335806321442586,
+            0.19178509525642792,
+            0.20404271049225164,
+            0.1921918937048308,
+            0.24834483299993648,
+            0.18252132665351345,
+            0.1830086165919588
+          ],
+          "diff_ONE_NONE": 0.1376291374284855,
+          "diff_ONE_NONE_hi": 0.1602199109932699,
+          "diff_ONE_NONE_lo": 0.11340135160639782,
+          "diff_SEV_NONE": 0.13345537168529018,
+          "diff_SEV_NONE_hi": 0.15403251346315752,
+          "diff_SEV_NONE_lo": 0.11203444800199182,
+          "diff_SEV_ONE": -0.0041737657431953346,
+          "diff_SEV_ONE_hi": 0.009491696055899515,
+          "diff_SEV_ONE_lo": -0.017472964263715304,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 73.5,
+          "reason": "",
+          "skill_NONE": 0.05056211951102919,
+          "skill_NONE_hi": 0.07823759129194843,
+          "skill_NONE_lo": 0.022103143156013458,
+          "skill_ONE": 0.1881912569395147,
+          "skill_ONE_hi": 0.21564853070546736,
+          "skill_ONE_lo": 0.159730832025134,
+          "skill_SEVERAL": 0.18401749119631935,
+          "skill_SEVERAL_hi": 0.21291794033196046,
+          "skill_SEVERAL_lo": 0.1558332846158157,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/PRIDE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22787829755826752,
+          "band_lo": -0.008301597939002047,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4803289187119747,
+            0.4494983234896512,
+            0.4412567322196427,
+            0.43660413705698714,
+            0.4842417049754448,
+            0.4435077000837211,
+            0.44219633170295514
+          ],
+          "diff_ONE_NONE": 0.039841116110469754,
+          "diff_ONE_NONE_hi": 0.05082732927905193,
+          "diff_ONE_NONE_lo": 0.028821416780829213,
+          "diff_SEV_NONE": 0.08388019179047101,
+          "diff_SEV_NONE_hi": 0.09868373096596547,
+          "diff_SEV_NONE_lo": 0.06877736882758691,
+          "diff_SEV_ONE": 0.04403907568000126,
+          "diff_SEV_ONE_hi": 0.05397423007943068,
+          "diff_SEV_ONE_lo": 0.034368647610448055,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 43.0,
+          "reason": "",
+          "skill_NONE": 0.44240657312857723,
+          "skill_NONE_hi": 0.4681171807433358,
+          "skill_NONE_lo": 0.41807880956464827,
+          "skill_ONE": 0.482247689239047,
+          "skill_ONE_hi": 0.5059303840776158,
+          "skill_ONE_lo": 0.4591034741482324,
+          "skill_SEVERAL": 0.5262867649190482,
+          "skill_SEVERAL_hi": 0.5494747239130124,
+          "skill_SEVERAL_lo": 0.5044163173106205,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/RAGE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.21673572804128732,
+          "band_lo": -0.09388043631489616,
+          "chosen_need": 1,
+          "cv_skill": [
+            0.5055985955787554,
+            0.5063607404590081,
+            0.5055984277605445,
+            0.4988782954779758,
+            0.5045194256889931,
+            0.4973306235825823,
+            0.5031447170498807
+          ],
+          "diff_ONE_NONE": 0.016582327831457855,
+          "diff_ONE_NONE_hi": 0.022707667591145477,
+          "diff_ONE_NONE_lo": 0.010114315862653805,
+          "diff_SEV_NONE": 0.027188965633178297,
+          "diff_SEV_NONE_hi": 0.036785505986946014,
+          "diff_SEV_NONE_lo": 0.01689788764141669,
+          "diff_SEV_ONE": 0.010606637801720442,
+          "diff_SEV_ONE_hi": 0.017638398875296876,
+          "diff_SEV_ONE_lo": 0.003085957246438835,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 38.0,
+          "reason": "",
+          "skill_NONE": 0.46524149765622813,
+          "skill_NONE_hi": 0.48849099751403163,
+          "skill_NONE_lo": 0.44317190544316176,
+          "skill_ONE": 0.481823825487686,
+          "skill_ONE_hi": 0.5046457471511275,
+          "skill_ONE_lo": 0.45990207864836585,
+          "skill_SEVERAL": 0.49243046328940643,
+          "skill_SEVERAL_hi": 0.515260412831324,
+          "skill_SEVERAL_lo": 0.4699513701355655,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/SADNESS": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2218194429016855,
+          "band_lo": -0.09021985389309341,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.4290703479962124,
+            0.4039112527953819,
+            0.48145796397712864,
+            0.39951882342861506,
+            0.42044564160096476,
+            0.40174433947636295,
+            0.40837738930130646
+          ],
+          "diff_ONE_NONE": 0.0040104339718561866,
+          "diff_ONE_NONE_hi": 0.018648161257664605,
+          "diff_ONE_NONE_lo": -0.0104648970133814,
+          "diff_SEV_NONE": 0.019076590373198588,
+          "diff_SEV_NONE_hi": 0.03560968839946071,
+          "diff_SEV_NONE_lo": 0.0024503953436598364,
+          "diff_SEV_ONE": 0.015066156401342401,
+          "diff_SEV_ONE_hi": 0.023669742171678852,
+          "diff_SEV_ONE_lo": 0.006661976410199015,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 37.5,
+          "reason": "",
+          "skill_NONE": 0.42236014097063485,
+          "skill_NONE_hi": 0.4472589012366589,
+          "skill_NONE_lo": 0.39524623534419956,
+          "skill_ONE": 0.42637057494249103,
+          "skill_ONE_hi": 0.45104402928562387,
+          "skill_ONE_lo": 0.4008840984604945,
+          "skill_SEVERAL": 0.44143673134383343,
+          "skill_SEVERAL_hi": 0.46628982600480356,
+          "skill_SEVERAL_lo": 0.4158825729800918,
+          "void": false
+        },
+        "turnedOver": false
+      },
+      "W/SEEKING": {
+        "disposition": "no need shown",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "primaryDisposition": "several needs",
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22097632510450588,
+          "band_lo": -0.029501630728959085,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.45692971317036124,
+            0.45910860607964704,
+            0.46852929972419505,
+            0.45420458016824616,
+            0.46901465946847,
+            0.45569255369339823,
+            0.45706409246164453
+          ],
+          "diff_ONE_NONE": 0.00614341801787377,
+          "diff_ONE_NONE_hi": 0.015249084780676209,
+          "diff_ONE_NONE_lo": -0.0036975153614437345,
+          "diff_SEV_NONE": 0.00021090692372738307,
+          "diff_SEV_NONE_hi": 0.010603095910155643,
+          "diff_SEV_NONE_lo": -0.010657480739470879,
+          "diff_SEV_ONE": -0.0059325110941463866,
+          "diff_SEV_ONE_hi": 0.0009303902379777443,
+          "diff_SEV_ONE_lo": -0.012805994911024349,
+          "n_clusters_new": 1933,
+          "n_fit": 17092,
+          "n_new": 4730,
+          "n_rot": 200,
+          "pct": 9.0,
+          "reason": "",
+          "skill_NONE": 0.2801850808570386,
+          "skill_NONE_hi": 0.307835071044726,
+          "skill_NONE_lo": 0.2525811734537667,
+          "skill_ONE": 0.28632849887491235,
+          "skill_ONE_hi": 0.312987401674959,
+          "skill_ONE_lo": 0.25784402855688415,
+          "skill_SEVERAL": 0.28039598778076597,
+          "skill_SEVERAL_hi": 0.30708460452521336,
+          "skill_SEVERAL_lo": 0.25132079906295934,
+          "void": false
+        },
+        "turnedOver": true
+      }
+    },
+    "timingRule": "All sentences must have a valid mark and agree after already/ongoing collapse to landed. Mixed, incomplete and absent reports receive -1."
+  },
+  "workerReceiptPin": "7ddc1b84bc3556a10e4fafb3fa9d58c856920f813bc28b07f6a3042be9433769"
+}

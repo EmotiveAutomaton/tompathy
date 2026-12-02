@@ -1,0 +1,146 @@
+{
+  "at": "2026-12-01T21:42:50.335032+00:00",
+  "deliveredUTC": "2026-12-01T21:41:22.308Z",
+  "spark": {
+    "at": "2026-12-01T21:42:50.056052+00:00",
+    "job": "Q45",
+    "gpuOwner": {
+      "at": "2026-12-01T02:15:56.840672+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q45",
+      "pid": 4137970,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "105153655"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "gpuLocksHeld": true,
+    "progress": {
+      "at": "2026-12-01T21:42:42.929337+00:00",
+      "residentBytes": 21392869292,
+      "rows": 273421,
+      "total": 304365,
+      "valid": 273405
+    },
+    "units": {
+      "Q24b": {
+        "seconds": 0,
+        "state": "pending",
+        "tries": 0
+      },
+      "Q37-coso-vectors": {
+        "ended": "2026-12-01T02:15:56.739375+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 4132691,
+        "seconds": 15.002761125564575,
+        "started": "2026-12-01T02:15:41.730969+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "Q45": {
+        "pid": 4137970,
+        "seconds": 0,
+        "started": "2026-12-01T02:15:56.760655+00:00",
+        "state": "running",
+        "tries": 1
+      }
+    },
+    "cpuReleased": true,
+    "safetyStop": false
+  },
+  "local": {
+    "G13r": {
+      "sourceReceiptPin": "625ea75a03f024e238ea848e89d66ce41d2dbf148888d91873ec71b3ff5bc8c7",
+      "modelPin": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+      "inputPin": "27b38077c69d188621d6e54ee2db044104f09b1cb39c7923b19ff3ea7551be81",
+      "receipt": {
+        "arms": {
+          "W-sentence": {
+            "activeSeconds": 14831.837220197383,
+            "protocolPin": "a9fd2866a5ce99be625e329eeb58903ee748bad9828065f8bc5a7b2b1268486d",
+            "rows": 30403,
+            "rowsPin": "950fe5043cc9ebd0b302e33e2e8f4e726079ae777bdef31e94a0aa8058fa56ab",
+            "valid": 30403
+          }
+        },
+        "at": "2026-12-01T16:27:33.560811+00:00",
+        "owner": {
+          "at": "2026-12-01T12:52:50.732775+00:00",
+          "createdTicks": 134406031704754505,
+          "job": "G13r",
+          "pid": 191512,
+          "script": "a3c3103960159f4e4a26a3133dc7c8310076d939e2644d160c98bce8c1b2b85d"
+        },
+        "priorCompleteRows": 52145,
+        "rows": 30403,
+        "rowsPin": "5f0de81aea167a394ff3ee55926177578fb9fad505abd1079744bf895d56dd8b"
+      },
+      "worker": {
+        "ended": "2026-12-01T16:27:34.514492+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 25520,
+        "seconds": 12884.046241998672,
+        "started": "2026-12-01T12:52:50.460343+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "previouslyVerifiedOriginalRows": 52145,
+      "parkedPrefixRowsReverified": 4212
+    },
+    "G23": {
+      "sourceReceiptPin": "9b0ebd37c17ea38fab20c0daf1a7c899c95ab86a80424625083db41882c5cb79",
+      "modelPin": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+      "inputPin": "139d2c7387ae9530e993454b5297cbcde613a18d573b227f628345f7d0e2425d",
+      "receipt": {
+        "arms": {
+          "W-sentence": {
+            "activeSeconds": 9885.610162200232,
+            "protocolPin": "e75d9da98c53737327dea8e315c238467e5b3098d345c1fe02620a1adeb03c47",
+            "rows": 21247,
+            "rowsPin": "414aef6e8f3ba344b11ff904c14b944478b7874b3059f95e3f15197426f260f8",
+            "valid": 21247
+          }
+        },
+        "at": "2026-12-01T19:14:55.875468+00:00",
+        "owner": {
+          "at": "2026-12-01T16:27:34.786041+00:00",
+          "createdTicks": 134406160545423206,
+          "job": "G23",
+          "pid": 210828,
+          "script": "a3c3103960159f4e4a26a3133dc7c8310076d939e2644d160c98bce8c1b2b85d"
+        },
+        "rows": 21247,
+        "rowsPin": "ad5cb7eaf2ab78c31d84b2acd50a5f08f23005cde55f8b0743b78830ca51488a"
+      },
+      "worker": {
+        "ended": "2026-12-01T19:14:56.242855+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 209476,
+        "seconds": 10041.710584163666,
+        "started": "2026-12-01T16:27:34.523970+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    }
+  },
+  "localDispatcherExit": {
+    "at": "2026-12-01T19:14:56.257277+00:00",
+    "owner": {
+      "at": "2026-12-01T12:52:50.446162+00:00",
+      "createdTicks": 134406031700158600,
+      "pid": 193016
+    },
+    "wall": 22925.817774534225
+  },
+  "localQueuePin": "422cf98afd928c52e4d77510d488f51e5810d9e266a14ed34f38010a42c5393a",
+  "localNativeReleased": true,
+  "sharedAndLocalReleased": true,
+  "localMemoryLogPresent": false
+}

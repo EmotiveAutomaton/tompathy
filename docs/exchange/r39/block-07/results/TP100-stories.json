@@ -1,0 +1,1336 @@
+{
+  "checks": {
+    "control": {
+      "B/PRIDE": true,
+      "B/SADNESS": true,
+      "W/PRIDE": true,
+      "W/SADNESS": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "stories": {
+        "allSentences": 49395,
+        "sentences": 25910,
+        "valid": {
+          "B": 25889,
+          "W": 25906
+        },
+        "writers": 2654
+      }
+    },
+    "peakGiB": 0.6023025512695312,
+    "seconds": 317.7898600001354
+  },
+  "hashes": {
+    "checks.json": "4f9e081dfabba7b4923c0691c7e720384b48b60ce451aa9c6b5e93cd41159607",
+    "result.json": "2cbe969c3f430be7cdea362cd9a47dcab027fafc1a9b7cc5f25322c9cfbd9be0",
+    "table.tsv": "520e8d430fba28e73f321131fe5748c29df9a773dd9bce0dc0584677a56ca6f0"
+  },
+  "result": {
+    "card": "TP100-stories",
+    "control": {
+      "B/PRIDE": true,
+      "B/SADNESS": true,
+      "W/PRIDE": true,
+      "W/SADNESS": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "stories": {
+        "allSentences": 49395,
+        "sentences": 25910,
+        "valid": {
+          "B": 25889,
+          "W": 25906
+        },
+        "writers": 2654
+      }
+    },
+    "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+    "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",
+    "tables": {
+      "B/CARE": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2329910957588223,
+          "band_lo": 0.011964835113413034,
+          "chosen_need": 1,
+          "cv_skill": [
+            0.4046902263538528,
+            0.41462548628066703,
+            0.4098302234515768,
+            0.4097225474205938,
+            0.404617784906641,
+            0.4043205793170782,
+            0.40690187222730706
+          ],
+          "diff_ONE_NONE": 0.011711015312411255,
+          "diff_ONE_NONE_hi": 0.017141076916824833,
+          "diff_ONE_NONE_lo": 0.0065457147587903745,
+          "diff_SEV_NONE": 0.054005642951452715,
+          "diff_SEV_NONE_hi": 0.06301230021747227,
+          "diff_SEV_NONE_lo": 0.04471249409764908,
+          "diff_SEV_ONE": 0.04229462763904146,
+          "diff_SEV_ONE_hi": 0.0496341572592792,
+          "diff_SEV_ONE_lo": 0.03496020184259299,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 27.500000000000004,
+          "reason": "",
+          "skill_NONE": 0.17690330999371756,
+          "skill_NONE_hi": 0.19052123747427915,
+          "skill_NONE_lo": 0.1634794128169235,
+          "skill_ONE": 0.18861432530612882,
+          "skill_ONE_hi": 0.20169683714030742,
+          "skill_ONE_lo": 0.175232155430929,
+          "skill_SEVERAL": 0.23090895294517028,
+          "skill_SEVERAL_hi": 0.24407358519784017,
+          "skill_SEVERAL_lo": 0.21808892164253074,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/DISGUST": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.20751949683114643,
+          "band_lo": 0.007708846963384018,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4656229384611061,
+            0.4562122657087745,
+            0.4678278022519185,
+            0.44247283307483504,
+            0.48084318190423986,
+            0.43885021756538223,
+            0.4545623638871217
+          ],
+          "diff_ONE_NONE": 0.012137332194246508,
+          "diff_ONE_NONE_hi": 0.017157333629321533,
+          "diff_ONE_NONE_lo": 0.007298610910654783,
+          "diff_SEV_NONE": 0.01820806930765917,
+          "diff_SEV_NONE_hi": 0.02484410893373558,
+          "diff_SEV_NONE_lo": 0.011707696252330166,
+          "diff_SEV_ONE": 0.006070737113412661,
+          "diff_SEV_ONE_hi": 0.011640655139911167,
+          "diff_SEV_ONE_lo": 0.0008302470703316537,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 6.5,
+          "reason": "",
+          "skill_NONE": 0.2802437355067626,
+          "skill_NONE_hi": 0.29316297461012286,
+          "skill_NONE_lo": 0.26712008566164624,
+          "skill_ONE": 0.29238106770100913,
+          "skill_ONE_hi": 0.304909742259051,
+          "skill_ONE_lo": 0.27951933638687654,
+          "skill_SEVERAL": 0.2984518048144218,
+          "skill_SEVERAL_hi": 0.3111780643488059,
+          "skill_SEVERAL_lo": 0.2853564630095084,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/FEAR": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.20858578313318596,
+          "band_lo": 0.0031578346155601766,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.2895158783428266,
+            0.2867383533391584,
+            0.3070205614229985,
+            0.2768562139468182,
+            0.34804573570769576,
+            0.3016990091757281,
+            0.28458931246577535
+          ],
+          "diff_ONE_NONE": 0.07896779965213946,
+          "diff_ONE_NONE_hi": 0.08462780578933941,
+          "diff_ONE_NONE_lo": 0.07319480625933587,
+          "diff_SEV_NONE": 0.0987676375696962,
+          "diff_SEV_NONE_hi": 0.10732428033154161,
+          "diff_SEV_NONE_lo": 0.09046814284223378,
+          "diff_SEV_ONE": 0.01979983791755674,
+          "diff_SEV_ONE_hi": 0.02533232826753544,
+          "diff_SEV_ONE_lo": 0.014657809271184482,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 58.5,
+          "reason": "",
+          "skill_NONE": 0.23653023248088428,
+          "skill_NONE_hi": 0.24999908747896535,
+          "skill_NONE_lo": 0.22317605187506104,
+          "skill_ONE": 0.31549803213302374,
+          "skill_ONE_hi": 0.3287315944674519,
+          "skill_ONE_lo": 0.30210008102342734,
+          "skill_SEVERAL": 0.3352978700505805,
+          "skill_SEVERAL_hi": 0.348477549356419,
+          "skill_SEVERAL_lo": 0.32240953401421674,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/LUST": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22741363363648198,
+          "band_lo": 0.0066979603408192385,
+          "chosen_need": 1,
+          "cv_skill": [
+            0.4447317839114956,
+            0.4530630736511055,
+            0.44846948385073,
+            0.4464713554871899,
+            0.4513914079566456,
+            0.44419491230208047,
+            0.4432791269898854
+          ],
+          "diff_ONE_NONE": 0.001401566435444146,
+          "diff_ONE_NONE_hi": 0.004268885658591445,
+          "diff_ONE_NONE_lo": -0.001534136370990097,
+          "diff_SEV_NONE": 0.01159203390811614,
+          "diff_SEV_NONE_hi": 0.01869448008614927,
+          "diff_SEV_NONE_lo": 0.004744674684840843,
+          "diff_SEV_ONE": 0.010190467472671993,
+          "diff_SEV_ONE_hi": 0.01628897548933034,
+          "diff_SEV_ONE_lo": 0.004239009461500491,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 5.0,
+          "reason": "",
+          "skill_NONE": 0.3058647435123254,
+          "skill_NONE_hi": 0.31866722080796167,
+          "skill_NONE_lo": 0.292623231675646,
+          "skill_ONE": 0.30726630994776954,
+          "skill_ONE_hi": 0.3199350767637575,
+          "skill_ONE_lo": 0.29446535589553513,
+          "skill_SEVERAL": 0.31745677742044154,
+          "skill_SEVERAL_hi": 0.33007456887254627,
+          "skill_SEVERAL_lo": 0.30447588403863224,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/PLAY": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2180684764057437,
+          "band_lo": 0.0037995419415441244,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.24997534494545953,
+            0.25056703331520025,
+            0.26485552537491147,
+            0.2491761034306344,
+            0.26179349086337644,
+            0.2537408313735906,
+            0.2463274833455487
+          ],
+          "diff_ONE_NONE": 0.013879422423353105,
+          "diff_ONE_NONE_hi": 0.01943991062385613,
+          "diff_ONE_NONE_lo": 0.008368756924089064,
+          "diff_SEV_NONE": 0.015631186828112653,
+          "diff_SEV_NONE_hi": 0.022784464162390824,
+          "diff_SEV_NONE_lo": 0.009032978090535496,
+          "diff_SEV_ONE": 0.0017517644047595482,
+          "diff_SEV_ONE_hi": 0.007746246920744847,
+          "diff_SEV_ONE_lo": -0.0038157783503846208,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 7.000000000000001,
+          "reason": "",
+          "skill_NONE": 0.16010063456028265,
+          "skill_NONE_hi": 0.17323941082154734,
+          "skill_NONE_lo": 0.14695023578113114,
+          "skill_ONE": 0.17398005698363575,
+          "skill_ONE_hi": 0.18724524466613915,
+          "skill_ONE_lo": 0.16102984338645546,
+          "skill_SEVERAL": 0.1757318213883953,
+          "skill_SEVERAL_hi": 0.18883662433898687,
+          "skill_SEVERAL_lo": 0.16263277191566558,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/PRIDE": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2191835738454532,
+          "band_lo": 0.006298709197309003,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4170493214909073,
+            0.40428076169655863,
+            0.40560702192026193,
+            0.3952146916052741,
+            0.4362441409897547,
+            0.3972869461822311,
+            0.40408335003295354
+          ],
+          "diff_ONE_NONE": 0.01895406472483452,
+          "diff_ONE_NONE_hi": 0.02355302800323593,
+          "diff_ONE_NONE_lo": 0.014073169085211047,
+          "diff_SEV_NONE": 0.027286331375400097,
+          "diff_SEV_NONE_hi": 0.03368960526486409,
+          "diff_SEV_NONE_lo": 0.020318031582165098,
+          "diff_SEV_ONE": 0.008332266650565578,
+          "diff_SEV_ONE_hi": 0.012575352736934345,
+          "diff_SEV_ONE_lo": 0.0038054113534941743,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 7.5,
+          "reason": "",
+          "skill_NONE": 0.3485420544846133,
+          "skill_NONE_hi": 0.3612679113831096,
+          "skill_NONE_lo": 0.3365979503422709,
+          "skill_ONE": 0.3674961192094478,
+          "skill_ONE_hi": 0.3798858221646632,
+          "skill_ONE_lo": 0.3551006093786963,
+          "skill_SEVERAL": 0.3758283858600134,
+          "skill_SEVERAL_hi": 0.3887197288246317,
+          "skill_SEVERAL_lo": 0.3631690717850695,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/RAGE": {
+        "differentFromEvent": true,
+        "disposition": "several needs",
+        "eventDisposition": "no need shown",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22036791148406792,
+          "band_lo": 0.009689755592771127,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.5016288887099326,
+            0.5085846902135721,
+            0.5065502312714182,
+            0.49953096118311663,
+            0.5108955872739996,
+            0.4980720402993829,
+            0.5061723173191732
+          ],
+          "diff_ONE_NONE": 0.003089184980586801,
+          "diff_ONE_NONE_hi": 0.006245466438599107,
+          "diff_ONE_NONE_lo": -0.0002700991816961831,
+          "diff_SEV_NONE": 0.021229723526616395,
+          "diff_SEV_NONE_hi": 0.025223837768668093,
+          "diff_SEV_NONE_lo": 0.01703406622801863,
+          "diff_SEV_ONE": 0.018140538546029594,
+          "diff_SEV_ONE_hi": 0.021776363480425137,
+          "diff_SEV_ONE_lo": 0.014427903263202469,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 9.0,
+          "reason": "",
+          "skill_NONE": 0.333081488085086,
+          "skill_NONE_hi": 0.3452053968624671,
+          "skill_NONE_lo": 0.3201862065457222,
+          "skill_ONE": 0.3361706730656728,
+          "skill_ONE_hi": 0.3483492810177726,
+          "skill_ONE_lo": 0.32301032422557663,
+          "skill_SEVERAL": 0.35431121161170237,
+          "skill_SEVERAL_hi": 0.36654146381841285,
+          "skill_SEVERAL_lo": 0.34117872850912956,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/SADNESS": {
+        "differentFromEvent": true,
+        "disposition": "several needs",
+        "eventDisposition": "no need shown",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.24399486815396895,
+          "band_lo": 0.004386876078609477,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.39085362292863574,
+            0.37115063480501576,
+            0.43197954284572426,
+            0.3823697779921071,
+            0.4017450006354359,
+            0.3721567722077633,
+            0.37051845480299356
+          ],
+          "diff_ONE_NONE": 0.03728700417071823,
+          "diff_ONE_NONE_hi": 0.04331945007042401,
+          "diff_ONE_NONE_lo": 0.03116893099799494,
+          "diff_SEV_NONE": 0.05220154990561465,
+          "diff_SEV_NONE_hi": 0.058946549578436466,
+          "diff_SEV_NONE_lo": 0.04537326122007008,
+          "diff_SEV_ONE": 0.014914545734896423,
+          "diff_SEV_ONE_hi": 0.018553280046828477,
+          "diff_SEV_ONE_lo": 0.011234759596730714,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 25.5,
+          "reason": "",
+          "skill_NONE": 0.324025591181548,
+          "skill_NONE_hi": 0.33667406899297564,
+          "skill_NONE_lo": 0.3107343234864765,
+          "skill_ONE": 0.36131259535226623,
+          "skill_ONE_hi": 0.37394275670727173,
+          "skill_ONE_lo": 0.34849746196337955,
+          "skill_SEVERAL": 0.37622714108716265,
+          "skill_SEVERAL_hi": 0.38876612742487776,
+          "skill_SEVERAL_lo": 0.36318948208505386,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/SEEKING": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2182861397675314,
+          "band_lo": 0.0011266889388986659,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4311324930792242,
+            0.4391455183068985,
+            0.44164380305125395,
+            0.4316173898356255,
+            0.44638365545905107,
+            0.427307283595416,
+            0.43138241466199373
+          ],
+          "diff_ONE_NONE": 0.014121348435828351,
+          "diff_ONE_NONE_hi": 0.018083706448174034,
+          "diff_ONE_NONE_lo": 0.010232804389614464,
+          "diff_SEV_NONE": 0.030905002099512247,
+          "diff_SEV_NONE_hi": 0.03919927204693016,
+          "diff_SEV_NONE_lo": 0.023000619485385117,
+          "diff_SEV_ONE": 0.016783653663683895,
+          "diff_SEV_ONE_hi": 0.023225897213300924,
+          "diff_SEV_ONE_lo": 0.010144430659823648,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 11.5,
+          "reason": "",
+          "skill_NONE": 0.16634814182448068,
+          "skill_NONE_hi": 0.18020554161516772,
+          "skill_NONE_lo": 0.152915843493378,
+          "skill_ONE": 0.18046949026030903,
+          "skill_ONE_hi": 0.1939623667077946,
+          "skill_ONE_lo": 0.16689033662813504,
+          "skill_SEVERAL": 0.19725314392399293,
+          "skill_SEVERAL_hi": 0.21013182894253307,
+          "skill_SEVERAL_lo": 0.18388993467526515,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "B/SHAME": {
+        "differentFromEvent": null,
+        "disposition": "several needs",
+        "eventDisposition": null,
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22668259658739012,
+          "band_lo": 0.008627669112927977,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.40303824622079626,
+            0.41189767822518103,
+            0.397256982578865,
+            0.3968783613084706,
+            0.4201304456164186,
+            0.39907573325293877,
+            0.40225576082329706
+          ],
+          "diff_ONE_NONE": 0.0018528476804313965,
+          "diff_ONE_NONE_hi": 0.006222010650104343,
+          "diff_ONE_NONE_lo": -0.002474049384598257,
+          "diff_SEV_NONE": 0.008336972237357299,
+          "diff_SEV_NONE_hi": 0.015703739718425192,
+          "diff_SEV_NONE_lo": 0.0012071969915795656,
+          "diff_SEV_ONE": 0.006484124556925902,
+          "diff_SEV_ONE_hi": 0.012852957620586069,
+          "diff_SEV_ONE_lo": 0.0003471055582456806,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_rot": 200,
+          "pct": 2.5,
+          "reason": "",
+          "skill_NONE": 0.23271315123149236,
+          "skill_NONE_hi": 0.24503835142855673,
+          "skill_NONE_lo": 0.21846798496267675,
+          "skill_ONE": 0.23456599891192376,
+          "skill_ONE_hi": 0.24705391886465064,
+          "skill_ONE_lo": 0.22125022391874738,
+          "skill_SEVERAL": 0.24105012346884966,
+          "skill_SEVERAL_hi": 0.2532281735442334,
+          "skill_SEVERAL_lo": 0.22786154521715676,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/CARE": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22601285667333365,
+          "band_lo": 0.004138767734639098,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.36373624323651543,
+            0.361600547131541,
+            0.3722974418292633,
+            0.35910128715414463,
+            0.3673381566667647,
+            0.35975824941458995,
+            0.35916336877847466
+          ],
+          "diff_ONE_NONE": -0.006454432682344441,
+          "diff_ONE_NONE_hi": -0.0026355083836615257,
+          "diff_ONE_NONE_lo": -0.010253287940242488,
+          "diff_SEV_NONE": 0.017434834344731975,
+          "diff_SEV_NONE_hi": 0.024241389530829383,
+          "diff_SEV_NONE_lo": 0.010810292827685825,
+          "diff_SEV_ONE": 0.023889267027076416,
+          "diff_SEV_ONE_hi": 0.029115045711020856,
+          "diff_SEV_ONE_lo": 0.01852834493067768,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 7.000000000000001,
+          "reason": "",
+          "skill_NONE": 0.22964143758775765,
+          "skill_NONE_hi": 0.24307154137923767,
+          "skill_NONE_lo": 0.2170840471835315,
+          "skill_ONE": 0.2231870049054132,
+          "skill_ONE_hi": 0.23641720067487193,
+          "skill_ONE_lo": 0.21012018844195876,
+          "skill_SEVERAL": 0.24707627193248963,
+          "skill_SEVERAL_hi": 0.260191569959575,
+          "skill_SEVERAL_lo": 0.2344433996357417,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/DISGUST": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.20686066842421483,
+          "band_lo": -0.004931964599291511,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4833038509255748,
+            0.457095776615259,
+            0.4764798975209486,
+            0.45203879645829625,
+            0.49554682597146155,
+            0.4524101362597653,
+            0.46236492469677454
+          ],
+          "diff_ONE_NONE": 0.02743833078829544,
+          "diff_ONE_NONE_hi": 0.03513972580329649,
+          "diff_ONE_NONE_lo": 0.0199777225964677,
+          "diff_SEV_NONE": 0.05081554078046402,
+          "diff_SEV_NONE_hi": 0.05922262216738232,
+          "diff_SEV_NONE_lo": 0.04237544886983593,
+          "diff_SEV_ONE": 0.02337720999216858,
+          "diff_SEV_ONE_hi": 0.027144913149088873,
+          "diff_SEV_ONE_lo": 0.01977101116563764,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 32.0,
+          "reason": "",
+          "skill_NONE": 0.2625266060376281,
+          "skill_NONE_hi": 0.2746576707146055,
+          "skill_NONE_lo": 0.24938745555761474,
+          "skill_ONE": 0.28996493682592356,
+          "skill_ONE_hi": 0.30230977858870595,
+          "skill_ONE_lo": 0.27687850123978713,
+          "skill_SEVERAL": 0.31334214681809214,
+          "skill_SEVERAL_hi": 0.3259320325523541,
+          "skill_SEVERAL_lo": 0.3004539448514383,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/FEAR": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2128614968722172,
+          "band_lo": -0.0029427654770889785,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.28821073163774324,
+            0.3000332035756054,
+            0.3235438191866091,
+            0.2886545778958232,
+            0.36591691215946553,
+            0.2982582004909975,
+            0.29335621790805066
+          ],
+          "diff_ONE_NONE": 0.1567280067702353,
+          "diff_ONE_NONE_hi": 0.16760996452651153,
+          "diff_ONE_NONE_lo": 0.14519827331283813,
+          "diff_SEV_NONE": 0.15598062464810103,
+          "diff_SEV_NONE_hi": 0.16721948249609195,
+          "diff_SEV_NONE_lo": 0.1442510349963336,
+          "diff_SEV_ONE": -0.0007473821221342658,
+          "diff_SEV_ONE_hi": 0.0035218703841888408,
+          "diff_SEV_ONE_lo": -0.004838531187591424,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 89.0,
+          "reason": "",
+          "skill_NONE": 0.16923537908192254,
+          "skill_NONE_hi": 0.1824223085574634,
+          "skill_NONE_lo": 0.15533774148598495,
+          "skill_ONE": 0.32596338585215784,
+          "skill_ONE_hi": 0.33854969236857096,
+          "skill_ONE_lo": 0.3137001160845095,
+          "skill_SEVERAL": 0.3252160037300236,
+          "skill_SEVERAL_hi": 0.3376519165926243,
+          "skill_SEVERAL_lo": 0.31325934339475153,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/LUST": {
+        "differentFromEvent": true,
+        "disposition": "no need shown",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2299145251555622,
+          "band_lo": -0.0041448182875793325,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4119872932079647,
+            0.4166986389895582,
+            0.42102005441127094,
+            0.41502806712314794,
+            0.42652802071812923,
+            0.41517801917502684,
+            0.4120123068454324
+          ],
+          "diff_ONE_NONE": -0.011163670720234109,
+          "diff_ONE_NONE_hi": -0.005888803064802984,
+          "diff_ONE_NONE_lo": -0.01616191233069772,
+          "diff_SEV_NONE": 0.005679935163681982,
+          "diff_SEV_NONE_hi": 0.011327896051077877,
+          "diff_SEV_NONE_lo": -0.00011321943243549765,
+          "diff_SEV_ONE": 0.01684360588391609,
+          "diff_SEV_ONE_hi": 0.02064830501735941,
+          "diff_SEV_ONE_lo": 0.013016529176097769,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 5.0,
+          "reason": "",
+          "skill_NONE": 0.30704575518559374,
+          "skill_NONE_hi": 0.31966667342988114,
+          "skill_NONE_lo": 0.2943031672852039,
+          "skill_ONE": 0.29588208446535963,
+          "skill_ONE_hi": 0.3084668604509826,
+          "skill_ONE_lo": 0.28354481377520097,
+          "skill_SEVERAL": 0.3127256903492757,
+          "skill_SEVERAL_hi": 0.3253490392907359,
+          "skill_SEVERAL_lo": 0.29997579066909413,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/PLAY": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.20846596931865422,
+          "band_lo": -0.0017518921832619366,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.22266989346812913,
+            0.22610818197497506,
+            0.23905921354106552,
+            0.22484247644826,
+            0.26226619994051037,
+            0.22111509351995753,
+            0.21935557342293982
+          ],
+          "diff_ONE_NONE": 0.004266099220747721,
+          "diff_ONE_NONE_hi": 0.013357163524176948,
+          "diff_ONE_NONE_lo": -0.004604943482605882,
+          "diff_SEV_NONE": 0.012788345487768166,
+          "diff_SEV_NONE_hi": 0.02167756454612035,
+          "diff_SEV_NONE_lo": 0.003987776748644872,
+          "diff_SEV_ONE": 0.008522246267020445,
+          "diff_SEV_ONE_hi": 0.012124808754923767,
+          "diff_SEV_ONE_lo": 0.005125705860603117,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 8.5,
+          "reason": "",
+          "skill_NONE": 0.18548110024304418,
+          "skill_NONE_hi": 0.198585590481871,
+          "skill_NONE_lo": 0.17180251646021863,
+          "skill_ONE": 0.1897471994637919,
+          "skill_ONE_hi": 0.2031376321247069,
+          "skill_ONE_lo": 0.17683229057142266,
+          "skill_SEVERAL": 0.19826944573081234,
+          "skill_SEVERAL_hi": 0.21149032123171194,
+          "skill_SEVERAL_lo": 0.18531091707455405,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/PRIDE": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2129144083512871,
+          "band_lo": -0.007829342858760203,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4303020772276545,
+            0.4165202269264567,
+            0.4142012559471131,
+            0.4085522983285018,
+            0.44693179767389646,
+            0.41039689448564537,
+            0.41397471664123453
+          ],
+          "diff_ONE_NONE": 0.011280596919602981,
+          "diff_ONE_NONE_hi": 0.01641202760788586,
+          "diff_ONE_NONE_lo": 0.0060563041424121404,
+          "diff_SEV_NONE": 0.027039333348675754,
+          "diff_SEV_NONE_hi": 0.03323224778410873,
+          "diff_SEV_NONE_lo": 0.02052172950228677,
+          "diff_SEV_ONE": 0.015758736429072773,
+          "diff_SEV_ONE_hi": 0.019741806254754166,
+          "diff_SEV_ONE_lo": 0.011694360086666179,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 12.5,
+          "reason": "",
+          "skill_NONE": 0.356457374112049,
+          "skill_NONE_hi": 0.3677826200698132,
+          "skill_NONE_lo": 0.34491758940035117,
+          "skill_ONE": 0.36773797103165196,
+          "skill_ONE_hi": 0.379352750665255,
+          "skill_ONE_lo": 0.35595267210238507,
+          "skill_SEVERAL": 0.38349670746072473,
+          "skill_SEVERAL_hi": 0.3949607347130004,
+          "skill_SEVERAL_lo": 0.3715149815141897,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/RAGE": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.22758899564370288,
+          "band_lo": -0.008496924630008429,
+          "chosen_need": 0,
+          "cv_skill": [
+            0.5126398007763922,
+            0.5073613004110061,
+            0.5102038200804675,
+            0.5010319864158981,
+            0.5115195362351583,
+            0.500745958214865,
+            0.5010837577980365
+          ],
+          "diff_ONE_NONE": 0.010984899909503798,
+          "diff_ONE_NONE_hi": 0.01352341129885527,
+          "diff_ONE_NONE_lo": 0.008362752124245067,
+          "diff_SEV_NONE": 0.02234495530425662,
+          "diff_SEV_NONE_hi": 0.026716788668086643,
+          "diff_SEV_NONE_lo": 0.017925408305300733,
+          "diff_SEV_ONE": 0.011360055394752822,
+          "diff_SEV_ONE_hi": 0.014822626342720585,
+          "diff_SEV_ONE_lo": 0.007595271517335192,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 11.5,
+          "reason": "",
+          "skill_NONE": 0.32741794203002456,
+          "skill_NONE_hi": 0.33979658796971085,
+          "skill_NONE_lo": 0.31499231379169373,
+          "skill_ONE": 0.33840284193952835,
+          "skill_ONE_hi": 0.3507212149804532,
+          "skill_ONE_lo": 0.32580645755460075,
+          "skill_SEVERAL": 0.3497628973342812,
+          "skill_SEVERAL_hi": 0.36172440871922984,
+          "skill_SEVERAL_lo": 0.33717456860111317,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/SADNESS": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.24787007033440098,
+          "band_lo": -0.010451593365434672,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.41455612655032464,
+            0.39175534112716676,
+            0.4662878036549788,
+            0.3936735259937569,
+            0.4256977590484227,
+            0.3928214084776313,
+            0.3959790522901584
+          ],
+          "diff_ONE_NONE": 0.04575923591099501,
+          "diff_ONE_NONE_hi": 0.052134497921005434,
+          "diff_ONE_NONE_lo": 0.03965301368416163,
+          "diff_SEV_NONE": 0.042942451164729334,
+          "diff_SEV_NONE_hi": 0.04931492934029631,
+          "diff_SEV_NONE_lo": 0.03656988317421492,
+          "diff_SEV_ONE": -0.002816784746265677,
+          "diff_SEV_ONE_hi": 0.00017078788767390616,
+          "diff_SEV_ONE_lo": -0.005929205835542144,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 26.5,
+          "reason": "",
+          "skill_NONE": 0.35031412830308983,
+          "skill_NONE_hi": 0.36317870239763644,
+          "skill_NONE_lo": 0.3365044082018175,
+          "skill_ONE": 0.39607336421408484,
+          "skill_ONE_hi": 0.40846514654321137,
+          "skill_ONE_lo": 0.3835760419173476,
+          "skill_SEVERAL": 0.39325657946781917,
+          "skill_SEVERAL_hi": 0.4056122760203467,
+          "skill_SEVERAL_lo": 0.3810708815279211,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/SEEKING": {
+        "differentFromEvent": false,
+        "disposition": "several needs",
+        "eventDisposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.20312059224624332,
+          "band_lo": 0.0008485080190690049,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4258679884709069,
+            0.4273821828924959,
+            0.4439464178862598,
+            0.4226234748037888,
+            0.44890736778789697,
+            0.4242975302079339,
+            0.42566409999598853
+          ],
+          "diff_ONE_NONE": 0.026254113374874433,
+          "diff_ONE_NONE_hi": 0.031072165251605822,
+          "diff_ONE_NONE_lo": 0.02158100696527085,
+          "diff_SEV_NONE": 0.024810768884223233,
+          "diff_SEV_NONE_hi": 0.029842526710321837,
+          "diff_SEV_NONE_lo": 0.019999184098275422,
+          "diff_SEV_ONE": -0.0014433444906511994,
+          "diff_SEV_ONE_hi": 0.0015082136399536467,
+          "diff_SEV_ONE_lo": -0.004342127025436585,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 10.5,
+          "reason": "",
+          "skill_NONE": 0.18110759705747403,
+          "skill_NONE_hi": 0.19487670698484563,
+          "skill_NONE_lo": 0.16679450464597848,
+          "skill_ONE": 0.20736171043234847,
+          "skill_ONE_hi": 0.2203991984015544,
+          "skill_ONE_lo": 0.19334996371488003,
+          "skill_SEVERAL": 0.20591836594169727,
+          "skill_SEVERAL_hi": 0.2187869396350907,
+          "skill_SEVERAL_lo": 0.19191482917615715,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      },
+      "W/SHAME": {
+        "differentFromEvent": null,
+        "disposition": "several needs",
+        "eventDisposition": null,
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.20606190276018663,
+          "band_lo": 0.0014084494803236552,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.39788766542330734,
+            0.3949680731865298,
+            0.38633765733055964,
+            0.3868389477657636,
+            0.4029504725561398,
+            0.3866174706212252,
+            0.38950713737776044
+          ],
+          "diff_ONE_NONE": 0.004326917370477301,
+          "diff_ONE_NONE_hi": 0.009601645830302201,
+          "diff_ONE_NONE_lo": -0.0007532440586538402,
+          "diff_SEV_NONE": 0.006869047641986259,
+          "diff_SEV_NONE_hi": 0.012380442640398597,
+          "diff_SEV_NONE_lo": 0.0016275087868512221,
+          "diff_SEV_ONE": 0.0025421302715089578,
+          "diff_SEV_ONE_hi": 0.006258528605876138,
+          "diff_SEV_ONE_lo": -0.0011668867550120483,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_rot": 200,
+          "pct": 3.5000000000000004,
+          "reason": "",
+          "skill_NONE": 0.24775161887687208,
+          "skill_NONE_hi": 0.2601500243759787,
+          "skill_NONE_lo": 0.23415030544460322,
+          "skill_ONE": 0.2520785362473494,
+          "skill_ONE_hi": 0.26435774998304973,
+          "skill_ONE_lo": 0.23871923047020466,
+          "skill_SEVERAL": 0.25462066651885834,
+          "skill_SEVERAL_hi": 0.2669188544634997,
+          "skill_SEVERAL_lo": 0.24144124321472593,
+          "void": false
+        },
+        "scope": "Descriptive story-sentence comparison"
+      }
+    },
+    "timingRule": "Chat uses unanimous timing. Each changed story sentence uses its original Q30 timing."
+  },
+  "workerReceiptPin": "6be059b3ab864c0e2a14172cc653937db9caf4ebc86b6ee34f3f2069979068b8"
+}

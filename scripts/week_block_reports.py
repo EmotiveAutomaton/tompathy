@@ -153,6 +153,9 @@ def reports(store, report):
     from week_sixth_block_reports import reports as sixth_block
 
     yield from sixth_block(store, report)
+    from week_seventh_block_reports import reports as seventh_block
+
+    yield from seventh_block(store, report)
 
 
 def closed_first_block(store, report):

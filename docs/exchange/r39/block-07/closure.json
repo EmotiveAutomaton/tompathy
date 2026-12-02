@@ -1,0 +1,174 @@
+{
+  "aggregatePins": {
+    "TP100-stories": "6f7e2d287f6ecc703664c62bbb11d5bcf812a473b0e603f120c0cd5c6eac0515",
+    "TP109-support-balances": "555d3b811654ab8d81a1710f162a8b2bccbc5c418ed808ab8a6ccd59d02da72f",
+    "TP109-waves-scales": "435cc5f600d1d030ed71ac5478348a4034d112906c48290d996115ed03219c53",
+    "TP113-TP100-tags-in": "e33628d335b466ed5b03f1a5744c780870494c5064c43b6fc941300840e8a3f6"
+  },
+  "block": 7,
+  "cards": {
+    "TP100-stories": {
+      "checks.json": "4f9e081dfabba7b4923c0691c7e720384b48b60ce451aa9c6b5e93cd41159607",
+      "result.json": "2cbe969c3f430be7cdea362cd9a47dcab027fafc1a9b7cc5f25322c9cfbd9be0",
+      "table.tsv": "520e8d430fba28e73f321131fe5748c29df9a773dd9bce0dc0584677a56ca6f0"
+    },
+    "TP109-support-balances": {
+      "checks.json": "2942e091187caa62f75b8363b5e57ba285a4e9dfa4af7eabcecb6278b2c24326",
+      "result.json": "7310de1818fce5d61049f694c524eee748b69301de307724ec8fc403d943a5a9",
+      "table.tsv": "d3d141155b48072a8be9ddd4eb76d6890bda61da33341bca705c0862926c33d3"
+    },
+    "TP109-waves-scales": {
+      "checks.json": "1cfc4338215098ff144a5f9b0f528713e24089e1f6750d92f45d3826056ee2ba",
+      "result.json": "1f8d8b92315c8d59d32c746d5b382d2396335e5c26cfe4b81931b3a4c0bc255e",
+      "table.tsv": "dd0d2e46473f1a0a11c2f850bcbfe77e7fff0fb2e2d2b511f423ca5e40a890ba"
+    },
+    "TP113-TP100-tags-in": {
+      "checks.json": "7ac43d2f1940cb12a5779d509efd4efbb9da082280cd05172b1706d51c81d84a",
+      "result.json": "2dc1830ec80134a96c19d534a1eed0c50729864e29da598514afa1ff8d432827",
+      "table.tsv": "525e885930bb7c60e203f4c21d4d97375bda4e6743b26703544c17b44e4ea60d"
+    }
+  },
+  "deliveredUTC": "2026-12-01T15:44:16.465Z",
+  "gpuLocksHeld": true,
+  "sparkCpuLocksReleased": true,
+  "trigger": "six-hour",
+  "verified": {
+    "spark": {
+      "at": "2026-12-01T15:46:56.026183+00:00",
+      "cpuExit": {
+        "at": "2026-12-01T09:55:07.140559+00:00",
+        "owner": {
+          "at": "2026-12-01T09:44:09.829489+00:00",
+          "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+          "pid": 360253,
+          "startTicks": "107842957"
+        },
+        "wall": 657.3112118244171
+      },
+      "dispatcher": {
+        "at": "2026-12-01T02:15:41.718690+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 4132682,
+        "startTicks": "105152145"
+      },
+      "doneAt": "2026-12-01T09:55:07.132066+00:00",
+      "gpuOwner": {
+        "at": "2026-12-01T02:15:56.840672+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "job": "Q45",
+        "pid": 4137970,
+        "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+        "startTicks": "105153655"
+      },
+      "gpuProgress": {
+        "at": "2026-12-01T15:46:51.410424+00:00",
+        "residentBytes": 21392869292,
+        "rows": 222441,
+        "total": 304365,
+        "valid": 222434
+      },
+      "safety": false,
+      "units": {
+        "card-TP100-stories": {
+          "ended": "2026-12-01T09:49:28.939727+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 360261,
+          "seconds": 319.09848856925964,
+          "started": "2026-12-01T09:44:09.836778+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP109-support-balances": {
+          "ended": "2026-12-01T09:52:59.059225+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 362043,
+          "seconds": 41.0179488658905,
+          "started": "2026-12-01T09:52:18.036765+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP109-waves-scales": {
+          "ended": "2026-12-01T09:52:18.021775+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 361488,
+          "seconds": 169.06312942504883,
+          "started": "2026-12-01T09:49:28.953829+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP113-TP100-tags-in": {
+          "ended": "2026-12-01T09:55:07.114001+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 362188,
+          "seconds": 128.0351529121399,
+          "started": "2026-12-01T09:52:59.074346+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      }
+    },
+    "workstation": {
+      "at": "2026-12-01T15:46:55.610047+00:00",
+      "cpuExit": {
+        "at": "2026-12-01T09:44:25.563147+00:00",
+        "owner": {
+          "at": "2026-12-01T09:44:25.539968+00:00",
+          "createdTicks": 134405918649850892,
+          "pid": 172240
+        },
+        "wall": 0.031215429306030273
+      },
+      "dispatcher": {
+        "at": "2026-12-01T12:52:50.446162+00:00",
+        "createdTicks": 134406031700158600,
+        "pid": 193016
+      },
+      "gpu": {
+        "at": "2026-12-01T12:52:50.732775+00:00",
+        "createdTicks": 134406031704754505,
+        "job": "G13r",
+        "pid": 191512,
+        "script": "a3c3103960159f4e4a26a3133dc7c8310076d939e2644d160c98bce8c1b2b85d"
+      },
+      "progress": {
+        "at": "2026-12-01T15:46:48.000178+00:00",
+        "residentBytes": 5994383931,
+        "rows": 25441,
+        "total": 30403,
+        "valid": 25441
+      },
+      "safety": false,
+      "sharedGpuLockHeld": true,
+      "status": {
+        "idleSeconds": 0.0,
+        "lane": "workstation_gpu",
+        "owner": {
+          "at": "2026-12-01T12:52:50.446162+00:00",
+          "createdTicks": 134406031700158600,
+          "pid": 193016
+        },
+        "queuePin": "422cf98afd928c52e4d77510d488f51e5810d9e266a14ed34f38010a42c5393a",
+        "units": {
+          "G13r": {
+            "pid": 25520,
+            "seconds": 0,
+            "started": "2026-12-01T12:52:50.460343+00:00",
+            "state": "running",
+            "tries": 1
+          },
+          "G23": {
+            "seconds": 0,
+            "state": "pending",
+            "tries": 0
+          }
+        },
+        "updated": "2026-12-01T12:52:50.465998+00:00"
+      }
+    }
+  },
+  "workstationCpuRunnerReleased": true
+}

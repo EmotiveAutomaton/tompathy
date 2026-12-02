@@ -1,0 +1,104 @@
+{
+  "verifiedUTC": "2026-12-01T12:54:12.597175+00:00",
+  "gears": {
+    "workstation": 2,
+    "spark": 2
+  },
+  "gearPolicy": "Gear 1 applies only to the workstation. Spark stays in Gear 2 within its existing safety and admission rules.",
+  "registeredCommit": "ae11308557baf0566669678623b1d8d03b2944c5",
+  "queuePin": "422cf98afd928c52e4d77510d488f51e5810d9e266a14ed34f38010a42c5393a",
+  "localDispatcher": {
+    "at": "2026-12-01T12:52:50.446162+00:00",
+    "createdTicks": 134406031700158600,
+    "pid": 193016
+  },
+  "localWorker": {
+    "at": "2026-12-01T12:52:50.732775+00:00",
+    "createdTicks": 134406031704754505,
+    "job": "G13r",
+    "pid": 191512,
+    "script": "a3c3103960159f4e4a26a3133dc7c8310076d939e2644d160c98bce8c1b2b85d"
+  },
+  "localModel": {
+    "name": "qwen3.5:9b",
+    "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "size_vram": 5994383931
+  },
+  "localGpuAndRunnerLocksHeld": true,
+  "originalCheckpointMatched": true,
+  "originalSaved": 56357,
+  "newRows": 130,
+  "newValid": 130,
+  "totalSaved": 56487,
+  "registeredRows": 82548,
+  "next": "G23",
+  "spark": {
+    "at": "2026-12-01T12:51:58.191859+00:00",
+    "owner": {
+      "at": "2026-12-01T02:15:56.840672+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q45",
+      "pid": 4137970,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "105153655"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "progress": {
+      "at": "2026-12-01T12:51:51.835068+00:00",
+      "residentBytes": 21392869292,
+      "rows": 197301,
+      "total": 304365,
+      "valid": 197294
+    },
+    "cpu": {
+      "card-TP100-stories": "done",
+      "card-TP109-support-balances": "done",
+      "card-TP109-waves-scales": "done",
+      "card-TP113-TP100-tags-in": "done"
+    },
+    "cpuNative": false,
+    "cpuReleased": true,
+    "terminalPins": {
+      "card-TP100-stories": "2cbe969c3f430be7cdea362cd9a47dcab027fafc1a9b7cc5f25322c9cfbd9be0",
+      "card-TP109-support-balances": "7310de1818fce5d61049f694c524eee748b69301de307724ec8fc403d943a5a9",
+      "card-TP109-waves-scales": "1f8d8b92315c8d59d32c746d5b382d2396335e5c26cfe4b81931b3a4c0bc255e",
+      "card-TP113-TP100-tags-in": "2dc1830ec80134a96c19d534a1eed0c50729864e29da598514afa1ff8d432827"
+    },
+    "safety": false
+  },
+  "completedSparkCpu": {
+    "at": "2026-12-01T12:54:12.358114+00:00",
+    "nativeReleased": true,
+    "cards": {
+      "card-TP100-stories": {
+        "result.json": "2cbe969c3f430be7cdea362cd9a47dcab027fafc1a9b7cc5f25322c9cfbd9be0",
+        "checks.json": "4f9e081dfabba7b4923c0691c7e720384b48b60ce451aa9c6b5e93cd41159607",
+        "table.tsv": "520e8d430fba28e73f321131fe5748c29df9a773dd9bce0dc0584677a56ca6f0",
+        "workerReceiptPin": "6be059b3ab864c0e2a14172cc653937db9caf4ebc86b6ee34f3f2069979068b8"
+      },
+      "card-TP109-support-balances": {
+        "result.json": "7310de1818fce5d61049f694c524eee748b69301de307724ec8fc403d943a5a9",
+        "checks.json": "2942e091187caa62f75b8363b5e57ba285a4e9dfa4af7eabcecb6278b2c24326",
+        "table.tsv": "d3d141155b48072a8be9ddd4eb76d6890bda61da33341bca705c0862926c33d3",
+        "workerReceiptPin": "a4093047020ba910598667aaf3c9527c72b6f97a5359c273ba7fe2980091ff1b"
+      },
+      "card-TP109-waves-scales": {
+        "result.json": "1f8d8b92315c8d59d32c746d5b382d2396335e5c26cfe4b81931b3a4c0bc255e",
+        "checks.json": "1cfc4338215098ff144a5f9b0f528713e24089e1f6750d92f45d3826056ee2ba",
+        "table.tsv": "dd0d2e46473f1a0a11c2f850bcbfe77e7fff0fb2e2d2b511f423ca5e40a890ba",
+        "workerReceiptPin": "2b6f33c17ca16d4c3aa479f0cef18ad42bb6507a72942fd7df338fd5d3f31e28"
+      },
+      "card-TP113-TP100-tags-in": {
+        "result.json": "2dc1830ec80134a96c19d534a1eed0c50729864e29da598514afa1ff8d432827",
+        "checks.json": "7ac43d2f1940cb12a5779d509efd4efbb9da082280cd05172b1706d51c81d84a",
+        "table.tsv": "525e885930bb7c60e203f4c21d4d97375bda4e6743b26703544c17b44e4ea60d",
+        "workerReceiptPin": "7ddc1b84bc3556a10e4fafb3fa9d58c856920f813bc28b07f6a3042be9433769"
+      }
+    }
+  }
+}
