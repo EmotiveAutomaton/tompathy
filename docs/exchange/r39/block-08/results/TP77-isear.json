@@ -1,0 +1,251 @@
+{
+  "result": {
+    "card": "TP77-isear",
+    "control": {
+      "bothBuildsAgree": true
+    },
+    "counts": {
+      "reports": 7666,
+      "sentences": 21247,
+      "writers": 1096
+    },
+    "limit": "Agreement measures reproducibility of the readers’ sentence marks on ISEAR.",
+    "sourcePins": {
+      "BReceipt": "87208aafd6bc6345d6a8a3babf98e648d323b93823289b617d01cceb7c66653e",
+      "WReceipt": "9b0ebd37c17ea38fab20c0daf1a7c899c95ab86a80424625083db41882c5cb79",
+      "file": "isear-agreement.npz",
+      "pin": "8195a3302c8047751abc5c5d90e1686e0edc8474d092869ee6092e17b116c630",
+      "reports": 7666,
+      "sentences": 21247,
+      "writers": 1096
+    },
+    "tables": {
+      "change": {
+        "independent": {
+          "BOnly": 0,
+          "CW": "weak",
+          "WOnly": 0,
+          "atOrAboveUsable": 0.020989505247376312,
+          "atOrBelowUsable": 0.9795102448775612,
+          "atOrBelowWeakFloor": 0.0004997501249375312,
+          "bootstrapSE": 0.005832884650611616,
+          "bothMissing": 0,
+          "clusters": 1096,
+          "contingency": [
+            [
+              13075,
+              579
+            ],
+            [
+              3140,
+              4453
+            ]
+          ],
+          "interval": [
+            0.5766432335479479,
+            0.5994869515222735
+          ],
+          "jointlyValid": 21247,
+          "levels": [
+            "no change",
+            "change"
+          ],
+          "roster": 21247,
+          "validDraws": 2000,
+          "value": 0.5880797866945228
+        },
+        "primary": {
+          "contingency": [
+            [
+              13075,
+              579
+            ],
+            [
+              3140,
+              4453
+            ]
+          ],
+          "interval": [
+            0.5766432335479479,
+            0.5994869515222735
+          ],
+          "validDraws": 2000,
+          "value": 0.5880797866945228
+        }
+      },
+      "when": {
+        "independent": {
+          "BOnly": 0,
+          "CW": "weak",
+          "WOnly": 0,
+          "atOrAboveUsable": 0.0004997501249375312,
+          "atOrBelowUsable": 1.0,
+          "atOrBelowWeakFloor": 0.0004997501249375312,
+          "bootstrapSE": 0.005558052833190845,
+          "bothMissing": 0,
+          "clusters": 1096,
+          "contingency": [
+            [
+              13075,
+              159,
+              392,
+              28
+            ],
+            [
+              206,
+              265,
+              36,
+              3
+            ],
+            [
+              2588,
+              153,
+              3787,
+              11
+            ],
+            [
+              346,
+              26,
+              130,
+              42
+            ]
+          ],
+          "interval": [
+            0.5588975933746883,
+            0.5805431295522522
+          ],
+          "jointlyValid": 21247,
+          "levels": [
+            "none",
+            "ahead",
+            "already",
+            "ongoing"
+          ],
+          "roster": 21247,
+          "validDraws": 2000,
+          "value": 0.5695077649292356
+        },
+        "primary": {
+          "contingency": [
+            [
+              13075,
+              159,
+              392,
+              28
+            ],
+            [
+              206,
+              265,
+              36,
+              3
+            ],
+            [
+              2588,
+              153,
+              3787,
+              11
+            ],
+            [
+              346,
+              26,
+              130,
+              42
+            ]
+          ],
+          "interval": [
+            0.5588975933746883,
+            0.5805431295522522
+          ],
+          "validDraws": 2000,
+          "value": 0.5695077649292356
+        }
+      },
+      "whose": {
+        "independent": {
+          "BOnly": 0,
+          "CW": "weak",
+          "WOnly": 0,
+          "atOrAboveUsable": 0.0004997501249375312,
+          "atOrBelowUsable": 1.0,
+          "atOrBelowWeakFloor": 0.0004997501249375312,
+          "bootstrapSE": 0.005334741744299055,
+          "bothMissing": 0,
+          "clusters": 1096,
+          "contingency": [
+            [
+              13075,
+              271,
+              308
+            ],
+            [
+              729,
+              788,
+              13
+            ],
+            [
+              2411,
+              1475,
+              2177
+            ]
+          ],
+          "interval": [
+            0.465267643904959,
+            0.48644497160826233
+          ],
+          "jointlyValid": 21247,
+          "levels": [
+            "nobody",
+            "writer",
+            "someone_else"
+          ],
+          "roster": 21247,
+          "validDraws": 2000,
+          "value": 0.47570468938632476
+        },
+        "primary": {
+          "contingency": [
+            [
+              13075,
+              271,
+              308
+            ],
+            [
+              729,
+              788,
+              13
+            ],
+            [
+              2411,
+              1475,
+              2177
+            ]
+          ],
+          "interval": [
+            0.465267643904959,
+            0.48644497160826233
+          ],
+          "validDraws": 2000,
+          "value": 0.47570468938632476
+        }
+      }
+    }
+  },
+  "checks": {
+    "control": {
+      "bothBuildsAgree": true
+    },
+    "counts": {
+      "reports": 7666,
+      "sentences": 21247,
+      "writers": 1096
+    },
+    "peakGiB": 0.09408950805664062,
+    "seconds": 1.118608719902113
+  },
+  "hashes": {
+    "result.json": "ad8d51c5f2125ad7d8ab95b72fd257381d8b8c33457e21977c7649023a23a395",
+    "checks.json": "85bb431b1a5e0d62cbae897482d32a7fbf70bd5db28e22b9fabc204742c07cfc",
+    "table.tsv": "9dfaad9e037f432a6fd7a5137b36e3ffd5e47902f20a111ac9ecc87459eb6e38",
+    "workerReceipt": "a292fa9b3e4605fbb5d4c54dea3f164f269021ef43f1982a9952ab47ff5c5786"
+  }
+}

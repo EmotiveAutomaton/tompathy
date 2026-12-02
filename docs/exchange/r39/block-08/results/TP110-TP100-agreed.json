@@ -1,0 +1,657 @@
+{
+  "result": {
+    "card": "TP110-TP100-agreed",
+    "control": {
+      "agreed/PRIDE": true,
+      "agreed/SADNESS": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "agreed": 6976
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "agreed": 2265
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    },
+    "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+    "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",
+    "tables": {
+      "agreed/CARE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2660736637103678,
+          "band_lo": -0.021683791248725184,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.4007026977147771,
+            0.41037539460221595,
+            0.41627063675566894,
+            0.3998045574787727,
+            0.41094294444921486,
+            0.40199611324024337,
+            0.40619831523568195
+          ],
+          "diff_ONE_NONE": 0.001015367715613863,
+          "diff_ONE_NONE_hi": 0.017259865389152904,
+          "diff_ONE_NONE_lo": -0.015377473661783754,
+          "diff_SEV_NONE": 0.10753962190861165,
+          "diff_SEV_NONE_hi": 0.12930423709059066,
+          "diff_SEV_NONE_lo": 0.08471127610053467,
+          "diff_SEV_ONE": 0.10652425419299778,
+          "diff_SEV_ONE_hi": 0.1279726704242537,
+          "diff_SEV_ONE_lo": 0.08409240905778949,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 52.0,
+          "reason": "",
+          "skill_NONE": 0.03107578822521158,
+          "skill_NONE_hi": 0.07242321156847914,
+          "skill_NONE_lo": -0.01120661078232813,
+          "skill_ONE": 0.03209115594082544,
+          "skill_ONE_hi": 0.07438813978314106,
+          "skill_ONE_lo": -0.01141306385394391,
+          "skill_SEVERAL": 0.13861541013382322,
+          "skill_SEVERAL_hi": 0.17981731367061796,
+          "skill_SEVERAL_lo": 0.0960837990442976,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/DISGUST": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.24755640312949423,
+          "band_lo": -0.12145527624598416,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.5161837283579253,
+            0.49270598439016466,
+            0.5307689503736333,
+            0.4858431679409371,
+            0.5522761579072086,
+            0.4863971910233415,
+            0.5009950944330478
+          ],
+          "diff_ONE_NONE": 0.06027567173003712,
+          "diff_ONE_NONE_hi": 0.07672715658661694,
+          "diff_ONE_NONE_lo": 0.04399556743253986,
+          "diff_SEV_NONE": 0.11127913143585683,
+          "diff_SEV_NONE_hi": 0.1341462415181349,
+          "diff_SEV_NONE_lo": 0.08882308001317595,
+          "diff_SEV_ONE": 0.05100345970581971,
+          "diff_SEV_ONE_hi": 0.06759069222833686,
+          "diff_SEV_ONE_lo": 0.035496398190169046,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 73.5,
+          "reason": "",
+          "skill_NONE": 0.4264954209405551,
+          "skill_NONE_hi": 0.4604553086253048,
+          "skill_NONE_lo": 0.3913118104374839,
+          "skill_ONE": 0.4867710926705922,
+          "skill_ONE_hi": 0.5188954312308212,
+          "skill_ONE_lo": 0.45280776504962456,
+          "skill_SEVERAL": 0.5377745523764119,
+          "skill_SEVERAL_hi": 0.5700590941447298,
+          "skill_SEVERAL_lo": 0.5038868725411263,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/FEAR": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2559670744754089,
+          "band_lo": -0.15927272971838807,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.29287656082389335,
+            0.3132805020431218,
+            0.3342576662636817,
+            0.2945781459323833,
+            0.3844617645030536,
+            0.30700896226536034,
+            0.302130049792655
+          ],
+          "diff_ONE_NONE": 0.12813218903803825,
+          "diff_ONE_NONE_hi": 0.15161773711618512,
+          "diff_ONE_NONE_lo": 0.10480150105454257,
+          "diff_SEV_NONE": 0.12826702812575008,
+          "diff_SEV_NONE_hi": 0.15403904072382998,
+          "diff_SEV_NONE_lo": 0.10337543516320188,
+          "diff_SEV_ONE": 0.0001348390877118355,
+          "diff_SEV_ONE_hi": 0.012548114680098137,
+          "diff_SEV_ONE_lo": -0.01142438898936191,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 78.0,
+          "reason": "",
+          "skill_NONE": 0.37433826780433654,
+          "skill_NONE_hi": 0.41085263050792803,
+          "skill_NONE_lo": 0.33574904163166625,
+          "skill_ONE": 0.5024704568423748,
+          "skill_ONE_hi": 0.5337839147185558,
+          "skill_ONE_lo": 0.4690769146557301,
+          "skill_SEVERAL": 0.5026052959300866,
+          "skill_SEVERAL_hi": 0.534627384318073,
+          "skill_SEVERAL_lo": 0.469901521814659,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/LUST": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.32589103646078604,
+          "band_lo": -0.020033756170869443,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.465554605134186,
+            0.47116815870149725,
+            0.47805727141895743,
+            0.4689060162447519,
+            0.483702907120724,
+            0.4683496503753422,
+            0.4663586013422825
+          ],
+          "diff_ONE_NONE": 0.00467229201436678,
+          "diff_ONE_NONE_hi": 0.01573670641002373,
+          "diff_ONE_NONE_lo": -0.006024376235772989,
+          "diff_SEV_NONE": 0.0703663305823945,
+          "diff_SEV_NONE_hi": 0.0904543683657991,
+          "diff_SEV_NONE_lo": 0.05092414038242515,
+          "diff_SEV_ONE": 0.06569403856802772,
+          "diff_SEV_ONE_hi": 0.08379694846947637,
+          "diff_SEV_ONE_lo": 0.04881657353883242,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 27.0,
+          "reason": "",
+          "skill_NONE": 0.05031243521856379,
+          "skill_NONE_hi": 0.09086165056061615,
+          "skill_NONE_lo": 0.008227475047150178,
+          "skill_ONE": 0.05498472723293057,
+          "skill_ONE_hi": 0.09648371529427,
+          "skill_ONE_lo": 0.01128986914799793,
+          "skill_SEVERAL": 0.12067876580095828,
+          "skill_SEVERAL_hi": 0.16252305119371277,
+          "skill_SEVERAL_lo": 0.07992599166715883,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/PLAY": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.29011132579251503,
+          "band_lo": -0.015287794543334168,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.23098273669007247,
+            0.23189939195165474,
+            0.2523516610182029,
+            0.23184402285140746,
+            0.2609108261654004,
+            0.2268295114673408,
+            0.22521531003924072
+          ],
+          "diff_ONE_NONE": 0.04822487151250589,
+          "diff_ONE_NONE_hi": 0.07041383154614866,
+          "diff_ONE_NONE_lo": 0.02794293608623761,
+          "diff_SEV_NONE": 0.0776934636364071,
+          "diff_SEV_NONE_hi": 0.1033997003477628,
+          "diff_SEV_NONE_lo": 0.053549894171204045,
+          "diff_SEV_ONE": 0.02946859212390121,
+          "diff_SEV_ONE_hi": 0.04400678435788524,
+          "diff_SEV_ONE_lo": 0.014814668090859042,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 34.0,
+          "reason": "",
+          "skill_NONE": 0.056025359932295946,
+          "skill_NONE_hi": 0.09780111369200162,
+          "skill_NONE_lo": 0.015905941050561017,
+          "skill_ONE": 0.10425023144480183,
+          "skill_ONE_hi": 0.14554501109342044,
+          "skill_ONE_lo": 0.0634516586401476,
+          "skill_SEVERAL": 0.13371882356870304,
+          "skill_SEVERAL_hi": 0.17377715583225653,
+          "skill_SEVERAL_lo": 0.09515708358729537,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/PRIDE": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2841951760138992,
+          "band_lo": -0.013164522686623938,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.47768838534772246,
+            0.46869954860312685,
+            0.4679112317803195,
+            0.4564788722262603,
+            0.5075169724132313,
+            0.45686633526762527,
+            0.46400900572895837
+          ],
+          "diff_ONE_NONE": 0.05478599107884963,
+          "diff_ONE_NONE_hi": 0.07318158816157495,
+          "diff_ONE_NONE_lo": 0.03630035994743199,
+          "diff_SEV_NONE": 0.08260738585641547,
+          "diff_SEV_NONE_hi": 0.10380934799534018,
+          "diff_SEV_NONE_lo": 0.06198369244463143,
+          "diff_SEV_ONE": 0.027821394777565844,
+          "diff_SEV_ONE_hi": 0.03767846527542974,
+          "diff_SEV_ONE_lo": 0.018481321903273416,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 34.5,
+          "reason": "",
+          "skill_NONE": 0.4460012372554213,
+          "skill_NONE_hi": 0.48248429822400896,
+          "skill_NONE_lo": 0.4091829112576284,
+          "skill_ONE": 0.5007872283342709,
+          "skill_ONE_hi": 0.5343587499157781,
+          "skill_ONE_lo": 0.46580325397052297,
+          "skill_SEVERAL": 0.5286086231118368,
+          "skill_SEVERAL_hi": 0.5606064033715041,
+          "skill_SEVERAL_lo": 0.49418508477459144,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/RAGE": {
+        "disposition": "undecided",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDispositions": {
+          "B": "no need shown",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.24144945431595208,
+          "band_lo": -0.13312195707369537,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.5469122368949914,
+            0.5537982637456427,
+            0.556464145253833,
+            0.5401621234124053,
+            0.5609953793926881,
+            0.5440406886000297,
+            0.5471241605292146
+          ],
+          "diff_ONE_NONE": 0.008461272078099769,
+          "diff_ONE_NONE_hi": 0.018811093521935076,
+          "diff_ONE_NONE_lo": -0.0015445322165960047,
+          "diff_SEV_NONE": 0.012977900509727025,
+          "diff_SEV_NONE_hi": 0.029402922256862557,
+          "diff_SEV_NONE_lo": -0.003084111977434274,
+          "diff_SEV_ONE": 0.0045166284316272565,
+          "diff_SEV_ONE_hi": 0.019048906235393025,
+          "diff_SEV_ONE_lo": -0.010173910155846436,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 32.5,
+          "reason": "",
+          "skill_NONE": 0.5006242608261461,
+          "skill_NONE_hi": 0.531754159004219,
+          "skill_NONE_lo": 0.46647651595947276,
+          "skill_ONE": 0.5090855329042459,
+          "skill_ONE_hi": 0.5400581100725711,
+          "skill_ONE_lo": 0.4754427829915054,
+          "skill_SEVERAL": 0.5136021613358731,
+          "skill_SEVERAL_hi": 0.5445431673797971,
+          "skill_SEVERAL_lo": 0.47863330914497915,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/SADNESS": {
+        "disposition": "no need shown",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "missed"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "missed"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "primaryDispositions": {
+          "B": "no need shown",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2541087069623468,
+          "band_lo": -0.11596514970744855,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.4273199719022872,
+            0.40827330399040507,
+            0.49526679611308677,
+            0.40795059953227253,
+            0.4519650894360568,
+            0.4099146455408174,
+            0.41329681579969135
+          ],
+          "diff_ONE_NONE": -0.00016722731537732738,
+          "diff_ONE_NONE_hi": 0.017972353170859073,
+          "diff_ONE_NONE_lo": -0.01877688532070498,
+          "diff_SEV_NONE": -0.05424696692014952,
+          "diff_SEV_NONE_hi": -0.026727082960715222,
+          "diff_SEV_NONE_lo": -0.08231062956435375,
+          "diff_SEV_ONE": -0.05407973960477219,
+          "diff_SEV_ONE_hi": -0.03859737430389169,
+          "diff_SEV_ONE_lo": -0.06909434195090951,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 13.0,
+          "reason": "",
+          "skill_NONE": 0.4718157398664117,
+          "skill_NONE_hi": 0.5028019483129909,
+          "skill_NONE_lo": 0.4363356883427496,
+          "skill_ONE": 0.47164851255103435,
+          "skill_ONE_hi": 0.5041180204599072,
+          "skill_ONE_lo": 0.435656431003934,
+          "skill_SEVERAL": 0.41756877294626216,
+          "skill_SEVERAL_hi": 0.45287609239367993,
+          "skill_SEVERAL_lo": 0.37997107427468235,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      },
+      "agreed/SEEKING": {
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.26826366815894737,
+          "band_lo": -0.021000880950221155,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4429526852748979,
+            0.4455192495042547,
+            0.4591015283307058,
+            0.44181894064980937,
+            0.45913844950530985,
+            0.44186755869029287,
+            0.44527009320036615
+          ],
+          "diff_ONE_NONE": 0.018394994047325725,
+          "diff_ONE_NONE_hi": 0.032850814783790906,
+          "diff_ONE_NONE_lo": 0.0034046754341434393,
+          "diff_SEV_NONE": 0.04869976030721804,
+          "diff_SEV_NONE_hi": 0.06833489612984335,
+          "diff_SEV_NONE_lo": 0.02934513563927052,
+          "diff_SEV_ONE": 0.030304766259892313,
+          "diff_SEV_ONE_hi": 0.04606410344836982,
+          "diff_SEV_ONE_lo": 0.015061746661353632,
+          "n_clusters_new": 1227,
+          "n_fit": 6976,
+          "n_new": 2265,
+          "n_rot": 200,
+          "pct": 28.000000000000004,
+          "reason": "",
+          "skill_NONE": 0.1865805354463143,
+          "skill_NONE_hi": 0.22674779480813503,
+          "skill_NONE_lo": 0.14523467570259885,
+          "skill_ONE": 0.20497552949364004,
+          "skill_ONE_hi": 0.24404429058354274,
+          "skill_ONE_lo": 0.16260214438666232,
+          "skill_SEVERAL": 0.23528029575353235,
+          "skill_SEVERAL_hi": 0.27398377346884445,
+          "skill_SEVERAL_lo": 0.19480402134116595,
+          "void": false
+        },
+        "scope": "Both readers agree on timing, need and direction in fit and evaluation."
+      }
+    },
+    "timingRule": "All sentences must have a valid mark and agree after already/ongoing collapse to landed. Mixed, incomplete and absent reports receive -1."
+  },
+  "checks": {
+    "control": {
+      "agreed/PRIDE": true,
+      "agreed/SADNESS": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "agreed": 6976
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "agreed": 2265
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    },
+    "peakGiB": 0.261627197265625,
+    "seconds": 82.14492439711466
+  },
+  "hashes": {
+    "result.json": "364f36cb8ac51623930240aa50d6ac141f0fe6a62af024a3736bc942f737ca0b",
+    "checks.json": "85eda5ffdce2ff9e95842ed2d0822b16c268199b0e898b9c65e1d9b94ab4dbf2",
+    "table.tsv": "ff39f0cba1e9945bb467c6ac0c3364524d6a22837da3532411881432f5a1444b",
+    "workerReceipt": "05978436334fd15a1f35189da662aa86a3a645f8b54f9d939a79b5738f87930a"
+  }
+}

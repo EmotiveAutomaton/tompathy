@@ -119,6 +119,17 @@ def measure(week, card, check):
                 r = np.array([np.nan if v is None else v[a]-v[b] for v in values])
                 out["tables"][role] = own.run(r[:,None],support_sum[:,None],[(0,0)],people,B=2000,seed=23)
         return out
+    if card in ("TP110-TP92c-shuffles", "TP113-TP92c-length", "TP113-TP92c-study"):
+        from w39_focus_companions import compare
+
+        key = "promotionMinusPrevention/SEEKING minus FEAR"
+        primary = lane.read(week / "cards/TP92c/result.json")["tables"][key]
+        reading = score("SEEKING") - score("FEAR")
+        lengths = np.array([len(r["text"].split()) for r in rows])
+        out["tables"], details = compare(card, reading, focus, study, people, lengths, primary, check)
+        out["counts"].update(details)
+        out["limit"] = "This companion describes the sensitivity of the registered promotion contrast."
+        return out
     if card == "TP92c":
         values = dict(zip(CHANNELS + GROUPS, np.column_stack((ten, groups)).T, strict=True))
         for label, codes in (("highMinusLow", support), ("promotionMinusPrevention", focus)):

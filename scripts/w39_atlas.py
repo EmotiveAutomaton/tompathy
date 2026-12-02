@@ -25,10 +25,28 @@ def support_items(rows):
 def measure(week, card, check):
     import op_own_cross as own
 
-    source = {"TP109-waves-scales": WAVES, "TP109-support-balances": SUPPORT,
+    source = {"TP109-waves-scales": WAVES, "TP109-wave-event-impact": WAVES, "TP109-support-balances": SUPPORT,
               "TP109-support-items": SUPPORT}[card]
     rows, d = frozen(week, source, ("x", "needX", "tagLogits", "ten", "worry"), check)
-    if source == WAVES:
+    if card == "TP109-wave-event-impact":
+        mask = np.array([r["kind"] == "event" for r in rows])
+        events = [r for r in rows if r["kind"] == "event"]
+        ratings = []
+        for event in events:
+            try:
+                value = float(event["impact"])
+            except (ValueError, TypeError):
+                value = np.nan
+            if np.isfinite(value) and not -10 <= value <= 10:
+                raise ValueError("Impact outside the released scale")
+            ratings.append(value)
+        y = np.asarray(ratings)[:, None]
+        if np.isfinite(y).sum() != 603:
+            raise ValueError("Event impact coverage differs from the source card")
+        names = ["event impact"]
+        who = np.unique([r["writer"] for r in events], return_inverse=True)[1]
+        d = {k: v[mask] for k, v in d.items()}
+    elif source == WAVES:
         _, (who, _, _), y, _, _ = per_text(rows, d)
         mask = np.array([r["kind"] in ("short", "long") for r in rows])
         d = {k: v[mask] for k, v in d.items()}

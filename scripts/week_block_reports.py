@@ -156,6 +156,9 @@ def reports(store, report):
     from week_seventh_block_reports import reports as seventh_block
 
     yield from seventh_block(store, report)
+    from week_eighth_block_reports import reports as eighth_block
+
+    yield from eighth_block(store, report)
     path = "docs/exchange/r39/block-08/startup.json"
     if path in store.files("docs/exchange/r39/block-08/"):
         from week_second_block_reports import PRIVATE, reviewed

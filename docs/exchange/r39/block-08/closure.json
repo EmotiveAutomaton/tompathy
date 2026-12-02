@@ -1,0 +1,186 @@
+{
+  "at": "2026-12-02T09:54:17.829258+00:00",
+  "sparkCpu": {
+    "idleSeconds": 15.00022029876709,
+    "lane": "spark_cpu",
+    "owner": {
+      "at": "2026-12-02T03:48:09.119186+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 1385672,
+      "startTicks": "114346885"
+    },
+    "queuePin": "d02b232bfcc02067934cbecd80e3baa92fcef84737a85acd0e50a9d11684f510",
+    "units": {
+      "card-TP109-support-items": {
+        "ended": "2026-12-02T03:49:15.161178+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1385679,
+        "seconds": 66.01835989952087,
+        "started": "2026-12-02T03:48:09.137584+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP110-TP100-agreed": {
+        "ended": "2026-12-02T03:50:39.203741+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1385980,
+        "seconds": 84.02201628684998,
+        "started": "2026-12-02T03:49:15.177312+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP77-isear": {
+        "ended": "2026-12-02T03:50:57.238728+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1388135,
+        "seconds": 3.000760555267334,
+        "started": "2026-12-02T03:50:54.233229+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    },
+    "updated": "2026-12-02T03:50:57.259807+00:00"
+  },
+  "done": {
+    "at": "2026-12-02T03:50:57.256632+00:00",
+    "listed": 3,
+    "owner": {
+      "at": "2026-12-02T03:48:09.119186+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 1385672,
+      "startTicks": "114346885"
+    },
+    "units": {
+      "card-TP109-support-items": {
+        "ended": "2026-12-02T03:49:15.161178+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1385679,
+        "seconds": 66.01835989952087,
+        "started": "2026-12-02T03:48:09.137584+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP110-TP100-agreed": {
+        "ended": "2026-12-02T03:50:39.203741+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1385980,
+        "seconds": 84.02201628684998,
+        "started": "2026-12-02T03:49:15.177312+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP77-isear": {
+        "ended": "2026-12-02T03:50:57.238728+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1388135,
+        "seconds": 3.000760555267334,
+        "started": "2026-12-02T03:50:54.233229+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    }
+  },
+  "sparkGpu": {
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "owner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "progress": {
+      "at": "2026-12-02T09:54:14.415318+00:00",
+      "residentBytes": 21392869292,
+      "rows": 23401,
+      "total": 131703,
+      "valid": 23400
+    }
+  },
+  "uploads": {
+    "isear-agreement.json": "9de020af0eecce2cdd507d42b0a1815eb11390f9c63c6181f9a3951e914a60cb",
+    "isear-agreement.npz": "8195a3302c8047751abc5c5d90e1686e0edc8474d092869ee6092e17b116c630"
+  },
+  "localCpu": {
+    "idleSeconds": 0.0,
+    "lane": "workstation_cpu",
+    "owner": {
+      "at": "2026-12-02T03:48:10.104590+00:00",
+      "createdTicks": 134406568896617400,
+      "pid": 235696
+    },
+    "queuePin": "45bba4a2210f69331d56ff206bb9d297cc459f6cf27578a1d1b4dcf97626c4ac",
+    "units": {
+      "prepare-isear-agreement": {
+        "ended": "2026-12-02T03:50:39.172882+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 230576,
+        "seconds": 149.04963517189026,
+        "started": "2026-12-02T03:48:10.113648+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "upload-isear-agreement": {
+        "ended": "2026-12-02T03:50:44.214632+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 234500,
+        "seconds": 5.001965045928955,
+        "started": "2026-12-02T03:50:39.185213+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    },
+    "updated": "2026-12-02T03:50:44.223349+00:00"
+  },
+  "inputs": {
+    "BReceipt": "87208aafd6bc6345d6a8a3babf98e648d323b93823289b617d01cceb7c66653e",
+    "WReceipt": "9b0ebd37c17ea38fab20c0daf1a7c899c95ab86a80424625083db41882c5cb79",
+    "file": "isear-agreement.npz",
+    "pin": "8195a3302c8047751abc5c5d90e1686e0edc8474d092869ee6092e17b116c630",
+    "reports": 7666,
+    "sentences": 21247,
+    "writers": 1096
+  },
+  "artifacts": {
+    "TP77-isear": {
+      "result.json": "ad8d51c5f2125ad7d8ab95b72fd257381d8b8c33457e21977c7649023a23a395",
+      "checks.json": "85bb431b1a5e0d62cbae897482d32a7fbf70bd5db28e22b9fabc204742c07cfc",
+      "table.tsv": "9dfaad9e037f432a6fd7a5137b36e3ffd5e47902f20a111ac9ecc87459eb6e38",
+      "workerReceipt": "a292fa9b3e4605fbb5d4c54dea3f164f269021ef43f1982a9952ab47ff5c5786"
+    },
+    "TP109-support-items": {
+      "result.json": "c9a23b5213f81893167f38a0556056f5663239c7d283eba3ecedd5f77269176d",
+      "checks.json": "a4db3d54407dd8f8b4ad5575647a6eb0ab0cd11ca062e29347dda8c24a7e145c",
+      "table.tsv": "711f4e6dccce4e913d6df5469d7e04c3a1c0e3671263516fe16abdfb6f29c4ea",
+      "workerReceipt": "b0e940a36c46711e69c262fa467eb5f9d244f89c53333eada1e6402b7d5f518b"
+    },
+    "TP110-TP100-agreed": {
+      "result.json": "364f36cb8ac51623930240aa50d6ac141f0fe6a62af024a3736bc942f737ca0b",
+      "checks.json": "85eda5ffdce2ff9e95842ed2d0822b16c268199b0e898b9c65e1d9b94ab4dbf2",
+      "table.tsv": "ff39f0cba1e9945bb467c6ac0c3364524d6a22837da3532411881432f5a1444b",
+      "workerReceipt": "05978436334fd15a1f35189da662aa86a3a645f8b54f9d939a79b5738f87930a"
+    }
+  },
+  "localUploadReceiptPin": "a72aeed1799df3ca6d5564b41465eb3368dcb07f1e5585d3fa3e2fec1e695894",
+  "localReleased": true,
+  "remoteCpuReleased": true,
+  "aggregatePins": {
+    "TP77-isear": "b5579d91a0b4712783f62a56ac89b498d65daff818f9729294c412ba5a13856c",
+    "TP109-support-items": "914cdb2c20af1576226cb9535cd1f4c87dcd980cd78b7bdfa1b5dfa4abb7ebcd",
+    "TP110-TP100-agreed": "0ab54075ea196bd33430ecc35e3492042fc05afcd3ae1d936252c6617e8c418b"
+  }
+}

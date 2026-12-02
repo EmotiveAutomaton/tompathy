@@ -293,7 +293,7 @@ def work(week, kind, name):
                 t = time.monotonic()
                 peak = 0.0
                 if name in ("TP94a","TP94bcde","TP94f","TP94g","TP107a","TP107b","TP107c","TP107d","TP97a","TP97b","TP97c","TP97d",
-                            "TP100-events","TP113-TP100-tags-in","TP100-stories","TP109-waves-scales","TP109-support-balances","TP109-support-items","TP110-TP100-agreed","TP102c-chat","TP102c-events","TP108a-observed","TP106","TP77-isear"):
+                            "TP100-events","TP113-TP100-tags-in","TP100-stories","TP109-waves-scales","TP109-support-balances","TP109-support-items","TP110-TP100-agreed","TP102c-chat","TP102c-events","TP108a-observed","TP106","TP77-isear","TP109-wave-event-impact","TP110-TP92c-shuffles","TP113-TP92c-length","TP113-TP92c-study"):
                     saved = attempt / "worker-result.json"
                     code = guarded_child([sys.executable,"-B",str(Path(__file__).with_name("w39_study_worker.py")),
                                           str(week),name,str(saved)],check_cpu)

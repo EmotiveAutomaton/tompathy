@@ -24,8 +24,10 @@ def run(week, card, output):
         from w39_anxiety_loss import measure
     elif card == "TP108a-observed":
         from w39_standing_observed import measure
-    elif card in ("TP109-waves-scales","TP109-support-balances","TP109-support-items"):
+    elif card in ("TP109-waves-scales","TP109-support-balances","TP109-support-items","TP109-wave-event-impact"):
         from w39_atlas import measure
+    elif card in ("TP110-TP92c-shuffles","TP113-TP92c-length","TP113-TP92c-study"):
+        from w39_episodes import measure
     elif card == "TP106":
         from w39_pride_skill import measure
     elif card == "TP77-isear":
