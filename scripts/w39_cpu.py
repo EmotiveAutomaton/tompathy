@@ -62,7 +62,7 @@ def fetch(week, name):
 
 def upload(week, name):
     folder = week / "copies"
-    if name in ("events", "blog-order", "event-targets", "key-timing"):
+    if name in ("events", "blog-order", "event-targets", "key-timing", "isear-agreement"):
         meta = lane.read(folder / (name + ".json"))
         src = folder / meta["file"]
         if meta["pin"] != lane.pin(src):
@@ -156,7 +156,7 @@ def work(week, kind, name):
         if kind == "upload":
             upload(week, name)
             return 0
-        if kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement", "event-targets", "key-timing"):
+        if kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement", "event-targets", "key-timing", "isear-agreement"):
             raise ValueError("Unexpected workstation unit")
         repo = week.parent.parent
         spec = importlib.util.spec_from_file_location(
@@ -182,6 +182,8 @@ def work(week, kind, name):
                     from w39_transfer import prepare
                 elif name == "key-timing":
                     from w39_key_timing import prepare
+                elif name == "isear-agreement":
+                    from w39_isear_agreement import prepare
                 elif name == "blog-order":
                     from w39_rosters import prepare_order as prepare
                 elif name == "TP75-blog-agreement":
@@ -291,7 +293,7 @@ def work(week, kind, name):
                 t = time.monotonic()
                 peak = 0.0
                 if name in ("TP94a","TP94bcde","TP94f","TP94g","TP107a","TP107b","TP107c","TP107d","TP97a","TP97b","TP97c","TP97d",
-                            "TP100-events","TP113-TP100-tags-in","TP100-stories","TP109-waves-scales","TP109-support-balances","TP102c-chat","TP102c-events","TP108a-observed","TP106"):
+                            "TP100-events","TP113-TP100-tags-in","TP100-stories","TP109-waves-scales","TP109-support-balances","TP109-support-items","TP110-TP100-agreed","TP102c-chat","TP102c-events","TP108a-observed","TP106","TP77-isear"):
                     saved = attempt / "worker-result.json"
                     code = guarded_child([sys.executable,"-B",str(Path(__file__).with_name("w39_study_worker.py")),
                                           str(week),name,str(saved)],check_cpu)

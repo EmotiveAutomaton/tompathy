@@ -31,6 +31,7 @@ SCRIPTS = [
     "day_loss_need_check",
     "day_need_agreement",
     "day_need_agreement_check",
+    "day_standing_prefix_check",
 ]
 REPLAYS = [
     "own_cross",

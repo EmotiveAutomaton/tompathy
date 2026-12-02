@@ -180,6 +180,18 @@ def run(week, job, name):
                     from w39_selected_field import run as selected
 
                     return selected(week, out, name, "B" if job == "Q42" else "W", guard)
+                if job == "G25":
+                    from w39_rosters import registered_blog_sentences
+                    from w39_selected_field import GATE
+
+                    gate = week / "cards/TP101/gate/gate.json"
+                    gpu.require_pin(gate, GATE)
+                    fields = lane.read(gate)["parameters"]
+                    if [(k, v["wording"]) for k, v in fields.items() if v["ask"]] != [("loss_named", 2)]:
+                        raise ValueError("G25 field or wording differs from TP101")
+                    items = registered_blog_sentences(week, guard.check)
+                    receipt = arm(week, out / "W-loss_named", items, "W", "loss_named", guard)
+                    return dict(aggregate(out, items, {"W-loss_named": receipt}), gatePin=GATE)
                 if job == "Q38-embeddings":
                     return {"definitionEmbeddings": embeds(out, guard)}
                 if job in {"Q37s", "Q37"}:
@@ -199,6 +211,11 @@ def run(week, job, name):
                     from w39_rosters import isear_sentences
 
                     items = isear_sentences(week)
+                    roles = ["W"]
+                elif job == "G24":
+                    from w39_local_blog_need import roster
+
+                    items = roster(week, guard.check)
                     roles = ["W"]
                 elif job in ("Q45", "Q24b"):
                     items = blogs(week, job, guard.check)

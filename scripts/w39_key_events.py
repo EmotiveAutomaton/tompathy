@@ -18,6 +18,12 @@ def arm_inputs(timing, marks):
     return {"need": marks[:, 0], "direction": direction, "timing": timing}
 
 
+def agreed_keys(keys):
+    left, right = keys["B"], keys["W"]
+    valid = np.logical_and.reduce([(left[k] >= 0) & (left[k] == right[k]) for k in left])
+    return {k: np.where(valid, v, -1) for k, v in left.items()}
+
+
 def intercept(x, weight, scores):
     result = np.median(
         logit(scores[(scores > 0) & (scores < 1)])
@@ -34,7 +40,8 @@ def measure(week, card, check):
     import op_keys_carry as op
 
     sensitivity = card == "TP113-TP100-tags-in"
-    if not sensitivity and card not in ("TP100-events", "TP100-stories"):
+    companion = card == "TP110-TP100-agreed"
+    if not sensitivity and not companion and card not in ("TP100-events", "TP100-stories"):
         raise ValueError("Unexpected transfer unit")
     root, source = load(week)
     meta = lane.read(week / "copies/key-timing.json")
@@ -57,6 +64,8 @@ def measure(week, card, check):
                     (("B", bmark), ("W", timing[panel + "WNeed"]))
                 )
             }
+            if companion:
+                keys = {"agreed": agreed_keys(keys)}
             for w, s in zip(weights, scores.T, strict=True):
                 intercept(x, w, s)
             residual = weights if sensitivity else outside_tags(weights, tags)
@@ -101,7 +110,7 @@ def measure(week, card, check):
                 rot = heads(d["w"][ix : ix + 1], "TP100", "rot", j)[0]
                 preds[j] = d["x"] @ rot
             null.append(preds)
-        for role in ("B", "W"):
+        for role in ed["keys"]:
             check()
             r = op.run(
                 observed[0],
@@ -146,6 +155,14 @@ def measure(week, card, check):
         for key, row in tables.items():
             row["primaryDisposition"] = original[key]["disposition"]
             row["turnedOver"] = row["disposition"] != original[key]["disposition"]
+    if companion:
+        original = lane.read(week / "cards/TP100-events/result.json")["tables"]
+        for key, row in tables.items():
+            label = key.split("/")[1]
+            row["primaryDispositions"] = {
+                role: original[role + "/" + label]["disposition"] for role in ("B", "W")
+            }
+            row["scope"] = "Both readers agree on timing, need and direction in fit and evaluation."
     if card == "TP100-stories":
         events = lane.read(week / "cards/TP100-events/result.json")
         for key, row in tables.items():

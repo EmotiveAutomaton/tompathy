@@ -1,0 +1,44 @@
+{
+  "queues": {
+    "spark_cpu": {
+      "queuePin": "14eae9e3f3738c0fe26ac74f0ae2a7fcb7cb780e56aef2afd29c521c92896039",
+      "units": [
+        "card-TP77-isear",
+        "card-TP109-support-items",
+        "card-TP110-TP100-agreed"
+      ],
+      "snapshotFiles": 71
+    },
+    "workstation_gpu": {
+      "queuePin": "4f8a131304e7f98d91b15c2b19de605b737d42178b2dbafee121bf4dfd83000d",
+      "units": [
+        "G24",
+        "G25"
+      ],
+      "snapshotFiles": 612
+    },
+    "workstation_cpu": {
+      "queuePin": "f05441dbf9b1bf7d3808615147a924aa759f961e093c08dca2a70075ed01bc63",
+      "units": [
+        "prepare-isear-agreement",
+        "upload-isear-agreement"
+      ],
+      "snapshotFiles": 612
+    }
+  },
+  "isearSentences": 21247,
+  "isearReports": 7666,
+  "isearRespondents": 1096,
+  "g25Rows": 82548,
+  "inference": false,
+  "measuredHumanAgreement": false,
+  "constructedAgreementFields": 3,
+  "constructedDraws": 2000,
+  "state": "prepared locally, awaiting committed registration",
+  "armed": false,
+  "source": "docs/exchange/r39/block-07/workstation-completion.json",
+  "sparkGpuCarry": [
+    "Q45",
+    "Q24b"
+  ]
+}

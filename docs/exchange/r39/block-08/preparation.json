@@ -1,0 +1,41 @@
+{
+  "state": "prepared locally, awaiting committed registration",
+  "armed": false,
+  "priorBlock": 7,
+  "sourceClosurePin": "d304c9791f79d238d496c43ebb617862cacb9f40284c18da6c3c133737a5f3b5",
+  "cpuDraft": {
+    "lane": "spark_cpu",
+    "units": [
+      "TP109-support-items",
+      "TP110-TP100-agreed"
+    ],
+    "queueSha256": "9bdebf90e8034c3c33700535e96ced5ad8de7260950305037de189686b1fbafc",
+    "snapshotFiles": 69,
+    "runtimeHours": null
+  },
+  "gpuSuccessorDraft": {
+    "lane": "workstation_gpu",
+    "unit": "G24",
+    "after": "Existing G13r and G23 dispatcher exits and releases both locks",
+    "queueSha256": "11ade3a9aed6138bfad2498801489b0382e57edb8c7784c105db847f504632eb",
+    "snapshotFiles": 611,
+    "rosterPreflight": {
+      "rows": 30000,
+      "orderedIdsPin": "289f27b81214c507cd86f31e677d06c68c49d1731ed28ef50c7338ecb6eb84d3",
+      "textDigestsVerified": true,
+      "inference": false
+    },
+    "packetHours": 3.6
+  },
+  "sparkGpu": "Carry the active Block 5 Q45 dispatcher with Q24b behind it.",
+  "localCpu": "No eligible unit registered.",
+  "implementationChoices": [
+    "TP109 adds 18 individual need items and nine individual affect ratings, preserving item-level missingness and deferring source-wide multiplicity marks.",
+    "TP110 requires two complete, matching need, direction and timing marks in both chat and events. Compare this agreed subset with the two filed full-reader arms."
+  ],
+  "checks": [
+    "Both draft queue schemas and their frozen snapshots verified locally.",
+    "Constructed agreement, disagreement and missing marks, scale-column order and missingness, and ordered-prefix truncation and duplicate rejection passed.",
+    "All 30,000 real opening IDs and text digests reproduced from saved source files without reader inference."
+  ]
+}

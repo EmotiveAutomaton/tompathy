@@ -13,16 +13,29 @@ from w39_source import SCALES, SUPPORT, WAVES
 from w39_waves import frozen, per_text
 
 
+def support_items(rows):
+    names = [k + str(i) for k in ("as", "cs", "rs", "af", "cf", "rf") for i in (1, 2, 3)]
+    names += ["happy", "depressed", "joyful", "worried", "unhappy", "pleased", "frustrated", "enjoyment", "angry"]
+    values = np.array([[number(r["measures"].get(k)) for k in names] for r in rows])
+    if np.any(np.isfinite(values).sum(axis=0) < 2):
+        raise ValueError("An item lacks observed source ratings")
+    return names, values
+
+
 def measure(week, card, check):
     import op_own_cross as own
 
-    source = {"TP109-waves-scales": WAVES, "TP109-support-balances": SUPPORT}[card]
+    source = {"TP109-waves-scales": WAVES, "TP109-support-balances": SUPPORT,
+              "TP109-support-items": SUPPORT}[card]
     rows, d = frozen(week, source, ("x", "needX", "tagLogits", "ten", "worry"), check)
     if source == WAVES:
         _, (who, _, _), y, _, _ = per_text(rows, d)
         mask = np.array([r["kind"] in ("short", "long") for r in rows])
         d = {k: v[mask] for k, v in d.items()}
         names = SCALES
+    elif card == "TP109-support-items":
+        who = np.unique([r["writer"] for r in rows], return_inverse=True)[1]
+        names, y = support_items(rows)
     else:
         who = np.unique([r["writer"] for r in rows], return_inverse=True)[1]
 

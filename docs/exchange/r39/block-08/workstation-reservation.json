@@ -1,0 +1,60 @@
+{
+  "localGear": 1,
+  "sparkGear": 2,
+  "localGPUReleased": true,
+  "hold": {
+    "gear": 1,
+    "block": 7,
+    "at": "2026-12-02T03:41:55.6007423+00:00",
+    "reason": "Owner reserved the workstation GPU. CPU remains eligible. Resume GPU only on owner release."
+  },
+  "spark": {
+    "at": "2026-12-02T03:43:03.664344+00:00",
+    "job": "Q24b",
+    "gpuOwner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "progress": {
+      "at": "2026-12-02T03:42:44.969738+00:00",
+      "residentBytes": 21392869292,
+      "rows": 6721,
+      "total": 131703,
+      "valid": 6721
+    },
+    "verifiedGpuLock": true,
+    "safetyStop": false,
+    "q45": {
+      "ended": "2026-12-02T01:11:37.351704+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 4137970,
+      "seconds": 82540.5874452591,
+      "started": "2026-12-01T02:15:56.760655+00:00",
+      "state": "done",
+      "tries": 1
+    }
+  },
+  "draftQueues": {
+    "workstation_gpu": [],
+    "workstation_cpu": [
+      "prepare-isear-agreement",
+      "upload-isear-agreement"
+    ],
+    "spark_cpu": [
+      "card-TP77-isear",
+      "card-TP109-support-items",
+      "card-TP110-TP100-agreed"
+    ]
+  }
+}

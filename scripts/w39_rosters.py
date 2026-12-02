@@ -123,11 +123,23 @@ def isear_sentences(week):
     return rows
 
 
-def changed_g13(week, check):
+def registered_blog_sentences(week, check):
     from rapid_blog_gpu import calendar
     from tompathy_engine.eval.readers.tp31_teacher import sentences
 
-    old = week.parent / OLD
+    registration = week.parent / OLD / "Q31-registration.json"
+    gpu.require_pin(registration, "6aa593aedf27e353db6751c652a166e0a76955e89185708866f45e0e51e31096")
+    original = lane.read(registration)
+    select = registration.with_name("Q31-selection.json")
+    gpu.require_pin(select, original["selectionPin"])
+    _, rows, census = calendar(lane.read(select), week.parent / "week-20261122/Q20-inputs-a/spark-inputs",
+                               sentences, check)
+    if census != original["roster"] or len(rows) != 82548:
+        raise ValueError("Registered Q31 sentences differ")
+    return rows
+
+
+def changed_g13(week, check):
     prev = week.parent / DAY / "late/jobs/G13r"
     gpu.require_pin(
         week.parent / DAY / "cutoff-verified.json",
@@ -139,22 +151,13 @@ def changed_g13(week, check):
     )
     previous_registration = week.parent / DAY / "late/workstation.json"
     gpu.require_pin(previous_registration, "220a0b9539f7d6ce6ae55452ff3095723b407e80a47d9401aa92fe6b888e78b9")
-    registration = old / "Q31-registration.json"
+    registration = week.parent / OLD / "Q31-registration.json"
     gpu.require_pin(registration, lane.read(previous_registration)["originals"]["G13-Q31"]["registration"])
-    original = lane.read(registration)
-    select = old / "Q31-selection.json"
-    gpu.require_pin(select, original["selectionPin"])
-    _, rows, census = calendar(
-        lane.read(select),
-        week.parent / "week-20261122/Q20-inputs-a/spark-inputs",
-        sentences,
-        check,
-    )
+    rows = registered_blog_sentences(week, check)
     stop = lane.read(week.parent / DAY / "cutoff-verified.json")["G13r"]
     pos = stop["savedBlogRows"]
     if (
         len(rows) != 82548
-        or census != original["roster"]
         or pos != 52145
         or lane.read(prev / "sentence" / f"from-{pos - 1:06}.json")[0]["id"]
         != rows[pos - 1]["id"]
