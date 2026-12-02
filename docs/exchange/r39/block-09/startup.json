@@ -1,0 +1,99 @@
+{
+  "sparkCpu": {
+    "at": "2026-12-02T10:20:37.943053+00:00",
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "spark_cpu",
+      "owner": {
+        "at": "2026-12-02T10:20:02.619826+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 1748674,
+        "startTicks": "116698234"
+      },
+      "queuePin": "1ef8f13673d4442608a422e29c505d619242f4131cb33b6c4dcd52189d6f5055",
+      "units": {
+        "card-TP109-wave-event-impact": {
+          "ended": "2026-12-02T10:20:23.649762+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 1748684,
+          "seconds": 21.005671739578247,
+          "started": "2026-12-02T10:20:02.638549+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP110-TP92c-shuffles": {
+          "ended": "2026-12-02T10:20:26.670716+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 1748726,
+          "seconds": 3.000645637512207,
+          "started": "2026-12-02T10:20:23.665638+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP113-TP92c-length": {
+          "ended": "2026-12-02T10:20:28.690377+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 1748735,
+          "seconds": 2.0005950927734375,
+          "started": "2026-12-02T10:20:26.684541+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP113-TP92c-study": {
+          "ended": "2026-12-02T10:20:30.711132+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 1748742,
+          "seconds": 2.000596761703491,
+          "started": "2026-12-02T10:20:28.705679+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      },
+      "updated": "2026-12-02T10:20:30.733785+00:00"
+    },
+    "dispatcherActive": false,
+    "workers": {},
+    "safetyStop": false
+  },
+  "arm": {
+    "block": 9,
+    "armed_unix": 1796206802,
+    "block_end_unix": 1796228402,
+    "registeredCommit": "f2590cac86d388459175683e8ebb5a356daec102",
+    "queues": {
+      "spark_cpu": "1ef8f13673d4442608a422e29c505d619242f4131cb33b6c4dcd52189d6f5055",
+      "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+      "workstation_cpu": "a20e0b1110daede362cb4b1bd512c202c955528cd27979179bd2269a715727ca",
+      "workstation_gpu": "7851731c8a69d0bb3739acf000dc49fbc751ac95908f205620f7e39f6054b629"
+    }
+  },
+  "workstation_gpu": {
+    "released": true,
+    "exit": {
+      "at": "2026-12-02T10:20:03.966365+00:00",
+      "owner": {
+        "at": "2026-12-02T10:20:03.941917+00:00",
+        "createdTicks": 134406804035686698,
+        "pid": 231216
+      },
+      "wall": 0.03297305107116699
+    }
+  },
+  "workstation_cpu": {
+    "released": true,
+    "exit": {
+      "at": "2026-12-02T10:20:03.518515+00:00",
+      "owner": {
+        "at": "2026-12-02T10:20:03.507760+00:00",
+        "createdTicks": 134406804030977525,
+        "pid": 232312
+      },
+      "wall": 0.017876625061035156
+    }
+  },
+  "gpuCheck": "docs/exchange/r39/block-08/closure.json"
+}

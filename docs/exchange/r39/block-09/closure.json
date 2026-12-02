@@ -1,0 +1,155 @@
+{
+  "at": "2026-12-02T10:21:33.508398+00:00",
+  "sparkCpu": {
+    "idleSeconds": 0.0,
+    "lane": "spark_cpu",
+    "owner": {
+      "at": "2026-12-02T10:20:02.619826+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 1748674,
+      "startTicks": "116698234"
+    },
+    "queuePin": "1ef8f13673d4442608a422e29c505d619242f4131cb33b6c4dcd52189d6f5055",
+    "units": {
+      "card-TP109-wave-event-impact": {
+        "ended": "2026-12-02T10:20:23.649762+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748684,
+        "seconds": 21.005671739578247,
+        "started": "2026-12-02T10:20:02.638549+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP110-TP92c-shuffles": {
+        "ended": "2026-12-02T10:20:26.670716+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748726,
+        "seconds": 3.000645637512207,
+        "started": "2026-12-02T10:20:23.665638+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP113-TP92c-length": {
+        "ended": "2026-12-02T10:20:28.690377+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748735,
+        "seconds": 2.0005950927734375,
+        "started": "2026-12-02T10:20:26.684541+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP113-TP92c-study": {
+        "ended": "2026-12-02T10:20:30.711132+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748742,
+        "seconds": 2.000596761703491,
+        "started": "2026-12-02T10:20:28.705679+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    },
+    "updated": "2026-12-02T10:20:30.733785+00:00"
+  },
+  "done": {
+    "at": "2026-12-02T10:20:30.729122+00:00",
+    "listed": 4,
+    "owner": {
+      "at": "2026-12-02T10:20:02.619826+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 1748674,
+      "startTicks": "116698234"
+    },
+    "units": {
+      "card-TP109-wave-event-impact": {
+        "ended": "2026-12-02T10:20:23.649762+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748684,
+        "seconds": 21.005671739578247,
+        "started": "2026-12-02T10:20:02.638549+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP110-TP92c-shuffles": {
+        "ended": "2026-12-02T10:20:26.670716+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748726,
+        "seconds": 3.000645637512207,
+        "started": "2026-12-02T10:20:23.665638+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP113-TP92c-length": {
+        "ended": "2026-12-02T10:20:28.690377+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748735,
+        "seconds": 2.0005950927734375,
+        "started": "2026-12-02T10:20:26.684541+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP113-TP92c-study": {
+        "ended": "2026-12-02T10:20:30.711132+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 1748742,
+        "seconds": 2.000596761703491,
+        "started": "2026-12-02T10:20:28.705679+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    }
+  },
+  "localCpu": {
+    "idleSeconds": 0.0,
+    "lane": "workstation_cpu",
+    "owner": {
+      "at": "2026-12-02T10:20:03.507760+00:00",
+      "createdTicks": 134406804030977525,
+      "pid": 232312
+    },
+    "queuePin": "a20e0b1110daede362cb4b1bd512c202c955528cd27979179bd2269a715727ca",
+    "units": {},
+    "updated": "2026-12-02T10:20:03.516402+00:00"
+  },
+  "artifacts": {
+    "TP109-wave-event-impact": {
+      "result.json": "d5f929037edeebfc111ba4f6d57f288a8a88e45801d29a471aff111fb35067a4",
+      "checks.json": "89caf1cac600f9a2c0dfa5e9e477ae3b658146d64ee94a77ae8a39520f1b3cf5",
+      "table.tsv": "ae47e0e6792db4398ce691ca6c7d4dbe71ec4ce0dd0f5fde4a861b4219c67e13",
+      "workerReceipt": "b511cf3d67b230c3ebbe039b03d0bdd6114a89e38d09ad5094f61eba417800aa"
+    },
+    "TP110-TP92c-shuffles": {
+      "result.json": "ca408dc3d250eb33e0349ff9f00dc61c7a6cde104ed009eac4517381a3f35e2f",
+      "checks.json": "97e856436e479843eeacb143d7438ae0284fe798e1da0bfd559cf529527f8e1e",
+      "table.tsv": "e39df917532ee3da8f9cb3f5028c9a3bf4474eb646427fa572a5121e490d4f59",
+      "workerReceipt": "5082111700b5ac72c224abfe049b9fddc51bc34faab06a08e90932c108946e0e"
+    },
+    "TP113-TP92c-length": {
+      "result.json": "471e32bfaebbd54f5337a32ade3244dae5450a5faec79e646deb5164c2a94fcc",
+      "checks.json": "d2a9a0bed6a5245dea86964437549196b5de4c8d291c99b2bc689ab2a02dc482",
+      "table.tsv": "8e7f901ba366bbc50b525bd7a1528c65b601ee4452f7322a03c6d20b71a98e41",
+      "workerReceipt": "1333a95e427699efee6488d14e0b855de68e2302060b3bbea3cff4f72f403647"
+    },
+    "TP113-TP92c-study": {
+      "result.json": "d7cf0855e38a77dbfcbb9c002d2a9350182f8442ff235819531a615051031a1f",
+      "checks.json": "c16750b567237f50708d991f9175a003a12df8d2f40cb2eda6b333fffafb97b5",
+      "table.tsv": "352c611df6f99067636bbefb4c4eb4250d6452f8090fd8d5674f6bcdcc66a46c",
+      "workerReceipt": "5671c34a1075075209b590f961804c53ad81e0fd27b2a2bc322e6050831d7c1a"
+    }
+  },
+  "localReleased": true,
+  "remoteCpuReleased": true,
+  "aggregatePins": {
+    "TP109-wave-event-impact": "37a02299157cb9ca4a37fa33287d5287a63dadc89c9b87eb1c1150272a34bca9",
+    "TP110-TP92c-shuffles": "d86b43bbd0228bf29ed373a7199535fd6dd81b8a4165626c9dc52d392973d451",
+    "TP113-TP92c-length": "fafb106235f9871226e42564d3c80f9f2a8903b1f510c66b10c3e3d2c037f0b3",
+    "TP113-TP92c-study": "320b91f4e280eda3b0b4f3c47c32d537c5df20637f09dd52c9b07247db6ef408"
+  }
+}

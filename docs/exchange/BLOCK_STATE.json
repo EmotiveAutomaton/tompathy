@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 8,
+  "currentBlock": 9,
   "blocks": [
     {
       "block": 1,
@@ -3557,12 +3557,31 @@
           "card-TP110-TP100-agreed"
         ]
       }
+    },
+    {
+      "block": 9,
+      "armedPacific": "2026-12-02T02:20:02-08:00",
+      "reviewDuePacific": "2026-12-02T08:20:02-08:00",
+      "registrationCommit": "f2590cac86d388459175683e8ebb5a356daec102",
+      "queues": {
+        "spark_cpu": "1ef8f13673d4442608a422e29c505d619242f4131cb33b6c4dcd52189d6f5055",
+        "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+        "workstation_cpu": "a20e0b1110daede362cb4b1bd512c202c955528cd27979179bd2269a715727ca",
+        "workstation_gpu": "7851731c8a69d0bb3739acf000dc49fbc751ac95908f205620f7e39f6054b629"
+      },
+      "startup": "docs/exchange/r39/block-09/startup.json",
+      "gear": {
+        "workstation": 1,
+        "spark": 2
+      },
+      "cpuTerminal": true,
+      "closure": "docs/exchange/r39/block-09/closure.json"
     }
   ],
   "onNextWake": [
-    "Verify Block 8 CPU terminal outputs, source pins, worker exits and leases. File the corresponding R48 reports, intervals, comparisons, state and weekly tables. Preserve any blocked units and apply the packet retry rule.",
-    "Continue the original Block 5 Q24b GPU filler and the local Gear 1 reservation until explicit owner release. G24 and G25 remain prepared.",
-    "Build and register the next eligible six-hour block in packet order, with one scheduled return."
+    "Block 8 and Block 9 CPU units are terminal, verified and reported. Do not repeat. Observe the original Block 5 Spark Q24b GPU dispatcher once. The workstation GPU stays reserved until explicit owner release.",
+    "Continue independent source-atlas, companion and sensitivity comparisons in packet order. Build next eligible units from actual inputs. Remaining source-wide multiplicity needs complete rating inventories. Preserve all existing primary results and unresolved dependencies.",
+    "One block return and one six-hour checkpoint, with the registered Friday closing review."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -3647,14 +3666,15 @@
     }
   ],
   "latestReview": {
-    "deliveredUTC": "2026-12-02T03:44:57.811Z",
-    "lastArmedBlock": 8,
+    "deliveredUTC": "2026-12-02T09:46:33.645Z",
+    "lastArmedBlock": 9,
+    "nextScheduledPacific": "2026-12-02T08:20:00-08:00",
     "gear": {
       "workstation": 1,
       "spark": 2
     },
-    "reportCount": 195,
-    "nextScheduledPacific": "2026-12-02T01:48:00-08:00",
-    "source": "docs/exchange/r39/block-08/startup.json"
+    "reportCount": 204,
+    "block8Verified": "docs/exchange/r39/block-08/closure.json",
+    "block9Verified": "docs/exchange/r39/block-09/closure.json"
   }
 }

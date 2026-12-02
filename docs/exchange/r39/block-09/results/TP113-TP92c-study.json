@@ -1,0 +1,137 @@
+{
+  "result": {
+    "card": "TP113-TP92c-study",
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "eligible": 601,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "limit": "This companion describes the sensitivity of the registered promotion contrast.",
+    "sourcePins": {
+      "frozen": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+      "source": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+    },
+    "tables": {
+      "study-1": {
+        "changed": true,
+        "disposition": "undecided",
+        "primary": "met",
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 52,
+          "n_a_all": 52,
+          "n_b": 53,
+          "n_b_all": 53,
+          "n_clusters": 105,
+          "n_rot": 0,
+          "n_strata_used": 1,
+          "n_texts": 105,
+          "pct": null,
+          "raw": 0.03355458968347372,
+          "raw_hi": 0.07545193957848258,
+          "raw_lo": -0.004790214836964729,
+          "reason": "",
+          "strat": 0.03355458968347372,
+          "strat_hi": 0.07545193957848258,
+          "strat_lo": -0.004790214836964729,
+          "void": false
+        }
+      },
+      "study-2": {
+        "changed": false,
+        "disposition": "met",
+        "primary": "met",
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 146,
+          "n_a_all": 146,
+          "n_b": 152,
+          "n_b_all": 152,
+          "n_clusters": 298,
+          "n_rot": 0,
+          "n_strata_used": 1,
+          "n_texts": 298,
+          "pct": null,
+          "raw": 0.020965997333906004,
+          "raw_hi": 0.035715330223400475,
+          "raw_lo": 0.0067490289487681515,
+          "reason": "",
+          "strat": 0.020965997333906004,
+          "strat_hi": 0.035715330223400475,
+          "strat_lo": 0.006749028948768152,
+          "void": false
+        }
+      },
+      "study-3": {
+        "changed": false,
+        "disposition": "met",
+        "primary": "met",
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 101,
+          "n_a_all": 101,
+          "n_b": 97,
+          "n_b_all": 97,
+          "n_clusters": 198,
+          "n_rot": 0,
+          "n_strata_used": 1,
+          "n_texts": 198,
+          "pct": null,
+          "raw": 0.023649600327580875,
+          "raw_hi": 0.04680452638841857,
+          "raw_lo": 0.00511612932440319,
+          "reason": "",
+          "strat": 0.023649600327580875,
+          "strat_hi": 0.04680452638841856,
+          "strat_lo": 0.005116129324403189,
+          "void": false
+        }
+      }
+    }
+  },
+  "checks": {
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "eligible": 601,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "peakGiB": 0.10380935668945312,
+    "seconds": 0.9693603890482336
+  },
+  "hashes": {
+    "result.json": "d7cf0855e38a77dbfcbb9c002d2a9350182f8442ff235819531a615051031a1f",
+    "checks.json": "c16750b567237f50708d991f9175a003a12df8d2f40cb2eda6b333fffafb97b5",
+    "table.tsv": "352c611df6f99067636bbefb4c4eb4250d6452f8090fd8d5674f6bcdcc66a46c",
+    "workerReceipt": "5671c34a1075075209b590f961804c53ad81e0fd27b2a2bc322e6050831d7c1a"
+  }
+}

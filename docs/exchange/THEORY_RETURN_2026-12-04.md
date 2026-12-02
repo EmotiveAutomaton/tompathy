@@ -1,3 +1,22 @@
+**Block 9 · Spark’s GPU continues Q24b in Gear 2. Both CPU queues are idle after the four registered studies finished. The workstation GPU is reserved for the owner in Gear 1.**
+
+1. **Boundary.** The desktop checkpoint arrived at 01:46:33 Pacific on December 2. Block 9 was armed at 02:20:02. All four CPU studies finished during startup verification. Their results are included in this return. [Block 8 closure](r39/block-08/closure.json) · [Block 9 startup](r39/block-09/startup.json) · [Block 9 closure](r39/block-09/closure.json)
+2. **Landed units.**
+   - [ISEAR preparation](r48/R39-prepare-isear-agreement.md) · Prepared 21,247 paired positions.
+   - [ISEAR transfer](r48/R39-upload-isear-agreement.md) · Transferred. Both file hashes matched.
+   - [TP77 ISEAR](r48/R39-TP77-isear.md) · Weak for change, timing and whose situation changed. All three 95% intervals fell below .60.
+   - [TP109 support items](r48/R39-TP109-support-items.md) · Descriptive. 459 reading–item correlations. The worry score correlated .163 [.068, .260] with reported worry among 396 writers.
+   - [TP110 agreed events](r48/R39-TP110-TP100-agreed.md) · Descriptive. Adding several need labels improved seven of nine channel predictions when the readers agreed. RAGE was undecided and SADNESS showed no gain.
+   - [TP109 life-event impact](r48/R39-TP109-wave-event-impact.md) · Descriptive. All 17 correlations reported on 603 rated events.
+   - [TP110 promotion shuffles](r48/R39-TP110-TP92c-shuffles.md) · Descriptive. Five of 200 shuffled assignments met the registered rule.
+   - [TP113 length](r48/R39-TP113-TP92c-length.md) · Sensitivity. Above 29 words the promotion contrast was .0475 [.0310, .0668]. Below it the estimate was .0067 [−.0064, .0194].
+   - [TP113 study](r48/R39-TP113-TP92c-study.md) · Sensitivity. The result met the rule in study codes 2 and 3 and was undecided in code 1.
+3. **Stopped units.** All listed units exited successfully. Both CPU dispatcher locks were released. The workstation GPU reservation remained in effect.
+4. **Against, and clear.** The promotion contrast lost its positive disposition below the median length and in study code 1. Both intervals included zero. Neither subgroup demonstrated a reversal of sign.
+5. **Machines.** Block 8’s two workstation CPU units took 154 seconds and its three Spark CPU units took 153 seconds in total. Both lanes were idle for about 356 minutes before the next check. CPU hours were unmeasured at registration. Across approximately six hours, Spark GPU ran its filler throughout, reaching 23,401 of 131,703 continuation rows, with 23,400 valid. Neither GPU had a listed unit. The workstation GPU was reserved throughout with no memory-floor wait.
+6. **Next block.** Spark GPU carries Q24b. Block 9 registered four Spark CPU comparisons with durations previously unmeasured. They finished in about 28 seconds total. Both workstation queues had zero listed hours. G24 and G25 await the owner’s GPU release. Source-wide atlas marks, other sources and further companion tests remain open. TP104d requires Q49 and TP107e requires Q52 and G28. The single scheduled check is December 2 at 08:20 Pacific.
+7. **Records.** [Block state](BLOCK_STATE.json) · [TP112](result-sheets/TP112.md) · [TP78](result-sheets/TP78.md) · [Digest](HELD_RESULTS_DIGEST.md)
+
 **Block 8 · Spark’s GPU is running Q24b, Spark CPU is measuring the individual need-support items, and workstation CPU is preparing the ISEAR comparison. The workstation GPU is reserved in Gear 1.**
 
 1. **Boundary.** The six-hour checkpoint arrived December 1 at 19:44:57 Pacific. Block 8 was armed at 19:48:09 Pacific. Its six-hour boundary is 01:48:09 on December 2. [Verified startup](r39/block-08/startup.json)

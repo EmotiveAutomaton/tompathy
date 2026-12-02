@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 2 · Block 9.** Spark continues Q24b. The local GPU remains reserved. Both CPU lanes finished. Nine new reports are filed, including weak ISEAR agreement across all three fields and two promotion comparisons that became undecided in subsets. The digest has 204 verified reports. The next checkpoint is scheduled for 08:20 Pacific. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md)
+
 **December 1 · Block 8 armed.** Spark completed Q45 with 304,346 valid answers from 304,365 blog openings. Its GPU continued with Q24b. Both CPU queues started, with the workstation preparing ISEAR inputs and Spark measuring need-support items. The workstation GPU is reserved in Gear 1. The next scheduled review is December 2 at 01:48 Pacific. [Q45 coverage](docs/exchange/r48/R39-Q45-complete.md) · [Block return](docs/exchange/THEORY_RETURN_2026-12-04.md)
 
 **December 1 · Evening gear change.** The workstation GPU is reserved in Gear 1. Its previous dispatcher exited and its GPU lock is free. G24 and G25 are deferred until owner release. Spark completed Q45 and continued to Q24b in Gear 2, with 6,721 valid answers saved at 19:42 Pacific. The next block’s two CPU queues passed snapshot checks. [Gear verification](docs/exchange/r39/block-08/workstation-reservation.json)

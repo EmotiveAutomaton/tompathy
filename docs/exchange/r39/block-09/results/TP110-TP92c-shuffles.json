@@ -1,0 +1,67 @@
+{
+  "result": {
+    "card": "TP110-TP92c-shuffles",
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "eligible": 601,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "limit": "This companion describes the sensitivity of the registered promotion contrast.",
+    "sourcePins": {
+      "frozen": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+      "source": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+    },
+    "tables": {
+      "promotion": {
+        "counts": {
+          "met": 5,
+          "missed": 3,
+          "undecided": 192
+        },
+        "flag": false,
+        "metShare": 0.025,
+        "primary": "met",
+        "shuffles": 200
+      }
+    }
+  },
+  "checks": {
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "eligible": 601,
+      "episodes": 1104,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "peakGiB": 0.10456085205078125,
+    "seconds": 1.5208433598745614
+  },
+  "hashes": {
+    "result.json": "ca408dc3d250eb33e0349ff9f00dc61c7a6cde104ed009eac4517381a3f35e2f",
+    "checks.json": "97e856436e479843eeacb143d7438ae0284fe798e1da0bfd559cf529527f8e1e",
+    "table.tsv": "e39df917532ee3da8f9cb3f5028c9a3bf4474eb646427fa572a5121e490d4f59",
+    "workerReceipt": "5082111700b5ac72c224abfe049b9fddc51bc34faab06a08e90932c108946e0e"
+  }
+}

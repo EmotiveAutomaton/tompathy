@@ -1,0 +1,114 @@
+{
+  "result": {
+    "card": "TP113-TP92c-length",
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "eligible": 601,
+      "eligibleAtMedian": 13,
+      "episodes": 1104,
+      "medianWords": 29.0,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "limit": "This companion describes the sensitivity of the registered promotion contrast.",
+    "sourcePins": {
+      "frozen": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+      "source": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+    },
+    "tables": {
+      "above": {
+        "changed": false,
+        "disposition": "met",
+        "primary": "met",
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 129,
+          "n_a_all": 129,
+          "n_b": 159,
+          "n_b_all": 159,
+          "n_clusters": 639,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 639,
+          "pct": null,
+          "raw": 0.048543328882753686,
+          "raw_hi": 0.06819798823468709,
+          "raw_lo": 0.03158938775175107,
+          "reason": "",
+          "strat": 0.0474764583344292,
+          "strat_hi": 0.0667560233741171,
+          "strat_lo": 0.03101571300998014,
+          "void": false
+        }
+      },
+      "below": {
+        "changed": true,
+        "disposition": "undecided",
+        "primary": "met",
+        "result": {
+          "B": 2000,
+          "band_hi": null,
+          "band_lo": null,
+          "n_a": 164,
+          "n_a_all": 164,
+          "n_b": 136,
+          "n_b_all": 136,
+          "n_clusters": 438,
+          "n_rot": 0,
+          "n_strata_used": 3,
+          "n_texts": 438,
+          "pct": null,
+          "raw": 0.006473269497234271,
+          "raw_hi": 0.019162817266415295,
+          "raw_lo": -0.006636601220249758,
+          "reason": "",
+          "strat": 0.0066664734410283154,
+          "strat_hi": 0.01941750040248793,
+          "strat_lo": -0.006419562415193179,
+          "void": false
+        }
+      }
+    }
+  },
+  "checks": {
+    "control": {
+      "highMinusLow": 13.688955296250619,
+      "playMinusSadness": 0.45348214369826995
+    },
+    "counts": {
+      "controlWriters": 503,
+      "eligible": 601,
+      "eligibleAtMedian": 13,
+      "episodes": 1104,
+      "medianWords": 29.0,
+      "studyCounts": {
+        "1": 105,
+        "2": 298,
+        "3": 198,
+        "5": 305,
+        "6": 198
+      },
+      "writers": 1104
+    },
+    "peakGiB": 0.10364532470703125,
+    "seconds": 1.0197576698847115
+  },
+  "hashes": {
+    "result.json": "471e32bfaebbd54f5337a32ade3244dae5450a5faec79e646deb5164c2a94fcc",
+    "checks.json": "d2a9a0bed6a5245dea86964437549196b5de4c8d291c99b2bc689ab2a02dc482",
+    "table.tsv": "8e7f901ba366bbc50b525bd7a1528c65b601ee4452f7322a03c6d20b71a98e41",
+    "workerReceipt": "1333a95e427699efee6488d14e0b855de68e2302060b3bbea3cff4f72f403647"
+  }
+}
