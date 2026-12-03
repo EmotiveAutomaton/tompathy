@@ -9,7 +9,7 @@
   "machineCutoffPacific": "2026-12-05T08:00:00-08:00",
   "closingWakePacific": "2026-12-04T03:00:00-08:00",
   "closingTableDuePacific": "2026-12-04T04:00:00-08:00",
-  "currentBlock": 10,
+  "currentBlock": 11,
   "blocks": [
     {
       "block": 1,
@@ -3839,13 +3839,292 @@
             "startTicks": "105152145"
           }
         }
+      },
+      "closure": "docs/exchange/r39/block-10/closure.json",
+      "sparkCpuTerminal": true,
+      "workstationGpuCarried": "G25"
+    },
+    {
+      "block": 11,
+      "armedPacific": "2026-12-03T02:37:35-08:00",
+      "reviewDuePacific": "2026-12-03T08:37:35-08:00",
+      "registrationCommit": "633b34b76a7825bad30c7577fc5cc42b1652aaa7",
+      "startup": "docs/exchange/r39/block-11/startup.json",
+      "gear": {
+        "workstation": 2,
+        "spark": 2
+      },
+      "queues": {
+        "workstation_gpu": "9e9919d296b0a7b566f39e5b32fafb11e76e83bf8c0c6e97d282923a58bc35d8",
+        "workstation_cpu": "22b465eec5f0aa75ba0212325a934e52b2249c285e8f3d1b2d118b1d9c824b38",
+        "spark_cpu": "12e218d4c0c9a95766bf0908368c0c96cdcec18f3b094571f966f3800c87a729",
+        "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09"
+      },
+      "lanes": {
+        "workstation_gpu": {
+          "queue": "docs/exchange/r39/block-11/workstation_gpu.json",
+          "queuePin": "9e9919d296b0a7b566f39e5b32fafb11e76e83bf8c0c6e97d282923a58bc35d8",
+          "units": [
+            {
+              "id": "G26",
+              "state": "waiting for G25 dispatcher exit",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "G26"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation",
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/inputs/go.jsonl.gz",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/Q29-inputs/manifest.json",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/Q29-inputs/local-parent-joins.json",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../person-teacher/cb/isear.json",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G25/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G26/done.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "report": "docs/exchange/r48/R39-G26.md",
+              "estimatedHours": 3.9,
+              "filler": true
+            }
+          ],
+          "carriedFromBlock": 10,
+          "active": "G25",
+          "owner": {
+            "at": "2026-12-03T07:54:44.662710+00:00",
+            "createdTicks": 134407580843995525,
+            "job": "G25",
+            "pid": 116304,
+            "script": "c798006f4f7bcb52d9b74b6a2668884bbc1c744db6ba702fe5b36f8b0931bc08"
+          },
+          "progressAtBoundary": {
+            "at": "2026-12-03T10:28:17.391062+00:00",
+            "residentBytes": 5994383931,
+            "rows": 28841,
+            "total": 82548,
+            "valid": 28841
+          },
+          "next": "G26 after exact G25 exit and release"
+        },
+        "workstation_cpu": {
+          "queue": "docs/exchange/r39/block-11/workstation_cpu.json",
+          "queuePin": "22b465eec5f0aa75ba0212325a934e52b2249c285e8f3d1b2d118b1d9c824b38",
+          "units": [
+            {
+              "id": "upload-G24",
+              "state": "done",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G24"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation",
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G24/done.json",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G24/rows.jsonl"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G24-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "report": "docs/exchange/r48/R39-upload-G24.md",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "handoff-G26",
+              "state": "pending",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_gpu_handoff.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "10",
+                "11"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation",
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/10/workstation_gpu/runner-exit.json",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G25/done.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/11/workstation_gpu-launch.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "report": "docs/exchange/r48/R39-handoff-G26.md",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "upload-G25",
+              "state": "pending",
+              "command": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+                "-B",
+                "scripts/w39_cpu.py",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+                "upload",
+                "G25"
+              ],
+              "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation",
+              "needsFiles": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G25/done.json",
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/10/workstation_gpu/runner-exit.json"
+              ],
+              "expected": [
+                "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G25-uploaded.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "report": "docs/exchange/r48/R39-upload-G25.md",
+              "estimatedHours": null,
+              "filler": false
+            }
+          ],
+          "dispatcher": {
+            "at": "2026-12-03T10:37:36.544622+00:00",
+            "createdTicks": 134407678561385725,
+            "pid": 20392
+          }
+        },
+        "spark_cpu": {
+          "queue": "docs/exchange/r39/block-11/spark_cpu.json",
+          "queuePin": "12e218d4c0c9a95766bf0908368c0c96cdcec18f3b094571f966f3800c87a729",
+          "units": [
+            {
+              "id": "card-TP105-opening-count",
+              "state": "done",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP105-opening-count"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-11-spark",
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/jobs/Q45/done.json",
+                "/home/agent/tompathy-open/week-20261129/copies/blog-order.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP105-opening-count/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "report": "docs/exchange/r48/R39-TP105-opening-count.md",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP110-TP100-stories-agreed",
+              "state": "running",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP110-TP100-stories-agreed"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-11-spark",
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP100-events/result.json",
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+                "/home/agent/tompathy-open/week-20261129/copies/key-timing.json",
+                "/home/agent/tompathy-open/week-20261129/jobs/G20/done.json",
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37s/done.json",
+                "/home/agent/tompathy-open/week-20261129/jobs/Q43/done.json",
+                "/home/agent/tompathy-open/week-20261129/replay/keys_carry.ok",
+                "/home/agent/tompathy-open/week-20261129/replay/keys_carry_chat.ok",
+                "/home/agent/tompathy-open/week-20261129/cards/TP100-stories/result.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP110-TP100-stories-agreed/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "report": "docs/exchange/r48/R39-TP110-TP100-stories-agreed.md",
+              "estimatedHours": null,
+              "filler": false
+            },
+            {
+              "id": "card-TP113-TP100-stories-tags-in",
+              "state": "pending",
+              "command": [
+                "/home/agent/venvs/engine/bin/python",
+                "-B",
+                "scripts/w39_cpu.py",
+                "/home/agent/tompathy-open/week-20261129",
+                "card",
+                "TP113-TP100-stories-tags-in"
+              ],
+              "cwd": "/home/agent/tompathy-open/week-20261129/block-11-spark",
+              "needsFiles": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP100-events/result.json",
+                "/home/agent/tompathy-open/week-20261129/copies/carry/manifest.json",
+                "/home/agent/tompathy-open/week-20261129/copies/key-timing.json",
+                "/home/agent/tompathy-open/week-20261129/jobs/G20/done.json",
+                "/home/agent/tompathy-open/week-20261129/jobs/Q37s/done.json",
+                "/home/agent/tompathy-open/week-20261129/jobs/Q43/done.json",
+                "/home/agent/tompathy-open/week-20261129/replay/keys_carry.ok",
+                "/home/agent/tompathy-open/week-20261129/replay/keys_carry_chat.ok",
+                "/home/agent/tompathy-open/week-20261129/cards/TP100-stories/result.json"
+              ],
+              "expected": [
+                "/home/agent/tompathy-open/week-20261129/cards/TP113-TP100-stories-tags-in/result.json"
+              ],
+              "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
+              "report": "docs/exchange/r48/R39-TP113-TP100-stories-tags-in.md",
+              "estimatedHours": null,
+              "filler": false
+            }
+          ],
+          "dispatcher": {
+            "at": "2026-12-03T10:37:35.431123+00:00",
+            "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+            "pid": 2994738,
+            "startTicks": "125443515"
+          }
+        },
+        "spark_gpu": {
+          "queue": "docs/exchange/r39/block-11/spark_gpu.json",
+          "queuePin": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+          "carriedFromBlock": 5,
+          "job": "Q24b",
+          "dispatcher": {
+            "at": "2026-12-01T02:15:41.718690+00:00",
+            "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+            "pid": 4132682,
+            "startTicks": "105152145"
+          },
+          "owner": {
+            "at": "2026-12-02T01:11:37.444448+00:00",
+            "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+            "job": "Q24b",
+            "pid": 1278044,
+            "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+            "startTicks": "113407716"
+          },
+          "progress": {
+            "at": "2026-12-03T10:37:28.452148+00:00",
+            "residentBytes": 21392869292,
+            "rows": 90721,
+            "total": 131703,
+            "valid": 90715
+          }
+        }
       }
     }
   ],
   "onNextWake": [
-    "Inspect Block 10 terminal receipts, exact worker identities and saved progress once. Spark GPU carries the original Block 5 Q24b worker. The workstation GPU has G24 then G25. The empty workstation CPU runner exited.",
-    "Check the five Spark CPU studies. Bind each finished result to the worker receipt, verify its aggregate and controls, and file its R48 report, inventory, digest, TP112 and weekly return. Preserve partial work and apply the packet retry rule to actual failures.",
-    "Build and register the next eligible block from packet sections 2 and 6. Carry healthy guarded work, keep one six-hour wake, and preserve the Friday closing review."
+    "Read Block 11 startup, queue and subsequent status once. Preserve original Q24b and the G25-to-G26 handoff. Verify native identities, any completed releases, progress and transfers. Do not reland the eight reports already published at this boundary.",
+    "Verify and file both story transfer comparisons, plus any newly finished GPU coverage or transfer. Prepare the next eligible block from sections 2 and 6; retain the stopped slopes operator disposition. Read the latest gear setting.",
+    "Maintain one six-hour checkpoint and the fixed Friday closing review at 03:00 Pacific. Respect the Saturday 08:00 machine cutoff."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -3938,24 +4217,28 @@
     }
   ],
   "latestReview": {
-    "deliveredUTC": "2026-12-03T04:24:51.244Z",
-    "lastArmedBlock": 10,
-    "nextScheduledPacific": "2026-12-03T02:28:00-08:00",
+    "deliveredUTC": "2026-12-03T10:26:26.978Z",
+    "lastArmedBlock": 11,
+    "nextScheduledPacific": "2026-12-03T08:38:00-08:00",
     "gear": {
       "workstation": 2,
       "spark": 2
     },
-    "reportCount": 204,
-    "source": "docs/exchange/r39/block-10/startup.json",
-    "sourcePin": "96d8f8074a9c38354af0a690a35f39f9b8eb313a742db5f57016bd6003ae382a",
-    "registrationCommit": "6ee8d265e6ceb9dab4dc080ee9c40c41916a3d0d",
+    "reportCount": 212,
+    "source": "docs/exchange/r39/block-11/startup.json",
+    "sourcePin": "1a4d11901e678c30275edaafbf322fb0afcafcb2e1639e04fb6d3ef727a0e1b4",
+    "priorClosure": "docs/exchange/r39/block-10/closure.json",
     "gpuRowsAtCheck": {
-      "Q24b": 73861,
-      "G24": 81
+      "Q24b": 90721,
+      "G25": 28841
     },
     "gpuValidAtCheck": {
-      "Q24b": 73855,
-      "G24": 81
-    }
+      "Q24b": 90715,
+      "G25": 28841
+    },
+    "earlyFiled": [
+      "R39-TP105-opening-count",
+      "R39-upload-G24"
+    ]
   }
 }

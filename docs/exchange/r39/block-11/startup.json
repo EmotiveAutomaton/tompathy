@@ -1,0 +1,152 @@
+{
+  "arm": {
+    "block": 11,
+    "armed_unix": 1796294255,
+    "block_end_unix": 1796315855,
+    "registeredCommit": "633b34b76a7825bad30c7577fc5cc42b1652aaa7",
+    "queues": {
+      "workstation_gpu": "9e9919d296b0a7b566f39e5b32fafb11e76e83bf8c0c6e97d282923a58bc35d8",
+      "workstation_cpu": "22b465eec5f0aa75ba0212325a934e52b2249c285e8f3d1b2d118b1d9c824b38",
+      "spark_cpu": "12e218d4c0c9a95766bf0908368c0c96cdcec18f3b094571f966f3800c87a729",
+      "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09"
+    }
+  },
+  "admission": {
+    "at": "2026-12-03T10:37:32.977712+00:00",
+    "sparkProgress": {
+      "at": "2026-12-03T10:37:28.452148+00:00",
+      "residentBytes": 21392869292,
+      "rows": 90721,
+      "total": 131703,
+      "valid": 90715
+    },
+    "sparkOwner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "gpuLocksHeld": true,
+    "cpuReleased": true,
+    "sparkCpuLockFree": true,
+    "sparkAvailableGiB": 91.42134094238281,
+    "sparkFreeDiskGiB": 2837.171012878418,
+    "sourcePins": 11,
+    "deliveredUTC": "2026-12-03T10:26:26.978Z",
+    "localGpuLockFree": false,
+    "localAvailableCommitGiB": 35.53261184692383,
+    "localCpuReleased": true,
+    "localGpuCarried": true,
+    "registeredCommit": "633b34b76a7825bad30c7577fc5cc42b1652aaa7"
+  },
+  "sparkCpu": {
+    "at": "2026-12-03T10:38:14.196402+00:00",
+    "transfers": {
+      "G24": {
+        "done.json": "33eb8eadec9a6555d1919cf8dc671ad2e8cf3805a248efa0f591738bb3ed056b",
+        "rows.jsonl": "2dc6d68fe50d59be43e8d5e3e5dc9e94cbf2212c2a2c716d680732256c9cd2e1"
+      }
+    },
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "spark_cpu",
+      "owner": {
+        "at": "2026-12-03T10:37:35.431123+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 2994738,
+        "startTicks": "125443515"
+      },
+      "queuePin": "12e218d4c0c9a95766bf0908368c0c96cdcec18f3b094571f966f3800c87a729",
+      "units": {
+        "card-TP105-opening-count": {
+          "ended": "2026-12-03T10:37:38.454442+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2994745,
+          "seconds": 3.000706195831299,
+          "started": "2026-12-03T10:37:35.449219+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP110-TP100-stories-agreed": {
+          "pid": 2995291,
+          "seconds": 0,
+          "started": "2026-12-03T10:37:38.461483+00:00",
+          "state": "running",
+          "tries": 1
+        },
+        "card-TP113-TP100-stories-tags-in": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        }
+      },
+      "updated": "2026-12-03T10:37:38.462349+00:00"
+    },
+    "runnerActive": true,
+    "runnerReleased": false,
+    "done": null,
+    "issues": {}
+  },
+  "workstationCpu": {
+    "idleSeconds": 30.000401973724365,
+    "lane": "workstation_cpu",
+    "owner": {
+      "at": "2026-12-03T10:37:36.544622+00:00",
+      "createdTicks": 134407678561385725,
+      "pid": 20392
+    },
+    "queuePin": "22b465eec5f0aa75ba0212325a934e52b2249c285e8f3d1b2d118b1d9c824b38",
+    "units": {
+      "handoff-G26": {
+        "seconds": 0,
+        "state": "pending",
+        "tries": 0
+      },
+      "upload-G24": {
+        "ended": "2026-12-03T10:37:43.563634+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 157812,
+        "seconds": 7.00217080116272,
+        "started": "2026-12-03T10:37:36.552385+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "upload-G25": {
+        "seconds": 0,
+        "state": "pending",
+        "tries": 0
+      }
+    },
+    "updated": "2026-12-03T10:38:13.571916+00:00"
+  },
+  "workstationCpuExact": true,
+  "workstationUploads": {
+    "G24": {
+      "at": "2026-12-03T10:37:42.679194+00:00",
+      "files": {
+        "done.json": "33eb8eadec9a6555d1919cf8dc671ad2e8cf3805a248efa0f591738bb3ed056b",
+        "rows.jsonl": "2dc6d68fe50d59be43e8d5e3e5dc9e94cbf2212c2a2c716d680732256c9cd2e1"
+      }
+    }
+  },
+  "earlyArtifacts": {
+    "TP105-opening-count": {
+      "result.json": "5e10aa90574d8fbd245aaae5de26357c77427b37bf3d7b52c7dcb7638184b2a3",
+      "table.tsv": "dd7e3631f37d1faba74af7adc5ea388516bf8577973773371f41298f2c10fa47",
+      "checks.json": "06c191a6b06507d1e6315e401d96d513f9b206ce7983a719c8079b4fb741a79b",
+      "workerReceipt": "fdb1ce54f7a2d2910ce2f9072a3e41e0068a47ff5dc7950236f4a7c7e15b4b28"
+    }
+  },
+  "priorG25": "docs/exchange/r39/block-10/closure.json",
+  "checkedUTC": "2026-12-03T10:38:14.951632+00:00"
+}

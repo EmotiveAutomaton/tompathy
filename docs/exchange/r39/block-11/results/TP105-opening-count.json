@@ -1,0 +1,27 @@
+{
+  "hashes": {
+    "result.json": "5e10aa90574d8fbd245aaae5de26357c77427b37bf3d7b52c7dcb7638184b2a3",
+    "table.tsv": "dd7e3631f37d1faba74af7adc5ea388516bf8577973773371f41298f2c10fa47",
+    "checks.json": "06c191a6b06507d1e6315e401d96d513f9b206ce7983a719c8079b4fb741a79b",
+    "workerReceipt": "fdb1ce54f7a2d2910ce2f9072a3e41e0068a47ff5dc7950236f4a7c7e15b4b28"
+  },
+  "result": {
+    "card": "TP105-opening-count",
+    "control": {
+      "matchesOriginalOrderAndTotals": true
+    },
+    "counts": {
+      "authors": 5426,
+      "authorsWith100": 852,
+      "authorsWith100SignedFourNeedEvents": 388,
+      "openings": 304365,
+      "valid": 304346
+    },
+    "limit": "This counts valid need-mark answers including none. The four-need signed-event count is descriptive. The slopes replay remains unresolved; no slope or share is estimated.",
+    "tables": {
+      "authorsRequired": 300,
+      "countGateMet": true,
+      "validAnswersRequired": 100
+    }
+  }
+}
