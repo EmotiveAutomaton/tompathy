@@ -1,3 +1,33 @@
+**Block 10 · Both GPUs are running in Gear 2. The workstation started G24, Spark continues Q24b, and Spark CPU started the first of five comparisons. The workstation CPU is idle because its queue is empty.**
+
+1. **Boundary.** The checkpoint arrived at 20:24:51 Pacific on December 2. Block 10 was armed at 20:27:34 after its queue files and source snapshots were verified against commit `6ee8d26`. [Startup verification](r39/block-10/startup.json)
+2. **Landed units.** No new study had finished at the startup check. The inventory and digest cover 204 filed reports.
+3. **Stopped units.** Both previous CPU dispatchers and the previous workstation GPU dispatcher had released their locks. Q24b continued under its original worker and dispatcher. The new empty workstation CPU queue exited normally.
+4. **Against, and clear.** No new scientific verdict at this boundary.
+5. **Machines.** Spark added 16,700 Q24b rows between the afternoon and evening observations and reached 73,861 of 131,703, including 73,855 valid. Until Block 10 started, the workstation GPU and both CPU lanes were idle for about six hours while the next queues awaited registration. At admission, the workstation had 53.14 GiB of available commit and Spark had 91.43 GiB of available RAM.
+6. **Next block.** G24 saved 81 valid answers in its first 81 of 30,000 openings. G25 follows on 82,548 sentences. Their registered estimates are 3.6 and 9.9 hours. Spark CPU began the third-wave concern atlas, followed by four chat and event comparisons of named loss. Their durations were unmeasured at registration. The next check is scheduled for December 3 at 02:28 Pacific.
+7. **Records.** [Block state](BLOCK_STATE.json) · [TP112](result-sheets/TP112.md) · [TP78](result-sheets/TP78.md) · [Digest](HELD_RESULTS_DIGEST.md)
+
+**December 2 afternoon · Spark’s GPU is running Q24b. The workstation GPU and Spark CPU are idle while their queues await committed registration. The workstation CPU has no queued study. Both machines are set to Gear 2.**
+
+1. **Boundary.** The six-hour wake arrived at 14:19:45 Pacific. Block 9 remains the last armed block.
+2. **Landed units.** No new study finished during this interval. All 204 filed reports, the inventory and the digest verified.
+3. **Stopped units.** The previous workstation dispatchers and Spark CPU dispatcher had exited and released their locks. The original Q24b worker and dispatcher retained theirs.
+4. **Against, and clear.** No new comparison reached a verdict.
+5. **Machines.** Between the morning and afternoon observations, Q24b added 16,240 saved rows in about 358 minutes. It reached 57,161 of 131,703, including 57,160 valid. Both CPU lanes were idle after their previously reported completions. The workstation GPU was reserved until 09:27 and free thereafter.
+6. **Next block.** The workstation GPU queue orders G24 (30,000 blog openings) before G25 (82,548 blog sentences). Spark CPU has five comparisons covering third-wave worries and the effects of reader agreement and tag directions on named-loss results. The final queue files match the reviewed drafts after accounting for snapshot location. Fresh admission follows committed registration. The next checkpoint is scheduled for 20:20 Pacific. [Verification](r39/block-10/registration-preflight.json)
+7. **Records.** [Block state](BLOCK_STATE.json) · [TP112](result-sheets/TP112.md) · [TP78](result-sheets/TP78.md) · [Digest](HELD_RESULTS_DIGEST.md)
+
+**December 2 morning · Spark GPU continues Q24b in Gear 2. At the owner’s 09:27 Pacific gear change, the workstation GPU was released for G24 and G25. Both GPUs are set to Gear 2. The workstation GPU and Spark CPU await committed registration.**
+
+1. **Boundary.** The six-hour wake arrived at 08:21:09 Pacific. Block 9 was armed at 02:20:02. The next block is prepared locally and awaits committed registration. [Preparation and host verification](r39/block-10/preparation.json)
+2. **Landed units.** The four Block 9 CPU results were verified and filed in the preceding return. The digest contains 204 reports.
+3. **Stopped units.** The prior CPU dispatchers exited and released their locks. The original Spark GPU dispatcher still holds its lease. No safety stop was observed.
+4. **Against, and clear.** No new study verdict at this boundary.
+5. **Machines.** Spark GPU supplied about six hours of filler work, with 40,921 of 131,703 continuation rows saved, including 40,920 valid. Spark CPU had four listed units of previously unmeasured duration, ran about 28 seconds and was idle for about 361 minutes after completion. Both workstation lanes had zero listed hours and were idle for about 361 minutes. The owner’s GPU reservation remained in effect.
+6. **Next block.** Spark carries Q24b. Spark CPU drafts cover 12 Worry Waves concern ratings on the third-wave long and short texts, two named-loss comparisons restricted to agreed reader fields, and two comparisons with tag directions retained. CPU hours are unmeasured. Dry-run verification checked the source census, original comparison hashes, registered snapshot bytes, known answers and invalid inputs. The atlas excludes actual-experience ratings and derived deltas from this arm. Source-wide multiplicity remains open. After the owner released the workstation at 09:27, the G24 then G25 queue and all five Spark CPU studies passed draft verification. Q24b had saved 43,821 rows, including 43,820 valid. [Updated verification](r39/block-10/gear-two-release.json) The next scheduled check is 14:20 Pacific.
+7. **Records.** [Block state](BLOCK_STATE.json) · [TP112](result-sheets/TP112.md) · [TP78](result-sheets/TP78.md) · [Digest](HELD_RESULTS_DIGEST.md)
+
 **Block 9 · Spark’s GPU continues Q24b in Gear 2. Both CPU queues are idle after the four registered studies finished. The workstation GPU is reserved for the owner in Gear 1.**
 
 1. **Boundary.** The desktop checkpoint arrived at 01:46:33 Pacific on December 2. Block 9 was armed at 02:20:02. All four CPU studies finished during startup verification. Their results are included in this return. [Block 8 closure](r39/block-08/closure.json) · [Block 9 startup](r39/block-09/startup.json) · [Block 9 closure](r39/block-09/closure.json)

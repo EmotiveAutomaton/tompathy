@@ -1,0 +1,166 @@
+{
+  "arm": {
+    "block": 10,
+    "armed_unix": 1796272054,
+    "block_end_unix": 1796293654,
+    "registeredCommit": "6ee8d265e6ceb9dab4dc080ee9c40c41916a3d0d",
+    "queues": {
+      "workstation_gpu": "f1d4e93f9427e96a9996853ef0abd638782167125afd4bbed23109052557534c",
+      "workstation_cpu": "c965dd98c981586b85909cc2de1e51e9a2a0caeb79ddf7524276e48831d48ebe",
+      "spark_cpu": "47e3f315f362236da0dd5257a77138e6751acf03a1cf344e0e480bf28149313c",
+      "spark_gpu": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09"
+    }
+  },
+  "admission": {
+    "at": "2026-12-03T04:27:32.760975+00:00",
+    "sparkProgress": {
+      "at": "2026-12-03T04:27:28.564187+00:00",
+      "residentBytes": 21392869292,
+      "rows": 73861,
+      "total": 131703,
+      "valid": 73855
+    },
+    "sparkOwner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "gpuLocksHeld": true,
+    "cpuReleased": true,
+    "sparkCpuLockFree": true,
+    "sparkAvailableGiB": 91.43165588378906,
+    "sparkFreeDiskGiB": 2835.9266929626465,
+    "sourcePins": 14,
+    "deliveredUTC": "2026-12-03T04:24:51.244Z",
+    "localGpuLockFree": true,
+    "localAvailableCommitGiB": 53.13804626464844,
+    "localReleased": true,
+    "registeredCommit": "6ee8d265e6ceb9dab4dc080ee9c40c41916a3d0d"
+  },
+  "sparkCpu": {
+    "at": "2026-12-03T04:28:30.233718+00:00",
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "spark_cpu",
+      "owner": {
+        "at": "2026-12-03T04:27:34.541302+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 2682351,
+        "startTicks": "123223426"
+      },
+      "queuePin": "47e3f315f362236da0dd5257a77138e6751acf03a1cf344e0e480bf28149313c",
+      "units": {
+        "card-TP109-wave-concern-items": {
+          "pid": 2682361,
+          "seconds": 0,
+          "started": "2026-12-03T04:27:34.560275+00:00",
+          "state": "running",
+          "tries": 1
+        },
+        "card-TP110-TP102c-agreed-chat": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "card-TP110-TP102c-agreed-events": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "card-TP113-TP102c-tags-in-chat": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        },
+        "card-TP113-TP102c-tags-in-events": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        }
+      },
+      "updated": "2026-12-03T04:27:34.561796+00:00"
+    },
+    "runnerActive": true,
+    "runnerReleased": false,
+    "done": null,
+    "issues": {}
+  },
+  "workstation_cpu": {
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "workstation_cpu",
+      "owner": {
+        "at": "2026-12-03T04:27:35.598531+00:00",
+        "createdTicks": 134407456551828997,
+        "pid": 200552
+      },
+      "queuePin": "c965dd98c981586b85909cc2de1e51e9a2a0caeb79ddf7524276e48831d48ebe",
+      "units": {},
+      "updated": "2026-12-03T04:27:35.610205+00:00"
+    },
+    "runnerActive": false,
+    "checkedUTC": "2026-12-03T04:28:30.939486+00:00",
+    "exit": {
+      "at": "2026-12-03T04:27:35.613042+00:00",
+      "owner": {
+        "at": "2026-12-03T04:27:35.598531+00:00",
+        "createdTicks": 134407456551828997,
+        "pid": 200552
+      },
+      "wall": 0.02116560935974121
+    }
+  },
+  "workstation_gpu": {
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "workstation_gpu",
+      "owner": {
+        "at": "2026-12-03T04:27:35.598175+00:00",
+        "createdTicks": 134407456551766379,
+        "pid": 200108
+      },
+      "queuePin": "f1d4e93f9427e96a9996853ef0abd638782167125afd4bbed23109052557534c",
+      "units": {
+        "G24": {
+          "pid": 31352,
+          "seconds": 0,
+          "started": "2026-12-03T04:27:35.612465+00:00",
+          "state": "running",
+          "tries": 1
+        },
+        "G25": {
+          "seconds": 0,
+          "state": "pending",
+          "tries": 0
+        }
+      },
+      "updated": "2026-12-03T04:27:35.619087+00:00"
+    },
+    "runnerActive": true,
+    "checkedUTC": "2026-12-03T04:28:30.950173+00:00",
+    "worker": {
+      "at": "2026-12-03T04:27:35.872772+00:00",
+      "createdTicks": 134407456556223057,
+      "job": "G24",
+      "pid": 143636,
+      "script": "c798006f4f7bcb52d9b74b6a2668884bbc1c744db6ba702fe5b36f8b0931bc08"
+    },
+    "gpuLockHeld": true,
+    "progress": {
+      "at": "2026-12-03T04:28:23.843130+00:00",
+      "residentBytes": 5994383931,
+      "rows": 81,
+      "total": 30000,
+      "valid": 81
+    }
+  }
+}

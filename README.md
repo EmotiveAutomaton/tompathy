@@ -1,6 +1,6 @@
 # ToMpathy
 
-The workstation is in Gear 1 with its GPU reserved for the owner. Spark is in Gear 2 and running Q24b after Q45 finished. [Current status](STATUS.md) · [Weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md)
+Both GPUs are running in Gear 2. Spark continues Q24b, and the workstation is reading 30,000 blog openings for G24. G25 follows on the workstation. [Current status](STATUS.md) · [Weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md)
 
 The November 27–29 [engine return](docs/exchange/THEORY_RETURN_2026-11-29.md) tracks the two GPU queues, the reliability of their marks and the evidence for each proposed display change. The first change names the legacy belonging tag **acceptance**. [TP71](docs/exchange/result-sheets/TP71.md)
 
