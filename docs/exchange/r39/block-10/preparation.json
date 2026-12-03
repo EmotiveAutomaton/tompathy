@@ -1,0 +1,104 @@
+{
+  "at": "2026-12-02T16:22:43.373312+00:00",
+  "owner": {
+    "at": "2026-12-02T01:11:37.444448+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "job": "Q24b",
+    "pid": 1278044,
+    "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+    "startTicks": "113407716"
+  },
+  "dispatcher": {
+    "at": "2026-12-01T02:15:41.718690+00:00",
+    "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+    "pid": 4132682,
+    "startTicks": "105152145"
+  },
+  "progress": {
+    "at": "2026-12-02T16:22:30.415626+00:00",
+    "residentBytes": 21392869292,
+    "rows": 40921,
+    "total": 131703,
+    "valid": 40920
+  },
+  "gpuLocksHeld": true,
+  "cpuReleased": true,
+  "safetyStop": false,
+  "wave3Counts": {
+    "long": 1152,
+    "short": 1084
+  },
+  "wave3Writers": 1152,
+  "wave3Fields": [
+    "ccaq_actual_domviolence_wave3",
+    "ccaq_actual_financial_wave3",
+    "ccaq_actual_gettingbasics_wave3",
+    "ccaq_actual_losingjob_wave3",
+    "ccaq_actual_mental_lovedones_wave3",
+    "ccaq_actual_mental_own_wave3",
+    "ccaq_actual_physical_lovedones_wave3",
+    "ccaq_actual_physical_own_wave3",
+    "ccaq_actual_safety_lovedones_wave3",
+    "ccaq_actual_safety_own_wave3",
+    "ccaq_actual_separatedfamily_wave3",
+    "ccaq_actual_socialunrest_wave3",
+    "ccaq_domviolence_delta",
+    "ccaq_financial_delta",
+    "ccaq_gettingbasics_delta",
+    "ccaq_losingjob_delta",
+    "ccaq_mental_lovedones_delta",
+    "ccaq_mental_own_delta",
+    "ccaq_physical_lovedones_delta",
+    "ccaq_physical_own_delta",
+    "ccaq_safety_lovedones_delta",
+    "ccaq_safety_own_delta",
+    "ccaq_separatedfamily_delta",
+    "ccaq_socialunrest_delta",
+    "ccaq_worry_domviolence_wave3",
+    "ccaq_worry_financial_wave3",
+    "ccaq_worry_gettingbasics_wave3",
+    "ccaq_worry_losingjob_wave3",
+    "ccaq_worry_mental_lovedones_wave3",
+    "ccaq_worry_mental_own_wave3",
+    "ccaq_worry_physical_lovedones_wave3",
+    "ccaq_worry_physical_own_wave3",
+    "ccaq_worry_safety_lovedones_wave3",
+    "ccaq_worry_safety_own_wave3",
+    "ccaq_worry_separatedfamily_wave3",
+    "ccaq_worry_socialunrest_wave3"
+  ],
+  "inputPins": {
+    "cards/TP102c-chat/result.json": "df2de13ae3fb2e5bf462a37e3612c71446c23d3ae30e6bdba579f171f06fc324",
+    "cards/TP102c-events/result.json": "18d1369458c452045354a11d41772b7c4cd4eaac061aa58c14a3b3c35fe207ef",
+    "replay/cell_contrast.ok": "463868b806ffdd243abe1e0094e9d037ded3c28619c239d9cca5732a25b4884b",
+    "replay/own_cross.ok": "d546eaba3db700a19327e181ebe09166162315c322a9cdb24baf17925c0291cc"
+  },
+  "localReserved": true,
+  "deliveredUTC": "2026-12-02T16:21:09.826Z",
+  "draftQueues": {
+    "workstation_cpu": {
+      "units": [],
+      "draftQueuePin": "4a4133974e115754a1b43ba191f67078ae542ec782f6bed6797d785d2644fc09",
+      "snapshotFiles": 618
+    },
+    "workstation_gpu": {
+      "units": [],
+      "draftQueuePin": "4f8d89979e41687f1392e26b07bee93795030ec17c597d8174c58cccc37d7ffd",
+      "snapshotFiles": 618
+    },
+    "spark_cpu": {
+      "units": [
+        "card-TP109-wave-concern-items",
+        "card-TP110-TP102c-agreed-chat",
+        "card-TP110-TP102c-agreed-events",
+        "card-TP113-TP102c-tags-in-chat",
+        "card-TP113-TP102c-tags-in-events"
+      ],
+      "draftQueuePin": "9e58375f0dd22ce051b21091fbbdef7897712e7d780f6d6e1d7c45be32f87827",
+      "snapshotFiles": 74
+    }
+  },
+  "checked": "Five Spark CPU units; known-answer and rejection checks for writer ratings, agreement, tag projection and the registered contrast. No study fit ran.",
+  "armed": false,
+  "priorBlock": 9
+}

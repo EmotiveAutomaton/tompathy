@@ -1,0 +1,61 @@
+{
+  "effectiveUTC": "2026-12-02T17:27:11.507592+00:00",
+  "workstationGear": 2,
+  "sparkGear": 2,
+  "previousHoldPin": "2b02e09f2deb9dcca157e6134c44bf5393a1991934a435bf3396a6457b390374",
+  "previousWorkstationRunnersExited": true,
+  "workstationLockFreeAtCheck": true,
+  "spark": {
+    "checkedUTC": "2026-12-02T17:27:11.007962+00:00",
+    "owner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "progress": {
+      "at": "2026-12-02T17:27:06.497096+00:00",
+      "residentBytes": 21392869292,
+      "rows": 43821,
+      "total": 131703,
+      "valid": 43820
+    },
+    "sharedGpuLockHeld": true
+  },
+  "draftLanes": {
+    "workstation_gpu": {
+      "units": [
+        "G24",
+        "G25"
+      ],
+      "snapshotFiles": 618,
+      "queuePin": "80fab0646d6e92652c404d84ef8cf2f841fd75232d718030c1d8dc0056e56761"
+    },
+    "workstation_cpu": {
+      "units": [],
+      "snapshotFiles": 618,
+      "queuePin": "bc2ff932bafbf69c9541b5a41c169e62deadf09caad725e5aff94779a77c7dc8"
+    },
+    "spark_cpu": {
+      "units": [
+        "card-TP109-wave-concern-items",
+        "card-TP110-TP102c-agreed-chat",
+        "card-TP110-TP102c-agreed-events",
+        "card-TP113-TP102c-tags-in-chat",
+        "card-TP113-TP102c-tags-in-events"
+      ],
+      "snapshotFiles": 74,
+      "queuePin": "46b0a18c8f55df5b3192172aafccf2a5f1629881746cf0950d0f1397e70b9971"
+    }
+  },
+  "state": "Draft, awaiting committed registration",
+  "reportsVerifiedInPriorBlock": 204
+}

@@ -9,7 +9,7 @@ from scipy.special import expit
 from w39_cards import CHANNELS
 from w39_episodes import GROUPS, group_scores, number
 from w39_frozen import Q21, REG
-from w39_source import SCALES, SUPPORT, WAVES
+from w39_source import SCALES, SUPPORT, WAVES, present
 from w39_waves import frozen, per_text
 
 
@@ -22,13 +22,46 @@ def support_items(rows):
     return names, values
 
 
+def wave_concern_items(rows, names):
+    """Bind each third-wave text to the twelve concern ratings for its writer."""
+    columns = ["ccaq_worry_" + name + "_wave3" for name in names]
+    seen = {}
+    positions = set()
+    values = []
+    for row in rows:
+        key = (row["writer"], row["kind"])
+        source = row["concerns"]
+        if key in positions or {k for k in source if k.startswith("ccaq_worry_")} != set(columns):
+            raise ValueError("Repeated text position or a different worry-item roster")
+        positions.add(key)
+        items = tuple(float(source[k]) if present(source[k]) else None for k in columns)
+        if any(v is not None and v not in range(1, 10) for v in items):
+            raise ValueError("Worry rating outside the released 1–9 scale")
+        if seen.setdefault(row["writer"], items) != items:
+            raise ValueError("Two texts from one wave have different writer ratings")
+        values.append(items)
+    return np.array(values, dtype=float)
+
+
 def measure(week, card, check):
     import op_own_cross as own
 
-    source = {"TP109-waves-scales": WAVES, "TP109-wave-event-impact": WAVES, "TP109-support-balances": SUPPORT,
+    source = {"TP109-waves-scales": WAVES, "TP109-wave-event-impact": WAVES,
+              "TP109-wave-concern-items": WAVES, "TP109-support-balances": SUPPORT,
               "TP109-support-items": SUPPORT}[card]
     rows, d = frozen(week, source, ("x", "needX", "tagLogits", "ten", "worry"), check)
-    if card == "TP109-wave-event-impact":
+    if card == "TP109-wave-concern-items":
+        mask = np.array([r["kind"] in ("long", "short") and r["wave"] == 3 for r in rows])
+        selected = [r for r, use in zip(rows, mask, strict=True) if use]
+        from w39_worry_followup import MAPPING
+
+        names = sorted(lane.read(MAPPING)["items"])
+        who = np.unique([r["writer"] for r in selected], return_inverse=True)[1]
+        if len(names) != 12 or len(selected) != 2236 or len(np.unique(who)) != 1152:
+            raise ValueError("Third-wave concern census differs")
+        y = wave_concern_items(selected, names)
+        d = {k: v[mask] for k, v in d.items()}
+    elif card == "TP109-wave-event-impact":
         mask = np.array([r["kind"] == "event" for r in rows])
         events = [r for r in rows if r["kind"] == "event"]
         ratings = []

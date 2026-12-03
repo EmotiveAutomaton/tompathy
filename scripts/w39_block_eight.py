@@ -7,6 +7,26 @@ import w39_register as reg
 PREVIOUS = reg.PUBLIC.parent / "block-07"
 
 
+def blog_gpu_units(gpu):
+    """Select the registered G24 then G25 fillers on an owner-released GPU."""
+    base = gpu["week"] + "/"
+    template = next(u for u in gpu["units"] if u["id"] == "G13r")
+    gpu["units"] = [dict(template, id="G24", cmd=template["cmd"][:4] + ["G24"],
+                         expected=[base + "jobs/G24/done.json"],
+                         report="docs/exchange/r48/R39-G24.md", estimatedHours=3.6,
+                         needs=[], needs_files=[base + "copies/blog-order.json"],
+                         inputPins={base + "copies/blog-order.json":
+                                    "279324d0c42f716ab95b1c2fabc523c582cb6f85fbe577f317e75d131746197c"})]
+    g25_inputs = {
+        base + "cards/TP101/gate/gate.json": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+        base + "../rapid-20261127/Q31-registration.json": "6aa593aedf27e353db6751c652a166e0a76955e89185708866f45e0e51e31096",
+    }
+    gpu["units"].append(dict(template, id="G25", cmd=template["cmd"][:4] + ["G25"],
+                             expected=[base + "jobs/G25/done.json"], estimatedHours=9.9,
+                             needs=[], needs_files=list(g25_inputs), inputPins=g25_inputs,
+                             report="docs/exchange/r48/R39-G25.md"))
+
+
 def build(draft=True):
     dest = (reg.WEEK / "drafts" if draft else reg.PUBLIC.parent) / "block-08"
     if (reg.WEEK / "blocks/8/armed.json").exists():
@@ -65,22 +85,7 @@ def build(draft=True):
             raise ValueError("Workstation GPU reservation requires an empty queue")
         reg.dump(dest / "workstation_gpu.json", gpu)
         return dest
-    base = gpu["week"] + "/"
-    template = next(u for u in gpu["units"] if u["id"] == "G13r")
-    gpu["units"] = [dict(template, id="G24", cmd=template["cmd"][:4] + ["G24"],
-                         expected=[base + "jobs/G24/done.json"],
-                         report="docs/exchange/r48/R39-G24.md", estimatedHours=3.6,
-                         needs=[], needs_files=[base + "copies/blog-order.json"],
-                         inputPins={base + "copies/blog-order.json":
-                                    "279324d0c42f716ab95b1c2fabc523c582cb6f85fbe577f317e75d131746197c"})]
-    g25_inputs = {
-        base + "cards/TP101/gate/gate.json": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
-        base + "../rapid-20261127/Q31-registration.json": "6aa593aedf27e353db6751c652a166e0a76955e89185708866f45e0e51e31096",
-    }
-    gpu["units"].append(dict(template, id="G25", cmd=template["cmd"][:4] + ["G25"],
-                             expected=[base + "jobs/G25/done.json"], estimatedHours=9.9,
-                             needs=[], needs_files=list(g25_inputs), inputPins=g25_inputs,
-                             report="docs/exchange/r48/R39-G25.md"))
+    blog_gpu_units(gpu)
     reg.dump(dest / "workstation_gpu.json", gpu)
     return dest
 

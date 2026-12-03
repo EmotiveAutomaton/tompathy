@@ -56,10 +56,19 @@ def named(week, panel, job, role, ids):
     return values
 
 
+def agreed(left, right):
+    if left.shape != right.shape:
+        raise ValueError("Reader arrays have different shapes")
+    return np.where((left >= 0) & (left == right), left, -1)
+
+
 def measure(week, card, check):
     import op_cell_contrast as contrast
 
-    panel = {"TP102c-chat": "ed", "TP102c-events": "envent"}[card]
+    variant, source_name = card.rsplit("-", 1)
+    if variant not in ("TP102c", "TP110-TP102c-agreed", "TP113-TP102c-tags-in"):
+        raise ValueError("Unregistered named-loss comparison")
+    panel = {"chat": "ed", "events": "envent"}[source_name]
     require_pin(week / "cards/TP101/gate/gate.json", GATE)
     root, source = load(week)
     ids = np.load(root / (panel + "-ids.npy"), allow_pickle=False)
@@ -69,7 +78,8 @@ def measure(week, card, check):
         )
     channels = source["panels"][panel]["channels"]
     labels = ["SADNESS", "FEAR"] if panel == "ed" else ["SADNESS"]
-    residual = outside_tags(channel[[channels.index(k) for k in labels]], tags)
+    weights = channel[[channels.index(k) for k in labels]]
+    residual = weights if variant == "TP113-TP102c-tags-in" else outside_tags(weights, tags)
     y = standardized(x @ residual.T)
     ref = lane.read(week / "copies/key-timing.json")
     require_pin(week / "copies" / ref["file"], ref["pin"])
@@ -100,6 +110,8 @@ def measure(week, card, check):
         rating = np.array([lookup[i] for i in ids])
         anxious = rating >= 6
         missing_target = int((~np.isfinite(rating)).sum())
+    if variant == "TP110-TP102c-agreed":
+        by_role = {"agreed": agreed(by_role["B"], by_role["W"])}
     controls = {}
     missing_marks = {}
     for role, mark in by_role.items():
@@ -117,6 +129,8 @@ def measure(week, card, check):
         role: named(week, panel, job, role, ids)
         for role, job in (("B", "Q42"), ("W", "G19"))
     }
+    if variant == "TP110-TP102c-agreed":
+        selected = {"agreed": agreed(selected["B"], selected["W"])}
     out = {
         "card": card,
         "counts": {
@@ -132,6 +146,11 @@ def measure(week, card, check):
         "scope": "Each reader supplies its own need, direction and named-loss marks. Assigned-word comparisons also use each reader's matching strata separately.",
         "limit": "The channel and named-loss readers use the same words. The Crowd-enVENT anxious field is a personality self-description.",
     }
+    if variant == "TP110-TP102c-agreed":
+        out["scope"] = ("Only fields used by each comparison require agreement. Named loss uses need "
+                        "and named loss. Assigned words use need and direction.")
+    elif variant == "TP113-TP102c-tags-in":
+        out["scope"] = "The original channel weights retain their tag directions. All other choices are fixed."
     rotations = np.empty((200, len(x), len(labels)), dtype=np.float64)
     for index in range(200):
         check()
@@ -178,4 +197,13 @@ def measure(week, card, check):
                     need * len(CHANGE) + direction,
                     "higher" if label == "SADNESS" else "no_higher",
                 )
+    if variant != "TP102c":
+        prior = lane.read(week / "cards" / ("TP102c-" + source_name) / "result.json")
+        for key, row in out["tables"].items():
+            role, contrast_name = key.split("/", 1)
+            refs = ("B", "W") if role == "agreed" else (role,)
+            row["primaryVerdicts"] = {r: prior["tables"][r + "/" + contrast_name]["verdict"]["word"]
+                                      for r in refs}
+            row["changedFrom"] = [r for r, word in row["primaryVerdicts"].items()
+                                  if word != row["verdict"]["word"]]
     return out

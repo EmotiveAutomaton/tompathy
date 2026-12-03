@@ -1,0 +1,94 @@
+{
+  "verifiedUTC": "2026-12-02T22:23:33.924180+00:00",
+  "state": "Queues prepared locally, awaiting committed registration and launch admission.",
+  "armed": false,
+  "gear": {
+    "workstation": 2,
+    "spark": 2
+  },
+  "observed": {
+    "checkedUTC": "2026-12-02T22:20:42.551969+00:00",
+    "owner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "progress": {
+      "at": "2026-12-02T22:20:22.482112+00:00",
+      "residentBytes": 21392869292,
+      "rows": 57161,
+      "total": 131703,
+      "valid": 57160
+    },
+    "gpuLocksHeld": true,
+    "priorCpuReleased": true,
+    "deliveredUTC": "2026-12-02T22:19:45.886Z",
+    "workstationGpuLockFree": true,
+    "localReleased": true,
+    "block10Armed": false
+  },
+  "lanes": {
+    "workstation_cpu": {
+      "queuePin": "c965dd98c981586b85909cc2de1e51e9a2a0caeb79ddf7524276e48831d48ebe",
+      "draftQueuePin": "bc2ff932bafbf69c9541b5a41c169e62deadf09caad725e5aff94779a77c7dc8",
+      "units": [],
+      "manifestPin": "1e9ddcb0ba6fd9c1300993e6441673a28526196b18a8da86716f91abd500b1b6",
+      "snapshotFiles": 618,
+      "draftEquivalent": true
+    },
+    "workstation_gpu": {
+      "queuePin": "f1d4e93f9427e96a9996853ef0abd638782167125afd4bbed23109052557534c",
+      "draftQueuePin": "80fab0646d6e92652c404d84ef8cf2f841fd75232d718030c1d8dc0056e56761",
+      "units": [
+        "G24",
+        "G25"
+      ],
+      "manifestPin": "1e9ddcb0ba6fd9c1300993e6441673a28526196b18a8da86716f91abd500b1b6",
+      "snapshotFiles": 618,
+      "draftEquivalent": true
+    },
+    "spark_cpu": {
+      "queuePin": "47e3f315f362236da0dd5257a77138e6751acf03a1cf344e0e480bf28149313c",
+      "draftQueuePin": "46b0a18c8f55df5b3192172aafccf2a5f1629881746cf0950d0f1397e70b9971",
+      "units": [
+        "card-TP109-wave-concern-items",
+        "card-TP110-TP102c-agreed-chat",
+        "card-TP110-TP102c-agreed-events",
+        "card-TP113-TP102c-tags-in-chat",
+        "card-TP113-TP102c-tags-in-events"
+      ],
+      "manifestPin": "c7e38b9d8660ec055e13bbb2ceec3c6e3e8bfb938f13aa8471e0c46737ef2168",
+      "snapshotFiles": 74,
+      "draftEquivalent": true
+    }
+  },
+  "sparkGpuCarry": {
+    "originalBlock": 5,
+    "owner": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "queuePin": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+    "reader": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    }
+  },
+  "inputs": "Workstation unit inputs match. Recheck remote CPU inputs at admission.",
+  "newScientificResults": 0
+}
