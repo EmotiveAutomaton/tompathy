@@ -217,6 +217,11 @@ def run(week, job, name):
 
                     items = roster(week, guard.check)
                     roles = ["W"]
+                elif job == "G26":
+                    from w39_rosters import forum_isear_need
+
+                    items = forum_isear_need(week)
+                    roles = ["W"]
                 elif job in ("Q45", "Q24b"):
                     items = blogs(week, job, guard.check)
                     roles = ["B"]

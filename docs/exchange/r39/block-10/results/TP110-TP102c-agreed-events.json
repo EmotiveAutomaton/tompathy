@@ -1,0 +1,66 @@
+{
+  "result": {
+    "card": "TP110-TP102c-agreed-events",
+    "control": {
+      "lossMinusGainSadnessSD": {
+        "agreed": 0.7826132111281356
+      }
+    },
+    "counts": {
+      "anxious": 2401,
+      "missingNamedLoss": {
+        "agreed": 749
+      },
+      "missingNeedOrDirection": {
+        "agreed": 2327
+      },
+      "missingTarget": 0,
+      "texts": 6600,
+      "writers": 2379
+    },
+    "limit": "The channel and named-loss readers use the same words. The Crowd-enVENT anxious field is a personality self-description.",
+    "scope": "Only fields used by each comparison require agreement. Named loss uses need and named loss. Assigned words use need and direction.",
+    "tables": {
+      "agreed/named-loss/SADNESS": {
+        "changedFrom": [],
+        "primaryVerdicts": {
+          "B": "met",
+          "W": "met"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.3832238341156627,
+          "band_lo": -0.4239838650130147,
+          "n_a": 306,
+          "n_a_all": 308,
+          "n_b": 1140,
+          "n_b_all": 1234,
+          "n_clusters": 2379,
+          "n_rot": 200,
+          "n_strata_used": 6,
+          "n_texts": 6600,
+          "pct": 100.0,
+          "raw": 0.9503116344567902,
+          "raw_hi": 1.0651330673354051,
+          "raw_lo": 0.8305278726320532,
+          "reason": "",
+          "strat": 0.9262300285126929,
+          "strat_hi": 1.0403417502967183,
+          "strat_lo": 0.8161679780880143,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      }
+    }
+  },
+  "hashes": {
+    "result.json": "0e73285d7f82d69c9bc2c227a80f298c348b539a838a10bd7fe142feef5220f7",
+    "table.tsv": "901c067f31c23544cb481f44a4f50423c66e07a1987f54f8082de397f2ab2c60",
+    "checks.json": "708a6c15b7de8941f305a42a8513a4837b41d65676f511f3855b8829158619dc",
+    "workerReceipt": "3d1ba5c603d3b871ed5a00755fd1e33b338e390313fb08abf4e4fee030d28d37"
+  }
+}

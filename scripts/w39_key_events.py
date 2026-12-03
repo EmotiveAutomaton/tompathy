@@ -39,8 +39,10 @@ def intercept(x, weight, scores):
 def measure(week, card, check):
     import op_keys_carry as op
 
-    sensitivity = card == "TP113-TP100-tags-in"
-    companion = card == "TP110-TP100-agreed"
+    stories = card in ("TP100-stories", "TP113-TP100-stories-tags-in", "TP110-TP100-stories-agreed")
+    sensitivity = card in ("TP113-TP100-tags-in", "TP113-TP100-stories-tags-in")
+    companion = card in ("TP110-TP100-agreed", "TP110-TP100-stories-agreed")
+    primary = "TP100-stories" if stories else "TP100-events"
     if not sensitivity and not companion and card not in ("TP100-events", "TP100-stories"):
         raise ValueError("Unexpected transfer unit")
     root, source = load(week)
@@ -49,7 +51,7 @@ def measure(week, card, check):
     require_pin(file, meta["pin"])
     panels, counts = [], {}
     with np.load(file, allow_pickle=False) as timing:
-        for panel in ("ed", "envent") if card != "TP100-stories" else ("ed",):
+        for panel in ("ed",) if stories else ("ed", "envent"):
             ids = np.load(root / (panel + "-ids.npy"), allow_pickle=False)
             if not np.array_equal(ids, timing[panel + "Ids"]):
                 raise ValueError("Timing was prepared in another order")
@@ -87,10 +89,13 @@ def measure(week, card, check):
                     for role, k in keys.items()
                 },
             )
-    if card == "TP100-stories":
+    if stories:
         from w39_story_keys import held_panel
 
-        story, counts["stories"] = held_panel(week, check)
+        story, counts["stories"] = held_panel(week, check, keep_tags=sensitivity)
+        if companion:
+            story["keys"] = {"agreed": agreed_keys(story["keys"])}
+            counts["stories"]["agreedUsable"] = int((story["keys"]["agreed"]["need"] >= 0).sum())
         panels.append(story)
     ed, ev = panels
     labels = ["SADNESS", "PRIDE"] + [
@@ -151,18 +156,21 @@ def measure(week, card, check):
                 else "undecided"
             )
     if sensitivity:
-        original = lane.read(week / "cards/TP100-events/result.json")["tables"]
+        original = lane.read(week / "cards" / primary / "result.json")["tables"]
         for key, row in tables.items():
             row["primaryDisposition"] = original[key]["disposition"]
             row["turnedOver"] = row["disposition"] != original[key]["disposition"]
     if companion:
-        original = lane.read(week / "cards/TP100-events/result.json")["tables"]
+        original = lane.read(week / "cards" / primary / "result.json")["tables"]
         for key, row in tables.items():
             label = key.split("/")[1]
             row["primaryDispositions"] = {
                 role: original[role + "/" + label]["disposition"] for role in ("B", "W")
             }
             row["scope"] = "Both readers agree on timing, need and direction in fit and evaluation."
+            if stories:
+                row["scope"] = "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+                row["changedFrom"] = [r for r, v in row["primaryDispositions"].items() if row["disposition"] != v]
     if card == "TP100-stories":
         events = lane.read(week / "cards/TP100-events/result.json")
         for key, row in tables.items():
@@ -178,7 +186,7 @@ def measure(week, card, check):
         "control": controls,
         "tables": tables,
         "timingRule": meta["rule"]
-        if card != "TP100-stories"
+        if not stories
         else "Chat uses unanimous timing. Each changed story sentence uses its original Q30 timing.",
         "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",
         "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",

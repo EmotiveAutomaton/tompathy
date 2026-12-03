@@ -123,6 +123,25 @@ def isear_sentences(week):
     return rows
 
 
+def forum_isear_need(week):
+    """G26 reads original forum comments and the registered ISEAR sentences."""
+    from rapid_sentences import GO
+
+    path = week.parent / OLD / "inputs/go.jsonl.gz"
+    gpu.require_pin(path, GO)
+    with gzip.open(path, "rt", encoding="utf8") as stream:
+        comments = [json.loads(line) for line in stream]
+    sentences = isear_sentences(week)
+    rows = comments + sentences
+    if (len(comments), len(sentences)) != (11571, 21247):
+        raise ValueError("G26 source counts differ")
+    if any(set(r) != {"id", "text"} or not isinstance(r["text"], str) for r in rows):
+        raise ValueError("G26 requires the original ID and text only")
+    if len({r["id"] for r in rows}) != len(rows):
+        raise ValueError("Repeated G26 ID")
+    return rows
+
+
 def registered_blog_sentences(week, check):
     from rapid_blog_gpu import calendar
     from tompathy_engine.eval.readers.tp31_teacher import sentences

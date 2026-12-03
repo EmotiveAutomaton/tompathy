@@ -1,0 +1,57 @@
+{
+  "block": 11,
+  "code": {
+    "code.json": "be2a502598022d0c115c29ee4c243e4cdda266d2ac249b4749de01b6d7fab573",
+    "scripts/w39_gpu.py": "5ded3746f495590169f656e2421af11293e300f4ab827eba61970c4f7b3f25fb",
+    "scripts/w39_lock.py": "d9403ddab0ee142d73d94656d4ca19846f3bb795c9eb4f50c8e06ea77f48c9e5",
+    "scripts/w39_runner.py": "c9b0ee60b684760e2dd9b9d16389e75e4fa70f92c43af16627e471b4ea917dd7"
+  },
+  "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation",
+  "deadline_unix": 1796486400,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation/scripts;E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation/engine",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "workstation_gpu",
+  "state_dir": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/blocks/11/workstation_gpu",
+  "units": [
+    {
+      "bundlePin": "608e44064ccf8be1d50d85fd62980cc5bb37e77e31444d7ebb2a9b6f4bb139cb",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_gpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "G26"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/block-11-workstation",
+      "estimatedHours": 3.9,
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G26/done.json"
+      ],
+      "filler": true,
+      "id": "G26",
+      "inputPins": {
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../person-teacher/cb/isear.json": "98e1db40cf3f2a08e649ab41a94c617ad66e780c8e74f9b6ff59050cbdc45055",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/Q29-inputs/local-parent-joins.json": "04298592cfd6f45b981f50f5c25c3d414eb5e7a727f2c7e8e6848356bcd03b83",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/Q29-inputs/manifest.json": "0bcffa7b7210a67a9562303a9d8d50ea7c6315b8a263a218e502ae8b52e46453",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/inputs/go.jsonl.gz": "0e0ff8c5330f98bd6d73cfa70a597542dee19071c0400dc3084a823f1eb61f78"
+      },
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/inputs/go.jsonl.gz",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/Q29-inputs/manifest.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../rapid-20261127/Q29-inputs/local-parent-joins.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/../person-teacher/cb/isear.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G25/done.json"
+      ],
+      "packetPin": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660",
+      "report": "docs/exchange/r48/R39-G26.md",
+      "script": "scripts/w39_gpu.py",
+      "scriptPin": "5ded3746f495590169f656e2421af11293e300f4ab827eba61970c4f7b3f25fb",
+      "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted."
+    }
+  ],
+  "week": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129"
+}

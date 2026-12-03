@@ -87,7 +87,10 @@ def upload(week, name):
     run = lambda *args: (
         subprocess.run(list(args), check=True, capture_output=True, text=True).stdout
     )
-    ssh = lambda *args: run("ssh", "-o", "BatchMode=yes", "spark", *args)
+    options = ["-o", "BatchMode=yes"]
+    if config := os.environ.get("W39_SPARK_SSH_CONFIG"):
+        options += ["-F", config]
+    ssh = lambda *args: run("ssh", *options, "spark", *args)
     ssh("mkdir", "-p", dest)
     for local in names:
         expected = lane.pin(local)
@@ -95,7 +98,7 @@ def upload(week, name):
         tmp = final + ".partial-" + expected
         if (
             subprocess.run(
-                ["ssh", "-o", "BatchMode=yes", "spark", "test", "-f", final],
+                ["ssh", *options, "spark", "test", "-f", final],
                 check=False,
             ).returncode
             == 0
@@ -103,7 +106,7 @@ def upload(week, name):
             if ssh("sha256sum", final).split()[0] != expected:
                 raise ValueError("Earlier transfer differs")
             continue
-        run("scp", "-q", "-o", "BatchMode=yes", str(local), "spark:" + tmp)
+        run("scp", "-q", *options, str(local), "spark:" + tmp)
         if ssh("sha256sum", tmp).split()[0] != expected:
             raise ValueError("Uploaded artifact differs")
         ssh("mv", "-n", tmp, final)
@@ -295,7 +298,8 @@ def work(week, kind, name):
                 if name in ("TP94a","TP94bcde","TP94f","TP94g","TP107a","TP107b","TP107c","TP107d","TP97a","TP97b","TP97c","TP97d",
                             "TP100-events","TP113-TP100-tags-in","TP100-stories","TP109-waves-scales","TP109-support-balances","TP109-support-items","TP110-TP100-agreed","TP102c-chat","TP102c-events","TP108a-observed","TP106","TP77-isear","TP109-wave-event-impact","TP110-TP92c-shuffles","TP113-TP92c-length","TP113-TP92c-study",
                             "TP109-wave-concern-items","TP110-TP102c-agreed-chat","TP110-TP102c-agreed-events",
-                            "TP113-TP102c-tags-in-chat","TP113-TP102c-tags-in-events"):
+                            "TP113-TP102c-tags-in-chat","TP113-TP102c-tags-in-events","TP105-opening-count",
+                            "TP113-TP100-stories-tags-in","TP110-TP100-stories-agreed"):
                     saved = attempt / "worker-result.json"
                     code = guarded_child([sys.executable,"-B",str(Path(__file__).with_name("w39_study_worker.py")),
                                           str(week),name,str(saved)],check_cpu)

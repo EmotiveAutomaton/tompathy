@@ -1,0 +1,281 @@
+{
+  "spark": {
+    "at": "2026-12-03T10:28:19.945328+00:00",
+    "gpuOwner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "gpuDispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "gpuProgress": {
+      "at": "2026-12-03T10:28:10.222076+00:00",
+      "residentBytes": 21392869292,
+      "rows": 90301,
+      "total": 131703,
+      "valid": 90295
+    },
+    "sharedCpuReleased": true,
+    "status": {
+      "idleSeconds": 0.0,
+      "lane": "spark_cpu",
+      "owner": {
+        "at": "2026-12-03T04:27:34.541302+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 2682351,
+        "startTicks": "123223426"
+      },
+      "queuePin": "47e3f315f362236da0dd5257a77138e6751acf03a1cf344e0e480bf28149313c",
+      "units": {
+        "card-TP109-wave-concern-items": {
+          "ended": "2026-12-03T04:28:55.589888+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682361,
+          "seconds": 81.02478957176208,
+          "started": "2026-12-03T04:27:34.560275+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP110-TP102c-agreed-chat": {
+          "ended": "2026-12-03T04:29:06.614267+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682682,
+          "seconds": 11.004645347595215,
+          "started": "2026-12-03T04:28:55.604698+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP110-TP102c-agreed-events": {
+          "ended": "2026-12-03T04:29:12.636939+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682705,
+          "seconds": 6.0027689933776855,
+          "started": "2026-12-03T04:29:06.628884+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP113-TP102c-tags-in-chat": {
+          "ended": "2026-12-03T04:29:23.661878+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682717,
+          "seconds": 11.005328893661499,
+          "started": "2026-12-03T04:29:12.652074+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP113-TP102c-tags-in-events": {
+          "ended": "2026-12-03T04:29:29.684344+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682743,
+          "seconds": 6.003286123275757,
+          "started": "2026-12-03T04:29:23.676627+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      },
+      "updated": "2026-12-03T04:29:29.706826+00:00"
+    },
+    "runnerActive": false,
+    "runnerReleased": true,
+    "done": {
+      "at": "2026-12-03T04:29:29.702939+00:00",
+      "listed": 5,
+      "owner": {
+        "at": "2026-12-03T04:27:34.541302+00:00",
+        "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+        "pid": 2682351,
+        "startTicks": "123223426"
+      },
+      "units": {
+        "card-TP109-wave-concern-items": {
+          "ended": "2026-12-03T04:28:55.589888+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682361,
+          "seconds": 81.02478957176208,
+          "started": "2026-12-03T04:27:34.560275+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP110-TP102c-agreed-chat": {
+          "ended": "2026-12-03T04:29:06.614267+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682682,
+          "seconds": 11.004645347595215,
+          "started": "2026-12-03T04:28:55.604698+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP110-TP102c-agreed-events": {
+          "ended": "2026-12-03T04:29:12.636939+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682705,
+          "seconds": 6.0027689933776855,
+          "started": "2026-12-03T04:29:06.628884+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP113-TP102c-tags-in-chat": {
+          "ended": "2026-12-03T04:29:23.661878+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682717,
+          "seconds": 11.005328893661499,
+          "started": "2026-12-03T04:29:12.652074+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "card-TP113-TP102c-tags-in-events": {
+          "ended": "2026-12-03T04:29:29.684344+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 2682743,
+          "seconds": 6.003286123275757,
+          "started": "2026-12-03T04:29:23.676627+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      }
+    },
+    "issues": {}
+  },
+  "deliveredUTC": "2026-12-03T10:26:26.978Z",
+  "artifacts": {
+    "TP109-wave-concern-items": {
+      "result.json": "426a3c9d38459b0c6a1ab4da0f1d58497e576b6aa4ddb06c0533096d14c50340",
+      "table.tsv": "5bb4e8a485deb5482d45996c3210d35fe69620a985cb3904244d7a9780408bcc",
+      "checks.json": "2ea27aee4a982aef0f0d106473812416a9e86261ae989719810444c0ece4210b",
+      "workerReceipt": "1721959938e3d9c69328cdbe6c930c4a1ce1c84a3c050c85e5cf2fe9c7a65dd0"
+    },
+    "TP110-TP102c-agreed-chat": {
+      "result.json": "e3e4921402b164c6db595dff05d399a7acef4ce89a3f1cd28bb956c4f23f89a9",
+      "table.tsv": "53e5f9145bfb93e216f0493d9c2bd63126dcaefe5b3b235cc9f786fbddb3a29a",
+      "checks.json": "97369aebdc435f5183ee1fe8f765efcc6f5cdcbef67e990827149ea75086ac01",
+      "workerReceipt": "d49a1ab91c59a5ec3a1bbd05e25d9b3241f6d829f19baff5b4bbe2c5bad619b0"
+    },
+    "TP110-TP102c-agreed-events": {
+      "result.json": "0e73285d7f82d69c9bc2c227a80f298c348b539a838a10bd7fe142feef5220f7",
+      "table.tsv": "901c067f31c23544cb481f44a4f50423c66e07a1987f54f8082de397f2ab2c60",
+      "checks.json": "708a6c15b7de8941f305a42a8513a4837b41d65676f511f3855b8829158619dc",
+      "workerReceipt": "3d1ba5c603d3b871ed5a00755fd1e33b338e390313fb08abf4e4fee030d28d37"
+    },
+    "TP113-TP102c-tags-in-chat": {
+      "result.json": "5a8559dc167e95c4f6283621bfc0ef81daadcb0b92956f3a0c4641cf7811a260",
+      "table.tsv": "4a2969eac1195fd06be9ffa9499b031ac22505abaecd3d9db5f12f3b69efe837",
+      "checks.json": "de5ac2669ef099018930e3df886bfe75c7d9302de7bc3db612675544f0ba5631",
+      "workerReceipt": "44e60479fc40a8adcb0183eb08204d228817390d2ab53e10704975c16a609f8d"
+    },
+    "TP113-TP102c-tags-in-events": {
+      "result.json": "7efe6221295e627eaebbed87cd3f4186afa0cc9cacb6e9c9b831e97b29ee7101",
+      "table.tsv": "ed7a54be2ed1af91245d1735d78e083be95f5642a45ef0d00ca611d5c0264e45",
+      "checks.json": "087f5f8e12c623e025e571202d6805dc53772be7e3f4a2cb95c275296a9a8e33",
+      "workerReceipt": "b566075c3c71558d763999e89096a8fc52a7a9c99d3e81bdda0b0c187cbe4e1c"
+    }
+  },
+  "at": "2026-12-03T10:28:21.244303+00:00",
+  "localCpuReleased": true,
+  "workstationGpu": {
+    "idleSeconds": 0.0,
+    "lane": "workstation_gpu",
+    "owner": {
+      "at": "2026-12-03T04:27:35.598175+00:00",
+      "createdTicks": 134407456551766379,
+      "pid": 200108
+    },
+    "queuePin": "f1d4e93f9427e96a9996853ef0abd638782167125afd4bbed23109052557534c",
+    "units": {
+      "G24": {
+        "ended": "2026-12-03T07:54:44.372679+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 31352,
+        "seconds": 12428.751343727112,
+        "started": "2026-12-03T04:27:35.612465+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "G25": {
+        "pid": 226148,
+        "seconds": 0,
+        "started": "2026-12-03T07:54:44.385328+00:00",
+        "state": "running",
+        "tries": 1
+      }
+    },
+    "updated": "2026-12-03T07:54:44.392710+00:00"
+  },
+  "localGpuLockHeld": true,
+  "G24": {
+    "receipt": {
+      "arms": {
+        "W-need": {
+          "activeSeconds": 12195.401185593335,
+          "protocolPin": "064b1a4e87202ec0c24cb548deb53660ea0251e61e0773435412897252a03e1f",
+          "rows": 30000,
+          "rowsPin": "ecf52053aeb7bbb4d56d918d42e2a4b4dc078bfe4295b63678fa8edcda5e4fb4",
+          "valid": 30000
+        }
+      },
+      "at": "2026-12-03T07:54:43.873980+00:00",
+      "owner": {
+        "at": "2026-12-03T04:27:35.872772+00:00",
+        "createdTicks": 134407456556223057,
+        "job": "G24",
+        "pid": 143636,
+        "script": "c798006f4f7bcb52d9b74b6a2668884bbc1c744db6ba702fe5b36f8b0931bc08"
+      },
+      "rows": 30000,
+      "rowsPin": "2dc6d68fe50d59be43e8d5e3e5dc9e94cbf2212c2a2c716d680732256c9cd2e1"
+    },
+    "pin": "33eb8eadec9a6555d1919cf8dc671ad2e8cf3805a248efa0f591738bb3ed056b",
+    "first100": {
+      "projectedHours": 3.292451875017529,
+      "rows": 100,
+      "seconds": 39.50942250021035
+    },
+    "orderedValid": 30000,
+    "exactExit": true
+  },
+  "G25": {
+    "owner": {
+      "at": "2026-12-03T07:54:44.662710+00:00",
+      "createdTicks": 134407580843995525,
+      "job": "G25",
+      "pid": 116304,
+      "script": "c798006f4f7bcb52d9b74b6a2668884bbc1c744db6ba702fe5b36f8b0931bc08"
+    },
+    "progress": {
+      "at": "2026-12-03T10:28:17.391062+00:00",
+      "residentBytes": 5994383931,
+      "rows": 28841,
+      "total": 82548,
+      "valid": 28841
+    },
+    "first100": {
+      "projectedHours": 7.726023445832252,
+      "rows": 100,
+      "seconds": 33.69395310000982
+    }
+  },
+  "aggregatePins": {
+    "TP109-wave-concern-items": "383ccd960ce474605121c6ca79def613ebaaf8700621b199c32d8297b01c21f6",
+    "TP110-TP102c-agreed-chat": "d5f89c102ecab1c1bde8b4b59bf449f58f62ff20e2578cb5652764f403b16c2b",
+    "TP110-TP102c-agreed-events": "c393d3311b528546816b47c3b99c5afafbbcd67c724ad2ef42c7d3f8a2b4b653",
+    "TP113-TP102c-tags-in-chat": "1d10a481b295f8fd0af83eff356da962166e272307f031d4188a192a3d348821",
+    "TP113-TP102c-tags-in-events": "e21a328c4c1b818ede63a2ee2b85d6e0069caa68e4cbb4403685ad0ad14f3340"
+  }
+}

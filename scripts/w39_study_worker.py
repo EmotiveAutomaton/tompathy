@@ -18,8 +18,11 @@ def run(week, card, output):
         from w39_waves import measure
     elif card in ("TP94f", "TP94g"):
         from w39_worry_followup import measure
-    elif card in ("TP100-events","TP113-TP100-tags-in","TP100-stories","TP110-TP100-agreed"):
+    elif card in ("TP100-events","TP113-TP100-tags-in","TP100-stories","TP110-TP100-agreed",
+                  "TP113-TP100-stories-tags-in", "TP110-TP100-stories-agreed"):
         from w39_key_events import measure
+    elif card == "TP105-opening-count":
+        from w39_opening_count import measure
     elif card in ("TP102c-chat", "TP102c-events", "TP110-TP102c-agreed-chat", "TP110-TP102c-agreed-events",
                   "TP113-TP102c-tags-in-chat", "TP113-TP102c-tags-in-events"):
         from w39_anxiety_loss import measure

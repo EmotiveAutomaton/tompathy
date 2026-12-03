@@ -14,7 +14,7 @@ from w39_rosters import stories
 from w39_story import panel
 
 
-def held_panel(week, check):
+def held_panel(week, check, *, keep_tags=False):
     full, _, _, _, _, _, x, weights, _, _ = panel(week, check)
     _, parts, folder, receipt = stories(week)
     when, selected = [], []
@@ -61,7 +61,7 @@ def held_panel(week, check):
     tags = fit.MODELS / "tags.npz"
     require_pin(tags, lane.read(fit.ROOT / "registration.json")["models"]["tags.npz"])
     with np.load(tags, allow_pickle=False) as f:
-        residual = outside_tags(weights, f["weights"])
+        residual = weights if keep_tags else outside_tags(weights, f["weights"])
     x = x[selected]
     counts = {
         "sentences": len(selected),

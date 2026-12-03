@@ -1,0 +1,101 @@
+{
+  "result": {
+    "card": "TP113-TP102c-tags-in-events",
+    "control": {
+      "lossMinusGainSadnessSD": {
+        "B": 0.7863059398771839,
+        "W": 0.8284751366652497
+      }
+    },
+    "counts": {
+      "anxious": 2401,
+      "missingNamedLoss": {
+        "B": 0,
+        "W": 0
+      },
+      "missingNeedOrDirection": {
+        "B": 3,
+        "W": 0
+      },
+      "missingTarget": 0,
+      "texts": 6600,
+      "writers": 2379
+    },
+    "limit": "The channel and named-loss readers use the same words. The Crowd-enVENT anxious field is a personality self-description.",
+    "scope": "The original channel weights retain their tag directions. All other choices are fixed.",
+    "tables": {
+      "B/named-loss/SADNESS": {
+        "changedFrom": [],
+        "primaryVerdicts": {
+          "B": "met"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.33525039367016923,
+          "band_lo": -0.36929506013197116,
+          "n_a": 620,
+          "n_a_all": 620,
+          "n_b": 1780,
+          "n_b_all": 1780,
+          "n_clusters": 2379,
+          "n_rot": 200,
+          "n_strata_used": 8,
+          "n_texts": 6600,
+          "pct": 100.0,
+          "raw": 0.8217197249286212,
+          "raw_hi": 0.9136516091844078,
+          "raw_lo": 0.7229903117463854,
+          "reason": "",
+          "strat": 0.7827424256994854,
+          "strat_hi": 0.8751675578680012,
+          "strat_lo": 0.6862471064561997,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      },
+      "W/named-loss/SADNESS": {
+        "changedFrom": [],
+        "primaryVerdicts": {
+          "W": "met"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.3717918162556192,
+          "band_lo": -0.36236540480309243,
+          "n_a": 561,
+          "n_a_all": 561,
+          "n_b": 1828,
+          "n_b_all": 1840,
+          "n_clusters": 2379,
+          "n_rot": 200,
+          "n_strata_used": 7,
+          "n_texts": 6600,
+          "pct": 100.0,
+          "raw": 0.9452183922032346,
+          "raw_hi": 1.0370946020800629,
+          "raw_lo": 0.8482152188285371,
+          "reason": "",
+          "strat": 0.8966270796084844,
+          "strat_hi": 0.9880295238300001,
+          "strat_lo": 0.8050674668633421,
+          "void": false
+        },
+        "verdict": {
+          "kind": "higher",
+          "reason": "",
+          "word": "met"
+        }
+      }
+    }
+  },
+  "hashes": {
+    "result.json": "7efe6221295e627eaebbed87cd3f4186afa0cc9cacb6e9c9b831e97b29ee7101",
+    "table.tsv": "ed7a54be2ed1af91245d1735d78e083be95f5642a45ef0d00ca611d5c0264e45",
+    "checks.json": "087f5f8e12c623e025e571202d6805dc53772be7e3f4a2cb95c275296a9a8e33",
+    "workerReceipt": "b566075c3c71558d763999e89096a8fc52a7a9c99d3e81bdda0b0c187cbe4e1c"
+  }
+}
