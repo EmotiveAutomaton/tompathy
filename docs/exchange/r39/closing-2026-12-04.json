@@ -1,0 +1,1202 @@
+{
+  "round": 39,
+  "cutoffPacific": "2026-12-04T03:00:00-08:00",
+  "closed": true,
+  "rows": [
+    {
+      "group": "Handoff lanes",
+      "id": "A",
+      "state": "Landed in part",
+      "verdict": "mixed",
+      "headline": "FEAR versus rated fear .243 [.208, .276]. PLAY versus happiness .025 [−.009, .061].",
+      "limit": "These are writers’ accounts of their own feelings. Diary coding remains unresolved.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP94a.md",
+          "sha256": "bb1a912d8dbf202b07ae22ab6dcccb890f30f84a6344a552c2e98c634edbd5d4"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP92a.md",
+          "sha256": "28e9c6d64f981fc48b9c3afc83a8adabd0c96f5b4774dfaedc94ffd5aa932dd4"
+        }
+      ]
+    },
+    {
+      "group": "Handoff lanes",
+      "id": "B",
+      "state": "Waiting on data and Engine",
+      "verdict": "held",
+      "headline": "The motive study lacked three admitted local models. The independent definition endpoint returned HTTP 501 and produced 0 of 29 embeddings.",
+      "limit": "Neither comparison supplies a second instrument.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP99-embedding.md",
+          "sha256": "ffbd5a6ba1ba1c0ecb6a67472160dd08ecb4773b460b7424333a0c9f3a5724f7"
+        },
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "Handoff lanes",
+      "id": "C",
+      "state": "Landed in part",
+      "verdict": "mixed",
+      "headline": "Several needs improved seven of nine event channels for B and nine of nine for W. Only named loss qualified among the new event fields.",
+      "limit": "Both the marks and channel readings come from text.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP100-events.md",
+          "sha256": "e8ca7bf9eaeff348244cd821d9ed2910676697efc9ba6b285a12003796e02d4f"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP101.md",
+          "sha256": "ac7a50295b906633a22905e3cba27b02b0227e0ada188d13ecb94fae7a1aea74"
+        }
+      ]
+    },
+    {
+      "group": "Handoff lanes",
+      "id": "D",
+      "state": "Game filed by Sounding Line. Engine follow-up open",
+      "verdict": "mixed by model",
+      "headline": "Phone-game dial repeat .7045 [.6836, .7253] on 4,230 players. Standard-model personal slope gain .5201 [.3820, .6697] in the held-out-first panel.",
+      "limit": "The game measures responses over minutes. Spread over nine Worry Waves ratings is a different quantity.",
+      "sources": [
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/c96681a97744792df304405807fab90401213d40/docs/exchange/r48/W9-SET2-phone-recovered-FM.md",
+          "sha256": "c273af9cfefe461204283cfebfb1dbcece1953519cd49b029f3e52fbb16e2289",
+          "name": "W9-SET2-phone-recovered-FM"
+        },
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/195995b6ed14685330bd976b1b53e885c45591ca/docs/exchange/r48/W9-INV1-forms.md",
+          "sha256": "580b3f4b057e385d5dc51f184802f06b98325de39a5b746636076c89e762a554",
+          "name": "W9-INV1-forms"
+        }
+      ]
+    },
+    {
+      "group": "Handoff lanes",
+      "id": "E",
+      "state": "Stopped at sealed source admission",
+      "verdict": "withheld",
+      "headline": "The field-check recovery returned exit 12. It released zero eligible rosters.",
+      "limit": "A missing admitted roster leaves the shape of the needs unmeasured.",
+      "sources": [
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/f3ea3f3132a2b87202ff4b742aabc3bea94907a8/docs/exchange/r48/W9-SHP1-registered-short-list.md",
+          "sha256": "6155797054308c4a8c70fedfd1330a92272e08331a2b41a77aa7a46528c38378",
+          "name": "W9-SHP1-registered-short-list"
+        }
+      ]
+    },
+    {
+      "group": "Handoff lanes",
+      "id": "F",
+      "state": "Landed at Sounding Line",
+      "verdict": "undecided",
+      "headline": "Fear versus sadness lag −.04 seconds [−15.58, 15.31] across 14 films. Neither proposed lead cleared three seconds.",
+      "limit": "Different raters supplied different sliders. The films are the units.",
+      "sources": [
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/f3ea3f3132a2b87202ff4b742aabc3bea94907a8/docs/exchange/r48/W9-FLM1-consensus-curves.md",
+          "sha256": "430cd41bdfa5f20d3193c4ce34497e6cf0b7e1a920840915e3627c2e119dca24",
+          "name": "W9-FLM1-consensus-curves"
+        }
+      ]
+    },
+    {
+      "group": "Handoff lanes",
+      "id": "G",
+      "state": "Landed through 100 rounds at Sounding Line",
+      "verdict": "descriptive",
+      "headline": "Extraversion versus respect .0616 [−.0017, .1244] on 868 writers. All five estimates were below .1.",
+      "limit": "Writers self-selected. The fourth reader output measures order, savings and serenity.",
+      "sources": [
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/c639cbe59c09331efab17463bbbc12a20db1750f/docs/exchange/r48/W9-TRT2-cumulative-through-100.md",
+          "sha256": "17a32a8291ceb948eed18b3e48d9a4e8544fe5c71e7368f29510a3509689830e",
+          "name": "W9-TRT2-cumulative-through-100"
+        }
+      ]
+    },
+    {
+      "group": "Handoff lanes",
+      "id": "H",
+      "state": "Landed at Sounding Line",
+      "verdict": "band undecided",
+      "headline": "Absolute ambition distance −.0168 [−.0347, .0027] on 542 raters and 8,263 ratings. Intelligence met its separate rule.",
+      "limit": "Ambition shown on a four-minute date stands in for status.",
+      "sources": [
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/1ce82a5223b730c75504433f4261ad2999f8d363/docs/exchange/r48/W9-BND1-dating.md",
+          "sha256": "972b16335a4560c8ea3ac8f9445768dce9873a48cd42e4a1db1598628495e90d",
+          "name": "W9-BND1-dating"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP92",
+      "state": "Landed (a–e)",
+      "verdict": "mixed",
+      "headline": "Belonging versus relatedness balance .240 [.187, .297]. Rotated upper .179, own-row margin .112.",
+      "limit": "These are assigned recalled episodes. Ratings are the writer's retrospective report. Each writer supplies one text.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP92a.md",
+          "sha256": "28e9c6d64f981fc48b9c3afc83a8adabd0c96f5b4774dfaedc94ffd5aa932dd4"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP92b.md",
+          "sha256": "87bbcdaa1b45d54799186a4cc0f990d92da91883dbec83d8031dd88ca4c46f27"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP92c.md",
+          "sha256": "454188385f969c93761860eeb1c3645a87b93a816b67d8653e9f9fc74c06e736"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP92d.md",
+          "sha256": "591da6ecc6ad09812862d6bb2890b32bcd9b209fac2d304aa1b1d3f08fdb33eb"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP92e.md",
+          "sha256": "6478de66928a48a82bab27392da710da94e6f7569bb8f6fb66efc6dcb4522e4b"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP93",
+      "state": "Waiting on the diary source key and reconciled roster",
+      "verdict": "held",
+      "headline": "337 raw respondent identifiers across eight files. No admitted score or interval.",
+      "limit": "Diary codes and occasion or cohort membership must be established before interpreting reported need ratings.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP94",
+      "state": "Landed (a–h)",
+      "verdict": "mixed",
+      "headline": "FEAR/fear .243 [.208, .276]. PLAY/happiness .025 [−.009, .061].",
+      "limit": "Pandemic prompts and single-item ratings accompany the same writing. Within-person change and lagged change are distinct from cross-sectional agreement.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP94a.md",
+          "sha256": "bb1a912d8dbf202b07ae22ab6dcccb890f30f84a6344a552c2e98c634edbd5d4"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP94b.md",
+          "sha256": "25f15e371f394bada12b90671b87a5f7e68a88cd3f595df8e94cc106e762813e"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP94c.md",
+          "sha256": "c8cb82ccaa6442dceb800a7134794173c679fa3779a0705d1b8a0dc2f6b44f5c"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP94d.md",
+          "sha256": "2a1ca88439cc28e2ebe370117b370749da407e61ed4b6c01a712c646666162cf"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP94e.md",
+          "sha256": "fc91875c882ad38bffbb8ee65fd5bac094926509657755f4957f1a09052aacf0"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP94f.md",
+          "sha256": "d9d008ac7d0269b32fb3d1718639784ffd9d30efc3b9e87e3b214ea249aaa0e8"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP94g.md",
+          "sha256": "d2d42f4590eed22a1062fb43069c61d83c7eac79bf303a1ed845307a83588ad4"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP94h.md",
+          "sha256": "1271402e97cd9a56a21afe9e09486df0b667c354bd7bcdcf60bf8eccb84f7404"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP95",
+      "state": "Landed",
+      "verdict": "met",
+      "headline": "Reader B pleasantness .7652 [.7507, .7790], W .7344 [.7188, .7486].",
+      "limit": "The features are ratings of one reported event. These descriptive correlations do not identify stable personal settings.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP95.md",
+          "sha256": "0acdbf51be54254d53ab970ff44fe85a06467ef953b798e1d191c50ffc34bc25"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP96",
+      "state": "Stopped at its positive control",
+      "verdict": "held",
+      "headline": "PLAY against reported pleasantness −.00944 across 6,600 events.",
+      "limit": "The stop provides no estimate for the dependent scientific question.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-card-TP96-block2-hold.md",
+          "sha256": "6dbc524b3b469af6bf258f3ec414375ba6834e8e782f7a17e4706f3c26be17b5"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP97",
+      "state": "Landed (a–d)",
+      "verdict": "descriptive",
+      "headline": "Signed contact and network correlations exceeded loneliness by .210 and .227 for the frozen group. Reader B’s contact-minus-loneliness difference was .209 [.117, .301].",
+      "limit": "These results describe the staged older-adult writing cohort. A narrative can reflect its prompt and social circumstances.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP97a-block4-stop.md",
+          "sha256": "7f8c9d04b0e89d86e4a94fdefbb21c91ffd0bbe88cf46c7f5b1c55e52b570b62"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP97a.md",
+          "sha256": "9a83e6c882833b54a665c897ecaa711080263368aba6d162b0266013d2eda0ec"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP97b-block4-stop.md",
+          "sha256": "024df08dff3ed6bff3172948aaebab1e4f76be8b0da4d4272309ee9c675d4d3a"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP97b.md",
+          "sha256": "3aa5a2542434601fd8d0b586ba9b368c6cad4676bcbc67f73f1adba2955307cf"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP97c-block4-stop.md",
+          "sha256": "315bdf936b7a8e44dc57307ee58e0330a5e64c616e83e06999e342dfc44a3564"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP97c.md",
+          "sha256": "744b46e3376d7a68eb8db3886a4f536b98551a0a03134ce57df2fc2988239402"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP97d-block4-stop.md",
+          "sha256": "cea02a61bc15a0e45cc43b6d8ee88e970025698545e42f6dd822999925cb968e"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP97d.md",
+          "sha256": "801311cab97f9a4dc9102ad87000ae9d7e63c02e10518838e01385837779c297"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP98",
+      "state": "Waiting on three carded local motive models",
+      "verdict": "held",
+      "headline": "No three-model output available. No estimate or interval.",
+      "limit": "A model name alone cannot establish the permitted local model or its bytes.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP99",
+      "state": "Stopped at the independent embedding endpoint",
+      "verdict": "blocked",
+      "headline": "0 of 29 independent definition embeddings produced. Registered endpoint returned HTTP 501.",
+      "limit": "A different encoder would change the registered measurement.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP99-embedding.md",
+          "sha256": "ffbd5a6ba1ba1c0ecb6a67472160dd08ecb4773b460b7424333a0c9f3a5724f7"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP100",
+      "state": "Landed on events and story sentences",
+      "verdict": "mixed",
+      "headline": "Several needs improved 7 of 9 event channels for B and 9 of 9 for W. For B’s CARE, several minus one was .0433 [.0313, .0559]. Chat-trained need labels improved 10 of 10 story channels for B and 9 of 10 for W.",
+      "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP100-events.md",
+          "sha256": "e8ca7bf9eaeff348244cd821d9ed2910676697efc9ba6b285a12003796e02d4f"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP100-stories.md",
+          "sha256": "4c95e91804dc35540cbdadea765a5cdfbecc30904306105a09b7d173d2f06d78"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP101",
+      "state": "Landed",
+      "verdict": "mixed",
+      "headline": "One of three qualified. Kappa was .739 for named loss, .370 for audience and .305 for own choice.",
+      "limit": "Agreement measures repeatability of the questions. Accuracy requires an independent answer key.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-card-TP101-block2-hold.md",
+          "sha256": "f142d55343dc4a357bed769db33d272ed44d976e68eb36badac6569e18bebef5"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP101.md",
+          "sha256": "ac7a50295b906633a22905e3cba27b02b0227e0ada188d13ecb94fae7a1aea74"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP102",
+      "state": "Landed on named loss. Other fields held by TP101",
+      "verdict": "mixed",
+      "headline": "Named loss met in both readers. Reader B’s assigned-word SADNESS difference in chat was −.0129 [−.0917, .0615].",
+      "limit": "The channel and named-loss readers use the same words. The Crowd-enVENT anxious field is a personality self-description.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP102c-chat.md",
+          "sha256": "1ccd2b477462488ff506c775def5b3c6d137220af7ee5b5ab250604574fb41b3"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP102c-events.md",
+          "sha256": "ae30298b361879609d62c6c71eeaef88664af104f1bf28d4782761535727f9b3"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP103",
+      "state": "Landed (a). Part (b) stopped at TP96 control",
+      "verdict": "undecided",
+      "headline": "Adjusted bad-minus-good duration rank 15.41 [−70.18, 109.24].",
+      "limit": "Both durations and intensity are retrospective ordinal judgments by the same writer.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-card-TP103b-block2-hold.md",
+          "sha256": "29c575ea21a496c213877ed4c6e5418ebca8fe517e74871ae7d7f099d63d085e"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP103a.md",
+          "sha256": "bccbec6ec82af138c591c29d241e3b5f763ee33012e0cae0483e7efc4c853775"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP104",
+      "state": "Landed (a–c). Part (d) waiting on Q49",
+      "verdict": "mixed",
+      "headline": "FEAR and stress .1926 [.1553, .2283] versus rotated upper .1630.",
+      "limit": "The writer recalled the event after it happened. Associations between her ratings and story scores do not identify the order of feelings during the event.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP104a.md",
+          "sha256": "0ccc92b6ed93083bdf5740e85003eb123c80526d675196987c809ef3a17a9d3b"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP104b.md",
+          "sha256": "b4b5c772fca5685a3c9bd875d2e849324b649311bee7e25228e6907d770ce37f"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP104c.md",
+          "sha256": "39b93b01b5e5ae9cfa905d20e64b854b53c5176f5e0f9aafcb4b22a11c0fd148"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP105",
+      "state": "Count gate landed. Remaining comparisons carried",
+      "verdict": "count met",
+      "headline": "852 writers cleared the 100-answer minimum against 300 required. This is a count, with no sampling interval.",
+      "limit": "This counts valid need-mark answers including none. The four-need signed-event count is descriptive. The slopes replay remains unresolved; no slope or share is estimated.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP105-opening-count.md",
+          "sha256": "c08c1fb3862f57f194f6202d3f119da303292f6f6f7a965e664aca6375ba8b5f"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP106",
+      "state": "Landed",
+      "verdict": "descriptive",
+      "headline": "Valuation slopes were .841 [.715, 1.094] for B and .866 [.723, 1.127] for C. Skill slopes were .004 [−.134, .115] and −.028 [−.130, .065].",
+      "limit": "Descriptive. The 25 published items were not selected to separate skill from valuation. Each reader is reported independently.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP106.md",
+          "sha256": "a4563604d64b19796ee3267734c3ddbdbbabd21d93a494778475545ecae92668"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP107",
+      "state": "Landed (a–d). Part (e) waiting on Q52/G28",
+      "verdict": "mixed",
+      "headline": "All 9 Worry Waves ratings cleared readability. Six of seven available comparisons cleared the advantage test. Taught happiness .245 [.218, .273].",
+      "limit": "A head can learn a dataset's prompt. These held-out-writer results do not establish transfer to another source.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP107a.md",
+          "sha256": "e07d8fae58a5096ac10bceaccf2aa9ff797c4eee667d82c306008d38ec2a0abc"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP107b.md",
+          "sha256": "9ecf99c763ada9f42bb41da2edeed1588437813949bc5c44299e6b640f399797"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP107c.md",
+          "sha256": "6c67ddee561876555a3d74518ecf8a8e2c05a9169be8b04d7dd07606ab4dec70"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP107d.md",
+          "sha256": "340fd405d91feca01d36589ddc22a2e6719dc78ff8e438544ce8597f6c72c78e"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP108",
+      "state": "Standing landed. Conversation arm waiting on Q51/G27",
+      "verdict": "descriptive",
+      "headline": "Respect versus administrator status −.0259 [−.0333, −.0183] and log edits −.0828 [−.0954, −.0697]. The original week lacked its rotated control.",
+      "limit": "Administrators with changing status are excluded from the flag comparison. Each speaker is averaged over messages having another speaker in the conversation. Site role and edit count may reflect register.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP108a-observed.md",
+          "sha256": "ae04dc6f9c6d3aae7023bdc16542f7c96104a886304429d3626545395e7c1d7a"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP109",
+      "state": "Five source tables landed",
+      "verdict": "descriptive",
+      "headline": "Worry and autonomy satisfaction −.259 [−.314, −.201].",
+      "limit": "Partial source atlas. Source-wide false discovery marks await the remaining source ratings. The worry scalar has no rotated head. These cells are descriptive.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP109-support-balances.md",
+          "sha256": "dc7b36da786d638a8c4fa275566faad59c5be6f0dfc92ad3e0e94aada4d36d16"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP109-support-items.md",
+          "sha256": "9db7a6159523d2ac71043cbb9274d55f24662138c6f7a9af14e8ca1dc0b9f6f9"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP109-wave-concern-items.md",
+          "sha256": "762c7d3ad724a9f42c808d9109c54ef68cd4a1f9f4a22080d0adaf94e2beb2df"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP109-wave-event-impact.md",
+          "sha256": "1721b639df550bd227554d0d0f67ab9d96ad818316d5273fe7a0276abe1f8320"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP109-waves-scales.md",
+          "sha256": "fa7aa92b2396519ec0c534b447b0cc6ace66eda25d3b50bde4438b5f491665e2"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP110",
+      "state": "Five comparisons landed. Remaining pairs lack marks",
+      "verdict": "mixed",
+      "headline": "Seven of nine event channels retained a several-needs result under agreed marks. For CARE, several minus one was .1065 [.0841, .1280]. RAGE was undecided and SADNESS showed no gain.",
+      "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP110-TP100-agreed.md",
+          "sha256": "58a8521815ec7dbb23fb3f9820f1306139d51f5623e665e71e4f68e237be421f"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP110-TP100-stories-agreed.md",
+          "sha256": "f0d7aa7dc8a4aea9e60fb6c4bcf46f862e96d909370434abd4c10023e55e953e"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP110-TP102c-agreed-chat.md",
+          "sha256": "7db0614a37dd51885326df0805c8ffe1c811f0a876926146f41564849085c0a5"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP110-TP102c-agreed-events.md",
+          "sha256": "2e63fc9991377fe8a66f68eaa989c4c868ec4f55ec614b2c1902dc45eb803083"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP110-TP92c-shuffles.md",
+          "sha256": "a413526bf34eca458e65147f23f62041ac44e9c247b201077acfdd024f05d96c"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP111",
+      "state": "Game dependency met. Engine owns carried comparison",
+      "verdict": "eligible",
+      "headline": "Game slopes .5201 [.3820, .6697] in the held-out-first standard-model panel. No Worry Waves spread estimate at the weekly cutoff.",
+      "limit": "A spread of nine ratings is one number per person. It can reflect how a person uses the scale.",
+      "sources": [
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/c96681a97744792df304405807fab90401213d40/docs/exchange/r48/W9-SET2-phone-recovered-FM.md",
+          "sha256": "c273af9cfefe461204283cfebfb1dbcece1953519cd49b029f3e52fbb16e2289",
+          "name": "W9-SET2-phone-recovered-FM"
+        },
+        {
+          "path": "https://github.com/EmotiveAutomaton/sounding-line/blob/195995b6ed14685330bd976b1b53e885c45591ca/docs/exchange/r48/W9-INV1-forms.md",
+          "sha256": "580b3f4b057e385d5dc51f184802f06b98325de39a5b746636076c89e762a554",
+          "name": "W9-INV1-forms"
+        },
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP112",
+      "state": "Landed at the Friday closing wake",
+      "verdict": "filed",
+      "headline": "8 handoff lanes, 22 numbered cards, 30 GPU job IDs including the two resumed fillers. Five carried record rows are also indexed.",
+      "limit": "A filed or runnable row confers no scientific or display admission.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "Numbered cards",
+      "id": "TP113",
+      "state": "Six registered sensitivity comparisons landed",
+      "verdict": "mixed",
+      "headline": "Retaining tag directions changed 3 of 20 reader/channel results in recalled stories.",
+      "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt. SHAME has a story head only. These sensitivity checks preserve the primary results.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP113-TP100-stories-tags-in.md",
+          "sha256": "46dadd991c8d577ae8d91e3bee107fb9d1e43ad69e10949116dc1228916bd96f"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP113-TP100-tags-in.md",
+          "sha256": "776f51ad9a50ce31a452281875361a3242c318948d768a4d309a8adf873d1b69"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP113-TP102c-tags-in-chat.md",
+          "sha256": "e3e88f11d30616c1ce3c73a9f30d287b67962fd19399576c46a6d7f7a22d3583"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP113-TP102c-tags-in-events.md",
+          "sha256": "c95ba2962e9706d399251be8eb1b0dc6bfe56de1e4b79b90aebd038bbd71f93a"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP113-TP92c-length.md",
+          "sha256": "46b49d8be4587b4a09c2ce3044f71898ed45d4ce78c506743095c00531a32697"
+        },
+        {
+          "path": "docs/exchange/r48/R39-TP113-TP92c-study.md",
+          "sha256": "5caa54040b161751a7ea7fe0e4bc9282841196a9572fd5e0587b7e4698f6cbd7"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q37",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "All 7,299 rows had saved frozen scores in 73 hash-verified batches. All source-specific counts and earlier dispositions are linked.",
+      "limit": "Coverage alone establishes neither agreement nor prediction.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q37-coso-vectors.md",
+          "sha256": "a7780f2915d66ffc58417645d29bce88e33a9d1511ec6cdc3a1b1d5e64c2c9e1"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q37-cosowell-release-2.md",
+          "sha256": "821a11eccf752183482690a13917882044431116217eb6630c07f2efde79d70f"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q37-foundational-need-support.md",
+          "sha256": "11d13420b5cb9d27e633989860261a110848fbb636f43de73a750b443afbb6bf"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q37-real-world-worry-waves.md",
+          "sha256": "705ecf73b47f23740770e888248c7d75968d6b5c1fbd6118cf12daa83337a062"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q37s.md",
+          "sha256": "113a4ad84428b8e94e8fcdb580856185c8f1ca8f1ba27419bfac4d346ff2da6d"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q38",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "B-audience returned 1,500 valid of 1,500 in 416.8 active seconds.",
+      "limit": "Validity counts measure usable responses. Agreement and scientific prediction have separate checks.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q38.md",
+          "sha256": "6efdac638063da87f12fd86ceab287c97c35ddd6f5388b66ebe8ffb7f3b6b440"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q39",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "B-need returned 8,770 valid of 8,832 in 3587.1 active seconds. All source-specific counts and earlier dispositions are linked.",
+      "limit": "Validity counts measure usable responses. Agreement and scientific prediction have separate checks.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q39-cosowell-release-2.md",
+          "sha256": "7080218a7ca5b2e46d32cb705e88ea0927f697ecd51431bbdf757a42382114c8"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q39-foundational-need-support.md",
+          "sha256": "7d60ca97ffc900a839b1d64ad1473c36a2fb7b8192a22e6e54fb11a67b04a3ea"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q39-real-world-worry-waves.md",
+          "sha256": "5b623aeead3fe7d518bcf0d3288eae9d1d39c94c7678aec7c9e788bf310f5fca"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q40",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "B-direct supplied 6,692/6,693 valid answers in 7067.6 active seconds. C-direct supplied 3,455/3,456 valid answers in 11975.8 active seconds.",
+      "limit": "Coverage alone establishes neither agreement nor accuracy.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q40.md",
+          "sha256": "86ecef622f21b89bef748f8bef9c90cc6ba815b54f174bf2aa71761a63d3afe5"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q41",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "B-features supplied 1,104 valid answers on 1,104 rows. All source-specific counts and earlier dispositions are linked.",
+      "limit": "Coverage alone establishes neither agreement nor prediction.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q41-foundational-need-support.md",
+          "sha256": "662573f9abd3e10731533c2f416ae984d8325128f08c350d537e43f0b4bc9c31"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q41-real-world-worry-waves.md",
+          "sha256": "996dcc4073fd09852febc340c17d811576828a2665a2d7432010912e0a3a1f44"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q42",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "24,850 of 24,850 combined responses were valid. All source-specific counts and earlier dispositions are linked.",
+      "limit": "Coverage counts usable responses. Agreement and scientific interpretation have separate criteria.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q42-ed.md",
+          "sha256": "b0051332fcaa03a287352683fbbe144f6b8b896b3275caeda8fe633254d683ef"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q42-envent.md",
+          "sha256": "871eb7715948b71fb0824c6028f46c2849921d59c75ad47e40c1271b2351fcb1"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q42-foundational-need-support.md",
+          "sha256": "bbec007e6f28e3534f22089c6348cff8a6598f0e83bf327ecfa1766b39e32969"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q42-Q30-change.md",
+          "sha256": "2118808133d7118b9aa83fdf67dfc41787bece88e74acabb33799c4dbfed7269"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q42-real-world-worry-waves.md",
+          "sha256": "8c028e684248226b19fa9270e70a934a708aca26ab82a08b6e1cbb4e7ccb64ff"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q43",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "B-need returned 25,889 valid of 25,910 in 9299.2 active seconds.",
+      "limit": "Validity counts measure usable responses. Agreement and scientific prediction have separate checks.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q43.md",
+          "sha256": "761337095e6d29edd1801666d535f2297970d106a2ada19488d337eb3d000733"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q44",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "B-skill supplied 25/25 valid answers in 6.5 active seconds. C-skill supplied 25/25 valid answers in 17.3 active seconds.",
+      "limit": "Coverage alone establishes neither agreement nor accuracy.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q44.md",
+          "sha256": "b0948c9d9609f28dfbfcaadf19a1a8ba04ab37eb53a437315cdc0ab399d64273"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q45",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "304,346 valid of 304,365 blog openings. All source-specific counts and earlier dispositions are linked.",
+      "limit": "These counts establish coverage. Agreement with reader W requires the paired study.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q45-block3.md",
+          "sha256": "6c6f56051243f14a239979748c4184253be580f35d0c6781dac633acc245469f"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q45-block4-park.md",
+          "sha256": "2e52fe3b6e22667c8d2f6dd1f43951f4eaa764a59a23b0e967fdad98627d7760"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q45-complete.md",
+          "sha256": "51214776fe9abd0555871a73bd0afc3ac755aa3591aad6851b426d8fa1853f91"
+        },
+        {
+          "path": "docs/exchange/r48/R39-Q45.md",
+          "sha256": "13b153007645b827773bf8938f8662f018601225f4a856e090c56d2e041787a9"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q46",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "Reader B’s named-loss sentences were prepared for block 12. The draft was never armed.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q47",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "Reader B’s forum and ISEAR paired need pass did not reach its R39 slot.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q48",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "The additional 10,000 reader-C marks did not reach their R39 slot.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q49",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "The eight story features did not reach the reader queue.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q50",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "Data owner had not supplied all three admitted local motive-model records.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q51",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "The conversation-ordered need pass did not reach the registered 50,000 prefix.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q52",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "The direct chat and event rating pass did not reach its R39 slot.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G17",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "W-audience returned 1,500 valid of 1,500 in 350.0 active seconds.",
+      "limit": "Validity counts measure usable responses. Agreement and scientific prediction have separate checks.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G17.md",
+          "sha256": "4e361bccc4edd62c384818d46cab33a56de5d2f15c40804a1015503d4622fec0"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G18",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "8,770 of 8,832 combined responses were valid. All source-specific counts and earlier dispositions are linked.",
+      "limit": "Coverage counts usable responses. Agreement and scientific interpretation have separate criteria.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G18-cosowell-release-2.md",
+          "sha256": "44c9d87481259ac52a6e3fe3c9c5ae0f3632ea9e325a801b87e9ec81479a843b"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G18-foundational-need-support.md",
+          "sha256": "12ef90c566532ea6a96d48957c9e028b502eb4331330abe380a20531a6401e60"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G18-prefix.md",
+          "sha256": "1b8ea38d1fa0fa9ccb9cc9c1043c50781c9c55cce73997996d09cfe39ff30a84"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G18-real-world-worry-waves.md",
+          "sha256": "12d5637c33bd4d9f228583b0c3994f3a5d7507d515ce9809ce8d661dd942502b"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G19",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "24,850 of 24,850 combined responses were valid. All source-specific counts and earlier dispositions are linked.",
+      "limit": "Coverage counts usable responses. Agreement and scientific interpretation have separate criteria.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G19-ed.md",
+          "sha256": "c4d1dd25fefe27de86b0bf43f66cd899488e051e1f91ba93ea308d2a2a2a7404"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G19-envent.md",
+          "sha256": "68a2207bdd612c1ec6ad9955cf697b87f70bfc20adf1487fd1bbd21df9554a86"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G19-foundational-need-support.md",
+          "sha256": "8a2ffc62faad6e78844e281a08e0a105528983481b42cf74b2fa2bf4286e8712"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G19-Q30-change.md",
+          "sha256": "2e25f1fe0ec83c4474d1f0415363c3f299519740b3cda43bf027f84bce9e4052"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G19-real-world-worry-waves.md",
+          "sha256": "c94f6b9ff770d56e8febd3cff7479ea7e566ed11eb3f7a3bde9302a402d437bf"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G20",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "W-need returned 25,906 valid of 25,910 in 10277.2 active seconds.",
+      "limit": "Validity counts measure usable responses. Agreement and scientific prediction have separate checks.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G20.md",
+          "sha256": "fb31fdf539549653a8f430f0da8c80c218af15027be31b81221cb2047b78badc"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G21",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "6,692 of 6,693 combined responses were valid.",
+      "limit": "Coverage counts usable responses. Agreement and scientific interpretation have separate criteria.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G21-real-world-worry-waves.md",
+          "sha256": "301b224b3675448a8f89df9c44a7472a9126fa5f2f3e0b702e44bc027dbd4e3d"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G22",
+      "state": "Landed on admitted roster",
+      "verdict": "complete",
+      "headline": "1,104 of 1,104 combined responses were valid. All source-specific counts and earlier dispositions are linked.",
+      "limit": "Coverage counts usable responses. Agreement and scientific interpretation have separate criteria.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G22-foundational-need-support.md",
+          "sha256": "c7c2578b71c67497e210ecb876066fc28ad90075ce4e614ffb8328cb81f8b826"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G22-real-world-worry-waves.md",
+          "sha256": "4774a9487fb2aa1bec31f3b715b65e9807cb71a53f60cd0ac1d9008df24f3f56"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G23",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "21,247 valid of 21,247 ISEAR sentences.",
+      "limit": "This is coverage. Reliability requires agreement with the independent reader.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G23.md",
+          "sha256": "8d0c369bfb425a4aedd8f1f6cce15237ccd83617252c7a858ac27e9845e352b0"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G24",
+      "state": "Landed on admitted roster",
+      "verdict": "coverage",
+      "headline": "All 30,000 responses were valid in the original order.",
+      "limit": "Coverage establishes neither agreement with reader B nor a person's response to an event.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G24.md",
+          "sha256": "a2feebfa4f174b8e27c164d368f374102b830c1c05333463321548b3c41a9c45"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G25",
+      "state": "Landed on admitted roster",
+      "verdict": "coverage",
+      "headline": "All 82,548 answers were valid in the original order.",
+      "limit": "Reader W marked whether a loss was named. Agreement with B awaits Q46.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G25.md",
+          "sha256": "0f84d51b5223893f9c41a8454b7ad2080a3375a478e21099fb10f5dd4c359b54"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G26",
+      "state": "Landed on admitted roster",
+      "verdict": "coverage",
+      "headline": "Reader W returned 32,803 valid answers across 32,818 inputs.",
+      "limit": "Agreement with reader B and the TP110 cross-source comparison await Q47.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G26.md",
+          "sha256": "67008d6d0916b97d8ab5389d395162acf24b5dc3af6d4577fa71e0762f7b7daa"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G27",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "The common ordered talk-page panel waited on Q51.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G28",
+      "state": "Waiting at cutoff",
+      "verdict": "unmeasured",
+      "headline": "No completed registered panel or interval.",
+      "limit": "The direct chat and event rating pass did not reach its R39 slot.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
+          "sha256": "1ab8ccd0cb00bfe25940da213ed649c79a6c0f8b508153d48f18278532676660"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "Q24b",
+      "state": "Landed on admitted roster",
+      "verdict": "coverage",
+      "headline": "131,696 valid of 131,703 continuation openings.",
+      "limit": "Coverage alone establishes no scientific reader result.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q24b.md",
+          "sha256": "4ab4d7f7416f1ddfbd26df5f72a9cd7c83f611182c274cb5db78f552ebfb5b34"
+        }
+      ]
+    },
+    {
+      "group": "GPU jobs",
+      "id": "G13r",
+      "state": "Landed on admitted roster",
+      "verdict": "completed",
+      "headline": "82,548 positions complete, including 30,403 valid in the finishing segment. All source-specific counts and earlier dispositions are linked.",
+      "limit": "This is coverage. Reliability requires agreement with the independent reader.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G13r-block4-stop.md",
+          "sha256": "94ba2bfd6ab6afe4dfe0cf265507be5671f49d03d6d8ff1610364ad95219de6a"
+        },
+        {
+          "path": "docs/exchange/r48/R39-G13r.md",
+          "sha256": "fecf0ecf2c5e95d520b0ae5a27e0b31f6491fb889120501d953650f2f7f0426c"
+        }
+      ]
+    },
+    {
+      "group": "Carried measurements",
+      "id": "TP75",
+      "state": "Landed on stated coverage",
+      "verdict": "mixed",
+      "headline": "Kappa was .610 [.599, .621] for change, .573 [.563, .584] for timing and .484 [.473, .495] for whose perspective. Intervals resample authors.",
+      "limit": "The prefix measures agreement. The worry and looking-ahead comparison remains open.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP75-prefix.md",
+          "sha256": "614c76a96b913621f2f80732964a3f1f1b0e75fb3542318376560edc0bde6a22"
+        }
+      ]
+    },
+    {
+      "group": "Carried measurements",
+      "id": "TP77",
+      "state": "Landed on stated coverage",
+      "verdict": "weak",
+      "headline": "All three agreement estimates were weak under the registered rule.",
+      "limit": "Agreement measures reproducibility of the readers’ sentence marks on ISEAR.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP77-isear.md",
+          "sha256": "c5e018181063b17a42887bb83fa2afe0efdb667e10fc61ccd9f53c2bb5163868"
+        }
+      ]
+    },
+    {
+      "group": "Carried measurements",
+      "id": "TP82",
+      "state": "Landed on stated coverage",
+      "verdict": "measured",
+      "headline": "PRIDE was higher for marked competence than respect. The word-adjusted difference was .206 [.124, .287] in chat and .340 [.229, .447] in events. Both calculations agreed.",
+      "limit": "The reader-marked groups inherit the reliability and missingness of the original need marks.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP82.md",
+          "sha256": "7f850643cbc8a78dc20eea4ac02a420a1c7ba89f77014254b734a3755db47f66"
+        }
+      ]
+    },
+    {
+      "group": "Carried measurements",
+      "id": "TP84",
+      "state": "Landed on stated coverage",
+      "verdict": "undecided",
+      "headline": "The primary pooled chat comparison stayed undecided because some needs lacked comparisons across all assigned emotion words. The two builds agreed on the released tables.",
+      "limit": "The reader-marked groups inherit the reliability and missingness of the original need marks.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-TP84.md",
+          "sha256": "d1117ed807ca4875864d1451ff2dfd0a7c7d1e85b357ea8b2b58c186902a4cdb"
+        }
+      ]
+    },
+    {
+      "group": "Carried measurements",
+      "id": "TP73",
+      "state": "Coverage input complete. Full study carried",
+      "verdict": "coverage",
+      "headline": "Q24b supplied 131,696 valid continuation answers on 131,703 openings.",
+      "limit": "Coverage alone establishes no between-person result.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q24b.md",
+          "sha256": "4ab4d7f7416f1ddfbd26df5f72a9cd7c83f611182c274cb5db78f552ebfb5b34"
+        }
+      ]
+    }
+  ],
+  "sourceScope": "Signed Round 39 receipts and Sounding Line reports committed before the cutoff. Earlier attempts remain filed."
+}

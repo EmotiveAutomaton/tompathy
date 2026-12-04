@@ -376,6 +376,7 @@ def run(week, out, job, guard):
     if job == "G36":
         return blind(week, out, guard)
     role = "W" if job.startswith("G") else "B"
+    roster_limit = None
     if job in ("Q53", "G29", "Q54", "G30"):
         sample = pilot(week)
         rows = copied(week, WAVES) + sample if job in ("Q53", "G29") else sample
@@ -407,6 +408,28 @@ def run(week, out, job, guard):
         if len(rows) != (6000 if job in ("Q55", "G31") else 6100):
             raise ValueError("Unexpected expansion count")
         kind = "r40_close_hurting"
+    elif job in ("Q56", "G32"):
+        folder = week / "leg40/inputs"
+        rec = lane.read(folder / "tp127-blind.json")
+        result = lane.read(week / "cards/TP127-prior/result.json")
+        if (
+            not result["qualified"]
+            or rec["rows"] != 2 * result["pairs"]
+            or not 0 < rec["rows"] <= 1500
+            or rec["pin"] != result["blindPin"]
+        ):
+            raise ValueError("Blind argument roster is not qualified")
+        gpu.require_pin(folder / "tp127-blind.json", result["manifestPin"])
+        gpu.require_pin(folder / "tp127-blind.jsonl.gz", rec["pin"])
+        with gzip.open(folder / "tp127-blind.jsonl.gz", "rt", encoding="utf8") as f:
+            rows = list(map(json.loads, f))
+        if (
+            len(rows) != rec["rows"]
+            or any(set(r) != {"id", "text"} or not r["text"].strip() for r in rows)
+            or len({r["id"] for r in rows}) != len(rows)
+        ):
+            raise ValueError("Extra fields or incomplete blind reader input")
+        kind = "r40_argument"
     elif job in ("Q58", "G33", "G35"):
         folder = week / ("jobs/Q57" if role == "B" else "leg40/inputs")
         meta = lane.read(folder / "filler-order.json")
@@ -418,6 +441,7 @@ def run(week, out, job, guard):
             ids = json.load(f)
         if len(ids) != 304346 or len(set(ids)) != len(ids):
             raise ValueError("Wrong filler membership")
+        roster_limit = meta["first"]
         if role == "B":
             from w39_rosters import blogs
 
@@ -428,6 +452,7 @@ def run(week, out, job, guard):
 
             if job == "G33":
                 exclude = {r["id"] for r in roster(week, guard.check)}
+                roster_limit = sum(i not in exclude for i in ids[:roster_limit])
                 ids = [i for i in ids if i not in exclude]
             rows = opening_texts(week, ids, guard.check)
         kind = "need" if job == "G33" else "r40_timing"
@@ -447,5 +472,14 @@ def run(week, out, job, guard):
         raise ValueError("Reader payload changed")
     lane.write(bound, binding)
     key = role + "-" + kind
-    done = arm(week, out / key, rows, role, kind, guard)
+    done = arm(
+        week,
+        out / key,
+        rows,
+        role,
+        kind,
+        guard,
+        roster_limit=roster_limit,
+        handoff=job in ("G33", "G35"),
+    )
     return dict(aggregate(out, rows, {key: done}), sourceBinding=lane.pin(bound))

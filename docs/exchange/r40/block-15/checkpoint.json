@@ -1,0 +1,91 @@
+{
+  "workstation_gpu": {
+    "block": 1,
+    "observedUTC": "2026-12-04T10:49:03+00:00",
+    "sourceObservationPin": "6325920c25230d20ff76c5f8b8f598aedf3c1f990747ab66cff36b4c6083ca44",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "G29": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "G30": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "G33": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T10:49:03.753763+00:00",
+          "rows": 44981,
+          "total": 274346,
+          "valid": 44981
+        }
+      },
+      "G35": {
+        "state": "pending"
+      },
+      "G36": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-04T10:38:17+00:00",
+    "sourceObservationPin": "72e061ce267c9c12414294484024f49c902ed76ba06c8b58be37fd7da2182251",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T10:38:16.164656+00:00",
+          "rows": 55741,
+          "total": 304346,
+          "valid": 55741
+        }
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 16,
+    "observedUTC": "2026-12-04T10:52:32+00:00",
+    "sourceObservationPin": "eb570693df249f8b0ae79ea12589a9b4c031ee575dfd4689113525d13e35aa4d",
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "units": {
+      "TP131-matrix": {
+        "state": "done",
+        "nativeExited": true,
+        "verifiedCountedRelease": true
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 15,
+    "observedUTC": "2026-12-04T10:48:00+00:00",
+    "sourceObservationPin": "3656fb9629cfe217711415a082197efde9e6e16ef5e264e4896c35eac28b8e13",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP123-retell": {
+        "state": "running"
+      }
+    }
+  }
+}

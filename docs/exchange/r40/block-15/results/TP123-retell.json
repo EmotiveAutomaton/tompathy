@@ -1,0 +1,100 @@
+{
+  "aggregate": {
+    "card": "TP123-retell",
+    "distinctWriterExcluded": 0,
+    "firstSourcePin": "ab60830c449332713f981ea3a33f61573d7e59c43232a8ba84afd3fcfd510493",
+    "headPins": [
+      "0280d3b4739466b020e91ab0f21ce2c7ad17435ff8cbfe000c8f497d32b0c9a1",
+      "b28a4354eb385122d2733087318b814271d52af29db976b06a321114fca1973b"
+    ],
+    "inactive": [],
+    "limit": "A paired change in a frozen text reading describes how the same writer told the episode again. It cannot establish how their experience or memory changed.",
+    "newSentenceCalculations": 22469,
+    "oneToOne": 1308,
+    "originalSentencesVerified": 49395,
+    "paired": 1308,
+    "q30Pin": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+    "reusedRetellingSentences": 176,
+    "rows": {
+      "CARE": {
+        "delta": 0.0016780999046861489,
+        "first": 0.025165891780480867,
+        "hi": 0.0028920948393070774,
+        "lo": 0.00045978631783664373,
+        "second": 0.02684399168516701
+      },
+      "DISGUST": {
+        "delta": 0.00012949880990852387,
+        "first": 0.01697807644242908,
+        "hi": 0.0009619574780706737,
+        "lo": -0.0007169304769405827,
+        "second": 0.017107575252337606
+      },
+      "FEAR": {
+        "delta": -0.00523960847421803,
+        "first": 0.053278543993161995,
+        "hi": -0.003349050476932005,
+        "lo": -0.007179222335195389,
+        "second": 0.048038935518943955
+      },
+      "LUST": {
+        "delta": 0.0008270227547041327,
+        "first": 0.009028148145444502,
+        "hi": 0.001385249749979245,
+        "lo": 0.00026996554196340384,
+        "second": 0.009855170900148634
+      },
+      "PLAY": {
+        "delta": 0.0007478834078600953,
+        "first": 0.006846746532937868,
+        "hi": 0.001267653547358825,
+        "lo": 0.0002683121782765989,
+        "second": 0.007594629940797962
+      },
+      "PRIDE": {
+        "delta": -0.0036474651977060997,
+        "first": 0.0575144893607516,
+        "hi": -0.0014260150478221233,
+        "lo": -0.005832546326839792,
+        "second": 0.05386702416304549
+      },
+      "RAGE": {
+        "delta": -0.00023000492368393534,
+        "first": 0.03032619285844924,
+        "hi": 0.0008780563478002731,
+        "lo": -0.0013221600169434746,
+        "second": 0.030096187934765303
+      },
+      "SADNESS": {
+        "delta": -0.006417188273842612,
+        "first": 0.08229594156646701,
+        "hi": -0.0037601742975979786,
+        "lo": -0.00905527976720642,
+        "second": 0.07587875329262439
+      },
+      "SEEKING": {
+        "delta": 0.0008739275688358666,
+        "first": 0.028975875455872827,
+        "hi": 0.0016346207726230016,
+        "lo": 0.00011351724310583682,
+        "second": 0.0298498030247087
+      },
+      "SHAME": {
+        "delta": -0.0007586790880263086,
+        "first": 0.011032085603248525,
+        "hi": -0.00010118909406760303,
+        "lo": -0.0014020885438516839,
+        "second": 0.010273406515222218
+      }
+    },
+    "secondSourcePin": "66b7767e943c665a7b55ef7142d92809cdb7758184bfc7e0ae71dd8b384c7a6e",
+    "sourceGatePin": "03092c8984110906ab55422b03a0c4f75763c9705efa19ddb3d204d2060eeac5",
+    "writerDraws": 2000,
+    "writers": 1281
+  },
+  "armPin": "33b57109675b8b3f73baed28d21e0a2fb9779ef2df1c51f1cca88673a2b1c7e7",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "19feac8bf154aaa2fa54e253a2fca187c5b42642824895cbd85c3a229fd7769f",
+  "unit": "TP123-retell"
+}

@@ -1,0 +1,32 @@
+{
+  "aggregate": {
+    "card": "TP132-partner",
+    "dialogues": 1030,
+    "limit": "Shuffling the pair of role outcomes across dialogues removes their link to a particular conversation while preserving dependence within a dialogue. It measures chance calls under this test.",
+    "operatorPin": "682011bc03b64b024b517c63313ca43399df751b681371e42de5ca87e461f66e",
+    "parentPin": "f7d1c8fd43903948c498983fc8fa5d4d3e799386055fd9e3997466988468902f",
+    "rows": {
+      "PLAY": {
+        "draws": 200,
+        "met": 4,
+        "missed": 82,
+        "primary": {
+          "band_hi": 0.10442323248319457,
+          "band_lo": -0.12439717986097115,
+          "call": "met",
+          "n": 2060,
+          "own": 0.1633680107435864,
+          "own_hi": 0.2081167480691415,
+          "own_lo": 0.12193562849889777
+        },
+        "undecided": 114,
+        "void": 0
+      }
+    }
+  },
+  "armPin": "a65895f60a6335e4f0db8493a3deb609c2c87fcb96ae47ee84b82566675353df",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "4c8c2dd0359abdf7bef02786b6cdd9419b2c223ecbec169cad4d52749619c858",
+  "unit": "TP132-partner"
+}

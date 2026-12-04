@@ -1,0 +1,82 @@
+{
+  "workstation_gpu": {
+    "block": 20,
+    "observedUTC": "2026-12-04T11:27:23+00:00",
+    "sourceObservationPin": "7f662ccfd104d62ac1f9af902f436dd0fdb2162ea8148fe0b04fcbb791cdbfc0",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "G33": {
+        "state": "pending"
+      },
+      "G35": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T11:27:22.145932+00:00",
+          "rows": 61,
+          "total": 304346,
+          "valid": 61
+        }
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-04T11:25:09+00:00",
+    "sourceObservationPin": "68013ffc067e0268c98f8c3b5b15e0665f3fe5e049a8fa0a9928cb6f257e7ab6",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T11:25:04.477123+00:00",
+          "rows": 63861,
+          "total": 304346,
+          "valid": 63861
+        }
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 16,
+    "observedUTC": "2026-12-04T10:52:32+00:00",
+    "sourceObservationPin": "eb570693df249f8b0ae79ea12589a9b4c031ee575dfd4689113525d13e35aa4d",
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "units": {
+      "TP131-matrix": {
+        "state": "done",
+        "nativeExited": true,
+        "verifiedCountedRelease": true
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 19,
+    "observedUTC": "2026-12-04T11:26:03+00:00",
+    "sourceObservationPin": "cd0e74a5b5f475e0adc4b44255544d3234a60d14577d285b67a2e183fa9b36b9",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP132-matrix-events": {
+        "state": "running",
+        "workerNative": true,
+        "progress": {
+          "completeShuffles": 31,
+          "totalShuffles": 200,
+          "testedCells": 22
+        }
+      }
+    }
+  }
+}

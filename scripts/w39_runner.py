@@ -131,9 +131,9 @@ def run(queue, arm):
                 if unit is None and not any(
                     state[u["id"]]["state"] == "retry_wait" for u in registered
                 ):
-                    unit = next(
-                        (u for u in plan["units"] if u["filler"] and eligible(u)), None
-                    )
+                    fillers = [u for u in plan["units"] if u["filler"] and eligible(u)]
+                    # Preserve queue order within each phase. The signed roster of each filler comes first.
+                    unit = min(fillers, key=lambda u: bool(u.get("rosterMilestone") and Path(u["rosterMilestone"]).is_file()), default=None)
                 if unit is None:
                     if done and all(
                         state[u["id"]]["state"] in terminal for u in plan["units"]

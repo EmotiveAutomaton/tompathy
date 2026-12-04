@@ -1,0 +1,1585 @@
+{
+  "aggregate": {
+    "card": "TP134-reverse",
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "B": 4467,
+          "W": 4730
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    },
+    "limit": "A directional difference can reflect the size or elicitation of the fit source. Story-only fits are a separate part of this card.",
+    "operatorPin": "41065ec500d9d5ed0ad239dc926765bee6a6becdaff5388370895da4bd381322",
+    "priorMatrixPin": "189d7172d96bd0700b6de1787f7c0d7ff585d48a0b128d5ffdeea5f9715a076f",
+    "priorSketchPin": "1ce1ad62beef34820d1c39a2dd7a673757ea2d88ccc2a703b0020589bf17a1bf",
+    "scope": "Use the original .0039 paired-source margin for like-for-like comparisons and also report the stricter .0013 margin because no separate chat margin was registered. TP116 estimates signs separately within each source. Its saved signs are reused.",
+    "sketch": {
+      "B": {
+        "sketch_beats_shuffles": {
+          "chat": "met",
+          "events": "met"
+        },
+        "sketch_beats_within_valence": {
+          "chat": "met",
+          "events": "met"
+        }
+      },
+      "W": {
+        "sketch_beats_shuffles": {
+          "chat": "met",
+          "events": "met"
+        },
+        "sketch_beats_within_valence": {
+          "chat": "met",
+          "events": "undecided"
+        }
+      },
+      "agreed": {
+        "sketch_beats_shuffles": {
+          "chat": "met",
+          "events": "met"
+        },
+        "sketch_beats_within_valence": {
+          "chat": "met",
+          "events": "undecided"
+        }
+      }
+    },
+    "tables": {
+      "B/CARE": {
+        "diff_FREE_ADD": -0.006722763257572539,
+        "diff_FREE_ADD_hi": 0.0012362068461254149,
+        "diff_FREE_ADD_lo": -0.014414648936833564,
+        "diff_FREE_PROD": 0.02008227137478069,
+        "diff_FREE_PROD_hi": 0.027251356075467453,
+        "diff_FREE_PROD_lo": 0.01337951653419228,
+        "diff_PROD_ADD": -0.02680503463235323,
+        "diff_PROD_ADD_hi": -0.02110767486039883,
+        "diff_PROD_ADD_lo": -0.03241519279902726,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.27113718390920233,
+        "skill_ADD_hi": 0.289710828385253,
+        "skill_ADD_lo": 0.25283774541161097,
+        "skill_FREE": 0.2644144206516298,
+        "skill_FREE_hi": 0.28117180323264473,
+        "skill_FREE_lo": 0.2477762425064893,
+        "skill_NONE": 0.26041769562296807,
+        "skill_NONE_hi": 0.2806387441560521,
+        "skill_NONE_lo": 0.23984249448612238,
+        "skill_PROD": 0.2443321492768491,
+        "skill_PROD_hi": 0.26199037346076876,
+        "skill_PROD_lo": 0.2266062021784748,
+        "smallerMargin": "missed",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "met"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "missed"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "missed"
+          }
+        },
+        "void": false
+      },
+      "B/DISGUST": {
+        "diff_FREE_ADD": 0.0002607334608430989,
+        "diff_FREE_ADD_hi": 0.0043921151164116965,
+        "diff_FREE_ADD_lo": -0.0037374845517389676,
+        "diff_FREE_PROD": 0.0005172734751002772,
+        "diff_FREE_PROD_hi": 0.005734164130231467,
+        "diff_FREE_PROD_lo": -0.004884753865221722,
+        "diff_PROD_ADD": -0.0002565400142571783,
+        "diff_PROD_ADD_hi": 0.003217387174868635,
+        "diff_PROD_ADD_lo": -0.0037716347212184945,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.4742597463370412,
+        "skill_ADD_hi": 0.4954523806701915,
+        "skill_ADD_lo": 0.45437022660925014,
+        "skill_FREE": 0.4745204797978843,
+        "skill_FREE_hi": 0.49465398617726875,
+        "skill_FREE_lo": 0.4553834832620422,
+        "skill_NONE": 0.42463699851131337,
+        "skill_NONE_hi": 0.4422965095970907,
+        "skill_NONE_lo": 0.405233964088402,
+        "skill_PROD": 0.47400320632278403,
+        "skill_PROD_hi": 0.4944097572388797,
+        "skill_PROD_lo": 0.4539262948366767,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "B/FEAR": {
+        "diff_FREE_ADD": -0.00546670600652055,
+        "diff_FREE_ADD_hi": -0.0022395388969378397,
+        "diff_FREE_ADD_lo": -0.009050419325963326,
+        "diff_FREE_PROD": -0.0053093960992082745,
+        "diff_FREE_PROD_hi": -0.002148796033483237,
+        "diff_FREE_PROD_lo": -0.008700475339277893,
+        "diff_PROD_ADD": -0.00015730990731227523,
+        "diff_PROD_ADD_hi": 0.0010963978584501708,
+        "diff_PROD_ADD_lo": -0.0014164953513711054,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.3218693739178668,
+        "skill_ADD_hi": 0.34270831716762146,
+        "skill_ADD_lo": 0.3004471553819219,
+        "skill_FREE": 0.31640266791134625,
+        "skill_FREE_hi": 0.3367249322560003,
+        "skill_FREE_lo": 0.2957579680770953,
+        "skill_NONE": 0.26117744979695473,
+        "skill_NONE_hi": 0.28772712306978315,
+        "skill_NONE_lo": 0.23620420617107543,
+        "skill_PROD": 0.3217120640105545,
+        "skill_PROD_hi": 0.342431060686944,
+        "skill_PROD_lo": 0.3007609709965823,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "B/LUST": {
+        "diff_FREE_ADD": 0.00391053901517624,
+        "diff_FREE_ADD_hi": 0.0095889851530516,
+        "diff_FREE_ADD_lo": -0.0014909814041961136,
+        "diff_FREE_PROD": 0.002892896553078117,
+        "diff_FREE_PROD_hi": 0.00846137097043873,
+        "diff_FREE_PROD_lo": -0.002531660121813688,
+        "diff_PROD_ADD": 0.0010176424620981228,
+        "diff_PROD_ADD_hi": 0.001798836525373479,
+        "diff_PROD_ADD_lo": 0.000206287925236015,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.2817792459685255,
+        "skill_ADD_hi": 0.31512298782625825,
+        "skill_ADD_lo": 0.2453164715266898,
+        "skill_FREE": 0.28568978498370173,
+        "skill_FREE_hi": 0.3213602154173207,
+        "skill_FREE_lo": 0.24816120311990214,
+        "skill_NONE": 0.20564247505521124,
+        "skill_NONE_hi": 0.24419964427279756,
+        "skill_NONE_lo": 0.1649205372933401,
+        "skill_PROD": 0.2827968884306236,
+        "skill_PROD_hi": 0.31639922945794774,
+        "skill_PROD_lo": 0.2464315940196164,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "met"
+          }
+        },
+        "void": false
+      },
+      "B/PLAY": {
+        "diff_FREE_ADD": -0.006252758905623296,
+        "diff_FREE_ADD_hi": 0.001139716864652517,
+        "diff_FREE_ADD_lo": -0.013135384982177586,
+        "diff_FREE_PROD": -0.007676792068920746,
+        "diff_FREE_PROD_hi": -0.00046775490381302927,
+        "diff_FREE_PROD_lo": -0.014545868792070807,
+        "diff_PROD_ADD": 0.0014240331632974501,
+        "diff_PROD_ADD_hi": 0.0037155377990924607,
+        "diff_PROD_ADD_lo": -0.0007545043250008653,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.16532518728779336,
+        "skill_ADD_hi": 0.18485646862472377,
+        "skill_ADD_lo": 0.14592789741505838,
+        "skill_FREE": 0.15907242838217006,
+        "skill_FREE_hi": 0.1779562981251075,
+        "skill_FREE_lo": 0.14007053844828327,
+        "skill_NONE": 0.17973544446127684,
+        "skill_NONE_hi": 0.2035003018515669,
+        "skill_NONE_lo": 0.15394093009513063,
+        "skill_PROD": 0.1667492204510908,
+        "skill_PROD_hi": 0.18687667438789002,
+        "skill_PROD_lo": 0.14766973702879743,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "B/PRIDE": {
+        "diff_FREE_ADD": -0.0013378626969928198,
+        "diff_FREE_ADD_hi": 0.0032235571006092967,
+        "diff_FREE_ADD_lo": -0.005839695139977079,
+        "diff_FREE_PROD": -0.0013781722213023762,
+        "diff_FREE_PROD_hi": 0.0030197445629473085,
+        "diff_FREE_PROD_lo": -0.005734081219370399,
+        "diff_PROD_ADD": 4.0309524309556366e-05,
+        "diff_PROD_ADD_hi": 0.0021323046276934734,
+        "diff_PROD_ADD_lo": -0.0018778690368095167,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.44703775133351714,
+        "skill_ADD_hi": 0.4658029712232834,
+        "skill_ADD_lo": 0.4296331972230201,
+        "skill_FREE": 0.4456998886365243,
+        "skill_FREE_hi": 0.46426304126440765,
+        "skill_FREE_lo": 0.4279063656558031,
+        "skill_NONE": 0.38891077899371523,
+        "skill_NONE_hi": 0.40706611439649815,
+        "skill_NONE_lo": 0.371461209855356,
+        "skill_PROD": 0.4470780608578267,
+        "skill_PROD_hi": 0.4659658850468913,
+        "skill_PROD_lo": 0.4291015910889345,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "B/RAGE": {
+        "diff_FREE_ADD": -0.0076013216346650925,
+        "diff_FREE_ADD_hi": -0.003997640951650487,
+        "diff_FREE_ADD_lo": -0.010967017538664192,
+        "diff_FREE_PROD": -0.009983624572855232,
+        "diff_FREE_PROD_hi": -0.006434815925433539,
+        "diff_FREE_PROD_lo": -0.013288623649743047,
+        "diff_PROD_ADD": 0.0023823029381901395,
+        "diff_PROD_ADD_hi": 0.0035755873082046097,
+        "diff_PROD_ADD_lo": 0.001180615348086027,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.4839999486589926,
+        "skill_ADD_hi": 0.5042214018022494,
+        "skill_ADD_lo": 0.4632791885529635,
+        "skill_FREE": 0.4763986270243275,
+        "skill_FREE_hi": 0.4975954335131553,
+        "skill_FREE_lo": 0.45548144227506926,
+        "skill_NONE": 0.4746600343732301,
+        "skill_NONE_hi": 0.49706623691903207,
+        "skill_NONE_lo": 0.44974962745570574,
+        "skill_PROD": 0.48638225159718274,
+        "skill_PROD_hi": 0.5062046939784552,
+        "skill_PROD_lo": 0.46558786928589346,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          }
+        },
+        "void": false
+      },
+      "B/SADNESS": {
+        "diff_FREE_ADD": 0.0024345578157190517,
+        "diff_FREE_ADD_hi": 0.006730776881421803,
+        "diff_FREE_ADD_lo": -0.0016790558180718158,
+        "diff_FREE_PROD": 0.010087733008935285,
+        "diff_FREE_PROD_hi": 0.014200298022065103,
+        "diff_FREE_PROD_lo": 0.006141421691337416,
+        "diff_PROD_ADD": -0.007653175193216233,
+        "diff_PROD_ADD_hi": -0.00496048714209802,
+        "diff_PROD_ADD_lo": -0.010327298599241988,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.38252879341810714,
+        "skill_ADD_hi": 0.4056064708652096,
+        "skill_ADD_lo": 0.35853458238542885,
+        "skill_FREE": 0.3849633512338262,
+        "skill_FREE_hi": 0.4087282182479176,
+        "skill_FREE_lo": 0.3603666548062442,
+        "skill_NONE": 0.33081126747159667,
+        "skill_NONE_hi": 0.3555863647978931,
+        "skill_NONE_lo": 0.30494593842563616,
+        "skill_PROD": 0.3748756182248909,
+        "skill_PROD_hi": 0.3986848177420679,
+        "skill_PROD_lo": 0.3505409104431949,
+        "smallerMargin": "missed",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          }
+        },
+        "void": false
+      },
+      "B/SEEKING": {
+        "diff_FREE_ADD": -0.014656118891575448,
+        "diff_FREE_ADD_hi": -0.008610891287446363,
+        "diff_FREE_ADD_lo": -0.020279215208469887,
+        "diff_FREE_PROD": -0.019595709454672455,
+        "diff_FREE_PROD_hi": -0.01384155431487251,
+        "diff_FREE_PROD_lo": -0.02437358472587764,
+        "diff_PROD_ADD": 0.004939590563097007,
+        "diff_PROD_ADD_hi": 0.00731464924528813,
+        "diff_PROD_ADD_lo": 0.002120198049534934,
+        "n_cells_used": 42,
+        "n_clusters_new": 695,
+        "n_fit": 4467,
+        "n_new": 16739,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.2581453558677557,
+        "skill_ADD_hi": 0.28115557808828434,
+        "skill_ADD_lo": 0.23328560310135854,
+        "skill_FREE": 0.24348923697618027,
+        "skill_FREE_hi": 0.2669154799688242,
+        "skill_FREE_lo": 0.21827902907988886,
+        "skill_NONE": 0.2718006701909416,
+        "skill_NONE_hi": 0.2963613115200884,
+        "skill_NONE_lo": 0.24455360660447875,
+        "skill_PROD": 0.26308494643085273,
+        "skill_PROD_hi": 0.286351054671739,
+        "skill_PROD_lo": 0.23789494569593436,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          }
+        },
+        "void": false
+      },
+      "W/CARE": {
+        "diff_FREE_ADD": 0.006314652081436667,
+        "diff_FREE_ADD_hi": 0.01519168565046571,
+        "diff_FREE_ADD_lo": -0.0027234491452046705,
+        "diff_FREE_PROD": 0.012797781331691876,
+        "diff_FREE_PROD_hi": 0.024712651320606974,
+        "diff_FREE_PROD_lo": 0.0018260134782377847,
+        "diff_PROD_ADD": -0.00648312925025521,
+        "diff_PROD_ADD_hi": -0.0008527760952321393,
+        "diff_PROD_ADD_lo": -0.012602524616921771,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.17584140805085052,
+        "skill_ADD_hi": 0.1964559267758508,
+        "skill_ADD_lo": 0.15649699012339563,
+        "skill_FREE": 0.1821560601322872,
+        "skill_FREE_hi": 0.20407391672419367,
+        "skill_FREE_lo": 0.16133372365865847,
+        "skill_NONE": 0.08171801716367391,
+        "skill_NONE_hi": 0.10761696662666964,
+        "skill_NONE_lo": 0.058122107954547655,
+        "skill_PROD": 0.1693582788005953,
+        "skill_PROD_hi": 0.18923401014929034,
+        "skill_PROD_lo": 0.15004574785062444,
+        "smallerMargin": "missed",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          }
+        },
+        "void": false
+      },
+      "W/DISGUST": {
+        "diff_FREE_ADD": -0.004150758383837105,
+        "diff_FREE_ADD_hi": -0.0005483691086521722,
+        "diff_FREE_ADD_lo": -0.007666227294691727,
+        "diff_FREE_PROD": -0.012039221551399193,
+        "diff_FREE_PROD_hi": -0.008631668273050222,
+        "diff_FREE_PROD_lo": -0.01540623561151133,
+        "diff_PROD_ADD": 0.007888463167562088,
+        "diff_PROD_ADD_hi": 0.009779532172784966,
+        "diff_PROD_ADD_lo": 0.006026134280716325,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.49187032809521675,
+        "skill_ADD_hi": 0.5088089281290394,
+        "skill_ADD_lo": 0.4741930590012372,
+        "skill_FREE": 0.48771956971137964,
+        "skill_FREE_hi": 0.5046186683505708,
+        "skill_FREE_lo": 0.47027347139537484,
+        "skill_NONE": 0.45872426863713633,
+        "skill_NONE_hi": 0.47540972129829884,
+        "skill_NONE_lo": 0.44158482475055194,
+        "skill_PROD": 0.49975879126277883,
+        "skill_PROD_hi": 0.5162712213148849,
+        "skill_PROD_lo": 0.48225493945459263,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          }
+        },
+        "void": false
+      },
+      "W/FEAR": {
+        "diff_FREE_ADD": -0.002281139485021788,
+        "diff_FREE_ADD_hi": 0.000995347173198467,
+        "diff_FREE_ADD_lo": -0.0057898398966812455,
+        "diff_FREE_PROD": 0.0033241984363929222,
+        "diff_FREE_PROD_hi": 0.0064863022639787635,
+        "diff_FREE_PROD_lo": -1.4788456490566474e-05,
+        "diff_PROD_ADD": -0.00560533792141471,
+        "diff_PROD_ADD_hi": -0.0024884677757735013,
+        "diff_PROD_ADD_lo": -0.008976530367388295,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.3092903422326309,
+        "skill_ADD_hi": 0.33309883353462943,
+        "skill_ADD_lo": 0.2855112690526863,
+        "skill_FREE": 0.3070092027476091,
+        "skill_FREE_hi": 0.3323441112728734,
+        "skill_FREE_lo": 0.2819654107356855,
+        "skill_NONE": 0.2483339204751998,
+        "skill_NONE_hi": 0.2776540252358516,
+        "skill_NONE_lo": 0.2219097553312039,
+        "skill_PROD": 0.3036850043112162,
+        "skill_PROD_hi": 0.32842290180799977,
+        "skill_PROD_lo": 0.2791572635207516,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          }
+        },
+        "void": false
+      },
+      "W/LUST": {
+        "diff_FREE_ADD": 0.00938021936050551,
+        "diff_FREE_ADD_hi": 0.01379458141802917,
+        "diff_FREE_ADD_lo": 0.004666063701803777,
+        "diff_FREE_PROD": 0.01303668638547048,
+        "diff_FREE_PROD_hi": 0.01744124517493109,
+        "diff_FREE_PROD_lo": 0.008295329458013593,
+        "diff_PROD_ADD": -0.003656467024964971,
+        "diff_PROD_ADD_hi": -0.0023191963729890346,
+        "diff_PROD_ADD_lo": -0.005080513924592224,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.24776333910201423,
+        "skill_ADD_hi": 0.27936273512476895,
+        "skill_ADD_lo": 0.21924151890156174,
+        "skill_FREE": 0.25714355846251974,
+        "skill_FREE_hi": 0.288848447185314,
+        "skill_FREE_lo": 0.22786726809576321,
+        "skill_NONE": 0.20138032139361323,
+        "skill_NONE_hi": 0.23810436954397318,
+        "skill_NONE_lo": 0.169345461685165,
+        "skill_PROD": 0.24410687207704926,
+        "skill_PROD_hi": 0.2753315253063419,
+        "skill_PROD_lo": 0.21584362599936108,
+        "smallerMargin": "missed",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "free_beats_prod": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          }
+        },
+        "void": false
+      },
+      "W/PLAY": {
+        "diff_FREE_ADD": 0.0025257119111205817,
+        "diff_FREE_ADD_hi": 0.011797086500145545,
+        "diff_FREE_ADD_lo": -0.005608278141629472,
+        "diff_FREE_PROD": 0.003473826979015271,
+        "diff_FREE_PROD_hi": 0.01172069571689768,
+        "diff_FREE_PROD_lo": -0.003795093295540365,
+        "diff_PROD_ADD": -0.0009481150678946892,
+        "diff_PROD_ADD_hi": 0.0009367127544845941,
+        "diff_PROD_ADD_lo": -0.0026669503814751297,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.19894213444266018,
+        "skill_ADD_hi": 0.2202099373007671,
+        "skill_ADD_lo": 0.17933276888654465,
+        "skill_FREE": 0.20146784635378076,
+        "skill_FREE_hi": 0.22098387339249356,
+        "skill_FREE_lo": 0.18226945404255046,
+        "skill_NONE": 0.17579672921873007,
+        "skill_NONE_hi": 0.19648961442749746,
+        "skill_NONE_lo": 0.1550881688478862,
+        "skill_PROD": 0.1979940193747655,
+        "skill_PROD_hi": 0.21914452776282967,
+        "skill_PROD_lo": 0.1786224777061924,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "W/PRIDE": {
+        "diff_FREE_ADD": -0.008064711982636974,
+        "diff_FREE_ADD_hi": -0.0043913826766600475,
+        "diff_FREE_ADD_lo": -0.01175246866579631,
+        "diff_FREE_PROD": -0.004785352411489585,
+        "diff_FREE_PROD_hi": -0.0014776956870767648,
+        "diff_FREE_PROD_lo": -0.008119901222792561,
+        "diff_PROD_ADD": -0.003279359571147389,
+        "diff_PROD_ADD_hi": -0.001584818804022356,
+        "diff_PROD_ADD_lo": -0.004870038653866435,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.4557113006620535,
+        "skill_ADD_hi": 0.47429414705687173,
+        "skill_ADD_lo": 0.43686965542185435,
+        "skill_FREE": 0.44764658867941653,
+        "skill_FREE_hi": 0.4665589019027064,
+        "skill_FREE_lo": 0.42833237970913934,
+        "skill_NONE": 0.38400834766971687,
+        "skill_NONE_hi": 0.4016341072384409,
+        "skill_NONE_lo": 0.36629330572816876,
+        "skill_PROD": 0.4524319410909061,
+        "skill_PROD_hi": 0.47113792777259383,
+        "skill_PROD_lo": 0.43341863778377937,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          }
+        },
+        "void": false
+      },
+      "W/RAGE": {
+        "diff_FREE_ADD": -0.008060691676511023,
+        "diff_FREE_ADD_hi": -0.005500431759542227,
+        "diff_FREE_ADD_lo": -0.010505364851725128,
+        "diff_FREE_PROD": -0.008253371219627104,
+        "diff_FREE_PROD_hi": -0.005787634817241461,
+        "diff_FREE_PROD_lo": -0.010656624703001273,
+        "diff_PROD_ADD": 0.00019267954311608104,
+        "diff_PROD_ADD_hi": 0.0006191013054220732,
+        "diff_PROD_ADD_lo": -0.00019920569043531676,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.5088955943300906,
+        "skill_ADD_hi": 0.5279254700913876,
+        "skill_ADD_lo": 0.4901315093321389,
+        "skill_FREE": 0.5008349026535796,
+        "skill_FREE_hi": 0.5208301964338262,
+        "skill_FREE_lo": 0.48127691585886084,
+        "skill_NONE": 0.4981026981839789,
+        "skill_NONE_hi": 0.5173091452150416,
+        "skill_NONE_lo": 0.4782705599000594,
+        "skill_PROD": 0.5090882738732067,
+        "skill_PROD_hi": 0.5280855999597022,
+        "skill_PROD_lo": 0.490482312880513,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "W/SADNESS": {
+        "diff_FREE_ADD": 0.0249835128738376,
+        "diff_FREE_ADD_hi": 0.032668041390344585,
+        "diff_FREE_ADD_lo": 0.01765748684390087,
+        "diff_FREE_PROD": 0.01649311841440576,
+        "diff_FREE_PROD_hi": 0.022538076904242574,
+        "diff_FREE_PROD_lo": 0.010871266398830215,
+        "diff_PROD_ADD": 0.008490394459431838,
+        "diff_PROD_ADD_hi": 0.011599671941959688,
+        "diff_PROD_ADD_lo": 0.005350220846867979,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.38646017533971894,
+        "skill_ADD_hi": 0.410113894889712,
+        "skill_ADD_lo": 0.3626980149598346,
+        "skill_FREE": 0.41144368821355654,
+        "skill_FREE_hi": 0.4360810235923144,
+        "skill_FREE_lo": 0.3869697058739986,
+        "skill_NONE": 0.36204202564260685,
+        "skill_NONE_hi": 0.38796160769998655,
+        "skill_NONE_lo": 0.33616420027303073,
+        "skill_PROD": 0.3949505697991508,
+        "skill_PROD_hi": 0.41882763755043484,
+        "skill_PROD_lo": 0.3706988342727187,
+        "smallerMargin": "missed",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "free_beats_prod": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          }
+        },
+        "void": false
+      },
+      "W/SEEKING": {
+        "diff_FREE_ADD": -0.031252827268011596,
+        "diff_FREE_ADD_hi": -0.02194397392109119,
+        "diff_FREE_ADD_lo": -0.040447289664846266,
+        "diff_FREE_PROD": -0.032826957229075915,
+        "diff_FREE_PROD_hi": -0.024424949331624608,
+        "diff_FREE_PROD_lo": -0.042764824598764975,
+        "diff_PROD_ADD": 0.001574129961064319,
+        "diff_PROD_ADD_hi": 0.00883175225358279,
+        "diff_PROD_ADD_lo": -0.005410714449408873,
+        "n_cells_used": 40,
+        "n_clusters_new": 695,
+        "n_fit": 4730,
+        "n_new": 17092,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.3091998773566892,
+        "skill_ADD_hi": 0.32925863559486707,
+        "skill_ADD_lo": 0.28912726666394933,
+        "skill_FREE": 0.2779470500886776,
+        "skill_FREE_hi": 0.2965244259580003,
+        "skill_FREE_lo": 0.25871422313002634,
+        "skill_NONE": 0.3141452360568542,
+        "skill_NONE_hi": 0.3373307820226679,
+        "skill_NONE_lo": 0.28926275394728956,
+        "skill_PROD": 0.3107740073177535,
+        "skill_PROD_hi": 0.32992800926061183,
+        "skill_PROD_lo": 0.2924567311917632,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "agreed/CARE": {
+        "diff_FREE_ADD": 0.046333869686719514,
+        "diff_FREE_ADD_hi": 0.060051507283872985,
+        "diff_FREE_ADD_lo": 0.032527242736320974,
+        "diff_FREE_PROD": 0.05101294552221977,
+        "diff_FREE_PROD_hi": 0.06413805418449195,
+        "diff_FREE_PROD_lo": 0.038127789548186984,
+        "diff_PROD_ADD": -0.004679075835500257,
+        "diff_PROD_ADD_hi": 0.003256324234641256,
+        "diff_PROD_ADD_lo": -0.01297825623406988,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.17631499614215068,
+        "skill_ADD_hi": 0.20582662589576256,
+        "skill_ADD_lo": 0.1474053108878662,
+        "skill_FREE": 0.2226488658288702,
+        "skill_FREE_hi": 0.24952040241658732,
+        "skill_FREE_lo": 0.19476963202620698,
+        "skill_NONE": 0.07814975312672527,
+        "skill_NONE_hi": 0.10628849961039567,
+        "skill_NONE_lo": 0.04992294654307104,
+        "skill_PROD": 0.17163592030665042,
+        "skill_PROD_hi": 0.1990878212547424,
+        "skill_PROD_lo": 0.14402176319763235,
+        "smallerMargin": "missed",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          },
+          "free_beats_prod": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "agreed/DISGUST": {
+        "diff_FREE_ADD": 0.005385194007333061,
+        "diff_FREE_ADD_hi": 0.011134583715000772,
+        "diff_FREE_ADD_lo": -0.0004759579168692601,
+        "diff_FREE_PROD": -0.00044741148487437155,
+        "diff_FREE_PROD_hi": 0.00460442845406512,
+        "diff_FREE_PROD_lo": -0.005827859602170002,
+        "diff_PROD_ADD": 0.005832605492207432,
+        "diff_PROD_ADD_hi": 0.00986982665332906,
+        "diff_PROD_ADD_lo": 0.0021660966179340045,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.530399139511897,
+        "skill_ADD_hi": 0.5550225009912956,
+        "skill_ADD_lo": 0.5052325295523673,
+        "skill_FREE": 0.53578433351923,
+        "skill_FREE_hi": 0.5582308125615796,
+        "skill_FREE_lo": 0.5113070069711746,
+        "skill_NONE": 0.48743799568187923,
+        "skill_NONE_hi": 0.5089552178933222,
+        "skill_NONE_lo": 0.46468075332528663,
+        "skill_PROD": 0.5362317450041044,
+        "skill_PROD_hi": 0.5603741945373566,
+        "skill_PROD_lo": 0.5113403785548437,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          }
+        },
+        "void": false
+      },
+      "agreed/FEAR": {
+        "diff_FREE_ADD": -0.007945096926843753,
+        "diff_FREE_ADD_hi": -0.0025287818352530372,
+        "diff_FREE_ADD_lo": -0.014131135130651517,
+        "diff_FREE_PROD": -0.007822331141474459,
+        "diff_FREE_PROD_hi": -0.0025832754006331663,
+        "diff_FREE_PROD_lo": -0.013378260206165185,
+        "diff_PROD_ADD": -0.00012276578536929428,
+        "diff_PROD_ADD_hi": 0.001553364641041283,
+        "diff_PROD_ADD_lo": -0.0018432857005138026,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.35104138041760635,
+        "skill_ADD_hi": 0.38005651886478214,
+        "skill_ADD_lo": 0.320132162208999,
+        "skill_FREE": 0.3430962834907626,
+        "skill_FREE_hi": 0.37159504619490946,
+        "skill_FREE_lo": 0.31482701341892605,
+        "skill_NONE": 0.25300583660145615,
+        "skill_NONE_hi": 0.2841771236536815,
+        "skill_NONE_lo": 0.22433638395760275,
+        "skill_PROD": 0.35091861463223706,
+        "skill_PROD_hi": 0.380110829210955,
+        "skill_PROD_lo": 0.3205854654345959,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "agreed/LUST": {
+        "diff_FREE_ADD": -0.030575478861435856,
+        "diff_FREE_ADD_hi": -0.019672722728341904,
+        "diff_FREE_ADD_lo": -0.04087628961922928,
+        "diff_FREE_PROD": -0.03046107478127308,
+        "diff_FREE_PROD_hi": -0.017593273580073024,
+        "diff_FREE_PROD_lo": -0.04275528218922909,
+        "diff_PROD_ADD": -0.0001144040801627777,
+        "diff_PROD_ADD_hi": 0.003112981607662674,
+        "diff_PROD_ADD_lo": -0.003346385544647634,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.27432210402659973,
+        "skill_ADD_hi": 0.3108666280441389,
+        "skill_ADD_lo": 0.23959899019998138,
+        "skill_FREE": 0.24374662516516388,
+        "skill_FREE_hi": 0.27824421190019394,
+        "skill_FREE_lo": 0.21269499808284303,
+        "skill_NONE": 0.19769749126757247,
+        "skill_NONE_hi": 0.23875085794746523,
+        "skill_NONE_lo": 0.16056818289888727,
+        "skill_PROD": 0.27420769994643696,
+        "skill_PROD_hi": 0.3116803232519018,
+        "skill_PROD_lo": 0.23875535158026615,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "agreed/PLAY": {
+        "diff_FREE_ADD": 0.007002482511592134,
+        "diff_FREE_ADD_hi": 0.024185717172435506,
+        "diff_FREE_ADD_lo": -0.009024913160551998,
+        "diff_FREE_PROD": 0.0015111280645043468,
+        "diff_FREE_PROD_hi": 0.01728395870589256,
+        "diff_FREE_PROD_lo": -0.013206086719778558,
+        "diff_PROD_ADD": 0.005491354447087787,
+        "diff_PROD_ADD_hi": 0.012159875852046542,
+        "diff_PROD_ADD_lo": -0.0018390968972652945,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.141073714599917,
+        "skill_ADD_hi": 0.16734458769559932,
+        "skill_ADD_lo": 0.1146324781784031,
+        "skill_FREE": 0.14807619711150913,
+        "skill_FREE_hi": 0.1769702338040063,
+        "skill_FREE_lo": 0.1211514486477734,
+        "skill_NONE": 0.06882910163064053,
+        "skill_NONE_hi": 0.10124403863913527,
+        "skill_NONE_lo": 0.03797458591039921,
+        "skill_PROD": 0.14656506904700478,
+        "skill_PROD_hi": 0.1734178498280063,
+        "skill_PROD_lo": 0.11974824134176748,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "agreed/PRIDE": {
+        "diff_FREE_ADD": -0.00624114492267247,
+        "diff_FREE_ADD_hi": 0.0009079998958789682,
+        "diff_FREE_ADD_lo": -0.01375699162693272,
+        "diff_FREE_PROD": 0.0060647240787954915,
+        "diff_FREE_PROD_hi": 0.013828850301324717,
+        "diff_FREE_PROD_lo": -0.002371914055697309,
+        "diff_PROD_ADD": -0.012305869001467962,
+        "diff_PROD_ADD_hi": -0.005019925033066417,
+        "diff_PROD_ADD_lo": -0.01971590844606841,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.5080765480723087,
+        "skill_ADD_hi": 0.5317394687802816,
+        "skill_ADD_lo": 0.4841413982136447,
+        "skill_FREE": 0.5018354031496363,
+        "skill_FREE_hi": 0.52518054693609,
+        "skill_FREE_lo": 0.47787397111065333,
+        "skill_NONE": 0.41754669221389923,
+        "skill_NONE_hi": 0.44048770766359296,
+        "skill_NONE_lo": 0.3938410471291352,
+        "skill_PROD": 0.49577067907084077,
+        "skill_PROD_hi": 0.5188816563682632,
+        "skill_PROD_lo": 0.47266068969770664,
+        "smallerMargin": "undecided",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          }
+        },
+        "void": false
+      },
+      "agreed/RAGE": {
+        "diff_FREE_ADD": -0.008969549794800136,
+        "diff_FREE_ADD_hi": -0.0035327736161937027,
+        "diff_FREE_ADD_lo": -0.014240700688510688,
+        "diff_FREE_PROD": -0.006784245620728102,
+        "diff_FREE_PROD_hi": -0.0007636691347505337,
+        "diff_FREE_PROD_lo": -0.012651727306022875,
+        "diff_PROD_ADD": -0.0021853041740720336,
+        "diff_PROD_ADD_hi": 0.0004971711755440995,
+        "diff_PROD_ADD_lo": -0.004879439386924439,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.548762021928465,
+        "skill_ADD_hi": 0.5705838381643467,
+        "skill_ADD_lo": 0.524683090219688,
+        "skill_FREE": 0.5397924721336649,
+        "skill_FREE_hi": 0.5619835597651972,
+        "skill_FREE_lo": 0.5157040454807773,
+        "skill_NONE": 0.5189511264850469,
+        "skill_NONE_hi": 0.5437592551640932,
+        "skill_NONE_lo": 0.49170057676080176,
+        "skill_PROD": 0.546576717754393,
+        "skill_PROD_hi": 0.5694573166357746,
+        "skill_PROD_lo": 0.5215250936367745,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "agreed/SADNESS": {
+        "diff_FREE_ADD": 0.03337291098492323,
+        "diff_FREE_ADD_hi": 0.04119608718757028,
+        "diff_FREE_ADD_lo": 0.025237027846851362,
+        "diff_FREE_PROD": 0.033196346533382826,
+        "diff_FREE_PROD_hi": 0.039916537485289845,
+        "diff_FREE_PROD_lo": 0.026011636818569883,
+        "diff_PROD_ADD": 0.00017656445154040634,
+        "diff_PROD_ADD_hi": 0.003575294412512439,
+        "diff_PROD_ADD_lo": -0.0029854092570549065,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.39644888726600785,
+        "skill_ADD_hi": 0.426974281217075,
+        "skill_ADD_lo": 0.3641610425566125,
+        "skill_FREE": 0.4298217982509311,
+        "skill_FREE_hi": 0.4626420053350129,
+        "skill_FREE_lo": 0.39539335914278856,
+        "skill_NONE": 0.3735781541209577,
+        "skill_NONE_hi": 0.4034813261225995,
+        "skill_NONE_lo": 0.34212915036765407,
+        "skill_PROD": 0.39662545171754826,
+        "skill_PROD_hi": 0.42752384023332374,
+        "skill_PROD_lo": 0.36448180443517814,
+        "smallerMargin": "missed",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "met"
+          },
+          "prod_about_as_well": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "missed"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "met",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      },
+      "agreed/SEEKING": {
+        "diff_FREE_ADD": -0.01923754729424587,
+        "diff_FREE_ADD_hi": -0.00796641724620799,
+        "diff_FREE_ADD_lo": -0.030051010553808773,
+        "diff_FREE_PROD": -0.019767760800932788,
+        "diff_FREE_PROD_hi": -0.009798437393640391,
+        "diff_FREE_PROD_lo": -0.0293542003667245,
+        "diff_PROD_ADD": 0.0005302135066869162,
+        "diff_PROD_ADD_hi": 0.006722490576536285,
+        "diff_PROD_ADD_lo": -0.005245363607808466,
+        "n_cells_used": 39,
+        "n_clusters_new": 526,
+        "n_fit": 2265,
+        "n_new": 6976,
+        "n_numbers_ADD": 30,
+        "n_numbers_FREE": 58,
+        "n_numbers_NONE": 16,
+        "n_numbers_PROD": 32,
+        "reason": "",
+        "skill_ADD": 0.2908740351644583,
+        "skill_ADD_hi": 0.31709740679877096,
+        "skill_ADD_lo": 0.2642860473121652,
+        "skill_FREE": 0.27163648787021244,
+        "skill_FREE_hi": 0.2965520436751322,
+        "skill_FREE_lo": 0.24665941502620348,
+        "skill_NONE": 0.29967891425123544,
+        "skill_NONE_hi": 0.3293597982523026,
+        "skill_NONE_lo": 0.26643134009751596,
+        "skill_PROD": 0.2914042486711452,
+        "skill_PROD_hi": 0.3161827719366494,
+        "skill_PROD_lo": 0.26667401253936357,
+        "smallerMargin": "met",
+        "verdicts": {
+          "free_beats_add": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "free_beats_prod": {
+            "bothMet": false,
+            "forward": "missed",
+            "reverse": "missed"
+          },
+          "prod_about_as_well": {
+            "bothMet": true,
+            "forward": "met",
+            "reverse": "met"
+          },
+          "prod_beats_add": {
+            "bothMet": false,
+            "forward": "undecided",
+            "reverse": "undecided"
+          }
+        },
+        "void": false
+      }
+    }
+  },
+  "armPin": "b110a8f66107c31ae5c3677fc42a669675f4d996c4f7fbcfbe3129401995fff1",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "1c1243478f24bc2b7321692e67805bba28a2d8f9817b1fa0d3fbcc4eee4f8601",
+  "unit": "TP134-reverse"
+}

@@ -1,0 +1,70 @@
+{
+  "aggregate": {
+    "card": "TP125-chat-loss",
+    "carryPin": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+    "descriptive": true,
+    "labelCounts": {
+      "caring": 683,
+      "confident": 785,
+      "content": 737,
+      "devastated": 712,
+      "excited": 938,
+      "faithful": 478,
+      "grateful": 815,
+      "hopeful": 781,
+      "impressed": 805,
+      "joyful": 770,
+      "proud": 867,
+      "sad": 857,
+      "sentimental": 698,
+      "trusting": 651
+    },
+    "otherPositive": [
+      "caring",
+      "confident",
+      "content",
+      "excited",
+      "faithful",
+      "hopeful",
+      "impressed",
+      "joyful",
+      "proud",
+      "trusting"
+    ],
+    "sad": [
+      "sad",
+      "devastated"
+    ],
+    "sourceReceipts": {
+      "G19": "2d1cd9ad5cf0a00f12d0770772a00238e5e1c40e0e724a1581a166ccf70527c2",
+      "Q42": "92b49fdfabdf85fabe536535c4517697de8301a1c04a65c3cc99a8009ce55374"
+    },
+    "tables": {
+      "gratefulOrSentimental": {
+        "agreed": 1367,
+        "available": 1513,
+        "excluded": 146,
+        "named": 284,
+        "share": 0.2077542062911485
+      },
+      "sadOrDevastated": {
+        "agreed": 1441,
+        "available": 1569,
+        "excluded": 128,
+        "named": 1268,
+        "share": 0.8799444829979182
+      }
+    },
+    "target": [
+      "grateful",
+      "sentimental"
+    ],
+    "texts": 24850,
+    "writers": 810
+  },
+  "armPin": "db9841203ad1f561ecf20739e1b2eee308835861b3763276fb0157efeb4e1056",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "15fac7b2582f0f3280ac367a72731a81d3ceb73d67a86dcbf5279067d21bfa27",
+  "unit": "TP125-chat-loss"
+}

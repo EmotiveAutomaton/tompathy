@@ -1,0 +1,78 @@
+{
+  "aggregate": {
+    "call": "undecided",
+    "card": "TP125-chat-acceptance",
+    "carryPin": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+    "descriptive": true,
+    "labelCounts": {
+      "caring": 683,
+      "confident": 785,
+      "content": 737,
+      "devastated": 712,
+      "excited": 938,
+      "faithful": 478,
+      "grateful": 815,
+      "hopeful": 781,
+      "impressed": 805,
+      "joyful": 770,
+      "proud": 867,
+      "sad": 857,
+      "sentimental": 698,
+      "trusting": 651
+    },
+    "maxTagError": 2.2651162302489425e-06,
+    "operatorPin": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+    "otherPositive": [
+      "caring",
+      "confident",
+      "content",
+      "excited",
+      "faithful",
+      "hopeful",
+      "impressed",
+      "joyful",
+      "proud",
+      "trusting"
+    ],
+    "result": {
+      "B": 2000,
+      "band_hi": 0.3890702695166425,
+      "band_lo": -0.45649960737748774,
+      "n_a": 1513,
+      "n_a_all": 1513,
+      "n_b": 7495,
+      "n_b_all": 7495,
+      "n_clusters": 810,
+      "n_rot": 200,
+      "n_strata_used": 1,
+      "n_texts": 24850,
+      "pct": 69.5,
+      "raw": 0.13976488663590345,
+      "raw_hi": 0.23397024230333302,
+      "raw_lo": 0.05027870339395168,
+      "reason": "",
+      "strat": 0.1397648866359035,
+      "strat_hi": 0.23397024230333294,
+      "strat_lo": 0.05027870339395168,
+      "void": false
+    },
+    "sad": [
+      "sad",
+      "devastated"
+    ],
+    "scorePin": "61a705817f497ad486c8a2a2cef12370864d880f04ca52e302209af1e57bd85c",
+    "sourceReceiptPin": "1bd4094c39de11b271796da1a4b4140c491dd86e483c346982327c51ba3dd56f",
+    "tagHeadPin": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+    "target": [
+      "grateful",
+      "sentimental"
+    ],
+    "texts": 24850,
+    "writers": 810
+  },
+  "armPin": "db9841203ad1f561ecf20739e1b2eee308835861b3763276fb0157efeb4e1056",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "956543731dbd58cf352790d8b9896c45b0201548b56fac001854135f348acd5d",
+  "unit": "TP125-chat-acceptance"
+}

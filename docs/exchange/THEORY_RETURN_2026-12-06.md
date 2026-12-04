@@ -1,6 +1,39 @@
 # ToMpathy two-day return · Round 40
 
-The lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed in this session at `f5fe1e0`. The existing six-hour timer is scheduled for Friday at **02:06 Pacific**. All fourteen supplied operators passed on both machines, for 28 passes. At block 5, Spark held its GPU lease for Q61 and the workstation continued G33. Both lanes were in Gear 2. [Operator checks](r40/block-01/selftests.json) · [Current state of all 21 cards](#current-state-of-all-21-cards)
+**Both GPUs are in Gear 2.** Spark is running Q58 and the workstation is running G35. Workstation G32 awaits permission for the blind text transfer. Spark CPU is running the matrix shuffle control. The workstation CPU queue has completed its registered slice. [Current lane receipts](r40/block-20/checkpoint.json) · [All 21 cards](#current-state-of-all-21-cards)
+
+The central lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed at `f5fe1e0` in the same session as the first block. All 14 supplied operators passed separately on both hosts. The leg reaches 48 hours on Saturday, December 5 at 20:06:19 Pacific. The earlier commission closed at its own Friday 03:00 Pacific cutoff. [Operator checks](r40/block-01/selftests.json) · [First arm](r40/block-01/armed.json) · [Weekly closing table](result-sheets/TP112.md)
+
+## December 4 · Friday closing wake for the earlier week
+
+| New measurement | Result |
+| --- | --- |
+| Recalled stories told twice, TP123 | Across 1,308 matched tellings from 1,281 writers, mean FEAR went from .05328 to .04804. The paired change was **−.00524** [−.00718, −.00335]. It fell within the −.00642 to +.00168 range of mean changes across the other channels. These are score changes across tellings. [Paired report](r48/R40-TP123-retell.md) |
+| Training on chat or events, TP134 | In 27 reader/channel cells, **17 of 108** comparisons met in both directions. Three favored the free model over the additive model, five favored it over the product model, six put the product model within the registered margin of the free model, and three favored the product over the additive model. The report also gives the smaller chat margin. [Both directions and intervals](r48/R40-TP134-reverse.md) |
+| Exchanging two story writer groups, TP134 | Each half had 1,327 writers. **7 of 120** comparisons met both ways. All seven put the product model within the specified margin of the free model. The fixed sketch agreed with the observed sign in 17 of 19 cells for reader B and 16 of 19 for reader W and agreed marks. These two directions reuse the same writers. [Story halves and fixed sketch](r48/R40-TP134-stories.md) |
+| Personal settings, TP128 carry | Sounding Line’s standard phone-game model improved held-out predictions using personal slopes. Its main surprise-only estimate spanned zero. The external dependency for the Worry Waves spread comparison has cleared. At the weekly cutoff that comparison had no Engine estimate. [Weekly lane D and TP111](result-sheets/TP112.md) |
+
+Spark CPU is refitting the chat-to-events models after shuffling the criterion in each source. The 34 previously successful comparisons retain their own rule and the original .0039 margin. The same 200 shuffles apply to every channel and reader. Whole writers exchange outcomes with other writers of the same report count. [Armed Spark queue](r40/block-19/spark_cpu.json)
+
+At 03:25 Pacific, Spark Q58 had saved 63,861 valid answers. Workstation G33 finished its registered first segment with 49,459 valid new answers. Another 24,800 positions were already covered by G24, accounting for all 74,259 roster positions. G33 saved 49,522 valid answers before releasing the device, including 63 beyond the boundary. All were verified in order. G35 acquired the workstation GPU and saved its first 61 answers, all valid. The new queue gives G35 its first segment, then resumes the saved tails in order. The single existing scheduler next checks at **09:15 Pacific**. Queue-completion delivery has no verified mechanism. [Workstation handoff](r40/block-20/roster-handoff.json) · [Lane evidence](r40/block-20/checkpoint.json)
+
+For the TP128 carry, Spark holds the Q40 and G21 direct ratings on all nine named scales, the Q37 source receipt and the original TP94f and TP107a aggregates. The frozen-channel comparison in TP94f maps seven of the nine scales. The TP107a result folder contains no saved weights or prediction arrays for its nine taught heads. Direct reader ratings can supply a descriptive spread. The required comparison with rotated heads still needs nine matching head directions and their source binding. The blog arm has the Q24b and Q57 receipts and the signed opening order. Its joined eligible-author count has yet to be measured. [Direct-rating study](r48/R39-TP94f.md) · [Taught-head study](r48/R39-TP107a.md) · [Completed opening pass](r48/R39-Q24b.md)
+
+## December 4 · First overnight checkpoint
+
+| Study | Result and limit |
+| --- | --- |
+| Partner liking, TP129 | PLAY alone cleared the registered comparison among 16 readings. Its correlation with the other negotiator’s liking, adjusted for that negotiator’s own points, was **.163 [.122, .208]** on 2,060 roles in 1,030 dialogues. The rotated upper bound was .104. PLAY also cleared the rule in **4 of 200** whole-dialogue criterion shuffles. Each person supplied one rating for that negotiation. [All 16 readings](r48/R40-TP129-partner.md) · [Shuffles](r48/R40-TP132-partner.md) |
+| Timing, TP123 | FEAR’s ahead-minus-landed difference was .051 SD [−.008, .112] in live worry and .113 [−.134, .347] in recalled events. Both tests were undecided. The live-minus-recall difference was **−.062 [−.308, .188]**, inside the other channels’ range. Agreement between timing methods was κ = .564, so the between-source comparison is descriptive. [All channels and matched counts](r48/R40-TP123-timing.md) |
+| Grateful and sentimental chat, TP125 | For the 1,513 grateful or sentimental situations, both readers agreed on 1,367 and named a loss in **284 (20.8%)**. For sad or devastated situations they agreed on 1,441 and named a loss in **1,268 (88.0%)**. The acceptance difference from the comparison set of positive labels was .140 SD [.050, .234], inside the rotated band [−.457, .389]. The main forum test remains undecided. [Loss counts](r48/R40-TP125-chat-loss.md) · [Acceptance](r48/R40-TP125-chat-acceptance.md) |
+| Respect and site standing, TP126 | The earlier correlations reproduced on the original messages. Administrator status gave **−.026 [−.033, −.018]** and log edits **−.083 [−.095, −.070]**. Both positive claims missed. Q61 reproduced all 19 saved tag scores across 391,294 messages with maximum absolute difference zero. These outcomes measure standing on one site. [Site-standing tests](r48/R40-TP126.md) · [Q61](r48/R40-Q61.md) |
+| Argument quality, TP127 | Of 2,544 eligible within-thread pairs, the registered sample contains **750 pairs in 701 threads**. In 561 of 1,500 comments the writer had an earlier visible award. One community award was excluded from individual histories. Spark reader B returned **1,408 valid ratings in 1,500 attempts**. Reader W’s ratings and the matched result are pending. [Award history](r48/R40-TP127-prior.md) · [Q56 ratings](r48/R40-Q56.md) |
+| Sensitivity, TP131 | **18 of 98** individual checks changed when a single reader or topic-count choice changed. Eleven changes were in the need-support TP118 comparisons. Each row identifies the rating, test and both calls. [All variants](r48/R40-TP131-topics.md) |
+| Topic atlas, TP133 | Five writer-held-out folds for each of three sources yielded **3,360 need-profile cells and 2,080 finite correlations**. All training-topic sizes reproduced. Each topic number belongs to one fold. The atlas selects no standout cell. [Worry Waves](r48/R40-TP133-waves.md) · [CoSoWELL](r48/R40-TP133-coso.md) · [Need-support writing](r48/R40-TP133-support.md) |
+| Matrix and sketch sensitivity, TP131 | Comparing B, W and their agreed marks changed **53 of 108** individual calls on the event matrix, **79 of 120** on the story matrix and **2 of 12** for the sketch. The agreed subset changes which texts enter the comparison. [All 240 contrasts](r48/R40-TP131-matrix.md) |
+| First telling and retelling, TP123 | In **1,308 pairs from 1,281 writers**, mean FEAR went from .05328 to .04804. The change was **−.00524 [−.00718, −.00335]**, inside the other nine channels’ change range [−.00642, .00168]. This measures the wording of the same episode on two occasions. [All ten paired changes](r48/R40-TP123-retell.md) |
+
+The initial CoSoWELL atlas stopped at the reader ID check before any fit. The source reader roster contains only past, yesterday and future narratives. The repaired run used that roster and verified every ID. The first retelling attempt stopped before inference because a legacy import was absent from the frozen snapshot. Its successor bound the scoring heads directly to Q30’s original registration and verified 49,395 first-telling sentence readings. It reused 176 exact retelling sentence matches and made 22,469 new sentence calculations on one Spark CPU thread. [Atlas repair](r40/block-13/armed.json) · [Retelling receipt](r40/block-15/results/TP123-retell.json)
 
 ## Block 5 · Thursday, December 3, 21:24 Pacific
 
@@ -92,17 +125,17 @@ The leg module is `scripts/w39_leg40.py`. Its `CARDS` and `JOBS` bind the packet
 | TP120 | Running | The signed-roster table and all 200 rotations are filed. Only FEAR clears the joint own-weight rule. The second table uses roster prefixes from the active fillers. |
 | TP121 | Landed | Held-out and cross-source tests filed. The original positive control and saved-direction check both reproduced. |
 | TP122 | Landed | Both independent writer confirmations missed. |
-| TP123 | Runnable | The timing bridge and the retold-source binding landed. Engine owns the channel contrasts and the one-to-one retelling comparison. Cross-source timing is descriptive under the registered rule. |
+| TP123 | Landed | The live-versus-recall comparison and the separate paired retelling table are filed. FEAR’s change fell within the other channels’ range in both descriptions. |
 | TP124 | Landed | The registered stop rule applied. The 1,500 paired answers gave κ = .317 against .60. The four dependent expansions close. |
-| TP125 | Runnable in part | The scored forum comparison is filed. Engine owns the descriptive chat comparison. |
-| TP126 | Running | Spark Q61 supplies the missing tag-encoder vectors. Its registered CPU comparison is armed behind Q61. |
-| TP127 | Blocked | The source is staged and bound. Engine owns verification of individual award recipients and prior-award chronology before Q56/G32. |
-| TP128 | Runnable in part | Engine owns independent carried units. The individual dependencies in section 5 keep their original owners. |
-| TP129 | Runnable | The outcome binding and Q62 encoder coverage are filed. Engine owns the partner-liking comparison on participant means. |
+| TP125 | Landed | The forum test and both descriptive chat comparisons are filed. The joint forum claim is undecided. |
+| TP126 | Landed | Both positive site-standing claims missed. Q61 and the original correlations reproduced. |
+| TP127 | Blocked in part | Award history and Q56 are filed. Workstation G32 awaits owner approval to transfer the 1,500 blinded comments. Engine owns the matched analysis. |
+| TP128 | Runnable in part | Engine owns the eligible blog comparisons and the Worry Waves spread check after Sounding Line’s SET2 result. The diary key and other source dependencies retain their owners. |
+| TP129 | Landed | PLAY alone met the rotation and interval rule for partner liking. All sixteen readings are filed. |
 | TP130 | Blocked | Clock. Engine files the closing table at the first wake at or after hour 48. |
-| TP131 | Runnable in part | Engine applies only variants with matching landed parent rows. |
-| TP132 | Runnable in part | Engine applies the registered 200 criterion shuffles to eligible met verdicts. |
-| TP133 | Runnable | TP118 topic inputs have landed. Engine owns the descriptive atlas. |
-| TP134 | Runnable | Engine can exchange fit and evaluation sources after the landed TP115/TP116 primary fits. |
+| TP131 | Runnable in part | The 98 topic comparisons and 240 matrix and sketch reader contrasts are filed. Engine owns remaining variants with matching parent rows. |
+| TP132 | Running | The TP129 shuffle test is filed. Spark is running 200 shuffles on the successful TP115 chat-to-events comparisons. Other eligible parent comparisons remain with Engine. |
+| TP133 | Landed | All three descriptive atlases, both readers and each fold’s topic–score cells are filed. |
+| TP134 | Landed | The event-to-chat reversal and both directions on disjoint story writers are filed, including the fixed sign sketch. |
 
-At the next wake Engine verifies newly completed results, files the registered comparisons and arms the next eligible slice. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. [Current Spark GPU queue](r40/block-05/spark_gpu.json) · [Current Spark CPU queue](r40/block-05/spark_cpu.json) · [Workstation GPU queue](r40/block-01/workstation_gpu.json)
+At the next wake Engine verifies current workers and releases, files completed Round 40 units and advances the next eligible slice. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. [Spark GPU queue](r40/block-09/spark_gpu.json) · [Spark CPU queue](r40/block-19/spark_cpu.json) · [Current lane record](BLOCK_STATE.json)

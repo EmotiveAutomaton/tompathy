@@ -37,6 +37,30 @@ def as_keys(panel):
 
 def measure(week, name, check):
     use_operators(week)
+    if name == "TP134-reverse":
+        from w39_leg40_reverse import measure as reverse
+
+        return reverse(week, check)
+    if name == "TP134-stories":
+        from w39_leg40_reverse import stories
+
+        return stories(week, check)
+    if name == "TP132-matrix-events":
+        from w39_leg40_matrix_shuffles import measure as matrix_shuffles
+
+        return matrix_shuffles(week, check)
+    if name == "TP131-topics":
+        from w39_leg40_sensitivity import measure as sensitivity
+
+        return sensitivity(week, check)
+    if name == "TP131-matrix":
+        from w39_leg40_sensitivity import matrix_readers
+
+        return matrix_readers(week, check)
+    if name.startswith("TP133-"):
+        from w39_leg40_topic_atlas import measure as topic_atlas
+
+        return topic_atlas(week, name, check)
     if name in ("TP123-retold-intake", "TP127-intake", "TP126-source"):
         from w39_leg40_sources import inspect_release, talk
 
@@ -47,10 +71,30 @@ def measure(week, name, check):
         from w39_leg40_timing import bridge
 
         return bridge(week, check)
+    if name == "TP123-timing":
+        from w39_leg40_timing_cells import measure as timing_cells
+
+        return timing_cells(week, check)
+    if name == "TP123-retell":
+        from w39_leg40_retell import measure as retell
+
+        return retell(week, check)
+    if name in ("TP125-chat-acceptance", "TP125-chat-loss"):
+        from w39_leg40_chat import measure as chat
+
+        return chat(week, name, check)
     if name == "TP126":
         from w39_leg40_standing import measure as standing
 
         return standing(week, check)
+    if name in ("TP129-partner", "TP132-partner"):
+        from w39_leg40_partner import measure as partner
+
+        return partner(week, check, shuffle=name == "TP132-partner")
+    if name in ("TP127-awards", "TP127-prior"):
+        from w39_leg40_awards import measure as awards
+
+        return awards(week, check, name)
     if name == "TP116-blind":
         from w39_leg40_blind import score
 

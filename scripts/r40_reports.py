@@ -98,6 +98,396 @@ def reports(store, report):
                 "One blind reply was saved.",
                 "The packet excludes it from the primary verdict.",
             )
+        elif unit == "TP123-retell":
+            files.append("scripts/w39_leg40_retell.py")
+            rows = r["rows"]
+            fear = rows["FEAR"]["delta"]
+            others = [v["delta"] for k, v in rows.items() if k != "FEAR"]
+            location = (
+                "inside"
+                if min(others) <= fear <= max(others)
+                else "above"
+                if fear > max(others)
+                else "below"
+            )
+            yield emit(
+                "How did channel readings change when the same writer retold the same event?",
+                "Compare FEAR’s change with the range of changes across the other active channels.",
+                "Hippocorpus V3, recalled-only and retold-only staged releases. No file-specific licence stated.",
+                f"{r['paired']:,} matched same-writer pairs from {r['writers']:,} writers. {r['distinctWriterExcluded']} additional unambiguous pairs lacked a verified common writer.",
+                table(
+                    [
+                        "Channel",
+                        "First telling",
+                        "Retelling",
+                        "Retelling minus first",
+                        "95% writer interval",
+                    ],
+                    [
+                        [
+                            k,
+                            f(v["first"]),
+                            f(v["second"]),
+                            f(v["delta"]),
+                            f"[{f(v['lo'])}, {f(v['hi'])}]",
+                        ]
+                        for k, v in rows.items()
+                    ],
+                )
+                + f"\n\nEach telling contributes its mean sentence reading. Intervals use {r['writerDraws']:,} whole-writer resamples. Inactive channels: "
+                + (", ".join(r["inactive"]) or "none")
+                + ".",
+                "descriptive",
+                f"FEAR changed by {f(fear)}, {location} the other channels’ range of {f(min(others))} to {f(max(others))}.",
+                r["limit"],
+            )
+        elif unit in ("TP131-topics", "TP131-matrix"):
+            files.append("scripts/w39_leg40_sensitivity.py")
+            rows = [
+                [parent, *v[:-1], "yes" if v[-1] else "no"]
+                for parent, group in r["rows"].items()
+                for v in group
+            ]
+            changed = sum(row[-1] == "yes" for row in rows)
+            yield emit(
+                "Which saved topic comparisons change when the topic count or the reader changes?"
+                if unit == "TP131-topics"
+                else "Which matrix and sketch calls change between B, W and their agreed marks?",
+                "Vary one choice at a time against its recorded comparison and report every tested endpoint.",
+                "Worry Waves, CoSoWELL and foundational need-support writing."
+                if unit == "TP131-topics"
+                else SOURCES,
+                f"{len(rows)} comparisons from {len(r['parents'])} source-specific parent tables.",
+                table(
+                    [
+                        "Parent",
+                        "Primary fit",
+                        "Variant fit",
+                        "Test",
+                        "Target",
+                        "Primary call",
+                        "Variant call",
+                        "Changed",
+                    ],
+                    rows,
+                ),
+                "sensitivity",
+                f"{changed} of {len(rows)} comparisons changed their call. {r['scope']}",
+                r["limit"],
+            )
+        elif unit == "TP134-reverse":
+            files.append("scripts/w39_leg40_reverse.py")
+            table_rows = []
+            for key, v in r["tables"].items():
+                for test, pair in v["verdicts"].items():
+                    table_rows.append(
+                        [
+                            key,
+                            test,
+                            pair["forward"],
+                            pair["reverse"],
+                            "yes" if pair["bothMet"] else "no",
+                            v["smallerMargin"] if test == "prod_about_as_well" else "—",
+                        ]
+                    )
+            yield emit(
+                "Which fitted matrix comparisons hold when events train the model that scores chat?",
+                "Compare calls in both directions. Keep the original judgment signs fixed for the separate sketch.",
+                "Crowd-enVENT recalled events (CC BY 4.0) and EmpatheticDialogues chat (CC BY-NC).",
+                f"{len(r['tables'])} channel–reader cells and {len(table_rows)} directional comparisons.",
+                table(
+                    [
+                        "Cell",
+                        "Test",
+                        "Chat to events",
+                        "Events to chat",
+                        "Both met",
+                        "Stricter chat margin",
+                    ],
+                    table_rows,
+                )
+                + "\n\n"
+                + table(
+                    ["Events to chat", "Free minus product [95% writer interval]", "Product parameters", "Free parameters"],
+                    [
+                        [key, f"{f(v.get('diff_FREE_PROD'))} [{f(v.get('diff_FREE_PROD_lo'))}, {f(v.get('diff_FREE_PROD_hi'))}]",
+                         v.get("n_numbers_PROD"), v.get("n_numbers_FREE")]
+                        for key, v in r["tables"].items()
+                    ],
+                )
+                + "\n\n"
+                + table(
+                    ["Reader", "Sketch check", "Chat", "Events"],
+                    [
+                        [role, kind, v["chat"], v["events"]]
+                        for role, group in r["sketch"].items()
+                        for kind, v in group.items()
+                    ],
+                ),
+                "directional sensitivity",
+                f"{sum(row[4] == 'yes' for row in table_rows)} checks met in both directions. "
+                + r["scope"],
+                r["limit"],
+            )
+        elif unit == "TP134-stories":
+            files.append("scripts/w39_leg40_reverse.py")
+            rows, agreements = [], Counter()
+            for key, pair in r["matrix"].items():
+                for test, call in pair["AtoB"]["calls"].items():
+                    if call == pair["BtoA"]["calls"][test] == "met":
+                        agreements[test] += 1
+                for direction, cell in pair.items():
+                    interval = (
+                        f"{f(cell.get('diff_FREE_PROD'))} "
+                        f"[{f(cell.get('diff_FREE_PROD_lo'))}, {f(cell.get('diff_FREE_PROD_hi'))}]"
+                    )
+                    rows.append([
+                        key, direction, cell.get("n_new"), cell.get("n_numbers_PROD"),
+                        cell.get("n_numbers_FREE"), interval,
+                        *[cell["calls"][k] for k in sorted(cell["calls"])],
+                    ])
+            kinds = sorted(next(iter(r["matrix"].values()))["AtoB"]["calls"])
+            yield emit(
+                "Which matrix comparisons repeat when the two writer groups exchange fitting and test roles?",
+                "Test both directions on disjoint writers. Evaluate the fixed sign sketch once on the pooled sample.",
+                "Hippocorpus recalled stories, held release. The source states no dataset licence.",
+                f"{r['counts']['sentences']:,} marked sentences from {r['counts']['writers']:,} writers. "
+                f"Groups A and B have {r['writersA']:,} and {r['writersB']:,} writers.",
+                table(["Reader/channel", "Direction", "Test rows", "Product parameters", "Free parameters",
+                       "Free minus product [95% writer interval]", *kinds], rows)
+                + "\n\n" + table(["Sketch", "Writers", "Cells", "Sign agreement", "Above shuffles", "Above within-valence shuffles"],
+                    [[role, v["writers"], v["cells"], f(v["share"]), v["calls"]["sketch_beats_shuffles"],
+                      v["calls"]["sketch_beats_within_valence"]] for role, v in r["sketch"].items()]),
+                "directional sensitivity",
+                f"{sum(agreements.values())} of {len(r['matrix']) * len(kinds)} comparisons met in both directions. "
+                + " ".join(f"{k} met both ways in {agreements[k]} cells." for k in kinds),
+                r["limit"],
+            )
+        elif unit == "TP132-matrix-events":
+            files.append("scripts/w39_leg40_matrix_shuffles.py")
+            rows = [
+                [cell, test, *[calls.get(word, 0) for word in ("met", "missed", "undecided", "void")]]
+                for cell, kinds in r["rows"].items()
+                for test, calls in kinds.items()
+            ]
+            yield emit(
+                "How often do the successful chat-to-events matrix comparisons meet their original rules after shuffling?",
+                "Refit each eligible comparison after 200 independent within-source permutations of the criterion.",
+                "EmpatheticDialogues chat situations (CC BY-NC) and Crowd-enVENT recalled events (CC BY 4.0).",
+                f"{len(rows)} original successful comparisons. Each has {r['draws']} shuffled fits.",
+                table(["Reader/channel", "Comparison", "Met", "Missed", "Undecided", "Void"], rows),
+                "shuffle control", r["scope"], r["limit"],
+            )
+        elif unit == "TP132-partner":
+            files.append("scripts/w39_leg40_partner.py")
+            yield emit(
+                "How often does the partner-liking comparison clear its bar after shuffling the criterion?",
+                "Repeat the identical positive-direction test for each reading that met the original comparison.",
+                "CaSiNo, Chawla et al. (2021), CC BY 4.0. Each shuffle assigns whole pairs of liking residuals to other dialogue slots.",
+                f"{r['dialogues']:,} dialogues, two roles per dialogue.",
+                table(
+                    [
+                        "Reading",
+                        "Observed correlation",
+                        "Shuffles",
+                        "Met",
+                        "Missed",
+                        "Undecided",
+                        "Void",
+                    ],
+                    [
+                        [
+                            k,
+                            f(v["primary"]["own"]),
+                            v["draws"],
+                            v["met"],
+                            v["missed"],
+                            v["undecided"],
+                            v["void"],
+                        ]
+                        for k, v in r["rows"].items()
+                    ],
+                ),
+                "criterion shuffle",
+                " ".join(
+                    f"{k} cleared the original rule on {v['met']} of {v['draws']} shuffles."
+                    for k, v in r["rows"].items()
+                ),
+                r["limit"],
+            )
+        elif unit.startswith("TP133-"):
+            files.append("scripts/w39_leg40_topic_atlas.py")
+            profiles = []
+            ties = []
+            for entry in r["rows"]:
+                for who, v in entry["profiles"].items():
+                    profiles.append(
+                        [
+                            entry["fold"],
+                            entry["topic"],
+                            who,
+                            entry["train"],
+                            v["marked"],
+                            *map(f, v["balance"]),
+                        ]
+                    )
+                ties.append(
+                    [
+                        entry["fold"],
+                        entry["topic"],
+                        entry["heldTexts"],
+                        *[
+                            f"{f(entry['scores'][s][1])} ({entry['scores'][s][0]})"
+                            for s in r["scoreNames"]
+                        ],
+                    ]
+                )
+            yield emit(
+                "How do topics differ in their need profiles and their associations with writer ratings?",
+                "Report all cells and count them. Each fold defines its own topics using training writers.",
+                r["source"]
+                + ". Reader B and W profiles use gain minus loss, as in TP118.",
+                f"{r['texts']:,} texts and {r['writers']:,} writers, five folds with {r['topicCount']} topics each.",
+                table(
+                    [
+                        "Fold",
+                        "Topic",
+                        "Reader",
+                        "Training texts",
+                        "Valid marks",
+                        *r["levels"],
+                    ],
+                    profiles,
+                )
+                + "\n\nHeld-out rows give Spearman correlation and the available writer count in parentheses.\n\n"
+                + table(["Fold", "Topic", "Held-out texts", *r["scoreNames"]], ties),
+                "descriptive",
+                f"{r['profileCells']:,} need-profile cells and {r['finiteScoreCells']:,} finite correlations in {r['scoreCells']:,} topic–rating cells. "
+                + (
+                    "Every fold reproduced its parent’s training-topic counts."
+                    if r["trainingSizesMatch"]
+                    else "Training-topic counts differed from the parent replay."
+                ),
+                r["limit"],
+            )
+        elif unit == "TP123-timing":
+            files.append("scripts/w39_leg40_timing_cells.py")
+            rows = []
+            for src, cells in r["tables"].items():
+                for ch, cell in cells.items():
+                    v = cell["result"]
+                    rows.append(
+                        [
+                            src,
+                            ch,
+                            v["n_a"],
+                            v["n_b"],
+                            f(v["strat"]),
+                            f"[{f(v['strat_lo'])}, {f(v['strat_hi'])}]",
+                            f"[{f(v['band_lo'])}, {f(v['band_hi'])}]",
+                            cell["call"],
+                        ]
+                    )
+            diff = r["differences"]
+            ci = r["fearInterval"]
+            line = f"The live-minus-recall FEAR difference was {f(diff.get('FEAR'))} SD"
+            if ci is not None:
+                line += f" [{f(ci[0])}, {f(ci[1])}]"
+            line += f". Agreement between the two timing methods was κ = {f(r['bridgeKappa'])}."
+            yield emit(
+                "Does FEAR read higher before an event in live worry writing than in recall?",
+                "The curator predicted a positive ahead-minus-landed contrast in Worry Waves, a nonpositive one in recall and a positive difference.",
+                "Worry Waves and Crowd-enVENT. Reader B supplied need and direction. Timing required agreement within each source. Worry Waves also matched text type.",
+                " and ".join(
+                    f"{v['rows']:,} {k} texts from {v['writers']:,} writers"
+                    for k, v in r["counts"].items()
+                )
+                + ". SHAME has no active recalled-event head.",
+                table(
+                    [
+                        "Source",
+                        "Channel",
+                        "Ahead matched",
+                        "Landed matched",
+                        "Difference (SD)",
+                        "95% writer interval",
+                        "200 rotations",
+                        "Higher",
+                    ],
+                    rows,
+                )
+                + "\n\n"
+                + table(
+                    ["Channel", "Live minus recall (SD)"],
+                    [[k, f(v)] for k, v in diff.items()],
+                )
+                + f"\n\n{line} The difference interval uses {r['independentWriterDraws']:,} independent whole-writer resamples across sources. The other channels span {f(r['otherRange'][0])} to {f(r['otherRange'][1])} SD.",
+                "descriptive" if r["crossSourceDescriptive"] else "source-specific",
+                line,
+                r["limit"],
+            )
+        elif unit in ("TP125-chat-acceptance", "TP125-chat-loss"):
+            files.append("scripts/w39_leg40_chat.py")
+            counts = table(
+                ["Situation label", "Texts"],
+                [[k, v] for k, v in r["labelCounts"].items()],
+            )
+            if unit.endswith("loss"):
+                nums = table(
+                    [
+                        "Situation labels",
+                        "Total",
+                        "Readers agree",
+                        "Named loss",
+                        "Share",
+                    ],
+                    [
+                        [k, v["available"], v["agreed"], v["named"], f(v["share"])]
+                        for k, v in r["tables"].items()
+                    ],
+                )
+                main = (
+                    "Named loss was less frequent for grateful or sentimental situations than for sad or devastated ones."
+                    if r["tables"]["gratefulOrSentimental"]["share"]
+                    < r["tables"]["sadOrDevastated"]["share"]
+                    else "The named-loss shares are filed for both groups."
+                )
+                question = "How often do both readers see a named loss in each group?"
+            else:
+                v = r["result"]
+                nums = table(
+                    [
+                        "Grateful or sentimental",
+                        "Other positive",
+                        "Difference (SD)",
+                        "95% writer interval",
+                        "200 rotations",
+                        "Higher",
+                    ],
+                    [
+                        [
+                            v["n_a"],
+                            v["n_b"],
+                            f(v["strat"]),
+                            f"[{f(v['strat_lo'])}, {f(v['strat_hi'])}]",
+                            f"[{f(v['band_lo'])}, {f(v['band_hi'])}]",
+                            r["call"],
+                        ]
+                    ],
+                )
+                nums += f"\n\nThe maximum absolute error against all 19 saved tag probabilities was {r['maxTagError']:.8f}. The comparison labels were {', '.join(r['otherPositive'])}."
+                question = "Do grateful or sentimental situations read higher on acceptance than the other positive labels?"
+                main = f"The acceptance difference was {f(v['strat'])} SD. The rotated-head comparison was {r['call']}."
+            yield emit(
+                question,
+                "Descriptive companion to the scored caring–sadness comparison.",
+                "EmpatheticDialogues (CC BY-NC).",
+                f"{r['texts']:,} situations from {r['writers']:,} writers.",
+                counts + "\n\n" + nums,
+                "descriptive",
+                main,
+                "The labels describe a choice among the supplied situation words. Neither measure asks whether the writer cried.",
+            )
         elif unit == "TP123-bridge":
             files.append("scripts/w39_leg40_timing.py")
             rows = [
@@ -151,6 +541,45 @@ def reports(store, report):
                 "source bound; award history pending",
                 "The release is bound. Individual award history still requires verification.",
                 r["limit"],
+            )
+        elif unit in ("TP127-awards", "TP127-prior"):
+            files.append("scripts/w39_leg40_awards.py")
+            c = r["counts"]
+            size = f"{c['datedDistinctAwards']:,} distinct dated personal awards to {c['recipientsWithDatedAwards']:,} people."
+            if r["qualified"]:
+                size += f" The selected sample has {r['pairs']:,} matched pairs in {r['threads']:,} threads."
+                detail = f"{r['withPrior']:,} of {r['comments']:,} sampled comments were by someone with an earlier recorded award. One explicitly named community was excluded from personal award histories."
+            else:
+                detail = f"{c['unresolvedRecipients']} notice still needed its recipient type checked."
+            yield emit(
+                "Can the release identify a writer’s earlier awards before the argument being rated?",
+                "Match awarded direct replies with unawarded replies in the same thread before exposing any text to a reader.",
+                "Winning Arguments, staged ConvoKit release. Personal award dates come from affirmative DeltaBot notices.",
+                size,
+                table(["Source check", "Count"], list(c.items())) + "\n\n" + detail,
+                "roster qualified" if r["qualified"] else "source check incomplete",
+                r["reason"],
+                r["scope"]
+                + " Earlier awards outside the observed release are unknown.",
+            )
+        elif unit in ("Q56", "G32"):
+            files.extend(["scripts/w39_leg40_gpu.py", "scripts/w39_rate.py"])
+            role = "B" if unit == "Q56" else "W"
+            yield emit(
+                f"How many blind argument-strength ratings did reader {role} supply?",
+                "Rate reasoning and support on the fixed integer scale from one to seven.",
+                "Winning Arguments, staged ConvoKit release. Readers received only an opaque ID and comment text.",
+                f"{r['rows']:,} comments in the registered within-thread sample.",
+                table(
+                    ["Rating", "Responses"],
+                    [
+                        [k, r["responseCounts"].get(k, 0)]
+                        for k in [*map(str, range(1, 8)), "invalid"]
+                    ],
+                ),
+                "coverage",
+                f"Reader {role} supplied {r['valid']:,} valid ratings in {r['rows']:,} attempts.",
+                "Coverage alone does not establish reader agreement or an effect of prior awards.",
             )
         elif unit == "TP126-source":
             files.append("scripts/w39_leg40_sources.py")
@@ -227,6 +656,47 @@ def reports(store, report):
                     else "Unchecked. The earlier control differed. "
                 )
                 + " ".join(k + " " + v["call"] + "." for k, v in r["tables"].items()),
+                r["limit"],
+            )
+        elif unit == "TP129-partner":
+            files.append("scripts/w39_leg40_partner.py")
+            scores = []
+            met = []
+            for k, v in r["rows"].items():
+                label = "acceptance" if k == "Belonging" else k
+                scores.append(
+                    [
+                        label,
+                        v["n"],
+                        f(v["own"]),
+                        f"[{f(v['own_lo'])}, {f(v['own_hi'])}]",
+                        f"[{f(v['band_lo'])}, {f(v['band_hi'])}]",
+                        v["call"],
+                    ]
+                )
+                if v["call"] == "met":
+                    met.append(label)
+            yield emit(
+                "Whose negotiation language predicts how much the other participant liked them?",
+                "Compare the speaker’s mean reading with their partner’s liking after adjusting that rating for the partner’s own points.",
+                "CaSiNo, Chawla et al. (2021), CC BY 4.0.",
+                f"{r['turns']:,} ordinary turns from {r['participants']:,} dialogue roles in {r['dialogues']:,} negotiations.",
+                table(
+                    [
+                        "Speaker reading",
+                        "Roles",
+                        "Correlation",
+                        "95% dialogue interval",
+                        "Rotation band",
+                        "Call",
+                    ],
+                    scores,
+                )
+                + f"\n\nPoints-adjustment slope {f(r['pointsSlope'])}. Intervals use {r['dialogueDraws']:,} whole-dialogue resamples. The comparison uses {r['rotations']} rotations.",
+                "source-specific",
+                "Readings meeting the registered comparison were "
+                + (", ".join(met) or "none")
+                + ".",
                 r["limit"],
             )
         elif unit == "TP129-binding":

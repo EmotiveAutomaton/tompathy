@@ -4,18 +4,40 @@
     "packet": "TOMPATHY_0.3_ENGINE_TWO_DAY_PACKET_2026-12-03.md",
     "return": "docs/exchange/THEORY_RETURN_2026-12-06.md",
     "privateContinuation": ".local/week-20261129/leg40/continuation.json",
-    "hostObservation": "docs/exchange/r40/block-05/startup.json",
+    "hostObservation": "docs/exchange/r40/block-20/checkpoint.json",
     "firstArmUnix": 1796357179,
     "closingEligibleUnix": 1796529979,
     "endUnix": 1796659200,
-    "currentWorkstationGpuBlock": 1,
-    "currentSparkGpuBlock": 5,
-    "currentSparkCpuBlock": 5,
-    "currentWorkstationTransferBlock": 4,
-    "arms": ["docs/exchange/r40/block-01/armed.json", "docs/exchange/r40/block-02/armed.json", "docs/exchange/r40/block-03/armed.json", "docs/exchange/r40/block-04/armed.json", "docs/exchange/r40/block-05/armed.json"],
-    "nextCheckpointPacific": "2026-12-04T02:06:00-08:00",
-    "wake": "One existing six-hour timer. Verified queue-completion delivery unavailable.",
-    "earlierClosingWakePacific": "2026-12-04T03:00:00-08:00"
+    "currentWorkstationGpuBlock": 20,
+    "currentSparkGpuBlock": 9,
+    "currentSparkCpuBlock": 19,
+    "currentWorkstationTransferBlock": 16,
+    "arms": [
+      "docs/exchange/r40/block-01/armed.json",
+      "docs/exchange/r40/block-02/armed.json",
+      "docs/exchange/r40/block-03/armed.json",
+      "docs/exchange/r40/block-04/armed.json",
+      "docs/exchange/r40/block-05/armed.json",
+      "docs/exchange/r40/block-06/armed.json",
+      "docs/exchange/r40/block-07/armed.json",
+      "docs/exchange/r40/block-08/armed.json",
+      "docs/exchange/r40/block-09/armed.json",
+      "docs/exchange/r40/block-10/armed.json",
+      "docs/exchange/r40/block-11/armed.json",
+      "docs/exchange/r40/block-12/armed.json",
+      "docs/exchange/r40/block-13/armed.json",
+      "docs/exchange/r40/block-14/armed.json",
+      "docs/exchange/r40/block-15/armed.json",
+      "docs/exchange/r40/block-16/armed.json",
+      "docs/exchange/r40/block-17/armed.json",
+      "docs/exchange/r40/block-18/armed.json",
+      "docs/exchange/r40/block-19/armed.json",
+      "docs/exchange/r40/block-20/armed.json"
+    ],
+    "nextCheckpointPacific": "2026-12-04T09:15:00-08:00",
+    "wake": "The independent Friday R39 close is filed. The existing scheduler has one six-hour Round 40 check. A queue-completion wake has no verified delivery path.",
+    "earlierClosingWakePacific": "2026-12-04T03:00:00-08:00",
+    "currentWorkstationCpuBlock": 16
   },
   "week": "2026-11-29 through 2026-12-04",
   "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
@@ -4163,9 +4185,7 @@
     }
   ],
   "onNextWake": [
-    "Read the afternoon review. Q24b had 123,681 of 131,703 continuation rows. On completion verify the original native worker and dispatcher release and the ordered results against their frozen roster. Account separately for the earlier complete-author prefix, the saved partial author and the new continuation; report only verified totals. If it is still running, preserve it. G26 and the other completed work are already among 218 filed reports.",
-    "The four Block 12 drafts await committed registration and current admission. Compare the final queues and snapshots to the preparation receipt, accounting for snapshot location. Spark CPU has the CoSoWELL social atlas, G27 prefix preparation and two source-specific length sensitivity checks. The CPU transfer, fetch and handoff run serially on the workstation; let that handoff start G27 exactly once. Launch Q46 only after the Q24b worker and original Spark GPU dispatcher have exited and their leases are verified free. If conditions or order change, re-rank pending work under section 6.",
-    "Keep one six-hour scheduler entry. Set the final pre-close wake for Friday 03:00 Pacific and file the closing table by 04:00. Retain the Saturday 08:00 Pacific machine cutoff."
+    "Round 39 is closed. Use round40 and its private continuation for the active December 3 packet. The original weekly blocks and outstanding states are preserved at their cutoff."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -4310,5 +4330,28 @@
     "nextDraft": "docs/exchange/r39/block-12/preparation.json",
     "draftPin": "b035f2024f1487a1c0c22c578723d16a2c2ef4aa1ee899e532ee7e5fed632843",
     "nextScheduledPacific": "2026-12-03T14:38:00-08:00"
-  }
+  },
+  "round39Closure": {
+    "closed": true,
+    "cutoffPacific": "2026-12-04T03:00:00-08:00",
+    "filedPacific": "2026-12-04T03:22:39-08:00",
+    "lastExecutedBlock": 11,
+    "unarmedDraft": 12,
+    "activeRound39Workers": 0,
+    "closingTable": "docs/exchange/result-sheets/TP112.md",
+    "closingTableData": "docs/exchange/r39/closing-2026-12-04.json",
+    "closingPin": "ee0c399398a9f5a5f0004ae02331971eb97243ce3ca7c0c9dfa4fda4961dd9cf",
+    "guessTable": "docs/exchange/result-sheets/TP78.md",
+    "displayTable": "docs/exchange/result-sheets/TP91.md",
+    "externalSettingLedger": [
+      "S15-W9-SET2-phone-recovered-FM",
+      "S15-W9-INV1-forms"
+    ],
+    "carry": "TP111 is now with Engine in TP128. Its spread comparison is descriptive."
+  },
+  "archivedWeekActionsBeforeClose": [
+    "Read the afternoon review. Q24b had 123,681 of 131,703 continuation rows. On completion verify the original native worker and dispatcher release and the ordered results against their frozen roster. Account separately for the earlier complete-author prefix, the saved partial author and the new continuation; report only verified totals. If it is still running, preserve it. G26 and the other completed work are already among 218 filed reports.",
+    "The four Block 12 drafts await committed registration and current admission. Compare the final queues and snapshots to the preparation receipt, accounting for snapshot location. Spark CPU has the CoSoWELL social atlas, G27 prefix preparation and two source-specific length sensitivity checks. The CPU transfer, fetch and handoff run serially on the workstation; let that handoff start G27 exactly once. Launch Q46 only after the Q24b worker and original Spark GPU dispatcher have exited and their leases are verified free. If conditions or order change, re-rank pending work under section 6.",
+    "Keep one six-hour scheduler entry. Set the final pre-close wake for Friday 03:00 Pacific and file the closing table by 04:00. Retain the Saturday 08:00 Pacific machine cutoff."
+  ]
 }

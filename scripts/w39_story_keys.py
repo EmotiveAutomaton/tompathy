@@ -14,8 +14,8 @@ from w39_rosters import stories
 from w39_story import panel
 
 
-def held_panel(week, check, *, keep_tags=False):
-    full, _, _, _, _, _, x, weights, _, _ = panel(week, check)
+def held_panel(week, check, *, keep_tags=False, include_scores=False):
+    full, _, _, _, _, _, x, weights, _, _, *original_scores = panel(week, check, include_sentence_scores=include_scores)
     _, parts, folder, receipt = stories(week)
     when, selected = [], []
     offset = 0
@@ -73,6 +73,7 @@ def held_panel(week, check, *, keep_tags=False):
         "x": x,
         "w": residual,
         "y": x @ residual.T,
+        **({"scores": original_scores[0][selected]} if include_scores else {}),
         "keys": keys,
         "labels": list(CHANNELS),
         "writer": writer,

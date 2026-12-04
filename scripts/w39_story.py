@@ -11,7 +11,7 @@ from w39_cards import CHANNELS
 from w39_rosters import stories
 
 
-def panel(week, check):
+def panel(week, check, *, include_sentence_scores=False):
     from day_archive_jobs import AREA, STORIES
     from w39_frozen import Q21, REG
     from week_spark import MODELS, ROOT
@@ -81,7 +81,8 @@ def panel(week, check):
         keys = ["stressful", "importance", "draining", "frequency"]
         columns = reader.fieldnames
         rdata = [[nums(row.get(k)) for k in keys] for row in reader]
-    return full, np.array(rdata), keys, columns, np.array(worry), avg(y), x, w, b, avg
+    result = full, np.array(rdata), keys, columns, np.array(worry), avg(y), x, w, b, avg
+    return (*result, y) if include_sentence_scores else result
 
 
 def measure(week, check):

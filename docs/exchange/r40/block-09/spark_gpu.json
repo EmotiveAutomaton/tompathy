@@ -1,0 +1,102 @@
+{
+  "block": 9,
+  "bundlePin": "9a4e7b567e5a14dbc938ef63043599f61c2de434453e79a3e1892ab6f5991b02",
+  "code": {
+    "code.json": "ff9529540d035a09a8c577dbb8938a1c11b3ab429a694f1624682527b11bfd04",
+    "scripts/w39_frozen.py": "3a2f505d07696da453a0fdcf5defc3d35d659c43a348c85c2912d29f4ac45f64",
+    "scripts/w39_gpu.py": "1d987441132c49606a2928d71edbb1773b8575d632332a4c18821b35bc473fe3",
+    "scripts/w39_leg40.py": "0a204e229fa88a7a0b9e45c53fb4b320c7004cf5fc9012c3056aef992ba6b973",
+    "scripts/w39_leg40_agreement.py": "84b3c50027b309a7dda5d6b69318989edd888eca5275357ef62657d5905ca8be",
+    "scripts/w39_leg40_awards.py": "bc3c88c19eda7d864af17e84564049c277a9cc930db892568ec849078a3d8e2d",
+    "scripts/w39_leg40_blind.py": "ed3f395e52832704237db3bf1fb128eb16fff71b7026a4206fb3ace207f84f5a",
+    "scripts/w39_leg40_block.py": "6c70d6857d22315ed160fd5359a1c31a9bc8aa77868f606243ccbeb4759c859f",
+    "scripts/w39_leg40_bundle.py": "3aa9e6c399f988b997f4b15f1f24a758ada3652aceeb3f8742449dca5dbf97c8",
+    "scripts/w39_leg40_chat.py": "dbc00475fb8fd15e4ddf3ac0b8f92f17389747f3d2083de54ca53599e1072872",
+    "scripts/w39_leg40_competence.py": "a39181ff3db94055839a8ecae378cf55d13585743de0375224c2821d0b4f2aa1",
+    "scripts/w39_leg40_forum.py": "5255ddd39938b67aec3cc0aca2cdebffab3ac628bcf8398c6ddc444863cf213c",
+    "scripts/w39_leg40_gpu.py": "0dde3db641ea7c83fdc8f8b907b3d9ead4e5ecd56aa408fde997e1e5bfd1ec07",
+    "scripts/w39_leg40_mask.py": "7ccd386d4a2125b721cabe4a6af16571d61ba8b6b37ffc1a20af6281ce305800",
+    "scripts/w39_leg40_matrix.py": "b1efb44e8d0fda0ef1f0c99578b167998679f2741b0682ec62ea0fa32cb277c3",
+    "scripts/w39_leg40_negotiation.py": "e0287aad44968a2ad682cdf34df13b46db8995624bfc2c4d905bbdd6d512840e",
+    "scripts/w39_leg40_partner.py": "8f84deaf6ea20e89210f2eb36dae48dcdfce4e7bcf7d48558877980b38a326f5",
+    "scripts/w39_leg40_play.py": "4770e9a2937707a56ab1a2abde01f86e2b474883438ab242db5a9f9f8030e36e",
+    "scripts/w39_leg40_slopes.py": "477b25bc46aa9463e092874d1e1e4cae3cf4238c9eba997b3456876e7bbb970c",
+    "scripts/w39_leg40_sources.py": "1123e28646322de27b614f04a3cc915cfe674e88f369c17038ef1c2ebcda7633",
+    "scripts/w39_leg40_standing.py": "785acf714fd753f44f1f29018b215f0318a385ede16d7ea59addd4dc44c038f4",
+    "scripts/w39_leg40_timing.py": "eb309b5f50b52c623f52b89ad976c455eff3aaf23f8fa317d295cc3535807827",
+    "scripts/w39_leg40_timing_cells.py": "0e3a1e263a13c2b934fa4af53c5fc07f9dd715f2a09e6087f0decd11b56ed94f",
+    "scripts/w39_leg40_topics.py": "5d30ae3fb083aa98f480cc9b2a05088a28630134df46f41499bb620bbd358dcb",
+    "scripts/w39_leg40_vectors.py": "e1bfcb3b41bae6cc9083e2e8412ad452407c9d00d0017b496d1f0322484eb8cb",
+    "scripts/w39_leg40_verdicts.py": "2eee3ea5684bdd63104c5be24af3f1aafa0abcfc4f54773cbeb6d0bc2966db8c",
+    "scripts/w39_lock.py": "de2dce6b30e239b19d3d82a2459ef5e1e23148db8d9c206c3496a937622c312e",
+    "scripts/w39_runner.py": "39e20654ff50b8716240bb174b59ab094ec4d4a8ca607fd5b8a611ff9d612654"
+  },
+  "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-409-spark-8876adc9ce253b56",
+  "deadline_unix": 1796659200,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/agent/tompathy-open/week-20261129/draft-block-409-spark-8876adc9ce253b56/scripts:/home/agent/tompathy-open/week-20261129/draft-block-409-spark-8876adc9ce253b56/engine:/home/agent/tompathy-open/week-20261129/draft-block-409-spark-8876adc9ce253b56/engine/tompathy_engine/eval/readers:/home/agent/tompathy-open/week-20261122/deps",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "spark_gpu",
+  "packetPin": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e",
+  "state_dir": "/home/agent/tompathy-open/week-20261129/leg40/blocks/09/spark_gpu",
+  "units": [
+    {
+      "bundlePin": "9a4e7b567e5a14dbc938ef63043599f61c2de434453e79a3e1892ab6f5991b02",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_gpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "Q56"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-409-spark-8876adc9ce253b56",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/jobs/Q56/done.json"
+      ],
+      "filler": false,
+      "id": "Q56",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP127-prior/result.json": "aba8a67c363834ef2035bd520be05979fc93d2a52cecdcc9d61fa98ff6915a16",
+        "/home/agent/tompathy-open/week-20261129/leg40/inputs/tp127-blind.json": "491247e684796f336b1119046e6a90e59b504102ed0780e0fe90e9732cca89e6",
+        "/home/agent/tompathy-open/week-20261129/leg40/inputs/tp127-blind.jsonl.gz": "a2eb573179d589322e2fedae8a21558b54aaff973e60bd3b69f52490c235287a"
+      },
+      "needs": [],
+      "needs_files": [],
+      "packetPin": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e",
+      "report": "docs/exchange/r48/R40-Q56.md",
+      "script": "scripts/w39_gpu.py",
+      "scriptPin": "1d987441132c49606a2928d71edbb1773b8575d632332a4c18821b35bc473fe3"
+    },
+    {
+      "bundlePin": "9a4e7b567e5a14dbc938ef63043599f61c2de434453e79a3e1892ab6f5991b02",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_gpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "Q58"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-409-spark-8876adc9ce253b56",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/jobs/Q58/done.json"
+      ],
+      "filler": true,
+      "id": "Q58",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/copies/blog-order.json": "279324d0c42f716ab95b1c2fabc523c582cb6f85fbe577f317e75d131746197c",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q45/done.json": "ac8c35a33a370e40ffad51eceeb55a28d7f4316d4d44d12fb669c9e09911fb23"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/jobs/Q57/filler-order.json"
+      ],
+      "packetPin": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e",
+      "report": "docs/exchange/r48/R40-Q58.md",
+      "script": "scripts/w39_gpu.py",
+      "scriptPin": "1d987441132c49606a2928d71edbb1773b8575d632332a4c18821b35bc473fe3"
+    }
+  ],
+  "week": "/home/agent/tompathy-open/week-20261129"
+}

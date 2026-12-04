@@ -20,6 +20,62 @@ LANES = {
     "workstation_gpu": ["G29", "G36", "G30", "G33", "G35"],
 }
 REFERENCE = {
+    "TP134-stories": [
+        "cards/TP115-stories/result.json",
+        "cards/TP116/result.json",
+        "copies/key-timing.json",
+        "copies/carry/manifest.json",
+        "jobs/Q43/done.json",
+        "jobs/G20/done.json",
+    ],
+    "TP134-reverse": [
+        "cards/TP115-events/result.json",
+        "cards/TP116/result.json",
+        "copies/key-timing.json",
+        "copies/carry/manifest.json",
+    ],
+    "TP123-retell": [
+        "cards/TP123-retold-intake/result.json",
+        "../day-20261128/archive-b/jobs/Q30/receipt.json",
+        "../week-20261122/registration.json",
+    ],
+    "TP129-partner": [
+        "leg40/inputs/Q62-source/done.json",
+        "leg40/inputs/q62-turns.json",
+        "cards/TP129-binding/result.json",
+    ],
+    "TP127-awards": ["cards/TP127-intake/result.json"],
+    "TP127-prior": ["cards/TP127-intake/result.json", "cards/TP127-awards/result.json"],
+    "Q56": [
+        "cards/TP127-prior/result.json",
+        "leg40/inputs/tp127-blind.json",
+        "leg40/inputs/tp127-blind.jsonl.gz",
+    ],
+    "G32": [
+        "cards/TP127-prior/result.json",
+        "leg40/inputs/tp127-blind.json",
+        "leg40/inputs/tp127-blind.jsonl.gz",
+    ],
+    "TP123-timing": [
+        "cards/TP123-bridge/result.json",
+        "copies/key-timing.json",
+        "copies/carry/manifest.json",
+        "copies/real-world-worry-waves.json",
+        "jobs/Q53/done.json",
+        "jobs/G29/done.json",
+        "jobs/Q37/real-world-worry-waves/done.json",
+        "jobs/Q39/real-world-worry-waves/done.json",
+    ],
+    "TP125-chat-loss": [
+        "copies/carry/manifest.json",
+        "jobs/Q42/ed/done.json",
+        "jobs/G19/ed/done.json",
+    ],
+    "TP125-chat-acceptance": [
+        "copies/carry/manifest.json",
+        "../nine-channel/tp28-a/receipt.json",
+        "../week-20261122/TP58-candidate-b/payload/models/tags.npz",
+    ],
     "TP115-events": [
         "cards/TP100-events/result.json",
         "cards/TP110-TP100-agreed/result.json",
@@ -73,6 +129,21 @@ CONF = reg.WEEK / "blocks/11/spark.conf"
 
 def source_receipts(name):
     paths = list(REFERENCE.get(name, []))
+    if name == "TP132-matrix-events":
+        paths.extend([*REFERENCE["TP115-events"], "cards/TP115-events/result.json"])
+    if name == "TP132-partner":
+        paths.extend([*REFERENCE["TP129-partner"], "cards/TP129-partner/result.json"])
+    if name == "TP131-topics":
+        from w39_leg40_sensitivity import PARENTS
+
+        paths.extend(
+            f"leg40/verified/block-{b:02}/{p}.json" for p, b in PARENTS.items()
+        )
+    if name == "TP131-matrix":
+        paths.extend(
+            f"leg40/verified/block-01/{p}.json"
+            for p in ("TP115-events", "TP115-stories", "TP116")
+        )
     if name in ("TP120-first", "TP120-rotated"):
         paths.extend(
             [
@@ -115,7 +186,7 @@ def source_receipts(name):
                 *["cards/" + c + "/result.json" for c in earlier],
             ]
         )
-    if name.startswith(("TP117-", "TP118-", "TP119-")):
+    if name.startswith(("TP117-", "TP118-", "TP119-", "TP133-")):
         source = {
             "waves": "real-world-worry-waves",
             "support": "foundational-need-support",
@@ -129,7 +200,11 @@ def source_receipts(name):
                 "jobs/Q37/real-world-worry-waves/done.json",
             ]
         )
-        if name.startswith("TP118-"):
+        if name.startswith("TP133-"):
+            suffix = name.split("-")[1]
+            parent = ("TP117-" if suffix == "coso" else "TP118-") + suffix
+            paths.append(f"cards/{parent}/result.json")
+        if name.startswith(("TP118-", "TP133-")):
             paths.extend(
                 ["jobs/" + job + "/" + source + "/done.json" for job in ("Q39", "G18")]
             )
@@ -199,7 +274,15 @@ def make(number, lanes):
     block.mkdir(parents=True, exist_ok=True)
     public.mkdir(parents=True, exist_ok=True)
     hosts = sorted({k.split("_")[0] for k in lanes})
-    reg.freeze(400 + number, public, hosts=hosts, draft=True)
+    extra = ()
+    if "TP123-retell" in lanes.get("spark_cpu", []):
+        extra = (
+            "day_story_openness",
+            "day_story_order",
+            "day_open_stats",
+            "day_order_math",
+        )
+    reg.freeze(400 + number, public, hosts=hosts, draft=True, extra_scripts=extra)
     paths = sorted(
         {
             p
@@ -273,6 +356,17 @@ def make(number, lanes):
                 needs = ["cards/TP114/part-a.json"] if number == 1 else []
             if name in ("G33", "G35"):
                 needs = ["leg40/inputs/filler-order.json"]
+                order = w / needs[0]
+                if order.is_file():
+                    metadata = json.loads(order.read_bytes())
+                    ordered_ids = order.parent / metadata["file"]
+                    if shafile(ordered_ids) != metadata["pin"]:
+                        raise ValueError("Workstation filler order changed")
+                    for path in (order, ordered_ids, w / "jobs/G24/done.json"):
+                        bindings[path.as_posix()] = shafile(path)
+                milestone = w / "jobs/G33/roster-prefix.json"
+                if milestone.is_file():
+                    bindings[milestone.as_posix()] = shafile(milestone)
             if name == "Q58":
                 needs = ["jobs/Q57/filler-order.json"]
             if name.startswith("TP") and name != "TP114-a":

@@ -233,7 +233,13 @@ def card(week, name, check):
     if core not in CARDS:
         raise ValueError("Unregistered card " + name)
     tested = lane.read(week / "leg40/selftests/result.json")["operators"]
-    for op in CARDS[core][0].split():
+    required = {
+        "TP125-chat-acceptance": "cell_contrast",
+        "TP125-chat-loss": "",
+        "TP132-partner": "own_cross",
+        "TP132-matrix-events": "factored",
+    }.get(name, CARDS[core][0])
+    for op in required.split():
         if not tested[op]["passed"]:
             raise ValueError("Own operator selftest failed: " + op)
     if os.name == "posix":
@@ -300,6 +306,11 @@ def unit(plan, name, bindings, expected, files=()):
         "packetPin": PACKET_PIN,
         "bundlePin": BUNDLE_PIN,
         "filler": name in ("Q58", "G33", "G35"),
+        **(
+            {"rosterMilestone": wk + "/jobs/" + name + "/roster-prefix.json"}
+            if name in ("G33", "G35")
+            else {}
+        ),
         "report": "docs/exchange/r48/R40-" + name + ".md",
     }
 

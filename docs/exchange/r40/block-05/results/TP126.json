@@ -1,0 +1,49 @@
+{
+  "aggregate": {
+    "card": "TP126",
+    "control": true,
+    "earlierPin": "77c7fee1660cd8dc2b1663ada4b0e0ba1ffb84a0daee2965540d2845c3b30fb4",
+    "eligibleMessages": 325402,
+    "limit": "The administrative flag and edit count measure standing on one site.",
+    "maxOriginalTagError": 0.0,
+    "messages": 391294,
+    "q61Pin": "d1faf9b4bb691d2a66ac7f228a951e7a0a7db422de5e09227d10516cfc7d6f88",
+    "rotations": 200,
+    "speakers": 38462,
+    "tables": {
+      "administrator": {
+        "call": "missed",
+        "checked": true,
+        "hi": -0.018310752732487102,
+        "lo": -0.03326908775403388,
+        "n": 35076,
+        "original": -0.025854950784633863,
+        "originalN": 35076,
+        "own": -0.025854950784633863,
+        "rotatedBand": [
+          -0.016150006410951916,
+          0.017104777238704575
+        ]
+      },
+      "log1pEdits": {
+        "call": "missed",
+        "checked": true,
+        "hi": -0.06972747872149573,
+        "lo": -0.09539662263395943,
+        "n": 24260,
+        "original": -0.08284477324852323,
+        "originalN": 24260,
+        "own": -0.08284477324852323,
+        "rotatedBand": [
+          -0.06974714015594745,
+          0.06069592640774385
+        ]
+      }
+    }
+  },
+  "armPin": "e13103d5d4fc5815aee6672258742b18935a299f9f1049ad82c09e0cfe639ab6",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "7ea7387528c182deb29284d5cd496acb09e9f56e8cd82a465f4f95da47ac79bf",
+  "unit": "TP126"
+}

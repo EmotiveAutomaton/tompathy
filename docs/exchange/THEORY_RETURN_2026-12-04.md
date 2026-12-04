@@ -1,5 +1,13 @@
 **December 3 evening.** Q24b finished at 17:36:37 Pacific with 131,696 valid continuation responses from 131,703 openings. All ordinals, responses, model bindings and the final ledger hash verified. The original worker and dispatcher exited and released their locks. The new two-day commission took both GPUs at 20:06. Round 39’s closing table is still due December 4 by 04:00 Pacific. [Q24b coverage](r48/R39-Q24b.md) · [Round 40 return](THEORY_RETURN_2026-12-06.md)
 
+<!-- r39-final -->
+## Friday, December 4 · Final return
+
+**The weekly queue is closed. Both GPUs have moved to the separate Round 40 queue.** The scheduled weekly close at 03:00 Pacific covers all eight handoff lanes, 22 cards and 30 GPU jobs, including Q24b and G13r. Block 11 was the last executed weekly block. The block 12 draft never ran. The cutoff counts a missing estimate as unmeasured. [Closing table](result-sheets/TP112.md) · [Machine-readable results and source hashes](r39/closing-2026-12-04.json)
+
+Both readers recovered writer-rated pleasantness (.765 and .734) and responsibility. Seven of nine event channels benefited from several needs for B and nine for W. One of three new reader fields, named loss, qualified for expansion. The signed whole-person comparisons keep their study limits. Sounding Line’s mixed phone-game result clears the external dependency for TP111. Engine now owns the Worry Waves spread comparison under the separate TP128 carry. [Registered guesses](result-sheets/TP78.md) · [Display consequences](result-sheets/TP91.md) · [Current two-day return](THEORY_RETURN_2026-12-06.md)
+<!-- /r39-final -->
+
 **December 3 afternoon · Spark is running Q24b in Gear 2. The workstation GPU and both CPU lanes are idle after their registered work finished. Block 12 awaits committed registration.**
 
 1. **Boundary.** The six-hour checkpoint arrived at 14:40 Pacific. Block 11, armed at 02:37 Pacific, remains the last registered block.

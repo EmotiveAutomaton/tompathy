@@ -73,7 +73,7 @@ def dump(path, obj):
     )
 
 
-def freeze(block=1, destination=PUBLIC, hosts=("workstation", "spark"), draft=False):
+def freeze(block=1, destination=PUBLIC, hosts=("workstation", "spark"), draft=False, extra_scripts=()):
     tracked = subprocess.check_output(
         ["git", "ls-files", "scripts", "engine/tompathy_engine"], cwd=ROOT, text=True
     ).splitlines()
@@ -83,7 +83,7 @@ def freeze(block=1, destination=PUBLIC, hosts=("workstation", "spark"), draft=Fa
         if p.suffix in (".py", ".json")
     )
     all_names = sorted({p for p in tracked if p.endswith(".py")} | set(new))
-    remote_codes = set(new) | {"scripts/" + n + ".py" for n in SCRIPTS}
+    remote_codes = set(new) | {"scripts/" + n + ".py" for n in (*SCRIPTS, *extra_scripts)}
     remote_codes.update(
         "engine/tompathy_engine/" + n
         for n in (
