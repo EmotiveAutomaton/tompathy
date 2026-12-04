@@ -37,6 +37,14 @@ def as_keys(panel):
 
 def measure(week, name, check):
     use_operators(week)
+    if name == "TP128-lookahead":
+        from w39_leg40_lookahead import measure as lookahead
+
+        return lookahead(week, check)
+    if name in ("TP131-tags-events", "TP132-sketch"):
+        from w39_leg40_matrix_variants import measure as variant
+
+        return variant(week, name, check)
     if name == "TP134-reverse":
         from w39_leg40_reverse import measure as reverse
 

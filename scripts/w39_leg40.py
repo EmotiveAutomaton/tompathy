@@ -237,6 +237,8 @@ def card(week, name, check):
         "TP125-chat-acceptance": "cell_contrast",
         "TP125-chat-loss": "",
         "TP132-partner": "own_cross",
+        "TP131-tags-events": "factored keys_carry",
+        "TP132-sketch": "sign_match",
         "TP132-matrix-events": "factored",
         "TP132-matrix-stories": "factored",
     }.get(name, CARDS[core][0])

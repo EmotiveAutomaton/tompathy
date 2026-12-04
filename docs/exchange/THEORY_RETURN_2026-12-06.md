@@ -1,8 +1,14 @@
 # ToMpathy two-day return · Round 40
 
-**Both GPUs are in Gear 2.** Spark is running Q58 and the workstation is running G35. Spark CPU finished the matched award study and started the story matrix shuffles. The workstation transfer lane finished its delivery. The next Spark CPU block is prepared for the signed Q58 roster. [Current lane receipts](r40/block-23/checkpoint.json) · [Next CPU queue](r40/block-24/spark_cpu.json) · [All 21 cards](#current-state-of-all-21-cards)
+**Both GPUs and both CPU lanes are running.** At the morning Gear 2 check, Spark Q58 had 123,341 valid timing readings and workstation G35 had 50,921 of 304,346. Spark CPU was at 151/200 story shuffles. Workstation CPU finished the blog and event fits and reached 5/200 sign-sketch shuffles. The next Spark CPU queue retains its verified registration and waits for the story job to release the lane. [Current lane receipts](r40/block-26/checkpoint.json) · [Next Spark CPU queue](r40/block-24/spark_cpu.json) · [All 21 cards](#current-state-of-all-21-cards)
 
 The central lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed at `f5fe1e0` in the same session as the first block. All 14 supplied operators passed separately on both hosts. The leg reaches 48 hours on Saturday, December 5 at 20:06:19 Pacific. The earlier commission closed at its own Friday 03:00 Pacific cutoff. [Operator checks](r40/block-01/selftests.json) · [First arm](r40/block-01/armed.json) · [Weekly closing table](result-sheets/TP112.md)
+
+## December 4 · Blog worry and event comparisons
+
+Among 498 writers with all 20 openings scored, a ten-percentage-point increase in the share of sentences marked as looking ahead corresponded to **0.017 fewer model-rated worry points** within the same writer (95% writer interval −0.028 to −0.007). The between-writer interval included zero. On the shared prefix, both readers gave negative within-writer slopes for the same 193 writers. Reader W’s interval included zero. The predicted increase was absent, and the timing agreement of .5735 limits interpretation to description. All 19 saved random-head comparisons are filed on the same openings. [Source, intervals and controls](r48/R40-TP128-lookahead.md)
+
+Keeping the tag directions in the channel readings changed **42 of 108** verdicts when fitting on chat and testing on recalled events. For example, on FEAR with agreed marks, the free model’s advantage over the additive model went from missed to met. The separate additive implementation reproduced all 27 fits. The report lists every change by reader and channel. [Sensitivity table](r48/R40-TP131-tags-events.md)
 
 ## December 4 · Blinded argument results
 
@@ -16,7 +22,7 @@ The curator approved both private transfers. The workstation received 1,500 blin
 
 The TP132 event control finished all 200 shuffles for each of 34 originally successful comparisons. The original rule was met in 645 of 6,800 shuffled comparisons. The same draw serves multiple comparisons, so these counts are dependent. The source-specific report gives the count for every rule and channel. [Event shuffle report](r48/R40-TP132-matrix-events.md)
 
-Q58 reached the 74,259-opening milestone with all ratings valid. The next Spark CPU queue binds its signed prefix and has the observed timing fit first, followed by 200 rotations. W’s need-agreement and timing-agreement restrictions have separate inputs. The existing six-hour check remains scheduled for **09:15 Pacific**. [Prepared timing queue](r40/block-24/spark_cpu.json)
+Q58 reached the 74,259-opening milestone with all ratings valid. The next Spark CPU queue binds its signed prefix and has the observed timing fit first, followed by 200 rotations. W’s need-agreement and timing-agreement restrictions have separate inputs. The morning check verified the prepared queue. The next scheduled wake is **15:15 Pacific**. [Prepared timing queue](r40/block-24/spark_cpu.json)
 
 ## December 4 · Friday closing wake for the earlier week
 
@@ -29,7 +35,7 @@ Q58 reached the 74,259-opening milestone with all ratings valid. The next Spark 
 
 Spark CPU is refitting the chat-to-events models after shuffling the criterion in each source. The 34 previously successful comparisons retain their own rule and the original .0039 margin. The same 200 shuffles apply to every channel and reader. Whole writers exchange outcomes with other writers of the same report count. [Armed Spark queue](r40/block-19/spark_cpu.json)
 
-At 03:25 Pacific, Spark Q58 had saved 63,861 valid answers. Workstation G33 finished its registered first segment with 49,459 valid new answers. Another 24,800 positions were already covered by G24, accounting for all 74,259 roster positions. G33 saved 49,522 valid answers before releasing the device, including 63 beyond the boundary. All were verified in order. G35 acquired the workstation GPU and saved its first 61 answers, all valid. The new queue gives G35 its first segment, then resumes the saved tails in order. The single existing scheduler next checks at **09:15 Pacific**. Queue-completion delivery has no verified mechanism. [Workstation handoff](r40/block-20/roster-handoff.json) · [Lane evidence](r40/block-20/checkpoint.json)
+At 03:25 Pacific, Spark Q58 had saved 63,861 valid answers. Workstation G33 finished its registered first segment with 49,459 valid new answers. Another 24,800 positions were already covered by G24, accounting for all 74,259 roster positions. G33 saved 49,522 valid answers before releasing the device, including 63 beyond the boundary. All were verified in order. G35 acquired the workstation GPU and saved its first 61 answers, all valid. The new queue gives G35 its first segment, then resumes the saved tails in order. At that handoff the next scheduled check was **09:15 Pacific**. Queue-completion delivery has no verified mechanism. [Workstation handoff](r40/block-20/roster-handoff.json) · [Lane evidence](r40/block-20/checkpoint.json)
 
 For the TP128 carry, Spark holds the Q40 and G21 direct ratings on all nine named scales, the Q37 source receipt and the original TP94f and TP107a aggregates. The frozen-channel comparison in TP94f maps seven of the nine scales. The TP107a result folder contains no saved weights or prediction arrays for its nine taught heads. Direct reader ratings can supply a descriptive spread. The required comparison with rotated heads still needs nine matching head directions and their source binding. The blog arm has the Q24b and Q57 receipts and the signed opening order. Its joined eligible-author count has yet to be measured. [Direct-rating study](r48/R39-TP94f.md) · [Taught-head study](r48/R39-TP107a.md) · [Completed opening pass](r48/R39-Q24b.md)
 
@@ -144,11 +150,11 @@ The leg module is `scripts/w39_leg40.py`. Its `CARDS` and `JOBS` bind the packet
 | TP125 | Landed | The forum test and both descriptive chat comparisons are filed. The joint forum claim is undecided. |
 | TP126 | Landed | Both positive site-standing claims missed. Q61 and the original correlations reproduced. |
 | TP127 | Landed with a limit | Both readers, matched award odds, the hostile-language column and the post-award PRIDE comparison are filed. Reader agreement missed .60. Two symmetric pair descriptors have zero within-pair variation. |
-| TP128 | Runnable in part | Engine owns the eligible blog comparisons and the Worry Waves spread check after Sounding Line’s SET2 result. The diary key and other source dependencies retain their owners. |
+| TP128 | Landed in part | The carried TP75 look-ahead comparison is filed for full B and the common B/W prefix. Engine owns the remaining eligible blog and Worry Waves comparisons. The diary key and other source dependencies retain their owners. |
 | TP129 | Landed | PLAY alone met the rotation and interval rule for partner liking. All sixteen readings are filed. |
 | TP130 | Blocked | Clock. Engine files the closing table at the first wake at or after hour 48. |
-| TP131 | Runnable in part | The 98 topic comparisons and 240 matrix and sketch reader contrasts are filed. Engine owns remaining variants with matching parent rows. |
-| TP132 | Running | The partner and event matrix controls are filed. The story matrix shuffles are running in block 23. Other eligible parent comparisons remain with Engine. |
+| TP131 | Landed in part | The 98 topic comparisons, 240 matrix and sketch reader contrasts, and 108 event comparisons with tag directions retained are filed. Engine owns remaining variants with matching parent rows. |
+| TP132 | Running | The partner and event matrix controls are filed. Story matrix shuffles run on Spark in block 23. Sign-sketch shuffles run on the workstation in block 26. Each source keeps its own writers and the original decision rules. |
 | TP133 | Landed | All three descriptive atlases, both readers and each fold’s topic–score cells are filed. |
 | TP134 | Landed | The event-to-chat reversal and both directions on disjoint story writers are filed, including the fixed sign sketch. |
 

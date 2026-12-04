@@ -98,6 +98,67 @@ def reports(store, report):
                 "One blind reply was saved.",
                 "The packet excludes it from the primary verdict.",
             )
+        elif unit == "TP128-lookahead":
+            files.append("scripts/w39_leg40_lookahead.py")
+            rows = []
+            exclusions = []
+            for name, panel in r["panels"].items():
+                exclusions.append(f"{name} excluded {panel['excludedWriters']} of 500 writers. "
+                                  f"{panel['incompleteOrOutsideOpenings']:,} openings lacked complete timing coverage.")
+                for level, fitted in panel["fits"].items():
+                    row = [name, level, panel["eligibleWriters"], panel["usedOpenings"]]
+                    for metric in ("slope", "correlation"):
+                        estimate = fitted[metric]
+                        lo, hi = estimate["writer95"]
+                        _, lower, _, upper, _ = estimate["controlQuantiles"]
+                        row.extend([f"{f(estimate['worry'])} [{f(lo)}, {f(hi)}]", f"[{f(lower)}, {f(upper)}]"])
+                    rows.append(row)
+            yield emit(
+                "Does an opening that looks ahead score higher on worry within the same writer?",
+                "The within-writer slope is positive and above the matched random-head band.",
+                "Blog Authorship Corpus. Q31 timing marks were joined to the saved Q20 worry and random-head scores by original post order and content hash.",
+                f"500 writers and 10,000 openings with {r['distinctContents']:,} distinct contents. "
+                f"Both readers had {r['pairedPrefix']:,} usable judgments on the first {r['signedPrefix']:,} sentences.",
+                table(["Panel", "Comparison", "Writers", "Openings", "Worry slope [95%]", "Null slope band",
+                       "Worry correlation [95%]", "Null correlation band"], rows) + "\n\n" + " ".join(exclusions)
+                + " Each included writer contributed 20 openings. Slopes give worry units per unit of look-ahead share. "
+                "The within-writer fit centers both measures by writer. The between-writer fit uses writer means. "
+                "Intervals use 2,000 whole-writer resamples. Bands are the 2.5th and 97.5th percentiles across 19 Q20 random heads. "
+                "The aggregate retains their individual slopes and correlations. Correlations compare across output scales.",
+                "descriptive", "Both readers gave negative within-writer estimates. The full B slope was −.1704. "
+                "The between-writer interval included zero.", r["limit"] + " Timing agreement was .5735 against the .60 confirmation rule.",
+            )
+        elif unit == "TP131-tags-events":
+            files.append("scripts/w39_leg40_matrix_variants.py")
+            cells, rows, changes = r["cells"], [], 0
+            for k, cell in cells.items():
+                calls = cell["calls"]
+                changed = [test for test, v in calls.items() if v["original"] != v["retained"]]
+                changes += len(changed)
+                rows.append([k, cell["nFit"], cell["nNew"], f(cell["skills"]["skill_ADD"]),
+                             f(cell["skills"]["skill_PROD"]), f(cell["skills"]["skill_FREE"]),
+                             ", ".join(f"{test} ({calls[test]['original']} → {calls[test]['retained']})" for test in changed) or "none"])
+            n = sum(len(c["calls"]) for c in cells.values())
+            yield emit("Which chat-to-event matrix verdicts change when tag directions are retained?",
+                       "Repeat all four original comparisons with the tag directions retained.",
+                       "EmpatheticDialogues chat situations (CC BY-NC) and Crowd-enVENT recalled events (CC BY 4.0).",
+                       f"{len(cells)} reader and channel fits with {n} verdict comparisons.",
+                       table(["Reader/channel", "Chat fit", "Event test", "Additive", "Product", "Free", "Changed verdicts"], rows)
+                       + "\n\nSkills are held-out Spearman correlations. The aggregate gives the skills, intervals and individual verdicts. "
+                       f"The independent additive control matched in {sum(c['controlPassed'] for c in cells.values())}/{len(cells)} fits.",
+                       "descriptive" if r["checksPassed"] else "unchecked",
+                       f"{changes} of {n} event matrix verdicts changed when tag directions were retained.", r["limit"])
+        elif unit == "TP132-sketch":
+            files.append("scripts/w39_leg40_matrix_variants.py")
+            rows = [[k, test, *[words.get(word, 0) for word in ("met", "missed", "undecided", "void")]]
+                    for k, calls in r["rows"].items() for test, words in calls.items()]
+            yield emit("How often does the sign sketch clear its original tests after shuffling?",
+                       "Repeat the identical comparison for every source and reader call originally met.",
+                       "EmpatheticDialogues (CC BY-NC) and Crowd-enVENT (CC BY 4.0).",
+                       f"{len(rows)} initially met comparisons and 200 within-source shuffles per comparison.",
+                       table(["Panel and reader", "Original test", "Met", "Missed", "Undecided", "Void"], rows),
+                       "descriptive", f"{sum(v[2] for v in rows)} of {200*len(rows)} shuffled comparisons cleared their original rule.",
+                       r["limit"])
         elif unit == "TP123-retell":
             files.append("scripts/w39_leg40_retell.py")
             rows = r["rows"]

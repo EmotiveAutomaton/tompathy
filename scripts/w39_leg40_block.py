@@ -20,6 +20,13 @@ LANES = {
     "workstation_gpu": ["G29", "G36", "G30", "G33", "G35"],
 }
 REFERENCE = {
+    "TP128-lookahead": [
+        "cards/TP75-blog-agreement/table.json",
+        "cards/TP75-blog-agreement/aligned.npz",
+        "../rapid-20261127/Q31-registration.json",
+        "../rapid-20261127/Q31-inputs-a/receipt.json",
+        "../week-20261122/Q20-transfer.json",
+    ],
     "TP134-stories": [
         "cards/TP115-stories/result.json",
         "cards/TP116/result.json",
@@ -129,6 +136,10 @@ CONF = reg.WEEK / "blocks/11/spark.conf"
 
 def source_receipts(name):
     paths = list(REFERENCE.get(name, []))
+    if name in ("TP131-tags-events", "TP132-sketch"):
+        parent = "TP115-events" if name == "TP131-tags-events" else "TP116"
+        paths.extend(["copies/key-timing.json", "copies/carry/manifest.json",
+                      f"leg40/verified/block-01/{parent}.json"])
     if name == "upload-G32":
         paths.extend(REFERENCE["G32"])
     if name in ("TP127-primary", "TP127-followup"):
@@ -294,7 +305,36 @@ def make(number, lanes):
             "day_open_stats",
             "day_order_math",
         )
-    reg.freeze(400 + number, public, hosts=hosts, draft=True, extra_scripts=extra)
+    queue_paths = [public / (lane + ".json") for lane in lanes]
+    if any(
+        (block / file.name).is_file()
+        and subprocess.run(git + ["cat-file", "-e", "HEAD:" + file.relative_to(reg.ROOT).as_posix()],
+                           capture_output=True).returncode == 0
+        for file in queue_paths
+    ):
+        # Keep a previously prepared queue reproducible when work on another lane has advanced.
+        for lane in lanes:
+            file = public / (lane + ".json")
+            original = subprocess.check_output(git + ["show", "HEAD:" + file.relative_to(reg.ROOT).as_posix()])
+            if original != file.read_bytes() or original != (block / file.name).read_bytes():
+                raise ValueError("Prepared queue differs from its committed registration")
+        for host in hosts:
+            file = public / (host + "-code.json")
+            original = subprocess.check_output(git + ["show", "HEAD:" + file.relative_to(reg.ROOT).as_posix()])
+            if original != file.read_bytes():
+                raise ValueError("Prepared code manifest differs from its committed registration")
+            pins = json.loads(original)
+            frozen = w / reg.snapshot_name(400 + number, host, pins, True)
+            if json.loads((frozen / "code.json").read_bytes()) != pins:
+                raise ValueError("Private prepared snapshot differs")
+            members = {p.relative_to(frozen).as_posix() for p in frozen.rglob("*") if p.is_file()}
+            if members != set(pins) | {"code.json"}:
+                raise ValueError("Prepared snapshot membership differs")
+            for member, digest in pins.items():
+                if shafile(frozen / member) != digest:
+                    raise ValueError("Prepared source differs: " + member)
+    else:
+        reg.freeze(400 + number, public, hosts=hosts, draft=True, extra_scripts=extra)
     paths = sorted(
         {
             p

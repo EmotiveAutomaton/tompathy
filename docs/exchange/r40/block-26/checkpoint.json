@@ -1,0 +1,106 @@
+{
+  "workstation_gpu": {
+    "block": 21,
+    "observedUTC": "2026-12-04T17:16:37.075403+00:00",
+    "sourceObservationPin": "292a34c077e0a13a4c28188b2e9b2f2447bb191acb30342ba219876b17d34c83",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "G32": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "G33": {
+        "state": "pending"
+      },
+      "G35": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T17:16:35.835901+00:00",
+          "rows": 50921,
+          "total": 304346,
+          "valid": 50921
+        }
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-04T17:16:36.542694+00:00",
+    "sourceObservationPin": "af7deeb119209ab89bb929109740ff649a3e90aafe519307988d4365a705e321",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T17:16:35.307210+00:00",
+          "rows": 123341,
+          "total": 304346,
+          "valid": 123341
+        }
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 26,
+    "observedUTC": "2026-12-04T17:33:09.162364+00:00",
+    "sourceObservationPin": "a3b79039066949c99fc4e68208e95071e427184d7cbe4a68d42d9d615c6bff7a",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP131-tags-events": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true,
+        "verifiedCountedRelease": true
+      },
+      "TP132-sketch": {
+        "state": "running",
+        "workerNative": true,
+        "countedLeaseHeld": true,
+        "progress": {
+          "completeShuffles": 5,
+          "totalShuffles": 200,
+          "testedCells": 6
+        }
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 23,
+    "observedUTC": "2026-12-04T17:16:16.074612+00:00",
+    "sourceObservationPin": "2eb2c0787fa7eb1a61a5aa824424fecee208adcacae3861013c4439f7e1d5284",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP127-followup": {
+        "state": "done",
+        "nativeExited": true
+      },
+      "TP127-primary": {
+        "state": "done",
+        "nativeExited": true
+      },
+      "TP132-matrix-stories": {
+        "state": "running",
+        "workerNative": true,
+        "progress": {
+          "completeShuffles": 151,
+          "totalShuffles": 200,
+          "testedCells": 23
+        }
+      }
+    }
+  }
+}

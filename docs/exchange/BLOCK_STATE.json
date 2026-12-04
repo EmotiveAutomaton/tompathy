@@ -4,7 +4,7 @@
     "packet": "TOMPATHY_0.3_ENGINE_TWO_DAY_PACKET_2026-12-03.md",
     "return": "docs/exchange/THEORY_RETURN_2026-12-06.md",
     "privateContinuation": ".local/week-20261129/leg40/continuation.json",
-    "hostObservation": "docs/exchange/r40/block-23/checkpoint.json",
+    "hostObservation": "docs/exchange/r40/block-26/checkpoint.json",
     "firstArmUnix": 1796357179,
     "closingEligibleUnix": 1796529979,
     "endUnix": 1796659200,
@@ -35,12 +35,14 @@
       "docs/exchange/r40/block-20/armed.json",
       "docs/exchange/r40/block-21/armed.json",
       "docs/exchange/r40/block-22/armed.json",
-      "docs/exchange/r40/block-23/armed.json"
+      "docs/exchange/r40/block-23/armed.json",
+      "docs/exchange/r40/block-25/armed.json",
+      "docs/exchange/r40/block-26/armed.json"
     ],
-    "nextCheckpointPacific": "2026-12-04T09:15:00-08:00",
+    "nextCheckpointPacific": "2026-12-04T15:15:00-08:00",
     "wake": "The independent Friday R39 close is filed. The existing scheduler has one six-hour Round 40 check. A queue-completion wake has no verified delivery path.",
     "earlierClosingWakePacific": "2026-12-04T03:00:00-08:00",
-    "currentWorkstationCpuBlock": 22,
+    "currentWorkstationCpuBlock": 26,
     "preparedNextSparkCpuBlock": {
       "block": 24,
       "queue": "docs/exchange/r40/block-24/spark_cpu.json",
