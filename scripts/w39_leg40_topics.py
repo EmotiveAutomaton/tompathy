@@ -77,6 +77,8 @@ def source_panel(week, source, check):
     if source == COSO:
         from w39_social import SCORES, survey
 
+        all_people = np.unique([r["writer"] for r in rows])
+        survey_ratings, _ = survey(week, rows, all_people)
         ix = np.array([r["kind"] != "cookie" for r in rows])
         rows = [r for r in rows if r["kind"] != "cookie"]
         d = {k: v[ix] for k, v in d.items()}
@@ -136,8 +138,7 @@ def source_panel(week, source, check):
             "relatedness": (list(NEEDS).index("belonging"), 1),
         }
     else:
-        y, _ = survey(week, rows, people)
-        y = y[who]
+        y = survey_ratings[np.searchsorted(all_people, people)][who]
         scores = list(SCORES)
         mapping = {}
     return rows, d, who, types, y, scores, mapping
@@ -263,6 +264,7 @@ def measure(week, name, check):
 
 def publish(data):
     card = data["card"].split("-")[0]
+    number = lambda value: "—" if value is None else f"{value:.3f}"
     rows = []
     for key, cell in data["tables"].items():
         z = cell["result"]
@@ -278,8 +280,71 @@ def publish(data):
         rows.append(
             f"| {key} | {calls.count('met')} / {len(calls)} | {z['topics']['size_min']} |"
         )
+    target = 32 if card == "TP119" and data["source"] == WAVES else 16
+    details = []
+    registered = {}
+    for role in sorted({key.split("-")[0] for key in data["tables"]}):
+        for k in (i for i in (32, 16, 8) if i <= target):
+            key = f"{role}-k{k}-adjusted"
+            cell = data["tables"].get(key)
+            if cell and not cell["result"]["void"]:
+                break
+        else:
+            details.append(
+                f"All available registered topic counts for {role} were void."
+            )
+            continue
+        registered[role] = key
+        z, verdicts = cell["result"], cell["verdicts"]
+        if "mix_predicts" in verdicts:
+            calls = verdicts["mix_predicts"]
+            met = sum(c["verdict"] == "met" for c in calls.values())
+            scored = [
+                (v["skill"], s)
+                for s, v in z["stage1"].items()
+                if v["skill"] is not None
+            ]
+            if scored:
+                _, top = max(scored)
+                v = z["stage1"][top]
+                details.append(
+                    f"At {k} topics, {role} met {met} of {len(calls)} rating comparisons. "
+                    f"The largest held-out correlation was {number(v['skill'])} for {top}, "
+                    f"95% interval [{number(v['lo'])}, {number(v['hi'])}], shuffled-writer band "
+                    f"[{number(v['band_lo'])}, {number(v['band_hi'])}]."
+                )
+        if "topic_need_own_above_cross" in verdicts:
+            for score, call in verdicts["topic_need_own_above_cross"].items():
+                v = z["need"][score]
+                details.append(
+                    f"At {k} topics reader {role}'s {score} cell was {number(v['own'])} "
+                    f"[{number(v['own_lo'])}, {number(v['own_hi'])}], "
+                    f"shuffle band [{number(v['band_lo'])}, {number(v['band_hi'])}]. "
+                    f"The registered own-versus-cross call was {call['verdict']}."
+                )
+        if "residual_adds" in verdicts:
+            score = "relatedness" if data["source"] == SUPPORT else "separatedfamily"
+            v = z["stage2"]["acceptance"][score]
+            details.append(
+                f"At {k} topics the raw, residual and topic-only ties to {score} were "
+                f"{number(v['raw'])}, {number(v['resid'])} and {number(v['topic'])}. "
+                f"The residual interval was [{number(v['resid_lo'])}, {number(v['resid_hi'])}] "
+                f"and the rotated band was [{number(v['resid_rot_lo'])}, {number(v['resid_rot_hi'])}]. "
+                f"Residual adds was {verdicts['residual_adds']['verdict']}. "
+                f"Reading is topic was {verdicts['reading_is_topic']['verdict']}."
+            )
+    control = data["control"]
+    c = control["actual"]
+    control_text = (
+        f"The worry positive control gave {number(c['rho'])} "
+        f"[{number(c['lo'])}, {number(c['hi'])}] against .514 [.493, .534]."
+    )
+    headline = " ".join(details) or "All registered cells were void."
+    if not control["sameAtThreePlaces"]:
+        headline = "Unchecked. The worry positive control differed. " + headline
     return {
         **data,
+        "registeredFits": registered,
         "question": QUESTIONS[card],
         "prediction": {
             "TP117": "Topic mix predicts writer ratings above shuffled writers.",
@@ -287,10 +352,13 @@ def publish(data):
             "TP119": "The residual adds in the registered acceptance cell.",
         }[card],
         "size": f"{data['counts']['writers']:,} writers, {data['counts']['texts']:,} texts.",
-        "numbers": "| Fit | Verdicts met / tried | Smallest topic or reason |\n| --- | --- | --- |\n"
+        "numbers": control_text
+        + "\n\n"
+        + "\n\n".join(details)
+        + "\n\n| Fit | Verdicts met / tried | Smallest topic or reason |\n| --- | --- | --- |\n"
         + "\n".join(rows),
         "verdict": "see registered cells"
         if data["control"]["sameAtThreePlaces"]
         else "unchecked",
-        "headline": "The source-specific fits, confidence intervals and reference bands are in the linked aggregate.",
+        "headline": headline,
     }

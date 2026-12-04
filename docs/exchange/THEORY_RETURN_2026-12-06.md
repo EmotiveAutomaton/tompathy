@@ -1,5 +1,48 @@
 # ToMpathy two-day return · Round 40
 
+The lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed in this session at `f5fe1e0`. The existing six-hour timer is scheduled for Friday at **02:06 Pacific**. All fourteen supplied operators passed on both machines, for 28 passes. After the reader pilots finished, both GPUs held their Gear 2 leases for the roster fillers. [Operator checks](r40/block-01/selftests.json) · [Current state of all 21 cards](#current-state-of-all-21-cards)
+
+## Block 4 · Thursday, December 3, 20:49 Pacific
+
+Both GPUs continued in Gear 2. This was a continuation of the curator’s intake session. Both preceding CPU dispatchers released their locks after eight science units finished. Their three pending dependencies carried into this block. Spark took the blog-writer fits, the forum label comparison and the CoSoWELL topic fit. The workstation supplied an anonymous histogram for the forum comparison in eight seconds. It contains counts of author label patterns, with source texts, names and original order kept on the workstation. The blind comparison and pilot agreement can start when their inputs arrive. The 200-rotation author comparison is a separate, longer unit. [Spark queue](r40/block-04/spark_cpu.json) · [Workstation queue](r40/block-04/workstation_cpu.json)
+
+| Card or job | Filed in the intake session |
+| --- | --- |
+| TP117 · CoSoWELL | Two of three social scores cleared the shuffled-writer comparison among 1,506 writers and 8,832 personal narratives. The largest was network, .156 [.103, .213], against a band of [−.072, .056]. Its size depends on the available narratives and survey matches. The original Q37 batches hold the base vectors. The supplemental folder named in the packet holds the need-encoder vectors. [Topic results](r48/R40-TP117-coso.md) |
+| TP120 · Writer weights | All ten plain comparisons met on the 388-writer signed roster. Five met and five were undecided with topics as strata. B and W agreed on need and change in 13,298 of 30,000 valid prefix pairs. The combined decision awaits the 200-rotation bands. The 852-writer table is descriptive. At 100 openings the simulated recovery at middling spread was .40–.45. [Observed comparisons and intervals](r48/R40-TP120-first.md) |
+| TP125 · Caring and sadness | Caring and sadness appeared together on 35 of 54,263 comments. Sadness lift with caring was .850 [.580, 1.124]. The ratio against admiration was 6.208 [3.642, 11.429]. The first condition was undecided and the second met, so the registered two-part claim remains undecided. These labels describe raters’ choices. [Label counts and comparisons](r48/R40-TP125-forum.md) |
+| TP129 · Negotiation source | The pinned TP20 release contains partner liking, own satisfaction and points for both roles in all 1,030 dialogues, covering 2,060 perspectives. This opens the Q62 input work. The encoder comparison is outstanding. [Source binding](r48/R40-TP129-binding.md) |
+| Q53 · Spark timing | Reader B saved 8,798 valid timing answers and one invalid answer from 8,799 texts. Every ordinal and response matched the combined ledger. The original native worker exited and its GPU lease passed to Q54. A model timing answer is a judgment. [Timing coverage](r48/R40-Q53.md) |
+| G29 · Workstation timing | Reader W also saved 8,798 valid answers from the same 8,799 texts. Its worker exited and released the GPU. The two timing files are ready for TP123’s paired analysis. [Timing coverage](r48/R40-G29.md) |
+| G36 · Blind sketch | The single saved reply gave 49 need directions and ten timing marks. The first transcription captured only the timing marks because the directions appeared in their own column. An independent comparison with the saved reply verified all 59 entries before scoring. Both transcriptions are preserved. [One-call receipt](r48/R40-G36.md) · [Transcription audit](r40/block-04/g36-transcription.json) |
+| Q54 · Spark pilot | Reader B returned 1,500 valid answers from 1,500 texts and released its GPU to filler Q58. TP124 needs both readers’ matched answers and the registered agreement check before any expansion. [Pilot coverage](r48/R40-Q54.md) |
+
+At 21:03 Pacific, Spark Q58 had saved 361 of 304,346 openings. Workstation G30 had saved 961 of 1,500 pilot answers. Both workers held their GPU leases. Spark CPU was computing the TP120 rotations. Its queue also holds the blind comparison and the TP124 pilot agreement. Workstation CPU was waiting for G30’s terminal file to verify and transfer it. [Host observations](r40/block-04/checkpoint.json)
+
+At 21:07 both CPU dispatchers had completed every registered unit and released their locks. Spark Q58 had saved 1,081 openings and workstation G33 had saved 61. Both held their GPU leases. [Completion and successor checks](r40/block-04/after-pilots.json)
+
+- **TP124 stopped at the registered agreement check.** Readers B and W gave valid answers on all 1,500 texts. B marked 199 as hurting and W marked 42. They agreed on 42 hurting and 1,301 other texts, giving κ = .317 against the .60 minimum. The four dependent GPU expansions close here. [Agreement and counts](r48/R40-TP124-gate.md) · [Workstation pilot](r48/R40-G30.md)
+- **TP120’s first roster.** FEAR alone met the full own-weight rule on 388 writers. Its held-out gain was .00861 before topic adjustment and .00618 afterward. It retained 71.7% and cleared the rotated upper bound of .00406. The nine other adjusted gains lay inside their channel’s rotated band. Each band used 200 rotations. The second table depends on longer reader prefixes. [All ten signed-roster comparisons](r48/R40-TP120-rotated.md)
+- **TP116’s supplementary blind check.** On chat the corrected, single-reply sketch matched 38/59 signs for B and 36/59 for W. Both primary results above use the original prespecified sketch. [Blind comparison](r48/R40-TP116-blind.md)
+
+## Block 3 · Thursday, December 3, 20:27 Pacific
+
+The preceding Spark CPU dispatcher exited. This session armed the Worry Waves and need-support topic fits, the Competence split and transfer, the PLAY discovery and confirmation splits, and the TP124 pilot agreement check. The workstation transfer lane waits for G29 and G30. The existing GPU queues continue. Only the gate can authorize the larger close-hurting samples. The seeded expansion removes the original pilot and selects the 6,000 chat situations by the hash of `TP124:23:` and the source identifier. [CPU queue on Spark](r40/block-03/spark_cpu.json) · [Workstation transfers](r40/block-03/workstation_cpu.json)
+
+| Card | Registered result and limit |
+| --- | --- |
+| TP117 · Worry Waves | At 16 topics, 18 of 21 ratings cleared the shuffled-writer comparison. Worry had the largest held-out correlation, .294 [.241, .345], against a shuffle band of [−.079, .062]. The loader reproduced the earlier worry control at .514 [.493, .534]. A few texts per writer give a coarse topic mix. [All ratings](r48/R40-TP117-waves.md) |
+| TP118 · Topics and needs | All six Worry Waves comparisons were undecided. On need-support writing, relatedness passed for both readers, B .287 [.226, .341] against [−.056, .059] and W .324 [.267, .376] against [−.058, .058]. Competence passed for W only. Each support writer contributed one text. [Waves](r48/R40-TP118-waves.md) · [Need-support writing](r48/R40-TP118-support.md) |
+| TP119 · Acceptance after accounting for topics | The support-writing residual added to the relatedness comparison, .151 [.093, .209], rotated band [−.132, .115]. The separation-concern residual on Worry Waves was −.073 [−.128, −.016], inside [−.085, .101]. Its raw tie was also inside its band, leaving that source undecided under the combined rule. These are source-specific associations. [Support](r48/R40-TP119-support.md) · [Waves](r48/R40-TP119-waves.md) |
+| TP121 · Fixed Competence head | The saved direction reproduced the held-out fit at .417 [.318, .506] on 332 writers and cleared the rotated upper bound of .162. On 6,600 recalled events its tie to rated self-control was .153 [.130, .178], above the upper bound of .115. Effort gave −.135 [−.160, −.109] and missed. Control over one event is a proxy for competence. [Source, split and transfer](r48/R40-TP121.md) |
+| TP122 · PLAY | Neither discovery choice confirmed. On Worry Waves the event-impact correlation was .083 [−.032, .196], with rotated upper bound .311. On need-support writing the selected relatedness-frustration item gave −.177 [−.259, −.091], upper bound .184. The registered comparison retained the positive PLAY direction. The selections describe these two samples. [Waves](r48/R40-TP122-waves.md) · [Support](r48/R40-TP122-support.md) |
+
+## Block 2 · Thursday, December 3, 20:12 Pacific
+
+Both GPUs continued their timing passes in Gear 2. The Spark CPU lane ran the two TP114(b) transfers as soon as Q60’s fifty words per channel were verified. The roster needed by the three fillers also arrived on the workstation. Its 304,346 opaque opening IDs and final marker matched Spark. [Block 2 arm](r40/block-02/armed.json)
+
+**TP114 landed.** Excluding each channel’s fifty highest-scoring words left **five** channels favoring several needs across the two sources under the registered rule: CARE, DISGUST, PLAY, PRIDE and RAGE. LUST changed from several to undecided. FEAR, SADNESS, SEEKING and SHAME stayed undecided. No channel qualified for a single key. The event table had 17 several, two one-as-well and eight undecided cells. The story table had 19, two and nine respectively. All 57 cells cleared the minimum of 500 texts and 200 writers. For example, on stories the CARE gain was .0350 [.0274, .0424] on B’s marks and .0179 [.0125, .0233] on W’s. The exclusion was applied to evaluation texts. Need and timing remained reader judgments. [Event intervals](r48/R40-TP114-b-events.md) · [Story intervals](r48/R40-TP114-b-stories.md)
+
 ## Block 1 · Thursday, December 3
 
 Both GPUs are in Gear 2. At 20:11 Pacific Spark reader B had saved 941 of 8,799 timing answers and workstation reader W had saved 801. Their exact native workers held the GPU leases. The first CPU queues had exited. The owner delivered the packet directly.
@@ -24,30 +67,30 @@ The leg module is `scripts/w39_leg40.py`. Its `CARDS` and `JOBS` bind the packet
 - **Q60 and Q57.** The frozen encoder scored 2,738 words occurring in at least 20 documents. Fifty per channel were selected, and all 28 batch hashes matched. For 138,833 openings of 852 writers, including the 388 stricter-roster writers, Q57 reused the earlier Q20 base vectors, nine channels and nineteen tags. Applying the saved PRIDE head completed the tenth channel. All 4,124 batches verified. The first filler segment has 74,259 valid openings. These are measurements of coverage. [Word controls](r48/R40-Q60.md) · [Opening coverage](r48/R40-Q57.md)
 - **Earlier fillers.** Q24b finished at 17:36:37 Pacific. Its native identities and original releases were verified. The 131,703 continuation rows had 131,696 valid answers, seven invalid. Each ordinal, response and final ledger hash matched. G25 and G26 had already completed. All three finished before this arm. The gap to the new arm was about 2 h 30 min on Spark and 9 h 04 min on the workstation from G26’s 11:02 finish. [Q24b record](r48/R39-Q24b.md)
 
-### Every registered card at the first filing
+### Current state of all 21 cards
 
 | Card | State | Evidence or next dependency and owner |
 | --- | --- | --- |
-| TP114 | Running | Part (a) landed. Spark CPU block 2 runs the two word-exclusion transfers after Q60. |
+| TP114 | Landed | Saved-table reproduction and both word-exclusion transfers filed. Five channels retain the several-needs outcome. |
 | TP115 | Landed | Both sources, both readers and agreed marks filed. |
-| TP116 | Running | Registered primary and descriptive fits landed. Workstation G36 is queued for the uncounted blind comparison. |
-| TP117 | Runnable | Engine topic fitting on the staged Worry Waves vectors, then CoSoWELL. |
-| TP118 | Runnable | Engine topic-to-need tests use existing marks and ratings in Worry Waves and need-support writing. |
-| TP119 | Runnable | Engine residual comparisons use the trained Belonging direction and the 200 rotated directions. |
-| TP120 | Runnable | Q57 completed. Engine owns the first writer-level table and its calibrated recovery thresholds. Filler coverage supplies only an optional second table. |
-| TP121 | Runnable | Engine owns the held-out Competence head and its TP107b control. |
-| TP122 | Runnable | Engine owns the writer splits and independent confirmation of the selected PLAY rating. |
-| TP123 | Blocked | Spark Q53 and workstation G29 supply paired timing for part (i). The data thread owns the separately requested retellings for part (ii). |
-| TP124 | Blocked | Engine needs the Q54/G30 pilot pair to decide the close-hurting agreement gate. |
-| TP125 | Runnable | Engine owns the caring, sadness and admiration contrast on the saved forum labels. |
+| TP116 | Landed | Primary and descriptive fits, G36’s single blind reply, the corrected transcription and its supplementary comparison are filed. |
+| TP117 | Landed | Worry Waves and CoSoWELL filed, with shuffled-writer controls and topic-count sensitivities. |
+| TP118 | Landed | Both readers, both sources, stage-one support comparison and all topic-count sensitivities filed. |
+| TP119 | Landed | Both sources, the registered residuals and the descriptive comparison tables filed. |
+| TP120 | Running | The signed-roster table and all 200 rotations are filed. Only FEAR clears the joint own-weight rule. The second table uses roster prefixes from the active fillers. |
+| TP121 | Landed | Held-out and cross-source tests filed. The original positive control and saved-direction check both reproduced. |
+| TP122 | Landed | Both independent writer confirmations missed. |
+| TP123 | Runnable in part | The Q53 and G29 timing files are verified for part (i). Engine owns that analysis. The data thread owns the separately requested retellings for part (ii). |
+| TP124 | Landed | The registered stop rule applied. The 1,500 paired answers gave κ = .317 against .60. The four dependent expansions close. |
+| TP125 | Runnable in part | The scored forum comparison is filed. Engine owns the descriptive chat comparison. |
 | TP126 | Runnable | Engine must first bind readable talk texts or saved vectors to the TP108a order for Q61. |
 | TP127 | Blocked | Data thread owns Change My View staging and earlier award history. No new staging marker at intake. |
 | TP128 | Runnable in part | Engine owns independent carried units. The individual dependencies in section 5 keep their original owners. |
-| TP129 | Runnable for binding | Engine checks partner ratings in the held negotiation copy before Q62 or a descriptive result. Data thread owns a replacement if absent. |
+| TP129 | Runnable | The binding is filed. All three outcomes are present. Engine owns Q62 and the subsequent descriptive comparison. |
 | TP130 | Blocked | Clock. Engine files the closing table at the first wake at or after hour 48. |
 | TP131 | Runnable in part | Engine applies only variants with matching landed parent rows. |
 | TP132 | Runnable in part | Engine applies the registered 200 criterion shuffles to eligible met verdicts. |
-| TP133 | Blocked | Engine needs the TP118 topic profiles before filing the descriptive atlas. |
+| TP133 | Runnable | TP118 topic inputs have landed. Engine owns the descriptive atlas. |
 | TP134 | Runnable | Engine can exchange fit and evaluation sources after the landed TP115/TP116 primary fits. |
 
 The short timing passes precede the close-hurting pilots. G36 sits between them on the workstation. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. The first work at the next wake is to file newly completed rows, apply the agreement gates, and arm the next eligible slice. [Spark queue](r40/block-01/spark_gpu.json) · [Workstation queue](r40/block-01/workstation_gpu.json)

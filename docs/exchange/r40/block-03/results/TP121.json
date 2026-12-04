@@ -1,0 +1,136 @@
+{
+  "aggregate": {
+    "card": "TP121",
+    "control": {
+      "directionReproduces": true,
+      "expectedTransfer": 0.41717761997495845,
+      "original": {
+        "expected": [
+          0.441,
+          0.392,
+          0.488
+        ],
+        "matched": true,
+        "observed": [
+          0.44107277827670244,
+          0.39166001028845376,
+          0.487750230451386
+        ]
+      },
+      "reapplied": 0.41717761997495845
+    },
+    "counts": {
+      "events": 6600,
+      "source": 1104,
+      "test": 332,
+      "train": 772
+    },
+    "directionPin": "af8855eefa9250b45bf1061ecc99981bfb6f380007d411f0a78e1d90bb55f644",
+    "limit": "The head was taught on the source study’s prompts. Rated control over one recalled event is a proxy for competence.",
+    "rotationSpace": "Saved direction rotated in training-standardized base coordinates.",
+    "tables": {
+      "events/effort": {
+        "cell": {
+          "band_hi": 0.10018384170332442,
+          "band_lo": -0.10560062776192401,
+          "bound": null,
+          "ceiling": null,
+          "cross_col": null,
+          "cross_row": null,
+          "j": 0,
+          "margin_col": null,
+          "margin_col_hi": null,
+          "margin_col_lo": null,
+          "margin_row": null,
+          "margin_row_hi": null,
+          "margin_row_lo": null,
+          "n": 6600,
+          "n_rot": 200,
+          "own": -0.13479155085679617,
+          "own_hi": -0.10924546142233216,
+          "own_lo": -0.1601981223449855,
+          "pct": 0.005,
+          "q": 0
+        },
+        "counts": 6600,
+        "verdict": "missed"
+      },
+      "events/self_control": {
+        "cell": {
+          "band_hi": 0.1152479269506845,
+          "band_lo": -0.12181572399870058,
+          "bound": null,
+          "ceiling": null,
+          "cross_col": null,
+          "cross_row": null,
+          "j": 0,
+          "margin_col": null,
+          "margin_col_hi": null,
+          "margin_col_lo": null,
+          "margin_row": null,
+          "margin_row_hi": null,
+          "margin_row_lo": null,
+          "n": 6600,
+          "n_rot": 200,
+          "own": 0.1532571537550113,
+          "own_hi": 0.17780975612508734,
+          "own_lo": 0.1301067148877895,
+          "pct": 0.995,
+          "q": 0
+        },
+        "counts": 6600,
+        "verdict": "met"
+      },
+      "support/competence": {
+        "cell": {
+          "band_hi": 0.16191156219186273,
+          "band_lo": -0.16491696605713377,
+          "bound": null,
+          "ceiling": null,
+          "cross_col": null,
+          "cross_row": null,
+          "j": 0,
+          "margin_col": null,
+          "margin_col_hi": null,
+          "margin_col_lo": null,
+          "margin_row": null,
+          "margin_row_hi": null,
+          "margin_row_lo": null,
+          "n": 332,
+          "n_rot": 200,
+          "own": 0.41717761997495845,
+          "own_hi": 0.5059100222832047,
+          "own_lo": 0.3182813763898631,
+          "pct": 1.0,
+          "q": 0
+        },
+        "counts": 332,
+        "verdict": "met"
+      }
+    },
+    "transfer": {
+      "alpha": 10.0,
+      "band_hi": 0.17062926789500588,
+      "band_lo": -0.20585527207919038,
+      "column": 0,
+      "gain": null,
+      "gain_hi": null,
+      "gain_lo": null,
+      "n": 332,
+      "n_common": null,
+      "n_writers": 332,
+      "r_fixed": null,
+      "r_fixed_hi": null,
+      "r_fixed_lo": null,
+      "r_transfer": 0.41717761997495845,
+      "r_transfer_common": null,
+      "r_transfer_hi": 0.5024752076833117,
+      "r_transfer_lo": 0.32284518969905174
+    }
+  },
+  "armPin": "c016e54293fe5a6b36a675b3ef1e04bc2195205696484990c255f6db643644d4",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "b8824414f72811d0baeec91c0da3baee91647a015bed1a51d0600dcff5af64ad",
+  "unit": "TP121"
+}

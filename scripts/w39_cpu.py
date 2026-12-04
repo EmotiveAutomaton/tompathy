@@ -65,7 +65,18 @@ def fetch(week, name):
 
 def upload(week, name):
     folder = week / "copies"
-    if name in ("events", "blog-order", "event-targets", "key-timing", "isear-agreement"):
+    if name == "TP125-counts":
+        from w39_leg40_forum import prepare
+        from w39_lock import check
+
+        names = [prepare(week, lambda: check(week))]
+        dest = REMOTE + "/copies"
+    elif name == "G36-profile":
+        from w39_leg40_blind import prepare
+
+        names = [prepare(week)]
+        dest = REMOTE + "/copies"
+    elif name in ("events", "blog-order", "event-targets", "key-timing", "isear-agreement"):
         meta = lane.read(folder / (name + ".json"))
         src = folder / meta["file"]
         if meta["pin"] != lane.pin(src):

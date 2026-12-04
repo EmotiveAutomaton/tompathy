@@ -52,7 +52,67 @@ def reports(store, report):
                 files,
             )
 
-        if unit == "Q24b-close":
+        if unit in ("Q53", "G29", "Q54", "G30", "Q55", "G31", "Q59", "G34"):
+            files.append("scripts/w39_leg40_gpu.py")
+            labels = (
+                ("ahead", "landed", "neither")
+                if r["field"] == "timing"
+                else ("hurting", "close", "none")
+            )
+            cols = [*labels, "invalid"]
+            rows = [
+                [name, *[value.get(k, 0) for k in cols]]
+                for name, value in r["sourceCounts"].items()
+            ]
+            yield emit(
+                f"Which {r['field']} answers did {unit} save on its registered roster?",
+                "Complete the fixed cohort and retain invalid answers.",
+                "Registered source panels in the queue.",
+                f"{r['rows']:,} texts.",
+                table(["Source", *cols], rows),
+                "coverage",
+                f"{r['valid']:,} valid and {r['rows'] - r['valid']:,} invalid answers.",
+                "These are model judgments. The paired agreement and study effects require separate tests.",
+            )
+        elif unit == "G36":
+            audit_file = ROOT + "block-04/g36-transcription.json"
+            audit = json.loads(store.read(audit_file))
+            if not audit["beforeFirstScore"] or audit["answerPin"] != r["answerPin"]:
+                raise ValueError(
+                    "Blind transcription is not bound to the original unscored reply"
+                )
+            files += [
+                audit_file,
+                "scripts/w39_leg40_gpu.py",
+                "scripts/w39_leg40_blind.py",
+            ]
+            yield emit(
+                "Did the workstation save the one blind sketch?",
+                "One prompt and one reply.",
+                "Packet’s blind sketch prompt.",
+                "One call.",
+                f"The first transcription captured {audit['originalCells']} entries. "
+                f"The verified transcription captured {audit['explicitCells']} after reading the separate direction column. "
+                f"Further model calls {audit['furtherModelCalls']}. Finish reason {r['finish']}.",
+                "coverage",
+                "One blind reply was saved.",
+                "The packet excludes it from the primary verdict.",
+            )
+        elif unit == "TP129-binding":
+            files.append("scripts/w39_leg40_negotiation.py")
+            c = r["counts"]
+            yield emit(
+                "Does the held negotiation release include partner liking, satisfaction and own points?",
+                "Source binding only.",
+                "CaSiNo, Chawla et al. (2021), CC BY 4.0.",
+                f"{r['dialogues']:,} dialogues and {r['participantPerspectives']:,} participant perspectives.",
+                f"Liking {c['liking']:,}, satisfaction {c['satisfaction']:,}, own points {c['points']:,}. "
+                f"Both participants had all three outcomes in {c['completeDialogues']:,} dialogues.",
+                "bound",
+                "The three outcomes are present for the subsequent Q62 comparison.",
+                r["limit"],
+            )
+        elif unit == "Q24b-close":
             yield emit(
                 "How much of the carried blog reader pass finished?",
                 "Continue the preserved ordered prefix.",
@@ -187,6 +247,38 @@ def reports(store, report):
                 "Reader B matched 19/19 chat signs and reader W matched 17/19. Both cleared both shuffle controls.",
                 r["limit"],
             )
+        elif unit == "TP116-blind":
+            files.append("scripts/w39_leg40_blind.py")
+            rows = []
+            for name, v in r["tables"].items():
+                rows.append(
+                    [
+                        name,
+                        v.get("n_scorable", 0),
+                        f(v.get("match_share")),
+                        f(v.get("shuffle_p")),
+                        f(v.get("shuffle_p_within_valence")),
+                    ]
+                )
+            yield emit(
+                "How well does reader W’s single blind guess match the saved signs?",
+                "This comparator has no decision threshold for the registered sketch.",
+                SOURCES,
+                "One response, scored on chat and recalled events.",
+                table(
+                    [
+                        "Panel and marks",
+                        "Scorable signs",
+                        "Match share",
+                        "Shuffle p",
+                        "Within-valence p",
+                    ],
+                    rows,
+                ),
+                "descriptive",
+                f"The parser recorded {len(r['interpretation']['issues'])} missing or ambiguous entries.",
+                r["limit"],
+            )
         elif unit.startswith("TP114-b-"):
             files += ["scripts/w39_leg40_mask.py"]
             rows = []
@@ -230,8 +322,235 @@ def reports(store, report):
                 r["prediction"],
                 r["source"],
                 r["size"],
-                r["numbers"],
+                r["numbers"].replace("topics, both met ", "topics, the topic mix met "),
                 r["verdict"],
-                r["headline"],
+                r["headline"].replace(
+                    "topics, both met ", "topics, the topic mix met "
+                ),
                 r["limit"],
             )
+        elif unit in ("TP120-first", "TP120-rotated"):
+            files.append("scripts/w39_leg40_slopes.py")
+            rows = []
+            for name, v in sorted(r["tables"].items()):
+                if unit == "TP120-first":
+                    x = v["result"]["heldout"]["own_slopes_minus_stranger_slopes"]
+                    rows.append(
+                        [
+                            name,
+                            f(x["d"]),
+                            f"[{f(x['d_lo'])}, {f(x['d_hi'])}]",
+                            v.get("ownSlopes", "descriptive"),
+                        ]
+                    )
+                else:
+                    bounds = v["band"]
+                    rows.append(
+                        [
+                            name,
+                            v["finite"],
+                            f"[{f(bounds[0])}, {f(bounds[1])}]" if bounds else "void",
+                        ]
+                    )
+            columns = (
+                ["Roster/channel/fit", "Own minus other", "95% interval", "Call"]
+                if unit == "TP120-first"
+                else ["Roster/channel/fit", "Finite rotations", "Rotated band"]
+            )
+            c, agree = r["counts"], r["g24"]
+            comparison = ""
+            if unit == "TP120-rotated":
+                observed_file = (
+                    path.removesuffix("TP120-rotated.json") + "TP120-first.json"
+                )
+                observed = json.loads(store.read(observed_file))["aggregate"]
+                if observed["counts"] != c or observed["g24"] != agree:
+                    raise ValueError("The observed and rotated writer rosters differ")
+                files.append(observed_file)
+                joined = []
+                for name, value in sorted(r["tables"].items()):
+                    if not name.endswith("/topics"):
+                        continue
+                    plain = observed["tables"][name.replace("/topics", "/plain")]
+                    adjusted = observed["tables"][name]
+                    effect = "own_slopes_minus_stranger_slopes"
+                    before = plain["result"]["heldout"][effect]["d"]
+                    after = adjusted["result"]["heldout"][effect]["d"]
+                    band = value["band"]
+                    if value["finite"] != 200 or not band:
+                        raise ValueError(
+                            "Writer comparison requires all registered rotations"
+                        )
+                    own = (
+                        plain["ownSlopes"] == adjusted["ownSlopes"] == "met"
+                        and before > 0
+                        and after >= before / 2
+                        and after > band[1]
+                    )
+                    rival = plain["ownSlopes"] == "met" and (
+                        adjusted["ownSlopes"] != "met" or after < before / 2
+                    )
+                    joined.append(
+                        [
+                            name.split("/")[1],
+                            f(before),
+                            f(after),
+                            f(after / before) if before else "—",
+                            "yes" if own else "no",
+                            "yes" if rival else "no",
+                            "yes" if band[0] <= after <= band[1] else "no",
+                        ]
+                    )
+                comparison = "\n\n" + table(
+                    [
+                        "Channel",
+                        "Plain gain",
+                        "Topic-adjusted gain",
+                        "Fraction retained",
+                        "Own-weight rule",
+                        "Topic-mix rule",
+                        "Inside rotated band",
+                    ],
+                    joined,
+                )
+            yield emit(
+                "Do a writer’s own need weights transfer between her openings?",
+                "The signed roster must clear both fits, retain at least half the gain, and beat the rotated band.",
+                "Blog Authorship Corpus.",
+                f"{c['signedRoster']} writers in the signed roster and {c['validRoster']} in the descriptive roster.",
+                f"Readers agreed on both need and change for {agree['sameBoth']:,} of {agree['valid']:,} valid pairs "
+                f"in the first {agree['prefix']:,} openings.\n\n"
+                + table(columns, rows)
+                + comparison,
+                "component" if r["control"] else "unchecked",
+                (
+                    "The author-count control reproduced."
+                    if r["control"]
+                    else "Unchecked. The author-count control differed."
+                )
+                + " The interpretation uses the plain fit, the topic-adjusted fit and the rotated band together.",
+                r["limit"]
+                + " At 100 openings the simulated middling-spread weight recovery was .40 to .45, "
+                "with a null upper bound of .06 to .07. At 200 it was .51 to .58, against .10 to .11. "
+                "At the smaller size, 16% to 21% of fitted-weight variance reflected the writer.",
+            )
+        elif unit == "TP121":
+            files.append("scripts/w39_leg40_competence.py")
+            control = r["control"]
+            good = control["original"]["matched"] and control["directionReproduces"]
+            rows = []
+            for name, v in r["tables"].items():
+                c = v["cell"]
+                rows.append(
+                    [
+                        name,
+                        v["counts"],
+                        f(c["own"]),
+                        f"[{f(c['own_lo'])}, {f(c['own_hi'])}]",
+                        f"[{f(c['band_lo'])}, {f(c['band_hi'])}]",
+                        v["verdict"],
+                    ]
+                )
+            headline = (
+                f"The held-out competence comparison was {r['tables']['support/competence']['verdict']}. "
+                f"The event self-control transfer was {r['tables']['events/self_control']['verdict']}."
+            )
+            if not good:
+                headline = (
+                    "Unchecked. The positive control or saved-direction check differed. "
+                    + headline
+                )
+            vals = ", ".join(f(v) for v in control["original"]["observed"])
+            yield emit(
+                "Does a fixed competence head carry to other writers and to recalled events?",
+                "The head should clear the held-out competence comparison.",
+                "Foundational Tests of the Need-Support Model and Crowd-enVENT recalled events.",
+                f"{r['counts']['train']} training writers, {r['counts']['test']} held-out writers, "
+                f"{r['counts']['events']} recalled events.",
+                f"The positive control returned estimate and interval {vals}. The saved direction gave "
+                f"{f(control['reapplied'])} against {f(control['expectedTransfer'])}.\n\n"
+                + table(
+                    [
+                        "Source and rating",
+                        "Rows",
+                        "Correlation",
+                        "95% interval",
+                        "Rotated band",
+                        "Call",
+                    ],
+                    rows,
+                ),
+                "source-specific" if good else "unchecked",
+                headline,
+                r["limit"],
+            )
+        elif unit.startswith("TP122-"):
+            files.append("scripts/w39_leg40_play.py")
+            c = r["heldOut"]
+            yield emit(
+                "Which rating does PLAY follow in a disjoint set of writers?",
+                "Select the largest absolute discovery correlation and test once on the other writers.",
+                r["source"],
+                f"{r['writers']} writers, including {r['heldOutWriters']} reserved for confirmation.",
+                f"Discovery selected {r['selected']} with sign {r['discoverySign']}. "
+                f"The earlier atlas selected {r['earlierAtlasTop']}. Held-out correlation {f(c['own'])}, "
+                f"95% interval [{f(c['own_lo'])}, {f(c['own_hi'])}], "
+                f"rotated band [{f(c['band_lo'])}, {f(c['band_hi'])}].",
+                r["verdict"],
+                f"The held-out {r['selected']} comparison was {r['verdict']}.",
+                r["limit"],
+            )
+        elif unit == "TP125-forum":
+            files.append("scripts/w39_leg40_forum.py")
+            c, v = r["counts"], r["lift"]
+            headline = f"Sadness lift with caring was {f(v['lift_ab'])}. Compared with admiration it was {f(v['ratio'])}."
+            if not r["control"]:
+                headline = "Unchecked. The released-comment count differs. " + headline
+            yield emit(
+                "Is sadness paired with caring more than with admiration?",
+                "Both the caring lift and its ratio to the admiration lift must exceed one.",
+                "GoEmotions, Demszky et al. (2020), Apache 2.0.",
+                f"{c['released']:,} labelled comments and {c['clusters']:,} resampling groups.",
+                f"Caring {c['caring']:,}, sadness {c['sadness']:,}, admiration {c['admiration']:,}, "
+                f"gratitude {c['gratitude']:,}. Caring with sadness {v['n_ab']:,}, admiration with sadness {v['n_cb']:,}. "
+                f"The caring lift was {f(v['lift_ab'])} [{f(v['lift_ab_lo'])}, {f(v['lift_ab_hi'])}]. "
+                f"Its ratio to admiration was {f(v['ratio'])} [{f(v['ratio_lo'])}, {f(v['ratio_hi'])}]. "
+                f"Each of {c['unknownAuthorComments']:,} comments without an identifiable writer formed its own group.",
+                r["verdict"] if r["control"] else "unchecked",
+                headline,
+                r["limit"],
+            )
+        elif unit == "TP124-gate":
+            files.append("scripts/w39_leg40_agreement.py")
+            import math
+
+            (a, b), (c, d) = r["matrixBRowsWColumns"]
+            n = a + b + c + d
+            disagreement = (a + b) * (b + d) + (c + d) * (a + c)
+            check = 1 - n * (b + c) / disagreement if disagreement else None
+            if (
+                n != r["usable"]
+                or ((check is None) != (r["kappa"] is None))
+                or (
+                    check is not None
+                    and not math.isclose(check, r["kappa"], abs_tol=1e-12)
+                )
+            ):
+                raise ValueError("Independent agreement calculation differs")
+            word = "met" if r["passed"] else "missed"
+            yield emit(
+                "Do the two readers agree that someone close is hurting?",
+                "Cohen’s kappa must reach .60 before the larger study starts.",
+                "Original EmpatheticDialogues and Crowd-enVENT pilot.",
+                f"{r['rows']} registered texts and {n} usable pairs.",
+                table(
+                    ["B / W", "Close or none", "Hurting"],
+                    [["Close or none", a, b], ["Hurting", c, d]],
+                )
+                + f"\n\nMissing B {r['missing']['B']}, W {r['missing']['W']}, both {r['missing']['both']}.",
+                word,
+                f"The agreement gate was {word}, with kappa {f(r['kappa'])} against .60.",
+                "These judgments establish agreement on this pilot. The need comparison requires its own measurements.",
+            )
+        else:
+            raise ValueError(f"No Round 40 report for {unit}")

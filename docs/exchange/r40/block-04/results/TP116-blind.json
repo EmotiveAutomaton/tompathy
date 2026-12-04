@@ -1,0 +1,4961 @@
+{
+  "aggregate": {
+    "card": "TP116-blind",
+    "counted": false,
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "B": 4467,
+          "W": 4730
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    },
+    "interpretation": {
+      "answerPin": "7d0ee87422d3ea56ee55d6e8fac0ebb4dae04405ec77526a57b2528fec5fd4d7",
+      "donePin": "a1a724940636fbf8372660634da861ab0923b9c0166d6743431ec4185a5cc56e",
+      "finish": "stop",
+      "issues": [],
+      "modelPin": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+      "sketch": {
+        "CARE": [
+          [
+            "need",
+            2,
+            "up"
+          ],
+          [
+            "need",
+            3,
+            "up"
+          ],
+          [
+            "need",
+            5,
+            "up"
+          ],
+          [
+            "timing",
+            "landed"
+          ]
+        ],
+        "DISGUST": [
+          [
+            "need",
+            2,
+            "up"
+          ],
+          [
+            "need",
+            3,
+            "up"
+          ],
+          [
+            "need",
+            4,
+            "up"
+          ],
+          [
+            "timing",
+            "ahead"
+          ]
+        ],
+        "FEAR": [
+          [
+            "need",
+            0,
+            "up"
+          ],
+          [
+            "need",
+            1,
+            "up"
+          ],
+          [
+            "need",
+            2,
+            "up"
+          ],
+          [
+            "need",
+            3,
+            "up"
+          ],
+          [
+            "need",
+            4,
+            "up"
+          ],
+          [
+            "need",
+            5,
+            "up"
+          ],
+          [
+            "need",
+            6,
+            "up"
+          ],
+          [
+            "timing",
+            "ahead"
+          ]
+        ],
+        "LUST": [
+          [
+            "need",
+            4,
+            "up"
+          ],
+          [
+            "need",
+            5,
+            "up"
+          ],
+          [
+            "timing",
+            "ahead"
+          ]
+        ],
+        "PLAY": [
+          [
+            "need",
+            0,
+            "up"
+          ],
+          [
+            "need",
+            1,
+            "up"
+          ],
+          [
+            "need",
+            2,
+            "up"
+          ],
+          [
+            "need",
+            3,
+            "up"
+          ],
+          [
+            "need",
+            4,
+            "up"
+          ],
+          [
+            "need",
+            5,
+            "up"
+          ],
+          [
+            "need",
+            6,
+            "up"
+          ],
+          [
+            "timing",
+            "ahead"
+          ]
+        ],
+        "PRIDE": [
+          [
+            "need",
+            0,
+            "up"
+          ],
+          [
+            "need",
+            1,
+            "up"
+          ],
+          [
+            "need",
+            3,
+            "up"
+          ],
+          [
+            "timing",
+            "landed"
+          ]
+        ],
+        "RAGE": [
+          [
+            "need",
+            0,
+            "up"
+          ],
+          [
+            "need",
+            1,
+            "up"
+          ],
+          [
+            "need",
+            2,
+            "up"
+          ],
+          [
+            "need",
+            3,
+            "up"
+          ],
+          [
+            "need",
+            4,
+            "up"
+          ],
+          [
+            "need",
+            5,
+            "up"
+          ],
+          [
+            "need",
+            6,
+            "up"
+          ],
+          [
+            "timing",
+            "ahead"
+          ]
+        ],
+        "SADNESS": [
+          [
+            "need",
+            0,
+            "down"
+          ],
+          [
+            "need",
+            1,
+            "down"
+          ],
+          [
+            "need",
+            2,
+            "down"
+          ],
+          [
+            "need",
+            3,
+            "down"
+          ],
+          [
+            "need",
+            4,
+            "down"
+          ],
+          [
+            "need",
+            5,
+            "down"
+          ],
+          [
+            "need",
+            6,
+            "down"
+          ],
+          [
+            "timing",
+            "landed"
+          ]
+        ],
+        "SEEKING": [
+          [
+            "need",
+            0,
+            "up"
+          ],
+          [
+            "need",
+            1,
+            "up"
+          ],
+          [
+            "need",
+            2,
+            "up"
+          ],
+          [
+            "need",
+            3,
+            "up"
+          ],
+          [
+            "need",
+            4,
+            "up"
+          ],
+          [
+            "need",
+            5,
+            "up"
+          ],
+          [
+            "need",
+            6,
+            "up"
+          ],
+          [
+            "timing",
+            "ahead"
+          ]
+        ],
+        "SHAME": [
+          [
+            "need",
+            1,
+            "down"
+          ],
+          [
+            "need",
+            2,
+            "down"
+          ],
+          [
+            "need",
+            3,
+            "down"
+          ],
+          [
+            "timing",
+            "landed"
+          ]
+        ]
+      }
+    },
+    "limit": "One blind model guess. Its score is descriptive and has no effect on the prespecified sketch’s verdict.",
+    "profilePin": "4bcd13bfea1017e5ddd4caa324c0f6ef3407ae72918b350828776b4d6fe4b9c1",
+    "tables": {
+      "chat/B": {
+        "B": 2000,
+        "cells": [
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.006507671563699142,
+            "kind": "need",
+            "lo": 0.0001995412449113311,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.003273357914969112
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.0049632914014471575,
+            "kind": "need",
+            "lo": -0.0008561650618795438,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.0019387815634949422
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.021330356387217777,
+            "kind": "need",
+            "lo": 0.011439411126622076,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.016279789361235232
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.012255585803687862,
+            "kind": "need",
+            "lo": -0.0005048574260462415,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.005814693369399899
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.02862729854646134,
+            "kind": "need",
+            "lo": 0.017603797430706693,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.02279477290990909
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.01903383337493166,
+            "kind": "need",
+            "lo": 0.0060406776677122565,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.012342830472590884
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.0060558055869468445,
+            "kind": "need",
+            "lo": -0.0026335815802180284,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.001587754454097058
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.04437470165271322,
+            "kind": "timing",
+            "lo": 0.03321490707851527,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.03853143574657271
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0025959809475888237,
+            "kind": "need",
+            "lo": 0.00027633475248130734,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0013678515076777364
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0010882019371453483,
+            "kind": "need",
+            "lo": -0.003810859125770168,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.0016725855410127369
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0028371466335049954,
+            "kind": "need",
+            "lo": -0.0002443236696131241,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0013943816266372613
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0017387429335375482,
+            "kind": "need",
+            "lo": -0.00028473556170690326,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.0007045662742399801
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0008511742602252409,
+            "kind": "need",
+            "lo": -0.0009573967016762258,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -3.565001195822442e-05
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0029123438805217826,
+            "kind": "need",
+            "lo": 0.0005514649031556396,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.0017339682390985051
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0009726736379468106,
+            "kind": "need",
+            "lo": -0.00035347225223733596,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.0002955295904922124
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.002109170990258625,
+            "kind": "timing",
+            "lo": 0.0005300751515445126,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.001304859399614
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.0059806285182486645,
+            "kind": "need",
+            "lo": 0.001455546764319557,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.0036621711605112858
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.001679106215667462,
+            "kind": "need",
+            "lo": -0.0062916081629178465,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.0023808417890876393
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.01991504380954237,
+            "kind": "timing",
+            "lo": 0.013046775004770963,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.016230663653941463
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.01914851636840408,
+            "kind": "need",
+            "lo": -0.00027488786868589435,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.008689914628798898
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.01592779020939883,
+            "kind": "need",
+            "lo": -0.0046064826057155206,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.004857508800282955
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.020511479806891178,
+            "kind": "need",
+            "lo": -0.0005849990246920746,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.00928801917233952
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.01875540695538721,
+            "kind": "timing",
+            "lo": 0.012191007857835397,
+            "match": false,
+            "need": null,
+            "sign": "landed",
+            "value": 0.015376203426522971
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.07090544451787471,
+            "kind": "need",
+            "lo": 0.04590549928362305,
+            "match": false,
+            "need": 0,
+            "sign": "down",
+            "value": 0.05927128312371729
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.06330051942689134,
+            "kind": "need",
+            "lo": 0.040439061172077004,
+            "match": false,
+            "need": 1,
+            "sign": "down",
+            "value": 0.05253409131281915
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.1313125632811412,
+            "kind": "need",
+            "lo": -0.18518804837370761,
+            "match": true,
+            "need": 2,
+            "sign": "down",
+            "value": -0.15886613180246342
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.18788413412043986,
+            "kind": "need",
+            "lo": -0.3270444983546044,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.26045598199153436
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.059628862143343946,
+            "kind": "need",
+            "lo": 0.03581378073318101,
+            "match": false,
+            "need": 4,
+            "sign": "down",
+            "value": 0.04836212493849659
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.052140538346204995,
+            "kind": "need",
+            "lo": -0.10973869918970562,
+            "match": true,
+            "need": 5,
+            "sign": "down",
+            "value": -0.08107039902763019
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.07458718505338491,
+            "kind": "need",
+            "lo": 0.04765609860074112,
+            "match": false,
+            "need": 6,
+            "sign": "down",
+            "value": 0.06182301257597561
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.04078033420020846,
+            "kind": "timing",
+            "lo": -0.06900844872456133,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.0555873477058727
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.0074151678586892875,
+            "kind": "need",
+            "lo": -0.026943704260971115,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.017020591706170672
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.057774588472032075,
+            "kind": "need",
+            "lo": -0.0840452011805513,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.07049481813987905
+          },
+          {
+            "channel": "RAGE",
+            "clear": true,
+            "hi": 0.0202196630120841,
+            "kind": "need",
+            "lo": 0.004816207466930189,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.012405677657133596
+          },
+          {
+            "channel": "RAGE",
+            "clear": true,
+            "hi": 0.033887366883865476,
+            "kind": "need",
+            "lo": 0.011980368841809173,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.023133039281839664
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.0021224899003639405,
+            "kind": "need",
+            "lo": -0.015887094184478638,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.00932212837453294
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.006262713007352909,
+            "kind": "need",
+            "lo": -0.033337137166624356,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.018822076962969163
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.031767528870296484,
+            "kind": "need",
+            "lo": -0.061209859840399734,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.04655804419981708
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.03406750939471508,
+            "kind": "timing",
+            "lo": -0.043870538075177004,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.0390645538909724
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0023400098583985117,
+            "kind": "need",
+            "lo": -0.023652374747462544,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.010139326255119025
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.004673015702420865,
+            "kind": "need",
+            "lo": -0.02686426480492495,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.01543922560383652
+          },
+          {
+            "channel": "FEAR",
+            "clear": true,
+            "hi": 0.019273519396452835,
+            "kind": "need",
+            "lo": 0.005767658481251654,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.01245761941434418
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.007656670662353275,
+            "kind": "need",
+            "lo": -0.028802145627917622,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.008888560556812957
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.11602669411979309,
+            "kind": "need",
+            "lo": -0.15463783651764934,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.1344575829549407
+          },
+          {
+            "channel": "FEAR",
+            "clear": true,
+            "hi": 0.033074493678281656,
+            "kind": "need",
+            "lo": 0.015162927369201735,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.024578595013806024
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.002031794950082666,
+            "kind": "need",
+            "lo": -0.01660377201911199,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.007044611457333962
+          },
+          {
+            "channel": "FEAR",
+            "clear": true,
+            "hi": 0.03697623244460505,
+            "kind": "timing",
+            "lo": 0.012142845023494685,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.02396541220047446
+          },
+          {
+            "channel": "DISGUST",
+            "clear": true,
+            "hi": 0.024081073720614098,
+            "kind": "need",
+            "lo": 0.01719863872833935,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.020625902195380904
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": 0.014168523220839687,
+            "kind": "need",
+            "lo": -0.003797075593573419,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.005429231455653133
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.042142596751579664,
+            "kind": "need",
+            "lo": -0.06103428228006329,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.05084167218836535
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.022394646756227488,
+            "kind": "timing",
+            "lo": -0.029367499619937263,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.025794957969618615
+          },
+          {
+            "channel": "SHAME",
+            "clear": true,
+            "hi": -0.03456976314125358,
+            "kind": "need",
+            "lo": -0.050597716161137674,
+            "match": true,
+            "need": 1,
+            "sign": "down",
+            "value": -0.04252481366914326
+          },
+          {
+            "channel": "SHAME",
+            "clear": false,
+            "hi": 0.004664809546709623,
+            "kind": "need",
+            "lo": -0.005739221962944204,
+            "match": true,
+            "need": 2,
+            "sign": "down",
+            "value": -0.0004895829806550812
+          },
+          {
+            "channel": "SHAME",
+            "clear": false,
+            "hi": 0.00184342430164209,
+            "kind": "need",
+            "lo": -0.013811018888705067,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.005649781839112676
+          },
+          {
+            "channel": "SHAME",
+            "clear": true,
+            "hi": -0.014492049261972218,
+            "kind": "timing",
+            "lo": -0.019616033535358873,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.017121207066264025
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.08908825979597997,
+            "kind": "need",
+            "lo": 0.05430265620365968,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0708194357807502
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.25770879069820507,
+            "kind": "need",
+            "lo": 0.188158992015328,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.22233676454046922
+          },
+          {
+            "channel": "PRIDE",
+            "clear": false,
+            "hi": 0.0296099624285233,
+            "kind": "need",
+            "lo": -0.01056071606992513,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.008171703376546859
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": -0.03779784840219856,
+            "kind": "timing",
+            "lo": -0.0504494273761367,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.044316324308396576
+          }
+        ],
+        "clear_share": 0.423728813559322,
+        "fits": {
+          "CARE": {
+            "ahead_minus_landed": 0.015376203426522971,
+            "gain_minus_loss": {
+              "0": 0.003798186375629488,
+              "1": -0.0028872027007740917,
+              "2": 0.008689914628798898,
+              "3": 0.004857508800282955,
+              "4": 0.011412887545238433,
+              "5": 0.00928801917233952,
+              "6": -0.0029693741721204215
+            }
+          },
+          "DISGUST": {
+            "ahead_minus_landed": -0.025794957969618615,
+            "gain_minus_loss": {
+              "0": 0.005052392284053162,
+              "1": -0.029317277230599112,
+              "2": 0.020625902195380904,
+              "3": 0.005429231455653133,
+              "4": -0.05084167218836535,
+              "5": -0.011128525365629378,
+              "6": 0.0077341835431135745
+            }
+          },
+          "FEAR": {
+            "ahead_minus_landed": 0.02396541220047446,
+            "gain_minus_loss": {
+              "0": -0.010139326255119025,
+              "1": -0.01543922560383652,
+              "2": 0.01245761941434418,
+              "3": -0.008888560556812957,
+              "4": -0.1344575829549407,
+              "5": 0.024578595013806024,
+              "6": -0.007044611457333962
+            }
+          },
+          "LUST": {
+            "ahead_minus_landed": 0.016230663653941463,
+            "gain_minus_loss": {
+              "0": -0.0007054666985427916,
+              "1": 7.878663861163836e-05,
+              "2": -0.006264888783016264,
+              "3": 0.01051503862663533,
+              "4": 0.0036621711605112858,
+              "5": -0.0023808417890876393,
+              "6": 0.0037958914515075328
+            }
+          },
+          "PLAY": {
+            "ahead_minus_landed": 0.001304859399614,
+            "gain_minus_loss": {
+              "0": 0.0013678515076777364,
+              "1": -0.0016725855410127369,
+              "2": 0.0013943816266372613,
+              "3": 0.0007045662742399801,
+              "4": -3.565001195822442e-05,
+              "5": 0.0017339682390985051,
+              "6": 0.0002955295904922124
+            }
+          },
+          "PRIDE": {
+            "ahead_minus_landed": -0.044316324308396576,
+            "gain_minus_loss": {
+              "0": 0.0708194357807502,
+              "1": 0.22233676454046922,
+              "2": -0.01060084149740176,
+              "3": 0.008171703376546859,
+              "4": -0.03623402379996337,
+              "5": -0.027067690267130254,
+              "6": -0.015025452383417542
+            }
+          },
+          "RAGE": {
+            "ahead_minus_landed": -0.0390645538909724,
+            "gain_minus_loss": {
+              "0": -0.017020591706170672,
+              "1": -0.07049481813987905,
+              "2": 0.012405677657133596,
+              "3": 0.023133039281839664,
+              "4": -0.00932212837453294,
+              "5": -0.018822076962969163,
+              "6": -0.04655804419981708
+            }
+          },
+          "SADNESS": {
+            "ahead_minus_landed": -0.0555873477058727,
+            "gain_minus_loss": {
+              "0": 0.05927128312371729,
+              "1": 0.05253409131281915,
+              "2": -0.15886613180246342,
+              "3": -0.26045598199153436,
+              "4": 0.04836212493849659,
+              "5": -0.08107039902763019,
+              "6": 0.06182301257597561
+            }
+          },
+          "SEEKING": {
+            "ahead_minus_landed": 0.03853143574657271,
+            "gain_minus_loss": {
+              "0": 0.003273357914969112,
+              "1": 0.0019387815634949422,
+              "2": 0.016279789361235232,
+              "3": 0.005814693369399899,
+              "4": 0.02279477290990909,
+              "5": 0.012342830472590884,
+              "6": 0.001587754454097058
+            }
+          },
+          "SHAME": {
+            "ahead_minus_landed": -0.017121207066264025,
+            "gain_minus_loss": {
+              "0": -0.017258285431179146,
+              "1": -0.04252481366914326,
+              "2": -0.0004895829806550812,
+              "3": -0.005649781839112676,
+              "4": 0.010434359484509423,
+              "5": 0.0015931168098213691,
+              "6": 0.0049348346654637595
+            }
+          }
+        },
+        "match_share": 0.6440677966101694,
+        "match_share_need": 0.6326530612244898,
+        "match_share_timing": 0.7,
+        "n_cells": 59,
+        "n_no_need": 1840,
+        "n_scorable": 59,
+        "n_shuffle": 1000,
+        "n_texts": 16739,
+        "n_writers": 695,
+        "reason": "",
+        "shuffle_hi": 0.6610169491525424,
+        "shuffle_lo": 0.3898305084745763,
+        "shuffle_median": 0.5254237288135594,
+        "shuffle_p": 0.064,
+        "shuffle_p_within_valence": 0.104,
+        "shuffle_within_hi": 0.6614406779661013,
+        "shuffle_within_lo": 0.4915254237288136,
+        "shuffle_within_median": 0.559322033898305,
+        "void": false
+      },
+      "chat/W": {
+        "B": 2000,
+        "cells": [
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.00536674115877489,
+            "kind": "need",
+            "lo": -0.0021382511952328376,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.001490582758372743
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.0064133815806380855,
+            "kind": "need",
+            "lo": -0.00038881211536552295,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.0028501362762100657
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.01141181866820423,
+            "kind": "need",
+            "lo": 0.0056262706446134955,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.008490810640109238
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.004766629854512103,
+            "kind": "need",
+            "lo": -0.013055104590596257,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.004052044238675426
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.042239071972817975,
+            "kind": "need",
+            "lo": 0.030273465099018803,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.036257177578546976
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.016767191732586843,
+            "kind": "need",
+            "lo": 0.0032901043885775064,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.00964491118003483
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.006156234627244522,
+            "kind": "need",
+            "lo": -0.0019147587393558508,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.002146529676820632
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.044548328399120436,
+            "kind": "timing",
+            "lo": 0.034778292154194985,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.03970996033779223
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0024002849848892786,
+            "kind": "need",
+            "lo": -0.0009402389359259844,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0008620640729826376
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0016667920827153873,
+            "kind": "need",
+            "lo": -0.0018514324845188385,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.00025886121595739204
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0024730663379006475,
+            "kind": "need",
+            "lo": 0.0008513993277995085,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0016085263411476688
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0010690902053915243,
+            "kind": "need",
+            "lo": -0.0024331831822694628,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.0005874250861447887
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0014715469987560577,
+            "kind": "need",
+            "lo": 4.4341145898921255e-05,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.0007522549948240371
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.003097904422920426,
+            "kind": "need",
+            "lo": -0.0002653617762699677,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.0014063661108080438
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0008928108911618066,
+            "kind": "need",
+            "lo": -0.0015690339276481283,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -9.660397570938352e-05
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0019836425040436994,
+            "kind": "timing",
+            "lo": 0.000848419169109016,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.0014013190430365342
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.008031151087661855,
+            "kind": "need",
+            "lo": 4.2530631193914926e-05,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.0036618071478606365
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.005131772231918105,
+            "kind": "need",
+            "lo": -0.005600802307680653,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.00034783167119569825
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.01641429783217356,
+            "kind": "timing",
+            "lo": 0.010520335664404853,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.013288731474222059
+          },
+          {
+            "channel": "CARE",
+            "clear": true,
+            "hi": 0.023579463519274,
+            "kind": "need",
+            "lo": 0.0031414243221501766,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.01334062943526201
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.03752319391474213,
+            "kind": "need",
+            "lo": -0.002226808902812308,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.017548917977406507
+          },
+          {
+            "channel": "CARE",
+            "clear": true,
+            "hi": 0.05667429877577632,
+            "kind": "need",
+            "lo": 0.02108679924835965,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.038343217149155506
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.014253853354280267,
+            "kind": "timing",
+            "lo": 0.008403534544041365,
+            "match": false,
+            "need": null,
+            "sign": "landed",
+            "value": 0.011148244031704778
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.04369406891792135,
+            "kind": "need",
+            "lo": 0.010527847478740542,
+            "match": false,
+            "need": 0,
+            "sign": "down",
+            "value": 0.027209399739928156
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.03113723656509529,
+            "kind": "need",
+            "lo": 0.003886518131707963,
+            "match": false,
+            "need": 1,
+            "sign": "down",
+            "value": 0.017263555247821985
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.12036494983112955,
+            "kind": "need",
+            "lo": -0.17195461254444283,
+            "match": true,
+            "need": 2,
+            "sign": "down",
+            "value": -0.14628141373454442
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.039833927303274265,
+            "kind": "need",
+            "lo": -0.2073568859057036,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.12497956000635196
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.020382706303185137,
+            "kind": "need",
+            "lo": -0.01631848074809429,
+            "match": false,
+            "need": 4,
+            "sign": "down",
+            "value": 0.0020464474910884146
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.017872719731189705,
+            "kind": "need",
+            "lo": -0.07707597209940711,
+            "match": true,
+            "need": 5,
+            "sign": "down",
+            "value": -0.04725813091636999
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.04752053934935654,
+            "kind": "need",
+            "lo": 0.01521149034531338,
+            "match": false,
+            "need": 6,
+            "sign": "down",
+            "value": 0.03245561803296316
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.05025622599502853,
+            "kind": "timing",
+            "lo": -0.07965112904221737,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.065090677450137
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.009664647544412836,
+            "kind": "need",
+            "lo": -0.015509199075127223,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.0023071503366935246
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.07121332322657628,
+            "kind": "need",
+            "lo": -0.10895507133762054,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.0895539993731306
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.014258017125378653,
+            "kind": "need",
+            "lo": -0.0022256736025266233,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0061679630316254595
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.018406951156133694,
+            "kind": "need",
+            "lo": -0.04569921650209503,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.010583751214952815
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.003038330414923061,
+            "kind": "need",
+            "lo": -0.01833418290269769,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.01064372865583345
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.0011444324671058812,
+            "kind": "need",
+            "lo": -0.03831618652502724,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.019639105265131112
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.014189065531049278,
+            "kind": "need",
+            "lo": -0.04695849377104937,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.029909883387738846
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.030020475175982234,
+            "kind": "timing",
+            "lo": -0.043436550611905204,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.03686934952371562
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.002638746765885501,
+            "kind": "need",
+            "lo": -0.03970812614574734,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.0205182535305061
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.01641383879741011,
+            "kind": "need",
+            "lo": -0.007692483925436636,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.004030140652657933
+          },
+          {
+            "channel": "FEAR",
+            "clear": true,
+            "hi": 0.029675489859459833,
+            "kind": "need",
+            "lo": 0.01290389095322009,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.02057063880192392
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.050521138840202144,
+            "kind": "need",
+            "lo": -0.02688002625676139,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.017154256441904915
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.09082924172762634,
+            "kind": "need",
+            "lo": -0.1306188462673087,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.11017720611993073
+          },
+          {
+            "channel": "FEAR",
+            "clear": true,
+            "hi": 0.042498099699142346,
+            "kind": "need",
+            "lo": 0.013187229805914915,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.027188973321712752
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.005801561300882063,
+            "kind": "need",
+            "lo": -0.0219935551602496,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.007418858612985069
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.020162708877703075,
+            "kind": "timing",
+            "lo": -0.003590338206826538,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.00811262100507727
+          },
+          {
+            "channel": "DISGUST",
+            "clear": true,
+            "hi": 0.017749228942421244,
+            "kind": "need",
+            "lo": 0.010700571922840511,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.014273870712316759
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": 0.019922175207250006,
+            "kind": "need",
+            "lo": -0.01885296678537026,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.0018094597888264367
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.04101560660651255,
+            "kind": "need",
+            "lo": -0.05967047182473519,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.050072382430611385
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.016490877353298947,
+            "kind": "timing",
+            "lo": -0.025506493380508196,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.020915437918817933
+          },
+          {
+            "channel": "SHAME",
+            "clear": true,
+            "hi": -0.034393006082070215,
+            "kind": "need",
+            "lo": -0.054830953424999704,
+            "match": true,
+            "need": 1,
+            "sign": "down",
+            "value": -0.04429928426936918
+          },
+          {
+            "channel": "SHAME",
+            "clear": false,
+            "hi": 0.0058754860175230595,
+            "kind": "need",
+            "lo": -0.0030011658794576175,
+            "match": false,
+            "need": 2,
+            "sign": "down",
+            "value": 0.0014598424388645587
+          },
+          {
+            "channel": "SHAME",
+            "clear": false,
+            "hi": 0.014262496049533386,
+            "kind": "need",
+            "lo": -0.023182857211101242,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.00321851276850866
+          },
+          {
+            "channel": "SHAME",
+            "clear": true,
+            "hi": -0.008831080129296688,
+            "kind": "timing",
+            "lo": -0.01668899536479137,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.012744105857603974
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.11338038389993488,
+            "kind": "need",
+            "lo": 0.07637574249566767,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.09516028274200332
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.2824336703476764,
+            "kind": "need",
+            "lo": 0.1881657096672526,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.23416119980141137
+          },
+          {
+            "channel": "PRIDE",
+            "clear": false,
+            "hi": 0.05513610292287626,
+            "kind": "need",
+            "lo": -0.03201586667048415,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.015014672079447965
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": -0.039750984476420864,
+            "kind": "timing",
+            "lo": -0.05235171289041217,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.046005654047599834
+          }
+        ],
+        "clear_share": 0.3898305084745763,
+        "fits": {
+          "CARE": {
+            "ahead_minus_landed": 0.011148244031704778,
+            "gain_minus_loss": {
+              "0": -0.011512061341163234,
+              "1": -0.009105927096468335,
+              "2": 0.01334062943526201,
+              "3": 0.017548917977406507,
+              "4": 0.005206871502587946,
+              "5": 0.038343217149155506,
+              "6": -0.004478159911958212
+            }
+          },
+          "DISGUST": {
+            "ahead_minus_landed": -0.020915437918817933,
+            "gain_minus_loss": {
+              "0": 0.023286911510604802,
+              "1": -0.02686235890581533,
+              "2": 0.014273870712316759,
+              "3": 0.0018094597888264367,
+              "4": -0.050072382430611385,
+              "5": -0.014913091288195984,
+              "6": 0.010967764780654282
+            }
+          },
+          "FEAR": {
+            "ahead_minus_landed": 0.00811262100507727,
+            "gain_minus_loss": {
+              "0": -0.0205182535305061,
+              "1": 0.004030140652657933,
+              "2": 0.02057063880192392,
+              "3": 0.017154256441904915,
+              "4": -0.11017720611993073,
+              "5": 0.027188973321712752,
+              "6": -0.007418858612985069
+            }
+          },
+          "LUST": {
+            "ahead_minus_landed": 0.013288731474222059,
+            "gain_minus_loss": {
+              "0": -0.0015954007911755004,
+              "1": -0.0016152388477126776,
+              "2": -0.006330720547003099,
+              "3": 0.014765958845800469,
+              "4": 0.0036618071478606365,
+              "5": -0.00034783167119569825,
+              "6": 0.007976292441949596
+            }
+          },
+          "PLAY": {
+            "ahead_minus_landed": 0.0014013190430365342,
+            "gain_minus_loss": {
+              "0": 0.0008620640729826376,
+              "1": -0.00025886121595739204,
+              "2": 0.0016085263411476688,
+              "3": -0.0005874250861447887,
+              "4": 0.0007522549948240371,
+              "5": 0.0014063661108080438,
+              "6": -9.660397570938352e-05
+            }
+          },
+          "PRIDE": {
+            "ahead_minus_landed": -0.046005654047599834,
+            "gain_minus_loss": {
+              "0": 0.09516028274200332,
+              "1": 0.23416119980141137,
+              "2": -0.009260435477212395,
+              "3": 0.015014672079447965,
+              "4": -0.03100648570195368,
+              "5": -0.04681427491882731,
+              "6": -0.018803655632141
+            }
+          },
+          "RAGE": {
+            "ahead_minus_landed": -0.03686934952371562,
+            "gain_minus_loss": {
+              "0": -0.0023071503366935246,
+              "1": -0.0895539993731306,
+              "2": 0.0061679630316254595,
+              "3": -0.010583751214952815,
+              "4": -0.01064372865583345,
+              "5": -0.019639105265131112,
+              "6": -0.029909883387738846
+            }
+          },
+          "SADNESS": {
+            "ahead_minus_landed": -0.065090677450137,
+            "gain_minus_loss": {
+              "0": 0.027209399739928156,
+              "1": 0.017263555247821985,
+              "2": -0.14628141373454442,
+              "3": -0.12497956000635196,
+              "4": 0.0020464474910884146,
+              "5": -0.04725813091636999,
+              "6": 0.03245561803296316
+            }
+          },
+          "SEEKING": {
+            "ahead_minus_landed": 0.03970996033779223,
+            "gain_minus_loss": {
+              "0": 0.001490582758372743,
+              "1": 0.0028501362762100657,
+              "2": 0.008490810640109238,
+              "3": -0.004052044238675426,
+              "4": 0.036257177578546976,
+              "5": 0.00964491118003483,
+              "6": 0.002146529676820632
+            }
+          },
+          "SHAME": {
+            "ahead_minus_landed": -0.012744105857603974,
+            "gain_minus_loss": {
+              "0": -0.02859768670628602,
+              "1": -0.04429928426936918,
+              "2": 0.0014598424388645587,
+              "3": -0.00321851276850866,
+              "4": 0.00705771650594439,
+              "5": 0.0028450698827758893,
+              "6": -0.0012745658682899782
+            }
+          }
+        },
+        "match_share": 0.6101694915254238,
+        "match_share_need": 0.5918367346938775,
+        "match_share_timing": 0.7,
+        "n_cells": 59,
+        "n_no_need": 717,
+        "n_scorable": 59,
+        "n_shuffle": 1000,
+        "n_texts": 17092,
+        "n_writers": 695,
+        "reason": "",
+        "shuffle_hi": 0.6271186440677966,
+        "shuffle_lo": 0.3898305084745763,
+        "shuffle_median": 0.5084745762711864,
+        "shuffle_p": 0.078,
+        "shuffle_p_within_valence": 0.117,
+        "shuffle_within_hi": 0.6440677966101694,
+        "shuffle_within_lo": 0.4067796610169492,
+        "shuffle_within_median": 0.5254237288135594,
+        "void": false
+      },
+      "chat/agreed": {
+        "B": 2000,
+        "cells": [
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.005881251938365008,
+            "kind": "need",
+            "lo": -0.00454760400611158,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.000868160715786305
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.007698548624636189,
+            "kind": "need",
+            "lo": -0.0013319551007995806,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.0029663310616729792
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.019708966985534582,
+            "kind": "need",
+            "lo": 0.007874610350646042,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.013369861173981392
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.010827074012164381,
+            "kind": "need",
+            "lo": -0.02226104025122138,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.004746584173488991
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.03218171612920203,
+            "kind": "need",
+            "lo": 0.019586667005217853,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.025592830784135517
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.020536352791433683,
+            "kind": "need",
+            "lo": 0.005879980740089235,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.013309505853731822
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.006443931884499565,
+            "kind": "need",
+            "lo": -0.002746403395462097,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.0015758923555872898
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.046268750846134986,
+            "kind": "timing",
+            "lo": 0.0335150229728432,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.03933836132425496
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0042054738399642895,
+            "kind": "need",
+            "lo": 0.000752681993306716,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.002210448144817951
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0007958844240956962,
+            "kind": "need",
+            "lo": -0.001957017997609981,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.00055880382278183
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.003666949564999953,
+            "kind": "need",
+            "lo": 0.000747900144492409,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.002096952336906825
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0017389319836277454,
+            "kind": "need",
+            "lo": -0.0008942899008025464,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.0005114831495314316
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0008784265033706538,
+            "kind": "need",
+            "lo": -0.0013872370633276226,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.00030964340489194665
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0026459374854986657,
+            "kind": "need",
+            "lo": -0.00106702421255229,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.0009176146927396153
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.000931025899623715,
+            "kind": "need",
+            "lo": -0.0005847802616878155,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.00015901195920340922
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.002829706258392725,
+            "kind": "timing",
+            "lo": 0.0008225394708055808,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.0017462507043123849
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.0037857578992964145,
+            "kind": "need",
+            "lo": -0.004778544421731317,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.00027794204867919196
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.0011588204010957509,
+            "kind": "need",
+            "lo": -0.012407354706634644,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.005282377397897399
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.021548250564642074,
+            "kind": "timing",
+            "lo": 0.010512345729383619,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.014787866773218177
+          },
+          {
+            "channel": "CARE",
+            "clear": true,
+            "hi": 0.02956464662513336,
+            "kind": "need",
+            "lo": 0.0001827320530554061,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.013788436868067782
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.038004178476515736,
+            "kind": "need",
+            "lo": -0.014924442749252018,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.012061685782163888
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.034540350192368646,
+            "kind": "need",
+            "lo": -0.0032957959710679463,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.014386877446894219
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.018114606109655828,
+            "kind": "timing",
+            "lo": 0.010031367644346848,
+            "match": false,
+            "need": null,
+            "sign": "landed",
+            "value": 0.013880971212917051
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.04594853406820756,
+            "kind": "need",
+            "lo": 0.010164057537383817,
+            "match": false,
+            "need": 0,
+            "sign": "down",
+            "value": 0.02808449481742977
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.031004919329283818,
+            "kind": "need",
+            "lo": 0.0005018633488230519,
+            "match": false,
+            "need": 1,
+            "sign": "down",
+            "value": 0.016568889360066404
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.1424688989151302,
+            "kind": "need",
+            "lo": -0.20887530674848778,
+            "match": true,
+            "need": 2,
+            "sign": "down",
+            "value": -0.17600341046893714
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.0030279281248507196,
+            "kind": "need",
+            "lo": -0.170427658587636,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.08319134310023417
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.034146176057872984,
+            "kind": "need",
+            "lo": 0.003669342254260039,
+            "match": false,
+            "need": 4,
+            "sign": "down",
+            "value": 0.0194159524156452
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.035416858826863844,
+            "kind": "need",
+            "lo": -0.12043887205232415,
+            "match": true,
+            "need": 5,
+            "sign": "down",
+            "value": -0.07612470562899197
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.0505124188290501,
+            "kind": "need",
+            "lo": 0.013181104953406075,
+            "match": false,
+            "need": 6,
+            "sign": "down",
+            "value": 0.03262171176187242
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.03257191425285895,
+            "kind": "timing",
+            "lo": -0.07085135864840203,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.05252132408943724
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.008598305448866323,
+            "kind": "need",
+            "lo": -0.028679265444585694,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.009402574908339118
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.07686763750512832,
+            "kind": "need",
+            "lo": -0.12065226840224755,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.09802183737077896
+          },
+          {
+            "channel": "RAGE",
+            "clear": true,
+            "hi": 0.02352888979048801,
+            "kind": "need",
+            "lo": 0.003844186696048227,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.014036769792093734
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.03134248849545071,
+            "kind": "need",
+            "lo": -0.012982978240088504,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.009762636383286102
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.00024761570541646685,
+            "kind": "need",
+            "lo": -0.0196114926983282,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.010302446410933955
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.0012215550042106679,
+            "kind": "need",
+            "lo": -0.045667098316347306,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.020417906738087487
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.017994053643961228,
+            "kind": "need",
+            "lo": -0.05297767924237431,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.03522763683070561
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.031294576378885185,
+            "kind": "timing",
+            "lo": -0.04973347119434994,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.04138269276251016
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.003459039574437271,
+            "kind": "need",
+            "lo": -0.043726726274358196,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.020574401562662374
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.02822653530737982,
+            "kind": "need",
+            "lo": -0.010752366115194567,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.008237328691381409
+          },
+          {
+            "channel": "FEAR",
+            "clear": true,
+            "hi": 0.04016764637964321,
+            "kind": "need",
+            "lo": 0.0130857151470612,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.025591908645140833
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.06049908362601712,
+            "kind": "need",
+            "lo": -0.10508430870602684,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.01027172560204969
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.10261541704142021,
+            "kind": "need",
+            "lo": -0.1487470131080457,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.12627070499167156
+          },
+          {
+            "channel": "FEAR",
+            "clear": true,
+            "hi": 0.0456461598603219,
+            "kind": "need",
+            "lo": 0.010954871579885435,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.0268607108748331
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0039315525964532675,
+            "kind": "need",
+            "lo": -0.03261095725380595,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.01477765080437087
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.039910906958089264,
+            "kind": "timing",
+            "lo": -0.004437927568577731,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.015564790303891888
+          },
+          {
+            "channel": "DISGUST",
+            "clear": true,
+            "hi": 0.025754946594564634,
+            "kind": "need",
+            "lo": 0.013898588087297431,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.019683666397739653
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": 0.032077103038205955,
+            "kind": "need",
+            "lo": -0.03820223061075251,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.0011890086826227258
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.05135841143887514,
+            "kind": "need",
+            "lo": -0.07685628021419633,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.06388825020094809
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.01764544774675629,
+            "kind": "timing",
+            "lo": -0.030086136309722802,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.023619573077787073
+          },
+          {
+            "channel": "SHAME",
+            "clear": true,
+            "hi": -0.03281816370754761,
+            "kind": "need",
+            "lo": -0.0600007801060368,
+            "match": true,
+            "need": 1,
+            "sign": "down",
+            "value": -0.045704876928731375
+          },
+          {
+            "channel": "SHAME",
+            "clear": false,
+            "hi": 0.0074660403252727325,
+            "kind": "need",
+            "lo": -0.007702146592990026,
+            "match": false,
+            "need": 2,
+            "sign": "down",
+            "value": 6.538415871381242e-05
+          },
+          {
+            "channel": "SHAME",
+            "clear": false,
+            "hi": 0.016796927500912176,
+            "kind": "need",
+            "lo": 0.0003772630091293448,
+            "match": false,
+            "need": 3,
+            "sign": "down",
+            "value": 0.009553379160596728
+          },
+          {
+            "channel": "SHAME",
+            "clear": true,
+            "hi": -0.014367320419001083,
+            "kind": "timing",
+            "lo": -0.021531434026130006,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.018049146983305522
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.11112993352303792,
+            "kind": "need",
+            "lo": 0.06274145294679473,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.08788622814776535
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.3320315004189502,
+            "kind": "need",
+            "lo": 0.22957280468945657,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.28116115253575924
+          },
+          {
+            "channel": "PRIDE",
+            "clear": false,
+            "hi": 0.05337408255680635,
+            "kind": "need",
+            "lo": -0.033796430718763856,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.0056368216302318235
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": -0.04229833212005234,
+            "kind": "timing",
+            "lo": -0.05739226797378229,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.04967222207530717
+          }
+        ],
+        "clear_share": 0.3728813559322034,
+        "fits": {
+          "CARE": {
+            "ahead_minus_landed": 0.013880971212917051,
+            "gain_minus_loss": {
+              "0": -0.00671273490973815,
+              "1": -0.0060728245416244945,
+              "2": 0.013788436868067782,
+              "3": 0.012061685782163888,
+              "4": 0.012278564236785187,
+              "5": 0.014386877446894219,
+              "6": -0.001912768112389481
+            }
+          },
+          "DISGUST": {
+            "ahead_minus_landed": -0.023619573077787073,
+            "gain_minus_loss": {
+              "0": 0.023490635430847253,
+              "1": -0.02254247061547163,
+              "2": 0.019683666397739653,
+              "3": 0.0011890086826227258,
+              "4": -0.06388825020094809,
+              "5": -0.013397134565627161,
+              "6": 0.012954943070961983
+            }
+          },
+          "FEAR": {
+            "ahead_minus_landed": 0.015564790303891888,
+            "gain_minus_loss": {
+              "0": -0.020574401562662374,
+              "1": 0.008237328691381409,
+              "2": 0.025591908645140833,
+              "3": -0.01027172560204969,
+              "4": -0.12627070499167156,
+              "5": 0.0268607108748331,
+              "6": -0.01477765080437087
+            }
+          },
+          "LUST": {
+            "ahead_minus_landed": 0.014787866773218177,
+            "gain_minus_loss": {
+              "0": -0.003735961107876734,
+              "1": -0.0028690599057702056,
+              "2": -0.010229916933931287,
+              "3": 0.04107043488198683,
+              "4": -0.00027794204867919196,
+              "5": -0.005282377397897399,
+              "6": 0.00036499213988547643
+            }
+          },
+          "PLAY": {
+            "ahead_minus_landed": 0.0017462507043123849,
+            "gain_minus_loss": {
+              "0": 0.002210448144817951,
+              "1": -0.00055880382278183,
+              "2": 0.002096952336906825,
+              "3": 0.0005114831495314316,
+              "4": -0.00030964340489194665,
+              "5": 0.0009176146927396153,
+              "6": 0.00015901195920340922
+            }
+          },
+          "PRIDE": {
+            "ahead_minus_landed": -0.04967222207530717,
+            "gain_minus_loss": {
+              "0": 0.08788622814776535,
+              "1": 0.28116115253575924,
+              "2": -0.023889729613129622,
+              "3": 0.0056368216302318235,
+              "4": -0.042107098138615184,
+              "5": -0.03639785035235394,
+              "6": -0.02179235773745185
+            }
+          },
+          "RAGE": {
+            "ahead_minus_landed": -0.04138269276251016,
+            "gain_minus_loss": {
+              "0": -0.009402574908339118,
+              "1": -0.09802183737077896,
+              "2": 0.014036769792093734,
+              "3": 0.009762636383286102,
+              "4": -0.010302446410933955,
+              "5": -0.020417906738087487,
+              "6": -0.03522763683070561
+            }
+          },
+          "SADNESS": {
+            "ahead_minus_landed": -0.05252132408943724,
+            "gain_minus_loss": {
+              "0": 0.02808449481742977,
+              "1": 0.016568889360066404,
+              "2": -0.17600341046893714,
+              "3": -0.08319134310023417,
+              "4": 0.0194159524156452,
+              "5": -0.07612470562899197,
+              "6": 0.03262171176187242
+            }
+          },
+          "SEEKING": {
+            "ahead_minus_landed": 0.03933836132425496,
+            "gain_minus_loss": {
+              "0": 0.000868160715786305,
+              "1": 0.0029663310616729792,
+              "2": 0.013369861173981392,
+              "3": -0.004746584173488991,
+              "4": 0.025592830784135517,
+              "5": 0.013309505853731822,
+              "6": 0.0015758923555872898
+            }
+          },
+          "SHAME": {
+            "ahead_minus_landed": -0.018049146983305522,
+            "gain_minus_loss": {
+              "0": -0.034564703863878624,
+              "1": -0.045704876928731375,
+              "2": 6.538415871381242e-05,
+              "3": 0.009553379160596728,
+              "4": 0.011905309253342907,
+              "5": 0.004492078746943624,
+              "6": -0.000682443623757905
+            }
+          }
+        },
+        "match_share": 0.5932203389830508,
+        "match_share_need": 0.5714285714285714,
+        "match_share_timing": 0.7,
+        "n_cells": 59,
+        "n_no_need": 340,
+        "n_scorable": 59,
+        "n_shuffle": 1000,
+        "n_texts": 6976,
+        "n_writers": 526,
+        "reason": "",
+        "shuffle_hi": 0.6440677966101694,
+        "shuffle_lo": 0.4067796610169492,
+        "shuffle_median": 0.5254237288135594,
+        "shuffle_p": 0.121,
+        "shuffle_p_within_valence": 0.156,
+        "shuffle_within_hi": 0.6271186440677966,
+        "shuffle_within_lo": 0.4406779661016949,
+        "shuffle_within_median": 0.5254237288135594,
+        "void": false
+      },
+      "events/B": {
+        "B": 2000,
+        "cells": [
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.009542913102197343,
+            "kind": "need",
+            "lo": -0.005376426459168991,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0022261944161482104
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.011194961984991703,
+            "kind": "need",
+            "lo": -0.002668131258228108,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.004205487438995362
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.036366981040548134,
+            "kind": "need",
+            "lo": 0.017243635099865054,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.026861585827189075
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.03112936259029403,
+            "kind": "need",
+            "lo": -0.006830134281978443,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.010878442263424458
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.00868637647857818,
+            "kind": "need",
+            "lo": -0.005236810226513979,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.0016667537191753352
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.0346653546921071,
+            "kind": "need",
+            "lo": 0.012632513660339094,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.023581609297111596
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.00508098458497503,
+            "kind": "need",
+            "lo": -0.013603061897437652,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.004252787785222144
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.01431163735090236,
+            "kind": "timing",
+            "lo": -0.00569905894372866,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.004536105194618072
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0031759489642262818,
+            "kind": "need",
+            "lo": 0.00018961327987344358,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0017255653967787297
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": -0.0034856757766538694,
+            "kind": "need",
+            "lo": -0.012405113293116995,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.007561881607567481
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.004978991401373603,
+            "kind": "need",
+            "lo": 0.0016861273287056698,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.003360792011486647
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.0069198597818462,
+            "kind": "need",
+            "lo": 0.0003961718029815617,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.0036008616983645024
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": -0.003248818273861453,
+            "kind": "need",
+            "lo": -0.006520188344987066,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.004870659944428489
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0056392877003827386,
+            "kind": "need",
+            "lo": -0.00011821847411198468,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.00269739054729274
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0022486862310569056,
+            "kind": "need",
+            "lo": -0.0012700440756000598,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.0004336707553982489
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.001101404428155521,
+            "kind": "timing",
+            "lo": -0.0020956514935894176,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.0005461350367492165
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.0008289019021581104,
+            "kind": "need",
+            "lo": -0.0049292337277328626,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.0019022452550055999
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": -0.00025788197822996595,
+            "kind": "need",
+            "lo": -0.006927505767083095,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.0034811133526259797
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.020105229179942403,
+            "kind": "timing",
+            "lo": 0.008146511581003282,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.013757437189764871
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.0033980771553923854,
+            "kind": "need",
+            "lo": -0.01285497364933818,
+            "match": false,
+            "need": 2,
+            "sign": "up",
+            "value": -0.004364584310192833
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.00288487516949214,
+            "kind": "need",
+            "lo": -0.0187070171592429,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.007869514784806093
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.029019751796829654,
+            "kind": "need",
+            "lo": -0.002675168038908106,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.012781814039340892
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.020696853946159163,
+            "kind": "timing",
+            "lo": -5.0761999079240085e-05,
+            "match": false,
+            "need": null,
+            "sign": "landed",
+            "value": 0.010344744125487413
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.01994165277330412,
+            "kind": "need",
+            "lo": -0.0005038406378862063,
+            "match": false,
+            "need": 0,
+            "sign": "down",
+            "value": 0.010218247253458958
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.021083404780525426,
+            "kind": "need",
+            "lo": -0.00034064856001651865,
+            "match": false,
+            "need": 1,
+            "sign": "down",
+            "value": 0.010507102421262276
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.011858827300430572,
+            "kind": "need",
+            "lo": -0.04047770295718042,
+            "match": true,
+            "need": 2,
+            "sign": "down",
+            "value": -0.026470587333238094
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.09245735651967317,
+            "kind": "need",
+            "lo": -0.16654389238584988,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.12964443371042905
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.02423753956835995,
+            "kind": "need",
+            "lo": 0.0013305867675754647,
+            "match": false,
+            "need": 4,
+            "sign": "down",
+            "value": 0.01333562603071422
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.013050889055627048,
+            "kind": "need",
+            "lo": -0.02082130075619049,
+            "match": true,
+            "need": 5,
+            "sign": "down",
+            "value": -0.0031477145921131235
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.01987656134622906,
+            "kind": "need",
+            "lo": -0.006818039232271436,
+            "match": false,
+            "need": 6,
+            "sign": "down",
+            "value": 0.006931510058795911
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.011397012868441641,
+            "kind": "timing",
+            "lo": -0.0401762037524436,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.026666726960681522
+          },
+          {
+            "channel": "RAGE",
+            "clear": true,
+            "hi": 0.007509547807313219,
+            "kind": "need",
+            "lo": 0.0009170471768436455,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.004283890812673679
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.02118967702705601,
+            "kind": "need",
+            "lo": -0.033099231686411226,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.027152555925065373
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.0028667187323905027,
+            "kind": "need",
+            "lo": -0.005846683079947538,
+            "match": false,
+            "need": 2,
+            "sign": "up",
+            "value": -0.0013115545819111238
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.006401080281708529,
+            "kind": "need",
+            "lo": -0.0071130132602354205,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 4.482226095905116e-06
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.00450224331806359,
+            "kind": "need",
+            "lo": -0.003251735252520082,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.0005216777585826969
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.0034938420433891825,
+            "kind": "need",
+            "lo": -0.018206964243438914,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.010575893351820952
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.00258960549857024,
+            "kind": "need",
+            "lo": -0.006844651934057924,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.0020673312890336264
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.0034430980451829294,
+            "kind": "timing",
+            "lo": -0.009525306328474965,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.003407271891430013
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.004435335584787209,
+            "kind": "need",
+            "lo": -0.007622709697063963,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.0015116060349697584
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.002525712587227851,
+            "kind": "need",
+            "lo": -0.008880986344695826,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.005581672475065252
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0012989707924841356,
+            "kind": "need",
+            "lo": -0.0043518190081348225,
+            "match": false,
+            "need": 2,
+            "sign": "up",
+            "value": -0.001444547705848395
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.008099992587796078,
+            "kind": "need",
+            "lo": -0.009489423311775134,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.0010832469386237464
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.0012790141121555262,
+            "kind": "need",
+            "lo": -0.014969148196782214,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.008315576001382092
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0063387487586015895,
+            "kind": "need",
+            "lo": -0.00013154152201880144,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.002916315838425278
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0027536196099174413,
+            "kind": "need",
+            "lo": -0.0024596327584842353,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.00011377497008242116
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.005659625184392589,
+            "kind": "timing",
+            "lo": -0.00488310224709522,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.00018357830568894984
+          },
+          {
+            "channel": "DISGUST",
+            "clear": true,
+            "hi": 0.005616261284427734,
+            "kind": "need",
+            "lo": 0.0013874196148034833,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0035086271354848883
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": 0.000491562593100367,
+            "kind": "need",
+            "lo": -0.009122939229286732,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.004115058867627269
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.005524428270811494,
+            "kind": "need",
+            "lo": -0.012721089622922545,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.009038532837653279
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.0026789331795604144,
+            "kind": "timing",
+            "lo": -0.00862366940463591,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.005688394410353958
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.1929509779696554,
+            "kind": "need",
+            "lo": 0.13953777626557776,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.1654841520154593
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.23262958062388928,
+            "kind": "need",
+            "lo": 0.15795796443079096,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.19658101352943486
+          },
+          {
+            "channel": "PRIDE",
+            "clear": false,
+            "hi": 0.10404203749064014,
+            "kind": "need",
+            "lo": -0.01067461556551544,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.04655750765537935
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": -0.019649664542706505,
+            "kind": "timing",
+            "lo": -0.06044229875178544,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.04058579604916723
+          }
+        ],
+        "clear_share": 0.2545454545454545,
+        "fits": {
+          "CARE": {
+            "ahead_minus_landed": 0.010344744125487413,
+            "gain_minus_loss": {
+              "0": 0.00415738848167494,
+              "1": 0.006141253772428472,
+              "2": -0.004364584310192833,
+              "3": -0.007869514784806093,
+              "4": 0.008556539313358468,
+              "5": 0.012781814039340892,
+              "6": -0.005036961412346296
+            }
+          },
+          "DISGUST": {
+            "ahead_minus_landed": -0.005688394410353958,
+            "gain_minus_loss": {
+              "0": 0.006187119441259041,
+              "1": -0.015297199824146564,
+              "2": 0.0035086271354848883,
+              "3": -0.004115058867627269,
+              "4": -0.009038532837653279,
+              "5": -0.0035707885000384834,
+              "6": 0.0026815564373188104
+            }
+          },
+          "FEAR": {
+            "ahead_minus_landed": -0.00018357830568894984,
+            "gain_minus_loss": {
+              "0": -0.0015116060349697584,
+              "1": -0.005581672475065252,
+              "2": -0.001444547705848395,
+              "3": -0.0010832469386237464,
+              "4": -0.008315576001382092,
+              "5": 0.002916315838425278,
+              "6": 0.00011377497008242116
+            }
+          },
+          "LUST": {
+            "ahead_minus_landed": 0.013757437189764871,
+            "gain_minus_loss": {
+              "0": -0.001969122301839604,
+              "1": -0.00110604574106867,
+              "2": 7.497379895215637e-05,
+              "3": 0.012529881878017478,
+              "4": -0.0019022452550055999,
+              "5": -0.0034811133526259797,
+              "6": 0.001977096084424697
+            }
+          },
+          "PLAY": {
+            "ahead_minus_landed": -0.0005461350367492165,
+            "gain_minus_loss": {
+              "0": 0.0017255653967787297,
+              "1": -0.007561881607567481,
+              "2": 0.003360792011486647,
+              "3": 0.0036008616983645024,
+              "4": -0.004870659944428489,
+              "5": 0.00269739054729274,
+              "6": 0.0004336707553982489
+            }
+          },
+          "PRIDE": {
+            "ahead_minus_landed": -0.04058579604916723,
+            "gain_minus_loss": {
+              "0": 0.1654841520154593,
+              "1": 0.19658101352943486,
+              "2": -0.003548357303669269,
+              "3": 0.04655750765537935,
+              "4": -0.08447693109646275,
+              "5": -0.061297083314082075,
+              "6": 0.015212057225775795
+            }
+          },
+          "RAGE": {
+            "ahead_minus_landed": -0.003407271891430013,
+            "gain_minus_loss": {
+              "0": 0.004283890812673679,
+              "1": -0.027152555925065373,
+              "2": -0.0013115545819111238,
+              "3": 4.482226095905116e-06,
+              "4": 0.0005216777585826969,
+              "5": -0.010575893351820952,
+              "6": -0.0020673312890336264
+            }
+          },
+          "SADNESS": {
+            "ahead_minus_landed": -0.026666726960681522,
+            "gain_minus_loss": {
+              "0": 0.010218247253458958,
+              "1": 0.010507102421262276,
+              "2": -0.026470587333238094,
+              "3": -0.12964443371042905,
+              "4": 0.01333562603071422,
+              "5": -0.0031477145921131235,
+              "6": 0.006931510058795911
+            }
+          },
+          "SEEKING": {
+            "ahead_minus_landed": 0.004536105194618072,
+            "gain_minus_loss": {
+              "0": 0.0022261944161482104,
+              "1": 0.004205487438995362,
+              "2": 0.026861585827189075,
+              "3": 0.010878442263424458,
+              "4": 0.0016667537191753352,
+              "5": 0.023581609297111596,
+              "6": -0.004252787785222144
+            }
+          }
+        },
+        "match_share": 0.509090909090909,
+        "match_share_need": 0.5217391304347826,
+        "match_share_timing": 0.4444444444444444,
+        "n_cells": 55,
+        "n_no_need": 357,
+        "n_scorable": 55,
+        "n_shuffle": 1000,
+        "n_texts": 4467,
+        "n_writers": 1846,
+        "reason": "",
+        "shuffle_hi": 0.6,
+        "shuffle_lo": 0.38181818181818183,
+        "shuffle_median": 0.509090909090909,
+        "shuffle_p": 0.562,
+        "shuffle_p_within_valence": 0.654,
+        "shuffle_within_hi": 0.6181818181818182,
+        "shuffle_within_lo": 0.43636363636363634,
+        "shuffle_within_median": 0.509090909090909,
+        "void": false
+      },
+      "events/W": {
+        "B": 2000,
+        "cells": [
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.008529324438272583,
+            "kind": "need",
+            "lo": -0.013890397847535452,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.0019290508039138572
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.033334144429892555,
+            "kind": "need",
+            "lo": 0.010316846359951472,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.022403050911658208
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.03738925520265597,
+            "kind": "need",
+            "lo": 0.01652301692521009,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.027118435589842685
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.02541893199771258,
+            "kind": "need",
+            "lo": -0.11135959081719823,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.044389824906558115
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.01989262369356922,
+            "kind": "need",
+            "lo": 0.0004812541250883554,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.010749160294565987
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.04439773448549864,
+            "kind": "need",
+            "lo": 0.014163722812651892,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.028898782619167316
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.021631784893609757,
+            "kind": "need",
+            "lo": -0.005653826729528346,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.008316429809320534
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.013135774414904003,
+            "kind": "timing",
+            "lo": -0.0015832486101427685,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.005423169347825461
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.003240464844953795,
+            "kind": "need",
+            "lo": -2.8593136362734823e-05,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0016301213243350545
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": -0.0005907219024769132,
+            "kind": "need",
+            "lo": -0.006705048869302918,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.0034555016320275828
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.00328660871813023,
+            "kind": "need",
+            "lo": -0.0007516904367659946,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0013900495283995498
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.01094022850517346,
+            "kind": "need",
+            "lo": -0.0015030447573969401,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.004346330575234333
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0007205932362184979,
+            "kind": "need",
+            "lo": -0.005255554097202852,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.0024030333555773954
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0048077103194804445,
+            "kind": "need",
+            "lo": -0.0024283990152947897,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.0010886419352242548
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0030203096544218337,
+            "kind": "need",
+            "lo": -0.0008010021320684663,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.001074708038915502
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0012075422632231712,
+            "kind": "timing",
+            "lo": -0.0015554644843070035,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.00021482452765783178
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.0015150387036596538,
+            "kind": "need",
+            "lo": -0.007713593319334371,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.002097229888471659
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.0007009004932579315,
+            "kind": "need",
+            "lo": -0.009537983791743794,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.0038110864357775564
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.01245245409806005,
+            "kind": "timing",
+            "lo": 0.0048906375252262616,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.008536506794078446
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.007404596558136947,
+            "kind": "need",
+            "lo": -0.010209436677656954,
+            "match": false,
+            "need": 2,
+            "sign": "up",
+            "value": -0.0014308167600153498
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.035185823398528646,
+            "kind": "need",
+            "lo": -0.05664580192410966,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.00901823018525478
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.03656281479314502,
+            "kind": "need",
+            "lo": -0.0006916067566790226,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.01745467695964139
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.010912752279136228,
+            "kind": "timing",
+            "lo": -0.0045032289517661,
+            "match": false,
+            "need": null,
+            "sign": "landed",
+            "value": 0.002751298313969641
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.012144730345745326,
+            "kind": "need",
+            "lo": -0.013224969440141983,
+            "match": true,
+            "need": 0,
+            "sign": "down",
+            "value": -0.0002649707694074681
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.011517466308905829,
+            "kind": "need",
+            "lo": -0.016806856988842094,
+            "match": true,
+            "need": 1,
+            "sign": "down",
+            "value": -0.0019647206549399873
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.01789486864193966,
+            "kind": "need",
+            "lo": -0.048643365545707015,
+            "match": true,
+            "need": 2,
+            "sign": "down",
+            "value": -0.0324983088294009
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.006725740871330125,
+            "kind": "need",
+            "lo": -0.14218636413386615,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.07578398743204154
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.016923553611242002,
+            "kind": "need",
+            "lo": -0.041775287278866854,
+            "match": true,
+            "need": 4,
+            "sign": "down",
+            "value": -0.02820589336598829
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.01947158721005108,
+            "kind": "need",
+            "lo": -0.018155646836876062,
+            "match": false,
+            "need": 5,
+            "sign": "down",
+            "value": 0.001438997020683233
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.014321110970183784,
+            "kind": "need",
+            "lo": -0.016884923279069215,
+            "match": true,
+            "need": 6,
+            "sign": "down",
+            "value": -0.00045833508713563273
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.011089520341008135,
+            "kind": "timing",
+            "lo": -0.03816157244492824,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.02493165120113918
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.008700103699274053,
+            "kind": "need",
+            "lo": -0.0014043170579673015,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0036404650753347305
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.02157202785573394,
+            "kind": "need",
+            "lo": -0.03600558070129068,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.02883100399921418
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.0024314753241052632,
+            "kind": "need",
+            "lo": -0.005784079468713651,
+            "match": false,
+            "need": 2,
+            "sign": "up",
+            "value": -0.0017697953616117846
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.008343455228661294,
+            "kind": "need",
+            "lo": -0.03208763294857499,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.006861932951965096
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.005957785642645258,
+            "kind": "need",
+            "lo": -0.002277602403499114,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.0015954794736367148
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.00043043114357354037,
+            "kind": "need",
+            "lo": -0.018233302052090065,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.009076174632154788
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.001744517231589402,
+            "kind": "need",
+            "lo": -0.010653613916460122,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.004059991862209551
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.0051611749620050894,
+            "kind": "timing",
+            "lo": -0.01128478127627839,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.008301504851287694
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0065383436517890674,
+            "kind": "need",
+            "lo": -0.00406965758546776,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.001135589385552479
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.003841731655487663,
+            "kind": "need",
+            "lo": -0.006082927367492488,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.0013262625654757248
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.00422572861938313,
+            "kind": "need",
+            "lo": -0.0012436221714933469,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.001405984203111589
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.0005804946460076605,
+            "kind": "need",
+            "lo": -0.0263411664109018,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.012685310581386656
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.0005788720616902159,
+            "kind": "need",
+            "lo": -0.01329539976819607,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.007007638616270724
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0052599835625919775,
+            "kind": "need",
+            "lo": -0.00010561964203597951,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.0026260556138734447
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0017009615644275702,
+            "kind": "need",
+            "lo": -0.005393574411792599,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.0016547343992764658
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.004779856068724556,
+            "kind": "timing",
+            "lo": -0.002941592791418652,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.0006791220621939777
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": 0.004881111338326982,
+            "kind": "need",
+            "lo": -0.001385985554517516,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0018021662175294897
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": 0.006271673469406337,
+            "kind": "need",
+            "lo": -0.02767720107898786,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.011194380620564074
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.004469155570955687,
+            "kind": "need",
+            "lo": -0.011216458398309453,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.007772947539312873
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.0033327462851997208,
+            "kind": "timing",
+            "lo": -0.0070808780412130005,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.005293814876005335
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.19748469282878056,
+            "kind": "need",
+            "lo": 0.12949120193672153,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.16341865685165424
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.2585914089862517,
+            "kind": "need",
+            "lo": 0.17339216748087466,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.2161081070381593
+          },
+          {
+            "channel": "PRIDE",
+            "clear": false,
+            "hi": 0.17904909802169486,
+            "kind": "need",
+            "lo": -0.04142314073670601,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.06691479589277902
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": -0.019736426153884247,
+            "kind": "timing",
+            "lo": -0.055336895999710804,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.03739709656615307
+          }
+        ],
+        "clear_share": 0.2,
+        "fits": {
+          "CARE": {
+            "ahead_minus_landed": 0.002751298313969641,
+            "gain_minus_loss": {
+              "0": -0.003898963772325563,
+              "1": 0.008775631309404968,
+              "2": -0.0014308167600153498,
+              "3": -0.00901823018525478,
+              "4": 0.0023898527148602635,
+              "5": 0.01745467695964139,
+              "6": -0.004925055674635713
+            }
+          },
+          "DISGUST": {
+            "ahead_minus_landed": -0.005293814876005335,
+            "gain_minus_loss": {
+              "0": 0.0066298250558081365,
+              "1": -0.010465752156759791,
+              "2": 0.0018021662175294897,
+              "3": -0.011194380620564074,
+              "4": -0.007772947539312873,
+              "5": -0.003997755659024457,
+              "6": 0.004002412993148428
+            }
+          },
+          "FEAR": {
+            "ahead_minus_landed": 0.0006791220621939777,
+            "gain_minus_loss": {
+              "0": 0.001135589385552479,
+              "1": -0.0013262625654757248,
+              "2": 0.001405984203111589,
+              "3": -0.012685310581386656,
+              "4": -0.007007638616270724,
+              "5": 0.0026260556138734447,
+              "6": -0.0016547343992764658
+            }
+          },
+          "LUST": {
+            "ahead_minus_landed": 0.008536506794078446,
+            "gain_minus_loss": {
+              "0": 0.0005131769296955972,
+              "1": -0.00086781527064826,
+              "2": -0.001675841431325966,
+              "3": 0.020302053147592678,
+              "4": -0.002097229888471659,
+              "5": -0.0038110864357775564,
+              "6": -0.0018295955935658187
+            }
+          },
+          "PLAY": {
+            "ahead_minus_landed": -0.00021482452765783178,
+            "gain_minus_loss": {
+              "0": 0.0016301213243350545,
+              "1": -0.0034555016320275828,
+              "2": 0.0013900495283995498,
+              "3": 0.004346330575234333,
+              "4": -0.0024030333555773954,
+              "5": 0.0010886419352242548,
+              "6": 0.001074708038915502
+            }
+          },
+          "PRIDE": {
+            "ahead_minus_landed": -0.03739709656615307,
+            "gain_minus_loss": {
+              "0": 0.16341865685165424,
+              "1": 0.2161081070381593,
+              "2": -0.008944701085628337,
+              "3": 0.06691479589277902,
+              "4": -0.04988988363604163,
+              "5": -0.07348080800041265,
+              "6": 0.018619733787771035
+            }
+          },
+          "RAGE": {
+            "ahead_minus_landed": -0.008301504851287694,
+            "gain_minus_loss": {
+              "0": 0.0036404650753347305,
+              "1": -0.02883100399921418,
+              "2": -0.0017697953616117846,
+              "3": -0.006861932951965096,
+              "4": 0.0015954794736367148,
+              "5": -0.009076174632154788,
+              "6": -0.004059991862209551
+            }
+          },
+          "SADNESS": {
+            "ahead_minus_landed": -0.02493165120113918,
+            "gain_minus_loss": {
+              "0": -0.0002649707694074681,
+              "1": -0.0019647206549399873,
+              "2": -0.0324983088294009,
+              "3": -0.07578398743204154,
+              "4": -0.02820589336598829,
+              "5": 0.001438997020683233,
+              "6": -0.00045833508713563273
+            }
+          },
+          "SEEKING": {
+            "ahead_minus_landed": 0.005423169347825461,
+            "gain_minus_loss": {
+              "0": -0.0019290508039138572,
+              "1": 0.022403050911658208,
+              "2": 0.027118435589842685,
+              "3": -0.044389824906558115,
+              "4": 0.010749160294565987,
+              "5": 0.028898782619167316,
+              "6": 0.008316429809320534
+            }
+          }
+        },
+        "match_share": 0.5636363636363636,
+        "match_share_need": 0.5652173913043478,
+        "match_share_timing": 0.5555555555555556,
+        "n_cells": 55,
+        "n_no_need": 341,
+        "n_scorable": 55,
+        "n_shuffle": 1000,
+        "n_texts": 4730,
+        "n_writers": 1933,
+        "reason": "",
+        "shuffle_hi": 0.5818181818181818,
+        "shuffle_lo": 0.34545454545454546,
+        "shuffle_median": 0.45454545454545453,
+        "shuffle_p": 0.061,
+        "shuffle_p_within_valence": 0.092,
+        "shuffle_within_hi": 0.5822727272727268,
+        "shuffle_within_lo": 0.36363636363636365,
+        "shuffle_within_median": 0.4727272727272727,
+        "void": false
+      },
+      "events/agreed": {
+        "B": 2000,
+        "cells": [
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.007322435013965409,
+            "kind": "need",
+            "lo": -0.016419307818784958,
+            "match": false,
+            "need": 0,
+            "sign": "up",
+            "value": -0.004018423272310043
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.022404456949489532,
+            "kind": "need",
+            "lo": 0.0005768850908900279,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.011666106153142758
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.044301634353784626,
+            "kind": "need",
+            "lo": 0.018845019289950783,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.03205829950424044
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.03943920140314391,
+            "kind": "need",
+            "lo": -0.061471006144572723,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.01169668141213993
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.015698365308798055,
+            "kind": "need",
+            "lo": -0.0036453074388356154,
+            "match": true,
+            "need": 4,
+            "sign": "up",
+            "value": 0.006591660241695338
+          },
+          {
+            "channel": "SEEKING",
+            "clear": true,
+            "hi": 0.03223525331372844,
+            "kind": "need",
+            "lo": 0.00038352992400246706,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.01681202728044746
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.018286974653406604,
+            "kind": "need",
+            "lo": -0.00783153773786194,
+            "match": true,
+            "need": 6,
+            "sign": "up",
+            "value": 0.005485266098168819
+          },
+          {
+            "channel": "SEEKING",
+            "clear": false,
+            "hi": 0.024965741853994704,
+            "kind": "timing",
+            "lo": -0.004451625947492152,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.009309019682618287
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0036425366629252555,
+            "kind": "need",
+            "lo": -0.0008678785509278849,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0013148577435334885
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": -0.0016102637800824964,
+            "kind": "need",
+            "lo": -0.010579552107687974,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.005821286537547628
+          },
+          {
+            "channel": "PLAY",
+            "clear": true,
+            "hi": 0.005374856641062404,
+            "kind": "need",
+            "lo": 0.0010114524359218586,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0031050828058384354
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.016618270832250783,
+            "kind": "need",
+            "lo": -0.0026095780337200636,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.006184923940098193
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": -0.0031096091151778813,
+            "kind": "need",
+            "lo": -0.007506539060690819,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.0052978865492164535
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.007488507403253371,
+            "kind": "need",
+            "lo": -0.002589445973069968,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.002585527140573295
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0020593046093928015,
+            "kind": "need",
+            "lo": -0.003301108817153736,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.0007026940153801071
+          },
+          {
+            "channel": "PLAY",
+            "clear": false,
+            "hi": 0.0030412728354300383,
+            "kind": "timing",
+            "lo": -0.001951553203908856,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.00044078239970461687
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.002264608110796905,
+            "kind": "need",
+            "lo": -0.0037485569990735636,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.0006042112777595952
+          },
+          {
+            "channel": "LUST",
+            "clear": false,
+            "hi": 0.0007089088013620273,
+            "kind": "need",
+            "lo": -0.008069506555672557,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.00351565071904358
+          },
+          {
+            "channel": "LUST",
+            "clear": true,
+            "hi": 0.02184523716640579,
+            "kind": "timing",
+            "lo": 0.006255226140509271,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.013455527881265871
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.00670714603069135,
+            "kind": "need",
+            "lo": -0.0157648056169499,
+            "match": false,
+            "need": 2,
+            "sign": "up",
+            "value": -0.00380265399632654
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.027600453249858596,
+            "kind": "need",
+            "lo": -0.06983874499284796,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.024377147249517804
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.05229385133385753,
+            "kind": "need",
+            "lo": -0.0001373678101861691,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.025404150682954835
+          },
+          {
+            "channel": "CARE",
+            "clear": false,
+            "hi": 0.016581079486135505,
+            "kind": "timing",
+            "lo": -0.007621044279063593,
+            "match": false,
+            "need": null,
+            "sign": "landed",
+            "value": 0.00392197038398906
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.0029560871362744475,
+            "kind": "need",
+            "lo": -0.028446740066715947,
+            "match": true,
+            "need": 0,
+            "sign": "down",
+            "value": -0.011287437158259077
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.01462135392340692,
+            "kind": "need",
+            "lo": -0.015591791721881857,
+            "match": false,
+            "need": 1,
+            "sign": "down",
+            "value": 0.0010104155023235133
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -0.016339606307821178,
+            "kind": "need",
+            "lo": -0.053908174557132975,
+            "match": true,
+            "need": 2,
+            "sign": "down",
+            "value": -0.033989193846634166
+          },
+          {
+            "channel": "SADNESS",
+            "clear": true,
+            "hi": -2.3354076274729117e-05,
+            "kind": "need",
+            "lo": -0.09948036862331075,
+            "match": true,
+            "need": 3,
+            "sign": "down",
+            "value": -0.06707204674437568
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.009430616395199504,
+            "kind": "need",
+            "lo": -0.02174555125858482,
+            "match": true,
+            "need": 4,
+            "sign": "down",
+            "value": -0.0047295304224275955
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.018581203590956816,
+            "kind": "need",
+            "lo": -0.026066941249162145,
+            "match": true,
+            "need": 5,
+            "sign": "down",
+            "value": -0.0016385491586989858
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.013664052306713897,
+            "kind": "need",
+            "lo": -0.021108229643102425,
+            "match": true,
+            "need": 6,
+            "sign": "down",
+            "value": -0.0012410074559500717
+          },
+          {
+            "channel": "SADNESS",
+            "clear": false,
+            "hi": 0.003962072371670775,
+            "kind": "timing",
+            "lo": -0.041384145307415646,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.019799646716200863
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.007132186895006929,
+            "kind": "need",
+            "lo": -0.0013750636938700202,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.002683698144983238
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": -0.01596769784314794,
+            "kind": "need",
+            "lo": -0.03483310773102213,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.025553817471222824
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.005455580978575141,
+            "kind": "need",
+            "lo": -0.0031498457326724068,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0011723318242494287
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.004684272798273486,
+            "kind": "need",
+            "lo": -0.008532931121613997,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.00034151131932748553
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.003236298879350372,
+            "kind": "need",
+            "lo": -0.005447811012327674,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.001231451303562846
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.0007742082999694898,
+            "kind": "need",
+            "lo": -0.022588848234895948,
+            "match": false,
+            "need": 5,
+            "sign": "up",
+            "value": -0.0108867338392628
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.0009913130932523951,
+            "kind": "need",
+            "lo": -0.013866897177004968,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.0063254501020753974
+          },
+          {
+            "channel": "RAGE",
+            "clear": false,
+            "hi": 0.004925821953049925,
+            "kind": "timing",
+            "lo": -0.01169708001282649,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.003705041207277388
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.00939599896148563,
+            "kind": "need",
+            "lo": -0.006947551449512519,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.0009249729084455866
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.0003707646716110822,
+            "kind": "need",
+            "lo": -0.009874687060742014,
+            "match": false,
+            "need": 1,
+            "sign": "up",
+            "value": -0.004938370113885742
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.002992081154570054,
+            "kind": "need",
+            "lo": -0.0028417398841483117,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.0002887537698987139
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.000233297765783032,
+            "kind": "need",
+            "lo": -0.0131489659943758,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.0066004230182229486
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": -0.0013152663893395483,
+            "kind": "need",
+            "lo": -0.017123649825416826,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.009640706788413079
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.004423079195693913,
+            "kind": "need",
+            "lo": -0.0017203087896457527,
+            "match": true,
+            "need": 5,
+            "sign": "up",
+            "value": 0.0013653920696861943
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.0014429665072110474,
+            "kind": "need",
+            "lo": -0.005901423706383566,
+            "match": false,
+            "need": 6,
+            "sign": "up",
+            "value": -0.00199422433076249
+          },
+          {
+            "channel": "FEAR",
+            "clear": false,
+            "hi": 0.008649177501647412,
+            "kind": "timing",
+            "lo": -0.004076992897014535,
+            "match": true,
+            "need": null,
+            "sign": "ahead",
+            "value": 0.0020323332081613925
+          },
+          {
+            "channel": "DISGUST",
+            "clear": true,
+            "hi": 0.007818865451262024,
+            "kind": "need",
+            "lo": 0.0016980336060117205,
+            "match": true,
+            "need": 2,
+            "sign": "up",
+            "value": 0.004766751461049808
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": 0.002602062278239898,
+            "kind": "need",
+            "lo": -0.026520303129899784,
+            "match": false,
+            "need": 3,
+            "sign": "up",
+            "value": -0.01174579056184559
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.003937310842284168,
+            "kind": "need",
+            "lo": -0.013413676736845395,
+            "match": false,
+            "need": 4,
+            "sign": "up",
+            "value": -0.00859850518144744
+          },
+          {
+            "channel": "DISGUST",
+            "clear": false,
+            "hi": -0.001351192919935977,
+            "kind": "timing",
+            "lo": -0.009076050601598249,
+            "match": false,
+            "need": null,
+            "sign": "ahead",
+            "value": -0.005362505167671063
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.223824299316002,
+            "kind": "need",
+            "lo": 0.1430822944425333,
+            "match": true,
+            "need": 0,
+            "sign": "up",
+            "value": 0.1844679822588471
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": 0.2904885368125,
+            "kind": "need",
+            "lo": 0.18151075301688258,
+            "match": true,
+            "need": 1,
+            "sign": "up",
+            "value": 0.23487584781759163
+          },
+          {
+            "channel": "PRIDE",
+            "clear": false,
+            "hi": 0.22524048808457942,
+            "kind": "need",
+            "lo": -0.03525771804627454,
+            "match": true,
+            "need": 3,
+            "sign": "up",
+            "value": 0.08873468426029256
+          },
+          {
+            "channel": "PRIDE",
+            "clear": true,
+            "hi": -0.011206055246895653,
+            "kind": "timing",
+            "lo": -0.06348330363536271,
+            "match": true,
+            "need": null,
+            "sign": "landed",
+            "value": -0.03939951490752264
+          }
+        ],
+        "clear_share": 0.2,
+        "fits": {
+          "CARE": {
+            "ahead_minus_landed": 0.00392197038398906,
+            "gain_minus_loss": {
+              "0": 0.00022559153077096605,
+              "1": 0.007154788841286168,
+              "2": -0.00380265399632654,
+              "3": -0.024377147249517804,
+              "4": 0.007336426580285396,
+              "5": 0.025404150682954835,
+              "6": 0.004023192544560954
+            }
+          },
+          "DISGUST": {
+            "ahead_minus_landed": -0.005362505167671063,
+            "gain_minus_loss": {
+              "0": 0.0059191953808094755,
+              "1": -0.01093390670120259,
+              "2": 0.004766751461049808,
+              "3": -0.01174579056184559,
+              "4": -0.00859850518144744,
+              "5": -0.004660542447969401,
+              "6": 0.0017946090993266866
+            }
+          },
+          "FEAR": {
+            "ahead_minus_landed": 0.0020323332081613925,
+            "gain_minus_loss": {
+              "0": 0.0009249729084455866,
+              "1": -0.004938370113885742,
+              "2": 0.0002887537698987139,
+              "3": -0.0066004230182229486,
+              "4": -0.009640706788413079,
+              "5": 0.0013653920696861943,
+              "6": -0.00199422433076249
+            }
+          },
+          "LUST": {
+            "ahead_minus_landed": 0.013455527881265871,
+            "gain_minus_loss": {
+              "0": 0.0005971297011420064,
+              "1": 0.00017435492685467964,
+              "2": -4.4938319618878357e-05,
+              "3": 0.0008045989199632272,
+              "4": -0.0006042112777595952,
+              "5": -0.00351565071904358,
+              "6": 0.0017196320393173484
+            }
+          },
+          "PLAY": {
+            "ahead_minus_landed": 0.00044078239970461687,
+            "gain_minus_loss": {
+              "0": 0.0013148577435334885,
+              "1": -0.005821286537547628,
+              "2": 0.0031050828058384354,
+              "3": 0.006184923940098193,
+              "4": -0.0052978865492164535,
+              "5": 0.002585527140573295,
+              "6": -0.0007026940153801071
+            }
+          },
+          "PRIDE": {
+            "ahead_minus_landed": -0.03939951490752264,
+            "gain_minus_loss": {
+              "0": 0.1844679822588471,
+              "1": 0.23487584781759163,
+              "2": -0.009849204685143866,
+              "3": 0.08873468426029256,
+              "4": -0.11220095636312938,
+              "5": -0.08362985813972805,
+              "6": 0.027553594536714424
+            }
+          },
+          "RAGE": {
+            "ahead_minus_landed": -0.003705041207277388,
+            "gain_minus_loss": {
+              "0": 0.002683698144983238,
+              "1": -0.025553817471222824,
+              "2": 0.0011723318242494287,
+              "3": -0.00034151131932748553,
+              "4": -0.001231451303562846,
+              "5": -0.0108867338392628,
+              "6": -0.0063254501020753974
+            }
+          },
+          "SADNESS": {
+            "ahead_minus_landed": -0.019799646716200863,
+            "gain_minus_loss": {
+              "0": -0.011287437158259077,
+              "1": 0.0010104155023235133,
+              "2": -0.033989193846634166,
+              "3": -0.06707204674437568,
+              "4": -0.0047295304224275955,
+              "5": -0.0016385491586989858,
+              "6": -0.0012410074559500717
+            }
+          },
+          "SEEKING": {
+            "ahead_minus_landed": 0.009309019682618287,
+            "gain_minus_loss": {
+              "0": -0.004018423272310043,
+              "1": 0.011666106153142758,
+              "2": 0.03205829950424044,
+              "3": -0.01169668141213993,
+              "4": 0.006591660241695338,
+              "5": 0.01681202728044746,
+              "6": 0.005485266098168819
+            }
+          }
+        },
+        "match_share": 0.5636363636363636,
+        "match_share_need": 0.5434782608695652,
+        "match_share_timing": 0.6666666666666666,
+        "n_cells": 55,
+        "n_no_need": 109,
+        "n_scorable": 55,
+        "n_shuffle": 1000,
+        "n_texts": 2265,
+        "n_writers": 1227,
+        "reason": "",
+        "shuffle_hi": 0.6363636363636364,
+        "shuffle_lo": 0.36363636363636365,
+        "shuffle_median": 0.4909090909090909,
+        "shuffle_p": 0.184,
+        "shuffle_p_within_valence": 0.204,
+        "shuffle_within_hi": 0.6181818181818182,
+        "shuffle_within_lo": 0.4,
+        "shuffle_within_median": 0.509090909090909,
+        "void": false
+      }
+    }
+  },
+  "armPin": "31f28c47c26a8a976ad54b4052df74226b9d8a974ab04cfc0ce0624dbc733ec2",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "021e904eb2c972dd9f6889e62e9c4d7f83217f68d003fb1f401d98e95e661801",
+  "unit": "TP116-blind"
+}

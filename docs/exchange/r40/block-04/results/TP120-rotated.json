@@ -1,0 +1,173 @@
+{
+  "aggregate": {
+    "calibration": {
+      "descriptiveAuthors": 852,
+      "maximumOpenings": 200,
+      "minimumSigned": 100,
+      "registeredAuthors": 388
+    },
+    "card": "TP120-rotated",
+    "control": true,
+    "counts": {
+      "authors": 5426,
+      "openings": 304365,
+      "signedRoster": 388,
+      "validRoster": 852
+    },
+    "g24": {
+      "prefix": 30000,
+      "sameBoth": 13298,
+      "sameChange": 20242,
+      "sameNeed": 16451,
+      "valid": 30000
+    },
+    "limit": "At most 200 openings per writer. A repeatable relationship with a channel reading can also reflect writing style.",
+    "tables": {
+      "signed/CARE/plain": {
+        "band": [
+          0.0005246940841733532,
+          0.006279796743779094
+        ],
+        "finite": 200
+      },
+      "signed/CARE/topics": {
+        "band": [
+          0.00012654875574200618,
+          0.00357014855960638
+        ],
+        "finite": 200
+      },
+      "signed/DISGUST/plain": {
+        "band": [
+          0.0003796298894779455,
+          0.005462937493737434
+        ],
+        "finite": 200
+      },
+      "signed/DISGUST/topics": {
+        "band": [
+          2.5439625914845105e-05,
+          0.00408333501089832
+        ],
+        "finite": 200
+      },
+      "signed/FEAR/plain": {
+        "band": [
+          0.000495402713301802,
+          0.006029900277973225
+        ],
+        "finite": 200
+      },
+      "signed/FEAR/topics": {
+        "band": [
+          0.0001625005882359447,
+          0.004063308835796488
+        ],
+        "finite": 200
+      },
+      "signed/LUST/plain": {
+        "band": [
+          0.0005600302865627673,
+          0.005388592941197115
+        ],
+        "finite": 200
+      },
+      "signed/LUST/topics": {
+        "band": [
+          -1.185901958206726e-05,
+          0.004021668118372997
+        ],
+        "finite": 200
+      },
+      "signed/PLAY/plain": {
+        "band": [
+          0.00020937583122042724,
+          0.005806821804052436
+        ],
+        "finite": 200
+      },
+      "signed/PLAY/topics": {
+        "band": [
+          3.939652186222824e-05,
+          0.003955613730524594
+        ],
+        "finite": 200
+      },
+      "signed/PRIDE/plain": {
+        "band": [
+          0.00021682347988958225,
+          0.00484702699036074
+        ],
+        "finite": 200
+      },
+      "signed/PRIDE/topics": {
+        "band": [
+          -0.00012259245837566239,
+          0.003899998172652537
+        ],
+        "finite": 200
+      },
+      "signed/RAGE/plain": {
+        "band": [
+          0.0006096977389810571,
+          0.005192023223188845
+        ],
+        "finite": 200
+      },
+      "signed/RAGE/topics": {
+        "band": [
+          0.0002258270336777363,
+          0.003634052527251466
+        ],
+        "finite": 200
+      },
+      "signed/SADNESS/plain": {
+        "band": [
+          0.0003329022085912575,
+          0.005266148130849971
+        ],
+        "finite": 200
+      },
+      "signed/SADNESS/topics": {
+        "band": [
+          3.0692050847333434e-05,
+          0.003789653588716089
+        ],
+        "finite": 200
+      },
+      "signed/SEEKING/plain": {
+        "band": [
+          0.0006793933137464617,
+          0.005015766423364228
+        ],
+        "finite": 200
+      },
+      "signed/SEEKING/topics": {
+        "band": [
+          0.00018827739597256,
+          0.00320224959460502
+        ],
+        "finite": 200
+      },
+      "signed/SHAME/plain": {
+        "band": [
+          0.00046894947672205026,
+          0.005500245309578825
+        ],
+        "finite": 200
+      },
+      "signed/SHAME/topics": {
+        "band": [
+          0.00010477859959860115,
+          0.004021404510844225
+        ],
+        "finite": 200
+      }
+    }
+  },
+  "armPin": "31f28c47c26a8a976ad54b4052df74226b9d8a974ab04cfc0ce0624dbc733ec2",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "885bdcef43d4a052809e6130ed3ec0a8fc739e6672d6180579f15e792b78c732",
+  "unit": "TP120-rotated"
+}

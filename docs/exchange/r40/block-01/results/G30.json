@@ -1,0 +1,40 @@
+{
+  "aggregate": {
+    "activeSeconds": 536.5866383005632,
+    "field": "close_hurting",
+    "finished": "2026-12-04T05:06:44.762610+00:00",
+    "gpuReleasedOrReassigned": true,
+    "host": "workstation",
+    "job": "G30",
+    "model": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "nativeExit": true,
+    "orderedInputPin": "f8e852270fb70890d082036dc0422bd6621445b043b4e8a6ee98dc25808da370",
+    "protocolPin": "46ab9fbbe741f04bd723e8a9cd55c8071274548ffa3bcdbf0933cf7f74f419a0",
+    "responseCounts": {
+      "close": 224,
+      "hurting": 42,
+      "none": 1234
+    },
+    "rows": 1500,
+    "rowsPin": "6aaefc121ef8fa656463f4072a92fd05787efecce1e8a9512f0890e617914502",
+    "sourceCounts": {
+      "chat": {
+        "close": 150,
+        "hurting": 20,
+        "none": 830
+      },
+      "events": {
+        "close": 74,
+        "hurting": 22,
+        "none": 404
+      }
+    },
+    "successor": "G33",
+    "valid": 1500
+  },
+  "armPin": "5c5002f60ebcb2916324a19bb1a7ec75d750fec132603a8991938beaf102d049",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "bf5aee2af200c0aa1130e9840f45c58721130dcc2ddff10bac92af4fcd9149fe",
+  "unit": "G30"
+}

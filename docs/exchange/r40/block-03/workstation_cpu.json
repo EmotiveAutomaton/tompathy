@@ -1,0 +1,87 @@
+{
+  "block": 3,
+  "bundlePin": "9a4e7b567e5a14dbc938ef63043599f61c2de434453e79a3e1892ab6f5991b02",
+  "code": {
+    "code.json": "df0c2ae1f8ea5fa90fa46b9da7b621e4f97b4ac20108b35da3d2e67bdc78a298",
+    "scripts/w39_blog_prefix.py": "a4dd3a7dbf3730e5efa0dbb1b7130ece0984139fb235825e686994f75d10520f",
+    "scripts/w39_cpu.py": "9fc3be3945051ecff72680c95a58debad64f544ab74000c504cea555fe7fa245",
+    "scripts/w39_leg40.py": "b517d45a8e3a568131d9439c20815d085ab4b142735d9c48f3bb42614e839a91",
+    "scripts/w39_leg40_agreement.py": "84b3c50027b309a7dda5d6b69318989edd888eca5275357ef62657d5905ca8be",
+    "scripts/w39_leg40_block.py": "63b375889f1dcd7eccb879b09e7c563ca8a17d95a2fa49a85b9b04f24bc887ea",
+    "scripts/w39_leg40_bundle.py": "3aa9e6c399f988b997f4b15f1f24a758ada3652aceeb3f8742449dca5dbf97c8",
+    "scripts/w39_leg40_competence.py": "153997d183b18c328610e9d8627e208b6e6b973d17d9ac01299af6cf37b94427",
+    "scripts/w39_leg40_gpu.py": "5110d425ca81f4a780728ba6214720aa9f534c0a9bb73064244f5250994a810d",
+    "scripts/w39_leg40_mask.py": "7ccd386d4a2125b721cabe4a6af16571d61ba8b6b37ffc1a20af6281ce305800",
+    "scripts/w39_leg40_matrix.py": "905ab2c791d96ca247206e2ecfa7157e69d4bed873e07996621df161b07f5be0",
+    "scripts/w39_leg40_play.py": "4770e9a2937707a56ab1a2abde01f86e2b474883438ab242db5a9f9f8030e36e",
+    "scripts/w39_leg40_topics.py": "6f21861fd7c1a567f420298669fcb0cb3badc45ba03d7c840ec60ca05552499c",
+    "scripts/w39_lock.py": "de2dce6b30e239b19d3d82a2459ef5e1e23148db8d9c206c3496a937622c312e",
+    "scripts/w39_runner.py": "c9b0ee60b684760e2dd9b9d16389e75e4fa70f92c43af16627e471b4ea917dd7"
+  },
+  "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-403-workstation-3564c073960bde44",
+  "deadline_unix": 1796659200,
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-403-workstation-3564c073960bde44/scripts;E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-403-workstation-3564c073960bde44/engine",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "workstation_cpu",
+  "packetPin": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e",
+  "state_dir": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/leg40/blocks/03/workstation_cpu",
+  "units": [
+    {
+      "bundlePin": "9a4e7b567e5a14dbc938ef63043599f61c2de434453e79a3e1892ab6f5991b02",
+      "cmd": [
+        "E:\\EmotiveAutomaton\\Projects\\ToMpathy\\.local\\readers-venv\\Scripts\\python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G29"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-403-workstation-3564c073960bde44",
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G29-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G29",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G29/done.json"
+      ],
+      "packetPin": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e",
+      "report": "docs/exchange/r48/R40-upload-G29.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "9fc3be3945051ecff72680c95a58debad64f544ab74000c504cea555fe7fa245"
+    },
+    {
+      "bundlePin": "9a4e7b567e5a14dbc938ef63043599f61c2de434453e79a3e1892ab6f5991b02",
+      "cmd": [
+        "E:\\EmotiveAutomaton\\Projects\\ToMpathy\\.local\\readers-venv\\Scripts\\python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "upload",
+        "G30"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-403-workstation-3564c073960bde44",
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/G30-uploaded.json"
+      ],
+      "filler": false,
+      "id": "upload-G30",
+      "inputPins": {},
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G30/done.json"
+      ],
+      "packetPin": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e",
+      "report": "docs/exchange/r48/R40-upload-G30.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "9fc3be3945051ecff72680c95a58debad64f544ab74000c504cea555fe7fa245"
+    }
+  ],
+  "week": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129"
+}

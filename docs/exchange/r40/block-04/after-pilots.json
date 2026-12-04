@@ -1,0 +1,142 @@
+{
+  "spark_cpu": {
+    "block": 4,
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "observedUTC": "2026-12-04T05:07:38+00:00",
+    "sourceObservationPin": "5e3ad69b7637e5f49225131e47c1cd02b4c728a4ed682d9f6daec31e3c89b882",
+    "units": {
+      "TP116-blind": {
+        "nativeExited": true,
+        "state": "done"
+      },
+      "TP117-coso": {
+        "nativeExited": true,
+        "state": "done"
+      },
+      "TP120-first": {
+        "nativeExited": true,
+        "state": "done"
+      },
+      "TP120-rotated": {
+        "nativeExited": true,
+        "state": "done"
+      },
+      "TP124-gate": {
+        "nativeExited": true,
+        "state": "done"
+      },
+      "TP125-forum": {
+        "nativeExited": true,
+        "state": "done"
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 1,
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "observedUTC": "2026-12-04T05:07:37+00:00",
+    "sourceObservationPin": "55d475c99cb24f7b424f75b00b40f17f88d898c6baec0ec89c159b18ac48289d",
+    "units": {
+      "Q53": {
+        "nativeExited": true,
+        "state": "done",
+        "workerNative": false
+      },
+      "Q54": {
+        "nativeExited": true,
+        "state": "done",
+        "workerNative": false
+      },
+      "Q57": {
+        "nativeExited": true,
+        "state": "done",
+        "workerNative": false
+      },
+      "Q58": {
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T05:07:36.822048+00:00",
+          "rows": 1081,
+          "total": 304346,
+          "valid": 1081
+        },
+        "state": "running",
+        "workerNative": true
+      },
+      "Q60": {
+        "nativeExited": true,
+        "state": "done",
+        "workerNative": false
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 4,
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "observedUTC": "2026-12-04T05:07:38+00:00",
+    "sourceObservationPin": "5e3ad69b7637e5f49225131e47c1cd02b4c728a4ed682d9f6daec31e3c89b882",
+    "units": {
+      "upload-G29": {
+        "nativeExited": true,
+        "state": "done",
+        "verifiedUploadFiles": 2
+      },
+      "upload-G30": {
+        "nativeExited": true,
+        "state": "done",
+        "verifiedUploadFiles": 2
+      },
+      "upload-G36-profile": {
+        "nativeExited": true,
+        "state": "done",
+        "verifiedUploadFiles": 1
+      },
+      "upload-TP125-counts": {
+        "nativeExited": true,
+        "state": "done",
+        "verifiedUploadFiles": 1
+      }
+    }
+  },
+  "workstation_gpu": {
+    "block": 1,
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "observedUTC": "2026-12-04T05:07:37+00:00",
+    "sourceObservationPin": "55d475c99cb24f7b424f75b00b40f17f88d898c6baec0ec89c159b18ac48289d",
+    "units": {
+      "G29": {
+        "nativeExited": true,
+        "state": "done",
+        "workerNative": false
+      },
+      "G30": {
+        "nativeExited": true,
+        "state": "done",
+        "workerNative": false
+      },
+      "G33": {
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T05:07:31.658418+00:00",
+          "rows": 61,
+          "total": 274346,
+          "valid": 61
+        },
+        "state": "running",
+        "workerNative": true
+      },
+      "G35": {
+        "state": "pending"
+      },
+      "G36": {
+        "nativeExited": true,
+        "state": "done",
+        "workerNative": false
+      }
+    }
+  }
+}

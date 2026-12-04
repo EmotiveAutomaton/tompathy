@@ -55,6 +55,71 @@ REFERENCE = {
 CONF = reg.WEEK / "blocks/11/spark.conf"
 
 
+def source_receipts(name):
+    paths = list(REFERENCE.get(name, []))
+    if name in ("TP120-first", "TP120-rotated"):
+        paths.extend(
+            [
+                "jobs/Q57/done.json",
+                "jobs/Q57/opening-keys.json",
+                "jobs/Q45/done.json",
+                "jobs/G24/done.json",
+                "copies/blog-order.json",
+                "copies/carry/manifest.json",
+                "cards/TP105-opening-count/result.json",
+            ]
+        )
+    if name == "TP121":
+        paths.extend(
+            [
+                "cards/TP107b/result.json",
+                "jobs/Q37/foundational-need-support/done.json",
+                "copies/events.json",
+                "copies/carry/manifest.json",
+            ]
+        )
+    if name.startswith("TP122-"):
+        source = (
+            "foundational-need-support"
+            if name.endswith("-support")
+            else "real-world-worry-waves"
+        )
+        earlier = (
+            ("TP109-support-items", "TP109-support-balances")
+            if name.endswith("-support")
+            else (
+                "TP109-waves-scales",
+                "TP109-wave-concern-items",
+                "TP109-wave-event-impact",
+            )
+        )
+        paths.extend(
+            [
+                "jobs/Q37/" + source + "/done.json",
+                *["cards/" + c + "/result.json" for c in earlier],
+            ]
+        )
+    if name.startswith(("TP117-", "TP118-", "TP119-")):
+        source = {
+            "waves": "real-world-worry-waves",
+            "support": "foundational-need-support",
+            "coso": "cosowell-release-2",
+        }[name.split("-")[1]]
+        paths.extend(
+            [
+                "sources/" + source + ".json",
+                "jobs/Q37/" + source + "/done.json",
+                "cards/TP109-waves-scales/result.json",
+                "jobs/Q37/real-world-worry-waves/done.json",
+            ]
+        )
+        if name.startswith("TP118-"):
+            paths.extend(
+                ["jobs/" + job + "/" + source + "/done.json" for job in ("Q39", "G18")]
+            )
+    return sorted(set(paths))
+
+
 def remote(source):
     run = subprocess.run(
         ["ssh", "-F", str(CONF), "spark", "python3", "-B", "-"],
@@ -79,6 +144,8 @@ def dump(path, value):
 
 
 def output(n):
+    if n.startswith("upload-"):
+        return "copies/" + n.removeprefix("upload-") + "-uploaded.json"
     if n == "selftests":
         return "leg40/selftests/result.json"
     if n == "TP114-a":
@@ -123,7 +190,7 @@ def make(number, lanes):
             for l, ns in lanes.items()
             if l.startswith("spark")
             for n in ns
-            for p in REFERENCE.get(n, [])
+            for p in source_receipts(n)
         }
     )
     remote_pins = (
@@ -143,12 +210,34 @@ def make(number, lanes):
         base = reg.REMOTE if host == "spark" else w.as_posix()
         units = []
         for name in names:
-            refs = REFERENCE.get(name, [])
+            refs = source_receipts(name)
             bindings = {
                 base + "/" + p: remote_pins[p] if host == "spark" else shafile(w / p)
                 for p in refs
             }
+            if name == "upload-TP125-counts":
+                from w39_leg40_forum import GO_INTAKE
+
+                if host != "workstation":
+                    raise ValueError("TP125 uses the held workstation corpus")
+                local = w.parent / "readers/data/go-emotions/intake.json"
+                if shafile(local) != GO_INTAKE:
+                    raise ValueError("Published forum intake differs")
+                bindings[local.as_posix()] = GO_INTAKE
             needs = []
+            if name.startswith("upload-") and name != "upload-TP125-counts":
+                job = name.removeprefix("upload-").split("-")[0]
+                needs.append("jobs/" + job + "/done.json")
+            if name == "TP116-blind":
+                needs.append("copies/G36-profile.json")
+            if name == "TP125-forum":
+                needs.append("copies/TP125-counts.json")
+            if name == "TP124-gate":
+                needs.extend(["jobs/Q54/done.json", "jobs/G30/done.json"])
+            if name == "TP120-rotated":
+                needs.append("cards/TP120-first/result.json")
+            if name in ("Q55", "G31", "Q59", "G34"):
+                needs.append("cards/TP124-gate/result.json")
             if name in ("G29", "G36", "G30"):
                 needs = ["cards/TP114/part-a.json"] if number == 1 else []
             if name in ("G33", "G35"):
@@ -278,6 +367,7 @@ print(json.dumps(pids))
         env = {
             **os.environ,
             **q["environment"],
+            "W39_SPARK_SSH_CONFIG": str(CONF),
             **{
                 s: "1"
                 for s in (

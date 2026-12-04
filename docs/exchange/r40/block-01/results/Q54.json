@@ -1,0 +1,40 @@
+{
+  "aggregate": {
+    "activeSeconds": 516.0325455002021,
+    "field": "close_hurting",
+    "finished": "2026-12-04T05:01:18.466694+00:00",
+    "gpuReleasedOrReassigned": true,
+    "host": "spark",
+    "job": "Q54",
+    "model": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+    "nativeExit": true,
+    "orderedInputPin": "f8e852270fb70890d082036dc0422bd6621445b043b4e8a6ee98dc25808da370",
+    "protocolPin": "791978d09785daed852e64353840b496b3a304cd70408906fa52067d76b4b38e",
+    "responseCounts": {
+      "close": 12,
+      "hurting": 199,
+      "none": 1289
+    },
+    "rows": 1500,
+    "rowsPin": "171fda962d0c3e84e4a9fd4a28ad85720af95d0a6a84d4772bd56f6f97f9b151",
+    "sourceCounts": {
+      "chat": {
+        "close": 9,
+        "hurting": 99,
+        "none": 892
+      },
+      "events": {
+        "close": 3,
+        "hurting": 100,
+        "none": 397
+      }
+    },
+    "successor": "Q58",
+    "valid": 1500
+  },
+  "armPin": "5c5002f60ebcb2916324a19bb1a7ec75d750fec132603a8991938beaf102d049",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "cd3c4b3ddb3436b6afca2245567b55982c478c6bc7e47034810dc8c85464a814",
+  "unit": "Q54"
+}

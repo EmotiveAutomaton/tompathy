@@ -1,0 +1,1528 @@
+{
+  "aggregate": {
+    "card": "TP118-support",
+    "control": {
+      "actual": {
+        "hi": 0.5337502018980342,
+        "lo": 0.49316921114579293,
+        "rho": 0.5139414975355028
+      },
+      "earlierPin": "1f8d8b92315c8d59d32c746d5b382d2396335e5c26cfe4b81931b3a4c0bc255e",
+      "old": {
+        "hi": 0.5337502018980342,
+        "lo": 0.49316921114579293,
+        "rho": 0.5139414975355028
+      },
+      "sameAtThreePlaces": true,
+      "texts": 6693,
+      "writers": 1152
+    },
+    "counts": {
+      "scoreNames": [
+        "competence",
+        "relatedness"
+      ],
+      "texts": 1104,
+      "types": 1,
+      "writers": 1104
+    },
+    "headline": "At 16 topics, B met 2 of 2 rating comparisons. The largest held-out correlation was 0.348 for relatedness, 95% interval [0.289, 0.401], shuffled-writer band [-0.075, 0.061]. At 16 topics reader B's competence cell was 0.227 [0.169, 0.285], shuffle band [-0.058, 0.060]. The registered own-versus-cross call was undecided. At 16 topics reader B's relatedness cell was 0.287 [0.226, 0.341], shuffle band [-0.056, 0.059]. The registered own-versus-cross call was met. At 16 topics, W met 2 of 2 rating comparisons. The largest held-out correlation was 0.348 for relatedness, 95% interval [0.289, 0.401], shuffled-writer band [-0.075, 0.061]. At 16 topics reader W's competence cell was 0.246 [0.186, 0.303], shuffle band [-0.058, 0.059]. The registered own-versus-cross call was met. At 16 topics reader W's relatedness cell was 0.324 [0.267, 0.376], shuffle band [-0.058, 0.058]. The registered own-versus-cross call was met.",
+    "limit": "A topic profile comes from other writers’ reader-assigned marks. A single text supplies limited evidence about a writer.",
+    "numbers": "The worry positive control gave 0.514 [0.493, 0.534] against .514 [.493, .534].\n\nAt 16 topics, B met 2 of 2 rating comparisons. The largest held-out correlation was 0.348 for relatedness, 95% interval [0.289, 0.401], shuffled-writer band [-0.075, 0.061].\n\nAt 16 topics reader B's competence cell was 0.227 [0.169, 0.285], shuffle band [-0.058, 0.060]. The registered own-versus-cross call was undecided.\n\nAt 16 topics reader B's relatedness cell was 0.287 [0.226, 0.341], shuffle band [-0.056, 0.059]. The registered own-versus-cross call was met.\n\nAt 16 topics, W met 2 of 2 rating comparisons. The largest held-out correlation was 0.348 for relatedness, 95% interval [0.289, 0.401], shuffled-writer band [-0.075, 0.061].\n\nAt 16 topics reader W's competence cell was 0.246 [0.186, 0.303], shuffle band [-0.058, 0.059]. The registered own-versus-cross call was met.\n\nAt 16 topics reader W's relatedness cell was 0.324 [0.267, 0.376], shuffle band [-0.058, 0.058]. The registered own-versus-cross call was met.\n\n| Fit | Verdicts met / tried | Smallest topic or reason |\n| --- | --- | --- |\n| B-k16-adjusted | 3 / 4 | 18.0 |\n| B-k32-adjusted | void | fold 4 has a topic with 3 training texts |\n| B-k8-adjusted | 3 / 4 | 72.0 |\n| W-k16-adjusted | 4 / 4 | 18.0 |\n| W-k32-adjusted | void | fold 4 has a topic with 3 training texts |\n| W-k8-adjusted | 3 / 4 | 72.0 |",
+    "operatorPin": "bb1aa5269205973eef00f5c33d6ecc78458c8ea338103348273dba4fb5ca0313",
+    "prediction": "The corresponding need cell exceeds its cross cells.",
+    "question": "Does a topic profile predict its corresponding need better than other needs?",
+    "registeredFits": {
+      "B": "B-k16-adjusted",
+      "W": "W-k16-adjusted"
+    },
+    "size": "1,104 writers, 1,104 texts.",
+    "source": "foundational-need-support",
+    "tables": {
+      "B-k16-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 16,
+            "lloyd_steps": [
+              17,
+              14,
+              30,
+              12,
+              13
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 1104,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 1104,
+            "n_types": 1,
+            "n_writers": 1104,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": {
+            "competence": {
+              "band_hi": 0.059947895960086275,
+              "band_lo": -0.05826912663499679,
+              "cells": {
+                "0": 0.22653574463336504,
+                "1": 0.22797982897924068,
+                "2": 0.22736568635029292,
+                "3": 0.22249950368036592,
+                "4": 0.19019924542401742,
+                "5": 0.026287181757002644,
+                "6": 0.18055735994148703
+              },
+              "cross_col": 0.1791481343554011,
+              "cross_row": 0.17396717165745904,
+              "margin_col": 0.047387610277963926,
+              "margin_col_hi": 0.09501687051709373,
+              "margin_col_lo": -0.0021136158901873536,
+              "margin_row": 0.052568572975906,
+              "margin_row_hi": 0.09719061480325206,
+              "margin_row_lo": 0.004843064005109056,
+              "n": 1104,
+              "need": 0,
+              "own": 0.22653574463336504,
+              "own_hi": 0.2852641294587135,
+              "own_lo": 0.16857646609858362,
+              "pct": 100.0,
+              "sign": 1.0
+            },
+            "relatedness": {
+              "band_hi": 0.05900428351781865,
+              "band_lo": -0.056363543615628446,
+              "cells": {
+                "0": 0.17396717165745904,
+                "1": 0.2329567792345504,
+                "2": 0.287231239908588,
+                "3": 0.2528992041692489,
+                "4": 0.2035267007319477,
+                "5": 0.0817136451507496,
+                "6": 0.17721768914308736
+              },
+              "cross_col": 0.18704686501450718,
+              "cross_row": 0.22736568635029292,
+              "margin_col": 0.10018437489408083,
+              "margin_col_hi": 0.14995952675685945,
+              "margin_col_lo": 0.04805771321766728,
+              "margin_row": 0.05986555355829509,
+              "margin_row_hi": 0.10635670937638955,
+              "margin_row_lo": 0.012696133409883858,
+              "n": 1104,
+              "need": 2,
+              "own": 0.287231239908588,
+              "own_hi": 0.3406956322868738,
+              "own_lo": 0.22604948701618804,
+              "pct": 100.0,
+              "sign": 1.0
+            }
+          },
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "competence",
+            "relatedness"
+          ],
+          "stage1": {
+            "competence": {
+              "band_hi": 0.06138073973735744,
+              "band_lo": -0.07211225801472036,
+              "hi": 0.34809443041822447,
+              "lo": 0.23401540649452973,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.2922942367161431
+            },
+            "relatedness": {
+              "band_hi": 0.061498769573585625,
+              "band_lo": -0.07456776565414067,
+              "hi": 0.40094544960108086,
+              "lo": 0.28945692566774134,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.34769750303136504
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 1.0,
+            "share_one_topic": null,
+            "size_max": 108.0,
+            "size_median": 56.0,
+            "size_min": 18.0,
+            "sizes": [
+              [
+                71,
+                59,
+                34,
+                49,
+                57,
+                39,
+                108,
+                48,
+                64,
+                49,
+                64,
+                46,
+                52,
+                37,
+                60,
+                46
+              ],
+              [
+                35,
+                54,
+                66,
+                54,
+                86,
+                33,
+                87,
+                54,
+                76,
+                68,
+                78,
+                34,
+                43,
+                24,
+                39,
+                52
+              ],
+              [
+                18,
+                80,
+                78,
+                53,
+                31,
+                69,
+                56,
+                76,
+                64,
+                68,
+                31,
+                59,
+                30,
+                63,
+                48,
+                59
+              ],
+              [
+                41,
+                64,
+                56,
+                59,
+                61,
+                71,
+                31,
+                67,
+                39,
+                41,
+                43,
+                62,
+                89,
+                63,
+                58,
+                38
+              ],
+              [
+                71,
+                59,
+                59,
+                52,
+                50,
+                91,
+                55,
+                49,
+                43,
+                57,
+                60,
+                32,
+                71,
+                54,
+                57,
+                24
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "competence": {
+              "reason": "skill 0.2923 [0.2340, 0.3481] above zero and above band_hi 0.0614",
+              "verdict": "met"
+            },
+            "relatedness": {
+              "reason": "skill 0.3477 [0.2895, 0.4009] above zero and above band_hi 0.0615",
+              "verdict": "met"
+            }
+          },
+          "topic_need_own_above_cross": {
+            "competence": {
+              "reason": "own 0.2265 [0.1686, 0.2853], band_hi 0.0599",
+              "verdict": "undecided"
+            },
+            "relatedness": {
+              "reason": "own 0.2872 [0.2260, 0.3407] above band_hi 0.0590; margins above zero",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "B-k32-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 32,
+            "lloyd_steps": [
+              10,
+              13,
+              18,
+              8,
+              6
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 1104,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 1104,
+            "n_types": 1,
+            "n_writers": 1104,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": {
+            "competence": {
+              "band_hi": 0.058717928477791406,
+              "band_lo": -0.058537251466703806,
+              "cells": {
+                "0": 0.2450828099814754,
+                "1": 0.2493411721958953,
+                "2": 0.20964928197861998,
+                "3": 0.14607521401150658,
+                "4": 0.12457088819556933,
+                "5": 0.00732826038880169,
+                "6": 0.1404475464891495
+              },
+              "cross_col": 0.1462353938765904,
+              "cross_row": 0.20785988595221896,
+              "margin_col": 0.09884741610488501,
+              "margin_col_hi": 0.1454447546621523,
+              "margin_col_lo": 0.05317997324291094,
+              "margin_row": 0.03722292402925645,
+              "margin_row_hi": 0.08452088231607269,
+              "margin_row_lo": -0.00943482023613419,
+              "n": 1104,
+              "need": 0,
+              "own": 0.2450828099814754,
+              "own_hi": 0.3036846477497278,
+              "own_lo": 0.18744377090422185,
+              "pct": 100.0,
+              "sign": 1.0
+            },
+            "relatedness": {
+              "band_hi": 0.05820858588636812,
+              "band_lo": -0.05737675507121817,
+              "cells": {
+                "0": 0.20785988595221896,
+                "1": 0.20057924522908488,
+                "2": 0.3149526588253979,
+                "3": 0.18136623315234596,
+                "4": 0.15574488299556286,
+                "5": 0.08533268300473973,
+                "6": 0.1084436049346576
+              },
+              "cross_col": 0.15655442254476834,
+              "cross_row": 0.20964928197861998,
+              "margin_col": 0.15839823628062957,
+              "margin_col_hi": 0.20773861431691915,
+              "margin_col_lo": 0.10430390921756702,
+              "margin_row": 0.10530337684677793,
+              "margin_row_hi": 0.15358849020087684,
+              "margin_row_lo": 0.05567094690851666,
+              "n": 1104,
+              "need": 2,
+              "own": 0.3149526588253979,
+              "own_hi": 0.3693668072569824,
+              "own_lo": 0.25364391418325066,
+              "pct": 100.0,
+              "sign": 1.0
+            }
+          },
+          "reading_names": [],
+          "reason": "fold 4 has a topic with 3 training texts",
+          "score_names": [
+            "competence",
+            "relatedness"
+          ],
+          "stage1": {
+            "competence": {
+              "band_hi": 0.06099677033416796,
+              "band_lo": -0.07017258749261741,
+              "hi": 0.32532074253223736,
+              "lo": 0.21134458848502127,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.2683261423175757
+            },
+            "relatedness": {
+              "band_hi": 0.05758328537268095,
+              "band_lo": -0.07251742659954766,
+              "hi": 0.40433253426888605,
+              "lo": 0.29525267329184013,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.35119944171105294
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 1.0,
+            "share_one_topic": null,
+            "size_max": 55.0,
+            "size_median": 27.0,
+            "size_min": 2.0,
+            "sizes": [
+              [
+                44,
+                39,
+                33,
+                20,
+                25,
+                17,
+                21,
+                18,
+                33,
+                32,
+                13,
+                30,
+                51,
+                21,
+                14,
+                26,
+                34,
+                27,
+                55,
+                13,
+                21,
+                21,
+                14,
+                20,
+                35,
+                28,
+                32,
+                38,
+                37,
+                21,
+                28,
+                22
+              ],
+              [
+                21,
+                28,
+                41,
+                32,
+                35,
+                41,
+                27,
+                36,
+                25,
+                48,
+                23,
+                27,
+                27,
+                36,
+                47,
+                13,
+                24,
+                30,
+                13,
+                33,
+                34,
+                19,
+                9,
+                32,
+                26,
+                16,
+                16,
+                26,
+                25,
+                18,
+                11,
+                44
+              ],
+              [
+                11,
+                50,
+                48,
+                30,
+                22,
+                16,
+                18,
+                14,
+                20,
+                51,
+                22,
+                32,
+                19,
+                25,
+                26,
+                50,
+                23,
+                35,
+                12,
+                44,
+                35,
+                21,
+                28,
+                19,
+                17,
+                11,
+                23,
+                24,
+                32,
+                45,
+                39,
+                21
+              ],
+              [
+                2,
+                37,
+                21,
+                34,
+                35,
+                19,
+                27,
+                28,
+                34,
+                35,
+                23,
+                50,
+                32,
+                27,
+                21,
+                30,
+                35,
+                52,
+                29,
+                10,
+                26,
+                27,
+                8,
+                44,
+                32,
+                29,
+                24,
+                21,
+                14,
+                21,
+                31,
+                25
+              ],
+              [
+                21,
+                37,
+                21,
+                32,
+                53,
+                21,
+                20,
+                32,
+                37,
+                36,
+                31,
+                36,
+                15,
+                34,
+                11,
+                24,
+                23,
+                28,
+                32,
+                24,
+                45,
+                22,
+                46,
+                26,
+                27,
+                32,
+                40,
+                32,
+                9,
+                3,
+                9,
+                25
+              ]
+            ]
+          },
+          "void": true
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "competence": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            },
+            "relatedness": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            }
+          },
+          "topic_need_own_above_cross": {
+            "competence": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            },
+            "relatedness": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            }
+          }
+        }
+      },
+      "B-k8-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 8,
+            "lloyd_steps": [
+              27,
+              23,
+              13,
+              20,
+              14
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 1104,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 1104,
+            "n_types": 1,
+            "n_writers": 1104,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": {
+            "competence": {
+              "band_hi": 0.06044065870585491,
+              "band_lo": -0.06115509499147044,
+              "cells": {
+                "0": 0.20340757400390883,
+                "1": 0.1955840257525714,
+                "2": 0.16558092524156542,
+                "3": 0.18944479438647277,
+                "4": 0.15619533047171638,
+                "5": 0.04858209571483388,
+                "6": 0.2055269105505739
+              },
+              "cross_col": 0.1601523470196223,
+              "cross_row": 0.18262983286987314,
+              "margin_col": 0.04325522698428652,
+              "margin_col_hi": 0.08403085799845363,
+              "margin_col_lo": 0.0030335709955123494,
+              "margin_row": 0.020777741134035688,
+              "margin_row_hi": 0.06748701302254687,
+              "margin_row_lo": -0.023292848615155792,
+              "n": 1104,
+              "need": 0,
+              "own": 0.20340757400390883,
+              "own_hi": 0.264021079631247,
+              "own_lo": 0.14542899571899143,
+              "pct": 100.0,
+              "sign": 1.0
+            },
+            "relatedness": {
+              "band_hi": 0.059135594461784194,
+              "band_lo": -0.05477959724069506,
+              "cells": {
+                "0": 0.18262983286987314,
+                "1": 0.20637974647906743,
+                "2": 0.2751569140667134,
+                "3": 0.19045062538171373,
+                "4": 0.20538847437229396,
+                "5": 0.11072730693016973,
+                "6": 0.19123360923333693
+              },
+              "cross_col": 0.18113493254440916,
+              "cross_row": 0.16558092524156542,
+              "margin_col": 0.09402198152230423,
+              "margin_col_hi": 0.1496319746324663,
+              "margin_col_lo": 0.03798452465249071,
+              "margin_row": 0.10957598882514796,
+              "margin_row_hi": 0.1611104625765538,
+              "margin_row_lo": 0.060444123241565686,
+              "n": 1104,
+              "need": 2,
+              "own": 0.2751569140667134,
+              "own_hi": 0.33189941171306586,
+              "own_lo": 0.21461358599250854,
+              "pct": 100.0,
+              "sign": 1.0
+            }
+          },
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "competence",
+            "relatedness"
+          ],
+          "stage1": {
+            "competence": {
+              "band_hi": 0.05401216995454023,
+              "band_lo": -0.07493917767221837,
+              "hi": 0.29417025558202026,
+              "lo": 0.1743121519232338,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.23250428255153266
+            },
+            "relatedness": {
+              "band_hi": 0.05210130175869163,
+              "band_lo": -0.08535623258730975,
+              "hi": 0.35571151944645035,
+              "lo": 0.24358457031708075,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.3008855263503328
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 1.0,
+            "share_one_topic": null,
+            "size_max": 155.0,
+            "size_median": 112.0,
+            "size_min": 72.0,
+            "sizes": [
+              [
+                133,
+                130,
+                111,
+                96,
+                92,
+                74,
+                137,
+                110
+              ],
+              [
+                114,
+                77,
+                127,
+                124,
+                144,
+                85,
+                99,
+                113
+              ],
+              [
+                72,
+                122,
+                136,
+                93,
+                77,
+                129,
+                113,
+                141
+              ],
+              [
+                87,
+                110,
+                126,
+                117,
+                107,
+                76,
+                155,
+                105
+              ],
+              [
+                126,
+                108,
+                96,
+                78,
+                101,
+                132,
+                115,
+                128
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "competence": {
+              "reason": "skill 0.2325 [0.1743, 0.2942] above zero and above band_hi 0.0540",
+              "verdict": "met"
+            },
+            "relatedness": {
+              "reason": "skill 0.3009 [0.2436, 0.3557] above zero and above band_hi 0.0521",
+              "verdict": "met"
+            }
+          },
+          "topic_need_own_above_cross": {
+            "competence": {
+              "reason": "own 0.2034 [0.1454, 0.2640], band_hi 0.0604",
+              "verdict": "undecided"
+            },
+            "relatedness": {
+              "reason": "own 0.2752 [0.2146, 0.3319] above band_hi 0.0591; margins above zero",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "W-k16-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 16,
+            "lloyd_steps": [
+              17,
+              14,
+              30,
+              12,
+              13
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 1104,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 1104,
+            "n_types": 1,
+            "n_writers": 1104,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": {
+            "competence": {
+              "band_hi": 0.05864054678825572,
+              "band_lo": -0.058237201895693265,
+              "cells": {
+                "0": 0.2457226143557202,
+                "1": 0.2716379495161601,
+                "2": 0.23024051585511895,
+                "3": 0.19968689315494068,
+                "4": 0.18707974788126108,
+                "5": 0.041116369881028014,
+                "6": 0.1862027638875253
+              },
+              "cross_col": 0.18599404002933903,
+              "cross_row": 0.15160375088533257,
+              "margin_col": 0.05972857432638118,
+              "margin_col_hi": 0.11662951221338262,
+              "margin_col_lo": 0.001261915598114099,
+              "margin_row": 0.09411886347038764,
+              "margin_row_hi": 0.14259900826957195,
+              "margin_row_lo": 0.04473700739917437,
+              "n": 1104,
+              "need": 0,
+              "own": 0.2457226143557202,
+              "own_hi": 0.3030117927773135,
+              "own_lo": 0.1857606053215255,
+              "pct": 100.0,
+              "sign": 1.0
+            },
+            "relatedness": {
+              "band_hi": 0.05834185758958845,
+              "band_lo": -0.05842420276323438,
+              "cells": {
+                "0": 0.15160375088533257,
+                "1": 0.30590144383089063,
+                "2": 0.3235015769141868,
+                "3": 0.2329423794572601,
+                "4": 0.2810214682299993,
+                "5": 0.11388592133775115,
+                "6": 0.18628179971122272
+              },
+              "cross_col": 0.21193946057540938,
+              "cross_row": 0.23024051585511895,
+              "margin_col": 0.11156211633877741,
+              "margin_col_hi": 0.15293674196894078,
+              "margin_col_lo": 0.06857664710053178,
+              "margin_row": 0.09326106105906784,
+              "margin_row_hi": 0.13999983873283345,
+              "margin_row_lo": 0.045630238283162955,
+              "n": 1104,
+              "need": 2,
+              "own": 0.3235015769141868,
+              "own_hi": 0.3756222403111432,
+              "own_lo": 0.2666846841087328,
+              "pct": 100.0,
+              "sign": 1.0
+            }
+          },
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "competence",
+            "relatedness"
+          ],
+          "stage1": {
+            "competence": {
+              "band_hi": 0.06138073973735744,
+              "band_lo": -0.07211225801472036,
+              "hi": 0.34809443041822447,
+              "lo": 0.23401540649452973,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.2922942367161431
+            },
+            "relatedness": {
+              "band_hi": 0.061498769573585625,
+              "band_lo": -0.07456776565414067,
+              "hi": 0.40094544960108086,
+              "lo": 0.28945692566774134,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.34769750303136504
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 1.0,
+            "share_one_topic": null,
+            "size_max": 108.0,
+            "size_median": 56.0,
+            "size_min": 18.0,
+            "sizes": [
+              [
+                71,
+                59,
+                34,
+                49,
+                57,
+                39,
+                108,
+                48,
+                64,
+                49,
+                64,
+                46,
+                52,
+                37,
+                60,
+                46
+              ],
+              [
+                35,
+                54,
+                66,
+                54,
+                86,
+                33,
+                87,
+                54,
+                76,
+                68,
+                78,
+                34,
+                43,
+                24,
+                39,
+                52
+              ],
+              [
+                18,
+                80,
+                78,
+                53,
+                31,
+                69,
+                56,
+                76,
+                64,
+                68,
+                31,
+                59,
+                30,
+                63,
+                48,
+                59
+              ],
+              [
+                41,
+                64,
+                56,
+                59,
+                61,
+                71,
+                31,
+                67,
+                39,
+                41,
+                43,
+                62,
+                89,
+                63,
+                58,
+                38
+              ],
+              [
+                71,
+                59,
+                59,
+                52,
+                50,
+                91,
+                55,
+                49,
+                43,
+                57,
+                60,
+                32,
+                71,
+                54,
+                57,
+                24
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "competence": {
+              "reason": "skill 0.2923 [0.2340, 0.3481] above zero and above band_hi 0.0614",
+              "verdict": "met"
+            },
+            "relatedness": {
+              "reason": "skill 0.3477 [0.2895, 0.4009] above zero and above band_hi 0.0615",
+              "verdict": "met"
+            }
+          },
+          "topic_need_own_above_cross": {
+            "competence": {
+              "reason": "own 0.2457 [0.1858, 0.3030] above band_hi 0.0586; margins above zero",
+              "verdict": "met"
+            },
+            "relatedness": {
+              "reason": "own 0.3235 [0.2667, 0.3756] above band_hi 0.0583; margins above zero",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "W-k32-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 32,
+            "lloyd_steps": [
+              10,
+              13,
+              18,
+              8,
+              6
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 1104,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 1104,
+            "n_types": 1,
+            "n_writers": 1104,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": {
+            "competence": {
+              "band_hi": 0.060801221625289614,
+              "band_lo": -0.05467140447699634,
+              "cells": {
+                "0": 0.23826868954639632,
+                "1": 0.22638828275286857,
+                "2": 0.19913510098485154,
+                "3": 0.09635550647054848,
+                "4": 0.13906538912581182,
+                "5": 0.0625565207675423,
+                "6": 0.12453638602462005
+              },
+              "cross_col": 0.14133953102104044,
+              "cross_row": 0.1811187692172098,
+              "margin_col": 0.09692915852535589,
+              "margin_col_hi": 0.15157020418295658,
+              "margin_col_lo": 0.04180030417981936,
+              "margin_row": 0.05714992032918653,
+              "margin_row_hi": 0.10468812763999263,
+              "margin_row_lo": 0.009904785091682937,
+              "n": 1104,
+              "need": 0,
+              "own": 0.23826868954639632,
+              "own_hi": 0.29380689082221084,
+              "own_lo": 0.18007707756273128,
+              "pct": 100.0,
+              "sign": 1.0
+            },
+            "relatedness": {
+              "band_hi": 0.06143149653131161,
+              "band_lo": -0.05752704741420264,
+              "cells": {
+                "0": 0.1811187692172098,
+                "1": 0.2579404098157546,
+                "2": 0.32160900837018663,
+                "3": 0.14937451669859186,
+                "4": 0.24646313940810735,
+                "5": 0.1509036106748675,
+                "6": 0.10337567598795981
+              },
+              "cross_col": 0.18152935363374847,
+              "cross_row": 0.19913510098485154,
+              "margin_col": 0.14007965473643816,
+              "margin_col_hi": 0.1861813750549341,
+              "margin_col_lo": 0.09316031222664095,
+              "margin_row": 0.12247390738533509,
+              "margin_row_hi": 0.17136016391372383,
+              "margin_row_lo": 0.0714368661590396,
+              "n": 1104,
+              "need": 2,
+              "own": 0.32160900837018663,
+              "own_hi": 0.376584456300605,
+              "own_lo": 0.2641718933997579,
+              "pct": 100.0,
+              "sign": 1.0
+            }
+          },
+          "reading_names": [],
+          "reason": "fold 4 has a topic with 3 training texts",
+          "score_names": [
+            "competence",
+            "relatedness"
+          ],
+          "stage1": {
+            "competence": {
+              "band_hi": 0.06099677033416796,
+              "band_lo": -0.07017258749261741,
+              "hi": 0.32532074253223736,
+              "lo": 0.21134458848502127,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.2683261423175757
+            },
+            "relatedness": {
+              "band_hi": 0.05758328537268095,
+              "band_lo": -0.07251742659954766,
+              "hi": 0.40433253426888605,
+              "lo": 0.29525267329184013,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.35119944171105294
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 1.0,
+            "share_one_topic": null,
+            "size_max": 55.0,
+            "size_median": 27.0,
+            "size_min": 2.0,
+            "sizes": [
+              [
+                44,
+                39,
+                33,
+                20,
+                25,
+                17,
+                21,
+                18,
+                33,
+                32,
+                13,
+                30,
+                51,
+                21,
+                14,
+                26,
+                34,
+                27,
+                55,
+                13,
+                21,
+                21,
+                14,
+                20,
+                35,
+                28,
+                32,
+                38,
+                37,
+                21,
+                28,
+                22
+              ],
+              [
+                21,
+                28,
+                41,
+                32,
+                35,
+                41,
+                27,
+                36,
+                25,
+                48,
+                23,
+                27,
+                27,
+                36,
+                47,
+                13,
+                24,
+                30,
+                13,
+                33,
+                34,
+                19,
+                9,
+                32,
+                26,
+                16,
+                16,
+                26,
+                25,
+                18,
+                11,
+                44
+              ],
+              [
+                11,
+                50,
+                48,
+                30,
+                22,
+                16,
+                18,
+                14,
+                20,
+                51,
+                22,
+                32,
+                19,
+                25,
+                26,
+                50,
+                23,
+                35,
+                12,
+                44,
+                35,
+                21,
+                28,
+                19,
+                17,
+                11,
+                23,
+                24,
+                32,
+                45,
+                39,
+                21
+              ],
+              [
+                2,
+                37,
+                21,
+                34,
+                35,
+                19,
+                27,
+                28,
+                34,
+                35,
+                23,
+                50,
+                32,
+                27,
+                21,
+                30,
+                35,
+                52,
+                29,
+                10,
+                26,
+                27,
+                8,
+                44,
+                32,
+                29,
+                24,
+                21,
+                14,
+                21,
+                31,
+                25
+              ],
+              [
+                21,
+                37,
+                21,
+                32,
+                53,
+                21,
+                20,
+                32,
+                37,
+                36,
+                31,
+                36,
+                15,
+                34,
+                11,
+                24,
+                23,
+                28,
+                32,
+                24,
+                45,
+                22,
+                46,
+                26,
+                27,
+                32,
+                40,
+                32,
+                9,
+                3,
+                9,
+                25
+              ]
+            ]
+          },
+          "void": true
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "competence": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            },
+            "relatedness": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            }
+          },
+          "topic_need_own_above_cross": {
+            "competence": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            },
+            "relatedness": {
+              "reason": "result is void: fold 4 has a topic with 3 training texts",
+              "verdict": "void"
+            }
+          }
+        }
+      },
+      "W-k8-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 8,
+            "lloyd_steps": [
+              27,
+              23,
+              13,
+              20,
+              14
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 1104,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 1104,
+            "n_types": 1,
+            "n_writers": 1104,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": {
+            "competence": {
+              "band_hi": 0.06297070701921006,
+              "band_lo": -0.06174497851327302,
+              "cells": {
+                "0": 0.20573158431724783,
+                "1": 0.20003445867429995,
+                "2": 0.16856820755569937,
+                "3": 0.11500211077428159,
+                "4": 0.16056850284628216,
+                "5": 0.10200839188710192,
+                "6": 0.18975055617926448
+              },
+              "cross_col": 0.15598870465282158,
+              "cross_row": 0.15741306624579177,
+              "margin_col": 0.049742879664426254,
+              "margin_col_hi": 0.10916862536903195,
+              "margin_col_lo": -0.005103939286112716,
+              "margin_row": 0.04831851807145607,
+              "margin_row_hi": 0.09601796153681745,
+              "margin_row_lo": 0.0012637768068180233,
+              "n": 1104,
+              "need": 0,
+              "own": 0.20573158431724783,
+              "own_hi": 0.26703229067672146,
+              "own_lo": 0.14796352158726672,
+              "pct": 100.0,
+              "sign": 1.0
+            },
+            "relatedness": {
+              "band_hi": 0.059777848276828895,
+              "band_lo": -0.05747441155680004,
+              "cells": {
+                "0": 0.15741306624579177,
+                "1": 0.23440080906880836,
+                "2": 0.27935415008474135,
+                "3": 0.18555745676994473,
+                "4": 0.2503643620734273,
+                "5": 0.20376533071339487,
+                "6": 0.21526178266087512
+              },
+              "cross_col": 0.2077938012553737,
+              "cross_row": 0.16856820755569937,
+              "margin_col": 0.07156034882936765,
+              "margin_col_hi": 0.1115521461795628,
+              "margin_col_lo": 0.02786231006641894,
+              "margin_row": 0.11078594252904198,
+              "margin_row_hi": 0.16571297140736702,
+              "margin_row_lo": 0.06027558304428688,
+              "n": 1104,
+              "need": 2,
+              "own": 0.27935415008474135,
+              "own_hi": 0.33426227146990456,
+              "own_lo": 0.21692844724698157,
+              "pct": 100.0,
+              "sign": 1.0
+            }
+          },
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "competence",
+            "relatedness"
+          ],
+          "stage1": {
+            "competence": {
+              "band_hi": 0.05401216995454023,
+              "band_lo": -0.07493917767221837,
+              "hi": 0.29417025558202026,
+              "lo": 0.1743121519232338,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.23250428255153266
+            },
+            "relatedness": {
+              "band_hi": 0.05210130175869163,
+              "band_lo": -0.08535623258730975,
+              "hi": 0.35571151944645035,
+              "lo": 0.24358457031708075,
+              "n": 1104,
+              "pct": 100.0,
+              "skill": 0.3008855263503328
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 1.0,
+            "share_one_topic": null,
+            "size_max": 155.0,
+            "size_median": 112.0,
+            "size_min": 72.0,
+            "sizes": [
+              [
+                133,
+                130,
+                111,
+                96,
+                92,
+                74,
+                137,
+                110
+              ],
+              [
+                114,
+                77,
+                127,
+                124,
+                144,
+                85,
+                99,
+                113
+              ],
+              [
+                72,
+                122,
+                136,
+                93,
+                77,
+                129,
+                113,
+                141
+              ],
+              [
+                87,
+                110,
+                126,
+                117,
+                107,
+                76,
+                155,
+                105
+              ],
+              [
+                126,
+                108,
+                96,
+                78,
+                101,
+                132,
+                115,
+                128
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "competence": {
+              "reason": "skill 0.2325 [0.1743, 0.2942] above zero and above band_hi 0.0540",
+              "verdict": "met"
+            },
+            "relatedness": {
+              "reason": "skill 0.3009 [0.2436, 0.3557] above zero and above band_hi 0.0521",
+              "verdict": "met"
+            }
+          },
+          "topic_need_own_above_cross": {
+            "competence": {
+              "reason": "own 0.2057 [0.1480, 0.2670], band_hi 0.0630",
+              "verdict": "undecided"
+            },
+            "relatedness": {
+              "reason": "own 0.2794 [0.2169, 0.3343] above band_hi 0.0598; margins above zero",
+              "verdict": "met"
+            }
+          }
+        }
+      }
+    },
+    "verdict": "see registered cells"
+  },
+  "armPin": "c016e54293fe5a6b36a675b3ef1e04bc2195205696484990c255f6db643644d4",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "634e011432455ec4e88b5adb755c73789a46225dc147462a5462ed950a84e4c6",
+  "unit": "TP118-support"
+}

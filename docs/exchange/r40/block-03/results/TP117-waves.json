@@ -1,0 +1,2740 @@
+{
+  "aggregate": {
+    "card": "TP117-waves",
+    "control": {
+      "actual": {
+        "hi": 0.5337502018980342,
+        "lo": 0.49316921114579293,
+        "rho": 0.5139414975355028
+      },
+      "earlierPin": "1f8d8b92315c8d59d32c746d5b382d2396335e5c26cfe4b81931b3a4c0bc255e",
+      "old": {
+        "hi": 0.5337502018980342,
+        "lo": 0.49316921114579293,
+        "rho": 0.5139414975355028
+      },
+      "sameAtThreePlaces": true,
+      "texts": 6693,
+      "writers": 1152
+    },
+    "counts": {
+      "scoreNames": [
+        "domviolence",
+        "financial",
+        "gettingbasics",
+        "losingjob",
+        "mental_lovedones",
+        "mental_own",
+        "physical_lovedones",
+        "physical_own",
+        "safety_lovedones",
+        "safety_own",
+        "separatedfamily",
+        "socialunrest",
+        "worry",
+        "anger",
+        "disgust",
+        "fear",
+        "anxiety",
+        "sadness",
+        "happiness",
+        "relaxation",
+        "desire"
+      ],
+      "texts": 7299,
+      "types": 3,
+      "writers": 1152
+    },
+    "headline": "At 16 topics, both met 18 of 21 rating comparisons. The largest held-out correlation was 0.294 for worry, 95% interval [0.241, 0.345], shuffled-writer band [-0.079, 0.062].",
+    "limit": "A small number of texts gives a coarse topic mix. The topics are regions in a frozen vector space.",
+    "numbers": "The worry positive control gave 0.514 [0.493, 0.534] against .514 [.493, .534].\n\nAt 16 topics, both met 18 of 21 rating comparisons. The largest held-out correlation was 0.294 for worry, 95% interval [0.241, 0.345], shuffled-writer band [-0.079, 0.062].\n\n| Fit | Verdicts met / tried | Smallest topic or reason |\n| --- | --- | --- |\n| both-k16-adjusted | 18 / 21 | 151.0 |\n| both-k16-unadjusted | 21 / 21 | 169.0 |\n| both-k32-adjusted | 19 / 21 | 33.0 |\n| both-k32-unadjusted | 20 / 21 | 29.0 |\n| both-k8-adjusted | 19 / 21 | 361.0 |\n| both-k8-unadjusted | 18 / 21 | 276.0 |",
+    "operatorPin": "bb1aa5269205973eef00f5c33d6ecc78458c8ea338103348273dba4fb5ca0313",
+    "prediction": "Topic mix predicts writer ratings above shuffled writers.",
+    "question": "Does a writer’s topic mix predict her own ratings?",
+    "registeredFits": {
+      "both": "both-k16-adjusted"
+    },
+    "size": "1,152 writers, 7,299 texts.",
+    "source": "real-world-worry-waves",
+    "tables": {
+      "both-k16-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 16,
+            "lloyd_steps": [
+              23,
+              49,
+              33,
+              30,
+              38
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 0,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 7299,
+            "n_types": 3,
+            "n_writers": 1152,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": null,
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "domviolence",
+            "financial",
+            "gettingbasics",
+            "losingjob",
+            "mental_lovedones",
+            "mental_own",
+            "physical_lovedones",
+            "physical_own",
+            "safety_lovedones",
+            "safety_own",
+            "separatedfamily",
+            "socialunrest",
+            "worry",
+            "anger",
+            "disgust",
+            "fear",
+            "anxiety",
+            "sadness",
+            "happiness",
+            "relaxation",
+            "desire"
+          ],
+          "stage1": {
+            "anger": {
+              "band_hi": 0.059217879417592545,
+              "band_lo": -0.08442519995055282,
+              "hi": 0.3311696808356522,
+              "lo": 0.21856192982861727,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.27709242753180624
+            },
+            "anxiety": {
+              "band_hi": 0.0645652770271195,
+              "band_lo": -0.08635077744004425,
+              "hi": 0.2573908513494393,
+              "lo": 0.14262893218865172,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.20290639589525578
+            },
+            "desire": {
+              "band_hi": 0.06433276763006841,
+              "band_lo": -0.08555464440271054,
+              "hi": 0.13526449510814353,
+              "lo": 0.01961629659410314,
+              "n": 1152,
+              "pct": 98.8,
+              "skill": 0.0774352206107941
+            },
+            "disgust": {
+              "band_hi": 0.06161765785053884,
+              "band_lo": -0.08662875317493593,
+              "hi": 0.30818867710571485,
+              "lo": 0.19869448838459786,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2549280654685929
+            },
+            "domviolence": {
+              "band_hi": 0.06178064906159373,
+              "band_lo": -0.07598191256074692,
+              "hi": 0.078948446719104,
+              "lo": -0.04311456865041691,
+              "n": 1152,
+              "pct": 76.0,
+              "skill": 0.02045043499776177
+            },
+            "fear": {
+              "band_hi": 0.06127350066939027,
+              "band_lo": -0.0798843131687702,
+              "hi": 0.25021791715647707,
+              "lo": 0.14045978763818007,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.19556795265228724
+            },
+            "financial": {
+              "band_hi": 0.0636832204790607,
+              "band_lo": -0.08306392595425793,
+              "hi": 0.20049480314906756,
+              "lo": 0.0835755540216111,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.14272386269316933
+            },
+            "gettingbasics": {
+              "band_hi": 0.06401108023170278,
+              "band_lo": -0.08219404449582979,
+              "hi": 0.19589161610851502,
+              "lo": 0.08358691684778966,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1391070132917013
+            },
+            "happiness": {
+              "band_hi": 0.05933671659312262,
+              "band_lo": -0.07884808536905727,
+              "hi": 0.1378573573105955,
+              "lo": 0.023508718028257512,
+              "n": 1152,
+              "pct": 99.5,
+              "skill": 0.08114323464303017
+            },
+            "losingjob": {
+              "band_hi": 0.06496527234085886,
+              "band_lo": -0.08243670032916718,
+              "hi": 0.07348575695785957,
+              "lo": -0.04422297437282011,
+              "n": 1152,
+              "pct": 72.9,
+              "skill": 0.015057832976252902
+            },
+            "mental_lovedones": {
+              "band_hi": 0.0636291906902188,
+              "band_lo": -0.08440070661430117,
+              "hi": 0.15764850712423675,
+              "lo": 0.039866089303632314,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.09937854652158438
+            },
+            "mental_own": {
+              "band_hi": 0.061243934651885386,
+              "band_lo": -0.08656534673612043,
+              "hi": 0.20114693858460686,
+              "lo": 0.09051930325702824,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.14806836840090107
+            },
+            "physical_lovedones": {
+              "band_hi": 0.05824758834917158,
+              "band_lo": -0.07972771178646647,
+              "hi": 0.161752344160632,
+              "lo": 0.04701082111193255,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.10718449794100253
+            },
+            "physical_own": {
+              "band_hi": 0.059111445537188397,
+              "band_lo": -0.08298467098261932,
+              "hi": 0.2329862158306442,
+              "lo": 0.12223813864058362,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.17642625444405968
+            },
+            "relaxation": {
+              "band_hi": 0.0565346028755187,
+              "band_lo": -0.08171808319945309,
+              "hi": 0.23081971118290884,
+              "lo": 0.12000113490733505,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.17718586337546716
+            },
+            "sadness": {
+              "band_hi": 0.06563361179650697,
+              "band_lo": -0.07842723729203914,
+              "hi": 0.2575785188444576,
+              "lo": 0.14615715560440665,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2042001573355371
+            },
+            "safety_lovedones": {
+              "band_hi": 0.06462904921749303,
+              "band_lo": -0.07877628159137978,
+              "hi": 0.16801267168611034,
+              "lo": 0.05468608885870129,
+              "n": 1152,
+              "pct": 99.9,
+              "skill": 0.11095884257924293
+            },
+            "safety_own": {
+              "band_hi": 0.06406659808320561,
+              "band_lo": -0.08419057494084833,
+              "hi": 0.1955205847976581,
+              "lo": 0.08190055170798269,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.13826586536377283
+            },
+            "separatedfamily": {
+              "band_hi": 0.06042292936498776,
+              "band_lo": -0.08262607715807198,
+              "hi": 0.15595543503309559,
+              "lo": 0.0474124258294215,
+              "n": 1152,
+              "pct": 99.9,
+              "skill": 0.10175761223965436
+            },
+            "socialunrest": {
+              "band_hi": 0.05565755226256674,
+              "band_lo": -0.08370995441375235,
+              "hi": 0.08408066016457462,
+              "lo": -0.03107074218467836,
+              "n": 1152,
+              "pct": 81.6,
+              "skill": 0.026087933608430987
+            },
+            "worry": {
+              "band_hi": 0.062183391147778586,
+              "band_lo": -0.07934226470500214,
+              "hi": 0.3446325471558021,
+              "lo": 0.24100416996953739,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2943735951331885
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 4.745659722222222,
+            "share_one_topic": 0.0,
+            "size_max": 761.0,
+            "size_median": 330.5,
+            "size_min": 151.0,
+            "sizes": [
+              [
+                505,
+                419,
+                324,
+                373,
+                554,
+                744,
+                361,
+                382,
+                228,
+                198,
+                236,
+                307,
+                252,
+                253,
+                263,
+                424
+              ],
+              [
+                364,
+                628,
+                745,
+                357,
+                228,
+                311,
+                265,
+                212,
+                222,
+                497,
+                245,
+                154,
+                421,
+                241,
+                410,
+                550
+              ],
+              [
+                251,
+                296,
+                325,
+                375,
+                594,
+                510,
+                249,
+                322,
+                265,
+                237,
+                327,
+                430,
+                452,
+                427,
+                260,
+                535
+              ],
+              [
+                334,
+                346,
+                347,
+                245,
+                678,
+                236,
+                265,
+                234,
+                474,
+                733,
+                474,
+                151,
+                587,
+                198,
+                304,
+                231
+              ],
+              [
+                417,
+                308,
+                335,
+                267,
+                283,
+                378,
+                408,
+                761,
+                217,
+                239,
+                350,
+                260,
+                410,
+                336,
+                222,
+                640
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "anger": {
+              "reason": "skill 0.2771 [0.2186, 0.3312] above zero and above band_hi 0.0592",
+              "verdict": "met"
+            },
+            "anxiety": {
+              "reason": "skill 0.2029 [0.1426, 0.2574] above zero and above band_hi 0.0646",
+              "verdict": "met"
+            },
+            "desire": {
+              "reason": "skill 0.0774 [0.0196, 0.1353] above zero and above band_hi 0.0643",
+              "verdict": "met"
+            },
+            "disgust": {
+              "reason": "skill 0.2549 [0.1987, 0.3082] above zero and above band_hi 0.0616",
+              "verdict": "met"
+            },
+            "domviolence": {
+              "reason": "skill 0.0205 [-0.0431, 0.0789], band_hi 0.0618",
+              "verdict": "undecided"
+            },
+            "fear": {
+              "reason": "skill 0.1956 [0.1405, 0.2502] above zero and above band_hi 0.0613",
+              "verdict": "met"
+            },
+            "financial": {
+              "reason": "skill 0.1427 [0.0836, 0.2005] above zero and above band_hi 0.0637",
+              "verdict": "met"
+            },
+            "gettingbasics": {
+              "reason": "skill 0.1391 [0.0836, 0.1959] above zero and above band_hi 0.0640",
+              "verdict": "met"
+            },
+            "happiness": {
+              "reason": "skill 0.0811 [0.0235, 0.1379] above zero and above band_hi 0.0593",
+              "verdict": "met"
+            },
+            "losingjob": {
+              "reason": "skill 0.0151 [-0.0442, 0.0735], band_hi 0.0650",
+              "verdict": "undecided"
+            },
+            "mental_lovedones": {
+              "reason": "skill 0.0994 [0.0399, 0.1576] above zero and above band_hi 0.0636",
+              "verdict": "met"
+            },
+            "mental_own": {
+              "reason": "skill 0.1481 [0.0905, 0.2011] above zero and above band_hi 0.0612",
+              "verdict": "met"
+            },
+            "physical_lovedones": {
+              "reason": "skill 0.1072 [0.0470, 0.1618] above zero and above band_hi 0.0582",
+              "verdict": "met"
+            },
+            "physical_own": {
+              "reason": "skill 0.1764 [0.1222, 0.2330] above zero and above band_hi 0.0591",
+              "verdict": "met"
+            },
+            "relaxation": {
+              "reason": "skill 0.1772 [0.1200, 0.2308] above zero and above band_hi 0.0565",
+              "verdict": "met"
+            },
+            "sadness": {
+              "reason": "skill 0.2042 [0.1462, 0.2576] above zero and above band_hi 0.0656",
+              "verdict": "met"
+            },
+            "safety_lovedones": {
+              "reason": "skill 0.1110 [0.0547, 0.1680] above zero and above band_hi 0.0646",
+              "verdict": "met"
+            },
+            "safety_own": {
+              "reason": "skill 0.1383 [0.0819, 0.1955] above zero and above band_hi 0.0641",
+              "verdict": "met"
+            },
+            "separatedfamily": {
+              "reason": "skill 0.1018 [0.0474, 0.1560] above zero and above band_hi 0.0604",
+              "verdict": "met"
+            },
+            "socialunrest": {
+              "reason": "skill 0.0261 [-0.0311, 0.0841], band_hi 0.0557",
+              "verdict": "undecided"
+            },
+            "worry": {
+              "reason": "skill 0.2944 [0.2410, 0.3446] above zero and above band_hi 0.0622",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "both-k16-unadjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 16,
+            "lloyd_steps": [
+              26,
+              44,
+              50,
+              32,
+              31
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 0,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 7299,
+            "n_types": 3,
+            "n_writers": 1152,
+            "remove_type": false,
+            "ridge": 1.0
+          },
+          "need": null,
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "domviolence",
+            "financial",
+            "gettingbasics",
+            "losingjob",
+            "mental_lovedones",
+            "mental_own",
+            "physical_lovedones",
+            "physical_own",
+            "safety_lovedones",
+            "safety_own",
+            "separatedfamily",
+            "socialunrest",
+            "worry",
+            "anger",
+            "disgust",
+            "fear",
+            "anxiety",
+            "sadness",
+            "happiness",
+            "relaxation",
+            "desire"
+          ],
+          "stage1": {
+            "anger": {
+              "band_hi": 0.05813884015065597,
+              "band_lo": -0.08448932964209518,
+              "hi": 0.31906168555602554,
+              "lo": 0.2132211131848134,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2660105441239722
+            },
+            "anxiety": {
+              "band_hi": 0.057458142370661346,
+              "band_lo": -0.0775189341616001,
+              "hi": 0.29841528165387116,
+              "lo": 0.18744716616654913,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2448275073064458
+            },
+            "desire": {
+              "band_hi": 0.06344913265167272,
+              "band_lo": -0.08244570093992216,
+              "hi": 0.20299495782018942,
+              "lo": 0.0924360077229472,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.14754425227517634
+            },
+            "disgust": {
+              "band_hi": 0.06275858289254152,
+              "band_lo": -0.07824195431338299,
+              "hi": 0.2932234229000234,
+              "lo": 0.18339354209637657,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.23818223475628447
+            },
+            "domviolence": {
+              "band_hi": 0.057170483515984694,
+              "band_lo": -0.08216257494325317,
+              "hi": 0.12288835561229693,
+              "lo": 0.010243922487986841,
+              "n": 1152,
+              "pct": 98.9,
+              "skill": 0.06909034934549879
+            },
+            "fear": {
+              "band_hi": 0.05936584536152618,
+              "band_lo": -0.08138735047830589,
+              "hi": 0.2976860208838633,
+              "lo": 0.18528059441130335,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.24299333339648432
+            },
+            "financial": {
+              "band_hi": 0.06300837405388098,
+              "band_lo": -0.08305763221210277,
+              "hi": 0.21439421305536036,
+              "lo": 0.09750460957799346,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.15633249275605587
+            },
+            "gettingbasics": {
+              "band_hi": 0.048457258460526835,
+              "band_lo": -0.08317759333916161,
+              "hi": 0.1608685680152795,
+              "lo": 0.048774758268557455,
+              "n": 1152,
+              "pct": 99.9,
+              "skill": 0.10613645127565062
+            },
+            "happiness": {
+              "band_hi": 0.061418539619161834,
+              "band_lo": -0.0748141395533687,
+              "hi": 0.22544347870490516,
+              "lo": 0.11459338116524904,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.17257650420068743
+            },
+            "losingjob": {
+              "band_hi": 0.0629447573389828,
+              "band_lo": -0.07739739857309481,
+              "hi": 0.1454937920433343,
+              "lo": 0.026683467388912196,
+              "n": 1152,
+              "pct": 99.7,
+              "skill": 0.08863132150090995
+            },
+            "mental_lovedones": {
+              "band_hi": 0.059406721119366596,
+              "band_lo": -0.082683413467185,
+              "hi": 0.22051422970086654,
+              "lo": 0.10686736095912024,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.16498203533250358
+            },
+            "mental_own": {
+              "band_hi": 0.06087299666550291,
+              "band_lo": -0.08505243324386873,
+              "hi": 0.2777613494333387,
+              "lo": 0.16778801855499392,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2231428749008451
+            },
+            "physical_lovedones": {
+              "band_hi": 0.060019927562103385,
+              "band_lo": -0.08108274410351692,
+              "hi": 0.23576254254486853,
+              "lo": 0.12169673501070775,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1791815486743127
+            },
+            "physical_own": {
+              "band_hi": 0.06050421319679531,
+              "band_lo": -0.08098020715417133,
+              "hi": 0.26642237772275673,
+              "lo": 0.1555145770194008,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2103514819293224
+            },
+            "relaxation": {
+              "band_hi": 0.05608352570668736,
+              "band_lo": -0.08362179702360449,
+              "hi": 0.29361972080345894,
+              "lo": 0.18532143544719853,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2426290444440991
+            },
+            "sadness": {
+              "band_hi": 0.06898052615488547,
+              "band_lo": -0.07872684175352876,
+              "hi": 0.29112939046330366,
+              "lo": 0.1782636022472152,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2369417165515168
+            },
+            "safety_lovedones": {
+              "band_hi": 0.06078664267791619,
+              "band_lo": -0.07789741222488923,
+              "hi": 0.24208449258271333,
+              "lo": 0.13304929944832505,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.18958463482191693
+            },
+            "safety_own": {
+              "band_hi": 0.06033829289443468,
+              "band_lo": -0.07775091793846323,
+              "hi": 0.25193570055690406,
+              "lo": 0.1376895722514699,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1958753316250239
+            },
+            "separatedfamily": {
+              "band_hi": 0.05873547026154824,
+              "band_lo": -0.08023574629272896,
+              "hi": 0.2230854866364178,
+              "lo": 0.1098567575136643,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.16590673096964903
+            },
+            "socialunrest": {
+              "band_hi": 0.05998813805648086,
+              "band_lo": -0.08539509237826419,
+              "hi": 0.1705641245558922,
+              "lo": 0.057883012951550274,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.11255267684476773
+            },
+            "worry": {
+              "band_hi": 0.06437620151456824,
+              "band_lo": -0.08540395607630959,
+              "hi": 0.35094224425227516,
+              "lo": 0.247315905484284,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.3002777872945086
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 4.985243055555555,
+            "share_one_topic": 0.0,
+            "size_max": 636.0,
+            "size_median": 348.5,
+            "size_min": 169.0,
+            "sizes": [
+              [
+                543,
+                204,
+                454,
+                233,
+                636,
+                317,
+                254,
+                375,
+                613,
+                239,
+                376,
+                174,
+                508,
+                486,
+                228,
+                183
+              ],
+              [
+                403,
+                318,
+                415,
+                209,
+                320,
+                220,
+                249,
+                468,
+                477,
+                470,
+                217,
+                589,
+                287,
+                378,
+                346,
+                484
+              ],
+              [
+                344,
+                476,
+                362,
+                439,
+                440,
+                262,
+                233,
+                598,
+                235,
+                320,
+                257,
+                522,
+                292,
+                213,
+                245,
+                617
+              ],
+              [
+                460,
+                621,
+                278,
+                233,
+                381,
+                209,
+                392,
+                506,
+                414,
+                238,
+                345,
+                240,
+                484,
+                417,
+                169,
+                450
+              ],
+              [
+                506,
+                528,
+                493,
+                290,
+                339,
+                237,
+                241,
+                207,
+                488,
+                223,
+                356,
+                607,
+                351,
+                269,
+                258,
+                438
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "anger": {
+              "reason": "skill 0.2660 [0.2132, 0.3191] above zero and above band_hi 0.0581",
+              "verdict": "met"
+            },
+            "anxiety": {
+              "reason": "skill 0.2448 [0.1874, 0.2984] above zero and above band_hi 0.0575",
+              "verdict": "met"
+            },
+            "desire": {
+              "reason": "skill 0.1475 [0.0924, 0.2030] above zero and above band_hi 0.0634",
+              "verdict": "met"
+            },
+            "disgust": {
+              "reason": "skill 0.2382 [0.1834, 0.2932] above zero and above band_hi 0.0628",
+              "verdict": "met"
+            },
+            "domviolence": {
+              "reason": "skill 0.0691 [0.0102, 0.1229] above zero and above band_hi 0.0572",
+              "verdict": "met"
+            },
+            "fear": {
+              "reason": "skill 0.2430 [0.1853, 0.2977] above zero and above band_hi 0.0594",
+              "verdict": "met"
+            },
+            "financial": {
+              "reason": "skill 0.1563 [0.0975, 0.2144] above zero and above band_hi 0.0630",
+              "verdict": "met"
+            },
+            "gettingbasics": {
+              "reason": "skill 0.1061 [0.0488, 0.1609] above zero and above band_hi 0.0485",
+              "verdict": "met"
+            },
+            "happiness": {
+              "reason": "skill 0.1726 [0.1146, 0.2254] above zero and above band_hi 0.0614",
+              "verdict": "met"
+            },
+            "losingjob": {
+              "reason": "skill 0.0886 [0.0267, 0.1455] above zero and above band_hi 0.0629",
+              "verdict": "met"
+            },
+            "mental_lovedones": {
+              "reason": "skill 0.1650 [0.1069, 0.2205] above zero and above band_hi 0.0594",
+              "verdict": "met"
+            },
+            "mental_own": {
+              "reason": "skill 0.2231 [0.1678, 0.2778] above zero and above band_hi 0.0609",
+              "verdict": "met"
+            },
+            "physical_lovedones": {
+              "reason": "skill 0.1792 [0.1217, 0.2358] above zero and above band_hi 0.0600",
+              "verdict": "met"
+            },
+            "physical_own": {
+              "reason": "skill 0.2104 [0.1555, 0.2664] above zero and above band_hi 0.0605",
+              "verdict": "met"
+            },
+            "relaxation": {
+              "reason": "skill 0.2426 [0.1853, 0.2936] above zero and above band_hi 0.0561",
+              "verdict": "met"
+            },
+            "sadness": {
+              "reason": "skill 0.2369 [0.1783, 0.2911] above zero and above band_hi 0.0690",
+              "verdict": "met"
+            },
+            "safety_lovedones": {
+              "reason": "skill 0.1896 [0.1330, 0.2421] above zero and above band_hi 0.0608",
+              "verdict": "met"
+            },
+            "safety_own": {
+              "reason": "skill 0.1959 [0.1377, 0.2519] above zero and above band_hi 0.0603",
+              "verdict": "met"
+            },
+            "separatedfamily": {
+              "reason": "skill 0.1659 [0.1099, 0.2231] above zero and above band_hi 0.0587",
+              "verdict": "met"
+            },
+            "socialunrest": {
+              "reason": "skill 0.1126 [0.0579, 0.1706] above zero and above band_hi 0.0600",
+              "verdict": "met"
+            },
+            "worry": {
+              "reason": "skill 0.3003 [0.2473, 0.3509] above zero and above band_hi 0.0644",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "both-k32-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 32,
+            "lloyd_steps": [
+              35,
+              29,
+              39,
+              38,
+              38
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 0,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 7299,
+            "n_types": 3,
+            "n_writers": 1152,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": null,
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "domviolence",
+            "financial",
+            "gettingbasics",
+            "losingjob",
+            "mental_lovedones",
+            "mental_own",
+            "physical_lovedones",
+            "physical_own",
+            "safety_lovedones",
+            "safety_own",
+            "separatedfamily",
+            "socialunrest",
+            "worry",
+            "anger",
+            "disgust",
+            "fear",
+            "anxiety",
+            "sadness",
+            "happiness",
+            "relaxation",
+            "desire"
+          ],
+          "stage1": {
+            "anger": {
+              "band_hi": 0.06407363745575505,
+              "band_lo": -0.07854448625939299,
+              "hi": 0.34495940189432167,
+              "lo": 0.23888281198611303,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.29236837962277484
+            },
+            "anxiety": {
+              "band_hi": 0.06398932294034777,
+              "band_lo": -0.07675794337078731,
+              "hi": 0.28882176083565747,
+              "lo": 0.17780046927155743,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.23557951017229004
+            },
+            "desire": {
+              "band_hi": 0.07163016390762311,
+              "band_lo": -0.07516572753087296,
+              "hi": 0.15825958372536963,
+              "lo": 0.050046764312308784,
+              "n": 1152,
+              "pct": 99.8,
+              "skill": 0.10616639157352531
+            },
+            "disgust": {
+              "band_hi": 0.0667730457975351,
+              "band_lo": -0.07630229840874993,
+              "hi": 0.31906490566708007,
+              "lo": 0.2073153584589648,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2648175556105719
+            },
+            "domviolence": {
+              "band_hi": 0.0605273454914536,
+              "band_lo": -0.07131012289253012,
+              "hi": 0.11038042555963433,
+              "lo": -0.012336299688945316,
+              "n": 1152,
+              "pct": 95.6,
+              "skill": 0.05087600632240379
+            },
+            "fear": {
+              "band_hi": 0.06139589071445542,
+              "band_lo": -0.07760964173346113,
+              "hi": 0.2791689269989629,
+              "lo": 0.16602681130375177,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2253206267442668
+            },
+            "financial": {
+              "band_hi": 0.06591940702957763,
+              "band_lo": -0.07966815682146952,
+              "hi": 0.1860129598356815,
+              "lo": 0.07369582925510193,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.12953640203626238
+            },
+            "gettingbasics": {
+              "band_hi": 0.0657330957482139,
+              "band_lo": -0.08100696879972237,
+              "hi": 0.17144593172514863,
+              "lo": 0.05787397841647735,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.11294282957811433
+            },
+            "happiness": {
+              "band_hi": 0.0616202343601631,
+              "band_lo": -0.07216719484701464,
+              "hi": 0.18503359635920918,
+              "lo": 0.07037479416555904,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.12859031198729107
+            },
+            "losingjob": {
+              "band_hi": 0.06663587922524392,
+              "band_lo": -0.07531668407080816,
+              "hi": 0.12540760265455134,
+              "lo": 0.010399422509169315,
+              "n": 1152,
+              "pct": 97.8,
+              "skill": 0.06853798485162346
+            },
+            "mental_lovedones": {
+              "band_hi": 0.06124199091004968,
+              "band_lo": -0.07585846796638222,
+              "hi": 0.1367357536757671,
+              "lo": 0.024498922346940486,
+              "n": 1152,
+              "pct": 99.6,
+              "skill": 0.08002745887916841
+            },
+            "mental_own": {
+              "band_hi": 0.06650752646122343,
+              "band_lo": -0.07470542716719393,
+              "hi": 0.21269992310564198,
+              "lo": 0.09927429766521971,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.15461674991670313
+            },
+            "physical_lovedones": {
+              "band_hi": 0.06397315615777051,
+              "band_lo": -0.07313028823372913,
+              "hi": 0.1933256186784011,
+              "lo": 0.08028190065266023,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.13778276751865784
+            },
+            "physical_own": {
+              "band_hi": 0.06349200093335687,
+              "band_lo": -0.08168729836815461,
+              "hi": 0.24818902448651836,
+              "lo": 0.1370091961865846,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1930291843259643
+            },
+            "relaxation": {
+              "band_hi": 0.06340508494798651,
+              "band_lo": -0.07463189829115188,
+              "hi": 0.25045359266588474,
+              "lo": 0.14020931874364168,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.19677030640642
+            },
+            "sadness": {
+              "band_hi": 0.06493117311202455,
+              "band_lo": -0.07738796546098071,
+              "hi": 0.28134041974606244,
+              "lo": 0.17487514403721083,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2291838716196063
+            },
+            "safety_lovedones": {
+              "band_hi": 0.06606791387345896,
+              "band_lo": -0.07983725809101737,
+              "hi": 0.16472437571347998,
+              "lo": 0.05137528459225239,
+              "n": 1152,
+              "pct": 99.9,
+              "skill": 0.11005672235806144
+            },
+            "safety_own": {
+              "band_hi": 0.06776208813865103,
+              "band_lo": -0.07870084085377989,
+              "hi": 0.24262374451887628,
+              "lo": 0.1272797288959381,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1833205313765925
+            },
+            "separatedfamily": {
+              "band_hi": 0.06770167188714128,
+              "band_lo": -0.07935342516742504,
+              "hi": 0.15683751278462438,
+              "lo": 0.03968128833659025,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.09684436283121431
+            },
+            "socialunrest": {
+              "band_hi": 0.06811796441279293,
+              "band_lo": -0.08470552401741761,
+              "hi": 0.10506796217538837,
+              "lo": -0.008276761374175209,
+              "n": 1152,
+              "pct": 92.9,
+              "skill": 0.048806527199313866
+            },
+            "worry": {
+              "band_hi": 0.0682549261994821,
+              "band_lo": -0.07476002516115202,
+              "hi": 0.3554308936108545,
+              "lo": 0.2474564175878365,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.30301177501947013
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 5.330729166666667,
+            "share_one_topic": 0.0,
+            "size_max": 353.0,
+            "size_median": 184.5,
+            "size_min": 33.0,
+            "sizes": [
+              [
+                189,
+                146,
+                251,
+                191,
+                231,
+                164,
+                131,
+                253,
+                262,
+                206,
+                139,
+                247,
+                99,
+                195,
+                103,
+                252,
+                254,
+                186,
+                186,
+                118,
+                97,
+                134,
+                316,
+                198,
+                185,
+                125,
+                158,
+                134,
+                96,
+                150,
+                144,
+                283
+              ],
+              [
+                150,
+                285,
+                185,
+                200,
+                96,
+                197,
+                148,
+                191,
+                353,
+                127,
+                242,
+                251,
+                151,
+                92,
+                343,
+                291,
+                187,
+                192,
+                236,
+                215,
+                155,
+                152,
+                193,
+                129,
+                47,
+                286,
+                198,
+                116,
+                104,
+                130,
+                40,
+                168
+              ],
+              [
+                147,
+                161,
+                184,
+                257,
+                157,
+                251,
+                222,
+                191,
+                205,
+                275,
+                145,
+                212,
+                87,
+                145,
+                202,
+                109,
+                240,
+                94,
+                151,
+                305,
+                206,
+                114,
+                155,
+                263,
+                111,
+                130,
+                100,
+                197,
+                201,
+                111,
+                299,
+                228
+              ],
+              [
+                33,
+                253,
+                227,
+                234,
+                216,
+                137,
+                164,
+                181,
+                142,
+                211,
+                215,
+                236,
+                211,
+                245,
+                250,
+                203,
+                181,
+                193,
+                140,
+                289,
+                112,
+                223,
+                139,
+                145,
+                168,
+                127,
+                219,
+                105,
+                121,
+                203,
+                137,
+                177
+              ],
+              [
+                166,
+                178,
+                173,
+                194,
+                289,
+                264,
+                92,
+                166,
+                192,
+                79,
+                141,
+                133,
+                179,
+                142,
+                255,
+                211,
+                153,
+                89,
+                190,
+                244,
+                152,
+                190,
+                169,
+                151,
+                297,
+                128,
+                200,
+                288,
+                258,
+                178,
+                195,
+                95
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "anger": {
+              "reason": "skill 0.2924 [0.2389, 0.3450] above zero and above band_hi 0.0641",
+              "verdict": "met"
+            },
+            "anxiety": {
+              "reason": "skill 0.2356 [0.1778, 0.2888] above zero and above band_hi 0.0640",
+              "verdict": "met"
+            },
+            "desire": {
+              "reason": "skill 0.1062 [0.0500, 0.1583] above zero and above band_hi 0.0716",
+              "verdict": "met"
+            },
+            "disgust": {
+              "reason": "skill 0.2648 [0.2073, 0.3191] above zero and above band_hi 0.0668",
+              "verdict": "met"
+            },
+            "domviolence": {
+              "reason": "skill 0.0509 [-0.0123, 0.1104], band_hi 0.0605",
+              "verdict": "undecided"
+            },
+            "fear": {
+              "reason": "skill 0.2253 [0.1660, 0.2792] above zero and above band_hi 0.0614",
+              "verdict": "met"
+            },
+            "financial": {
+              "reason": "skill 0.1295 [0.0737, 0.1860] above zero and above band_hi 0.0659",
+              "verdict": "met"
+            },
+            "gettingbasics": {
+              "reason": "skill 0.1129 [0.0579, 0.1714] above zero and above band_hi 0.0657",
+              "verdict": "met"
+            },
+            "happiness": {
+              "reason": "skill 0.1286 [0.0704, 0.1850] above zero and above band_hi 0.0616",
+              "verdict": "met"
+            },
+            "losingjob": {
+              "reason": "skill 0.0685 [0.0104, 0.1254] above zero and above band_hi 0.0666",
+              "verdict": "met"
+            },
+            "mental_lovedones": {
+              "reason": "skill 0.0800 [0.0245, 0.1367] above zero and above band_hi 0.0612",
+              "verdict": "met"
+            },
+            "mental_own": {
+              "reason": "skill 0.1546 [0.0993, 0.2127] above zero and above band_hi 0.0665",
+              "verdict": "met"
+            },
+            "physical_lovedones": {
+              "reason": "skill 0.1378 [0.0803, 0.1933] above zero and above band_hi 0.0640",
+              "verdict": "met"
+            },
+            "physical_own": {
+              "reason": "skill 0.1930 [0.1370, 0.2482] above zero and above band_hi 0.0635",
+              "verdict": "met"
+            },
+            "relaxation": {
+              "reason": "skill 0.1968 [0.1402, 0.2505] above zero and above band_hi 0.0634",
+              "verdict": "met"
+            },
+            "sadness": {
+              "reason": "skill 0.2292 [0.1749, 0.2813] above zero and above band_hi 0.0649",
+              "verdict": "met"
+            },
+            "safety_lovedones": {
+              "reason": "skill 0.1101 [0.0514, 0.1647] above zero and above band_hi 0.0661",
+              "verdict": "met"
+            },
+            "safety_own": {
+              "reason": "skill 0.1833 [0.1273, 0.2426] above zero and above band_hi 0.0678",
+              "verdict": "met"
+            },
+            "separatedfamily": {
+              "reason": "skill 0.0968 [0.0397, 0.1568] above zero and above band_hi 0.0677",
+              "verdict": "met"
+            },
+            "socialunrest": {
+              "reason": "skill 0.0488 [-0.0083, 0.1051], band_hi 0.0681",
+              "verdict": "undecided"
+            },
+            "worry": {
+              "reason": "skill 0.3030 [0.2475, 0.3554] above zero and above band_hi 0.0683",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "both-k32-unadjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 32,
+            "lloyd_steps": [
+              49,
+              50,
+              36,
+              25,
+              40
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 0,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 7299,
+            "n_types": 3,
+            "n_writers": 1152,
+            "remove_type": false,
+            "ridge": 1.0
+          },
+          "need": null,
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "domviolence",
+            "financial",
+            "gettingbasics",
+            "losingjob",
+            "mental_lovedones",
+            "mental_own",
+            "physical_lovedones",
+            "physical_own",
+            "safety_lovedones",
+            "safety_own",
+            "separatedfamily",
+            "socialunrest",
+            "worry",
+            "anger",
+            "disgust",
+            "fear",
+            "anxiety",
+            "sadness",
+            "happiness",
+            "relaxation",
+            "desire"
+          ],
+          "stage1": {
+            "anger": {
+              "band_hi": 0.06459344589856021,
+              "band_lo": -0.08004024009560504,
+              "hi": 0.3500403201254025,
+              "lo": 0.2418683715822098,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2963780335807615
+            },
+            "anxiety": {
+              "band_hi": 0.06051611196100736,
+              "band_lo": -0.07878572563937462,
+              "hi": 0.34982639272984417,
+              "lo": 0.24190526083784933,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2959291437729647
+            },
+            "desire": {
+              "band_hi": 0.07003853499553919,
+              "band_lo": -0.08727917186845795,
+              "hi": 0.19258904581846636,
+              "lo": 0.08151928377793784,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.13740027199955637
+            },
+            "disgust": {
+              "band_hi": 0.06908135094041033,
+              "band_lo": -0.07331660404776923,
+              "hi": 0.32560639211818443,
+              "lo": 0.22009676833563743,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2731312927267427
+            },
+            "domviolence": {
+              "band_hi": 0.06258771602238225,
+              "band_lo": -0.0753864517635003,
+              "hi": 0.1325757606239084,
+              "lo": 0.014910977198137514,
+              "n": 1152,
+              "pct": 98.9,
+              "skill": 0.07403360108179999
+            },
+            "fear": {
+              "band_hi": 0.06533766972749314,
+              "band_lo": -0.07744566665118661,
+              "hi": 0.344489526310568,
+              "lo": 0.23290912854691265,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.28953506170280896
+            },
+            "financial": {
+              "band_hi": 0.05910630489398834,
+              "band_lo": -0.08131587732399578,
+              "hi": 0.23679315041118715,
+              "lo": 0.1212131183931108,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.178577093977229
+            },
+            "gettingbasics": {
+              "band_hi": 0.0631405827074294,
+              "band_lo": -0.07873889977629403,
+              "hi": 0.13897860797973263,
+              "lo": 0.02356466767313581,
+              "n": 1152,
+              "pct": 99.1,
+              "skill": 0.08161639846528218
+            },
+            "happiness": {
+              "band_hi": 0.061502481506436765,
+              "band_lo": -0.07252742315001631,
+              "hi": 0.24847622851023715,
+              "lo": 0.13145848134166807,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1907417059524264
+            },
+            "losingjob": {
+              "band_hi": 0.06529245246517276,
+              "band_lo": -0.07701180817332391,
+              "hi": 0.1585580385271753,
+              "lo": 0.03927826960994202,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.0997613954142469
+            },
+            "mental_lovedones": {
+              "band_hi": 0.06078296467284276,
+              "band_lo": -0.07494218161236318,
+              "hi": 0.1993035790585121,
+              "lo": 0.08470813925347014,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1438186696836003
+            },
+            "mental_own": {
+              "band_hi": 0.06185198121727012,
+              "band_lo": -0.07789393356765698,
+              "hi": 0.2550036838270673,
+              "lo": 0.14096098815699723,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.20044904842827083
+            },
+            "physical_lovedones": {
+              "band_hi": 0.0612499496604651,
+              "band_lo": -0.07739810934977451,
+              "hi": 0.23894454381002903,
+              "lo": 0.12410458841198513,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.18315282699549096
+            },
+            "physical_own": {
+              "band_hi": 0.06083082206279861,
+              "band_lo": -0.07832974838303336,
+              "hi": 0.2531358067121943,
+              "lo": 0.1388290465048297,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.19446229833004094
+            },
+            "relaxation": {
+              "band_hi": 0.06125899529821643,
+              "band_lo": -0.083366213056451,
+              "hi": 0.32396328812156433,
+              "lo": 0.215021363331166,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2701216705872089
+            },
+            "sadness": {
+              "band_hi": 0.06768056465948329,
+              "band_lo": -0.07620077512942822,
+              "hi": 0.31744046208180854,
+              "lo": 0.20172796666957968,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.26042781738291193
+            },
+            "safety_lovedones": {
+              "band_hi": 0.0654776947152243,
+              "band_lo": -0.0747387441256324,
+              "hi": 0.2077302349196814,
+              "lo": 0.09635256243583964,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1534394071807352
+            },
+            "safety_own": {
+              "band_hi": 0.06336207897352733,
+              "band_lo": -0.07453428432928966,
+              "hi": 0.25146000964160264,
+              "lo": 0.13952702727135396,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.19475241176387365
+            },
+            "separatedfamily": {
+              "band_hi": 0.06353399618420472,
+              "band_lo": -0.07438563272424421,
+              "hi": 0.2304371164409637,
+              "lo": 0.11809310943478293,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.17482130878920582
+            },
+            "socialunrest": {
+              "band_hi": 0.06763152021436583,
+              "band_lo": -0.0837971549720439,
+              "hi": 0.10648748356066626,
+              "lo": -0.01091677965638177,
+              "n": 1152,
+              "pct": 93.6,
+              "skill": 0.04848005261041658
+            },
+            "worry": {
+              "band_hi": 0.06792391814165771,
+              "band_lo": -0.07867010312686935,
+              "hi": 0.39456586539361116,
+              "lo": 0.2919692561457659,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.34442242664899764
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 5.533854166666667,
+            "share_one_topic": 0.0,
+            "size_max": 496.0,
+            "size_median": 180.0,
+            "size_min": 29.0,
+            "sizes": [
+              [
+                148,
+                152,
+                217,
+                150,
+                200,
+                191,
+                152,
+                126,
+                175,
+                150,
+                189,
+                187,
+                189,
+                178,
+                199,
+                133,
+                278,
+                125,
+                185,
+                179,
+                120,
+                114,
+                214,
+                154,
+                196,
+                231,
+                173,
+                219,
+                153,
+                159,
+                244,
+                343
+              ],
+              [
+                244,
+                173,
+                247,
+                116,
+                275,
+                184,
+                206,
+                43,
+                243,
+                203,
+                168,
+                74,
+                194,
+                190,
+                186,
+                189,
+                39,
+                307,
+                125,
+                139,
+                277,
+                189,
+                126,
+                223,
+                233,
+                184,
+                101,
+                127,
+                128,
+                62,
+                266,
+                389
+              ],
+              [
+                244,
+                180,
+                270,
+                126,
+                277,
+                105,
+                96,
+                142,
+                146,
+                218,
+                213,
+                256,
+                186,
+                103,
+                131,
+                116,
+                201,
+                222,
+                139,
+                175,
+                108,
+                235,
+                170,
+                282,
+                183,
+                125,
+                332,
+                203,
+                159,
+                187,
+                147,
+                178
+              ],
+              [
+                179,
+                235,
+                88,
+                496,
+                167,
+                316,
+                182,
+                70,
+                183,
+                197,
+                170,
+                135,
+                168,
+                204,
+                149,
+                231,
+                182,
+                102,
+                282,
+                182,
+                197,
+                125,
+                124,
+                222,
+                123,
+                154,
+                257,
+                153,
+                254,
+                126,
+                92,
+                92
+              ],
+              [
+                236,
+                146,
+                203,
+                249,
+                265,
+                111,
+                181,
+                125,
+                161,
+                196,
+                180,
+                240,
+                105,
+                144,
+                176,
+                190,
+                208,
+                179,
+                129,
+                180,
+                164,
+                142,
+                164,
+                191,
+                238,
+                170,
+                343,
+                154,
+                29,
+                246,
+                208,
+                178
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "anger": {
+              "reason": "skill 0.2964 [0.2419, 0.3500] above zero and above band_hi 0.0646",
+              "verdict": "met"
+            },
+            "anxiety": {
+              "reason": "skill 0.2959 [0.2419, 0.3498] above zero and above band_hi 0.0605",
+              "verdict": "met"
+            },
+            "desire": {
+              "reason": "skill 0.1374 [0.0815, 0.1926] above zero and above band_hi 0.0700",
+              "verdict": "met"
+            },
+            "disgust": {
+              "reason": "skill 0.2731 [0.2201, 0.3256] above zero and above band_hi 0.0691",
+              "verdict": "met"
+            },
+            "domviolence": {
+              "reason": "skill 0.0740 [0.0149, 0.1326] above zero and above band_hi 0.0626",
+              "verdict": "met"
+            },
+            "fear": {
+              "reason": "skill 0.2895 [0.2329, 0.3445] above zero and above band_hi 0.0653",
+              "verdict": "met"
+            },
+            "financial": {
+              "reason": "skill 0.1786 [0.1212, 0.2368] above zero and above band_hi 0.0591",
+              "verdict": "met"
+            },
+            "gettingbasics": {
+              "reason": "skill 0.0816 [0.0236, 0.1390] above zero and above band_hi 0.0631",
+              "verdict": "met"
+            },
+            "happiness": {
+              "reason": "skill 0.1907 [0.1315, 0.2485] above zero and above band_hi 0.0615",
+              "verdict": "met"
+            },
+            "losingjob": {
+              "reason": "skill 0.0998 [0.0393, 0.1586] above zero and above band_hi 0.0653",
+              "verdict": "met"
+            },
+            "mental_lovedones": {
+              "reason": "skill 0.1438 [0.0847, 0.1993] above zero and above band_hi 0.0608",
+              "verdict": "met"
+            },
+            "mental_own": {
+              "reason": "skill 0.2004 [0.1410, 0.2550] above zero and above band_hi 0.0619",
+              "verdict": "met"
+            },
+            "physical_lovedones": {
+              "reason": "skill 0.1832 [0.1241, 0.2389] above zero and above band_hi 0.0612",
+              "verdict": "met"
+            },
+            "physical_own": {
+              "reason": "skill 0.1945 [0.1388, 0.2531] above zero and above band_hi 0.0608",
+              "verdict": "met"
+            },
+            "relaxation": {
+              "reason": "skill 0.2701 [0.2150, 0.3240] above zero and above band_hi 0.0613",
+              "verdict": "met"
+            },
+            "sadness": {
+              "reason": "skill 0.2604 [0.2017, 0.3174] above zero and above band_hi 0.0677",
+              "verdict": "met"
+            },
+            "safety_lovedones": {
+              "reason": "skill 0.1534 [0.0964, 0.2077] above zero and above band_hi 0.0655",
+              "verdict": "met"
+            },
+            "safety_own": {
+              "reason": "skill 0.1948 [0.1395, 0.2515] above zero and above band_hi 0.0634",
+              "verdict": "met"
+            },
+            "separatedfamily": {
+              "reason": "skill 0.1748 [0.1181, 0.2304] above zero and above band_hi 0.0635",
+              "verdict": "met"
+            },
+            "socialunrest": {
+              "reason": "skill 0.0485 [-0.0109, 0.1065], band_hi 0.0676",
+              "verdict": "undecided"
+            },
+            "worry": {
+              "reason": "skill 0.3444 [0.2920, 0.3946] above zero and above band_hi 0.0679",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "both-k8-adjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 8,
+            "lloyd_steps": [
+              27,
+              25,
+              32,
+              39,
+              41
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 0,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 7299,
+            "n_types": 3,
+            "n_writers": 1152,
+            "remove_type": true,
+            "ridge": 1.0
+          },
+          "need": null,
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "domviolence",
+            "financial",
+            "gettingbasics",
+            "losingjob",
+            "mental_lovedones",
+            "mental_own",
+            "physical_lovedones",
+            "physical_own",
+            "safety_lovedones",
+            "safety_own",
+            "separatedfamily",
+            "socialunrest",
+            "worry",
+            "anger",
+            "disgust",
+            "fear",
+            "anxiety",
+            "sadness",
+            "happiness",
+            "relaxation",
+            "desire"
+          ],
+          "stage1": {
+            "anger": {
+              "band_hi": 0.05545713929314686,
+              "band_lo": -0.09340433356563721,
+              "hi": 0.31780825938553864,
+              "lo": 0.2085209272792392,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.26430537576961394
+            },
+            "anxiety": {
+              "band_hi": 0.05392625084495269,
+              "band_lo": -0.09283172730184773,
+              "hi": 0.2727964299573682,
+              "lo": 0.15973571947490442,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.22039342860732025
+            },
+            "desire": {
+              "band_hi": 0.05452044519757377,
+              "band_lo": -0.09284450394321087,
+              "hi": 0.13606996414554304,
+              "lo": 0.011873692261365159,
+              "n": 1152,
+              "pct": 99.2,
+              "skill": 0.0751703067243114
+            },
+            "disgust": {
+              "band_hi": 0.06130125772954348,
+              "band_lo": -0.09296110727585444,
+              "hi": 0.32869753986146494,
+              "lo": 0.2220608082537553,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2773678363351132
+            },
+            "domviolence": {
+              "band_hi": 0.05904716539294738,
+              "band_lo": -0.08927655553878412,
+              "hi": 0.09188196059786148,
+              "lo": -0.02542495923176186,
+              "n": 1152,
+              "pct": 90.5,
+              "skill": 0.034288154631076054
+            },
+            "fear": {
+              "band_hi": 0.06166598272699719,
+              "band_lo": -0.09122511123857242,
+              "hi": 0.2657605187818658,
+              "lo": 0.1544520112867362,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.21273969631266873
+            },
+            "financial": {
+              "band_hi": 0.06430966670318422,
+              "band_lo": -0.09088213394398982,
+              "hi": 0.2092357109843004,
+              "lo": 0.09573408959092639,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1531216517822764
+            },
+            "gettingbasics": {
+              "band_hi": 0.056093758914693446,
+              "band_lo": -0.09050204088983119,
+              "hi": 0.16815113449427505,
+              "lo": 0.05729380650864329,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1128577906024
+            },
+            "happiness": {
+              "band_hi": 0.05406601777880459,
+              "band_lo": -0.0873054030507369,
+              "hi": 0.16355397014502307,
+              "lo": 0.04812221688712636,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.10764708609571325
+            },
+            "losingjob": {
+              "band_hi": 0.06164147195213501,
+              "band_lo": -0.08773206425451854,
+              "hi": 0.057907301292507936,
+              "lo": -0.056993044478945536,
+              "n": 1152,
+              "pct": 63.5,
+              "skill": 0.0015409619204499868
+            },
+            "mental_lovedones": {
+              "band_hi": 0.05812051318527741,
+              "band_lo": -0.09093596055137634,
+              "hi": 0.1283357328917429,
+              "lo": 0.009590647645158079,
+              "n": 1152,
+              "pct": 99.2,
+              "skill": 0.06867912515664147
+            },
+            "mental_own": {
+              "band_hi": 0.058039620491171603,
+              "band_lo": -0.09217764615840036,
+              "hi": 0.22561534867087923,
+              "lo": 0.1155955471650489,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.17189799938920056
+            },
+            "physical_lovedones": {
+              "band_hi": 0.05587956531140044,
+              "band_lo": -0.08932226497099885,
+              "hi": 0.12193065560593598,
+              "lo": 0.008987791240004026,
+              "n": 1152,
+              "pct": 98.5,
+              "skill": 0.06678143538858304
+            },
+            "physical_own": {
+              "band_hi": 0.059260304802135635,
+              "band_lo": -0.08585618344526284,
+              "hi": 0.1826085931040143,
+              "lo": 0.06927128571834486,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.12593139914991675
+            },
+            "relaxation": {
+              "band_hi": 0.05850972160467294,
+              "band_lo": -0.08918613759274499,
+              "hi": 0.2418199770457229,
+              "lo": 0.1313094941688901,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.18680517941897054
+            },
+            "sadness": {
+              "band_hi": 0.05989315847800214,
+              "band_lo": -0.08762177077102826,
+              "hi": 0.27428843467550074,
+              "lo": 0.16504413936605886,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.22153205026713216
+            },
+            "safety_lovedones": {
+              "band_hi": 0.05990883369687823,
+              "band_lo": -0.08899594544643952,
+              "hi": 0.16800136830296808,
+              "lo": 0.054254258525593374,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1116722062111228
+            },
+            "safety_own": {
+              "band_hi": 0.06373242852147223,
+              "band_lo": -0.08822883200396174,
+              "hi": 0.16841572680520414,
+              "lo": 0.05280934885268984,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.11067068828905371
+            },
+            "separatedfamily": {
+              "band_hi": 0.05898570222017267,
+              "band_lo": -0.09254924373039283,
+              "hi": 0.16265167484242005,
+              "lo": 0.04489333193839834,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.10371387482933753
+            },
+            "socialunrest": {
+              "band_hi": 0.06293863521420624,
+              "band_lo": -0.0926763175843466,
+              "hi": 0.12352037735843992,
+              "lo": 0.01018499453948988,
+              "n": 1152,
+              "pct": 98.0,
+              "skill": 0.06719510702152684
+            },
+            "worry": {
+              "band_hi": 0.0623217344739196,
+              "band_lo": -0.09009151880631379,
+              "hi": 0.2970634456679827,
+              "lo": 0.186492075030216,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.24433135015742702
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 4.074652777777778,
+            "share_one_topic": 0.0,
+            "size_max": 1454.0,
+            "size_median": 693.0,
+            "size_min": 361.0,
+            "sizes": [
+              [
+                665,
+                652,
+                691,
+                598,
+                676,
+                910,
+                711,
+                920
+              ],
+              [
+                761,
+                691,
+                905,
+                982,
+                702,
+                452,
+                531,
+                826
+              ],
+              [
+                801,
+                729,
+                900,
+                886,
+                695,
+                672,
+                527,
+                645
+              ],
+              [
+                797,
+                675,
+                510,
+                685,
+                1454,
+                573,
+                361,
+                782
+              ],
+              [
+                944,
+                806,
+                756,
+                463,
+                568,
+                687,
+                683,
+                924
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "anger": {
+              "reason": "skill 0.2643 [0.2085, 0.3178] above zero and above band_hi 0.0555",
+              "verdict": "met"
+            },
+            "anxiety": {
+              "reason": "skill 0.2204 [0.1597, 0.2728] above zero and above band_hi 0.0539",
+              "verdict": "met"
+            },
+            "desire": {
+              "reason": "skill 0.0752 [0.0119, 0.1361] above zero and above band_hi 0.0545",
+              "verdict": "met"
+            },
+            "disgust": {
+              "reason": "skill 0.2774 [0.2221, 0.3287] above zero and above band_hi 0.0613",
+              "verdict": "met"
+            },
+            "domviolence": {
+              "reason": "skill 0.0343 [-0.0254, 0.0919], band_hi 0.0590",
+              "verdict": "undecided"
+            },
+            "fear": {
+              "reason": "skill 0.2127 [0.1545, 0.2658] above zero and above band_hi 0.0617",
+              "verdict": "met"
+            },
+            "financial": {
+              "reason": "skill 0.1531 [0.0957, 0.2092] above zero and above band_hi 0.0643",
+              "verdict": "met"
+            },
+            "gettingbasics": {
+              "reason": "skill 0.1129 [0.0573, 0.1682] above zero and above band_hi 0.0561",
+              "verdict": "met"
+            },
+            "happiness": {
+              "reason": "skill 0.1076 [0.0481, 0.1636] above zero and above band_hi 0.0541",
+              "verdict": "met"
+            },
+            "losingjob": {
+              "reason": "skill_hi 0.0579 below band_hi 0.0616",
+              "verdict": "missed"
+            },
+            "mental_lovedones": {
+              "reason": "skill 0.0687 [0.0096, 0.1283] above zero and above band_hi 0.0581",
+              "verdict": "met"
+            },
+            "mental_own": {
+              "reason": "skill 0.1719 [0.1156, 0.2256] above zero and above band_hi 0.0580",
+              "verdict": "met"
+            },
+            "physical_lovedones": {
+              "reason": "skill 0.0668 [0.0090, 0.1219] above zero and above band_hi 0.0559",
+              "verdict": "met"
+            },
+            "physical_own": {
+              "reason": "skill 0.1259 [0.0693, 0.1826] above zero and above band_hi 0.0593",
+              "verdict": "met"
+            },
+            "relaxation": {
+              "reason": "skill 0.1868 [0.1313, 0.2418] above zero and above band_hi 0.0585",
+              "verdict": "met"
+            },
+            "sadness": {
+              "reason": "skill 0.2215 [0.1650, 0.2743] above zero and above band_hi 0.0599",
+              "verdict": "met"
+            },
+            "safety_lovedones": {
+              "reason": "skill 0.1117 [0.0543, 0.1680] above zero and above band_hi 0.0599",
+              "verdict": "met"
+            },
+            "safety_own": {
+              "reason": "skill 0.1107 [0.0528, 0.1684] above zero and above band_hi 0.0637",
+              "verdict": "met"
+            },
+            "separatedfamily": {
+              "reason": "skill 0.1037 [0.0449, 0.1627] above zero and above band_hi 0.0590",
+              "verdict": "met"
+            },
+            "socialunrest": {
+              "reason": "skill 0.0672 [0.0102, 0.1235] above zero and above band_hi 0.0629",
+              "verdict": "met"
+            },
+            "worry": {
+              "reason": "skill 0.2443 [0.1865, 0.2971] above zero and above band_hi 0.0623",
+              "verdict": "met"
+            }
+          }
+        }
+      },
+      "both-k8-unadjusted": {
+        "result": {
+          "counts": {
+            "B": 2000,
+            "d": 384,
+            "k": 8,
+            "lloyd_steps": [
+              50,
+              33,
+              50,
+              44,
+              50
+            ],
+            "n_folds": 5,
+            "n_lloyd": 50,
+            "n_marked": 0,
+            "n_perm": 1000,
+            "n_rot": 0,
+            "n_texts": 7299,
+            "n_types": 3,
+            "n_writers": 1152,
+            "remove_type": false,
+            "ridge": 1.0
+          },
+          "need": null,
+          "reading_names": [],
+          "reason": "",
+          "score_names": [
+            "domviolence",
+            "financial",
+            "gettingbasics",
+            "losingjob",
+            "mental_lovedones",
+            "mental_own",
+            "physical_lovedones",
+            "physical_own",
+            "safety_lovedones",
+            "safety_own",
+            "separatedfamily",
+            "socialunrest",
+            "worry",
+            "anger",
+            "disgust",
+            "fear",
+            "anxiety",
+            "sadness",
+            "happiness",
+            "relaxation",
+            "desire"
+          ],
+          "stage1": {
+            "anger": {
+              "band_hi": 0.05480063364411066,
+              "band_lo": -0.09488374259760043,
+              "hi": 0.3255401295029161,
+              "lo": 0.2151690437911914,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2710703154184103
+            },
+            "anxiety": {
+              "band_hi": 0.05693248575854109,
+              "band_lo": -0.08566051502826914,
+              "hi": 0.28343691606894317,
+              "lo": 0.1693683117363023,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.2287135595792438
+            },
+            "desire": {
+              "band_hi": 0.0570919630048009,
+              "band_lo": -0.08691203233302032,
+              "hi": 0.08427353544720842,
+              "lo": -0.03190382762783485,
+              "n": 1152,
+              "pct": 86.0,
+              "skill": 0.02745451588823887
+            },
+            "disgust": {
+              "band_hi": 0.05391879541259507,
+              "band_lo": -0.08856114108579694,
+              "hi": 0.2968151450205538,
+              "lo": 0.18787055429142122,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.24574184164717794
+            },
+            "domviolence": {
+              "band_hi": 0.062112586655169985,
+              "band_lo": -0.08247727134642233,
+              "hi": 0.09857683989416248,
+              "lo": -0.01433197554925559,
+              "n": 1152,
+              "pct": 93.4,
+              "skill": 0.04347339599567916
+            },
+            "fear": {
+              "band_hi": 0.0648442424898315,
+              "band_lo": -0.08888506582174209,
+              "hi": 0.2720081888973244,
+              "lo": 0.15549814008585766,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.21445610051701244
+            },
+            "financial": {
+              "band_hi": 0.062203066907364976,
+              "band_lo": -0.08875345821997979,
+              "hi": 0.19639493589750695,
+              "lo": 0.07841249085724884,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1382651576848244
+            },
+            "gettingbasics": {
+              "band_hi": 0.057250578575419625,
+              "band_lo": -0.09017853326997288,
+              "hi": 0.09887644627675883,
+              "lo": -0.01181910659575134,
+              "n": 1152,
+              "pct": 93.3,
+              "skill": 0.04176590521854458
+            },
+            "happiness": {
+              "band_hi": 0.057377135948066066,
+              "band_lo": -0.09252874061588885,
+              "hi": 0.15619282833506307,
+              "lo": 0.04127658362539725,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.10158022169534912
+            },
+            "losingjob": {
+              "band_hi": 0.05750922688063095,
+              "band_lo": -0.08541616934878325,
+              "hi": 0.135327707269796,
+              "lo": 0.018318051349684512,
+              "n": 1152,
+              "pct": 99.3,
+              "skill": 0.07747460154844633
+            },
+            "mental_lovedones": {
+              "band_hi": 0.05803254104762832,
+              "band_lo": -0.08791500041164868,
+              "hi": 0.1882274846596292,
+              "lo": 0.07393955180133913,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1300080736582654
+            },
+            "mental_own": {
+              "band_hi": 0.057756824491039846,
+              "band_lo": -0.0919137516528782,
+              "hi": 0.25806890450838454,
+              "lo": 0.14505488884719284,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.20114338443529095
+            },
+            "physical_lovedones": {
+              "band_hi": 0.05104074198065424,
+              "band_lo": -0.08950708119349406,
+              "hi": 0.16692400575228322,
+              "lo": 0.05688320554176721,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.11218184493607244
+            },
+            "physical_own": {
+              "band_hi": 0.06457504919957831,
+              "band_lo": -0.09375724820636845,
+              "hi": 0.21496828671788762,
+              "lo": 0.1046068829758732,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.16121411881317158
+            },
+            "relaxation": {
+              "band_hi": 0.060866228940994374,
+              "band_lo": -0.09231112904187334,
+              "hi": 0.22317673180107553,
+              "lo": 0.10949920054339185,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.16882727788772017
+            },
+            "sadness": {
+              "band_hi": 0.06095237314384672,
+              "band_lo": -0.08909707262453692,
+              "hi": 0.2774190748708406,
+              "lo": 0.16382259368790486,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.22255109357362907
+            },
+            "safety_lovedones": {
+              "band_hi": 0.060522724318028104,
+              "band_lo": -0.08194422127738378,
+              "hi": 0.17001756611632501,
+              "lo": 0.061890775170233184,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.1157828216288562
+            },
+            "safety_own": {
+              "band_hi": 0.056017952420002175,
+              "band_lo": -0.08449467499585751,
+              "hi": 0.2257347627735681,
+              "lo": 0.11137055538750133,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.17023604617829516
+            },
+            "separatedfamily": {
+              "band_hi": 0.05106401153439835,
+              "band_lo": -0.08494516600525727,
+              "hi": 0.19227803748245084,
+              "lo": 0.07612423755045544,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.13467401358144315
+            },
+            "socialunrest": {
+              "band_hi": 0.06433295279768454,
+              "band_lo": -0.09567977286525466,
+              "hi": 0.15182085367551154,
+              "lo": 0.038671612592029135,
+              "n": 1152,
+              "pct": 99.8,
+              "skill": 0.09631668972499974
+            },
+            "worry": {
+              "band_hi": 0.06428630631860133,
+              "band_lo": -0.09279522540105009,
+              "hi": 0.3127545365806961,
+              "lo": 0.19636816675810473,
+              "n": 1152,
+              "pct": 100.0,
+              "skill": 0.25511215878221444
+            }
+          },
+          "stage2": null,
+          "topics": {
+            "mean_topics": 4.260416666666667,
+            "share_one_topic": 0.001736111111111111,
+            "size_max": 1153.0,
+            "size_median": 755.0,
+            "size_min": 276.0,
+            "sizes": [
+              [
+                844,
+                748,
+                601,
+                647,
+                863,
+                785,
+                837,
+                498
+              ],
+              [
+                799,
+                692,
+                1153,
+                527,
+                478,
+                749,
+                806,
+                646
+              ],
+              [
+                543,
+                983,
+                957,
+                865,
+                931,
+                311,
+                504,
+                761
+              ],
+              [
+                852,
+                723,
+                593,
+                901,
+                919,
+                286,
+                500,
+                1063
+              ],
+              [
+                833,
+                742,
+                874,
+                910,
+                744,
+                276,
+                548,
+                904
+              ]
+            ]
+          },
+          "void": false
+        },
+        "verdicts": {
+          "mix_predicts": {
+            "anger": {
+              "reason": "skill 0.2711 [0.2152, 0.3255] above zero and above band_hi 0.0548",
+              "verdict": "met"
+            },
+            "anxiety": {
+              "reason": "skill 0.2287 [0.1694, 0.2834] above zero and above band_hi 0.0569",
+              "verdict": "met"
+            },
+            "desire": {
+              "reason": "skill 0.0275 [-0.0319, 0.0843], band_hi 0.0571",
+              "verdict": "undecided"
+            },
+            "disgust": {
+              "reason": "skill 0.2457 [0.1879, 0.2968] above zero and above band_hi 0.0539",
+              "verdict": "met"
+            },
+            "domviolence": {
+              "reason": "skill 0.0435 [-0.0143, 0.0986], band_hi 0.0621",
+              "verdict": "undecided"
+            },
+            "fear": {
+              "reason": "skill 0.2145 [0.1555, 0.2720] above zero and above band_hi 0.0648",
+              "verdict": "met"
+            },
+            "financial": {
+              "reason": "skill 0.1383 [0.0784, 0.1964] above zero and above band_hi 0.0622",
+              "verdict": "met"
+            },
+            "gettingbasics": {
+              "reason": "skill 0.0418 [-0.0118, 0.0989], band_hi 0.0573",
+              "verdict": "undecided"
+            },
+            "happiness": {
+              "reason": "skill 0.1016 [0.0413, 0.1562] above zero and above band_hi 0.0574",
+              "verdict": "met"
+            },
+            "losingjob": {
+              "reason": "skill 0.0775 [0.0183, 0.1353] above zero and above band_hi 0.0575",
+              "verdict": "met"
+            },
+            "mental_lovedones": {
+              "reason": "skill 0.1300 [0.0739, 0.1882] above zero and above band_hi 0.0580",
+              "verdict": "met"
+            },
+            "mental_own": {
+              "reason": "skill 0.2011 [0.1451, 0.2581] above zero and above band_hi 0.0578",
+              "verdict": "met"
+            },
+            "physical_lovedones": {
+              "reason": "skill 0.1122 [0.0569, 0.1669] above zero and above band_hi 0.0510",
+              "verdict": "met"
+            },
+            "physical_own": {
+              "reason": "skill 0.1612 [0.1046, 0.2150] above zero and above band_hi 0.0646",
+              "verdict": "met"
+            },
+            "relaxation": {
+              "reason": "skill 0.1688 [0.1095, 0.2232] above zero and above band_hi 0.0609",
+              "verdict": "met"
+            },
+            "sadness": {
+              "reason": "skill 0.2226 [0.1638, 0.2774] above zero and above band_hi 0.0610",
+              "verdict": "met"
+            },
+            "safety_lovedones": {
+              "reason": "skill 0.1158 [0.0619, 0.1700] above zero and above band_hi 0.0605",
+              "verdict": "met"
+            },
+            "safety_own": {
+              "reason": "skill 0.1702 [0.1114, 0.2257] above zero and above band_hi 0.0560",
+              "verdict": "met"
+            },
+            "separatedfamily": {
+              "reason": "skill 0.1347 [0.0761, 0.1923] above zero and above band_hi 0.0511",
+              "verdict": "met"
+            },
+            "socialunrest": {
+              "reason": "skill 0.0963 [0.0387, 0.1518] above zero and above band_hi 0.0643",
+              "verdict": "met"
+            },
+            "worry": {
+              "reason": "skill 0.2551 [0.1964, 0.3128] above zero and above band_hi 0.0643",
+              "verdict": "met"
+            }
+          }
+        }
+      }
+    },
+    "verdict": "see registered cells"
+  },
+  "armPin": "c016e54293fe5a6b36a675b3ef1e04bc2195205696484990c255f6db643644d4",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "5e996077c59217b3aedaf2fdb5e52b0cf14e1b90edb9fdf6309441d5fccddda1",
+  "unit": "TP117-waves"
+}

@@ -37,6 +37,31 @@ def as_keys(panel):
 
 def measure(week, name, check):
     use_operators(week)
+    if name == "TP116-blind":
+        from w39_leg40_blind import score
+
+        return score(week, check)
+    if name == "TP124-gate":
+        from w39_leg40_agreement import gate
+
+        return gate(week, check)
+    if name in ("TP120-first", "TP120-rotated"):
+        from w39_leg40_slopes import measure as slopes
+
+        return slopes(week, name, check)
+    if name == "TP125-forum":
+        from w39_leg40_forum import measure as forum
+
+        return forum(week, check)
+    if name == "TP121":
+        from w39_leg40_competence import measure as competence
+
+        return competence(week, check)
+    if name in ("TP122-waves", "TP122-support"):
+        from w39_leg40_play import measure as play
+        from w39_source import SUPPORT, WAVES
+
+        return play(week, WAVES if name.endswith("-waves") else SUPPORT, check)
     if name in ("TP114-b-events", "TP114-b-stories"):
         from w39_leg40_mask import measure as masked
 

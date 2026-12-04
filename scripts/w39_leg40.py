@@ -42,7 +42,7 @@ CARDS = {
     "TP117": ("topics", "waves cosowell"),
     "TP118": ("topics", "TP117 need-marks"),
     "TP119": ("topics", "TP117 need-support"),
-    "TP120": ("person_slopes", "Q45 Q57"),
+    "TP120": ("person_slopes topics", "Q45 Q57"),
     "TP121": ("taught own_cross", "need-support taught-head"),
     "TP122": ("own_cross", "saved channel and source ratings"),
     "TP123": ("cell_contrast", "Q53 G29"),
@@ -257,8 +257,20 @@ def card(week, name, check):
 def unit(plan, name, bindings, expected, files=()):
     gpu = plan["lane"].endswith("_gpu")
     core = name.split("-")[0]
+    transfer = (
+        name
+        in (
+            "upload-G29",
+            "upload-G30",
+            "upload-G31",
+            "upload-G34",
+            "upload-G36-profile",
+            "upload-TP125-counts",
+        )
+        and plan["lane"] == "workstation_cpu"
+    )
     if (gpu and name not in JOBS) or (
-        not gpu and name != "selftests" and core not in CARDS
+        not gpu and name != "selftests" and core not in CARDS and not transfer
     ):
         raise ValueError("Unknown registered unit " + name)
     script = "scripts/w39_gpu.py" if gpu else "scripts/w39_cpu.py"
@@ -268,7 +280,13 @@ def unit(plan, name, bindings, expected, files=()):
         if plan["lane"].startswith("spark")
         else str(Path(wk).parent / "readers-venv/Scripts/python.exe")
     )
-    args = [name] if gpu else ["card40", name]
+    args = (
+        [name]
+        if gpu
+        else ["upload", name.removeprefix("upload-")]
+        if transfer
+        else ["card40", name]
+    )
     return {
         "id": name,
         "cmd": [exe, "-B", script, wk, *args],

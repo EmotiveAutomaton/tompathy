@@ -11,7 +11,7 @@ from collections import Counter
 import rapid_gpu as gpu
 import word_table_lane as lane
 from w39_leg40 import FIELDS, PACKET, PACKET_PIN
-from w39_rosters import copied, pilot
+from w39_rosters import Q36_ORDER, copied, pilot
 
 WAVES = "real-world-worry-waves"
 ORDER_PIN = "279324d0c42f716ab95b1c2fabc523c582cb6f85fbe577f317e75d131746197c"
@@ -380,6 +380,29 @@ def run(week, out, job, guard):
             {r["id"] for r in rows}
         ) != len(rows):
             raise ValueError("Round 40 short roster differs")
+    elif job in ("Q55", "G31", "Q59", "G34"):
+        from day_gpu import sample as seeded
+
+        gate = lane.read(week / "cards/TP124-gate/result.json")
+        if (
+            gate["pilotRoster"] != Q36_ORDER
+            or gate["rows"] != 1500
+            or not gate["passed"]
+            or gate["kappa"] < 0.6
+            or gate["threshold"] != 0.6
+        ):
+            raise ValueError("TP124 did not qualify expansion")
+        old_ids = {r["id"] for r in pilot(week)}
+        chat, events = documents(week)
+        if job in ("Q55", "G31"):
+            rows = seeded(
+                [r for r in chat if r["id"] not in old_ids], "TP124:23:", 6000
+            )
+        else:
+            rows = [r for r in events if r["id"] not in old_ids]
+        if len(rows) != (6000 if job in ("Q55", "G31") else 6100):
+            raise ValueError("Unexpected expansion count")
+        kind = "r40_close_hurting"
     elif job in ("Q58", "G33", "G35"):
         folder = week / ("jobs/Q57" if role == "B" else "leg40/inputs")
         meta = lane.read(folder / "filler-order.json")

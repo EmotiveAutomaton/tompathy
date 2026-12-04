@@ -1,0 +1,53 @@
+{
+  "aggregate": {
+    "anonymousCountsPin": "fa261d24f1d5da362aa4b544bb072d983ed43aa951eb9074fdfb5d2bf9505a43",
+    "calls": {
+      "lift_above_one": "undecided",
+      "lift_beats_c": "met"
+    },
+    "card": "TP125-forum",
+    "control": true,
+    "counts": {
+      "admiration": 5122,
+      "caring": 1375,
+      "clusters": 47315,
+      "gratitude": 3372,
+      "rawComments": 58011,
+      "released": 54263,
+      "sadness": 1625,
+      "unknownAuthorComments": 997
+    },
+    "lift": {
+      "B": 2000,
+      "form": "lift",
+      "lift_ab": 0.8499938461538461,
+      "lift_ab_hi": 1.1240340787660243,
+      "lift_ab_lo": 0.5796691128813314,
+      "lift_cb": 0.13690841918721652,
+      "lift_cb_hi": 0.20099307779160966,
+      "lift_cb_lo": 0.08075723055759806,
+      "n": 54263,
+      "n_a": 1375,
+      "n_ab": 35,
+      "n_b": 1625,
+      "n_c": 5122,
+      "n_cb": 21,
+      "p_b": 0.02994674087315482,
+      "p_b_given_a": 0.025454545454545455,
+      "p_b_given_c": 0.004099960952752831,
+      "ratio": 6.208484848484848,
+      "ratio_hi": 11.428838340057995,
+      "ratio_lo": 3.6422461632596907,
+      "reason": "",
+      "void": false
+    },
+    "limit": "These labels record what raters paired on comments. They do not establish the writer’s feeling or identify tears.",
+    "sourceReceiptPin": "7d521e3a7e83ac940cc1f2d94be4c175f65a28389e35a253a34ff33bb0d15f5f",
+    "verdict": "undecided"
+  },
+  "armPin": "31f28c47c26a8a976ad54b4052df74226b9d8a974ab04cfc0ce0624dbc733ec2",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "9382901a2e25fa1ca75af6508adcb725041f924b9c69d635b873febf08d0bb3b",
+  "unit": "TP125-forum"
+}
