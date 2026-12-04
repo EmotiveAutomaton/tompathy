@@ -1,11 +1,11 @@
-"""Round 39's only wall-clock authority, shared by runners and their units."""
+"""Shared cutoff for new Round 39 and Round 40 runner snapshots."""
 
 import os
 import shutil
 import time
 from pathlib import Path
 
-END = 1796486400
+END = 1796659200
 BLOCK_SECONDS = 6 * 3600
 
 

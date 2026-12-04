@@ -41,3 +41,12 @@ cross-project changes, background scheduling or process ownership.
   or process ownership is granted.
 - Repair and rerun up to twice stands inside a session. Across blocks a failed unit gets one
   retry in the next block and is then closed with its disposition.
+
+## Two-day leg of December 3 (R54)
+
+For Round 40, the packet commit registers its listed work. Arm each block in
+the session that binds its queues and record their hashes. Put quick fits
+first, file them in that session, and arm another CPU block when more cards
+can be built and the preceding dispatcher has exited. Keep one runner per
+lane and one wake. Record replay differences. A failed operator selftest
+holds only cards that use it. Keep the Round 39 closing table at its own time.
