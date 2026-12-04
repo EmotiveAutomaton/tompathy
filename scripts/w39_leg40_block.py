@@ -129,8 +129,18 @@ CONF = reg.WEEK / "blocks/11/spark.conf"
 
 def source_receipts(name):
     paths = list(REFERENCE.get(name, []))
+    if name == "upload-G32":
+        paths.extend(REFERENCE["G32"])
+    if name in ("TP127-primary", "TP127-followup"):
+        paths.extend([*REFERENCE["Q56"], "leg40/inputs/tp127-pairs.jsonl.gz",
+                      "jobs/Q56/done.json", "jobs/G32/done.json"])
+    if name == "TP127-followup":
+        paths.extend(["cards/TP127-intake/result.json", "../week-20261122/registration.json",
+                      "../week-20261122/jobs/Q21/receipt.json"])
     if name == "TP132-matrix-events":
         paths.extend([*REFERENCE["TP115-events"], "cards/TP115-events/result.json"])
+    if name == "TP132-matrix-stories":
+        paths.extend([*REFERENCE["TP115-stories"], "cards/TP115-stories/result.json"])
     if name == "TP132-partner":
         paths.extend([*REFERENCE["TP129-partner"], "cards/TP129-partner/result.json"])
     if name == "TP131-topics":
@@ -144,7 +154,7 @@ def source_receipts(name):
             f"leg40/verified/block-01/{p}.json"
             for p in ("TP115-events", "TP115-stories", "TP116")
         )
-    if name in ("TP120-first", "TP120-rotated"):
+    if name in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
         paths.extend(
             [
                 "jobs/Q57/done.json",
@@ -156,6 +166,8 @@ def source_receipts(name):
                 "cards/TP105-opening-count/result.json",
             ]
         )
+    if name.startswith("TP120-timing-B"):
+        paths.extend(["cards/TP120-first/result.json", "jobs/Q58/roster-prefix.json", "jobs/Q58/B-r40_timing/protocol.json", "jobs/Q57/filler-order.json"])
     if name == "TP121":
         paths.extend(
             [
@@ -275,7 +287,7 @@ def make(number, lanes):
     public.mkdir(parents=True, exist_ok=True)
     hosts = sorted({k.split("_")[0] for k in lanes})
     extra = ()
-    if "TP123-retell" in lanes.get("spark_cpu", []):
+    if {"TP123-retell", "TP127-followup"}.intersection(lanes.get("spark_cpu", [])):
         extra = (
             "day_story_openness",
             "day_story_order",
@@ -324,6 +336,8 @@ def make(number, lanes):
                     raise ValueError("Published forum intake differs")
                 bindings[local.as_posix()] = GO_INTAKE
             needs = []
+            if name == "TP127-followup":
+                needs.append("cards/TP127-primary/result.json")
             if name == "Q61":
                 needs.append("cards/TP126-source/result.json")
             if name == "TP126":
@@ -350,6 +364,8 @@ def make(number, lanes):
                 needs.extend(["jobs/Q54/done.json", "jobs/G30/done.json"])
             if name == "TP120-rotated":
                 needs.append("cards/TP120-first/result.json")
+            if name == "TP120-timing-B-rotated":
+                needs.append("cards/TP120-timing-B/result.json")
             if name in ("Q55", "G31", "Q59", "G34"):
                 needs.append("cards/TP124-gate/result.json")
             if name in ("G29", "G36", "G30"):

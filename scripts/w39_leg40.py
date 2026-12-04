@@ -238,6 +238,7 @@ def card(week, name, check):
         "TP125-chat-loss": "",
         "TP132-partner": "own_cross",
         "TP132-matrix-events": "factored",
+        "TP132-matrix-stories": "factored",
     }.get(name, CARDS[core][0])
     for op in required.split():
         if not tested[op]["passed"]:
@@ -269,6 +270,7 @@ def unit(plan, name, bindings, expected, files=()):
             "upload-G29",
             "upload-G30",
             "upload-G31",
+            "upload-G32",
             "upload-G34",
             "upload-G36-profile",
             "upload-TP125-counts",

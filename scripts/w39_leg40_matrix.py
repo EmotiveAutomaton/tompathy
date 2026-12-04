@@ -45,10 +45,10 @@ def measure(week, name, check):
         from w39_leg40_reverse import stories
 
         return stories(week, check)
-    if name == "TP132-matrix-events":
+    if name in ("TP132-matrix-events", "TP132-matrix-stories"):
         from w39_leg40_matrix_shuffles import measure as matrix_shuffles
 
-        return matrix_shuffles(week, check)
+        return matrix_shuffles(week, check, name)
     if name == "TP131-topics":
         from w39_leg40_sensitivity import measure as sensitivity
 
@@ -95,6 +95,14 @@ def measure(week, name, check):
         from w39_leg40_awards import measure as awards
 
         return awards(week, check, name)
+    if name == "TP127-primary":
+        from w39_leg40_arguments import measure as arguments
+
+        return arguments(week, check)
+    if name == "TP127-followup":
+        from w39_leg40_award_followup import measure as award_followup
+
+        return award_followup(week, check)
     if name == "TP116-blind":
         from w39_leg40_blind import score
 
@@ -103,7 +111,7 @@ def measure(week, name, check):
         from w39_leg40_agreement import gate
 
         return gate(week, check)
-    if name in ("TP120-first", "TP120-rotated"):
+    if name in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
         from w39_leg40_slopes import measure as slopes
 
         return slopes(week, name, check)

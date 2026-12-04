@@ -263,7 +263,8 @@ def reports(store, report):
                 + " ".join(f"{k} met both ways in {agreements[k]} cells." for k in kinds),
                 r["limit"],
             )
-        elif unit == "TP132-matrix-events":
+        elif unit in ("TP132-matrix-events", "TP132-matrix-stories"):
+            story = unit.endswith("-stories")
             files.append("scripts/w39_leg40_matrix_shuffles.py")
             rows = [
                 [cell, test, *[calls.get(word, 0) for word in ("met", "missed", "undecided", "void")]]
@@ -271,9 +272,9 @@ def reports(store, report):
                 for test, calls in kinds.items()
             ]
             yield emit(
-                "How often do the successful chat-to-events matrix comparisons meet their original rules after shuffling?",
+                f"How often do the successful chat-to-{'stories' if story else 'events'} matrix comparisons meet their original rules after shuffling?",
                 "Refit each eligible comparison after 200 independent within-source permutations of the criterion.",
-                "EmpatheticDialogues chat situations (CC BY-NC) and Crowd-enVENT recalled events (CC BY 4.0).",
+                "EmpatheticDialogues chat situations (CC BY-NC) and " + ("recalled Hippocorpus stories (held release, no licence stated)." if story else "Crowd-enVENT recalled events (CC BY 4.0)."),
                 f"{len(rows)} original successful comparisons. Each has {r['draws']} shuffled fits.",
                 table(["Reader/channel", "Comparison", "Met", "Missed", "Undecided", "Void"], rows),
                 "shuffle control", r["scope"], r["limit"],
@@ -524,6 +525,62 @@ def reports(store, report):
                 "source bound" if r["checked"] else "unchecked",
                 f"The manifest's {r['markerPairCount']:,} matched keys can be checked against the supplied pair field.",
                 "Only unambiguous pairs are available for the initial comparison. This table measures source coverage.",
+            )
+        elif unit == "TP127-followup":
+            files.append("scripts/w39_leg40_award_followup.py")
+            rows = []
+            for ctl, model in r["rageFits"].items():
+                beta, ci = model["logOddsCoefficients"], model["interval95"]
+                rows.append([ctl, model["pairs"], f(beta[0]) if beta else "unidentified",
+                             f(beta[2]) if beta else "unidentified",
+                             f(ci[2][0]) + " to " + f(ci[2][1]) if ci else "unavailable",
+                             f(model.get("secondBuildMaxAbsoluteDifference"))])
+            c = r["coverage"]
+            yield emit(
+                "Does hostility predict fewer awards, and does PRIDE follow rarer awards?",
+                "Lower award odds with higher RAGE. A negative prior-rate slope for PRIDE below the within-thread shuffle band.",
+                "Winning Arguments. The registered channel heads supplied the RAGE and PRIDE readings.",
+                f"{c['awards']} confirmed awards. {c['usable']} usable follow-ups, {c['uniqueFollowups']} distinct later comments. "
+                f"{c.get('zeroEarlierComments', 0)} index comments had zero earlier exposure and {c.get('noEligibleLaterComment', 0)} had no eligible later comment. These counts can overlap.",
+                table(["Control", "Pairs", "Earlier award log odds", "RAGE log odds", "RAGE 95% interval", "Second-build difference"], rows)
+                + "\n\n" + table(["Control", "Rows", "Threads", "Permutable threads", "Permutable rows", "Rate slope", "Shuffle band", "Negative and below"],
+                                    [[k, v["rows"], v.get("threads", 0), v.get("permutableThreads", 0), v.get("permutableRows", 0),
+                                      f(v["slope"]), " to ".join(map(f, v["shuffled95"])) if v["shuffled95"] else "unavailable", v["belowBand"]]
+                                     for k, v in r["surprise"].items()]),
+                "matched and within-thread descriptions",
+                " ".join(
+                    f"With {k} as control, the post-award PRIDE slope was {f(v['slope'])}. "
+                    + ("It fell below the shuffle band in the predicted direction." if v["belowBand"] is True
+                       else "It did not clear the directional shuffle rule." if v["belowBand"] is False
+                       else "The directional shuffle comparison was unavailable.")
+                    for k, v in r["surprise"].items()
+                ) + " " + r["scope"],
+                r["pairedDistances"] + " " + r["limit"],
+            )
+        elif unit == "TP127-primary":
+            files.append("scripts/w39_leg40_arguments.py")
+            gate = r["agreement"]
+            rows = []
+            for control, model in r["fits"].items():
+                beta, ci = model["logOddsCoefficients"], model["interval95"]
+                rows.append([control, model["pairs"], model["threads"],
+                             f(beta[0]) if beta else "unidentified",
+                             f(ci[0][0]) + " to " + f(ci[0][1]) if ci else "unavailable",
+                             f(beta[1]) if beta else "unidentified",
+                             model["finiteDraws"], f(model.get("secondBuildMaxAbsoluteDifference"))])
+            yield emit(
+                "Do blind readers agree, and do earlier awards predict another award?",
+                "Reader agreement must reach κ .60 to control for blind quality. The registered standing prediction is a positive slope.",
+                "Staged Winning Arguments release, direct replies to the same original post.",
+                f"{r['comments']} comments in {r['pairs']} pairs. Reader B supplied {gate['validB']} valid scores and reader W supplied {gate['validW']}.",
+                f"Common valid scores {gate['commonValid']}. Medians B/W {f(gate['medianB'])}/{f(gate['medianW'])}. "
+                f"Low/high counts (B rows, W columns) {gate['tableLowHigh']}. Cohen’s κ {f(gate['kappa'])}.\n\n"
+                + table(["Control", "Pairs", "Threads", "Earlier award log odds", "95% thread interval", "Control log odds", "Finite draws", "Second-build difference"], rows),
+                "blind quality control qualified" if gate["qualified"] else "descriptive length control",
+                f"The readers shared {gate['commonValid']} valid ratings. Agreement was κ = {f(gate['kappa'])}. "
+                + " ".join(f"The earlier-award log-odds slope with {k} as control was {f(v['logOddsCoefficients'][0])}."
+                           for k, v in r["fits"].items() if v["logOddsCoefficients"])
+                + " " + r["scope"], r["limit"],
             )
         elif unit == "TP127-intake":
             files.append("scripts/w39_leg40_sources.py")
@@ -930,11 +987,13 @@ def reports(store, report):
                 ),
                 r["limit"],
             )
-        elif unit in ("TP120-first", "TP120-rotated"):
+        elif unit in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
             files.append("scripts/w39_leg40_slopes.py")
+            timing = unit.startswith("TP120-timing-B")
+            rotated = unit.endswith("rotated")
             rows = []
             for name, v in sorted(r["tables"].items()):
-                if unit == "TP120-first":
+                if not rotated:
                     x = v["result"]["heldout"]["own_slopes_minus_stranger_slopes"]
                     rows.append(
                         [
@@ -955,17 +1014,16 @@ def reports(store, report):
                     )
             columns = (
                 ["Roster/channel/fit", "Own minus other", "95% interval", "Call"]
-                if unit == "TP120-first"
+                if not rotated
                 else ["Roster/channel/fit", "Finite rotations", "Rotated band"]
             )
             c, agree = r["counts"], r["g24"]
             comparison = ""
-            if unit == "TP120-rotated":
-                observed_file = (
-                    path.removesuffix("TP120-rotated.json") + "TP120-first.json"
-                )
+            if rotated:
+                parent_name = "TP120-timing-B" if timing else "TP120-first"
+                observed_file = next(p for p in store.files(ROOT) if p.endswith("/results/" + parent_name + ".json"))
                 observed = json.loads(store.read(observed_file))["aggregate"]
-                if observed["counts"] != c or observed["g24"] != agree:
+                if observed["counts"] != c or observed["g24"] != agree or observed.get("timingPrefix") != r.get("timingPrefix"):
                     raise ValueError("The observed and rotated writer rosters differ")
                 files.append(observed_file)
                 joined = []
@@ -1015,10 +1073,11 @@ def reports(store, report):
                     joined,
                 )
             yield emit(
-                "Do a writer’s own need weights transfer between her openings?",
+                "Do a writer’s weights on need and timing transfer between her openings?" if timing else "Do a writer’s own need weights transfer between her openings?",
                 "The signed roster must clear both fits, retain at least half the gain, and beat the rotated band.",
                 "Blog Authorship Corpus.",
-                f"{c['signedRoster']} writers in the signed roster and {c['validRoster']} in the descriptive roster.",
+                (f"{c['signedRoster']} signed-roster writers. {r['timingPrefix']['valid']:,} valid B timing answers in the first {r['timingPrefix']['rows']:,} openings."
+                 if timing else f"{c['signedRoster']} writers in the signed roster and {c['validRoster']} in the descriptive roster."),
                 f"Readers agreed on both need and change for {agree['sameBoth']:,} of {agree['valid']:,} valid pairs "
                 f"in the first {agree['prefix']:,} openings.\n\n"
                 + table(columns, rows)

@@ -1,0 +1,94 @@
+{
+  "workstation_gpu": {
+    "block": 21,
+    "observedUTC": "2026-12-04T12:27:46.205435+00:00",
+    "sourceObservationPin": "3191e22f7c2f1ba6e6b374645bc93b65d253ac035e49f63c3d002d00fae2bfd1",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "G32": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "G33": {
+        "state": "pending"
+      },
+      "G35": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T12:27:44.444699+00:00",
+          "rows": 7801,
+          "total": 304346,
+          "valid": 7801
+        }
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-04T12:27:46.905130+00:00",
+    "sourceObservationPin": "39f79b67f0dda70f22cc5b7ca57d856c0d8b0afbdfc682de094bac540820cb73",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T12:27:45.264199+00:00",
+          "rows": 74681,
+          "total": 304346,
+          "valid": 74681
+        }
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 22,
+    "observedUTC": "2026-12-04T12:23:15+00:00",
+    "sourceObservationPin": "221d9f36747923b3d9c1e98ecde4fcd5048b83895c1ff36183eea4a7dbf24899",
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "units": {
+      "upload-G32": {
+        "state": "done",
+        "nativeExited": true
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 23,
+    "observedUTC": "2026-12-04T12:35:11.423123+00:00",
+    "sourceObservationPin": "6e16966bc4a5f9bdff7efa0b3a80ce79fbbac22a41f53dfa093dd2ab162b4059",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP127-followup": {
+        "state": "done",
+        "nativeExited": true
+      },
+      "TP127-primary": {
+        "state": "done",
+        "nativeExited": true
+      },
+      "TP132-matrix-stories": {
+        "state": "running",
+        "workerNative": true,
+        "progress": {
+          "completeShuffles": 3,
+          "totalShuffles": 200,
+          "testedCells": 23
+        }
+      }
+    }
+  }
+}

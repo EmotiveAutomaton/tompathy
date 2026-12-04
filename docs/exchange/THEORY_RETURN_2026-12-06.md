@@ -1,8 +1,22 @@
 # ToMpathy two-day return · Round 40
 
-**Both GPUs are in Gear 2.** Spark is running Q58 and the workstation is running G35. Workstation G32 awaits permission for the blind text transfer. Spark CPU is running the matrix shuffle control. The workstation CPU queue has completed its registered slice. [Current lane receipts](r40/block-20/checkpoint.json) · [All 21 cards](#current-state-of-all-21-cards)
+**Both GPUs are in Gear 2.** Spark is running Q58 and the workstation is running G35. Spark CPU finished the matched award study and started the story matrix shuffles. The workstation transfer lane finished its delivery. The next Spark CPU block is prepared for the signed Q58 roster. [Current lane receipts](r40/block-23/checkpoint.json) · [Next CPU queue](r40/block-24/spark_cpu.json) · [All 21 cards](#current-state-of-all-21-cards)
 
 The central lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed at `f5fe1e0` in the same session as the first block. All 14 supplied operators passed separately on both hosts. The leg reaches 48 hours on Saturday, December 5 at 20:06:19 Pacific. The earlier commission closed at its own Friday 03:00 Pacific cutoff. [Operator checks](r40/block-01/selftests.json) · [First arm](r40/block-01/armed.json) · [Weekly closing table](result-sheets/TP112.md)
+
+## December 4 · Blinded argument results
+
+The curator approved both private transfers. The workstation received 1,500 blinded arguments with opaque IDs, then returned G32’s ratings and completion receipt to the originating Spark study. The award outcomes and author keys stayed on Spark. G35 resumed with all 6,971 previously saved answers verified byte for byte. [Transfer and resumption receipt](r40/block-22/argument-handoff.json) · [G32 report](r48/R40-G32.md)
+
+| TP127 question | Finding |
+| --- | --- |
+| Can the two readers supply a control for argument quality? | Both rated the same 1,408 of 1,500 comments. Both medians were 4. Agreement above versus at or below the median was **κ = .4483**, below the required .60. Both parts therefore use the registered descriptive branch, controlling for length. [Reader comparison and matched fit](r48/R40-TP127-primary.md) |
+| Did earlier awards predict another award? | In 750 matched pairs across 701 threads, each earlier visible award was associated with **2.7% higher odds** of a new award at the same comment length (95% whole-thread interval +1.1% to +4.9%). The study could not establish that association at equal argument quality. The hostile-language coefficient was .353 in log odds [−1.041, 1.782]. Each pair has only one distance between its two commenters’ need profiles and one text likeness, so neither has a separately identifiable coefficient within that pair. [Matched fit](r48/R40-TP127-primary.md) · [Language and follow-up report](r48/R40-TP127-followup.md) |
+| Did rarer awards predict more PRIDE afterward? | There were 505 usable award occasions with 502 distinct later comments. The prior-rate slope was −.01753, inside the 2,000-shuffle band [−.01772, −.00866]. Only 14 of 488 threads contained prior rates that could actually exchange. The study could not resolve the prediction. [Follow-up report](r48/R40-TP127-followup.md) |
+
+The TP132 event control finished all 200 shuffles for each of 34 originally successful comparisons. The original rule was met in 645 of 6,800 shuffled comparisons. The same draw serves multiple comparisons, so these counts are dependent. The source-specific report gives the count for every rule and channel. [Event shuffle report](r48/R40-TP132-matrix-events.md)
+
+Q58 reached the 74,259-opening milestone with all ratings valid. The next Spark CPU queue binds its signed prefix and has the observed timing fit first, followed by 200 rotations. W’s need-agreement and timing-agreement restrictions have separate inputs. The existing six-hour check remains scheduled for **09:15 Pacific**. [Prepared timing queue](r40/block-24/spark_cpu.json)
 
 ## December 4 · Friday closing wake for the earlier week
 
@@ -122,20 +136,20 @@ The leg module is `scripts/w39_leg40.py`. Its `CARDS` and `JOBS` bind the packet
 | TP117 | Landed | Worry Waves and CoSoWELL filed, with shuffled-writer controls and topic-count sensitivities. |
 | TP118 | Landed | Both readers, both sources, stage-one support comparison and all topic-count sensitivities filed. |
 | TP119 | Landed | Both sources, the registered residuals and the descriptive comparison tables filed. |
-| TP120 | Running | The signed-roster table and all 200 rotations are filed. Only FEAR clears the joint own-weight rule. The second table uses roster prefixes from the active fillers. |
+| TP120 | Runnable in part | The first table and its rotations are filed. Only FEAR clears its joint own-weight rule. Q58 supplied the signed B timing roster. Its observed fit and rotations are prepared in block 24. W restrictions follow their own verified inputs. |
 | TP121 | Landed | Held-out and cross-source tests filed. The original positive control and saved-direction check both reproduced. |
 | TP122 | Landed | Both independent writer confirmations missed. |
 | TP123 | Landed | The live-versus-recall comparison and the separate paired retelling table are filed. FEAR’s change fell within the other channels’ range in both descriptions. |
 | TP124 | Landed | The registered stop rule applied. The 1,500 paired answers gave κ = .317 against .60. The four dependent expansions close. |
 | TP125 | Landed | The forum test and both descriptive chat comparisons are filed. The joint forum claim is undecided. |
 | TP126 | Landed | Both positive site-standing claims missed. Q61 and the original correlations reproduced. |
-| TP127 | Blocked in part | Award history and Q56 are filed. Workstation G32 awaits owner approval to transfer the 1,500 blinded comments. Engine owns the matched analysis. |
+| TP127 | Landed with a limit | Both readers, matched award odds, the hostile-language column and the post-award PRIDE comparison are filed. Reader agreement missed .60. Two symmetric pair descriptors have zero within-pair variation. |
 | TP128 | Runnable in part | Engine owns the eligible blog comparisons and the Worry Waves spread check after Sounding Line’s SET2 result. The diary key and other source dependencies retain their owners. |
 | TP129 | Landed | PLAY alone met the rotation and interval rule for partner liking. All sixteen readings are filed. |
 | TP130 | Blocked | Clock. Engine files the closing table at the first wake at or after hour 48. |
 | TP131 | Runnable in part | The 98 topic comparisons and 240 matrix and sketch reader contrasts are filed. Engine owns remaining variants with matching parent rows. |
-| TP132 | Running | The TP129 shuffle test is filed. Spark is running 200 shuffles on the successful TP115 chat-to-events comparisons. Other eligible parent comparisons remain with Engine. |
+| TP132 | Running | The partner and event matrix controls are filed. The story matrix shuffles are running in block 23. Other eligible parent comparisons remain with Engine. |
 | TP133 | Landed | All three descriptive atlases, both readers and each fold’s topic–score cells are filed. |
 | TP134 | Landed | The event-to-chat reversal and both directions on disjoint story writers are filed, including the fixed sign sketch. |
 
-At the next wake Engine verifies current workers and releases, files completed Round 40 units and advances the next eligible slice. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. [Spark GPU queue](r40/block-09/spark_gpu.json) · [Spark CPU queue](r40/block-19/spark_cpu.json) · [Current lane record](BLOCK_STATE.json)
+At the next wake Engine verifies workers and releases, files completed units and advances the next eligible slice. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. [Spark GPU queue](r40/block-09/spark_gpu.json) · [Spark CPU queue](r40/block-23/spark_cpu.json) · [Current lane record](BLOCK_STATE.json)

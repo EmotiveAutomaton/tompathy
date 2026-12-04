@@ -1,0 +1,63 @@
+{
+  "aggregate": {
+    "agreement": {
+      "commonValid": 1408,
+      "kappa": 0.4483361883587856,
+      "medianB": 4.0,
+      "medianW": 4.0,
+      "qualified": false,
+      "tableLowHigh": [
+        [
+          639,
+          72
+        ],
+        [
+          315,
+          382
+        ]
+      ],
+      "validB": 1408,
+      "validW": 1408
+    },
+    "card": "TP127-primary",
+    "comments": 1500,
+    "fits": {
+      "length": {
+        "attemptedDraws": 2000,
+        "finiteDraws": 2000,
+        "interval95": [
+          [
+            0.010777181232814261,
+            0.04778311905708396
+          ],
+          [
+            0.12232416083386365,
+            0.29724641334993573
+          ]
+        ],
+        "logOddsCoefficients": [
+          0.02680524899371955,
+          0.19932796955924975
+        ],
+        "pairs": 750,
+        "secondBuildMaxAbsoluteDifference": 6.52811138479592e-13,
+        "secondBuildWithin1eMinus6": true,
+        "threads": 701
+      }
+    },
+    "limit": "One poster's award is the outcome. The two models rate argument quality. The full D1 language columns and D2 follow-up are separate measurements.",
+    "manifestPin": "491247e684796f336b1119046e6a90e59b504102ed0780e0fe90e9732cca89e6",
+    "pairInfoPin": "279e9c8ef5bfa0381576eb4dc82863c405def23a0ea501ccbb4d584c51a63738",
+    "pairs": 750,
+    "pins": {
+      "G32": "cc74baa8bf32680019aa2177ff66625670c0d7e5f6b2430c593872d9e25aac56",
+      "Q56": "0860fbdb1c740f87189ff65dd1ab81db426b82134b33a79ab0ac85f6f5615ee0"
+    },
+    "scope": "Medians use the common valid comments. Ties fall in the lower category. On agreement, each reader supplies a separate quality control on common complete pairs. Otherwise use length in hundreds of words on all pairs. Coefficients are log odds per earlier visible award and per control unit. Percentile intervals use 2,000 whole-thread resamples; all must yield finite estimates."
+  },
+  "armPin": "d5688a677bdb3de5217da228fd26b44e9941f67a624eb9144d12c025018260fe",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "20afd010d4141543b984cf9009e01f4f382b90d8b79af68f1574818d6110a551",
+  "unit": "TP127-primary"
+}

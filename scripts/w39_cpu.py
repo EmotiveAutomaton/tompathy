@@ -96,6 +96,10 @@ def upload(week, name):
         rec = lane.read(job / "done.json")
         if lane.pin(job / "rows.jsonl") != rec["rowsPin"]:
             raise ValueError("Completed workstation rows differ")
+        if name == "G32":
+            from w39_leg40_arguments import roster_ids, scores
+
+            scores(week, name, roster_ids(week))
         names = [job / "rows.jsonl", job / "done.json"]
         dest = REMOTE + "/jobs/" + name
     run = lambda *args: (

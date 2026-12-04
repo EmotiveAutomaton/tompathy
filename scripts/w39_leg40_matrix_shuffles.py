@@ -1,4 +1,4 @@
-"""TP132 calendar of within-source shuffles for the registered TP115 event fits."""
+"""TP132 within-source shuffles of the successful signed TP115 comparisons."""
 
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -29,18 +29,21 @@ def shuffled_order(blocks, size, seed):
     return order
 
 
-def measure(week, check):
+def measure(week, check, name):
     import op_factored as op
 
-    parent_file = week / "cards/TP115-events/result.json"
+    source = {"TP132-matrix-events": "events", "TP132-matrix-stories": "stories"}[name]
+    story = source == "stories"
+    margin = 0.0013 if story else 0.0039
+    parent_file = week / "cards" / ("TP115-" + source) / "result.json"
     parent = lane.read(parent_file)
     operator_pin = lane.pin(Path(op.__file__))
     if parent["operatorPin"] != operator_pin:
         raise ValueError("TP132 requires the original TP115 operator")
     parent_pin = lane.pin(parent_file)
-    (train, test), counts = load_panels(week, False, False, False, check)
+    (train, test), counts = load_panels(week, story, False, False, check)
     if counts != parent["counts"]:
-        raise ValueError("Source counts differ from the signed event comparison")
+        raise ValueError("Source counts differ from the signed parent comparison")
     tkeys, vkeys = as_keys(train), as_keys(test)
     panels = (train, test)
     blocks = [writer_blocks(p["writer"]) for p in panels]
@@ -50,7 +53,7 @@ def measure(week, check):
         for key, row in parent["tables"].items()
     }
     eligible = {k: calls for k, calls in eligible.items() if calls}
-    out = week / "cards/TP132-matrix-events"
+    out = week / "cards" / name
     totals = {key: {k: Counter() for k in calls} for key, calls in eligible.items()}
     moved = []
     for draw in range(200):
@@ -76,7 +79,7 @@ def measure(week, check):
                     test["writer"], levels, B=2000, seed=23,
                 )
                 held["cells"][key] = {
-                    k: op.verdict(result, k, m=0.0039 if k == "prod_about_as_well" else None)["word"]
+                    k: op.verdict(result, k, m=margin if k == "prod_about_as_well" else None)["word"]
                     for k in kinds
                 }
                 write(path, held)
@@ -87,9 +90,9 @@ def measure(week, check):
         write(out / "progress.json", {"completeShuffles": draw + 1, "totalShuffles": 200,
                                      "testedCells": len(eligible), "parentPin": parent_pin})
     write(out / "result.json", {
-        "card": "TP132-matrix-events", "parentPin": parent_pin, "operatorPin": operator_pin,
+        "card": name, "parentPin": parent_pin, "operatorPin": operator_pin,
         "sourceCounts": counts, "draws": 200, "rows": totals,
-        "movedRowsRangeChatEvents": np.array([np.min(moved, axis=0), np.max(moved, axis=0)]).tolist(),
+        ("movedRowsRangeChatStories" if story else "movedRowsRangeChatEvents"): np.array([np.min(moved, axis=0), np.max(moved, axis=0)]).tolist(),
         "scope": "The same 200 source-specific shuffles apply to all readers and channels. Exchange whole writer outcome blocks between writers with the same number of rows, preserve row order within each writer, and refit every model. The comparison limits, 2,000 writer resamples and original margin stay fixed.",
         "limit": "A shuffle breaks the tie to the criterion and keeps everything else, so it says how often the form says met by itself and nothing about why a real met arose. Writers without another block of their size retain their outcomes.",
     })

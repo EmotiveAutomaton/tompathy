@@ -1,0 +1,255 @@
+{
+  "aggregate": {
+    "card": "TP132-matrix-events",
+    "draws": 200,
+    "limit": "A shuffle breaks the tie to the criterion and keeps everything else, so it says how often the form says met by itself and nothing about why a real met arose. Writers without another block of their size retain their outcomes.",
+    "movedRowsRangeChatEvents": [
+      [
+        6198,
+        6044
+      ],
+      [
+        9238,
+        6351
+      ]
+    ],
+    "operatorPin": "41065ec500d9d5ed0ad239dc926765bee6a6becdaff5388370895da4bd381322",
+    "parentPin": "189d7172d96bd0700b6de1787f7c0d7ff585d48a0b128d5ffdeea5f9715a076f",
+    "rows": {
+      "B/CARE": {
+        "prod_about_as_well": {
+          "met": 55,
+          "undecided": 145
+        },
+        "prod_beats_add": {
+          "met": 1,
+          "missed": 3,
+          "undecided": 196
+        }
+      },
+      "B/DISGUST": {
+        "free_beats_add": {
+          "met": 1,
+          "missed": 3,
+          "undecided": 196
+        },
+        "free_beats_prod": {
+          "met": 4,
+          "missed": 4,
+          "undecided": 192
+        }
+      },
+      "B/FEAR": {
+        "free_beats_prod": {
+          "met": 7,
+          "missed": 9,
+          "undecided": 184
+        }
+      },
+      "B/PLAY": {
+        "free_beats_prod": {
+          "met": 6,
+          "missed": 3,
+          "undecided": 191
+        }
+      },
+      "B/PRIDE": {
+        "free_beats_add": {
+          "met": 2,
+          "missed": 10,
+          "undecided": 188
+        },
+        "prod_beats_add": {
+          "met": 8,
+          "missed": 6,
+          "undecided": 186
+        }
+      },
+      "B/RAGE": {
+        "prod_about_as_well": {
+          "met": 85,
+          "undecided": 115
+        }
+      },
+      "B/SADNESS": {
+        "free_beats_prod": {
+          "met": 14,
+          "missed": 3,
+          "undecided": 183
+        }
+      },
+      "B/SEEKING": {
+        "prod_about_as_well": {
+          "met": 55,
+          "undecided": 145
+        },
+        "prod_beats_add": {
+          "met": 11,
+          "missed": 2,
+          "undecided": 187
+        }
+      },
+      "W/CARE": {
+        "free_beats_prod": {
+          "met": 13,
+          "undecided": 187
+        }
+      },
+      "W/DISGUST": {
+        "free_beats_add": {
+          "met": 4,
+          "missed": 5,
+          "undecided": 191
+        },
+        "free_beats_prod": {
+          "met": 7,
+          "missed": 3,
+          "undecided": 190
+        },
+        "prod_beats_add": {
+          "met": 1,
+          "missed": 8,
+          "undecided": 191
+        }
+      },
+      "W/LUST": {
+        "free_beats_add": {
+          "met": 7,
+          "missed": 7,
+          "undecided": 186
+        },
+        "free_beats_prod": {
+          "met": 5,
+          "missed": 5,
+          "undecided": 190
+        }
+      },
+      "W/PLAY": {
+        "prod_beats_add": {
+          "met": 11,
+          "missed": 9,
+          "undecided": 180
+        }
+      },
+      "W/PRIDE": {
+        "prod_about_as_well": {
+          "met": 75,
+          "undecided": 125
+        }
+      },
+      "W/RAGE": {
+        "prod_about_as_well": {
+          "met": 69,
+          "undecided": 131
+        },
+        "prod_beats_add": {
+          "met": 5,
+          "missed": 3,
+          "undecided": 192
+        }
+      },
+      "W/SADNESS": {
+        "free_beats_add": {
+          "met": 15,
+          "undecided": 185
+        },
+        "free_beats_prod": {
+          "met": 15,
+          "missed": 1,
+          "undecided": 184
+        }
+      },
+      "W/SEEKING": {
+        "prod_about_as_well": {
+          "met": 82,
+          "undecided": 118
+        }
+      },
+      "agreed/CARE": {
+        "free_beats_prod": {
+          "met": 13,
+          "missed": 4,
+          "undecided": 183
+        }
+      },
+      "agreed/DISGUST": {
+        "free_beats_add": {
+          "met": 1,
+          "missed": 15,
+          "undecided": 184
+        },
+        "free_beats_prod": {
+          "met": 1,
+          "missed": 11,
+          "undecided": 188
+        },
+        "prod_beats_add": {
+          "met": 3,
+          "missed": 6,
+          "undecided": 191
+        }
+      },
+      "agreed/FEAR": {
+        "free_beats_prod": {
+          "met": 4,
+          "missed": 6,
+          "undecided": 190
+        }
+      },
+      "agreed/PRIDE": {
+        "prod_about_as_well": {
+          "met": 11,
+          "undecided": 189
+        }
+      },
+      "agreed/SADNESS": {
+        "free_beats_add": {
+          "met": 9,
+          "missed": 5,
+          "undecided": 186
+        },
+        "prod_beats_add": {
+          "met": 15,
+          "missed": 4,
+          "undecided": 181
+        }
+      },
+      "agreed/SEEKING": {
+        "prod_about_as_well": {
+          "met": 30,
+          "undecided": 170
+        }
+      }
+    },
+    "scope": "The same 200 source-specific shuffles apply to all readers and channels. Exchange whole writer outcome blocks between writers with the same number of rows, preserve row order within each writer, and refit every model. The comparison limits, 2,000 writer resamples and original margin stay fixed.",
+    "sourceCounts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "B": 4467,
+          "W": 4730
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    }
+  },
+  "armPin": "3abf630e2bb97c2d60275f5f53707306c5dc8cbb2dc4d9270a750cc433d1e431",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "fe92edb9610e9745de926f2288d6c6fdec49bab93bc35fd1d9ed02cf35acd8d9",
+  "unit": "TP132-matrix-events"
+}

@@ -1,6 +1,7 @@
 """TP120. Keep author parity, calibration and the fitted topic labels fixed across all comparisons."""
 
 import gzip
+import hashlib
 import json
 import os
 
@@ -19,7 +20,7 @@ CALL = "own_slopes_beat_stranger_slopes"
 POINT = "own_slopes_minus_stranger_slopes"
 
 
-def roster(week, binding, check):
+def roster(week, binding, check, signed_ids=None):
     order = week / "copies/blog-order.json"
     require_pin(order, ORDER_PIN)
     meta = lane.read(order)
@@ -78,6 +79,8 @@ def roster(week, binding, check):
             counts["signedRoster"] += qualified
             counts["validRoster"] += 1
             for local, (identifier, code) in enumerate(zip(ids, codes, strict=True)):
+                if signed_ids is not None and qualified and code != -2:
+                    signed_ids.append(identifier)
                 indices.append(binding[identifier])
                 people.append(person)
                 halves.append(local % 2)
@@ -94,7 +97,7 @@ def roster(week, binding, check):
     )
 
 
-def panel(week, check):
+def panel(week, check, signed_ids=None):
     root = week / "jobs/Q57"
     meta = lane.read(root / "done.json")
     require_pin(root / "opening-keys.json", meta["orderPin"])
@@ -131,7 +134,7 @@ def panel(week, check):
     for weight, prob in zip(weights, ten.T, strict=True):
         check()
         intercept(x, weight, prob)
-    data, counts, agreement = roster(week, binding, check)
+    data, counts, agreement = roster(week, binding, check, signed_ids)
     return x, outside, labels, data, counts, agreement
 
 
@@ -153,22 +156,60 @@ def derive_topics(x, indices, src, check):
     return labels
 
 
+def first_timing(week, signed_ids, check):
+    job = week / "jobs/Q58"
+    proof = lane.read(job / "roster-prefix.json")
+    manifest = lane.read(week / "jobs/Q57/filler-order.json")
+    require_pin(week / "jobs/Q57" / manifest["file"], manifest["pin"])
+    with gzip.open(week / "jobs/Q57" / manifest["file"], "rt", encoding="utf8") as src:
+        order = json.load(src)
+    if manifest["source"] != Q45_PIN or len(signed_ids) != manifest["first"] or signed_ids != order[:manifest["first"]] or proof["rows"] != len(signed_ids):
+        raise ValueError("Q58 signed roster and original Q45 membership differ")
+    arm = job / "B-r40_timing"
+    require_pin(arm / "protocol.json", proof["protocolPin"])
+    digest = hashlib.sha256()
+    byte_count = 0
+    values = []
+    coding = {"ahead": 1, "landed": -1, "neither": 0}
+    with (arm / "rows.jsonl").open("rb") as src:
+        for i, key in enumerate(signed_ids):
+            if i % 2048 == 0:
+                check()
+            line = src.readline()
+            row = json.loads(line)
+            if row["index"] != i or row["id"] != key or row["binding"] != proof["protocolPin"]:
+                raise ValueError("Q58 signed row differs from the original opening")
+            digest.update(line)
+            byte_count += len(line)
+            v = row["values"]
+            if v is not None and set(v) != {"timing"}:
+                raise ValueError("Q58 timing schema differs")
+            values.append(np.nan if v is None else coding[v["timing"]])
+    if (digest.hexdigest(), byte_count, int(np.isfinite(values).sum())) != (proof["prefixPin"], proof["prefixBytes"], proof["valid"]):
+        raise ValueError("Q58 complete signed prefix differs")
+    return np.array(values), proof
+
+
 def measure(week, unit, check):
     import op_person_slopes as op
 
-    if unit not in ("TP120-first", "TP120-rotated"):
+    if unit not in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
         raise ValueError("Unknown slopes unit")
     rotate = unit.endswith("rotated")
     prior = week / "cards/TP120-first"
-    if rotate and not (prior / "result.json").is_file():
+    timing = unit.startswith("TP120-timing-B")
+    observed = week / "cards/TP120-timing-B" if timing else prior
+    if rotate and not (observed / "result.json").is_file():
         raise ValueError("Apply the band only after the registered observed fits")
-    x, w, labels, data, counts, agreement = panel(week, check)
+    signed_ids = [] if timing else None
+    x, w, labels, data, counts, agreement = panel(week, check, signed_ids)
+    extra, proof = first_timing(week, signed_ids, check) if timing else (None, None)
     idx, people, half, event, core, valid = data
     checked = (counts["signedRoster"], counts["validRoster"]) == (388, 852)
     dest = week / "cards" / unit
     tables = {}
     for name, mask in (("signed", core), ("valid", np.ones_like(core))):
-        if rotate and name == "valid":
+        if (rotate or timing) and name == "valid":
             continue
         topics = derive_topics(x, idx[mask], prior / name, check)
         ok = mask & valid
@@ -177,6 +218,14 @@ def measure(week, unit, check):
         marked = np.flatnonzero(codes >= 0)
         design[marked, codes[marked]] = np.where(codes[marked] < 4, 1, -1)
         strata = topics[valid[mask]]
+        if timing:
+            keep = np.isfinite(extra)
+            selected = np.flatnonzero(ok)
+            if len(selected) != len(extra):
+                raise ValueError("Q58 timing and selected matrix differ")
+            ok[selected[~keep]] = False
+            design = np.column_stack((design[keep], extra[keep]))
+            strata = strata[keep]
         for i in range(200 if rotate else 1):
             folder = dest / name / (f"rotation-{i:03}" if rotate else "cells")
             pending = any(
@@ -255,6 +304,9 @@ def measure(week, unit, check):
             "counts": counts,
             "control": checked,
             "g24": agreement,
+            **({"timingPrefix": proof, "observedParentPin": lane.pin(prior / "result.json"),
+                "timingCoding": {"ahead": 1, "landed": -1, "neither": 0},
+                "controlScope": "Signed roster, B timing and B need. Missing timing is excluded. Reader W agreement and timing are separate restrictions."} if timing else {}),
             "tables": tables,
             "calibration": {
                 "minimumSigned": 100,
