@@ -1,0 +1,210 @@
+{
+  "deliveredUTC": "2026-12-03T16:39:32.806Z",
+  "at": "2026-12-03T16:42:50.726002+00:00",
+  "spark": {
+    "at": "2026-12-03T16:42:49.393462+00:00",
+    "gpuOwner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "gpuLeaseHeld": true,
+    "dispatcherLeaseHeld": true,
+    "queuePin": "a414546c26fd8143056ba941b8be08eaf68a49798b6ca89fef6f1c90a4c72d09",
+    "gpuProgress": {
+      "at": "2026-12-03T16:42:40.777668+00:00",
+      "residentBytes": 21392869292,
+      "rows": 107301,
+      "total": 131703,
+      "valid": 107295
+    },
+    "cpuReleased": true,
+    "sharedCpuAvailable": true,
+    "transfer": {
+      "done.json": "b70e15203a200f91ea51e764de0050e13a8e0c0c40be8357a305fd2b5aba1b16",
+      "rows.jsonl": "8a311acdf871d6807a452a4f9d747931d9c31ccfb83a9a1147451fdc39006700"
+    },
+    "sources": {
+      "Q31-registration.json": "6aa593aedf27e353db6751c652a166e0a76955e89185708866f45e0e51e31096",
+      "Q31-selection.json": "f6cd1441c97544f9dd2a0d921e052c7cf564707d98eeb0df84736da015a897dc",
+      "inputs/inputs.json": "83534f034bd19546448fad6e0437ecd4d4397ebb0b576ec9ddd3ee2ace331ce2"
+    },
+    "q46ShardCount": 123,
+    "q46ShardPinsMatch": true,
+    "Q51RosterPresent": false
+  },
+  "G25": {
+    "receipt": {
+      "arms": {
+        "W-loss_named": {
+          "activeSeconds": 27468.226882902323,
+          "protocolPin": "2f5d0a89f91210f4a05a9acdebe69096f75777c39a0e6b0288fce14b2b9871c7",
+          "rows": 82548,
+          "rowsPin": "3bf556250f694386a5d20d138aecacee6c0aad8a708506e3d360df104975b291",
+          "valid": 82548
+        }
+      },
+      "at": "2026-12-03T15:39:15.625215+00:00",
+      "gatePin": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "owner": {
+        "at": "2026-12-03T07:54:44.662710+00:00",
+        "createdTicks": 134407580843995525,
+        "job": "G25",
+        "pid": 116304,
+        "script": "c798006f4f7bcb52d9b74b6a2668884bbc1c744db6ba702fe5b36f8b0931bc08"
+      },
+      "rows": 82548,
+      "rowsPin": "8a311acdf871d6807a452a4f9d747931d9c31ccfb83a9a1147451fdc39006700"
+    },
+    "pins": {
+      "done.json": "b70e15203a200f91ea51e764de0050e13a8e0c0c40be8357a305fd2b5aba1b16",
+      "rows.jsonl": "8a311acdf871d6807a452a4f9d747931d9c31ccfb83a9a1147451fdc39006700"
+    },
+    "orderedIdsPin": "aa9fce9cbe008dd656cb7da1d70c3eef622e3c1d81d41ab21b8dac7441675ce6",
+    "orderedUnique": 82548,
+    "orderedValid": 82548,
+    "first100": {
+      "projectedHours": 7.726023445832252,
+      "rows": 100,
+      "seconds": 33.69395310000982
+    },
+    "workerExited": true,
+    "dispatcherReleased": {
+      "at": "2026-12-03T15:39:15.828352+00:00",
+      "owner": {
+        "at": "2026-12-03T04:27:35.598175+00:00",
+        "createdTicks": 134407456551766379,
+        "pid": 200108
+      },
+      "wall": 40300.23647117615
+    },
+    "unit": {
+      "ended": "2026-12-03T15:39:15.816513+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 226148,
+      "seconds": 27871.420520544052,
+      "started": "2026-12-03T07:54:44.385328+00:00",
+      "state": "done",
+      "tries": 1
+    }
+  },
+  "G26": {
+    "owner": {
+      "at": "2026-12-03T15:39:20.226365+00:00",
+      "createdTicks": 134407859599792533,
+      "job": "G26",
+      "pid": 152036,
+      "script": "5ded3746f495590169f656e2421af11293e300f4ab827eba61970c4f7b3f25fb"
+    },
+    "dispatcher": {
+      "at": "2026-12-03T15:39:19.953204+00:00",
+      "createdTicks": 134407859595913892,
+      "pid": 10528
+    },
+    "queuePin": "9e9919d296b0a7b566f39e5b32fafb11e76e83bf8c0c6e97d282923a58bc35d8",
+    "gpuLockHeld": true,
+    "dispatcherLockHeld": true,
+    "handoff": {
+      "at": "2026-12-03T15:39:19.575139+00:00",
+      "launcherPid": 166708,
+      "previous": {
+        "at": "2026-12-03T04:27:35.598175+00:00",
+        "createdTicks": 134407456551766379,
+        "pid": 200108
+      },
+      "queuePin": "9e9919d296b0a7b566f39e5b32fafb11e76e83bf8c0c6e97d282923a58bc35d8",
+      "registrationCommit": "633b34b76a7825bad30c7577fc5cc42b1652aaa7"
+    },
+    "first100": {
+      "projectedHours": 3.316883472129617,
+      "rows": 100,
+      "seconds": 36.3848513000994
+    },
+    "progress": {
+      "at": "2026-12-03T16:42:43.755730+00:00",
+      "residentBytes": 5994383931,
+      "rows": 10241,
+      "total": 32818,
+      "valid": 10239
+    },
+    "heartbeat": {
+      "at": "2026-12-03T16:42:48.099320+00:00",
+      "hwThermal": "Not Active",
+      "powerW": 173.62,
+      "swThermal": "Not Active",
+      "temperatureC": 63.75,
+      "unsafe": false
+    }
+  },
+  "workstationCPU": {
+    "released": {
+      "at": "2026-12-03T15:39:25.175461+00:00",
+      "owner": {
+        "at": "2026-12-03T10:37:36.544622+00:00",
+        "createdTicks": 134407678561385725,
+        "pid": 20392
+      },
+      "wall": 18108.637726783752
+    },
+    "status": {
+      "idleSeconds": 18090.384611845016,
+      "lane": "workstation_cpu",
+      "owner": {
+        "at": "2026-12-03T10:37:36.544622+00:00",
+        "createdTicks": 134407678561385725,
+        "pid": 20392
+      },
+      "queuePin": "22b465eec5f0aa75ba0212325a934e52b2249c285e8f3d1b2d118b1d9c824b38",
+      "units": {
+        "handoff-G26": {
+          "ended": "2026-12-03T15:39:20.154186+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 134348,
+          "seconds": 1.000359058380127,
+          "started": "2026-12-03T15:39:19.142822+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G24": {
+          "ended": "2026-12-03T10:37:43.563634+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 157812,
+          "seconds": 7.00217080116272,
+          "started": "2026-12-03T10:37:36.552385+00:00",
+          "state": "done",
+          "tries": 1
+        },
+        "upload-G25": {
+          "ended": "2026-12-03T15:39:25.167375+00:00",
+          "exit": 0,
+          "nativeExited": true,
+          "pid": 37280,
+          "seconds": 5.001818656921387,
+          "started": "2026-12-03T15:39:20.156566+00:00",
+          "state": "done",
+          "tries": 1
+        }
+      },
+      "updated": "2026-12-03T15:39:25.173377+00:00"
+    }
+  },
+  "uploadG25": {
+    "at": "2026-12-03T15:39:24.796055+00:00",
+    "files": {
+      "done.json": "b70e15203a200f91ea51e764de0050e13a8e0c0c40be8357a305fd2b5aba1b16",
+      "rows.jsonl": "8a311acdf871d6807a452a4f9d747931d9c31ccfb83a9a1147451fdc39006700"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "block": 12,
+  "status": "Final candidate files and snapshots verified against the drafts. Awaiting committed registration and fresh admission.",
+  "lanes": {
+    "spark_cpu": {
+      "queuePin": "cb74fde0144b4fefb120e333e2a5cf8883eb8b5bfde8e1510957eef06da6b6d3",
+      "snapshotFiles": 81,
+      "units": [
+        "card-TP109-coso-social",
+        "prepare-G27-order",
+        "card-TP113-TP102c-length-chat",
+        "card-TP113-TP102c-length-events"
+      ],
+      "estimatedHours": {
+        "card-TP109-coso-social": null,
+        "prepare-G27-order": null,
+        "card-TP113-TP102c-length-chat": null,
+        "card-TP113-TP102c-length-events": null
+      },
+      "candidateQueuePin": "3861f8a392cd4b22a39d5e0eac28e156c6f8ac8ed85ac773d6377da7cf0acf1e",
+      "candidateSnapshotMatchesDraft": true
+    },
+    "spark_gpu": {
+      "queuePin": "d0bd060da6d6cfdb0b3f403f601a40754ef17df876261916c0f0fde491b669dc",
+      "snapshotFiles": 81,
+      "units": [
+        "Q46"
+      ],
+      "estimatedHours": {
+        "Q46": 8.3
+      },
+      "candidateQueuePin": "48e62ef9ffd518f2d2fd50a70ab5fae528b5514c7b3312f49e0af1f88fcacc84",
+      "candidateSnapshotMatchesDraft": true
+    },
+    "workstation_cpu": {
+      "queuePin": "00b2a26f2cc93fde76b4c292dd057aa324817d3d1b2bd5da54277f06ace3a4e1",
+      "snapshotFiles": 625,
+      "units": [
+        "upload-G26",
+        "fetch-G27-order",
+        "handoff-G27"
+      ],
+      "estimatedHours": {
+        "upload-G26": null,
+        "fetch-G27-order": null,
+        "handoff-G27": null
+      },
+      "candidateQueuePin": "30ac1d99911018bad65f6e695d8d835d0d61df625555b0825ae0a4ab2be8bebe",
+      "candidateSnapshotMatchesDraft": true
+    },
+    "workstation_gpu": {
+      "queuePin": "03b196244ff637423df3f851baf9079e738735a5fd2eb55c100b75837602788e",
+      "snapshotFiles": 625,
+      "units": [
+        "G27"
+      ],
+      "estimatedHours": {
+        "G27": 6.0
+      },
+      "candidateQueuePin": "27de89f1324cb63aac2c16f2aeea10f1837f5ffb33fc8f32135f00259f88329e",
+      "candidateSnapshotMatchesDraft": true
+    }
+  },
+  "remoteStaticInputsMatched": 22,
+  "focusedTestsPassed": 15,
+  "cutoffUnix": 1796486400,
+  "waiting": [
+    "G26 receipt and predecessor exit before upload and GPU handoff",
+    "G27 prefix preparation and verified copy",
+    "Q24b completion and original dispatcher exit before Q46"
+  ],
+  "limits": [
+    "CPU runtimes are unmeasured.",
+    "The source-order rule groups conversations by first appearance and preserves original order within each. Only the first 50,000 ID/text pairs are copied.",
+    "The atlas uses personal narratives averaged per writer and the three TP97 social scores. It is a partial source atlas.",
+    "The length comparisons exclude ties at each source median and retain the original scaling."
+  ]
+}

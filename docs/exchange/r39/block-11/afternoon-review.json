@@ -1,0 +1,61 @@
+{
+  "deliveredUTC": "2026-12-03T22:40:38.485Z",
+  "checkedUTC": "2026-12-03T22:41:51.746732+00:00",
+  "spark": {
+    "checkedUTC": "2026-12-03T22:41:50.874870+00:00",
+    "gpu": {
+      "workerLive": true,
+      "dispatcherLive": true,
+      "gpuFree": false,
+      "runnerFree": false,
+      "progress": {
+        "at": "2026-12-03T22:41:27.735589+00:00",
+        "residentBytes": 21392869292,
+        "rows": 123681,
+        "total": 131703,
+        "valid": 123675
+      },
+      "terminal": false,
+      "released": false
+    },
+    "cpuReleased": true,
+    "cpuUnits": {
+      "card-TP105-opening-count": "done",
+      "card-TP110-TP100-stories-agreed": "done",
+      "card-TP113-TP100-stories-tags-in": "done"
+    },
+    "safetyStop": false,
+    "block12Armed": false,
+    "g27OrderReady": false,
+    "g26Transferred": false
+  },
+  "workstation": {
+    "workstation_gpu": {
+      "released": true,
+      "units": {
+        "G26": "done"
+      }
+    },
+    "workstation_cpu": {
+      "released": true,
+      "units": {
+        "handoff-G26": "done",
+        "upload-G24": "done",
+        "upload-G25": "done"
+      }
+    },
+    "ownG26Exited": true,
+    "sharedGpuFree": true,
+    "block12Armed": false,
+    "g27Started": false,
+    "safetyStop": false,
+    "gearHold": false
+  },
+  "candidateQueuePins": {
+    "spark_cpu": "3861f8a392cd4b22a39d5e0eac28e156c6f8ac8ed85ac773d6377da7cf0acf1e",
+    "spark_gpu": "48e62ef9ffd518f2d2fd50a70ab5fae528b5514c7b3312f49e0af1f88fcacc84",
+    "workstation_cpu": "7390c0a693d10ca44e39a61d6bf077f82c90db2d3b6a23a5551421940a6bff3d",
+    "workstation_gpu": "e2f4fe7ef7ed8bf1a6b1ebd99928b36c375d745cdf8a064159aeb42b40141b4c"
+  },
+  "sourceG26": "197e0231807048290b701f85f0ddb5a6c81db493facc30a0c2a48d9420d771c9"
+}

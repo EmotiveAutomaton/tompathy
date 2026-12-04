@@ -1735,6 +1735,7 @@ def group_links_report(s, linear=False):
 
 
 def build(s):
+    from r40_reports import reports as leg_reports
     from day_author_reports import reports as author_reports
     from day_history import reports as history_reports
     from day_standing_reports import reports as standing_reports
@@ -1769,6 +1770,7 @@ def build(s):
             *standing_reports(s, Report, table, aggregate, VALID),
             *history_reports(s),
             *week_reports(s, Report),
+            *leg_reports(s, Report),
             *blog_sentence_report(s),
             feature_delivery(s),
         ],
@@ -1821,6 +1823,9 @@ def build(s):
         next_step = "Rebuilt from the linked aggregate. No inference is needed."
         if r.code.startswith("R39-"):
             hold = "Weekly source, coverage or scientific result filed under the November 29 registration."
+            next_step = r.held
+        elif r.code.startswith("R40-"):
+            hold = "Round 40 source, coverage or scientific result under the December 3 registration."
             next_step = r.held
         elif r.code == "EV4":
             hold = "The feature handoff used dictionary hashes pending the corpus terms check."

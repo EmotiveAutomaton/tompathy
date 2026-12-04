@@ -10,10 +10,56 @@ from unittest.mock import patch
 import numpy as np
 import w39_transfer as transfer
 import w39_worry_followup as study
+import w39_talk_order as talk
+from w39_anxiety_loss import length_groups
+from w39_atlas import writer_means
 from scipy.stats import spearmanr
 from w39_transfer import TARGETS
 
 OPS = Path(__file__).resolve().parents[1] / ".local/week-20261129/bundle/ops"
+
+
+class BlockTwelve(unittest.TestCase):
+    def test_word_median_joins_on_id_and_excludes_ties(self):
+        rows = [{"id": k, "text": "a " * n} for k, n in zip("xyzw", [1, 2, 2, 4])]
+        groups, info = length_groups(list("wzyx"), rows)
+        self.assertEqual(info, {"medianWords": 2, "tied": 2, "originalTexts": 4})
+        np.testing.assert_array_equal(groups["above"], [True, False, False, False])
+        np.testing.assert_array_equal(groups["below"], [False, False, False, True])
+        with self.assertRaises(ValueError):
+            length_groups(list("wwyx"), rows)
+
+    def test_writer_weighting_keeps_missing_people_and_unequal_text_counts(self):
+        writer = np.array([2, 0, 2])
+        values = np.array([[2., 6.], [1., 2.], [4., 8.]])
+        got = writer_means(values, writer, np.bincount(writer, minlength=3))
+        np.testing.assert_allclose(got, [[1., 2.], [np.nan, np.nan], [3., 7.]], equal_nan=True)
+
+    def test_conversation_order_and_duplicate_rejection(self):
+        rows = [{"id": k, "conversation": c, "text": k, "extra": "unused"}
+                for k, c in (("a", "x"), ("b", "y"), ("c", "x"))]
+        expected = [{"id": k, "text": k} for k in ("a", "c", "b")]
+        self.assertEqual(talk.group_conversations(rows, 3, lambda: None), expected)
+        with self.assertRaises(ValueError):
+            talk.group_conversations(rows + rows[:1], 4, lambda: None)
+
+    def test_both_readers_bind_the_same_prefix_and_reject_a_changed_order(self):
+        rows = [{"id": k, "text": k} for k in ("a", "c", "b")]
+        with tempfile.TemporaryDirectory() as folder, patch.object(talk, "ordered_rows", return_value=rows), \
+             patch.object(talk, "TOTAL", 3), patch.object(talk, "PREFIX", 2):
+            week = Path(folder)
+            guard = lambda: None
+            talk.prepare(week, guard)
+            marker = week / "copies/G27-order.json"
+            first = marker.read_bytes()
+            talk.prepare(week, guard)
+            self.assertEqual(marker.read_bytes(), first)
+            self.assertEqual(talk.roster(week, "G27", guard), talk.roster(week, "Q51", guard)[:2])
+            changed = json.loads(first)
+            changed["prefixOrderPin"] = talk.id_pin(rows[1:])
+            marker.write_text(json.dumps(changed))
+            with self.assertRaises(ValueError):
+                talk.roster(week, "G27", guard)
 
 
 class WorryFollowup(unittest.TestCase):

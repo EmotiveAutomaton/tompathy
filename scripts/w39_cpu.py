@@ -31,8 +31,11 @@ def fetch(week, name):
     folder.mkdir(exist_ok=True, parents=True)
     marker = name + ".json"
     remote = REMOTE + "/copies/"
+    options = ["-o", "BatchMode=yes"]
+    if config := os.environ.get("W39_SPARK_SSH_CONFIG"):
+        options += ["-F", config]
     probe = subprocess.run(
-        ["ssh", "-o", "BatchMode=yes", "spark", "test", "-f", remote + marker],
+        ["ssh", *options, "spark", "test", "-f", remote + marker],
         check=False,
     )
     if probe.returncode == 1:
@@ -40,7 +43,7 @@ def fetch(week, name):
     probe.check_returncode()
     tmp = folder / (marker + ".partial")
     scp = lambda src, dst: subprocess.run(
-        ["scp", "-q", "-o", "BatchMode=yes", src, str(dst)], check=True
+        ["scp", "-q", *options, src, str(dst)], check=True
     )
     scp("spark:" + remote + marker, tmp)
     registered = os.environ.get("W39_FETCH_MARKER_PIN")
@@ -159,7 +162,7 @@ def work(week, kind, name):
         if kind == "upload":
             upload(week, name)
             return 0
-        if kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement", "event-targets", "key-timing", "isear-agreement"):
+        if kind != "card40" and (kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement", "event-targets", "key-timing", "isear-agreement")):
             raise ValueError("Unexpected workstation unit")
         repo = week.parent.parent
         spec = importlib.util.spec_from_file_location(
@@ -177,8 +180,13 @@ def work(week, kind, name):
             with counted.lease(
                 repo.parent / "SoundingLine/sounding-line",
                 attempt,
-                card="ToMpathy-R39-event-input",
+                card="ToMpathy-R40-" + name if kind == "card40" else "ToMpathy-R39-event-input",
             ):
+                if kind == "card40":
+                    from w39_leg40 import card
+
+                    cpu_guard()
+                    return card(week, name, cpu_guard)
                 if name == "events":
                     from w39_event import prepare
                 elif name == "event-targets":
@@ -233,6 +241,10 @@ def work(week, kind, name):
                         raise lane.Busy("Spark CPU memory floor or reader C")
 
             check_cpu()
+            if kind == "card40":
+                from w39_leg40 import card
+
+                return card(week, name, check_cpu)
             if kind == "source":
                 from w39_rosters import save_texts, staged
 
@@ -243,6 +255,10 @@ def work(week, kind, name):
                     "real-world-worry-waves",
                 ):
                     save_texts(week / "copies", name, staged(week, name))
+            elif kind == "prepare" and name == "G27-order":
+                from w39_talk_order import prepare
+
+                prepare(week, check_cpu)
             elif kind == "prepare" and name == "TP108-inputs":
                 from w39_standing_inputs import prepare
 
@@ -299,7 +315,8 @@ def work(week, kind, name):
                             "TP100-events","TP113-TP100-tags-in","TP100-stories","TP109-waves-scales","TP109-support-balances","TP109-support-items","TP110-TP100-agreed","TP102c-chat","TP102c-events","TP108a-observed","TP106","TP77-isear","TP109-wave-event-impact","TP110-TP92c-shuffles","TP113-TP92c-length","TP113-TP92c-study",
                             "TP109-wave-concern-items","TP110-TP102c-agreed-chat","TP110-TP102c-agreed-events",
                             "TP113-TP102c-tags-in-chat","TP113-TP102c-tags-in-events","TP105-opening-count",
-                            "TP113-TP100-stories-tags-in","TP110-TP100-stories-agreed"):
+                            "TP113-TP100-stories-tags-in","TP110-TP100-stories-agreed","TP109-coso-social",
+                            "TP113-TP102c-length-chat","TP113-TP102c-length-events"):
                     saved = attempt / "worker-result.json"
                     code = guarded_child([sys.executable,"-B",str(Path(__file__).with_name("w39_study_worker.py")),
                                           str(week),name,str(saved)],check_cpu)

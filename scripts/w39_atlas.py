@@ -9,7 +9,7 @@ from scipy.special import expit
 from w39_cards import CHANNELS
 from w39_episodes import GROUPS, group_scores, number
 from w39_frozen import Q21, REG
-from w39_source import SCALES, SUPPORT, WAVES, present
+from w39_source import COSO, SCALES, SUPPORT, WAVES, present
 from w39_waves import frozen, per_text
 
 
@@ -46,6 +46,8 @@ def wave_concern_items(rows, names):
 def measure(week, card, check):
     import op_own_cross as own
 
+    if card == "TP109-coso-social":
+        return coso_social(week, card, check, own)
     source = {"TP109-waves-scales": WAVES, "TP109-wave-event-impact": WAVES,
               "TP109-wave-concern-items": WAVES, "TP109-support-balances": SUPPORT,
               "TP109-support-items": SUPPORT}[card]
@@ -113,6 +115,41 @@ def measure(week, card, check):
             for k in ("satisfaction", "frustration", "balance")
             for n in ("autonomy", "competence", "relatedness")
         ]
+    return atlas(own, card, d, names, y, who, check, {"texts": len(y)})
+
+
+def coso_social(week, card, check, own):
+    from w39_coso_vectors import ORIGINAL
+    from w39_social import SCORES, survey
+
+    rows, d = frozen(week, COSO, ("x", "ten", "tagLogits", "worry"), check)
+    _, vectors = frozen(week, COSO, ("needX",), check, job="Q37-coso-vectors", original_pin=ORIGINAL)
+    d.update(vectors)
+    people, writer = np.unique([r["writer"] for r in rows], return_inverse=True)
+    y, coverage = survey(week, rows, people)
+    if len(people) != 1506 or len(rows) != 11775:
+        raise ValueError("CoSoWELL source census differs")
+    personal = np.array([r["kind"] != "cookie" for r in rows])
+    idx = writer[personal]
+    counts = np.bincount(idx, minlength=len(people))
+
+    def by_writer(values):
+        return writer_means(values[personal], idx, counts)
+
+    result = atlas(own, card, d, list(SCORES), y, np.arange(len(people)), check,
+                   {"texts": len(idx), "sourceTexts": len(rows), "surveyJoin": coverage}, by_writer)
+    result["scope"] = ("Use TP97's writer-level mean across personal narratives and its exact "
+                       "writer/session survey joins for contact, network and loneliness. "
+                       "Each writer contributes at most once to a pair. Picture descriptions are excluded.")
+    return result
+
+
+def writer_means(values, idx, counts):
+    sums = np.column_stack([np.bincount(idx, weights=col, minlength=len(counts)) for col in values.T])
+    return np.divide(sums, counts[:, None], out=np.full_like(sums, np.nan), where=counts[:, None] > 0)
+
+
+def atlas(own, card, d, names, y, who, check, counts, aggregate=lambda values: values):
     require_pin(fit.ROOT / "registration.json", REG)
     pins = lane.read(fit.ROOT / "registration.json")["models"]
     for name in ("tags.npz", "channels.npz"):
@@ -133,22 +170,22 @@ def measure(week, card, check):
         expit(d["x"] @ cw.T + cb), d["ten"], atol=1e-5
     ) or not np.allclose(d["needX"] @ tw.T + tb, d["tagLogits"], atol=1e-5):
         raise ValueError("Original readings did not reproduce")
-    scores = np.column_stack([d["ten"], group_scores(d["tagLogits"])])
+    scores = aggregate(np.column_stack([d["ten"], group_scores(d["tagLogits"])]))
     pairs = [(a, b) for a in range(scores.shape[1]) for b in range(y.shape[1])]
     rot = np.empty((1000, *scores.shape), dtype=float)
     for i in range(len(rot)):
         check()
         weights = heads(np.vstack([cw, tw]), "TP109", "rot", i)
-        rot[i] = np.column_stack(
+        rot[i] = aggregate(np.column_stack(
             [
                 expit(d["x"] @ weights[:10].T + cb),
                 group_scores(d["needX"] @ weights[10:].T + tb),
             ]
-        )
+        ))
     result = own.run(scores, y, pairs, who, R_rot=rot, B=2000, seed=23)
     check()
     worry = own.run(
-        d["worry"].reshape(-1, 1),
+        aggregate(d["worry"].reshape(-1, 1)),
         y,
         [(0, j) for j in range(y.shape[1])],
         who,
@@ -158,7 +195,7 @@ def measure(week, card, check):
     return {
         "card": card,
         "counts": {
-            "texts": len(y),
+            **counts,
             "writers": len(np.unique(who)),
             "validRatings": np.isfinite(y).sum(0).tolist(),
         },

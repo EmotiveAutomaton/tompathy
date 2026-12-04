@@ -62,11 +62,21 @@ def agreed(left, right):
     return np.where((left >= 0) & (left == right), left, -1)
 
 
+def length_groups(ids, rows):
+    lengths = {r["id"]: len(r["text"].split()) for r in rows}
+    if len(rows) != len(lengths) or len(ids) != len(set(ids)) or set(ids) != lengths.keys():
+        raise ValueError("Text lengths and the original named-loss roster differ")
+    size = np.array([lengths[i] for i in ids])
+    median = float(np.median(size))
+    return {"below": size < median, "above": size > median}, {
+        "medianWords": median, "tied": int((size == median).sum()), "originalTexts": len(size)}
+
+
 def measure(week, card, check):
     import op_cell_contrast as contrast
 
     variant, source_name = card.rsplit("-", 1)
-    if variant not in ("TP102c", "TP110-TP102c-agreed", "TP113-TP102c-tags-in"):
+    if variant not in ("TP102c", "TP110-TP102c-agreed", "TP113-TP102c-tags-in", "TP113-TP102c-length"):
         raise ValueError("Unregistered named-loss comparison")
     panel = {"chat": "ed", "events": "envent"}[source_name]
     require_pin(week / "cards/TP101/gate/gate.json", GATE)
@@ -151,29 +161,37 @@ def measure(week, card, check):
                         "and named loss. Assigned words use need and direction.")
     elif variant == "TP113-TP102c-tags-in":
         out["scope"] = "The original channel weights retain their tag directions. All other choices are fixed."
+    sections = None
+    if variant == "TP113-TP102c-length":
+        from w39_selected_field import roster
+
+        sections, info = length_groups(ids, roster(week, panel))
+        out["scope"] = ("Compare texts strictly below and above the whole source panel’s median "
+                        "whitespace word count. Exclude ties and preserve the full-panel channel scaling.")
+        out["counts"]["lengthSplit"] = info
+        for name, mask in sections.items():
+            info[name] = {"texts": int(mask.sum()), "writers": len(np.unique(writer[mask])),
+                          "anxious": int((anxious & mask).sum())}
+            for role, pair in by_role.items():
+                good = mask & (pair >= 0).all(axis=1)
+                loss = good & (pair[:, 1] == list(CHANGE).index("loss"))
+                gain = good & (pair[:, 1] == list(CHANGE).index("gain"))
+                diff = float(y[loss, 0].mean() - y[gain, 0].mean())
+                if not diff > 0:
+                    raise ValueError("The subset failed the named-loss positive control")
+                controls[name + "/" + role] = diff
     rotations = np.empty((200, len(x), len(labels)), dtype=np.float64)
     for index in range(200):
         check()
         rotations[index] = standardized(x @ heads(residual, "TP102", "rot", index).T)
 
     def compare(key, index, cell_a, cell_b, strata, kind):
-        check()
-        v = contrast.run(
-            y[:, index],
-            cell_a,
-            cell_b,
-            strata,
-            writer,
-            y_rot=rotations[:, :, index],
-            B=2000,
-            seed=23,
-        )
-        out["tables"][key] = {
-            "result": v,
-            "verdict": contrast.verdict(
-                v, kind, m=0.10 if kind == "no_higher" else None
-            ),
-        }
+        for name, mask in (sections or {"": slice(None)}).items():
+            check()
+            v = contrast.run(y[mask, index], cell_a[mask], cell_b[mask], strata[mask], writer[mask],
+                             y_rot=rotations[:, mask, index], B=2000, seed=23)
+            out["tables"][name + "/" + key if name else key] = {
+                "result": v, "verdict": contrast.verdict(v, kind, m=0.10 if kind == "no_higher" else None)}
 
     for role, mark in selected.items():
         need, direction = by_role[role].T
@@ -200,7 +218,8 @@ def measure(week, card, check):
     if variant != "TP102c":
         prior = lane.read(week / "cards" / ("TP102c-" + source_name) / "result.json")
         for key, row in out["tables"].items():
-            role, contrast_name = key.split("/", 1)
+            primary_key = key.split("/", 1)[1] if sections else key
+            role, contrast_name = primary_key.split("/", 1)
             refs = ("B", "W") if role == "agreed" else (role,)
             row["primaryVerdicts"] = {r: prior["tables"][r + "/" + contrast_name]["verdict"]["word"]
                                       for r in refs}

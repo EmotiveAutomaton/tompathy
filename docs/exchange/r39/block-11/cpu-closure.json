@@ -1,0 +1,120 @@
+{
+  "status": {
+    "idleSeconds": 0.0,
+    "lane": "spark_cpu",
+    "owner": {
+      "at": "2026-12-03T10:37:35.431123+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 2994738,
+      "startTicks": "125443515"
+    },
+    "queuePin": "12e218d4c0c9a95766bf0908368c0c96cdcec18f3b094571f966f3800c87a729",
+    "units": {
+      "card-TP105-opening-count": {
+        "ended": "2026-12-03T10:37:38.454442+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 2994745,
+        "seconds": 3.000706195831299,
+        "started": "2026-12-03T10:37:35.449219+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP110-TP100-stories-agreed": {
+        "ended": "2026-12-03T10:40:25.510006+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 2995291,
+        "seconds": 167.04392218589783,
+        "started": "2026-12-03T10:37:38.461483+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP113-TP100-stories-tags-in": {
+        "ended": "2026-12-03T10:45:40.612474+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 2997186,
+        "seconds": 315.0814542770386,
+        "started": "2026-12-03T10:40:25.526364+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    },
+    "updated": "2026-12-03T10:45:40.634581+00:00"
+  },
+  "exit": {
+    "at": "2026-12-03T10:45:40.638203+00:00",
+    "owner": {
+      "at": "2026-12-03T10:37:35.431123+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 2994738,
+      "startTicks": "125443515"
+    },
+    "wall": 485.207257270813
+  },
+  "done": {
+    "at": "2026-12-03T10:45:40.630651+00:00",
+    "listed": 3,
+    "owner": {
+      "at": "2026-12-03T10:37:35.431123+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 2994738,
+      "startTicks": "125443515"
+    },
+    "units": {
+      "card-TP105-opening-count": {
+        "ended": "2026-12-03T10:37:38.454442+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 2994745,
+        "seconds": 3.000706195831299,
+        "started": "2026-12-03T10:37:35.449219+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP110-TP100-stories-agreed": {
+        "ended": "2026-12-03T10:40:25.510006+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 2995291,
+        "seconds": 167.04392218589783,
+        "started": "2026-12-03T10:37:38.461483+00:00",
+        "state": "done",
+        "tries": 1
+      },
+      "card-TP113-TP100-stories-tags-in": {
+        "ended": "2026-12-03T10:45:40.612474+00:00",
+        "exit": 0,
+        "nativeExited": true,
+        "pid": 2997186,
+        "seconds": 315.0814542770386,
+        "started": "2026-12-03T10:40:25.526364+00:00",
+        "state": "done",
+        "tries": 1
+      }
+    }
+  },
+  "runnerReleased": true,
+  "vectorLeaseFree": true,
+  "artifacts": {
+    "TP110-TP100-stories-agreed": {
+      "result.json": "db01aa4154a70e7ad627a8e653338e5f81054e1d6f0f52eb7bf7f573de24b4ef",
+      "table.tsv": "a91942c5de7c189bddf6478944c20fb8c2d4f5eaff97c690e2632983b60bd08a",
+      "checks.json": "5438542823ee046e8abae6135ee99351417c2b3f03f2cb8316833f20e29a2961",
+      "workerReceipt": "8253f210fc7692131b689af73c55c9c0489c6ca38b8e872a38e4170bc9697b99"
+    },
+    "TP113-TP100-stories-tags-in": {
+      "result.json": "e6bd31d3c00b80554a7672e1865dd58220d4d86e6b7f2de3ca03f218e9901522",
+      "table.tsv": "b8486944a4b58b13a2f0bec95260a0b06252a4ed9a23d0b2d9d3acdef522b772",
+      "checks.json": "4d668118b38ea2a41a0d83dff77958c697b92925f6697abd9b2ab714f0591e9f",
+      "workerReceipt": "56c95eec7b1a5505aa8df7b270ddb935a5826c10b582f20d7ddb2ae0ace0a5e6"
+    }
+  },
+  "aggregatePins": {
+    "TP110-TP100-stories-agreed": "9843d1d5a975bbe32cd122a53a6823a1719873dfaad313a08d66fc6d5fbf48e6",
+    "TP113-TP100-stories-tags-in": "c1c666d8c218e279f8879e65810defae8bb9b275d5923c64b7482e630258aad1"
+  },
+  "checkedUTC": "2026-12-03T13:02:05.194099+00:00",
+  "failed": []
+}

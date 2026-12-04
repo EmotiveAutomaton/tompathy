@@ -45,6 +45,11 @@ def measure(week, card, check):
     primary = "TP100-stories" if stories else "TP100-events"
     if not sensitivity and not companion and card not in ("TP100-events", "TP100-stories"):
         raise ValueError("Unexpected transfer unit")
+    panels, counts = load_panels(week, stories, sensitivity, companion, check)
+    return score_panels(week, card, primary, panels, counts, check, op)
+
+
+def load_panels(week, stories, sensitivity, companion, check):
     root, source = load(week)
     meta = lane.read(week / "copies/key-timing.json")
     file = week / "copies" / meta["file"]
@@ -76,6 +81,7 @@ def measure(week, card, check):
                     "x": x,
                     "w": residual,
                     "y": x @ residual.T,
+                    "scores": scores,
                     "labels": labels,
                     "keys": keys,
                     "writer": writer,
@@ -97,6 +103,13 @@ def measure(week, card, check):
             story["keys"] = {"agreed": agreed_keys(story["keys"])}
             counts["stories"]["agreedUsable"] = int((story["keys"]["agreed"]["need"] >= 0).sum())
         panels.append(story)
+    return panels, counts
+
+
+def score_panels(week, card, primary, panels, counts, check, op):
+    stories = card in ("TP100-stories", "TP113-TP100-stories-tags-in", "TP110-TP100-stories-agreed")
+    sensitivity = card in ("TP113-TP100-tags-in", "TP113-TP100-stories-tags-in")
+    companion = card in ("TP110-TP100-agreed", "TP110-TP100-stories-agreed")
     ed, ev = panels
     labels = ["SADNESS", "PRIDE"] + [
         k for k in ev["labels"] if k not in ("SADNESS", "PRIDE")
@@ -185,7 +198,7 @@ def measure(week, card, check):
         "counts": counts,
         "control": controls,
         "tables": tables,
-        "timingRule": meta["rule"]
+        "timingRule": lane.read(week / "copies/key-timing.json")["rule"]
         if not stories
         else "Chat uses unanimous timing. Each changed story sentence uses its original Q30 timing.",
         "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",

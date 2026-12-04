@@ -172,6 +172,12 @@ def run(week, job, name):
             guard = Guard()
 
             def work():
+                from w39_leg40 import JOBS
+
+                if job in JOBS:
+                    from w39_leg40_gpu import run as leg40
+
+                    return leg40(week, out, job, guard)
                 if job == "Q37-coso-vectors":
                     from w39_coso_vectors import run as coso_vectors
 
@@ -180,7 +186,7 @@ def run(week, job, name):
                     from w39_selected_field import run as selected
 
                     return selected(week, out, name, "B" if job == "Q42" else "W", guard)
-                if job == "G25":
+                if job in ("G25", "Q46"):
                     from w39_rosters import registered_blog_sentences
                     from w39_selected_field import GATE
 
@@ -188,10 +194,12 @@ def run(week, job, name):
                     gpu.require_pin(gate, GATE)
                     fields = lane.read(gate)["parameters"]
                     if [(k, v["wording"]) for k, v in fields.items() if v["ask"]] != [("loss_named", 2)]:
-                        raise ValueError("G25 field or wording differs from TP101")
+                        raise ValueError("Blog field or wording differs from TP101")
                     items = registered_blog_sentences(week, guard.check)
-                    receipt = arm(week, out / "W-loss_named", items, "W", "loss_named", guard)
-                    return dict(aggregate(out, items, {"W-loss_named": receipt}), gatePin=GATE)
+                    role = "W" if job == "G25" else "B"
+                    key = role + "-loss_named"
+                    receipt = arm(week, out / key, items, role, "loss_named", guard)
+                    return dict(aggregate(out, items, {key: receipt}), gatePin=GATE)
                 if job == "Q38-embeddings":
                     return {"definitionEmbeddings": embeds(out, guard)}
                 if job in {"Q37s", "Q37"}:
@@ -222,6 +230,11 @@ def run(week, job, name):
 
                     items = forum_isear_need(week)
                     roles = ["W"]
+                elif job in ("G27", "Q51"):
+                    from w39_talk_order import roster
+
+                    items = roster(week, job, guard.check)
+                    roles = ["W" if job == "G27" else "B"]
                 elif job in ("Q45", "Q24b"):
                     items = blogs(week, job, guard.check)
                     roles = ["B"]

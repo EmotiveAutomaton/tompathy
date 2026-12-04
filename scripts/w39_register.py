@@ -18,6 +18,8 @@ SCRIPTS = [
     "word_table_lane",
     "spark-reader-job",
     "rapid_gpu",
+    "rapid_blog_gpu",
+    "rapid_sentences",
     "rapid_marks",
     "rapid_q24b",
     "rapid_nulls",

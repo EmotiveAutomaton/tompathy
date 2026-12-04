@@ -1,0 +1,707 @@
+{
+  "result": {
+    "card": "TP110-TP100-stories-agreed",
+    "control": {
+      "agreed/PRIDE": true,
+      "agreed/SADNESS": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "agreed": 6976
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "stories": {
+        "agreedUsable": 15756,
+        "allSentences": 49395,
+        "sentences": 25910,
+        "valid": {
+          "B": 25889,
+          "W": 25906
+        },
+        "writers": 2654
+      }
+    },
+    "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+    "missing": "SHAME has no active event head; its rule and rotated comparison are undefined.",
+    "tables": {
+      "agreed/CARE": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2630415253379388,
+          "band_lo": 0.00759688669563327,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.4007026977147771,
+            0.41037539460221595,
+            0.41627063675566894,
+            0.3998045574787727,
+            0.41094294444921486,
+            0.40199611324024337,
+            0.40619831523568195
+          ],
+          "diff_ONE_NONE": 0.002123125316503327,
+          "diff_ONE_NONE_hi": 0.011654208453115945,
+          "diff_ONE_NONE_lo": -0.007066893017039081,
+          "diff_SEV_NONE": 0.09175980469567063,
+          "diff_SEV_NONE_hi": 0.1038609380106724,
+          "diff_SEV_NONE_lo": 0.0800879667912623,
+          "diff_SEV_ONE": 0.0896366793791673,
+          "diff_SEV_ONE_hi": 0.10131370599409673,
+          "diff_SEV_ONE_lo": 0.07821575522368424,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 50.0,
+          "reason": "",
+          "skill_NONE": 0.18187914089334845,
+          "skill_NONE_hi": 0.19882341462487924,
+          "skill_NONE_lo": 0.16407865187206047,
+          "skill_ONE": 0.18400226620985177,
+          "skill_ONE_hi": 0.20200470998957423,
+          "skill_ONE_lo": 0.1654388640227403,
+          "skill_SEVERAL": 0.2736389455890191,
+          "skill_SEVERAL_hi": 0.2898705309780424,
+          "skill_SEVERAL_lo": 0.2576052586055727,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/DISGUST": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.26208407447855375,
+          "band_lo": -0.007611112171453368,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.5161837283579253,
+            0.49270598439016466,
+            0.5307689503736333,
+            0.4858431679409371,
+            0.5522761579072086,
+            0.4863971910233415,
+            0.5009950944330478
+          ],
+          "diff_ONE_NONE": 0.018670946788627185,
+          "diff_ONE_NONE_hi": 0.0275237684716127,
+          "diff_ONE_NONE_lo": 0.01022397593969645,
+          "diff_SEV_NONE": 0.022573501652264016,
+          "diff_SEV_NONE_hi": 0.031927240040926126,
+          "diff_SEV_NONE_lo": 0.013958748117946623,
+          "diff_SEV_ONE": 0.0039025548636368312,
+          "diff_SEV_ONE_hi": 0.010231350621559564,
+          "diff_SEV_ONE_lo": -0.0021391388630613963,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 12.0,
+          "reason": "",
+          "skill_NONE": 0.3158787442515754,
+          "skill_NONE_hi": 0.33185809135611094,
+          "skill_NONE_lo": 0.299947945076956,
+          "skill_ONE": 0.3345496910402026,
+          "skill_ONE_hi": 0.3499361229627853,
+          "skill_ONE_lo": 0.3187281601580705,
+          "skill_SEVERAL": 0.33845224590383943,
+          "skill_SEVERAL_hi": 0.3541155158602754,
+          "skill_SEVERAL_lo": 0.32228483446340533,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/FEAR": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.25481118114782714,
+          "band_lo": 0.00564110354996184,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.29287656082389335,
+            0.3132805020431218,
+            0.3342576662636817,
+            0.2945781459323833,
+            0.3844617645030536,
+            0.30700896226536034,
+            0.302130049792655
+          ],
+          "diff_ONE_NONE": 0.12643738416765615,
+          "diff_ONE_NONE_hi": 0.13812978263431258,
+          "diff_ONE_NONE_lo": 0.11462970258761684,
+          "diff_SEV_NONE": 0.1390067154194335,
+          "diff_SEV_NONE_hi": 0.1516635427029315,
+          "diff_SEV_NONE_lo": 0.12570908585959673,
+          "diff_SEV_ONE": 0.012569331251777338,
+          "diff_SEV_ONE_hi": 0.018405407797524767,
+          "diff_SEV_ONE_lo": 0.006985040040924842,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 70.5,
+          "reason": "",
+          "skill_NONE": 0.2929383462888277,
+          "skill_NONE_hi": 0.3098201716784529,
+          "skill_NONE_lo": 0.27652180515840397,
+          "skill_ONE": 0.41937573045648385,
+          "skill_ONE_hi": 0.43443591091816464,
+          "skill_ONE_lo": 0.40427885878239217,
+          "skill_SEVERAL": 0.4319450617082612,
+          "skill_SEVERAL_hi": 0.44652556624032536,
+          "skill_SEVERAL_lo": 0.41709328654100275,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/LUST": {
+        "changedFrom": [
+          "B"
+        ],
+        "disposition": "no need shown",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "no need shown"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2838468742174483,
+          "band_lo": 0.0041550843689294615,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.465554605134186,
+            0.47116815870149725,
+            0.47805727141895743,
+            0.4689060162447519,
+            0.483702907120724,
+            0.4683496503753422,
+            0.4663586013422825
+          ],
+          "diff_ONE_NONE": -0.027274637474303032,
+          "diff_ONE_NONE_hi": -0.019019300357930632,
+          "diff_ONE_NONE_lo": -0.035651851789725506,
+          "diff_SEV_NONE": -0.0004996923048399826,
+          "diff_SEV_NONE_hi": 0.008562883718043408,
+          "diff_SEV_NONE_lo": -0.009323129840289485,
+          "diff_SEV_ONE": 0.02677494516946305,
+          "diff_SEV_ONE_hi": 0.03368982584968455,
+          "diff_SEV_ONE_lo": 0.02061692861027961,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 2.0,
+          "reason": "",
+          "skill_NONE": 0.32617291501119294,
+          "skill_NONE_hi": 0.3418444707613244,
+          "skill_NONE_lo": 0.31006057501217316,
+          "skill_ONE": 0.2988982775368899,
+          "skill_ONE_hi": 0.3150341930125445,
+          "skill_ONE_lo": 0.28274369555717743,
+          "skill_SEVERAL": 0.32567322270635296,
+          "skill_SEVERAL_hi": 0.34068710542255354,
+          "skill_SEVERAL_lo": 0.3099646446427056,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/PLAY": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2741270508577701,
+          "band_lo": 0.004368021354480761,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.23098273669007247,
+            0.23189939195165474,
+            0.2523516610182029,
+            0.23184402285140746,
+            0.2609108261654004,
+            0.2268295114673408,
+            0.22521531003924072
+          ],
+          "diff_ONE_NONE": 0.004162198682445023,
+          "diff_ONE_NONE_hi": 0.011191434381447,
+          "diff_ONE_NONE_lo": -0.0028200911844963967,
+          "diff_SEV_NONE": 0.015653218041231015,
+          "diff_SEV_NONE_hi": 0.023674673879183362,
+          "diff_SEV_NONE_lo": 0.008021050076169935,
+          "diff_SEV_ONE": 0.011491019358785992,
+          "diff_SEV_ONE_hi": 0.017462383800386134,
+          "diff_SEV_ONE_lo": 0.005490075981960005,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 4.5,
+          "reason": "",
+          "skill_NONE": 0.1449460969406394,
+          "skill_NONE_hi": 0.1630325358868593,
+          "skill_NONE_lo": 0.12774339479129848,
+          "skill_ONE": 0.14910829562308442,
+          "skill_ONE_hi": 0.16707775321069374,
+          "skill_ONE_lo": 0.1322348766660635,
+          "skill_SEVERAL": 0.1605993149818704,
+          "skill_SEVERAL_hi": 0.17787554047980664,
+          "skill_SEVERAL_lo": 0.14394506144492128,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/PRIDE": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2503926003282663,
+          "band_lo": 0.0025504065697473086,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.47768838534772246,
+            0.46869954860312685,
+            0.4679112317803195,
+            0.4564788722262603,
+            0.5075169724132313,
+            0.45686633526762527,
+            0.46400900572895837
+          ],
+          "diff_ONE_NONE": 0.022420931318312187,
+          "diff_ONE_NONE_hi": 0.029346076161447184,
+          "diff_ONE_NONE_lo": 0.01560101211047084,
+          "diff_SEV_NONE": 0.030674915100663225,
+          "diff_SEV_NONE_hi": 0.0385998864133488,
+          "diff_SEV_NONE_lo": 0.022978781978043056,
+          "diff_SEV_ONE": 0.008253983782351038,
+          "diff_SEV_ONE_hi": 0.0123238861335403,
+          "diff_SEV_ONE_lo": 0.004267622750635483,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 12.5,
+          "reason": "",
+          "skill_NONE": 0.3978065919957015,
+          "skill_NONE_hi": 0.4123126463577927,
+          "skill_NONE_lo": 0.38232534982466987,
+          "skill_ONE": 0.4202275233140137,
+          "skill_ONE_hi": 0.43519156290235683,
+          "skill_ONE_lo": 0.4042300813802578,
+          "skill_SEVERAL": 0.42848150709636473,
+          "skill_SEVERAL_hi": 0.44396861305485275,
+          "skill_SEVERAL_lo": 0.4120353716183985,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/RAGE": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "met"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "undecided"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2707317149052116,
+          "band_lo": 0.005906294392533015,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.5469122368949914,
+            0.5537982637456427,
+            0.556464145253833,
+            0.5401621234124053,
+            0.5609953793926881,
+            0.5440406886000297,
+            0.5471241605292146
+          ],
+          "diff_ONE_NONE": 0.003159482448362949,
+          "diff_ONE_NONE_hi": 0.008299291879656487,
+          "diff_ONE_NONE_lo": -0.002009064687006991,
+          "diff_SEV_NONE": 0.0239486192131112,
+          "diff_SEV_NONE_hi": 0.029272502543897974,
+          "diff_SEV_NONE_lo": 0.018289682045898478,
+          "diff_SEV_ONE": 0.02078913676474825,
+          "diff_SEV_ONE_hi": 0.025568511360078906,
+          "diff_SEV_ONE_lo": 0.016270065312729537,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 9.0,
+          "reason": "",
+          "skill_NONE": 0.3773477696482868,
+          "skill_NONE_hi": 0.39279128543341546,
+          "skill_NONE_lo": 0.36315624226123966,
+          "skill_ONE": 0.38050725209664976,
+          "skill_ONE_hi": 0.3958608053369383,
+          "skill_ONE_lo": 0.3662696432574985,
+          "skill_SEVERAL": 0.401296388861398,
+          "skill_SEVERAL_hi": 0.4163509315232193,
+          "skill_SEVERAL_lo": 0.38690573565045605,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/SADNESS": {
+        "changedFrom": [
+          "B",
+          "W"
+        ],
+        "disposition": "no need shown",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "missed"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.3017673958331683,
+          "band_lo": -0.0006703991399656239,
+          "chosen_need": 2,
+          "cv_skill": [
+            0.4273199719022872,
+            0.40827330399040507,
+            0.49526679611308677,
+            0.40795059953227253,
+            0.4519650894360568,
+            0.4099146455408174,
+            0.41329681579969135
+          ],
+          "diff_ONE_NONE": 0.04551948043598181,
+          "diff_ONE_NONE_hi": 0.05284610852649911,
+          "diff_ONE_NONE_lo": 0.03822144610468568,
+          "diff_SEV_NONE": 0.004816021449812413,
+          "diff_SEV_NONE_hi": 0.018445646327534832,
+          "diff_SEV_NONE_lo": -0.008191629915633603,
+          "diff_SEV_ONE": -0.040703458986169394,
+          "diff_SEV_ONE_hi": -0.032675156275458805,
+          "diff_SEV_ONE_lo": -0.04849632555799691,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 4.0,
+          "reason": "",
+          "skill_NONE": 0.3729508934425724,
+          "skill_NONE_hi": 0.38811771080995006,
+          "skill_NONE_lo": 0.35753938480281483,
+          "skill_ONE": 0.4184703738785542,
+          "skill_ONE_hi": 0.4335271928129509,
+          "skill_ONE_lo": 0.40360309354231505,
+          "skill_SEVERAL": 0.3777669148923848,
+          "skill_SEVERAL_hi": 0.3930748298941169,
+          "skill_SEVERAL_lo": 0.3627842557961801,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/SEEKING": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "missed"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.21607452847977288,
+          "band_lo": -0.0005852758350150057,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.4429526852748979,
+            0.4455192495042547,
+            0.4591015283307058,
+            0.44181894064980937,
+            0.45913844950530985,
+            0.44186755869029287,
+            0.44527009320036615
+          ],
+          "diff_ONE_NONE": 0.03268685594852638,
+          "diff_ONE_NONE_hi": 0.04195296180058341,
+          "diff_ONE_NONE_lo": 0.02334209321895173,
+          "diff_SEV_NONE": 0.030200641071144396,
+          "diff_SEV_NONE_hi": 0.03910187738166053,
+          "diff_SEV_NONE_lo": 0.021064915048638767,
+          "diff_SEV_ONE": -0.002486214877381987,
+          "diff_SEV_ONE_hi": 0.002323342851027248,
+          "diff_SEV_ONE_lo": -0.007283504545647405,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 8.5,
+          "reason": "",
+          "skill_NONE": 0.16746285760517804,
+          "skill_NONE_hi": 0.1844344427254398,
+          "skill_NONE_lo": 0.15094259162806156,
+          "skill_ONE": 0.20014971355370442,
+          "skill_ONE_hi": 0.2158277995719119,
+          "skill_ONE_lo": 0.1847162387700269,
+          "skill_SEVERAL": 0.19766349867632244,
+          "skill_SEVERAL_hi": 0.21347783117027228,
+          "skill_SEVERAL_lo": 0.1826239682841716,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      },
+      "agreed/SHAME": {
+        "changedFrom": [],
+        "disposition": "several needs",
+        "operatorVerdicts": {
+          "several_beats_none": {
+            "kind": "several_beats_none",
+            "reason": "",
+            "word": "met"
+          },
+          "several_beats_one": {
+            "kind": "several_beats_one",
+            "reason": "",
+            "word": "undecided"
+          },
+          "several_not_above_none": {
+            "kind": "several_not_above_none",
+            "reason": "",
+            "word": "met"
+          }
+        },
+        "primaryDispositions": {
+          "B": "several needs",
+          "W": "several needs"
+        },
+        "result": {
+          "B": 2000,
+          "band_hi": 0.2391607002404728,
+          "band_lo": -0.00029708553372333657,
+          "chosen_need": 4,
+          "cv_skill": [
+            0.38576057289827936,
+            0.38789536330951163,
+            0.3766863650120935,
+            0.3749682720401628,
+            0.39653552014019233,
+            0.3746765136252813,
+            0.3790925357677748
+          ],
+          "diff_ONE_NONE": 0.002939727040170398,
+          "diff_ONE_NONE_hi": 0.008969220740738313,
+          "diff_ONE_NONE_lo": -0.002826670976357497,
+          "diff_SEV_NONE": 0.00867500515237088,
+          "diff_SEV_NONE_hi": 0.015209275305891796,
+          "diff_SEV_NONE_lo": 0.002181920699285464,
+          "diff_SEV_ONE": 0.0057352781122004814,
+          "diff_SEV_ONE_hi": 0.013109706453502592,
+          "diff_SEV_ONE_lo": -0.0014279217896604904,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_rot": 200,
+          "pct": 4.0,
+          "reason": "",
+          "skill_NONE": 0.24438952775997116,
+          "skill_NONE_hi": 0.2613404983356188,
+          "skill_NONE_lo": 0.22811404570884974,
+          "skill_ONE": 0.24732925480014156,
+          "skill_ONE_hi": 0.2642884936296625,
+          "skill_ONE_lo": 0.23183367930257848,
+          "skill_SEVERAL": 0.25306453291234204,
+          "skill_SEVERAL_hi": 0.2699389976822027,
+          "skill_SEVERAL_lo": 0.23717217837388527,
+          "void": false
+        },
+        "scope": "Both readers agree on chat timing, need and direction. Story timing comes from Q30; agreement there applies to need and direction."
+      }
+    },
+    "timingRule": "Chat uses unanimous timing. Each changed story sentence uses its original Q30 timing."
+  },
+  "hashes": {
+    "result.json": "db01aa4154a70e7ad627a8e653338e5f81054e1d6f0f52eb7bf7f573de24b4ef",
+    "table.tsv": "a91942c5de7c189bddf6478944c20fb8c2d4f5eaff97c690e2632983b60bd08a",
+    "checks.json": "5438542823ee046e8abae6135ee99351417c2b3f03f2cb8316833f20e29a2961",
+    "workerReceipt": "8253f210fc7692131b689af73c55c9c0489c6ca38b8e872a38e4170bc9697b99"
+  }
+}

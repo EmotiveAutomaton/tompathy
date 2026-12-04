@@ -151,8 +151,9 @@ def registered_blog_sentences(week, check):
     original = lane.read(registration)
     select = registration.with_name("Q31-selection.json")
     gpu.require_pin(select, original["selectionPin"])
-    _, rows, census = calendar(lane.read(select), week.parent / "week-20261122/Q20-inputs-a/spark-inputs",
-                               sentences, check)
+    directory = (week.parent / "week-20261122/Q20-inputs-a/spark-inputs" if os.name == "nt"
+                 else gpu.WEEK / "Q20-inputs")
+    _, rows, census = calendar(lane.read(select), directory, sentences, check)
     if census != original["roster"] or len(rows) != 82548:
         raise ValueError("Registered Q31 sentences differ")
     return rows

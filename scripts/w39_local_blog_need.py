@@ -30,6 +30,13 @@ def roster(week, check):
         "289f27b81214c507cd86f31e677d06c68c49d1731ed28ef50c7338ecb6eb84d3"
     ):
         raise ValueError("G24 differs from the verified first 30,000 Q45 openings")
+    return opening_texts(week, ordered, check)
+
+
+def opening_texts(week, ordered, check):
+    src = week.parent / "week-20261122"
+    manifest = src / "Q20-inputs-a/receipt.json"
+    require_pin(manifest, "84894f9adaa02ad4b51c6078573c6633d8d73be85e91965b5e1644ee646fbb54")
     needed = set(ordered)
     lookup = {}
     file = src / "Q24-roster-a.jsonl.gz"

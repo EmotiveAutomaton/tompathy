@@ -12,6 +12,10 @@ from w39_source import SCALES
 
 
 def protocol(kind):
+    if kind in ("r40_timing", "r40_close_hurting"):
+        from w39_leg40_gpu import field
+
+        return field(kind.removeprefix("r40_"))
     if kind == "skill":
         prompt = (
             "How far does the following act or trait depend on the person's own skill or effort? "

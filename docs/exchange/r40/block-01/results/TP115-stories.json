@@ -1,0 +1,1930 @@
+{
+  "aggregate": {
+    "card": "TP115-stories",
+    "checked": true,
+    "controls": {
+      "B/CARE": true,
+      "B/DISGUST": true,
+      "B/FEAR": true,
+      "B/LUST": true,
+      "B/PLAY": true,
+      "B/PRIDE": true,
+      "B/RAGE": true,
+      "B/SADNESS": true,
+      "B/SEEKING": true,
+      "B/SHAME": true,
+      "W/CARE": true,
+      "W/DISGUST": true,
+      "W/FEAR": true,
+      "W/LUST": true,
+      "W/PLAY": true,
+      "W/PRIDE": true,
+      "W/RAGE": true,
+      "W/SADNESS": true,
+      "W/SEEKING": true,
+      "W/SHAME": true,
+      "agreed/CARE": true,
+      "agreed/DISGUST": true,
+      "agreed/FEAR": true,
+      "agreed/LUST": true,
+      "agreed/PLAY": true,
+      "agreed/PRIDE": true,
+      "agreed/RAGE": true,
+      "agreed/SADNESS": true,
+      "agreed/SEEKING": true,
+      "agreed/SHAME": true
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "stories": {
+        "allSentences": 49395,
+        "sentences": 25910,
+        "valid": {
+          "B": 25889,
+          "W": 25906
+        },
+        "writers": 2654
+      }
+    },
+    "limit": "Two reader-judged timing values cannot establish a slope or a running total. Intervals hold fitted weights fixed.",
+    "operatorPin": "41065ec500d9d5ed0ad239dc926765bee6a6becdaff5388370895da4bd381322",
+    "source": "Original TP100 ordered arrays; TP116 uses the saved channel probabilities.",
+    "tables": {
+      "B/CARE": {
+        "positiveControl": true,
+        "priorSkill": 0.23090895294517028,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.027386402546635075,
+          "diff_FREE_ADD_hi": -0.02194294042021914,
+          "diff_FREE_ADD_lo": -0.0329373872931884,
+          "diff_FREE_PROD": -0.030125264409043673,
+          "diff_FREE_PROD_hi": -0.025520344169354846,
+          "diff_FREE_PROD_lo": -0.035083448513546396,
+          "diff_PROD_ADD": 0.002738861862408598,
+          "diff_PROD_ADD_hi": 0.004617377373517285,
+          "diff_PROD_ADD_lo": 0.0008516143917665662,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 3.219646771412954e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.23090895294517028,
+          "skill_ADD_hi": 0.24408282723572003,
+          "skill_ADD_lo": 0.2178764333396653,
+          "skill_FREE": 0.2035225503985352,
+          "skill_FREE_hi": 0.21682369313647953,
+          "skill_FREE_lo": 0.1900767580101059,
+          "skill_NONE": 0.17593781543415377,
+          "skill_NONE_hi": 0.1895376701311839,
+          "skill_NONE_lo": 0.16226987348236052,
+          "skill_PROD": 0.23364781480757887,
+          "skill_PROD_hi": 0.24689233879863826,
+          "skill_PROD_lo": 0.22087564681521446,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "met"
+          }
+        }
+      },
+      "B/DISGUST": {
+        "positiveControl": true,
+        "priorSkill": 0.2984518048144218,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.00011895501149183918,
+          "diff_FREE_ADD_hi": 0.002169995594806924,
+          "diff_FREE_ADD_lo": -0.0022664075303489794,
+          "diff_FREE_PROD": 0.00017408623897791076,
+          "diff_FREE_PROD_hi": 0.0023051096720538592,
+          "diff_FREE_PROD_lo": -0.0017797990684136177,
+          "diff_PROD_ADD": -0.00029304125046974994,
+          "diff_PROD_ADD_hi": 0.00016625483973474323,
+          "diff_PROD_ADD_lo": -0.0007793360289018488,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 5.10702591327572e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.2984518048144218,
+          "skill_ADD_hi": 0.3110677350623913,
+          "skill_ADD_lo": 0.2855018119859942,
+          "skill_FREE": 0.29833284980292996,
+          "skill_FREE_hi": 0.31116576969949067,
+          "skill_FREE_lo": 0.28516663972328105,
+          "skill_NONE": 0.281129926241075,
+          "skill_NONE_hi": 0.2939286227460905,
+          "skill_NONE_lo": 0.2679776808705358,
+          "skill_PROD": 0.29815876356395205,
+          "skill_PROD_hi": 0.31081666255327683,
+          "skill_PROD_lo": 0.28510012873022395,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "B/FEAR": {
+        "positiveControl": true,
+        "priorSkill": 0.3352978700505805,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.0030619945863518128,
+          "diff_FREE_ADD_hi": -0.000205622457129986,
+          "diff_FREE_ADD_lo": -0.005868809786858699,
+          "diff_FREE_PROD": 0.0021506401750737703,
+          "diff_FREE_PROD_hi": 0.0043423595861689325,
+          "diff_FREE_PROD_lo": 0.00014702258414695386,
+          "diff_PROD_ADD": -0.005212634761425583,
+          "diff_PROD_ADD_hi": -0.003351610507116928,
+          "diff_PROD_ADD_lo": -0.007077976700883612,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 2.220446049250313e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.3352978700505805,
+          "skill_ADD_hi": 0.3484512819895015,
+          "skill_ADD_lo": 0.3224890704720011,
+          "skill_FREE": 0.33223587546422867,
+          "skill_FREE_hi": 0.3453202203149507,
+          "skill_FREE_lo": 0.3194524163164576,
+          "skill_NONE": 0.2423417028297199,
+          "skill_NONE_hi": 0.2553111001460664,
+          "skill_NONE_lo": 0.2294440712097314,
+          "skill_PROD": 0.3300852352891549,
+          "skill_PROD_hi": 0.34300740547139913,
+          "skill_PROD_lo": 0.31718681705696933,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "B/LUST": {
+        "positiveControl": true,
+        "priorSkill": 0.31745677742044154,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.008303974878498044,
+          "diff_FREE_ADD_hi": -0.005314589098726351,
+          "diff_FREE_ADD_lo": -0.011372783181591292,
+          "diff_FREE_PROD": -0.008016729321493832,
+          "diff_FREE_PROD_hi": -0.005390408949612953,
+          "diff_FREE_PROD_lo": -0.010799078705795674,
+          "diff_PROD_ADD": -0.00028724555700421206,
+          "diff_PROD_ADD_hi": 0.00036082826583256684,
+          "diff_PROD_ADD_lo": -0.0009144613222569307,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 3.6637359812630166e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.31745677742044154,
+          "skill_ADD_hi": 0.33003473671970845,
+          "skill_ADD_lo": 0.30449636350831694,
+          "skill_FREE": 0.3091528025419435,
+          "skill_FREE_hi": 0.321638446730442,
+          "skill_FREE_lo": 0.29605624540731773,
+          "skill_NONE": 0.3072248150330954,
+          "skill_NONE_hi": 0.3197040700174855,
+          "skill_NONE_lo": 0.2937247646217071,
+          "skill_PROD": 0.3171695318634373,
+          "skill_PROD_hi": 0.3295675601546354,
+          "skill_PROD_lo": 0.3041994624523667,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "B/PLAY": {
+        "positiveControl": true,
+        "priorSkill": 0.1757318213883953,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.0028983697883012693,
+          "diff_FREE_ADD_hi": 0.0024060484241982486,
+          "diff_FREE_ADD_lo": -0.008301161758245001,
+          "diff_FREE_PROD": 0.00718515600795,
+          "diff_FREE_PROD_hi": 0.011868136326308884,
+          "diff_FREE_PROD_lo": 0.0024887915936379866,
+          "diff_PROD_ADD": -0.01008352579625127,
+          "diff_PROD_ADD_hi": -0.005430029715422626,
+          "diff_PROD_ADD_lo": -0.014899972769452735,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.7641443861293737e-13,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.1757318213883953,
+          "skill_ADD_hi": 0.1889091225888324,
+          "skill_ADD_lo": 0.1625722438675881,
+          "skill_FREE": 0.17283345160009403,
+          "skill_FREE_hi": 0.18592207052995652,
+          "skill_FREE_lo": 0.15925165663941818,
+          "skill_NONE": 0.16313442375325932,
+          "skill_NONE_hi": 0.1762686909012726,
+          "skill_NONE_lo": 0.15002191299622278,
+          "skill_PROD": 0.16564829559214403,
+          "skill_PROD_hi": 0.1783067070746347,
+          "skill_PROD_lo": 0.15233862481702568,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "B/PRIDE": {
+        "positiveControl": true,
+        "priorSkill": 0.3758283858600134,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.002814299190976366,
+          "diff_FREE_ADD_hi": -0.000895258080371945,
+          "diff_FREE_ADD_lo": -0.004778029330135133,
+          "diff_FREE_PROD": -0.0014078677299339537,
+          "diff_FREE_PROD_hi": 0.00018172508076134784,
+          "diff_FREE_PROD_lo": -0.0030002647853178853,
+          "diff_PROD_ADD": -0.0014064314610424122,
+          "diff_PROD_ADD_hi": -1.4625271599786152e-05,
+          "diff_PROD_ADD_lo": -0.0028843491647103188,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.887379141862766e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.3758283858600134,
+          "skill_ADD_hi": 0.3886865340879604,
+          "skill_ADD_lo": 0.3630778593072221,
+          "skill_FREE": 0.373014086669037,
+          "skill_FREE_hi": 0.3859312151639728,
+          "skill_FREE_lo": 0.3599729363856876,
+          "skill_NONE": 0.3568884616687172,
+          "skill_NONE_hi": 0.3694199906206812,
+          "skill_NONE_lo": 0.34494549580665007,
+          "skill_PROD": 0.37442195439897097,
+          "skill_PROD_hi": 0.38745756753118177,
+          "skill_PROD_lo": 0.3614833025726617,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "B/RAGE": {
+        "positiveControl": true,
+        "priorSkill": 0.35431121161170237,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.001968993894479798,
+          "diff_FREE_ADD_hi": -7.170552858482336e-05,
+          "diff_FREE_ADD_lo": -0.0038962736474895594,
+          "diff_FREE_PROD": -0.0008475124467767214,
+          "diff_FREE_PROD_hi": 0.000934980328913994,
+          "diff_FREE_PROD_lo": -0.002559467344047299,
+          "diff_PROD_ADD": -0.0011214814477030766,
+          "diff_PROD_ADD_hi": -0.00043926644824150083,
+          "diff_PROD_ADD_lo": -0.0018251810407221903,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 3.219646771412954e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.35431121161170237,
+          "skill_ADD_hi": 0.3665523110260017,
+          "skill_ADD_lo": 0.3411885933905591,
+          "skill_FREE": 0.35234221771722257,
+          "skill_FREE_hi": 0.36431244802151186,
+          "skill_FREE_lo": 0.3391667546013826,
+          "skill_NONE": 0.3345828242571637,
+          "skill_NONE_hi": 0.3467916997395564,
+          "skill_NONE_lo": 0.32160460887469966,
+          "skill_PROD": 0.3531897301639993,
+          "skill_PROD_hi": 0.3653183819373141,
+          "skill_PROD_lo": 0.33992491680270226,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "B/SADNESS": {
+        "positiveControl": true,
+        "priorSkill": 0.37622714108716265,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.0001321459336312003,
+          "diff_FREE_ADD_hi": 0.0018792140228171522,
+          "diff_FREE_ADD_lo": -0.001570532015899985,
+          "diff_FREE_PROD": 0.02209762488678696,
+          "diff_FREE_PROD_hi": 0.02574945973683919,
+          "diff_FREE_PROD_lo": 0.018454967441848494,
+          "diff_PROD_ADD": -0.02196547895315576,
+          "diff_PROD_ADD_hi": -0.01871914053850837,
+          "diff_PROD_ADD_lo": -0.025190196590866434,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.7763568394002505e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.37622714108716265,
+          "skill_ADD_hi": 0.3888710701997344,
+          "skill_ADD_lo": 0.36320759380667816,
+          "skill_FREE": 0.37635928702079385,
+          "skill_FREE_hi": 0.38918572224288756,
+          "skill_FREE_lo": 0.36348060702060636,
+          "skill_NONE": 0.3225045036619308,
+          "skill_NONE_hi": 0.3351914298398637,
+          "skill_NONE_lo": 0.3093728976390277,
+          "skill_PROD": 0.3542616621340069,
+          "skill_PROD_hi": 0.3668530261958208,
+          "skill_PROD_lo": 0.3417997435673797,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "B/SEEKING": {
+        "positiveControl": true,
+        "priorSkill": 0.19725314392399293,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.0011734885340337342,
+          "diff_FREE_ADD_hi": 0.005123472532629527,
+          "diff_FREE_ADD_lo": -0.0027534529644228033,
+          "diff_FREE_PROD": -0.0013315975798642299,
+          "diff_FREE_PROD_hi": 0.0038954175174679747,
+          "diff_FREE_PROD_lo": -0.006444056352502299,
+          "diff_PROD_ADD": 0.002505086113897964,
+          "diff_PROD_ADD_hi": 0.0049259918494809,
+          "diff_PROD_ADD_lo": 0.00021072302043732635,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 7.771561172376096e-16,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.19725314392399293,
+          "skill_ADD_hi": 0.21002698236876424,
+          "skill_ADD_lo": 0.1839903882894121,
+          "skill_FREE": 0.19842663245802666,
+          "skill_FREE_hi": 0.2114622487942097,
+          "skill_FREE_lo": 0.18523761004005274,
+          "skill_NONE": 0.1691927653390196,
+          "skill_NONE_hi": 0.1828256451544432,
+          "skill_NONE_lo": 0.15560661991100797,
+          "skill_PROD": 0.1997582300378909,
+          "skill_PROD_hi": 0.21258290677602232,
+          "skill_PROD_lo": 0.1866033103619097,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "met"
+          }
+        }
+      },
+      "B/SHAME": {
+        "positiveControl": true,
+        "priorSkill": 0.24105012346884966,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.00011814460631912049,
+          "diff_FREE_ADD_hi": 0.0044423327331387045,
+          "diff_FREE_ADD_lo": -0.004181007440045456,
+          "diff_FREE_PROD": 0.00019919945003735173,
+          "diff_FREE_PROD_hi": 0.0042627846921743364,
+          "diff_FREE_PROD_lo": -0.0038344505338539516,
+          "diff_PROD_ADD": -8.105484371823124e-05,
+          "diff_PROD_ADD_hi": 0.0011507634442293627,
+          "diff_PROD_ADD_lo": -0.0013321449111276056,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 16739,
+          "n_new": 25889,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.6653345369377348e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.24105012346884966,
+          "skill_ADD_hi": 0.2532775178586767,
+          "skill_ADD_lo": 0.2278142925444934,
+          "skill_FREE": 0.24116826807516878,
+          "skill_FREE_hi": 0.25319215383863825,
+          "skill_FREE_lo": 0.22812829160114584,
+          "skill_NONE": 0.23269960087563213,
+          "skill_NONE_hi": 0.24488791525125386,
+          "skill_NONE_lo": 0.21843857418806562,
+          "skill_PROD": 0.24096906862513143,
+          "skill_PROD_hi": 0.2532154754857654,
+          "skill_PROD_lo": 0.22786630669845287,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "W/CARE": {
+        "positiveControl": true,
+        "priorSkill": 0.24707627193248963,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.007205399402590101,
+          "diff_FREE_ADD_hi": 0.013135891089495005,
+          "diff_FREE_ADD_lo": 0.0014703332631024184,
+          "diff_FREE_PROD": 0.015004660437587108,
+          "diff_FREE_PROD_hi": 0.022028244082594177,
+          "diff_FREE_PROD_lo": 0.008333311552442109,
+          "diff_PROD_ADD": -0.007799261034997007,
+          "diff_PROD_ADD_hi": -0.005010538755000954,
+          "diff_PROD_ADD_lo": -0.010718396375627775,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 2.4424906541753444e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.24707627193248963,
+          "skill_ADD_hi": 0.2602477696037249,
+          "skill_ADD_lo": 0.2344951627004661,
+          "skill_FREE": 0.25428167133507973,
+          "skill_FREE_hi": 0.26649072514884475,
+          "skill_FREE_lo": 0.24219601296667187,
+          "skill_NONE": 0.2304236175692187,
+          "skill_NONE_hi": 0.2433018324522896,
+          "skill_NONE_lo": 0.21759077014237996,
+          "skill_PROD": 0.23927701089749262,
+          "skill_PROD_hi": 0.2523722802386769,
+          "skill_PROD_lo": 0.22648367046525122,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "met"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "W/DISGUST": {
+        "positiveControl": true,
+        "priorSkill": 0.31334214681809214,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.006473308658674126,
+          "diff_FREE_ADD_hi": -0.0039140545106737925,
+          "diff_FREE_ADD_lo": -0.009024349710525481,
+          "diff_FREE_PROD": -0.006807667500875025,
+          "diff_FREE_PROD_hi": -0.004425122332255903,
+          "diff_FREE_PROD_lo": -0.009267047066727045,
+          "diff_PROD_ADD": 0.0003343588422008992,
+          "diff_PROD_ADD_hi": 0.0008875298964063512,
+          "diff_PROD_ADD_lo": -0.0002223855294310878,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 6.217248937900877e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.31334214681809214,
+          "skill_ADD_hi": 0.3259375056894024,
+          "skill_ADD_lo": 0.30038862032537483,
+          "skill_FREE": 0.306868838159418,
+          "skill_FREE_hi": 0.3196503374875157,
+          "skill_FREE_lo": 0.29372379764580914,
+          "skill_NONE": 0.2739736569550666,
+          "skill_NONE_hi": 0.2858204538972015,
+          "skill_NONE_lo": 0.260588654656361,
+          "skill_PROD": 0.31367650566029304,
+          "skill_PROD_hi": 0.32621191621736284,
+          "skill_PROD_lo": 0.3006834782827284,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "W/FEAR": {
+        "positiveControl": true,
+        "priorSkill": 0.3252160037300236,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.0004924883004925884,
+          "diff_FREE_ADD_hi": 0.003471355521396528,
+          "diff_FREE_ADD_lo": -0.004552584416498218,
+          "diff_FREE_PROD": 0.009478103949693062,
+          "diff_FREE_PROD_hi": 0.01375062868677467,
+          "diff_FREE_PROD_lo": 0.0051573178795154065,
+          "diff_PROD_ADD": -0.00997059225018565,
+          "diff_PROD_ADD_hi": -0.005649087477512044,
+          "diff_PROD_ADD_lo": -0.014072668811829555,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.3322676295501878e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.3252160037300236,
+          "skill_ADD_hi": 0.33771458445314945,
+          "skill_ADD_lo": 0.3132244296535924,
+          "skill_FREE": 0.324723515429531,
+          "skill_FREE_hi": 0.33717647742252216,
+          "skill_FREE_lo": 0.31219756709531993,
+          "skill_NONE": 0.23951501963621066,
+          "skill_NONE_hi": 0.25217688850738884,
+          "skill_NONE_lo": 0.2262232632945598,
+          "skill_PROD": 0.3152454114798379,
+          "skill_PROD_hi": 0.3280178291514241,
+          "skill_PROD_lo": 0.30302403837973796,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "W/LUST": {
+        "positiveControl": true,
+        "priorSkill": 0.3127256903492757,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.004850174041227062,
+          "diff_FREE_ADD_hi": 0.008317189474264722,
+          "diff_FREE_ADD_lo": 0.001372922167324088,
+          "diff_FREE_PROD": 0.005592271319027342,
+          "diff_FREE_PROD_hi": 0.009835753222832882,
+          "diff_FREE_PROD_lo": 0.001484431998091247,
+          "diff_PROD_ADD": -0.0007420972778002799,
+          "diff_PROD_ADD_hi": 0.0008667370817343575,
+          "diff_PROD_ADD_lo": -0.002304162246999955,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.9539592166495368e-11,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.3127256903492757,
+          "skill_ADD_hi": 0.325288096303644,
+          "skill_ADD_lo": 0.29996258313662166,
+          "skill_FREE": 0.3175758643905028,
+          "skill_FREE_hi": 0.32998852057723477,
+          "skill_FREE_lo": 0.3052092288523619,
+          "skill_NONE": 0.3084068113479464,
+          "skill_NONE_hi": 0.3209738228003166,
+          "skill_NONE_lo": 0.2957621072085808,
+          "skill_PROD": 0.31198359307147544,
+          "skill_PROD_hi": 0.3241959145848437,
+          "skill_PROD_lo": 0.2990236367283734,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "met"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "W/PLAY": {
+        "positiveControl": true,
+        "priorSkill": 0.19826944573081234,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.01688074257091607,
+          "diff_FREE_ADD_hi": -0.00903297084865616,
+          "diff_FREE_ADD_lo": -0.02509681444977211,
+          "diff_FREE_PROD": -0.01599319387781395,
+          "diff_FREE_PROD_hi": -0.007984556625215364,
+          "diff_FREE_PROD_lo": -0.024614351250856113,
+          "diff_PROD_ADD": -0.0008875486931021193,
+          "diff_PROD_ADD_hi": 6.680484294941569e-05,
+          "diff_PROD_ADD_lo": -0.0019577905960151258,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 8.326672684688674e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.19826944573081234,
+          "skill_ADD_hi": 0.21155935207429868,
+          "skill_ADD_lo": 0.1853492336308339,
+          "skill_FREE": 0.18138870315989628,
+          "skill_FREE_hi": 0.19384185795936837,
+          "skill_FREE_lo": 0.16817830118474983,
+          "skill_NONE": 0.19471747356697006,
+          "skill_NONE_hi": 0.20783037976254648,
+          "skill_NONE_lo": 0.18123471485450315,
+          "skill_PROD": 0.19738189703771022,
+          "skill_PROD_hi": 0.21099054610299264,
+          "skill_PROD_lo": 0.18443104124626075,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "W/PRIDE": {
+        "positiveControl": true,
+        "priorSkill": 0.38349670746072473,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.0057594625212942785,
+          "diff_FREE_ADD_hi": 0.00898828474774007,
+          "diff_FREE_ADD_lo": 0.002484961496210368,
+          "diff_FREE_PROD": 0.006224538713914984,
+          "diff_FREE_PROD_hi": 0.009457034305856581,
+          "diff_FREE_PROD_lo": 0.002781853572660567,
+          "diff_PROD_ADD": -0.0004650761926207059,
+          "diff_PROD_ADD_hi": 1.50421958133695e-05,
+          "diff_PROD_ADD_lo": -0.000929271456228234,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 8.326672684688674e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.38349670746072473,
+          "skill_ADD_hi": 0.3949535226872229,
+          "skill_ADD_lo": 0.3714622409695358,
+          "skill_FREE": 0.389256169982019,
+          "skill_FREE_hi": 0.4014252203084981,
+          "skill_FREE_lo": 0.3773413368807042,
+          "skill_NONE": 0.36452106508662147,
+          "skill_NONE_hi": 0.37601119969255986,
+          "skill_NONE_lo": 0.3532096960067001,
+          "skill_PROD": 0.383031631268104,
+          "skill_PROD_hi": 0.39444564970918977,
+          "skill_PROD_lo": 0.3710050739139166,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "met"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "W/RAGE": {
+        "positiveControl": true,
+        "priorSkill": 0.3497628973342812,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.006677301590567397,
+          "diff_FREE_ADD_hi": -0.003999695882057419,
+          "diff_FREE_ADD_lo": -0.009389151956879725,
+          "diff_FREE_PROD": -0.005151777256359513,
+          "diff_FREE_PROD_hi": -0.002582657362940042,
+          "diff_FREE_PROD_lo": -0.007747933085125379,
+          "diff_PROD_ADD": -0.001525524334207884,
+          "diff_PROD_ADD_hi": -0.0006889320070468765,
+          "diff_PROD_ADD_lo": -0.0023435115747025698,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 4.3298697960381105e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.3497628973342812,
+          "skill_ADD_hi": 0.36181779203061676,
+          "skill_ADD_lo": 0.3372913624743527,
+          "skill_FREE": 0.3430855957437138,
+          "skill_FREE_hi": 0.35507272547194507,
+          "skill_FREE_lo": 0.3301403916374318,
+          "skill_NONE": 0.32592597189342837,
+          "skill_NONE_hi": 0.33836894726739897,
+          "skill_NONE_lo": 0.31372389828784003,
+          "skill_PROD": 0.3482373730000733,
+          "skill_PROD_hi": 0.3602549284664178,
+          "skill_PROD_lo": 0.33580520063195946,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "W/SADNESS": {
+        "positiveControl": true,
+        "priorSkill": 0.39325657946781917,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.0009908912677613624,
+          "diff_FREE_ADD_hi": 0.003454033130342257,
+          "diff_FREE_ADD_lo": -0.0016547207637251649,
+          "diff_FREE_PROD": 0.001072967519271495,
+          "diff_FREE_PROD_hi": 0.003570389465357333,
+          "diff_FREE_PROD_lo": -0.0015500499909799348,
+          "diff_PROD_ADD": -8.207625151013254e-05,
+          "diff_PROD_ADD_hi": 0.00017195516426762728,
+          "diff_PROD_ADD_lo": -0.0003219300946267059,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 3.6637359812630166e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.39325657946781917,
+          "skill_ADD_hi": 0.4056638873834449,
+          "skill_ADD_lo": 0.38107853700734456,
+          "skill_FREE": 0.39424747073558053,
+          "skill_FREE_hi": 0.40683750084411197,
+          "skill_FREE_lo": 0.38153072753670786,
+          "skill_NONE": 0.35298753690883217,
+          "skill_NONE_hi": 0.36598784002197904,
+          "skill_NONE_lo": 0.33926887614922824,
+          "skill_PROD": 0.39317450321630903,
+          "skill_PROD_hi": 0.40552855288669787,
+          "skill_PROD_lo": 0.3808953368707721,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "W/SEEKING": {
+        "positiveControl": true,
+        "priorSkill": 0.20591836594169727,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.0024056225536493447,
+          "diff_FREE_ADD_hi": 0.00010199360026339042,
+          "diff_FREE_ADD_lo": -0.004972038679788961,
+          "diff_FREE_PROD": -0.0021438623378135513,
+          "diff_FREE_PROD_hi": 0.00019967865692189577,
+          "diff_FREE_PROD_lo": -0.004653806740843101,
+          "diff_PROD_ADD": -0.00026176021583579345,
+          "diff_PROD_ADD_hi": 0.0012101757540082284,
+          "diff_PROD_ADD_lo": -0.001765784087845279,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 8.326672684688674e-16,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.20591836594169727,
+          "skill_ADD_hi": 0.21870827971433002,
+          "skill_ADD_lo": 0.191894962994476,
+          "skill_FREE": 0.20351274338804792,
+          "skill_FREE_hi": 0.21634269239067777,
+          "skill_FREE_lo": 0.18985848679720757,
+          "skill_NONE": 0.18065487882345002,
+          "skill_NONE_hi": 0.19411402465690997,
+          "skill_NONE_lo": 0.16666298235714705,
+          "skill_PROD": 0.20565660572586147,
+          "skill_PROD_hi": 0.2185039077041275,
+          "skill_PROD_lo": 0.19185606896885007,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "W/SHAME": {
+        "positiveControl": true,
+        "priorSkill": 0.25462066651885834,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.01660615060786269,
+          "diff_FREE_ADD_hi": -0.010264742303481265,
+          "diff_FREE_ADD_lo": -0.022864940264698184,
+          "diff_FREE_PROD": -0.015820495779414467,
+          "diff_FREE_PROD_hi": -0.00961069172437948,
+          "diff_FREE_PROD_lo": -0.021856836724118596,
+          "diff_PROD_ADD": -0.0007856548284482234,
+          "diff_PROD_ADD_hi": -7.665717349559514e-07,
+          "diff_PROD_ADD_lo": -0.001543637144244571,
+          "n_cells_used": 42,
+          "n_clusters_new": 2654,
+          "n_fit": 17092,
+          "n_new": 25906,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.7763568394002505e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.25462066651885834,
+          "skill_ADD_hi": 0.2669918891019871,
+          "skill_ADD_lo": 0.2413110105399815,
+          "skill_FREE": 0.23801451591099565,
+          "skill_FREE_hi": 0.25008802380364525,
+          "skill_FREE_lo": 0.22455649103776873,
+          "skill_NONE": 0.24840126628614295,
+          "skill_NONE_hi": 0.26098123059535466,
+          "skill_NONE_lo": 0.23474384020890202,
+          "skill_PROD": 0.2538350116904101,
+          "skill_PROD_hi": 0.2661083128340455,
+          "skill_PROD_lo": 0.24059537022511435,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "agreed/CARE": {
+        "positiveControl": true,
+        "priorSkill": 0.2736389455890191,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.0002681170686218981,
+          "diff_FREE_ADD_hi": 0.006471662007279431,
+          "diff_FREE_ADD_lo": -0.005940656531432216,
+          "diff_FREE_PROD": 0.05674980663538981,
+          "diff_FREE_PROD_hi": 0.06846338874908348,
+          "diff_FREE_PROD_lo": 0.045007725683541874,
+          "diff_PROD_ADD": -0.05648168956676791,
+          "diff_PROD_ADD_hi": -0.047703215448973386,
+          "diff_PROD_ADD_lo": -0.06531277680716867,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 8.936518586244446e-08,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.2736389455890191,
+          "skill_ADD_hi": 0.28982565309994335,
+          "skill_ADD_lo": 0.25762888363914643,
+          "skill_FREE": 0.273907062657641,
+          "skill_FREE_hi": 0.29020719570600045,
+          "skill_FREE_lo": 0.2572685466251929,
+          "skill_NONE": 0.23621923697871078,
+          "skill_NONE_hi": 0.2526877383874327,
+          "skill_NONE_lo": 0.2189190953008775,
+          "skill_PROD": 0.21715725602225117,
+          "skill_PROD_hi": 0.23442388564061867,
+          "skill_PROD_lo": 0.1995048268161968,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "agreed/DISGUST": {
+        "positiveControl": true,
+        "priorSkill": 0.33845224590383943,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.0010081629151289517,
+          "diff_FREE_ADD_hi": 0.0015253074840522482,
+          "diff_FREE_ADD_lo": -0.0037190154543873103,
+          "diff_FREE_PROD": -0.004240550722730219,
+          "diff_FREE_PROD_hi": -0.0023058365523238285,
+          "diff_FREE_PROD_lo": -0.006244756928007376,
+          "diff_PROD_ADD": 0.003232387807601267,
+          "diff_PROD_ADD_hi": 0.004355876803027084,
+          "diff_PROD_ADD_lo": 0.002142003773402283,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 4.3298697960381105e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.33845224590383943,
+          "skill_ADD_hi": 0.3541903936906327,
+          "skill_ADD_lo": 0.3223094576746777,
+          "skill_FREE": 0.3374440829887105,
+          "skill_FREE_hi": 0.35364849398582593,
+          "skill_FREE_lo": 0.321107818325038,
+          "skill_NONE": 0.3127412844795027,
+          "skill_NONE_hi": 0.3288326959140946,
+          "skill_NONE_lo": 0.29711282689695084,
+          "skill_PROD": 0.3416846337114407,
+          "skill_PROD_hi": 0.3576525156119365,
+          "skill_PROD_lo": 0.3257115590916732,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "met"
+          }
+        }
+      },
+      "agreed/FEAR": {
+        "positiveControl": true,
+        "priorSkill": 0.4319450617082612,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.011452361215594453,
+          "diff_FREE_ADD_hi": -0.005474772695832907,
+          "diff_FREE_ADD_lo": -0.017663166132858364,
+          "diff_FREE_PROD": 0.03280630610728319,
+          "diff_FREE_PROD_hi": 0.04110967737728297,
+          "diff_FREE_PROD_lo": 0.024697023741125566,
+          "diff_PROD_ADD": -0.04425866732287764,
+          "diff_PROD_ADD_hi": -0.03707235930629763,
+          "diff_PROD_ADD_lo": -0.05163624445991326,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 7.216449660063518e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.4319450617082612,
+          "skill_ADD_hi": 0.44648557771389796,
+          "skill_ADD_lo": 0.41706188935968713,
+          "skill_FREE": 0.42049270049266674,
+          "skill_FREE_hi": 0.4355631408627379,
+          "skill_FREE_lo": 0.4051470609085377,
+          "skill_NONE": 0.30534400302906256,
+          "skill_NONE_hi": 0.32151509432923997,
+          "skill_NONE_lo": 0.2884335149634065,
+          "skill_PROD": 0.38768639438538355,
+          "skill_PROD_hi": 0.40266377557251,
+          "skill_PROD_lo": 0.3722300055285169,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "agreed/LUST": {
+        "positiveControl": true,
+        "priorSkill": 0.32567322270635296,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.005625080989784037,
+          "diff_FREE_ADD_hi": -0.00019272157823445007,
+          "diff_FREE_ADD_lo": -0.01113480291832579,
+          "diff_FREE_PROD": -0.003910894927063424,
+          "diff_FREE_PROD_hi": 0.0021811863236060637,
+          "diff_FREE_PROD_lo": -0.010107081710259092,
+          "diff_PROD_ADD": -0.001714186062720613,
+          "diff_PROD_ADD_hi": 0.0006314683600261197,
+          "diff_PROD_ADD_lo": -0.004065649322451739,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 3.644396671481642e-05,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.32567322270635296,
+          "skill_ADD_hi": 0.34065819158409666,
+          "skill_ADD_lo": 0.3099257894725807,
+          "skill_FREE": 0.3200481417165689,
+          "skill_FREE_hi": 0.3355167227529387,
+          "skill_FREE_lo": 0.304505641181655,
+          "skill_NONE": 0.3047920041667568,
+          "skill_NONE_hi": 0.3213803206517338,
+          "skill_NONE_lo": 0.28795420513494785,
+          "skill_PROD": 0.32395903664363235,
+          "skill_PROD_hi": 0.33912108365773597,
+          "skill_PROD_lo": 0.30859891887373625,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "undecided"
+          }
+        }
+      },
+      "agreed/PLAY": {
+        "positiveControl": true,
+        "priorSkill": 0.1605993149818704,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.009390748495594403,
+          "diff_FREE_ADD_hi": -0.0018621239788561058,
+          "diff_FREE_ADD_lo": -0.01704447380376713,
+          "diff_FREE_PROD": 0.0008737438582952506,
+          "diff_FREE_PROD_hi": 0.007050090974540573,
+          "diff_FREE_PROD_lo": -0.004974011548449741,
+          "diff_PROD_ADD": -0.010264492353889654,
+          "diff_PROD_ADD_hi": -0.00046156813794245757,
+          "diff_PROD_ADD_lo": -0.01995985049995904,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 4.701794509287538e-13,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.1605993149818704,
+          "skill_ADD_hi": 0.17789349019543277,
+          "skill_ADD_lo": 0.14400665511433597,
+          "skill_FREE": 0.151208566486276,
+          "skill_FREE_hi": 0.16794283439550667,
+          "skill_FREE_lo": 0.13465694409034124,
+          "skill_NONE": 0.14341329071660458,
+          "skill_NONE_hi": 0.16155034934615448,
+          "skill_NONE_lo": 0.1261248939974598,
+          "skill_PROD": 0.15033482262798076,
+          "skill_PROD_hi": 0.16700620383200585,
+          "skill_PROD_lo": 0.13454535193398434,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "missed"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "agreed/PRIDE": {
+        "positiveControl": true,
+        "priorSkill": 0.42848150709636473,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.002291600389979942,
+          "diff_FREE_ADD_hi": 0.0010846367560914572,
+          "diff_FREE_ADD_lo": -0.005791338020200582,
+          "diff_FREE_PROD": 0.0004980077162445862,
+          "diff_FREE_PROD_hi": 0.0032637695937380216,
+          "diff_FREE_PROD_lo": -0.002137112541318498,
+          "diff_PROD_ADD": -0.002789608106224528,
+          "diff_PROD_ADD_hi": -0.00019596457120898996,
+          "diff_PROD_ADD_lo": -0.005149961011841378,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 2.3314683517128287e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.42848150709636473,
+          "skill_ADD_hi": 0.4438649554623547,
+          "skill_ADD_lo": 0.4119359432935703,
+          "skill_FREE": 0.4261899067063848,
+          "skill_FREE_hi": 0.44184805523019993,
+          "skill_FREE_lo": 0.40988996315198883,
+          "skill_NONE": 0.3992434623834512,
+          "skill_NONE_hi": 0.4139773227072343,
+          "skill_NONE_lo": 0.383767215740405,
+          "skill_PROD": 0.4256918989901402,
+          "skill_PROD_hi": 0.4409063430073108,
+          "skill_PROD_lo": 0.4090227879617255,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      },
+      "agreed/RAGE": {
+        "positiveControl": true,
+        "priorSkill": 0.401296388861398,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 2.235286790536195e-05,
+          "diff_FREE_ADD_hi": 0.0015151662977724147,
+          "diff_FREE_ADD_lo": -0.00150419236878932,
+          "diff_FREE_PROD": -0.0002465390333339368,
+          "diff_FREE_PROD_hi": 0.0012952839303547274,
+          "diff_FREE_PROD_lo": -0.0018292929943826113,
+          "diff_PROD_ADD": 0.00026889190123929874,
+          "diff_PROD_ADD_hi": 0.0005133337140651048,
+          "diff_PROD_ADD_lo": 5.5023869696531336e-05,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 2.3314683517128287e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.401296388861398,
+          "skill_ADD_hi": 0.4162650427621519,
+          "skill_ADD_lo": 0.38693662620213914,
+          "skill_FREE": 0.4013187417293034,
+          "skill_FREE_hi": 0.41642259553376604,
+          "skill_FREE_lo": 0.38715559771484115,
+          "skill_NONE": 0.377007243190421,
+          "skill_NONE_hi": 0.3926139258258049,
+          "skill_NONE_lo": 0.36283811912070546,
+          "skill_PROD": 0.4015652807626373,
+          "skill_PROD_hi": 0.41655955467761635,
+          "skill_PROD_lo": 0.3872143327754459,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "met"
+          }
+        }
+      },
+      "agreed/SADNESS": {
+        "positiveControl": true,
+        "priorSkill": 0.3777669148923848,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": 0.03663566678675195,
+          "diff_FREE_ADD_hi": 0.04524787107786215,
+          "diff_FREE_ADD_lo": 0.027936161867024065,
+          "diff_FREE_PROD": -0.0043808210670875924,
+          "diff_FREE_PROD_hi": 0.00075961667179273,
+          "diff_FREE_PROD_lo": -0.009557620160865424,
+          "diff_PROD_ADD": 0.041016487853839545,
+          "diff_PROD_ADD_hi": 0.04752474316838791,
+          "diff_PROD_ADD_lo": 0.034460213043470134,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 1.2212453270876722e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.3777669148923848,
+          "skill_ADD_hi": 0.39293998007684644,
+          "skill_ADD_lo": 0.3627214457346483,
+          "skill_FREE": 0.41440258167913674,
+          "skill_FREE_hi": 0.42944397262606404,
+          "skill_FREE_lo": 0.3980794154453172,
+          "skill_NONE": 0.3736712980539683,
+          "skill_NONE_hi": 0.3890176644837531,
+          "skill_NONE_lo": 0.358277313256299,
+          "skill_PROD": 0.41878340274622433,
+          "skill_PROD_hi": 0.4336960326679391,
+          "skill_PROD_lo": 0.40393669701896506,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "met"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "met"
+          }
+        }
+      },
+      "agreed/SEEKING": {
+        "positiveControl": true,
+        "priorSkill": 0.19766349867632244,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.0029138909075404895,
+          "diff_FREE_ADD_hi": 0.0016263813367169123,
+          "diff_FREE_ADD_lo": -0.007656102046029587,
+          "diff_FREE_PROD": -0.009244396858253623,
+          "diff_FREE_PROD_hi": -0.0026436977343248205,
+          "diff_FREE_PROD_lo": -0.016080045123846542,
+          "diff_PROD_ADD": 0.006330505950713133,
+          "diff_PROD_ADD_hi": 0.010157449515564954,
+          "diff_PROD_ADD_lo": 0.002500921371721474,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 3.83026943495679e-15,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.19766349867632244,
+          "skill_ADD_hi": 0.21359853156059927,
+          "skill_ADD_lo": 0.18238358629031756,
+          "skill_FREE": 0.19474960776878195,
+          "skill_FREE_hi": 0.2109658157504188,
+          "skill_FREE_lo": 0.17898242373226256,
+          "skill_NONE": 0.168658741032832,
+          "skill_NONE_hi": 0.18569038581318129,
+          "skill_NONE_lo": 0.15217019031633658,
+          "skill_PROD": 0.20399400462703557,
+          "skill_PROD_hi": 0.21981449134192013,
+          "skill_PROD_lo": 0.18866977442485713,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "missed"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "met"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "met"
+          }
+        }
+      },
+      "agreed/SHAME": {
+        "positiveControl": true,
+        "priorSkill": 0.25306453291234204,
+        "result": {
+          "B": 2000,
+          "diff_FREE_ADD": -0.0018565642439997698,
+          "diff_FREE_ADD_hi": 0.004722246599245667,
+          "diff_FREE_ADD_lo": -0.00862407191187849,
+          "diff_FREE_PROD": -0.0017057576277514919,
+          "diff_FREE_PROD_hi": 0.004870572883559446,
+          "diff_FREE_PROD_lo": -0.008465909426914347,
+          "diff_PROD_ADD": -0.00015080661624827796,
+          "diff_PROD_ADD_hi": -7.012266870936455e-05,
+          "diff_PROD_ADD_lo": -0.0002453236127777342,
+          "n_cells_used": 40,
+          "n_clusters_new": 2615,
+          "n_fit": 6976,
+          "n_new": 15756,
+          "n_numbers_ADD": 30,
+          "n_numbers_FREE": 58,
+          "n_numbers_NONE": 16,
+          "n_numbers_PROD": 32,
+          "prod_last_change": 6.536993168992922e-13,
+          "prod_sweeps": 30,
+          "reason": "",
+          "skill_ADD": 0.25306453291234204,
+          "skill_ADD_hi": 0.2698693776532972,
+          "skill_ADD_lo": 0.23738300059718462,
+          "skill_FREE": 0.2512079686683423,
+          "skill_FREE_hi": 0.2680308299090025,
+          "skill_FREE_lo": 0.23552624998123506,
+          "skill_NONE": 0.24432325715194209,
+          "skill_NONE_hi": 0.26121259811657593,
+          "skill_NONE_lo": 0.22834022080339908,
+          "skill_PROD": 0.25291372629609377,
+          "skill_PROD_hi": 0.26971649043908175,
+          "skill_PROD_lo": 0.23725646342514556,
+          "void": false
+        },
+        "verdicts": {
+          "free_beats_add": {
+            "kind": "free_beats_add",
+            "reason": "",
+            "word": "undecided"
+          },
+          "free_beats_prod": {
+            "kind": "free_beats_prod",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_about_as_well": {
+            "kind": "prod_about_as_well",
+            "reason": "",
+            "word": "undecided"
+          },
+          "prod_beats_add": {
+            "kind": "prod_beats_add",
+            "reason": "",
+            "word": "missed"
+          }
+        }
+      }
+    }
+  },
+  "armPin": "5c5002f60ebcb2916324a19bb1a7ec75d750fec132603a8991938beaf102d049",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "aed85d076a667abc455cee6e5975f7d4ddeb20cd517deeb3df8d1de29d86ae16",
+  "unit": "TP115-stories"
+}

@@ -1,0 +1,321 @@
+"""Bind and arm a fresh Round 40 slice; one immutable queue per host lane and block."""
+
+import hashlib
+import json
+import os
+import subprocess
+import sys
+import tarfile
+import time
+from pathlib import Path
+
+import w39_register as reg
+from w39_leg40 import BUNDLE_PIN, PACKET, PACKET_PIN, plan, shafile
+from w39_lock import BLOCK_SECONDS, END, check
+
+LANES = {
+    "workstation_cpu": ["selftests", "TP114-a"],
+    "spark_cpu": ["selftests", "TP115-events", "TP115-stories", "TP116"],
+    "spark_gpu": ["Q60", "Q57", "Q53", "Q54", "Q58"],
+    "workstation_gpu": ["G29", "G36", "G30", "G33", "G35"],
+}
+REFERENCE = {
+    "TP115-events": [
+        "cards/TP100-events/result.json",
+        "cards/TP110-TP100-agreed/result.json",
+        "copies/key-timing.json",
+        "copies/carry/manifest.json",
+    ],
+    "TP115-stories": [
+        "cards/TP100-stories/result.json",
+        "cards/TP110-TP100-stories-agreed/result.json",
+        "copies/key-timing.json",
+        "copies/carry/manifest.json",
+    ],
+    "TP116": ["copies/key-timing.json", "copies/carry/manifest.json"],
+    "TP114-b-events": [
+        "jobs/Q60/done.json",
+        "jobs/Q60/top50.json",
+        "copies/key-timing.json",
+        "copies/carry/manifest.json",
+    ],
+    "TP114-b-stories": [
+        "jobs/Q60/done.json",
+        "jobs/Q60/top50.json",
+        "jobs/Q43/done.json",
+        "copies/key-timing.json",
+        "copies/carry/manifest.json",
+    ],
+    "Q53": ["copies/real-world-worry-waves.json"],
+    "G29": ["copies/real-world-worry-waves.json"],
+    "Q60": ["bundle40/ops/op_keys_carry.py"],
+    "Q57": ["jobs/Q45/done.json", "copies/blog-order.json"],
+    "Q58": ["jobs/Q45/done.json", "copies/blog-order.json"],
+}
+CONF = reg.WEEK / "blocks/11/spark.conf"
+
+
+def remote(source):
+    run = subprocess.run(
+        ["ssh", "-F", str(CONF), "spark", "python3", "-B", "-"],
+        input=source.encode(),
+        capture_output=True,
+        check=False,
+    )
+    if run.returncode:
+        raise RuntimeError(run.stderr.decode(errors="replace")[-2400:])
+    return json.loads(run.stdout)
+
+
+def dump(path, value):
+    data = (json.dumps(value, sort_keys=True, indent=2) + "\n").encode()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        if path.read_bytes() != data:
+            raise ValueError("Immutable binding already present: " + path.name)
+    else:
+        with path.open("xb") as f:
+            f.write(data)
+
+
+def output(n):
+    if n == "selftests":
+        return "leg40/selftests/result.json"
+    if n == "TP114-a":
+        return "cards/TP114/part-a.json"
+    return (
+        ("cards/" + n + "/result.json")
+        if n.startswith("TP")
+        else "jobs/" + n + "/done.json"
+    )
+
+
+def make(number, lanes):
+    w = reg.WEEK
+    check(w)
+    if (
+        shafile(reg.ROOT / PACKET) != PACKET_PIN
+        or shafile(reg.ROOT / "docs/exchange/PREFLIGHT_2026-12-03.zip") != BUNDLE_PIN
+    ):
+        raise ValueError("Packet or zip does not match the registered originals")
+    git = ["git", "-C", str(reg.ROOT)]
+    revision = subprocess.check_output(
+        git + ["log", "-1", "--format=%H", "--", PACKET], text=True
+    ).strip()
+    if (
+        hashlib.sha256(
+            subprocess.check_output(git + ["show", revision + ":" + PACKET])
+        ).hexdigest()
+        != PACKET_PIN
+    ):
+        raise ValueError("Registration commit differs")
+    block = w / f"leg40/blocks/{number:02d}"
+    public = reg.ROOT / f"docs/exchange/r40/block-{number:02d}"
+    if (block / "armed.json").exists():
+        raise ValueError("Previously armed block")
+    block.mkdir(parents=True, exist_ok=True)
+    public.mkdir(parents=True, exist_ok=True)
+    hosts = sorted({k.split("_")[0] for k in lanes})
+    reg.freeze(400 + number, public, hosts=hosts, draft=True)
+    paths = sorted(
+        {
+            p
+            for l, ns in lanes.items()
+            if l.startswith("spark")
+            for n in ns
+            for p in REFERENCE.get(n, [])
+        }
+    )
+    remote_pins = (
+        remote(
+            "import hashlib,json\nfrom pathlib import Path\nw=Path("
+            + repr(reg.REMOTE)
+            + ")\npaths="
+            + repr(paths)
+            + "\nprint(json.dumps({p:hashlib.sha256((w/p).read_bytes()).hexdigest() for p in paths}))"
+        )
+        if paths
+        else {}
+    )
+    queues = {}
+    for lane, names in lanes.items():
+        host = lane.split("_")[0]
+        base = reg.REMOTE if host == "spark" else w.as_posix()
+        units = []
+        for name in names:
+            refs = REFERENCE.get(name, [])
+            bindings = {
+                base + "/" + p: remote_pins[p] if host == "spark" else shafile(w / p)
+                for p in refs
+            }
+            needs = []
+            if name in ("G29", "G36", "G30"):
+                needs = ["cards/TP114/part-a.json"] if number == 1 else []
+            if name in ("G33", "G35"):
+                needs = ["leg40/inputs/filler-order.json"]
+            if name == "Q58":
+                needs = ["jobs/Q57/filler-order.json"]
+            if name.startswith("TP") and name != "TP114-a":
+                needs.append("leg40/selftests/result.json")
+            if name == "TP114-a":
+                for p in (
+                    "block-06/results/TP100-events.json",
+                    "block-07/results/TP100-stories.json",
+                    "block-08/results/TP110-TP100-agreed.json",
+                    "block-07/results/TP113-TP100-tags-in.json",
+                    "block-11/results/TP110-TP100-stories-agreed.json",
+                    "block-11/results/TP113-TP100-stories-tags-in.json",
+                ):
+                    f = reg.ROOT / "docs/exchange/r39" / p
+                    bindings[f.as_posix()] = shafile(f)
+            if name == "G36":
+                bindings[(reg.ROOT / PACKET).as_posix()] = PACKET_PIN
+            units.append((name, output(name), needs, bindings))
+        q = plan(lane, number, public, units)
+        queues[lane] = q
+        dump(public / (lane + ".json"), q)
+        dump(block / (lane + ".json"), q)
+    return block, public, queues, revision
+
+
+def start(number, lanes):
+    block, public, queues, revision = make(number, lanes)
+    w = reg.WEEK
+    check(w)
+    if (
+        any(k.startswith("workstation") for k in queues)
+        and (w / "workstation-gpu-hold.json").exists()
+    ):
+        raise ValueError("Owner workstation reservation active")
+    # Every lane must finish its previous dispatcher before taking another queue.
+    for p in (w / "leg40/blocks").glob("*/workstation_*/owner.json"):
+        if p.parent.name in lanes and not (p.parent / "runner-exit.json").exists():
+            raise ValueError("Earlier local dispatcher still owns " + p.parent.name)
+    remote_lanes = [k for k in queues if k.startswith("spark")]
+    remote_block = reg.REMOTE + f"/leg40/blocks/{number:02d}"
+    if remote_lanes:
+        code = Path(queues[remote_lanes[0]]["cwd"]).name
+        archive = block / (code + ".tgz")
+        with tarfile.open(archive, "w:gz") as tar:
+            for p in sorted((w / code).rglob("*")):
+                if p.is_file():
+                    tar.add(p, arcname=p.relative_to(w).as_posix(), recursive=False)
+            for k in remote_lanes:
+                p = block / (k + ".json")
+                tar.add(p, arcname=p.relative_to(w).as_posix(), recursive=False)
+        stamp = shafile(archive)
+        dest = reg.REMOTE + "/leg40/intake/" + stamp + ".tgz"
+        subprocess.run(
+            ["scp", "-q", "-F", str(CONF), str(archive), "spark:" + dest], check=True
+        )
+        remote(
+            "import hashlib,json,shutil,tarfile,time\nfrom pathlib import Path\nw=Path("
+            + repr(reg.REMOTE)
+            + ");code="
+            + repr(code)
+            + ";allowed="
+            + repr([f"leg40/blocks/{number:02d}/{k}.json" for k in remote_lanes])
+            + "\np=Path("
+            + repr(dest)
+            + "); assert hashlib.sha256(p.read_bytes()).hexdigest()=="
+            + repr(stamp)
+            + """
+assert shutil.disk_usage(w).free>20*2**30 and not any((w/n).exists() for n in ['STOP','SAFETY_STOP'])
+for owner in (w/'leg40/blocks').glob('*/spark_*/owner.json'):
+    if owner.parent.name+'.json' in [Path(a).name for a in allowed]:
+        assert (owner.parent/'runner-exit.json').exists(), 'Earlier Spark dispatcher still active'
+with tarfile.open(p) as tar:
+    for m in tar.getmembers():
+        target=(w/m.name).resolve()
+        assert m.isfile() and target.is_relative_to(w.resolve()) and (m.name.startswith(code+'/') or m.name in allowed)
+        data=tar.extractfile(m).read()
+        if target.exists(): assert target.read_bytes()==data
+        else:
+            target.parent.mkdir(exist_ok=True,parents=True)
+            with target.open('xb') as f: f.write(data)
+print(json.dumps(True))
+"""
+        )
+    now = int(time.time())
+    arm = {
+        "block": number,
+        "armed_unix": now,
+        "block_end_unix": now + BLOCK_SECONDS,
+        "registeredCommit": revision,
+        "deadline_unix": END,
+        "queues": {k: shafile(block / (k + ".json")) for k in queues},
+    }
+    dump(block / "armed.json", arm)
+    dump(public / "armed.json", arm)
+    pids = {}
+    if remote_lanes:
+        pids.update(
+            remote(
+                "import json,os,subprocess,hashlib\nfrom pathlib import Path\nb=Path("
+                + repr(remote_block)
+                + "); a="
+                + repr(arm)
+                + "; lanes="
+                + repr(remote_lanes)
+                + """
+with (b/'armed.json').open('x') as out: json.dump(a,out)
+pids={}
+for k in lanes:
+    q=b/(k+'.json')
+    assert hashlib.sha256(q.read_bytes()).hexdigest()==a['queues'][k]
+    plan=json.loads(q.read_bytes())
+    env={**os.environ,**plan['environment'],**{s:'1' for s in ('OMP_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','OPENBLAS_NUM_THREADS')}}
+    with (b/(k+'-launch.log')).open('xb') as log:
+        p=subprocess.Popen(['nice','-n','10','/home/agent/venvs/engine/bin/python','-B','scripts/w39_runner.py',str(q),str(b/'armed.json')],cwd=plan['cwd'],env=env,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+    pids[k]=p.pid
+print(json.dumps(pids))
+"""
+            )
+        )
+    for k, q in queues.items():
+        if not k.startswith("workstation"):
+            continue
+        env = {
+            **os.environ,
+            **q["environment"],
+            **{
+                s: "1"
+                for s in (
+                    "OMP_NUM_THREADS",
+                    "MKL_NUM_THREADS",
+                    "NUMEXPR_NUM_THREADS",
+                    "OPENBLAS_NUM_THREADS",
+                )
+            },
+        }
+        with (block / (k + "-launch.log")).open("xb") as log:
+            proc = subprocess.Popen(
+                [
+                    str(reg.ROOT / ".local/readers-venv/Scripts/python.exe"),
+                    "-B",
+                    "scripts/w39_runner.py",
+                    str(block / (k + ".json")),
+                    str(block / "armed.json"),
+                ],
+                cwd=q["cwd"],
+                env=env,
+                stdin=subprocess.DEVNULL,
+                stdout=log,
+                stderr=subprocess.STDOUT,
+                creationflags=subprocess.CREATE_NO_WINDOW
+                | subprocess.BELOW_NORMAL_PRIORITY_CLASS
+                | subprocess.CREATE_NEW_PROCESS_GROUP,
+            )
+        pids[k] = proc.pid
+    dump(block / "launch.json", {"arm": arm, "launcherPids": pids})
+    print(json.dumps({"block": number, "arm": now, "pids": pids}))
+
+
+if __name__ == "__main__":
+    number = int(sys.argv[1])
+    slice_ = (
+        LANES
+        if number == 1 and len(sys.argv) == 2
+        else json.loads(Path(sys.argv[2]).read_bytes())
+    )
+    start(number, slice_)

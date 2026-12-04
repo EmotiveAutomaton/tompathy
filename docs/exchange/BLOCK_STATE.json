@@ -1,4 +1,18 @@
 {
+  "round40": {
+    "registration": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+    "packet": "TOMPATHY_0.3_ENGINE_TWO_DAY_PACKET_2026-12-03.md",
+    "return": "docs/exchange/THEORY_RETURN_2026-12-06.md",
+    "firstArmUnix": 1796357179,
+    "closingEligibleUnix": 1796529979,
+    "endUnix": 1796659200,
+    "currentGpuBlock": 1,
+    "currentSparkCpuBlock": 2,
+    "arms": ["docs/exchange/r40/block-01/armed.json", "docs/exchange/r40/block-02/armed.json"],
+    "nextCheckpointPacific": "2026-12-04T02:06:00-08:00",
+    "wake": "One existing six-hour timer. Verified queue-completion delivery unavailable.",
+    "earlierClosingWakePacific": "2026-12-04T03:00:00-08:00"
+  },
   "week": "2026-11-29 through 2026-12-04",
   "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",
   "policy": "R52, R53; EA–EJ",
@@ -3867,7 +3881,7 @@
           "units": [
             {
               "id": "G26",
-              "state": "waiting for G25 dispatcher exit",
+              "state": "done",
               "command": [
                 "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
                 "-B",
@@ -3889,17 +3903,21 @@
               "stop": "Week cutoff, STOP, thermal or disk floor. Workstation GPU waits at 8 GiB. CPU admission is counted.",
               "report": "docs/exchange/r48/R39-G26.md",
               "estimatedHours": 3.9,
-              "filler": true
+              "filler": true,
+              "sourceReceiptPin": "197e0231807048290b701f85f0ddb5a6c81db493facc30a0c2a48d9420d771c9",
+              "endedUTC": "2026-12-03T19:02:06.841008+00:00",
+              "rows": 32818,
+              "valid": 32803
             }
           ],
-          "carriedFromBlock": 10,
-          "active": "G25",
+          "carriedFromBlock": null,
+          "active": null,
           "owner": {
-            "at": "2026-12-03T07:54:44.662710+00:00",
-            "createdTicks": 134407580843995525,
-            "job": "G25",
-            "pid": 116304,
-            "script": "c798006f4f7bcb52d9b74b6a2668884bbc1c744db6ba702fe5b36f8b0931bc08"
+            "at": "2026-12-03T15:39:20.226365+00:00",
+            "createdTicks": 134407859599792533,
+            "job": "G26",
+            "pid": 152036,
+            "script": "5ded3746f495590169f656e2421af11293e300f4ab827eba61970c4f7b3f25fb"
           },
           "progressAtBoundary": {
             "at": "2026-12-03T10:28:17.391062+00:00",
@@ -3908,7 +3926,20 @@
             "total": 82548,
             "valid": 28841
           },
-          "next": "G26 after exact G25 exit and release"
+          "next": "G27 after committed registration and verified 50,000-message prefix transfer",
+          "dispatcher": {
+            "at": "2026-12-03T15:39:19.953204+00:00",
+            "createdTicks": 134407859595913892,
+            "pid": 10528
+          },
+          "lastProgress": {
+            "at": "2026-12-03T19:02:06.841008+00:00",
+            "rows": 32818,
+            "total": 32818,
+            "valid": 32803
+          },
+          "closure": "docs/exchange/r39/block-11/g26-completion.json",
+          "releasedUTC": "2026-12-03T19:02:07.578764+00:00"
         },
         "workstation_cpu": {
           "queue": "docs/exchange/r39/block-11/workstation_cpu.json",
@@ -3940,7 +3971,7 @@
             },
             {
               "id": "handoff-G26",
-              "state": "pending",
+              "state": "done",
               "command": [
                 "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
                 "-B",
@@ -3964,7 +3995,7 @@
             },
             {
               "id": "upload-G25",
-              "state": "pending",
+              "state": "done",
               "command": [
                 "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
                 "-B",
@@ -3991,7 +4022,9 @@
             "at": "2026-12-03T10:37:36.544622+00:00",
             "createdTicks": 134407678561385725,
             "pid": 20392
-          }
+          },
+          "releasedUTC": "2026-12-03T15:39:25.175461+00:00",
+          "terminalReview": "docs/exchange/r39/block-11/morning-review.json"
         },
         "spark_cpu": {
           "queue": "docs/exchange/r39/block-11/spark_cpu.json",
@@ -4023,7 +4056,7 @@
             },
             {
               "id": "card-TP110-TP100-stories-agreed",
-              "state": "running",
+              "state": "done",
               "command": [
                 "/home/agent/venvs/engine/bin/python",
                 "-B",
@@ -4054,7 +4087,7 @@
             },
             {
               "id": "card-TP113-TP100-stories-tags-in",
-              "state": "pending",
+              "state": "done",
               "command": [
                 "/home/agent/venvs/engine/bin/python",
                 "-B",
@@ -4089,7 +4122,9 @@
             "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
             "pid": 2994738,
             "startTicks": "125443515"
-          }
+          },
+          "closure": "docs/exchange/r39/block-11/cpu-closure.json",
+          "releasedUTC": "2026-12-03T10:45:40.638203+00:00"
         },
         "spark_gpu": {
           "queue": "docs/exchange/r39/block-11/spark_gpu.json",
@@ -4111,20 +4146,21 @@
             "startTicks": "113407716"
           },
           "progress": {
-            "at": "2026-12-03T10:37:28.452148+00:00",
+            "at": "2026-12-03T22:41:27.735589+00:00",
             "residentBytes": 21392869292,
-            "rows": 90721,
+            "rows": 123681,
             "total": 131703,
-            "valid": 90715
+            "valid": 123675
           }
         }
-      }
+      },
+      "boundaryReview": "docs/exchange/r39/block-11/morning-review.json"
     }
   ],
   "onNextWake": [
-    "Read Block 11 startup, queue and subsequent status once. Preserve original Q24b and the G25-to-G26 handoff. Verify native identities, any completed releases, progress and transfers. Do not reland the eight reports already published at this boundary.",
-    "Verify and file both story transfer comparisons, plus any newly finished GPU coverage or transfer. Prepare the next eligible block from sections 2 and 6; retain the stopped slopes operator disposition. Read the latest gear setting.",
-    "Maintain one six-hour checkpoint and the fixed Friday closing review at 03:00 Pacific. Respect the Saturday 08:00 machine cutoff."
+    "Read the afternoon review. Q24b had 123,681 of 131,703 continuation rows. On completion verify the original native worker and dispatcher release and the ordered results against their frozen roster. Account separately for the earlier complete-author prefix, the saved partial author and the new continuation; report only verified totals. If it is still running, preserve it. G26 and the other completed work are already among 218 filed reports.",
+    "The four Block 12 drafts await committed registration and current admission. Compare the final queues and snapshots to the preparation receipt, accounting for snapshot location. Spark CPU has the CoSoWELL social atlas, G27 prefix preparation and two source-specific length sensitivity checks. The CPU transfer, fetch and handoff run serially on the workstation; let that handoff start G27 exactly once. Launch Q46 only after the Q24b worker and original Spark GPU dispatcher have exited and their leases are verified free. If conditions or order change, re-rank pending work under section 6.",
+    "Keep one six-hour scheduler entry. Set the final pre-close wake for Friday 03:00 Pacific and file the closing table by 04:00. Retain the Saturday 08:00 Pacific machine cutoff."
   ],
   "section5AtOpening": {
     "foundational-need-support": "The pooled Studies 1a–1c table has a row-width mismatch.",
@@ -4217,28 +4253,57 @@
     }
   ],
   "latestReview": {
-    "deliveredUTC": "2026-12-03T10:26:26.978Z",
+    "deliveredUTC": "2026-12-03T22:40:38.485Z",
+    "checkedUTC": "2026-12-03T22:41:51.746732+00:00",
     "lastArmedBlock": 11,
-    "nextScheduledPacific": "2026-12-03T08:38:00-08:00",
+    "nextScheduledPacific": "2026-12-03T20:38:00-08:00",
     "gear": {
       "workstation": 2,
       "spark": 2
     },
-    "reportCount": 212,
-    "source": "docs/exchange/r39/block-11/startup.json",
-    "sourcePin": "1a4d11901e678c30275edaafbf322fb0afcafcb2e1639e04fb6d3ef727a0e1b4",
-    "priorClosure": "docs/exchange/r39/block-10/closure.json",
+    "reportCount": 218,
+    "source": "docs/exchange/r39/block-11/afternoon-review.json",
+    "sourcePin": "9553e552626342102412333d77bd7d4466fe0d2d837fbe53665cf8eea5b2d2ad",
     "gpuRowsAtCheck": {
-      "Q24b": 90721,
-      "G25": 28841
+      "Q24b": 123681
     },
     "gpuValidAtCheck": {
-      "Q24b": 90715,
-      "G25": 28841
+      "Q24b": 123675
     },
-    "earlyFiled": [
-      "R39-TP105-opening-count",
-      "R39-upload-G24"
-    ]
+    "filedSinceMorningBoundary": [
+      "R39-G26"
+    ],
+    "newlyFiledAtOwnerCheck": true,
+    "newlyFiledAtThisCheckpoint": [],
+    "nextDraft": "docs/exchange/r39/block-12/preparation.json",
+    "draftPin": "b035f2024f1487a1c0c22c578723d16a2c2ef4aa1ee899e532ee7e5fed632843",
+    "sparkPackageLocalCheck": {
+      "members": 84,
+      "bytes": 163622,
+      "sha256": "652d40c3cce878588f2d565272f8294670d2a9c3ce6f4c8ac868d7710a91ead4",
+      "verifiedSnapshotFiles": {
+        "spark": 81,
+        "workstation": 625
+      },
+      "queuePins": {
+        "spark_cpu.json": "3861f8a392cd4b22a39d5e0eac28e156c6f8ac8ed85ac773d6377da7cf0acf1e",
+        "spark_gpu.json": "48e62ef9ffd518f2d2fd50a70ab5fae528b5514c7b3312f49e0af1f88fcacc84",
+        "workstation_cpu.json": "7390c0a693d10ca44e39a61d6bf077f82c90db2d3b6a23a5551421940a6bff3d",
+        "workstation_gpu.json": "e2f4fe7ef7ed8bf1a6b1ebd99928b36c375d745cdf8a064159aeb42b40141b4c"
+      }
+    }
+  },
+  "latestOwnerReview": {
+    "checkedUTC": "2026-12-03T19:38:31.553002+00:00",
+    "source": "docs/exchange/r39/block-11/g26-completion.json",
+    "sourcePin": "1f7ea99d389d39a844c2bb28244c4f73c4cbc9a43b753c90f3c56885f13bdbe4",
+    "activeBlock": 11,
+    "verifiedReports": 218,
+    "newReports": [
+      "R39-G26"
+    ],
+    "nextDraft": "docs/exchange/r39/block-12/preparation.json",
+    "draftPin": "b035f2024f1487a1c0c22c578723d16a2c2ef4aa1ee899e532ee7e5fed632843",
+    "nextScheduledPacific": "2026-12-03T14:38:00-08:00"
   }
 }

@@ -1,0 +1,203 @@
+"""TP115 and TP116 bind the original ordered TP100 arrays and use the supplied operators."""
+
+from pathlib import Path
+
+import word_table_lane as lane
+from day_need import NEEDS
+from w39_key_events import agreed_keys, load_panels
+from w39_leg40 import write
+from w39_leg40_bundle import use_operators
+
+
+def sketch(labels):
+    signs = {
+        "SEEKING": [("competence", "up"), ("meaning", "up"), ("ahead",)],
+        "PLAY": [("belonging", "up")],
+        "CARE": [],
+        "LUST": [("respect", "up"), ("ahead",)],
+        "SADNESS": [("belonging", "down"), ("meaning", "down"), ("landed",)],
+        "RAGE": [("respect", "down"), ("competence", "down"), ("landed",)],
+        "FEAR": [("body", "down"), ("ahead",)],
+        "SHAME": [("respect", "down"), ("landed",)],
+        "DISGUST": [],
+        "PRIDE": [("respect", "up"), ("competence", "up"), ("landed",)],
+    }
+    return {
+        ch: [
+            ("need", list(NEEDS).index(s[0]), s[1]) if len(s) == 2 else ("timing", s[0])
+            for s in signs[ch]
+        ]
+        for ch in labels
+    }
+
+
+def as_keys(panel):
+    return {**panel["keys"], "agreed": agreed_keys(panel["keys"])}
+
+
+def measure(week, name, check):
+    use_operators(week)
+    if name in ("TP114-b-events", "TP114-b-stories"):
+        from w39_leg40_mask import measure as masked
+
+        return masked(week, name, check)
+    if name.startswith(("TP117-", "TP118-", "TP119-")):
+        from w39_leg40_topics import measure as topics
+
+        return topics(week, name, check)
+    if name not in ("TP115-events", "TP115-stories", "TP116"):
+        raise ValueError("No implemented measurement for " + name)
+    out = week / "cards" / name
+    out.mkdir(exist_ok=True, parents=True)
+    story = name.endswith("-stories")
+    panels, counts = load_panels(week, story, False, False, check)
+    levels = list(range(list(NEEDS).index("none")))
+    tables = {}
+    controls = {}
+    if name.startswith("TP115"):
+        import op_factored as op
+
+        source = "stories" if story else "events"
+        prev = {
+            role: (
+                "TP110-TP100-" + ("stories-agreed" if story else "agreed")
+                if role == "agreed"
+                else "TP100-" + source
+            )
+            for role in ("B", "W", "agreed")
+        }
+        ref = {
+            role: lane.read(week / "cards" / key / "result.json")["tables"]
+            for role, key in prev.items()
+        }
+        a, b = panels
+        for ch in b["labels"]:
+            for role, ka in as_keys(a).items():
+                check()
+                cell = out / "cells" / (role + "-" + ch + ".json")
+                if not cell.exists():
+                    kb = as_keys(b)[role]
+                    result = op.run(
+                        a["y"][:, a["labels"].index(ch)],
+                        ka,
+                        b["y"][:, b["labels"].index(ch)],
+                        kb,
+                        b["writer"],
+                        levels,
+                        B=2000,
+                        seed=23,
+                    )
+                    expected = ref[role][role + "/" + ch]["result"]
+                    new, prior = result["skill_ADD"], expected["skill_SEVERAL"]
+                    passed = (
+                        new is not None
+                        and prior is not None
+                        and round(new, 4) == round(prior, 4)
+                        and result["n_fit"] == expected["n_fit"]
+                        and result["n_new"] == expected["n_new"]
+                    )
+                    v = {
+                        k: op.verdict(
+                            result,
+                            k,
+                            m=(0.0013 if story else 0.0039)
+                            if k == "prod_about_as_well"
+                            else None,
+                        )
+                        for k in (
+                            "prod_about_as_well",
+                            "free_beats_prod",
+                            "free_beats_add",
+                            "prod_beats_add",
+                        )
+                    }
+                    write(
+                        cell,
+                        {
+                            "result": result,
+                            "verdicts": v,
+                            "priorSkill": prior,
+                            "positiveControl": passed,
+                        },
+                    )
+                tables[role + "/" + ch] = lane.read(cell)
+                controls[role + "/" + ch] = tables[role + "/" + ch]["positiveControl"]
+                write(
+                    out / "progress.json",
+                    {"cells": len(tables), "total": 3 * len(b["labels"])},
+                )
+        limit = "Two reader-judged timing values cannot establish a slope or a running total. Intervals hold fitted weights fixed."
+    else:
+        import op_sign_match as op
+
+        for panel, d in zip(("chat", "events"), panels, strict=True):
+            labels = d["labels"]
+            r = {ch: d["scores"][:, j] for j, ch in enumerate(labels)}
+            fixed = sketch(labels)
+            positive = {"SEEKING", "PLAY", "CARE", "LUST", "PRIDE"}
+            for role, marks in as_keys(d).items():
+                check()
+                cell = out / "cells" / (panel + "-" + role + ".json")
+                if not cell.exists():
+                    result = op.run(
+                        r,
+                        marks,
+                        levels,
+                        fixed,
+                        labels,
+                        d["writer"],
+                        valence={ch: (1 if ch in positive else -1) for ch in labels},
+                        n_shuffle=1000,
+                        B=2000,
+                        seed=23,
+                    )
+                    v = {
+                        k: op.verdict(result, k)
+                        for k in (
+                            "sketch_beats_shuffles",
+                            "sketch_beats_within_valence",
+                        )
+                    }
+                    care = [
+                        x
+                        for x in result.get("fits", {})
+                        .get("CARE", {})
+                        .get("gain_minus_loss", {})
+                        .values()
+                        if x is not None
+                    ]
+                    write(
+                        cell,
+                        {
+                            "result": result,
+                            "verdicts": v,
+                            "careBelowZero": sum(x < 0 for x in care),
+                            "careScorable": len(care),
+                        },
+                    )
+                tables[panel + "/" + role] = lane.read(cell)
+                write(out / "progress.json", {"cells": len(tables), "total": 6})
+        limit = "The sketch compares reader judgments and frozen channel scores. Only the two chat reader results decide its registered verdict."
+    write(
+        out / "result.json",
+        {
+            "card": name,
+            "counts": counts,
+            "tables": tables,
+            "controls": controls,
+            "checked": all(controls.values()) if controls else None,
+            "limit": limit,
+            "operatorPin": lane.pin(Path(op.__file__)),
+            "source": "Original TP100 ordered arrays; TP116 uses the saved channel probabilities.",
+        },
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    import sys
+
+    from w39_lock import check
+
+    root = Path(sys.argv[1])
+    raise SystemExit(measure(root, sys.argv[2], lambda: check(root)))

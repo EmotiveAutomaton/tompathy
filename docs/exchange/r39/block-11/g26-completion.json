@@ -1,0 +1,93 @@
+{
+  "checkedUTC": "2026-12-03T19:38:31.553002+00:00",
+  "G26": {
+    "receipt": {
+      "arms": {
+        "W-need": {
+          "activeSeconds": 11996.877479705552,
+          "protocolPin": "93c484032ce634a10c25fce78c1c84d97a083dc633685eb366945147bd56d735",
+          "rows": 32818,
+          "rowsPin": "f30cd143a0c663b0a296093a1a384626216a83645dd79b37cb903ce0df7c7b88",
+          "valid": 32803
+        }
+      },
+      "at": "2026-12-03T19:02:06.841008+00:00",
+      "owner": {
+        "at": "2026-12-03T15:39:20.226365+00:00",
+        "createdTicks": 134407859599792533,
+        "job": "G26",
+        "pid": 152036,
+        "script": "5ded3746f495590169f656e2421af11293e300f4ab827eba61970c4f7b3f25fb"
+      },
+      "rows": 32818,
+      "rowsPin": "f024f3913070653b6ccb126b645697a629e10e63167cc4ed9f19845a4b946559"
+    },
+    "sourceReceiptPin": "197e0231807048290b701f85f0ddb5a6c81db493facc30a0c2a48d9420d771c9",
+    "orderedIdPin": "5117524c35e08b3a839b7e52968967461a38feae7c20101d213000e278f1b85a",
+    "orderedUnique": 32818,
+    "orderedValid": 32803,
+    "sourceCoverage": {
+      "forum": {
+        "rows": 11571,
+        "valid": 11569
+      },
+      "isear": {
+        "rows": 21247,
+        "valid": 21234
+      }
+    },
+    "first100": {
+      "projectedHours": 3.316883472129617,
+      "rows": 100,
+      "seconds": 36.3848513000994
+    },
+    "unit": {
+      "ended": "2026-12-03T19:02:07.558178+00:00",
+      "exit": 0,
+      "nativeExited": true,
+      "pid": 203952,
+      "seconds": 12167.579807043076,
+      "started": "2026-12-03T15:39:19.970303+00:00",
+      "state": "done",
+      "tries": 1
+    },
+    "exactWorkerExited": true,
+    "dispatcherExit": {
+      "at": "2026-12-03T19:02:07.578764+00:00",
+      "owner": {
+        "at": "2026-12-03T15:39:19.953204+00:00",
+        "createdTicks": 134407859595913892,
+        "pid": 10528
+      },
+      "wall": 12167.631541728973
+    },
+    "dispatcherReleased": true,
+    "sharedGpuFree": true
+  },
+  "spark": {
+    "at": "2026-12-03T19:38:30.125288+00:00",
+    "owner": {
+      "at": "2026-12-02T01:11:37.444448+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q24b",
+      "pid": 1278044,
+      "script": "52b22c6a0a7e1f25bce8953f881ef5c67f446311a5eb544b9298942a806e94a4",
+      "startTicks": "113407716"
+    },
+    "dispatcher": {
+      "at": "2026-12-01T02:15:41.718690+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "pid": 4132682,
+      "startTicks": "105152145"
+    },
+    "locksHeld": true,
+    "progress": {
+      "at": "2026-12-03T19:38:20.860983+00:00",
+      "residentBytes": 21392869292,
+      "rows": 115341,
+      "total": 131703,
+      "valid": 115335
+    },
+    "transferredG26": false
+  }
+}
