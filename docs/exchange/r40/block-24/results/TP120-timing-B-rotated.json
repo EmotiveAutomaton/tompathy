@@ -1,0 +1,187 @@
+{
+  "aggregate": {
+    "calibration": {
+      "descriptiveAuthors": 852,
+      "maximumOpenings": 200,
+      "minimumSigned": 100,
+      "registeredAuthors": 388
+    },
+    "card": "TP120-timing-B-rotated",
+    "control": true,
+    "controlScope": "Signed roster, B timing and B need. Missing timing is excluded. Reader W agreement and timing are separate restrictions.",
+    "counts": {
+      "authors": 5426,
+      "openings": 304365,
+      "signedRoster": 388,
+      "validRoster": 852
+    },
+    "g24": {
+      "prefix": 30000,
+      "sameBoth": 13298,
+      "sameChange": 20242,
+      "sameNeed": 16451,
+      "valid": 30000
+    },
+    "limit": "At most 200 openings per writer. A repeatable relationship with a channel reading can also reflect writing style.",
+    "observedParentPin": "79dc0653d9132732d10961abbd73438c23ee950649323a272199ef2ae24eb8b8",
+    "tables": {
+      "signed/CARE/plain": {
+        "band": [
+          0.0005954296001899883,
+          0.006034861624345342
+        ],
+        "finite": 200
+      },
+      "signed/CARE/topics": {
+        "band": [
+          0.0002520698732857117,
+          0.003830412845984787
+        ],
+        "finite": 200
+      },
+      "signed/DISGUST/plain": {
+        "band": [
+          0.0004901402855855764,
+          0.005589750141358409
+        ],
+        "finite": 200
+      },
+      "signed/DISGUST/topics": {
+        "band": [
+          0.00011167681679740747,
+          0.003919430934594393
+        ],
+        "finite": 200
+      },
+      "signed/FEAR/plain": {
+        "band": [
+          0.00064608138847486,
+          0.006120218805068275
+        ],
+        "finite": 200
+      },
+      "signed/FEAR/topics": {
+        "band": [
+          0.00033480144077076816,
+          0.003993988345450444
+        ],
+        "finite": 200
+      },
+      "signed/LUST/plain": {
+        "band": [
+          0.0004955157991420151,
+          0.005052717634720049
+        ],
+        "finite": 200
+      },
+      "signed/LUST/topics": {
+        "band": [
+          7.674119138858482e-05,
+          0.003925664989530105
+        ],
+        "finite": 200
+      },
+      "signed/PLAY/plain": {
+        "band": [
+          0.00039236552712384077,
+          0.00601612365048502
+        ],
+        "finite": 200
+      },
+      "signed/PLAY/topics": {
+        "band": [
+          0.00014459568181086736,
+          0.00410907141486949
+        ],
+        "finite": 200
+      },
+      "signed/PRIDE/plain": {
+        "band": [
+          6.339936032863875e-05,
+          0.005068881544067059
+        ],
+        "finite": 200
+      },
+      "signed/PRIDE/topics": {
+        "band": [
+          -6.927686478143671e-06,
+          0.003855343674233373
+        ],
+        "finite": 200
+      },
+      "signed/RAGE/plain": {
+        "band": [
+          0.0005988680258666596,
+          0.005084357030395293
+        ],
+        "finite": 200
+      },
+      "signed/RAGE/topics": {
+        "band": [
+          0.00018171565363070408,
+          0.003802161611991683
+        ],
+        "finite": 200
+      },
+      "signed/SADNESS/plain": {
+        "band": [
+          0.00038111151846280156,
+          0.005297220086764579
+        ],
+        "finite": 200
+      },
+      "signed/SADNESS/topics": {
+        "band": [
+          9.59542064465983e-05,
+          0.0037099527002860486
+        ],
+        "finite": 200
+      },
+      "signed/SEEKING/plain": {
+        "band": [
+          0.0007103154419207569,
+          0.005158009076529198
+        ],
+        "finite": 200
+      },
+      "signed/SEEKING/topics": {
+        "band": [
+          0.0002804444950847563,
+          0.003351410792839759
+        ],
+        "finite": 200
+      },
+      "signed/SHAME/plain": {
+        "band": [
+          0.0005563884561327424,
+          0.005851720161904736
+        ],
+        "finite": 200
+      },
+      "signed/SHAME/topics": {
+        "band": [
+          8.031361472968195e-05,
+          0.0040027824852541995
+        ],
+        "finite": 200
+      }
+    },
+    "timingCoding": {
+      "ahead": 1,
+      "landed": -1,
+      "neither": 0
+    },
+    "timingPrefix": {
+      "prefixBytes": 24726550,
+      "prefixPin": "465433be4db64497a93ed683e0f7edee36e98c5b28968af52ace154dc8c4889a",
+      "protocolPin": "16acfe42437a706b445a0410071b9e4fe4d5069ed46e7ae8d5f63b90f467848a",
+      "rows": 74259,
+      "valid": 74259
+    }
+  },
+  "armPin": "56248c732dda13ea0a5c4f63c3af8c7b28db6840043ad438dcd94aae5e23fb86",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "79da612aa9f7dad04056f0225538f7b1d17790f275201a2261d46b8903885569",
+  "unit": "TP120-timing-B-rotated"
+}

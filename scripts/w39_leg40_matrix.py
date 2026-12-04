@@ -37,11 +37,23 @@ def as_keys(panel):
 
 def measure(week, name, check):
     use_operators(week)
+    if name == "TP132-competence":
+        from w39_leg40_competence import criterion_shuffles
+
+        return criterion_shuffles(week, check)
+    if name in ("TP131-recall-timing", "TP132-recall-timing"):
+        from w39_leg40_recall_controls import measure as recall_controls
+
+        return recall_controls(week, name, check)
+    if name == "TP120-reader-roster":
+        from w39_leg40_reader_roster import measure as reader_roster
+
+        return reader_roster(week, check)
     if name == "TP128-lookahead":
         from w39_leg40_lookahead import measure as lookahead
 
         return lookahead(week, check)
-    if name in ("TP131-tags-events", "TP132-sketch"):
+    if name in ("TP131-tags-events", "TP131-tags-stories", "TP132-sketch"):
         from w39_leg40_matrix_variants import measure as variant
 
         return variant(week, name, check)
@@ -53,7 +65,7 @@ def measure(week, name, check):
         from w39_leg40_reverse import stories
 
         return stories(week, check)
-    if name in ("TP132-matrix-events", "TP132-matrix-stories"):
+    if name in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse"):
         from w39_leg40_matrix_shuffles import measure as matrix_shuffles
 
         return matrix_shuffles(week, check, name)
@@ -119,7 +131,7 @@ def measure(week, name, check):
         from w39_leg40_agreement import gate
 
         return gate(week, check)
-    if name in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
+    if name in ("TP120-first", "TP120-rotated") or name.startswith("TP120-timing-"):
         from w39_leg40_slopes import measure as slopes
 
         return slopes(week, name, check)

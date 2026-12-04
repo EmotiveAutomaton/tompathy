@@ -237,9 +237,14 @@ def card(week, name, check):
         "TP125-chat-acceptance": "cell_contrast",
         "TP125-chat-loss": "",
         "TP132-partner": "own_cross",
+        "TP132-competence": "own_cross",
         "TP131-tags-events": "factored keys_carry",
+        "TP131-tags-stories": "factored keys_carry",
         "TP132-sketch": "sign_match",
+        "TP131-recall-timing": "cell_contrast",
+        "TP132-recall-timing": "cell_contrast",
         "TP132-matrix-events": "factored",
+        "TP132-matrix-reverse": "factored",
         "TP132-matrix-stories": "factored",
     }.get(name, CARDS[core][0])
     for op in required.split():

@@ -20,6 +20,8 @@ LANES = {
     "workstation_gpu": ["G29", "G36", "G30", "G33", "G35"],
 }
 REFERENCE = {
+    "TP120-reader-roster": ["leg40/inputs/filler-order.json", "jobs/G24/done.json",
+                           "jobs/G33/roster-prefix.json", "jobs/G35/roster-prefix.json"],
     "TP128-lookahead": [
         "cards/TP75-blog-agreement/table.json",
         "cards/TP75-blog-agreement/aligned.npz",
@@ -136,6 +138,12 @@ CONF = reg.WEEK / "blocks/11/spark.conf"
 
 def source_receipts(name):
     paths = list(REFERENCE.get(name, []))
+    if name == "TP131-tags-stories":
+        paths.extend([*REFERENCE["TP115-stories"],"cards/TP115-stories/result.json"])
+    if name == "TP132-matrix-reverse":
+        paths.extend(["copies/key-timing.json","copies/carry/manifest.json","leg40/verified/block-17/TP134-reverse.json"])
+    if name in ("TP131-recall-timing", "TP132-recall-timing"):
+        paths.extend(["copies/key-timing.json","copies/carry/manifest.json","leg40/verified/block-06/TP123-timing.json"])
     if name in ("TP131-tags-events", "TP132-sketch"):
         parent = "TP115-events" if name == "TP131-tags-events" else "TP116"
         paths.extend(["copies/key-timing.json", "copies/carry/manifest.json",
@@ -165,7 +173,7 @@ def source_receipts(name):
             f"leg40/verified/block-01/{p}.json"
             for p in ("TP115-events", "TP115-stories", "TP116")
         )
-    if name in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
+    if name in ("TP120-first", "TP120-rotated") or name.startswith("TP120-timing-"):
         paths.extend(
             [
                 "jobs/Q57/done.json",
@@ -177,9 +185,13 @@ def source_receipts(name):
                 "cards/TP105-opening-count/result.json",
             ]
         )
-    if name.startswith("TP120-timing-B"):
+    if name.startswith("TP120-timing-"):
         paths.extend(["cards/TP120-first/result.json", "jobs/Q58/roster-prefix.json", "jobs/Q58/B-r40_timing/protocol.json", "jobs/Q57/filler-order.json"])
-    if name == "TP121":
+    if name.startswith("TP120-timing-agreed-"):
+        paths.extend(["leg40/inputs/TP120-reader-roster/codes.npy", "leg40/inputs/TP120-reader-roster/result.json"])
+    if name == "TP132-competence":
+        paths.extend(["cards/TP121/competence-direction.npz", "cards/TP121/result.json"])
+    if name in ("TP121","TP132-competence"):
         paths.extend(
             [
                 "cards/TP107b/result.json",
@@ -306,25 +318,26 @@ def make(number, lanes):
             "day_order_math",
         )
     queue_paths = [public / (lane + ".json") for lane in lanes]
-    if any(
-        (block / file.name).is_file()
-        and subprocess.run(git + ["cat-file", "-e", "HEAD:" + file.relative_to(reg.ROOT).as_posix()],
-                           capture_output=True).returncode == 0
-        for file in queue_paths
-    ):
+    if all((block / file.name).is_file() for file in queue_paths):
         # Keep a previously prepared queue reproducible when work on another lane has advanced.
-        for lane in lanes:
-            file = public / (lane + ".json")
-            original = subprocess.check_output(git + ["show", "HEAD:" + file.relative_to(reg.ROOT).as_posix()])
-            if original != file.read_bytes() or original != (block / file.name).read_bytes():
-                raise ValueError("Prepared queue differs from its committed registration")
+        def registered(file):
+            path = file.relative_to(reg.ROOT).as_posix()
+            data = file.read_bytes()
+            if subprocess.check_output(git + ["ls-tree", "HEAD", "--", path]):
+                if subprocess.check_output(git + ["show", "HEAD:" + path]) != data:
+                    raise ValueError("Prepared file differs from committed registration: " + path)
+            return data
+
+        for file in queue_paths:
+            if registered(file) != (block / file.name).read_bytes():
+                raise ValueError("Public and private prepared queues differ")
         for host in hosts:
             file = public / (host + "-code.json")
-            original = subprocess.check_output(git + ["show", "HEAD:" + file.relative_to(reg.ROOT).as_posix()])
-            if original != file.read_bytes():
-                raise ValueError("Prepared code manifest differs from its committed registration")
-            pins = json.loads(original)
+            pins = json.loads(registered(file))
             frozen = w / reg.snapshot_name(400 + number, host, pins, True)
+            for lane in lanes:
+                if lane.startswith(host + "_") and Path(json.loads((block / (lane + ".json")).read_bytes())["cwd"]).name != frozen.name:
+                    raise ValueError("Queue does not bind the prepared snapshot")
             if json.loads((frozen / "code.json").read_bytes()) != pins:
                 raise ValueError("Private prepared snapshot differs")
             members = {p.relative_to(frozen).as_posix() for p in frozen.rglob("*") if p.is_file()}
@@ -404,8 +417,8 @@ def make(number, lanes):
                 needs.extend(["jobs/Q54/done.json", "jobs/G30/done.json"])
             if name == "TP120-rotated":
                 needs.append("cards/TP120-first/result.json")
-            if name == "TP120-timing-B-rotated":
-                needs.append("cards/TP120-timing-B/result.json")
+            if name.startswith("TP120-timing-") and name.endswith("-rotated"):
+                needs.append("cards/" + name.removesuffix("-rotated") + "/result.json")
             if name in ("Q55", "G31", "Q59", "G34"):
                 needs.append("cards/TP124-gate/result.json")
             if name in ("G29", "G36", "G30"):
@@ -452,11 +465,8 @@ def start(number, lanes):
     block, public, queues, revision = make(number, lanes)
     w = reg.WEEK
     check(w)
-    if (
-        any(k.startswith("workstation") for k in queues)
-        and (w / "workstation-gpu-hold.json").exists()
-    ):
-        raise ValueError("Owner workstation reservation active")
+    if "workstation_gpu" in queues and (w / "workstation-gpu-hold.json").exists():
+        raise ValueError("Owner workstation GPU reservation active")
     # Every lane must finish its previous dispatcher before taking another queue.
     for p in (w / "leg40/blocks").glob("*/workstation_*/owner.json"):
         if p.parent.name in lanes and not (p.parent / "runner-exit.json").exists():

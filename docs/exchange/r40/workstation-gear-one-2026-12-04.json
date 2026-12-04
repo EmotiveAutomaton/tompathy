@@ -1,0 +1,48 @@
+{
+  "atUTC": "2026-12-04T22:33:33.971959+00:00",
+  "workstationGear": 1,
+  "sparkGear": 2,
+  "localCpuEligible": true,
+  "resumption": "Owner releases the workstation GPU, then fresh admission and exact saved-prefix validation.",
+  "parked": "G33",
+  "saved": {
+    "G33": {
+      "saved": 71129,
+      "valid": 71128,
+      "total": 274346,
+      "orderedLedgerPin": "cf0201a3ca541e17c317b4f1d908f74246375c33f271563885f8da2eda9e1df5",
+      "verifiedSignedPrefix": 49459,
+      "protocolPin": "2d276c702a4a809b87b2e37ce9905230a57e0b6d6c0c42a9ca68b7dd52def3dc"
+    },
+    "G35": {
+      "saved": 74259,
+      "valid": 74259,
+      "total": 304346,
+      "orderedLedgerPin": "640bd704dab29a6ea7942fe606153c7b80e281ab50b82d859153318df7aaa76b",
+      "verifiedSignedPrefix": 74259,
+      "protocolPin": "044351aebdfc5d8e420191600a909d84e90a4729a702c20772217b78bfbf4e94"
+    }
+  },
+  "workerExited": true,
+  "dispatcherExited": true,
+  "gpuLeaseReleased": true,
+  "holdPin": "4c8aca2e1a82d73c841ddb1b0c0d621063b10e00eacaecf1b42d95e35ea9f090",
+  "verificationPin": "a92fbcbf326a23a472da2bbb9aef1f8c9a702b06721b90c611e5620a1a2393ba",
+  "sparkGpu": {
+    "job": "Q58",
+    "progress": {
+      "at": "2026-12-04T22:33:50.915156+00:00",
+      "residentBytes": 21392869292,
+      "rows": 177461,
+      "total": 304346,
+      "valid": 177461
+    },
+    "nativeAndLeaseVerified": true,
+    "observationPin": "8224cd5228524ea955b099af5203084c03c39bf2ad25ea320a742fcfd57d24ae"
+  },
+  "cpu": {
+    "workstation": "TP132-sketch complete; dispatcher released",
+    "spark": "TP132-matrix-stories complete; dispatcher released",
+    "observationPin": "9f2e63e272706b4d1c19e5405363d52e07f948d95db84f0399679cde175bbf6e"
+  }
+}

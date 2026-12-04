@@ -128,8 +128,9 @@ def reports(store, report):
                 "descriptive", "Both readers gave negative within-writer estimates. The full B slope was −.1704. "
                 "The between-writer interval included zero.", r["limit"] + " Timing agreement was .5735 against the .60 confirmation rule.",
             )
-        elif unit == "TP131-tags-events":
+        elif unit in ("TP131-tags-events", "TP131-tags-stories"):
             files.append("scripts/w39_leg40_matrix_variants.py")
+            story = unit.endswith("-stories")
             cells, rows, changes = r["cells"], [], 0
             for k, cell in cells.items():
                 calls = cell["calls"]
@@ -139,15 +140,15 @@ def reports(store, report):
                              f(cell["skills"]["skill_PROD"]), f(cell["skills"]["skill_FREE"]),
                              ", ".join(f"{test} ({calls[test]['original']} → {calls[test]['retained']})" for test in changed) or "none"])
             n = sum(len(c["calls"]) for c in cells.values())
-            yield emit("Which chat-to-event matrix verdicts change when tag directions are retained?",
+            yield emit("Which chat-to-story matrix verdicts change when tag directions are retained?" if story else "Which chat-to-event matrix verdicts change when tag directions are retained?",
                        "Repeat all four original comparisons with the tag directions retained.",
-                       "EmpatheticDialogues chat situations (CC BY-NC) and Crowd-enVENT recalled events (CC BY 4.0).",
+                       "EmpatheticDialogues chat situations (CC BY-NC) and recalled Hippocorpus stories (held release, no licence stated)." if story else "EmpatheticDialogues chat situations (CC BY-NC) and Crowd-enVENT recalled events (CC BY 4.0).",
                        f"{len(cells)} reader and channel fits with {n} verdict comparisons.",
-                       table(["Reader/channel", "Chat fit", "Event test", "Additive", "Product", "Free", "Changed verdicts"], rows)
+                       table(["Reader/channel", "Chat fit", "Story test" if story else "Event test", "Additive", "Product", "Free", "Changed verdicts"], rows)
                        + "\n\nSkills are held-out Spearman correlations. The aggregate gives the skills, intervals and individual verdicts. "
                        f"The independent additive control matched in {sum(c['controlPassed'] for c in cells.values())}/{len(cells)} fits.",
                        "descriptive" if r["checksPassed"] else "unchecked",
-                       f"{changes} of {n} event matrix verdicts changed when tag directions were retained.", r["limit"])
+                       f"{changes} of {n} {'story' if story else 'event'} matrix verdicts changed when tag directions were retained.", r["limit"])
         elif unit == "TP132-sketch":
             files.append("scripts/w39_leg40_matrix_variants.py")
             rows = [[k, test, *[words.get(word, 0) for word in ("met", "missed", "undecided", "void")]]
@@ -324,7 +325,7 @@ def reports(store, report):
                 + " ".join(f"{k} met both ways in {agreements[k]} cells." for k in kinds),
                 r["limit"],
             )
-        elif unit in ("TP132-matrix-events", "TP132-matrix-stories"):
+        elif unit in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse"):
             story = unit.endswith("-stories")
             files.append("scripts/w39_leg40_matrix_shuffles.py")
             rows = [
@@ -333,13 +334,23 @@ def reports(store, report):
                 for test, calls in kinds.items()
             ]
             yield emit(
-                f"How often do the successful chat-to-{'stories' if story else 'events'} matrix comparisons meet their original rules after shuffling?",
+                ("How often do the successful event-to-chat matrix comparisons survive shuffling?" if unit.endswith("-reverse")
+                 else f"How often do the successful chat-to-{'stories' if story else 'events'} matrix comparisons meet their original rules after shuffling?"),
                 "Refit each eligible comparison after 200 independent within-source permutations of the criterion.",
                 "EmpatheticDialogues chat situations (CC BY-NC) and " + ("recalled Hippocorpus stories (held release, no licence stated)." if story else "Crowd-enVENT recalled events (CC BY 4.0)."),
                 f"{len(rows)} original successful comparisons. Each has {r['draws']} shuffled fits.",
                 table(["Reader/channel", "Comparison", "Met", "Missed", "Undecided", "Void"], rows),
                 "shuffle control", r["scope"], r["limit"],
             )
+        elif unit == "TP132-competence":
+            files.append("scripts/w39_leg40_competence.py")
+            rows = [[k,v["finite"],v["writers"],*[v["counts"].get(word,0) for word in ("met","missed","undecided","void")]] for k,v in r["rows"].items()]
+            yield emit("How often does the fixed Competence reading clear its test after shuffling ratings?",
+                       "Compare the held-out score to its matched rotations using the original writer interval and threshold.",
+                       "Foundational Tests of the Need-Support Model (CC0) and Crowd-enVENT (CC BY 4.0).",
+                       "Two held-out endpoints and 200 shuffles per endpoint.",
+                       table(["Criterion","Available","Writers","Met","Missed","Undecided","Void"],rows),
+                       "shuffle control", f"{sum(v[3] for v in rows)} of 400 shuffled comparisons met the rule.",r["limit"])
         elif unit == "TP132-partner":
             files.append("scripts/w39_leg40_partner.py")
             yield emit(
@@ -1048,9 +1059,38 @@ def reports(store, report):
                 ),
                 r["limit"],
             )
-        elif unit in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
+        elif unit == "TP120-reader-roster":
+            files.append("scripts/w39_leg40_reader_roster.py")
+            yield emit("How many roster openings have both workstation readings?",
+                       "Check the saved scores against the original signed roster and protocols.",
+                       "Blog Authorship Corpus.", f"{r['rows']:,} ordered openings.",
+                       f"G24 covered {r['earlier']:,} earlier openings and G33 supplied {r['newNeed']:,}. "
+                       f"{r['needValid']:,} need and direction judgments and {r['timingValid']:,} timing judgments were valid.",
+                       "coverage", "Every signed opening has both workstation readings.", r["limit"])
+        elif unit in ("TP131-recall-timing","TP132-recall-timing"):
+            files.append("scripts/w39_leg40_recall_controls.py")
+            size = f"{r['sourceRows']:,} recalled events from {r['writers']:,} writers."
+            if unit.startswith("TP131"):
+                rows = []
+                for k,v in sorted(r["rows"].items()):
+                    c = v["result"]
+                    rows.append([k,c["n_a"],c["n_b"],f(c["strat"]),f(c["strat_lo"]),f(c["strat_hi"]),f(c["band_lo"]),f(c["band_hi"]),v["original"],v["variant"]])
+                changes = sum(row[-1]!=row[-2] for row in rows)
+                yield emit("Do event timing contrasts change with the reader or when tag directions are kept?",
+                           "Vary the timing reader or retain tag directions under the agreed timing rule.",
+                           "Crowd-enVENT (CC BY 4.0).", size,
+                           table(["Variant/channel","Ahead","Landed","Contrast","95% low","95% high","Rotation low","Rotation high","Original","Variant"],rows),
+                           "descriptive",f"{changes} of {len(rows)} verdicts changed.",r["limit"])
+            else:
+                rows = [[k,*[v["counts"].get(t,0) for t in ("met","missed","undecided","void")], *v["movedRange"]] for k,v in r["rows"].items()]
+                yield emit("How often does the recalled-event timing contrast survive a shuffled criterion?",
+                           "Repeat the original higher-than-zero and rotation test on 200 within-source shuffles.",
+                           "Crowd-enVENT (CC BY 4.0).",size,
+                           table(["Channel","Met","Missed","Undecided","Void","Least rows moved","Most rows moved"],rows),
+                           "shuffle control",f"{sum(v[1] for v in rows)} of {200*len(rows)} shuffled comparisons met the original rule.",r["limit"])
+        elif unit in ("TP120-first", "TP120-rotated") or unit.startswith("TP120-timing-"):
             files.append("scripts/w39_leg40_slopes.py")
-            timing = unit.startswith("TP120-timing-B")
+            timing = unit.startswith("TP120-timing-")
             rotated = unit.endswith("rotated")
             rows = []
             for name, v in sorted(r["tables"].items()):
@@ -1081,10 +1121,10 @@ def reports(store, report):
             c, agree = r["counts"], r["g24"]
             comparison = ""
             if rotated:
-                parent_name = "TP120-timing-B" if timing else "TP120-first"
+                parent_name = unit.removesuffix("-rotated") if timing else "TP120-first"
                 observed_file = next(p for p in store.files(ROOT) if p.endswith("/results/" + parent_name + ".json"))
                 observed = json.loads(store.read(observed_file))["aggregate"]
-                if observed["counts"] != c or observed["g24"] != agree or observed.get("timingPrefix") != r.get("timingPrefix"):
+                if observed["counts"] != c or observed["g24"] != agree or observed.get("timingPrefix") != r.get("timingPrefix") or observed.get("readerAgreement") != r.get("readerAgreement"):
                     raise ValueError("The observed and rotated writer rosters differ")
                 files.append(observed_file)
                 joined = []
@@ -1141,6 +1181,9 @@ def reports(store, report):
                  if timing else f"{c['signedRoster']} writers in the signed roster and {c['validRoster']} in the descriptive roster."),
                 f"Readers agreed on both need and change for {agree['sameBoth']:,} of {agree['valid']:,} valid pairs "
                 f"in the first {agree['prefix']:,} openings.\n\n"
+                + (f"The {r['readerAgreement']['filter']} restriction retains {r['readerAgreement']['kept']:,} openings "
+                   f"and {r['readerAgreement']['writers']} writers. The number of writers with at least 100 signed observations "
+                   f"falls to {r['readerAgreement']['writersStillAt100Signed']}. Recovery at the smaller counts is unestablished.\n\n" if "readerAgreement" in r else "")
                 + table(columns, rows)
                 + comparison,
                 "component" if r["control"] else "unchecked",

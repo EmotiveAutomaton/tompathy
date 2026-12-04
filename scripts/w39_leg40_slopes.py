@@ -7,7 +7,7 @@ import os
 
 import numpy as np
 import word_table_lane as lane
-from day_need import validate
+from day_need import CHANGE, NEEDS as ALL_NEEDS, validate
 from rapid_gpu import require_pin
 from rapid_nulls import heads
 from w39_anxiety_loss import outside_tags
@@ -20,7 +20,7 @@ CALL = "own_slopes_beat_stranger_slopes"
 POINT = "own_slopes_minus_stranger_slopes"
 
 
-def roster(week, binding, check, signed_ids=None):
+def roster(week, binding, check, signed_ids=None, signed_marks=None):
     order = week / "copies/blog-order.json"
     require_pin(order, ORDER_PIN)
     meta = lane.read(order)
@@ -48,6 +48,7 @@ def roster(week, binding, check, signed_ids=None):
             if person % 64 == 0:
                 check()
             codes = []
+            marks = []
             for identifier in ids:
                 answer = next(responses)
                 if answer["id"] != identifier:
@@ -72,6 +73,8 @@ def roster(week, binding, check, signed_ids=None):
                 if a and a["need"] in NEEDS and a["change"] in ("gain", "loss"):
                     code = NEEDS.index(a["need"]) + 4 * (a["change"] == "loss")
                 codes.append(code)
+                if signed_marks is not None:
+                    marks.append((list(ALL_NEEDS).index(a["need"]), list(CHANGE).index(a["change"])) if a else (-1,-1))
             counts["authors"] += 1
             qualified = sum(c >= 0 for c in codes) >= 100
             if sum(c != -2 for c in codes) < 100:
@@ -81,6 +84,8 @@ def roster(week, binding, check, signed_ids=None):
             for local, (identifier, code) in enumerate(zip(ids, codes, strict=True)):
                 if signed_ids is not None and qualified and code != -2:
                     signed_ids.append(identifier)
+                    if signed_marks is not None:
+                        signed_marks.append(marks[local])
                 indices.append(binding[identifier])
                 people.append(person)
                 halves.append(local % 2)
@@ -97,7 +102,7 @@ def roster(week, binding, check, signed_ids=None):
     )
 
 
-def panel(week, check, signed_ids=None):
+def panel(week, check, signed_ids=None, signed_marks=None):
     root = week / "jobs/Q57"
     meta = lane.read(root / "done.json")
     require_pin(root / "opening-keys.json", meta["orderPin"])
@@ -134,7 +139,7 @@ def panel(week, check, signed_ids=None):
     for weight, prob in zip(weights, ten.T, strict=True):
         check()
         intercept(x, weight, prob)
-    data, counts, agreement = roster(week, binding, check, signed_ids)
+    data, counts, agreement = roster(week, binding, check, signed_ids, signed_marks)
     return x, outside, labels, data, counts, agreement
 
 
@@ -190,20 +195,42 @@ def first_timing(week, signed_ids, check):
     return np.array(values), proof
 
 
+def agreement_filter(codes, b_marks, timing, both):
+    if codes.shape != (len(timing), 3) or b_marks.shape != (len(timing), 2):
+        raise ValueError("Reader rosters differ")
+    paired = (codes[:, :2] == b_marks).all(axis=1) & (codes[:, :2] >= 0).all(axis=1)
+    same_time = (codes[:, 2] >= 0) & (codes[:, 2] - 1 == timing)
+    return paired & np.isfinite(timing) & (same_time if both else True)
+
+
 def measure(week, unit, check):
     import op_person_slopes as op
 
-    if unit not in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
+    observed_name = unit.removesuffix("-rotated")
+    matched = observed_name in ("TP120-timing-agreed-need", "TP120-timing-agreed-all")
+    if not matched and unit not in ("TP120-first", "TP120-rotated", "TP120-timing-B", "TP120-timing-B-rotated"):
         raise ValueError("Unknown slopes unit")
     rotate = unit.endswith("rotated")
     prior = week / "cards/TP120-first"
-    timing = unit.startswith("TP120-timing-B")
-    observed = week / "cards/TP120-timing-B" if timing else prior
+    timing = unit.startswith("TP120-timing-")
+    observed = week / "cards" / observed_name if timing else prior
     if rotate and not (observed / "result.json").is_file():
         raise ValueError("Apply the band only after the registered observed fits")
     signed_ids = [] if timing else None
-    x, w, labels, data, counts, agreement = panel(week, check, signed_ids)
+    signed_marks = [] if matched else None
+    x, w, labels, data, counts, agreement = panel(week, check, signed_ids, signed_marks)
     extra, proof = first_timing(week, signed_ids, check) if timing else (None, None)
+    agreement_scope = {}
+    if matched:
+        folder = week / "leg40/inputs/TP120-reader-roster"
+        manifest = lane.read(folder/"result.json")
+        require_pin(folder/"codes.npy", manifest["codesPin"])
+        if manifest["orderedPin"] != hashlib.sha256("\n".join(signed_ids).encode()).hexdigest() or manifest["levels"] != [list(ALL_NEEDS), list(CHANGE), ["landed","neither","ahead"]] or manifest["missing"] != -1:
+            raise ValueError("W labels or opening order differ")
+        codes = np.load(folder/"codes.npy", allow_pickle=False)
+        keep = agreement_filter(codes, np.asarray(signed_marks), extra, observed_name.endswith("-all"))
+        extra = np.where(keep, extra, np.nan)
+        agreement_scope = {"filter": observed_name, "kept": int(keep.sum()), "wRosterPin": lane.pin(folder/"result.json")}
     idx, people, half, event, core, valid = data
     checked = (counts["signedRoster"], counts["validRoster"]) == (388, 852)
     dest = week / "cards" / unit
@@ -223,6 +250,10 @@ def measure(week, unit, check):
             selected = np.flatnonzero(ok)
             if len(selected) != len(extra):
                 raise ValueError("Q58 timing and selected matrix differ")
+            if matched:
+                retained_people = people[selected[keep]]
+                signed_counts = np.bincount(people[selected[keep]][event[selected[keep]] >= 0], minlength=people.max()+1)
+                agreement_scope.update(writers=int(len(np.unique(retained_people))), writersStillAt100Signed=int((signed_counts >= 100).sum()))
             ok[selected[~keep]] = False
             design = np.column_stack((design[keep], extra[keep]))
             strata = strata[keep]
@@ -307,6 +338,7 @@ def measure(week, unit, check):
             **({"timingPrefix": proof, "observedParentPin": lane.pin(prior / "result.json"),
                 "timingCoding": {"ahead": 1, "landed": -1, "neither": 0},
                 "controlScope": "Signed roster, B timing and B need. Missing timing is excluded. Reader W agreement and timing are separate restrictions."} if timing else {}),
+            **({"readerAgreement": agreement_scope, "controlScope": "Original signed-roster writers restricted to openings meeting the named reader agreement."} if matched else {}),
             "tables": tables,
             "calibration": {
                 "minimumSigned": 100,

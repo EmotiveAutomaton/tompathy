@@ -1,0 +1,29 @@
+{
+  "aggregate": {
+    "card": "TP132-recall-timing",
+    "limit": "One recalled-event source. Need and direction strata use reader B. These checks do not measure the live-versus-recall difference.",
+    "operatorPin": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+    "parentPin": "660ea175c92e314d4978d98f736b7ec81b3b23d9554f820a9b8f85a1a2695199",
+    "rows": {
+      "LUST": {
+        "counts": {
+          "met": 1,
+          "missed": 5,
+          "undecided": 194
+        },
+        "movedRange": [
+          6032,
+          6362
+        ],
+        "original": "met"
+      }
+    },
+    "sourceRows": 6600,
+    "writers": 2379
+  },
+  "armPin": "9d51dc0a3881dd2a6c9c889e1becd374585970cff9ea85398b167885ffde4290",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "328a538ef7f64763e299b2b055587bd58fcc9151cf4ed758884727fc4cf2fcd2",
+  "unit": "TP132-recall-timing"
+}

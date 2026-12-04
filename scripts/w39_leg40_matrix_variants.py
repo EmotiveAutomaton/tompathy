@@ -37,7 +37,8 @@ def retained(panels, parent, out, proof, levels, check):
             passed = np.isclose(control, r["skill_ADD"], rtol=0, atol=.00005)
             calls = {}
             for k, old in base["verdicts"].items():
-                new = op_factored.verdict(r, k, m=.0039 if k == "prod_about_as_well" else None)["word"]
+                margin = .0013 if parent["card"].endswith("-stories") else .0039
+                new = op_factored.verdict(r, k, m=margin if k == "prod_about_as_well" else None)["word"]
                 calls[k] = {"original": old["word"], "retained": new}
             write(file, {"proof": proof, "nFit": r["n_fit"], "nNew": r["n_new"], "control": control,
                          "controlPassed": bool(passed), "calls": calls,
@@ -48,7 +49,7 @@ def retained(panels, parent, out, proof, levels, check):
         result[key] = cell
         write(out / "progress.json", {"cells": len(result), "total": len(parent["tables"])})
     return {"cells": result, "checksPassed": all(v["controlPassed"] for v in result.values()),
-            "limit": "The event comparison changes the tag directions only. Intervals hold fitted weights fixed."}
+            "limit": "The comparison changes the tag directions only. Intervals hold fitted weights fixed."}
 
 
 def shuffled(panels, parent, out, proof, levels, check):
@@ -94,9 +95,10 @@ def shuffled(panels, parent, out, proof, levels, check):
 
 
 def measure(week, name, check):
-    tags = name == "TP131-tags-events"
-    parent_name = "TP115-events" if tags else "TP116"
-    parent_file = week / "leg40/verified/block-01" / (parent_name + ".json")
+    tags = name.startswith("TP131-tags-")
+    story = name.endswith("-stories")
+    parent_name = "TP115-stories" if story else "TP115-events" if tags else "TP116"
+    parent_file = week / "cards" / parent_name / "result.json" if story else week / "leg40/verified/block-01" / (parent_name + ".json")
     parent = lane.read(parent_file)
     import op_factored
     import op_sign_match
@@ -104,7 +106,7 @@ def measure(week, name, check):
     op_pin = lane.pin(Path((op_factored if tags else op_sign_match).__file__))
     if parent["card"] != parent_name or parent["operatorPin"] != op_pin:
         raise ValueError("Parent or supplied operator differs")
-    panels, counts = load_panels(week, False, tags, False, check)
+    panels, counts = load_panels(week, story, tags, False, check)
     if counts != parent["counts"]:
         raise ValueError("Source panels differ from registered parent")
     proof = {"parentPin": lane.pin(parent_file), "operatorPin": op_pin,

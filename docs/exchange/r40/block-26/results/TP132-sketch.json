@@ -1,0 +1,104 @@
+{
+  "aggregate": {
+    "card": "TP132-sketch",
+    "carryPin": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "envent": {
+        "jointValid": {
+          "B": 4467,
+          "W": 4730
+        },
+        "noSentenceRoster": 550,
+        "reports": 6600,
+        "usableB": 4470,
+        "usableW": 4730,
+        "writers": 2379
+      }
+    },
+    "draws": 200,
+    "limit": "These shuffles exchange whole channel-score profiles among writers with equal numbers of texts within each source. Only chat B and W decide the original sketch verdict.",
+    "movedRowsRangeChatEvents": [
+      [
+        6526,
+        6052
+      ],
+      [
+        9562,
+        6374
+      ]
+    ],
+    "operatorPin": "69b5f4b56babf3bb3024d8dc4fa79c804f4e5916b23f8d3557c0143bfacfa7ce",
+    "parentPin": "1ce1ad62beef34820d1c39a2dd7a673757ea2d88ccc2a703b0020589bf17a1bf",
+    "rows": {
+      "chat/B": {
+        "sketch_beats_shuffles": {
+          "met": 200
+        },
+        "sketch_beats_within_valence": {
+          "met": 200
+        }
+      },
+      "chat/W": {
+        "sketch_beats_shuffles": {
+          "met": 200
+        },
+        "sketch_beats_within_valence": {
+          "met": 180,
+          "undecided": 20
+        }
+      },
+      "chat/agreed": {
+        "sketch_beats_shuffles": {
+          "met": 200
+        },
+        "sketch_beats_within_valence": {
+          "met": 199,
+          "undecided": 1
+        }
+      },
+      "events/B": {
+        "sketch_beats_shuffles": {
+          "met": 32,
+          "missed": 44,
+          "undecided": 124
+        },
+        "sketch_beats_within_valence": {
+          "met": 16,
+          "missed": 83,
+          "undecided": 101
+        }
+      },
+      "events/W": {
+        "sketch_beats_shuffles": {
+          "met": 20,
+          "missed": 50,
+          "undecided": 130
+        }
+      },
+      "events/agreed": {
+        "sketch_beats_shuffles": {
+          "met": 17,
+          "missed": 74,
+          "undecided": 109
+        }
+      }
+    },
+    "timingPin": "6a3945ad489d5ceedf536e5c83868fa1e5b701a5d07dcad9bacae08fb72de2bc"
+  },
+  "armPin": "bddb65c4f6c652a1a2ca81fae37730adae16db24305f14850348e9f70f5e6798",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "cca0d7a3fd1cfee491dad44cc011f367c6659ae058bc3079f83759f67f1a8749",
+  "unit": "TP132-sketch"
+}

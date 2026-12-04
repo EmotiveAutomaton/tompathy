@@ -1,0 +1,91 @@
+{
+  "workstation_gpu": {
+    "block": 21,
+    "observedUTC": "2026-12-04T22:35:16.524366+00:00",
+    "sourceObservationPin": "9f2e63e272706b4d1c19e5405363d52e07f948d95db84f0399679cde175bbf6e",
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "units": {
+      "G32": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "G33": {
+        "state": "pending",
+        "nativeExited": true
+      },
+      "G35": {
+        "state": "pending",
+        "nativeExited": true
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-04T23:37:59.240042+00:00",
+    "sourceObservationPin": "52cc377c74475f4145cc75b1d7d50a5be484fa04f94b7aa7b630e6bd5812df14",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-04T23:37:55.312173+00:00",
+          "rows": 188101,
+          "total": 304346,
+          "valid": 188101
+        }
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 30,
+    "observedUTC": "2026-12-04T23:30:10.191584+00:00",
+    "sourceObservationPin": "ea5d80d332d6ccc5a19a6043d246e3bd20de1ef0c0e5f077f388772406da8846",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP132-matrix-reverse": {
+        "state": "running",
+        "workerNative": true,
+        "countedLeaseHeld": true
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 29,
+    "observedUTC": "2026-12-04T23:38:22.682000+00:00",
+    "sourceObservationPin": "d6cbf2d45b16888167c3fa022b80b5312dedcce9480b187139f031d064f61169",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP120-timing-agreed-all": {
+        "state": "done",
+        "nativeExited": true
+      },
+      "TP120-timing-agreed-all-rotated": {
+        "state": "pending"
+      },
+      "TP120-timing-agreed-need": {
+        "state": "done",
+        "nativeExited": true
+      },
+      "TP120-timing-agreed-need-rotated": {
+        "state": "running",
+        "workerNative": true,
+        "progress": {
+          "rotations": 19,
+          "channels": 10
+        }
+      }
+    }
+  }
+}
