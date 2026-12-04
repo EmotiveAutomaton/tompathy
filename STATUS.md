@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 3 · 21:24 Pacific.** Spark Q62 finished all 11,919 negotiation turns and Q61 started the talk-page pass. Workstation G33 continued. The live-versus-recalled timing check gave κ = .564 on 512 comparable pilot texts, so the cross-source analysis is descriptive. Both new source releases are bound. The Spark CPU comparison of Respect and site standing is armed behind Q61. [Round 40 return](docs/exchange/THEORY_RETURN_2026-12-06.md) · [Block 5 startup](docs/exchange/r40/block-05/startup.json)
+
 **December 3 · 21:07 Pacific.** The close-hurting pilot stopped at κ = .317 on 1,500 valid pairs, below .60. Spark Q58 and workstation G33 took their GPU leases. On the signed roster of 388 writers, FEAR alone cleared the combined writer-weight test. The blind sketch and all block 4 CPU results are filed. [Two-day return](docs/exchange/THEORY_RETURN_2026-12-06.md) · [Successor checks](docs/exchange/r40/block-04/after-pilots.json)
 
 **December 3 · 21:03 Pacific.** Both timing readers finished with 8,798 valid answers apiece on 8,799 texts. Spark completed its 1,500-text pilot and moved to Q58. Workstation G30 had saved 961 of 1,500 pilot answers. Both GPUs held their Gear 2 leases. The blog-writer rotation comparison was running on Spark CPU. The CoSoWELL and forum comparisons are filed. [Round 40 return](docs/exchange/THEORY_RETURN_2026-12-06.md) · [Host check](docs/exchange/r40/block-04/checkpoint.json)

@@ -29,16 +29,18 @@ def evaluate(x, y, who, mu, sd, direction, check):
         raw[:, None], y[:, None], [(0, 0)], who, R_rot=rotated, B=2000, seed=23
     )
     cell = result["pairs"][0]
+    return {"cell": cell, "counts": len(y), "verdict": single_call(cell)}
+
+
+def single_call(cell):
     required = [cell[k] for k in ("own_lo", "own_hi", "own", "band_hi")]
     if None in required:
-        word = "void"
-    elif cell["own_lo"] > 0 and cell["own"] > cell["band_hi"]:
-        word = "met"
-    elif cell["own_hi"] < cell["band_hi"]:
-        word = "missed"
-    else:
-        word = "undecided"
-    return {"cell": cell, "counts": len(y), "verdict": word}
+        return "void"
+    if cell["own_lo"] > 0 and cell["own"] > cell["band_hi"]:
+        return "met"
+    if cell["own_hi"] < cell["band_hi"]:
+        return "missed"
+    return "undecided"
 
 
 def measure(week, check):

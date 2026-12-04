@@ -1,0 +1,137 @@
+{
+  "aggregate": {
+    "card": "TP123-bridge",
+    "counts": {
+      "newTimingAgreedPilot": 1047,
+      "newTimingAgreedWaves": 4346,
+      "oldTimingAgreedPilot": 747,
+      "pilot": 1500,
+      "waves": 7299
+    },
+    "crossSourceDescriptive": true,
+    "labels": [
+      "neither",
+      "ahead",
+      "landed"
+    ],
+    "oldTimingPin": "b4823554ba79aba3156f955a873dedd5a5076a996f2aaaa0f70ce1f752ad70de",
+    "pilotOrder": "f8e852270fb70890d082036dc0422bd6621445b043b4e8a6ee98dc25808da370",
+    "rule": "For the primary bridge both readers must agree within each method. Per-reader results use that reader's available marks. Neither is a valid category; missing, mixed and disagreeing timing is excluded.",
+    "sourceReceipts": {
+      "G29": "1ba2b7f75f64ac8172f3d7f4ce02364ece1aa32173cc8199e7c149d095908964",
+      "Q53": "b9b4fb0213d68945173366990be8e32935ad0b3e376b4942529a6942ef0e1ae4"
+    },
+    "tables": {
+      "B": {
+        "kappa": 0.3701420926370179,
+        "matrix": [
+          [
+            76,
+            54,
+            203
+          ],
+          [
+            3,
+            65,
+            4
+          ],
+          [
+            31,
+            27,
+            544
+          ]
+        ],
+        "pairs": 1007
+      },
+      "W": {
+        "kappa": 0.34940643301897206,
+        "matrix": [
+          [
+            291,
+            66,
+            208
+          ],
+          [
+            17,
+            63,
+            15
+          ],
+          [
+            97,
+            10,
+            289
+          ]
+        ],
+        "pairs": 1056
+      },
+      "agreed": {
+        "kappa": 0.5635185119949273,
+        "matrix": [
+          [
+            68,
+            28,
+            79
+          ],
+          [
+            3,
+            46,
+            1
+          ],
+          [
+            9,
+            1,
+            277
+          ]
+        ],
+        "pairs": 512
+      },
+      "agreedChat": {
+        "kappa": 0.5614750134707581,
+        "matrix": [
+          [
+            52,
+            22,
+            60
+          ],
+          [
+            3,
+            45,
+            0
+          ],
+          [
+            6,
+            1,
+            156
+          ]
+        ],
+        "pairs": 345
+      },
+      "agreedEvents": {
+        "kappa": 0.49615064502704953,
+        "matrix": [
+          [
+            16,
+            6,
+            19
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            3,
+            0,
+            121
+          ]
+        ],
+        "pairs": 167
+      }
+    }
+  },
+  "armPin": "e13103d5d4fc5815aee6672258742b18935a299f9f1049ad82c09e0cfe639ab6",
+  "pacificDate": "2026-12-03",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "d06a8f233449eb3155adf4b6d5760616d083c74953f5fa93fd9d70aedf216962",
+  "unit": "TP123-bridge"
+}

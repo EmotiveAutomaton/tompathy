@@ -98,6 +98,137 @@ def reports(store, report):
                 "One blind reply was saved.",
                 "The packet excludes it from the primary verdict.",
             )
+        elif unit == "TP123-bridge":
+            files.append("scripts/w39_leg40_timing.py")
+            rows = [
+                [k, v["pairs"], f(v["kappa"]), str(v["matrix"])]
+                for k, v in r["tables"].items()
+            ]
+            c, main = r["counts"], r["tables"]["agreed"]
+            yield emit(
+                "How often do the two timing methods agree on the pilot?",
+                "Cross-source comparisons are descriptive below κ = .60.",
+                "Worry Waves, EmpatheticDialogues and Crowd-enVENT; pilot timing compared on the latter two.",
+                f"{c['pilot']:,} pilot texts. Two readers agreed on the new field for {c['newTimingAgreedPilot']:,} and on the old field for {c['oldTimingAgreedPilot']:,}.",
+                table(
+                    [
+                        "Timing pair",
+                        "Usable",
+                        "Kappa",
+                        "Old rows × new columns (neither, ahead, landed)",
+                    ],
+                    rows,
+                ),
+                "descriptive only" if r["crossSourceDescriptive"] else "bridge met",
+                f"The primary agreement was {f(main['kappa'])} on {main['pairs']:,} texts. The new readers agreed on {c['newTimingAgreedWaves']:,} of {c['waves']:,} Worry Waves texts.",
+                r["rule"],
+            )
+        elif unit == "TP123-retold-intake":
+            files.append("scripts/w39_leg40_sources.py")
+            yield emit(
+                "How many recalled and retold stories can be matched by their released pair key?",
+                "Bind the staged retellings to the authorized recalled-only input.",
+                "Hippocorpus V3 staged retold-only and recalled-only subsets; file-specific licence unstated.",
+                f"{r['recalled']:,} recalled and {r['retold']:,} retold rows.",
+                f"{r['sharedKeys']:,} shared keys. {r['oneToOneKeys']:,} allow an unambiguous one-to-one comparison. {r['ambiguousSharedKeys']} shared key has multiple rows.",
+                "source bound" if r["checked"] else "unchecked",
+                f"The manifest's {r['markerPairCount']:,} matched keys can be checked against the supplied pair field.",
+                "Only unambiguous pairs are available for the initial comparison. This table measures source coverage.",
+            )
+        elif unit == "TP127-intake":
+            files.append("scripts/w39_leg40_sources.py")
+            c = r["counts"]
+            yield emit(
+                "Does the staged Winning Arguments release supply dated comments and outcome labels?",
+                "A matched reader roster requires attributable earlier awards.",
+                "Winning Arguments, staged ConvoKit release.",
+                f"{c['utterances']:,} utterances in {r['threads']:,} threads.",
+                f"{c['directReplies']:,} direct replies. {c['attributableDatedUtterances']:,} attributable dated utterances from {r['datedAuthors']:,} authors.\n\n"
+                + table(
+                    ["Released success field", "Rows"],
+                    sorted(r["successFieldCounts"].items()),
+                ),
+                "source bound; award history pending",
+                "The release is bound. Individual award history still requires verification.",
+                r["limit"],
+            )
+        elif unit == "TP126-source":
+            files.append("scripts/w39_leg40_sources.py")
+            c = r["counts"]
+            yield emit(
+                "Which talk-page representations from TP108 are available for the rotations?",
+                "Reuse existing vectors wherever they match the trained tag encoder.",
+                "ConvoKit Wikipedia talk corpus (CC BY-SA 4.0).",
+                f"{c['messages']:,} messages from {c['speakers']:,} speakers in {c['conversations']:,} conversations.",
+                f"Original base width {r['baseWidth']}. Saved tags {r['tagCount']}. Frozen batches {r['batches']:,}. Complete tag-encoder vectors available: {r['completeTagEncoderVectors']}.",
+                "source bound" if r["checked"] else "unchecked",
+                "The original messages are readable. Q61 is eligible for the missing tag-encoder vectors.",
+                "The previously retained base and the trained tag encoder use different weights.",
+            )
+        elif unit in ("Q61", "Q62"):
+            files.append("scripts/w39_leg40_vectors.py")
+            if unit == "Q62":
+                source, unit_size = (
+                    "CaSiNo, Chawla et al. (2021), CC BY 4.0.",
+                    f"{r['participants']:,} participants in {r['dialogues']:,} dialogues.",
+                )
+                number = f"{r['rows']:,} ordinary turns. All {r['batchesVerified']} batch hashes, role pairs and finite feature arrays verified."
+            else:
+                source, unit_size = (
+                    "ConvoKit Wikipedia talk corpus (CC BY-SA 4.0).",
+                    f"{r['rows']:,} talk messages.",
+                )
+                number = f"All {r['batchesVerified']:,} ordered vector files verified. Maximum discrepancy from the 19 saved tag probabilities {r['maxTagAbsError']:.9g}."
+            yield emit(
+                f"What inputs did {unit} complete for the downstream comparison?",
+                "Bind the fixed feature arrays to the registered roster.",
+                source,
+                unit_size,
+                number,
+                "coverage",
+                f"{r['rows']:,} observations saved and verified.",
+                "Feature coverage alone establishes no association with partner liking or site standing.",
+            )
+        elif unit == "TP126":
+            files.append("scripts/w39_leg40_standing.py")
+            rows = [
+                [
+                    k,
+                    v["n"],
+                    f(v["own"]),
+                    f"[{f(v['lo'])}, {f(v['hi'])}]",
+                    f"[{f(v['rotatedBand'][0])}, {f(v['rotatedBand'][1])}]",
+                    f(v["original"]),
+                    v["call"],
+                ]
+                for k, v in r["tables"].items()
+            ]
+            yield emit(
+                "Does the Respect reading exceed its rotated comparison for site standing?",
+                "Compare both registered cells using the same direction and margin rule as TP121.",
+                "ConvoKit Wikipedia talk corpus (CC BY-SA 4.0).",
+                f"{r['messages']:,} messages and {r['speakers']:,} speakers. {r['eligibleMessages']:,} messages share a conversation with another speaker.",
+                table(
+                    [
+                        "Target",
+                        "Speakers",
+                        "Partial correlation",
+                        "95% interval",
+                        "200-rotation band",
+                        "TP108 control",
+                        "Call",
+                    ],
+                    rows,
+                ),
+                "source-specific" if r["control"] else "unchecked",
+                (
+                    "TP108 control reproduced. "
+                    if r["control"]
+                    else "Unchecked. The earlier control differed. "
+                )
+                + " ".join(k + " " + v["call"] + "." for k, v in r["tables"].items()),
+                r["limit"],
+            )
         elif unit == "TP129-binding":
             files.append("scripts/w39_leg40_negotiation.py")
             c = r["counts"]

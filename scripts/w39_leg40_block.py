@@ -33,6 +33,22 @@ REFERENCE = {
         "copies/carry/manifest.json",
     ],
     "TP116": ["copies/key-timing.json", "copies/carry/manifest.json"],
+    "TP126-source": [
+        "copies/TP108/inputs.json",
+        "../day-20261128/archive-b/jobs/Q33/receipt.json",
+    ],
+    "TP126": ["copies/TP108/inputs.json", "cards/TP108a-observed/result.json"],
+    "Q61": [
+        "copies/TP108/inputs.json",
+        "../day-20261128/archive-b/jobs/Q33/receipt.json",
+    ],
+    "Q62": ["leg40/inputs/q62-turns.json", "leg40/inputs/q62-turns.jsonl.gz"],
+    "TP123-bridge": [
+        "copies/key-timing.json",
+        "copies/real-world-worry-waves.json",
+        "jobs/Q53/done.json",
+        "jobs/G29/done.json",
+    ],
     "TP114-b-events": [
         "jobs/Q60/done.json",
         "jobs/Q60/top50.json",
@@ -225,6 +241,21 @@ def make(number, lanes):
                     raise ValueError("Published forum intake differs")
                 bindings[local.as_posix()] = GO_INTAKE
             needs = []
+            if name == "Q61":
+                needs.append("cards/TP126-source/result.json")
+            if name == "TP126":
+                needs.append("jobs/Q61/done.json")
+            if name in ("TP123-retold-intake", "TP127-intake"):
+                from w39_leg40_sources import RELEASES, STAGE
+
+                folder = STAGE / RELEASES[name]
+                marker = (folder / "STAGED.json").as_posix()
+                marker_sha = remote(
+                    "import hashlib,json\nfrom pathlib import Path\nprint(json.dumps(hashlib.sha256(Path("
+                    + repr(marker)
+                    + ").read_bytes()).hexdigest()))"
+                )
+                bindings[marker] = marker_sha
             if name.startswith("upload-") and name != "upload-TP125-counts":
                 job = name.removeprefix("upload-").split("-")[0]
                 needs.append("jobs/" + job + "/done.json")

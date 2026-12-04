@@ -1,6 +1,9 @@
 """TP129's intake. Inspect only the three commissioned outcome fields on the exact TP20 release."""
 
+import gzip
 import json
+import os
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -70,7 +73,66 @@ def bind(week):
     return result
 
 
+def prepare_turns(week):
+    """Bind ordinary turns to dialogue-local roles; keep the ratings separate."""
+    binding = bind(week)
+    if binding["counts"]["completeDialogues"] != binding["dialogues"]:
+        raise ValueError("Original outcome binding is incomplete")
+    source = week.parent / "readers/data/casino/data/casino.json"
+    require_pin(source, binding["sourcePin"])
+    dest = week / "leg40/inputs"
+    dest.mkdir(exist_ok=True, parents=True)
+    data = dest / "q62-turns.jsonl.gz"
+    temp = dest / ("q62-turns-" + str(time.time_ns()) + ".partial")
+    roles = ("mturk_agent_1", "mturk_agent_2")
+    n, seen = 0, set()
+    with (
+        temp.open("xb") as raw,
+        gzip.GzipFile(filename="", fileobj=raw, mode="wb", mtime=0) as stream,
+    ):
+        for dialogue, entry in enumerate(json.loads(source.read_bytes())):
+            check(week)
+            for turn in entry["chat_logs"]:
+                if turn["task_data"]:
+                    continue
+                role = roles.index(turn["id"])
+                if not isinstance(turn["text"], str) or not turn["text"].strip():
+                    raise ValueError("Empty ordinary negotiation turn")
+                stream.write(
+                    (
+                        json.dumps([dialogue, role, turn["text"]], ensure_ascii=False)
+                        + "\n"
+                    ).encode()
+                )
+                seen.add((dialogue, role))
+                n += 1
+    if len(seen) != binding["participantPerspectives"]:
+        raise ValueError("Missing ordinary turns for a participant")
+    if data.exists():
+        require_pin(data, lane.pin(temp))
+        temp.unlink()
+    else:
+        os.replace(temp, data)
+    result = {
+        "file": data.name,
+        "sha256": lane.pin(data),
+        "tp20SourcePin": binding["sourcePin"],
+        "bindingPin": lane.pin(week / "cards/TP129-binding/result.json"),
+        "dialogues": binding["dialogues"],
+        "participants": len(seen),
+        "ordinaryTurns": n,
+    }
+    manifest = dest / "q62-turns.json"
+    if manifest.exists():
+        if lane.read(manifest) != result:
+            raise ValueError("Existing negotiation transfer differs")
+    else:
+        write(manifest, result)
+    return result
+
+
 if __name__ == "__main__":
     import sys
 
-    print(json.dumps(bind(Path(sys.argv[1]).resolve()), sort_keys=True))
+    run = prepare_turns if sys.argv[2:] == ["--turns"] else bind
+    print(json.dumps(run(Path(sys.argv[1]).resolve()), sort_keys=True))

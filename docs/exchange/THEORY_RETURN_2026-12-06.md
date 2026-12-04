@@ -1,6 +1,18 @@
 # ToMpathy two-day return · Round 40
 
-The lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed in this session at `f5fe1e0`. The existing six-hour timer is scheduled for Friday at **02:06 Pacific**. All fourteen supplied operators passed on both machines, for 28 passes. After the reader pilots finished, both GPUs held their Gear 2 leases for the roster fillers. [Operator checks](r40/block-01/selftests.json) · [Current state of all 21 cards](#current-state-of-all-21-cards)
+The lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed in this session at `f5fe1e0`. The existing six-hour timer is scheduled for Friday at **02:06 Pacific**. All fourteen supplied operators passed on both machines, for 28 passes. At block 5, Spark held its GPU lease for Q61 and the workstation continued G33. Both lanes were in Gear 2. [Operator checks](r40/block-01/selftests.json) · [Current state of all 21 cards](#current-state-of-all-21-cards)
+
+## Block 5 · Thursday, December 3, 21:24 Pacific
+
+Both GPU lanes continued in Gear 2. Spark parked Q58 at a verified prefix of **3,962 valid rows**, preserving its order and protocol. Q62 finished first while the talk-page source was being checked. Q61 then took the lease and saved its first 15,100 message vectors. Q58 follows Q61. Workstation G33 retained its original lane. The Spark CPU queue completed all four newly eligible short units and is armed to run TP126 when Q61 finishes. The workstation transfer queue completed its work. [Preserved filler prefix](r40/block-05/carried-filler.json) · [Arm and queue hashes](r40/block-05/armed.json) · [Native lane observations](r40/block-05/startup.json)
+
+| Card or job | Result and consequence |
+| --- | --- |
+| TP123 · Timing methods | On 512 of 1,500 pilot texts the two readers agreed within each method and both methods supplied a timing. Agreement between methods was κ = .564, below .60. The future live-writing versus recalled-event comparison is therefore descriptive. B and W agreed on timing for 4,346 of the 7,299 Worry Waves texts. [Source-specific counts and matrices](r48/R40-TP123-bridge.md) |
+| TP123 · Retellings | The newly staged file contains 1,319 retellings. We found 1,309 pair keys shared with the recalled release, including 1,308 one-to-one keys. The one ambiguous key stays out of the paired comparison. [Source counts](r48/R40-TP123-retold-intake.md) |
+| TP127 · Earlier awards | The newly staged Winning Arguments release has 293,297 utterances in 3,051 threads, including 53,628 direct replies. Before Q56 and G32 can open, Engine must verify which commenter received each award and when. [Source and outcome counts](r48/R40-TP127-intake.md) |
+| TP126 · Talk-page inputs | The 391,294 original messages are readable. Q33 already saved the base vectors and 19 tag probabilities. Q61 supplies the missing vectors from the trained tag encoder and checks that they reproduce those probabilities. TP126 will compare Respect with site standing using 200 rotations. [Binding](r48/R40-TP126-source.md) |
+| TP129 · Negotiation inputs | Q62 encoded 11,919 ordinary turns from 1,030 dialogues. All 120 batches, both dialogue-local roles, their finite outputs and the worker’s exact exit were verified. The partner-liking comparison remains to run. [Verified coverage](r48/R40-Q62.md) |
 
 ## Block 4 · Thursday, December 3, 20:49 Pacific
 
@@ -80,17 +92,17 @@ The leg module is `scripts/w39_leg40.py`. Its `CARDS` and `JOBS` bind the packet
 | TP120 | Running | The signed-roster table and all 200 rotations are filed. Only FEAR clears the joint own-weight rule. The second table uses roster prefixes from the active fillers. |
 | TP121 | Landed | Held-out and cross-source tests filed. The original positive control and saved-direction check both reproduced. |
 | TP122 | Landed | Both independent writer confirmations missed. |
-| TP123 | Runnable in part | The Q53 and G29 timing files are verified for part (i). Engine owns that analysis. The data thread owns the separately requested retellings for part (ii). |
+| TP123 | Runnable | The timing bridge and the retold-source binding landed. Engine owns the channel contrasts and the one-to-one retelling comparison. Cross-source timing is descriptive under the registered rule. |
 | TP124 | Landed | The registered stop rule applied. The 1,500 paired answers gave κ = .317 against .60. The four dependent expansions close. |
 | TP125 | Runnable in part | The scored forum comparison is filed. Engine owns the descriptive chat comparison. |
-| TP126 | Runnable | Engine must first bind readable talk texts or saved vectors to the TP108a order for Q61. |
-| TP127 | Blocked | Data thread owns Change My View staging and earlier award history. No new staging marker at intake. |
+| TP126 | Running | Spark Q61 supplies the missing tag-encoder vectors. Its registered CPU comparison is armed behind Q61. |
+| TP127 | Blocked | The source is staged and bound. Engine owns verification of individual award recipients and prior-award chronology before Q56/G32. |
 | TP128 | Runnable in part | Engine owns independent carried units. The individual dependencies in section 5 keep their original owners. |
-| TP129 | Runnable | The binding is filed. All three outcomes are present. Engine owns Q62 and the subsequent descriptive comparison. |
+| TP129 | Runnable | The outcome binding and Q62 encoder coverage are filed. Engine owns the partner-liking comparison on participant means. |
 | TP130 | Blocked | Clock. Engine files the closing table at the first wake at or after hour 48. |
 | TP131 | Runnable in part | Engine applies only variants with matching landed parent rows. |
 | TP132 | Runnable in part | Engine applies the registered 200 criterion shuffles to eligible met verdicts. |
 | TP133 | Runnable | TP118 topic inputs have landed. Engine owns the descriptive atlas. |
 | TP134 | Runnable | Engine can exchange fit and evaluation sources after the landed TP115/TP116 primary fits. |
 
-The short timing passes precede the close-hurting pilots. G36 sits between them on the workstation. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. The first work at the next wake is to file newly completed rows, apply the agreement gates, and arm the next eligible slice. [Spark queue](r40/block-01/spark_gpu.json) · [Workstation queue](r40/block-01/workstation_gpu.json)
+At the next wake Engine verifies newly completed results, files the registered comparisons and arms the next eligible slice. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. [Current Spark GPU queue](r40/block-05/spark_gpu.json) · [Current Spark CPU queue](r40/block-05/spark_cpu.json) · [Workstation GPU queue](r40/block-01/workstation_gpu.json)

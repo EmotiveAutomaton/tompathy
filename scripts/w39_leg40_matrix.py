@@ -37,6 +37,20 @@ def as_keys(panel):
 
 def measure(week, name, check):
     use_operators(week)
+    if name in ("TP123-retold-intake", "TP127-intake", "TP126-source"):
+        from w39_leg40_sources import inspect_release, talk
+
+        if name == "TP126-source":
+            return talk(week, check)
+        return inspect_release(week, name, check)
+    if name == "TP123-bridge":
+        from w39_leg40_timing import bridge
+
+        return bridge(week, check)
+    if name == "TP126":
+        from w39_leg40_standing import measure as standing
+
+        return standing(week, check)
     if name == "TP116-blind":
         from w39_leg40_blind import score
 

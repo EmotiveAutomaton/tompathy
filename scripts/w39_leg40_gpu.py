@@ -365,6 +365,10 @@ def run(week, out, job, guard):
     from w39_gpu import aggregate
     from w39_rate import arm
 
+    if job in ("Q61", "Q62"):
+        from w39_leg40_vectors import q61, q62
+
+        return (q61 if job == "Q61" else q62)(week, out, guard)
     if job == "Q60":
         return vocabulary(week, out, guard)
     if job == "Q57":
