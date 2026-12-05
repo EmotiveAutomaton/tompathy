@@ -1,0 +1,598 @@
+{
+  "aggregate": {
+    "allWriters": 2662,
+    "changedSentences": 25910,
+    "eligibleChangedSentences": 24563,
+    "eligibleChangedWriters": 2581,
+    "limit": "One trait was measured. The four competing needs include the trained worry score. Head-dependent interpretations await rotation controls. Recalled events and change-marked sentences condition the comparison.",
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "panels": {
+      "B": {
+        "direct": {
+          "cells": [
+            {
+              "ceiling": 0.7885451803334471,
+              "cell": 1,
+              "estimate": -0.04766970796944902,
+              "lower": -0.08667186529997155,
+              "n": 2568,
+              "rotation_lower": -0.04296960808472206,
+              "rotation_upper": 0.036126848706606866,
+              "split_half": 0.45117187721125385,
+              "upper": -0.008944414178353996
+            },
+            {
+              "ceiling": 0.757511848784917,
+              "cell": 2,
+              "estimate": 0.016953259174692474,
+              "lower": -0.022636012086431425,
+              "n": 2568,
+              "rotation_lower": -0.04054010342695154,
+              "rotation_upper": 0.036441248734423705,
+              "split_half": 0.4023516606240467,
+              "upper": 0.0540002604037049
+            },
+            {
+              "ceiling": 0.7939757465063153,
+              "cell": 3,
+              "estimate": 0.0161611558678462,
+              "lower": -0.02295030022880551,
+              "n": 2568,
+              "rotation_lower": -0.03828183671380104,
+              "rotation_upper": 0.03307432929425422,
+              "split_half": 0.46027769342922786,
+              "upper": 0.05490808644462147
+            },
+            {
+              "ceiling": 0.666439515422644,
+              "cell": 4,
+              "estimate": -0.00117252018317438,
+              "lower": -0.039838468771252425,
+              "n": 2568,
+              "rotation_lower": -0.03452274372576472,
+              "rotation_upper": 0.038753325082385257,
+              "split_half": 0.2854640471323801,
+              "upper": 0.036538427734404896
+            },
+            {
+              "ceiling": 0.8643942388285659,
+              "cell": 5,
+              "estimate": -0.00044785662821469885,
+              "lower": -0.03926700058601606,
+              "n": 2568,
+              "rotation_lower": -0.03728543503876376,
+              "rotation_upper": 0.040562548109195656,
+              "split_half": 0.5963952120528418,
+              "upper": 0.03824527870042454
+            }
+          ],
+          "contrast": {
+            "ceiling": 0.7885451803334471,
+            "cell": 1,
+            "estimate": -0.05635340593293096,
+            "lower": -0.10794232629924755,
+            "n": 2568,
+            "rotation_lower": -0.06256017689356275,
+            "rotation_upper": 0.022777752890402608,
+            "split_half": 0.45117187721125385,
+            "upper": -0.025932387109650235
+          },
+          "operatorVerdict": {
+            "reason": "contrast -0.0564 [-0.1079, -0.0259], band_hi 0.0228",
+            "verdict": "undecided"
+          },
+          "shuffle": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "topic": {
+          "cells": [
+            {
+              "ceiling": 0.8768139891810369,
+              "cell": 1,
+              "estimate": -0.04533387956473771,
+              "lower": -0.08198283083199522,
+              "n": 2581,
+              "rotation_lower": -0.037609193602138304,
+              "rotation_upper": 0.036470853068247204,
+              "split_half": 0.6244351058500787,
+              "upper": -0.008875200280728327
+            },
+            {
+              "ceiling": 0.8401382604997711,
+              "cell": 2,
+              "estimate": -0.010861174824961595,
+              "lower": -0.04702593128846289,
+              "n": 2581,
+              "rotation_lower": -0.032778582202270215,
+              "rotation_upper": 0.0289583212166895,
+              "split_half": 0.5453947699251747,
+              "upper": 0.02856480639729929
+            },
+            {
+              "ceiling": 0.885725093101287,
+              "cell": 3,
+              "estimate": 0.02417122945170284,
+              "lower": -0.012158075336580117,
+              "n": 2581,
+              "rotation_lower": -0.03461010033821423,
+              "rotation_upper": 0.04045249440086931,
+              "split_half": 0.6454255129641224,
+              "upper": 0.06099329137752573
+            },
+            {
+              "ceiling": 0.7603927336075942,
+              "cell": 4,
+              "estimate": -0.012834476360838277,
+              "lower": -0.050245689382155234,
+              "n": 2581,
+              "rotation_lower": -0.034884747879427545,
+              "rotation_upper": 0.03626320103635084,
+              "split_half": 0.4066647445399489,
+              "upper": 0.026777174118218994
+            },
+            {
+              "ceiling": 0.8991175404302147,
+              "cell": 5,
+              "estimate": 0.02615304656259732,
+              "lower": -0.011980707744850265,
+              "n": 2581,
+              "rotation_lower": -0.03829352302307841,
+              "rotation_upper": 0.03959076064348595,
+              "split_half": 0.6784329734646237,
+              "upper": 0.06323650387735791
+            }
+          ],
+          "contrast": {
+            "ceiling": 0.8768139891810369,
+            "cell": 1,
+            "estimate": -0.06383886136476272,
+            "lower": -0.1194204416890492,
+            "n": 2581,
+            "rotation_lower": -0.056898464187034085,
+            "rotation_upper": 0.017740408464433192,
+            "split_half": 0.6244351058500787,
+            "upper": -0.02205221291759578
+          },
+          "operatorVerdict": {
+            "reason": "contrast -0.0638 [-0.1194, -0.0221], band_hi 0.0177",
+            "verdict": "undecided"
+          },
+          "shuffle": {
+            "met": 0,
+            "n": 200
+          }
+        }
+      },
+      "W": {
+        "direct": {
+          "cells": [
+            {
+              "ceiling": 0.7948757965028231,
+              "cell": 1,
+              "estimate": -0.04648915391514362,
+              "lower": -0.08316124367680348,
+              "n": 2579,
+              "rotation_lower": -0.04122094956827204,
+              "rotation_upper": 0.03478403724250626,
+              "split_half": 0.4618040097881245,
+              "upper": -0.00847478718971131
+            },
+            {
+              "ceiling": 0.7393938877624138,
+              "cell": 2,
+              "estimate": 0.005042637044576845,
+              "lower": -0.032465809027752084,
+              "n": 2579,
+              "rotation_lower": -0.03749213233146446,
+              "rotation_upper": 0.03652129317455764,
+              "split_half": 0.37618149773421516,
+              "upper": 0.04350019961781006
+            },
+            {
+              "ceiling": 0.7834706645701655,
+              "cell": 3,
+              "estimate": 0.00500649086114488,
+              "lower": -0.03307196810372154,
+              "n": 2579,
+              "rotation_lower": -0.03583761407528597,
+              "rotation_upper": 0.036684549532034025,
+              "split_half": 0.44282060349176716,
+              "upper": 0.04260675614767173
+            },
+            {
+              "ceiling": 0.49726794436898414,
+              "cell": 4,
+              "estimate": 0.013386177326258245,
+              "lower": -0.027239544735279883,
+              "n": 2579,
+              "rotation_lower": -0.03557603691438856,
+              "rotation_upper": 0.038712184420834156,
+              "split_half": 0.14108058373557975,
+              "upper": 0.05554609021496912
+            },
+            {
+              "ceiling": 0.8643942388285659,
+              "cell": 5,
+              "estimate": 0.000581323698426153,
+              "lower": -0.03833275656654992,
+              "n": 2579,
+              "rotation_lower": -0.035959993653794264,
+              "rotation_upper": 0.041245546854782364,
+              "split_half": 0.5963952120528418,
+              "upper": 0.039612872724055205
+            }
+          ],
+          "contrast": {
+            "ceiling": 0.7948757965028231,
+            "cell": 1,
+            "estimate": -0.05249331114774515,
+            "lower": -0.10337967018634864,
+            "n": 2579,
+            "rotation_lower": -0.05768085475596884,
+            "rotation_upper": 0.023919566386150386,
+            "split_half": 0.4618040097881245,
+            "upper": -0.02430932545582647
+          },
+          "operatorVerdict": {
+            "reason": "contrast -0.0525 [-0.1034, -0.0243], band_hi 0.0239",
+            "verdict": "undecided"
+          },
+          "shuffle": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "topic": {
+          "cells": [
+            {
+              "ceiling": 0.8319432330576523,
+              "cell": 1,
+              "estimate": -0.0281079161682079,
+              "lower": -0.06440701097914961,
+              "n": 2581,
+              "rotation_lower": -0.034947567473302035,
+              "rotation_upper": 0.03748971345126304,
+              "split_half": 0.5292034385684704,
+              "upper": 0.01013873504633862
+            },
+            {
+              "ceiling": 0.8458359317716877,
+              "cell": 2,
+              "estimate": -0.0053340283642300595,
+              "lower": -0.043231639984436625,
+              "n": 2581,
+              "rotation_lower": -0.03206782860599134,
+              "rotation_upper": 0.02951073841699073,
+              "split_half": 0.5569514428510982,
+              "upper": 0.03383373140544121
+            },
+            {
+              "ceiling": 0.8847390549062496,
+              "cell": 3,
+              "estimate": 0.02214013050544555,
+              "lower": -0.014785719879201902,
+              "n": 2581,
+              "rotation_lower": -0.034207987912776586,
+              "rotation_upper": 0.03906638276671121,
+              "split_half": 0.6430656649871423,
+              "upper": 0.059001350370301124
+            },
+            {
+              "ceiling": 0.7532849722957433,
+              "cell": 4,
+              "estimate": -0.007283957220900967,
+              "lower": -0.04362801785211212,
+              "n": 2581,
+              "rotation_lower": -0.03992516184313786,
+              "rotation_upper": 0.03778685255827274,
+              "split_half": 0.39610037702265904,
+              "upper": 0.03241675564522456
+            },
+            {
+              "ceiling": 0.8991175404302147,
+              "cell": 5,
+              "estimate": 0.02615304656259732,
+              "lower": -0.011980707744850265,
+              "n": 2581,
+              "rotation_lower": -0.03829352302307841,
+              "rotation_upper": 0.03959076064348595,
+              "split_half": 0.6784329734646237,
+              "upper": 0.06323650387735791
+            }
+          ],
+          "contrast": {
+            "ceiling": 0.8319432330576523,
+            "cell": 1,
+            "estimate": -0.04333570683150137,
+            "lower": -0.10455379651257327,
+            "n": 2581,
+            "rotation_lower": -0.06198352470490966,
+            "rotation_upper": 0.016376222895592124,
+            "split_half": 0.5292034385684704,
+            "upper": -0.00450950306979519
+          },
+          "operatorVerdict": {
+            "reason": "contrast -0.0433 [-0.1046, -0.0045], band_hi 0.0164",
+            "verdict": "undecided"
+          },
+          "shuffle": {
+            "met": 0,
+            "n": 200
+          }
+        }
+      },
+      "tags": {
+        "direct": {
+          "cells": [
+            {
+              "ceiling": 0.8472814567985792,
+              "cell": 1,
+              "estimate": -0.005109763021956902,
+              "lower": -0.04451239448547454,
+              "n": 2581,
+              "rotation_lower": -0.03556128725817032,
+              "rotation_upper": 0.04083662862322603,
+              "split_half": 0.5599235267568531,
+              "upper": 0.0315448169053283
+            },
+            {
+              "ceiling": 0.8338574161581703,
+              "cell": 2,
+              "estimate": -0.04217616925481056,
+              "lower": -0.07975608854961308,
+              "n": 2581,
+              "rotation_lower": -0.03899300156812484,
+              "rotation_upper": 0.032908443653201176,
+              "split_half": 0.5329408177606515,
+              "upper": -0.002735502805137072
+            },
+            {
+              "ceiling": 0.8934857972330817,
+              "cell": 3,
+              "estimate": 0.03897228107943567,
+              "lower": 0.0010532725912337291,
+              "n": 2581,
+              "rotation_lower": -0.03295727764951731,
+              "rotation_upper": 0.03116642564046628,
+              "split_half": 0.6643322601711091,
+              "upper": 0.07605188153868189
+            },
+            {
+              "ceiling": 0.8371288860466441,
+              "cell": 4,
+              "estimate": -0.021731447861967873,
+              "lower": -0.05977168753956871,
+              "n": 2581,
+              "rotation_lower": -0.036171873230118626,
+              "rotation_upper": 0.038182656649129086,
+              "split_half": 0.53939082353088,
+              "upper": 0.015286442574379788
+            },
+            {
+              "ceiling": 0.8643942388285659,
+              "cell": 5,
+              "estimate": 0.0007124606176450233,
+              "lower": -0.03804147701762985,
+              "n": 2581,
+              "rotation_lower": -0.03577788268214361,
+              "rotation_upper": 0.041197786910395565,
+              "split_half": 0.5963952120528418,
+              "upper": 0.03939847446038968
+            }
+          ],
+          "contrast": {
+            "ceiling": 0.8472814567985792,
+            "cell": 1,
+            "estimate": -0.03100785272542168,
+            "lower": -0.08260880559069689,
+            "n": 2581,
+            "rotation_lower": -0.056803277928330245,
+            "rotation_upper": 0.02692323310528455,
+            "split_half": 0.5599235267568531,
+            "upper": 0.005934210137889398
+          },
+          "operatorVerdict": {
+            "reason": "contrast -0.0310 [-0.0826, 0.0059], band_hi 0.0269",
+            "verdict": "undecided"
+          },
+          "shuffle": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "topic": {
+          "cells": [
+            {
+              "ceiling": 0.8956026552709592,
+              "cell": 1,
+              "estimate": -0.02465184880142355,
+              "lower": -0.06327418452478252,
+              "n": 2581,
+              "rotation_lower": -0.03974942004797852,
+              "rotation_upper": 0.04550210677522336,
+              "split_half": 0.6695941833742568,
+              "upper": 0.011542367680704785
+            },
+            {
+              "ceiling": 0.8642193305334783,
+              "cell": 2,
+              "estimate": -0.02868207799528209,
+              "lower": -0.06551255272059411,
+              "n": 2581,
+              "rotation_lower": -0.03438604108699661,
+              "rotation_upper": 0.030097104502218384,
+              "split_half": 0.5960100403581585,
+              "upper": 0.011561683866055807
+            },
+            {
+              "ceiling": 0.9038702219681058,
+              "cell": 3,
+              "estimate": 0.030875274215929338,
+              "lower": -0.00696151496493953,
+              "n": 2581,
+              "rotation_lower": -0.03668025950345318,
+              "rotation_upper": 0.03481195201693823,
+              "split_half": 0.6905904633102486,
+              "upper": 0.06796704493522036
+            },
+            {
+              "ceiling": 0.8774465088771763,
+              "cell": 4,
+              "estimate": -0.03631712622142868,
+              "lower": -0.07243521653535138,
+              "n": 2581,
+              "rotation_lower": -0.0349631628500046,
+              "rotation_upper": 0.03378490701919722,
+              "split_half": 0.6259004325237053,
+              "upper": 0.000856788072191747
+            },
+            {
+              "ceiling": 0.8991175404302147,
+              "cell": 5,
+              "estimate": 0.02615304656259732,
+              "lower": -0.011980707744850265,
+              "n": 2581,
+              "rotation_lower": -0.03829352302307841,
+              "rotation_upper": 0.03959076064348595,
+              "split_half": 0.6784329734646237,
+              "upper": 0.06323650387735791
+            }
+          ],
+          "contrast": {
+            "ceiling": 0.8956026552709592,
+            "cell": 1,
+            "estimate": -0.055158730050232904,
+            "lower": -0.11434681339387233,
+            "n": 2581,
+            "rotation_lower": -0.05709960030257723,
+            "rotation_upper": 0.021644353551447858,
+            "split_half": 0.6695941833742568,
+            "upper": -0.0028367517475521766
+          },
+          "operatorVerdict": {
+            "reason": "contrast -0.0552 [-0.1143, -0.0028], band_hi 0.0216",
+            "verdict": "undecided"
+          },
+          "shuffle": {
+            "met": 0,
+            "n": 200
+          }
+        }
+      }
+    },
+    "sourceReceipts": {
+      "G20": "d714188ecb61e34d9315e475ebe9d2aaffe69a3ef3cc35312ca48e8e0a38548a",
+      "Q30": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+      "Q37s": "918a1fd879a8f9ddce3888283a66b3f39ad0d2334f9d94b3490a619a2a39ab25",
+      "Q43": "82962f6bf701fe79c491e56060ae60be0056808eb196718ee90cef588ef0c8fb"
+    },
+    "stableOpennessWriters": 2589,
+    "stories": 2779
+  },
+  "armPin": "3777b936a636756cb9799f3d90c274b93eb830bc66bb2fd5da8ce8063b2d3acf",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Reading",
+      "Route",
+      "Writers scored",
+      "Contrast",
+      "95% lower",
+      "95% upper",
+      "Permutation lower",
+      "Permutation upper",
+      "Passes / 200 shuffles",
+      "Split-half"
+    ],
+    "files": [
+      "scripts/w39_week41_story_traits.py"
+    ],
+    "headline": "All six Openness–Competence contrasts were negative. Reader B’s direct estimate was −.05635 [−.10794, −.02593]. None met the registered comparison.",
+    "limit": "One trait was measured. The four competing needs include the trained worry score. Head-dependent interpretations await rotation controls. Recalled events and change-marked sentences condition the comparison. The operator’s writer permutations precede the separate rotated-head control.",
+    "prediction": "Compare the registered Openness cell with the alternatives by the direct and topic routes, separately for B, W and the trained tags.",
+    "prior": "Dörendahl, Greiff and Niepel (2021) compared traits and motives using questionnaires. This study uses one trait and language about recalled events.",
+    "question": "In recalled stories, does Openness track Competence more strongly than the four other need readings?",
+    "rows": [
+      [
+        "B",
+        "direct",
+        2568,
+        -0.05635340593293096,
+        -0.10794232629924755,
+        -0.025932387109650235,
+        -0.06256017689356275,
+        0.022777752890402608,
+        0,
+        0.45117187721125385
+      ],
+      [
+        "B",
+        "topic",
+        2581,
+        -0.06383886136476272,
+        -0.1194204416890492,
+        -0.02205221291759578,
+        -0.056898464187034085,
+        0.017740408464433192,
+        0,
+        0.6244351058500787
+      ],
+      [
+        "W",
+        "direct",
+        2579,
+        -0.05249331114774515,
+        -0.10337967018634864,
+        -0.02430932545582647,
+        -0.05768085475596884,
+        0.023919566386150386,
+        0,
+        0.4618040097881245
+      ],
+      [
+        "W",
+        "topic",
+        2581,
+        -0.04333570683150137,
+        -0.10455379651257327,
+        -0.00450950306979519,
+        -0.06198352470490966,
+        0.016376222895592124,
+        0,
+        0.5292034385684704
+      ],
+      [
+        "tags",
+        "direct",
+        2581,
+        -0.03100785272542168,
+        -0.08260880559069689,
+        0.005934210137889398,
+        -0.056803277928330245,
+        0.02692323310528455,
+        0,
+        0.5599235267568531
+      ],
+      [
+        "tags",
+        "topic",
+        2581,
+        -0.055158730050232904,
+        -0.11434681339387233,
+        -0.0028367517475521766,
+        -0.05709960030257723,
+        0.021644353551447858,
+        0,
+        0.6695941833742568
+      ]
+    ],
+    "size": "2,779 recalled stories. Stable Openness was available for 2,589 writers, of whom 2,581 had eligible changed sentences (24,563). Each route has its own usable count.",
+    "source": "Recalled Hippocorpus stories and their original change-marked sentences. The held release states no dataset licence. Figures are reported under R48.",
+    "verdict": "undecided"
+  },
+  "sourceReceiptPin": "f493d9176d3cd3d211354a83f8cb2f145317d8fbf382e2bd0afced702c8299df",
+  "unit": "TP139-stories"
+}

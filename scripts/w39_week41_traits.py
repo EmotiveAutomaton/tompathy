@@ -103,7 +103,7 @@ def inputs(week, kind, check):
                 raise ValueError("Second reader order differs")
             codes = d["enventWNeed"][:, 0]
     worry = worry_values(frame, ids)[ix]
-    if kind == "tags":
+    if kind in ("tags", "topic-tags"):
         root = Path(".local/nine-channel/tp28-a")
         receipt = lane.read(bind(root / "receipt.json", TP28))
         path = saved(root, "envent/scores.npz", receipt)
@@ -117,7 +117,7 @@ def inputs(week, kind, check):
             scores[:, [TAGS.index(t) for t in GROUPS[group]]].mean(axis=1)
             for group in NEEDS[:4]
         ]
-        marks = np.column_stack([*columns, worry])
+        marks = scores if kind == "topic-tags" else np.column_stack([*columns, worry])
         usable = len(marks)
     else:
         need_names = list(MARKS)

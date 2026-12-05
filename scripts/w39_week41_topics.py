@@ -1,5 +1,6 @@
 """TP141 and TP159 on bound writer ratings and their original frozen forecasts."""
 
+from contextlib import chdir
 from pathlib import Path
 
 import numpy as np
@@ -36,6 +37,14 @@ def measure(week, name, check):
 
     slug = name.rsplit("-", 1)[1]
     simulation = week / f"cards/TP158-TP141-{slug}/result.json"
+    if slug == "events":
+        # The registered calibration was computed on Spark and returned as an aggregate.
+        simulation = week / "week41/verified/13/TP158-TP141-events.json"
+        register = (
+            week.parent.parent
+            / "docs/exchange/r41/block-13/results/TP158-TP141-events.json"
+        )
+        require_pin(simulation, lane.read(register)["sourceReceiptPin"])
     baseline = week / f"cards/TP141-{slug}/result.json"
     proof = lane.read(simulation)
     test = lane.read(week / "week41/selftests/topics_extra.json")
@@ -43,10 +52,111 @@ def measure(week, name, check):
     if (
         not test["passed"]
         or proof["operatorPin"] != test["sha256"]
-        or proof["peopleInSource"] != {"support": 1104, "waves": 1152}[slug]
+        or proof["peopleInSource"]
+        != {"support": 1104, "waves": 1152, "events": 2379, "stories": 2589}[slug]
     ):
         raise ValueError("Topic comparison or made world is unbound")
-    if slug == "waves":
+    if slug == "events":
+        from rapid_head_check import HEAD
+        from w39_event import RATINGS
+        from w39_week41_traits import TRAITS, inputs
+
+        with chdir(week.parent.parent):
+            x, who, traits, tags, _ = inputs(week, "topic-tags", check)
+        carry = week / "copies/carry"
+        ids = carry / "envent-ids.npy"
+        require_pin(ids, lane.read(carry / "manifest.json")["files"][ids.name])
+        ordered = np.load(ids, allow_pickle=False).tolist()
+        source = week / "copies/events.npz"
+        require_pin(source, lane.read(source.with_suffix(".json"))["pin"])
+        with np.load(source, allow_pickle=False) as saved:
+            ix = dict(zip(saved["id"].tolist(), range(len(ordered)), strict=True))
+            if len(ix) != len(set(ordered)) or len(ix) != 6600:
+                raise ValueError("Event keys differ")
+            order = [ix[key] for key in ordered]
+            ratings = saved["Y"][order]
+            original = saved["writer"][order]
+            text_type = np.unique(saved["emotion"][order], return_inverse=True)[1]
+        if (
+            len(np.unique(original)) != 2379
+            or len(set(zip(who.tolist(), original.tolist(), strict=True))) != 2379
+            or ratings.shape != (6600, len(RATINGS))
+        ):
+            raise ValueError("Event appraisal order or writer binding differs")
+        counts = np.zeros((2379, len(RATINGS)), dtype=int)
+        sums = np.zeros_like(counts, dtype=float)
+        present = np.isfinite(ratings)
+        np.add.at(sums, who, np.where(present, ratings, 0))
+        np.add.at(counts, who, present)
+        mean = np.divide(sums, counts, out=np.full_like(sums, np.nan), where=counts > 0)
+        y = np.column_stack((traits, mean))[who]
+        names = TRAITS + RATINGS
+        rows = ordered
+        event_head = (
+            week.parent / "week-20261122/TP58-candidate-b/payload/models/tags.npz"
+        )
+        require_pin(event_head, HEAD)
+        with np.load(event_head, allow_pickle=False) as head:
+            logits = x @ head["weights"].T + head["bias"]
+        if not np.allclose(expit(logits), tags, atol=1e-5, rtol=0):
+            raise ValueError("Nineteen original tag forecasts and their encoder differ")
+        data = {"x": x, "tags": tags, "needX": x, "tagLogits": logits}
+        hist = np.bincount(np.bincount(who))
+        if {str(i): int(n) for i, n in enumerate(hist) if n} != proof[
+            "observedTextsPerPersonHistogram"
+        ]:
+            raise ValueError(
+                "The mixed-length event roster differs from its calibration"
+            )
+        sizes = (16,)
+        rating_rule = "Five original trait scores and 22 within-writer means of available event appraisal ratings. The assigned feeling is the text type."
+        limit = "The full roster includes 1,193 one-text writers. Sixteen topics is the smaller calibrated size. The packet does not specify a primary k for this mixed roster, so all estimates are descriptive."
+    elif slug == "stories":
+        from w39_week41_story_traits import story_roster
+
+        q, _, full, _, all_who, targets, consistent = story_roster(week)
+        job = week / "jobs/Q66"
+        info = lane.read(job / "done.json")["sources"]["recalled-stories"]
+        if (
+            info["sourceReceiptPin"] != lane.pin(q / "receipt.json")
+            or info["unit"] != "whole story"
+        ):
+            raise ValueError("Q66 whole-story binding differs")
+        ids = [r["id"] for r in full]
+        acc = {k: [] for k in ("x", "tags", "needX", "tagLogits")}
+        start = 0
+        for file, p in sorted(info["batches"].items()):
+            check()
+            path = job / "stories/batches" / file
+            require_pin(path, p)
+            with np.load(path, allow_pickle=False) as z:
+                n = len(z["id"])
+                if z["id"].tolist() != ids[start : start + n]:
+                    raise ValueError("Q66 whole-story keys differ")
+                for k, chunks in acc.items():
+                    chunks.append(z[k])
+                start += n
+        if start != len(full) or start != info["rows"]:
+            raise ValueError("Incomplete whole-story vectors")
+        selected = consistent[all_who]
+        data = {k: np.concatenate(chunks)[selected] for k, chunks in acc.items()}
+        if not all(np.isfinite(x).all() for x in data.values()) or not np.allclose(
+            data["tags"], expit(data["tagLogits"]), atol=1e-6, rtol=0
+        ):
+            raise ValueError("Incomplete or inconsistent story measurements")
+        who = np.unique(all_who[selected], return_inverse=True)[1]
+        y = targets[all_who[selected], None]
+        rows = np.asarray(ids)[selected]
+        if len(rows) != proof["observedTexts"] or len(np.unique(who)) != 2589:
+            raise ValueError("Real story panel differs from its calibration")
+        names = ["Openness"]
+        text_type = np.zeros(len(rows), int)
+        sizes = (8, 16)
+        rating_rule = (
+            "Stable reported Openness across all of each writer’s recalled stories."
+        )
+        limit = "Most writers supplied one recalled story. Both small topic counts are descriptive because the packet specifies no primary count for this mixed roster."
+    elif slug == "waves":
         from w39_leg40_topics import source_panel
 
         rows, data, who, text_type, y, names, _ = source_panel(week, WAVES, check)
@@ -102,8 +212,11 @@ def measure(week, name, check):
             or original["operatorPin"] != test["sha256"]
         ):
             raise ValueError("The rotated table is not bound to the real comparison")
-        p = fit.MODELS / "tags.npz"
-        require_pin(p, lane.read(fit.ROOT / "registration.json")["models"]["tags.npz"])
+        p = event_head if slug == "events" else fit.MODELS / "tags.npz"
+        if slug != "events":
+            require_pin(
+                p, lane.read(fit.ROOT / "registration.json")["models"]["tags.npz"]
+            )
         with np.load(p, allow_pickle=False) as z:
             weight, bias = z["weights"], z["bias"]
         if not np.allclose(
@@ -126,10 +239,14 @@ def measure(week, name, check):
                 rules[score] = {
                     kind: (
                         op.verdict(result, kind, score=score, m=m)
-                        if m is not None
+                        if m is not None and slug not in ("events", "stories")
                         else {
                             "verdict": "descriptive",
-                            "reason": "No planted size cleared four worlds in five.",
+                            "reason": (
+                                "This mixed-length roster has no registered primary k."
+                                if slug in ("events", "stories")
+                                else "No planted size cleared four worlds in five."
+                            ),
                         }
                     )
                     for kind, m in margins.items()
@@ -194,7 +311,12 @@ def measure(week, name, check):
                 band[s][m] = np.quantile(values, [0.025, 0.975]).tolist()
         tables[str(k)] = {"draws": len(draws), "bands": band}
     return {
-        "source": WAVES if slug == "waves" else "need-support",
+        "source": {
+            "waves": WAVES,
+            "support": "need-support",
+            "events": "Crowd-enVENT",
+            "stories": "recalled Hippocorpus",
+        }[slug],
         "texts": len(rows),
         "people": len(sizes_by_writer),
         "scoreNames": names,

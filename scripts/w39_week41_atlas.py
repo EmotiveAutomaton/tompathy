@@ -12,7 +12,7 @@ Q57 = "f9c457ebe7889baacfb7c115feed2257c9bcac40a4a434e72b16d409036f8d95"
 NEEDS = ("competence", "respect", "belonging", "meaning", "body", "romance", "money")
 
 
-def fit_topics(x, inverse, check, out):
+def fit_topics(x, inverse, check, out, k=256):
     from scipy.sparse import csr_matrix
 
     n, dim = x.shape
@@ -22,11 +22,11 @@ def fit_topics(x, inverse, check, out):
     if checkpoint.exists():
         with np.load(checkpoint, allow_pickle=False) as f:
             centres, start = f["centres"], int(f["step"])
-            if str(f["source"]) != Q57 or centres.shape != (256, dim):
+            if str(f["source"]) != Q57 or centres.shape != (k, dim):
                 raise ValueError("Atlas checkpoint source differs")
     else:
         # Sample distinct texts proportionally to opening count. Every assignment and update uses all openings.
-        centres = x[rng.choice(n, 256, replace=False, p=weights / weights.sum())].copy()
+        centres = x[rng.choice(n, k, replace=False, p=weights / weights.sum())].copy()
         start = 0
     norm = np.einsum("ij,ij->i", x, x)
 
@@ -45,9 +45,9 @@ def fit_topics(x, inverse, check, out):
     for step in range(start, 300):
         labels, nearest = assign(centres)
         table = csr_matrix(
-            (weights.astype(np.float64), (labels, np.arange(n))), shape=(256, n)
+            (weights.astype(np.float64), (labels, np.arange(n))), shape=(k, n)
         )
-        counts = np.bincount(labels, weights=weights, minlength=256)
+        counts = np.bincount(labels, weights=weights, minlength=k)
         updated = (table @ x / np.maximum(counts[:, None], 1)).astype(x.dtype)
         empty = np.flatnonzero(counts == 0)
         if len(empty):

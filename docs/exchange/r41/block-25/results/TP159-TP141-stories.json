@@ -1,0 +1,112 @@
+{
+  "aggregate": {
+    "limit": "Most writers supplied one recalled story. Both small topic counts are descriptive because the packet specifies no primary count for this mixed roster.",
+    "madePin": "e10c059725f29c09fe8d38339b19bbc1af1603a875cb188b0c0ab402200eb70b",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "2a67531a7a0da8a4a40618ac707983a3b8b4c1c6ec354a2a23c968f626458600",
+    "people": 2589,
+    "ratingRule": "Stable reported Openness across all of each writer’s recalled stories.",
+    "scoreNames": [
+      "Openness"
+    ],
+    "source": "recalled Hippocorpus",
+    "tables": {
+      "16": {
+        "bands": {
+          "Openness": {
+            "both_minus_extra": [
+              -0.00897729573859378,
+              0.030097896187166028
+            ],
+            "both_minus_topics": [
+              -0.03288181326021252,
+              0.03589031191693743
+            ]
+          }
+        },
+        "draws": 200
+      },
+      "8": {
+        "bands": {
+          "Openness": {
+            "both_minus_extra": [
+              -0.016964293032795532,
+              0.01714714383691057
+            ],
+            "both_minus_topics": [
+              -0.040021519036458834,
+              0.03431621943529934
+            ]
+          }
+        },
+        "draws": 200
+      }
+    },
+    "texts": 2629
+  },
+  "armPin": "4f112d74ad7cfdeeaed333903620c008825325630f74ca4a0ff5884e26dc7761",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Increment",
+      "Observed",
+      "Rotation 2.5%",
+      "Rotation 97.5%",
+      "Draws",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "1 of four increments fell outside its pointwise rotation band.",
+    "limit": "Most writers supplied one recalled story. Both small topic counts are descriptive because the packet specifies no primary count for this mixed roster.",
+    "prediction": "Compare each saved gain with 200 rotations at each topic count.",
+    "prior": "The parent is the whole-story comparison with the same writers and topic counts.",
+    "question": "Do the recalled-story Openness increments exceed their rotated-head controls?",
+    "rows": [
+      [
+        8,
+        "Topics added to tags",
+        -0.019062373106036284,
+        -0.016964293032795532,
+        0.01714714383691057,
+        200,
+        "outside"
+      ],
+      [
+        8,
+        "Tags added to topics",
+        0.0023435671655925618,
+        -0.040021519036458834,
+        0.03431621943529934,
+        200,
+        "inside"
+      ],
+      [
+        16,
+        "Topics added to tags",
+        0.0001309992942623156,
+        -0.00897729573859378,
+        0.030097896187166028,
+        200,
+        "inside"
+      ],
+      [
+        16,
+        "Tags added to topics",
+        0.017319848516448282,
+        -0.03288181326021252,
+        0.03589031191693743,
+        200,
+        "inside"
+      ]
+    ],
+    "size": "2,629 whole recalled stories from 2,589 writers with consistent Openness ratings.",
+    "source": "Hippocorpus V3 recalled stories, with the original whole-story vectors and saved tag scores.",
+    "verdict": "descriptive control"
+  },
+  "sourceReceiptPin": "121cd8d2f713656cf85d55e46e60842bbeacb8ec396baed8d04d7d11f4806640",
+  "unit": "TP159-TP141-stories"
+}

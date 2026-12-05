@@ -10,10 +10,38 @@ def work(week, name, check):
         from w39_week41_atlas import atlas
 
         return atlas(week, check)
+    if name == "TP151-own":
+        from w39_week41_choice import measure
+
+        return measure(week, check)
+    if name == "TP158-TP135":
+        from w39_week41_burst_world import measure
+
+        return measure(week, check)
+    if name == "TP158-TP136":
+        from w39_week41_setpoint_world import measure
+
+        return measure(week, check)
+    if name == "TP158-TP140":
+        from w39_week41_dyad_world import measure
+
+        return measure(week, check)
+    if name in ("TP158-TP139-events", "TP158-TP139-stories"):
+        from w39_week41_trait_world import measure
+
+        return measure(week, name, check)
     if name.startswith("TP135-"):
         from w39_week41_bursts import run
 
         return run(week, name, check)
+    if name in ("TP136-needs", "TP136-topics", "TP136-tags", "TP136-channels"):
+        from w39_week41_setpoint import measure
+
+        return measure(week, name, check)
+    if name == "TP159-TP136-channels":
+        from w39_week41_setpoint_rotation import measure
+
+        return measure(week, check)
     if name.startswith("TP137-"):
         from w39_week41_awards import measure
 
@@ -30,6 +58,10 @@ def work(week, name, check):
         from w39_week41_traits import measure
 
         return measure(week, name, check)
+    if name == "TP139-stories":
+        from w39_week41_story_traits import measure
+
+        return measure(week, check)
     if name.startswith("TP159-TP139-events-"):
         from w39_week41_trait_rotations import measure
 
@@ -58,7 +90,12 @@ def work(week, name, check):
         from w39_week41_sources import belonging
 
         return belonging(week, check)
-    if name in ("TP158-TP141-support", "TP158-TP141-waves", "TP158-TP141-events"):
+    if name in (
+        "TP158-TP141-support",
+        "TP158-TP141-waves",
+        "TP158-TP141-events",
+        "TP158-TP141-stories",
+    ):
         from w39_week41_worlds import measure
 
         return measure(week, name, check)
@@ -67,6 +104,10 @@ def work(week, name, check):
         "TP159-TP141-support",
         "TP141-waves",
         "TP159-TP141-waves",
+        "TP141-events",
+        "TP159-TP141-events",
+        "TP141-stories",
+        "TP159-TP141-stories",
     ):
         from w39_week41_topics import measure
 

@@ -1,0 +1,119 @@
+{
+  "aggregate": {
+    "draws": 200,
+    "eligibleWriters": 520,
+    "limit": "The same orthogonal rotation acts on the active channel directions, including PRIDE. Constant columns and biases are retained. A statistic missing on any draw has no full 200-draw band.",
+    "parentPin": "3c8577978fd22e054d88c051916e109c723cff0e55e9db37a94f89c53c8f6751",
+    "rows": 138833,
+    "statistics": {
+      "adds_to_last": {
+        "band": [
+          0.46869050976421617,
+          0.5901650890645687
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "first_step": {
+        "band": [
+          0.00020935677945314475,
+          0.000657862834036121
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "growth": {
+        "band": [
+          -0.5215937416981989,
+          1.3465900292309378
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "own_minus_community": {
+        "band": [
+          0.20123688165558157,
+          0.3368121788631827
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "own_minus_stranger": {
+        "band": [
+          0.5035718347055879,
+          0.7508537254674775
+        ],
+        "valid": 200,
+        "void": 0
+      }
+    }
+  },
+  "armPin": "1c07e089a17cabbdf4e09df9642ee0afe65a1801af7c0d8fd8111af3bb0b5b0e",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Observed",
+      "Rotation 2.5%",
+      "Rotation 97.5%",
+      "Draws",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_setpoint_rotation.py"
+    ],
+    "headline": "Both own-history gains fell inside their rotation bands.",
+    "limit": "The same orthogonal rotation acts on the active channel directions, including PRIDE. Constant columns and biases are retained. A statistic missing on any draw has no full 200-draw band. Separate simulations left drift unresolved.",
+    "prediction": "Compare each saved parent statistic with its band from 200 joint rotations.",
+    "prior": "The parent is the dated channel forecast on the same openings.",
+    "question": "Are the observed channel forecast gains unusual among rotated channel directions?",
+    "rows": [
+      [
+        "adds_to_last",
+        0.5352708208639142,
+        0.46869050976421617,
+        0.5901650890645687,
+        200,
+        "inside"
+      ],
+      [
+        "first_step",
+        0.0003065535066277443,
+        0.00020935677945314475,
+        0.000657862834036121,
+        200,
+        "inside"
+      ],
+      [
+        "growth",
+        0.024208027570761955,
+        -0.5215937416981989,
+        1.3465900292309378,
+        200,
+        "inside"
+      ],
+      [
+        "own_minus_community",
+        0.27596701413527824,
+        0.20123688165558157,
+        0.3368121788631827,
+        200,
+        "inside"
+      ],
+      [
+        "own_minus_stranger",
+        0.6482986631809504,
+        0.5035718347055879,
+        0.7508537254674775,
+        200,
+        "inside"
+      ]
+    ],
+    "size": "520 eligible writers. The parent predictions span 138,833 openings.",
+    "source": "Open Blog Authorship Corpus and its frozen channel head.",
+    "verdict": "descriptive control"
+  },
+  "sourceReceiptPin": "f9e44e2fbd3470db911e298b49c264749bf9e7603f5305e55d4c8353fa325220",
+  "unit": "TP159-TP136-channels"
+}

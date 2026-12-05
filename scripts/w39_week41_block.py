@@ -113,6 +113,10 @@ def start(number, lanes):
                 pins = {(reg.WEEK / f).as_posix(): shafile(reg.WEEK / f) for f in refs}
             entry = unit(plan, name, refs, pins)
             before = {u["id"] for u in plan["units"]}
+            if name == "TP158-TP136":
+                entry["needs"].extend(
+                    n for n in ("TP136-needs", "TP136-topics") if n in before
+                )
             if "TP158-" + name in before:
                 entry["needs"].append("TP158-" + name)
             if name.startswith("TP159-") and name.removeprefix("TP159-") in before:

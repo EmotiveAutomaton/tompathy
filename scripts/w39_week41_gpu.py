@@ -107,7 +107,12 @@ def expanded(week, kind):
 
 
 def filler_rows(week, kind, check):
-    if kind == "turns":
+    if kind == "uncapped-blogs":
+        from w39_week41_calendar import uncapped
+
+        rows = uncapped(week, check)
+        expected = 68477
+    elif kind == "turns":
         folder = week / "leg40/inputs"
         receipt = lane.read(folder / "q62-turns.json")
         path = folder / "q62-turns.jsonl.gz"
@@ -174,7 +179,7 @@ def run(week, out, job, guard):
     if kind.endswith("-expanded") and kind in ("standing-expanded", "hurt-expanded"):
         kind = kind.removesuffix("-expanded")
         rows = expanded(week, kind)
-    elif kind in ("turns", "replies"):
+    elif kind in ("turns", "replies", "uncapped-blogs"):
         rows = filler_rows(week, kind, guard.check)
         kind = "need"
     elif kind == "standing":

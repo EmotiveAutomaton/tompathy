@@ -1,0 +1,99 @@
+"""TP151. Forecast last-third suggestion uptake from the bound original session decisions."""
+
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import numpy as np
+import word_table_lane as lane
+from rapid_gpu import require_pin
+
+
+def measure(week, check):
+    import op_own_choice as op
+
+    test = lane.read(week / "week41/selftests/own_choice.json")
+    require_pin(Path(op.__file__), test["sha256"])
+    if not test["passed"]:
+        raise ValueError("Own-choice selftest failed")
+    cfg = lane.read(week.parent / "bench/two-day-input-config.json")
+    roster = Path(cfg["rawRoster"]).resolve()
+    root = roster.parent
+    complete = root / "COMPLETE.json"
+    require_pin(
+        complete, "4e45e0ac03ad975abf29ee7e5f181bf87744801f82eaeb7f7310c9d4a27b24b2"
+    )
+    files = lane.read(complete)["outputs"]
+    require_pin(roster, files["ROSTER.json"])
+    raw = lane.read(roster)
+    if (
+        len(raw) != 1445
+        or len({s["timestamp"] for s in raw}) != 1445
+        or len({s["session"] for s in raw}) != 1445
+    ):
+        raise ValueError("Whole-session chronology differs")
+    by = defaultdict(list)
+    for session in raw:
+        by[session["writer"]].append(session)
+    genres = ["argumentative", "creative"]
+    people, dims, choices, blocks = [], [], [], []
+    counts = Counter()
+    sessions = [0, 0]
+    for i, (_, items) in enumerate(sorted(by.items())):
+        check()
+        ordered = sorted(items, key=lambda item: item["timestamp"])
+        cut = 2 * len(ordered) // 3
+        for j, row in enumerate(ordered):
+            held = int(j >= cut)
+            sessions[held] += 1
+            key = "evaluator/" + row["session"] + ".json"
+            file = (root / key).resolve()
+            if not file.is_relative_to(root / "evaluator"):
+                raise ValueError("Session path differs")
+            require_pin(file, files[key])
+            used = set()
+            for dec in lane.read(file):
+                if dec["key"] in used or dec["source_sha256"] != row["source_sha256"]:
+                    raise ValueError("Decision binding differs")
+                used.add(dec["key"])
+                action = dec["target"]["handling"]
+                counts[action] += 1
+                people.append(i)
+                dims.append(genres.index(row["domain"]))
+                choices.append(int(action in ("accept", "edit")))
+                blocks.append(held)
+    if len(by) != 61 or counts != {
+        "accept": 9602,
+        "edit": 3148,
+        "ignore": 137,
+        "dismiss": 4072,
+    }:
+        raise ValueError("The original 16,959-decision census differs")
+    result = op.run(people, dims, choices, blocks, seed=41)
+    rules = {}
+    for kind in ("own_beats_crowd", "own_beats_stranger"):
+        verdict = op.verdict(result, kind)["verdict"]
+        rules[kind] = "met" if verdict == "met" else "descriptive"
+    # Only the two main comparisons and aggregate genre rows leave the study.
+    keep = (
+        "counts",
+        "loss",
+        "own_over_crowd",
+        "own_over_stranger",
+        "specific_over_pooled",
+        "by_dim",
+        "shuffles",
+        "a_hat",
+    )
+    return {
+        "sourcePin": lane.pin(complete),
+        "operatorPin": test["sha256"],
+        "writers": len(by),
+        "decisions": len(people),
+        "sessions": sessions,
+        "traceDecisions": int(np.sum(np.array(blocks) == 0)),
+        "genres": genres,
+        "handling": dict(counts),
+        "table": {k: result[k] for k in keep},
+        "rules": rules,
+        "limit": "The last third rounds up separately for each writer using whole sessions and their original session timestamps. Accept and edit both count as uptake under the original baseline definition. Within-session clock irregularities do not affect the date split. The packet permits met or descriptive here. Uptake is one writing habit.",
+    }

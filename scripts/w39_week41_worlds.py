@@ -33,16 +33,28 @@ def measure(week, name, check):
         require_pin(marks, lane.read(manifest)["files"][marks.name])
         with np.load(marks, allow_pickle=False) as saved:
             counts = Counter(saved["writer"].tolist())
+    elif source == "stories":
+        from w39_week41_story_traits import story_roster
+
+        folder, _, full, _, who, _, consistent = story_roster(week)
+        manifest = folder / "receipt.json"
+        counts = Counter(int(i) for i in who if consistent[i])
+        if len(counts) != 2589 or len(full) != 2779:
+            raise ValueError("Story calibration roster differs")
     else:
         dataset = {"waves": WAVES, "support": SUPPORT}[source]
         manifest = week / "sources" / (dataset + ".json")
         counts = Counter(r["writer"] for r in staged(week, dataset))
     count, texts = len(counts), sum(counts.values())
     expected = {"waves": (1152, 7299), "events": (2379, 6600), "support": (1104, 1104)}
-    if (count, texts) != expected[source]:
+    if source in expected and (count, texts) != expected[source]:
         raise ValueError("Calibration and registered source counts differ")
     per_writer = round(texts / count)
-    sizes = [8, 16, 32] if source == "support" else [16, 32]
+    sizes = (
+        [8, 16]
+        if source == "stories"
+        else ([8, 16, 32] if source == "support" else [16, 32])
+    )
     bundle = week / "bundle41"
     test = lane.read(week / "week41/selftests/topics_extra.json")
     if (

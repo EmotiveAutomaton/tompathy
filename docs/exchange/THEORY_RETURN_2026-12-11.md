@@ -1,6 +1,29 @@
 # ToMpathy weekly return · Round 41
 
-**Both GPUs held their Gear 2 leases at 14:53 Pacific on December 5. Spark was running Q74 and the workstation G33. The current CPU blocks ended at 14:48 on the workstation and 14:50 on Spark. Further Wave 1 cards remain to be built.** [Verified lanes and preserved prefix](r41/block-17/handoff.json)
+**At 15:54 Pacific on December 5, both GPUs were running in Gear 2. Spark Q74 had saved 29,101 of 53,628 forum readings. Workstation G33 had saved 263,121 of 274,346. Both CPU queues finished their registered work at 15:52 Pacific and released their leases. The next CPU block awaits the next wake.** [Verified lanes](r41/block-26/handoff.json)
+
+## December 5 · What a writer’s earlier openings predict
+
+In ten-opening stretches, a blogger’s earlier writing predicted the mix of reader-marked needs better than both another writer’s history and the active community at the same dates. The same two comparisons passed for topics. The simulation detected a return to a set point in only **4 of 10** planted worlds at each source size, below the required **8 of 10**. Whether writers return to a preferred mix remains unresolved. [Need forecasts](r48/R41-TP136-needs.md) · [Topic forecasts](r48/R41-TP136-topics.md) · [All three calibration tables](r48/R41-TP158-TP136.md)
+
+| Reading | Writers | Openings | Gain over another writer, 95% interval | Gain over the dated community, 95% interval |
+| --- | ---: | ---: | --- | --- |
+| Reader B’s seven needs | 393 | 67,928 | .8198 [.7997, .8401] | .3745 [.3291, .4270] |
+| 32 topics | 520 | 98,703 | .7667 [.7472, .7868] | .3468 [.3085, .3875] |
+| 19 trained tags | 520 | 98,703 | .7911 [.7773, .8060] | .3529 [.3273, .3818] |
+| 10 channels | 520 | 98,703 | .6483 [.6306, .6672] | .2760 [.2511, .3030] |
+
+After shuffling histories, the need forecast passed the stranger comparison in 2/200 draws and the dated-community comparison in 0/200. The corresponding counts were 0/200 for both tests in the other three panels. These are differences in the operator’s prediction skill. Both channel gains fell inside their 200-rotation bands. The tag control still needs the original tag-encoder inputs. [Channel rotation control](r48/R41-TP159-TP136-channels.md) · [Tag results](r48/R41-TP136-tags.md) · [Channel results](r48/R41-TP136-channels.md)
+
+For **24,563 changed sentences from 2,581 recalled-story writers**, all six Openness–Competence contrasts were negative and the operator called each undecided. Reader B’s direct contrast was −.05635 [−.10794, −.02593]. All six had 0/200 shuffle passes. [Six story comparisons](r48/R41-TP139-stories.md) · [Event calibration](r48/R41-TP158-TP139-events.md) · [Story calibration](r48/R41-TP158-TP139-stories.md)
+
+For **6,600 recalled events from 2,379 writers**, all 54 topic/tag increments are descriptive. The full roster includes 1,193 one-text writers, so it does not satisfy the registered rule for 32 topics. At 16 topics, 28 of 54 gains lay outside their individual 200-rotation bands. The writing-pause simulation separately detected a .10 planted effect in 9/12 worlds and a .20 effect in 12/12. [Event estimates](r48/R41-TP141-events.md) · [Event rotation bands](r48/R41-TP159-TP141-events.md) · [Pause calibration](r48/R41-TP158-TP135.md)
+
+Among **53 writing-log authors** with eligible histories, earlier suggestion uptake reduced later log loss by .01760 [.00763, .02805] against the crowd and .03420 [.02341, .04587] against strangers across 6,079 held-out decisions. Genre-specific history added .00151 [−.00111, .00422]. Both main rules passed in this small cohort. [Writing decisions](r48/R41-TP151-own.md)
+
+The whole-story comparison covered **2,629 recalled stories by 2,589 writers**. All four Openness increments had 0/200 shuffle passes. Adding eight topics to tags reduced skill by .01906, below its rotation band [−.01696, .01715]. The other three increments lay inside their bands. Both topic counts are descriptive for this mix of single- and multiple-story writers. The separate negotiation simulation reproduced all 28 supplied rows in 1,120 worlds. [Whole stories](r48/R41-TP141-stories.md) · [Story bands](r48/R41-TP159-TP141-stories.md) · [Story calibration](r48/R41-TP158-TP141-stories.md) · [Dyad calibration](r48/R41-TP158-TP140.md)
+
+Spark received the approved private relative-day file. All 372,842 ordered openings, 75 month strata and the 304,365-position cap were verified. Q76’s roster contains the 68,477 later openings outside that cap. Its adapter is ready to start after Q75 releases the GPU. The next scheduled check is **21:15 Pacific**.
 
 ## December 5 · Attention study and paired pilots
 
@@ -14,7 +37,7 @@ Q63 encoded all 41,029 writing sentences and Q65 all 6,180 pre-talk reasons. Bot
 | Naming a value (TP145) | Of 6,600 events, 43 contained a dictionary term. After matching on topic and feeling, zero strata qualified for the standards-clash check. The self-directed comparison retained only 19 named cases and 704 others. | All three comparisons were void. The raw standards-clash difference was .916 [.413, 1.416]. [Matched and unmatched estimates](r48/R41-TP145-contrasts.md) |
 | Rotated-head controls (TP159) | Of 14 event statistics apiece, 3 for B, 3 for W and 4 for tags fell outside their 95% bands. In Worry Waves, 6 of 42 fell outside. All 800 new saved draws reproduced the tabulated bands. | All six original overall event diagonals and all 42 original Worry Waves directional tests missed. [B](r48/R41-TP159-TP139-events-B.md) · [W](r48/R41-TP159-TP139-events-W.md) · [Tags](r48/R41-TP159-TP139-events-tags.md) · [Worry Waves](r48/R41-TP159-TP141-waves.md) |
 
-Q74 resumed after Q63 and Q65. Its first 18,592 rows, including 17,282 valid marks, matched the parked bytes. At the check it had saved 19,601 of 53,628 rows. Workstation G33 had saved 254,261 of 274,346. Q75 and G35 are queued behind them. The current single scheduler next checks at **15:15 Pacific**. [Block 14](r41/block-14/armed.json) · [Block 15](r41/block-15/armed.json) · [Block 16](r41/block-16/armed.json) · [Block 17](r41/block-17/armed.json)
+Q74 resumed after Q63 and Q65. Its first 18,592 rows, including 17,282 valid marks, matched the parked bytes. At the check it had saved 19,601 of 53,628 rows. Workstation G33 had saved 254,261 of 274,346. Q75 and G35 are queued behind them. That check preceded the delivered 15:17 wake. [Block 14](r41/block-14/armed.json) · [Block 15](r41/block-15/armed.json) · [Block 16](r41/block-16/armed.json) · [Block 17](r41/block-17/armed.json)
 
 
 ## First return · Saturday, December 5
@@ -83,7 +106,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | Q73, G44 | Blocked · data collection and TP146 | Paired agreement and source qualification are required before expansion. |
 | Q74 | Running · Spark B | 19,601 of 53,628 at 14:53, including 18,211 valid. The parked prefix matched byte for byte. |
 | Q75 | Runnable · queued behind Q74 | Its 11,919 ordinary negotiation turns are already on Spark. |
-| Q76 | Blocked · Engine roster adapter | The earlier chronology verifies 68,477 openings outside the 304,365-position cap. The 304,346 usable prior marks are a different count. |
+| Q76 | Runnable after Q75 | The relative-day file is verified on Spark and the adapter excludes all 304,365 positions covered by Q45’s original cap. It retains 68,477 further openings. |
 | Q77, G47 | Blocked · Engine talk-page ordering | Shared order puts speakers with ≥150 messages first, followed by the seeded remainder up to the lock. |
 | G33, G35 | G33 running · G35 queued | At 14:53, G33 had 254,261 rows saved and 254,259 valid. G35 resumes at 74,259. |
 | G45, G46 | Blocked · Engine and workstation queue | Follow G35, on the same reply and turn rosters as Q74 and Q75. No Wave 1 card waits on any filler. |
@@ -95,12 +118,12 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | Card | State at this return | Next action and owner |
 | --- | --- | --- |
 | TP135 | Landed · descriptive | All three fits and the original intake are filed. The source has 61 writers. |
-| TP136 | Blocked · Engine | Bind true calendar dates to the capped need and Q57 rosters, enforce 150 usable openings and construct the leave-other-writers monthly mean. The existing odd/even mask cannot supply calendar months. |
+| TP136 | Need, topic, tag and channel forecasts landed | All four forecasts beat the stranger and dated-community comparisons. Both simulated drift-power checks gave 4/10. The tag band needs the original tag-encoder vectors. Q76 opens the long-history panel. |
 | TP137 | Main roster, waits, history and size landed | Engine adds the second need-mark table after Q74. |
 | TP138 | Landed on the forum and talk pages, including all three rotation units | Both talk-page readings are descriptive because administrator standing repeats across a speaker’s messages. |
-| TP139 | Event panels and their 600 rotations landed | Recalled-story Openness and the eligible negotiation comparison remain. |
+| TP139 | Event panels, event controls and recalled-story Openness landed | The negotiation traits are bound to dialogue roles. Marked turns and the story head controls remain. |
 | TP140 | Negotiation binding, openings and gap landed. Q65 ready | Engine must join the pre-talk reason vectors and outcomes within the authorised data boundaries. Q75 opens the need-mark table. |
-| TP141 | Need-support and Worry Waves fits, calibration and bands landed | Next source is the recalled events, behind its completed calibration. |
+| TP141 | Worry Waves, need-support and recalled events filed with their calibrations and rotations | Whole recalled stories and both 200-draw bands are filed for 2,589 writers. Other comparisons follow in packet order. |
 | TP142 | Gate landed · missed | Both expanded jobs closed. |
 | TP143 | Three agreement results landed | One field passed. The paired outcome fit needs both readers’ codes with the original rated competence. Its private workstation text copy lacks the ratings. |
 | TP144 | Gate landed · missed | Both expanded jobs closed. |
@@ -110,15 +133,15 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | TP148 | Source check landed; product blocked · data collection | Needs a source measuring all three requested quantities. |
 | TP149 | Landed unscored | The blind column for the essay uses the saved response. |
 | TP150 | Blocked · calendar | Monday table opens every return from the first wake ≥03:00 December 7 through the first wake ≥09:00 December 8. Friday’s full table is due at the first wake ≥20:00 December 11. |
-| TP151 | Blocked · Engine, Wave 2 | Build the own-choice comparison on the 61 writing-log authors and retain the small-cohort limit. |
+| TP151 | Landed · both primary rules met in the observed cohort | 53 eligible writers, 6,079 held-out decisions. Genre-specific gain included zero. |
 | TP152 | Blocked · Engine and TP136 | Apply standing-mix comparisons to talk-page speakers and forum authors meeting the dated-history thresholds. |
 | TP153 | Blocked · eligible parent and Engine | Repeat qualifying comparisons on the two writer-disjoint halves. |
 | TP154 | Blocked · eligible parent and Engine | Substitute W’s original readings on the registered matched rows. |
 | TP155 | Blocked · parent results and Engine | Apply the registered stretch, topic and word-count grids. |
 | TP156 | Blocked · Engine, Wave 2 | Reuse the original folds and compare against word count and available pleasantness. |
 | TP157 | Landed and ready for the curator | The curator carries the released aggregate file to Sounding Line. |
-| TP158 | Three source calibrations landed | The Worry Waves and recalled-event simulations used 1,152 × 6 and 2,379 × 3, rounding mean texts per writer. At 32 topics the recalled-event margins were .1834 for adding topics and .1269 for adding tags. Both directions had 0/6 false passes in each 32-topic nothing-planted world across the two sources. |
-| TP159 | Forum, talk, need-support, three trait and Worry Waves rotation controls landed | Add further controls as their registered parent studies land. |
+| TP158 | Pause, blog, trait and topic calibrations filed | The own-history forecasts are detectable at both blog shapes. Neither shape supports the registered drift interpretation. The dyad replay uses its original 1,030-dialogue shape. |
+| TP159 | Event, Worry Waves, need-support, forum and talk-page controls filed | The channel-history gains were inside their bands. Recalled-event and whole-story bands are filed. The blog tag control needs the original feature vectors for its fitted head. |
 
 ### Block receipts, lane time and next wake
 
@@ -142,4 +165,4 @@ From 11:55:58 to 13:27:14, time without a recorded ToMpathy unit was **0.331 h o
 
 All 1,000 saved rotation draws from the forum, need-support and talk-page controls reproduced their reported quantiles. [First 800 draws](r41/block-12/first-return-check.json) · [Remaining 200 draws](r41/block-13/startup.json)
 
-The existing six-hour scheduler was updated in place. Its next scheduled wake is **Saturday 15:15 Pacific**, followed by 21:15, 03:15 and 09:15. No separate completion-event delivery was verified. The 21:15 Saturday wake is the first scheduled opportunity after the independent Round 40 close at 20:06. Monday’s essay table is first due at 03:15, Tuesday’s refresh at 09:15 and Friday’s closing table at 21:15. At the next wake, check native owners, exact releases and completed files, file new receipts and arm the next eligible block. [Shared state](BLOCK_STATE.json) · [Round 40 return](THEORY_RETURN_2026-12-06.md)
+The existing six-hour scheduler was updated in place. The 15:15 wake arrived at 15:17. Its next scheduled wake is **Saturday 21:15 Pacific**, followed by 03:15 and 09:15. No separate completion-event delivery was verified. The 21:15 Saturday wake is the first scheduled opportunity after the independent Round 40 close at 20:06. Monday’s essay table is first due at 03:15, Tuesday’s refresh at 09:15 and Friday’s closing table at 21:15. At the next wake, check native owners, exact releases and completed files, file new receipts and arm the next eligible block. [Shared state](BLOCK_STATE.json) · [Round 40 return](THEORY_RETURN_2026-12-06.md)

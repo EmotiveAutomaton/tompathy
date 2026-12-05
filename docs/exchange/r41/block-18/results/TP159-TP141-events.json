@@ -1,0 +1,778 @@
+{
+  "aggregate": {
+    "limit": "The full roster includes 1,193 one-text writers. Sixteen topics is the smaller calibrated size. The packet does not specify a primary k for this mixed roster, so all estimates are descriptive.",
+    "madePin": "a39de1d872169d142f3a024f9f073333de40db6ec0166a77b24fea06d6d9865a",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "acbd70adaa4995b526c8449f5a10d218578ac09d78781fce10cdde6579929e53",
+    "people": 2379,
+    "ratingRule": "Five original trait scores and 22 within-writer means of available event appraisal ratings. The assigned feeling is the text type.",
+    "scoreNames": [
+      "Openness",
+      "Extraversion",
+      "Agreeableness",
+      "Conscientiousness",
+      "Neuroticism",
+      "suddenness",
+      "familiarity",
+      "predict_event",
+      "pleasantness",
+      "unpleasantness",
+      "goal_relevance",
+      "chance_responsblt",
+      "self_responsblt",
+      "other_responsblt",
+      "predict_conseq",
+      "goal_support",
+      "urgency",
+      "self_control",
+      "other_control",
+      "chance_control",
+      "accept_conseq",
+      "standards",
+      "social_norms",
+      "attention",
+      "not_consider",
+      "effort",
+      "intensity"
+    ],
+    "source": "Crowd-enVENT",
+    "tables": {
+      "16": {
+        "bands": {
+          "Agreeableness": {
+            "both_minus_extra": [
+              0.0010867466681815932,
+              0.053711577886275313
+            ],
+            "both_minus_topics": [
+              -0.04000549647400951,
+              0.03085839497297088
+            ]
+          },
+          "Conscientiousness": {
+            "both_minus_extra": [
+              -0.02299367034647138,
+              0.01842209038765267
+            ],
+            "both_minus_topics": [
+              -0.02735302980878053,
+              0.06859861696808182
+            ]
+          },
+          "Extraversion": {
+            "both_minus_extra": [
+              -0.02228380692178409,
+              0.02639783693665851
+            ],
+            "both_minus_topics": [
+              -0.03243899190964801,
+              0.050275488496684305
+            ]
+          },
+          "Neuroticism": {
+            "both_minus_extra": [
+              -0.024989464394689822,
+              0.02203327719241931
+            ],
+            "both_minus_topics": [
+              -0.011834832544599478,
+              0.08446046508141064
+            ]
+          },
+          "Openness": {
+            "both_minus_extra": [
+              -0.03377809224924078,
+              0.013250402069000997
+            ],
+            "both_minus_topics": [
+              -0.02552255349201164,
+              0.03566846341190272
+            ]
+          },
+          "accept_conseq": {
+            "both_minus_extra": [
+              -0.010471646310771233,
+              0.055114144820365876
+            ],
+            "both_minus_topics": [
+              -0.017962532806908404,
+              0.06569393454171116
+            ]
+          },
+          "attention": {
+            "both_minus_extra": [
+              -0.0207520524492677,
+              0.025418099984783737
+            ],
+            "both_minus_topics": [
+              0.013403946410011804,
+              0.10400980993906361
+            ]
+          },
+          "chance_control": {
+            "both_minus_extra": [
+              0.030637598816546548,
+              0.1188316877378599
+            ],
+            "both_minus_topics": [
+              -0.02070783968859764,
+              0.033745749381109545
+            ]
+          },
+          "chance_responsblt": {
+            "both_minus_extra": [
+              0.023427348608327746,
+              0.11654965956742014
+            ],
+            "both_minus_topics": [
+              -0.012729435016370475,
+              0.04108864944566224
+            ]
+          },
+          "effort": {
+            "both_minus_extra": [
+              -3.4536117163484815e-05,
+              0.07065531671842462
+            ],
+            "both_minus_topics": [
+              0.01068333107494207,
+              0.11487052867488605
+            ]
+          },
+          "familiarity": {
+            "both_minus_extra": [
+              0.016084285783250687,
+              0.09487151979659757
+            ],
+            "both_minus_topics": [
+              0.01611158432681479,
+              0.10706107015087109
+            ]
+          },
+          "goal_relevance": {
+            "both_minus_extra": [
+              0.03321324750091838,
+              0.12799201048096423
+            ],
+            "both_minus_topics": [
+              0.009717685235580637,
+              0.0801355799064598
+            ]
+          },
+          "goal_support": {
+            "both_minus_extra": [
+              0.003091198891386288,
+              0.07973794272656821
+            ],
+            "both_minus_topics": [
+              0.05839922390532351,
+              0.1816483031182954
+            ]
+          },
+          "intensity": {
+            "both_minus_extra": [
+              0.008692565468288454,
+              0.08092513891800178
+            ],
+            "both_minus_topics": [
+              0.0007707656674673702,
+              0.09114972567782599
+            ]
+          },
+          "not_consider": {
+            "both_minus_extra": [
+              -0.013613050574957111,
+              0.04065548618127651
+            ],
+            "both_minus_topics": [
+              0.04220048273950977,
+              0.1631811892779906
+            ]
+          },
+          "other_control": {
+            "both_minus_extra": [
+              0.036654305417522806,
+              0.11835461007827898
+            ],
+            "both_minus_topics": [
+              -0.012253136069304341,
+              0.04735702617001758
+            ]
+          },
+          "other_responsblt": {
+            "both_minus_extra": [
+              0.03870816751220019,
+              0.1398082227020324
+            ],
+            "both_minus_topics": [
+              0.013014147227217642,
+              0.09412816751150695
+            ]
+          },
+          "pleasantness": {
+            "both_minus_extra": [
+              -0.002448454197411574,
+              0.055642490590213145
+            ],
+            "both_minus_topics": [
+              0.09471879375301409,
+              0.26996483790340875
+            ]
+          },
+          "predict_conseq": {
+            "both_minus_extra": [
+              -0.012503198404445352,
+              0.038929322601057595
+            ],
+            "both_minus_topics": [
+              -0.006509003525546785,
+              0.07487590168610132
+            ]
+          },
+          "predict_event": {
+            "both_minus_extra": [
+              0.003127143848977266,
+              0.06763801436568503
+            ],
+            "both_minus_topics": [
+              0.009897813067496387,
+              0.09907342647375315
+            ]
+          },
+          "self_control": {
+            "both_minus_extra": [
+              0.013879787634042238,
+              0.08395782737796294
+            ],
+            "both_minus_topics": [
+              0.017779809746248154,
+              0.10967096103671964
+            ]
+          },
+          "self_responsblt": {
+            "both_minus_extra": [
+              0.011654209227459775,
+              0.10444606751735484
+            ],
+            "both_minus_topics": [
+              0.02016727304987928,
+              0.12118818589429793
+            ]
+          },
+          "social_norms": {
+            "both_minus_extra": [
+              -0.010323159387881163,
+              0.03204999084186852
+            ],
+            "both_minus_topics": [
+              0.05024636207997564,
+              0.1889129211849016
+            ]
+          },
+          "standards": {
+            "both_minus_extra": [
+              -0.007305785458949554,
+              0.042659695003573965
+            ],
+            "both_minus_topics": [
+              0.07108100194079277,
+              0.1979786607667667
+            ]
+          },
+          "suddenness": {
+            "both_minus_extra": [
+              -0.018996160212741954,
+              0.03533911447886398
+            ],
+            "both_minus_topics": [
+              0.033897363594830365,
+              0.16682029283308475
+            ]
+          },
+          "unpleasantness": {
+            "both_minus_extra": [
+              -0.00285339170781832,
+              0.057916074402486806
+            ],
+            "both_minus_topics": [
+              0.08134696179949322,
+              0.24070525082619376
+            ]
+          },
+          "urgency": {
+            "both_minus_extra": [
+              -0.0048927506732624835,
+              0.064175148957854
+            ],
+            "both_minus_topics": [
+              0.007789030636116521,
+              0.08900786923178192
+            ]
+          }
+        },
+        "draws": 200
+      }
+    },
+    "texts": 6600
+  },
+  "armPin": "ab9985f69f159aae849477870b3ead8f54a0a72cbcdaad31f0b4b4dc8a13bccf",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Rating",
+      "Addition",
+      "Observed gain",
+      "Rotation 2.5%",
+      "Rotation 97.5%",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "28 of 54 observed gains fell outside their rotation bands.",
+    "limit": "All 54 underlying estimates are descriptive. These are individual reference bands across correlated ratings.",
+    "prediction": "Locate both gains for each rating in its own 200-draw control distribution.",
+    "prior": "Schwartz et al. (2013) compared open-vocabulary topics with category-based features in writing.",
+    "question": "How do the event gains compare with jointly rotated tag heads?",
+    "rows": [
+      [
+        "Agreeableness",
+        "Topics added to tags",
+        0.01287873975903426,
+        0.0010867466681815932,
+        0.053711577886275313,
+        "inside"
+      ],
+      [
+        "Agreeableness",
+        "Tags added to topics",
+        -0.00044855599447184147,
+        -0.04000549647400951,
+        0.03085839497297088,
+        "inside"
+      ],
+      [
+        "Conscientiousness",
+        "Topics added to tags",
+        -0.004258197225067813,
+        -0.02299367034647138,
+        0.01842209038765267,
+        "inside"
+      ],
+      [
+        "Conscientiousness",
+        "Tags added to topics",
+        0.02899746678376714,
+        -0.02735302980878053,
+        0.06859861696808182,
+        "inside"
+      ],
+      [
+        "Extraversion",
+        "Topics added to tags",
+        -0.005560162210869898,
+        -0.02228380692178409,
+        0.02639783693665851,
+        "inside"
+      ],
+      [
+        "Extraversion",
+        "Tags added to topics",
+        0.026797638044631256,
+        -0.03243899190964801,
+        0.050275488496684305,
+        "inside"
+      ],
+      [
+        "Neuroticism",
+        "Topics added to tags",
+        -0.015541555866460444,
+        -0.024989464394689822,
+        0.02203327719241931,
+        "inside"
+      ],
+      [
+        "Neuroticism",
+        "Tags added to topics",
+        0.03491350733169797,
+        -0.011834832544599478,
+        0.08446046508141064,
+        "inside"
+      ],
+      [
+        "Openness",
+        "Topics added to tags",
+        -0.002846090109692837,
+        -0.03377809224924078,
+        0.013250402069000997,
+        "inside"
+      ],
+      [
+        "Openness",
+        "Tags added to topics",
+        -0.04216647801775253,
+        -0.02552255349201164,
+        0.03566846341190272,
+        "below"
+      ],
+      [
+        "accept_conseq",
+        "Topics added to tags",
+        -0.0047202928791788,
+        -0.010471646310771233,
+        0.055114144820365876,
+        "inside"
+      ],
+      [
+        "accept_conseq",
+        "Tags added to topics",
+        0.10113600361367983,
+        -0.017962532806908404,
+        0.06569393454171116,
+        "above"
+      ],
+      [
+        "attention",
+        "Topics added to tags",
+        -0.021757298795689467,
+        -0.0207520524492677,
+        0.025418099984783737,
+        "below"
+      ],
+      [
+        "attention",
+        "Tags added to topics",
+        0.10039022961292451,
+        0.013403946410011804,
+        0.10400980993906361,
+        "inside"
+      ],
+      [
+        "chance_control",
+        "Topics added to tags",
+        0.02223315718594346,
+        0.030637598816546548,
+        0.1188316877378599,
+        "below"
+      ],
+      [
+        "chance_control",
+        "Tags added to topics",
+        0.03469749700250385,
+        -0.02070783968859764,
+        0.033745749381109545,
+        "above"
+      ],
+      [
+        "chance_responsblt",
+        "Topics added to tags",
+        -0.0041213165797858164,
+        0.023427348608327746,
+        0.11654965956742014,
+        "below"
+      ],
+      [
+        "chance_responsblt",
+        "Tags added to topics",
+        0.03616861870886501,
+        -0.012729435016370475,
+        0.04108864944566224,
+        "inside"
+      ],
+      [
+        "effort",
+        "Topics added to tags",
+        -0.006631408799922217,
+        -3.4536117163484815e-05,
+        0.07065531671842462,
+        "below"
+      ],
+      [
+        "effort",
+        "Tags added to topics",
+        0.13099904658153388,
+        0.01068333107494207,
+        0.11487052867488605,
+        "above"
+      ],
+      [
+        "familiarity",
+        "Topics added to tags",
+        0.019837873166024755,
+        0.016084285783250687,
+        0.09487151979659757,
+        "inside"
+      ],
+      [
+        "familiarity",
+        "Tags added to topics",
+        0.12563381836696388,
+        0.01611158432681479,
+        0.10706107015087109,
+        "above"
+      ],
+      [
+        "goal_relevance",
+        "Topics added to tags",
+        0.025690456986685595,
+        0.03321324750091838,
+        0.12799201048096423,
+        "below"
+      ],
+      [
+        "goal_relevance",
+        "Tags added to topics",
+        0.06556935469283015,
+        0.009717685235580637,
+        0.0801355799064598,
+        "inside"
+      ],
+      [
+        "goal_support",
+        "Topics added to tags",
+        0.004458361969461533,
+        0.003091198891386288,
+        0.07973794272656821,
+        "inside"
+      ],
+      [
+        "goal_support",
+        "Tags added to topics",
+        0.21080836532629582,
+        0.05839922390532351,
+        0.1816483031182954,
+        "above"
+      ],
+      [
+        "intensity",
+        "Topics added to tags",
+        0.0023535342554613092,
+        0.008692565468288454,
+        0.08092513891800178,
+        "below"
+      ],
+      [
+        "intensity",
+        "Tags added to topics",
+        0.111657749548741,
+        0.0007707656674673702,
+        0.09114972567782599,
+        "above"
+      ],
+      [
+        "not_consider",
+        "Topics added to tags",
+        0.010846623874185224,
+        -0.013613050574957111,
+        0.04065548618127651,
+        "inside"
+      ],
+      [
+        "not_consider",
+        "Tags added to topics",
+        0.186942751467711,
+        0.04220048273950977,
+        0.1631811892779906,
+        "above"
+      ],
+      [
+        "other_control",
+        "Topics added to tags",
+        0.02787607939477027,
+        0.036654305417522806,
+        0.11835461007827898,
+        "below"
+      ],
+      [
+        "other_control",
+        "Tags added to topics",
+        0.03628381388854107,
+        -0.012253136069304341,
+        0.04735702617001758,
+        "inside"
+      ],
+      [
+        "other_responsblt",
+        "Topics added to tags",
+        0.021729287148128218,
+        0.03870816751220019,
+        0.1398082227020324,
+        "below"
+      ],
+      [
+        "other_responsblt",
+        "Tags added to topics",
+        0.09916113895036366,
+        0.013014147227217642,
+        0.09412816751150695,
+        "above"
+      ],
+      [
+        "pleasantness",
+        "Topics added to tags",
+        0.007172140774756308,
+        -0.002448454197411574,
+        0.055642490590213145,
+        "inside"
+      ],
+      [
+        "pleasantness",
+        "Tags added to topics",
+        0.3177895919992846,
+        0.09471879375301409,
+        0.26996483790340875,
+        "above"
+      ],
+      [
+        "predict_conseq",
+        "Topics added to tags",
+        -0.01185241933343957,
+        -0.012503198404445352,
+        0.038929322601057595,
+        "inside"
+      ],
+      [
+        "predict_conseq",
+        "Tags added to topics",
+        0.05328876028175849,
+        -0.006509003525546785,
+        0.07487590168610132,
+        "inside"
+      ],
+      [
+        "predict_event",
+        "Topics added to tags",
+        -0.006581271004413691,
+        0.003127143848977266,
+        0.06763801436568503,
+        "below"
+      ],
+      [
+        "predict_event",
+        "Tags added to topics",
+        0.11235186332310143,
+        0.009897813067496387,
+        0.09907342647375315,
+        "above"
+      ],
+      [
+        "self_control",
+        "Topics added to tags",
+        0.013323479048470976,
+        0.013879787634042238,
+        0.08395782737796294,
+        "below"
+      ],
+      [
+        "self_control",
+        "Tags added to topics",
+        0.11969932300846761,
+        0.017779809746248154,
+        0.10967096103671964,
+        "above"
+      ],
+      [
+        "self_responsblt",
+        "Topics added to tags",
+        -0.0021742699864162884,
+        0.011654209227459775,
+        0.10444606751735484,
+        "below"
+      ],
+      [
+        "self_responsblt",
+        "Tags added to topics",
+        0.16010050628969894,
+        0.02016727304987928,
+        0.12118818589429793,
+        "above"
+      ],
+      [
+        "social_norms",
+        "Topics added to tags",
+        0.004196528025143587,
+        -0.010323159387881163,
+        0.03204999084186852,
+        "inside"
+      ],
+      [
+        "social_norms",
+        "Tags added to topics",
+        0.2247298976676989,
+        0.05024636207997564,
+        0.1889129211849016,
+        "above"
+      ],
+      [
+        "standards",
+        "Topics added to tags",
+        0.00947927913158203,
+        -0.007305785458949554,
+        0.042659695003573965,
+        "inside"
+      ],
+      [
+        "standards",
+        "Tags added to topics",
+        0.21223323287261542,
+        0.07108100194079277,
+        0.1979786607667667,
+        "above"
+      ],
+      [
+        "suddenness",
+        "Topics added to tags",
+        -0.006661028960729065,
+        -0.018996160212741954,
+        0.03533911447886398,
+        "inside"
+      ],
+      [
+        "suddenness",
+        "Tags added to topics",
+        0.17309734238474472,
+        0.033897363594830365,
+        0.16682029283308475,
+        "above"
+      ],
+      [
+        "unpleasantness",
+        "Topics added to tags",
+        0.0025049340773055095,
+        -0.00285339170781832,
+        0.057916074402486806,
+        "inside"
+      ],
+      [
+        "unpleasantness",
+        "Tags added to topics",
+        0.2792432672718944,
+        0.08134696179949322,
+        0.24070525082619376,
+        "above"
+      ],
+      [
+        "urgency",
+        "Topics added to tags",
+        0.005055537630416468,
+        -0.0048927506732624835,
+        0.064175148957854,
+        "inside"
+      ],
+      [
+        "urgency",
+        "Tags added to topics",
+        0.06444786993119608,
+        0.007789030636116521,
+        0.08900786923178192,
+        "inside"
+      ]
+    ],
+    "size": "6,600 texts, 2,379 writers and 27 ratings. There were 1,186 writers with texts in both halves.",
+    "source": "Crowd-enVENT, recalled events elicited by assigned feelings.",
+    "verdict": "rotation reference"
+  },
+  "sourceReceiptPin": "090f9bf58dc7f993d6ee321d598717464a364e534d02bf778aad0841a31ddf6c",
+  "unit": "TP159-TP141-events"
+}

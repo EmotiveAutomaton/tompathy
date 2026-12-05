@@ -1,0 +1,230 @@
+{
+  "aggregate": {
+    "decisions": 16959,
+    "genres": [
+      "argumentative",
+      "creative"
+    ],
+    "handling": {
+      "accept": 9602,
+      "dismiss": 4072,
+      "edit": 3148,
+      "ignore": 137
+    },
+    "limit": "The last third rounds up separately for each writer using whole sessions and their original session timestamps. Accept and edit both count as uptake under the original baseline definition. Within-session clock irregularities do not affect the date split. The packet permits met or descriptive here. Uptake is one writing habit.",
+    "operatorPin": "41e4482c30e34c79a3d7e797270e731b77c715a409c633b3e984f3269aeb5bfb",
+    "rules": {
+      "own_beats_crowd": "met",
+      "own_beats_stranger": "met"
+    },
+    "sessions": [
+      939,
+      506
+    ],
+    "sourcePin": "4e45e0ac03ad975abf29ee7e5f181bf87744801f82eaeb7f7310c9d4a27b24b2",
+    "table": {
+      "a_hat": 16.0,
+      "by_dim": [
+        {
+          "d": 0,
+          "n_people": 38,
+          "ooc_hi": 0.056595541300888466,
+          "ooc_lo": 0.0011443129015911199,
+          "oos_hi": 0.06591270778926808,
+          "oos_lo": 0.013648645210370182,
+          "own_over_crowd": 0.02590055167478273,
+          "own_over_stranger": 0.03746356409866868,
+          "raw_over_crowd": 0.03215221851331195
+        },
+        {
+          "d": 1,
+          "n_people": 41,
+          "ooc_hi": 0.030312024697386523,
+          "ooc_lo": 0.006099863378564847,
+          "oos_hi": 0.05069503060758575,
+          "oos_lo": 0.022422712880140167,
+          "own_over_crowd": 0.01803873961083263,
+          "own_over_stranger": 0.03641353518846853,
+          "raw_over_crowd": 0.025918239353734832
+        }
+      ],
+      "counts": {
+        "B": 2000,
+        "D": 2,
+        "a_grid": [
+          0.5,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "a_hat": 16.0,
+        "m": 0.0,
+        "median_trace_per_dim": 28.5,
+        "min_trace": 1,
+        "n_heldout": 6079,
+        "n_people": 53,
+        "n_refused": 8,
+        "n_rows": 16911,
+        "n_shuffle": 200,
+        "n_strangers": 20,
+        "n_strangers_shuffle": null,
+        "n_trace": 10832
+      },
+      "loss": {
+        "crowd": 0.5807351535426826,
+        "general": 0.5729773228764772,
+        "own_plus": 0.563135393330809,
+        "own_plus2": 0.5602689373167746,
+        "own_raw": 0.5604368954402099,
+        "pooled": 0.5609417747573403,
+        "specific": 0.559436674490081,
+        "stranger_plus": 0.5973385831273861
+      },
+      "own_over_crowd": {
+        "d": 0.01759976021187353,
+        "hi": 0.028051665374479597,
+        "lo": 0.007633892457911865
+      },
+      "own_over_stranger": {
+        "d": 0.034203189796577035,
+        "hi": 0.045868563612923845,
+        "lo": 0.023411605334446455
+      },
+      "shuffles": {
+        "own_beats_crowd": {
+          "met": 0,
+          "n": 200
+        },
+        "own_beats_stranger": {
+          "met": 11,
+          "n": 200
+        },
+        "own_dimension_beats_general": {
+          "met": 8,
+          "n": 200
+        }
+      },
+      "specific_over_pooled": {
+        "d": 0.0015051002672592532,
+        "hi": 0.004219147881298881,
+        "lo": -0.0011141180028106713
+      }
+    },
+    "traceDecisions": 10832,
+    "writers": 61
+  },
+  "armPin": "1a9f882130ee71fe3791997819445fbd197c1edb2c6d508ea83ffe559526921c",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Genre",
+      "Comparison",
+      "Writers",
+      "Log-loss gain",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles",
+      "Operator verdict"
+    ],
+    "files": [
+      "scripts/w39_week41_choice.py"
+    ],
+    "headline": "Personal history improved held-out log loss by .01760 against the crowd and .03420 against strangers. The interval for a genre-specific gain included zero.",
+    "limit": "The last third rounds up separately for each writer using whole sessions and their original session timestamps. Accept and edit both count as uptake under the original baseline definition. Within-session clock irregularities do not affect the date split. The packet permits met or descriptive here. Uptake is one writing habit. The small cohort limits generalization.",
+    "prediction": "Compare later whole sessions with the crowd and a stranger. Examine genre-specific history separately.",
+    "prior": "This is a history of accepting or editing suggestions in a writing task.",
+    "question": "Does a writer’s earlier uptake of suggestions predict later uptake?",
+    "rows": [
+      [
+        "Overall",
+        "own_over_crowd",
+        53,
+        0.01759976021187353,
+        0.007633892457911865,
+        0.028051665374479597,
+        0,
+        200,
+        "met"
+      ],
+      [
+        "Overall",
+        "own_over_stranger",
+        53,
+        0.034203189796577035,
+        0.023411605334446455,
+        0.045868563612923845,
+        11,
+        200,
+        "met"
+      ],
+      [
+        "Overall",
+        "specific_over_pooled",
+        53,
+        0.0015051002672592532,
+        -0.0011141180028106713,
+        0.004219147881298881,
+        8,
+        200,
+        "descriptive"
+      ],
+      [
+        "argumentative",
+        "own_over_crowd",
+        38,
+        0.02590055167478273,
+        0.0011443129015911199,
+        0.056595541300888466,
+        null,
+        null,
+        "descriptive"
+      ],
+      [
+        "argumentative",
+        "own_over_stranger",
+        38,
+        0.03746356409866868,
+        0.013648645210370182,
+        0.06591270778926808,
+        null,
+        null,
+        "descriptive"
+      ],
+      [
+        "creative",
+        "own_over_crowd",
+        41,
+        0.01803873961083263,
+        0.006099863378564847,
+        0.030312024697386523,
+        null,
+        null,
+        "descriptive"
+      ],
+      [
+        "creative",
+        "own_over_stranger",
+        41,
+        0.03641353518846853,
+        0.022422712880140167,
+        0.05069503060758575,
+        null,
+        null,
+        "descriptive"
+      ]
+    ],
+    "size": "61 writers and 1,445 sessions in the source. The analysis used 53 eligible writers and 6,079 held-out decisions.",
+    "source": "Stanford CoAuthor writing logs, using the original uptake definition.",
+    "verdict": "both primary rules met in this cohort"
+  },
+  "sourceReceiptPin": "24651de684ff3e21e93e5a1cae029253d0b47c29b8719411c0d966805cca3325",
+  "unit": "TP151-own"
+}

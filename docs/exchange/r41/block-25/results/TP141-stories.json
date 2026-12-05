@@ -1,0 +1,257 @@
+{
+  "aggregate": {
+    "limit": "Most writers supplied one recalled story. Both small topic counts are descriptive because the packet specifies no primary count for this mixed roster.",
+    "madePin": "e10c059725f29c09fe8d38339b19bbc1af1603a875cb188b0c0ab402200eb70b",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "people": 2589,
+    "ratingRule": "Stable reported Openness across all of each writer’s recalled stories.",
+    "scoreNames": [
+      "Openness"
+    ],
+    "source": "recalled Hippocorpus",
+    "tables": {
+      "16": {
+        "combined": {
+          "Openness": {
+            "both": 0.04788331263766286,
+            "both_hi": 0.08845941723155341,
+            "both_lo": 0.008398076393808886,
+            "both_minus_extra": {
+              "band_hi": 0.034588379009017706,
+              "band_lo": -0.03232363383487516,
+              "est": 0.0001309992942623156,
+              "hi": 0.02099177104465272,
+              "lo": -0.02192332370801486
+            },
+            "both_minus_topics": {
+              "band_hi": 0.04260828538133068,
+              "band_lo": -0.037817503824471285,
+              "est": 0.017319848516448282,
+              "hi": 0.05243756997580497,
+              "lo": -0.017920903155514235
+            },
+            "ceiling": 0.6216971654024682,
+            "extra": 0.04775231334340054,
+            "extra_hi": 0.08840159810856942,
+            "extra_lo": 0.009050493263436496,
+            "n": 2589,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.23954702810398798,
+            "stage1_skill": 0.0304856764583989,
+            "topics": 0.030563464121214575,
+            "topics_hi": 0.06871608601325058,
+            "topics_lo": -0.006715896237058507,
+            "topics_minus_extra": {
+              "band_hi": 0.06289457594427982,
+              "band_lo": -0.0609435226111548,
+              "est": -0.017188849222185967,
+              "hi": 0.02942122065879787,
+              "lo": -0.06328375044277562
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 16,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 39,
+          "n_texts": 2629,
+          "n_writers": 2589,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1443,
+          "topics_add": 0.0989
+        },
+        "reason": "",
+        "rules": {
+          "Openness": {
+            "extra_adds": {
+              "reason": "This mixed-length roster has no registered primary k.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "This mixed-length roster has no registered primary k.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 1.0135187331015836,
+          "share_one_topic": 0.10256410256410256,
+          "size_max": 236.0,
+          "size_median": 125.0,
+          "size_min": 68.0
+        },
+        "void": false
+      },
+      "8": {
+        "combined": {
+          "Openness": {
+            "both": 0.028689940237364257,
+            "both_hi": 0.06798384773529156,
+            "both_lo": -0.00978766674048753,
+            "both_minus_extra": {
+              "band_hi": 0.03126403546743448,
+              "band_lo": -0.024037038024121996,
+              "est": -0.019062373106036284,
+              "hi": -0.006448441886206488,
+              "lo": -0.03192603834400803
+            },
+            "both_minus_topics": {
+              "band_hi": 0.05001142683273562,
+              "band_lo": -0.0419732693222084,
+              "est": 0.0023435671655925618,
+              "hi": 0.040306897705147615,
+              "lo": -0.035714537800671096
+            },
+            "ceiling": 0.23738849490808328,
+            "extra": 0.04775231334340054,
+            "extra_hi": 0.08840159810856942,
+            "extra_lo": 0.009050493263436496,
+            "n": 2589,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.028993590986812597,
+            "stage1_skill": 0.02632475580135897,
+            "topics": 0.026346373071771696,
+            "topics_hi": 0.0652997252941436,
+            "topics_lo": -0.01073935692483656,
+            "topics_minus_extra": {
+              "band_hi": 0.06885871022347075,
+              "band_lo": -0.05948138862182043,
+              "est": -0.021405940271628846,
+              "hi": 0.02055832260508736,
+              "lo": -0.06133288485813423
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 8,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 39,
+          "n_texts": 2629,
+          "n_writers": 2589,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1542,
+          "topics_add": null
+        },
+        "reason": "",
+        "rules": {
+          "Openness": {
+            "extra_adds": {
+              "reason": "This mixed-length roster has no registered primary k.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "This mixed-length roster has no registered primary k.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 1.011201235998455,
+          "share_one_topic": 0.2564102564102564,
+          "size_max": 517.0,
+          "size_median": 273.5,
+          "size_min": 87.0
+        },
+        "void": false
+      }
+    },
+    "texts": 2629
+  },
+  "armPin": "4f112d74ad7cfdeeaed333903620c008825325630f74ca4a0ff5884e26dc7761",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Increment",
+      "Skill change",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "All four comparisons had zero of 200 shuffle passes.",
+    "limit": "Most writers supplied one recalled story. Both small topic counts are descriptive because the packet specifies no primary count for this mixed roster.",
+    "prediction": "Compare each incremental contribution at both registered descriptive topic counts.",
+    "prior": "Source-shaped calibration is filed beside this result.",
+    "question": "Do topics and tags each improve forecasts of a recalled-story writer’s Openness?",
+    "rows": [
+      [
+        8,
+        "Topics added to tags",
+        -0.019062373106036284,
+        -0.03192603834400803,
+        -0.006448441886206488,
+        0,
+        200
+      ],
+      [
+        8,
+        "Tags added to topics",
+        0.0023435671655925618,
+        -0.035714537800671096,
+        0.040306897705147615,
+        0,
+        200
+      ],
+      [
+        16,
+        "Topics added to tags",
+        0.0001309992942623156,
+        -0.02192332370801486,
+        0.02099177104465272,
+        0,
+        200
+      ],
+      [
+        16,
+        "Tags added to topics",
+        0.017319848516448282,
+        -0.017920903155514235,
+        0.05243756997580497,
+        0,
+        200
+      ]
+    ],
+    "size": "2,629 whole recalled stories from 2,589 writers with consistent Openness ratings.",
+    "source": "Hippocorpus V3 recalled stories, with the original whole-story vectors and saved tag scores.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "2a67531a7a0da8a4a40618ac707983a3b8b4c1c6ec354a2a23c968f626458600",
+  "unit": "TP141-stories"
+}

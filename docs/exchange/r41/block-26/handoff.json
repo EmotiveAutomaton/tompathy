@@ -1,0 +1,389 @@
+{
+  "observedUTC": "2026-12-05T23:54:08.192516+00:00",
+  "blocks": {
+    "15": {
+      "spark_gpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "Q63": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:46:05.866021+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T22:46:04.740350+00:00",
+              "rows": 41029,
+              "total": 41029,
+              "valid": 41029
+            }
+          },
+          "Q65": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:46:12.887352+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T22:46:11.347674+00:00",
+              "rows": 6180,
+              "total": 6180,
+              "valid": 6180
+            }
+          },
+          "Q74": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-05T23:54:00.263430+00:00",
+              "residentBytes": 21392869292,
+              "rows": 29101,
+              "total": 53628,
+              "valid": 26942
+            }
+          },
+          "Q75": {
+            "state": "pending"
+          }
+        }
+      }
+    },
+    "19": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP139-stories": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:29:22.646234+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "21": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP136-needs": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:36:46.946007+00:00",
+            "nativeExited": true
+          },
+          "TP136-topics": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:38:01.023621+00:00",
+            "nativeExited": true
+          },
+          "TP158-TP136": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:42:56.130162+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "23": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP136-channels": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:44:04.876348+00:00",
+            "nativeExited": true
+          },
+          "TP136-tags": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:43:53.836903+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP136-channels": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:47:50.969500+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "25": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP141-stories": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:51:50.264750+00:00",
+            "nativeExited": true
+          },
+          "TP158-TP141-stories": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:51:34.236535+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP141-stories": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:52:28.299205+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "2": {
+      "workstation_gpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "G33": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-05T23:54:03.690775+00:00",
+              "residentBytes": 5994383931,
+              "rows": 263121,
+              "total": 274346,
+              "valid": 263119
+            }
+          },
+          "G35": {
+            "state": "pending"
+          },
+          "G37": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:02:33.043262+00:00",
+            "nativeExited": true,
+            "workerNative": false
+          },
+          "G38": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:03:52.092605+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T20:03:51.323799+00:00",
+              "residentBytes": 5994383931,
+              "rows": 300,
+              "total": 300,
+              "valid": 300
+            }
+          },
+          "G40": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:14:16.325739+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T20:14:15.925379+00:00",
+              "residentBytes": 5994383931,
+              "rows": 1104,
+              "total": 1104,
+              "valid": 1104
+            }
+          },
+          "G41": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:20:05.460737+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T20:20:04.589627+00:00",
+              "residentBytes": 5994383931,
+              "rows": 1500,
+              "total": 1500,
+              "valid": 1500
+            }
+          }
+        }
+      }
+    },
+    "18": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP141-events": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:23:52.421329+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP159-TP141-events": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:29:50.553094+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "20": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP158-TP135": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:36:23.622178+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "22": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP158-TP139-events": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:41:57.647721+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP158-TP139-stories": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:46:13.748560+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "24": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP158-TP140": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:48:40.129619+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "26": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP151-own": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T23:52:09.605526+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    }
+  },
+  "currentLanes": {
+    "spark_gpu": {
+      "block": 15,
+      "unit": "Q74",
+      "next": [
+        "Q75"
+      ],
+      "observedAt": "2026-12-05T15:54:08.192516-08:00",
+      "progress": {
+        "at": "2026-12-05T23:54:00.263430+00:00",
+        "residentBytes": 21392869292,
+        "rows": 29101,
+        "total": 53628,
+        "valid": 26942
+      }
+    },
+    "spark_cpu": {
+      "block": 25,
+      "unit": null,
+      "next": [],
+      "observedAt": "2026-12-05T15:54:08.192516-08:00",
+      "released": true
+    },
+    "workstation_gpu": {
+      "block": 2,
+      "unit": "G33",
+      "next": [
+        "G35"
+      ],
+      "observedAt": "2026-12-05T15:54:08.192516-08:00",
+      "progress": {
+        "at": "2026-12-05T23:54:03.690775+00:00",
+        "residentBytes": 5994383931,
+        "rows": 263121,
+        "total": 274346,
+        "valid": 263119
+      }
+    },
+    "workstation_cpu": {
+      "block": 26,
+      "unit": null,
+      "next": [],
+      "observedAt": "2026-12-05T15:54:08.192516-08:00",
+      "released": true
+    }
+  },
+  "newAggregateUnits": [
+    "TP136-channels",
+    "TP136-needs",
+    "TP136-tags",
+    "TP136-topics",
+    "TP139-stories",
+    "TP141-events",
+    "TP141-stories",
+    "TP151-own",
+    "TP158-TP135",
+    "TP158-TP136",
+    "TP158-TP139-events",
+    "TP158-TP139-stories",
+    "TP158-TP140",
+    "TP158-TP141-stories",
+    "TP159-TP136-channels",
+    "TP159-TP141-events",
+    "TP159-TP141-stories"
+  ],
+  "timingTransfer": {
+    "openings": 372842,
+    "monthStrata": 75,
+    "bytes": 501796,
+    "sha256": "f9c0cce37c87c1a095dae20dda346b3d78c27d6e079ef98cd90206da8a37b134",
+    "destinationMode": "0o600",
+    "matchedCapped": 304365,
+    "freshQ76": 68477
+  },
+  "nextScheduledPacific": "2026-12-05T21:15:00-08:00"
+}
