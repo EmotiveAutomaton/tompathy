@@ -1,0 +1,63 @@
+{
+  "events": {
+    "coveredEvents": 1200,
+    "events": 6600,
+    "generationPin": "3d2536b555ac7005080c2cd35aadb4d570992bca70d2017e4d8939525fa3a86b",
+    "ratingsPerCoveredEvent": 5,
+    "readerIds": 1217,
+    "sameWriterRaterRecords": 0,
+    "validationPin": "ab64ebb18368a0342f2e890e9194cd70367387547936d9e343ba7881ec4314e3",
+    "validationRows": 6000,
+    "writers": 2379
+  },
+  "negotiation": {
+    "dialogues": 1030,
+    "priorityBinding": {
+      "dialogues": 1030,
+      "priorityAgreementCounts": {
+        "0": 256,
+        "1": 517,
+        "3": 257
+      },
+      "reasonManifestPin": "8bbf5fc8c66acf2be0b9f61aaf94de405759542cda91772c56a93c44383fd55c",
+      "reasons": 6180,
+      "roles": 2060,
+      "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab"
+    },
+    "roles": 2060,
+    "separateSVO": true,
+    "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "verifiedFields": {
+      "agreeableness": 2060,
+      "conscientiousness": 2060,
+      "emotional-stability": 2060,
+      "extraversion": 2060,
+      "openness-to-experiences": 2060
+    }
+  },
+  "belonging": {
+    "sourceReceiptPin": "858681a8b489ec9665129573189fbadd55264e5fc9faf034af789d5e024602fd",
+    "completeOccasions": 2599,
+    "directOtherPersonWillingness": false,
+    "fields": [
+      "num_friends",
+      "rely_friend",
+      "loneliness",
+      "companion",
+      "leftout",
+      "isolated",
+      "rely_family",
+      "rely_spouse",
+      "num_household",
+      "social_meet_freq"
+    ],
+    "limit": "Friend count does not identify similar people nearby. Perceived reliance is the respondent's report. The specified product is unmeasured.",
+    "nearbySimilarCount": false,
+    "needSupportStagePin": "3590752f9b830ae3d8af8ce3fba1e2ee7b7b4089217490a131c0b71d99ce6966",
+    "people": 2054,
+    "peopleWithThreeProxyFields": 2032,
+    "productFitRun": false,
+    "sourceCheck": "Friend count, frequency of being able to rely on friends, and self-reported loneliness are present. The pooled need-support writing sets carry personal autonomy, competence and relatedness ratings.",
+    "surveyPin": "363ea5e23891eefe110e24125dc79f432a0e85f1800a2c6301e1754d99ee3aa5"
+  }
+}

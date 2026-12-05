@@ -1,0 +1,424 @@
+{
+  "aggregate": {
+    "limit": "A single recalled episode supplies a coarse topic representation of its writer.",
+    "madePin": "5aa1d06fbea7f969db161ebb706be0ea85070fb32da39166c50ffe0423a5a81b",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "people": 1104,
+    "ratingRule": "Released named competence and relatedness indices, one row per writer.",
+    "scoreNames": [
+      "competence",
+      "relatedness"
+    ],
+    "source": "need-support",
+    "tables": {
+      "16": {
+        "combined": {
+          "competence": {
+            "both": 0.29905313918567245,
+            "both_hi": 0.3526110340605104,
+            "both_lo": 0.2413625399467067,
+            "both_minus_extra": {
+              "band_hi": 0.05578937043630266,
+              "band_lo": -0.04589798359191012,
+              "est": 0.05408164435418131,
+              "hi": 0.09402042507925001,
+              "lo": 0.01359004547500477
+            },
+            "both_minus_topics": {
+              "band_hi": 0.06966377768430235,
+              "band_lo": -0.056690906999462005,
+              "est": 0.034803318107736236,
+              "hi": 0.0730575772796882,
+              "lo": -0.0017814190331284852
+            },
+            "ceiling": null,
+            "extra": 0.24497149483149114,
+            "extra_hi": 0.3029481912384301,
+            "extra_lo": 0.18582267537389482,
+            "n": 1104,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": null,
+            "stage1_skill": 0.2646555377792734,
+            "topics": 0.2642498210779362,
+            "topics_hi": 0.3184551777282162,
+            "topics_lo": 0.20232999401970075,
+            "topics_minus_extra": {
+              "band_hi": 0.08911184661190039,
+              "band_lo": -0.09680323576628266,
+              "est": 0.01927832624644507,
+              "hi": 0.08156203329052901,
+              "lo": -0.046750894206285754
+            }
+          },
+          "relatedness": {
+            "both": 0.36913304581373446,
+            "both_hi": 0.4203479510475994,
+            "both_lo": 0.3135314569402185,
+            "both_minus_extra": {
+              "band_hi": 0.051146785880305266,
+              "band_lo": -0.044338064042766724,
+              "est": 0.012923288220636042,
+              "hi": 0.043291424652103075,
+              "lo": -0.019213999460380524
+            },
+            "both_minus_topics": {
+              "band_hi": 0.057375580491461055,
+              "band_lo": -0.06379478707483816,
+              "est": 0.07708874503727126,
+              "hi": 0.11370283268379583,
+              "lo": 0.041239549238349264
+            },
+            "ceiling": null,
+            "extra": 0.3562097575930984,
+            "extra_hi": 0.41170465754266367,
+            "extra_lo": 0.3003239475409214,
+            "n": 1104,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": null,
+            "stage1_skill": 0.2921927026053361,
+            "topics": 0.2920443007764632,
+            "topics_hi": 0.3484746502342426,
+            "topics_lo": 0.23310277776061797,
+            "topics_minus_extra": {
+              "band_hi": 0.10246022740076279,
+              "band_lo": -0.08720391520910706,
+              "est": -0.06416545681663521,
+              "hi": -0.006988708686013041,
+              "lo": -0.12344616585844674
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 16,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 0,
+          "n_texts": 1104,
+          "n_writers": 1104,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1596,
+          "topics_add": null
+        },
+        "reason": "",
+        "rules": {
+          "competence": {
+            "extra_adds": {
+              "reason": "both_minus_topics 0.0348 [-0.0018, 0.0731], band_hi 0.0697; whole interval below m 0.1596",
+              "verdict": "missed"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          },
+          "relatedness": {
+            "extra_adds": {
+              "reason": "both_minus_topics 0.0771 [0.0412, 0.1137], band_hi 0.0574; whole interval below m 0.1596",
+              "verdict": "missed"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 1.0,
+          "share_one_topic": null,
+          "size_max": 97.0,
+          "size_median": 55.0,
+          "size_min": 12.0
+        },
+        "void": false
+      },
+      "8": {
+        "combined": {
+          "competence": {
+            "both": 0.259991872341784,
+            "both_hi": 0.31566583617069505,
+            "both_lo": 0.20378127251260195,
+            "both_minus_extra": {
+              "band_hi": 0.033739366399865175,
+              "band_lo": -0.03534974134467816,
+              "est": 0.015020377510292865,
+              "hi": 0.050291782664552885,
+              "lo": -0.01862210335536236
+            },
+            "both_minus_topics": {
+              "band_hi": 0.07548989722572895,
+              "band_lo": -0.06726388395306064,
+              "est": 0.07347083764047152,
+              "hi": 0.11922284582746683,
+              "lo": 0.030603197122784268
+            },
+            "ceiling": null,
+            "extra": 0.24497149483149114,
+            "extra_hi": 0.3029481912384301,
+            "extra_lo": 0.18582267537389482,
+            "n": 1104,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": null,
+            "stage1_skill": 0.18652105256062906,
+            "topics": 0.18652103470131248,
+            "topics_hi": 0.24527920372862413,
+            "topics_lo": 0.12854436007305559,
+            "topics_minus_extra": {
+              "band_hi": 0.09376559250028825,
+              "band_lo": -0.09588031184209285,
+              "est": -0.058450460130178655,
+              "hi": 0.00870765810183868,
+              "lo": -0.12727416934712626
+            }
+          },
+          "relatedness": {
+            "both": 0.36503388048328234,
+            "both_hi": 0.41891202120168075,
+            "both_lo": 0.30772250186639244,
+            "both_minus_extra": {
+              "band_hi": 0.04882360038774188,
+              "band_lo": -0.03791669320932928,
+              "est": 0.008824122890183916,
+              "hi": 0.03368186083672071,
+              "lo": -0.015563470375891782
+            },
+            "both_minus_topics": {
+              "band_hi": 0.07572722484810793,
+              "band_lo": -0.07266374050781739,
+              "est": 0.10375532819024103,
+              "hi": 0.15086350563430057,
+              "lo": 0.05856046567029207
+            },
+            "ceiling": null,
+            "extra": 0.3562097575930984,
+            "extra_hi": 0.41170465754266367,
+            "extra_lo": 0.3003239475409214,
+            "n": 1104,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": null,
+            "stage1_skill": 0.2612785522930413,
+            "topics": 0.2612785522930413,
+            "topics_hi": 0.31592951711313283,
+            "topics_lo": 0.2033780721054219,
+            "topics_minus_extra": {
+              "band_hi": 0.10116132909865282,
+              "band_lo": -0.09157517676375639,
+              "est": -0.09493120530005711,
+              "hi": -0.036507318632206825,
+              "lo": -0.15658855360682508
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 8,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 0,
+          "n_texts": 1104,
+          "n_writers": 1104,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1771,
+          "topics_add": null
+        },
+        "reason": "",
+        "rules": {
+          "competence": {
+            "extra_adds": {
+              "reason": "both_minus_topics 0.0735 [0.0306, 0.1192], band_hi 0.0755; whole interval below m 0.1771",
+              "verdict": "missed"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          },
+          "relatedness": {
+            "extra_adds": {
+              "reason": "both_minus_topics 0.1038 [0.0586, 0.1509], band_hi 0.0757; whole interval below m 0.1771",
+              "verdict": "missed"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 1.0,
+          "share_one_topic": null,
+          "size_max": 192.0,
+          "size_median": 107.5,
+          "size_min": 66.0
+        },
+        "void": false
+      }
+    },
+    "texts": 1104
+  },
+  "armPin": "d007463b68b1ed6bfedf503ba631e04ccb7b82bd5634de96b0ef1e4642b3a07c",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Rating",
+      "Added block",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Margin",
+      "Shuffles met",
+      "Verdict"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "All four tag gains fell below the margins calibrated at this source shape.",
+    "limit": "No topic-only planted size passed four worlds in five. Each writer provided a single episode.",
+    "prediction": "Measure the held-out gain from adding each block to the other, at eight and sixteen topics.",
+    "prior": "Schwartz et al. (2013) used open-vocabulary topics to predict traits. The present target is self-rated need satisfaction.",
+    "question": "Do topics and need tags add to each other on writers’ recalled experiences?",
+    "rows": [
+      [
+        "8",
+        "competence",
+        "topics_add",
+        "0.01502",
+        "-0.01862",
+        "0.05029",
+        null,
+        "0/200",
+        "descriptive"
+      ],
+      [
+        "8",
+        "competence",
+        "extra_adds",
+        "0.07347",
+        "0.03060",
+        "0.11922",
+        0.1771,
+        "0/200",
+        "missed"
+      ],
+      [
+        "8",
+        "relatedness",
+        "topics_add",
+        "0.00882",
+        "-0.01556",
+        "0.03368",
+        null,
+        "0/200",
+        "descriptive"
+      ],
+      [
+        "8",
+        "relatedness",
+        "extra_adds",
+        "0.10376",
+        "0.05856",
+        "0.15086",
+        0.1771,
+        "0/200",
+        "missed"
+      ],
+      [
+        "16",
+        "competence",
+        "topics_add",
+        "0.05408",
+        "0.01359",
+        "0.09402",
+        null,
+        "0/200",
+        "descriptive"
+      ],
+      [
+        "16",
+        "competence",
+        "extra_adds",
+        "0.03480",
+        "-0.00178",
+        "0.07306",
+        0.1596,
+        "0/200",
+        "missed"
+      ],
+      [
+        "16",
+        "relatedness",
+        "topics_add",
+        "0.01292",
+        "-0.01921",
+        "0.04329",
+        null,
+        "0/200",
+        "descriptive"
+      ],
+      [
+        "16",
+        "relatedness",
+        "extra_adds",
+        "0.07709",
+        "0.04124",
+        "0.11370",
+        0.1596,
+        "0/200",
+        "missed"
+      ]
+    ],
+    "size": "1,104 people and 1,104 episodes.",
+    "source": "Foundational Tests of the Need-Support Model, one episode from each of 1,104 writers.",
+    "verdict": "tag gains missed; topic gains descriptive"
+  },
+  "sourceReceiptPin": "d33a585619c36c14c51b2d05dab199455d655e1d97f4e668e3d620e26a40f5ac",
+  "unit": "TP141-support"
+}

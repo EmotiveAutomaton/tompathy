@@ -14,6 +14,10 @@ from w39_source import SCALES
 
 
 def protocol(kind):
+    if kind.startswith("r41_"):
+        from w39_week41_gpu import field
+
+        return field(kind.removeprefix("r41_"))
     if kind == "r40_argument":
         prompt = (
             "Rate the strength of the argument in this comment on its reasoning and support. "

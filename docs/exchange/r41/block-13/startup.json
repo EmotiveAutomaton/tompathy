@@ -1,0 +1,31 @@
+{
+  "observedUTC": "2026-12-05T21:21:56.997118+00:00",
+  "sparkCPUDispatcherVerified": true,
+  "queuePin": "5da1255798deacf1630088a76baead931bc8d9a5e65ed0985f7f0a91c3dc7333",
+  "units": {
+    "TP141-waves": {
+      "state": "pending"
+    },
+    "TP145-list": {
+      "state": "done",
+      "ended": "2026-12-05T21:20:58.479111+00:00",
+      "exit": 0,
+      "nativeExited": true
+    },
+    "TP158-TP141-events": {
+      "state": "pending"
+    },
+    "TP158-TP141-waves": {
+      "state": "running",
+      "workerVerified": true
+    },
+    "TP159-TP141-waves": {
+      "state": "pending"
+    }
+  },
+  "talkRotations": {
+    "sourceReceiptPin": "8c066ade4f9e21b38d25f091d119b05a3daa313db808f43121d46b89d14c06df",
+    "drawsVerified": 200,
+    "allQuantilesMatched": true
+  }
+}

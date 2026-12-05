@@ -1735,10 +1735,11 @@ def group_links_report(s, linear=False):
 
 
 def build(s):
-    from r40_reports import reports as leg_reports
     from day_author_reports import reports as author_reports
     from day_history import reports as history_reports
     from day_standing_reports import reports as standing_reports
+    from r40_reports import reports as leg_reports
+    from r41_reports import reports as round41_reports
     from week_block_reports import reports as week_reports
 
     seed = {
@@ -1771,6 +1772,7 @@ def build(s):
             *history_reports(s),
             *week_reports(s, Report),
             *leg_reports(s, Report),
+            *round41_reports(s, Report),
             *blog_sentence_report(s),
             feature_delivery(s),
         ],
@@ -1826,6 +1828,9 @@ def build(s):
             next_step = r.held
         elif r.code.startswith("R40-"):
             hold = "Round 40 source, coverage or scientific result under the December 3 registration."
+            next_step = r.held
+        elif r.code.startswith("R41-"):
+            hold = "Registered December 5 source, constructed check or study result."
             next_step = r.held
         elif r.code == "EV4":
             hold = "The feature handoff used dictionary hashes pending the corpus terms check."

@@ -1,0 +1,56 @@
+{
+  "aggregate": {
+    "arms": {
+      "B-r41_hurt": {
+        "activeSeconds": 389.82407582341693,
+        "protocolPin": "4350d51c09a8c6f243b497b5a07a7498d489d341c9f10d229d31157b952c0800",
+        "rows": 1500,
+        "rowsPin": "63c8ee1d90d35adabfc2d5f2853d129c06f31cac2f7c55fbe39140d2fb0cf7a8",
+        "valid": 1500
+      }
+    },
+    "rows": 1500,
+    "rowsPin": "d296d6b781bf84d32d3dcdfbf82b989cb9aa16f1de7aa6ec46232460ab3bf968",
+    "sourceBinding": "90381ae3bf75801789649504a41318f8a18a021b5c6e3d5c26e2d2db607d0cdf"
+  },
+  "armPin": "ea6b81fe456a2f9ce3be90739c969715bd311e06a8554bc29608373e34e80b33",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "1,500 valid responses. The paired gates have separate records.",
+    "limit": "One reader’s coverage cannot establish agreement or validity.",
+    "prediction": "Retain every original ordinal and invalid answer.",
+    "prior": "Experiencer and target annotation in news headlines yielded modest agreement in the packet’s print review.",
+    "question": "How many usable hurt responses did Q70 save?",
+    "rows": [
+      [
+        "Rows",
+        1500
+      ],
+      [
+        "Valid",
+        1500
+      ],
+      [
+        "Invalid",
+        0
+      ],
+      [
+        "Active reader seconds",
+        389.82407582341693
+      ]
+    ],
+    "size": "1,500 registered texts.",
+    "source": "The Q54 held pilot on EmpatheticDialogues (research-only) and Crowd-enVENT.",
+    "verdict": "coverage"
+  },
+  "sourceReceiptPin": "802ddfa7c87220c8c88fb892276bb5d0a167b895177d7c0a5b4f024caae421b6",
+  "unit": "Q70"
+}

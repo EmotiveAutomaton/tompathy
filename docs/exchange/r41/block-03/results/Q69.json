@@ -1,0 +1,56 @@
+{
+  "aggregate": {
+    "arms": {
+      "B-r41_standards": {
+        "activeSeconds": 691.2464980410878,
+        "protocolPin": "1cb870a34f20012c4612de68e208c93ec4697ee5be5ef7954f69c7711c3d54cd",
+        "rows": 1104,
+        "rowsPin": "7490e33db600aafdf2a1f236c28476882bb40ec4f1777165e59dbfc184f7aabe",
+        "valid": 1104
+      }
+    },
+    "rows": 1104,
+    "rowsPin": "8eedc1f874ab2782a5211966556ea8f4fc55f7b46f2c8954fc248cd0e08e70df",
+    "sourceBinding": "fa78dc3f32d438f0641b78af73f96aa0fada1761f72c0f8ae9e99eaddd4f0b00"
+  },
+  "armPin": "ea6b81fe456a2f9ce3be90739c969715bd311e06a8554bc29608373e34e80b33",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "1,104 valid responses. The paired gates have separate records.",
+    "limit": "One reader’s coverage cannot establish agreement or validity.",
+    "prediction": "Retain every original ordinal and invalid answer.",
+    "prior": "Published self-evaluation studies document the local dominance of comparisons.",
+    "question": "How many usable standards responses did Q69 save?",
+    "rows": [
+      [
+        "Rows",
+        1104
+      ],
+      [
+        "Valid",
+        1104
+      ],
+      [
+        "Invalid",
+        0
+      ],
+      [
+        "Active reader seconds",
+        691.2464980410878
+      ]
+    ],
+    "size": "1,104 registered texts.",
+    "source": "Foundational Tests of the Need-Support Model, two disjoint pooled study families.",
+    "verdict": "coverage"
+  },
+  "sourceReceiptPin": "43bc9c712c00df56107a7aa270167895af203e2da42a63ba5098ac784ac01246",
+  "unit": "Q69"
+}

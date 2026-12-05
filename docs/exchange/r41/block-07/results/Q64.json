@@ -1,0 +1,67 @@
+{
+  "aggregate": {
+    "checkedBatches": 1146,
+    "eligibleUniqueRows": 285213,
+    "invalid": {
+      "blank": 10,
+      "deleted": 7678,
+      "null": 396
+    },
+    "nativeExit": true,
+    "reused": 510,
+    "sourceReceiptPin": "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05",
+    "sourceRows": 293297
+  },
+  "armPin": "afe9f910e480fabd018bc35056b73a1801114a8ac93ba8e9e460a34df1425045",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Quantity",
+      "Count"
+    ],
+    "files": [
+      "scripts/w39_week41_encode.py"
+    ],
+    "headline": "285,213 eligible utterances have finite vectors, tags, channels and the taught Competence reading.",
+    "limit": "Null, blank and removed texts have no measurement. The first two saved batches are preserved after the engineering stop.",
+    "prediction": "Account for every input and verify all outputs used for the forum comparisons.",
+    "prior": "Tan et al. (2016) studied awards and argument entry order in this forum.",
+    "question": "Which forum utterances have complete frozen readings?",
+    "rows": [
+      [
+        "Released utterances",
+        293297
+      ],
+      [
+        "Eligible unique readings",
+        285213
+      ],
+      [
+        "Verified batches",
+        1146
+      ],
+      [
+        "blank",
+        10
+      ],
+      [
+        "deleted",
+        7678
+      ],
+      [
+        "null",
+        396
+      ],
+      [
+        "Reused eligible rows",
+        510
+      ]
+    ],
+    "size": "293,297 released utterances.",
+    "source": "Winning Arguments corpus, Change My View.",
+    "verdict": "coverage verified"
+  },
+  "sourceReceiptPin": "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05",
+  "unit": "Q64"
+}

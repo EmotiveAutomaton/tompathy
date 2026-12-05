@@ -177,7 +177,7 @@ def work(week, kind, name):
         if kind == "upload":
             upload(week, name)
             return 0
-        if kind != "card40" and (kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement", "event-targets", "key-timing", "isear-agreement")):
+        if kind not in ("card40", "card41") and (kind != "prepare" or name not in ("events", "blog-order", "carry", "TP75-blog-agreement", "event-targets", "key-timing", "isear-agreement")):
             raise ValueError("Unexpected workstation unit")
         repo = week.parent.parent
         spec = importlib.util.spec_from_file_location(
@@ -195,8 +195,13 @@ def work(week, kind, name):
             with counted.lease(
                 repo.parent / "SoundingLine/sounding-line",
                 attempt,
-                card="ToMpathy-R40-" + name if kind == "card40" else "ToMpathy-R39-event-input",
+                card="ToMpathy-R" + kind[4:] + "-" + name if kind in ("card40", "card41") else "ToMpathy-R39-event-input",
             ):
+                if kind == "card41":
+                    from w39_week41 import card
+
+                    cpu_guard()
+                    return card(week, name, cpu_guard)
                 if kind == "card40":
                     from w39_leg40 import card
 
@@ -256,6 +261,10 @@ def work(week, kind, name):
                         raise lane.Busy("Spark CPU memory floor or reader C")
 
             check_cpu()
+            if kind == "card41":
+                from w39_week41 import card
+
+                return card(week, name, check_cpu)
             if kind == "card40":
                 from w39_leg40 import card
 

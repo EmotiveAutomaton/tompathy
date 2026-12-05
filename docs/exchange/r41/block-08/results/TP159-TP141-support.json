@@ -1,0 +1,169 @@
+{
+  "aggregate": {
+    "limit": "A single recalled episode supplies a coarse topic representation of its writer.",
+    "madePin": "5aa1d06fbea7f969db161ebb706be0ea85070fb32da39166c50ffe0423a5a81b",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "d33a585619c36c14c51b2d05dab199455d655e1d97f4e668e3d620e26a40f5ac",
+    "people": 1104,
+    "ratingRule": "Released named competence and relatedness indices, one row per writer.",
+    "scoreNames": [
+      "competence",
+      "relatedness"
+    ],
+    "source": "need-support",
+    "tables": {
+      "16": {
+        "bands": {
+          "competence": {
+            "both_minus_extra": [
+              0.031809986996404714,
+              0.1384954415100364
+            ],
+            "both_minus_topics": [
+              0.003738956430169332,
+              0.08708132426068153
+            ]
+          },
+          "relatedness": {
+            "both_minus_extra": [
+              0.020266287435996285,
+              0.13492004429020055
+            ],
+            "both_minus_topics": [
+              0.018265884742761865,
+              0.09813174309755861
+            ]
+          }
+        },
+        "draws": 200
+      },
+      "8": {
+        "bands": {
+          "competence": {
+            "both_minus_extra": [
+              -0.005230974511233788,
+              0.07721393445382907
+            ],
+            "both_minus_topics": [
+              0.02484152075157019,
+              0.13067206322595964
+            ]
+          },
+          "relatedness": {
+            "both_minus_extra": [
+              0.010666221849609461,
+              0.11961017389663123
+            ],
+            "both_minus_topics": [
+              0.021597000573988594,
+              0.12566494536885875
+            ]
+          }
+        },
+        "draws": 200
+      }
+    },
+    "texts": 1104
+  },
+  "armPin": "d007463b68b1ed6bfedf503ba631e04ccb7b82bd5634de96b0ef1e4642b3a07c",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Rating",
+      "Added block",
+      "Real gain",
+      "2.5% rotated",
+      "97.5% rotated",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "All four gains from adding tags lie inside their corresponding rotation bands.",
+    "limit": "These bands measure what other directions of the same text representation can predict.",
+    "prediction": "Place each real gain against 200 joint rotations at each topic count.",
+    "prior": "Schwartz et al. (2013) used open-vocabulary topics to predict traits. The present target is self-rated need satisfaction.",
+    "question": "Do trained tags outperform rotated tags on the same need-support comparisons?",
+    "rows": [
+      [
+        "8",
+        "competence",
+        "topics_add",
+        "0.01502",
+        "-0.00523",
+        "0.07721",
+        "inside"
+      ],
+      [
+        "8",
+        "competence",
+        "extra_adds",
+        "0.07347",
+        "0.02484",
+        "0.13067",
+        "inside"
+      ],
+      [
+        "8",
+        "relatedness",
+        "topics_add",
+        "0.00882",
+        "0.01067",
+        "0.11961",
+        "below"
+      ],
+      [
+        "8",
+        "relatedness",
+        "extra_adds",
+        "0.10376",
+        "0.02160",
+        "0.12566",
+        "inside"
+      ],
+      [
+        "16",
+        "competence",
+        "topics_add",
+        "0.05408",
+        "0.03181",
+        "0.13850",
+        "inside"
+      ],
+      [
+        "16",
+        "competence",
+        "extra_adds",
+        "0.03480",
+        "0.00374",
+        "0.08708",
+        "inside"
+      ],
+      [
+        "16",
+        "relatedness",
+        "topics_add",
+        "0.01292",
+        "0.02027",
+        "0.13492",
+        "below"
+      ],
+      [
+        "16",
+        "relatedness",
+        "extra_adds",
+        "0.07709",
+        "0.01827",
+        "0.09813",
+        "inside"
+      ]
+    ],
+    "size": "1,104 writers. Two sets of 200 rotations.",
+    "source": "Foundational Tests of the Need-Support Model, one episode from each of 1,104 writers.",
+    "verdict": "no tag gain above its rotated band"
+  },
+  "sourceReceiptPin": "ae9d5c33ba4e02ed2e10954df32043b2c5548bbb01a4461d0a3a7ff9b278c6c9",
+  "unit": "TP159-TP141-support"
+}

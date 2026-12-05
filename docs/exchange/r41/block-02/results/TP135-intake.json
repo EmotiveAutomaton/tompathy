@@ -1,0 +1,97 @@
+{
+  "aggregate": {
+    "alignedLocation": ".local/bench/two-day-ex1-intake/sessions.json",
+    "alignmentPin": "aa47a8cf87c48c562ead1f2e5796b133dc96037e7ce18ad1c8979e3df8ce75cf",
+    "candidateBeforeParagraphRule": 10692,
+    "eligibleBoundaries": 9225,
+    "failedOriginalReplay": 1,
+    "labelLocation": ".local/bench/EX1/sessions",
+    "labelRosterPin": "593354494096a2097f5b93cadfb221ab5a8fa27a7380a821b36818ea109a9d21",
+    "labelled": 1399,
+    "missingLabelsOnReconstructed": 45,
+    "original": 1445,
+    "paragraphRule": "Exclude every intervening newline as a paragraph start.",
+    "paragraphStartsExcluded": 1467,
+    "rawRosterPin": "b6527b4c90cc830383f6c7562c7e24dd99c327581350603e144c202e9292a8d1",
+    "reconstructed": 1444,
+    "sentenceRows": 41029,
+    "sentences": 39708,
+    "sessionsWithEligibleBoundary": 1309,
+    "words": 594206,
+    "writers": 61,
+    "writersWithEligibleBoundary": 61
+  },
+  "armPin": "abaf41002a6081dd9d75d6b352858126e6495e28552c02f7254cb97133b741de",
+  "execution": "First-session workstation intake; armPin identifies this session's registration context, not a GPU fit.",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Source check",
+      "Count"
+    ],
+    "files": [
+      "scripts/w39_week41_bursts.py"
+    ],
+    "headline": "9,225 eligible boundaries in 1,309 sessions. The primary analysis is descriptive under the 300-person rule.",
+    "limit": "Every intervening newline counts as a paragraph start. Pause length can also reflect planning a new idea.",
+    "prediction": "Locate the original word labels before relating pause to topic change.",
+    "prior": "Medimorec and Risko (2017) found that pause effects depend on the location in a composition.",
+    "question": "How many writing boundaries have usable pause and authorship labels?",
+    "rows": [
+      [
+        "original",
+        1445
+      ],
+      [
+        "reconstructed",
+        1444
+      ],
+      [
+        "labelled",
+        1399
+      ],
+      [
+        "missingLabelsOnReconstructed",
+        45
+      ],
+      [
+        "failedOriginalReplay",
+        1
+      ],
+      [
+        "sentences",
+        39708
+      ],
+      [
+        "words",
+        594206
+      ],
+      [
+        "candidateBeforeParagraphRule",
+        10692
+      ],
+      [
+        "paragraphStartsExcluded",
+        1467
+      ],
+      [
+        "eligibleBoundaries",
+        9225
+      ],
+      [
+        "sessionsWithEligibleBoundary",
+        1309
+      ],
+      [
+        "writersWithEligibleBoundary",
+        61
+      ]
+    ],
+    "size": "61 observed writers across 1,445 source sessions.",
+    "source": "Stanford CoAuthor writing logs, original EX1 word labels and aligned final texts.",
+    "verdict": "intake complete"
+  },
+  "sourceReceiptPin": "bcab4c054a541f7931eaed241c14094c58a25cf8d402ccbf5c988ff0ff9cc044",
+  "unit": "TP135-intake"
+}

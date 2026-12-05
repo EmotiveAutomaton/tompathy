@@ -1,0 +1,117 @@
+{
+  "aggregate": {
+    "counts": {
+      "n_authors": 17497,
+      "n_rows": 48669,
+      "n_three": 188,
+      "n_two": 395
+    },
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "operatorVerdicts": {
+      "jump_not_practice": {
+        "reason": "[-0.2012, 0.1517] below m 0.1770",
+        "verdict": "missed"
+      },
+      "sooner_after_first": {
+        "reason": "[-0.0785, 0.1089] below m 0.1770",
+        "verdict": "missed"
+      }
+    },
+    "people": 17497,
+    "result": {
+      "B": 2000,
+      "beta_words": 0.8137269266550553,
+      "counts": {
+        "n_authors": 17497,
+        "n_rows": 48669,
+        "n_three": 188,
+        "n_two": 395
+      },
+      "jump": -0.024575814705090224,
+      "jump_hi": 0.15170934619801205,
+      "jump_lo": -0.20120726129627314,
+      "kind": "gaps",
+      "m": 0.177,
+      "n_three": 188,
+      "n_two": 395,
+      "shuffle_band": [
+        -0.09126582278481013,
+        0.06841772151898735
+      ],
+      "shuffle_sooner_median": -0.002531645569620253,
+      "shuffles": {
+        "jump_not_practice": {
+          "met": 7,
+          "n": 200
+        },
+        "sooner_adj_after_first": {
+          "met": 5,
+          "n": 200
+        },
+        "sooner_after_first": {
+          "met": 2,
+          "n": 200
+        }
+      },
+      "sooner": 0.012658227848101266,
+      "sooner_23": 0.03723404255319149,
+      "sooner_23_adj": 0.030106382978723405,
+      "sooner_23_hi": 0.16765126288012053,
+      "sooner_23_lo": -0.0929348816029144,
+      "sooner_adj": 0.03549367088607594,
+      "sooner_adj_hi": 0.12514177215189862,
+      "sooner_adj_lo": -0.053625316455696216,
+      "sooner_hi": 0.10886075949367088,
+      "sooner_lo": -0.07848101265822785
+    },
+    "sourcePin": "db6229b8e48093b645371406f816b9b629141bc8988eb753cdd30e6b64182f27"
+  },
+  "armPin": "a02722cc0a2ae876c6c07ade6189a6c7aeee285cae2af5d904cc1157f77e550f",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes / 200"
+    ],
+    "files": [
+      "scripts/w39_week41_awards.py"
+    ],
+    "headline": "The initial wait contrast was 0.01266 [−0.07848, 0.10886], below the 0.177 margin. Two of 200 shuffles passed.",
+    "limit": "The three-award comparison is descriptive with 188 people. Effort and awards before the observation window can alter the observed waits.",
+    "prediction": "The initial change must exceed its shuffled reference. A miss bounds an effect near a doubling of award odds.",
+    "prior": "Tan et al. (2016) found that early replies in this forum win more often. Prior experiments also found effects of arbitrary first successes.",
+    "question": "Did authors receive a second award sooner after their first?",
+    "rows": [
+      [
+        "First to second",
+        0.012658227848101266,
+        -0.07848101265822785,
+        0.10886075949367088,
+        2
+      ],
+      [
+        "Subsequent jump",
+        -0.024575814705090224,
+        -0.20120726129627314,
+        0.15170934619801205,
+        7
+      ],
+      [
+        "Adjusted for words",
+        0.03549367088607594,
+        -0.053625316455696216,
+        0.12514177215189862,
+        5
+      ]
+    ],
+    "size": "395 authors with two awards and 188 with three. The analytic table contains 48,669 replies.",
+    "source": "Winning Arguments, ConvoKit. Award attribution uses the registered affirmative notice and parent-chain rules.",
+    "verdict": "missed"
+  },
+  "sourceReceiptPin": "bedc72acee13d1196bd1a3c52729420e8cb853b6ce84587231179e903708d568",
+  "unit": "TP137-gaps"
+}

@@ -1,0 +1,109 @@
+{
+  "aggregate": {
+    "binding": {
+      "authors": 17497,
+      "awards": 2984,
+      "pin": "f5f5087cc8cfd014ef7028fab5f56f375dece502dfadc82fb5b3925dd93562f4",
+      "rows": 48669,
+      "sources": {
+        "Q64": "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05",
+        "intake": "5ff2a89e9f980bb676dee7c271572cabc6483f2560a99e0476a9c432852d65bb"
+      },
+      "threads": 3051
+    },
+    "kind": "curiosity",
+    "limit": "Competence was taught on week reports. Its validity on arguments is unknown.",
+    "margin": 0.0016,
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "rule": {
+      "reason": "[-0.0001, 0.0002] below m 0.0016",
+      "verdict": "missed"
+    },
+    "table": {
+      "B": 2000,
+      "counts": {
+        "n_awards": 2984,
+        "n_rows": 48669,
+        "n_threads": 3051
+      },
+      "kind": "relative",
+      "link": "linear",
+      "m": 0.0016,
+      "rank_minus_raw": 0.0001605459246374341,
+      "relative_minus_raw": 4.935935238381539e-05,
+      "rkr_hi": 0.000387165145728821,
+      "rkr_lo": -5.777121891356041e-05,
+      "rmr_hi": 0.00017729491261556633,
+      "rmr_lo": -7.658054231626243e-05,
+      "shuffles": {
+        "rank_beats_raw": {
+          "met": 8,
+          "n": 200
+        },
+        "relative_beats_raw": {
+          "met": 2,
+          "n": 200
+        }
+      },
+      "skill_centred": 5.2917475253377866e-05,
+      "skill_rank01": 0.0001641040475069966,
+      "skill_raw": 3.5581228695624745e-06
+    }
+  },
+  "armPin": "3820f72ae86f1b4d6ae73bee4df6e0caecde7b291065d7ff94dc7f16841991d2",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Quantity",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_relative.py"
+    ],
+    "headline": "The upper limit is below the registered gain of 0.0016.",
+    "limit": "Competence was taught on week reports. Its validity on arguments is unknown.",
+    "prediction": "Compare the held-out Brier skill of a reading centred on its conversation with its raw reading.",
+    "prior": "Zell and Alicke (2010) described local dominance in self-evaluation. Here the outcome is another person’s forum award.",
+    "question": "Does thread-relative Competence predict awards better than the raw reading?",
+    "rows": [
+      [
+        "Skill gain",
+        4.935935238381539e-05
+      ],
+      [
+        "95% lower",
+        -7.658054231626243e-05
+      ],
+      [
+        "95% upper",
+        0.00017729491261556633
+      ],
+      [
+        "Margin",
+        0.0016
+      ],
+      [
+        "Shuffle passes",
+        2
+      ],
+      [
+        "Shuffles",
+        200
+      ],
+      [
+        "Rotated 2.5%",
+        -0.00014937177635227782
+      ],
+      [
+        "Rotated 97.5%",
+        0.00024048638310466278
+      ]
+    ],
+    "size": "48,669 direct replies by 17,497 authors in 3,051 threads.",
+    "source": "Winning Arguments, Change My View. The reading is curiosity.",
+    "verdict": "missed"
+  },
+  "sourceReceiptPin": "c2839c91dc9f677761b266d9c5c012df7e785d642f105a1bf701ba09c6b53803",
+  "unit": "TP138-forum-curiosity"
+}

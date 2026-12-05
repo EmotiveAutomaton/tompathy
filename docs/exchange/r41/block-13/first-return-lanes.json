@@ -1,0 +1,156 @@
+{
+  "asOfUTC": "2026-12-05T21:27:14.301815+00:00",
+  "fromUnix": 1796500558,
+  "lanes": {
+    "spark_gpu": {
+      "nativeDispatcher": true,
+      "runnerLockReleased": false,
+      "hoursWithoutObservedUnit": 0.331,
+      "units": {
+        "Q64": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:44:29.782593+00:00",
+            "rows": 293297,
+            "total": 293297,
+            "valid": 285213
+          },
+          "ended": "2026-12-05T20:44:30.523142+00:00"
+        },
+        "Q74": {
+          "state": "running",
+          "workerNative": true,
+          "deviceLeaseHeld": true,
+          "progress": {
+            "at": "2026-12-05T21:27:10.525518+00:00",
+            "residentBytes": 21392869292,
+            "rows": 6461,
+            "total": 53628,
+            "valid": 6038
+          }
+        },
+        "Q75": {
+          "state": "pending"
+        }
+      }
+    },
+    "spark_cpu": {
+      "nativeDispatcher": true,
+      "runnerLockReleased": false,
+      "hoursWithoutObservedUnit": 1.21,
+      "units": {
+        "TP141-waves": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T21:26:50.607316+00:00"
+        },
+        "TP145-list": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T21:20:58.479111+00:00"
+        },
+        "TP158-TP141-events": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T21:25:15.569682+00:00"
+        },
+        "TP158-TP141-waves": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T21:22:20.516302+00:00"
+        },
+        "TP159-TP141-waves": {
+          "state": "running",
+          "workerNative": true
+        }
+      }
+    },
+    "workstation_gpu": {
+      "nativeDispatcher": true,
+      "runnerLockReleased": false,
+      "hoursWithoutObservedUnit": 0.003,
+      "units": {
+        "G33": {
+          "state": "running",
+          "workerNative": true,
+          "deviceLeaseHeld": true,
+          "progress": {
+            "at": "2026-12-05T21:27:10.776935+00:00",
+            "residentBytes": 5994383931,
+            "rows": 242321,
+            "total": 274346,
+            "valid": 242319
+          }
+        },
+        "G35": {
+          "state": "pending"
+        },
+        "G37": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "ended": "2026-12-05T20:02:33.043262+00:00"
+        },
+        "G38": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:03:51.323799+00:00",
+            "residentBytes": 5994383931,
+            "rows": 300,
+            "total": 300,
+            "valid": 300
+          },
+          "ended": "2026-12-05T20:03:52.092605+00:00"
+        },
+        "G40": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:14:15.925379+00:00",
+            "residentBytes": 5994383931,
+            "rows": 1104,
+            "total": 1104,
+            "valid": 1104
+          },
+          "ended": "2026-12-05T20:14:16.325739+00:00"
+        },
+        "G41": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:20:04.589627+00:00",
+            "residentBytes": 5994383931,
+            "rows": 1500,
+            "total": 1500,
+            "valid": 1500
+          },
+          "ended": "2026-12-05T20:20:05.460737+00:00"
+        }
+      }
+    },
+    "workstation_cpu": {
+      "nativeDispatcher": true,
+      "runnerLockReleased": false,
+      "hoursWithoutObservedUnit": 0.111,
+      "units": {
+        "TP159-TP139-events-B": {
+          "state": "running",
+          "workerNative": true,
+          "countedLeaseHeld": true
+        },
+        "TP159-TP139-events-W": {
+          "state": "pending"
+        },
+        "TP159-TP139-events-tags": {
+          "state": "pending"
+        }
+      }
+    }
+  }
+}

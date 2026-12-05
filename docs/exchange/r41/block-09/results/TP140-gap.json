@@ -1,0 +1,111 @@
+{
+  "aggregate": {
+    "dialogues": 1030,
+    "limit": "Dialogue-level associations in assigned camping bargains; the gap design compares different dyads.",
+    "operatorPin": "5ecf6725d9c2f883ff4229de4bab814d1962e8c8da7e4c579510ae0415cb4049",
+    "priorityAgreementCounts": {
+      "0": 256,
+      "1": 517,
+      "3": 257
+    },
+    "reasonManifestPin": "8bbf5fc8c66acf2be0b9f61aaf94de405759542cda91772c56a93c44383fd55c",
+    "reasons": 6180,
+    "result": {
+      "c1": -0.06557240591545428,
+      "c2": 0.007534119282673756,
+      "counts": {
+        "B": 2000,
+        "center": false,
+        "level": false,
+        "n_clusters": 1030,
+        "n_down": 959,
+        "n_pairs": 2060,
+        "n_raters": 2060,
+        "n_shuffle": 200,
+        "n_up": 959
+      },
+      "down_hi": -0.10156250987225145,
+      "down_lo": -0.20660821322653727,
+      "m": 0.101,
+      "op": "gap",
+      "peak": null,
+      "peak_hi": -9.936794170488609,
+      "peak_lo": -522.6040603085006,
+      "peak_share": 0.0305,
+      "reason": "",
+      "shuffles": {
+        "falls_both_ways": {
+          "met": 0,
+          "n": 200
+        },
+        "flat": {
+          "met": 155,
+          "n": 200
+        },
+        "rises_with_gap": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "slope_down": -0.1520360150440849,
+      "slope_up": 0.020891203213175082,
+      "up_hi": 0.08138902436892813,
+      "up_lo": -0.03823820343541994,
+      "void": false
+    },
+    "roles": 2060,
+    "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "verdicts": {
+      "falls_both_ways": {
+        "reason": "slope_up [-0.0382, 0.0814], slope_down [-0.2066, -0.1016], a side shows no fall of size m 0.1010",
+        "verdict": "missed"
+      },
+      "flat": {
+        "reason": "slope_up [-0.0382, 0.0814], slope_down [-0.2066, -0.1016], an interval wholly outside plus and minus 0.1010",
+        "verdict": "missed"
+      },
+      "rises_with_gap": {
+        "reason": "slope_up [-0.0382, 0.0814], slope_down [-0.2066, -0.1016], a side shows no rise of size m 0.1010",
+        "verdict": "missed"
+      }
+    }
+  },
+  "armPin": "9c5dd2b22c2c24c150cd6b136f1108059862cd5543abff6d063d6ae0cf1eec9e",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Gap side",
+      "Slope",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_dyads.py"
+    ],
+    "headline": "The symmetric fall missed. Its shuffle count was 0/200. The rise and flat verdicts also missed.",
+    "limit": "Dialogue-level associations in assigned camping bargains; the gap design compares different dyads.",
+    "prediction": "Evaluate both sides of the gap with the registered margin of 0.101.",
+    "prior": "Chawla et al. (2021) found that small talk and negotiation outcomes predict partner liking in CaSiNo.",
+    "question": "Does partner liking fall on both sides of a points gap?",
+    "rows": [
+      [
+        "up",
+        "0.02089",
+        "-0.03824",
+        "0.08139"
+      ],
+      [
+        "down",
+        "-0.15204",
+        "-0.20661",
+        "-0.10156"
+      ]
+    ],
+    "size": "1,030 dialogues, 2,060 roles. The release has no cross-dialogue person identifier.",
+    "source": "CaSiNo negotiation dialogues. The two roles and their outcomes were bound within each dialogue.",
+    "verdict": "missed"
+  },
+  "sourceReceiptPin": "5af38902e8e651c30061de7d22e59b393667107e756bb982e28efb8e949cb4e0",
+  "unit": "TP140-gap"
+}

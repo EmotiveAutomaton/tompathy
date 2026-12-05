@@ -1,0 +1,80 @@
+{
+  "aggregate": {
+    "counts": {
+      "n_authors": 17497,
+      "n_awards": 2984,
+      "n_rows": 48669
+    },
+    "limit": "A practice trend can produce a size contrast. The same fitted contrast is read at both documented margins.",
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "registeredHistoryRule": {
+      "reason": "[-0.1389, 0.2549] spans zero or m 0.0240",
+      "verdict": "undecided"
+    },
+    "shuffles": {
+      "met": 10,
+      "n": 200
+    },
+    "sizeSpecificSensitivity": {
+      "reason": "[-0.1389, 0.2549] below m 0.4510",
+      "verdict": "missed"
+    },
+    "sourceReceiptPin": "d225dd850ac55dbf74e7d3b9ad53623d2b7db60a1e3f751e0da74c7ab4b4cfba",
+    "table": {
+      "pmf_large": 0.012092452323999081,
+      "pmf_large_hi": 0.15876712908842258,
+      "pmf_large_lo": -0.13554317504992083,
+      "pmf_small": -0.049425552267764766,
+      "pmf_small_hi": 0.09166730970080986,
+      "pmf_small_lo": -0.1825794595498457,
+      "sd_hi": 0.25490621510881495,
+      "sd_lo": -0.13890182974067386,
+      "size_difference": 0.06151800459176385,
+      "size_median": 13.0
+    }
+  },
+  "armPin": "baf76fef9468bb18eb68aeccaae6530c216d8907ba654d3ee8a0efe80d920595",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Group",
+      "Log-odds contrast",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_awards.py"
+    ],
+    "headline": "The difference was 0.06152 [−0.13890, 0.25491], with 10 of 200 shuffle passes.",
+    "limit": "The explicit history call uses 0.024. Its size-specific made-world benchmark is 0.451, above the whole observed interval. Practice can produce the same sign.",
+    "prediction": "Compare logistic past-minus-future slopes in small and large threads.",
+    "prior": "Tan et al. (2016) found a strong entry-order association in the same forum.",
+    "question": "Did larger threads amplify the association between prior awards and winning?",
+    "rows": [
+      [
+        "Small",
+        -0.049425552267764766,
+        -0.1825794595498457,
+        0.09166730970080986
+      ],
+      [
+        "Large",
+        0.012092452323999081,
+        -0.13554317504992083,
+        0.15876712908842258
+      ],
+      [
+        "Large minus small",
+        0.06151800459176385,
+        -0.13890182974067386,
+        0.25490621510881495
+      ]
+    ],
+    "size": "48,669 replies from 17,497 authors. The thread-size cut was 13 direct replies.",
+    "source": "Winning Arguments, ConvoKit. Award attribution uses the registered affirmative notice and parent-chain rules.",
+    "verdict": "undecided"
+  },
+  "sourceReceiptPin": "297f38a09887b047003f43978ef0574b1bc923c40ab019ae1ad30df7fc958119",
+  "unit": "TP137-size"
+}

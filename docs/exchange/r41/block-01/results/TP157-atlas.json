@@ -1,0 +1,68 @@
+{
+  "aggregate": {
+    "atlasPin": "97a6df0fd85de8d00ac0b0e7279250bdcb3ba61614b2950b725c0f71d4e41736",
+    "iterations": 112,
+    "openings": 138833,
+    "regions": 256,
+    "sourceReceiptPins": {
+      "Q20": "d7520ece843c5805b26be7b746c452eedc09b71940b263ed241251bed33bcaef",
+      "Q45": "ac8c35a33a370e40ffad51eceeb55a28d7f4316d4d44d12fb669c9e09911fb23",
+      "Q57": "f9c457ebe7889baacfb7c115feed2257c9bcac40a4a434e72b16d409036f8d95"
+    },
+    "suppressedRegions": 7,
+    "uniqueTexts": 124171,
+    "validMarks": 138829
+  },
+  "armPin": "eb268e88040c423d8c5eb8abf7f4ac45ca0f774d130e9711ea33bc092b9dfbf8",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "releasedFilePins": {
+    "docs/exchange/r41/ATLAS41.json": "97a6df0fd85de8d00ac0b0e7279250bdcb3ba61614b2950b725c0f71d4e41736"
+  },
+  "sheet": {
+    "columns": [
+      "Quantity",
+      "Value"
+    ],
+    "files": [
+      "docs/exchange/r41/ATLAS41.json",
+      "scripts/w39_week41_atlas.py"
+    ],
+    "headline": "249 regions have releasable profiles. All 256 centres are present.",
+    "limit": "Seven regions fell below 200 openings. Gain and loss are joint shares among valid marks, including none. Worry uses its trained encoder and an exact content-key join.",
+    "prediction": "Export 256 topic centres with reader B’s need shares, gain and loss shares, worry and region counts.",
+    "prior": "Schwartz et al. (2013) related open-vocabulary topics to personality. This atlas carries no sealed-set trait estimate.",
+    "question": "Can open writing supply the sealed study with aggregate topic profiles?",
+    "rows": [
+      [
+        "openings",
+        138833
+      ],
+      [
+        "uniqueTexts",
+        124171
+      ],
+      [
+        "validMarks",
+        138829
+      ],
+      [
+        "regions",
+        256
+      ],
+      [
+        "suppressedRegions",
+        7
+      ],
+      [
+        "iterations",
+        112
+      ]
+    ],
+    "size": "138,833 openings from 852 writers, with 124,171 unique vectors.",
+    "source": "Open Blog Authorship Corpus, Q57 vectors, Q45 need marks and Q20 worry predictions.",
+    "verdict": "export ready"
+  },
+  "sourceReceiptPin": "7b39bf4a91c648f6d19d46a916f3b4441bc09c922ae0297b057988e8afcbe442",
+  "unit": "TP157-atlas"
+}

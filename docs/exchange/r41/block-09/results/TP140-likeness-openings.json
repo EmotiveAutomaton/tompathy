@@ -1,0 +1,110 @@
+{
+  "aggregate": {
+    "completeFirstTwoForBoth": 1030,
+    "dialogues": 1030,
+    "limit": "Dialogue-level associations in assigned camping bargains; the gap design compares different dyads.",
+    "missingFirstTwoForEither": 0,
+    "operatorPin": "5ecf6725d9c2f883ff4229de4bab814d1962e8c8da7e4c579510ae0415cb4049",
+    "priorityAgreementCounts": {
+      "0": 256,
+      "1": 517,
+      "3": 257
+    },
+    "reasonManifestPin": "8bbf5fc8c66acf2be0b9f61aaf94de405759542cda91772c56a93c44383fd55c",
+    "reasons": 6180,
+    "result": {
+      "band_hi": 0.0429430774276632,
+      "band_lo": -0.0435518342323585,
+      "beta_hi": 0.06180321239219155,
+      "beta_lo": -0.036540088146579205,
+      "beta_raw": 0.06033735700119403,
+      "beta_sim": 0.01121656652124379,
+      "counts": {
+        "B": 2000,
+        "d": 384,
+        "n_dropped_sim": 0,
+        "n_dyads": 1030,
+        "n_rows": 2060,
+        "n_shuffle": 200,
+        "q": 4
+      },
+      "gain": -0.004463330640595429,
+      "m": 0.107,
+      "op": "likeness",
+      "r_sim": -0.0004952448344441086,
+      "reason": "",
+      "shuffles": {
+        "likeness_adds": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "shuffles_plain": {
+        "met": 7,
+        "n": 200
+      },
+      "void": false
+    },
+    "roles": 2060,
+    "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "sourceQ62": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+    "verdicts": {
+      "likeness_adds": {
+        "reason": "beta_hi 0.0618 below m 0.1070",
+        "verdict": "missed"
+      }
+    }
+  },
+  "armPin": "9c5dd2b22c2c24c150cd6b136f1108059862cd5543abff6d063d6ae0cf1eec9e",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Estimate",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_dyads.py"
+    ],
+    "headline": "The adjusted slope was 0.01122 [−0.03654, 0.06180], below the registered margin of 0.107.",
+    "limit": "Dialogue-level associations in assigned camping bargains; the gap design compares different dyads.",
+    "prediction": "Control for partner PLAY, both participants’ points and assigned-priority agreement.",
+    "prior": "Chawla et al. (2021) found that small talk and negotiation outcomes predict partner liking in CaSiNo.",
+    "question": "Does similarity in the negotiators’ opening turns add to predicted partner liking?",
+    "rows": [
+      [
+        "Adjusted slope",
+        "0.01122"
+      ],
+      [
+        "95% lower",
+        "-0.03654"
+      ],
+      [
+        "95% upper",
+        "0.06180"
+      ],
+      [
+        "Margin",
+        0.107
+      ],
+      [
+        "Registered shuffle passes",
+        0
+      ],
+      [
+        "Shuffle draws",
+        200
+      ],
+      [
+        "Plain shuffle passes",
+        7
+      ]
+    ],
+    "size": "1,030 dialogues, 2,060 roles. The release has no cross-dialogue person identifier.",
+    "source": "CaSiNo negotiation dialogues. The two roles and their outcomes were bound within each dialogue.",
+    "verdict": "missed"
+  },
+  "sourceReceiptPin": "f1143fb035c98e817d3efd4aa9a079fb9551a87ddb816c43b64a318418bfde90",
+  "unit": "TP140-likeness-openings"
+}

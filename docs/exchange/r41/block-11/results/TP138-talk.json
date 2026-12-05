@@ -1,0 +1,127 @@
+{
+  "aggregate": {
+    "Q33": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+    "Q61": "d1faf9b4bb691d2a66ac7f228a951e7a0a7db422de5e09227d10516cfc7d6f88",
+    "TP108": "8161debcc175d923277c310d263ecab50bb07df5e4125a0dfa54eb3960ef5465",
+    "blankExcluded": 6578,
+    "conversations": 125140,
+    "directionPin": "af8855eefa9250b45bf1061ecc99981bfb6f380007d411f0a78e1d90bb55f644",
+    "limit": "The administrative flag repeats for each speaker. All talk-page estimates are descriptive.",
+    "margin": 0.0016,
+    "messages": 384716,
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "speakers": 36917,
+    "tables": {
+      "curiosity": {
+        "B": 2000,
+        "counts": {
+          "n_awards": 99504,
+          "n_rows": 384716,
+          "n_threads": 125140
+        },
+        "kind": "relative",
+        "link": "linear",
+        "m": 0.0016,
+        "rank_minus_raw": -7.255869951128258e-05,
+        "relative_minus_raw": -2.1510487244080778e-05,
+        "rkr_hi": 3.8011443609031696e-05,
+        "rkr_lo": -0.00018192259813644974,
+        "rmr_hi": 0.0001009996090122225,
+        "rmr_lo": -0.0001475070418655411,
+        "shuffles": {
+          "rank_beats_raw": {
+            "met": 0,
+            "n": 200
+          },
+          "relative_beats_raw": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "skill_centred": 9.806191568939582e-05,
+        "skill_rank01": 4.701370342219402e-05,
+        "skill_raw": 0.0001195724029334766
+      },
+      "taught": {
+        "B": 2000,
+        "counts": {
+          "n_awards": 99504,
+          "n_rows": 384716,
+          "n_threads": 125140
+        },
+        "kind": "relative",
+        "link": "linear",
+        "m": 0.0016,
+        "rank_minus_raw": -0.00013035972727126754,
+        "relative_minus_raw": -0.00010162911079902859,
+        "rkr_hi": -4.7861375011484866e-05,
+        "rkr_lo": -0.00021038686385945192,
+        "rmr_hi": -2.5914284108183353e-05,
+        "rmr_lo": -0.00017329106525762472,
+        "shuffles": {
+          "rank_beats_raw": {
+            "met": 0,
+            "n": 200
+          },
+          "relative_beats_raw": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "skill_centred": 3.9872188603573555e-05,
+        "skill_rank01": 1.1141572131334598e-05,
+        "skill_raw": 0.00014150129940260214
+      }
+    }
+  },
+  "armPin": "1311b0685b01bbacf46b9ecc137b1167249105dbc9d69c586c44baf7b3b9a627",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Reading",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Rotated lower",
+      "Rotated upper"
+    ],
+    "files": [
+      "scripts/w39_week41_talk.py"
+    ],
+    "headline": "Both centred readings had smaller skill than their raw readings. Both estimates were inside the rotation bands.",
+    "limit": "The administrative flag repeats for each speaker. All talk-page estimates are descriptive.",
+    "prediction": "Compare each centred reading with its raw value using the registered .0016 margin.",
+    "prior": "Zell and Alicke (2010) documented the influence of local comparisons in self-evaluation. Here the comparison concerns messages and administrator standing.",
+    "question": "Does centring Competence within conversations improve prediction of administrator standing?",
+    "rows": [
+      [
+        "curiosity",
+        -2.1510487244080778e-05,
+        -0.0001475070418655411,
+        0.0001009996090122225,
+        0.0016,
+        "0/200",
+        -0.0021371305640130703,
+        0.00010422622621522884
+      ],
+      [
+        "taught",
+        -0.00010162911079902859,
+        -0.00017329106525762472,
+        -2.5914284108183353e-05,
+        0.0016,
+        "0/200",
+        -0.0020596680430638474,
+        0.00013929165606597354
+      ]
+    ],
+    "size": "384,716 nonblank messages in 125,140 conversations, from 36,917 speakers.",
+    "source": "Wikipedia talk pages from ConvoKit’s Wikipedia Conversations Corpus, CC BY-SA 4.0.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "757755cf1b08e04ca5f6222ce5f94e74290bc6789055bd085c41e04b41f30988",
+  "unit": "TP138-talk"
+}

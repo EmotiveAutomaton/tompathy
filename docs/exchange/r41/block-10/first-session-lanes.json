@@ -1,0 +1,193 @@
+{
+  "checkedUTC": "2026-12-05T20:59:11.896641+00:00",
+  "firstArmUnix": 1796500558,
+  "units": {
+    "spark_gpu": {
+      "block": 7,
+      "dispatcherNative": true,
+      "runnerLockReleased": false,
+      "units": {
+        "Q64": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:44:29.782593+00:00",
+            "rows": 293297,
+            "total": 293297,
+            "valid": 285213
+          },
+          "ended": "2026-12-05T20:44:30.523142+00:00"
+        },
+        "Q74": {
+          "state": "running",
+          "workerNative": true,
+          "deviceLeaseHeld": true,
+          "progress": {
+            "at": "2026-12-05T20:59:07.357959+00:00",
+            "residentBytes": 21392869292,
+            "rows": 2141,
+            "total": 53628,
+            "valid": 2000
+          }
+        },
+        "Q75": {
+          "state": "pending"
+        }
+      },
+      "hoursWithoutObservedUnit": 0.331
+    },
+    "spark_cpu": {
+      "block": 10,
+      "dispatcherNative": false,
+      "runnerLockReleased": true,
+      "units": {
+        "TP138-forum-curiosity": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T20:56:10.922376+00:00"
+        },
+        "TP138-forum-taught": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T20:55:49.875335+00:00"
+        },
+        "TP159-TP138-forum-curiosity": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T20:56:27.940089+00:00"
+        },
+        "TP159-TP138-forum-taught": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T20:56:04.899866+00:00"
+        }
+      },
+      "hoursWithoutObservedUnit": 0.954
+    },
+    "workstation_gpu": {
+      "block": 2,
+      "dispatcherNative": true,
+      "runnerLockReleased": false,
+      "units": {
+        "G33": {
+          "state": "running",
+          "workerNative": true,
+          "deviceLeaseHeld": true,
+          "progress": {
+            "at": "2026-12-05T20:59:09.051536+00:00",
+            "residentBytes": 5994383931,
+            "rows": 238341,
+            "total": 274346,
+            "valid": 238339
+          }
+        },
+        "G35": {
+          "state": "pending"
+        },
+        "G37": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "ended": "2026-12-05T20:02:33.043262+00:00"
+        },
+        "G38": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:03:51.323799+00:00",
+            "residentBytes": 5994383931,
+            "rows": 300,
+            "total": 300,
+            "valid": 300
+          },
+          "ended": "2026-12-05T20:03:52.092605+00:00"
+        },
+        "G40": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:14:15.925379+00:00",
+            "residentBytes": 5994383931,
+            "rows": 1104,
+            "total": 1104,
+            "valid": 1104
+          },
+          "ended": "2026-12-05T20:14:16.325739+00:00"
+        },
+        "G41": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:20:04.589627+00:00",
+            "residentBytes": 5994383931,
+            "rows": 1500,
+            "total": 1500,
+            "valid": 1500
+          },
+          "ended": "2026-12-05T20:20:05.460737+00:00"
+        }
+      },
+      "hoursWithoutObservedUnit": 0.003
+    },
+    "workstation_cpu": {
+      "block": 9,
+      "dispatcherNative": true,
+      "runnerLockReleased": false,
+      "units": {
+        "TP139-events-B": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "verifiedCountedRelease": true,
+          "ended": "2026-12-05T20:55:51.635843+00:00"
+        },
+        "TP139-events-W": {
+          "state": "running",
+          "workerNative": true,
+          "countedLeaseHeld": true
+        },
+        "TP139-events-tags": {
+          "state": "pending"
+        },
+        "TP140-binding": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "verifiedCountedRelease": true,
+          "ended": "2026-12-05T20:51:40.490300+00:00"
+        },
+        "TP140-gap": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "verifiedCountedRelease": true,
+          "ended": "2026-12-05T20:51:43.514320+00:00"
+        },
+        "TP140-likeness-openings": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "verifiedCountedRelease": true,
+          "ended": "2026-12-05T20:51:47.528277+00:00"
+        },
+        "TP159-TP139-events-B": {
+          "state": "failed",
+          "nativeExited": true,
+          "ended": "2026-12-05T20:55:59.653134+00:00"
+        },
+        "TP159-TP139-events-W": {
+          "state": "pending"
+        },
+        "TP159-TP139-events-tags": {
+          "state": "pending"
+        }
+      },
+      "hoursWithoutObservedUnit": 0.073
+    }
+  },
+  "timeAccounting": "Elapsed time in the first-arm observation window lacking a recorded ToMpathy unit on that lane. Includes setup, verification and inter-dispatch gaps; excludes time before the first arm."
+}

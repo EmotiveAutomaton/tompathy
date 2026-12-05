@@ -313,6 +313,10 @@ def blind(week, out, guard):
         if "The prompt, fixed here:" in l
     )
     prompt = line.split("The prompt, fixed here: \x60", 1)[1].split("\x60", 1)[0]
+    return blind_call(out, guard, prompt)
+
+
+def blind_call(out, guard, prompt):
     model, h = lane.MODELS["W"]
     lane.core.read_model(model, h)
     file = out / "blind-response.json"

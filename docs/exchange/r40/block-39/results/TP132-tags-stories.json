@@ -1,0 +1,227 @@
+{
+  "aggregate": {
+    "card": "TP132-tags-stories",
+    "draws": 200,
+    "limit": "A shuffle breaks the tie to the criterion and keeps everything else, so it says how often the form says met by itself and nothing about why a real met arose. Writers without another block of their size retain their outcomes.",
+    "movedRowsRangeFitTest": [
+      [
+        6198,
+        25211
+      ],
+      [
+        9238,
+        25628
+      ]
+    ],
+    "operatorPin": "41065ec500d9d5ed0ad239dc926765bee6a6becdaff5388370895da4bd381322",
+    "parentPin": "0f3ad3c0489da0c12613eac3b72425652c77bff95844208d9aeaea7956b449a6",
+    "rows": {
+      "B/CARE": {
+        "prod_about_as_well": {
+          "met": 77,
+          "undecided": 123
+        }
+      },
+      "B/DISGUST": {
+        "free_beats_add": {
+          "met": 13,
+          "missed": 8,
+          "undecided": 179
+        },
+        "free_beats_prod": {
+          "met": 15,
+          "missed": 4,
+          "undecided": 181
+        }
+      },
+      "B/FEAR": {
+        "prod_about_as_well": {
+          "met": 49,
+          "undecided": 151
+        }
+      },
+      "B/LUST": {
+        "prod_about_as_well": {
+          "met": 42,
+          "missed": 1,
+          "undecided": 157
+        }
+      },
+      "B/PRIDE": {
+        "prod_about_as_well": {
+          "met": 114,
+          "undecided": 86
+        }
+      },
+      "B/RAGE": {
+        "prod_about_as_well": {
+          "met": 103,
+          "undecided": 97
+        },
+        "prod_beats_add": {
+          "met": 16,
+          "missed": 11,
+          "undecided": 173
+        }
+      },
+      "B/SEEKING": {
+        "prod_about_as_well": {
+          "met": 32,
+          "missed": 2,
+          "undecided": 166
+        }
+      },
+      "W/CARE": {
+        "free_beats_prod": {
+          "met": 35,
+          "missed": 1,
+          "undecided": 164
+        }
+      },
+      "W/DISGUST": {
+        "prod_about_as_well": {
+          "met": 52,
+          "undecided": 148
+        }
+      },
+      "W/FEAR": {
+        "free_beats_prod": {
+          "met": 6,
+          "missed": 2,
+          "undecided": 192
+        }
+      },
+      "W/LUST": {
+        "free_beats_prod": {
+          "met": 14,
+          "missed": 1,
+          "undecided": 185
+        }
+      },
+      "W/PLAY": {
+        "prod_about_as_well": {
+          "met": 12,
+          "missed": 2,
+          "undecided": 186
+        },
+        "prod_beats_add": {
+          "met": 24,
+          "missed": 5,
+          "undecided": 171
+        }
+      },
+      "W/PRIDE": {
+        "prod_about_as_well": {
+          "met": 39,
+          "missed": 5,
+          "undecided": 156
+        },
+        "prod_beats_add": {
+          "met": 7,
+          "missed": 6,
+          "undecided": 187
+        }
+      },
+      "W/SADNESS": {
+        "prod_about_as_well": {
+          "met": 37,
+          "missed": 1,
+          "undecided": 162
+        },
+        "prod_beats_add": {
+          "met": 8,
+          "missed": 8,
+          "undecided": 184
+        }
+      },
+      "W/SEEKING": {
+        "prod_beats_add": {
+          "met": 4,
+          "missed": 6,
+          "undecided": 190
+        }
+      },
+      "agreed/DISGUST": {
+        "prod_about_as_well": {
+          "met": 83,
+          "undecided": 117
+        }
+      },
+      "agreed/FEAR": {
+        "free_beats_prod": {
+          "met": 12,
+          "missed": 6,
+          "undecided": 182
+        }
+      },
+      "agreed/LUST": {
+        "prod_about_as_well": {
+          "met": 23,
+          "missed": 2,
+          "undecided": 175
+        }
+      },
+      "agreed/PLAY": {
+        "prod_about_as_well": {
+          "met": 13,
+          "missed": 5,
+          "undecided": 182
+        }
+      },
+      "agreed/PRIDE": {
+        "prod_about_as_well": {
+          "met": 69,
+          "missed": 1,
+          "undecided": 130
+        }
+      },
+      "agreed/RAGE": {
+        "prod_about_as_well": {
+          "met": 57,
+          "missed": 1,
+          "undecided": 142
+        }
+      },
+      "agreed/SEEKING": {
+        "prod_about_as_well": {
+          "met": 17,
+          "missed": 1,
+          "undecided": 182
+        },
+        "prod_beats_add": {
+          "met": 11,
+          "missed": 8,
+          "undecided": 181
+        }
+      }
+    },
+    "scope": "The same 200 source-specific shuffles apply to all readers and channels. Exchange whole writer outcome blocks between writers with the same number of rows, preserve row order within each writer, and refit every model. The comparison limits, 2,000 writer resamples and original margin stay fixed.",
+    "sourceCounts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "stories": {
+        "allSentences": 49395,
+        "sentences": 25910,
+        "valid": {
+          "B": 25889,
+          "W": 25906
+        },
+        "writers": 2654
+      }
+    }
+  },
+  "armPin": "ad316b0fc161a379e4d588c52b54cb297705cabe0efd3cf9e6546f66e473619c",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "0d383d031a116a757dfc5aeea779abf5eec6df66546dcb58ed843547ca862fee",
+  "unit": "TP132-tags-stories"
+}

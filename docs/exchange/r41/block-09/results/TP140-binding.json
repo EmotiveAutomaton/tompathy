@@ -1,0 +1,60 @@
+{
+  "aggregate": {
+    "dialogues": 1030,
+    "fields": [
+      "value2reason",
+      "value2issue"
+    ],
+    "limit": "Each role is unique within a dialogue. Cross-dialogue identity is unavailable.",
+    "outcomeSource": "TP129 verified liking and points",
+    "priorityAgreementCounts": {
+      "0": 256,
+      "1": 517,
+      "3": 257
+    },
+    "reasonManifestPin": "8bbf5fc8c66acf2be0b9f61aaf94de405759542cda91772c56a93c44383fd55c",
+    "reasons": 6180,
+    "roles": 2060,
+    "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab"
+  },
+  "armPin": "9c5dd2b22c2c24c150cd6b136f1108059862cd5543abff6d063d6ae0cf1eec9e",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Count"
+    ],
+    "files": [
+      "scripts/w39_week41_dyads.py"
+    ],
+    "headline": "All 1,030 priority pairs matched valid permutations.",
+    "limit": "Each role is unique within a dialogue. Cross-dialogue identity is unavailable.",
+    "prediction": "Bind the food, water and firewood permutations, points and reciprocal liking.",
+    "prior": "Chawla et al. (2021) found that small talk and negotiation outcomes predict partner liking in CaSiNo.",
+    "question": "Which pre-talk priorities and outcomes are available for both negotiators?",
+    "rows": [
+      [
+        "Pre-talk reasons",
+        6180
+      ],
+      [
+        "Identical assigned priorities at 0 positions",
+        256
+      ],
+      [
+        "Identical assigned priorities at 1 positions",
+        517
+      ],
+      [
+        "Identical assigned priorities at 3 positions",
+        257
+      ]
+    ],
+    "size": "1,030 dialogues, 2,060 roles. The release has no cross-dialogue person identifier.",
+    "source": "CaSiNo negotiation dialogues. The two roles and their outcomes were bound within each dialogue.",
+    "verdict": "intake complete"
+  },
+  "sourceReceiptPin": "e38b823a899661090c584a7f249ae2cf5a9f5dc0e3f1ea1fa54daab26afc1da1",
+  "unit": "TP140-binding"
+}

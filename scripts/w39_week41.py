@@ -22,7 +22,7 @@ JOBS = {
     "G33": "carried-need", "G35": "carried-timing",
 }
 CARDS = dict(zip(range(135, 160), (
-    "bursts", "setpoint", "awards", "dyad", "trait_need", "dyad", "topics_extra",
+    "bursts", "setpoint", "awards", "awards", "trait_need", "dyad", "topics_extra",
     "standing", "standards", "hurt", "values", "votes", "money", "product", "blind",
     "essay", "own_choice", "topics_extra", "halves", "second-reader", "grids",
     "plain-features", "atlas", "made-worlds", "rotations",

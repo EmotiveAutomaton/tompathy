@@ -1,0 +1,69 @@
+{
+  "aggregate": {
+    "authors": 17497,
+    "datedAwards": 5897,
+    "directReplies": 53628,
+    "eligible": 48669,
+    "eligibleAwards": 2984,
+    "excluded": 4959,
+    "limit": "Attributed OP awards and dated replies visible inside this release only.",
+    "previousReceiptPin": "aba8a67c363834ef2035bd520be05979fc93d2a52cecdcc9d61fa98ff6915a16",
+    "privateTablePin": "db6229b8e48093b645371406f816b9b629141bc8988eb753cdd30e6b64182f27",
+    "rankRule": "All dated direct replies by time and release ID. Thread size is the full direct-reply count.",
+    "recipients": 3055,
+    "sourceThreads": 3051,
+    "threads": 3051
+  },
+  "armPin": "a02722cc0a2ae876c6c07ade6189a6c7aeee285cae2af5d904cc1157f77e550f",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Quantity",
+      "Count"
+    ],
+    "files": [
+      "scripts/w39_week41_awards.py"
+    ],
+    "headline": "48,669 of 53,628 direct replies survived the recorded text, author and timing rules.",
+    "limit": "The 5,897 dated awards cover the release as a whole. The analytic replies contain 2,984 attributed opener awards.",
+    "prediction": "Reproduce the original release counts before extending beyond the matched pilot.",
+    "prior": "Tan et al. (2016) found that early replies in this forum win more often. Prior experiments also found effects of arbitrary first successes.",
+    "question": "Which direct replies have usable award, timing and author records?",
+    "rows": [
+      [
+        "directReplies",
+        53628
+      ],
+      [
+        "eligible",
+        48669
+      ],
+      [
+        "excluded",
+        4959
+      ],
+      [
+        "eligibleAwards",
+        2984
+      ],
+      [
+        "datedAwards",
+        5897
+      ],
+      [
+        "recipients",
+        3055
+      ],
+      [
+        "threads",
+        3051
+      ]
+    ],
+    "size": "17,497 authors in 3,051 threads.",
+    "source": "Winning Arguments, ConvoKit. Award attribution uses the registered affirmative notice and parent-chain rules.",
+    "verdict": "intake complete"
+  },
+  "sourceReceiptPin": "5ff2a89e9f980bb676dee7c271572cabc6483f2560a99e0476a9c432852d65bb",
+  "unit": "TP137-intake"
+}

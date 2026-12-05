@@ -1,0 +1,70 @@
+{
+  "aggregate": {
+    "completeOccasions": 2599,
+    "directOtherPersonWillingness": false,
+    "fields": [
+      "num_friends",
+      "rely_friend",
+      "loneliness",
+      "companion",
+      "leftout",
+      "isolated",
+      "rely_family",
+      "rely_spouse",
+      "num_household",
+      "social_meet_freq"
+    ],
+    "limit": "Friend count does not identify similar people nearby. Perceived reliance is the respondent's report. The specified product is unmeasured.",
+    "nearbySimilarCount": false,
+    "needSupportStagePin": "3590752f9b830ae3d8af8ce3fba1e2ee7b7b4089217490a131c0b71d99ce6966",
+    "people": 2054,
+    "peopleWithThreeProxyFields": 2032,
+    "productFitRun": false,
+    "sourceCheck": "Friend count, frequency of being able to rely on friends, and self-reported loneliness are present. The pooled need-support writing sets carry personal autonomy, competence and relatedness ratings.",
+    "surveyPin": "363ea5e23891eefe110e24125dc79f432a0e85f1800a2c6301e1754d99ee3aa5"
+  },
+  "armPin": "baf76fef9468bb18eb68aeccaae6530c216d8907ba654d3ee8a0efe80d920595",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Source quantity",
+      "Finding"
+    ],
+    "files": [
+      "scripts/w39_week41_sources.py"
+    ],
+    "headline": "Friend count, reliance and loneliness coexist on 2,599 occasions. The specified product remains blocked.",
+    "limit": "The count describes friends generally. Perceived reliance and a friend's own willingness are distinct measurements.",
+    "prediction": "Bind all three quantities before fitting their product.",
+    "prior": "Hagerty et al. (1992) distinguished valued involvement and fit in belonging.",
+    "question": "Do the sources measure nearby similar people, willingness to help and belonging?",
+    "rows": [
+      [
+        "Friend count",
+        "num_friends"
+      ],
+      [
+        "Ability to rely on friends",
+        "rely_friend"
+      ],
+      [
+        "Loneliness",
+        "loneliness"
+      ],
+      [
+        "Complete occasions",
+        2599
+      ],
+      [
+        "Nearby similar people",
+        "Unmeasured"
+      ]
+    ],
+    "size": "2,054 CoSoWELL respondents, including 2,032 with all three proxy fields.",
+    "source": "CoSoWELL release 2 survey and the two disjoint pooled need-support writing studies.",
+    "verdict": "source check complete"
+  },
+  "sourceReceiptPin": "858681a8b489ec9665129573189fbadd55264e5fc9faf034af789d5e024602fd",
+  "unit": "TP148-check"
+}

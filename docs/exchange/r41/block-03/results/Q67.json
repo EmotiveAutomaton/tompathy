@@ -1,0 +1,56 @@
+{
+  "aggregate": {
+    "arms": {
+      "B-r41_standing": {
+        "activeSeconds": 73.58195116138086,
+        "protocolPin": "37853d7023e80f99dd56c952b8aaa4a9d7d452df44f5bfa910c29c4ead87106b",
+        "rows": 300,
+        "rowsPin": "42efa96ceb4ad7d165e81c45343db8dea7f536bd948803e599771beb7af13eaa",
+        "valid": 300
+      }
+    },
+    "rows": 300,
+    "rowsPin": "ba2a2c8942236ea113c45bcfff797e8b3add0897c0e92d5137b7cb6b2ab25b29",
+    "sourceBinding": "2b18c85edaad8350dfa49a167268f9ae9c5c85d65eb6a42ce6cf4b662ea98613"
+  },
+  "armPin": "ea6b81fe456a2f9ce3be90739c969715bd311e06a8554bc29608373e34e80b33",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "300 valid responses. The paired gates have separate records.",
+    "limit": "One reader’s coverage cannot establish agreement or validity.",
+    "prediction": "Retain every original ordinal and invalid answer.",
+    "prior": "Published shame studies link shame to expected devaluation.",
+    "question": "How many usable standing responses did Q67 save?",
+    "rows": [
+      [
+        "Rows",
+        300
+      ],
+      [
+        "Valid",
+        300
+      ],
+      [
+        "Invalid",
+        0
+      ],
+      [
+        "Active reader seconds",
+        73.58195116138086
+      ]
+    ],
+    "size": "300 registered texts.",
+    "source": "EmpatheticDialogues (research-only, CC BY-NC) and Crowd-enVENT.",
+    "verdict": "coverage"
+  },
+  "sourceReceiptPin": "5937d00d8973e99f1409058ae55a7cdf1890fe5112de7320eb433f7cae0eb16e",
+  "unit": "Q67"
+}

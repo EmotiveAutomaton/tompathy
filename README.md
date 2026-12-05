@@ -1,6 +1,6 @@
 # ToMpathy
 
-The workstation GPU is running G33 in Gear 2. Spark completed its Q58 timing roster and released its GPU. Both CPU lanes continue the Round 40 controls. [Current status](STATUS.md) · [Two-day return](docs/exchange/THEORY_RETURN_2026-12-06.md) · [Earlier weekly return](docs/exchange/THEORY_RETURN_2026-12-04.md)
+Round 41 is running in Gear 2. Spark is reading direct forum replies and the workstation is continuing G33. The 256-region open-blog atlas is ready for the curator. The weekly return tracks the attention study, the measured results and the Monday essay table. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md) · [Atlas](docs/exchange/r41/ATLAS41.json) · [Current status](STATUS.md)
 
 The November 27–29 [engine return](docs/exchange/THEORY_RETURN_2026-11-29.md) tracks the two GPU queues, the reliability of their marks and the evidence for each proposed display change. The first change names the legacy belonging tag **acceptance**. [TP71](docs/exchange/result-sheets/TP71.md)
 

@@ -1,0 +1,68 @@
+{
+  "aggregate": {
+    "Q33": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+    "Q61": "d1faf9b4bb691d2a66ac7f228a951e7a0a7db422de5e09227d10516cfc7d6f88",
+    "TP108": "8161debcc175d923277c310d263ecab50bb07df5e4125a0dfa54eb3960ef5465",
+    "bands": {
+      "curiosity": [
+        -0.0021371305640130703,
+        0.00010422622621522884
+      ],
+      "taught": [
+        -0.0020596680430638474,
+        0.00013929165606597354
+      ]
+    },
+    "blankExcluded": 6578,
+    "conversations": 125140,
+    "directionPin": "af8855eefa9250b45bf1061ecc99981bfb6f380007d411f0a78e1d90bb55f644",
+    "draws": 200,
+    "limit": "The administrative flag repeats for each speaker. All talk-page estimates are descriptive.",
+    "margin": 0.0016,
+    "messages": 384716,
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "parentPin": "757755cf1b08e04ca5f6222ce5f94e74290bc6789055bd085c41e04b41f30988",
+    "speakers": 36917
+  },
+  "armPin": "1311b0685b01bbacf46b9ecc137b1167249105dbc9d69c586c44baf7b3b9a627",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Reading",
+      "Observed",
+      "Rotated lower",
+      "Rotated upper",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_talk.py"
+    ],
+    "headline": "Both observed gains lie inside the 95% rotation bands.",
+    "limit": "The administrative flag repeats for each speaker. All talk-page estimates are descriptive.",
+    "prediction": "Compute each gain with 200 joint rotations on the original messages.",
+    "prior": "Zell and Alicke (2010) documented the influence of local comparisons in self-evaluation. Here the comparison concerns messages and administrator standing.",
+    "question": "Do the taught and curiosity readings exceed their rotations on talk pages?",
+    "rows": [
+      [
+        "curiosity",
+        -2.1510487244080778e-05,
+        -0.0021371305640130703,
+        0.00010422622621522884,
+        "inside"
+      ],
+      [
+        "taught",
+        -0.00010162911079902859,
+        -0.0020596680430638474,
+        0.00013929165606597354,
+        "inside"
+      ]
+    ],
+    "size": "384,716 nonblank messages in 125,140 conversations, from 36,917 speakers.",
+    "source": "Wikipedia talk pages from ConvoKit’s Wikipedia Conversations Corpus, CC BY-SA 4.0.",
+    "verdict": "both inside"
+  },
+  "sourceReceiptPin": "8c066ade4f9e21b38d25f091d119b05a3daa313db808f43121d46b89d14c06df",
+  "unit": "TP159-TP138-talk"
+}

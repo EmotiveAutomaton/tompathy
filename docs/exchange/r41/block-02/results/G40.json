@@ -1,0 +1,56 @@
+{
+  "aggregate": {
+    "arms": {
+      "W-r41_standards": {
+        "activeSeconds": 610.1183394008549,
+        "protocolPin": "b27a0e7e8c102794001e85b9d0a2b2d813b6acfa8144991689d85871e9844cb8",
+        "rows": 1104,
+        "rowsPin": "df0995644e2d9f6c8f0c840d4a6e4792e714e0520a629d7c8c2f72c468a7f1e6",
+        "valid": 1104
+      }
+    },
+    "rows": 1104,
+    "rowsPin": "01b4fc550ff4959375c638d8ac3ae8649989bdd39e07cc2c2d37d3124a8d762d",
+    "sourceBinding": "933466d9584f2b57adc170cd76c99294d71934dec902c8112f6833a03ceee1b4"
+  },
+  "armPin": "abaf41002a6081dd9d75d6b352858126e6495e28552c02f7254cb97133b741de",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "1,104 valid responses. The paired gates have separate records.",
+    "limit": "One reader’s coverage cannot establish agreement or validity.",
+    "prediction": "Retain every original ordinal and invalid answer.",
+    "prior": "Published self-evaluation studies document the local dominance of comparisons.",
+    "question": "How many usable standards responses did G40 save?",
+    "rows": [
+      [
+        "Rows",
+        1104
+      ],
+      [
+        "Valid",
+        1104
+      ],
+      [
+        "Invalid",
+        0
+      ],
+      [
+        "Active reader seconds",
+        610.1183394008549
+      ]
+    ],
+    "size": "1,104 registered texts.",
+    "source": "Foundational Tests of the Need-Support Model, two disjoint pooled study families.",
+    "verdict": "coverage"
+  },
+  "sourceReceiptPin": "669bdaefb0ebf7ffbacfbea2b8765eaf4afca8ac98317d5932764c01e5de798a",
+  "unit": "G40"
+}

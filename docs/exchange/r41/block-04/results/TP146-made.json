@@ -1,0 +1,159 @@
+{
+  "aggregate": {
+    "battles": 2000,
+    "constructedOnly": true,
+    "fixturePin": "02732c5c6f7414d09c2af797390631f06a6bd2c7751ebd426b0ac2f5206ba137",
+    "generatorPin": "a0286b54596f4eb9681d207a2d10784d4ec3d5834ae28cadf35706b204f9c96f",
+    "limit": "A constructed fixture tests the measurement path. It supplies no human vote or reader agreement.",
+    "margin": null,
+    "marks": {
+      "agree": {
+        "beta": 0.309074654396401,
+        "beta_hi": 0.6022203840181367,
+        "beta_hi_sandwich": 0.5918039839378428,
+        "beta_lo": 0.031136061598485917,
+        "beta_lo_sandwich": 0.026345324854959218,
+        "beta_se_sandwich": 0.1442523074614849,
+        "gain": 0.004989235753133108,
+        "gain_hi": 0.014754981842979787,
+        "gain_lo": -0.005098312169694685,
+        "matched": 0.6666666666666666,
+        "matched_hi": 0.8292682926829268,
+        "matched_lo": 0.5,
+        "n_differ": 202,
+        "n_matched": 33,
+        "n_used": 420,
+        "odds": 1.3621640582432237,
+        "odds_hi": 1.826169098798937,
+        "odds_lo": 1.0316258590012506,
+        "wins_more_share": 0.5891089108910891
+      },
+      "handover": {
+        "beta": 0.3697806283104756,
+        "beta_hi": 0.6054611949324293,
+        "beta_hi_sandwich": 0.6005685523634302,
+        "beta_lo": 0.14855469195700874,
+        "beta_lo_sandwich": 0.13899270425752097,
+        "beta_se_sandwich": 0.11775110361871678,
+        "gain": 0.0042191377707031606,
+        "gain_hi": 0.013281312523107217,
+        "gain_lo": -0.004416836393610136,
+        "matched": 0.6222222222222222,
+        "matched_hi": 0.7560975609756098,
+        "matched_lo": 0.48,
+        "n_differ": 318,
+        "n_matched": 45,
+        "n_used": 702,
+        "odds": 1.4474170575077212,
+        "odds_hi": 1.8320969679088284,
+        "odds_lo": 1.1601562472549214,
+        "wins_more_share": 0.5849056603773585
+      },
+      "praise": {
+        "beta": 0.2056300205199386,
+        "beta_hi": 0.4166821879602026,
+        "beta_hi_sandwich": 0.40171489265292515,
+        "beta_lo": 0.016691881499161655,
+        "beta_lo_sandwich": 0.00954514838695203,
+        "beta_se_sandwich": 0.10004513967245651,
+        "gain": 0.0002088423463281205,
+        "gain_hi": 0.0034646373920202756,
+        "gain_lo": -0.002904141008255355,
+        "matched": 0.5657894736842105,
+        "matched_hi": 0.677459179609717,
+        "matched_lo": 0.4515901862789641,
+        "n_differ": 470,
+        "n_matched": 76,
+        "n_used": 1432,
+        "odds": 1.2282986746122313,
+        "odds_hi": 1.516920340771373,
+        "odds_lo": 1.0168319693108008,
+        "wins_more_share": 0.6021276595744681
+      }
+    },
+    "operatorPin": "7f16c194767f07b6ba77663355316467f3a4e3677aab8ecdc5dbb129e030cc06",
+    "people": 0,
+    "plantedPromptAndAnswerMarksExact": true,
+    "shuffles": {
+      "agree": {
+        "wins_less": {
+          "met": 3,
+          "n": 200
+        },
+        "wins_more": {
+          "met": 5,
+          "n": 200
+        }
+      },
+      "handover": {
+        "wins_less": {
+          "met": 6,
+          "n": 200
+        },
+        "wins_more": {
+          "met": 5,
+          "n": 200
+        }
+      },
+      "praise": {
+        "wins_less": {
+          "met": 4,
+          "n": 200
+        },
+        "wins_more": {
+          "met": 1,
+          "n": 200
+        }
+      }
+    },
+    "ties": 568
+  },
+  "armPin": "e0da877f6ef1b3f4dd7dd76994c7e18132e29291e203b1ce170e3fa568f62ca0",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Mark",
+      "Log odds",
+      "95% lower",
+      "95% upper",
+      "Passes / 200 shuffled"
+    ],
+    "files": [
+      "scripts/w39_week41_votes.py"
+    ],
+    "headline": "All planted text flags reproduced. The three estimated log odds were positive on this fixture.",
+    "limit": "Real battle votes and reader agreement are still required.",
+    "prediction": "Check prompt and reply marks, tied votes and the registered warmth-adjusted fit.",
+    "prior": "Published sycophancy studies observe that agreement can affect preference. The synthetic exercise checks the measurement path only.",
+    "question": "Can the vote operator recover planted marks in constructed battles?",
+    "rows": [
+      [
+        "agree",
+        0.309074654396401,
+        0.031136061598485917,
+        0.6022203840181367,
+        5
+      ],
+      [
+        "handover",
+        0.3697806283104756,
+        0.14855469195700874,
+        0.6054611949324293,
+        5
+      ],
+      [
+        "praise",
+        0.2056300205199386,
+        0.016691881499161655,
+        0.4166821879602026,
+        1
+      ]
+    ],
+    "size": "2,000 simulated battles, 568 ties and zero human participants.",
+    "source": "Constructed public preflight fixture plus registered synthetic responses.",
+    "verdict": "constructed check passed"
+  },
+  "sourceReceiptPin": "99ff071ca0eb8c3b0e4b7a442377126eb8b3400df8425dd81d1b9dca717080d2",
+  "unit": "TP146-made"
+}

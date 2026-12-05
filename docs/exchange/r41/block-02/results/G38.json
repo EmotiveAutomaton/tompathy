@@ -1,0 +1,56 @@
+{
+  "aggregate": {
+    "arms": {
+      "W-r41_standing": {
+        "activeSeconds": 72.19056449981872,
+        "protocolPin": "040da1a18eb7f251c800c1ce944681c520348451b46e175ceafe15212be21b5f",
+        "rows": 300,
+        "rowsPin": "9cb1113019eb3210723397218728e8fe56d9dfcec517af65b959df49398288b2",
+        "valid": 300
+      }
+    },
+    "rows": 300,
+    "rowsPin": "e248171c4a3eeee774cc777772d529e94ce40f2147646d4eb96ee935818476f0",
+    "sourceBinding": "535c8d433439ca2197255d9fbedc6172ed37ba9cdf142e3f4ec5a7d2102993bf"
+  },
+  "armPin": "abaf41002a6081dd9d75d6b352858126e6495e28552c02f7254cb97133b741de",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "300 valid responses. The paired gates have separate records.",
+    "limit": "One reader’s coverage cannot establish agreement or validity.",
+    "prediction": "Retain every original ordinal and invalid answer.",
+    "prior": "Published shame studies link shame to expected devaluation.",
+    "question": "How many usable standing responses did G38 save?",
+    "rows": [
+      [
+        "Rows",
+        300
+      ],
+      [
+        "Valid",
+        300
+      ],
+      [
+        "Invalid",
+        0
+      ],
+      [
+        "Active reader seconds",
+        72.19056449981872
+      ]
+    ],
+    "size": "300 registered texts.",
+    "source": "EmpatheticDialogues (research-only, CC BY-NC) and Crowd-enVENT.",
+    "verdict": "coverage"
+  },
+  "sourceReceiptPin": "92da1686e37190b4497890043452508cb5ba7472551f173c94ae9df0edfcf4c9",
+  "unit": "G38"
+}

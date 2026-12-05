@@ -1,0 +1,162 @@
+{
+  "checkedUTC": "2026-12-05T21:14:12.890091+00:00",
+  "lanes": {
+    "spark_cpu": {
+      "dispatcherLive": false,
+      "runnerLockReleased": true,
+      "units": {
+        "TP138-talk": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T21:07:41.857691+00:00"
+        },
+        "TP145-list": {
+          "state": "failed",
+          "nativeExited": true,
+          "ended": "2026-12-05T21:05:02.798939+00:00"
+        },
+        "TP159-TP138-talk": {
+          "state": "done",
+          "nativeExited": true,
+          "ended": "2026-12-05T21:11:22.931444+00:00"
+        }
+      }
+    },
+    "spark_gpu": {
+      "dispatcherLive": true,
+      "runnerLockReleased": false,
+      "units": {
+        "Q64": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:44:29.782593+00:00",
+            "rows": 293297,
+            "total": 293297,
+            "valid": 285213
+          },
+          "ended": "2026-12-05T20:44:30.523142+00:00"
+        },
+        "Q74": {
+          "state": "running",
+          "workerNative": true,
+          "deviceLeaseHeld": true,
+          "progress": {
+            "at": "2026-12-05T21:14:09.816843+00:00",
+            "residentBytes": 21392869292,
+            "rows": 4461,
+            "total": 53628,
+            "valid": 4166
+          }
+        },
+        "Q75": {
+          "state": "pending"
+        }
+      }
+    },
+    "workstation_cpu": {
+      "dispatcherLive": true,
+      "runnerLockReleased": false,
+      "units": {
+        "TP159-TP139-events-B": {
+          "state": "running",
+          "workerNative": true,
+          "countedLeaseHeld": true
+        },
+        "TP159-TP139-events-W": {
+          "state": "pending"
+        },
+        "TP159-TP139-events-tags": {
+          "state": "pending"
+        }
+      }
+    },
+    "workstation_gpu": {
+      "dispatcherLive": true,
+      "runnerLockReleased": false,
+      "units": {
+        "G33": {
+          "state": "running",
+          "workerNative": true,
+          "deviceLeaseHeld": true,
+          "progress": {
+            "at": "2026-12-05T21:14:04.933590+00:00",
+            "residentBytes": 5994383931,
+            "rows": 240441,
+            "total": 274346,
+            "valid": 240439
+          }
+        },
+        "G35": {
+          "state": "pending"
+        },
+        "G37": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "ended": "2026-12-05T20:02:33.043262+00:00"
+        },
+        "G38": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:03:51.323799+00:00",
+            "residentBytes": 5994383931,
+            "rows": 300,
+            "total": 300,
+            "valid": 300
+          },
+          "ended": "2026-12-05T20:03:52.092605+00:00"
+        },
+        "G40": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:14:15.925379+00:00",
+            "residentBytes": 5994383931,
+            "rows": 1104,
+            "total": 1104,
+            "valid": 1104
+          },
+          "ended": "2026-12-05T20:14:16.325739+00:00"
+        },
+        "G41": {
+          "state": "done",
+          "nativeExited": true,
+          "workerNative": false,
+          "progress": {
+            "at": "2026-12-05T20:20:04.589627+00:00",
+            "residentBytes": 5994383931,
+            "rows": 1500,
+            "total": 1500,
+            "valid": 1500
+          },
+          "ended": "2026-12-05T20:20:05.460737+00:00"
+        }
+      }
+    }
+  },
+  "rotations": {
+    "TP141-support": {
+      "drawFiles": 400,
+      "parentPin": "d33a585619c36c14c51b2d05dab199455d655e1d97f4e668e3d620e26a40f5ac",
+      "sourceReceiptPin": "ae9d5c33ba4e02ed2e10954df32043b2c5548bbb01a4461d0a3a7ff9b278c6c9",
+      "allQuantilesMatched": true
+    },
+    "TP138-forum-taught": {
+      "drawFiles": 200,
+      "parentPin": "782fb923037e3be4e646410429f1309bc3461b8da0f757dbe148f875ada54590",
+      "sourceReceiptPin": "f1ff14867c08f06df4c369a145b82fe2ca171cc90d8649871e371b8013c1fc7f",
+      "allQuantilesMatched": true
+    },
+    "TP138-forum-curiosity": {
+      "drawFiles": 200,
+      "parentPin": "c2839c91dc9f677761b266d9c5c012df7e785d642f105a1bf701ba09c6b53803",
+      "sourceReceiptPin": "ac4c989f832fed9d55d2bfd0276ca02557736be4ba2e654a58bcd17f7c9924c5",
+      "allQuantilesMatched": true
+    }
+  }
+}

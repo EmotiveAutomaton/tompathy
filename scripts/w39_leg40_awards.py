@@ -62,7 +62,7 @@ def save_private(path, rows):
     return lane.pin(path)
 
 
-def measure(week, check, unit="TP127-awards"):
+def source_table(week, check, unit):
     folder = STAGE / RELEASES["TP127-intake"]
     _, files = manifest(folder, check)
     intake = week / "cards/TP127-intake/result.json"
@@ -165,6 +165,11 @@ def measure(week, check, unit="TP127-awards"):
     counts["datedDistinctAwards"] = len(events)
     counts["recipientsWithDatedAwards"] = len(history)
     counts["directRepliesAwardedByOP"] = len(awarded)
+    return intake, direct, history, awarded, any_direct_award, unknown_time, counts, comments
+
+
+def measure(week, check, unit="TP127-awards"):
+    intake, direct, history, awarded, any_direct_award, unknown_time, counts, _ = source_table(week, check, unit)
     candidates = []
     prior_lookup = {}
     kept = {}

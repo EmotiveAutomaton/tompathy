@@ -1,0 +1,78 @@
+{
+  "aggregate": {
+    "newlyEncoded": 2779,
+    "rows": 17782,
+    "sources": {
+      "foundational-need-support": {
+        "reused": [
+          "x",
+          "ten",
+          "tags"
+        ],
+        "rows": 1104,
+        "sourceReceiptPin": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036"
+      },
+      "real-world-worry-waves": {
+        "reused": [
+          "x",
+          "ten",
+          "tags"
+        ],
+        "rows": 7299,
+        "sourceReceiptPin": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e"
+      },
+      "recalled-events": {
+        "basePin": "4d6cf79076e7b2490441c8ccea97f0fdd321809afea69690bb5b4824a805e49a",
+        "rows": 6600,
+        "tenPin": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df",
+        "workstationTagPin": "9c60dccf71a0aea3dde05615c68a78490a2b322e14a8cf391f2dc06b3bf0b56d"
+      },
+      "recalled-stories": {
+        "rows": 2779,
+        "sourceReceiptPin": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+        "unit": "whole story",
+        "verifiedBatchCount": 11
+      }
+    }
+  },
+  "armPin": "ea6b81fe456a2f9ce3be90739c969715bd311e06a8554bc29608373e34e80b33",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Source",
+      "Texts"
+    ],
+    "files": [
+      "scripts/w39_week41_encode.py"
+    ],
+    "headline": "2,779 whole recalled stories were newly encoded. The other three sources used saved measurements.",
+    "limit": "Coverage supplies inputs for subsequent held-out comparisons. Only recalled stories entered this job.",
+    "prediction": "Reuse compatible outputs and encode only missing whole stories.",
+    "prior": "The packet cites Schwartz et al. (2013) for open-vocabulary topic prediction.",
+    "question": "Which sources have saved vectors for the topic comparisons?",
+    "rows": [
+      [
+        "foundational-need-support",
+        1104
+      ],
+      [
+        "real-world-worry-waves",
+        7299
+      ],
+      [
+        "recalled-events",
+        6600
+      ],
+      [
+        "recalled-stories",
+        2779
+      ]
+    ],
+    "size": "17,782 texts across four sources.",
+    "source": "Worry Waves, need-support stories, Crowd-enVENT recalled events and recalled-only Hippocorpus.",
+    "verdict": "coverage"
+  },
+  "sourceReceiptPin": "3cdd4feaa218a3e51daf061175c81975fa0d2e268603f4c05f589762e35042f8",
+  "unit": "Q66"
+}

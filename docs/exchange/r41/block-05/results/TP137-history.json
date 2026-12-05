@@ -1,0 +1,142 @@
+{
+  "aggregate": {
+    "counts": {
+      "n_authors": 17497,
+      "n_awards": 2984,
+      "n_rows": 48669
+    },
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "operatorVerdicts": {
+      "standing_helps": {
+        "reason": "[-0.0104, 0.0050] below m 0.0240",
+        "verdict": "missed"
+      },
+      "standing_needs_size": {
+        "reason": "[-0.1389, 0.2549] spans zero or m 0.0240",
+        "verdict": "undecided"
+      }
+    },
+    "people": 17497,
+    "result": {
+      "B": 2000,
+      "coef": {
+        "base": {
+          "const": -0.05153536225817786,
+          "lfuture": 0.010676049309483574,
+          "lpast": 0.007606314247469246,
+          "lrank": -0.013149398550215508,
+          "lsize": -0.019589787119272173,
+          "lwords": 0.043350407473673115
+        },
+        "naive": {
+          "const": -0.04914016880174357,
+          "lpast": 0.012903965449054231,
+          "lrank": -0.01386348193359402,
+          "lsize": -0.019715834068767812,
+          "lwords": 0.04359781909936589
+        },
+        "size": {
+          "const": -0.0580273593931327,
+          "lfuture": 0.008894791891934924,
+          "lfuture_x_size": -0.007725077861935982,
+          "lpast": 0.007546849313742735,
+          "lpast_x_size": -0.0009932561311472683,
+          "lrank": -0.013485172986200908,
+          "lsize": -0.017361015853427832,
+          "lwords": 0.04341595819680605
+        }
+      },
+      "counts": {
+        "n_authors": 17497,
+        "n_awards": 2984,
+        "n_rows": 48669
+      },
+      "kind": "history",
+      "logit": {
+        "past_minus_future": -0.017847982406776167,
+        "past_naive": 0.19407341590802815,
+        "size_past_minus_future": 0.09059690087191813
+      },
+      "m": 0.024,
+      "naive_hi": 0.018840307196182828,
+      "naive_lo": 0.006316331484126643,
+      "past_minus_future": -0.0030697350620143282,
+      "past_naive": 0.012903965449054231,
+      "pmf_hi": 0.004954841732429775,
+      "pmf_large": 0.012092452323999081,
+      "pmf_large_hi": 0.15876712908842258,
+      "pmf_large_lo": -0.13554317504992083,
+      "pmf_lo": -0.010353720732542539,
+      "pmf_small": -0.049425552267764766,
+      "pmf_small_hi": 0.09166730970080986,
+      "pmf_small_lo": -0.1825794595498457,
+      "sd_hi": 0.25490621510881495,
+      "sd_lo": -0.13890182974067386,
+      "shuffles": {
+        "past_naive": {
+          "met": 200,
+          "n": 200
+        },
+        "size_linear": {
+          "met": 4,
+          "n": 200
+        },
+        "standing_helps": {
+          "met": 4,
+          "n": 200
+        },
+        "standing_needs_size": {
+          "met": 10,
+          "n": 200
+        }
+      },
+      "size_difference": 0.06151800459176385,
+      "size_median": 13.0,
+      "size_past_minus_future": 0.006731821730788714,
+      "spmf_hi": 0.01974876853783294,
+      "spmf_lo": -0.005798294811512056
+    },
+    "sourcePin": "db6229b8e48093b645371406f816b9b629141bc8988eb753cdd30e6b64182f27"
+  },
+  "armPin": "a02722cc0a2ae876c6c07ade6189a6c7aeee285cae2af5d904cc1157f77e550f",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Statistic",
+      "Estimate",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes / 200"
+    ],
+    "files": [
+      "scripts/w39_week41_awards.py"
+    ],
+    "headline": "The adjusted contrast was −0.00307 [−0.01035, 0.00495]. Four of 200 shuffles passed. The earlier-only check passed on all 200 shuffles.",
+    "limit": "The registered margin was 0.024. Practice alone produced a positive history effect in the made worlds.",
+    "prediction": "Compare earlier and later counts while holding reply rank, length and thread size.",
+    "prior": "Tan et al. (2016) found that early replies in this forum win more often. Prior experiments also found effects of arbitrary first successes.",
+    "question": "Did earlier awards predict winning more strongly than later awards?",
+    "rows": [
+      [
+        "Earlier minus later",
+        -0.0030697350620143282,
+        -0.010353720732542539,
+        0.004954841732429775,
+        4
+      ],
+      [
+        "Earlier only",
+        0.012903965449054231,
+        0.006316331484126643,
+        0.018840307196182828,
+        200
+      ]
+    ],
+    "size": "17,497 authors and 48,669 replies.",
+    "source": "Winning Arguments, ConvoKit. Award attribution uses the registered affirmative notice and parent-chain rules.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "d225dd850ac55dbf74e7d3b9ad53623d2b7db60a1e3f751e0da74c7ab4b4cfba",
+  "unit": "TP137-history"
+}

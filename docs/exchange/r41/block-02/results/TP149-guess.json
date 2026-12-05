@@ -1,0 +1,62 @@
+{
+  "aggregate": {
+    "answerPin": "b175ff2b1e9245a418755a0e2646ae1bac74b35717039eb60e8224c9daf39f15",
+    "counted": false,
+    "distinct": 32,
+    "extra": [],
+    "lines": 32,
+    "missing": [],
+    "modelPin": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "promptPin": "a59d5e356e0c66c592330a4ed96711eabfb2a74c08b8ef5a6e02b23f8db0b6b7",
+    "requested": 32,
+    "sameOrder": true
+  },
+  "armPin": "abaf41002a6081dd9d75d6b352858126e6495e28552c02f7254cb97133b741de",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "releasedFilePins": {
+    "docs/exchange/r41/BLIND_G37.tsv": "617ef61e761657ae465c7315b017a798237719ff7c699b9a08cc581d8af4ec06"
+  },
+  "sheet": {
+    "columns": [
+      "Coverage",
+      "Value"
+    ],
+    "files": [
+      "docs/exchange/r41/BLIND_G37.tsv",
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "The exported TSV preserves the exact response bytes after UTF-8 encoding.",
+    "limit": "These are model predictions. They contribute zero evidence to the essay.",
+    "prediction": "File reader W’s sole response verbatim and leave it unscored.",
+    "prior": "The packet’s print review reports substantially weaker forecast accuracy for a small model than for a large model.",
+    "question": "What did the local reader predict before seeing results?",
+    "rows": [
+      [
+        "Requested identifiers",
+        32
+      ],
+      [
+        "Distinct returned",
+        32
+      ],
+      [
+        "Missing",
+        []
+      ],
+      [
+        "Extra",
+        []
+      ],
+      [
+        "Original order",
+        true
+      ]
+    ],
+    "size": "One call and 32 response lines.",
+    "source": "Round 41 fixed blind prompt and reader W.",
+    "verdict": "filed unscored"
+  },
+  "sourceReceiptPin": "b1c6f0aa6d4c4d76fcc861886dc4d9dd97dce3252c0a932f01a6fcb077237504",
+  "unit": "TP149-guess"
+}

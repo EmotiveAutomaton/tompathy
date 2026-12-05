@@ -489,16 +489,20 @@ def make(number, lanes):
 
 def start(number, lanes):
     block, public, queues, revision = make(number, lanes)
+    return launch(number, lanes, block, public, queues, revision, "leg40")
+
+
+def launch(number, lanes, block, public, queues, revision, series):
     w = reg.WEEK
     check(w)
     if "workstation_gpu" in queues and (w / "workstation-gpu-hold.json").exists():
         raise ValueError("Owner workstation GPU reservation active")
     # Every lane must finish its previous dispatcher before taking another queue.
-    for p in (w / "leg40/blocks").glob("*/workstation_*/owner.json"):
+    for p in (p for root in ("leg40/blocks", "week41/blocks") for p in (w / root).glob("*/workstation_*/owner.json")):
         if p.parent.name in lanes and not (p.parent / "runner-exit.json").exists():
             raise ValueError("Earlier local dispatcher still owns " + p.parent.name)
     remote_lanes = [k for k in queues if k.startswith("spark")]
-    remote_block = reg.REMOTE + f"/leg40/blocks/{number:02d}"
+    remote_block = reg.REMOTE + f"/{series}/blocks/{number:02d}"
     if remote_lanes:
         code = Path(queues[remote_lanes[0]]["cwd"]).name
         archive = block / (code + ".tgz")
@@ -520,14 +524,14 @@ def start(number, lanes):
             + ");code="
             + repr(code)
             + ";allowed="
-            + repr([f"leg40/blocks/{number:02d}/{k}.json" for k in remote_lanes])
+            + repr([f"{series}/blocks/{number:02d}/{k}.json" for k in remote_lanes])
             + "\np=Path("
             + repr(dest)
             + "); assert hashlib.sha256(p.read_bytes()).hexdigest()=="
             + repr(stamp)
             + """
 assert shutil.disk_usage(w).free>20*2**30 and not any((w/n).exists() for n in ['STOP','SAFETY_STOP'])
-for owner in (w/'leg40/blocks').glob('*/spark_*/owner.json'):
+for owner in (o for root in ('leg40/blocks','week41/blocks') for o in (w/root).glob('*/spark_*/owner.json')):
     if owner.parent.name+'.json' in [Path(a).name for a in allowed]:
         assert (owner.parent/'runner-exit.json').exists(), 'Earlier Spark dispatcher still active'
 with tarfile.open(p) as tar:

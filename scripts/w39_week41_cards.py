@@ -1,0 +1,83 @@
+"""Execute the registered, source-bound Round 41 units in the counted CPU lane."""
+
+import word_table_lane as lane
+
+
+def work(week, name, check):
+    out = week / "cards" / name
+    out.mkdir(exist_ok=True, parents=True)
+    if name == "TP157-atlas":
+        from w39_week41_atlas import atlas
+
+        return atlas(week, check)
+    if name.startswith("TP135-"):
+        from w39_week41_bursts import run
+
+        return run(week, name, check)
+    if name.startswith("TP137-"):
+        from w39_week41_awards import measure
+
+        return measure(week, name, check)
+    if name.startswith(("TP138-forum-", "TP159-TP138-forum-")):
+        from w39_week41_relative import measure
+
+        return measure(week, name, check)
+    if name in ("TP138-talk", "TP159-TP138-talk"):
+        from w39_week41_talk import measure
+
+        return measure(week, name, check)
+    if name.startswith("TP139-events-"):
+        from w39_week41_traits import measure
+
+        return measure(week, name, check)
+    if name.startswith("TP159-TP139-events-"):
+        from w39_week41_trait_rotations import measure
+
+        return measure(week, name, check)
+    if name.startswith("TP140-"):
+        from w39_week41_dyads import measure
+
+        return measure(week, name, check)
+    if name in ("TP142-gate", "TP143-gate", "TP144-gate"):
+        from w39_week41_agreement import measure
+
+        return measure(week, name, check)
+    if name == "TP146-made":
+        from w39_week41_votes import made
+
+        return made(week, check)
+    if name == "TP145-list":
+        from w39_week41_sources import value_words
+
+        return value_words(week, check)
+    if name == "TP148-check":
+        from w39_week41_sources import belonging
+
+        return belonging(week, check)
+    if name in ("TP158-TP141-support", "TP158-TP141-waves", "TP158-TP141-events"):
+        from w39_week41_worlds import measure
+
+        return measure(week, name, check)
+    if name in (
+        "TP141-support",
+        "TP159-TP141-support",
+        "TP141-waves",
+        "TP159-TP141-waves",
+    ):
+        from w39_week41_topics import measure
+
+        return measure(week, name, check)
+    if name == "TP149-guess":
+        job = week / "jobs/G37"
+        done = lane.read(job / "done.json")
+        reply = job / "blind-response.json"
+        if lane.pin(reply) != done["answerPin"]:
+            raise ValueError("G37 answer binding differs")
+        return {
+            "answerPin": done["answerPin"],
+            "model": done["model"],
+            "counted": False,
+            "response": lane.read(reply)["response"],
+            "promptPin": done["promptPin"],
+        }
+    raise ValueError("Unit does not have a bound implementation: " + name)
