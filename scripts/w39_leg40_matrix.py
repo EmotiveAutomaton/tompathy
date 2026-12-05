@@ -77,7 +77,7 @@ def measure(week, name, check):
         from w39_leg40_reverse import stories
 
         return stories(week, check)
-    if name in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-tags-events", "TP132-tags-reverse"):
+    if name in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-tags-events", "TP132-tags-stories", "TP132-tags-reverse"):
         from w39_leg40_matrix_shuffles import measure as matrix_shuffles
 
         return matrix_shuffles(week, check, name)

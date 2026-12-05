@@ -368,7 +368,7 @@ def reports(store, report):
                 r["limit"],
             )
         elif unit in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-story-atob", "TP132-story-btoa",
-                       "TP132-tags-events", "TP132-tags-reverse"):
+                       "TP132-tags-events", "TP132-tags-stories", "TP132-tags-reverse"):
             story = unit.endswith("-stories")
             halves = unit.startswith("TP132-story-")
             if halves:
@@ -381,6 +381,7 @@ def reports(store, report):
             ]
             yield emit(
                 (f"How often do shuffled story comparisons pass from half {unit[-4].upper()} to half {unit[-1].upper()}?" if halves
+                 else "How often do tag-retained chat-to-story comparisons pass after shuffling?" if unit == "TP132-tags-stories"
                  else f"How often do the tag-retained {'event-to-chat' if unit.endswith('-reverse') else 'chat-to-event'} comparisons survive shuffling?" if unit.startswith("TP132-tags-")
                  else "How often do the successful event-to-chat matrix comparisons survive shuffling?" if unit.endswith("-reverse")
                  else f"How often do the successful chat-to-{'stories' if story else 'events'} matrix comparisons meet their original rules after shuffling?"),

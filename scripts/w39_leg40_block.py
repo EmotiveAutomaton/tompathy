@@ -145,7 +145,7 @@ def source_receipts(name):
                       "../week-20261122/jobs/Q24b/author-03522/from-0/B/protocol.json",
                       "../week-20261122/Q24-roster-a.jsonl.gz", "jobs/Q24b/done.json",
                       "copies/blog-order.json"])
-    if name in ("TP132-tags-events", "TP132-tags-reverse"):
+    if name in ("TP132-tags-events", "TP132-tags-stories", "TP132-tags-reverse"):
         parent = name.replace("TP132", "TP131")
         paths.extend([*source_receipts(parent), f"cards/{parent}/result.json"])
     if name == "TP128-direct-spread":

@@ -32,20 +32,22 @@ def shuffled_order(blocks, size, seed):
 def measure(week, check, name):
     import op_factored as op
 
-    if name in ("TP132-tags-events", "TP132-tags-reverse"):
+    if name in ("TP132-tags-events", "TP132-tags-stories", "TP132-tags-reverse"):
         reversed_sources = name.endswith("-reverse")
+        stories = name.endswith("-stories")
         parent_file = week / "cards" / name.replace("TP132", "TP131") / "result.json"
         parent = lane.read(parent_file)
         op_pin = lane.pin(Path(op.__file__))
-        panels, counts = load_panels(week, False, True, False, check)
-        if counts != parent["counts"] or parent["operatorPin"] != op_pin or not parent["checksPassed"]:
+        panels, counts = load_panels(week, stories, True, False, check)
+        if (parent["card"] != parent_file.parent.name or counts != parent["counts"]
+                or parent["operatorPin"] != op_pin or not parent["checksPassed"]):
             raise ValueError("Tag-retained control requires its verified parent")
         order = (1, 0) if reversed_sources else (0, 1)
         eligible = {k: [kind for kind, call in cell["calls"].items() if call["retained"] == "met"]
                     for k, cell in parent["cells"].items()}
         return shuffled_fits(week, check, name, tuple(panels[i] for i in order), counts,
                              {k: v for k, v in eligible.items() if v}, lane.pin(parent_file),
-                             op_pin, .0039, 115, order, "movedRowsRangeFitTest")
+                             op_pin, .0013 if stories else .0039, 115, order, "movedRowsRangeFitTest")
     reverse = name == "TP132-matrix-reverse"
     source = {"TP132-matrix-events": "events", "TP132-matrix-stories": "stories", "TP132-matrix-reverse":"events"}[name]
     story = source == "stories"

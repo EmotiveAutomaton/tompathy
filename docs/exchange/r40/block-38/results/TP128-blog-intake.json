@@ -1,0 +1,33 @@
+{
+  "aggregate": {
+    "card": "TP128-blog-intake",
+    "counts": {
+      "authors": 5426,
+      "datedEligibleRowsInCappedOrder": 138829,
+      "eligibleAuthors": 852,
+      "eligibleAuthorsWithCompleteCappedOrder": 518,
+      "eligibleRows": 207306,
+      "rows": 372842,
+      "valid": 372824
+    },
+    "limit": "Coverage counts only. The Q45 chronological file keeps at most 200 openings per author. TP105(b) still needs its full parity order, 100-topic adjustment and rotated comparisons.",
+    "orderPin": "caee2d3858912c542da988663abde5b84e1585c694156a8ab83d36c4f12c1140",
+    "parts": [
+      207795,
+      33047,
+      297,
+      131703
+    ],
+    "rosterPin": "dd5579d130c2fa4b415e862c17aca6574cc78e7ec460d3c4fc45e542e60277fd",
+    "sourceReceipts": [
+      "9403c28730500a1e9a1f5597b4d1c19423774464ffb4d10c1c24de6b2148fcd2",
+      "ca713a9f5408fa3084412c50b9ec1589c06a947e9c144a8774406b73cd5132f1",
+      "73c4afbc18fe590d7f58bc31ffad2d3eed52636bcc478c022d0ef6783e5a5024"
+    ]
+  },
+  "armPin": "e03697797e6977bd2ccaecb38582f5bccfec13a01fc995b9089ac091c603b834",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "124882b591b16e974b7a53606ab5840fd37f3e3d4f7dafbeb8a461057d692f1e",
+  "unit": "TP128-blog-intake"
+}

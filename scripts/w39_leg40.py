@@ -239,6 +239,7 @@ def card(week, name, check):
         "TP132-partner": "own_cross",
         "TP132-competence": "own_cross",
         "TP132-tags-events": "factored",
+        "TP132-tags-stories": "factored",
         "TP132-tags-reverse": "factored",
         "TP131-tags-events": "factored keys_carry",
         "TP131-tags-reverse": "factored keys_carry",

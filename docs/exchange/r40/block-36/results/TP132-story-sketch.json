@@ -1,0 +1,65 @@
+{
+  "aggregate": {
+    "card": "TP132-story-sketch",
+    "counts": {
+      "allSentences": 49395,
+      "sentences": 25910,
+      "valid": {
+        "B": 25889,
+        "W": 25906
+      },
+      "writers": 2654
+    },
+    "draws": 200,
+    "limit": "Each draw exchanges intact channel-score sequences between equal-sized writer blocks. The same 200 draws apply to both readers and their agreed marks.",
+    "movedRowsRange": [
+      25110,
+      25599
+    ],
+    "operatorPin": "69b5f4b56babf3bb3024d8dc4fa79c804f4e5916b23f8d3557c0143bfacfa7ce",
+    "parentPin": "793a73db3fb5ba5738f4d4140ea426415a9322b2f27cad7662430cc392749ecd",
+    "rows": {
+      "stories/B": {
+        "sketch_beats_shuffles": {
+          "met": 50,
+          "missed": 28,
+          "undecided": 122
+        },
+        "sketch_beats_within_valence": {
+          "met": 17,
+          "missed": 56,
+          "undecided": 127
+        }
+      },
+      "stories/W": {
+        "sketch_beats_shuffles": {
+          "met": 35,
+          "missed": 34,
+          "undecided": 131
+        },
+        "sketch_beats_within_valence": {
+          "met": 13,
+          "missed": 58,
+          "undecided": 129
+        }
+      },
+      "stories/agreed": {
+        "sketch_beats_shuffles": {
+          "met": 34,
+          "missed": 42,
+          "undecided": 124
+        },
+        "sketch_beats_within_valence": {
+          "met": 15,
+          "missed": 77,
+          "undecided": 108
+        }
+      }
+    }
+  },
+  "armPin": "91e3289584a157db468431dca5aee009f0b6f96d4ada6fee923f168150b89761",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "3993f271df14dc0f01ea599853667e59b6e76c75b3d8e63c665e85da952c72eb",
+  "unit": "TP132-story-sketch"
+}

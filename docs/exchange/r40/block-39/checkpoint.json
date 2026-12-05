@@ -1,0 +1,82 @@
+{
+  "workstation_gpu": {
+    "block": 32,
+    "observedUTC": "2026-12-05T14:39:54.072393+00:00",
+    "sourceObservationPin": "207a64a82ffed93cfc148aff1680ab6c91691a28b83cc0ed4104f1b249781ce8",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "G33": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-05T14:39:47.381213+00:00",
+          "rows": 187721,
+          "total": 274346,
+          "valid": 187720
+        }
+      },
+      "G35": {
+        "state": "pending"
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-05T11:18:49.284225+00:00",
+    "sourceObservationPin": "2c5e965e5d1a086b175555f18a7324322f551f43bd3b8236ceced4142a75e55c",
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 37,
+    "observedUTC": "2026-12-05T14:39:54.072393+00:00",
+    "sourceObservationPin": "207a64a82ffed93cfc148aff1680ab6c91691a28b83cc0ed4104f1b249781ce8",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP132-tags-events": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true,
+        "verifiedCountedRelease": true
+      },
+      "TP132-tags-reverse": {
+        "state": "running",
+        "workerNative": true,
+        "countedLeaseHeld": true,
+        "progress": {
+          "completeShuffles": 24,
+          "totalShuffles": 200,
+          "testedCells": 25
+        }
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 39,
+    "observedUTC": "2026-12-05T14:45:47.629021+00:00",
+    "sourceObservationPin": "460ee6ac2651babd9b23d98b53de36f0726a078a393e480f9be2f4016178541b",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP132-tags-stories": {
+        "state": "running",
+        "workerNative": true
+      }
+    }
+  }
+}
