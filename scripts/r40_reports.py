@@ -179,6 +179,24 @@ def reports(store, report):
                               "Spearman with exact ties"], rows)
                        + "\n\nAn independent calculation ranked the integer numerator of the nine-scale variance. Floating-point standard deviations can separate mathematically equal spreads. Both implementations give the same estimates to three decimal places.",
                        "descriptive", f"The exact-tie estimates were {replay['byReader']['B']['exactTies']:.3f} for B and {replay['byReader']['W']['exactTies']:.3f} for W on the same {replay['commonWriters']} writers.", r["limit"])
+        elif unit == "TP128-blog-plain":
+            files.extend(["scripts/w39_leg40_blog_features.py", "scripts/w39_leg40_blog_slopes.py"])
+            rows = []
+            for ch, cell in r["tables"].items():
+                gain = cell["heldout"].get("pooled_minus_group_slopes", {})
+                dial = cell["dial"]
+                rows.append([ch, cell["counts"]["n_heldout"], f(gain.get("d")), f(gain.get("d_lo")),
+                             f(gain.get("d_hi")), cell["pooledVerdict"]["verdict"], dial.get("n", 0),
+                             f(dial.get("repeat_sb")), f(dial.get("sb_lo")), f(dial.get("sb_hi")),
+                             cell["dialVerdict"]["verdict"]])
+            yield emit("Do blog authors' feature slopes predict their held-out openings?",
+                       "The pooled personal slopes do not beat group slopes and no dial repeats at .5.",
+                       "Blog Authorship Corpus, saved B feature ratings and frozen channel heads.",
+                       f"{r['rows']:,} openings from {r['authors']:,} authors. Each author supplied at least 100 valid readings.",
+                       table(["Channel", "Held-out writers", "Gain", "Lower", "Upper", "Pooled verdict", "Repeat writers",
+                              "Corrected repeat", "Lower", "Upper", "Dial verdict"], rows),
+                       "unadjusted component", "These are the original-head estimates before topic adjustment and rotation.",
+                       r["limit"])
         elif unit == "TP128-blog-intake":
             files.append("scripts/w39_leg40_blog_features.py")
             c = r["counts"]
@@ -368,9 +386,11 @@ def reports(store, report):
                 r["limit"],
             )
         elif unit in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-story-atob", "TP132-story-btoa",
-                       "TP132-tags-events", "TP132-tags-stories", "TP132-tags-reverse"):
+                       "TP132-tags-events", "TP132-tags-stories", "TP132-tags-reverse",
+                       "TP132-tag-halves-atob", "TP132-tag-halves-btoa"):
             story = unit.endswith("-stories")
-            halves = unit.startswith("TP132-story-")
+            tag_halves = unit.startswith("TP132-tag-halves-")
+            halves = unit.startswith("TP132-story-") or tag_halves
             if halves:
                 files.append("scripts/w39_leg40_story_controls.py")
             files.append("scripts/w39_leg40_matrix_shuffles.py")
@@ -380,7 +400,8 @@ def reports(store, report):
                 for test, calls in kinds.items()
             ]
             yield emit(
-                (f"How often do shuffled story comparisons pass from half {unit[-4].upper()} to half {unit[-1].upper()}?" if halves
+                (f"How often do shuffled tag-retained story fits pass from {unit[-4].upper()} to {unit[-1].upper()}?" if tag_halves
+                 else f"How often do shuffled story comparisons pass from half {unit[-4].upper()} to half {unit[-1].upper()}?" if halves
                  else "How often do tag-retained chat-to-story comparisons pass after shuffling?" if unit == "TP132-tags-stories"
                  else f"How often do the tag-retained {'event-to-chat' if unit.endswith('-reverse') else 'chat-to-event'} comparisons survive shuffling?" if unit.startswith("TP132-tags-")
                  else "How often do the successful event-to-chat matrix comparisons survive shuffling?" if unit.endswith("-reverse")

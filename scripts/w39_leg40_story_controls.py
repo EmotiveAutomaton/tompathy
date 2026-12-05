@@ -46,13 +46,37 @@ def measure(week, name, check):
     proof = {"parentPin": lane.pin(path), "operatorPin": lane.pin(Path(op_factored.__file__))}
     if parent["card"] != "TP134-stories" or parent["operators"][0] != proof["operatorPin"]:
         raise ValueError("Original story matrix or operator differs")
-    tags = name == "TP131-story-halves"
+    tag_shuffle = name in ("TP132-tag-halves-atob", "TP132-tag-halves-btoa")
+    tags = name == "TP131-story-halves" or tag_shuffle
     panel, counts = held_panel(week, check, keep_tags=tags)
     half = story_halves(panel["writer"])
     halves = [subset(panel, part) for part in (half, ~half)]
     sizes = [len(np.unique(p["writer"])) for p in halves]
     if counts != parent["counts"] or sizes != [parent["writersA"], parent["writersB"]]:
         raise ValueError("Changed story panel or writer halves")
+    if tag_shuffle:
+        path = week / "cards/TP131-story-halves/result.json"
+        retained_parent = lane.read(path)
+        if (retained_parent["card"] != "TP131-story-halves" or not retained_parent["checksPassed"]
+                or retained_parent["counts"] != counts or retained_parent["parentPin"] != proof["parentPin"]
+                or retained_parent["operatorPin"] != proof["operatorPin"]):
+            raise ValueError("Tag-retained story parent differs")
+        direction, order = ("AtoB", (0, 1)) if name.endswith("-atob") else ("BtoA", (1, 0))
+        cells = {k.removeprefix(direction + "/"): v for k, v in retained_parent["cells"].items()
+                 if k.startswith(direction + "/")}
+        if cells.keys() != parent["matrix"].keys():
+            raise ValueError("Tag-retained story cells differ from the original matrix")
+        eligible = {}
+        for key, cell in cells.items():
+            base = parent["matrix"][key][direction]
+            if (not cell["controlPassed"] or (cell["nFit"], cell["nNew"]) != (base["n_fit"], base["n_new"])
+                    or {k: v["original"] for k, v in cell["calls"].items()} != base["calls"]):
+                raise ValueError("Story tag comparison differs from the registered fit")
+            kinds = [k for k, v in cell["calls"].items() if v["retained"] == "met"]
+            if kinds:
+                eligible[key] = kinds
+        return shuffled_fits(week, check, name, tuple(halves[i] for i in order), counts, eligible,
+                             lane.pin(path), proof["operatorPin"], .0013, 134, order, "movedRowsRangeFitTest")
     out = week / "cards" / name
     cells = {}
     for direction, order in (("AtoB", (0, 1)), ("BtoA", (1, 0))):

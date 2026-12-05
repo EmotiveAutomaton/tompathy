@@ -57,7 +57,7 @@ def suffix(path):
             yield None, row["id"], row["values"]["B-features"]
 
 
-def measure(week, check):
+def feature_sources(week):
     old = week.parent / "week-20261122"
     original = old / "Q24-return-20261127-a"
     cut = week.parent / "rapid-20261127/Q24b-return-cutoff"
@@ -70,6 +70,11 @@ def measure(week, check):
     sources = chain(compact(original, "9403c28730500a1e9a1f5597b4d1c19423774464ffb4d10c1c24de6b2148fcd2"),
                     compact(cut, "ca713a9f5408fa3084412c50b9ec1589c06a947e9c144a8774406b73cd5132f1"),
                     partial(old / "jobs/Q24b/author-03522/from-0/B", rp), suffix(job))
+    return roster, rp, sources, [lane.pin(p / "receipt.json") for p in (original, cut)] + [lane.pin(job / "done.json")]
+
+
+def measure(week, check):
+    roster, rp, sources, receipts = feature_sources(week)
     order = week / "copies/blog-order.json"
     proof = lane.read(order)
     chrono = order.parent / proof["file"]
@@ -107,7 +112,7 @@ def measure(week, check):
         raise ValueError("Incomplete or extra feature ledger")
     write(week / "cards/TP128-blog-intake/result.json", {
         "card": "TP128-blog-intake", "counts": dict(counts), "rosterPin": rp,
-        "orderPin": digest.hexdigest(), "sourceReceipts": [lane.pin(p / "receipt.json") for p in (original, cut)] + [lane.pin(job / "done.json")],
+        "orderPin": digest.hexdigest(), "sourceReceipts": receipts,
         "parts": [207795, 33047, 297, 131703], "limit": "Coverage counts only. The Q45 chronological file keeps at most 200 openings per author. TP105(b) still needs its full parity order, 100-topic adjustment and rotated comparisons.",
     })
     return 0

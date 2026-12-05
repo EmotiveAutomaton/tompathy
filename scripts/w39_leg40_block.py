@@ -138,6 +138,10 @@ CONF = reg.WEEK / "blocks/11/spark.conf"
 
 def source_receipts(name):
     paths = list(REFERENCE.get(name, []))
+    if name == "TP128-blog-plain":
+        paths.extend([*source_receipts("TP128-blog-intake"), "cards/TP128-blog-intake/result.json",
+                      "leg40/inputs/TP105b-workstation-date-parity.lsb", "../rapid-20261127/TP61-vectors-b/receipt.json",
+                      "copies/carry/manifest.json"])
     if name == "TP128-blog-intake":
         paths.extend(["../week-20261122/Q24-return-20261127-a/receipt.json",
                       "../rapid-20261127/Q24b-return-cutoff/receipt.json",
@@ -155,6 +159,8 @@ def source_receipts(name):
     if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa", "TP132-story-sketch"):
         paths.extend([*REFERENCE["TP134-stories"], "cards/TP134-stories/result.json",
                       "../day-20261128/archive-b/jobs/Q30/receipt.json"])
+    if name in ("TP132-tag-halves-atob", "TP132-tag-halves-btoa"):
+        paths.extend([*source_receipts("TP131-story-halves"), "cards/TP131-story-halves/result.json"])
     if name == "TP131-tags-stories":
         paths.extend([*REFERENCE["TP115-stories"],"cards/TP115-stories/result.json"])
     if name in ("TP132-matrix-reverse", "TP131-tags-reverse"):

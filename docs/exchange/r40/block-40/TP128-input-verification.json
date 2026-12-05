@@ -1,0 +1,24 @@
+{
+  "openingOccurrences": 372842,
+  "authors": 5426,
+  "evenRank": 187789,
+  "oddRank": 185053,
+  "matchedCappedOpeningOrder": 304365,
+  "datedOpeningsOutsideCap": 68477,
+  "rosterPin": "dd5579d130c2fa4b415e862c17aca6574cc78e7ec460d3c4fc45e542e60277fd",
+  "workstationJoinPin": "064487dc476c28fa177dde22dc16f49a8d193ab1f5b64088d8ffbdbc30171569",
+  "cappedOrderPin": "e11fd8c64bc579495271a3d7096fa26a5ed53ed56ab931a5b275e60e3f531785",
+  "packedParityPin": "a2383b1e704ffb4beb120bfbf550c3fc111a61ab06cba85185aa5d2e3db93a64",
+  "packedBytes": 46606,
+  "method": "Sort eligible dated openings within author by date and opening ID. Start each author at rank zero. Pack rank modulo two in the original Q24 occurrence order, least significant bit first.",
+  "scope": "Private parity file held on workstation. No private rows transferred and no slope fitted.",
+  "sparkSources": {
+    "vectorReceipt": "258d14c8405973cb7db874895a18a46e054241c3638e89d39bf73aef7941f02d",
+    "originalDateHalves": "325e50a56fd4d84da7d58321c39a88567e5907770bdaaa1b7ba064442710eff2",
+    "topicReceipt": "088fe4bf748bc79c1ba1ca3572a56d5056636431196047716f7b9ebcbbfa606d",
+    "topics0": "2ef641fe6dd9dccbcde60dabc2ae8631130a518e85e7aec9c7bc4a23810abb9e",
+    "topics1": "43314bc5b19aac68a10d02e6bb634d3000a8a1b7502f56b84f6b8d22702d48ea"
+  },
+  "sparkHasOriginalVectors": true,
+  "sparkTopicExport": "The verified fold exports contain author summaries and topic sizes. They omit per-opening assignments. The earlier TP61 date halves use whole dates and hash order within half."
+}

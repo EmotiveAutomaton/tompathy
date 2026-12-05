@@ -1,0 +1,32 @@
+{
+  "queuePin": "73dc4ea60deeffd35783df3d4a2ef5d3fbbe5b961a1e6ba206581ab2ccec2cd5",
+  "state": "prepared",
+  "priorUnarmedPlan": 40,
+  "supersedesUnarmedQueuePin": "46791d96153f3bc0bee63b84450a0742a03985c3f07cb7a5da657a009c95a965",
+  "orderedUnits": [
+    "TP128-blog-plain",
+    "TP132-tag-halves-atob",
+    "TP132-tag-halves-btoa"
+  ],
+  "maskDelivery": {
+    "sha256": "a2383b1e704ffb4beb120bfbf550c3fc111a61ab06cba85185aa5d2e3db93a64",
+    "bytes": 46606,
+    "ownerOnly": true
+  },
+  "registeredChronologyRows": 372842,
+  "matchedCappedRows": 304365,
+  "remainingTopicWork": "Bind the original TP80 two-fold K=100 residual calculation to the original fold exports before using adjusted scores. Keep rotation bands and whole-writer intervals separate from the plain component.",
+  "checks": [
+    "100 valid readings required per author; missing answers preserve original date parity",
+    "Pleasantness minus unpleasantness; repeated content retains occurrence weight",
+    "Changed author binding rejected",
+    "Constructed writer slopes met held-out and corrected-repeat rules using the supplied operator",
+    "Both tag-retained directions use their original disjoint writers, .0013 margin and the same within-half permutations",
+    "Unverified sensitivity parent rejected"
+  ],
+  "storyTagParentPin": "77a03764f337cbc28d04badf14e4baa553dd93048867a3c44f83c22e16d7d8fe",
+  "eligibleStoryComparisons": {
+    "AtoB": 18,
+    "BtoA": 12
+  }
+}

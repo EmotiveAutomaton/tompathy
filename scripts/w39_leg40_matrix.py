@@ -37,6 +37,10 @@ def as_keys(panel):
 
 def measure(week, name, check):
     use_operators(week)
+    if name == "TP128-blog-plain":
+        from w39_leg40_blog_slopes import measure as blog_slopes
+
+        return blog_slopes(week, check)
     if name == "TP128-blog-intake":
         from w39_leg40_blog_features import measure as blog_intake
 
@@ -45,7 +49,8 @@ def measure(week, name, check):
         from w39_leg40_spread import measure as direct_spread
 
         return direct_spread(week, check)
-    if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa", "TP132-story-sketch"):
+    if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa", "TP132-story-sketch",
+                "TP132-tag-halves-atob", "TP132-tag-halves-btoa"):
         from w39_leg40_story_controls import measure as story_controls
 
         return story_controls(week, name, check)
