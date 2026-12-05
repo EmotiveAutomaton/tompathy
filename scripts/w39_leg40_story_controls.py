@@ -7,7 +7,7 @@ import word_table_lane as lane
 from day_need import NEEDS
 from w39_leg40 import write
 from w39_leg40_matrix_shuffles import shuffled_fits
-from w39_leg40_matrix_variants import retained
+from w39_leg40_matrix_variants import retained, shuffled
 from w39_leg40_reverse import story_halves
 from w39_story_keys import held_panel
 
@@ -26,6 +26,23 @@ def measure(week, name, check):
 
     path = week / "cards/TP134-stories/result.json"
     parent = lane.read(path)
+    if name == "TP132-story-sketch":
+        import op_sign_match
+
+        proof = {"parentPin": lane.pin(path), "operatorPin": lane.pin(Path(op_sign_match.__file__))}
+        if parent["card"] != "TP134-stories" or parent["operators"][1] != proof["operatorPin"]:
+            raise ValueError("Story sketch source or operator differs")
+        data, counts = held_panel(week, check, include_scores=True)
+        if counts != parent["counts"]:
+            raise ValueError("Changed story sketch roster")
+        reference = {"tables": {"stories/" + role: {"result": {"n_writers": v["writers"]},
+                       "verdicts": {test: {"word": word} for test, word in v["calls"].items()}}
+                       for role, v in parent["sketch"].items()}}
+        out = week / "cards" / name
+        result = shuffled([data], reference, out, proof, list(range(list(NEEDS).index("none"))),
+                          check, sources=("stories",), source_seed=134)
+        write(out / "result.json", {"card": name, **proof, "counts": counts, **result})
+        return 0
     proof = {"parentPin": lane.pin(path), "operatorPin": lane.pin(Path(op_factored.__file__))}
     if parent["card"] != "TP134-stories" or parent["operators"][0] != proof["operatorPin"]:
         raise ValueError("Original story matrix or operator differs")

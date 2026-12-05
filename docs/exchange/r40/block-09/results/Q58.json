@@ -1,0 +1,37 @@
+{
+  "aggregate": {
+    "activeSeconds": 102957.91834268998,
+    "armRowsPin": "83e2d6de17fce830a5766dd57ba0d4988eea81d420658123003c236e7fb5bdc6",
+    "finished": "2026-12-05T11:00:27.425369+00:00",
+    "gpuReleasedOrReassigned": true,
+    "host": "spark",
+    "job": "Q58",
+    "model": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+    "nativeExit": true,
+    "orderedInputPin": "e2f334d6730b07d74eb9f83167cdbcecb784daf6d7089a1865eaaa8452c88da9",
+    "parkedPin": "d59680a6a5c5f64609fe03afd7b0abb4204cdb51c100e6b12e91107237f45795",
+    "parkedRows": 3962,
+    "prefixCounts": {
+      "ahead": 19851,
+      "landed": 53406,
+      "neither": 1002
+    },
+    "prefixPin": "465433be4db64497a93ed683e0f7edee36e98c5b28968af52ace154dc8c4889a",
+    "prefixRows": 74259,
+    "protocolPin": "16acfe42437a706b445a0410071b9e4fe4d5069ed46e7ae8d5f63b90f467848a",
+    "responseCounts": {
+      "ahead": 78379,
+      "landed": 221569,
+      "neither": 4398
+    },
+    "rows": 304346,
+    "rowsPin": "f3fac05f1abbf6736f14303b9f68c00194fedc580b1add779112a69b9ade59e4",
+    "sourceBinding": "7ad8ee88bfb100fba955374db8e92e0f70f3652b2b343d71028df3d8f5d24eb9",
+    "valid": 304346
+  },
+  "armPin": "0063e914ffa2fbb45d134f398dad81c025152beadc3597abe7a41ce3d59f7db1",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "7365aaaa38867249177913409580e0d94991eea7cfdd96476a47fda30d8353b9",
+  "unit": "Q58"
+}

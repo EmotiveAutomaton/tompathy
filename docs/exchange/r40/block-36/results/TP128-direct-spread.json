@@ -1,0 +1,54 @@
+{
+  "aggregate": {
+    "card": "TP128-direct-spread",
+    "limit": "A wide spread can reflect scale use. Direct reader judgments have no rotatable head. Seven named scales have fixed matches and two lack them. The nine-head rotated comparison remains unavailable.",
+    "namedScales": [
+      "worry",
+      "anger",
+      "disgust",
+      "fear",
+      "anxiety",
+      "sadness",
+      "happiness",
+      "relaxation",
+      "desire"
+    ],
+    "reports": 6693,
+    "rotatedBand": null,
+    "scope": "Each writer contributes once. Average the two reader forms within wave, then the three waves equally for each named scale. Take the population standard deviation across nine scale means. Require complete truth and both forms in all three waves for each reader separately.",
+    "sourcePins": {
+      "G21": "d678014ed550645b62dbe53ba4383a360cafab02ef5b402a8523d337ee9779f7",
+      "Q40": "bb533b61fb4e08bffe28ad36dee68f3c7587435ee2129185828be269a284354f"
+    },
+    "tables": {
+      "B": {
+        "estimate": 0.29865989849313296,
+        "excludedWriters": 188,
+        "interval": [
+          0.23685765135983766,
+          0.3603650294946544
+        ],
+        "rows": 964,
+        "validDraws": 2000,
+        "writers": 964
+      },
+      "W": {
+        "estimate": 0.2734261120347753,
+        "excludedWriters": 188,
+        "interval": [
+          0.21391161257616922,
+          0.3342633251825565
+        ],
+        "rows": 964,
+        "validDraws": 2000,
+        "writers": 964
+      }
+    },
+    "writers": 1152
+  },
+  "armPin": "91e3289584a157db468431dca5aee009f0b6f96d4ada6fee923f168150b89761",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "a2fbdf46eddf14400bf4f42152547b6b191955f074cf737887ece10d1c0c979a",
+  "unit": "TP128-direct-spread"
+}

@@ -160,13 +160,44 @@ def reports(store, report):
                        f"The independent additive control matched in {sum(c['controlPassed'] for c in cells.values())}/{len(cells)} fits.",
                        "descriptive" if r["checksPassed"] else "unchecked",
                        f"{changes} of {n} {kind} matrix verdicts changed when tag directions were retained.", r["limit"])
-        elif unit == "TP132-sketch":
+        elif unit == "TP128-direct-spread":
+            files.extend(["scripts/w39_leg40_spread.py", "scripts/w39_worry_followup.py"])
+            replay_path = path.split("/results/")[0] + "/spread-verification.json"
+            replay = json.loads(store.read(replay_path))
+            if replay["sourceReceiptPin"] != package["sourceReceiptPin"]:
+                raise ValueError("The spread replay refers to different original estimates")
+            files.append(replay_path)
+            rows = [[k, v["writers"], v["excludedWriters"], f(v["estimate"]),
+                     f"[{f(v['interval'][0])}, {f(v['interval'][1])}]", v["validDraws"],
+                     f(replay["byReader"][k]["exactTies"])]
+                    for k, v in r["tables"].items()]
+            yield emit("Does spread across nine writer ratings track spread across the reader’s judgments?",
+                       "Compare the nine named scales across people using separate reader B and W estimates.",
+                       "Real World Worry Waves, CC BY 4.0. " + r["scope"],
+                       f"{r['reports']:,} long and short reports from {r['writers']:,} writers before filtering.",
+                       table(["Reader", "Writers", "Excluded", "Original Spearman", "Original 95% writer interval", "Valid resamples",
+                              "Spearman with exact ties"], rows)
+                       + "\n\nAn independent calculation ranked the integer numerator of the nine-scale variance. Floating-point standard deviations can separate mathematically equal spreads. Both implementations give the same estimates to three decimal places.",
+                       "descriptive", f"The exact-tie estimates were {replay['byReader']['B']['exactTies']:.3f} for B and {replay['byReader']['W']['exactTies']:.3f} for W on the same {replay['commonWriters']} writers.", r["limit"])
+        elif unit == "TP128-blog-intake":
+            files.append("scripts/w39_leg40_blog_features.py")
+            c = r["counts"]
+            yield emit("How many blog authors supplied at least 100 valid feature readings?",
+                       "Bind all four saved segments to the original author and opening order before counting.",
+                       "Blog Authorship Corpus. The saved reader B feature answers are used in place.",
+                       f"{c['authors']:,} authors with {c['rows']:,} opening records.",
+                       table(["Coverage", "Count"], [[k,v] for k,v in c.items()]),
+                       "coverage", f"{c['eligibleAuthors']:,} authors supplied at least 100 valid openings.", r["limit"])
+        elif unit in ("TP132-sketch","TP132-story-sketch"):
             files.append("scripts/w39_leg40_matrix_variants.py")
+            if unit == "TP132-story-sketch":
+                files.append("scripts/w39_leg40_story_controls.py")
             rows = [[k, test, *[words.get(word, 0) for word in ("met", "missed", "undecided", "void")]]
                     for k, calls in r["rows"].items() for test, words in calls.items()]
             yield emit("How often does the sign sketch clear its original tests after shuffling?",
                        "Repeat the identical comparison for every source and reader call originally met.",
-                       "EmpatheticDialogues (CC BY-NC) and Crowd-enVENT (CC BY 4.0).",
+                       "Recalled Hippocorpus stories (held release, no licence stated)." if unit == "TP132-story-sketch"
+                       else "EmpatheticDialogues (CC BY-NC) and Crowd-enVENT (CC BY 4.0).",
                        f"{len(rows)} initially met comparisons and 200 within-source shuffles per comparison.",
                        table(["Panel and reader", "Original test", "Met", "Missed", "Undecided", "Void"], rows),
                        "descriptive", f"{sum(v[2] for v in rows)} of {200*len(rows)} shuffled comparisons cleared their original rule.",
@@ -336,7 +367,8 @@ def reports(store, report):
                 + " ".join(f"{k} met both ways in {agreements[k]} cells." for k in kinds),
                 r["limit"],
             )
-        elif unit in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-story-atob", "TP132-story-btoa"):
+        elif unit in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-story-atob", "TP132-story-btoa",
+                       "TP132-tags-events", "TP132-tags-reverse"):
             story = unit.endswith("-stories")
             halves = unit.startswith("TP132-story-")
             if halves:
@@ -348,7 +380,8 @@ def reports(store, report):
                 for test, calls in kinds.items()
             ]
             yield emit(
-                (f"How often do the successful story matrix comparisons survive shuffling when fitting on half {unit[-4].upper()} and testing on half {unit[-1].upper()}?" if halves
+                (f"How often do shuffled story comparisons pass from half {unit[-4].upper()} to half {unit[-1].upper()}?" if halves
+                 else f"How often do the tag-retained {'event-to-chat' if unit.endswith('-reverse') else 'chat-to-event'} comparisons survive shuffling?" if unit.startswith("TP132-tags-")
                  else "How often do the successful event-to-chat matrix comparisons survive shuffling?" if unit.endswith("-reverse")
                  else f"How often do the successful chat-to-{'stories' if story else 'events'} matrix comparisons meet their original rules after shuffling?"),
                 "Refit each eligible comparison after 200 independent within-source permutations of the criterion.",
@@ -868,6 +901,15 @@ def reports(store, report):
                 "131,696 of 131,703 continuation answers were valid.",
                 "Coverage alone establishes no scientific reader result.",
             )
+        elif unit == "Q58":
+            files.append("scripts/w39_leg40_gpu.py")
+            yield emit("How much of the registered blog timing roster did reader B complete?",
+                       "Score the signed-roster openings first and preserve the saved prefix on resumption.",
+                       "Blog Authorship Corpus. One reader-marked timing class per opening.",
+                       f"{r['valid']:,} valid of {r['rows']:,} openings, including the first {r['prefixRows']:,}.",
+                       table(["Timing class", "All openings", "Signed prefix"], [[k,v,r["prefixCounts"].get(k,0)] for k,v in r["responseCounts"].items()]),
+                       "coverage", "The original order, both saved prefixes, all timing answers and the released GPU lease were verified.",
+                       "These counts describe reader B’s timing judgments. A filler supplies no independent timing labels.")
         elif unit == "Q57":
             yield emit(
                 "Which TP120 openings have the full frozen measurements?",

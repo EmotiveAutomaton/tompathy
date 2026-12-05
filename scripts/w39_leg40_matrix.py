@@ -37,7 +37,15 @@ def as_keys(panel):
 
 def measure(week, name, check):
     use_operators(week)
-    if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa"):
+    if name == "TP128-blog-intake":
+        from w39_leg40_blog_features import measure as blog_intake
+
+        return blog_intake(week, check)
+    if name == "TP128-direct-spread":
+        from w39_leg40_spread import measure as direct_spread
+
+        return direct_spread(week, check)
+    if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa", "TP132-story-sketch"):
         from w39_leg40_story_controls import measure as story_controls
 
         return story_controls(week, name, check)
@@ -69,7 +77,7 @@ def measure(week, name, check):
         from w39_leg40_reverse import stories
 
         return stories(week, check)
-    if name in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse"):
+    if name in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-tags-events", "TP132-tags-reverse"):
         from w39_leg40_matrix_shuffles import measure as matrix_shuffles
 
         return matrix_shuffles(week, check, name)

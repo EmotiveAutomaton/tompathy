@@ -1,0 +1,35 @@
+{
+  "sourceReceiptPin": "a2fbdf46eddf14400bf4f42152547b6b191955f074cf737887ece10d1c0c979a",
+  "byReader": {
+    "B": {
+      "writers": 964,
+      "original": 0.29865989849313296,
+      "independentFloat": 0.29862044161657864,
+      "exactTies": 0.29864353312884645,
+      "distinctExactSpreads": [
+        591,
+        812
+      ],
+      "distinctFloatSpreads": [
+        684,
+        865
+      ]
+    },
+    "W": {
+      "writers": 964,
+      "original": 0.2734261120347753,
+      "independentFloat": 0.273381296819455,
+      "exactTies": 0.2734293083393513,
+      "distinctExactSpreads": [
+        591,
+        873
+      ],
+      "distinctFloatSpreads": [
+        684,
+        897
+      ]
+    }
+  },
+  "commonWriters": 964,
+  "method": "Six equally weighted texts per writer. Rank the integer numerator of across-scale variance to preserve exact ties. Compare to population spread evaluated in floating point."
+}

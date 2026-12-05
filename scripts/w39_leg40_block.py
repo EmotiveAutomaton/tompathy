@@ -138,7 +138,21 @@ CONF = reg.WEEK / "blocks/11/spark.conf"
 
 def source_receipts(name):
     paths = list(REFERENCE.get(name, []))
-    if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa"):
+    if name == "TP128-blog-intake":
+        paths.extend(["../week-20261122/Q24-return-20261127-a/receipt.json",
+                      "../rapid-20261127/Q24b-return-cutoff/receipt.json",
+                      "../week-20261122/jobs/Q24b/failed.json",
+                      "../week-20261122/jobs/Q24b/author-03522/from-0/B/protocol.json",
+                      "../week-20261122/Q24-roster-a.jsonl.gz", "jobs/Q24b/done.json",
+                      "copies/blog-order.json"])
+    if name in ("TP132-tags-events", "TP132-tags-reverse"):
+        parent = name.replace("TP132", "TP131")
+        paths.extend([*source_receipts(parent), f"cards/{parent}/result.json"])
+    if name == "TP128-direct-spread":
+        paths.extend(["sources/real-world-worry-waves.json", "cards/TP94f/result.json",
+                      "cards/TP107a/result.json", "jobs/Q40/real-world-worry-waves/done.json",
+                      "jobs/G21/real-world-worry-waves/done.json"])
+    if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa", "TP132-story-sketch"):
         paths.extend([*REFERENCE["TP134-stories"], "cards/TP134-stories/result.json",
                       "../day-20261128/archive-b/jobs/Q30/receipt.json"])
     if name == "TP131-tags-stories":

@@ -1,0 +1,88 @@
+{
+  "workstation_gpu": {
+    "block": 32,
+    "observedUTC": "2026-12-05T11:18:49.284225+00:00",
+    "sourceObservationPin": "2c5e965e5d1a086b175555f18a7324322f551f43bd3b8236ceced4142a75e55c",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "G33": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-05T11:18:45.291673+00:00",
+          "rows": 159401,
+          "total": 274346,
+          "valid": 159400
+        }
+      },
+      "G35": {
+        "state": "pending"
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-05T11:18:49.284225+00:00",
+    "sourceObservationPin": "2c5e965e5d1a086b175555f18a7324322f551f43bd3b8236ceced4142a75e55c",
+    "dispatcherNative": false,
+    "dispatcherReleased": true,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 37,
+    "observedUTC": "2026-12-05T11:30:20.665893+00:00",
+    "sourceObservationPin": "74314cb49f7c302df08b3bbbe6209754783564c630d8c32754d9b4efd87535fc",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP132-tags-events": {
+        "state": "running",
+        "workerNative": true,
+        "countedLeaseHeld": true,
+        "progress": {
+          "completeShuffles": 8,
+          "totalShuffles": 200,
+          "testedCells": 24
+        }
+      },
+      "TP132-tags-reverse": {
+        "state": "pending"
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 36,
+    "observedUTC": "2026-12-05T11:30:20.665893+00:00",
+    "sourceObservationPin": "74314cb49f7c302df08b3bbbe6209754783564c630d8c32754d9b4efd87535fc",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP128-direct-spread": {
+        "state": "done",
+        "nativeExited": true
+      },
+      "TP132-story-sketch": {
+        "state": "running",
+        "workerNative": true,
+        "progress": {
+          "completeShuffles": 21,
+          "totalShuffles": 200,
+          "testedCells": 3
+        }
+      }
+    }
+  }
+}

@@ -55,7 +55,7 @@ def retained(panels, parent, out, proof, levels, check):
             "limit": "The comparison changes the tag directions only. Intervals hold fitted weights fixed."}
 
 
-def shuffled(panels, parent, out, proof, levels, check):
+def shuffled(panels, parent, out, proof, levels, check, *, sources=("chat", "events"), source_seed=116):
     import op_sign_match
 
     moved = []
@@ -66,7 +66,7 @@ def shuffled(panels, parent, out, proof, levels, check):
     totals = {k: {test: Counter() for test in variants} for k, variants in eligible.items() if variants}
     for draw in range(200):
         check()
-        orders = [shuffled_order(g, len(p["writer"]), [23, 132, 116, draw, s])
+        orders = [shuffled_order(g, len(p["writer"]), [23, 132, source_seed, draw, s])
                   for s, (g, p) in enumerate(zip(groups, panels, strict=True))]
         moved.append([int(np.sum(order != np.arange(len(order)))) for order in orders])
         file = out / "draws" / f"{draw:03}.json"
@@ -76,7 +76,7 @@ def shuffled(panels, parent, out, proof, levels, check):
         for k, tests in totals.items():
             check()
             source, role = k.split("/")
-            s = ("chat", "events").index(source)
+            s = sources.index(source)
             panel = panels[s]
             if k not in saved["cells"]:
                 labels = panel["labels"]
@@ -84,7 +84,8 @@ def shuffled(panels, parent, out, proof, levels, check):
                 valence = {ch: (1 if ch in ("SEEKING", "PLAY", "CARE", "LUST", "PRIDE") else -1) for ch in labels}
                 r = op_sign_match.run(scores, keys[s][role], levels, sketch(labels), labels, panel["writer"],
                                       valence=valence, n_shuffle=1000, B=2000, seed=23)
-                if any(r[field] != parent["tables"][k]["result"][field] for field in ("n_texts", "n_writers")):
+                reference = parent["tables"][k]["result"]
+                if any(r[field] != reference[field] for field in ("n_texts", "n_writers") if field in reference):
                     raise ValueError("Sketch shuffle changed the parent sample")
                 saved["cells"][k] = {test: op_sign_match.verdict(r, test)["word"] for test in tests}
                 write(file, saved)
@@ -93,6 +94,9 @@ def shuffled(panels, parent, out, proof, levels, check):
             for test, word in saved["cells"][k].items():
                 tests[test][word] += 1
         write(out / "progress.json", {"completeShuffles": draw + 1, "totalShuffles": 200, "testedCells": len(totals)})
+    if sources == ("stories",):
+        return {"draws": 200, "rows": totals, "movedRowsRange": [int(np.min(moved)), int(np.max(moved))],
+                "limit": "Each draw exchanges intact channel-score sequences between equal-sized writer blocks. The same 200 draws apply to both readers and their agreed marks."}
     return {"draws": 200, "rows": totals, "movedRowsRangeChatEvents": [np.min(moved, axis=0).tolist(), np.max(moved, axis=0).tolist()],
             "limit": "These shuffles exchange whole channel-score profiles among writers with equal numbers of texts within each source. Only chat B and W decide the original sketch verdict."}
 
