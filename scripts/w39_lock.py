@@ -1,11 +1,11 @@
-"""Shared cutoff for new Round 39 and Round 40 runner snapshots."""
+"""Shared cutoff for registered weekly runner snapshots."""
 
 import os
 import shutil
 import time
 from pathlib import Path
 
-END = 1796659200
+END = 1797264000
 BLOCK_SECONDS = 6 * 3600
 
 

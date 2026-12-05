@@ -12,17 +12,20 @@ PACKET_PIN = "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e"
 HANDOFF_PIN = "0d706c455c4b6e7362907afb143c74de9158606a90d51aa29d4c404d4a217cbb"
 
 
-def unpack(week, archive):
+def unpack(week, archive, *, pin=BUNDLE_PIN, folder="bundle40", prefix="PREFLIGHT_2026-12-03",
+           handoff="THEORY_HANDOFF_R40.md", handoff_pin=HANDOFF_PIN):
     blob = archive.read_bytes()
-    if hashlib.sha256(blob).hexdigest() != BUNDLE_PIN:
-        raise ValueError("Round 40 bundle hash differs")
-    target = week.resolve() / "bundle40"
+    if hashlib.sha256(blob).hexdigest() != pin:
+        raise ValueError("Curator bundle hash differs")
+    target = week.resolve() / folder
+    if target.resolve() != target:
+        raise ValueError("Redirected bundle directory")
     files = {}
     with zipfile.ZipFile(io.BytesIO(blob)) as z:
         for member in z.infolist():
             name = PurePosixPath(member.filename)
             if (
-                name.parts[0] != "PREFLIGHT_2026-12-03"
+                name.parts[0] != prefix
                 or ".." in name.parts
                 or "\\" in member.filename
                 or ":" in member.filename
@@ -31,7 +34,7 @@ def unpack(week, archive):
                 raise ValueError("Unexpected bundle member")
             if member.is_dir():
                 continue
-            rel = name.relative_to("PREFLIGHT_2026-12-03")
+            rel = name.relative_to(prefix)
             path = target / rel
             if not path.resolve().is_relative_to(target) or rel in files:
                 raise ValueError("Duplicate or external bundle path")
@@ -44,7 +47,7 @@ def unpack(week, archive):
             else:
                 with path.open("xb") as f:
                     f.write(data)
-    if files[PurePosixPath("THEORY_HANDOFF_R40.md")] != HANDOFF_PIN:
+    if files[PurePosixPath(handoff)] != handoff_pin:
         raise ValueError("Handoff differs from the bundle")
     print(
         f"{len(files)} bundle files verified, {len(list((target / 'ops').glob('op_*.py')))} operators"

@@ -74,13 +74,13 @@ def write(path, value):
     lane.write(path, value)
 
 
-def selftests(week, check):
+def selftests(week, check, *, install=use_operators, dest_folder="leg40", bundle=BUNDLE_PIN, count=14):
     import contextlib
     import io
     import traceback
 
-    folder = use_operators(week)
-    dest = week / "leg40/selftests"
+    folder = install(week)
+    dest = week / dest_folder / "selftests"
     dest.mkdir(exist_ok=True, parents=True)
     results = {}
     for file in sorted(folder.glob("op_*.py")):
@@ -111,11 +111,11 @@ def selftests(week, check):
             )
             write(result_file, r)
         results[key] = r
-    if len(results) != 14:
+    if len(results) != count:
         raise ValueError("Bundle operator count differs")
     write(
         dest / "result.json",
-        {"bundle": BUNDLE_PIN, "operators": results, "at": lane.now()},
+        {"bundle": bundle, "operators": results, "at": lane.now()},
     )
     return 0
 
