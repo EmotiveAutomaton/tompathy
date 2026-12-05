@@ -128,9 +128,21 @@ def reports(store, report):
                 "descriptive", "Both readers gave negative within-writer estimates. The full B slope was −.1704. "
                 "The between-writer interval included zero.", r["limit"] + " Timing agreement was .5735 against the .60 confirmation rule.",
             )
-        elif unit in ("TP131-tags-events", "TP131-tags-stories"):
+        elif unit in ("TP131-tags-events", "TP131-tags-stories", "TP131-story-halves", "TP131-tags-reverse"):
             files.append("scripts/w39_leg40_matrix_variants.py")
-            story = unit.endswith("-stories")
+            source = "EmpatheticDialogues chat situations (CC BY-NC) and Crowd-enVENT recalled events (CC BY 4.0)."
+            panel, fit_label, test_label, kind = "chat-to-event", "Chat fit", "Event test", "event"
+            comparisons = "Repeat all four original comparisons with the tag directions retained."
+            if unit == "TP131-story-halves":
+                files.append("scripts/w39_leg40_story_controls.py")
+                source = "Recalled Hippocorpus stories (held release, no licence stated). The two original halves each contain 1,327 writers."
+                panel, fit_label, test_label, kind = "writer-split story", "Fit", "Test", "story"
+            elif unit == "TP131-tags-stories":
+                source = "EmpatheticDialogues chat situations (CC BY-NC) and recalled Hippocorpus stories (held release, no licence stated)."
+                panel, test_label, kind = "chat-to-story", "Story test", "story"
+            elif unit == "TP131-tags-reverse":
+                panel, fit_label, test_label = "event-to-chat", "Event fit", "Chat test"
+                comparisons = "Repeat the original comparisons at their registered margins, including the stricter .0013 product margin."
             cells, rows, changes = r["cells"], [], 0
             for k, cell in cells.items():
                 calls = cell["calls"]
@@ -140,15 +152,14 @@ def reports(store, report):
                              f(cell["skills"]["skill_PROD"]), f(cell["skills"]["skill_FREE"]),
                              ", ".join(f"{test} ({calls[test]['original']} → {calls[test]['retained']})" for test in changed) or "none"])
             n = sum(len(c["calls"]) for c in cells.values())
-            yield emit("Which chat-to-story matrix verdicts change when tag directions are retained?" if story else "Which chat-to-event matrix verdicts change when tag directions are retained?",
-                       "Repeat all four original comparisons with the tag directions retained.",
-                       "EmpatheticDialogues chat situations (CC BY-NC) and recalled Hippocorpus stories (held release, no licence stated)." if story else "EmpatheticDialogues chat situations (CC BY-NC) and Crowd-enVENT recalled events (CC BY 4.0).",
+            yield emit(f"Which {panel} matrix verdicts change when tag directions are retained?",
+                       comparisons, source,
                        f"{len(cells)} reader and channel fits with {n} verdict comparisons.",
-                       table(["Reader/channel", "Chat fit", "Story test" if story else "Event test", "Additive", "Product", "Free", "Changed verdicts"], rows)
+                       table(["Direction/reader/channel" if unit == "TP131-story-halves" else "Reader/channel", fit_label, test_label, "Additive", "Product", "Free", "Changed verdicts"], rows)
                        + "\n\nSkills are held-out Spearman correlations. The aggregate gives the skills, intervals and individual verdicts. "
                        f"The independent additive control matched in {sum(c['controlPassed'] for c in cells.values())}/{len(cells)} fits.",
                        "descriptive" if r["checksPassed"] else "unchecked",
-                       f"{changes} of {n} {'story' if story else 'event'} matrix verdicts changed when tag directions were retained.", r["limit"])
+                       f"{changes} of {n} {kind} matrix verdicts changed when tag directions were retained.", r["limit"])
         elif unit == "TP132-sketch":
             files.append("scripts/w39_leg40_matrix_variants.py")
             rows = [[k, test, *[words.get(word, 0) for word in ("met", "missed", "undecided", "void")]]
@@ -325,8 +336,11 @@ def reports(store, report):
                 + " ".join(f"{k} met both ways in {agreements[k]} cells." for k in kinds),
                 r["limit"],
             )
-        elif unit in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse"):
+        elif unit in ("TP132-matrix-events", "TP132-matrix-stories", "TP132-matrix-reverse", "TP132-story-atob", "TP132-story-btoa"):
             story = unit.endswith("-stories")
+            halves = unit.startswith("TP132-story-")
+            if halves:
+                files.append("scripts/w39_leg40_story_controls.py")
             files.append("scripts/w39_leg40_matrix_shuffles.py")
             rows = [
                 [cell, test, *[calls.get(word, 0) for word in ("met", "missed", "undecided", "void")]]
@@ -334,10 +348,11 @@ def reports(store, report):
                 for test, calls in kinds.items()
             ]
             yield emit(
-                ("How often do the successful event-to-chat matrix comparisons survive shuffling?" if unit.endswith("-reverse")
+                (f"How often do the successful story matrix comparisons survive shuffling when fitting on half {unit[-4].upper()} and testing on half {unit[-1].upper()}?" if halves
+                 else "How often do the successful event-to-chat matrix comparisons survive shuffling?" if unit.endswith("-reverse")
                  else f"How often do the successful chat-to-{'stories' if story else 'events'} matrix comparisons meet their original rules after shuffling?"),
                 "Refit each eligible comparison after 200 independent within-source permutations of the criterion.",
-                "EmpatheticDialogues chat situations (CC BY-NC) and " + ("recalled Hippocorpus stories (held release, no licence stated)." if story else "Crowd-enVENT recalled events (CC BY 4.0)."),
+                "Recalled Hippocorpus stories (held release, no licence stated). Both directions reuse the same 200 pairs of within-half shuffles." if halves else "EmpatheticDialogues chat situations (CC BY-NC) and " + ("recalled Hippocorpus stories (held release, no licence stated)." if story else "Crowd-enVENT recalled events (CC BY 4.0)."),
                 f"{len(rows)} original successful comparisons. Each has {r['draws']} shuffled fits.",
                 table(["Reader/channel", "Comparison", "Met", "Missed", "Undecided", "Void"], rows),
                 "shuffle control", r["scope"], r["limit"],
@@ -1185,7 +1200,13 @@ def reports(store, report):
                    f"and {r['readerAgreement']['writers']} writers. The number of writers with at least 100 signed observations "
                    f"falls to {r['readerAgreement']['writersStillAt100Signed']}. Recovery at the smaller counts is unestablished.\n\n" if "readerAgreement" in r else "")
                 + table(columns, rows)
-                + comparison,
+                + comparison
+                + ("\n\nAn exactly reversed repeat correlation (r = −1) has an undefined Spearman–Brown correction. "
+                   "The supplied operator stopped before returning held-out skill on these draws. The counts below show "
+                   "where the registered held-out point was calculated separately with the same fitted weights, writer pairing "
+                   "and test halves. The calculation was checked against saved plain and topic-adjusted controls.\n\n"
+                   + table(["Roster/channel/fit", "Points recovered"], [[k, v["undefinedRepeatRecoveries"]] for k, v in sorted(r["tables"].items()) if v.get("undefinedRepeatRecoveries")])
+                   if any(v.get("undefinedRepeatRecoveries") for v in r["tables"].values()) else ""),
                 "component" if r["control"] else "unchecked",
                 (
                     "The author-count control reproduced."

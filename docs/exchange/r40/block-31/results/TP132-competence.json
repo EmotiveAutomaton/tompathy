@@ -1,0 +1,33 @@
+{
+  "aggregate": {
+    "card": "TP132-competence",
+    "directionPin": "af8855eefa9250b45bf1061ecc99981bfb6f380007d411f0a78e1d90bb55f644",
+    "limit": "Only held-out criteria are exchanged, between writer blocks of equal size inside each source. The original trained direction and its rotations are fixed.",
+    "parentPin": "b8824414f72811d0baeec91c0da3baee91647a015bed1a51d0600dcff5af64ad",
+    "rows": {
+      "events/self_control": {
+        "counts": {
+          "met": 60,
+          "missed": 14,
+          "undecided": 126
+        },
+        "finite": 6600,
+        "writers": 2379
+      },
+      "support/competence": {
+        "counts": {
+          "met": 8,
+          "missed": 100,
+          "undecided": 92
+        },
+        "finite": 332,
+        "writers": 332
+      }
+    }
+  },
+  "armPin": "d5d36244b5397fe06c8ddbd8833d9e059b05e578f4e89e97e6ac9754e4823d72",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "47bfb11c14bc213f8f0debbff4f858fa8a9b8f2cdacf688478ccb6c44b3a0250",
+  "unit": "TP132-competence"
+}

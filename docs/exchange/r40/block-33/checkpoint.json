@@ -1,0 +1,89 @@
+{
+  "workstation_gpu": {
+    "block": 32,
+    "observedUTC": "2026-12-05T00:41:18.670738+00:00",
+    "sourceObservationPin": "056baa113f717bbdc1dd09c95698cb986eba6499754072d87624a7c419dc276f",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "G33": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-05T00:41:18.283123+00:00",
+          "rows": 71241,
+          "total": 274346,
+          "valid": 71240
+        }
+      },
+      "G35": {
+        "state": "pending"
+      }
+    }
+  },
+  "spark_gpu": {
+    "block": 9,
+    "observedUTC": "2026-12-05T00:38:58.984578+00:00",
+    "sourceObservationPin": "6b47510b777e80b22260efbc7fb1df933d4178dc296de0a5d57a89c1dcd28cf0",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "Q56": {
+        "state": "done",
+        "workerNative": false,
+        "nativeExited": true
+      },
+      "Q58": {
+        "state": "running",
+        "workerNative": true,
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-05T00:38:53.797586+00:00",
+          "rows": 198501,
+          "total": 304346,
+          "valid": 198501
+        }
+      }
+    }
+  },
+  "workstation_cpu": {
+    "block": 30,
+    "observedUTC": "2026-12-05T00:49:41.909365+00:00",
+    "sourceObservationPin": "e1a91fc36658794310b51d577663de805bade2a08feb3ae3e6ee265bd3d3eced",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP132-matrix-reverse": {
+        "state": "running",
+        "workerNative": true,
+        "countedLeaseHeld": true,
+        "progress": {
+          "completeShuffles": 35,
+          "totalShuffles": 200,
+          "testedCells": 22
+        }
+      }
+    }
+  },
+  "spark_cpu": {
+    "block": 33,
+    "observedUTC": "2026-12-05T00:49:29.094413+00:00",
+    "sourceObservationPin": "a7459f825518979ce7848913309663e0bd2c0b77ff496c0ec59d5d987aeea782",
+    "dispatcherNative": true,
+    "dispatcherReleased": false,
+    "units": {
+      "TP120-timing-agreed-all-rotated": {
+        "state": "pending"
+      },
+      "TP120-timing-agreed-need-rotated": {
+        "state": "running",
+        "workerNative": true,
+        "progress": {
+          "rotations": 103,
+          "channels": 10
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "manifestPin": "60d6dcd7204454d5813a0b140e7fba9bfa98b441c49b7aa813e7cb2bcf171d08",
+  "operatorPin": "c235d8d09746c66fc0ca8a32a5f8ca37ed77cbc30398bcdfe12acd778242b9a6",
+  "units": {
+    "TP120-timing-agreed-need-rotated": {
+      "completedCells": 1416,
+      "completedRotations": 70,
+      "failureLogPin": "840b57a8bdb3e59a792722ca1ed172833ea19578f1a91361c389dcb77a5be69f",
+      "observedPin": "dd7946b969891e0f21ba42d8691fed840d6f4272945f3d7feb82ac4c2a6d5814"
+    },
+    "TP120-timing-agreed-all-rotated": {
+      "completedCells": 112,
+      "completedRotations": 5,
+      "failureLogPin": "840b57a8bdb3e59a792722ca1ed172833ea19578f1a91361c389dcb77a5be69f",
+      "observedPin": "fd501868cda8faeeb6a24994841658a96accab561951a7496808d482debb55fd"
+    }
+  },
+  "failure": "Both signed agreement controls stopped during the repeat calculation at r = -1, before the operator returned held-out skill.",
+  "repair": "Retain all original cells. Recover the held-out contrast only on the exact singular repeat. Compare against a saved plain and a topic-adjusted point on each roster before recovery.",
+  "constructedChecks": "Plain and adjusted points matched the supplied calculation within 1e-12 on regular and exact-singularity fixtures."
+}

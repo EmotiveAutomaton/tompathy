@@ -38,7 +38,10 @@ def retained(panels, parent, out, proof, levels, check):
             calls = {}
             for k, old in base["verdicts"].items():
                 margin = .0013 if parent["card"].endswith("-stories") else .0039
-                new = op_factored.verdict(r, k, m=margin if k == "prod_about_as_well" else None)["word"]
+                kind = k.removesuffix("_strict")
+                if k.endswith("_strict"):
+                    margin = .0013
+                new = op_factored.verdict(r, kind, m=margin if kind == "prod_about_as_well" else None)["word"]
                 calls[k] = {"original": old["word"], "retained": new}
             write(file, {"proof": proof, "nFit": r["n_fit"], "nNew": r["n_new"], "control": control,
                          "controlPassed": bool(passed), "calls": calls,
@@ -97,8 +100,12 @@ def shuffled(panels, parent, out, proof, levels, check):
 def measure(week, name, check):
     tags = name.startswith("TP131-tags-")
     story = name.endswith("-stories")
+    reverse = name == "TP131-tags-reverse"
     parent_name = "TP115-stories" if story else "TP115-events" if tags else "TP116"
     parent_file = week / "cards" / parent_name / "result.json" if story else week / "leg40/verified/block-01" / (parent_name + ".json")
+    if reverse:
+        parent_name = "TP134-reverse"
+        parent_file = week / "leg40/verified/block-17/TP134-reverse.json"
     parent = lane.read(parent_file)
     import op_factored
     import op_sign_match
@@ -109,6 +116,14 @@ def measure(week, name, check):
     panels, counts = load_panels(week, story, tags, False, check)
     if counts != parent["counts"]:
         raise ValueError("Source panels differ from registered parent")
+    if reverse:
+        panels = panels[::-1]
+        reference = {}
+        for key, row in parent["tables"].items():
+            calls = {k: {"word": v["reverse"]} for k, v in row["verdicts"].items()}
+            calls["prod_about_as_well_strict"] = {"word": row["smallerMargin"]}
+            reference[key] = {"result": row, "verdicts": calls}
+        parent = {"card": parent_name, "tables": reference}
     proof = {"parentPin": lane.pin(parent_file), "operatorPin": op_pin,
              "timingPin": lane.pin(week / "copies/key-timing.json"),
              "carryPin": lane.pin(week / "copies/carry/manifest.json")}

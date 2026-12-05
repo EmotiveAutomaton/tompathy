@@ -4,13 +4,13 @@
     "packet": "TOMPATHY_0.3_ENGINE_TWO_DAY_PACKET_2026-12-03.md",
     "return": "docs/exchange/THEORY_RETURN_2026-12-06.md",
     "privateContinuation": ".local/week-20261129/leg40/continuation.json",
-    "hostObservation": "docs/exchange/r40/block-30/checkpoint.json",
+    "hostObservation": "docs/exchange/r40/block-34/checkpoint.json",
     "firstArmUnix": 1796357179,
     "closingEligibleUnix": 1796529979,
     "endUnix": 1796659200,
-    "currentWorkstationGpuBlock": 21,
+    "currentWorkstationGpuBlock": 32,
     "currentSparkGpuBlock": 9,
-    "currentSparkCpuBlock": 29,
+    "currentSparkCpuBlock": 34,
     "currentWorkstationTransferBlock": 22,
     "arms": [
       "docs/exchange/r40/block-01/armed.json",
@@ -42,25 +42,31 @@
       "docs/exchange/r40/block-27/armed.json",
       "docs/exchange/r40/block-28/armed.json",
       "docs/exchange/r40/block-29/armed.json",
-      "docs/exchange/r40/block-30/armed.json"
+      "docs/exchange/r40/block-30/armed.json",
+      "docs/exchange/r40/block-31/armed.json",
+      "docs/exchange/r40/block-32/armed.json",
+      "docs/exchange/r40/block-33/armed.json",
+      "docs/exchange/r40/block-34/armed.json"
     ],
-    "nextCheckpointPacific": "2026-12-04T21:15:00-08:00",
+    "nextCheckpointPacific": "2026-12-05T03:15:00-08:00",
     "wake": "The independent Friday R39 close is filed. The existing scheduler has one six-hour Round 40 check. A queue-completion wake has no verified delivery path.",
     "earlierClosingWakePacific": "2026-12-04T03:00:00-08:00",
     "currentWorkstationCpuBlock": 30,
-    "preparedNextSparkCpuBlock": {
-      "block": 31,
-      "queue": "docs/exchange/r40/block-31/spark_cpu.json",
-      "state": "prepared; requires block 29 dispatcher release and fresh admission"
-    },
     "gearOverride": {
-      "sinceUTC": "2026-12-04T22:33:33.971959+00:00",
-      "workstationGear": 1,
+      "sinceUTC": "2026-12-05T00:40:01+00:00",
+      "workstationGear": 2,
       "sparkGear": 2,
-      "workstationGpuReserved": true,
+      "workstationGpuReserved": false,
       "workstationCpuEligible": true,
-      "evidence": "docs/exchange/r40/workstation-gear-one-2026-12-04.json",
-      "evidencePin": "b7e49f4fb2fbe91a127bd25b3daec16c69c57c9194b727e0ec9eb59476fc1a02"
+      "evidence": "docs/exchange/r40/block-32/gear-two-resumption.json",
+      "evidencePin": "62102523d40f6aa3b9e29bef69e54ca851e239fed2c87a969a8c71dfb433836d"
+    },
+    "preparedNextWorkstationCpuBlock": {
+      "block": 35,
+      "queue": "docs/exchange/r40/block-35/workstation_cpu.json",
+      "sha256": "84f9ba8a543f2e7e87ef9c69e230ffcbff0c5a71c39c46299c0f688f5b5b2804",
+      "unit": "TP131-tags-reverse",
+      "armed": false
     }
   },
   "week": "2026-11-29 through 2026-12-04",

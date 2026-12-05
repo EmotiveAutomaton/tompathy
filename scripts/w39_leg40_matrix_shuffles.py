@@ -47,10 +47,6 @@ def measure(week, check, name):
         train, test = test, train
     if counts != parent["counts"]:
         raise ValueError("Source counts differ from the signed parent comparison")
-    tkeys, vkeys = as_keys(train), as_keys(test)
-    panels = (train, test)
-    blocks = [writer_blocks(p["writer"]) for p in panels]
-    levels = list(range(list(NEEDS).index("none")))
     eligible = {
         key: sorted(k for k, v in row["verdicts"].items() if v["reverse" if reverse else "word"] == "met")
         for key, row in parent["tables"].items()
@@ -60,13 +56,26 @@ def measure(week, check, name):
             if row["smallerMargin"] == "met":
                 eligible[key].append("prod_about_as_well_strict")
     eligible = {k: calls for k, calls in eligible.items() if calls}
+    order_label = "movedRowsRangeEventsChat" if reverse else "movedRowsRangeChatStories" if story else "movedRowsRangeChatEvents"
+    return shuffled_fits(week, check, name, (train, test), counts, eligible, parent_pin, operator_pin,
+                         margin, 115, (1, 0) if reverse else (0, 1), order_label)
+
+
+def shuffled_fits(week, check, name, panels, counts, eligible, parent_pin, operator_pin,
+                  margin, source_seed, source_order, order_label):
+    import op_factored as op
+
+    train, test = panels
+    tkeys, vkeys = as_keys(train), as_keys(test)
+    blocks = [writer_blocks(p["writer"]) for p in panels]
+    levels = list(range(list(NEEDS).index("none")))
     out = week / "cards" / name
     totals = {key: {k: Counter() for k in calls} for key, calls in eligible.items()}
     moved = []
     for draw in range(200):
         check()
         orders = [
-            shuffled_order(group, len(p["writer"]), [23, 132, 115, draw, 1-src if reverse else src])
+            shuffled_order(group, len(p["writer"]), [23, 132, source_seed, draw, source_order[src]])
             for src, (group, p) in enumerate(zip(blocks, panels, strict=True))
         ]
         moved.append([int(np.sum(order != np.arange(len(order)))) for order in orders])
@@ -76,6 +85,8 @@ def measure(week, check, name):
         }
         if (held["draw"], held["parentPin"], held["operatorPin"]) != (draw, parent_pin, operator_pin):
             raise ValueError("Saved matrix shuffle belongs to another fit")
+        if set(held["cells"]) - eligible.keys():
+            raise ValueError("Saved shuffle contains an unregistered cell")
         for key, kinds in eligible.items():
             check()
             if key not in held["cells"]:
@@ -99,7 +110,7 @@ def measure(week, check, name):
     write(out / "result.json", {
         "card": name, "parentPin": parent_pin, "operatorPin": operator_pin,
         "sourceCounts": counts, "draws": 200, "rows": totals,
-        ("movedRowsRangeEventsChat" if reverse else "movedRowsRangeChatStories" if story else "movedRowsRangeChatEvents"): np.array([np.min(moved, axis=0), np.max(moved, axis=0)]).tolist(),
+        order_label: np.array([np.min(moved, axis=0), np.max(moved, axis=0)]).tolist(),
         "scope": "The same 200 source-specific shuffles apply to all readers and channels. Exchange whole writer outcome blocks between writers with the same number of rows, preserve row order within each writer, and refit every model. The comparison limits, 2,000 writer resamples and original margin stay fixed.",
         "limit": "A shuffle breaks the tie to the criterion and keeps everything else, so it says how often the form says met by itself and nothing about why a real met arose. Writers without another block of their size retain their outcomes.",
     })

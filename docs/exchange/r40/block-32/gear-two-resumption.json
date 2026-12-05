@@ -1,0 +1,42 @@
+{
+  "releaseUTC": "2026-12-05T00:40:01+00:00",
+  "workstationGear": 2,
+  "sparkGear": 2,
+  "reservationReceiptPin": "b7e49f4fb2fbe91a127bd25b3daec16c69c57c9194b727e0ec9eb59476fc1a02",
+  "savedRowsVerifiedAfterResume": {
+    "G33": {
+      "saved": 71129,
+      "valid": 71128,
+      "orderedPrefixPin": "cf0201a3ca541e17c317b4f1d908f74246375c33f271563885f8da2eda9e1df5",
+      "protocolPin": "2d276c702a4a809b87b2e37ce9905230a57e0b6d6c0c42a9ca68b7dd52def3dc"
+    },
+    "G35": {
+      "saved": 74259,
+      "valid": 74259,
+      "orderedPrefixPin": "640bd704dab29a6ea7942fe606153c7b80e281ab50b82d859153318df7aaa76b",
+      "protocolPin": "044351aebdfc5d8e420191600a909d84e90a4729a702c20772217b78bfbf4e94"
+    }
+  },
+  "workstation": {
+    "observedUTC": "2026-12-05T00:41:18.283123+00:00",
+    "job": "G33",
+    "saved": 71241,
+    "valid": 71240,
+    "total": 274346,
+    "workerNative": true,
+    "gpuLeaseHeld": true,
+    "observationPin": "056baa113f717bbdc1dd09c95698cb986eba6499754072d87624a7c419dc276f"
+  },
+  "spark": {
+    "observedUTC": "2026-12-05T00:38:53.797586+00:00",
+    "job": "Q58",
+    "saved": 198501,
+    "valid": 198501,
+    "total": 304346,
+    "workerNative": true,
+    "gpuLeaseHeld": true,
+    "observationPin": "6b47510b777e80b22260efbc7fb1df933d4178dc296de0a5d57a89c1dcd28cf0"
+  },
+  "nextWorkstationJob": "G35",
+  "nextScheduledPacific": "2026-12-04T21:15:00-08:00"
+}

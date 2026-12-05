@@ -1,0 +1,214 @@
+{
+  "aggregate": {
+    "calibration": {
+      "descriptiveAuthors": 852,
+      "maximumOpenings": 200,
+      "minimumSigned": 100,
+      "registeredAuthors": 388
+    },
+    "card": "TP120-timing-agreed-all-rotated",
+    "control": true,
+    "controlScope": "Original signed-roster writers restricted to openings meeting the named reader agreement.",
+    "counts": {
+      "authors": 5426,
+      "openings": 304365,
+      "signedRoster": 388,
+      "validRoster": 852
+    },
+    "g24": {
+      "prefix": 30000,
+      "sameBoth": 13298,
+      "sameChange": 20242,
+      "sameNeed": 16451,
+      "valid": 30000
+    },
+    "limit": "At most 200 openings per writer. A repeatable relationship with a channel reading can also reflect writing style.",
+    "observedParentPin": "79dc0653d9132732d10961abbd73438c23ee950649323a272199ef2ae24eb8b8",
+    "readerAgreement": {
+      "filter": "TP120-timing-agreed-all",
+      "kept": 22835,
+      "wRosterPin": "aa10e329d1a089170b3c149cf2b59989be6d8dba9f5989101d939d46a433c837",
+      "writers": 388,
+      "writersStillAt100Signed": 1
+    },
+    "tables": {
+      "signed/CARE/plain": {
+        "band": [
+          -0.029331660294456247,
+          0.03474802531747319
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 1
+      },
+      "signed/CARE/topics": {
+        "band": [
+          -0.03170175574640824,
+          0.033994926323731384
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 3
+      },
+      "signed/DISGUST/plain": {
+        "band": [
+          -0.02722491249223359,
+          0.0381878261806191
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 2
+      },
+      "signed/DISGUST/topics": {
+        "band": [
+          -0.028161285754447294,
+          0.0376215000456258
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 3
+      },
+      "signed/FEAR/plain": {
+        "band": [
+          -0.02994919746568401,
+          0.04420081418492073
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 3
+      },
+      "signed/FEAR/topics": {
+        "band": [
+          -0.03295838687277855,
+          0.03996501900152352
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 3
+      },
+      "signed/LUST/plain": {
+        "band": [
+          -0.03038987532616178,
+          0.05201618082191546
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 3
+      },
+      "signed/LUST/topics": {
+        "band": [
+          -0.03189755266205705,
+          0.043546477464544535
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 1
+      },
+      "signed/PLAY/plain": {
+        "band": [
+          -0.0306173802719302,
+          0.04233347706966411
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 4
+      },
+      "signed/PLAY/topics": {
+        "band": [
+          -0.03339579215723275,
+          0.033636333534204456
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 0
+      },
+      "signed/PRIDE/plain": {
+        "band": [
+          -0.023031358698925357,
+          0.04405175810116195
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 1
+      },
+      "signed/PRIDE/topics": {
+        "band": [
+          -0.030684450508985453,
+          0.03840455588728034
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 0
+      },
+      "signed/RAGE/plain": {
+        "band": [
+          -0.026767750341942446,
+          0.04379035608456076
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 1
+      },
+      "signed/RAGE/topics": {
+        "band": [
+          -0.026479354987941517,
+          0.03312459378991778
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 0
+      },
+      "signed/SADNESS/plain": {
+        "band": [
+          -0.023894001150012723,
+          0.04472182884632502
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 5
+      },
+      "signed/SADNESS/topics": {
+        "band": [
+          -0.02396785419494005,
+          0.037453622308507385
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 4
+      },
+      "signed/SEEKING/plain": {
+        "band": [
+          -0.02913569815985792,
+          0.05173655625287245
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 4
+      },
+      "signed/SEEKING/topics": {
+        "band": [
+          -0.024928441561320784,
+          0.03695664385414719
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 2
+      },
+      "signed/SHAME/plain": {
+        "band": [
+          -0.02966087203567366,
+          0.045494251251382456
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 1
+      },
+      "signed/SHAME/topics": {
+        "band": [
+          -0.02506124800612481,
+          0.05105886979783204
+        ],
+        "finite": 200,
+        "undefinedRepeatRecoveries": 4
+      }
+    },
+    "timingCoding": {
+      "ahead": 1,
+      "landed": -1,
+      "neither": 0
+    },
+    "timingPrefix": {
+      "prefixBytes": 24726550,
+      "prefixPin": "465433be4db64497a93ed683e0f7edee36e98c5b28968af52ace154dc8c4889a",
+      "protocolPin": "16acfe42437a706b445a0410071b9e4fe4d5069ed46e7ae8d5f63b90f467848a",
+      "rows": 74259,
+      "valid": 74259
+    }
+  },
+  "armPin": "d691b80f52c82a4fa88b61ece0407e13ed20402135d2014c27ef58d3483a6db4",
+  "pacificDate": "2026-12-04",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "1a6285d81cb9d080eb134e26b07462e17da2fb26fa733eab14bde593c61604a7",
+  "unit": "TP120-timing-agreed-all-rotated"
+}

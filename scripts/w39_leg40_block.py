@@ -138,9 +138,12 @@ CONF = reg.WEEK / "blocks/11/spark.conf"
 
 def source_receipts(name):
     paths = list(REFERENCE.get(name, []))
+    if name in ("TP131-story-halves", "TP132-story-atob", "TP132-story-btoa"):
+        paths.extend([*REFERENCE["TP134-stories"], "cards/TP134-stories/result.json",
+                      "../day-20261128/archive-b/jobs/Q30/receipt.json"])
     if name == "TP131-tags-stories":
         paths.extend([*REFERENCE["TP115-stories"],"cards/TP115-stories/result.json"])
-    if name == "TP132-matrix-reverse":
+    if name in ("TP132-matrix-reverse", "TP131-tags-reverse"):
         paths.extend(["copies/key-timing.json","copies/carry/manifest.json","leg40/verified/block-17/TP134-reverse.json"])
     if name in ("TP131-recall-timing", "TP132-recall-timing"):
         paths.extend(["copies/key-timing.json","copies/carry/manifest.json","leg40/verified/block-06/TP123-timing.json"])
@@ -189,6 +192,9 @@ def source_receipts(name):
         paths.extend(["cards/TP120-first/result.json", "jobs/Q58/roster-prefix.json", "jobs/Q58/B-r40_timing/protocol.json", "jobs/Q57/filler-order.json"])
     if name.startswith("TP120-timing-agreed-"):
         paths.extend(["leg40/inputs/TP120-reader-roster/codes.npy", "leg40/inputs/TP120-reader-roster/result.json"])
+        if name.endswith("-rotated"):
+            paths.extend(["cards/" + name.removesuffix("-rotated") + "/result.json",
+                          "leg40/inputs/TP120-block29-rotation-checkpoints.json"])
     if name == "TP132-competence":
         paths.extend(["cards/TP121/competence-direction.npz", "cards/TP121/result.json"])
     if name in ("TP121","TP132-competence"):

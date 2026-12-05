@@ -203,6 +203,56 @@ def agreement_filter(codes, b_marks, timing, both):
     return paired & np.isfinite(timing) & (same_time if both else True)
 
 
+def heldout_rotation_point(op, y, design, writers, halves, topics):
+    """The registered own-minus-stranger skill, independent of repeat reliability."""
+    y = np.asarray(y, dtype=float)
+    if not (np.isfinite(y).all() and np.isfinite(design).all()):
+        raise ValueError("Rotation point requires finite retained inputs")
+    ids, person = np.unique(writers, return_inverse=True)
+    z = np.column_stack((np.ones(len(y)), design))
+    strata = np.unique(topics, return_inverse=True)[1] if topics is not None else None
+    fits, train, test = [], [], []
+    for h in (0, 1):
+        select = halves == h
+        adjusted = y
+        if strata is not None:
+            offsets = op._strata_effects(y, design, person, len(ids), strata, int(strata.max())+1, select)
+            adjusted = y - offsets[strata]
+        train.append(op._stats(z, adjusted, person, len(ids), select))
+        test.append(op._stats(z, adjusted, person, len(ids), ~select))
+        fits.append(op._fit(train[h], z.shape[1], "pooled"))
+    repeat = np.flatnonzero(fits[0][2] & fits[1][2])
+    if len(repeat) < 3:
+        return None
+    cycle = np.random.default_rng([23, 40]).permutation(len(repeat))
+    other = np.empty_like(cycle)
+    other[cycle] = np.roll(cycle, -1)
+    totals, own_errors, stranger_errors = [], [], []
+    for fit, tr, te in zip(fits, train, test, strict=True):
+        totals.append(te["yty"][repeat] - te["ysum"][repeat]**2 / te["n"][repeat])
+        pooled = op._pool(*fit[:3])[0][repeat]
+        mean_y = tr["ysum"][repeat] / tr["n"][repeat]
+        mean_x = tr["ZtZ"][repeat, 0, 1:] / tr["n"][repeat, None]
+        for coef, errors in ((pooled, own_errors), (pooled[other], stranger_errors)):
+            own_level = coef.copy()
+            own_level[:, 0] = mean_y - np.einsum("ij,ij->i", own_level[:, 1:], mean_x)
+            errors.append(op._sse(own_level, te, repeat))
+    totals = np.asarray(totals)
+    usable = (totals > 1e-12 * np.maximum(1., np.abs(totals).max())).all(axis=0)
+    if usable.sum() < 3:
+        return None
+    def skill(errors):
+        return (1 - np.asarray(errors)[:, usable] / totals[:, usable]).mean(axis=0).mean()
+    return float(skill(own_errors) - skill(stranger_errors))
+
+
+def singular_repeat(error, op):
+    frame = error.__traceback__
+    while frame.tb_next:
+        frame = frame.tb_next
+    return frame.tb_frame.f_code is op._sb.__code__ and frame.tb_frame.f_locals.get("r") == -1
+
+
 def measure(week, unit, check):
     import op_person_slopes as op
 
@@ -234,6 +284,11 @@ def measure(week, unit, check):
     idx, people, half, event, core, valid = data
     checked = (counts["signedRoster"], counts["validRoster"]) == (388, 852)
     dest = week / "cards" / unit
+    if matched and rotate:
+        checkpoint = lane.read(week / "leg40/inputs/TP120-block29-rotation-checkpoints.json")["units"][unit]
+        require_pin(observed / "result.json", checkpoint["observedPin"])
+        for relative, digest in checkpoint["files"].items():
+            require_pin(dest / relative, digest)
     tables = {}
     for name, mask in (("signed", core), ("valid", np.ones_like(core))):
         if (rotate or timing) and name == "valid":
@@ -257,6 +312,18 @@ def measure(week, unit, check):
             ok[selected[~keep]] = False
             design = np.column_stack((design[keep], extra[keep]))
             strata = strata[keep]
+        verified_point = set()
+        if matched and rotate:
+            # Verify the alternate calculation on two already-saved controls. No reader is run.
+            control_scores = (x @ heads(w, "TP120", "rot", 0).T)[idx[ok]]
+            for code, groups in (("plain", None), ("topics", strata)):
+                file = dest / name / "rotation-000" / (labels[0] + "-" + code + ".json")
+                if file.is_file():
+                    want = lane.read(file)
+                    got = heldout_rotation_point(op, control_scores[:, 0], design, people[ok], half[ok], groups)
+                    if want is None or got is None or not np.isclose(want, got, atol=1e-12, rtol=0):
+                        raise ValueError("Independent held-out point differs from the saved control")
+                    verified_point.add(code)
         for i in range(200 if rotate else 1):
             folder = dest / name / (f"rotation-{i:03}" if rotate else "cells")
             pending = any(
@@ -274,15 +341,17 @@ def measure(week, unit, check):
                     file = folder / (ch + "-" + code + ".json")
                     if file.is_file():
                         continue
-                    r = op.run(
-                        scores[:, j],
-                        design,
-                        people[ok],
-                        half[ok],
-                        strata=groups,
-                        B=200 if rotate else 2000,
-                        seed=23,
-                    )
+                    try:
+                        r = op.run(scores[:, j], design, people[ok], half[ok],
+                                   strata=groups, B=200 if rotate else 2000, seed=23)
+                    except ZeroDivisionError as exc:
+                        if not (matched and rotate and code in verified_point and singular_repeat(exc, op)):
+                            raise
+                        point = heldout_rotation_point(op, scores[:, j], design, people[ok], half[ok], groups)
+                        write(folder / (ch + "-" + code + ".recovery.json"),
+                              {"cause": "undefined repeat correction at r=-1", "heldoutPoint": point})
+                        write(file, point)
+                        continue
                     if rotate:
                         observation = r["heldout"][POINT]["d"]
                     else:
@@ -324,6 +393,8 @@ def measure(week, unit, check):
                         if len(real) == 200
                         else None,
                     }
+                    if matched:
+                        tables[key]["undefinedRepeatRecoveries"] = len(list((dest / name).glob("rotation-*/" + ch + "-" + code + ".recovery.json")))
                 else:
                     tables[key] = lane.read(
                         dest / name / "cells" / (ch + "-" + code + ".json")

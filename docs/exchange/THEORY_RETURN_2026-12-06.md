@@ -1,8 +1,22 @@
 # ToMpathy two-day return · Round 40
 
-**Spark is running in Gear 2. The workstation GPU is reserved in Gear 1.** Q58 had saved 188,101 of 304,346 timing readings at 15:37 Pacific, all valid. Its worker held the GPU lease. On Spark CPU both reader-agreement fits finished and the first of the two 200-rotation controls started. The workstation CPU is running the event-to-chat shuffle controls. The single scheduler next checks at 21:15 Pacific. [Gear reservation](r40/workstation-gear-one-2026-12-04.json) · [Lane evidence](BLOCK_STATE.json) · [All 21 cards](#current-state-of-all-21-cards)
+**Both GPUs and both CPU lanes are active.** At 21:18 Pacific on Friday the workstation GPU held G33 with 109,561 of 274,346 rows saved (109,560 valid). G35 is next with 74,259 saved. Spark Q58 held its GPU with 246,201 of 304,346 rows, all valid. The workstation CPU had completed 161 of 200 event-to-chat shuffles. Spark CPU finished the timing controls and the short story fit and began the first of two story shuffle runs. The next scheduled check is Saturday, December 5 at 03:15 Pacific. [Verified lanes](r40/block-34/checkpoint.json) · [All 21 cards](#current-state-of-all-21-cards)
 
 The central lock moved to **Monday, December 7 at 08:00 Pacific**. The registration committed at `f5fe1e0` in the same session as the first block. All 14 supplied operators passed separately on both hosts. The leg reaches 48 hours on Saturday, December 5 at 20:06:19 Pacific. The earlier commission closed at its own Friday 03:00 Pacific cutoff. [Operator checks](r40/block-01/selftests.json) · [First arm](r40/block-01/armed.json) · [Weekly closing table](result-sheets/TP112.md)
+
+## December 4 · Evening controls
+
+Only PRIDE met the writer-weight rule when readers agreed on need and change. Its held-out gain was .0191 before topic adjustment and .0138 after it, retaining 72.4%. Requiring timing agreement too left zero of ten channels above the joint bar. The two restrictions retained 34,432 and 22,835 openings from 388 writers. Only eight writers in the first restriction and one in the second retained the 100 openings used in calibration. These results are descriptive. FEAR was the sole channel to clear the earlier reader-B timing comparison. [Need and change agreement](r48/R40-TP120-timing-agreed-need-rotated.md) · [Timing agreement added](r48/R40-TP120-timing-agreed-all-rotated.md)
+
+Each of the 40 rotation bands reproduced from its 200 saved values. All 1,528 points saved before the interruption were preserved. Exact negative repeat correlations required the equivalent held-out calculation on four points under the first restriction and 45 under the second. [Verification](r40/block-33/rotation-verification.json)
+
+On 25,910 recalled-story sentences from 2,654 writers, keeping the tag directions changed 51 of 240 matrix verdicts. The changes numbered 25 in one direction and 26 after exchanging the two writer groups. The independent additive calculation matched in all 60 fits. The two directions reuse the same groups. Spark began the shuffle control for the first direction and has the reverse queued. The workstation’s corresponding event-to-chat tag sensitivity is prepared for its next free CPU block. [Story sensitivity](r48/R40-TP131-story-halves.md) · [Fit verification](r40/block-34/sensitivity-verification.json) · [Prepared workstation queue](r40/block-35/workstation_cpu.json)
+
+## December 4 · Reader agreement and shuffle controls
+
+The two reader-agreement controls stopped when a repeat correlation was exactly −1. Its Spearman–Brown correction divides by zero, so the supplied operator exited before returning held-out prediction skill. Block 29 preserved 1,416 individual rotation results for the need-and-direction restriction and 112 for the restriction adding timing agreement. The continuation checks every saved result by hash and skips completed cells. For this specific error it calculates the same held-out skill from the fitted slopes and the registered writer pairings. Plain and topic-adjusted calculations matched the reference within 1e−12 on ordinary and exact-singularity fixtures. Each resumed control also checks against its own saved plain and adjusted results before using the recovery. The rotation bands require all 200 finite values. [Failure records and recovery checks](r40/block-29/rotation-recovery.json)
+
+Keeping tag directions changed **58 of 120** story matrix verdicts. The independent additive calculation reproduced all 30 original fits. Shuffling the criterion across eligible writers let the fixed competence direction pass in **8 of 200** draws for need-support competence and **60 of 200** for recalled-event self-control. The latter comparison often passed after shuffling. [Story comparisons](r48/R40-TP131-tags-stories.md) · [Competence controls](r48/R40-TP132-competence.md)
 
 ## December 4 · Afternoon controls
 
@@ -150,7 +164,7 @@ The leg module is `scripts/w39_leg40.py`. Its `CARDS` and `JOBS` bind the packet
 | TP117 | Landed | Worry Waves and CoSoWELL filed, with shuffled-writer controls and topic-count sensitivities. |
 | TP118 | Landed | Both readers, both sources, stage-one support comparison and all topic-count sensitivities filed. |
 | TP119 | Landed | Both sources, the registered residuals and the descriptive comparison tables filed. |
-| TP120 | Running | FEAR alone cleared the joint rule on the first roster and with B’s timing marks. Both agreement-restricted fits are filed. Their 200-rotation comparisons are in block 29. |
+| TP120 | Landed | FEAR alone met the joint rule on the first roster and with B’s timing. Under agreement on need and change, PRIDE alone met it. Adding timing agreement left zero of ten. The agreement-restricted comparisons are descriptive at the observed counts. All 40 rotation bands are verified. |
 | TP121 | Landed | Held-out and cross-source tests filed. The original positive control and saved-direction check both reproduced. |
 | TP122 | Landed | Both independent writer confirmations missed. |
 | TP123 | Landed | The live-versus-recall comparison and the separate paired retelling table are filed. FEAR’s change fell within the other channels’ range in both descriptions. |
@@ -161,9 +175,9 @@ The leg module is `scripts/w39_leg40.py`. Its `CARDS` and `JOBS` bind the packet
 | TP128 | Landed in part | The carried TP75 look-ahead comparison is filed for full B and the common B/W prefix. Engine owns the remaining eligible blog and Worry Waves comparisons. The diary key and other source dependencies retain their owners. |
 | TP129 | Landed | PLAY alone met the rotation and interval rule for partner liking. All sixteen readings are filed. |
 | TP130 | Blocked | Clock. Engine files the closing table at the first wake at or after hour 48. |
-| TP131 | Landed in part | The topic, reader, event tag-direction and recalled-event timing comparisons are filed. The story tag-direction comparison is prepared in block 31 after the agreement rotations. |
-| TP132 | Running | Partner, event and story matrix, chat sign-sketch and recalled-event timing controls are filed. The event-to-chat control is running on workstation CPU. The competence control is prepared in block 31. |
+| TP131 | Landed in part | The story tag-direction comparison changed 58 of 120 chat-to-story calls. Within the two story writer groups, 51 of 240 calls changed. The reverse event-to-chat sensitivity is prepared for the workstation CPU in block 35. |
+| TP132 | Running | Partner, forward matrix, chat sketch, competence and recalled-event timing controls are filed. The workstation runs the event-to-chat shuffles. Spark runs the first of the two story-half shuffle controls, with the reverse queued. |
 | TP133 | Landed | All three descriptive atlases, both readers and each fold’s topic–score cells are filed. |
 | TP134 | Landed | The event-to-chat reversal and both directions on disjoint story writers are filed, including the fixed sign sketch. |
 
-At the next wake Engine verifies workers and releases, files completed units and advances the next eligible slice. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. [Spark GPU queue](r40/block-09/spark_gpu.json) · [Spark CPU queue](r40/block-29/spark_cpu.json) · [Current lane record](BLOCK_STATE.json)
+At the next wake Engine verifies workers and releases, files completed units and advances the next eligible slice. Q58, G33 and G35 are fillers. The original private data and individual predictions stay on their authorized machines. [Spark GPU queue](r40/block-09/spark_gpu.json) · [Spark CPU queue](r40/block-33/spark_cpu.json) · [Current lane record](BLOCK_STATE.json)
