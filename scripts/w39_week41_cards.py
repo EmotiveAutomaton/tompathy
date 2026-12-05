@@ -50,6 +50,10 @@ def work(week, name, check):
         from w39_week41_sources import value_words
 
         return value_words(week, check)
+    if name == "TP145-contrasts":
+        from w39_week41_values import measure
+
+        return measure(week, check)
     if name == "TP148-check":
         from w39_week41_sources import belonging
 

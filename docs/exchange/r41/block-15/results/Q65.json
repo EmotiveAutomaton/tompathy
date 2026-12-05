@@ -1,0 +1,45 @@
+{
+  "aggregate": {
+    "allShardsVerifiedInPlace": true,
+    "batches": 25,
+    "pin": "bf5bdd3e47d30ebd9d67fa0d91eabbca222719d0ab06e394d34f28e9f95b4031",
+    "rows": 6180,
+    "valid": 6180
+  },
+  "armPin": "af0b8016b74137c48260d70b62262f9bf91854530f00ad2aac1a98c14b2af4ab",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_encode.py"
+    ],
+    "headline": "Verified 6,180 finite encodings in original order.",
+    "limit": "This coverage verifies the encoding input to the subsequent study.",
+    "prediction": "Encode each registered text in its fixed source order.",
+    "prior": "The packet uses the same frozen encoder for its topic-change and negotiation-likeness measurements.",
+    "question": "How many reasons received the registered sentence encoding?",
+    "rows": [
+      [
+        "Rows",
+        6180
+      ],
+      [
+        "Finite 384-dimensional vectors",
+        6180
+      ],
+      [
+        "Verified source batches",
+        25
+      ]
+    ],
+    "size": "6,180 reasons.",
+    "source": "CaSiNo pre-talk reasons for three assigned resources per role.",
+    "verdict": "complete"
+  },
+  "sourceReceiptPin": "bf5bdd3e47d30ebd9d67fa0d91eabbca222719d0ab06e394d34f28e9f95b4031",
+  "unit": "Q65"
+}

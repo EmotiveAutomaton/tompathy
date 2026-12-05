@@ -18,32 +18,52 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-13/first-return-lanes.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-13/startup.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-17/handoff.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-17/handoff.json",
     "currentLanes": {
       "spark_gpu": {
-        "block": 7,
+        "block": 15,
         "unit": "Q74",
-        "next": "Q75"
+        "next": [
+          "Q75"
+        ],
+        "observedAt": "2026-12-05T22:53:15.305890+00:00",
+        "progress": {
+          "at": "2026-12-05T22:53:09.695140+00:00",
+          "residentBytes": 21392869292,
+          "rows": 19601,
+          "total": 53628,
+          "valid": 18211
+        }
       },
       "workstation_gpu": {
         "block": 2,
         "unit": "G33",
-        "next": "G35"
+        "next": [
+          "G35"
+        ],
+        "observedAt": "2026-12-05T22:53:15.305890+00:00",
+        "progress": {
+          "at": "2026-12-05T22:53:05.101308+00:00",
+          "residentBytes": 5994383931,
+          "rows": 254261,
+          "total": 274346,
+          "valid": 254259
+        }
       },
       "spark_cpu": {
-        "block": 13,
-        "unit": "TP159-TP141-waves",
-        "observedAt": "2026-12-05T21:27:14.301815+00:00",
-        "next": []
+        "block": 17,
+        "unit": null,
+        "next": [],
+        "observedAt": "2026-12-05T22:53:15.305890+00:00",
+        "ended": "2026-12-05T22:50:29.409654+00:00"
       },
       "workstation_cpu": {
-        "block": 12,
-        "unit": "TP159-TP139-events-B",
-        "next": [
-          "TP159-TP139-events-W",
-          "TP159-TP139-events-tags"
-        ]
+        "block": 16,
+        "unit": null,
+        "next": [],
+        "observedAt": "2026-12-05T22:53:15.305890+00:00",
+        "ended": "2026-12-05T22:48:10.788477+00:00"
       }
     },
     "arms": {
@@ -136,6 +156,34 @@
         "sha256": "c01c1a2a8267f3130bc885d1923748f90884696bd5faa47085699b235e41f5c8",
         "queues": {
           "spark_cpu": "5da1255798deacf1630088a76baead931bc8d9a5e65ed0985f7f0a91c3dc7333"
+        }
+      },
+      "block-14": {
+        "path": "docs/exchange/r41/block-14/armed.json",
+        "sha256": "195a429562fb4dab7f7450c58de73cf43fa5c28a2f32175871e0354ecb85077c",
+        "queues": {
+          "workstation_cpu": "b944504a7cdf633a8354c7324e9764c0d885ff5b9e03fbba39e95b349055bf6e"
+        }
+      },
+      "block-15": {
+        "path": "docs/exchange/r41/block-15/armed.json",
+        "sha256": "af0b8016b74137c48260d70b62262f9bf91854530f00ad2aac1a98c14b2af4ab",
+        "queues": {
+          "spark_gpu": "d7c7cf0e65d70b3abeeeebf610e65cf9ee7494e9b471010800ecf1089c53779f"
+        }
+      },
+      "block-16": {
+        "path": "docs/exchange/r41/block-16/armed.json",
+        "sha256": "8e110fd86a8034cb84884b798bd6089608664db432590c8533a549de44d44c1b",
+        "queues": {
+          "workstation_cpu": "cc075bed906b7ceebd1cd545caa080e93b1ec0e9a20ba0fcbebb0169552f56cd"
+        }
+      },
+      "block-17": {
+        "path": "docs/exchange/r41/block-17/armed.json",
+        "sha256": "6a3d0de099039c409fcbe34e1c9f75b6ffda2a6c4add05ea6f8fc9d2826955b8",
+        "queues": {
+          "spark_cpu": "5e27e5a628b3c0818cc7df6e472a0bf5507bc8383d1e8578a24a7e6366774c52"
         }
       }
     },

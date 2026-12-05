@@ -1,0 +1,44 @@
+{
+  "aggregate": {
+    "batches": 161,
+    "pin": "6e33dcfcf4b822dc1b0229dc442fbd1ceafb83f8319bba4822ccac708967d4e5",
+    "rows": 41029,
+    "valid": 41029
+  },
+  "armPin": "af0b8016b74137c48260d70b62262f9bf91854530f00ad2aac1a98c14b2af4ab",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "files": [
+      "scripts/w39_week41_encode.py"
+    ],
+    "headline": "Verified 41,029 finite encodings in original order.",
+    "limit": "This coverage verifies the encoding input to the subsequent study.",
+    "prediction": "Encode each registered text in its fixed source order.",
+    "prior": "The packet uses the same frozen encoder for its topic-change and negotiation-likeness measurements.",
+    "question": "How many sentences received the registered sentence encoding?",
+    "rows": [
+      [
+        "Rows",
+        41029
+      ],
+      [
+        "Finite 384-dimensional vectors",
+        41029
+      ],
+      [
+        "Verified source batches",
+        161
+      ]
+    ],
+    "size": "41,029 sentences.",
+    "source": "Stanford CoAuthor collaboration logs and original word-level pause labels.",
+    "verdict": "complete"
+  },
+  "sourceReceiptPin": "6e33dcfcf4b822dc1b0229dc442fbd1ceafb83f8319bba4822ccac708967d4e5",
+  "unit": "Q63"
+}

@@ -1,0 +1,616 @@
+{
+  "aggregate": {
+    "limit": "Topics may capture the writing task. The original input order defines each writer’s odd and even texts, and tag means use only that half for split-half predictions.",
+    "madePin": "aabe08b96f405aaa4398781a7a5c96a02eeb42695ae798377fb726e70734be9d",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "5499457e02e32fa0cff18bb2dc34387b6c2530ece3a75245a8fa0f8e3a6d6e1b",
+    "people": 1152,
+    "ratingRule": "The same twelve third-wave concerns and nine emotion ratings as TP117, using its original missing-value and person-mean rules.",
+    "scoreNames": [
+      "domviolence",
+      "financial",
+      "gettingbasics",
+      "losingjob",
+      "mental_lovedones",
+      "mental_own",
+      "physical_lovedones",
+      "physical_own",
+      "safety_lovedones",
+      "safety_own",
+      "separatedfamily",
+      "socialunrest",
+      "worry",
+      "anger",
+      "disgust",
+      "fear",
+      "anxiety",
+      "sadness",
+      "happiness",
+      "relaxation",
+      "desire"
+    ],
+    "source": "real-world-worry-waves",
+    "tables": {
+      "32": {
+        "bands": {
+          "anger": {
+            "both_minus_extra": [
+              0.006039891267884119,
+              0.11405710606424431
+            ],
+            "both_minus_topics": [
+              0.008576458838883352,
+              0.09321459743641863
+            ]
+          },
+          "anxiety": {
+            "both_minus_extra": [
+              0.005216445008728737,
+              0.1304911253094763
+            ],
+            "both_minus_topics": [
+              0.00884705922468315,
+              0.11300386517163918
+            ]
+          },
+          "desire": {
+            "both_minus_extra": [
+              -0.04746252130493743,
+              0.04231380707154123
+            ],
+            "both_minus_topics": [
+              -0.020857119328936666,
+              0.08863419232790767
+            ]
+          },
+          "disgust": {
+            "both_minus_extra": [
+              -0.006466339885396779,
+              0.09436634448096319
+            ],
+            "both_minus_topics": [
+              0.0038372158681270314,
+              0.08634142351522996
+            ]
+          },
+          "domviolence": {
+            "both_minus_extra": [
+              -0.03514031188127051,
+              0.054111657751107343
+            ],
+            "both_minus_topics": [
+              -0.017874910868247086,
+              0.06495303854533933
+            ]
+          },
+          "fear": {
+            "both_minus_extra": [
+              0.009151956522285861,
+              0.13153106210125048
+            ],
+            "both_minus_topics": [
+              0.002558445238321975,
+              0.09441807793174475
+            ]
+          },
+          "financial": {
+            "both_minus_extra": [
+              0.0037451372706116415,
+              0.12557599058979743
+            ],
+            "both_minus_topics": [
+              -0.03382836747621039,
+              0.03585161756651476
+            ]
+          },
+          "gettingbasics": {
+            "both_minus_extra": [
+              -0.03854420247387493,
+              0.05280513598120901
+            ],
+            "both_minus_topics": [
+              -0.02462135436747889,
+              0.06528571352043791
+            ]
+          },
+          "happiness": {
+            "both_minus_extra": [
+              -0.031867722396920595,
+              0.060225043609514965
+            ],
+            "both_minus_topics": [
+              -0.002180635596080859,
+              0.09131969383316718
+            ]
+          },
+          "losingjob": {
+            "both_minus_extra": [
+              -0.019922949249270218,
+              0.0613399827623308
+            ],
+            "both_minus_topics": [
+              -0.02656589117160649,
+              0.05168219983383036
+            ]
+          },
+          "mental_lovedones": {
+            "both_minus_extra": [
+              -0.01289441326679243,
+              0.0640581324028427
+            ],
+            "both_minus_topics": [
+              -0.029396154934247853,
+              0.06109588523970096
+            ]
+          },
+          "mental_own": {
+            "both_minus_extra": [
+              0.0007237620098772916,
+              0.0915451741324319
+            ],
+            "both_minus_topics": [
+              -0.014199426457804894,
+              0.056442854076115954
+            ]
+          },
+          "physical_lovedones": {
+            "both_minus_extra": [
+              0.005049094991490937,
+              0.10186579996752787
+            ],
+            "both_minus_topics": [
+              -0.029449432513831385,
+              0.05253107308138544
+            ]
+          },
+          "physical_own": {
+            "both_minus_extra": [
+              -0.001359596620477327,
+              0.10468515161334761
+            ],
+            "both_minus_topics": [
+              -0.016911196136993465,
+              0.0613225883594136
+            ]
+          },
+          "relaxation": {
+            "both_minus_extra": [
+              -0.03742274198107829,
+              0.06248911717677317
+            ],
+            "both_minus_topics": [
+              0.02214259901867457,
+              0.12228865350293758
+            ]
+          },
+          "sadness": {
+            "both_minus_extra": [
+              0.00021263532501457396,
+              0.11796980537937159
+            ],
+            "both_minus_topics": [
+              0.0031005218651700335,
+              0.10461944273934116
+            ]
+          },
+          "safety_lovedones": {
+            "both_minus_extra": [
+              -0.0026391858502202224,
+              0.09445712926253949
+            ],
+            "both_minus_topics": [
+              -0.022773841263997566,
+              0.05434863360126528
+            ]
+          },
+          "safety_own": {
+            "both_minus_extra": [
+              -0.01281485321384166,
+              0.09034712896840846
+            ],
+            "both_minus_topics": [
+              -0.022097170997712082,
+              0.06135439290539518
+            ]
+          },
+          "separatedfamily": {
+            "both_minus_extra": [
+              -0.01850433589157139,
+              0.08468896097283422
+            ],
+            "both_minus_topics": [
+              -0.016017376709487486,
+              0.05552419267562357
+            ]
+          },
+          "socialunrest": {
+            "both_minus_extra": [
+              -0.02470746620020828,
+              0.054323107050122034
+            ],
+            "both_minus_topics": [
+              -0.04452845702539519,
+              0.04070835592124709
+            ]
+          },
+          "worry": {
+            "both_minus_extra": [
+              0.013540948936181574,
+              0.14159893156241524
+            ],
+            "both_minus_topics": [
+              0.007375614277255307,
+              0.0909949136029921
+            ]
+          }
+        },
+        "draws": 200
+      }
+    },
+    "texts": 7299
+  },
+  "armPin": "c01c1a2a8267f3130bc885d1923748f90884696bd5faa47085699b235e41f5c8",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Rating",
+      "Gain",
+      "Observed",
+      "Rotation 2.5%",
+      "Rotation 97.5%",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "6 of 42 gains fell outside their rotation bands. All 42 original directional tests missed.",
+    "limit": "Topics may capture the writing task. The original input order defines each writer’s odd and even texts, and tag means use only that half for split-half predictions.",
+    "prediction": "Compare both incremental gains for each rating at the registered 32 topics.",
+    "prior": "Schwartz et al. (2013) reported individual differences in open-vocabulary writing topics.",
+    "question": "Do topic and tag gains exceed their rotated-head comparisons?",
+    "rows": [
+      [
+        "anger",
+        "both_minus_extra",
+        0.07116073688421765,
+        0.006039891267884119,
+        0.11405710606424431,
+        "inside"
+      ],
+      [
+        "anger",
+        "both_minus_topics",
+        0.02177282877512904,
+        0.008576458838883352,
+        0.09321459743641863,
+        "inside"
+      ],
+      [
+        "anxiety",
+        "both_minus_extra",
+        0.050120107490053356,
+        0.005216445008728737,
+        0.1304911253094763,
+        "inside"
+      ],
+      [
+        "anxiety",
+        "both_minus_topics",
+        0.07562446273535728,
+        0.00884705922468315,
+        0.11300386517163918,
+        "inside"
+      ],
+      [
+        "desire",
+        "both_minus_extra",
+        0.042424923606008996,
+        -0.04746252130493743,
+        0.04231380707154123,
+        "above"
+      ],
+      [
+        "desire",
+        "both_minus_topics",
+        0.010366139270517355,
+        -0.020857119328936666,
+        0.08863419232790767,
+        "inside"
+      ],
+      [
+        "disgust",
+        "both_minus_extra",
+        0.03507703583040431,
+        -0.006466339885396779,
+        0.09436634448096319,
+        "inside"
+      ],
+      [
+        "disgust",
+        "both_minus_topics",
+        0.0252347266984094,
+        0.0038372158681270314,
+        0.08634142351522996,
+        "inside"
+      ],
+      [
+        "domviolence",
+        "both_minus_extra",
+        0.04800343537543651,
+        -0.03514031188127051,
+        0.054111657751107343,
+        "inside"
+      ],
+      [
+        "domviolence",
+        "both_minus_topics",
+        -0.00865795654882709,
+        -0.017874910868247086,
+        0.06495303854533933,
+        "inside"
+      ],
+      [
+        "fear",
+        "both_minus_extra",
+        0.041575694109110134,
+        0.009151956522285861,
+        0.13153106210125048,
+        "inside"
+      ],
+      [
+        "fear",
+        "both_minus_topics",
+        0.050824852076498006,
+        0.002558445238321975,
+        0.09441807793174475,
+        "inside"
+      ],
+      [
+        "financial",
+        "both_minus_extra",
+        0.025825021335033088,
+        0.0037451372706116415,
+        0.12557599058979743,
+        "inside"
+      ],
+      [
+        "financial",
+        "both_minus_topics",
+        -0.002407100728251399,
+        -0.03382836747621039,
+        0.03585161756651476,
+        "inside"
+      ],
+      [
+        "gettingbasics",
+        "both_minus_extra",
+        -0.018728714127058954,
+        -0.03854420247387493,
+        0.05280513598120901,
+        "inside"
+      ],
+      [
+        "gettingbasics",
+        "both_minus_topics",
+        0.043385855824929334,
+        -0.02462135436747889,
+        0.06528571352043791,
+        "inside"
+      ],
+      [
+        "happiness",
+        "both_minus_extra",
+        0.02060678870257425,
+        -0.031867722396920595,
+        0.060225043609514965,
+        "inside"
+      ],
+      [
+        "happiness",
+        "both_minus_topics",
+        -0.01464931694145749,
+        -0.002180635596080859,
+        0.09131969383316718,
+        "below"
+      ],
+      [
+        "losingjob",
+        "both_minus_extra",
+        -0.0004894227567401876,
+        -0.019922949249270218,
+        0.0613399827623308,
+        "inside"
+      ],
+      [
+        "losingjob",
+        "both_minus_topics",
+        0.04105788021501182,
+        -0.02656589117160649,
+        0.05168219983383036,
+        "inside"
+      ],
+      [
+        "mental_lovedones",
+        "both_minus_extra",
+        0.031638941613089264,
+        -0.01289441326679243,
+        0.0640581324028427,
+        "inside"
+      ],
+      [
+        "mental_lovedones",
+        "both_minus_topics",
+        0.004139521941038393,
+        -0.029396154934247853,
+        0.06109588523970096,
+        "inside"
+      ],
+      [
+        "mental_own",
+        "both_minus_extra",
+        0.10171662373163701,
+        0.0007237620098772916,
+        0.0915451741324319,
+        "above"
+      ],
+      [
+        "mental_own",
+        "both_minus_topics",
+        -0.005501628306892048,
+        -0.014199426457804894,
+        0.056442854076115954,
+        "inside"
+      ],
+      [
+        "physical_lovedones",
+        "both_minus_extra",
+        0.02793463066567739,
+        0.005049094991490937,
+        0.10186579996752787,
+        "inside"
+      ],
+      [
+        "physical_lovedones",
+        "both_minus_topics",
+        0.020511004444767333,
+        -0.029449432513831385,
+        0.05253107308138544,
+        "inside"
+      ],
+      [
+        "physical_own",
+        "both_minus_extra",
+        0.0409065709773849,
+        -0.001359596620477327,
+        0.10468515161334761,
+        "inside"
+      ],
+      [
+        "physical_own",
+        "both_minus_topics",
+        0.03297787001920541,
+        -0.016911196136993465,
+        0.0613225883594136,
+        "inside"
+      ],
+      [
+        "relaxation",
+        "both_minus_extra",
+        0.04358383218962622,
+        -0.03742274198107829,
+        0.06248911717677317,
+        "inside"
+      ],
+      [
+        "relaxation",
+        "both_minus_topics",
+        0.018173356043189898,
+        0.02214259901867457,
+        0.12228865350293758,
+        "below"
+      ],
+      [
+        "sadness",
+        "both_minus_extra",
+        0.07857000711333911,
+        0.00021263532501457396,
+        0.11796980537937159,
+        "inside"
+      ],
+      [
+        "sadness",
+        "both_minus_topics",
+        0.012906725578846256,
+        0.0031005218651700335,
+        0.10461944273934116,
+        "inside"
+      ],
+      [
+        "safety_lovedones",
+        "both_minus_extra",
+        0.014030522255586625,
+        -0.0026391858502202224,
+        0.09445712926253949,
+        "inside"
+      ],
+      [
+        "safety_lovedones",
+        "both_minus_topics",
+        0.059369135338370876,
+        -0.022773841263997566,
+        0.05434863360126528,
+        "above"
+      ],
+      [
+        "safety_own",
+        "both_minus_extra",
+        0.0015336521774516054,
+        -0.01281485321384166,
+        0.09034712896840846,
+        "inside"
+      ],
+      [
+        "safety_own",
+        "both_minus_topics",
+        0.0364400366237069,
+        -0.022097170997712082,
+        0.06135439290539518,
+        "inside"
+      ],
+      [
+        "separatedfamily",
+        "both_minus_extra",
+        -0.03204019533802105,
+        -0.01850433589157139,
+        0.08468896097283422,
+        "below"
+      ],
+      [
+        "separatedfamily",
+        "both_minus_topics",
+        0.05549701278086833,
+        -0.016017376709487486,
+        0.05552419267562357,
+        "inside"
+      ],
+      [
+        "socialunrest",
+        "both_minus_extra",
+        0.005533311569233021,
+        -0.02470746620020828,
+        0.054323107050122034,
+        "inside"
+      ],
+      [
+        "socialunrest",
+        "both_minus_topics",
+        0.021651443958479386,
+        -0.04452845702539519,
+        0.04070835592124709,
+        "inside"
+      ],
+      [
+        "worry",
+        "both_minus_extra",
+        0.04820013521735084,
+        0.013540948936181574,
+        0.14159893156241524,
+        "inside"
+      ],
+      [
+        "worry",
+        "both_minus_topics",
+        0.08422368529543206,
+        0.007375614277255307,
+        0.0909949136029921,
+        "inside"
+      ]
+    ],
+    "size": "7,299 reports by 1,152 writers.",
+    "source": "Real World Worry Waves.",
+    "verdict": "rotation reference"
+  },
+  "sourceReceiptPin": "1892f67b49f1257f28b02b8490b7ad9d008e618b43789833f190f928a73b9a21",
+  "unit": "TP159-TP141-waves"
+}

@@ -1,0 +1,293 @@
+{
+  "observedUTC": "2026-12-05T22:53:15.305890+00:00",
+  "blocks": {
+    "2": {
+      "workstation_gpu": {
+        "dispatcherNative": true,
+        "runnerLockReleased": false,
+        "units": {
+          "G33": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-05T22:53:05.101308+00:00",
+              "residentBytes": 5994383931,
+              "rows": 254261,
+              "total": 274346,
+              "valid": 254259
+            }
+          },
+          "G35": {
+            "state": "pending"
+          },
+          "G37": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:02:33.043262+00:00",
+            "nativeExited": true,
+            "workerNative": false
+          },
+          "G38": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:03:52.092605+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T20:03:51.323799+00:00",
+              "residentBytes": 5994383931,
+              "rows": 300,
+              "total": 300,
+              "valid": 300
+            }
+          },
+          "G40": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:14:16.325739+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T20:14:15.925379+00:00",
+              "residentBytes": 5994383931,
+              "rows": 1104,
+              "total": 1104,
+              "valid": 1104
+            }
+          },
+          "G41": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T20:20:05.460737+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T20:20:04.589627+00:00",
+              "residentBytes": 5994383931,
+              "rows": 1500,
+              "total": 1500,
+              "valid": 1500
+            }
+          }
+        }
+      }
+    },
+    "12": {
+      "workstation_cpu": {
+        "dispatcherNative": false,
+        "runnerLockReleased": true,
+        "units": {
+          "TP159-TP139-events-B": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T21:36:20.700852+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP159-TP139-events-W": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:03:56.288884+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP159-TP139-events-tags": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:29:48.826433+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "14": {
+      "workstation_cpu": {
+        "dispatcherNative": false,
+        "runnerLockReleased": true,
+        "units": {
+          "TP142-gate": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:45:03.092743+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP143-gate": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:45:02.076233+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP144-gate": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:45:04.105349+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "16": {
+      "workstation_cpu": {
+        "dispatcherNative": false,
+        "runnerLockReleased": true,
+        "units": {
+          "TP135-boundaries": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:47:40.750568+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP135-purity": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:48:07.773087+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP135-thirds": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:48:10.788477+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "13": {
+      "spark_cpu": {
+        "dispatcherNative": false,
+        "runnerLockReleased": true,
+        "units": {
+          "TP141-waves": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T21:26:50.607316+00:00",
+            "nativeExited": true
+          },
+          "TP145-list": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T21:20:58.479111+00:00",
+            "nativeExited": true
+          },
+          "TP158-TP141-events": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T21:25:15.569682+00:00",
+            "nativeExited": true
+          },
+          "TP158-TP141-waves": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T21:22:20.516302+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP141-waves": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T21:30:19.674634+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "15": {
+      "spark_gpu": {
+        "dispatcherNative": true,
+        "runnerLockReleased": false,
+        "units": {
+          "Q63": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:46:05.866021+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T22:46:04.740350+00:00",
+              "rows": 41029,
+              "total": 41029,
+              "valid": 41029
+            }
+          },
+          "Q65": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:46:12.887352+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-05T22:46:11.347674+00:00",
+              "rows": 6180,
+              "total": 6180,
+              "valid": 6180
+            }
+          },
+          "Q74": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-05T22:53:09.695140+00:00",
+              "residentBytes": 21392869292,
+              "rows": 19601,
+              "total": 53628,
+              "valid": 18211
+            }
+          },
+          "Q75": {
+            "state": "pending"
+          }
+        }
+      }
+    },
+    "17": {
+      "spark_cpu": {
+        "dispatcherNative": false,
+        "runnerLockReleased": true,
+        "units": {
+          "TP145-contrasts": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-05T22:50:29.409654+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    }
+  },
+  "encodings": {
+    "Q63": {
+      "pin": "6e33dcfcf4b822dc1b0229dc442fbd1ceafb83f8319bba4822ccac708967d4e5",
+      "rows": 41029,
+      "valid": 41029,
+      "batches": 161
+    },
+    "Q65": {
+      "pin": "bf5bdd3e47d30ebd9d67fa0d91eabbca222719d0ab06e394d34f28e9f95b4031",
+      "rows": 6180,
+      "valid": 6180,
+      "batches": 25,
+      "allShardsVerifiedInPlace": true
+    }
+  },
+  "preservedQ74Rows": 18592,
+  "preservedQ74Valid": 17282,
+  "preservedPrefixSHA256": "9314c0db2671715933995cbe3a4af289359cec3415888814acd69dd5c72afb54",
+  "worryRotationsVerified": 200
+}

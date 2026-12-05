@@ -1,0 +1,213 @@
+{
+  "aggregate": {
+    "bands": {
+      "direct": {
+        "Agreeableness": [
+          -0.07497788631764543,
+          0.030890895310012628
+        ],
+        "Conscientiousness": [
+          -0.06389452055019618,
+          0.036613373707159655
+        ],
+        "Extraversion": [
+          -0.05274307185380697,
+          0.02713161012105741
+        ],
+        "Neuroticism": [
+          -0.0722395572740717,
+          0.03319566310204321
+        ],
+        "Openness": [
+          -0.07863498164790984,
+          0.03516933582452715
+        ],
+        "assignment": [
+          -0.10200788012773003,
+          0.11976939321388343
+        ],
+        "diagonal": [
+          -0.038219993272977225,
+          0.006935813759411466
+        ]
+      },
+      "topic": {
+        "Agreeableness": [
+          -0.08957737372774842,
+          0.03338112771479397
+        ],
+        "Conscientiousness": [
+          -0.04144867687032311,
+          0.01876472106881588
+        ],
+        "Extraversion": [
+          -0.05393610865220187,
+          0.025692377043536312
+        ],
+        "Neuroticism": [
+          -0.04909734710630437,
+          0.0159580493186252
+        ],
+        "Openness": [
+          -0.08813316173538943,
+          0.02781833847742074
+        ],
+        "assignment": [
+          -0.11043002158655328,
+          0.09406626720913046
+        ],
+        "diagonal": [
+          -0.04147581488188845,
+          0.00106245990017964
+        ]
+      }
+    },
+    "draws": 200,
+    "limit": "Rotated heads retain their geometry and separate original encoders.",
+    "maxWorryScoreDifference": 2.384185791015625e-06,
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "parentPin": "999f8a1f061a12163b9acdcfc762cd23764f03112afa8babe383a106438cd7cb",
+    "people": 2379,
+    "texts": 6600
+  },
+  "armPin": "b831615efdc09d9c0d91bc3a926d363d3b410debae20349d387a9bbf4d7de335",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Route",
+      "Statistic",
+      "Observed",
+      "Rotation 2.5%",
+      "Rotation 97.5%",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_trait_rotations.py"
+    ],
+    "headline": "4 of 14 statistics fell outside their rotation bands. Both original diagonal verdicts remain missed.",
+    "limit": "Rotations preserve the geometry of the frozen heads. Individual positions in these bands do not replace the original association tests.",
+    "prediction": "Compare each original coefficient with its source-specific 200-rotation interval.",
+    "prior": "Dörendahl, Greiff and Niepel (2021) measured traits and motives with questionnaires.",
+    "question": "How do event trait–need contrasts compare with rotations of the saved heads?",
+    "rows": [
+      [
+        "direct",
+        "diagonal",
+        0.004656718131538934,
+        -0.038219993272977225,
+        0.006935813759411466,
+        "inside"
+      ],
+      [
+        "direct",
+        "Openness",
+        -0.0027400694743762426,
+        -0.07863498164790984,
+        0.03516933582452715,
+        "inside"
+      ],
+      [
+        "direct",
+        "Extraversion",
+        -0.03874630282740388,
+        -0.05274307185380697,
+        0.02713161012105741,
+        "inside"
+      ],
+      [
+        "direct",
+        "Agreeableness",
+        0.04486953066772475,
+        -0.07497788631764543,
+        0.030890895310012628,
+        "above"
+      ],
+      [
+        "direct",
+        "Conscientiousness",
+        -0.020013073893795634,
+        -0.06389452055019618,
+        0.036613373707159655,
+        "inside"
+      ],
+      [
+        "direct",
+        "Neuroticism",
+        0.03991350618554568,
+        -0.0722395572740717,
+        0.03319566310204321,
+        "above"
+      ],
+      [
+        "direct",
+        "assignment",
+        0.1263260786284286,
+        -0.10200788012773003,
+        0.11976939321388343,
+        "above"
+      ],
+      [
+        "topic",
+        "diagonal",
+        -0.02709660384696256,
+        -0.04147581488188845,
+        0.00106245990017964,
+        "inside"
+      ],
+      [
+        "topic",
+        "Openness",
+        -0.05331295709551631,
+        -0.08813316173538943,
+        0.02781833847742074,
+        "inside"
+      ],
+      [
+        "topic",
+        "Extraversion",
+        -0.044994502359059566,
+        -0.05393610865220187,
+        0.025692377043536312,
+        "inside"
+      ],
+      [
+        "topic",
+        "Agreeableness",
+        0.009581705132647361,
+        -0.08957737372774842,
+        0.03338112771479397,
+        "inside"
+      ],
+      [
+        "topic",
+        "Conscientiousness",
+        -0.04769086246158742,
+        -0.04144867687032311,
+        0.01876472106881588,
+        "below"
+      ],
+      [
+        "topic",
+        "Neuroticism",
+        0.0009335975487031536,
+        -0.04909734710630437,
+        0.0159580493186252,
+        "inside"
+      ],
+      [
+        "topic",
+        "assignment",
+        -0.0016132028422939024,
+        -0.11043002158655328,
+        0.09406626720913046,
+        "inside"
+      ]
+    ],
+    "size": "6,600 events from 2,379 writers.",
+    "source": "Crowd-enVENT trait scores and assigned-feeling events.",
+    "verdict": "rotation reference"
+  },
+  "sourceReceiptPin": "e9061ef26729d182936f4c37c2b7b2b35142443d535cd083f44863732c03e5a5",
+  "unit": "TP159-TP139-events-tags"
+}

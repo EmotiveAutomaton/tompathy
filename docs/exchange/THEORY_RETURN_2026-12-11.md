@@ -1,6 +1,21 @@
 # ToMpathy weekly return · Round 41
 
-**Both GPUs are working in Gear 2. Spark is reading forum replies in Q74 and the workstation is continuing G33. The card queue is open.** At 13:27 Pacific on Saturday, December 5, both GPU workers held their device leases. The workstation CPU was running the event rotations, and Spark CPU had advanced from the completed Worry Waves fit to its 200-rotation control. The atlas is ready for the curator to carry. Two transfers still need clearance to finish the writing study and calculate paired reader agreement. [Atlas](r41/ATLAS41.json) · [First-session lane measurements](r41/block-10/first-session-lanes.json) · [GPU and CPU verification](r41/block-13/first-return-lanes.json) · [Spark CPU queue](r41/block-13/startup.json) · [Workstation CPU queue](r41/block-12/armed.json)
+**Both GPUs held their Gear 2 leases at 14:53 Pacific on December 5. Spark was running Q74 and the workstation G33. The current CPU blocks ended at 14:48 on the workstation and 14:50 on Spark. Further Wave 1 cards remain to be built.** [Verified lanes and preserved prefix](r41/block-17/handoff.json)
+
+## December 5 · Attention study and paired pilots
+
+Q63 encoded all 41,029 writing sentences and Q65 all 6,180 pre-talk reasons. Both private text rosters reached Spark in the original order. The workstation received Q63’s 384-dimensional vectors in 161 verified batches and joined them to its original pause labels. Q65’s 25 batches were verified on Spark. Only the ordinal answers from the three reader panels returned for pairing. [Writing encodings](r48/R41-Q63.md) · [Negotiation encodings](r48/R41-Q65.md)
+
+| Study | Measured result | Disposition |
+| --- | --- | --- |
+| Writing pauses and attention (TP135) | Across 9,225 eligible boundaries, the within-session correlation of pause duration with a change in sentence meaning was **.03876**, whole-writer 95% interval **[.01335, .06025]**. The fit used 674 sessions from 53 writers. Burst purity was .96128 against .96614 shuffled, an excess of −.00486 [−.00779, −.00274]. First, middle and last thirds gave .06468, .11239 and .01573. | Descriptive under the 300-person rule. Planning a new idea can also take time. [Boundary fit](r48/R41-TP135-boundaries.md) · [Burst purity](r48/R41-TP135-purity.md) · [Thirds](r48/R41-TP135-thirds.md) |
+| Agreement on standing and hurt (TP142, TP144) | A fall in standing gave κ .14260 across 300 pairs. Hurt to someone close gave κ .54167 across 1,500. | Both missed .60. Their expanded passes are closed. [Standing](r48/R41-TP142-gate.md) · [Hurt](r48/R41-TP144-gate.md) |
+| Competence reference (TP143) | Across 1,104 pairs, agreement was .58489 for comparison with oneself, .59609 for comparison with others, and **.66903** for comparison with a fixed standard. | Only the fixed standard qualified for the paired outcome comparison. The ratings contrast is pending. [Field counts and κ](r48/R41-TP143-gate.md) |
+| Naming a value (TP145) | Of 6,600 events, 43 contained a dictionary term. After matching on topic and feeling, zero strata qualified for the standards-clash check. The self-directed comparison retained only 19 named cases and 704 others. | All three comparisons were void. The raw standards-clash difference was .916 [.413, 1.416]. [Matched and unmatched estimates](r48/R41-TP145-contrasts.md) |
+| Rotated-head controls (TP159) | Of 14 event statistics apiece, 3 for B, 3 for W and 4 for tags fell outside their 95% bands. In Worry Waves, 6 of 42 fell outside. All 800 new saved draws reproduced the tabulated bands. | All six original overall event diagonals and all 42 original Worry Waves directional tests missed. [B](r48/R41-TP159-TP139-events-B.md) · [W](r48/R41-TP159-TP139-events-W.md) · [Tags](r48/R41-TP159-TP139-events-tags.md) · [Worry Waves](r48/R41-TP159-TP141-waves.md) |
+
+Q74 resumed after Q63 and Q65. Its first 18,592 rows, including 17,282 valid marks, matched the parked bytes. At the check it had saved 19,601 of 53,628 rows. Workstation G33 had saved 254,261 of 274,346. Q75 and G35 are queued behind them. The current single scheduler next checks at **15:15 Pacific**. [Block 14](r41/block-14/armed.json) · [Block 15](r41/block-15/armed.json) · [Block 16](r41/block-16/armed.json) · [Block 17](r41/block-17/armed.json)
+
 
 ## First return · Saturday, December 5
 
@@ -23,7 +38,7 @@ Each of the following operators passed its own selftest **on both the workstatio
 
 ### Attention and the three source checks
 
-**TP135 was the first study intake.** The writing logs’ original per-word `source`, `stop` and `log_pause` labels are in private `.local/bench/EX1/sessions`. The aligned `logPause` field is in `.local/bench/two-day-ex1-intake/sessions.json`. Of 1,445 sessions, 1,444 final texts reconstructed and 1,399 had the word labels. The encoder roster has 41,029 final-text sentences. The labelled subset has 39,708 sentences and 594,206 words. Treating each intervening newline as a paragraph start removed 1,467 of 10,692 candidate boundaries. That leaves **9,225 eligible boundaries in 1,309 sessions from 61 writers**. The eventual statistic is descriptive under the packet’s 300-person rule. Q63 awaits transfer of the text-only input with opaque identifiers. Planning a new idea can also lengthen a pause. [Writing-log intake](r48/R41-TP135-intake.md)
+**TP135 was the first study intake.** The writing logs’ original per-word `source`, `stop` and `log_pause` labels are in private `.local/bench/EX1/sessions`. The aligned `logPause` field is in `.local/bench/two-day-ex1-intake/sessions.json`. Of 1,445 sessions, 1,444 final texts reconstructed and 1,399 had the word labels. The encoder roster has 41,029 final-text sentences. The labelled subset has 39,708 sentences and 594,206 words. Treating each intervening newline as a paragraph start removed 1,467 of 10,692 candidate boundaries. That leaves **9,225 eligible boundaries in 1,309 sessions from 61 writers**. The eventual statistic is descriptive under the packet’s 300-person rule. At the first-session cutoff, transfer approval was pending. The subsequent fits are filed above. Planning a new idea can also lengthen a pause. [Writing-log intake](r48/R41-TP135-intake.md)
 
 | Source question | Verified finding | Consequence |
 | --- | --- | --- |
@@ -54,42 +69,42 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 
 | Job | State | Evidence or next dependency |
 | --- | --- | --- |
-| Q63 | Blocked · transfer clearance | The workstation holds the bound final-sentence payload. TP135’s pause and writer labels stay there. |
+| Q63 | Landed | 41,029 verified ordered sentence vectors returned to the workstation for TP135. |
 | Q64 | Landed | 285,213 unique usable utterances in 1,146 verified batches. Of 293,297 source rows, 396 were null, 10 blank and 7,678 removed. The first attempt stopped on a null; the repair reused all 510 eligible results in its two original batches. [Encoder receipt](r48/R41-Q64.md) |
-| Q65 | Blocked · transfer clearance | The workstation holds 6,180 pre-talk reasons for 2,060 roles; payoffs, traits and identity fields stay there. |
+| Q65 | Landed | 6,180 pre-talk reasons encoded in 25 verified Spark batches. The outcome join remains pending. |
 | Q66 | Landed | 17,782 texts on four sources. Only 2,779 whole recalled stories needed new encoding. [Source coverage](r48/R41-Q66.md) |
 | G37 | Landed | Original blind call under TP149. |
-| Q67, G38 | Landed | Each reader returned 300/300 valid standing answers. Paired gate pending. |
-| Q68, G39 | Blocked · TP142 gate | Requires κ ≥ .60 for fall versus all other answers. |
-| Q69, G40 | Landed | Each reader returned 1,104/1,104 usable three-field responses. Gates are field-specific. |
-| Q70, G41 | Landed | Each reader returned 1,500/1,500 usable hurt answers. Paired gate pending. |
-| Q71, G42 | Blocked · TP144 gate | Requires κ ≥ .60 on close versus all other answers. |
+| Q67, G38 | Landed | 300 valid pairs. Standing κ .14260. |
+| Q68, G39 | Closed | Standing agreement fell below .60. |
+| Q69, G40 | Landed | 1,104 valid three-field pairs. Fixed-standard agreement alone cleared .60. |
+| Q70, G41 | Landed | 1,500 valid pairs. Close-hurt κ .54167. |
+| Q71, G42 | Closed | Close-hurt agreement fell below .60. |
 | Q72, G43 | Blocked · data collection | A fresh staged public battle source and source check come first. |
 | Q73, G44 | Blocked · data collection and TP146 | Paired agreement and source qualification are required before expansion. |
-| Q74 | Running · Spark B | 6,461 of 53,628 direct replies at 13:27, including 6,038 valid marks. Missing text carries no inferred need. |
+| Q74 | Running · Spark B | 19,601 of 53,628 at 14:53, including 18,211 valid. The parked prefix matched byte for byte. |
 | Q75 | Runnable · queued behind Q74 | Its 11,919 ordinary negotiation turns are already on Spark. |
 | Q76 | Blocked · Engine roster adapter | The earlier chronology verifies 68,477 openings outside the 304,365-position cap. The 304,346 usable prior marks are a different count. |
 | Q77, G47 | Blocked · Engine talk-page ordering | Shared order puts speakers with ≥150 messages first, followed by the seeded remainder up to the lock. |
-| G33, G35 | G33 running · G35 runnable and queued | G33 had 242,321/274,346 saved, 242,319 valid, at 13:27. G35 resumes at 74,259/304,346. |
+| G33, G35 | G33 running · G35 queued | At 14:53, G33 had 254,261 rows saved and 254,259 valid. G35 resumes at 74,259. |
 | G45, G46 | Blocked · Engine and workstation queue | Follow G35, on the same reply and turn rosters as Q74 and Q75. No Wave 1 card waits on any filler. |
 
-The two latest Q74 observations imply about 150 rows per minute and roughly six hours for its full direct-reply roster. Combining that rate with the packet’s source-specific ranges gives **Monday, December 7 around 07:00 to Tuesday, December 8 around 09:00 Pacific** for Spark’s listed finite work, assuming continuous eligible input. The two gate-dependent expansions could add about four to five hours, already allowed at the upper end. The workstation was adding about 142 G33 rows per minute. If that rate also holds on G35, the two carried remainders together take about 31 hours from Saturday afternoon. Adding the listed 42–55 hours gives **Tuesday, December 8 afternoon to Wednesday, December 9 afternoon** for the workstation. A passed gate, a delayed source or a change in text length can shift these estimates. The lock bounds the open-ended talk-page work.
+The initial 13:27 forecast used the two then-latest Q74 observations, which implied about 150 rows per minute and roughly six hours for its full direct-reply roster. Combining that rate with the packet’s source-specific ranges gives **Monday, December 7 around 07:00 to Tuesday, December 8 around 09:00 Pacific** for Spark’s listed finite work, assuming continuous eligible input. The original upper estimate included four to five hours for expansions. Both expansions have since closed. The workstation was adding about 142 G33 rows per minute. If that rate also holds on G35, the two carried remainders together take about 31 hours from Saturday afternoon. Adding the listed 42–55 hours gives **Tuesday, December 8 afternoon to Wednesday, December 9 afternoon** for the workstation. A passed gate, a delayed source or a change in text length can shift these estimates. The lock bounds the open-ended talk-page work.
 
 ### CPU cards and dependencies
 
 | Card | State at this return | Next action and owner |
 | --- | --- | --- |
-| TP135 | Intake landed; fits blocked | Transfer clearance for Q63, then Engine runs boundaries, purity and thirds. |
+| TP135 | Landed · descriptive | All three fits and the original intake are filed. The source has 61 writers. |
 | TP136 | Blocked · Engine | Bind true calendar dates to the capped need and Q57 rosters, enforce 150 usable openings and construct the leave-other-writers monthly mean. The existing odd/even mask cannot supply calendar months. |
 | TP137 | Main roster, waits, history and size landed | Engine adds the second need-mark table after Q74. |
 | TP138 | Landed on the forum and talk pages, including all three rotation units | Both talk-page readings are descriptive because administrator standing repeats across a speaker’s messages. |
-| TP139 | Three event panels landed; rotation controls in progress | Workstation CPU runs B, W and the tag controls. Engine still owes the recalled-story Openness row and the eligible negotiation table. |
-| TP140 | Binding, opening similarity and points gap landed | Pre-talk reason similarity waits on Q65. Q75 opens the second table. |
-| TP141 | Need-support study, calibration and bands landed. Worry Waves control landed, rotations running | The Worry Waves control retained the original 21 ratings. Engine still owes the observed recalled-event fit and later source cohorts. |
-| TP142 | Paired gate blocked · transfer clearance | Both complete pilot runs are saved. Joint counts are required to calculate κ. |
-| TP143 | Three paired gates blocked · transfer clearance | After pairing, report each field and the adjacent contrasts with the writer-rated competence outcome. |
-| TP144 | Paired gate blocked · transfer clearance | Both complete pilots are saved. The earlier failed TP124 gate remains in its original record. |
-| TP145 | List count landed; writer-rating contrasts pending · Engine | The original process stopped during import before reading data. The source-bound retry counted all 68 terms. Engine still owes the topic-matched appraisal comparisons. |
+| TP139 | Event panels and their 600 rotations landed | Recalled-story Openness and the eligible negotiation comparison remain. |
+| TP140 | Negotiation binding, openings and gap landed. Q65 ready | Engine must join the pre-talk reason vectors and outcomes within the authorised data boundaries. Q75 opens the need-mark table. |
+| TP141 | Need-support and Worry Waves fits, calibration and bands landed | Next source is the recalled events, behind its completed calibration. |
+| TP142 | Gate landed · missed | Both expanded jobs closed. |
+| TP143 | Three agreement results landed | One field passed. The paired outcome fit needs both readers’ codes with the original rated competence. Its private workstation text copy lacks the ratings. |
+| TP144 | Gate landed · missed | Both expanded jobs closed. |
+| TP145 | Landed · contrasts void | All three comparisons and their 200 shuffles apiece are filed. |
 | TP146 | Constructed check landed; real study blocked · data collection | Staging, paired pilot and field gates precede real comparisons. |
 | TP147 | Blocked · Engine, Wave 2 | Ranked last. The registered money-mark comparison requires its source and outside-score binding. |
 | TP148 | Source check landed; product blocked · data collection | Needs a source measuring all three requested quantities. |
@@ -103,7 +118,7 @@ The two latest Q74 observations imply about 150 rows per minute and roughly six 
 | TP156 | Blocked · Engine, Wave 2 | Reuse the original folds and compare against word count and available pleasantness. |
 | TP157 | Landed and ready for the curator | The curator carries the released aggregate file to Sounding Line. |
 | TP158 | Three source calibrations landed | The Worry Waves and recalled-event simulations used 1,152 × 6 and 2,379 × 3, rounding mean texts per writer. At 32 topics the recalled-event margins were .1834 for adding topics and .1269 for adding tags. Both directions had 0/6 false passes in each 32-topic nothing-planted world across the two sources. |
-| TP159 | Both forum bands, the talk-page bands and the need-support bands landed. Event and Worry Waves bands running or queued | Three event controls originally stopped before the first draw on a missing deployment-copy file. The retry uses the original, hash-matched encoder. Each of the ten encoder files, the head and all 6,600 event keys were checked before launch. |
+| TP159 | Forum, talk, need-support, three trait and Worry Waves rotation controls landed | Add further controls as their registered parent studies land. |
 
 ### Block receipts, lane time and next wake
 

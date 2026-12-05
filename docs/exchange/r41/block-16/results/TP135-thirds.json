@@ -1,0 +1,148 @@
+{
+  "aggregate": {
+    "descriptive": true,
+    "thirds": {
+      "1": {
+        "band_hi": 0.0858581656822876,
+        "band_lo": -0.08792066981534284,
+        "counts": {
+          "B": 2000,
+          "n_flat": 0,
+          "n_rows": 2053,
+          "n_sessions": 847,
+          "n_short": 792,
+          "n_shuffle": 200,
+          "n_used": 55,
+          "n_writers": 17
+        },
+        "hi": 0.19565226152778384,
+        "kind": "boundaries",
+        "lo": -0.0928294589423116,
+        "m": 0.03,
+        "reason": "",
+        "rho": 0.06468336150454448,
+        "shuffles": {
+          "pauses_at_shifts": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "void": false
+      },
+      "2": {
+        "band_hi": 0.0627662218067503,
+        "band_lo": -0.05043649154496568,
+        "counts": {
+          "B": 2000,
+          "n_flat": 0,
+          "n_rows": 3021,
+          "n_sessions": 1036,
+          "n_short": 919,
+          "n_shuffle": 200,
+          "n_used": 117,
+          "n_writers": 26
+        },
+        "hi": 0.16922753449643732,
+        "kind": "boundaries",
+        "lo": 0.057962939571653355,
+        "m": 0.03,
+        "reason": "",
+        "rho": 0.11238932004057857,
+        "shuffles": {
+          "pauses_at_shifts": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "void": false
+      },
+      "3": {
+        "band_hi": 0.04835713090047376,
+        "band_lo": -0.05056009757437643,
+        "counts": {
+          "B": 2000,
+          "n_flat": 0,
+          "n_rows": 3441,
+          "n_sessions": 1116,
+          "n_short": 977,
+          "n_shuffle": 200,
+          "n_used": 139,
+          "n_writers": 27
+        },
+        "hi": 0.07615443539404876,
+        "kind": "boundaries",
+        "lo": -0.03253672424716461,
+        "m": 0.03,
+        "reason": "",
+        "rho": 0.015732861145859065,
+        "shuffles": {
+          "pauses_at_shifts": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "void": false
+      }
+    }
+  },
+  "armPin": "8e110fd86a8034cb84884b798bd6089608664db432590c8533a549de44d44c1b",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Third",
+      "ρ",
+      "95% lower",
+      "95% upper",
+      "Boundaries",
+      "Fitted sessions",
+      "Fitted writers",
+      "Passes / 200 shuffled"
+    ],
+    "files": [
+      "scripts/w39_week41_bursts.py"
+    ],
+    "headline": "The first, middle and final thirds had correlations of .06468, .11239 and .01573.",
+    "limit": "The registered minimum is 300 people. These results describe the observed writers. Pauses can also reflect planning what to write next.",
+    "prediction": "Report the same within-session statistic in each third.",
+    "prior": "Medimorec and Risko (2017) found that pause effects vary with location in a composition.",
+    "question": "How does the pause–shift association vary across thirds of a writing session?",
+    "rows": [
+      [
+        "1",
+        0.06468336150454448,
+        -0.0928294589423116,
+        0.19565226152778384,
+        2053,
+        55,
+        17,
+        0
+      ],
+      [
+        "2",
+        0.11238932004057857,
+        0.057962939571653355,
+        0.16922753449643732,
+        3021,
+        117,
+        26,
+        0
+      ],
+      [
+        "3",
+        0.015732861145859065,
+        -0.03253672424716461,
+        0.07615443539404876,
+        3441,
+        139,
+        27,
+        0
+      ]
+    ],
+    "size": "The three fits retained 17, 26 and 27 contributing writers respectively.",
+    "source": "Stanford CoAuthor collaboration logs and original word-level pause labels.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "8184a4686e90becb087be7e5ba7396d3e371b4548a17fc9934d029f775a399c3",
+  "unit": "TP135-thirds"
+}

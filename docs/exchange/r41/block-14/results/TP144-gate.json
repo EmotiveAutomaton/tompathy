@@ -1,0 +1,113 @@
+{
+  "aggregate": {
+    "fields": {
+      "hurt_who": {
+        "BbyW": [
+          [
+            295,
+            9,
+            20,
+            62
+          ],
+          [
+            55,
+            115,
+            39,
+            39
+          ],
+          [
+            4,
+            1,
+            45,
+            16
+          ],
+          [
+            55,
+            13,
+            31,
+            701
+          ]
+        ],
+        "Bmissing": 0,
+        "Wmissing": 0,
+        "bothMissing": 0,
+        "gateBbyW": [
+          [
+            1229,
+            23
+          ],
+          [
+            133,
+            115
+          ]
+        ],
+        "gateLabels": [
+          "other",
+          "close"
+        ],
+        "kappa": 0.5416725426597095,
+        "labels": [
+          "self",
+          "close",
+          "other",
+          "nobody"
+        ],
+        "paired": 1500,
+        "passed": false
+      }
+    },
+    "inputBinding": {
+      "orderPin": "f8e852270fb70890d082036dc0422bd6621445b043b4e8a6ee98dc25808da370",
+      "rows": 1500,
+      "textPin": "ba754e980de2a3dba59dce6a467c7ac5ec1d97447ae9b09017e8542954c3f58f"
+    },
+    "limit": "Agreement measures consistency between these two readers. They can make the same mistake.",
+    "rows": 1500,
+    "sourceReceiptPins": {
+      "B": "802ddfa7c87220c8c88fb892276bb5d0a167b895177d7c0a5b4f024caae421b6",
+      "W": "40db5c3bf1a4a35a5afc958f829c405cd13721954d385364c0f5cbee401c48b7"
+    },
+    "threshold": 0.6,
+    "unit": "TP144-gate"
+  },
+  "armPin": "195a429562fb4dab7f7450c58de73cf43fa5c28a2f32175871e0354ecb85077c",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Field",
+      "Pairs",
+      "κ",
+      "Gate",
+      "Original order",
+      "B × W counts",
+      "Gate order",
+      "Gate counts"
+    ],
+    "files": [
+      "scripts/w39_week41_agreement.py"
+    ],
+    "headline": "Hurt to someone close fell below the .60 gate (κ .54167). The registered expansion is closed.",
+    "limit": "Agreement measures consistency between these two readers. They can make the same mistake.",
+    "prediction": "Test each registered field against the fixed .60 Cohen’s kappa threshold.",
+    "prior": "Bostan, Kim and Klinger (2020) reported differences in agreement on experiencers and targets in news headlines.",
+    "question": "Do the two readers agree on the registered pilot distinctions?",
+    "rows": [
+      [
+        "hurt_who",
+        1500,
+        0.5416725426597095,
+        "missed",
+        "self, close, other, nobody",
+        "[[295, 9, 20, 62], [55, 115, 39, 39], [4, 1, 45, 16], [55, 13, 31, 701]]",
+        "other, close",
+        "[[1229, 23], [133, 115]]"
+      ]
+    ],
+    "size": "1,500 matched texts. All had valid answers from both readers.",
+    "source": "Held Q54 pilot from EmpatheticDialogues (CC BY-NC research use) and Crowd-enVENT.",
+    "verdict": "missed"
+  },
+  "sourceReceiptPin": "802ce4d260616fa06dab1e86fb38d287dba3ddbd4c637587bfae7a3aa78d3239",
+  "unit": "TP144-gate"
+}

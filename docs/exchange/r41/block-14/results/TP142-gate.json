@@ -1,0 +1,103 @@
+{
+  "aggregate": {
+    "fields": {
+      "standing": {
+        "BbyW": [
+          [
+            6,
+            3,
+            54
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            234
+          ]
+        ],
+        "Bmissing": 0,
+        "Wmissing": 0,
+        "bothMissing": 0,
+        "gateBbyW": [
+          [
+            237,
+            0
+          ],
+          [
+            57,
+            6
+          ]
+        ],
+        "gateLabels": [
+          "other",
+          "fall"
+        ],
+        "kappa": 0.14259927797833935,
+        "labels": [
+          "fall",
+          "low",
+          "none"
+        ],
+        "paired": 300,
+        "passed": false
+      }
+    },
+    "inputBinding": {
+      "orderPin": "743feb488fc4dea051e49856d59c72d3bd487870ede22fa6f6a14449f1277708",
+      "rows": 300,
+      "textPin": "0dea48a4cb5a8eebbdd9f6267dfb4cc3e9960eedf16576fa5aed51ef6c9e075d"
+    },
+    "limit": "Agreement measures consistency between these two readers. They can make the same mistake.",
+    "rows": 300,
+    "sourceReceiptPins": {
+      "B": "5937d00d8973e99f1409058ae55a7cdf1890fe5112de7320eb433f7cae0eb16e",
+      "W": "92da1686e37190b4497890043452508cb5ba7472551f173c94ae9df0edfcf4c9"
+    },
+    "threshold": 0.6,
+    "unit": "TP142-gate"
+  },
+  "armPin": "195a429562fb4dab7f7450c58de73cf43fa5c28a2f32175871e0354ecb85077c",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Field",
+      "Pairs",
+      "κ",
+      "Gate",
+      "Original order",
+      "B × W counts",
+      "Gate order",
+      "Gate counts"
+    ],
+    "files": [
+      "scripts/w39_week41_agreement.py"
+    ],
+    "headline": "Standing fell below the .60 gate (κ .14260). The registered expansion is closed.",
+    "limit": "Agreement measures consistency between these two readers. They can make the same mistake.",
+    "prediction": "Test each registered field against the fixed .60 Cohen’s kappa threshold.",
+    "prior": "Sznycer et al. (2016) related shame to expected social devaluation.",
+    "question": "Do the two readers agree on the registered pilot distinctions?",
+    "rows": [
+      [
+        "standing",
+        300,
+        0.14259927797833935,
+        "missed",
+        "fall, low, none",
+        "[[6, 3, 54], [0, 0, 3], [0, 0, 234]]",
+        "other, fall",
+        "[[237, 0], [57, 6]]"
+      ]
+    ],
+    "size": "300 matched texts. All had valid answers from both readers.",
+    "source": "EmpatheticDialogues (CC BY-NC research use) and Crowd-enVENT.",
+    "verdict": "missed"
+  },
+  "sourceReceiptPin": "39a8720c6e4dfd2c6d05d07eafb57ffed8c5ef90ad279d79a2ceeaa682603275",
+  "unit": "TP142-gate"
+}

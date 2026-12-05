@@ -1,0 +1,172 @@
+{
+  "aggregate": {
+    "counts": {
+      "candidateBeforeParagraphRule": 10692,
+      "eligibleBoundaries": 9225,
+      "paragraphStartsExcluded": 1467,
+      "sentences": 39708,
+      "words": 594206
+    },
+    "descriptive": true,
+    "estimate": {
+      "band_hi": 0.0011815833866242686,
+      "band_lo": -0.0010833407084595514,
+      "counts": {
+        "B": 2000,
+        "n_bursts": 11363,
+        "n_own": 365347,
+        "n_sessions": 1399,
+        "n_shuffle": 200,
+        "n_topics": 7,
+        "n_words": 594206,
+        "n_writers": 61
+      },
+      "excess": -0.00485528400540558,
+      "hi": -0.002737461665104341,
+      "kind": "purity",
+      "lo": -0.0077912097166386585,
+      "m": null,
+      "min_words": 5,
+      "purity": 0.9612800278653317,
+      "reason": "",
+      "ref_purity": 0.9661353118707373,
+      "reference": "strata",
+      "shuffles": {
+        "one_topic_a_burst": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "threshold": 2.0,
+      "thresholds": {
+        "1.0": {
+          "band_hi": 0.0011815833866242686,
+          "band_lo": -0.0010833407084595514,
+          "excess": -0.00485528400540558,
+          "hi": -0.002737461665104341,
+          "lo": -0.0077912097166386585,
+          "n_bursts": 11363,
+          "n_writers_used": 59,
+          "purity": 0.9612800278653317,
+          "reason": "",
+          "ref_purity": 0.9661353118707373,
+          "shuffles": {
+            "one_topic_a_burst": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "2.0": {
+          "band_hi": 0.0011815833866242686,
+          "band_lo": -0.0010833407084595514,
+          "excess": -0.00485528400540558,
+          "hi": -0.002737461665104341,
+          "lo": -0.0077912097166386585,
+          "n_bursts": 11363,
+          "n_writers_used": 59,
+          "purity": 0.9612800278653317,
+          "reason": "",
+          "ref_purity": 0.9661353118707373,
+          "shuffles": {
+            "one_topic_a_burst": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "5.0": {
+          "band_hi": 0.0011815833866242686,
+          "band_lo": -0.0010833407084595514,
+          "excess": -0.00485528400540558,
+          "hi": -0.002737461665104341,
+          "lo": -0.0077912097166386585,
+          "n_bursts": 11363,
+          "n_writers_used": 59,
+          "purity": 0.9612800278653317,
+          "reason": "",
+          "ref_purity": 0.9661353118707373,
+          "shuffles": {
+            "one_topic_a_burst": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "void": false
+    },
+    "operatorPin": "6cba5acd6f25ee8c2e13427423a09405b17123edf3a98419d8f6d210b634a70c",
+    "reason": "Section 6 permits a description only for this 61-writer roster.",
+    "sourcePin": "593354494096a2097f5b93cadfb221ab5a8fa27a7380a821b36818ea109a9d21",
+    "vectorPin": "925648211643415b7af9f6b82023ea383e5acf21468cf78ddd072354faa956ad",
+    "verdict": null
+  },
+  "armPin": "8e110fd86a8034cb84884b798bd6089608664db432590c8533a549de44d44c1b",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Pause threshold (s)",
+      "Burst purity",
+      "Shuffled purity",
+      "Excess",
+      "95% lower",
+      "95% upper",
+      "Bursts",
+      "Writers",
+      "Passes / 200 shuffled"
+    ],
+    "files": [
+      "scripts/w39_week41_bursts.py"
+    ],
+    "headline": "Observed purity was .96128 versus .96614 after shuffling. Excess was −.00486 [−.00779, −.00274].",
+    "limit": "The registered minimum is 300 people. These results describe the observed writers. Pauses can also reflect planning what to write next.",
+    "prediction": "Observed topic purity should exceed a shuffled reference matched on the registered strata.",
+    "prior": "Medimorec and Risko (2017) found that pause effects vary with location in a composition.",
+    "question": "Does a writing burst stay on one topic more often than expected?",
+    "rows": [
+      [
+        "1.0",
+        0.9612800278653317,
+        0.9661353118707373,
+        -0.00485528400540558,
+        -0.0077912097166386585,
+        -0.002737461665104341,
+        11363,
+        59,
+        0
+      ],
+      [
+        "2.0",
+        0.9612800278653317,
+        0.9661353118707373,
+        -0.00485528400540558,
+        -0.0077912097166386585,
+        -0.002737461665104341,
+        11363,
+        59,
+        0
+      ],
+      [
+        "5.0",
+        0.9612800278653317,
+        0.9661353118707373,
+        -0.00485528400540558,
+        -0.0077912097166386585,
+        -0.002737461665104341,
+        11363,
+        59,
+        0
+      ]
+    ],
+    "size": "594,206 words in 1,399 labelled sessions. The primary comparison used 11,363 bursts from 59 writers.",
+    "source": "Stanford CoAuthor collaboration logs and original word-level pause labels.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "7dbf3b6abbea1d63779fe2d542a724cfa3daacb4f54dce9d65b58eeab24495b5",
+  "unit": "TP135-purity"
+}

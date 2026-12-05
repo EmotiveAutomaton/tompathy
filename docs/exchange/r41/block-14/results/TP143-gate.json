@@ -1,0 +1,235 @@
+{
+  "aggregate": {
+    "fields": {
+      "vs_bar": {
+        "BbyW": [
+          [
+            482,
+            0,
+            36
+          ],
+          [
+            48,
+            155,
+            19
+          ],
+          [
+            114,
+            5,
+            245
+          ]
+        ],
+        "Bmissing": 0,
+        "Wmissing": 0,
+        "bothMissing": 0,
+        "gateBbyW": [
+          [
+            482,
+            0,
+            36
+          ],
+          [
+            48,
+            155,
+            19
+          ],
+          [
+            114,
+            5,
+            245
+          ]
+        ],
+        "gateLabels": [
+          "met",
+          "missed",
+          "neither"
+        ],
+        "kappa": 0.6690254205243996,
+        "labels": [
+          "met",
+          "missed",
+          "neither"
+        ],
+        "paired": 1104,
+        "passed": true
+      },
+      "vs_others": {
+        "BbyW": [
+          [
+            22,
+            3,
+            10
+          ],
+          [
+            1,
+            28,
+            17
+          ],
+          [
+            23,
+            10,
+            990
+          ]
+        ],
+        "Bmissing": 0,
+        "Wmissing": 0,
+        "bothMissing": 0,
+        "gateBbyW": [
+          [
+            22,
+            3,
+            10
+          ],
+          [
+            1,
+            28,
+            17
+          ],
+          [
+            23,
+            10,
+            990
+          ]
+        ],
+        "gateLabels": [
+          "better",
+          "worse",
+          "neither"
+        ],
+        "kappa": 0.5960875555225262,
+        "labels": [
+          "better",
+          "worse",
+          "neither"
+        ],
+        "paired": 1104,
+        "passed": false
+      },
+      "vs_self": {
+        "BbyW": [
+          [
+            94,
+            0,
+            38
+          ],
+          [
+            3,
+            77,
+            61
+          ],
+          [
+            67,
+            10,
+            754
+          ]
+        ],
+        "Bmissing": 0,
+        "Wmissing": 0,
+        "bothMissing": 0,
+        "gateBbyW": [
+          [
+            94,
+            0,
+            38
+          ],
+          [
+            3,
+            77,
+            61
+          ],
+          [
+            67,
+            10,
+            754
+          ]
+        ],
+        "gateLabels": [
+          "better",
+          "worse",
+          "neither"
+        ],
+        "kappa": 0.5848909166530128,
+        "labels": [
+          "better",
+          "worse",
+          "neither"
+        ],
+        "paired": 1104,
+        "passed": false
+      }
+    },
+    "inputBinding": {
+      "orderPin": "0853381fb25ac1227556a404791a8d3f6b9be8f9bc3ee749310c139d42297a21",
+      "rows": 1104,
+      "textPin": "b33ba7ef43e3065d642a3cc3c93a7261b9c2bf2e3b1240d69f69faebd60f354b"
+    },
+    "limit": "Agreement measures consistency between these two readers. They can make the same mistake.",
+    "rows": 1104,
+    "sourceReceiptPins": {
+      "B": "43bc9c712c00df56107a7aa270167895af203e2da42a63ba5098ac784ac01246",
+      "W": "669bdaefb0ebf7ffbacfbea2b8765eaf4afca8ac98317d5932764c01e5de798a"
+    },
+    "threshold": 0.6,
+    "unit": "TP143-gate"
+  },
+  "armPin": "195a429562fb4dab7f7450c58de73cf43fa5c28a2f32175871e0354ecb85077c",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Field",
+      "Pairs",
+      "κ",
+      "Gate",
+      "Original order",
+      "B × W counts",
+      "Gate order",
+      "Gate counts"
+    ],
+    "files": [
+      "scripts/w39_week41_agreement.py"
+    ],
+    "headline": "Only the fixed standard cleared .60 (κ .66903). Prior self and other people gave .58489 and .59609.",
+    "limit": "Agreement measures consistency between these two readers. They can make the same mistake.",
+    "prediction": "Test each registered field against the fixed .60 Cohen’s kappa threshold.",
+    "prior": "Zell and Alicke (2010) documented local comparison effects in self-evaluation.",
+    "question": "Do the two readers agree on the registered pilot distinctions?",
+    "rows": [
+      [
+        "vs_bar",
+        1104,
+        0.6690254205243996,
+        "passed",
+        "met, missed, neither",
+        "[[482, 0, 36], [48, 155, 19], [114, 5, 245]]",
+        "met, missed, neither",
+        "[[482, 0, 36], [48, 155, 19], [114, 5, 245]]"
+      ],
+      [
+        "vs_others",
+        1104,
+        0.5960875555225262,
+        "missed",
+        "better, worse, neither",
+        "[[22, 3, 10], [1, 28, 17], [23, 10, 990]]",
+        "better, worse, neither",
+        "[[22, 3, 10], [1, 28, 17], [23, 10, 990]]"
+      ],
+      [
+        "vs_self",
+        1104,
+        0.5848909166530128,
+        "missed",
+        "better, worse, neither",
+        "[[94, 0, 38], [3, 77, 61], [67, 10, 754]]",
+        "better, worse, neither",
+        "[[94, 0, 38], [3, 77, 61], [67, 10, 754]]"
+      ]
+    ],
+    "size": "1,104 matched texts. All had valid answers from both readers.",
+    "source": "Foundational Tests of the Need-Support Model, two disjoint pooled study families.",
+    "verdict": "one field passed"
+  },
+  "sourceReceiptPin": "5cc893aed46ec25d650438452e4759635868e0b37730fcb0428606178fb54a13",
+  "unit": "TP143-gate"
+}
