@@ -18,52 +18,51 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-26/handoff.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-26/handoff.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-34/handoff.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-34/handoff.json",
     "currentLanes": {
-      "spark_gpu": {
-        "block": 15,
-        "unit": "Q74",
-        "next": [
-          "Q75"
-        ],
-        "observedAt": "2026-12-05T15:54:08.192516-08:00",
-        "progress": {
-          "at": "2026-12-05T23:54:00.263430+00:00",
-          "residentBytes": 21392869292,
-          "rows": 29101,
-          "total": 53628,
-          "valid": 26942
-        }
+      "workstation_cpu": {
+        "block": 34,
+        "unit": null,
+        "next": [],
+        "observedAt": "2026-12-05T19:15:24.283050-08:00",
+        "released": true
       },
       "spark_cpu": {
-        "block": 25,
+        "block": 33,
         "unit": null,
         "next": [],
-        "observedAt": "2026-12-05T15:54:08.192516-08:00",
+        "observedAt": "2026-12-05T19:15:24.283050-08:00",
         "released": true
       },
-      "workstation_gpu": {
-        "block": 2,
-        "unit": "G33",
+      "spark_gpu": {
+        "block": 30,
+        "unit": "Q75",
         "next": [
-          "G35"
+          "Q76",
+          "Q77"
         ],
-        "observedAt": "2026-12-05T15:54:08.192516-08:00",
+        "observedAt": "2026-12-05T19:15:24.283050-08:00",
         "progress": {
-          "at": "2026-12-05T23:54:03.690775+00:00",
-          "residentBytes": 5994383931,
-          "rows": 263121,
-          "total": 274346,
-          "valid": 263119
+          "at": "2026-12-06T03:15:20.482863+00:00",
+          "residentBytes": 21392869292,
+          "rows": 5621,
+          "total": 11919,
+          "valid": 5620
         }
       },
-      "workstation_cpu": {
-        "block": 26,
-        "unit": null,
+      "workstation_gpu": {
+        "block": 31,
+        "unit": "G35",
         "next": [],
-        "observedAt": "2026-12-05T15:54:08.192516-08:00",
-        "released": true
+        "observedAt": "2026-12-05T19:15:24.283050-08:00",
+        "progress": {
+          "at": "2026-12-06T03:15:20.910914+00:00",
+          "residentBytes": 5994383931,
+          "rows": 94321,
+          "total": 304346,
+          "valid": 94321
+        }
       }
     },
     "arms": {
@@ -247,6 +246,62 @@
         "sha256": "1a9f882130ee71fe3791997819445fbd197c1edb2c6d508ea83ffe559526921c",
         "queues": {
           "workstation_cpu": "9d6cc6dff216fa716a561a5d8dae37b383e3ce1938b647051bdfa26b432b648b"
+        }
+      },
+      "block-27": {
+        "path": "docs/exchange/r41/block-27/armed.json",
+        "sha256": "de19553a138f3dc53b4d83444d4902cecd3798cf59e513c035d2c13fb5c7a834",
+        "queues": {
+          "workstation_cpu": "531fa1259ee94bf4c991444b181f4f5f75d65f83fb466eb2c0f36c8c9816fdbb"
+        }
+      },
+      "block-28": {
+        "path": "docs/exchange/r41/block-28/armed.json",
+        "sha256": "a9cfb18efaf0ab7c3d380b6f06cfd2ddf6ceb11eafbbd8817e3f933633a11c30",
+        "queues": {
+          "spark_cpu": "1a0da951e9f13c97b147da5d2a7327df3f60eafc2f6ec9b4cfca4c4ea3eabf43"
+        }
+      },
+      "block-29": {
+        "path": "docs/exchange/r41/block-29/armed.json",
+        "sha256": "b39fc86e80283e73e9d8f54a90ec51382bb13e113655194a3a93c90717c8c063",
+        "queues": {
+          "workstation_cpu": "90179699b3dce68bf2b8acaed7f87326f8f509d0d599d38cc74f1a1ce0bf381b"
+        }
+      },
+      "block-30": {
+        "path": "docs/exchange/r41/block-30/armed.json",
+        "sha256": "581ad1dc10ea380f1f5c9d727a6b9a63b1e00ca68dfe7582a13a3b3514a9c5f9",
+        "queues": {
+          "spark_gpu": "458d7179bf40848f6cb6c8af963abc7fc3a03c22d01caa94994617923d502a02"
+        }
+      },
+      "block-31": {
+        "path": "docs/exchange/r41/block-31/armed.json",
+        "sha256": "ac3bbc03dd5c55175cd16283165e673f055e0f2232d532c5b6749348a2204d8d",
+        "queues": {
+          "workstation_gpu": "d5ab947c5370692543cd60a14dc938faa9693388ecfe21b2e3376bcab7d41866"
+        }
+      },
+      "block-32": {
+        "path": "docs/exchange/r41/block-32/armed.json",
+        "sha256": "03ff91fc5cf02af05bbd8baad92d1c9bd3d384cd2819540e5cc5b5a76bdc581a",
+        "queues": {
+          "workstation_cpu": "e9f55cf5fa78c1980c7837b37465713ded5fb52396a22f8640c22e429ae74e5d"
+        }
+      },
+      "block-33": {
+        "path": "docs/exchange/r41/block-33/armed.json",
+        "sha256": "2699daddfb61d2ddb1c4d82fee4c4241b78b328c2cd658a0a89b83f9011e386d",
+        "queues": {
+          "spark_cpu": "28e74e8bfbdb55077a1f404929e40d97393692cc2bbe6024da8352aa8a4ad39b"
+        }
+      },
+      "block-34": {
+        "path": "docs/exchange/r41/block-34/armed.json",
+        "sha256": "983b891294f04311e5277089368055b1fd6e4d9c04fcbbf83cfb9fbf1b35b980",
+        "queues": {
+          "workstation_cpu": "e98e22ad9ce7c24bfd393a1c5d10eedd2f2762c28e5e03eefbdae6be3a3d5d0f"
         }
       }
     },

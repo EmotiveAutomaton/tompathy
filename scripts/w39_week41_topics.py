@@ -53,7 +53,13 @@ def measure(week, name, check):
         not test["passed"]
         or proof["operatorPin"] != test["sha256"]
         or proof["peopleInSource"]
-        != {"support": 1104, "waves": 1152, "events": 2379, "stories": 2589}[slug]
+        != {
+            "support": 1104,
+            "waves": 1152,
+            "events": 2379,
+            "stories": 2589,
+            "negotiation": 2060,
+        }[slug]
     ):
         raise ValueError("Topic comparison or made world is unbound")
     if slug == "events":
@@ -111,6 +117,20 @@ def measure(week, name, check):
         sizes = (16,)
         rating_rule = "Five original trait scores and 22 within-writer means of available event appraisal ratings. The assigned feeling is the text type."
         limit = "The full roster includes 1,193 one-text writers. Sixteen topics is the smaller calibrated size. The packet does not specify a primary k for this mixed roster, so all estimates are descriptive."
+    elif slug == "negotiation":
+        from w39_week41_dyads import topic_inputs
+
+        data, who, y, event_head = topic_inputs(week, check)
+        size_counts = np.bincount(np.bincount(who))
+        histogram = {str(i): int(n) for i, n in enumerate(size_counts) if n}
+        if histogram != proof["observedTextsPerPersonHistogram"]:
+            raise ValueError("Turn counts differ from constructed calibration")
+        rows = range(len(who))
+        text_type = np.zeros(len(who), int)
+        names = ["Partner's liking", "Partner's satisfaction"]
+        sizes = (32,)
+        rating_rule = "For each dialogue role use the other side’s liking and satisfaction after that bargain."
+        limit = "The release supplies dialogue-local roles. The number of distinct people is unknown. Both partners can occur in different folds, so these estimates are descriptive and do not establish generalization to new people or bargains."
     elif slug == "stories":
         from w39_week41_story_traits import story_roster
 
@@ -186,6 +206,9 @@ def measure(week, name, check):
         )
         limit = "A single recalled episode supplies a coarse topic representation of its writer."
 
+    grid = name.startswith("TP155-")
+    if grid:
+        sizes = (8,) if slug == "events" else (8, 16)
     all_rows = np.ones(len(who), dtype=bool)
     grouped_order = np.argsort(who, kind="stable")
     sizes_by_writer = np.bincount(who)
@@ -212,8 +235,8 @@ def measure(week, name, check):
             or original["operatorPin"] != test["sha256"]
         ):
             raise ValueError("The rotated table is not bound to the real comparison")
-        p = event_head if slug == "events" else fit.MODELS / "tags.npz"
-        if slug != "events":
+        p = event_head if slug in ("events", "negotiation") else fit.MODELS / "tags.npz"
+        if slug not in ("events", "negotiation"):
             require_pin(
                 p, lane.read(fit.ROOT / "registration.json")["models"]["tags.npz"]
             )
@@ -239,13 +262,19 @@ def measure(week, name, check):
                 rules[score] = {
                     kind: (
                         op.verdict(result, kind, score=score, m=m)
-                        if m is not None and slug not in ("events", "stories")
+                        if m is not None
+                        and not grid
+                        and slug not in ("events", "stories", "negotiation")
                         else {
                             "verdict": "descriptive",
                             "reason": (
                                 "This mixed-length roster has no registered primary k."
                                 if slug in ("events", "stories")
-                                else "No planted size cleared four worlds in five."
+                                else (
+                                    "Distinct people cannot be identified across bargains."
+                                    if slug == "negotiation"
+                                    else "No planted size cleared four worlds in five."
+                                )
                             ),
                         }
                     )
@@ -316,9 +345,15 @@ def measure(week, name, check):
             "support": "need-support",
             "events": "Crowd-enVENT",
             "stories": "recalled Hippocorpus",
+            "negotiation": "CaSiNo dialogue roles",
         }[slug],
         "texts": len(rows),
-        "people": len(sizes_by_writer),
+        "people": None if slug == "negotiation" else len(sizes_by_writer),
+        **(
+            {"dialogueRoles": len(sizes_by_writer), "dialogues": 1030}
+            if slug == "negotiation"
+            else {}
+        ),
         "scoreNames": names,
         "ratingRule": rating_rule,
         "operatorPin": test["sha256"],

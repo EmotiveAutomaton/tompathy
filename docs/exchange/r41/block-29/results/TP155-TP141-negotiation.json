@@ -1,0 +1,417 @@
+{
+  "aggregate": {
+    "dialogueRoles": 2060,
+    "dialogues": 1030,
+    "limit": "The release supplies dialogue-local roles. The number of distinct people is unknown. Both partners can occur in different folds, so these estimates are descriptive and do not establish generalization to new people or bargains.",
+    "madePin": "b98bcf510bfe97ed6409ddc09c3bdae50acec164e345c602cda1d8750b6c6df4",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "people": null,
+    "ratingRule": "For each dialogue role use the other side’s liking and satisfaction after that bargain.",
+    "scoreNames": [
+      "Partner's liking",
+      "Partner's satisfaction"
+    ],
+    "source": "CaSiNo dialogue roles",
+    "tables": {
+      "16": {
+        "combined": {
+          "Partner's liking": {
+            "both": 0.20799057966901607,
+            "both_hi": 0.25021484821423734,
+            "both_lo": 0.16559894670848577,
+            "both_minus_extra": {
+              "band_hi": 0.03803454244585303,
+              "band_lo": -0.029963216966064906,
+              "est": 0.013632616295410793,
+              "hi": 0.03763342946709748,
+              "lo": -0.009980993270923909
+            },
+            "both_minus_topics": {
+              "band_hi": 0.046653404511001716,
+              "band_lo": -0.04719860490355486,
+              "est": 0.019799625726879322,
+              "hi": 0.04880123347581243,
+              "lo": -0.010616980309612313
+            },
+            "ceiling": 0.5592112951591309,
+            "extra": 0.19435796337360528,
+            "extra_hi": 0.23502102645063316,
+            "extra_lo": 0.1540349891658882,
+            "n": 2060,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.18533780235020214,
+            "stage1_skill": 0.1886849782958903,
+            "topics": 0.18819095394213675,
+            "topics_hi": 0.23111212536196257,
+            "topics_lo": 0.1442507861397477,
+            "topics_minus_extra": {
+              "band_hi": 0.0646959788980671,
+              "band_lo": -0.06377929709799869,
+              "est": -0.006167009431468529,
+              "hi": 0.03430792650514253,
+              "lo": -0.047799443453486
+            }
+          },
+          "Partner's satisfaction": {
+            "both": 0.12596593436422196,
+            "both_hi": 0.16914356765909763,
+            "both_lo": 0.08198290982692769,
+            "both_minus_extra": {
+              "band_hi": 0.041939535431852935,
+              "band_lo": -0.03214491672994888,
+              "est": -0.003125656430731538,
+              "hi": 0.020547394867245557,
+              "lo": -0.026423516280258637
+            },
+            "both_minus_topics": {
+              "band_hi": 0.05761208620616568,
+              "band_lo": -0.04369004851708841,
+              "est": -0.00371491091199716,
+              "hi": 0.024774815637661148,
+              "lo": -0.03305800552826909
+            },
+            "ceiling": 0.503659058146996,
+            "extra": 0.1290915907949535,
+            "extra_hi": 0.1699987622955383,
+            "extra_lo": 0.08329466492169081,
+            "n": 2060,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.14526051907985965,
+            "stage1_skill": 0.1302938825422092,
+            "topics": 0.12968084527621912,
+            "topics_hi": 0.17280349600102882,
+            "topics_lo": 0.08655517858489585,
+            "topics_minus_extra": {
+              "band_hi": 0.07143114761051898,
+              "band_lo": -0.07804402660762672,
+              "est": 0.000589254481265622,
+              "hi": 0.0405798929701236,
+              "lo": -0.039092567397452295
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 16,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 2060,
+          "n_texts": 11919,
+          "n_writers": 2060,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1208,
+          "topics_add": 0.2126
+        },
+        "reason": "",
+        "rules": {
+          "Partner's liking": {
+            "extra_adds": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            }
+          },
+          "Partner's satisfaction": {
+            "extra_adds": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 4.752427184466019,
+          "share_one_topic": 0.0,
+          "size_max": 1701.0,
+          "size_median": 540.5,
+          "size_min": 187.0
+        },
+        "void": false
+      },
+      "8": {
+        "combined": {
+          "Partner's liking": {
+            "both": 0.2211703249869798,
+            "both_hi": 0.26187792788464265,
+            "both_lo": 0.1812340021078278,
+            "both_minus_extra": {
+              "band_hi": 0.030911993010872527,
+              "band_lo": -0.023044880750315265,
+              "est": 0.026812361613374525,
+              "hi": 0.045287727824796724,
+              "lo": 0.00885642382728128
+            },
+            "both_minus_topics": {
+              "band_hi": 0.06337675914874644,
+              "band_lo": -0.05016087813761565,
+              "est": 0.026994583031471953,
+              "hi": 0.059451596526016115,
+              "lo": -0.004613372786759787
+            },
+            "ceiling": 0.6018170842532617,
+            "extra": 0.19435796337360528,
+            "extra_hi": 0.23502102645063316,
+            "extra_lo": 0.1540349891658882,
+            "n": 2060,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.22113824710013183,
+            "stage1_skill": 0.1945440472462803,
+            "topics": 0.19417574195550785,
+            "topics_hi": 0.2369254826810355,
+            "topics_lo": 0.15254100385399183,
+            "topics_minus_extra": {
+              "band_hi": 0.06559603394862126,
+              "band_lo": -0.070373958999822,
+              "est": -0.00018222141809742798,
+              "hi": 0.04064940138944889,
+              "lo": -0.04057454724770494
+            }
+          },
+          "Partner's satisfaction": {
+            "both": 0.16267710537197444,
+            "both_hi": 0.20229008115111083,
+            "both_lo": 0.11876973007171153,
+            "both_minus_extra": {
+              "band_hi": 0.030792655680282544,
+              "band_lo": -0.023565978676126732,
+              "est": 0.03358551457702094,
+              "hi": 0.053799048957451946,
+              "lo": 0.013534306078367928
+            },
+            "both_minus_topics": {
+              "band_hi": 0.05893549489792653,
+              "band_lo": -0.05456679294579259,
+              "est": 0.0028120532087010652,
+              "hi": 0.0319337260876298,
+              "lo": -0.027849792917096213
+            },
+            "ceiling": 0.5253022353862762,
+            "extra": 0.1290915907949535,
+            "extra_hi": 0.1699987622955383,
+            "extra_lo": 0.08329466492169081,
+            "n": 2060,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.16005407514470035,
+            "stage1_skill": 0.1605252391253651,
+            "topics": 0.15986505216327337,
+            "topics_hi": 0.20210974250570024,
+            "topics_lo": 0.11558949245768192,
+            "topics_minus_extra": {
+              "band_hi": 0.060422873614882855,
+              "band_lo": -0.06399714750808792,
+              "est": 0.030773461368319877,
+              "hi": 0.07255418746879735,
+              "lo": -0.008104472174729586
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 8,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 2060,
+          "n_texts": 11919,
+          "n_writers": 2060,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.2805,
+          "topics_add": 0.1781
+        },
+        "reason": "",
+        "rules": {
+          "Partner's liking": {
+            "extra_adds": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            }
+          },
+          "Partner's satisfaction": {
+            "extra_adds": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "Distinct people cannot be identified across bargains.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 3.9101941747572817,
+          "share_one_topic": 0.001941747572815534,
+          "size_max": 3564.0,
+          "size_median": 980.0,
+          "size_min": 462.0
+        },
+        "void": false
+      }
+    },
+    "texts": 11919
+  },
+  "armPin": "b39fc86e80283e73e9d8f54a90ec51382bb13e113655194a3a93c90717c8c063",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Rating",
+      "Increment",
+      "Estimate",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "8 increments were estimated at 16, 8 topics.",
+    "limit": "The release supplies dialogue-local roles. The number of distinct people is unknown. Both partners can occur in different folds, so these estimates are descriptive and do not establish generalization to new people or bargains.",
+    "prediction": "Compare adding each feature group to the other.",
+    "prior": "The source-shaped calibration is filed beside these estimates.",
+    "question": "Do topics and tags add information about the reported ratings?",
+    "rows": [
+      [
+        16,
+        "Partner's liking",
+        "both_minus_extra",
+        0.013632616295410793,
+        -0.009980993270923909,
+        0.03763342946709748,
+        0,
+        200
+      ],
+      [
+        16,
+        "Partner's liking",
+        "both_minus_topics",
+        0.019799625726879322,
+        -0.010616980309612313,
+        0.04880123347581243,
+        0,
+        200
+      ],
+      [
+        16,
+        "Partner's satisfaction",
+        "both_minus_extra",
+        -0.003125656430731538,
+        -0.026423516280258637,
+        0.020547394867245557,
+        0,
+        200
+      ],
+      [
+        16,
+        "Partner's satisfaction",
+        "both_minus_topics",
+        -0.00371491091199716,
+        -0.03305800552826909,
+        0.024774815637661148,
+        0,
+        200
+      ],
+      [
+        8,
+        "Partner's liking",
+        "both_minus_extra",
+        0.026812361613374525,
+        0.00885642382728128,
+        0.045287727824796724,
+        0,
+        200
+      ],
+      [
+        8,
+        "Partner's liking",
+        "both_minus_topics",
+        0.026994583031471953,
+        -0.004613372786759787,
+        0.059451596526016115,
+        0,
+        200
+      ],
+      [
+        8,
+        "Partner's satisfaction",
+        "both_minus_extra",
+        0.03358551457702094,
+        0.013534306078367928,
+        0.053799048957451946,
+        0,
+        200
+      ],
+      [
+        8,
+        "Partner's satisfaction",
+        "both_minus_topics",
+        0.0028120532087010652,
+        -0.027849792917096213,
+        0.0319337260876298,
+        0,
+        200
+      ]
+    ],
+    "size": "11,919 turns, 1,030 dialogues and 2,060 dialogue-local roles. Distinct people unknown.",
+    "source": "CaSiNo negotiations, using the opposite role’s liking and satisfaction.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "aaed2844f58886b579ec7df44425a5debc280aa4a828bc757b40cef64b40a006",
+  "unit": "TP155-TP141-negotiation"
+}

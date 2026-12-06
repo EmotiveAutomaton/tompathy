@@ -101,6 +101,80 @@ def opening_vectors(week, check):
     )
 
 
+def turn_roles(week):
+    """Keep the dialogue-local role order used by the original turn encoder."""
+    folder = week / "leg40/inputs"
+    meta = lane.read(folder / "q62-turns.json")
+    proof = lane.read(folder / "Q62-source/done.json")
+    require_pin(folder / "q62-turns.json", proof["inputPin"])
+    table = folder / meta["file"]
+    require_pin(table, meta["sha256"])
+    with gzip.open(table, "rt", encoding="utf8") as stream:
+        roles = np.asarray([row[:2] for row in map(json.loads, stream)])
+    if (
+        roles.shape != (11919, 2)
+        or not np.isin(roles[:, 1], [0, 1]).all()
+        or np.any((roles[:, 0] < 0) | (roles[:, 0] >= 1030))
+    ):
+        raise ValueError("Original dialogue-role roster differs")
+    people = 2 * roles[:, 0] + roles[:, 1]
+    if len(np.unique(people)) != 2060 or np.bincount(people).min() < 3:
+        raise ValueError("Missing dialogue role or insufficient turns")
+    return roles, people
+
+
+def topic_inputs(week, check):
+    from rapid_head_check import HEAD
+    from scipy.special import expit
+    from w39_leg40_negotiation import SATISFACTION
+
+    roles, people = turn_roles(week)
+    raw = week.parent / "readers/data/casino/data/casino.json"
+    require_pin(raw, lane.read(week / "cards/TP129-binding/result.json")["sourcePin"])
+    targets = []
+    for dialogue in lane.read(raw):
+        for opposite in reversed(ROLES):
+            outcome = dialogue["participant_info"][opposite]["outcomes"]
+            targets.append(
+                [
+                    1 + LIKING.index(outcome["opponent_likeness"]),
+                    1 + SATISFACTION.index(outcome["satisfaction"]),
+                ]
+            )
+    if len(targets) != 2060:
+        raise ValueError("Negotiation outcomes and dialogue roles differ")
+    folder = week / "leg40/inputs/Q62-source"
+    info = lane.read(folder / "done.json")
+    dest = {name: [] for name in ("x", "needX", "tagLogits")}
+    pos = 0
+    for name, pin in sorted(info["batches"].items()):
+        check()
+        path = folder / name
+        require_pin(path, pin)
+        with np.load(path, allow_pickle=False) as z:
+            n = len(z["who"])
+            if not np.array_equal(roles[pos : pos + n], z["who"]):
+                raise ValueError("Turn vectors and dialogue roles differ")
+            for key, chunks in dest.items():
+                chunks.append(z[key])
+            pos += n
+    data = {k: np.concatenate(chunks) for k, chunks in dest.items()}
+    if pos != len(people) or not all(np.isfinite(v).all() for v in data.values()):
+        raise ValueError("Missing or nonfinite turn vectors")
+    head = week.parent / "week-20261122/TP58-candidate-b/payload/models/tags.npz"
+    require_pin(head, HEAD)
+    with np.load(head, allow_pickle=False) as z:
+        if not np.allclose(
+            data["needX"] @ z["weights"].T + z["bias"],
+            data["tagLogits"],
+            atol=1e-5,
+            rtol=0,
+        ):
+            raise ValueError("Original turn logits differ from the saved tag head")
+    data["tags"] = expit(data["tagLogits"])
+    return data, people, np.asarray(targets)[people], head
+
+
 def measure(week, name, check):
     import op_dyad as op
 

@@ -1,0 +1,347 @@
+{
+  "aggregate": {
+    "drift": {
+      "V": [
+        {
+          "est": 0.14346351128499443,
+          "hi": 0.14661512435403226,
+          "k": 1,
+          "lo": 0.14028060743276227,
+          "n": 520
+        },
+        {
+          "est": 0.1576591526469045,
+          "hi": 0.16198529997914032,
+          "k": 2,
+          "lo": 0.15365695879709754,
+          "n": 520
+        },
+        {
+          "est": 0.16617257203453076,
+          "hi": 0.17085639687164317,
+          "k": 3,
+          "lo": 0.1618888051628555,
+          "n": 520
+        },
+        {
+          "est": 0.170848552540278,
+          "hi": 0.17573505791212782,
+          "k": 4,
+          "lo": 0.16634144412442198,
+          "n": 520
+        },
+        {
+          "est": 0.17335883331709087,
+          "hi": 0.17883304297633215,
+          "k": 5,
+          "lo": 0.16801837945231574,
+          "n": 520
+        },
+        {
+          "est": 0.1799488009676578,
+          "hi": 0.1863823582389314,
+          "k": 6,
+          "lo": 0.17359864006762057,
+          "n": 520
+        },
+        {
+          "est": 0.1799658966771489,
+          "hi": 0.18646449092244224,
+          "k": 7,
+          "lo": 0.173572254700542,
+          "n": 476
+        },
+        {
+          "est": 0.18119606625189882,
+          "hi": 0.18890165153152935,
+          "k": 8,
+          "lo": 0.17340741842767013,
+          "n": 392
+        },
+        {
+          "est": 0.17746844603013037,
+          "hi": 0.18723690408132346,
+          "k": 9,
+          "lo": 0.16815524140334112,
+          "n": 332
+        }
+      ],
+      "counts": {
+        "B": 2000,
+        "K": 9,
+        "h": 4,
+        "n_at_K": 332,
+        "n_rows": 98688,
+        "n_shuffle": 200,
+        "n_writers": 520,
+        "n_writers_used": 520
+      },
+      "first_step": {
+        "est": 0.014195641361910066,
+        "hi": 0.01668443798882944,
+        "lo": 0.01162873910522864
+      },
+      "growth": {
+        "est": 0.1450403545820874,
+        "hi": 0.3770060640545368,
+        "lo": -0.06128750476827819
+      },
+      "m": 0.0,
+      "shuffles": {
+        "drifts": {
+          "met": 0,
+          "n": 200
+        },
+        "returns_to_own": {
+          "met": 0,
+          "n": 200
+        },
+        "void": 195
+      },
+      "verdicts": {
+        "drifts": "missed",
+        "returns_to_own": "met"
+      },
+      "void": false
+    },
+    "driftDescriptive": {
+      "drifts": {
+        "first_step": {
+          "est": 0.014195641361910066,
+          "hi": 0.01668443798882944,
+          "lo": 0.01162873910522864
+        },
+        "growth": {
+          "est": 0.1450403545820874,
+          "hi": 0.3770060640545368,
+          "lo": -0.06128750476827819
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "missed"
+      },
+      "returns_to_own": {
+        "first_step": {
+          "est": 0.014195641361910066,
+          "hi": 0.01668443798882944,
+          "lo": 0.01162873910522864
+        },
+        "growth": {
+          "est": 0.1450403545820874,
+          "hi": 0.3770060640545368,
+          "lo": -0.06128750476827819
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "met"
+      }
+    },
+    "driftOpenings": 98688,
+    "driftWriters": 520,
+    "eligibleOpenings": 98703,
+    "eligibleWriters": 520,
+    "forecast": {
+      "adds_to_last": {
+        "est": 0.29331347698749805,
+        "hi": 0.312004508854522,
+        "lo": 0.275322857833191,
+        "w": [
+          0.2730538584462716,
+          0.25922590191779005
+        ]
+      },
+      "counts": {
+        "B": 2000,
+        "C": 19,
+        "block": 20,
+        "has_date": true,
+        "match_stretches": true,
+        "n_rows": 98703,
+        "n_shuffle": 200,
+        "n_strangers": 200,
+        "n_targets": 3802,
+        "n_targets_community": 3802,
+        "n_writers": 520,
+        "n_writers_target": 520
+      },
+      "m": null,
+      "own_minus_community": {
+        "est": 0.44421948173705594,
+        "hi": 0.47656883082991275,
+        "lo": 0.4104849777206546
+      },
+      "own_minus_last": {
+        "est": 0.254785811253361,
+        "hi": 0.27439574744927864,
+        "lo": 0.23536672870356154
+      },
+      "own_minus_stranger": {
+        "est": 1.0594440644233345,
+        "hi": 1.0765284362204097,
+        "lo": 1.0413126945303883,
+        "single_hi": 1.1093395495986504,
+        "single_lo": 1.0069294771523336
+      },
+      "shuffles": {
+        "own_beats_community": {
+          "band_hi": -0.5794634250307027,
+          "met": 0,
+          "n": 200
+        },
+        "own_beats_stranger": {
+          "band_hi": 0.03576115765557564,
+          "met": 0,
+          "n": 200
+        },
+        "standing_mix_adds": {
+          "band_hi": 0.032209775294156195,
+          "exchange_band_hi": 0.10775721445906632,
+          "met": 0,
+          "n": 200
+        }
+      },
+      "skill": {
+        "blend": {
+          "est": 0.48165890623582175,
+          "hi": 0.50826531893006,
+          "lo": 0.45367208637563633
+        },
+        "community": {
+          "est": -0.0010882412353712123,
+          "hi": 0.010585107448259534,
+          "lo": -0.013883538257622391
+        },
+        "last": {
+          "est": 0.18834542924832387,
+          "hi": 0.23122852754349615,
+          "lo": 0.14307301849886583
+        },
+        "own": {
+          "est": 0.44313124050168484,
+          "hi": 0.47181497362494507,
+          "lo": 0.41344505670291065
+        },
+        "stranger": {
+          "est": -0.6163128239216493,
+          "hi": -0.5881615852141484,
+          "lo": -0.6455215424720268
+        }
+      },
+      "void": false
+    },
+    "limit": "Monthly adjustment uses all available source openings from other writers. A month without another writer supplies no drift observation. Drift interpretation waits for the source-shape simulation. Text also reflects what happened to the writer.",
+    "noOtherWriterMonth": 15,
+    "rules": {
+      "own_beats_community": {
+        "bar": -0.5794634250307027,
+        "estimate": 0.44421948173705594,
+        "hi": 0.47656883082991275,
+        "lo": 0.4104849777206546,
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "met"
+      },
+      "own_beats_stranger": {
+        "bar": 0.03576115765557564,
+        "estimate": 1.0594440644233345,
+        "hi": 1.0765284362204097,
+        "lo": 1.0413126945303883,
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "met"
+      }
+    },
+    "sourcePins": {
+      "block": 20,
+      "operator": "f5f18dbfa33725f3bb878d4eb4abe103e28b932f7fe0cbf6d1af49af83b27d69",
+      "pack": "f9c457ebe7889baacfb7c115feed2257c9bcac40a4a434e72b16d409036f8d95",
+      "timing": "f9c0cce37c87c1a095dae20dda346b3d78c27d6e079ef98cd90206da8a37b134",
+      "unit": "TP155-TP136-tags-20"
+    },
+    "sourceRows": 138833,
+    "sourceWriters": 852,
+    "standingMixAddsDescriptive": {
+      "bar": 0.10775721445906632,
+      "estimate": 0.29331347698749805,
+      "hi": 0.312004508854522,
+      "lo": 0.275322857833191,
+      "shuffle_met": 0,
+      "shuffle_n": 200,
+      "verdict": "met"
+    }
+  },
+  "armPin": "a9cfb18efaf0ab7c3d380b6f06cfd2ddf6ceb11eafbbd8817e3f933633a11c30",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Comparison",
+      "Gain or growth",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_setpoint.py"
+    ],
+    "headline": "Own history gained 1.05944 over strangers and 0.44422 over the dated community.",
+    "limit": "Monthly adjustment uses all available source openings from other writers. A month without another writer supplies no drift observation. Drift interpretation waits for the source-shape simulation. Text also reflects what happened to the writer. Drift remains descriptive. Reader-specific valid marks can change the eligible roster.",
+    "prediction": "Compare own history with a stranger and the dated community at 20 openings per stretch.",
+    "prior": "The registered ten-opening comparison on reader B's marks passed against both reference forecasts.",
+    "question": "Does earlier writing predict the writer's later mix?",
+    "rows": [
+      [
+        "own_minus_stranger",
+        1.0594440644233345,
+        1.0413126945303883,
+        1.0765284362204097,
+        0,
+        200,
+        "met"
+      ],
+      [
+        "own_minus_community",
+        0.44421948173705594,
+        0.4104849777206546,
+        0.47656883082991275,
+        0,
+        200,
+        "met"
+      ],
+      [
+        "adds_to_last",
+        0.29331347698749805,
+        0.275322857833191,
+        0.312004508854522,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "drifts",
+        0.1450403545820874,
+        -0.06128750476827819,
+        0.3770060640545368,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "returns_to_own",
+        0.1450403545820874,
+        -0.06128750476827819,
+        0.3770060640545368,
+        0,
+        200,
+        "descriptive"
+      ]
+    ],
+    "size": "98,703 eligible openings from 520 writers.",
+    "source": "Open Blog Authorship Corpus. The target is a later stretch of the same writer's openings.",
+    "verdict": "2 of two forecast rules met"
+  },
+  "sourceReceiptPin": "bfc30f0e725dfc2751f0fbc301177ad6237b2661185afd384191c8068a414065",
+  "unit": "TP155-TP136-tags-20"
+}

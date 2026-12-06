@@ -1,0 +1,199 @@
+{
+  "aggregate": {
+    "halves": [
+      {
+        "counts": {
+          "B": 2000,
+          "D": 2,
+          "a_grid": [
+            0.5,
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256
+          ],
+          "a_hat": 16.0,
+          "m": 0.0,
+          "median_trace_per_dim": 28.5,
+          "min_trace": 1,
+          "n_heldout": 2433,
+          "n_people": 23,
+          "n_refused": 4,
+          "n_rows": 6675,
+          "n_shuffle": 200,
+          "n_strangers": 20,
+          "n_strangers_shuffle": null,
+          "n_trace": 4242
+        },
+        "own_over_crowd": {
+          "d": 0.027861852980384298,
+          "hi": 0.04895828937921499,
+          "lo": 0.010320405294206898
+        },
+        "own_over_stranger": {
+          "d": 0.03983033033514259,
+          "hi": 0.05674078889372736,
+          "lo": 0.024837222632195118
+        },
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 17,
+            "n": 200
+          },
+          "own_dimension_beats_general": {
+            "met": 72,
+            "n": 200
+          }
+        },
+        "sourceWriters": 27
+      },
+      {
+        "counts": {
+          "B": 2000,
+          "D": 2,
+          "a_grid": [
+            0.5,
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256
+          ],
+          "a_hat": 16.0,
+          "m": 0.0,
+          "median_trace_per_dim": 28.0,
+          "min_trace": 1,
+          "n_heldout": 3646,
+          "n_people": 30,
+          "n_refused": 4,
+          "n_rows": 10236,
+          "n_shuffle": 200,
+          "n_strangers": 20,
+          "n_strangers_shuffle": null,
+          "n_trace": 6590
+        },
+        "own_over_crowd": {
+          "d": 0.01108325885913122,
+          "hi": 0.020948545425695506,
+          "lo": 0.0018576503865629147
+        },
+        "own_over_stranger": {
+          "d": 0.0255140961029626,
+          "hi": 0.037800713099353664,
+          "lo": 0.014345202407589833
+        },
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          },
+          "own_dimension_beats_general": {
+            "met": 1,
+            "n": 200
+          }
+        },
+        "sourceWriters": 34
+      }
+    ],
+    "operatorPin": "41e4482c30e34c79a3d7e797270e731b77c715a409c633b3e984f3269aeb5bfb",
+    "parentPin": "24651de684ff3e21e93e5a1cae029253d0b47c29b8719411c0d966805cca3325",
+    "split": "Low bit of SHA-256 of the original UTF-8 writer key. All sessions stay with their writer."
+  },
+  "armPin": "de19553a138f3dc53b4d83444d4902cecd3798cf59e513c035d2c13fb5c7a834",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Half",
+      "Source writers",
+      "Writers eligible",
+      "Held-out choices",
+      "Comparison",
+      "Log-loss gain",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_choice.py"
+    ],
+    "headline": "Each half gained against both the crowd and strangers.",
+    "limit": "Each half contains fewer than 31 eligible writers. No between-half effect is estimated.",
+    "prediction": "Repeat the primary choice comparisons independently in two hashed writer groups.",
+    "prior": "The pooled cohort gained .01760 versus the crowd and .03420 versus strangers.",
+    "question": "Did the uptake advantage appear in both writer halves?",
+    "rows": [
+      [
+        0,
+        27,
+        23,
+        2433,
+        "own_over_crowd",
+        0.027861852980384298,
+        0.010320405294206898,
+        0.04895828937921499,
+        0,
+        200
+      ],
+      [
+        0,
+        27,
+        23,
+        2433,
+        "own_over_stranger",
+        0.03983033033514259,
+        0.024837222632195118,
+        0.05674078889372736,
+        17,
+        200
+      ],
+      [
+        1,
+        34,
+        30,
+        3646,
+        "own_over_crowd",
+        0.01108325885913122,
+        0.0018576503865629147,
+        0.020948545425695506,
+        0,
+        200
+      ],
+      [
+        1,
+        34,
+        30,
+        3646,
+        "own_over_stranger",
+        0.0255140961029626,
+        0.014345202407589833,
+        0.037800713099353664,
+        5,
+        200
+      ]
+    ],
+    "size": "61 source writers across two halves.",
+    "source": "Stanford CoAuthor suggestion-uptake logs.",
+    "verdict": "same direction in both halves"
+  },
+  "sourceReceiptPin": "b906a75e7a5e2b3d3ed57861315528280bd711eb55342c4b153149ba6aa54d37",
+  "unit": "TP153-TP151-own"
+}

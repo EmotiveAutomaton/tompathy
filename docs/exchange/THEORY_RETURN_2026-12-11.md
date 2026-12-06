@@ -1,6 +1,19 @@
 # ToMpathy weekly return · Round 41
 
-**At 15:54 Pacific on December 5, both GPUs were running in Gear 2. Spark Q74 had saved 29,101 of 53,628 forum readings. Workstation G33 had saved 263,121 of 274,346. Both CPU queues finished their registered work at 15:52 Pacific and released their leases. The next CPU block awaits the next wake.** [Verified lanes](r41/block-26/handoff.json)
+**At 19:15 Pacific on December 5, Spark was running Q75 (5,621/11,919 readings) and the workstation was running G35 (94,321/304,346 readings) in Gear 2. Both CPU lanes had filed their current queues and released their leases. Next scheduled check 21:15 Pacific.** [Verified lanes](r41/block-34/handoff.json)
+
+## December 5 · Two readers on the public preference pilot
+
+The Arena source has 57,477 battles. Both readers received the same 300 blind battles, including 50 multi-turn conversations. One malformed battle stayed in the denominator as missing. Paired agreement on the pilot gave praise κ 0.4908, agree κ 0.1891, handover κ 0.2673. All three fell below .60 on 524 paired responses. The two expansion jobs are closed. [Field counts and confusion matrices](r48/R41-TP146-gate.md) [Source selection](r48/R41-TP146-source.md)
+
+Reader W’s earlier need marks predicted a blogger’s later mix better than another writer’s history by **.7503 [.7297, .7711]** and better than the dated community by **.3244 [.2847, .3659]**. Both comparisons passed in 454 eligible writers and 81,306 openings, with 0/200 shuffle passes apiece. Reader B had 393 eligible writers, so the difference in gain between readers has no paired interpretation. Both forecast gains also stayed positive in each disjoint writer half across all five blog panels. All eight five- and twenty-opening sensitivity panels met their two primary comparisons. Drift remains unresolved. [Second reader](r48/R41-TP154-TP136-needs-W.md) · [Independent halves](r48/R41-TP153-TP154-TP136-needs-W.md) · [Sensitivity tables](HELD_RESULTS_DIGEST.md)
+
+Among valid forum replies, competence appeared in **712/2,598 (27.4%)** with an award and **8,334/44,329 (18.8%)** without one. The reply’s mark cannot establish why the opener gave an award. The separate within-thread comparison assigned every reply the same thread average, so it cannot distinguish one reply from another. [All needs and directions](r48/R41-TP137-needs.md) · [Within-thread comparison](r48/R41-TP138-forum-marks.md)
+
+The three-word attention check gave **ρ .0365 [.0082, .0591]**, close to .0388 with five words. Both writer halves also showed gains in predicting suggestion uptake. The negotiation topic results cover 1,030 dialogues and 2,060 dialogue-local roles. The release does not identify distinct people across dialogues, so the rating and rotation tables are descriptive. [Attention](r48/R41-TP155-TP135-three.md) · [Writer halves](r48/R41-TP153-TP151-own.md) · [Partner ratings](r48/R41-TP141-negotiation.md)
+
+The completed GPU rosters were 53,628 forum replies on Spark and 274,346 reader-W blog openings on the workstation. The first handoff preserved 5,182 Q75 readings and 93,651 G35 readings. The talk-page order matches across hosts for 391,294 messages from 38,462 speakers. Before this block the workstation CPU was idle from 15:52 to 18:48 Pacific and the Spark CPU from 15:52 to 18:50. [Forum panel](r48/R41-Q74.md) · [Blog panel](r48/R41-G33.md)
+
 
 ## December 5 · What a writer’s earlier openings predict
 
@@ -85,7 +98,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | TP141 · need support | On 1,104 writers, adding tags at eight topics gained .07347 [.03060, .11922] for competence and .10376 [.05856, .15086] for relatedness. At sixteen topics the gains were .03480 [−.00178, .07306] and .07709 [.04124, .11370]. All missed their respective .1771 and .1596 margins and all fell inside the 200-rotation bands. All eight directional cells had 0/200 shuffle passes. | Adding topics is descriptive. At this one-text-per-writer shape no tested topic-only size cleared five of six worlds. [Observed comparison](r48/R41-TP141-support.md) · [Rotations](r48/R41-TP159-TP141-support.md) · [Calibration](r48/R41-TP158-TP141-support.md) |
 | TP141 · Worry Waves control | Across 1,152 writers and 7,299 reports, none of the 21 ratings cleared either incremental rule at 32 topics. For worry, adding topics to tags gained .04820 [.01056, .08442] against .1766. Adding tags to topics gained .08422 [.04706, .12029] against .1990. Each had 0/200 shuffle passes. | The positive increments were smaller than the source-calibrated margins. The 200-head rotation control was still running at the check. [All 42 comparisons](r48/R41-TP141-waves.md) · [Worry Waves calibration](r48/R41-TP158-TP141-waves.md) · [Recalled-event calibration](r48/R41-TP158-TP141-events.md) |
 | TP145 · value words | **43 of 6,600 reports** contained a term from the 68-term registered list. All 43 came from different writers. | Dictionary coverage on 2,379 writers. The writer-rating contrasts are pending. [All term counts](r48/R41-TP145-list.md) |
-| TP146 · constructed battles | 2,000 simulated battles, including 568 ties. Warmth-adjusted log odds were .206 [.017, .417] for praise, .309 [.031, .602] for agreement and .370 [.149, .605] for handing over the answer. Shuffle passes were 1/200, 5/200 and 5/200. | Zero human participants. The staging receipt for actual battles is outstanding. [Constructed check](r48/R41-TP146-made.md) |
+| TP146 · constructed battles | 2,000 simulated battles, including 568 ties. Warmth-adjusted log odds were .206 [.017, .417] for praise, .309 [.031, .602] for agreement and .370 [.149, .605] for handing over the answer. Shuffle passes were 1/200, 5/200 and 5/200. | Zero human participants. The source for the real pilot is now verified. [Constructed check](r48/R41-TP146-made.md) |
 | TP149 · blind forecast | G37 returned all 32 requested comparison identifiers in order, with zero missing or extra. The original UTF-8 answer is retained verbatim. | One blind model call, filed unscored. [Blind TSV](r41/BLIND_G37.tsv) · [Binding](r48/R41-TP149-guess.md) |
 
 ### GPU jobs and estimated end of listed work
@@ -102,13 +115,13 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | Q69, G40 | Landed | 1,104 valid three-field pairs. Fixed-standard agreement alone cleared .60. |
 | Q70, G41 | Landed | 1,500 valid pairs. Close-hurt κ .54167. |
 | Q71, G42 | Closed | Close-hurt agreement fell below .60. |
-| Q72, G43 | Blocked · data collection | A fresh staged public battle source and source check come first. |
-| Q73, G44 | Blocked · data collection and TP146 | Paired agreement and source qualification are required before expansion. |
-| Q74 | Running · Spark B | 19,601 of 53,628 at 14:53, including 18,211 valid. The parked prefix matched byte for byte. |
-| Q75 | Runnable · queued behind Q74 | Its 11,919 ordinary negotiation turns are already on Spark. |
+| Q72, G43 | Paired pilot completed | Verified Arena roster, 300 prompts and 600 response sides per reader. |
+| Q73, G44 | Closed · no field passed | Paired agreement on the pilot gave praise κ 0.4908, agree κ 0.1891, handover κ 0.2673. All three fell below .60 on 524 paired responses. The two expansion jobs are closed. |
+| Q74 | Landed | 53,628 responses, 49,491 valid. |
+| Q75 | Registered on Spark | 11,919 ordinary turns. Its first parked prefix held 5,182 readings. |
 | Q76 | Runnable after Q75 | The relative-day file is verified on Spark and the adapter excludes all 304,365 positions covered by Q45’s original cap. It retains 68,477 further openings. |
-| Q77, G47 | Blocked · Engine talk-page ordering | Shared order puts speakers with ≥150 messages first, followed by the seeded remainder up to the lock. |
-| G33, G35 | G33 running · G35 queued | At 14:53, G33 had 254,261 rows saved and 254,259 valid. G35 resumes at 74,259. |
+| Q77, G47 | Exact paired order verified | 391,294 messages, 38,462 speakers. Q77 follows Q76. G47 follows G46. |
+| G33, G35 | G33 landed; G35 registered | 274,346 G33 readings and 274,344 valid. G35 preserved 93,651 before the battle pilot. |
 | G45, G46 | Blocked · Engine and workstation queue | Follow G35, on the same reply and turn rosters as Q74 and Q75. No Wave 1 card waits on any filler. |
 
 The initial 13:27 forecast used the two then-latest Q74 observations, which implied about 150 rows per minute and roughly six hours for its full direct-reply roster. Combining that rate with the packet’s source-specific ranges gives **Monday, December 7 around 07:00 to Tuesday, December 8 around 09:00 Pacific** for Spark’s listed finite work, assuming continuous eligible input. The original upper estimate included four to five hours for expansions. Both expansions have since closed. The workstation was adding about 142 G33 rows per minute. If that rate also holds on G35, the two carried remainders together take about 31 hours from Saturday afternoon. Adding the listed 42–55 hours gives **Tuesday, December 8 afternoon to Wednesday, December 9 afternoon** for the workstation. A passed gate, a delayed source or a change in text length can shift these estimates. The lock bounds the open-ended talk-page work.
@@ -119,29 +132,29 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | --- | --- | --- |
 | TP135 | Landed · descriptive | All three fits and the original intake are filed. The source has 61 writers. |
 | TP136 | Need, topic, tag and channel forecasts landed | All four forecasts beat the stranger and dated-community comparisons. Both simulated drift-power checks gave 4/10. The tag band needs the original tag-encoder vectors. Q76 opens the long-history panel. |
-| TP137 | Main roster, waits, history and size landed | Engine adds the second need-mark table after Q74. |
-| TP138 | Landed on the forum and talk pages, including all three rotation units | Both talk-page readings are descriptive because administrator standing repeats across a speaker’s messages. |
+| TP137 | Need table and source-shaped worlds landed | All eight categories and directions are filed for awarded and unawarded replies. |
+| TP138 | Original panels, thread-mark comparison and forum calibration landed | Thread-average competence gain has zero within-thread variation. |
 | TP139 | Event panels, event controls and recalled-story Openness landed | The negotiation traits are bound to dialogue roles. Marked turns and the story head controls remain. |
 | TP140 | Negotiation binding, openings and gap landed. Q65 ready | Engine must join the pre-talk reason vectors and outcomes within the authorised data boundaries. Q75 opens the need-mark table. |
-| TP141 | Worry Waves, need-support and recalled events filed with their calibrations and rotations | Whole recalled stories and both 200-draw bands are filed for 2,589 writers. Other comparisons follow in packet order. |
+| TP141 | Five source families reported | Partner liking and satisfaction are descriptive at the dialogue-role level. |
 | TP142 | Gate landed · missed | Both expanded jobs closed. |
 | TP143 | Three agreement results landed | One field passed. The paired outcome fit needs both readers’ codes with the original rated competence. Its private workstation text copy lacks the ratings. |
 | TP144 | Gate landed · missed | Both expanded jobs closed. |
 | TP145 | Landed · contrasts void | All three comparisons and their 200 shuffles apiece are filed. |
-| TP146 | Constructed check landed; real study blocked · data collection | Staging, paired pilot and field gates precede real comparisons. |
+| TP146 | Source and constructed check landed; paired pilot landed | Paired agreement on the pilot gave praise κ 0.4908, agree κ 0.1891, handover κ 0.2673. All three fell below .60 on 524 paired responses. The two expansion jobs are closed. |
 | TP147 | Blocked · Engine, Wave 2 | Ranked last. The registered money-mark comparison requires its source and outside-score binding. |
 | TP148 | Source check landed; product blocked · data collection | Needs a source measuring all three requested quantities. |
 | TP149 | Landed unscored | The blind column for the essay uses the saved response. |
 | TP150 | Blocked · calendar | Monday table opens every return from the first wake ≥03:00 December 7 through the first wake ≥09:00 December 8. Friday’s full table is due at the first wake ≥20:00 December 11. |
 | TP151 | Landed · both primary rules met in the observed cohort | 53 eligible writers, 6,079 held-out decisions. Genre-specific gain included zero. |
 | TP152 | Blocked · Engine and TP136 | Apply standing-mix comparisons to talk-page speakers and forum authors meeting the dated-history thresholds. |
-| TP153 | Blocked · eligible parent and Engine | Repeat qualifying comparisons on the two writer-disjoint halves. |
-| TP154 | Blocked · eligible parent and Engine | Substitute W’s original readings on the registered matched rows. |
-| TP155 | Blocked · parent results and Engine | Apply the registered stretch, topic and word-count grids. |
+| TP153 | Writer halves filed for suggestion uptake and five blog panels | Both forecast gains were positive in each half for both readers’ need marks, topics, tags and channels. Other eligible parents remain. |
+| TP154 | Need-history second reader landed | Both forecast rules passed on 454 eligible writers. |
+| TP155 | Word, block-length and topic-count sensitivities filed | Eight blog panels, the three-word writing boundary and the alternate event and negotiation topic counts. |
 | TP156 | Blocked · Engine, Wave 2 | Reuse the original folds and compare against word count and available pleasantness. |
 | TP157 | Landed and ready for the curator | The curator carries the released aggregate file to Sounding Line. |
-| TP158 | Pause, blog, trait and topic calibrations filed | The own-history forecasts are detectable at both blog shapes. Neither shape supports the registered drift interpretation. The dyad replay uses its original 1,030-dialogue shape. |
-| TP159 | Event, Worry Waves, need-support, forum and talk-page controls filed | The channel-history gains were inside their bands. Recalled-event and whole-story bands are filed. The blog tag control needs the original feature vectors for its fitted head. |
+| TP158 | Additional source calibrations landed | Both forum simulations and the negotiation topic worlds are filed. |
+| TP159 | Negotiation rotations filed | The tag-history control still awaits compatible saved parent encoder inputs. |
 
 ### Block receipts, lane time and next wake
 

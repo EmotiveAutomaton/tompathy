@@ -1,0 +1,321 @@
+{
+  "aggregate": {
+    "halves": [
+      {
+        "half": 0,
+        "openings": 50862,
+        "rules": {
+          "own_beats_community": {
+            "bar": -0.39149188280973507,
+            "estimate": 0.371826666380477,
+            "hi": 0.42395272416772595,
+            "lo": 0.3207576078900105,
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "met"
+          },
+          "own_beats_stranger": {
+            "bar": 0.030973008712274167,
+            "estimate": 0.7941007109066095,
+            "hi": 0.8207852276142973,
+            "lo": 0.7661121831303827,
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "met"
+          }
+        },
+        "table": {
+          "adds_to_last": {
+            "est": 0.43400832990350674,
+            "hi": 0.47351004429376636,
+            "lo": 0.39540736025937595,
+            "w": [
+              0.16941004994493894,
+              0.1874433585513734
+            ]
+          },
+          "counts": {
+            "B": 2000,
+            "C": 32,
+            "block": 10,
+            "has_date": true,
+            "match_stretches": true,
+            "n_rows": 50862,
+            "n_shuffle": 200,
+            "n_strangers": 200,
+            "n_targets": 4509,
+            "n_targets_community": 4505,
+            "n_writers": 268,
+            "n_writers_target": 268
+          },
+          "m": null,
+          "own_minus_community": {
+            "est": 0.371826666380477,
+            "hi": 0.42395272416772595,
+            "lo": 0.3207576078900105
+          },
+          "own_minus_last": {
+            "est": 0.4136653854622366,
+            "hi": 0.4553303640246237,
+            "lo": 0.3739311768433467
+          },
+          "own_minus_stranger": {
+            "est": 0.7941007109066095,
+            "hi": 0.8207852276142973,
+            "lo": 0.7661121831303827,
+            "single_hi": 0.8772332794021209,
+            "single_lo": 0.7293513246929278
+          },
+          "shuffles": {
+            "own_beats_community": {
+              "band_hi": -0.39149188280973507,
+              "met": 0,
+              "n": 200
+            },
+            "own_beats_stranger": {
+              "band_hi": 0.030973008712274167,
+              "met": 0,
+              "n": 200
+            },
+            "standing_mix_adds": {
+              "band_hi": 0.016994329443147077,
+              "exchange_band_hi": 0.2009859315861679,
+              "met": 0,
+              "n": 200
+            }
+          },
+          "skill": {
+            "blend": {
+              "est": 0.37352006186987985,
+              "hi": 0.42055056262827706,
+              "lo": 0.32457962937328316
+            },
+            "community": {
+              "est": -0.01858408092545094,
+              "hi": -0.005136273940232155,
+              "lo": -0.03210203883603235
+            },
+            "last": {
+              "est": -0.060488268033626724,
+              "hi": 0.021477289952146397,
+              "lo": -0.146346315557441
+            },
+            "own": {
+              "est": 0.3531771174286098,
+              "hi": 0.40216490440489205,
+              "lo": 0.30360508313444146
+            },
+            "stranger": {
+              "est": -0.4409235934779998,
+              "hi": -0.41355611569725187,
+              "lo": -0.47116189306567785
+            }
+          },
+          "void": false
+        },
+        "writers": 268
+      },
+      {
+        "half": 1,
+        "openings": 47841,
+        "rules": {
+          "own_beats_community": {
+            "bar": -0.3391015639412881,
+            "estimate": 0.3676776664108413,
+            "hi": 0.42632314769474505,
+            "lo": 0.30895851546918446,
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "met"
+          },
+          "own_beats_stranger": {
+            "bar": 0.03455898220196185,
+            "estimate": 0.740882574356201,
+            "hi": 0.7700615904940261,
+            "lo": 0.7098371974314401,
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "met"
+          }
+        },
+        "table": {
+          "adds_to_last": {
+            "est": 0.4475140019514379,
+            "hi": 0.4906503903690549,
+            "lo": 0.4052409292719284,
+            "w": [
+              0.16871951002779123,
+              0.1955110378384905
+            ]
+          },
+          "counts": {
+            "B": 2000,
+            "C": 32,
+            "block": 10,
+            "has_date": true,
+            "match_stretches": true,
+            "n_rows": 47841,
+            "n_shuffle": 200,
+            "n_strangers": 200,
+            "n_targets": 4243,
+            "n_targets_community": 4237,
+            "n_writers": 252,
+            "n_writers_target": 252
+          },
+          "m": null,
+          "own_minus_community": {
+            "est": 0.3676776664108413,
+            "hi": 0.42632314769474505,
+            "lo": 0.30895851546918446
+          },
+          "own_minus_last": {
+            "est": 0.4255462565388243,
+            "hi": 0.46997693625663184,
+            "lo": 0.3828751675844714
+          },
+          "own_minus_stranger": {
+            "est": 0.740882574356201,
+            "hi": 0.7700615904940261,
+            "lo": 0.7098371974314401,
+            "single_hi": 0.8071732665507907,
+            "single_lo": 0.6741144710397035
+          },
+          "shuffles": {
+            "own_beats_community": {
+              "band_hi": -0.3391015639412881,
+              "met": 0,
+              "n": 200
+            },
+            "own_beats_stranger": {
+              "band_hi": 0.03455898220196185,
+              "met": 0,
+              "n": 200
+            },
+            "standing_mix_adds": {
+              "band_hi": 0.017082195512620482,
+              "exchange_band_hi": 0.21912807573090914,
+              "met": 0,
+              "n": 200
+            }
+          },
+          "skill": {
+            "blend": {
+              "est": 0.3459803294079483,
+              "hi": 0.3987805637665357,
+              "lo": 0.29358849614465604
+            },
+            "community": {
+              "est": -0.04369979184250905,
+              "hi": -0.023987682582108254,
+              "lo": -0.0685033491272338
+            },
+            "last": {
+              "est": -0.10153367254348966,
+              "hi": -0.008185858452940887,
+              "lo": -0.19572511177909974
+            },
+            "own": {
+              "est": 0.3240125839953345,
+              "hi": 0.3772937205980773,
+              "lo": 0.2706157886337573
+            },
+            "stranger": {
+              "est": -0.41686999036086614,
+              "hi": -0.3872352067846629,
+              "lo": -0.44595817729487514
+            }
+          },
+          "void": false
+        },
+        "writers": 252
+      }
+    ],
+    "parentPin": "b60b710966136e62e04165a21efd7142f2bb792d5d9b9628c609b6094eb2f209",
+    "sourcePins": {
+      "operator": "f5f18dbfa33725f3bb878d4eb4abe103e28b932f7fe0cbf6d1af49af83b27d69",
+      "pack": "f9c457ebe7889baacfb7c115feed2257c9bcac40a4a434e72b16d409036f8d95",
+      "timing": "f9c0cce37c87c1a095dae20dda346b3d78c27d6e079ef98cd90206da8a37b134"
+    },
+    "split": "Low bit of SHA-256 of the decimal parent person key in the fixed Q24 roster. Both comparison pools are recomputed within each half."
+  },
+  "armPin": "2699daddfb61d2ddb1c4d82fee4c4241b78b328c2cd658a0a89b83f9011e386d",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Half",
+      "Writers",
+      "Openings",
+      "Comparison",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles",
+      "Operator verdict"
+    ],
+    "files": [
+      "scripts/w39_week41_setpoint.py"
+    ],
+    "headline": "Own-history gains against strangers were 0.7941 and 0.7409. Against each half’s dated community they were 0.3718 and 0.3677.",
+    "limit": "Low bit of SHA-256 of the decimal parent person key in the fixed Q24 roster. Both comparison pools are recomputed within each half. These groups come from the same source and sampling window.",
+    "prediction": "Repeat both comparisons among each half’s own writers and active contemporaries.",
+    "prior": "The original ten-opening comparison is the parent.",
+    "question": "Does the earlier-writing forecast replicate in each writer half?",
+    "rows": [
+      [
+        0,
+        268,
+        50862,
+        "own_minus_stranger",
+        0.7941007109066095,
+        0.7661121831303827,
+        0.8207852276142973,
+        0,
+        200,
+        "met"
+      ],
+      [
+        0,
+        268,
+        50862,
+        "own_minus_community",
+        0.371826666380477,
+        0.3207576078900105,
+        0.42395272416772595,
+        0,
+        200,
+        "met"
+      ],
+      [
+        1,
+        252,
+        47841,
+        "own_minus_stranger",
+        0.740882574356201,
+        0.7098371974314401,
+        0.7700615904940261,
+        0,
+        200,
+        "met"
+      ],
+      [
+        1,
+        252,
+        47841,
+        "own_minus_community",
+        0.3676776664108413,
+        0.30895851546918446,
+        0.42632314769474505,
+        0,
+        200,
+        "met"
+      ]
+    ],
+    "size": "520 eligible writers in two disjoint groups.",
+    "source": "Open Blog Authorship Corpus, with the same parent panel.",
+    "verdict": "same direction in both halves"
+  },
+  "sourceReceiptPin": "18dc9e2d38a2d101cfc35feff7c52862d17d9baebae426adfaba7a3bb02bcbea",
+  "unit": "TP153-TP136-topics"
+}

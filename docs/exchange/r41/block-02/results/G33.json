@@ -1,0 +1,46 @@
+{
+  "aggregate": {
+    "arms": {
+      "W-need": {
+        "activeSeconds": 117193.56008563109,
+        "protocolPin": "2d276c702a4a809b87b2e37ce9905230a57e0b6d6c0c42a9ca68b7dd52def3dc",
+        "rows": 274346,
+        "rowsPin": "cd785555ed1c9ede653899fecddb86487bb01d84bc13aa18642949fd55b40d01",
+        "valid": 274344
+      }
+    },
+    "rows": 274346,
+    "rowsPin": "e82c6cfbbadf6d061e4decb9f5ad0b23e62f5c05a6cf249c24a539b6aa735e85",
+    "sourceBinding": "e0c333ead846d1f3c0fe529325f77085c1b4c9f33642369128e0adaa0b8e3690"
+  },
+  "armPin": "abaf41002a6081dd9d75d6b352858126e6495e28552c02f7254cb97133b741de",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Completed",
+      "Valid",
+      "Missing"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "274,344 of 274,346 readings produced valid marks.",
+    "limit": "Validity measures a usable answer. Scientific comparisons are reported separately.",
+    "prediction": "Complete the original roster in order and retain missing answers.",
+    "prior": "The source intake and order pin bind this panel.",
+    "question": "How many readings finished with a valid need mark?",
+    "rows": [
+      [
+        274346,
+        274344,
+        2
+      ]
+    ],
+    "size": "274,346 readings.",
+    "source": "Open Blog Authorship Corpus, reader W continuation.",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "b1c0286b065a121bacf4d86719d4e80acd566a7af407071ad753b523a3f3d5c4",
+  "unit": "G33"
+}

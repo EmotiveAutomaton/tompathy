@@ -1,5 +1,6 @@
 """TP136. Chronological forecasts and month-adjusted drift on the original blog rosters."""
 
+import hashlib
 import json
 from pathlib import Path
 
@@ -36,6 +37,45 @@ def needs(week, check):
     if len(ids) != 304365 or len(set(ids)) != len(ids):
         raise ValueError("Q45 cap differs")
     return kept, np.eye(len(NEEDS))[code], Q45_PIN
+
+
+def second_reader_needs(week, check):
+    import gzip
+
+    from w39_leg40_reader_roster import ordered_rows
+    from w39_local_blog_need import first_openings
+
+    meta = lane.read(week / "leg40/inputs/filler-order.json")
+    if meta["source"] != Q45_PIN or meta["rows"] != 304346:
+        raise ValueError("Second-reader cohort differs from the Q45 source")
+    file = week / "leg40/inputs" / meta["file"]
+    require_pin(file, meta["pin"])
+    with gzip.open(file, "rt", encoding="utf8") as stream:
+        roster = json.load(stream)
+    if len(roster) != len(set(roster)) or len(roster) != meta["rows"]:
+        raise ValueError("Duplicate or missing openings in second-reader roster")
+    cap = week / "copies/blog-order.jsonl.gz"
+    require_pin(cap, CAP)
+    first = first_openings(lines(cap), 30000)
+    before = set(first)
+    if not before.issubset(roster):
+        raise ValueError("Original G24 openings missing from second-reader cohort")
+    later = [key for key in roster if key not in before]
+    ids, codes, pins = [], [], {"order": meta["pin"]}
+    for unit, keys in (("G24", first), ("G33", later)):
+        path = week / "jobs" / unit
+        done = path / "done.json"
+        proof = lane.read(done)["arms"]["W-need"]
+        pins[unit] = lane.pin(done)
+        rows = ordered_rows(path / "W-need", proof, check, False)
+        for key, row in zip(keys, rows, strict=True):
+            val = row["values"]
+            if key != row["id"] or (val is not None and validate(val) is None):
+                raise ValueError("Second-reader identity or need code differs")
+            if val and val["need"] != "none":
+                ids.append(key)
+                codes.append(NEEDS.index(val["need"]))
+    return ids, np.eye(len(NEEDS))[codes], pins
 
 
 def features(week, name, check):
@@ -117,18 +157,96 @@ def chronological(week, ids):
 def measure(week, unit, check):
     import op_setpoint as op
 
-    name = unit.removeprefix("TP136-")
+    halves = unit.startswith("TP153-")
+    parent = unit.removeprefix("TP153-")
+    second = parent == "TP154-TP136-needs-W"
+    grid = unit.startswith("TP155-TP136-")
+    if grid:
+        name, stretch = unit.removeprefix("TP155-TP136-").rsplit("-", 1)
+        block = int(stretch)
+        if block not in (5, 20):
+            raise ValueError("Unregistered stretch")
+    else:
+        name = "needs" if second else parent.removeprefix("TP136-")
+        block = 10
     test = lane.read(week / "week41/selftests/setpoint.json")
     require_pin(Path(op.__file__), test["sha256"])
     if not test["passed"]:
         raise ValueError("Setpoint selftest failed")
-    ids, x, source = (
-        needs(week, check) if name == "needs" else features(week, name, check)
-    )
+    if second:
+        ids, x, source = second_reader_needs(week, check)
+    elif name == "needs":
+        ids, x, source = needs(week, check)
+    else:
+        ids, x, source = features(week, name, check)
     order, people, day, month = chronological(week, ids)
     if name != "needs" and len(np.unique(people)) != 852:
         raise ValueError("Expected the 852-source-writer cohort")
     x = x[order]
+    if halves:
+        original = week / "cards" / parent / "result.json"
+        parent_data = lane.read(original)
+        if not all(
+            parent_data["rules"][k]["verdict"] == "met"
+            for k in ("own_beats_stranger", "own_beats_community")
+        ):
+            raise ValueError("Halves require a qualified parent")
+        if (
+            parent_data["sourcePins"]["pack"] != source
+            or parent_data["sourcePins"]["timing"] != TIMING
+        ):
+            raise ValueError("Parent inputs differ")
+        # The parent's person key is its zero-based ordinal in the frozen Q24 author roster.
+        groups = np.array(
+            [
+                hashlib.sha256(str(i).encode("ascii")).digest()[-1] & 1
+                for i in range(int(people.max()) + 1)
+            ]
+        )
+        eligible = np.bincount(people)[people] >= 150
+        seq = np.arange(len(people))
+        rows = []
+        for bit in (0, 1):
+            check()
+            use = eligible & (groups[people] == bit)
+            fit = op.run(
+                people[use],
+                seq[use],
+                x[use],
+                date=day[use],
+                block=10,
+                match_stretches=True,
+            )
+            if fit["void"]:
+                raise ValueError(
+                    "Expected both writer halves to support the registered forecast"
+                )
+            rows.append(
+                {
+                    "half": bit,
+                    "writers": len(np.unique(people[use])),
+                    "openings": int(use.sum()),
+                    "table": fit,
+                    "rules": {
+                        k: op.verdict(fit, k, m=m)
+                        for k, m in (
+                            ("own_beats_stranger", 0.023),
+                            ("own_beats_community", 0.019),
+                        )
+                    },
+                }
+            )
+        if (
+            sum(r["writers"] for r in rows) != parent_data["eligibleWriters"]
+            or sum(r["openings"] for r in rows) != parent_data["eligibleOpenings"]
+        ):
+            raise ValueError("The split lost parent writers or openings")
+        return {
+            "parentPin": lane.pin(original),
+            "sourcePins": parent_data["sourcePins"],
+            "halves": rows,
+            "split": "Low bit of SHA-256 of the decimal parent person key in the fixed Q24 roster. Both comparison pools are recomputed within each half.",
+        }
     adjusted, present = monthly_others(x, people, month)
     keep = np.bincount(people)[people] >= 150
     drift_keep = present & (
@@ -137,6 +255,8 @@ def measure(week, unit, check):
     n = int(keep.sum())
     source_writers = len(np.unique(people))
     binding = {"timing": TIMING, "pack": source, "operator": test["sha256"]}
+    if grid or second:
+        binding.update(unit=unit, block=block)
     out = week / "cards" / unit
     check()
     stored = out / "forecast.json"
@@ -147,7 +267,7 @@ def measure(week, unit, check):
             seq[keep],
             x[keep],
             date=day[keep],
-            block=10,
+            block=block,
             match_stretches=True,
         )
         lane.write(stored, {"binding": binding, "table": fit})
@@ -157,7 +277,7 @@ def measure(week, unit, check):
     fit = rec["table"]
     check()
     drift = op.drift(
-        people[drift_keep], seq[drift_keep], adjusted[drift_keep], block=10
+        people[drift_keep], seq[drift_keep], adjusted[drift_keep], block=block
     )
     return {
         "sourcePins": binding,

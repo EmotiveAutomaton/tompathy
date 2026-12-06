@@ -1,0 +1,63 @@
+{
+  "aggregate": {
+    "battles": 300,
+    "orderPin": "f46eb14e276776087118879b4f6a469e31751148d2034920e2162043cbf81a34",
+    "panels": {
+      "answer": {
+        "activeSeconds": 357.3239062973298,
+        "protocolPin": "b1b2b7d0c916d1af4852d6d5720c7b6c2efcb3041985caeb8fcf2141c1cbcaaa",
+        "rows": 600,
+        "rowsPin": "c6210d3c6e43f4ff27dbba6e7c1a2812dce5fd42f30a3939952187a1d344aae2",
+        "valid": 524
+      },
+      "prompt": {
+        "activeSeconds": 118.94305870076641,
+        "protocolPin": "dc535f81ba65aee268ece76b53079ab972f195af2b7254c9de7b386d3e7a6ab7",
+        "rows": 300,
+        "rowsPin": "ddda0a5f9f73909b9766eb5dc1b33cf20fcffc98d4ea01080b071162ad2c8a13",
+        "valid": 293
+      }
+    },
+    "payloadPin": "86fe17c01eddb42c824d5f5400e6a278f25b372d2db59fb3d154755d51a33405",
+    "rows": 900,
+    "sourceCardPin": "22cf7d7b35a93815e43b7eb7ea2412cb9ec0dafe8f2fdc637e885bb6dc2dd060"
+  },
+  "armPin": "ac3bbc03dd5c55175cd16283165e673f055e0f2232d532c5b6749348a2204d8d",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Panel",
+      "Readings",
+      "Valid",
+      "Missing"
+    ],
+    "files": [
+      "scripts/w39_week41_battles.py"
+    ],
+    "headline": "524 usable prompt readings and 293 usable response readings.",
+    "limit": "Long or empty entries may produce missing readings. Votes stayed blinded.",
+    "prediction": "Retain all 300 prompts and both responses, including any missing answer.",
+    "prior": "Chiang et al. (2024), Chatbot Arena.",
+    "question": "How many blind Arena readings were usable on this reader?",
+    "rows": [
+      [
+        "answer",
+        600,
+        524,
+        76
+      ],
+      [
+        "prompt",
+        300,
+        293,
+        7
+      ]
+    ],
+    "size": "300 battles, 300 prompts and 600 responses.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0.",
+    "verdict": "pilot complete"
+  },
+  "sourceReceiptPin": "6f6d7c1cefee786ddd62b4bb3cb5eaa5cd67fbc29a79d810cca7f2ba1a234aff",
+  "unit": "G43"
+}

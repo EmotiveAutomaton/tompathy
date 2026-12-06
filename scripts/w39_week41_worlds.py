@@ -33,6 +33,12 @@ def measure(week, name, check):
         require_pin(marks, lane.read(manifest)["files"][marks.name])
         with np.load(marks, allow_pickle=False) as saved:
             counts = Counter(saved["writer"].tolist())
+    elif source == "negotiation":
+        from w39_week41_dyads import turn_roles
+
+        manifest = week / "leg40/inputs/Q62-source/done.json"
+        _, people = turn_roles(week)
+        counts = Counter(people.tolist())
     elif source == "stories":
         from w39_week41_story_traits import story_roster
 
@@ -55,6 +61,8 @@ def measure(week, name, check):
         if source == "stories"
         else ([8, 16, 32] if source == "support" else [16, 32])
     )
+    if source == "negotiation":
+        sizes = [32, 8, 16]
     bundle = week / "bundle41"
     test = lane.read(week / "week41/selftests/topics_extra.json")
     if (
@@ -128,6 +136,11 @@ def measure(week, name, check):
         )
     return {
         "peopleInSource": count,
+        **(
+            {"sourceUnit": "dialogue-local roles; distinct people unknown"}
+            if source == "negotiation"
+            else {}
+        ),
         "peopleInSimulation": 0,
         "sourceReceiptPin": lane.pin(manifest),
         "observedTexts": texts,

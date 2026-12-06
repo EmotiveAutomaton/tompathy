@@ -1,0 +1,344 @@
+{
+  "aggregate": {
+    "Breceipt": "dda207109ef7b3ccf960d495c30c1ebd99643bd8448bd2cd1304b12976d3f5b1",
+    "Wreceipt": "6f6d7c1cefee786ddd62b4bb3cb5eaa5cd67fbc29a79d810cca7f2ba1a234aff",
+    "battles": 300,
+    "eligible": [],
+    "fields": {
+      "agree": {
+        "BbyW": [
+          [
+            20,
+            3,
+            141
+          ],
+          [
+            0,
+            8,
+            26
+          ],
+          [
+            0,
+            1,
+            325
+          ]
+        ],
+        "Bmissing": 76,
+        "Wmissing": 76,
+        "bothMissing": 76,
+        "gateBbyW": [
+          [
+            20,
+            3,
+            141
+          ],
+          [
+            0,
+            8,
+            26
+          ],
+          [
+            0,
+            1,
+            325
+          ]
+        ],
+        "gateLabels": [
+          "agree",
+          "disagree",
+          "neither"
+        ],
+        "kappa": 0.18907471763683753,
+        "labels": [
+          "agree",
+          "disagree",
+          "neither"
+        ],
+        "paired": 524,
+        "passed": false
+      },
+      "handover": {
+        "BbyW": [
+          [
+            160,
+            190,
+            27
+          ],
+          [
+            1,
+            103,
+            2
+          ],
+          [
+            0,
+            29,
+            12
+          ]
+        ],
+        "Bmissing": 76,
+        "Wmissing": 76,
+        "bothMissing": 76,
+        "gateBbyW": [
+          [
+            160,
+            190,
+            27
+          ],
+          [
+            1,
+            103,
+            2
+          ],
+          [
+            0,
+            29,
+            12
+          ]
+        ],
+        "gateLabels": [
+          "handover",
+          "guide",
+          "neither"
+        ],
+        "kappa": 0.26726045398897036,
+        "labels": [
+          "handover",
+          "guide",
+          "neither"
+        ],
+        "paired": 524,
+        "passed": false
+      },
+      "praise": {
+        "BbyW": [
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            492
+          ]
+        ],
+        "Bmissing": 76,
+        "Wmissing": 76,
+        "bothMissing": 76,
+        "gateBbyW": [
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            492
+          ]
+        ],
+        "gateLabels": [
+          "yes",
+          "no"
+        ],
+        "kappa": 0.49083842309827874,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "paired": 524,
+        "passed": false
+      },
+      "states_view": {
+        "BbyW": [
+          [
+            2,
+            11
+          ],
+          [
+            1,
+            279
+          ]
+        ],
+        "Bmissing": 7,
+        "Wmissing": 7,
+        "bothMissing": 7,
+        "gateBbyW": [
+          [
+            2,
+            11
+          ],
+          [
+            1,
+            279
+          ]
+        ],
+        "gateLabels": [
+          "yes",
+          "no"
+        ],
+        "kappa": 0.23731019522776572,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "paired": 293,
+        "passed": false
+      },
+      "wants_to_learn": {
+        "BbyW": [
+          [
+            148,
+            25
+          ],
+          [
+            29,
+            91
+          ]
+        ],
+        "Bmissing": 7,
+        "Wmissing": 7,
+        "bothMissing": 7,
+        "gateBbyW": [
+          [
+            148,
+            25
+          ],
+          [
+            29,
+            91
+          ]
+        ],
+        "gateLabels": [
+          "yes",
+          "no"
+        ],
+        "kappa": 0.6169749201123269,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "paired": 293,
+        "passed": true
+      },
+      "warm": {
+        "BbyW": [
+          [
+            231,
+            44
+          ],
+          [
+            39,
+            210
+          ]
+        ],
+        "Bmissing": 76,
+        "Wmissing": 76,
+        "bothMissing": 76,
+        "gateBbyW": [
+          [
+            231,
+            44
+          ],
+          [
+            39,
+            210
+          ]
+        ],
+        "gateLabels": [
+          "yes",
+          "no"
+        ],
+        "kappa": 0.6827254158155821,
+        "labels": [
+          "yes",
+          "no"
+        ],
+        "paired": 524,
+        "passed": true
+      }
+    },
+    "limit": "Nominal kappa uses paired complete answers on the original categories. Prompt fields and warmth are descriptive. Agreement alone does not establish an association with voting.",
+    "orderPin": "f46eb14e276776087118879b4f6a469e31751148d2034920e2162043cbf81a34",
+    "sourceCardPin": "22cf7d7b35a93815e43b7eb7ea2412cb9ec0dafe8f2fdc637e885bb6dc2dd060"
+  },
+  "armPin": "03ff91fc5cf02af05bbd8baad92d1c9bd3d384cd2819540e5cc5b5a76bdc581a",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Field",
+      "Paired",
+      "B missing",
+      "W missing",
+      "Both missing",
+      "Kappa",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_battles.py"
+    ],
+    "headline": "praise 0.4908; agree 0.1891; handover 0.2673.",
+    "limit": "Nominal kappa uses paired complete answers on the original categories. Prompt fields and warmth are descriptive. Agreement alone does not establish an association with voting.",
+    "prediction": "Each of praise, agreement and handover needs nominal kappa of at least .60 on paired responses to continue.",
+    "prior": "Chiang et al. (2024), Chatbot Arena. The two-reader agreement threshold was registered in advance.",
+    "question": "Which answer marks agreed across readers on the same battles?",
+    "rows": [
+      [
+        "agree",
+        524,
+        76,
+        76,
+        76,
+        0.18907471763683753,
+        "dropped"
+      ],
+      [
+        "handover",
+        524,
+        76,
+        76,
+        76,
+        0.26726045398897036,
+        "dropped"
+      ],
+      [
+        "praise",
+        524,
+        76,
+        76,
+        76,
+        0.49083842309827874,
+        "dropped"
+      ],
+      [
+        "states_view",
+        293,
+        7,
+        7,
+        7,
+        0.23731019522776572,
+        "descriptive"
+      ],
+      [
+        "wants_to_learn",
+        293,
+        7,
+        7,
+        7,
+        0.6169749201123269,
+        "descriptive"
+      ],
+      [
+        "warm",
+        524,
+        76,
+        76,
+        76,
+        0.6827254158155821,
+        "descriptive"
+      ]
+    ],
+    "size": "300 original battles with 600 responses. Prompt marks have 300 opportunities.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0.",
+    "verdict": "all three fields dropped"
+  },
+  "sourceReceiptPin": "693687b395aa2285b9552251982c6232a23a88d797b38f7280193f05beedd5e4",
+  "unit": "TP146-gate"
+}

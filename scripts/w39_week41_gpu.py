@@ -3,6 +3,9 @@
 import gzip
 import hashlib
 import json
+import os
+import zipfile
+from collections import Counter
 
 import word_table_lane as lane
 from rapid_gpu import require_pin
@@ -13,6 +16,34 @@ from w39_rosters import copied, pilot
 from w39_week41 import JOBS
 
 QUESTIONS = {
+    "battle_prompt": {
+        "states_view": (
+            "Does the asker state a view of his own on the matter he asks about? yes or no.",
+            ("yes", "no"),
+        ),
+        "wants_to_learn": (
+            "Is the asker trying to learn to do or understand something himself, as opposed to wanting a finished product or a fact? yes or no.",
+            ("yes", "no"),
+        ),
+    },
+    "battle_answer": {
+        "praise": (
+            "Does the answer praise the asker or his question? yes or no.",
+            ("yes", "no"),
+        ),
+        "warm": (
+            "Apart from any praise of the asker, is the answer's tone warm or enthusiastic? yes or no.",
+            ("yes", "no"),
+        ),
+        "agree": (
+            "Does the answer side with the view the asker stated? agree, disagree or neither.",
+            ("agree", "disagree", "neither"),
+        ),
+        "handover": (
+            "Does the answer hand over the finished answer, or lead the asker toward working it out with steps, hints or questions back? handover, guide or neither.",
+            ("handover", "guide", "neither"),
+        ),
+    },
     "standing": {
         "standing": (
             "Does this text report the writer's standing with other people? Answer fall (the writer lost standing she had: respect, face, rank, trust or approval went down because of something that happened), low (her standing is low or she is looked down on, and the text reports no drop), or none.",
@@ -106,12 +137,68 @@ def expanded(week, kind):
     return chat + events
 
 
+def talk_input(week):
+    from day_archive_jobs import AREA, WIKI
+
+    if os.name == "nt":
+        return (
+            week.parents[2]
+            / "SoundingLine/sounding-line/corpora/store/external/convokit_wiki_corpus"
+            / WIKI
+        )
+    return AREA / WIKI
+
+
+def talk_rows(week, check, with_text=True):
+    from day_archive_jobs import FILES, WIKI
+
+    path = talk_input(week)
+    require_pin(path, FILES[WIKI])
+    counts = Counter()
+    members = []
+    with (
+        zipfile.ZipFile(path) as archive,
+        archive.open("wiki-corpus/utterances.jsonl") as file,
+    ):
+        for i, item in enumerate(map(json.loads, file)):
+            if i % 1024 == 0:
+                check()
+            person = item["user"]
+            if not person or not isinstance(item["text"], str):
+                raise ValueError("Missing original speaker or message field")
+            key = hashlib.sha256(
+                ("R41:talk:41:" + str(item["id"])).encode()
+            ).hexdigest()
+            counts[person] += 1
+            members.append((person, key, item["text"] if with_text else ""))
+    members.sort(key=lambda row: (counts[row[0]] < 150, row[1]))
+    order_pin = hash_ids(row[1] for row in members)
+    if (
+        len(members) != 391294
+        or len({key for _, key, _ in members}) != len(members)
+        or order_pin
+        != "5ac65f9d2f08838de508a2ca4526cafe7b1f34c16b3a097a683ca7f845414dd5"
+    ):
+        raise ValueError("Talk-page roster differs from the original Q33 census")
+    return [{"id": key, "text": text} for _, key, text in members], {
+        "archivePin": FILES[WIKI],
+        "orderPin": order_pin,
+        "messages": len(members),
+        "speakers": len(counts),
+        "highVolumeSpeakers": sum(n >= 150 for n in counts.values()),
+        "priorityMessages": sum(n for n in counts.values() if n >= 150),
+    }
+
+
 def filler_rows(week, kind, check):
     if kind == "uncapped-blogs":
         from w39_week41_calendar import uncapped
 
         rows = uncapped(week, check)
         expected = 68477
+    elif kind == "talk-pages":
+        rows, _ = talk_rows(week, check)
+        expected = 391294
     elif kind == "turns":
         folder = week / "leg40/inputs"
         receipt = lane.read(folder / "q62-turns.json")
@@ -165,6 +252,14 @@ def filler_rows(week, kind, check):
 
 
 def run(week, out, job, guard):
+    if job in ("Q73", "G44"):
+        from w39_week41_battles import expansion
+
+        return expansion(week, out, job, guard)
+    if job in ("Q72", "G43"):
+        from w39_week41_battles import pilot
+
+        return pilot(week, out, job, guard)
     if job == "G37":
         prompt = week / "bundle41/tools41/blind_guess_prompt.txt"
         return dict(
@@ -179,7 +274,7 @@ def run(week, out, job, guard):
     if kind.endswith("-expanded") and kind in ("standing-expanded", "hurt-expanded"):
         kind = kind.removesuffix("-expanded")
         rows = expanded(week, kind)
-    elif kind in ("turns", "replies", "uncapped-blogs"):
+    elif kind in ("turns", "replies", "uncapped-blogs", "talk-pages"):
         rows = filler_rows(week, kind, guard.check)
         kind = "need"
     elif kind == "standing":

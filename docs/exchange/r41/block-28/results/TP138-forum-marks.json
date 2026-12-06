@@ -1,0 +1,100 @@
+{
+  "aggregate": {
+    "binding": {
+      "authors": 17497,
+      "direct": 53628,
+      "eligible": 48669,
+      "eligibleAwards": 2984,
+      "sha256": "2a75186f345230494c4bc081c36c5cc2f57a9b075c1e6a67157409c5883dffe2",
+      "sources": {
+        "Q74": "cea9a869219597cd518402db7d189fa8bf36f579cf77d6b738a9efd91beba0c2",
+        "intake": "5ff2a89e9f980bb676dee7c271572cabc6483f2560a99e0476a9c432852d65bb"
+      },
+      "threads": 3051,
+      "validDirect": 49491
+    },
+    "limit": "Each reply receives the proportion of all valid Q74 answers in its thread marked competence gain. This predictor is constant within a thread. Its centred value is mathematically zero, so the computed contrast cannot test whether an individual stands out.",
+    "missingEligible": 1742,
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "rowsUsed": 48669,
+    "rule": {
+      "reason": "[-0.0005, 0.0001] below m 0.0016",
+      "verdict": "missed"
+    },
+    "table": {
+      "B": 2000,
+      "counts": {
+        "n_awards": 2984,
+        "n_rows": 48669,
+        "n_threads": 3051
+      },
+      "kind": "relative",
+      "link": "linear",
+      "m": 0.0016,
+      "rank_minus_raw": -0.00019419939595721747,
+      "relative_minus_raw": -0.00018872805329406273,
+      "rkr_hi": 0.00010136230568489322,
+      "rkr_lo": -0.0004811752717426815,
+      "rmr_hi": 0.00011305959140522613,
+      "rmr_lo": -0.0004886142030842589,
+      "shuffles": {
+        "rank_beats_raw": {
+          "met": 0,
+          "n": 200
+        },
+        "relative_beats_raw": {
+          "met": 3,
+          "n": 200
+        }
+      },
+      "skill_centred": 5.471342662932699e-06,
+      "skill_rank01": -2.220446049250313e-16,
+      "skill_raw": 0.00019419939595699542
+    },
+    "writersUsed": 17497
+  },
+  "armPin": "a9cfb18efaf0ab7c3d380b6f06cfd2ddf6ceb11eafbbd8817e3f933633a11c30",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Contrast",
+      "Estimate",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_forum_marks.py"
+    ],
+    "headline": "The thread-average mark has zero within-thread variation by construction.",
+    "limit": "Each reply receives the proportion of all valid Q74 answers in its thread marked competence gain. This predictor is constant within a thread. Its centred value is mathematically zero, so the computed contrast cannot test whether an individual stands out.",
+    "prediction": "Use the registered Q74 reply marks and original award cohort.",
+    "prior": "Tan et al. (2016) studied successful replies in this forum.",
+    "question": "Does thread-level competence gain identify which reply stood out?",
+    "rows": [
+      [
+        "relative_minus_raw",
+        -0.00018872805329406273,
+        -0.0004886142030842589,
+        0.00011305959140522613,
+        3,
+        200
+      ],
+      [
+        "rank_minus_raw",
+        -0.00019419939595721747,
+        -0.0004811752717426815,
+        0.00010136230568489322,
+        0,
+        200
+      ]
+    ],
+    "size": "48,669 eligible replies, 17,497 authors, 3,051 threads and 2,984 awards.",
+    "source": "ConvoKit Winning Arguments, direct replies and attributed opener awards.",
+    "verdict": "individual comparison uninformative"
+  },
+  "sourceReceiptPin": "ebec23b70f7d72f7f37e72c0c0f904e19993f004b658b4d7352b4cfe37aebd2e",
+  "unit": "TP138-forum-marks"
+}

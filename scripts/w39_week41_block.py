@@ -113,6 +113,15 @@ def start(number, lanes):
                 pins = {(reg.WEEK / f).as_posix(): shafile(reg.WEEK / f) for f in refs}
             entry = unit(plan, name, refs, pins)
             before = {u["id"] for u in plan["units"]}
+            for successor, predecessor in (
+                ("Q76", "Q75"),
+                ("Q77", "Q76"),
+                ("G45", "G35"),
+                ("G46", "G45"),
+                ("G47", "G46"),
+            ):
+                if name == successor and predecessor in before:
+                    entry["needs"].append(predecessor)
             if name == "TP158-TP136":
                 entry["needs"].extend(
                     n for n in ("TP136-needs", "TP136-topics") if n in before

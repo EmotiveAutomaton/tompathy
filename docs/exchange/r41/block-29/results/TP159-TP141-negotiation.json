@@ -1,0 +1,115 @@
+{
+  "aggregate": {
+    "dialogueRoles": 2060,
+    "dialogues": 1030,
+    "limit": "The release supplies dialogue-local roles. The number of distinct people is unknown. Both partners can occur in different folds, so these estimates are descriptive and do not establish generalization to new people or bargains.",
+    "madePin": "b98bcf510bfe97ed6409ddc09c3bdae50acec164e345c602cda1d8750b6c6df4",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "93904e30e45b89c17b57db983b88882a574c90723713698e9e593d06b48d2d03",
+    "people": null,
+    "ratingRule": "For each dialogue role use the other side’s liking and satisfaction after that bargain.",
+    "scoreNames": [
+      "Partner's liking",
+      "Partner's satisfaction"
+    ],
+    "source": "CaSiNo dialogue roles",
+    "tables": {
+      "32": {
+        "bands": {
+          "Partner's liking": {
+            "both_minus_extra": [
+              0.0014925494890755725,
+              0.07390046803719254
+            ],
+            "both_minus_topics": [
+              -0.009124946783806914,
+              0.05500149819541689
+            ]
+          },
+          "Partner's satisfaction": {
+            "both_minus_extra": [
+              -0.014824172489272688,
+              0.04991244632811328
+            ],
+            "both_minus_topics": [
+              -0.008558042336296343,
+              0.05592918656503456
+            ]
+          }
+        },
+        "draws": 200
+      }
+    },
+    "texts": 11919
+  },
+  "armPin": "b39fc86e80283e73e9d8f54a90ec51382bb13e113655194a3a93c90717c8c063",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Rating",
+      "Increment",
+      "Estimate",
+      "Rotation 2.5%",
+      "Rotation 97.5%",
+      "Draws",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "1 of 4 increments fell outside their rotation bands.",
+    "limit": "The release supplies dialogue-local roles. The number of distinct people is unknown. Both partners can occur in different folds, so these estimates are descriptive and do not establish generalization to new people or bargains.",
+    "prediction": "Compare observed increments with 200 rotations.",
+    "prior": "The source-shaped calibration is filed beside these estimates.",
+    "question": "Do topics and tags add information about the reported ratings?",
+    "rows": [
+      [
+        32,
+        "Partner's liking",
+        "both_minus_extra",
+        0.034163103125110145,
+        0.0014925494890755725,
+        0.07390046803719254,
+        200,
+        "inside"
+      ],
+      [
+        32,
+        "Partner's liking",
+        "both_minus_topics",
+        0.01426706241100717,
+        -0.009124946783806914,
+        0.05500149819541689,
+        200,
+        "inside"
+      ],
+      [
+        32,
+        "Partner's satisfaction",
+        "both_minus_extra",
+        0.0006109146005462418,
+        -0.014824172489272688,
+        0.04991244632811328,
+        200,
+        "inside"
+      ],
+      [
+        32,
+        "Partner's satisfaction",
+        "both_minus_topics",
+        -0.01374022817885484,
+        -0.008558042336296343,
+        0.05592918656503456,
+        200,
+        "outside"
+      ]
+    ],
+    "size": "11,919 turns, 1,030 dialogues and 2,060 dialogue-local roles. Distinct people unknown.",
+    "source": "CaSiNo negotiations, using the opposite role’s liking and satisfaction.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "a1cf5e01b7a669ae474fa97420f44f34833e162d5f5c20bb94f437f3969c7bdd",
+  "unit": "TP159-TP141-negotiation"
+}

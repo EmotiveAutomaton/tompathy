@@ -1,0 +1,46 @@
+{
+  "aggregate": {
+    "arms": {
+      "B-need": {
+        "activeSeconds": 20042.111380024813,
+        "protocolPin": "c96953c7d66b8528412f06fca2592305d3ba174ad12b78b5f1ce1f88ef2d3e40",
+        "rows": 53628,
+        "rowsPin": "56bfb6dc51fa29447c1b330b5810f72f8d12695912e132b8edc1f73bc76ec85b",
+        "valid": 49491
+      }
+    },
+    "rows": 53628,
+    "rowsPin": "c9106254732d227aba8b62c5edecc3777a223884fccf687f079319db22ce7a9f",
+    "sourceBinding": "58068cc560f24664f562e637b947ea87650ce11e89bd0dab827e00dfd9c1890d"
+  },
+  "armPin": "af0b8016b74137c48260d70b62262f9bf91854530f00ad2aac1a98c14b2af4ab",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Completed",
+      "Valid",
+      "Missing"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "49,491 of 53,628 readings produced valid marks.",
+    "limit": "Validity measures a usable answer. Scientific comparisons are reported separately.",
+    "prediction": "Complete the original roster in order and retain missing answers.",
+    "prior": "The source intake and order pin bind this panel.",
+    "question": "How many readings finished with a valid need mark?",
+    "rows": [
+      [
+        53628,
+        49491,
+        4137
+      ]
+    ],
+    "size": "53,628 readings.",
+    "source": "ConvoKit Winning Arguments, direct replies and attributed opener awards.",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "cea9a869219597cd518402db7d189fa8bf36f579cf77d6b738a9efd91beba0c2",
+  "unit": "Q74"
+}

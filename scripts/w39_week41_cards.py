@@ -10,10 +10,10 @@ def work(week, name, check):
         from w39_week41_atlas import atlas
 
         return atlas(week, check)
-    if name == "TP151-own":
+    if name in ("TP151-own", "TP153-TP151-own"):
         from w39_week41_choice import measure
 
-        return measure(week, check)
+        return measure(week, check, halves=name == "TP153-TP151-own")
     if name == "TP158-TP135":
         from w39_week41_burst_world import measure
 
@@ -30,11 +30,22 @@ def work(week, name, check):
         from w39_week41_trait_world import measure
 
         return measure(week, name, check)
-    if name.startswith("TP135-"):
+    if name.startswith("TP135-") or name == "TP155-TP135-three":
         from w39_week41_bursts import run
 
         return run(week, name, check)
-    if name in ("TP136-needs", "TP136-topics", "TP136-tags", "TP136-channels"):
+    if (
+        name
+        in (
+            "TP136-needs",
+            "TP136-topics",
+            "TP136-tags",
+            "TP136-channels",
+            "TP154-TP136-needs-W",
+        )
+        or name.startswith(("TP155-TP136-", "TP153-TP136-"))
+        or name == "TP153-TP154-TP136-needs-W"
+    ):
         from w39_week41_setpoint import measure
 
         return measure(week, name, check)
@@ -42,6 +53,14 @@ def work(week, name, check):
         from w39_week41_setpoint_rotation import measure
 
         return measure(week, check)
+    if name in ("TP137-needs", "TP138-forum-marks"):
+        from w39_week41_forum_marks import measure
+
+        return measure(week, name, check)
+    if name in ("TP158-TP137", "TP158-TP138-forum"):
+        from w39_week41_award_worlds import measure
+
+        return measure(week, name, check)
     if name.startswith("TP137-"):
         from w39_week41_awards import measure
 
@@ -74,6 +93,10 @@ def work(week, name, check):
         from w39_week41_agreement import measure
 
         return measure(week, name, check)
+    if name == "TP146-gate":
+        from w39_week41_battles import gate
+
+        return gate(week, check)
     if name == "TP146-made":
         from w39_week41_votes import made
 
@@ -95,6 +118,7 @@ def work(week, name, check):
         "TP158-TP141-waves",
         "TP158-TP141-events",
         "TP158-TP141-stories",
+        "TP158-TP141-negotiation",
     ):
         from w39_week41_worlds import measure
 
@@ -108,6 +132,10 @@ def work(week, name, check):
         "TP159-TP141-events",
         "TP141-stories",
         "TP159-TP141-stories",
+        "TP141-negotiation",
+        "TP159-TP141-negotiation",
+        "TP155-TP141-negotiation",
+        "TP155-TP141-events",
     ):
         from w39_week41_topics import measure
 

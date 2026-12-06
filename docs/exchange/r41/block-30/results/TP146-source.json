@@ -1,0 +1,56 @@
+{
+  "aggregate": {
+    "battles": 300,
+    "edition": "18c298340948c0e7f7727399fd459cca6ce0ca6f",
+    "license": "apache-2.0",
+    "multiTurn": 50,
+    "orderPin": "f46eb14e276776087118879b4f6a469e31751148d2034920e2162043cbf81a34",
+    "payloadPin": "86fe17c01eddb42c824d5f5400e6a278f25b372d2db59fb3d154755d51a33405",
+    "released": 57477,
+    "selection": "First 300 SHA-256 keys from R41:TP146:41: plus the released battle ID. Whole turn sequences; no replacements. Ties and both sides retained in the blind pilot.",
+    "source": "LMArena Arena Human Preference 55K",
+    "sourceMarkerPin": "1bdcf37a38a66721934145dfa378023f74afe85f5520402faea9106e3bb33b36",
+    "sourceTablePin": "0692154aaf20fc6649090c3f49b6b5dd1e693a765ecb5f0856ae0da5946f5be2",
+    "unusable": 1
+  },
+  "armPin": "581ad1dc10ea380f1f5c9d727a6b9a63b1e00ca68dfe7582a13a3b3514a9c5f9",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Quantity",
+      "Count"
+    ],
+    "files": [
+      "scripts/w39_week41_battles.py"
+    ],
+    "headline": "Both machines received identical blinded prompts and answer sides. The pilot kept all 300 selected battles.",
+    "limit": "Models and votes stay outside the reading inputs. A complete transcript may exceed the readers’ existing context limit.",
+    "prediction": "Use one source in which the asker casts the vote. Freeze blind order before either reader runs.",
+    "prior": "Chiang et al. (2024), Chatbot Arena, report preferences from a public crowdsourced platform.",
+    "question": "Which public battles entered the two-reader pilot?",
+    "rows": [
+      [
+        "Released battles",
+        57477
+      ],
+      [
+        "Selected",
+        300
+      ],
+      [
+        "Multiple turns",
+        50
+      ],
+      [
+        "Unusable without replacement",
+        1
+      ]
+    ],
+    "size": "57,477 released battles, 300 selected by seeded hash.",
+    "source": "LMArena Arena Human Preference 55K, released revision 18c298340948c0e7f7727399fd459cca6ce0ca6f (Apache 2.0).",
+    "verdict": "intake verified"
+  },
+  "sourceReceiptPin": "22cf7d7b35a93815e43b7eb7ea2412cb9ec0dafe8f2fdc637e885bb6dc2dd060",
+  "unit": "TP146-source"
+}

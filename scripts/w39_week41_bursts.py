@@ -10,7 +10,7 @@ import word_table_lane as lane
 from rapid_gpu import require_pin
 
 
-def inputs(week, check):
+def inputs(week, check, min_words=5):
     root = week / "week41/inputs"
     proof = lane.read(root / "TP135-source.json")
     path = week.parent / "bench/two-day-ex1-intake/sessions.json"
@@ -37,7 +37,7 @@ def inputs(week, check):
             if any(w["end"] > r for w in part):
                 raise ValueError("A sentence split crosses a labelled word")
             own = [w["source"] == "writer" for w in part]
-            valid = len(part) >= 5 and sum(own) * 2 >= len(part)
+            valid = len(part) >= min_words and sum(own) * 2 >= len(part)
             first_pause = part[0]["logPause"] if part and own[0] else None
             para = bool(
                 part
@@ -94,12 +94,18 @@ def run(week, name, check):
 
     if name == "TP135-intake":
         return intake(week, check)
-    if name not in ("TP135-boundaries", "TP135-purity", "TP135-thirds"):
+    if name not in (
+        "TP135-boundaries",
+        "TP135-purity",
+        "TP135-thirds",
+        "TP155-TP135-three",
+    ):
         raise ValueError("Unknown writing unit")
     tst = lane.read(week / "week41/selftests/bursts.json")
     if not tst["passed"] or lane.pin(op.__file__) != tst["sha256"]:
         raise ValueError("The local bursts operator failed its selftest")
-    proof, counts, sessions = inputs(week, check)
+    min_words = 3 if name == "TP155-TP135-three" else 5
+    proof, counts, sessions = inputs(week, check, min_words)
     folder = week / "week41/verified/Q63"
     receipt = lane.read(folder / "done.json")
     rows, arrays = [], []
@@ -219,6 +225,7 @@ def run(week, name, check):
         "descriptive": True,
         "sourcePin": proof["labelRosterPin"],
         "vectorPin": lane.pin(folder / "done.json"),
+        "minimumSentenceWords": min_words,
         "operatorPin": tst["sha256"],
         "counts": dict(counts),
         "estimate": summary(result),

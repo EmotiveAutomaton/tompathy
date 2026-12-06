@@ -9,7 +9,7 @@ from r48_reports import P_LIMIT, table
 ROOT = "docs/exchange/r41/"
 PRINT_REFERENCES = {
     "TP139": "Dörendahl, Greiff and Niepel (2021) measured questionnaire motives and Big Five traits. Their largest reported correlation was .65, for Structure and Conscientiousness.",
-    "TP146": "Sharma et al. (2023, revised 2025) found that agreement with the user can influence preference. The present constructed check measures the operator.",
+    "TP146-made": "Sharma et al. (2023, revised 2025) found that agreement with the user can influence preference. The present constructed check measures the operator.",
     "TP148": "Hagerty et al. (1992) described belonging in terms of valued involvement and fit. Their work does not validate this proposed product.",
     "TP149": "Ashokkumar et al. (2026) studied models’ forecasts of social-science results. The present single blind call has no accuracy estimate.",
     "standing": "Sznycer et al. (2016) related shame to expected social devaluation across cultures. This panel asks whether two readers can identify a fall.",
@@ -17,6 +17,7 @@ PRINT_REFERENCES = {
     "hurt": "Bostan, Kim and Klinger (2020) reported Fleiss κ of .40 for the experiencer and .15 for the target in news headlines. Here each reader gives one whole-text answer.",
 }
 PILOT_KINDS = {
+    "TP146-made": "TP146-made",
     "Q67": "standing",
     "G38": "standing",
     "Q69": "standards",

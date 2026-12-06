@@ -1,0 +1,63 @@
+{
+  "aggregate": {
+    "battles": 300,
+    "orderPin": "f46eb14e276776087118879b4f6a469e31751148d2034920e2162043cbf81a34",
+    "panels": {
+      "answer": {
+        "activeSeconds": 406.92353390692733,
+        "protocolPin": "643b7a933296665f9c378b671bad4400fb2dd4efc619cf358abe965730049243",
+        "rows": 600,
+        "rowsPin": "f238c8f00fd988e425e3faef6e390f029d6e52b70892ac0e24c7a66b93531497",
+        "valid": 524
+      },
+      "prompt": {
+        "activeSeconds": 142.18940173834562,
+        "protocolPin": "d8769702793ab51bc6a9db72d5f7875e5ca55cad6108d77f65086b47c23054ca",
+        "rows": 300,
+        "rowsPin": "63dee1a84457284799f2ac395909cb5dbccf75ecc937f3bf42a0b46e7fedb4a4",
+        "valid": 293
+      }
+    },
+    "payloadPin": "86fe17c01eddb42c824d5f5400e6a278f25b372d2db59fb3d154755d51a33405",
+    "rows": 900,
+    "sourceCardPin": "22cf7d7b35a93815e43b7eb7ea2412cb9ec0dafe8f2fdc637e885bb6dc2dd060"
+  },
+  "armPin": "581ad1dc10ea380f1f5c9d727a6b9a63b1e00ca68dfe7582a13a3b3514a9c5f9",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Panel",
+      "Readings",
+      "Valid",
+      "Missing"
+    ],
+    "files": [
+      "scripts/w39_week41_battles.py"
+    ],
+    "headline": "524 usable prompt readings and 293 usable response readings.",
+    "limit": "Long or empty entries may produce missing readings. Votes stayed blinded.",
+    "prediction": "Retain all 300 prompts and both responses, including any missing answer.",
+    "prior": "Chiang et al. (2024), Chatbot Arena.",
+    "question": "How many blind Arena readings were usable on this reader?",
+    "rows": [
+      [
+        "answer",
+        600,
+        524,
+        76
+      ],
+      [
+        "prompt",
+        300,
+        293,
+        7
+      ]
+    ],
+    "size": "300 battles, 300 prompts and 600 responses.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0.",
+    "verdict": "pilot complete"
+  },
+  "sourceReceiptPin": "dda207109ef7b3ccf960d495c30c1ebd99643bd8448bd2cd1304b12976d3f5b1",
+  "unit": "Q72"
+}

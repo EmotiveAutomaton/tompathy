@@ -1,5 +1,6 @@
 """TP151. Forecast last-third suggestion uptake from the bound original session decisions."""
 
+import hashlib
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -8,7 +9,7 @@ import word_table_lane as lane
 from rapid_gpu import require_pin
 
 
-def measure(week, check):
+def measure(week, check, halves=False):
     import op_own_choice as op
 
     test = lane.read(week / "week41/selftests/own_choice.json")
@@ -36,10 +37,15 @@ def measure(week, check):
         by[session["writer"]].append(session)
     genres = ["argumentative", "creative"]
     people, dims, choices, blocks = [], [], [], []
+    half_by_writer = []
     counts = Counter()
     sessions = [0, 0]
-    for i, (_, items) in enumerate(sorted(by.items())):
+    for i, (writer, items) in enumerate(sorted(by.items())):
         check()
+        if halves:
+            half_by_writer.append(
+                hashlib.sha256(str(writer).encode("utf8")).digest()[-1] % 2
+            )
         ordered = sorted(items, key=lambda item: item["timestamp"])
         cut = 2 * len(ordered) // 3
         for j, row in enumerate(ordered):
@@ -68,6 +74,35 @@ def measure(week, check):
         "dismiss": 4072,
     }:
         raise ValueError("The original 16,959-decision census differs")
+    if halves:
+        parent = week / "cards/TP151-own/result.json"
+        prior = lane.read(parent)
+        if prior["sourcePin"] != lane.pin(complete) or set(prior["rules"].values()) != {
+            "met"
+        }:
+            raise ValueError("The eligible own-choice parent or its source differs")
+        arrays = [np.asarray(v) for v in (people, dims, choices, blocks)]
+        assignments = np.asarray(half_by_writer)[arrays[0]]
+        tables = []
+        for half in (0, 1):
+            check()
+            chosen = assignments == half
+            result = op.run(*(a[chosen] for a in arrays), seed=41)
+            tables.append(
+                {
+                    "sourceWriters": half_by_writer.count(half),
+                    "counts": result["counts"],
+                    "own_over_crowd": result["own_over_crowd"],
+                    "own_over_stranger": result["own_over_stranger"],
+                    "shuffles": result["shuffles"],
+                }
+            )
+        return {
+            "parentPin": lane.pin(parent),
+            "operatorPin": test["sha256"],
+            "halves": tables,
+            "split": "Low bit of SHA-256 of the original UTF-8 writer key. All sessions stay with their writer.",
+        }
     result = op.run(people, dims, choices, blocks, seed=41)
     rules = {}
     for kind in ("own_beats_crowd", "own_beats_stranger"):

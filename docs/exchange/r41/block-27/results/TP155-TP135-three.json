@@ -1,0 +1,79 @@
+{
+  "aggregate": {
+    "counts": {
+      "candidateBeforeParagraphRule": 11933,
+      "eligibleBoundaries": 10289,
+      "paragraphStartsExcluded": 1644,
+      "sentences": 39708,
+      "words": 594206
+    },
+    "descriptive": true,
+    "estimate": {
+      "band_hi": 0.017803855248141726,
+      "band_lo": -0.01861208329328802,
+      "counts": {
+        "B": 2000,
+        "n_flat": 0,
+        "n_rows": 10289,
+        "n_sessions": 1321,
+        "n_short": 589,
+        "n_shuffle": 200,
+        "n_used": 732,
+        "n_writers": 54
+      },
+      "hi": 0.05910871533385709,
+      "kind": "boundaries",
+      "lo": 0.00823738739378279,
+      "m": 0.03,
+      "reason": "",
+      "rho": 0.03646424379484619,
+      "shuffles": {
+        "pauses_at_shifts": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "minimumSentenceWords": 3,
+    "operatorPin": "6cba5acd6f25ee8c2e13427423a09405b17123edf3a98419d8f6d210b634a70c",
+    "reason": "Section 6 permits a description only for this 61-writer roster.",
+    "sourcePin": "593354494096a2097f5b93cadfb221ab5a8fa27a7380a821b36818ea109a9d21",
+    "vectorPin": "925648211643415b7af9f6b82023ea383e5acf21468cf78ddd072354faa956ad",
+    "verdict": null
+  },
+  "armPin": "de19553a138f3dc53b4d83444d4902cecd3798cf59e513c035d2c13fb5c7a834",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Correlation",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_bursts.py"
+    ],
+    "headline": "The estimated correlation was 0.03646.",
+    "limit": "Section 6 permits a description only for this 61-writer roster. Planning a new idea can lengthen a pause.",
+    "prediction": "Relax the minimum from five to three words.",
+    "prior": "The five-word estimate was .03876.",
+    "question": "Does the pause–topic association persist with three-word sentences?",
+    "rows": [
+      [
+        0.03646424379484619,
+        0.00823738739378279,
+        0.05910871533385709,
+        0,
+        200
+      ]
+    ],
+    "size": "10,289 boundaries in 1,321 sessions. 732 sessions contributed to the estimate across 54 writers.",
+    "source": "Stanford CoAuthor pause labels and Q63 sentence vectors.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "7b995d3b2b13d049dd09699c5c5d561f31ad1ceca91d41d33b9c03aa545fafea",
+  "unit": "TP155-TP135-three"
+}
