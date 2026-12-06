@@ -1,0 +1,160 @@
+{
+  "aggregate": {
+    "limit": "Forum awards depend on the threads an author chose to enter.",
+    "madePin": "8f03370e0b642d7b48902101cf76033f56b9635cc9dee43674678bd21c7ddd47",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "people": 1854,
+    "ratingRule": "The share of direct replies awarded by the opener among authors with at least five replies.",
+    "scoreNames": [
+      "Award share"
+    ],
+    "source": "ConvoKit Winning Arguments",
+    "tables": {
+      "32": {
+        "combined": {
+          "Award share": {
+            "both": 0.042094160372993863,
+            "both_hi": 0.08637877991194232,
+            "both_lo": -0.003581851717453406,
+            "both_minus_extra": {
+              "band_hi": 0.062012119479906334,
+              "band_lo": -0.04083085449963164,
+              "est": -0.01845009247441088,
+              "hi": 0.017093135516454104,
+              "lo": -0.055012969634632806
+            },
+            "both_minus_topics": {
+              "band_hi": 0.03998883230660822,
+              "band_lo": -0.036401863816751576,
+              "est": 0.04716086207265499,
+              "hi": 0.08313627780828847,
+              "lo": 0.01295745218498926
+            },
+            "ceiling": 0.2266899633829275,
+            "extra": 0.06054425284740474,
+            "extra_hi": 0.10582122780718209,
+            "extra_lo": 0.015003546364365693,
+            "n": 1854,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.026371770497015792,
+            "stage1_skill": -0.0032558474650849927,
+            "topics": -0.005066701699661126,
+            "topics_hi": 0.041432608657115164,
+            "topics_lo": -0.05163734784479815,
+            "topics_minus_extra": {
+              "band_hi": 0.09181077171849192,
+              "band_lo": -0.06938281212353847,
+              "est": -0.06561095454706586,
+              "hi": -0.008923953287525634,
+              "lo": -0.12458598205852293
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 32,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 1854,
+          "n_texts": 26282,
+          "n_writers": 1854,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1539,
+          "topics_add": 0.2435
+        },
+        "reason": "",
+        "rules": {
+          "Award share": {
+            "extra_adds": {
+              "reason": "both_minus_topics 0.0472 [0.0130, 0.0831], band_hi 0.0400; whole interval below m 0.1539",
+              "verdict": "missed"
+            },
+            "topics_add": {
+              "reason": "both_minus_extra -0.0185 [-0.0550, 0.0171], band_hi 0.0620; whole interval below m 0.2435",
+              "verdict": "missed"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 8.918554476806904,
+          "share_one_topic": 0.0010787486515641855,
+          "size_max": 1289.0,
+          "size_median": 642.5,
+          "size_min": 305.0
+        },
+        "void": false
+      }
+    },
+    "texts": 26282
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Outcome",
+      "Increment",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Shuffles",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "At 32 topics, adding topics to tags changed skill by −.0185 and adding tags to topics by .0472.",
+    "limit": "Forum awards depend on the threads an author chose to enter.",
+    "prediction": "Use writer-disjoint folds and the source-calibrated margins.",
+    "prior": "Tan et al. (2016) studied which forum replies received an award.",
+    "question": "Do tags and topics each improve predictions of forum authors’ award shares?",
+    "rows": [
+      [
+        32,
+        "Award share",
+        "topics_add",
+        -0.01845009247441088,
+        -0.055012969634632806,
+        0.017093135516454104,
+        0.2435,
+        0,
+        200,
+        "missed"
+      ],
+      [
+        32,
+        "Award share",
+        "extra_adds",
+        0.04716086207265499,
+        0.01295745218498926,
+        0.08313627780828847,
+        0.1539,
+        0,
+        200,
+        "missed"
+      ]
+    ],
+    "size": "26,282 direct replies from 1,854 authors with at least five replies.",
+    "source": "ConvoKit Winning Arguments.",
+    "verdict": "both increments missed"
+  },
+  "sourceReceiptPin": "de49db386570420d5966151a992eadaa9fdce15ae61f5eb3d4b7b62db309549e",
+  "unit": "TP141-forum"
+}

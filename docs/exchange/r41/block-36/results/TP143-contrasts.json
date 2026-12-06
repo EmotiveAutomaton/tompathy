@@ -1,0 +1,329 @@
+{
+  "aggregate": {
+    "Breceipt": "43bc9c712c00df56107a7aa270167895af203e2da42a63ba5098ac784ac01246",
+    "Wreceipt": "669bdaefb0ebf7ffbacfbea2b8765eaf4afca8ac98317d5932764c01e5de798a",
+    "eligible": [
+      "vs_bar"
+    ],
+    "limit": "Only passing reference fields qualify for a paired reading. The other field contrasts and their differences are descriptive. A one-episode rating cannot establish the direction of influence.",
+    "operatorPin": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+    "pairedDifferences": {
+      "B/vs_bar-vs_others": {
+        "estimate": 0.03345494919901504,
+        "interval": [
+          -0.4522885070602437,
+          0.49040457142820687
+        ],
+        "void": false
+      },
+      "B/vs_bar-vs_self": {
+        "estimate": -0.17202688780456077,
+        "interval": [
+          -0.3758267963632932,
+          0.01812836599198099
+        ],
+        "void": false
+      },
+      "B/vs_others-vs_self": {
+        "estimate": -0.2054818370035758,
+        "interval": [
+          -0.7383250519912938,
+          0.3051651319770963
+        ],
+        "void": false
+      },
+      "W/vs_bar-vs_others": {
+        "estimate": 0.0005003463610604442,
+        "interval": [
+          -0.4765746328650551,
+          0.4956624876602798
+        ],
+        "void": false
+      },
+      "W/vs_bar-vs_self": {
+        "estimate": -0.23754221772275042,
+        "interval": [
+          -0.472760500198175,
+          -0.003296554255357862
+        ],
+        "void": false
+      },
+      "W/vs_others-vs_self": {
+        "estimate": -0.23804256408381086,
+        "interval": [
+          -0.7826133518605319,
+          0.2711637882546521
+        ],
+        "void": false
+      }
+    },
+    "payloadPin": "dc224b131f6355bd2fa4a29cb45384ab02ca499fb5c502f516432479cab5fbd5",
+    "rows": 1104,
+    "shuffles": 200,
+    "tables": {
+      "vs_bar/agreed": {
+        "B": 2000,
+        "band_hi": 0.26067856824164976,
+        "band_lo": -0.23059329407040763,
+        "n_a": 482,
+        "n_a_all": 482,
+        "n_b": 155,
+        "n_b_all": 155,
+        "n_clusters": 1104,
+        "n_rot": 200,
+        "n_strata_used": 1,
+        "n_texts": 1104,
+        "pct": 100.0,
+        "raw": 2.0135791728014985,
+        "raw_hi": 2.2166894199277833,
+        "raw_lo": 1.809434996792687,
+        "reason": "",
+        "strat": 2.0135791728014985,
+        "strat_hi": 2.2166894199277833,
+        "strat_lo": 1.809434996792687,
+        "void": false
+      },
+      "vs_others/B": {
+        "B": 2000,
+        "band_hi": 0.5737085921325038,
+        "band_lo": -0.5573913043478272,
+        "n_a": 35,
+        "n_a_all": 35,
+        "n_b": 46,
+        "n_b_all": 46,
+        "n_clusters": 1104,
+        "n_rot": 200,
+        "n_strata_used": 1,
+        "n_texts": 1104,
+        "pct": 100.0,
+        "raw": 1.9801242236024832,
+        "raw_hi": 2.46376632968171,
+        "raw_lo": 1.5115589077217078,
+        "reason": "",
+        "strat": 1.9801242236024834,
+        "strat_hi": 2.46376632968171,
+        "strat_lo": 1.5115589077217078,
+        "void": false
+      },
+      "vs_others/W": {
+        "B": 2000,
+        "band_hi": 0.47032078472958505,
+        "band_lo": -0.5230911983032885,
+        "n_a": 46,
+        "n_a_all": 46,
+        "n_b": 41,
+        "n_b_all": 41,
+        "n_clusters": 1104,
+        "n_rot": 200,
+        "n_strata_used": 1,
+        "n_texts": 1104,
+        "pct": 100.0,
+        "raw": 2.013078826440438,
+        "raw_hi": 2.492284384418004,
+        "raw_lo": 1.5045813557459893,
+        "reason": "",
+        "strat": 2.013078826440438,
+        "strat_hi": 2.492284384418004,
+        "strat_lo": 1.5045813557459893,
+        "void": false
+      },
+      "vs_self/B": {
+        "B": 2000,
+        "band_hi": 0.3094226842897085,
+        "band_lo": -0.2809806845046212,
+        "n_a": 132,
+        "n_a_all": 132,
+        "n_b": 141,
+        "n_b_all": 141,
+        "n_clusters": 1104,
+        "n_rot": 200,
+        "n_strata_used": 1,
+        "n_texts": 1104,
+        "pct": 100.0,
+        "raw": 2.185606060606059,
+        "raw_hi": 2.433748422992947,
+        "raw_lo": 1.9400898768086254,
+        "reason": "",
+        "strat": 2.185606060606059,
+        "strat_hi": 2.433748422992947,
+        "strat_lo": 1.9400898768086257,
+        "void": false
+      },
+      "vs_self/W": {
+        "B": 2000,
+        "band_hi": 0.3356155382674505,
+        "band_lo": -0.31054837164751076,
+        "n_a": 164,
+        "n_a_all": 164,
+        "n_b": 87,
+        "n_b_all": 87,
+        "n_clusters": 1104,
+        "n_rot": 200,
+        "n_strata_used": 1,
+        "n_texts": 1104,
+        "pct": 100.0,
+        "raw": 2.251121390524249,
+        "raw_hi": 2.5383380705253016,
+        "raw_lo": 1.962739667123968,
+        "reason": "",
+        "strat": 2.251121390524249,
+        "strat_hi": 2.538338070525302,
+        "strat_lo": 1.962739667123968,
+        "void": false
+      }
+    },
+    "writerDraws": 2000
+  },
+  "armPin": "98498eafeb7171cc9dc62831d3ce561e5587233f389b9e0d6c6544827e162dbc",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Reference or paired difference",
+      "Positive",
+      "Negative",
+      "Difference in points",
+      "95% lower",
+      "95% upper",
+      "Shuffle band lower",
+      "Shuffle band upper",
+      "Scope"
+    ],
+    "files": [
+      "scripts/w39_week41_paired.py"
+    ],
+    "headline": "Writers whose accounts both readers marked as meeting a fixed standard scored 2.014 points higher [1.809, 2.217] than writers marked as missing it.",
+    "limit": "Only passing reference fields qualify for a paired reading. The other field contrasts and their differences are descriptive. A one-episode rating cannot establish the direction of influence. The three reference intervals overlap. The data do not rank them.",
+    "prediction": "Use the agreed readings on passing fields and describe each reader separately on the other fields.",
+    "prior": "Zell and Alicke (2010) studied how local comparisons influence self-evaluations.",
+    "question": "Which comparison standard accompanies higher self-rated competence?",
+    "rows": [
+      [
+        "vs_bar/agreed",
+        482,
+        155,
+        2.0135791728014985,
+        1.809434996792687,
+        2.2166894199277833,
+        -0.23059329407040763,
+        0.26067856824164976,
+        "paired"
+      ],
+      [
+        "vs_others/B",
+        35,
+        46,
+        1.9801242236024834,
+        1.5115589077217078,
+        2.46376632968171,
+        -0.5573913043478272,
+        0.5737085921325038,
+        "single reader"
+      ],
+      [
+        "vs_others/W",
+        46,
+        41,
+        2.013078826440438,
+        1.5045813557459893,
+        2.492284384418004,
+        -0.5230911983032885,
+        0.47032078472958505,
+        "single reader"
+      ],
+      [
+        "vs_self/B",
+        132,
+        141,
+        2.185606060606059,
+        1.9400898768086257,
+        2.433748422992947,
+        -0.2809806845046212,
+        0.3094226842897085,
+        "single reader"
+      ],
+      [
+        "vs_self/W",
+        164,
+        87,
+        2.251121390524249,
+        1.962739667123968,
+        2.538338070525302,
+        -0.31054837164751076,
+        0.3356155382674505,
+        "single reader"
+      ],
+      [
+        "B/vs_bar-vs_others",
+        null,
+        null,
+        0.03345494919901504,
+        -0.4522885070602437,
+        0.49040457142820687,
+        null,
+        null,
+        "difference, descriptive"
+      ],
+      [
+        "B/vs_bar-vs_self",
+        null,
+        null,
+        -0.17202688780456077,
+        -0.3758267963632932,
+        0.01812836599198099,
+        null,
+        null,
+        "difference, descriptive"
+      ],
+      [
+        "B/vs_others-vs_self",
+        null,
+        null,
+        -0.2054818370035758,
+        -0.7383250519912938,
+        0.3051651319770963,
+        null,
+        null,
+        "difference, descriptive"
+      ],
+      [
+        "W/vs_bar-vs_others",
+        null,
+        null,
+        0.0005003463610604442,
+        -0.4765746328650551,
+        0.4956624876602798,
+        null,
+        null,
+        "difference, descriptive"
+      ],
+      [
+        "W/vs_bar-vs_self",
+        null,
+        null,
+        -0.23754221772275042,
+        -0.472760500198175,
+        -0.003296554255357862,
+        null,
+        null,
+        "difference, descriptive"
+      ],
+      [
+        "W/vs_others-vs_self",
+        null,
+        null,
+        -0.23804256408381086,
+        -0.7826133518605319,
+        0.2711637882546521,
+        null,
+        null,
+        "difference, descriptive"
+      ]
+    ],
+    "size": "1,104 reports from 1,104 writers, 2,000 whole-writer resamples and 200 rating permutations.",
+    "source": "Foundational Tests of the Need-Support Model.",
+    "verdict": "one reference qualified; ranking unresolved"
+  },
+  "sourceReceiptPin": "70de59d14e8f146a57b45c0b215a6d46a969159e259838eae9b1376d82d13652",
+  "unit": "TP143-contrasts"
+}

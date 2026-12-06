@@ -31,12 +31,60 @@ def writer_means(values, who, mask):
     )
 
 
+def event_panel(week, check):
+    from rapid_head_check import HEAD
+    from w39_event import RATINGS
+    from w39_week41_traits import TRAITS, inputs
+
+    with chdir(week.parent.parent):
+        x, who, traits, tags, _ = inputs(week, "topic-tags", check)
+    carry = week / "copies/carry"
+    ids = carry / "envent-ids.npy"
+    require_pin(ids, lane.read(carry / "manifest.json")["files"][ids.name])
+    ordered = np.load(ids, allow_pickle=False).tolist()
+    source = week / "copies/events.npz"
+    require_pin(source, lane.read(source.with_suffix(".json"))["pin"])
+    with np.load(source, allow_pickle=False) as saved:
+        ix = dict(zip(saved["id"].tolist(), range(len(ordered)), strict=True))
+        if len(ix) != len(set(ordered)) or len(ix) != 6600:
+            raise ValueError("Event keys differ")
+        order = [ix[key] for key in ordered]
+        ratings = saved["Y"][order]
+        original = saved["writer"][order]
+        text_type = np.unique(saved["emotion"][order], return_inverse=True)[1]
+    if (
+        len(np.unique(original)) != 2379
+        or len(set(zip(who.tolist(), original.tolist(), strict=True))) != 2379
+        or ratings.shape != (6600, len(RATINGS))
+    ):
+        raise ValueError("Event appraisal order or writer binding differs")
+    counts = np.zeros((2379, len(RATINGS)), dtype=int)
+    sums = np.zeros_like(counts, dtype=float)
+    present = np.isfinite(ratings)
+    np.add.at(sums, who, np.where(present, ratings, 0))
+    np.add.at(counts, who, present)
+    mean = np.divide(sums, counts, out=np.full_like(sums, np.nan), where=counts > 0)
+    y = np.column_stack((traits, mean))[who]
+    names = TRAITS + RATINGS
+    rows = ordered
+    event_head = week.parent / "week-20261122/TP58-candidate-b/payload/models/tags.npz"
+    require_pin(event_head, HEAD)
+    with np.load(event_head, allow_pickle=False) as head:
+        logits = x @ head["weights"].T + head["bias"]
+    if not np.allclose(expit(logits), tags, atol=1e-5, rtol=0):
+        raise ValueError("Nineteen original tag forecasts and their encoder differ")
+    data = {"x": x, "tags": tags, "needX": x, "tagLogits": logits}
+    return data, who, y, text_type, names, rows, event_head
+
+
 def measure(week, name, check):
     import op_topics_extra as op
     import week_spark as fit
 
     slug = name.rsplit("-", 1)[1]
     simulation = week / f"cards/TP158-TP141-{slug}/result.json"
+    if slug in ("forum", "talk"):
+        simulation = week / f"week41/verified/35/TP158-TP141-{slug}.json"
     if slug == "events":
         # The registered calibration was computed on Spark and returned as an aggregate.
         simulation = week / "week41/verified/13/TP158-TP141-events.json"
@@ -59,54 +107,31 @@ def measure(week, name, check):
             "events": 2379,
             "stories": 2589,
             "negotiation": 2060,
+            "forum": 1854,
+            "talk": 2948,
         }[slug]
     ):
         raise ValueError("Topic comparison or made world is unbound")
-    if slug == "events":
-        from rapid_head_check import HEAD
-        from w39_event import RATINGS
-        from w39_week41_traits import TRAITS, inputs
+    if slug in ("forum", "talk"):
+        from w39_week41_public_topics import source
 
-        with chdir(week.parent.parent):
-            x, who, traits, tags, _ = inputs(week, "topic-tags", check)
-        carry = week / "copies/carry"
-        ids = carry / "envent-ids.npy"
-        require_pin(ids, lane.read(carry / "manifest.json")["files"][ids.name])
-        ordered = np.load(ids, allow_pickle=False).tolist()
-        source = week / "copies/events.npz"
-        require_pin(source, lane.read(source.with_suffix(".json"))["pin"])
-        with np.load(source, allow_pickle=False) as saved:
-            ix = dict(zip(saved["id"].tolist(), range(len(ordered)), strict=True))
-            if len(ix) != len(set(ordered)) or len(ix) != 6600:
-                raise ValueError("Event keys differ")
-            order = [ix[key] for key in ordered]
-            ratings = saved["Y"][order]
-            original = saved["writer"][order]
-            text_type = np.unique(saved["emotion"][order], return_inverse=True)[1]
-        if (
-            len(np.unique(original)) != 2379
-            or len(set(zip(who.tolist(), original.tolist(), strict=True))) != 2379
-            or ratings.shape != (6600, len(RATINGS))
-        ):
-            raise ValueError("Event appraisal order or writer binding differs")
-        counts = np.zeros((2379, len(RATINGS)), dtype=int)
-        sums = np.zeros_like(counts, dtype=float)
-        present = np.isfinite(ratings)
-        np.add.at(sums, who, np.where(present, ratings, 0))
-        np.add.at(counts, who, present)
-        mean = np.divide(sums, counts, out=np.full_like(sums, np.nan), where=counts > 0)
-        y = np.column_stack((traits, mean))[who]
-        names = TRAITS + RATINGS
-        rows = ordered
-        event_head = (
-            week.parent / "week-20261122/TP58-candidate-b/payload/models/tags.npz"
+        data, who, y = source(week, slug, proof, check)
+        rows = range(len(who))
+        text_type = np.zeros(len(who), int)
+        names = ["Award share" if slug == "forum" else "Admin flag"]
+        sizes = (32,)
+        rating_rule = (
+            "The share of direct replies awarded by the opener among authors with at least five replies."
+            if slug == "forum"
+            else "Stable admin flag among speakers with at least 20 talk-page messages."
         )
-        require_pin(event_head, HEAD)
-        with np.load(event_head, allow_pickle=False) as head:
-            logits = x @ head["weights"].T + head["bias"]
-        if not np.allclose(expit(logits), tags, atol=1e-5, rtol=0):
-            raise ValueError("Nineteen original tag forecasts and their encoder differ")
-        data = {"x": x, "tags": tags, "needX": x, "tagLogits": logits}
+        limit = (
+            "Forum awards depend on the threads an author chose to enter."
+            if slug == "forum"
+            else "Applying the original stable-status rule excluded 914 eligible speakers whose admin flag varied."
+        )
+    elif slug == "events":
+        data, who, y, text_type, names, rows, event_head = event_panel(week, check)
         hist = np.bincount(np.bincount(who))
         if {str(i): int(n) for i, n in enumerate(hist) if n} != proof[
             "observedTextsPerPersonHistogram"
@@ -346,6 +371,8 @@ def measure(week, name, check):
             "events": "Crowd-enVENT",
             "stories": "recalled Hippocorpus",
             "negotiation": "CaSiNo dialogue roles",
+            "forum": "ConvoKit Winning Arguments",
+            "talk": "ConvoKit Wikipedia Talk Pages",
         }[slug],
         "texts": len(rows),
         "people": None if slug == "negotiation" else len(sizes_by_writer),

@@ -1,0 +1,96 @@
+{
+  "aggregate": {
+    "limit": "Assigned priorities and a shared bargaining task limit the interpretation of likeness. Each role supplies one rating in this dialogue.",
+    "operatorPin": "5ecf6725d9c2f883ff4229de4bab814d1962e8c8da7e4c579510ae0415cb4049",
+    "outcomePin": "08dd3826e71d03114cc987f0e5ca9c4e202aff300b28031e051cd0c87440ca81",
+    "reasons": 6180,
+    "result": {
+      "band_hi": 0.047805679215198536,
+      "band_lo": -0.04512637395708592,
+      "beta_hi": 0.06089911343549019,
+      "beta_lo": -0.036036506761613844,
+      "beta_raw": 0.07582118029260076,
+      "beta_sim": 0.011117519265502557,
+      "counts": {
+        "B": 2000,
+        "d": 384,
+        "n_dropped_sim": 0,
+        "n_dyads": 1030,
+        "n_rows": 2060,
+        "n_shuffle": 200,
+        "q": 4
+      },
+      "gain": -0.013117811466972114,
+      "m": 0.107,
+      "op": "likeness",
+      "r_sim": 0.025266115998044278,
+      "reason": "",
+      "shuffles": {
+        "likeness_adds": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "shuffles_plain": {
+        "met": 6,
+        "n": 200
+      },
+      "void": false
+    },
+    "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "sourceReceiptPin": "bf5bdd3e47d30ebd9d67fa0d91eabbca222719d0ab06e394d34f28e9f95b4031",
+    "turnReceiptPin": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+    "verdicts": {
+      "likeness_adds": {
+        "reason": "beta_hi 0.0609 below m 0.1070",
+        "verdict": "missed"
+      }
+    }
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Raw slope",
+      "Adjusted slope",
+      "95% lower",
+      "95% upper",
+      "Re-pair lower",
+      "Re-pair upper",
+      "Gain",
+      "Margin",
+      "Registered shuffle passes",
+      "Plain shuffle passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_paired.py"
+    ],
+    "headline": "The adjusted slope was 0.0111 [-0.0360, 0.0609], below the .107 margin.",
+    "limit": "Assigned priorities and a shared bargaining task limit the interpretation of likeness. Each role supplies one rating in this dialogue.",
+    "prediction": "Adjust for partner PLAY, both point totals and assigned-priority agreement.",
+    "prior": "Chawla et al. (2021) examined how negotiation outcomes and small talk relate to partner liking.",
+    "question": "Did similarity in pre-talk reasons predict greater partner liking?",
+    "rows": [
+      [
+        0.07582118029260076,
+        0.011117519265502557,
+        -0.036036506761613844,
+        0.06089911343549019,
+        -0.04512637395708592,
+        0.047805679215198536,
+        -0.013117811466972114,
+        0.107,
+        0,
+        6,
+        200
+      ]
+    ],
+    "size": "1,030 usable dialogues and 2,060 ratings; 0 dialogue excluded.",
+    "source": "CaSiNo negotiations.",
+    "verdict": "missed"
+  },
+  "sourceReceiptPin": "d90aeed5fc05d85b6c91e5658a4a2abf81451dd6b1460fde9504551fa08ba6b2",
+  "unit": "TP140-likeness-reasons"
+}

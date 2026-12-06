@@ -1,0 +1,133 @@
+{
+  "aggregate": {
+    "controls": {
+      "vs_bar/agreed": {
+        "belowMargin": "missed",
+        "draws": 200,
+        "finite": 200,
+        "higher": "met",
+        "margin": 0.32548761721556274,
+        "passes": 10,
+        "void": false
+      },
+      "vs_others/B": {
+        "belowMargin": "missed",
+        "draws": 200,
+        "finite": 200,
+        "higher": "met",
+        "margin": 0.7836119605719658,
+        "passes": 4,
+        "void": false
+      },
+      "vs_others/W": {
+        "belowMargin": "missed",
+        "draws": 200,
+        "finite": 200,
+        "higher": "met",
+        "margin": 0.741194047321093,
+        "passes": 5,
+        "void": false
+      },
+      "vs_self/B": {
+        "belowMargin": "missed",
+        "draws": 200,
+        "finite": 200,
+        "higher": "met",
+        "margin": 0.4092889828285451,
+        "passes": 6,
+        "void": false
+      },
+      "vs_self/W": {
+        "belowMargin": "missed",
+        "draws": 200,
+        "finite": 200,
+        "higher": "met",
+        "margin": 0.45761328272343804,
+        "passes": 7,
+        "void": false
+      }
+    },
+    "operatorPin": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+    "parentPin": "70de59d14e8f146a57b45c0b215a6d46a969159e259838eae9b1376d82d13652"
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Reference",
+      "2.8 SD margin",
+      "Higher passes",
+      "Shuffles",
+      "Finite",
+      "Observed higher",
+      "Below margin",
+      "Void"
+    ],
+    "files": [
+      "scripts/w39_week41_paired.py"
+    ],
+    "headline": "The agreed standard passed the higher rule in 10 of 200 shuffled samples. Its calibration margin was .3255 points.",
+    "limit": "Each field has its own eligible texts. Only the fixed standard passed reader agreement.",
+    "prediction": "Evaluate the higher rule on the same rating permutations and keep the card descriptive.",
+    "prior": "Zell and Alicke (2010) studied how local comparisons influence self-evaluations.",
+    "question": "Which comparison standard accompanies higher self-rated competence?",
+    "rows": [
+      [
+        "vs_bar/agreed",
+        0.32548761721556274,
+        10,
+        200,
+        200,
+        "met",
+        "missed",
+        false
+      ],
+      [
+        "vs_others/B",
+        0.7836119605719658,
+        4,
+        200,
+        200,
+        "met",
+        "missed",
+        false
+      ],
+      [
+        "vs_others/W",
+        0.741194047321093,
+        5,
+        200,
+        200,
+        "met",
+        "missed",
+        false
+      ],
+      [
+        "vs_self/B",
+        0.4092889828285451,
+        6,
+        200,
+        200,
+        "met",
+        "missed",
+        false
+      ],
+      [
+        "vs_self/W",
+        0.45761328272343804,
+        7,
+        200,
+        200,
+        "met",
+        "missed",
+        false
+      ]
+    ],
+    "size": "1,104 writers and 200 fixed permutations per contrast.",
+    "source": "Foundational Tests of the Need-Support Model.",
+    "verdict": "descriptive control"
+  },
+  "sourceReceiptPin": "4d505b620bd1194a4b260d9f2e48a2fe4cc29a6aa53e7db9d15499f20bfd5ae8",
+  "unit": "TP143-contrasts-shuffles"
+}

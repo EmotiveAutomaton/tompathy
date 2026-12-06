@@ -6,6 +6,18 @@ import word_table_lane as lane
 def work(week, name, check):
     out = week / "cards" / name
     out.mkdir(exist_ok=True, parents=True)
+    if name == "TP147-atlases":
+        from w39_week41_money import atlases
+
+        return atlases(week, check)
+    if name == "TP156-TP141-events":
+        from w39_week41_plain import events
+
+        return events(week, check)
+    if name == "TP156-TP141-negotiation":
+        from w39_week41_plain import negotiation
+
+        return negotiation(week, check)
     if name == "TP157-atlas":
         from w39_week41_atlas import atlas
 
@@ -73,6 +85,10 @@ def work(week, name, check):
         from w39_week41_talk import measure
 
         return measure(week, name, check)
+    if name.startswith("TP153-TP139-events-"):
+        from w39_week41_traits import replicate
+
+        return replicate(week, name, check)
     if name.startswith("TP139-events-"):
         from w39_week41_traits import measure
 
@@ -85,6 +101,14 @@ def work(week, name, check):
         from w39_week41_trait_rotations import measure
 
         return measure(week, name, check)
+    if name in ("TP140-likeness-reasons", "TP140-likeness-needs"):
+        from w39_week41_paired import negotiation
+
+        return negotiation(week, name, check)
+    if name in ("TP143-contrasts", "TP143-contrasts-shuffles"):
+        from w39_week41_paired import standards
+
+        return standards(week, check, shuffle_controls=name.endswith("-shuffles"))
     if name.startswith("TP140-"):
         from w39_week41_dyads import measure
 
@@ -119,6 +143,8 @@ def work(week, name, check):
         "TP158-TP141-events",
         "TP158-TP141-stories",
         "TP158-TP141-negotiation",
+        "TP158-TP141-forum",
+        "TP158-TP141-talk",
     ):
         from w39_week41_worlds import measure
 
@@ -133,6 +159,12 @@ def work(week, name, check):
         "TP141-stories",
         "TP159-TP141-stories",
         "TP141-negotiation",
+        "TP141-forum",
+        "TP159-TP141-forum",
+        "TP155-TP141-forum",
+        "TP141-talk",
+        "TP159-TP141-talk",
+        "TP155-TP141-talk",
         "TP159-TP141-negotiation",
         "TP155-TP141-negotiation",
         "TP155-TP141-events",

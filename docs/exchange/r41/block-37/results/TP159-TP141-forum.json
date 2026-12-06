@@ -1,0 +1,82 @@
+{
+  "aggregate": {
+    "limit": "Forum awards depend on the threads an author chose to enter.",
+    "madePin": "8f03370e0b642d7b48902101cf76033f56b9635cc9dee43674678bd21c7ddd47",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "de49db386570420d5966151a992eadaa9fdce15ae61f5eb3d4b7b62db309549e",
+    "people": 1854,
+    "ratingRule": "The share of direct replies awarded by the opener among authors with at least five replies.",
+    "scoreNames": [
+      "Award share"
+    ],
+    "source": "ConvoKit Winning Arguments",
+    "tables": {
+      "32": {
+        "bands": {
+          "Award share": {
+            "both_minus_extra": [
+              -0.051143187724763346,
+              0.0008329728321907494
+            ],
+            "both_minus_topics": [
+              0.040518709489791103,
+              0.1615629231861858
+            ]
+          }
+        },
+        "draws": 200
+      }
+    },
+    "texts": 26282
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Outcome",
+      "Gain type",
+      "Real gain",
+      "Rotation lower",
+      "Rotation upper",
+      "Draws",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "0 of 2 increments fell outside the rotation bands.",
+    "limit": "Forum awards depend on the threads an author chose to enter.",
+    "prediction": "Compare the original predictions with rotations of the same tag head.",
+    "prior": "The original gains are filed in TP141-forum.",
+    "question": "Where do the observed forum gains fall among 200 rotations?",
+    "rows": [
+      [
+        32,
+        "Award share",
+        "both_minus_extra",
+        -0.01845009247441088,
+        -0.051143187724763346,
+        0.0008329728321907494,
+        200,
+        "inside"
+      ],
+      [
+        32,
+        "Award share",
+        "both_minus_topics",
+        0.04716086207265499,
+        0.040518709489791103,
+        0.1615629231861858,
+        200,
+        "inside"
+      ]
+    ],
+    "size": "1,854 authors, 26,282 replies.",
+    "source": "ConvoKit Winning Arguments.",
+    "verdict": "rotation comparison"
+  },
+  "sourceReceiptPin": "319336003ed1e4cdb92ee80022a864fba9d09a5617fb750c6190261083d593a5",
+  "unit": "TP159-TP141-forum"
+}

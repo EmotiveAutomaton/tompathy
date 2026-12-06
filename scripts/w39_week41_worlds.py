@@ -24,7 +24,22 @@ def child(program, target, count, per_writer, sizes):
 
 def measure(week, name, check):
     source = name.rsplit("-", 1)[1]
-    if source == "events":
+    if source in ("talk", "forum"):
+        manifest = week / f"week41/inputs/{source}-tp141-shape.json"
+        shape = lane.read(manifest)
+        histogram = {int(k): int(n) for k, n in shape["histogram"].items()}
+        minimum = 20 if source == "talk" else 5
+        if (
+            min(histogram) < minimum
+            or min(histogram.values()) < 1
+            or sum(histogram.values()) != shape["people"]
+            or sum(k * n for k, n in histogram.items()) != shape["texts"]
+        ):
+            raise ValueError("Source count histogram does not reproduce")
+        counts = dict(
+            enumerate(value for value, n in histogram.items() for _ in range(n))
+        )
+    elif source == "events":
         import numpy as np
         from rapid_gpu import require_pin
 
@@ -61,7 +76,7 @@ def measure(week, name, check):
         if source == "stories"
         else ([8, 16, 32] if source == "support" else [16, 32])
     )
-    if source == "negotiation":
+    if source in ("negotiation", "talk", "forum"):
         sizes = [32, 8, 16]
     bundle = week / "bundle41"
     test = lane.read(week / "week41/selftests/topics_extra.json")

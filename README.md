@@ -1,6 +1,6 @@
 # ToMpathy
 
-Round 41 is running in Gear 2. Both readers have completed their forum and blog rosters. The weekly return records the new Arena pilot and current GPU owners. The 256-region open-blog atlas is ready for the curator. The weekly return tracks the attention study, the measured results and the Monday essay table. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md) · [Atlas](docs/exchange/r41/ATLAS41.json) · [Current status](STATUS.md)
+Round 41 is running in Gear 2. The weekly return records the completed negotiation panel, the fixed-standard competence contrast and both GPU queues. The 256-region open-blog atlas is ready for the curator. The weekly return tracks the attention study, the measured results and the Monday essay table. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md) · [Atlas](docs/exchange/r41/ATLAS41.json) · [Current status](STATUS.md)
 
 The November 27–29 [engine return](docs/exchange/THEORY_RETURN_2026-11-29.md) tracks the two GPU queues, the reliability of their marks and the evidence for each proposed display change. The first change names the legacy belonging tag **acceptance**. [TP71](docs/exchange/result-sheets/TP71.md)
 

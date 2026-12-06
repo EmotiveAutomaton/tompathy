@@ -1,0 +1,171 @@
+{
+  "aggregate": {
+    "halves": [
+      {
+        "half": 0,
+        "people": 1206,
+        "rows": [
+          {
+            "estimate": 0.04569044825114995,
+            "hi": 0.1762361254620086,
+            "key": "assignment",
+            "lo": -0.08148441407869039,
+            "route": "direct",
+            "shuffle": {
+              "met": 2,
+              "n": 200
+            },
+            "verdict": {
+              "reason": "essay rank 29 of 120, score 0.0457 [-0.0815, 0.1762], band_hi 0.1241",
+              "verdict": "undecided"
+            }
+          },
+          {
+            "estimate": 0.037366736536513304,
+            "hi": 0.07951808071788269,
+            "key": "pair_2",
+            "lo": -0.03149387731866668,
+            "route": "direct",
+            "shuffle": {
+              "met": 0,
+              "n": 200
+            },
+            "verdict": {
+              "reason": "contrast 0.0374 [-0.0315, 0.0795], band_hi 0.0351",
+              "verdict": "undecided"
+            }
+          }
+        ],
+        "texts": 3388,
+        "void": false
+      },
+      {
+        "half": 1,
+        "people": 1173,
+        "rows": [
+          {
+            "estimate": 0.2088170133708572,
+            "hi": 0.3359022187511197,
+            "key": "assignment",
+            "lo": 0.07776340721067199,
+            "route": "direct",
+            "shuffle": {
+              "met": 10,
+              "n": 200
+            },
+            "verdict": {
+              "reason": "essay rank 1 of 120 (top 6) and score 0.2088 above band 0.1135",
+              "verdict": "met"
+            }
+          },
+          {
+            "estimate": 0.04572409415004568,
+            "hi": 0.09478862593077508,
+            "key": "pair_2",
+            "lo": -0.012485863373112012,
+            "route": "direct",
+            "shuffle": {
+              "met": 0,
+              "n": 200
+            },
+            "verdict": {
+              "reason": "contrast 0.0457 [-0.0125, 0.0948], band_hi 0.0361",
+              "verdict": "undecided"
+            }
+          }
+        ],
+        "texts": 3212,
+        "void": false
+      }
+    ],
+    "limit": "Only individual comparisons that passed in the original cohort enter this follow-up. Both pooled diagonal tests missed.",
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "parentPin": "999f8a1f061a12163b9acdcfc762cd23764f03112afa8babe383a106438cd7cb",
+    "split": "Low bit of SHA-256 of the original UTF-8 writer key."
+  },
+  "armPin": "00c2ba0f73b04081fa038fa2b21202814b75b4f9045c01edad2b6d84e5bf761d",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Half",
+      "Writers",
+      "Events",
+      "Route",
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Draws",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_traits.py"
+    ],
+    "headline": "2 of 2 tested comparisons had the same sign in both halves.",
+    "limit": "Only individual comparisons that passed in the original cohort enter this follow-up. Both pooled diagonal tests missed.",
+    "prediction": "Repeat only the passing component comparisons on disjoint groups assigned by the hash of the writer key.",
+    "prior": "The original event panel and its separate rotated-head reference govern the pooled interpretation.",
+    "question": "Do passing event-trait comparisons keep their sign in both writer halves?",
+    "rows": [
+      [
+        0,
+        1206,
+        3388,
+        "direct",
+        "assignment",
+        0.04569044825114995,
+        -0.08148441407869039,
+        0.1762361254620086,
+        2,
+        200,
+        "undecided"
+      ],
+      [
+        0,
+        1206,
+        3388,
+        "direct",
+        "pair_2",
+        0.037366736536513304,
+        -0.03149387731866668,
+        0.07951808071788269,
+        0,
+        200,
+        "undecided"
+      ],
+      [
+        1,
+        1173,
+        3212,
+        "direct",
+        "assignment",
+        0.2088170133708572,
+        0.07776340721067199,
+        0.3359022187511197,
+        10,
+        200,
+        "met"
+      ],
+      [
+        1,
+        1173,
+        3212,
+        "direct",
+        "pair_2",
+        0.04572409415004568,
+        -0.012485863373112012,
+        0.09478862593077508,
+        0,
+        200,
+        "undecided"
+      ]
+    ],
+    "size": "6,600 events from 2,379 writers.",
+    "source": "Crowd-enVENT event reports, tags readings.",
+    "verdict": "hashed-writer replication"
+  },
+  "sourceReceiptPin": "a673712bae003aaef25570bc6b5d8c5a455c23f20d6f2b730c27077bef25b6a8",
+  "unit": "TP153-TP139-events-tags"
+}

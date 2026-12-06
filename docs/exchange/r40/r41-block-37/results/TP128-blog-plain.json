@@ -1,0 +1,384 @@
+{
+  "aggregate": {
+    "authors": 852,
+    "card": "TP128-blog-plain",
+    "headSourcePin": "75e06f1f0d265dcca79287415a3147444e38ccf35cfbd99cb52e6e8d30cda509",
+    "intakePin": "124882b591b16e974b7a53606ab5840fd37f3e3d4f7dafbeb8a461057d692f1e",
+    "limit": "The events are a reader's marks and the feelings are a head's readings of the same words. A repeat shows something of the author persists and does not say it is how she reacts.",
+    "operatorPin": "c235d8d09746c66fc0ca8a32a5f8ca37ed77cbc30398bcdfe12acd778242b9a6",
+    "parityPin": "a2383b1e704ffb4beb120bfbf550c3fc111a61ab06cba85185aa5d2e3db93a64",
+    "rows": 207306,
+    "tables": {
+      "FEAR": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 771,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.3716899823246861,
+          "r_hi": 0.42991401947476987,
+          "r_lo": 0.3071760418898859,
+          "repeat_sb": 0.5419445896874753,
+          "sb_hi": 0.6013145036967804,
+          "sb_lo": 0.4699841980668153
+        },
+        "dialVerdict": {
+          "reason": "interval [0.4700, 0.6013] spans bar 0.5000",
+          "verdict": "undecided"
+        },
+        "heldout": {
+          "own_minus_group": {
+            "d": 0.07343855469951568,
+            "d_hi": 0.08574401725593471,
+            "d_lo": 0.06263949319163181
+          },
+          "own_minus_stranger": {
+            "d": 0.19597521026732284,
+            "d_hi": 0.20909547140066623,
+            "d_lo": 0.18413775353500228
+          },
+          "own_slopes_minus_stranger_slopes": {
+            "d": 0.006223047589595684,
+            "d_hi": 0.007479711229704437,
+            "d_lo": 0.00498505715928768
+          },
+          "pooled_minus_group": {
+            "d": 0.08228172774843197,
+            "d_hi": 0.09384637708281382,
+            "d_lo": 0.0719120585688358
+          },
+          "pooled_minus_group_slopes": {
+            "d": 0.0027807716032047444,
+            "d_hi": 0.0036023036361047802,
+            "d_lo": 0.0019713697510918174
+          },
+          "skill_group": -0.0813700244317239,
+          "skill_group_ownlevel": -0.0022301502172439227,
+          "skill_own": -0.007931469732208226,
+          "skill_pooled": 0.000911703316708061,
+          "skill_pooled_ownlevel": 0.000550621385960822,
+          "skill_stranger": -0.20390667999953108,
+          "skill_stranger_slopes_ownlevel": -0.005672426203634862
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0020, 0.0036] above zero",
+          "verdict": "met"
+        }
+      },
+      "PRIDE": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 51,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.3458919442404839,
+          "r_hi": 0.4085841592648062,
+          "r_lo": 0.28059887939686,
+          "repeat_sb": 0.5139966038442682,
+          "sb_hi": 0.5801345366230185,
+          "sb_lo": 0.4382307120696798
+        },
+        "dialVerdict": {
+          "reason": "interval [0.4382, 0.5801] spans bar 0.5000",
+          "verdict": "undecided"
+        },
+        "heldout": {
+          "own_minus_group": {
+            "d": 0.0833924239320013,
+            "d_hi": 0.0958895768701409,
+            "d_lo": 0.07111763679587554
+          },
+          "own_minus_stranger": {
+            "d": 0.21588237906840724,
+            "d_hi": 0.22975634223380823,
+            "d_lo": 0.20191307675668077
+          },
+          "own_slopes_minus_stranger_slopes": {
+            "d": 0.003859721357688564,
+            "d_hi": 0.004754078024261247,
+            "d_lo": 0.003001389320548026
+          },
+          "pooled_minus_group": {
+            "d": 0.08991335443583666,
+            "d_hi": 0.10188293245116312,
+            "d_lo": 0.07822663439339929
+          },
+          "pooled_minus_group_slopes": {
+            "d": 0.0020641728007959647,
+            "d_hi": 0.00273881795866047,
+            "d_lo": 0.001420691600391663
+          },
+          "skill_group": -0.08523812730026739,
+          "skill_group_ownlevel": 0.0039016481176689074,
+          "skill_own": -0.0018457033682660873,
+          "skill_pooled": 0.0046752271355692725,
+          "skill_pooled_ownlevel": 0.005965820918464872,
+          "skill_stranger": -0.21772808243667333,
+          "skill_stranger_slopes_ownlevel": 0.002106099560776308
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0014, 0.0027] above zero",
+          "verdict": "met"
+        }
+      },
+      "RAGE": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 851,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.31437946943324385,
+          "r_hi": 0.37738023717119573,
+          "r_lo": 0.2468119127164613,
+          "repeat_sb": 0.47836941574993297,
+          "sb_hi": 0.5479681310750372,
+          "sb_lo": 0.39590881383018844
+        },
+        "dialVerdict": {
+          "reason": "interval [0.3959, 0.5480] spans bar 0.5000",
+          "verdict": "undecided"
+        },
+        "heldout": {
+          "own_minus_group": {
+            "d": 0.03836374718391304,
+            "d_hi": 0.045619829965156636,
+            "d_lo": 0.03169589253749216
+          },
+          "own_minus_stranger": {
+            "d": 0.11656660732481405,
+            "d_hi": 0.12359451770982963,
+            "d_lo": 0.1097103034771762
+          },
+          "own_slopes_minus_stranger_slopes": {
+            "d": 0.0031132097311446505,
+            "d_hi": 0.0038859935768490103,
+            "d_lo": 0.0023955388460637863
+          },
+          "pooled_minus_group": {
+            "d": 0.04571128158560532,
+            "d_hi": 0.05214573817537328,
+            "d_lo": 0.039861622307275114
+          },
+          "pooled_minus_group_slopes": {
+            "d": 0.0019424886611383585,
+            "d_hi": 0.002507408695301645,
+            "d_lo": 0.0013601976211133743
+          },
+          "skill_group": 0.04330576993331019,
+          "skill_group_ownlevel": 0.08662781449721103,
+          "skill_own": 0.08166951711722323,
+          "skill_pooled": 0.08901705151891551,
+          "skill_pooled_ownlevel": 0.08857030315834939,
+          "skill_stranger": -0.03489709020759082,
+          "skill_stranger_slopes_ownlevel": 0.08545709342720474
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0014, 0.0025] above zero",
+          "verdict": "met"
+        }
+      },
+      "SADNESS": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 806,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.45818188605612986,
+          "r_hi": 0.511019989059506,
+          "r_lo": 0.40155342642049163,
+          "repeat_sb": 0.6284289915236171,
+          "sb_hi": 0.6763907728018564,
+          "sb_lo": 0.5730119435347423
+        },
+        "dialVerdict": {
+          "reason": "sb_lo 0.5730 >= bar 0.5000",
+          "verdict": "met"
+        },
+        "heldout": {
+          "own_minus_group": {
+            "d": 0.08395633570853193,
+            "d_hi": 0.09853094309854668,
+            "d_lo": 0.07019220013157117
+          },
+          "own_minus_stranger": {
+            "d": 0.21190295875197243,
+            "d_hi": 0.2271105659177598,
+            "d_lo": 0.197864315835688
+          },
+          "own_slopes_minus_stranger_slopes": {
+            "d": 0.010248840094990753,
+            "d_hi": 0.011989273513674839,
+            "d_lo": 0.008649886943335721
+          },
+          "pooled_minus_group": {
+            "d": 0.09195454985220383,
+            "d_hi": 0.10612508697139046,
+            "d_lo": 0.07893807671834432
+          },
+          "pooled_minus_group_slopes": {
+            "d": 0.0049617933365869015,
+            "d_hi": 0.006304239864099566,
+            "d_lo": 0.0037189064104393346
+          },
+          "skill_group": -0.07734519545211019,
+          "skill_group_ownlevel": 0.009199204592391878,
+          "skill_own": 0.006611140256421747,
+          "skill_pooled": 0.014609354400093645,
+          "skill_pooled_ownlevel": 0.01416099792897878,
+          "skill_stranger": -0.20529181849555067,
+          "skill_stranger_slopes_ownlevel": 0.0039121578339880265
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0037, 0.0063] above zero",
+          "verdict": "met"
+        }
+      },
+      "SEEKING": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 32,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.4268614401648705,
+          "r_hi": 0.48499990407173327,
+          "r_lo": 0.36654907718521235,
+          "repeat_sb": 0.5983222030522426,
+          "sb_hi": 0.6531985661977595,
+          "sb_lo": 0.5364594412375179
+        },
+        "dialVerdict": {
+          "reason": "sb_lo 0.5365 >= bar 0.5000",
+          "verdict": "met"
+        },
+        "heldout": {
+          "own_minus_group": {
+            "d": 0.08094341808378426,
+            "d_hi": 0.09206048041119438,
+            "d_lo": 0.06985171067092938
+          },
+          "own_minus_stranger": {
+            "d": 0.203054009584722,
+            "d_hi": 0.21567413146698905,
+            "d_lo": 0.19099973625220856
+          },
+          "own_slopes_minus_stranger_slopes": {
+            "d": 0.007368853460832506,
+            "d_hi": 0.008768847140166408,
+            "d_lo": 0.006075041729034119
+          },
+          "pooled_minus_group": {
+            "d": 0.08671686683191765,
+            "d_hi": 0.09728235824424612,
+            "d_lo": 0.07629534257337961
+          },
+          "pooled_minus_group_slopes": {
+            "d": 0.003980079667353722,
+            "d_hi": 0.005032540379202173,
+            "d_lo": 0.0029971685828815535
+          },
+          "skill_group": -0.06945827413021494,
+          "skill_group_ownlevel": 0.013592925923886078,
+          "skill_own": 0.011485143953569322,
+          "skill_pooled": 0.017258592701702706,
+          "skill_pooled_ownlevel": 0.0175730055912398,
+          "skill_stranger": -0.1915688656311527,
+          "skill_stranger_slopes_ownlevel": 0.010204152130407294
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0030, 0.0050] above zero",
+          "verdict": "met"
+        }
+      }
+    },
+    "vectorsPin": "a9340de875786d3c6d1bbc716e7ad6e5fa6975e555d8b53ff1f1e0f3f78f0687"
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "componentPins": {
+    "FEAR": "01fe79b41d75a2c725f9cb1c8d04b1b8a0b9a07a2dab295cf9771e734aaa6b80",
+    "PRIDE": "c506aa3483023a5530e09a90436e01aec17c4279205caccec0e769bd29f32bba",
+    "RAGE": "89e916bf8b9900f2e1038cc5c2f48c79107cbe5c3afe7d194098126764138855",
+    "SADNESS": "0a7b419782a80f3937ab3a5b1857d4b379e60de5d09dd63463051d43be4d2198",
+    "SEEKING": "5245f9a2a52f76a8f7bb63db33aee524e8293ac79ceac1e3cb9f1ba9919a92b1"
+  },
+  "executedUnder": "Round 41 block 37",
+  "originalQueuePin": "73dc4ea60deeffd35783df3d4a2ef5d3fbbe5b961a1e6ba206581ab2ccec2cd5",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "abbb2b78c632749986999e9d3c58826f8f083571550953bda239784b0c5d6711",
+  "unit": "TP128-blog-plain"
+}

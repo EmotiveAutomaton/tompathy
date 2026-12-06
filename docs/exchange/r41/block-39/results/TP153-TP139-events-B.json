@@ -1,0 +1,115 @@
+{
+  "aggregate": {
+    "halves": [
+      {
+        "half": 0,
+        "people": 1206,
+        "rows": [
+          {
+            "estimate": 0.03580273080719446,
+            "hi": 0.07852536312585566,
+            "key": "pair_4",
+            "lo": -0.041707763828749786,
+            "route": "direct",
+            "shuffle": {
+              "met": 0,
+              "n": 200
+            },
+            "verdict": {
+              "reason": "contrast 0.0358 [-0.0417, 0.0785], band_hi 0.0374",
+              "verdict": "undecided"
+            }
+          }
+        ],
+        "texts": 3388,
+        "void": false
+      },
+      {
+        "half": 1,
+        "people": 1173,
+        "rows": [
+          {
+            "estimate": 0.07111778988570808,
+            "hi": 0.11929135370393279,
+            "key": "pair_4",
+            "lo": -0.0032051702695582787,
+            "route": "direct",
+            "shuffle": {
+              "met": 0,
+              "n": 200
+            },
+            "verdict": {
+              "reason": "contrast 0.0711 [-0.0032, 0.1193], band_hi 0.0309",
+              "verdict": "undecided"
+            }
+          }
+        ],
+        "texts": 3212,
+        "void": false
+      }
+    ],
+    "limit": "Only individual comparisons that passed in the original cohort enter this follow-up. Both pooled diagonal tests missed.",
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "parentPin": "9cd4e17687bd04a32d1274fba0080b2278b5bb942d8d1a8c2ac648a8907b04ce",
+    "split": "Low bit of SHA-256 of the original UTF-8 writer key."
+  },
+  "armPin": "00c2ba0f73b04081fa038fa2b21202814b75b4f9045c01edad2b6d84e5bf761d",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Half",
+      "Writers",
+      "Events",
+      "Route",
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper",
+      "Shuffle passes",
+      "Draws",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_traits.py"
+    ],
+    "headline": "1 of 1 tested comparisons had the same sign in both halves.",
+    "limit": "Only individual comparisons that passed in the original cohort enter this follow-up. Both pooled diagonal tests missed.",
+    "prediction": "Repeat only the passing component comparisons on disjoint groups assigned by the hash of the writer key.",
+    "prior": "The original event panel and its separate rotated-head reference govern the pooled interpretation.",
+    "question": "Do passing event-trait comparisons keep their sign in both writer halves?",
+    "rows": [
+      [
+        0,
+        1206,
+        3388,
+        "direct",
+        "pair_4",
+        0.03580273080719446,
+        -0.041707763828749786,
+        0.07852536312585566,
+        0,
+        200,
+        "undecided"
+      ],
+      [
+        1,
+        1173,
+        3212,
+        "direct",
+        "pair_4",
+        0.07111778988570808,
+        -0.0032051702695582787,
+        0.11929135370393279,
+        0,
+        200,
+        "undecided"
+      ]
+    ],
+    "size": "6,600 events from 2,379 writers.",
+    "source": "Crowd-enVENT event reports, B readings.",
+    "verdict": "hashed-writer replication"
+  },
+  "sourceReceiptPin": "91bf922462b89c983e11cd56ab2a51b27bd79578c817ed9cea09d9f50c11af70",
+  "unit": "TP153-TP139-events-B"
+}

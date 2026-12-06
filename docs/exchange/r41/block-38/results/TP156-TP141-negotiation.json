@@ -1,0 +1,164 @@
+{
+  "aggregate": {
+    "baseline": "Role mean of log word count per ordinary turn. The saved negotiation passes supply no paired B pleasantness and unpleasantness ratings.",
+    "dialogues": 1030,
+    "draws": 2000,
+    "limit": "Original five dialogue-role folds and role bootstrap. Repeat speakers across bargains cannot be identified, and a partner can appear in another fold.",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "93904e30e45b89c17b57db983b88882a574c90723713698e9e593d06b48d2d03",
+    "roles": 2060,
+    "rows": [
+      {
+        "gain": 0.22823744132172807,
+        "interval": [
+          0.16393231429181546,
+          0.28773879640603933
+        ],
+        "original": 0.21425400408770826,
+        "plain": -0.013983437234019831,
+        "reading": "topics",
+        "target": "Partner's liking"
+      },
+      {
+        "gain": 0.2083414006076251,
+        "interval": [
+          0.14801572918736702,
+          0.2704093344336525
+        ],
+        "original": 0.19435796337360528,
+        "plain": -0.013983437234019831,
+        "reading": "extra",
+        "target": "Partner's liking"
+      },
+      {
+        "gain": 0.24250450373273524,
+        "interval": [
+          0.1783174288062232,
+          0.30453608602894194
+        ],
+        "original": 0.22852106649871542,
+        "plain": -0.013983437234019831,
+        "reading": "both",
+        "target": "Partner's liking"
+      },
+      {
+        "gain": 0.10552771234944969,
+        "interval": [
+          0.05492406620489495,
+          0.15453843101448958
+        ],
+        "original": 0.14344273357435458,
+        "plain": 0.0379150212249049,
+        "reading": "topics",
+        "target": "Partner's satisfaction"
+      },
+      {
+        "gain": 0.0911765695700486,
+        "interval": [
+          0.03652101634055487,
+          0.14441938294457543
+        ],
+        "original": 0.1290915907949535,
+        "plain": 0.0379150212249049,
+        "reading": "extra",
+        "target": "Partner's satisfaction"
+      },
+      {
+        "gain": 0.09178748417059485,
+        "interval": [
+          0.037811691400942676,
+          0.14245323509705557
+        ],
+        "original": 0.12970250539549974,
+        "plain": 0.0379150212249049,
+        "reading": "both",
+        "target": "Partner's satisfaction"
+      }
+    ],
+    "turnPin": "ef6479b18fd9e575ea5761cb7fe2cb083dbf40e6e67e5111b443f810cc6cc913",
+    "turns": 11919
+  },
+  "armPin": "817eda85e3c5a3ca09a48cbc93663e80f4b4379281b42b03190e4cd0071d47df",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Target",
+      "Reading",
+      "Reading skill",
+      "Plain skill",
+      "Difference",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "6 of six intervals cleared zero in favor of the reading.",
+    "limit": "Role mean of log word count per ordinary turn. The saved negotiation passes supply no paired B pleasantness and unpleasantness ratings. Original five dialogue-role folds and role bootstrap. Repeat speakers across bargains cannot be identified, and a partner can appear in another fold.",
+    "prediction": "Fit the plain predictor on exactly the original training folds and pair the prediction differences in the bootstrap.",
+    "prior": "The parent comparison is TP141-negotiation.",
+    "question": "Do readings predict partner ratings better than word count?",
+    "rows": [
+      [
+        "Partner's liking",
+        "topics",
+        0.21425400408770826,
+        -0.013983437234019831,
+        0.22823744132172807,
+        0.16393231429181546,
+        0.28773879640603933
+      ],
+      [
+        "Partner's liking",
+        "extra",
+        0.19435796337360528,
+        -0.013983437234019831,
+        0.2083414006076251,
+        0.14801572918736702,
+        0.2704093344336525
+      ],
+      [
+        "Partner's liking",
+        "both",
+        0.22852106649871542,
+        -0.013983437234019831,
+        0.24250450373273524,
+        0.1783174288062232,
+        0.30453608602894194
+      ],
+      [
+        "Partner's satisfaction",
+        "topics",
+        0.14344273357435458,
+        0.0379150212249049,
+        0.10552771234944969,
+        0.05492406620489495,
+        0.15453843101448958
+      ],
+      [
+        "Partner's satisfaction",
+        "extra",
+        0.1290915907949535,
+        0.0379150212249049,
+        0.0911765695700486,
+        0.03652101634055487,
+        0.14441938294457543
+      ],
+      [
+        "Partner's satisfaction",
+        "both",
+        0.12970250539549974,
+        0.0379150212249049,
+        0.09178748417059485,
+        0.037811691400942676,
+        0.14245323509705557
+      ]
+    ],
+    "size": "11,919 turns, 2,060 dialogue roles in 1,030 bargains.",
+    "source": "CaSiNo negotiations.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "28fa30221714e31880b9601b5d60136eed95012295b86952b63b46badbed281c",
+  "unit": "TP156-TP141-negotiation"
+}

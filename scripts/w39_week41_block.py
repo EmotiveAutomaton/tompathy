@@ -11,6 +11,8 @@ from w39_leg40_block import dump, launch, remote
 from w39_lock import END, check
 from w39_week41 import BUNDLE_PIN, CARDS, FILLERS, JOBS, PACKET, PACKET_PIN
 
+CARRIED = {"TP128-blog-plain", "TP132-tag-halves-atob", "TP132-tag-halves-btoa"}
+
 
 def registration():
     commit = subprocess.check_output(
@@ -34,8 +36,10 @@ def unit(plan, name, files, pins):
     if gpu:
         if name not in JOBS or (host == "spark") != name.startswith("Q"):
             raise ValueError("Wrong GPU lane or unknown job")
-    elif name != "selftests" and (
-        not name.startswith("TP") or int(name[2:].split("-")[0]) not in CARDS
+    elif (
+        name != "selftests"
+        and name not in CARRIED
+        and (not name.startswith("TP") or int(name[2:].split("-")[0]) not in CARDS)
     ):
         raise ValueError("Unknown CPU unit")
     script = reg.DRIVERS[device]
@@ -55,7 +59,13 @@ def unit(plan, name, files, pins):
     )
     return {
         "id": name,
-        "cmd": [exe, "-B", script, wk, *([name] if gpu else ["card41", name])],
+        "cmd": [
+            exe,
+            "-B",
+            script,
+            wk,
+            *([name] if gpu else ["card40" if name in CARRIED else "card41", name]),
+        ],
         "script": script,
         "scriptPin": plan["code"][script],
         "cwd": plan["cwd"],
@@ -66,7 +76,10 @@ def unit(plan, name, files, pins):
         "packetPin": PACKET_PIN,
         "bundlePin": BUNDLE_PIN,
         "filler": name in FILLERS,
-        "report": "docs/exchange/r48/R41-" + name + ".md",
+        "report": "docs/exchange/r48/"
+        + ("R40-" if name in CARRIED else "R41-")
+        + name
+        + ".md",
         **(
             {"rosterMilestone": wk + "/jobs/" + name + "/roster-prefix.json"}
             if name in ("G33", "G35")
@@ -101,6 +114,17 @@ def start(number, lanes):
             {k: v for k, v in code.items() if k.startswith("scripts/w39_week41")}
         )
         for name, refs in names.items():
+            carried = None
+            if name in CARRIED:
+                if label != "spark_cpu":
+                    raise ValueError("Carried unit is registered on Spark CPU")
+                old = reg.ROOT / "docs/exchange/r40/block-41/spark_cpu.json"
+                carried = next(
+                    u for u in json.loads(old.read_bytes())["units"] if u["id"] == name
+                )
+                plan["code"].update(
+                    {k: v for k, v in code.items() if k.startswith("scripts/w39_leg40")}
+                )
             if host == "spark":
                 pins = remote(
                     "import hashlib,json\nfrom pathlib import Path\nw=Path("
@@ -112,6 +136,13 @@ def start(number, lanes):
             else:
                 pins = {(reg.WEEK / f).as_posix(): shafile(reg.WEEK / f) for f in refs}
             entry = unit(plan, name, refs, pins)
+            if carried is not None:
+                if not all(pins.get(k) == v for k, v in carried["inputPins"].items()):
+                    raise ValueError(
+                        "Carried unit inputs differ from the original registration"
+                    )
+                entry["originalPacketPin"] = carried["packetPin"]
+                entry["originalBundlePin"] = carried["bundlePin"]
             before = {u["id"] for u in plan["units"]}
             for successor, predecessor in (
                 ("Q76", "Q75"),

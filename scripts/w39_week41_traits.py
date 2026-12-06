@@ -1,6 +1,7 @@
 """TP139 event panels. Join original forecasts, saved ordinal marks and five writer traits."""
 
 import csv
+import hashlib
 from contextlib import chdir
 from pathlib import Path
 
@@ -19,7 +20,7 @@ TRAITS = [
 NEEDS = ["Competence", "Respect", "Belonging", "Meaning", "Stress"]
 
 
-def inputs(week, kind, check):
+def inputs(week, kind, check, *, writer_split=False):
     from day_need import NEEDS as MARKS
     from rapid_inputs import key
     from rapid_outside import (
@@ -136,6 +137,18 @@ def inputs(week, kind, check):
         marks,
         {
             "people": len(owners),
+            **(
+                {
+                    "halves": np.asarray(
+                        [
+                            hashlib.sha256(s.encode("utf8")).digest()[-1] % 2
+                            for s in owners
+                        ]
+                    )
+                }
+                if writer_split
+                else {}
+            ),
             "texts": len(ids),
             "usableNeedRows": usable,
             "traitItemCounts": census,
@@ -143,6 +156,99 @@ def inputs(week, kind, check):
             "worrySource": "Q34 archived worry forecasts; same ordered event IDs",
         },
     )
+
+
+def replicate(week, name, check):
+    import op_trait_need as op
+
+    parent_name = name.removeprefix("TP153-")
+    kind = parent_name.removeprefix("TP139-events-")
+    parent = week / "cards" / parent_name / "result.json"
+    saved = lane.read(parent)
+    test = lane.read(week / "week41/selftests/trait_need.json")
+    require_pin(Path(op.__file__), saved["operatorPin"])
+    if not test["passed"] or test["sha256"] != saved["operatorPin"]:
+        raise ValueError("Source operator differs")
+    eligible = [
+        (route, key)
+        for route, v in saved["routes"].items()
+        for key, rule in v["verdicts"].items()
+        if rule["verdict"] == "met"
+    ]
+    if not eligible:
+        raise ValueError("No eligible parent result")
+    with chdir(week.parent.parent):
+        x, person, traits, marks, census = inputs(week, kind, check, writer_split=True)
+    if census["sourcePins"] != saved["sourcePins"]:
+        raise ValueError("Different event source")
+    output = []
+    for half in (0, 1):
+        check()
+        keep = census["halves"] == half
+        mask = keep[person]
+        local = np.unique(person[mask], return_inverse=True)[1]
+        result = op.run(
+            x[mask],
+            local,
+            traits[keep],
+            marks=marks[mask],
+            k=16,
+            direct=True,
+            pairing=(0, 1, 2, 3, 4),
+            seed=41,
+            trait_names=TRAITS,
+            need_names=NEEDS,
+        )
+        if result["void"]:
+            output.append(
+                {
+                    "half": half,
+                    "people": int(keep.sum()),
+                    "texts": int(mask.sum()),
+                    "void": True,
+                    "reason": result["reason"],
+                    "rows": [],
+                }
+            )
+            continue
+        rows = []
+        for route, key in eligible:
+            table = result[route]
+            if key == "assignment":
+                z = table["assignment"]
+                est, lo, hi = (z[f] for f in ("essay_score", "score_lo", "score_hi"))
+            elif key.startswith("pair_"):
+                z = table["release5"][int(key.split("_")[1])]
+                est, lo, hi = (z[f] for f in ("estimate", "lower", "upper"))
+            else:
+                raise ValueError("Unexpected eligible parent comparison")
+            rows.append(
+                {
+                    "route": route,
+                    "key": key,
+                    "estimate": est,
+                    "lo": lo,
+                    "hi": hi,
+                    "shuffle": table["shuffles"][key],
+                    "verdict": op.verdict(result, key, route=route),
+                }
+            )
+        output.append(
+            {
+                "half": half,
+                "people": int(keep.sum()),
+                "texts": int(mask.sum()),
+                "void": False,
+                "rows": rows,
+            }
+        )
+    return {
+        "parentPin": lane.pin(parent),
+        "operatorPin": test["sha256"],
+        "halves": output,
+        "split": "Low bit of SHA-256 of the original UTF-8 writer key.",
+        "limit": "Only individual comparisons that passed in the original cohort enter this follow-up. Both pooled diagonal tests missed.",
+    }
 
 
 def measure(week, name, check):

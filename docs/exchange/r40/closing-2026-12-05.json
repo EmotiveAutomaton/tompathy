@@ -1,0 +1,759 @@
+{
+  "packetPin": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e",
+  "firstArmPin": "5c5002f60ebcb2916324a19bb1a7ec75d750fec132603a8991938beaf102d049",
+  "closingDueUnix": 1796529979,
+  "firstClosingWakeUTC": "2026-12-06T05:18:29.204Z",
+  "observationUTC": "2026-12-06T05:19:10.431859+00:00",
+  "rows": [
+    {
+      "id": "TP114",
+      "state": "landed",
+      "main": "Five channels retained several needs across sources. Story CARE, B: .0350 [.0274, .0424].",
+      "verdict": "several needs for five channels",
+      "limit": "The channel’s fifty highest-scoring words were excluded from evaluation texts. Both need and timing are reader judgments.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP114-b-stories.md",
+          "sha256": "721dab323278a69b58858a37adb92e9a4c3a7d2778f3a8efc07263c62820a405"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP114-a.md",
+          "sha256": "cbd9b7615101be3451970bad4dc1b4647b35b646aac596f1f9907c0175ac72d2"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP114-b-events.md",
+          "sha256": "eebc56e59ffcfe9e4972471019d267b340e350641232fac3efacb4658e2ccf1b"
+        }
+      ]
+    },
+    {
+      "id": "TP115",
+      "state": "landed",
+      "main": "On events, 8/27 product-model comparisons met, 7 missed, 12 were undecided. CARE, B: free minus product −.0103 [−.0179, −.0034].",
+      "verdict": "mixed across cells",
+      "limit": "Two reader-judged timing values cannot establish a slope or a running total. Intervals hold fitted weights fixed.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP115-events.md",
+          "sha256": "c99bcc28e7f323880aa52ff08476513045653d11591b0ec6671b6e574044702c"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP115-stories.md",
+          "sha256": "b8539e11d6adcd9d1c3f38b4b5b8993706e5f4a5943d06f17ffaef9bd7a1aabe"
+        }
+      ]
+    },
+    {
+      "id": "TP116",
+      "state": "landed",
+      "main": "Chat signs matched 19/19 for B and 17/19 for W. B valence-preserving shuffle band [.4737, .8947] for the matched fraction.",
+      "verdict": "chat sign sketch met",
+      "limit": "The sketch compares reader judgments and frozen channel scores. Only the two chat reader results decide its registered verdict.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP116.md",
+          "sha256": "ad624ffe68914fac28c86a698afea5ae173039f800bd651eab7e8cd6a57906ca"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP116-blind.md",
+          "sha256": "0ca60b850eb10847ddb8215187788da850c190ec0eeaa4db75adfc73a2dbe368"
+        }
+      ]
+    },
+    {
+      "id": "TP117",
+      "state": "landed",
+      "main": "At 16 topics, the topic mix met 18 of 21 rating comparisons. The largest held-out correlation was 0.294 for worry, 95% interval [0.241, 0.345], shuffled-writer band [-0.079, 0.062].",
+      "verdict": "source-specific",
+      "limit": "A small number of texts gives a coarse topic mix. The topics are regions in a frozen vector space.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP117-waves.md",
+          "sha256": "da06861bf635249e531961e16413ecf57847c5cc414f3f2f9633b1ea85aa2ed9"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP117-coso.md",
+          "sha256": "3df88836423a73c1e105e0ea5cfbf8b4f726a571706d31c8b2fe8a297bd59c02"
+        }
+      ]
+    },
+    {
+      "id": "TP118",
+      "state": "landed",
+      "main": "At 16 topics, B met 2 of 2 rating comparisons. The largest held-out correlation was 0.348 for relatedness, 95% interval [0.289, 0.401], shuffled-writer band [-0.075, 0.061]. At 16 topics reader B's competence cell was 0.227 [0.169, 0.285], shuffle band [-0.058, 0.060]. The registered own-versus-cross call was undecided. At 16 topics reader B's relatedness cell was 0.287 [0.226, 0.341], shuffle band [-0.056, 0.059]. The registered own-versus-cross call was met. At 16 topics, W met 2 of 2 rating comparisons. The largest held-out correlation was 0.348 for relatedness, 95% interval [0.289, 0.401], shuffled-writer band [-0.075, 0.061]. At 16 topics reader W's competence cell was 0.246 [0.186, 0.303], shuffle band [-0.058, 0.059]. The registered own-versus-cross call was met. At 16 topics reader W's relatedness cell was 0.324 [0.267, 0.376], shuffle band [-0.058, 0.058]. The registered own-versus-cross call was met.",
+      "verdict": "source- and rating-specific",
+      "limit": "A topic profile comes from other writers’ reader-assigned marks. A single text supplies limited evidence about a writer.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP118-support.md",
+          "sha256": "0ea847920e30749a099558869bf3b68cd80966780109e4b90167cf0974b2ff02"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP118-waves.md",
+          "sha256": "ed0cca6ffe58e9a74e03eee19ef15aee44c96becd360925f4b55010d8b3c0e34"
+        }
+      ]
+    },
+    {
+      "id": "TP119",
+      "state": "landed",
+      "main": "At 32 topics the raw, residual and topic-only ties to separatedfamily were -0.060, -0.073 and 0.097. The residual interval was [-0.128, -0.016] and the rotated band was [-0.085, 0.101]. Residual adds was missed. Reading is topic was met.",
+      "verdict": "source- and rating-specific",
+      "limit": "Six texts cannot separate the writer’s contribution to a residual from the days on which she wrote.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP119-waves.md",
+          "sha256": "3cf5d88b56c69de52f1e29e07a012dfc0f11a1d076f5973ff91a95b64a3b9697"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP119-support.md",
+          "sha256": "ad114b320bb2123cdca1f951e1287f016498af2c772c4ee20854e23dfc9e75da"
+        }
+      ]
+    },
+    {
+      "id": "TP120",
+      "state": "landed",
+      "main": "FEAR alone cleared the full rule on the signed roster and with B timing. Original topic-adjusted FEAR gain .0062 [.0041, .0084]. Joint agreement on need, change and timing left 0/10.",
+      "verdict": "roster-dependent",
+      "limit": "At most 200 openings per writer. A repeatable relationship with a channel reading can also reflect writing style. At 100 openings the simulated middling-spread weight recovery was .40 to .45, with a null upper bound of .06 to .07. At 200 it was .51 to .58, against .10 to .11. At the smaller size, 16% to 21% of fitted-weight variance reflected the writer.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP120-first.md",
+          "sha256": "192deba6c24f7691622ca5df2694a265fc926ad21aaea3437094ed7f47c4760b"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-reader-roster.md",
+          "sha256": "24d72c71b61a3fb8fb148893e0d479fe13c3c8c16bd3ea0f265a292a5f2f045e"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-rotated.md",
+          "sha256": "10f8016d02404a8b419ed4b0e42bc7eba65dcad6f1b026c03ae4df4256e3373d"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-timing-agreed-all-rotated.md",
+          "sha256": "3bc346f94839efe31fcfaeb1997206bda42f4725b9b8bb8a079c23c2b28e9fb6"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-timing-agreed-all.md",
+          "sha256": "7f59f2ed2c7484d6ea964d0e61d0c9c90fdb4ac14bf8aaefe3e605087691f156"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-timing-agreed-need-rotated.md",
+          "sha256": "f9b31da28f8d22d6c0301d824fd185f76ab5d707bf536f3eafadcd5648c38a1d"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-timing-agreed-need.md",
+          "sha256": "d18bcacc3f12a82bd3af5d0508fd4e5117650331fc6e4f557fb12d62f6dd348b"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-timing-B-rotated.md",
+          "sha256": "f82bd2637e1b6e74531684d4df6c3ec7c9a4530506e64fb06e1a467c212af837"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP120-timing-B.md",
+          "sha256": "3dfda47847f83d7161ca38b0e5b718452d382ab02494526838f6c4781bb04e11"
+        }
+      ]
+    },
+    {
+      "id": "TP121",
+      "state": "landed",
+      "main": "Held-out competence r .4172 [.3183, .5059]. On events, self-control r .1533 [.1301, .1778] and effort −.1348 [−.1602, −.1092].",
+      "verdict": "competence and self-control met; effort missed",
+      "limit": "The head was taught on the source study’s prompts. Rated control over one recalled event is a proxy for competence.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP121.md",
+          "sha256": "8458992f6b9db4ca5d402cfd8bb1645c7f5db4f96213374c0826000092377f5e"
+        }
+      ]
+    },
+    {
+      "id": "TP122",
+      "state": "landed",
+      "main": "Held-out relatedness item r −.1767 [−.2586, −.0908] lay inside the rotation band. Both source confirmations missed.",
+      "verdict": "missed",
+      "limit": "A cell selected among many ratings and confirmed once measures what PLAY follows in this source.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP122-support.md",
+          "sha256": "4720a8cb0b7c807fd01084c05367b573aac560aac880f11f6f7528dda27c3a57"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP122-waves.md",
+          "sha256": "337e6816cd1fcf18ef4f815ed8ae5737fdf05d59df4d2eaae34bae70a41b8f0a"
+        }
+      ]
+    },
+    {
+      "id": "TP123",
+      "state": "landed",
+      "main": "Paired FEAR change −.0052 [−.0072, −.0033], within the other channels’ range. Timing-method agreement κ .564 missed .60.",
+      "verdict": "descriptive",
+      "limit": "A paired change in a frozen text reading describes how the same writer told the episode again. It cannot establish how their experience or memory changed.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP123-retell.md",
+          "sha256": "84fa9543bad1f71409595d0d8e1b728f75a929032cf043309da2a02cd4b694bc"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP123-bridge.md",
+          "sha256": "c6124255cf4c2dcfc498cd0b044c37e540b0dd5690c28b0f15af424ad7ae96f0"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP123-retold-intake.md",
+          "sha256": "73daa3cb8084cdb9243f6d12b5d35d55b626a7631ae31987c1360232dbbca0d8"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP123-timing.md",
+          "sha256": "198a3a78d96a6a50fc913e82ed84099aa70619373b4e84751abbc779abbdb9dc"
+        }
+      ]
+    },
+    {
+      "id": "TP124",
+      "state": "landed",
+      "main": "κ .3170 in 1,500 paired pilot answers against .60. No interval registered.",
+      "verdict": "missed; four expansions closed",
+      "limit": "These judgments establish agreement on this pilot. The need comparison requires its own measurements.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP124-gate.md",
+          "sha256": "98ad98260ae42c7b9553a1033cf4974683c6b40716cde42db42463e5fd07f7f6"
+        }
+      ]
+    },
+    {
+      "id": "TP125",
+      "state": "landed",
+      "main": "Sadness lift with caring .850 [.580, 1.124]; relative to admiration 6.208 [3.642, 11.429].",
+      "verdict": "joint claim undecided",
+      "limit": "These labels record what raters paired on comments. They do not establish the writer’s feeling or identify tears.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP125-forum.md",
+          "sha256": "75a9d082651d513cc24b427f8d648812710399f4c8c71b856ec63b314ec356b0"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP125-chat-acceptance.md",
+          "sha256": "6a99d0e8fae804f53362d4ac3e531f39ac8513a005dc7799dd3efb1f95e590f3"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP125-chat-loss.md",
+          "sha256": "1739849f9c9062332f0fe6a5ebbee2ca48a46ef7bb2dfe9c85390e1c1e8cb940"
+        }
+      ]
+    },
+    {
+      "id": "TP126",
+      "state": "landed",
+      "main": "Admin partial r −.0259 [−.0333, −.0183]; edits −.0828 [−.0954, −.0697].",
+      "verdict": "both positive predictions missed",
+      "limit": "The administrative flag and edit count measure standing on one site.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP126.md",
+          "sha256": "a194fadaf350df43d847e2953c0b2ebc6e37bee3fadc4a8c67af317430e8b901"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP126-source.md",
+          "sha256": "74429234e3b4990d96d9a3d442042ca19f2d152fd34110aa3ef81fea4a0ae10b"
+        }
+      ]
+    },
+    {
+      "id": "TP127",
+      "state": "landed",
+      "main": "Earlier award odds increased 2.7% [1.1%, 4.9%] in 750 matched pairs. Reader agreement κ .4483 missed .60.",
+      "verdict": "descriptive length-controlled result",
+      "limit": "One poster's award is the outcome. The two models rate argument quality. The full D1 language columns and D2 follow-up are separate measurements.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP127-primary.md",
+          "sha256": "381f285579d6c150df5b8b9fcf59108315c6627a9a6bb7a360fddf6916a32291"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP127-awards.md",
+          "sha256": "e3f01497fbcc3f10251e7fa63c9bf58ef4ce626b73e285694554020354b42b28"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP127-followup.md",
+          "sha256": "9ed6237955b6adbee3754e1d425159147136c0a20c180c2276291627f7c581a5"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP127-intake.md",
+          "sha256": "7f1443b4f78a644580d4b7cd3e0351b18cb10604e0c6741eaf78ac62770e4ea4"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP127-prior.md",
+          "sha256": "849ff2241f49fa8fe948c34e15713ecc27dcd2371471054fe1a32a3d19d622b3"
+        }
+      ]
+    },
+    {
+      "id": "TP128",
+      "state": "partial",
+      "main": "Within-writer worry difference per ten percentage points looking ahead −.017 [−.028, −.007]. Direct nine-rating spread r .299 [.237, .360] for B; .273 [.214, .334] for W.",
+      "verdict": "partial; descriptive and carried",
+      "limit": "Timing agreement limits the worry comparison. The registered 100-topic-adjusted blog slopes, rotations and nine matched taught heads had no completed estimates at the cutoff.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP128-lookahead.md",
+          "sha256": "06f75e66830d869be15c8e1a35f043398ad20f2f8253732b9b11b5744a90e718"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP128-blog-intake.md",
+          "sha256": "d79745fd9998099666dc5b3c08e8ef3f793de77ef128cf2644b92263d2966331"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP128-direct-spread.md",
+          "sha256": "d2302d78214e5a12dc8de852cc23aaa2c8b4fcdada03ea9406ec52b5fe8b73f4"
+        }
+      ]
+    },
+    {
+      "id": "TP129",
+      "state": "landed",
+      "main": "PLAY against partner liking r .1634 [.1219, .2081], outside its 200-rotation band.",
+      "verdict": "PLAY alone met",
+      "limit": "A single negotiation with a stranger gives one rating. Released roles link people within a dialogue only; repeated people across dialogues cannot be clustered.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP129-partner.md",
+          "sha256": "45935fecea8f62086a7640c48a0b52aeb7d4165921aa97fd987c850f908f84cf"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP129-binding.md",
+          "sha256": "af370451d62dde9a20122caa73a533fd67412f40a845a25acda32f6f8f485e0d"
+        }
+      ]
+    },
+    {
+      "id": "TP130",
+      "state": "landed",
+      "main": "21 numbered cards, 18 new GPU jobs and 3 carried GPU jobs. No interval applies.",
+      "verdict": "closing inventory filed",
+      "limit": "Counts refer to registered work. A partial result remains partial.",
+      "sources": [
+        {
+          "path": "TOMPATHY_0.3_ENGINE_TWO_DAY_PACKET_2026-12-03.md",
+          "sha256": "09e18c80e1711748708328d9a85a66e5ff3c4924be414500ab5b95131538135e"
+        },
+        {
+          "path": "docs/exchange/r40/block-01/armed.json",
+          "sha256": "5c5002f60ebcb2916324a19bb1a7ec75d750fec132603a8991938beaf102d049"
+        }
+      ]
+    },
+    {
+      "id": "TP131",
+      "state": "landed",
+      "main": "134 of 240 reader-comparison cells changed call. Keeping tag directions changed 58/120 chat-to-story and 51/240 story-half calls.",
+      "verdict": "sensitivity counts",
+      "limit": "These calls compare saved reader definitions on the same source. They are sensitivity checks, with no new independent sample.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP131-matrix.md",
+          "sha256": "bae66f870434955592b9ea144151c5f2f89f1e56f91145fc1aa5e4c6dececa7e"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP131-recall-timing.md",
+          "sha256": "8d7b2ccf8d07f0846f2141cf0fff0f6bdc817f6c7ced5a6c75a4c93f6458512d"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP131-story-halves.md",
+          "sha256": "2424851a1954bebeed7ca8eb190abd25c71136eb985b403469a56c568d5edb3d"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP131-tags-events.md",
+          "sha256": "3e2fd52b54bce92fc9c65ba9205ca5c90b24f97a9d5e32b5589da436a58ba877"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP131-tags-reverse.md",
+          "sha256": "427bed99aa9c33f2bea19c80465ae87b288713fd5e6607ca8534ad4538c94711"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP131-tags-stories.md",
+          "sha256": "7444fda8855360124ddcdb0a81a7188025c9bf0339119b7159d600e74b4f0995"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP131-topics.md",
+          "sha256": "3c9d5a6117f99c361f428641bc0d06f7de3e159f646df60c9397a997a9171c67"
+        }
+      ]
+    },
+    {
+      "id": "TP132",
+      "state": "partial",
+      "main": "Tag-retained shuffle passes totalled 984/5,600 chat-to-story and 4,302/10,200 event-to-chat cells. Shared draws within each comparison family.",
+      "verdict": "partial; two tag-retained story-half controls carried",
+      "limit": "Several cells share each of the 200 shuffles. Both tag-retained directions on the disjoint story halves were outstanding at this first closing wake.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP132-tags-reverse.md",
+          "sha256": "b9fff7539765ceeb6a0dbba603e534a4a73b46a7d83bd871be16fa786902cdfc"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-competence.md",
+          "sha256": "6e8c62fa3f80d628c131cb9872a9abbb9df3686b2f5aef9b1853166d5c2462d2"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-matrix-events.md",
+          "sha256": "d3680fe70c6e57e62bf0ef6abf2832832052abd707782a91c22a84250c224b88"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-matrix-reverse.md",
+          "sha256": "f063cbbecd02d8dfeb0d98d89d73e0034c9a523965330c806dda76d274873fb1"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-matrix-stories.md",
+          "sha256": "5610b02b565bcb0205f863df78223dec64ee67311d2e1c28252fa0e9c31dca49"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-partner.md",
+          "sha256": "5f3cbbf9a513ba19e6b0bdeb259f58ec484006a6099aed1210865965560f0867"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-recall-timing.md",
+          "sha256": "ecb621a74aa25c5e2a1338f9fef904e5bf3216581fdc310c8001ad2b6d4f34ca"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-sketch.md",
+          "sha256": "235ba9eabd53f63af55721dd5474cf65fa2cb1dda69511785a6a44e6568f7104"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-story-atob.md",
+          "sha256": "30a5301104fcca5f26b2451802aa8c33d2c9d1572f78e5e4c78713b474abff41"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-story-btoa.md",
+          "sha256": "84c92cdd645fd08e874f6bd6902d17c46a3e0af012ab05de6a8969cb9e1f121c"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-story-sketch.md",
+          "sha256": "f034b9fba1c9c84d83c154ef736307ba8a287f9e20eeefaa0ba9aa680b66f8ae"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-tags-events.md",
+          "sha256": "6f6adde541eeb3aaf73616d9b0ca47f7dac30f7da0cb8096db5f6f2bf7981f50"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP132-tags-stories.md",
+          "sha256": "22e2bbd8e8ff58b03e32daa4bf205194b572defcaddae33f2d610f6fd33ee911"
+        }
+      ]
+    },
+    {
+      "id": "TP133",
+      "state": "landed",
+      "main": "Three source atlases, both readers, every fold’s topic–score cells. Individual correlations and denominators are in the source tables; the atlas has no single interval.",
+      "verdict": "descriptive atlases",
+      "limit": "Topics are numbered within training folds. Many cells were examined and some will stand out by chance. No cell is selected.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP133-waves.md",
+          "sha256": "73a3cba9bcb37cc463b955d45829f65a339983683b776e2d73b60f33680c5652"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP133-coso.md",
+          "sha256": "c6222fab0d61656f138f3f4760f0cebcd91c6249d81c58675b8fcf163c884879"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP133-support.md",
+          "sha256": "1429bd992123eeb01d9b5d1da2f8cac7f86e9d4475d821f5b8dbeb5233ebbe72"
+        }
+      ]
+    },
+    {
+      "id": "TP134",
+      "state": "landed",
+      "main": "17 checks met in both directions. Use the original .0039 paired-source margin for like-for-like comparisons and also report the stricter .0013 margin because no separate chat margin was registered. TP116 estimates signs separately within each source. Its saved signs are reused.",
+      "verdict": "directional sensitivity",
+      "limit": "A directional difference can reflect the size or elicitation of the fit source. Story-only fits are a separate part of this card.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP134-reverse.md",
+          "sha256": "35fe053d1616dcf11c18e23bef80833fd70ca42ba1d90742c9000888ac2a8071"
+        },
+        {
+          "path": "docs/exchange/r48/R40-TP134-stories.md",
+          "sha256": "4ab5c2bd8b4dfab22f52f96d18e67cce1d6a046ff3292a6078c566e78ba2b622"
+        }
+      ]
+    },
+    {
+      "id": "Q53",
+      "state": "landed",
+      "main": "Registered source panels in the queue. 8,799 texts. 8,798 valid and 1 invalid answers.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q53.md",
+          "sha256": "2d1965fb3cfab93acd19ca23b290974cdf5bd952f2b0ccc7f402969ef406fd90"
+        }
+      ]
+    },
+    {
+      "id": "Q54",
+      "state": "landed",
+      "main": "Registered source panels in the queue. 1,500 texts. 1,500 valid and 0 invalid answers.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q54.md",
+          "sha256": "274053d8cfd7449bca62ea37473c85eb21d4908d6cfeda57e890caee53eaae3d"
+        }
+      ]
+    },
+    {
+      "id": "Q55",
+      "state": "closed at gate",
+      "main": "0 expansion readings; TP124 pilot κ .3170 against .60.",
+      "verdict": "not admitted",
+      "limit": "No measured expansion accuracy exists.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP124-gate.md",
+          "sha256": "98ad98260ae42c7b9553a1033cf4974683c6b40716cde42db42463e5fd07f7f6"
+        }
+      ]
+    },
+    {
+      "id": "Q56",
+      "state": "landed",
+      "main": "Winning Arguments, staged ConvoKit release. Readers received only an opaque ID and comment text. 1,500 comments in the registered within-thread sample. Reader B supplied 1,408 valid ratings in 1,500 attempts.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q56.md",
+          "sha256": "154c4ef0867744727dfda27f3f995a3a7e2ed682b4eb8774095fbb70d764c89f"
+        }
+      ]
+    },
+    {
+      "id": "Q57",
+      "state": "landed",
+      "main": "Blog Authorship Corpus. 138,833 openings, 124,171 distinct opening texts. Ten channel scores and nineteen tags are available for 138,833 openings.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q57.md",
+          "sha256": "4346fad45d1db4284ca9aae26339be175c5a9120e9de8ce2ca8121edfa461279"
+        }
+      ]
+    },
+    {
+      "id": "Q58",
+      "state": "landed",
+      "main": "Blog Authorship Corpus. One reader-marked timing class per opening. 304,346 valid of 304,346 openings, including the first 74,259. The original order, both saved prefixes, all timing answers and the released GPU lease were verified.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q58.md",
+          "sha256": "0043f697ed836a976b7627e393d598d79ae5900b4fcd2ca95aa712962d2632ff"
+        }
+      ]
+    },
+    {
+      "id": "Q59",
+      "state": "closed at gate",
+      "main": "0 expansion readings; TP124 pilot κ .3170 against .60.",
+      "verdict": "not admitted",
+      "limit": "No measured expansion accuracy exists.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP124-gate.md",
+          "sha256": "98ad98260ae42c7b9553a1033cf4974683c6b40716cde42db42463e5fd07f7f6"
+        }
+      ]
+    },
+    {
+      "id": "Q60",
+      "state": "landed",
+      "main": "EmpatheticDialogues chat situations (CC BY-NC), Crowd-enVENT recalled events (CC BY 4.0), and recalled Hippocorpus stories (held release, no licence stated). 24,850, 6,600, 25,910 texts in the three panels. 2,738 words met the document-frequency threshold.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q60.md",
+          "sha256": "4877d4bf4e0ca9aad92bce5e10799ff136d6e22c086dedca09ce916ead42055e"
+        }
+      ]
+    },
+    {
+      "id": "Q61",
+      "state": "landed",
+      "main": "ConvoKit Wikipedia talk corpus (CC BY-SA 4.0). 391,294 talk messages. 391,294 observations saved and verified.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q61.md",
+          "sha256": "bf7eadc101069a138288f735b43d9810751978b10b791819f133834f6fc7f85a"
+        }
+      ]
+    },
+    {
+      "id": "Q62",
+      "state": "landed",
+      "main": "CaSiNo, Chawla et al. (2021), CC BY 4.0. 2,060 participants in 1,030 dialogues. 11,919 observations saved and verified.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-Q62.md",
+          "sha256": "3608578ee521b62af18328cd25dc8794cecd51ad9904613d51c464e710fe835a"
+        }
+      ]
+    },
+    {
+      "id": "G29",
+      "state": "landed",
+      "main": "Registered source panels in the queue. 8,799 texts. 8,798 valid and 1 invalid answers.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-G29.md",
+          "sha256": "366b804536b42fde8f50b564e33f313dd10b91c1b2d57edc01d61b89333f7188"
+        }
+      ]
+    },
+    {
+      "id": "G30",
+      "state": "landed",
+      "main": "Registered source panels in the queue. 1,500 texts. 1,500 valid and 0 invalid answers.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-G30.md",
+          "sha256": "7c727e8237e72fbc872e68b7dfcd45fbeeecb8a008164a4b8bdbbf77ef2a0a84"
+        }
+      ]
+    },
+    {
+      "id": "G31",
+      "state": "closed at gate",
+      "main": "0 expansion readings; TP124 pilot κ .3170 against .60.",
+      "verdict": "not admitted",
+      "limit": "No measured expansion accuracy exists.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP124-gate.md",
+          "sha256": "98ad98260ae42c7b9553a1033cf4974683c6b40716cde42db42463e5fd07f7f6"
+        }
+      ]
+    },
+    {
+      "id": "G32",
+      "state": "landed",
+      "main": "Winning Arguments, staged ConvoKit release. Readers received only an opaque ID and comment text. 1,500 comments in the registered within-thread sample. Reader W supplied 1,408 valid ratings in 1,500 attempts.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-G32.md",
+          "sha256": "52e54ece0ee66f5e129ce99f9a57d30bcbce08343f67edece6249d203f1834b2"
+        }
+      ]
+    },
+    {
+      "id": "G33",
+      "state": "landed",
+      "main": "Open Blog Authorship Corpus, reader W continuation. 274,346 readings. 274,344 of 274,346 readings produced valid marks.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R41-G33.md",
+          "sha256": "4df58dca138b250e68011ec48707ffb66f5b2ff4ff59e7a03b5786573f09aaa5"
+        }
+      ]
+    },
+    {
+      "id": "G34",
+      "state": "closed at gate",
+      "main": "0 expansion readings; TP124 pilot κ .3170 against .60.",
+      "verdict": "not admitted",
+      "limit": "No measured expansion accuracy exists.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-TP124-gate.md",
+          "sha256": "98ad98260ae42c7b9553a1033cf4974683c6b40716cde42db42463e5fd07f7f6"
+        }
+      ]
+    },
+    {
+      "id": "G35",
+      "state": "running under R41",
+      "main": "115,961/304,346 timing readings, 115,961 valid at the first closing wake.",
+      "verdict": "filler; coverage only",
+      "limit": "This is a checkpoint and the roster is incomplete.",
+      "sources": [
+        {
+          "path": "docs/exchange/r41/block-31/armed.json",
+          "sha256": "ac3bbc03dd5c55175cd16283165e673f055e0f2232d532c5b6749348a2204d8d"
+        }
+      ]
+    },
+    {
+      "id": "G36",
+      "state": "landed",
+      "main": "Packet’s blind sketch prompt. One call. One blind reply was saved.",
+      "verdict": "blind forecast, unscored",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R40-G36.md",
+          "sha256": "9bfda83552bc2d703e613aa4f39548971a86512fb226baa04ab5f278527cefea"
+        }
+      ]
+    },
+    {
+      "id": "Q24b",
+      "state": "landed",
+      "main": "Blog Authorship Corpus. 131,703 further openings. 131,696 of 131,703 continuation answers were valid.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-Q24b.md",
+          "sha256": "4ab4d7f7416f1ddfbd26df5f72a9cd7c83f611182c274cb5db78f552ebfb5b34"
+        }
+      ]
+    },
+    {
+      "id": "G25",
+      "state": "landed",
+      "main": "Blog Authorship Corpus. 82,548 unique sentences in 10,000 registered openings. All 82,548 answers were valid in the original order.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G25.md",
+          "sha256": "0f84d51b5223893f9c41a8454b7ad2080a3375a478e21099fb10f5dd4c359b54"
+        }
+      ]
+    },
+    {
+      "id": "G26",
+      "state": "landed",
+      "main": "GoEmotions held-out forum comments and ISEAR (noncommercial research). 11,571 whole comments and 21,247 sentences from 7,666 ISEAR reports. Reader W returned 32,803 valid answers across 32,818 inputs.",
+      "verdict": "coverage only",
+      "limit": "A completed pass supplies inputs. It makes no independent efficacy claim.",
+      "sources": [
+        {
+          "path": "docs/exchange/r48/R39-G26.md",
+          "sha256": "67008d6d0916b97d8ab5389d395162acf24b5dc3af6d4577fa71e0762f7b7daa"
+        }
+      ]
+    }
+  ]
+}

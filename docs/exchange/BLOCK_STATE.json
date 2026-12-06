@@ -18,50 +18,55 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-34/handoff.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-34/handoff.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-41/handoff.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-41/handoff.json",
     "currentLanes": {
-      "workstation_cpu": {
-        "block": 34,
-        "unit": null,
-        "next": [],
-        "observedAt": "2026-12-05T19:15:24.283050-08:00",
-        "released": true
-      },
-      "spark_cpu": {
-        "block": 33,
-        "unit": null,
-        "next": [],
-        "observedAt": "2026-12-05T19:15:24.283050-08:00",
-        "released": true
-      },
       "spark_gpu": {
         "block": 30,
-        "unit": "Q75",
+        "unit": "Q76",
+        "observedAt": "2026-12-05T22:02:06.326151-08:00",
         "next": [
-          "Q76",
           "Q77"
         ],
-        "observedAt": "2026-12-05T19:15:24.283050-08:00",
         "progress": {
-          "at": "2026-12-06T03:15:20.482863+00:00",
+          "at": "2026-12-06T06:02:01.148627+00:00",
           "residentBytes": 21392869292,
-          "rows": 5621,
-          "total": 11919,
-          "valid": 5620
+          "rows": 17341,
+          "total": 68477,
+          "valid": 17341
         }
       },
       "workstation_gpu": {
         "block": 31,
         "unit": "G35",
+        "observedAt": "2026-12-05T22:02:06.326151-08:00",
         "next": [],
-        "observedAt": "2026-12-05T19:15:24.283050-08:00",
         "progress": {
-          "at": "2026-12-06T03:15:20.910914+00:00",
+          "at": "2026-12-06T06:02:03.686185+00:00",
           "residentBytes": 5994383931,
-          "rows": 94321,
+          "rows": 123201,
           "total": 304346,
-          "valid": 94321
+          "valid": 123201
+        }
+      },
+      "workstation_cpu": {
+        "block": 41,
+        "unit": null,
+        "observedAt": "2026-12-05T22:02:06.326151-08:00",
+        "next": [],
+        "released": true
+      },
+      "spark_cpu": {
+        "block": 37,
+        "unit": "TP132-tag-halves-atob",
+        "observedAt": "2026-12-05T22:02:06.326151-08:00",
+        "next": [
+          "TP132-tag-halves-btoa"
+        ],
+        "progress": {
+          "completeShuffles": 24,
+          "testedCells": 17,
+          "totalShuffles": 200
         }
       }
     },
@@ -303,11 +308,60 @@
         "queues": {
           "workstation_cpu": "e98e22ad9ce7c24bfd393a1c5d10eedd2f2762c28e5e03eefbdae6be3a3d5d0f"
         }
+      },
+      "block-35": {
+        "path": "docs/exchange/r41/block-35/armed.json",
+        "sha256": "9a0eb7cd266a08219d6d976cf64776b47c15ebc1fe3b555cb47f572ca93a6ad9",
+        "queues": {
+          "workstation_cpu": "65b700dee9979abb5de310d6cafdcb87fbea401b44b6be0c7a8b959f31fe8ffb"
+        }
+      },
+      "block-36": {
+        "path": "docs/exchange/r41/block-36/armed.json",
+        "sha256": "98498eafeb7171cc9dc62831d3ce561e5587233f389b9e0d6c6544827e162dbc",
+        "queues": {
+          "spark_cpu": "cbc1ead05cab9648c6e72ebc7056a6a191f8c71f236329e724f21cc561e02700"
+        }
+      },
+      "block-37": {
+        "path": "docs/exchange/r41/block-37/armed.json",
+        "sha256": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+        "queues": {
+          "spark_cpu": "44a187575e2155f372e2465aedf36e8dc2fa1160694b3f79a7e4ec9d0f9d1c51"
+        }
+      },
+      "block-38": {
+        "path": "docs/exchange/r41/block-38/armed.json",
+        "sha256": "817eda85e3c5a3ca09a48cbc93663e80f4b4379281b42b03190e4cd0071d47df",
+        "queues": {
+          "workstation_cpu": "a4e7eadef983fccfb15980a895dca2651699e9844ca3619647c91a05fbcaeefc"
+        }
+      },
+      "block-39": {
+        "path": "docs/exchange/r41/block-39/armed.json",
+        "sha256": "00c2ba0f73b04081fa038fa2b21202814b75b4f9045c01edad2b6d84e5bf761d",
+        "queues": {
+          "workstation_cpu": "418309e9496865826470f5902cf9240a890320ffce40995849fa11f6d1094b22"
+        }
+      },
+      "block-40": {
+        "path": "docs/exchange/r41/block-40/armed.json",
+        "sha256": "d3b02e7e237cb5cf5ee837f35af202483be1b78761fbb47580dade8f54265210",
+        "queues": {
+          "workstation_cpu": "6345a6ce9b50e3aff3f9ba5c13227c099a3b4eea79f61f21c4ffa1ececd9a2d0"
+        }
+      },
+      "block-41": {
+        "path": "docs/exchange/r41/block-41/armed.json",
+        "sha256": "4a2a44065fe91b8dff5f1ea89055e93a980b233569984e79f0aac77422e185bd",
+        "queues": {
+          "workstation_cpu": "9f544441aad615a6b923dccee43b6b594c808ee075ef17bf82d03c56f73cb571"
+        }
       }
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-05T21:15:00-08:00",
+    "nextWakePacific": "2026-12-06T03:15:00-08:00",
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",
@@ -400,7 +454,12 @@
       "armed": false,
       "supersedesUnarmed": 40
     },
-    "carryUpdate": "Both tag-retained controls are filed in blocks 37 and 39. The independent two-day close stays due after 20:06 Pacific Saturday."
+    "carryUpdate": "TP128-blog-plain and both TP132 tag halves are registered in Round 41 block 37. Closing coverage is fixed at the first eligible wake.",
+    "closingTable": "docs/exchange/result-sheets/TP130.md",
+    "closingTableData": "docs/exchange/r40/closing-2026-12-05.json",
+    "closingPin": "5066e87913b5d6082b64ba86ebd3d9a37e24abb830723033eee5786f022c7390",
+    "closingWakeUTC": "2026-12-06T05:18:29.204Z",
+    "latestCarryReport": "docs/exchange/r48/R40-TP128-blog-plain.md"
   },
   "week": "2026-11-29 through 2026-12-04",
   "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",

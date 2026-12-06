@@ -1,0 +1,46 @@
+{
+  "aggregate": {
+    "arms": {
+      "B-need": {
+        "activeSeconds": 4250.063536345959,
+        "protocolPin": "be92118c9c2ea76b52ab7f397aa8a018f14ccb12996827267fa86df31b2b9b44",
+        "rows": 11919,
+        "rowsPin": "4ca05bed2ff1308e6a8b0dfb233558f75101b629e4a9404d6f8408bfa38b88f5",
+        "valid": 11918
+      }
+    },
+    "rows": 11919,
+    "rowsPin": "29520fe90c4b317040d148e7fc9b0638f694bf6f967397138f3a7f4ed6dd09d6",
+    "sourceBinding": "ca2782ca782cc8273d6d94beffb37d0e2e0f609db98687e21c0e5abec89fa61e"
+  },
+  "armPin": "581ad1dc10ea380f1f5c9d727a6b9a63b1e00ca68dfe7582a13a3b3514a9c5f9",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Turns",
+      "Valid",
+      "Missing"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "11,918 turns received valid marks.",
+    "limit": "Valid format measures coverage; it does not validate a need assignment.",
+    "prediction": "Keep every scheduled turn and count invalid answers.",
+    "prior": "The original Q62 turn roster fixes the order.",
+    "question": "How many ordinary negotiation turns received a valid need mark?",
+    "rows": [
+      [
+        11919,
+        11918,
+        1
+      ]
+    ],
+    "size": "11,919 turns from 1,030 dialogues.",
+    "source": "CaSiNo negotiations, reader B.",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "f86cadfb5b595a9ee2663d30587d9d7758ef2b3dbd0411e46c87313f1269abdf",
+  "unit": "Q75"
+}

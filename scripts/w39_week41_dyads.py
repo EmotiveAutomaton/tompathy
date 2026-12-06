@@ -62,8 +62,9 @@ def outcomes(week):
     )
 
 
-def opening_vectors(week, check):
-    folder = week / "leg40/inputs/Q62-source"
+def opening_vectors(week, check, folder=None):
+    if folder is None:
+        folder = week / "leg40/inputs/Q62-source"
     done = lane.read(folder / "done.json")
     manifest = week / "leg40/inputs/q62-turns.json"
     require_pin(manifest, done["inputPin"])
@@ -77,7 +78,7 @@ def opening_vectors(week, check):
         rows = map(json.loads, f)
         for file, stamp in sorted(done["batches"].items()):
             check()
-            p = folder / file
+            p = (folder / "batches" if folder == week / "jobs/Q62" else folder) / file
             require_pin(p, stamp)
             with np.load(p, allow_pickle=False) as d:
                 ids = d["who"]

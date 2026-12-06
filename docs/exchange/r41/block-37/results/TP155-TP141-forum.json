@@ -1,0 +1,272 @@
+{
+  "aggregate": {
+    "limit": "Forum awards depend on the threads an author chose to enter.",
+    "madePin": "8f03370e0b642d7b48902101cf76033f56b9635cc9dee43674678bd21c7ddd47",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "people": 1854,
+    "ratingRule": "The share of direct replies awarded by the opener among authors with at least five replies.",
+    "scoreNames": [
+      "Award share"
+    ],
+    "source": "ConvoKit Winning Arguments",
+    "tables": {
+      "16": {
+        "combined": {
+          "Award share": {
+            "both": 0.07777044875990705,
+            "both_hi": 0.12246432053173768,
+            "both_lo": 0.03188019390214265,
+            "both_minus_extra": {
+              "band_hi": 0.04313468001934967,
+              "band_lo": -0.030958481657949764,
+              "est": 0.017226195912502303,
+              "hi": 0.04687558186186762,
+              "lo": -0.009862576167013238
+            },
+            "both_minus_topics": {
+              "band_hi": 0.045166452923459575,
+              "band_lo": -0.05163625192003759,
+              "est": 0.043671665008179254,
+              "hi": 0.0872592027666476,
+              "lo": 0.001813586097206007
+            },
+            "ceiling": 0.3598057324695157,
+            "extra": 0.06054425284740474,
+            "extra_hi": 0.10582122780718209,
+            "extra_lo": 0.015003546364365693,
+            "n": 1854,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.06921005514222918,
+            "stage1_skill": 0.033826111830295755,
+            "topics": 0.03409878375172779,
+            "topics_hi": 0.08100072587308939,
+            "topics_lo": -0.012563073884842001,
+            "topics_minus_extra": {
+              "band_hi": 0.08409691095685409,
+              "band_lo": -0.06313579077291466,
+              "est": -0.02644546909567695,
+              "hi": 0.030090357129682763,
+              "lo": -0.0828775583572606
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 16,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 1854,
+          "n_texts": 26282,
+          "n_writers": 1854,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1513,
+          "topics_add": 0.2375
+        },
+        "reason": "",
+        "rules": {
+          "Award share": {
+            "extra_adds": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 7.055016181229774,
+          "share_one_topic": 0.0010787486515641855,
+          "size_max": 2354.0,
+          "size_median": 1272.0,
+          "size_min": 647.0
+        },
+        "void": false
+      },
+      "8": {
+        "combined": {
+          "Award share": {
+            "both": 0.07432526649982168,
+            "both_hi": 0.1203133091825923,
+            "both_lo": 0.029287495919025477,
+            "both_minus_extra": {
+              "band_hi": 0.04106038621527156,
+              "band_lo": -0.025248100740962787,
+              "est": 0.013781013652416942,
+              "hi": 0.03876018395104319,
+              "lo": -0.010497842268663004
+            },
+            "both_minus_topics": {
+              "band_hi": 0.05544533867527822,
+              "band_lo": -0.06263101414919059,
+              "est": 0.06809273932163047,
+              "hi": 0.11604008064335777,
+              "lo": 0.019626165322980633
+            },
+            "ceiling": 0.4006320338202261,
+            "extra": 0.06054425284740474,
+            "extra_hi": 0.10582122780718209,
+            "extra_lo": 0.015003546364365693,
+            "n": 1854,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.08725553268301134,
+            "stage1_skill": 0.006093487398240208,
+            "topics": 0.006232527178191208,
+            "topics_hi": 0.052018265573041005,
+            "topics_lo": -0.03883181667748438,
+            "topics_minus_extra": {
+              "band_hi": 0.08457217714372693,
+              "band_lo": -0.07330519626005691,
+              "est": -0.05431172566921354,
+              "hi": 0.003130394078028946,
+              "lo": -0.11171663466158815
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 8,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 1854,
+          "n_texts": 26282,
+          "n_writers": 1854,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1568,
+          "topics_add": 0.112
+        },
+        "reason": "",
+        "rules": {
+          "Award share": {
+            "extra_adds": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 5.116504854368932,
+          "share_one_topic": 0.002696871628910464,
+          "size_max": 5044.0,
+          "size_median": 2475.0,
+          "size_min": 1306.0
+        },
+        "void": false
+      }
+    },
+    "texts": 26282
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "pacificDate": "2026-12-05",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Outcome",
+      "Increment",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Shuffles",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "Both alternative topic counts are filed.",
+    "limit": "Forum awards depend on the threads an author chose to enter.",
+    "prediction": "Use writer-disjoint folds and the source-calibrated margins.",
+    "prior": "Tan et al. (2016) studied which forum replies received an award.",
+    "question": "Do tags and topics each improve predictions of forum authors’ award shares?",
+    "rows": [
+      [
+        16,
+        "Award share",
+        "topics_add",
+        0.017226195912502303,
+        -0.009862576167013238,
+        0.04687558186186762,
+        0.2375,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        16,
+        "Award share",
+        "extra_adds",
+        0.043671665008179254,
+        0.001813586097206007,
+        0.0872592027666476,
+        0.1513,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        8,
+        "Award share",
+        "topics_add",
+        0.013781013652416942,
+        -0.010497842268663004,
+        0.03876018395104319,
+        0.112,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        8,
+        "Award share",
+        "extra_adds",
+        0.06809273932163047,
+        0.019626165322980633,
+        0.11604008064335777,
+        0.1568,
+        0,
+        200,
+        "descriptive"
+      ]
+    ],
+    "size": "26,282 direct replies from 1,854 authors with at least five replies.",
+    "source": "ConvoKit Winning Arguments.",
+    "verdict": "sensitivity description"
+  },
+  "sourceReceiptPin": "c787fbb04912d8c8f0b126cfbf7736f71f59ee991d4a141dfef142e6af6dfda4",
+  "unit": "TP155-TP141-forum"
+}
