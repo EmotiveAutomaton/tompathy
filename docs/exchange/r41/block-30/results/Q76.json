@@ -1,0 +1,83 @@
+{
+  "aggregate": {
+    "arms": {
+      "B-need": {
+        "activeSeconds": 29623.19609736884,
+        "protocolPin": "aa6c4da7b17e3a16dfe1cabcd7988df6a3f62def75a1dade60f3f471396d1088",
+        "rows": 68477,
+        "rowsPin": "6cbdfbcc47cbd602c157e09d357cb8c5697bf3a68a847f1c963c74fa09b2164f",
+        "valid": 68477
+      }
+    },
+    "needCounts": {
+      "belonging": 7683,
+      "body": 10555,
+      "competence": 17111,
+      "meaning": 7282,
+      "money": 3198,
+      "none": 11278,
+      "respect": 9221,
+      "romance": 2149
+    },
+    "rows": 68477,
+    "rowsPin": "cc4204be220969086f15cc84598c7cc99328fc31b9a7390628b811dcf08f54ee",
+    "sourceBinding": "e3ff35985894bee3a8884649ea7eaae3d6b8ee1f45b4f704e1f2dd3bb53803f2"
+  },
+  "armPin": "581ad1dc10ea380f1f5c9d727a6b9a63b1e00ca68dfe7582a13a3b3514a9c5f9",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Need",
+      "Number of readings"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py",
+      "scripts/w39_week41_calendar.py"
+    ],
+    "headline": "All 68,477 answers were valid. Reader B marked a need in 57,199 openings and selected none in 11,278.",
+    "limit": "The categories are reader assignments to text. This table measures coverage.",
+    "prediction": "Give reader B every opening outside the earlier cap. Preserve the complete order and count all valid responses.",
+    "prior": "Q45 supplied the earlier capped history.",
+    "question": "How many previously uncapped blog openings received a valid need reading?",
+    "rows": [
+      [
+        "acceptance",
+        7683
+      ],
+      [
+        "body",
+        10555
+      ],
+      [
+        "competence",
+        17111
+      ],
+      [
+        "meaning",
+        7282
+      ],
+      [
+        "money",
+        3198
+      ],
+      [
+        "none",
+        11278
+      ],
+      [
+        "respect",
+        9221
+      ],
+      [
+        "romance",
+        2149
+      ]
+    ],
+    "size": "68,477 distinct openings outside the Q45 cap.",
+    "source": "Open Blog Authorship Corpus.",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "2f622a5893d1d6a9d01c7d594d52b095b8ec184aa54b5c39642ec0b6dc91e61c",
+  "unit": "Q76"
+}

@@ -282,25 +282,22 @@ def measure(week, name, check):
         }
         if not rotate:
             result = op.run(x, who, text_type, y, **tag_blocks(data["tags"]), **args)
+            descriptive_reason = None
+            if grid:
+                descriptive_reason = "TP155 reports sensitivity to the number of topics."
+            elif slug in ("events", "stories"):
+                descriptive_reason = "This mixed-length roster has no registered primary k."
+            elif slug == "negotiation":
+                descriptive_reason = "Distinct people cannot be identified across bargains."
             rules = {}
             for score in names:
                 rules[score] = {
                     kind: (
                         op.verdict(result, kind, score=score, m=m)
-                        if m is not None
-                        and not grid
-                        and slug not in ("events", "stories", "negotiation")
+                        if m is not None and descriptive_reason is None
                         else {
                             "verdict": "descriptive",
-                            "reason": (
-                                "This mixed-length roster has no registered primary k."
-                                if slug in ("events", "stories")
-                                else (
-                                    "Distinct people cannot be identified across bargains."
-                                    if slug == "negotiation"
-                                    else "No planted size cleared four worlds in five."
-                                )
-                            ),
+                            "reason": descriptive_reason or "No planted size cleared four worlds in five.",
                         }
                     )
                     for kind, m in margins.items()

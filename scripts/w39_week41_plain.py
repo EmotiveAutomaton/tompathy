@@ -19,18 +19,7 @@ def negotiation(week, check):
     require_pin(Path(op.__file__), prior["operatorPin"])
     saved = prior["tables"]["32"]["combined"]
     data, who, scores, _ = topic_inputs(week, check)
-    manifest = week / "leg40/inputs/q62-turns.json"
-    meta = lane.read(manifest)
-    path = manifest.parent / meta["file"]
-    require_pin(path, meta["sha256"])
-    with gzip.open(path, "rt", encoding="utf8") as f:
-        lengths = []
-        for person, (dialogue, role, text) in zip(who, map(json.loads, f), strict=True):
-            if 2 * dialogue + role != person or not text.split():
-                raise ValueError("Length feature differs from original Q62 order")
-            lengths.append(np.log(len(text.split())))
-    keep = np.ones(len(who), dtype=bool)
-    plain = writer_means(np.array(lengths)[:, None], who, keep)
+    plain, turn_pin = negotiation_lengths(week, who)
     rows = comparison(
         data,
         who,
@@ -44,7 +33,7 @@ def negotiation(week, check):
     )
     return {
         "parentPin": lane.pin(parent),
-        "turnPin": meta["sha256"],
+        "turnPin": turn_pin,
         "operatorPin": prior["operatorPin"],
         "roles": len(plain),
         "dialogues": 1030,
@@ -54,6 +43,22 @@ def negotiation(week, check):
         "baseline": "Role mean of log word count per ordinary turn. The saved negotiation passes supply no paired B pleasantness and unpleasantness ratings.",
         "limit": "Original five dialogue-role folds and role bootstrap. Repeat speakers across bargains cannot be identified, and a partner can appear in another fold.",
     }
+
+
+def negotiation_lengths(week, who):
+    manifest = week / "leg40/inputs/q62-turns.json"
+    meta = lane.read(manifest)
+    path = manifest.parent / meta["file"]
+    require_pin(path, meta["sha256"])
+    with gzip.open(path, "rt", encoding="utf8") as f:
+        lengths = []
+        for person, (dialogue, role, text) in zip(who, map(json.loads, f), strict=True):
+            if 2 * dialogue + role != person or not text.split():
+                raise ValueError("Length feature differs from original Q62 order")
+            lengths.append(np.log(len(text.split())))
+    keep = np.ones(len(who), dtype=bool)
+    plain = writer_means(np.array(lengths)[:, None], who, keep)
+    return plain, meta["sha256"]
 
 
 def comparison(data, who, scores, text_type, plain, k, names, saved, check):
@@ -197,4 +202,96 @@ def events(week, check):
         "draws": 2000,
         "baseline": "Writer means of log words per event and available reader-B pleasantness minus unpleasantness, using the parent training folds.",
         "limit": "One source and a mixed-length roster. The parent had no registered primary topic count. These estimates are descriptive.",
+    }
+
+
+def negotiation_traits(week, check):
+    """Pair the original trait correlations with length predictions on the same role folds."""
+    import op_topics_extra as predictors
+    import op_trait_need as traits_op
+    from w39_week41_negotiation_traits import panel_inputs
+
+    control = lane.read(week / "week41/selftests/topics_extra.json")
+    require_pin(Path(predictors.__file__), control["sha256"])
+    if not control["passed"]:
+        raise ValueError("Plain prediction operator failed its selftest")
+    parent = week / "cards/TP139-negotiation-tags/result.json"
+    observed = lane.read(parent)
+    data, who, target, marks, _, _, _, pins = panel_inputs(week, check)
+    if any(observed[k] != h for k, h in pins.items()) or observed["void"]:
+        raise ValueError("Original trait panel differs or was void")
+    check()
+    source = traits_op.run(
+        data["x"],
+        who,
+        target,
+        marks=marks,
+        k=16,
+        direct=True,
+        B=1,
+        n_shuffle=0,
+        n_perm=1,
+        seed=41,
+    )
+    plain, turn_pin = negotiation_lengths(week, who)
+    n = len(target)
+    group = np.unique(who)
+    if n != 2060 or not np.array_equal(group, np.arange(n)):
+        raise ValueError("Unexpected dialogue-role census")
+    fold = np.empty(n, int)
+    fold[group[np.random.default_rng([41, 0]).permutation(n)]] = np.arange(n) % 5
+    pred = np.empty_like(target)
+    for k in range(5):
+        tr, te = fold != k, fold == k
+        pred[te] = predictors._fit_predict([plain[tr]], [[plain[te]]], target[tr], 1.0)[
+            0
+        ]
+    draws = np.random.default_rng([41, 2]).integers(0, n, (2000, n))
+    counts = np.bincount(
+        (draws + n * np.arange(2000)[:, None]).ravel(), minlength=2000 * n
+    ).reshape(2000, n)
+    rows = []
+    for j, trait in enumerate(observed["traits"]):
+        y = target[:, j]
+        simple = predictors._spear(pred[:, j], y)
+        base = predictors._boot_spear(pred[:, j], y, counts)
+        for route in ("topic", "direct"):
+            shares = np.asarray(source[route]["shares"], float)
+            for h, need in enumerate(observed["needs"]):
+                check()
+                x = shares[:, h]
+                r = predictors._spear(x, y)
+                cell = observed["routes"][route]["release25"][j * 5 + h]
+                if cell["cell"] != j * 5 + h + 1 or not np.isclose(
+                    r, cell["estimate"], rtol=0, atol=1e-10
+                ):
+                    raise ValueError(
+                        "Original role-based trait correlation did not reproduce"
+                    )
+                delta = predictors._boot_spear(x, y, counts) - base
+                if not np.isfinite(delta).all():
+                    raise ValueError("Missing paired role-bootstrap predictions")
+                rows.append(
+                    {
+                        "route": route,
+                        "trait": trait,
+                        "need": need,
+                        "reading": float(r),
+                        "plain": float(simple),
+                        "gain": float(r - simple),
+                        "interval": np.quantile(delta, [0.025, 0.975]).tolist(),
+                    }
+                )
+    return {
+        "parentPin": lane.pin(parent),
+        "turnPin": turn_pin,
+        "sourcePins": pins,
+        "controlOperatorPin": control["sha256"],
+        "rows": rows,
+        "dialogueRoles": n,
+        "dialogues": 1030,
+        "turns": len(who),
+        "pairedDraws": 2000,
+        "baseline": "The original signed Spearman correlation for each cell is compared with held-out trait predictions from the role’s mean log turn length, using the same five role folds and ridge convention as the other plain comparisons. No paired B valence was saved.",
+        "limit": "Descriptive. Bootstraps resample dialogue roles. Unique people across dialogues are unavailable and partners can be in different folds.",
     }

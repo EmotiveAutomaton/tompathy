@@ -1,0 +1,272 @@
+{
+  "aggregate": {
+    "limit": "Applying the original stable-status rule excluded 914 eligible speakers whose admin flag varied.",
+    "madePin": "415300173f6156474a19db17da892cd12bc0e74c9afcad1356d1384794a7f55d",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "people": 2948,
+    "ratingRule": "Stable admin flag among speakers with at least 20 talk-page messages.",
+    "scoreNames": [
+      "Admin flag"
+    ],
+    "source": "ConvoKit Wikipedia Talk Pages",
+    "tables": {
+      "16": {
+        "combined": {
+          "Admin flag": {
+            "both": 0.16713691457975785,
+            "both_hi": 0.2011934821523467,
+            "both_lo": 0.1314673874161076,
+            "both_minus_extra": {
+              "band_hi": 0.04015632943736854,
+              "band_lo": -0.028129095578212866,
+              "est": 0.029197190448219223,
+              "hi": 0.05770251434863443,
+              "lo": 0.0032342270545355077
+            },
+            "both_minus_topics": {
+              "band_hi": 0.060617738767815954,
+              "band_lo": -0.03632856644061006,
+              "est": 0.00201962448708487,
+              "hi": 0.01948668416070074,
+              "lo": -0.01646041019383897
+            },
+            "ceiling": 0.8736068619847093,
+            "extra": 0.13793972413153863,
+            "extra_hi": 0.17172351822712556,
+            "extra_lo": 0.10131555992498217,
+            "n": 2948,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.6170618777047678,
+            "stage1_skill": 0.16540535812440954,
+            "topics": 0.16511729009267298,
+            "topics_hi": 0.1976828549322452,
+            "topics_lo": 0.13134801789937206,
+            "topics_minus_extra": {
+              "band_hi": 0.063435295977765,
+              "band_lo": -0.07708200738937272,
+              "est": 0.027177565961134353,
+              "hi": 0.06340585742377537,
+              "lo": -0.006989724017893412
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 16,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 2948,
+          "n_texts": 190368,
+          "n_writers": 2948,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1551,
+          "topics_add": 0.162
+        },
+        "reason": "",
+        "rules": {
+          "Admin flag": {
+            "extra_adds": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 10.942672998643149,
+          "share_one_topic": 0.0020352781546811396,
+          "size_max": 16063.0,
+          "size_median": 9363.5,
+          "size_min": 1725.0
+        },
+        "void": false
+      },
+      "8": {
+        "combined": {
+          "Admin flag": {
+            "both": 0.1478568203049148,
+            "both_hi": 0.18270990428076223,
+            "both_lo": 0.1126118599162493,
+            "both_minus_extra": {
+              "band_hi": 0.024391216099087412,
+              "band_lo": -0.022062508761931214,
+              "est": 0.009917096173376161,
+              "hi": 0.032550528738812284,
+              "lo": -0.010706462813833976
+            },
+            "both_minus_topics": {
+              "band_hi": 0.0665400161143474,
+              "band_lo": -0.04207945903359945,
+              "est": 0.043355025793454405,
+              "hi": 0.06709150130421057,
+              "lo": 0.018007093432061385
+            },
+            "ceiling": 0.8897021598419893,
+            "extra": 0.13793972413153863,
+            "extra_hi": 0.17172351822712556,
+            "extra_lo": 0.10131555992498217,
+            "n": 2948,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.6550399191420672,
+            "stage1_skill": 0.10477412112079335,
+            "topics": 0.10450179451146038,
+            "topics_hi": 0.14133472474723144,
+            "topics_lo": 0.06681832054465782,
+            "topics_minus_extra": {
+              "band_hi": 0.05142097008590761,
+              "band_lo": -0.07909690947235894,
+              "est": -0.033437929620078244,
+              "hi": 0.0037649997333565016,
+              "lo": -0.06929381911070907
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 8,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 2948,
+          "n_texts": 190368,
+          "n_writers": 2948,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1662,
+          "topics_add": 0.1597
+        },
+        "reason": "",
+        "rules": {
+          "Admin flag": {
+            "extra_adds": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            },
+            "topics_add": {
+              "reason": "No planted size cleared four worlds in five.",
+              "verdict": "descriptive"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 6.330393487109905,
+          "share_one_topic": 0.0037313432835820895,
+          "size_max": 32177.0,
+          "size_median": 21092.0,
+          "size_min": 2263.0
+        },
+        "void": false
+      }
+    },
+    "texts": 190368
+  },
+  "armPin": "60a3134c63d30a0f701cd81ba8be91decdad854cbc1c8415c96b0cc5ce9fa29d",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Target",
+      "Increment",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Shuffles",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "Both alternative topic counts are reported with their original margins.",
+    "limit": "Status changed for 914 other eligible speakers, who were excluded. The outcome is a platform role.",
+    "prediction": "Compare speaker-held-out predictions against the registered margins and shuffles.",
+    "prior": "The TP158 talk-page simulation supplies the margins for this outcome.",
+    "question": "Do topics and tags each improve predictions of stable talk-page administrator status?",
+    "rows": [
+      [
+        16,
+        "Admin flag",
+        "topics_add",
+        0.029197190448219223,
+        0.0032342270545355077,
+        0.05770251434863443,
+        0.162,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        16,
+        "Admin flag",
+        "extra_adds",
+        0.00201962448708487,
+        -0.01646041019383897,
+        0.01948668416070074,
+        0.1551,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        8,
+        "Admin flag",
+        "topics_add",
+        0.009917096173376161,
+        -0.010706462813833976,
+        0.032550528738812284,
+        0.1597,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        8,
+        "Admin flag",
+        "extra_adds",
+        0.043355025793454405,
+        0.018007093432061385,
+        0.06709150130421057,
+        0.1662,
+        0,
+        200,
+        "descriptive"
+      ]
+    ],
+    "size": "190,368 messages from 2,948 speakers with stable status and at least 20 messages.",
+    "source": "ConvoKit Wikipedia Talk Pages, CC BY-SA 4.0.",
+    "verdict": "sensitivity description"
+  },
+  "sourceReceiptPin": "0c3bdff410322540c12686b2b5188d9fb5d7f50685e40fb07b5fd892a3d0631a",
+  "unit": "TP155-TP141-talk"
+}

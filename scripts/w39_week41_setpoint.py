@@ -299,6 +299,16 @@ def measure(week, unit, check):
             "halves": rows,
             "split": "Low bit of SHA-256 of the decimal parent person key in the fixed Q24 roster. Both comparison pools are recomputed within each half.",
         }
+    binding = {"timing": TIMING, "pack": source, "operator": test["sha256"]}
+    if grid or second:
+        binding.update(unit=unit, block=block)
+    return history_tables(week, unit, check, x, people, day, month, binding, block)
+
+
+def history_tables(week, unit, check, x, people, day, month, binding, block=10):
+    """Apply the registered forecast and drift operators to a chronological panel."""
+    import op_setpoint as op
+
     adjusted, present = monthly_others(x, people, month)
     keep = np.bincount(people)[people] >= 150
     drift_keep = present & (
@@ -306,9 +316,6 @@ def measure(week, unit, check):
     )
     n = int(keep.sum())
     source_writers = len(np.unique(people))
-    binding = {"timing": TIMING, "pack": source, "operator": test["sha256"]}
-    if grid or second:
-        binding.update(unit=unit, block=block)
     out = week / "cards" / unit
     check()
     stored = out / "forecast.json"
@@ -333,7 +340,7 @@ def measure(week, unit, check):
     )
     return {
         "sourcePins": binding,
-        "sourceRows": len(ids),
+        "sourceRows": len(people),
         "sourceWriters": source_writers,
         "eligibleOpenings": n,
         "eligibleWriters": len(np.unique(people[keep])),

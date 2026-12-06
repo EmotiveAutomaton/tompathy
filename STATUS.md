@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**At 09:33 Pacific on December 6, both GPUs were running in Gear 2. Spark Q77 had saved 50,181/391,294 talk-page readings and workstation G35 had saved 238,301/304,346 blog readings. Both CPU lanes were running their rotation controls. Next scheduled check is 15:15 Pacific.** [Verified lanes](docs/exchange/r41/block-48/handoff.json) [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md)
+
 **At 03:36 Pacific on December 6, both GPUs were running in Gear 2. Spark Q76 had saved 61,841/68,477 readings and workstation G35 had saved 178,761/304,346. Spark CPU was rotating the talk-page tag head, and workstation CPU was running the talk-page simulation. Next scheduled check is 09:15 Pacific.** [Verified lanes](docs/exchange/r41/block-45/handoff.json) [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md)
 
 **At 22:02 Pacific on December 5 both GPUs were running in Gear 2. Spark was on Q76 (17,341/68,477) and the workstation on G35 (123,201/304,346). Spark CPU was running TP132-tag-halves-atob and the workstation CPU finished its event comparison at 22:01. The next prepared talk-page fits use Spark-held inputs. Next scheduled check is 03:15 Pacific on December 6.** [Verified lanes](docs/exchange/r41/block-41/handoff.json) [Weekly results](docs/exchange/THEORY_RETURN_2026-12-11.md) · [48-hour closing table](docs/exchange/result-sheets/TP130.md)

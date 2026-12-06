@@ -118,14 +118,32 @@ def measure(week, name, check):
     from week_display_contract import GROUPS
 
     main = name.removeprefix("TP159-")
-    kind = main.removeprefix("TP139-events-")
+    source = main.split("-")[1]
+    kind = main.rsplit("-", 1)[1]
     parent = week / "cards" / main / "result.json"
     summary = lane.read(parent)
     require_pin(Path(op.__file__), summary["operatorPin"])
-    with chdir(week.parent.parent):
-        x, who, traits, marks, _ = inputs(week, kind, check)
     models = week.parent / "week-20261122/TP58-candidate-b/payload/models"
-    worry, ww, wb, worst = worry_vectors(week, models, marks[:, -1], check)
+    if source == "negotiation":
+        from w39_week41_negotiation_traits import panel_inputs
+
+        data, who, traits, marks, worry, ww, wb, pins = panel_inputs(week, check)
+        if any(summary.get(key) != value for key, value in pins.items()):
+            raise ValueError("Negotiation control and parent input bindings differ")
+        x, tag_vectors = data["x"], data["needX"]
+        sizes = {
+            key: summary[key]
+            for key in ("people", "dialogueRoles", "dialogues", "texts")
+        }
+        if (len(traits), len(who)) != (sizes["dialogueRoles"], sizes["texts"]):
+            raise ValueError("Negotiation control and parent role counts differ")
+    else:
+        with chdir(week.parent.parent):
+            x, who, traits, marks, _ = inputs(week, kind, check)
+        worry, ww, wb, worst = worry_vectors(week, models, marks[:, -1], check)
+        tag_vectors = x
+        sizes = {"people": 2379, "texts": 6600, "maxWorryScoreDifference": worst}
+    rotation_id = "TP159-TP139-" + source
     if kind == "tags":
         from rapid_head_check import HEAD
 
@@ -134,10 +152,10 @@ def measure(week, name, check):
         with np.load(tags, allow_pickle=False) as d:
             tw, tb = d["weights"], d["bias"]
         group = [[TAGS.index(t) for t in GROUPS[n]] for n in NEEDS[:4]]
-        prob = expit(x @ tw.T + tb)
+        prob = expit(tag_vectors @ tw.T + tb)
         reconstructed = np.column_stack([prob[:, g].mean(axis=1) for g in group])
         if not np.allclose(reconstructed, marks[:, :4], atol=1e-5, rtol=0):
-            raise ValueError("Original tag readout fails event feature binding")
+            raise ValueError("Original tag readout differs from the source marks")
     out = week / "cards" / name / "draws"
     out.mkdir(exist_ok=True)
     parent_pin = lane.pin(parent)
@@ -148,12 +166,12 @@ def measure(week, name, check):
         if not file.exists():
             draw = marks.copy()
             if kind == "tags":
-                rotated = heads(np.vstack([ww, tw]), "TP159-TP139-events", "rot", i)
-                prob = expit(x @ rotated[1:].T + tb)
+                rotated = heads(np.vstack([ww, tw]), rotation_id, "rot", i)
+                prob = expit(tag_vectors @ rotated[1:].T + tb)
                 draw[:, :4] = np.column_stack([prob[:, g].mean(axis=1) for g in group])
                 rw = rotated[:1]
             else:
-                rw = heads(ww, "TP159-TP139-events", "rot", i)
+                rw = heads(ww, rotation_id, "rot", i)
             draw[:, -1] = (worry @ rw.T + wb).ravel()
             sample = op.run(
                 x,
@@ -181,7 +199,7 @@ def measure(week, name, check):
             lane.write(file, {"draw": i, "parentPin": parent_pin, "values": values})
         item = lane.read(file)
         if item["draw"] != i or item["parentPin"] != parent_pin:
-            raise ValueError("Rotated event comparison belongs to a different fit")
+            raise ValueError("Rotated trait comparison belongs to a different fit")
         for route, values in item["values"].items():
             target = selected.setdefault(route, [])
             target.append([values["diagonal"], *values["pairs"], values["assignment"]])
@@ -189,7 +207,7 @@ def measure(week, name, check):
     for route, values in selected.items():
         a = np.asarray(values, float)
         if a.shape != (200, 7) or not np.isfinite(a).all():
-            raise ValueError("Incomplete rotated event statistics")
+            raise ValueError("Incomplete rotated trait statistics")
         bands[route] = dict(
             zip(
                 ["diagonal", *TRAITS, "assignment"],
@@ -199,10 +217,8 @@ def measure(week, name, check):
     return {
         "parentPin": parent_pin,
         "operatorPin": summary["operatorPin"],
-        "people": 2379,
-        "texts": 6600,
+        **sizes,
         "draws": 200,
-        "maxWorryScoreDifference": worst,
         "bands": bands,
         "limit": "Rotated heads retain their geometry and separate original encoders.",
     }

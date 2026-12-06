@@ -14,7 +14,7 @@ from w39_week41_trait_rotations import cpu_encoder
 from w39_week41_traits import NEEDS, TRAITS, summarize_routes
 
 
-def trait_panel(week, check):
+def panel_inputs(week, check):
     import op_trait_need as op
     from tompathy_engine.packs.trigger import TAGS
     from week_display_contract import GROUPS
@@ -54,7 +54,7 @@ def trait_panel(week, check):
     meta = lane.read(manifest)
     if meta["tp20SourcePin"] != raw_pin:
         raise ValueError("Traits and Q62 turns come from different releases")
-    worry, head_pin = turn_worry(week, roles, meta, folder, check)
+    worry, worry_x, ww, wb, head_pin = turn_worry(week, roles, meta, folder, check)
     marks = np.column_stack(
         [
             *(
@@ -66,6 +66,22 @@ def trait_panel(week, check):
     )
     if marks.shape != (11919, 5) or not np.isfinite(marks).all():
         raise ValueError("Incomplete turn readings")
+    pins = {
+        "operatorPin": test["sha256"],
+        "sourcePin": raw_pin,
+        "turnManifestPin": lane.pin(manifest),
+        "turnVectorReceiptPin": lane.pin(folder / "Q62-source/done.json"),
+        "tagHeadPin": lane.pin(tags),
+        "worryHeadPin": head_pin,
+        "worryRegistration": REG,
+    }
+    return data, who, traits, marks, worry_x, ww, wb, pins
+
+
+def trait_panel(week, check):
+    import op_trait_need as op
+
+    data, who, traits, marks, _, _, _, pins = panel_inputs(week, check)
     result = op.run(
         data["x"],
         who,
@@ -79,13 +95,7 @@ def trait_panel(week, check):
         need_names=NEEDS,
     )
     return {
-        "operatorPin": test["sha256"],
-        "sourcePin": raw_pin,
-        "turnManifestPin": lane.pin(manifest),
-        "turnVectorReceiptPin": lane.pin(folder / "Q62-source/done.json"),
-        "tagHeadPin": lane.pin(tags),
-        "worryHeadPin": head_pin,
-        "worryRegistration": REG,
+        **pins,
         "people": None,
         "dialogueRoles": len(traits),
         "dialogues": 1030,
@@ -123,7 +133,7 @@ def turn_worry(week, roles, meta, folder, check):
     cache = week / "week41/rotation-inputs/worry-negotiation"
     cache.mkdir(parents=True, exist_ok=True)
     encode = None
-    values = []
+    scores, values = [], []
     for start in range(0, len(roles), 100):
         check()
         batch = turns[start : start + 100]
@@ -146,5 +156,13 @@ def turn_worry(week, roles, meta, folder, check):
                 z["x"].shape,
             ) != (start, meta["sha256"], REG, (len(batch), weights.shape[1])):
                 raise ValueError("Changed cached worry input or model")
-            values.append((z["x"] @ weights.T + bias).ravel())
-    return np.concatenate(values), pins["worry.npz"]
+            x = z["x"]
+            values.append(x)
+            scores.append((x @ weights.T + bias).ravel())
+    return (
+        np.concatenate(scores),
+        np.concatenate(values),
+        weights,
+        bias,
+        pins["worry.npz"],
+    )

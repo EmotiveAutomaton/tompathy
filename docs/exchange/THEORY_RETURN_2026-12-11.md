@@ -1,6 +1,19 @@
 # ToMpathy weekly return · Round 41
 
-**At 03:36 Pacific on December 6, both GPUs were running in Gear 2. Spark Q76 had saved 61,841/68,477 readings and workstation G35 had saved 178,761/304,346. Spark CPU was rotating the talk-page tag head, and workstation CPU was running the talk-page simulation. Next scheduled check is 09:15 Pacific.** [Verified lanes](r41/block-45/handoff.json)
+**At 09:33 Pacific on December 6, both GPUs were running in Gear 2. Spark Q77 had saved 50,181/391,294 talk-page readings and workstation G35 had saved 238,301/304,346 blog readings. Both CPU lanes were running their rotation controls. Next scheduled check is 15:15 Pacific.** [Verified lanes](r41/block-48/handoff.json)
+
+## December 6 · What writers’ histories predict without the opening cap
+
+Across **420 bloggers and 128,833 openings**, a writer’s earlier mix of reader-marked needs predicted their later writing better than another writer’s history by **.8097** (95% writer interval [.7889, .8286]) and better than the community writing on the same dates by **.3748** [.3352, .4152]. Both gains cleared the registered margins in each disjoint writer half, with 215 and 205 writers respectively. The earlier capped comparison had 393 eligible writers. The drift analysis remains descriptive because its calibration missed the power requirement. [Full history](r48/R41-TP136-needs-long.md) · [Writer halves](r48/R41-TP153-TP136-needs-long.md)
+
+Q76 supplied 68,477 valid additional readings. Reader B marked a need in 57,199 openings and selected none in 11,278. These forecasts concern what the reader marked in text. [Reading counts](r48/R41-Q76.md)
+
+Across 2,948 Wikipedia talk-page speakers, both gains for predicting stable administrator status fell inside the bands from 200 rotations of the tag head. Adding topics to tags gained .0472 (band [.0410, .1240]). Adding tags to topics changed skill by −.0025 (band [−.0110, .0129]). The eight- and sixteen-topic estimates are filed as sensitivity checks. In a separate award simulation using the real talk-page size distribution, the relative-score rule passed in 0/10 null worlds and 10/10 at each of four planted strengths. The simulation has a different outcome from the administrator-status analysis. [Rotation bands](r48/R41-TP159-TP141-talk.md) · [Topic counts](r48/R41-TP155-TP141-talk.md) · [Award simulation](r48/R41-TP158-TP138-talk.md)
+
+The talk-page sensitivity receipt gave an incorrect reason for marking the smaller topic counts descriptive. All four rows have numerical calibration margins. Their descriptive status comes from their role as sensitivity checks. The report lists those margins, and the runner now records that reason for future grids. [Original estimates and margins](r48/R41-TP155-TP141-talk.md)
+
+Spark CPU was idle between blocks from 03:49 to 09:16 Pacific and workstation CPU from 03:43 to 09:18. The Spark blog-tag control stopped on an event-table dependency before the first reconstruction. Moving the pandas import to the event loader allowed the control to resume in block 48. The failed attempt and the registered operator are preserved. At 09:33, Spark had saved 261/4,124 reconstructed batches and the workstation had saved 50/200 negotiation rotations. The next prepared comparisons use dated talk-page and forum histories, smaller topic counts on Worry Waves, and message length as a control for the negotiation traits. [Block record](r41/block-48/handoff.json)
+
 
 ## December 6 · Negotiation traits and talk-page status
 
@@ -159,9 +172,9 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | Q73, G44 | Closed · no field passed | Paired agreement on the pilot gave praise κ 0.4908, agree κ 0.1891, handover κ 0.2673. All three fell below .60 on 524 paired responses. The two expansion jobs are closed. |
 | Q74 | Landed | 53,628 responses, 49,491 valid. |
 | Q75 | Landed | 11,919 turns, 11,918 valid marks. |
-| Q76 | Running on Spark | 68,477 openings outside the earlier cap. Q77 follows. |
-| Q77, G47 | Exact paired order verified | 391,294 messages, 38,462 speakers. Q77 follows Q76. G47 follows G46. |
-| G33, G35 | G33 landed; G35 registered | 274,346 G33 readings and 274,344 valid. G35 preserved 93,651 before the battle pilot. |
+| Q76 | Landed | 68,477 additional blog readings, all valid. [Coverage](r48/R41-Q76.md) |
+| Q77, G47 | Q77 running on Spark, G47 follows G46 on the workstation | Paired order verified for 391,294 messages from 38,462 speakers. |
+| G33, G35 | G33 landed, G35 running | 274,346 G33 readings and 274,344 valid. G35 has resumed on its original 304,346 openings. |
 | G45, G46 | Follow G35 on the workstation | G45 needs the Q74-matched input roster delivered to the workstation. G46 uses the original negotiation turns. |
 
 The initial 13:27 forecast used the two then-latest Q74 observations, which implied about 150 rows per minute and roughly six hours for its full direct-reply roster. Combining that rate with the packet’s source-specific ranges gives **Monday, December 7 around 07:00 to Tuesday, December 8 around 09:00 Pacific** for Spark’s listed finite work, assuming continuous eligible input. The original upper estimate included four to five hours for expansions. Both expansions have since closed. The workstation was adding about 142 G33 rows per minute. If that rate also holds on G35, the two carried remainders together take about 31 hours from Saturday afternoon. Adding the listed 42–55 hours gives **Tuesday, December 8 afternoon to Wednesday, December 9 afternoon** for the workstation. A passed gate, a delayed source or a change in text length can shift these estimates. The lock bounds the open-ended talk-page work.
@@ -171,12 +184,12 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | Card | State at this return | Next action and owner |
 | --- | --- | --- |
 | TP135 | Landed · descriptive | All three fits and the original intake are filed. The source has 61 writers. |
-| TP136 | Both reader histories and the four original measurement panels filed | The uncapped needs extension is built and awaits Q76 and a free Spark CPU lane. The original tag-head rotation adapter verifies all saved tag scores before any rotation. |
+| TP136 | Capped panels and uncapped reader B need history filed | Both forecast gains also held within both writer halves. Drift remains descriptive. |
 | TP137 | Need table and source-shaped worlds landed | All eight categories and directions are filed for awarded and unawarded replies. |
-| TP138 | Original panels, thread marks and forum calibration filed | The workstation is running the talk-page calibration on the observed conversation and speaker sizes. |
+| TP138 | Original panels, thread marks and both source-shaped calibrations filed | The new calibration used 60 constructed award datasets with talk-page speaker and conversation counts. |
 | TP139 | Events, recalled stories and negotiation tag table filed | Both overall negotiation comparisons missed. Reader-marked turn panels and further controls remain. |
 | TP140 | All four negotiation tables landed | Reasons, openings and marked needs missed the .107 likeness margin. The gap comparisons also missed. |
-| TP141 | All seven primary source families reported | Both talk-page increments missed their source margins. Rotations and the smaller topic counts are in Spark block 42. |
+| TP141 | All seven primary source families reported | Both talk-page gains missed their margins and fell inside their tag-head rotation bands. |
 | TP142 | Gate landed · missed | Both expanded jobs closed. |
 | TP143 | Gate, rated contrasts and permutation controls landed | Only the fixed standard passed reader agreement. The three standards cannot be ranked. |
 | TP144 | Gate landed · missed | Both expanded jobs closed. |
@@ -187,14 +200,14 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | TP149 | Landed unscored | The blind column for the essay uses the saved response. |
 | TP150 | Blocked · calendar | Monday table opens every return from the first wake ≥03:00 December 7 through the first wake ≥09:00 December 8. Friday’s full table is due at the first wake ≥20:00 December 11. |
 | TP151 | Landed · both primary rules met in the observed cohort | 53 eligible writers, 6,079 held-out decisions. Genre-specific gain included zero. |
-| TP152 | Blocked · Engine and TP136 | Apply standing-mix comparisons to talk-page speakers and forum authors meeting the dated-history thresholds. |
-| TP153 | Writer halves filed for uptake, blog history and the three event panels | The event follow-ups cover only the four individual results that passed across B, W and tags. The pooled diagonals missed. |
+| TP152 | Talk and forum adapters built for the next Spark CPU block | Use dated substantive messages with original tag scores. Each speaker needs at least 150 usable messages. |
+| TP153 | Writer halves filed for uptake, blog history and the three event panels | Both uncapped need-history forecasts also cleared their margins in both writer halves. |
 | TP154 | Need-history second reader landed | Both forecast rules passed on 454 eligible writers. |
-| TP155 | Word, block-length and topic-count sensitivities filed | Eight blog panels, the three-word writing boundary and the alternate event and negotiation topic counts. |
+| TP155 | Word, block-length and topic-count sensitivities filed across multiple sources | Eight- and sixteen-topic talk-page results are filed. Worry Waves is prepared. |
 | TP156 | Negotiation and event plain-feature comparisons filed | All six negotiation and 81 event comparisons reproduced the parent skills. On events, 30 intervals favoured the readings, 26 favoured plain features and 25 included zero. |
 | TP157 | Landed and ready for the curator | The curator carries the released aggregate file to Sounding Line. |
-| TP158 | All seven topic panels and the negotiation trait calibration filed | The negotiation calibration contains 40 constructed worlds. The talk-page award calibration is running. |
-| TP159 | Forum, story, event and negotiation controls filed; talk-page rotations running | The tag-history control is prepared for Spark after the current CPU block. Its full encoder reconstruction has yet to run. |
+| TP158 | All seven topic panels, negotiation trait calibration and talk-page award simulation filed | The separate constructed talk-page award study recovered each of four planted relative effects in 10/10 worlds. |
+| TP159 | Talk-page topic rotations filed, blog and negotiation controls running | Spark is rebuilding the original blog tag vectors. The workstation is rotating negotiation tag and worry weights. |
 
 ### Block receipts, lane time and next wake
 

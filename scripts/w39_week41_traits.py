@@ -6,7 +6,6 @@ from contextlib import chdir
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
 import word_table_lane as lane
 from rapid_gpu import require_pin
 
@@ -21,6 +20,7 @@ NEEDS = ["Competence", "Respect", "Belonging", "Meaning", "Stress"]
 
 
 def inputs(week, kind, check, *, writer_split=False):
+    import pandas as pd
     from day_need import NEEDS as MARKS
     from rapid_inputs import key
     from rapid_outside import (

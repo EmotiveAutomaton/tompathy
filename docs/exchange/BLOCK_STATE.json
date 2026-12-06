@@ -18,52 +18,56 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-45/handoff.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-45/handoff.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-48/handoff.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-48/handoff.json",
     "currentLanes": {
       "spark_gpu": {
         "block": 30,
-        "unit": "Q76",
-        "next": [
-          "Q77"
-        ],
+        "unit": "Q77",
         "progress": {
-          "at": "2026-12-06T11:36:20.340641+00:00",
+          "at": "2026-12-06T17:33:36.834506+00:00",
           "residentBytes": 21392869292,
-          "rows": 61841,
-          "total": 68477,
-          "valid": 61841
+          "rows": 50181,
+          "total": 391294,
+          "valid": 49898
         },
-        "observedAt": "2026-12-06T11:36:29.114014+00:00"
+        "observedAt": "2026-12-06T17:33:37.657978+00:00",
+        "next": []
       },
       "workstation_gpu": {
         "block": 31,
         "unit": "G35",
-        "next": [],
         "progress": {
-          "at": "2026-12-06T11:36:22.776573+00:00",
+          "at": "2026-12-06T17:33:36.198444+00:00",
           "residentBytes": 5994383931,
-          "rows": 178761,
+          "rows": 238301,
           "total": 304346,
-          "valid": 178761
+          "valid": 238301
         },
-        "observedAt": "2026-12-06T11:36:29.114014+00:00"
+        "observedAt": "2026-12-06T17:33:37.657978+00:00",
+        "next": []
       },
       "spark_cpu": {
-        "block": 42,
-        "unit": "TP159-TP141-talk",
-        "next": [
-          "TP155-TP141-talk"
-        ],
-        "progress": {},
-        "observedAt": "2026-12-06T11:36:29.114014+00:00"
+        "block": 48,
+        "unit": "TP159-TP136-tags",
+        "progress": {
+          "encoderBatchesSaved": 261,
+          "originalBatches": 4124,
+          "rotationsSaved": 0,
+          "plannedRotations": 200
+        },
+        "observedAt": "2026-12-06T17:33:37.657978+00:00",
+        "next": []
       },
       "workstation_cpu": {
-        "block": 45,
-        "unit": "TP158-TP138-talk",
-        "next": [],
-        "progress": {},
-        "observedAt": "2026-12-06T11:36:29.114014+00:00"
+        "block": 47,
+        "unit": "TP159-TP139-negotiation-tags",
+        "progress": {
+          "rotationsSaved": 50,
+          "plannedRotations": 200
+        },
+        "observedAt": "2026-12-06T17:33:37.657978+00:00",
+        "next": []
       }
     },
     "arms": {
@@ -381,11 +385,32 @@
         "queues": {
           "workstation_cpu": "3aa98779c43044d8a780a576916da27c3c781011435e11df442e2931be91b3ed"
         }
+      },
+      "block-46": {
+        "path": "docs/exchange/r41/block-46/armed.json",
+        "sha256": "565f434cf26eca2cf35348f264ccdb0be3e3868b248dfe3729edf8abe5d26b1a",
+        "queues": {
+          "spark_cpu": "70e22257a201a90ec751ccc65595171998306200aeb90dfa9e9056672c8c99e4"
+        }
+      },
+      "block-47": {
+        "path": "docs/exchange/r41/block-47/armed.json",
+        "sha256": "f1f4c1bfd02115ceb1d6c69fe816d88cbe52064905acb5eac3613904ba011b0f",
+        "queues": {
+          "workstation_cpu": "4e2423503464d10dd66e611b85b8b9e9dfa05a9abedb9ad8cce4adf6d5d174b4"
+        }
+      },
+      "block-48": {
+        "path": "docs/exchange/r41/block-48/armed.json",
+        "sha256": "232ce268ba17ce036c6f0f44e6f7ee90ad28c02a52bb438facb43c00f7094a0e",
+        "queues": {
+          "spark_cpu": "9f2988fd742f21179c7fa241b730ca70aec436f564f817e8a82bc7526ff091ca"
+        }
       }
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-06T09:15:00-08:00",
+    "nextWakePacific": "2026-12-06T15:15:00-08:00",
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",

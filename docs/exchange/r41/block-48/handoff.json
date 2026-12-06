@@ -1,0 +1,293 @@
+{
+  "openingUTC": "2026-12-06T17:16:33.538232+00:00",
+  "observedUTC": "2026-12-06T17:33:37.657978+00:00",
+  "nextScheduledPacific": "2026-12-06T15:15:00-08:00",
+  "currentLanes": {
+    "spark_gpu": {
+      "block": 30,
+      "unit": "Q77",
+      "progress": {
+        "at": "2026-12-06T17:33:36.834506+00:00",
+        "residentBytes": 21392869292,
+        "rows": 50181,
+        "total": 391294,
+        "valid": 49898
+      },
+      "observedAt": "2026-12-06T17:33:37.657978+00:00",
+      "next": []
+    },
+    "workstation_gpu": {
+      "block": 31,
+      "unit": "G35",
+      "progress": {
+        "at": "2026-12-06T17:33:36.198444+00:00",
+        "residentBytes": 5994383931,
+        "rows": 238301,
+        "total": 304346,
+        "valid": 238301
+      },
+      "observedAt": "2026-12-06T17:33:37.657978+00:00",
+      "next": []
+    },
+    "spark_cpu": {
+      "block": 48,
+      "unit": "TP159-TP136-tags",
+      "progress": {
+        "encoderBatchesSaved": 261,
+        "originalBatches": 4124,
+        "rotationsSaved": 0,
+        "plannedRotations": 200
+      },
+      "observedAt": "2026-12-06T17:33:37.657978+00:00",
+      "next": []
+    },
+    "workstation_cpu": {
+      "block": 47,
+      "unit": "TP159-TP139-negotiation-tags",
+      "progress": {
+        "rotationsSaved": 50,
+        "plannedRotations": 200
+      },
+      "observedAt": "2026-12-06T17:33:37.657978+00:00",
+      "next": []
+    }
+  },
+  "blocks": {
+    "30": {
+      "spark_gpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "Q72": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:12:32.731428+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:12:31.741685+00:00",
+              "residentBytes": 21392869292,
+              "rows": 600,
+              "total": 600,
+              "valid": 524
+            }
+          },
+          "Q75": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:54:15.175142+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:54:14.370101+00:00",
+              "residentBytes": 21392869292,
+              "rows": 11919,
+              "total": 11919,
+              "valid": 11918
+            }
+          },
+          "Q76": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T12:23:00.631388+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T12:23:00.188373+00:00",
+              "residentBytes": 21392869292,
+              "rows": 68477,
+              "total": 68477,
+              "valid": 68477
+            }
+          },
+          "Q77": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-06T17:33:36.834506+00:00",
+              "residentBytes": 21392869292,
+              "rows": 50181,
+              "total": 391294,
+              "valid": 49898
+            }
+          }
+        }
+      }
+    },
+    "42": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP141-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T11:27:21.338235+00:00",
+            "nativeExited": true
+          },
+          "TP155-TP141-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T11:49:28.724024+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP141-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T11:38:02.523326+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "46": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP136-needs-long": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T17:17:16.214894+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP136-tags": {
+            "state": "failed",
+            "exit": 1,
+            "ended": "2026-12-06T17:17:17.242377+00:00",
+            "nativeExited": true,
+            "reason": "Worker exit 1"
+          }
+        }
+      }
+    },
+    "48": {
+      "spark_cpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "TP153-TP136-needs-long": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T17:21:25.919431+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP136-tags": {
+            "state": "running",
+            "workerNative": true,
+            "progress": {
+              "encoderBatchesSaved": 261,
+              "originalBatches": 4124,
+              "rotationsSaved": 0,
+              "plannedRotations": 200
+            }
+          }
+        }
+      }
+    },
+    "31": {
+      "workstation_gpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "G35": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-06T17:33:36.198444+00:00",
+              "residentBytes": 5994383931,
+              "rows": 238301,
+              "total": 304346,
+              "valid": 238301
+            }
+          },
+          "G43": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:11:16.226112+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:11:15.488918+00:00",
+              "residentBytes": 5994383931,
+              "rows": 600,
+              "total": 600,
+              "valid": 524
+            }
+          }
+        }
+      }
+    },
+    "45": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP158-TP138-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T11:43:41.072687+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "47": {
+      "workstation_cpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "TP159-TP139-negotiation-tags": {
+            "state": "running",
+            "workerNative": true,
+            "progress": {
+              "rotationsSaved": 50,
+              "plannedRotations": 200
+            }
+          }
+        }
+      }
+    }
+  },
+  "newAggregateUnits": [
+    "Q76",
+    "TP159-TP141-talk",
+    "TP155-TP141-talk",
+    "TP158-TP138-talk",
+    "TP136-needs-long",
+    "TP153-TP136-needs-long"
+  ],
+  "carriedAggregateUnits": [],
+  "repairs": {
+    "TP159-TP136-tags": "The Spark blog-tag control stopped on an event-table dependency before the first reconstruction. Moving the pandas import to the event loader allowed the control to resume in block 48. The failed attempt and the registered operator are preserved."
+  },
+  "idleIntervalsPacific": {
+    "sparkCpu": [
+      "2026-12-06T03:49:28-08:00",
+      "2026-12-06T09:16:47-08:00"
+    ],
+    "workstationCpu": [
+      "2026-12-06T03:43:41-08:00",
+      "2026-12-06T09:18:08-08:00"
+    ],
+    "sparkCpuRepair": [
+      "2026-12-06T09:17:17-08:00",
+      "2026-12-06T09:21:10-08:00"
+    ]
+  },
+  "preparedAfterCurrentBlocks": {
+    "spark_cpu": [
+      "TP155-TP141-waves",
+      "TP152-talk",
+      "TP152-forum"
+    ],
+    "workstation_cpu": [
+      "TP156-TP139-negotiation-tags"
+    ]
+  },
+  "round40Close": "docs/exchange/r40/closing-2026-12-05.json"
+}

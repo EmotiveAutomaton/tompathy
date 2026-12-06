@@ -6,10 +6,18 @@ import word_table_lane as lane
 def work(week, name, check):
     out = week / "cards" / name
     out.mkdir(exist_ok=True, parents=True)
+    if name in ("TP152-talk", "TP152-forum"):
+        from w39_week41_public_histories import measure
+
+        return measure(week, name, check)
     if name == "TP147-atlases":
         from w39_week41_money import atlases
 
         return atlases(week, check)
+    if name == "TP156-TP139-negotiation-tags":
+        from w39_week41_plain import negotiation_traits
+
+        return negotiation_traits(week, check)
     if name == "TP156-TP141-events":
         from w39_week41_plain import events
 
@@ -102,7 +110,7 @@ def work(week, name, check):
         from w39_week41_story_traits import measure
 
         return measure(week, check)
-    if name.startswith("TP159-TP139-events-"):
+    if name.startswith("TP159-TP139-events-") or name == "TP159-TP139-negotiation-tags":
         from w39_week41_trait_rotations import measure
 
         return measure(week, name, check)
@@ -158,6 +166,7 @@ def work(week, name, check):
         "TP141-support",
         "TP159-TP141-support",
         "TP141-waves",
+        "TP155-TP141-waves",
         "TP159-TP141-waves",
         "TP141-events",
         "TP159-TP141-events",
