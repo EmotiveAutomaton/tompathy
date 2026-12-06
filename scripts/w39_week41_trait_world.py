@@ -11,23 +11,37 @@ from rapid_gpu import require_pin
 def measure(week, unit, check):
     import op_trait_need as op
 
-    events = unit.endswith("-events")
-    source = week / (
-        "cards/TP139-events-tags/result.json"
-        if events
-        else "week41/verified/19/TP139-stories.json"
+    slug = unit.rsplit("-", 1)[1]
+    source = (
+        week
+        / {
+            "events": "cards/TP139-events-tags/result.json",
+            "stories": "week41/verified/19/TP139-stories.json",
+            "negotiation": "cards/TP141-negotiation/result.json",
+        }[slug]
     )
     observed = lane.read(source)
-    n, texts = (
-        (observed["people"], observed["texts"])
-        if events
-        else (observed["eligibleChangedWriters"], observed["eligibleChangedSentences"])
-    )
-    shape = (n, round(texts / n), 16)
+    if slug == "stories":
+        n, texts = (
+            observed["eligibleChangedWriters"],
+            observed["eligibleChangedSentences"],
+        )
+    else:
+        n = observed["dialogueRoles"] if slug == "negotiation" else observed["people"]
+        texts = observed["texts"]
     script = week / "bundle41/pf_trait_need.py"
     test = lane.read(week / "week41/selftests/trait_need.json")
     require_pin(Path(op.__file__), test["sha256"])
-    if not test["passed"] or observed["operatorPin"] != test["sha256"]:
+    if slug == "negotiation" and (n, texts, observed["dialogues"]) != (
+        2060,
+        11919,
+        1030,
+    ):
+        raise ValueError("Negotiation role roster differs")
+    shape = (n, round(texts / n), 16)
+    if not test["passed"] or (
+        slug != "negotiation" and observed["operatorPin"] != test["sha256"]
+    ):
         raise ValueError("Unbound parent or operator")
     spec = importlib.util.spec_from_file_location("source_trait_world", script)
     sim = importlib.util.module_from_spec(spec)
@@ -108,9 +122,15 @@ def measure(week, unit, check):
             )
     return {
         "pins": pins,
-        "peopleInSource": n,
+        "peopleInSource": None if slug == "negotiation" else n,
+        **({"dialogueRolesInSource": n} if slug == "negotiation" else {}),
         "observedTexts": texts,
         "shape": list(shape),
         "rows": rows,
-        "shapeEdit": "The supplied open EVENTS branch keeps its cells, original cell indices, five replications, seed rule, two routes, five synthetic traits and verdict rules. Only writer count and rounded mean texts per writer change. A single observed trait cannot verify a five-trait pairing.",
+        "shapeEdit": "The supplied open EVENTS branch keeps its cells, original cell indices, five replications, seed rule, two routes, five synthetic traits and verdict rules. Only writer count and rounded mean texts per writer change."
+        + (
+            " The negotiation sample counts dialogue roles and can include a person more than once."
+            if slug == "negotiation"
+            else " A single observed trait cannot verify a five-trait pairing."
+        ),
     }

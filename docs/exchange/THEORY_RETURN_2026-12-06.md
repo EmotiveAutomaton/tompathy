@@ -1,5 +1,9 @@
 # ToMpathy two-day return · Round 40
 
+## After the cutoff · December 6 story controls
+
+The product model came within the registered .0013 margin of the unrestricted fit in **17–42 of 200 shuffles** across eligible A-to-B comparisons and **13–27 of 200** in B-to-A. Eleven of 18 comparisons in the first direction and seven of 12 in the reverse exceeded 20 passes. Both directions reused the same disjoint writer halves. Those frequent passes limit what matching the unrestricted fit establishes. The TP132 follow-up is complete. The TP128 topic adjustment and rotations remain outstanding. [A to B](r48/R40-TP132-tag-halves-atob.md) · [B to A](r48/R40-TP132-tag-halves-btoa.md)
+
 ## TP130 · 48-hour closing table
 
 First eligible wake **December 5 at 21:18 Pacific**. The registered 48 hours ended at 20:06:19. All 42 rows are accounted for. Coverage counts have no sampling interval. Card rows give a main estimate or count, with all source-specific intervals and controls linked. [Hashed evidence index](r40/closing-2026-12-05.json)

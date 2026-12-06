@@ -12,11 +12,11 @@ from w39_week41_calendar import TIMING
 from w39_week41_setpoint import chronological, features, monthly_others
 
 
-def measure(week, check):
+def measure(week, check, kind="channels"):
     import op_setpoint as op
     import week_spark as fit
 
-    parent = week / "cards/TP136-channels/result.json"
+    parent = week / "cards" / ("TP136-" + kind) / "result.json"
     observed = lane.read(parent)
     require_pin(Path(op.__file__), observed["sourcePins"]["operator"])
     test = lane.read(week / "week41/selftests/setpoint.json")
@@ -26,18 +26,30 @@ def measure(week, check):
         or observed["sourcePins"]["timing"] != TIMING
     ):
         raise ValueError("Unverified parent")
-    ids, x, source = features(week, "vectors", check)
-    keys, real, _ = features(week, "channels", check)
-    if ids != keys or observed["sourcePins"]["pack"] != source:
-        raise ValueError("Channel parent and vector roster differ")
-    theta = pride()
-    file = fit.MODELS / "channels.npz"
-    with np.load(file, allow_pickle=False) as d:
-        active = np.arange(9)[d["active"]]
-        weights = np.vstack((d["parameters"][:-1].T, theta[:-1]))
-        bias = np.r_[d["parameters"][-1], theta[-1]]
-        constants = np.r_[d["constants"], 0.0]
-    active = np.r_[active, 9]
+    if kind == "tags":
+        from w39_week41_blog_tag_vectors import recover
+
+        ids, x, weights, bias, worst = recover(week, fit.MODELS, check)
+        keys, real, source = features(week, "tags", check)
+        if ids != keys or observed["sourcePins"]["pack"] != source:
+            raise ValueError("Tag parent and registered opening roster differ")
+        active = np.arange(len(weights))
+        constants = np.zeros(len(weights))
+    elif kind == "channels":
+        ids, x, source = features(week, "vectors", check)
+        keys, real, _ = features(week, kind, check)
+        if ids != keys or observed["sourcePins"]["pack"] != source:
+            raise ValueError("Channel parent and vector roster differ")
+        theta = pride()
+        file = fit.MODELS / "channels.npz"
+        with np.load(file, allow_pickle=False) as d:
+            active = np.arange(9)[d["active"]]
+            weights = np.vstack((d["parameters"][:-1].T, theta[:-1]))
+            bias = np.r_[d["parameters"][-1], theta[-1]]
+            constants = np.r_[d["constants"], 0.0]
+        active = np.r_[active, 9]
+    else:
+        raise ValueError("Unexpected setpoint rotation")
     order, people, day, month = chronological(week, ids)
     x = x[order].astype(np.float64)
 
@@ -47,12 +59,12 @@ def measure(week, check):
         return y
 
     if not np.allclose(scores(weights), real[order], rtol=0, atol=1e-5):
-        raise ValueError("Saved ten channel outputs failed reconstruction")
+        raise ValueError("Saved head outputs failed reconstruction")
     keep = np.bincount(people)[people] >= 150
     seq = np.arange(len(people))
     if int(keep.sum()) != observed["eligibleOpenings"]:
         raise ValueError("Eligible opening count differs")
-    out = week / "cards/TP159-TP136-channels"
+    out = week / "cards" / ("TP159-TP136-" + kind)
     parent_pin = lane.pin(parent)
     values = []
     for i in range(200):
@@ -111,5 +123,12 @@ def measure(week, check):
         "statistics": summary,
         "rows": len(people),
         "eligibleWriters": observed["eligibleWriters"],
-        "limit": "The same orthogonal rotation acts on the active channel directions, including PRIDE. Constant columns and biases are retained. A statistic missing on any draw has no full 200-draw band.",
+        **(
+            {"maxTagDifference": worst, "uniqueReconstructed": 124171}
+            if kind == "tags"
+            else {}
+        ),
+        "limit": "The 19 tag heads were rotated together after reproducing the original outputs on the matched tag encoder. An incomplete draw series cannot provide a band."
+        if kind == "tags"
+        else "The same orthogonal rotation acts on the active channel directions, including PRIDE. Constant columns and biases are retained. A statistic missing on any draw has no full 200-draw band.",
     }

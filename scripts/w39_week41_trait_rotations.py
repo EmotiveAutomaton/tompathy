@@ -14,6 +14,47 @@ from w39_leg40_vectors import save_batch
 from w39_week41_traits import NEEDS, TRAITS, inputs
 
 
+def cpu_encoder(encoder, check):
+    import torch
+    from transformers import AutoModel, AutoTokenizer
+
+    torch.set_num_threads(2)
+    tokenizer = AutoTokenizer.from_pretrained(
+        encoder, local_files_only=True, trust_remote_code=False
+    )
+    model = (
+        AutoModel.from_pretrained(
+            encoder,
+            local_files_only=True,
+            trust_remote_code=False,
+            torch_dtype=torch.float32,
+            attn_implementation="eager",
+        )
+        .to("cpu")
+        .eval()
+    )
+
+    def encode(texts):
+        piece = []
+        with torch.inference_mode():
+            for j in range(0, len(texts), 32):
+                check()
+                tokens = tokenizer(
+                    texts[j : j + 32],
+                    max_length=128,
+                    padding=True,
+                    truncation=True,
+                    return_tensors="pt",
+                )
+                hidden = model(**tokens).last_hidden_state
+                piece.append(
+                    lane.core.pooled(hidden, tokens.attention_mask, torch).numpy()
+                )
+        return np.concatenate(piece)
+
+    return encode
+
+
 def worry_vectors(week, models, expected, check):
     from rapid_outside import REG as RAPID_REGISTER
     from w39_frozen import REG
@@ -43,11 +84,7 @@ def worry_vectors(week, models, expected, check):
     cache.mkdir(parents=True, exist_ok=True)
     with np.load(models / "worry.npz", allow_pickle=False) as d:
         weights, bias = d["weights"].reshape(1, -1), d["bias"].reshape(-1)
-    import torch
-    from transformers import AutoModel, AutoTokenizer
-
-    torch.set_num_threads(2)
-    tokenizer = model = None
+    encode = None
     chunks = []
     worst = 0.0
     for i in range(0, len(ids), 100):
@@ -55,37 +92,10 @@ def worry_vectors(week, models, expected, check):
         keys = ids[i : i + 100]
         file = cache / f"from-{i:05}.npz"
         if not file.exists():
-            if model is None:
-                tokenizer = AutoTokenizer.from_pretrained(
-                    encoder, local_files_only=True, trust_remote_code=False
-                )
-                model = (
-                    AutoModel.from_pretrained(
-                        encoder,
-                        local_files_only=True,
-                        trust_remote_code=False,
-                        torch_dtype=torch.float32,
-                        attn_implementation="eager",
-                    )
-                    .to("cpu")
-                    .eval()
-                )
-            piece = []
-            with torch.inference_mode():
-                for j in range(0, len(keys), 32):
-                    check()
-                    tokens = tokenizer(
-                        [rows[k] for k in keys[j : j + 32]],
-                        max_length=128,
-                        padding=True,
-                        truncation=True,
-                        return_tensors="pt",
-                    )
-                    hidden = model(**tokens).last_hidden_state
-                    piece.append(
-                        lane.core.pooled(hidden, tokens.attention_mask, torch).numpy()
-                    )
-            save_batch(file, id=keys, x=np.concatenate(piece), source=np.asarray(REG))
+            if encode is None:
+                encode = cpu_encoder(encoder, check)
+            piece = encode([rows[k] for k in keys])
+            save_batch(file, id=keys, x=piece, source=np.asarray(REG))
         with np.load(file, allow_pickle=False) as d:
             if str(d["source"]) != REG or not np.array_equal(d["id"], keys):
                 raise ValueError("Changed saved worry-vector source")

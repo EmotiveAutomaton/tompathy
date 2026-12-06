@@ -276,6 +276,22 @@ def measure(week, name, check):
         trait_names=TRAITS,
         need_names=NEEDS,
     )
+    routes = summarize_routes(op, result)
+    check()
+    return {
+        **census,
+        "traits": TRAITS,
+        "needs": NEEDS,
+        "operatorPin": test["sha256"],
+        "void": result["void"],
+        "reason": result["reason"],
+        "routes": routes,
+        "rotationStatus": "Separate TP159 weight rotations outstanding.",
+        "limit": "A few feeling-elicited reports per writer provide a limited measure of her usual concerns.",
+    }
+
+
+def summarize_routes(op, result):
     routes = {}
     for route, margin in (("topic", 0.0341), ("direct", 0.0596)):
         panel = result.get(route)
@@ -302,15 +318,4 @@ def measure(week, name, check):
             for k in ("diagonal", "assignment", *(f"pair_{j}" for j in range(5)))
         }
         routes[route]["diagonalMargin"] = margin
-    check()
-    return {
-        **census,
-        "traits": TRAITS,
-        "needs": NEEDS,
-        "operatorPin": test["sha256"],
-        "void": result["void"],
-        "reason": result["reason"],
-        "routes": routes,
-        "rotationStatus": "Separate TP159 weight rotations outstanding.",
-        "limit": "A few feeling-elicited reports per writer provide a limited measure of her usual concerns.",
-    }
+    return routes

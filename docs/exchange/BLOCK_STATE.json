@@ -18,56 +18,52 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-41/handoff.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-41/handoff.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-45/handoff.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-45/handoff.json",
     "currentLanes": {
       "spark_gpu": {
         "block": 30,
         "unit": "Q76",
-        "observedAt": "2026-12-05T22:02:06.326151-08:00",
         "next": [
           "Q77"
         ],
         "progress": {
-          "at": "2026-12-06T06:02:01.148627+00:00",
+          "at": "2026-12-06T11:36:20.340641+00:00",
           "residentBytes": 21392869292,
-          "rows": 17341,
+          "rows": 61841,
           "total": 68477,
-          "valid": 17341
-        }
+          "valid": 61841
+        },
+        "observedAt": "2026-12-06T11:36:29.114014+00:00"
       },
       "workstation_gpu": {
         "block": 31,
         "unit": "G35",
-        "observedAt": "2026-12-05T22:02:06.326151-08:00",
         "next": [],
         "progress": {
-          "at": "2026-12-06T06:02:03.686185+00:00",
+          "at": "2026-12-06T11:36:22.776573+00:00",
           "residentBytes": 5994383931,
-          "rows": 123201,
+          "rows": 178761,
           "total": 304346,
-          "valid": 123201
-        }
-      },
-      "workstation_cpu": {
-        "block": 41,
-        "unit": null,
-        "observedAt": "2026-12-05T22:02:06.326151-08:00",
-        "next": [],
-        "released": true
+          "valid": 178761
+        },
+        "observedAt": "2026-12-06T11:36:29.114014+00:00"
       },
       "spark_cpu": {
-        "block": 37,
-        "unit": "TP132-tag-halves-atob",
-        "observedAt": "2026-12-05T22:02:06.326151-08:00",
+        "block": 42,
+        "unit": "TP159-TP141-talk",
         "next": [
-          "TP132-tag-halves-btoa"
+          "TP155-TP141-talk"
         ],
-        "progress": {
-          "completeShuffles": 24,
-          "testedCells": 17,
-          "totalShuffles": 200
-        }
+        "progress": {},
+        "observedAt": "2026-12-06T11:36:29.114014+00:00"
+      },
+      "workstation_cpu": {
+        "block": 45,
+        "unit": "TP158-TP138-talk",
+        "next": [],
+        "progress": {},
+        "observedAt": "2026-12-06T11:36:29.114014+00:00"
       }
     },
     "arms": {
@@ -357,11 +353,39 @@
         "queues": {
           "workstation_cpu": "9f544441aad615a6b923dccee43b6b594c808ee075ef17bf82d03c56f73cb571"
         }
+      },
+      "block-42": {
+        "path": "docs/exchange/r41/block-42/armed.json",
+        "sha256": "60a3134c63d30a0f701cd81ba8be91decdad854cbc1c8415c96b0cc5ce9fa29d",
+        "queues": {
+          "spark_cpu": "c4d0b682a38938542388029547904b4294735a8ffc79a45480356b7e8c48f5b3"
+        }
+      },
+      "block-43": {
+        "path": "docs/exchange/r41/block-43/armed.json",
+        "sha256": "b63c02444ad00ada6d871c83ffb472a03ef83bc9f9dc9f958d378892289f5972",
+        "queues": {
+          "workstation_cpu": "a646d379b4fee5d633c1cda12cf8a6b83b0d9b2e2c78f92beb2a828cc3c16558"
+        }
+      },
+      "block-44": {
+        "path": "docs/exchange/r41/block-44/armed.json",
+        "sha256": "4f164e03a95806af3dbff91f8eca40d4b355d504136ac69f48fdb4a3e245985a",
+        "queues": {
+          "workstation_cpu": "d58c5bf7cf65a26f3ae57450e0398ef4eefbe8ab3761209bb03bed3352afa9a2"
+        }
+      },
+      "block-45": {
+        "path": "docs/exchange/r41/block-45/armed.json",
+        "sha256": "ad7fd7d69f739a3156e4a0562865414dfb31172e1f58589213b5a2a35b85e417",
+        "queues": {
+          "workstation_cpu": "3aa98779c43044d8a780a576916da27c3c781011435e11df442e2931be91b3ed"
+        }
       }
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-06T03:15:00-08:00",
+    "nextWakePacific": "2026-12-06T09:15:00-08:00",
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",
@@ -454,12 +478,12 @@
       "armed": false,
       "supersedesUnarmed": 40
     },
-    "carryUpdate": "TP128-blog-plain and both TP132 tag halves are registered in Round 41 block 37. Closing coverage is fixed at the first eligible wake.",
+    "carryUpdate": "Both disjoint story-half TP132 controls completed after the cutoff. TP128 topic adjustment and rotations remain pending.",
     "closingTable": "docs/exchange/result-sheets/TP130.md",
     "closingTableData": "docs/exchange/r40/closing-2026-12-05.json",
     "closingPin": "5066e87913b5d6082b64ba86ebd3d9a37e24abb830723033eee5786f022c7390",
     "closingWakeUTC": "2026-12-06T05:18:29.204Z",
-    "latestCarryReport": "docs/exchange/r48/R40-TP128-blog-plain.md"
+    "latestCarryReport": "docs/exchange/r48/R40-TP132-tag-halves-btoa.md"
   },
   "week": "2026-11-29 through 2026-12-04",
   "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-11-29.md",

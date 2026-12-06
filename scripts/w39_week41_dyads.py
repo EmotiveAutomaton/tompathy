@@ -125,8 +125,6 @@ def turn_roles(week):
 
 
 def topic_inputs(week, check):
-    from rapid_head_check import HEAD
-    from scipy.special import expit
     from w39_leg40_negotiation import SATISFACTION
 
     roles, people = turn_roles(week)
@@ -144,6 +142,14 @@ def topic_inputs(week, check):
             )
     if len(targets) != 2060:
         raise ValueError("Negotiation outcomes and dialogue roles differ")
+    data, head = turn_vectors(week, roles, check)
+    return data, people, np.asarray(targets)[people], head
+
+
+def turn_vectors(week, roles, check):
+    from rapid_head_check import HEAD
+    from scipy.special import expit
+
     folder = week / "leg40/inputs/Q62-source"
     info = lane.read(folder / "done.json")
     dest = {name: [] for name in ("x", "needX", "tagLogits")}
@@ -160,7 +166,7 @@ def topic_inputs(week, check):
                 chunks.append(z[key])
             pos += n
     data = {k: np.concatenate(chunks) for k, chunks in dest.items()}
-    if pos != len(people) or not all(np.isfinite(v).all() for v in data.values()):
+    if pos != len(roles) or not all(np.isfinite(v).all() for v in data.values()):
         raise ValueError("Missing or nonfinite turn vectors")
     head = week.parent / "week-20261122/TP58-candidate-b/payload/models/tags.npz"
     require_pin(head, HEAD)
@@ -173,7 +179,7 @@ def topic_inputs(week, check):
         ):
             raise ValueError("Original turn logits differ from the saved tag head")
     data["tags"] = expit(data["tagLogits"])
-    return data, people, np.asarray(targets)[people], head
+    return data, head
 
 
 def measure(week, name, check):

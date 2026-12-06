@@ -39,6 +39,55 @@ def needs(week, check):
     return kept, np.eye(len(NEEDS))[code], Q45_PIN
 
 
+def full_history_needs(week, check):
+    """Bind the completed, disjoint Q45 and Q76 rosters before selecting marked rows."""
+    from w39_leg40_gpu import hash_ids
+    from w39_leg40_reader_roster import ordered_rows
+    from w39_week41_calendar import check_order
+
+    job = week / "jobs/Q76"
+    final = lane.read(job / "done.json")
+    binding = job / "input-binding.json"
+    require_pin(binding, final["sourceBinding"])
+    extra = check_order(week, roster(week), load(week)[0])
+    proof = final["arms"]["B-need"]
+    if (len(extra), hash_ids(extra), proof["rows"], final["rows"]) != (
+        68477,
+        lane.read(binding)["orderPin"],
+        68477,
+        68477,
+    ):
+        raise ValueError("Q76 terminal roster differs from the uncapped openings")
+    ids, values, capped_pin = needs(week, check)
+    codes = []
+    for expected, row in zip(
+        extra, ordered_rows(job / "B-need", proof, check, False), strict=True
+    ):
+        if row["id"] != expected:
+            raise ValueError("Q76 answer order differs")
+        answer = row["values"]
+        if answer is None:
+            continue
+        if validate(answer) is None:
+            raise ValueError("Invalid Q76 need mark")
+        if answer["need"] != "none":
+            ids.append(expected)
+            codes.append(NEEDS.index(answer["need"]))
+    if len(set(ids)) != len(ids):
+        raise ValueError("Duplicate marked opening in the full-history panel")
+    return (
+        ids,
+        np.vstack((values, np.eye(len(NEEDS))[np.asarray(codes, dtype=int)])),
+        {
+            "Q45": capped_pin,
+            "Q76": lane.pin(job / "done.json"),
+            "extraOrder": hash_ids(extra),
+            "extraValid": proof["valid"],
+            "extraMarked": len(codes),
+        },
+    )
+
+
 def second_reader_needs(week, check):
     import gzip
 
@@ -160,6 +209,7 @@ def measure(week, unit, check):
     halves = unit.startswith("TP153-")
     parent = unit.removeprefix("TP153-")
     second = parent == "TP154-TP136-needs-W"
+    full = parent == "TP136-needs-long"
     grid = unit.startswith("TP155-TP136-")
     if grid:
         name, stretch = unit.removeprefix("TP155-TP136-").rsplit("-", 1)
@@ -167,7 +217,7 @@ def measure(week, unit, check):
         if block not in (5, 20):
             raise ValueError("Unregistered stretch")
     else:
-        name = "needs" if second else parent.removeprefix("TP136-")
+        name = "needs" if second or full else parent.removeprefix("TP136-")
         block = 10
     test = lane.read(week / "week41/selftests/setpoint.json")
     require_pin(Path(op.__file__), test["sha256"])
@@ -175,6 +225,8 @@ def measure(week, unit, check):
         raise ValueError("Setpoint selftest failed")
     if second:
         ids, x, source = second_reader_needs(week, check)
+    elif full:
+        ids, x, source = full_history_needs(week, check)
     elif name == "needs":
         ids, x, source = needs(week, check)
     else:

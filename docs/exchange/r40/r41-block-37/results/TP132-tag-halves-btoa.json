@@ -1,0 +1,122 @@
+{
+  "aggregate": {
+    "card": "TP132-tag-halves-btoa",
+    "draws": 200,
+    "limit": "A shuffle breaks the tie to the criterion and keeps everything else, so it says how often the form says met by itself and nothing about why a real met arose. Writers without another block of their size retain their outcomes.",
+    "movedRowsRangeFitTest": [
+      [
+        12225,
+        12400
+      ],
+      [
+        12606,
+        12811
+      ]
+    ],
+    "operatorPin": "41065ec500d9d5ed0ad239dc926765bee6a6becdaff5388370895da4bd381322",
+    "parentPin": "77a03764f337cbc28d04badf14e4baa553dd93048867a3c44f83c22e16d7d8fe",
+    "rows": {
+      "B/FEAR": {
+        "prod_about_as_well": {
+          "met": 24,
+          "missed": 7,
+          "undecided": 169
+        }
+      },
+      "B/PRIDE": {
+        "prod_about_as_well": {
+          "met": 25,
+          "missed": 7,
+          "undecided": 168
+        }
+      },
+      "B/SADNESS": {
+        "free_beats_add": {
+          "met": 8,
+          "missed": 14,
+          "undecided": 178
+        }
+      },
+      "W/CARE": {
+        "prod_about_as_well": {
+          "met": 23,
+          "missed": 3,
+          "undecided": 174
+        }
+      },
+      "W/DISGUST": {
+        "prod_about_as_well": {
+          "met": 21,
+          "missed": 3,
+          "undecided": 176
+        }
+      },
+      "W/FEAR": {
+        "prod_about_as_well": {
+          "met": 27,
+          "missed": 3,
+          "undecided": 170
+        },
+        "prod_beats_add": {
+          "met": 7,
+          "missed": 22,
+          "undecided": 171
+        }
+      },
+      "W/SADNESS": {
+        "prod_about_as_well": {
+          "met": 27,
+          "missed": 2,
+          "undecided": 171
+        }
+      },
+      "agreed/CARE": {
+        "prod_beats_add": {
+          "met": 4,
+          "missed": 13,
+          "undecided": 183
+        }
+      },
+      "agreed/RAGE": {
+        "prod_about_as_well": {
+          "met": 13,
+          "missed": 1,
+          "undecided": 186
+        }
+      },
+      "agreed/SADNESS": {
+        "prod_about_as_well": {
+          "met": 24,
+          "missed": 4,
+          "undecided": 172
+        }
+      },
+      "agreed/SEEKING": {
+        "prod_about_as_well": {
+          "met": 16,
+          "missed": 3,
+          "undecided": 181
+        }
+      }
+    },
+    "scope": "The same 200 source-specific shuffles apply to all readers and channels. Exchange whole writer outcome blocks between writers with the same number of rows, preserve row order within each writer, and refit every model. The comparison limits, 2,000 writer resamples and original margin stay fixed.",
+    "sourceCounts": {
+      "allSentences": 49395,
+      "sentences": 25910,
+      "valid": {
+        "B": 25889,
+        "W": 25906
+      },
+      "writers": 2654
+    }
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "drawManifestPin": "2ad31cae6f76d3cff1cb8ec02efab3ac916a25191e1aecd649abcc8a326d8360",
+  "draws": 200,
+  "executedUnder": "Round 41 block 37",
+  "originalQueuePin": "73dc4ea60deeffd35783df3d4a2ef5d3fbbe5b961a1e6ba206581ab2ccec2cd5",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "8177052d72e954419d7da823967848255ba25d49914b3833e28aed4b650a8321",
+  "unit": "TP132-tag-halves-btoa"
+}

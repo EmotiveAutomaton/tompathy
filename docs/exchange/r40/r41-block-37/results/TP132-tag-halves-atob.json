@@ -1,0 +1,162 @@
+{
+  "aggregate": {
+    "card": "TP132-tag-halves-atob",
+    "draws": 200,
+    "limit": "A shuffle breaks the tie to the criterion and keeps everything else, so it says how often the form says met by itself and nothing about why a real met arose. Writers without another block of their size retain their outcomes.",
+    "movedRowsRangeFitTest": [
+      [
+        12400,
+        12225
+      ],
+      [
+        12811,
+        12606
+      ]
+    ],
+    "operatorPin": "41065ec500d9d5ed0ad239dc926765bee6a6becdaff5388370895da4bd381322",
+    "parentPin": "77a03764f337cbc28d04badf14e4baa553dd93048867a3c44f83c22e16d7d8fe",
+    "rows": {
+      "B/CARE": {
+        "prod_about_as_well": {
+          "met": 37,
+          "missed": 2,
+          "undecided": 161
+        }
+      },
+      "B/FEAR": {
+        "prod_about_as_well": {
+          "met": 25,
+          "missed": 3,
+          "undecided": 172
+        }
+      },
+      "B/PRIDE": {
+        "prod_about_as_well": {
+          "met": 25,
+          "missed": 2,
+          "undecided": 173
+        }
+      },
+      "B/SADNESS": {
+        "prod_about_as_well": {
+          "met": 28,
+          "missed": 3,
+          "undecided": 169
+        }
+      },
+      "B/SHAME": {
+        "prod_about_as_well": {
+          "met": 17,
+          "missed": 2,
+          "undecided": 181
+        }
+      },
+      "W/CARE": {
+        "prod_about_as_well": {
+          "met": 42,
+          "missed": 2,
+          "undecided": 156
+        }
+      },
+      "W/DISGUST": {
+        "prod_about_as_well": {
+          "met": 31,
+          "missed": 3,
+          "undecided": 166
+        }
+      },
+      "W/FEAR": {
+        "prod_about_as_well": {
+          "met": 30,
+          "undecided": 170
+        }
+      },
+      "W/PLAY": {
+        "prod_about_as_well": {
+          "met": 20,
+          "missed": 1,
+          "undecided": 179
+        }
+      },
+      "W/RAGE": {
+        "prod_about_as_well": {
+          "met": 31,
+          "missed": 5,
+          "undecided": 164
+        }
+      },
+      "W/SADNESS": {
+        "prod_about_as_well": {
+          "met": 28,
+          "missed": 3,
+          "undecided": 169
+        }
+      },
+      "W/SEEKING": {
+        "free_beats_prod": {
+          "met": 4,
+          "missed": 10,
+          "undecided": 186
+        }
+      },
+      "W/SHAME": {
+        "prod_about_as_well": {
+          "met": 18,
+          "undecided": 182
+        }
+      },
+      "agreed/CARE": {
+        "prod_about_as_well": {
+          "met": 22,
+          "missed": 4,
+          "undecided": 174
+        }
+      },
+      "agreed/LUST": {
+        "prod_about_as_well": {
+          "met": 26,
+          "missed": 1,
+          "undecided": 173
+        }
+      },
+      "agreed/RAGE": {
+        "prod_about_as_well": {
+          "met": 18,
+          "missed": 9,
+          "undecided": 173
+        }
+      },
+      "agreed/SEEKING": {
+        "free_beats_add": {
+          "met": 2,
+          "missed": 10,
+          "undecided": 188
+        },
+        "free_beats_prod": {
+          "met": 5,
+          "missed": 8,
+          "undecided": 187
+        }
+      }
+    },
+    "scope": "The same 200 source-specific shuffles apply to all readers and channels. Exchange whole writer outcome blocks between writers with the same number of rows, preserve row order within each writer, and refit every model. The comparison limits, 2,000 writer resamples and original margin stay fixed.",
+    "sourceCounts": {
+      "allSentences": 49395,
+      "sentences": 25910,
+      "valid": {
+        "B": 25889,
+        "W": 25906
+      },
+      "writers": 2654
+    }
+  },
+  "armPin": "abdf8f144cad084f50e9bf5a1f79cff9c4d4d75ccc08b95b34e345a9fae05257",
+  "drawManifestPin": "9aa9c4784f35f0f3dd2e4cdd0518b335a5d9cbb43966672e016fab7194df5876",
+  "draws": 200,
+  "executedUnder": "Round 41 block 37",
+  "originalQueuePin": "73dc4ea60deeffd35783df3d4a2ef5d3fbbe5b961a1e6ba206581ab2ccec2cd5",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
+  "sourceReceiptPin": "37b0bc1437a970a0cd537b497174dc5541784352f04d3da3a9ada0215a670709",
+  "unit": "TP132-tag-halves-atob"
+}

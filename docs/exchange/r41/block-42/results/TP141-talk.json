@@ -1,0 +1,160 @@
+{
+  "aggregate": {
+    "limit": "Applying the original stable-status rule excluded 914 eligible speakers whose admin flag varied.",
+    "madePin": "415300173f6156474a19db17da892cd12bc0e74c9afcad1356d1384794a7f55d",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "people": 2948,
+    "ratingRule": "Stable admin flag among speakers with at least 20 talk-page messages.",
+    "scoreNames": [
+      "Admin flag"
+    ],
+    "source": "ConvoKit Wikipedia Talk Pages",
+    "tables": {
+      "32": {
+        "combined": {
+          "Admin flag": {
+            "both": 0.18515612091255737,
+            "both_hi": 0.21970197363123015,
+            "both_lo": 0.1496998673149662,
+            "both_minus_extra": {
+              "band_hi": 0.05167417086450758,
+              "band_lo": -0.039588182145880293,
+              "est": 0.047216396781018743,
+              "hi": 0.0788816052721193,
+              "lo": 0.018105413128446466
+            },
+            "both_minus_topics": {
+              "band_hi": 0.04269443705277937,
+              "band_lo": -0.029137983027225693,
+              "est": -0.0024540877893164115,
+              "hi": 0.012423949718381849,
+              "lo": -0.01841873881664578
+            },
+            "ceiling": 0.8504201541688453,
+            "extra": 0.13793972413153863,
+            "extra_hi": 0.17172351822712556,
+            "extra_lo": 0.10131555992498217,
+            "n": 2948,
+            "shuffles": {
+              "extra_adds": {
+                "met": 0,
+                "n": 200
+              },
+              "topics_add": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "split_half": 0.5664337540228267,
+            "stage1_skill": 0.18853265606033073,
+            "topics": 0.18761020870187378,
+            "topics_hi": 0.22120080877869971,
+            "topics_lo": 0.15153591672510375,
+            "topics_minus_extra": {
+              "band_hi": 0.06178712968986182,
+              "band_lo": -0.07165314494792463,
+              "est": 0.049670484570335155,
+              "hi": 0.0889033977271812,
+              "lo": 0.01396542259697319
+            }
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "d": 384,
+          "k": 32,
+          "n_folds": 5,
+          "n_perm": 200,
+          "n_shuffle": 200,
+          "n_split": 2948,
+          "n_texts": 190368,
+          "n_writers": 2948,
+          "q": 19,
+          "ridge": 1.0
+        },
+        "margins": {
+          "extra_adds": 0.1431,
+          "topics_add": 0.1542
+        },
+        "reason": "",
+        "rules": {
+          "Admin flag": {
+            "extra_adds": {
+              "reason": "both_minus_topics -0.0025 [-0.0184, 0.0124], band_hi 0.0427; whole interval below m 0.1431",
+              "verdict": "missed"
+            },
+            "topics_add": {
+              "reason": "both_minus_extra 0.0472 [0.0181, 0.0789], band_hi 0.0517; whole interval below m 0.1542",
+              "verdict": "missed"
+            }
+          }
+        },
+        "topics": {
+          "mean_topics": 16.29138398914518,
+          "share_one_topic": 0.0020352781546811396,
+          "size_max": 8272.0,
+          "size_median": 4917.0,
+          "size_min": 713.0
+        },
+        "void": false
+      }
+    },
+    "texts": 190368
+  },
+  "armPin": "60a3134c63d30a0f701cd81ba8be91decdad854cbc1c8415c96b0cc5ce9fa29d",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Target",
+      "Increment",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Shuffles",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_topics.py"
+    ],
+    "headline": "Adding 32 topics to tags gained .0472 in held-out skill. Adding tags to topics changed skill by −.0025. Both fell short of their margins.",
+    "limit": "Status changed for 914 other eligible speakers, who were excluded. The outcome is a platform role.",
+    "prediction": "Compare speaker-held-out predictions against the registered margins and shuffles.",
+    "prior": "The TP158 talk-page simulation supplies the margins for this outcome.",
+    "question": "Do topics and tags each improve predictions of stable talk-page administrator status?",
+    "rows": [
+      [
+        32,
+        "Admin flag",
+        "topics_add",
+        0.047216396781018743,
+        0.018105413128446466,
+        0.0788816052721193,
+        0.1542,
+        0,
+        200,
+        "missed"
+      ],
+      [
+        32,
+        "Admin flag",
+        "extra_adds",
+        -0.0024540877893164115,
+        -0.01841873881664578,
+        0.012423949718381849,
+        0.1431,
+        0,
+        200,
+        "missed"
+      ]
+    ],
+    "size": "190,368 messages from 2,948 speakers with stable status and at least 20 messages.",
+    "source": "ConvoKit Wikipedia Talk Pages, CC BY-SA 4.0.",
+    "verdict": "both increments missed"
+  },
+  "sourceReceiptPin": "6d2962a86f136eddb00a0aee044929d027c3a70acaaf9cbd5a25dbe960ebe704",
+  "unit": "TP141-talk"
+}

@@ -38,7 +38,7 @@ def work(week, name, check):
         from w39_week41_dyad_world import measure
 
         return measure(week, check)
-    if name in ("TP158-TP139-events", "TP158-TP139-stories"):
+    if name in ("TP158-TP139-events", "TP158-TP139-stories", "TP158-TP139-negotiation"):
         from w39_week41_trait_world import measure
 
         return measure(week, name, check)
@@ -50,6 +50,7 @@ def work(week, name, check):
         name
         in (
             "TP136-needs",
+            "TP136-needs-long",
             "TP136-topics",
             "TP136-tags",
             "TP136-channels",
@@ -61,15 +62,15 @@ def work(week, name, check):
         from w39_week41_setpoint import measure
 
         return measure(week, name, check)
-    if name == "TP159-TP136-channels":
+    if name in ("TP159-TP136-channels", "TP159-TP136-tags"):
         from w39_week41_setpoint_rotation import measure
 
-        return measure(week, check)
+        return measure(week, check, name.rsplit("-", 1)[1])
     if name in ("TP137-needs", "TP138-forum-marks"):
         from w39_week41_forum_marks import measure
 
         return measure(week, name, check)
-    if name in ("TP158-TP137", "TP158-TP138-forum"):
+    if name in ("TP158-TP137", "TP158-TP138-forum", "TP158-TP138-talk"):
         from w39_week41_award_worlds import measure
 
         return measure(week, name, check)
@@ -89,6 +90,10 @@ def work(week, name, check):
         from w39_week41_traits import replicate
 
         return replicate(week, name, check)
+    if name == "TP139-negotiation-tags":
+        from w39_week41_negotiation_traits import trait_panel
+
+        return trait_panel(week, check)
     if name.startswith("TP139-events-"):
         from w39_week41_traits import measure
 

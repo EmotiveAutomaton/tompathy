@@ -1,6 +1,17 @@
 # ToMpathy weekly return · Round 41
 
-**At 22:02 Pacific on December 5 both GPUs were running in Gear 2. Spark was on Q76 (17,341/68,477) and the workstation on G35 (123,201/304,346). Spark CPU was running TP132-tag-halves-atob and the workstation CPU finished its event comparison at 22:01. The next prepared talk-page fits use Spark-held inputs. Next scheduled check is 03:15 Pacific on December 6.** [Verified lanes](r41/block-41/handoff.json)
+**At 03:36 Pacific on December 6, both GPUs were running in Gear 2. Spark Q76 had saved 61,841/68,477 readings and workstation G35 had saved 178,761/304,346. Spark CPU was rotating the talk-page tag head, and workstation CPU was running the talk-page simulation. Next scheduled check is 09:15 Pacific.** [Verified lanes](r41/block-45/handoff.json)
+
+## December 6 · Negotiation traits and talk-page status
+
+Across 1,030 negotiations, the five proposed personality–need pairings missed their joint margin both through topics (−.0214, 95% interval [−.0457, −.0061]) and directly (−.0174 [−.0412, −.0012]). None of the ten individual comparisons qualified. The sample contains 2,060 dialogue roles and 11,919 turns. A person can appear more than once. The separate simulation covered 40 constructed datasets. [Negotiation estimates](r48/R41-TP139-negotiation-tags.md) · [Calibration](r48/R41-TP158-TP139-negotiation.md)
+
+Across 2,948 Wikipedia talk-page speakers with stable administrator status, adding topics to tags increased held-out skill by .0472 [.0181, .0789], below the .1542 margin. Adding tags to topics changed skill by −.0025 [−.0184, .0124], below .1431. Both passed in 0/200 shuffles. The stable-status rule excluded 914 other eligible speakers. [Talk-page estimates](r48/R41-TP141-talk.md)
+
+The product model came within the registered .0013 margin of the unrestricted fit in **17–42 of 200 shuffles** across eligible A-to-B comparisons and **13–27 of 200** in B-to-A. Eleven of 18 comparisons in the first direction and seven of 12 in the reverse exceeded 20 passes. Both directions reused the same disjoint writer halves. Those frequent passes limit what matching the unrestricted fit establishes. The TP132 follow-up is complete. The TP128 topic adjustment and rotations remain outstanding. [A to B](r48/R40-TP132-tag-halves-atob.md) · [B to A](r48/R40-TP132-tag-halves-btoa.md)
+
+Spark CPU was idle for 1 h 23 min between blocks and workstation CPU for 5 h 20 min. Block 43 stopped before any simulation draw. Its parent records 2,060 dialogue roles and leaves the distinct-person count empty. Block 44 used the role count, kept the original simulation cells and completed all 40 worlds. Both attempts exited and released their counted leases. [Block and release record](r41/block-45/handoff.json)
+
 
 ## December 5 · Negotiation, competence ratings and the two-day close
 
@@ -75,7 +86,7 @@ Q63 encoded all 41,029 writing sentences and Q65 all 6,180 pre-talk reasons. Bot
 | --- | --- | --- |
 | Writing pauses and attention (TP135) | Across 9,225 eligible boundaries, the within-session correlation of pause duration with a change in sentence meaning was **.03876**, whole-writer 95% interval **[.01335, .06025]**. The fit used 674 sessions from 53 writers. Burst purity was .96128 against .96614 shuffled, an excess of −.00486 [−.00779, −.00274]. First, middle and last thirds gave .06468, .11239 and .01573. | Descriptive under the 300-person rule. Planning a new idea can also take time. [Boundary fit](r48/R41-TP135-boundaries.md) · [Burst purity](r48/R41-TP135-purity.md) · [Thirds](r48/R41-TP135-thirds.md) |
 | Agreement on standing and hurt (TP142, TP144) | A fall in standing gave κ .14260 across 300 pairs. Hurt to someone close gave κ .54167 across 1,500. | Both missed .60. Their expanded passes are closed. [Standing](r48/R41-TP142-gate.md) · [Hurt](r48/R41-TP144-gate.md) |
-| Competence reference (TP143) | Across 1,104 pairs, agreement was .58489 for comparison with oneself, .59609 for comparison with others, and **.66903** for comparison with a fixed standard. | Only the fixed standard qualified for the paired outcome comparison. The ratings contrast is pending. [Field counts and κ](r48/R41-TP143-gate.md) |
+| Competence reference (TP143) | Across 1,104 pairs, agreement was .58489 for comparison with oneself, .59609 for comparison with others, and **.66903** for comparison with a fixed standard. | Only the fixed standard qualified for the paired outcome comparison. The rated contrast and its permutation check are filed. [Ratings](r48/R41-TP143-contrasts.md) [Field counts and κ](r48/R41-TP143-gate.md) |
 | Naming a value (TP145) | Of 6,600 events, 43 contained a dictionary term. After matching on topic and feeling, zero strata qualified for the standards-clash check. The self-directed comparison retained only 19 named cases and 704 others. | All three comparisons were void. The raw standards-clash difference was .916 [.413, 1.416]. [Matched and unmatched estimates](r48/R41-TP145-contrasts.md) |
 | Rotated-head controls (TP159) | Of 14 event statistics apiece, 3 for B, 3 for W and 4 for tags fell outside their 95% bands. In Worry Waves, 6 of 42 fell outside. All 800 new saved draws reproduced the tabulated bands. | All six original overall event diagonals and all 42 original Worry Waves directional tests missed. [B](r48/R41-TP159-TP139-events-B.md) · [W](r48/R41-TP159-TP139-events-W.md) · [Tags](r48/R41-TP159-TP139-events-tags.md) · [Worry Waves](r48/R41-TP159-TP141-waves.md) |
 
@@ -136,7 +147,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | --- | --- | --- |
 | Q63 | Landed | 41,029 verified ordered sentence vectors returned to the workstation for TP135. |
 | Q64 | Landed | 285,213 unique usable utterances in 1,146 verified batches. Of 293,297 source rows, 396 were null, 10 blank and 7,678 removed. The first attempt stopped on a null; the repair reused all 510 eligible results in its two original batches. [Encoder receipt](r48/R41-Q64.md) |
-| Q65 | Landed | 6,180 pre-talk reasons encoded in 25 verified Spark batches. The outcome join remains pending. |
+| Q65 | Landed | Pre-talk reason vectors fed the completed TP140 comparison on 1,030 dialogues. |
 | Q66 | Landed | 17,782 texts on four sources. Only 2,779 whole recalled stories needed new encoding. [Source coverage](r48/R41-Q66.md) |
 | G37 | Landed | Original blind call under TP149. |
 | Q67, G38 | Landed | 300 valid pairs. Standing κ .14260. |
@@ -151,7 +162,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | Q76 | Running on Spark | 68,477 openings outside the earlier cap. Q77 follows. |
 | Q77, G47 | Exact paired order verified | 391,294 messages, 38,462 speakers. Q77 follows Q76. G47 follows G46. |
 | G33, G35 | G33 landed; G35 registered | 274,346 G33 readings and 274,344 valid. G35 preserved 93,651 before the battle pilot. |
-| G45, G46 | Blocked · Engine and workstation queue | Follow G35, on the same reply and turn rosters as Q74 and Q75. No Wave 1 card waits on any filler. |
+| G45, G46 | Follow G35 on the workstation | G45 needs the Q74-matched input roster delivered to the workstation. G46 uses the original negotiation turns. |
 
 The initial 13:27 forecast used the two then-latest Q74 observations, which implied about 150 rows per minute and roughly six hours for its full direct-reply roster. Combining that rate with the packet’s source-specific ranges gives **Monday, December 7 around 07:00 to Tuesday, December 8 around 09:00 Pacific** for Spark’s listed finite work, assuming continuous eligible input. The original upper estimate included four to five hours for expansions. Both expansions have since closed. The workstation was adding about 142 G33 rows per minute. If that rate also holds on G35, the two carried remainders together take about 31 hours from Saturday afternoon. Adding the listed 42–55 hours gives **Tuesday, December 8 afternoon to Wednesday, December 9 afternoon** for the workstation. A passed gate, a delayed source or a change in text length can shift these estimates. The lock bounds the open-ended talk-page work.
 
@@ -160,12 +171,12 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | Card | State at this return | Next action and owner |
 | --- | --- | --- |
 | TP135 | Landed · descriptive | All three fits and the original intake are filed. The source has 61 writers. |
-| TP136 | Need, topic, tag and channel forecasts landed | All four forecasts beat the stranger and dated-community comparisons. Both simulated drift-power checks gave 4/10. The tag band needs the original tag-encoder vectors. Q76 opens the long-history panel. |
+| TP136 | Both reader histories and the four original measurement panels filed | The uncapped needs extension is built and awaits Q76 and a free Spark CPU lane. The original tag-head rotation adapter verifies all saved tag scores before any rotation. |
 | TP137 | Need table and source-shaped worlds landed | All eight categories and directions are filed for awarded and unawarded replies. |
-| TP138 | Original panels, thread-mark comparison and forum calibration landed | Thread-average competence gain has zero within-thread variation. |
-| TP139 | Event panels, event controls and recalled-story Openness landed | The negotiation traits are bound to dialogue roles. Marked turns and the story head controls remain. |
+| TP138 | Original panels, thread marks and forum calibration filed | The workstation is running the talk-page calibration on the observed conversation and speaker sizes. |
+| TP139 | Events, recalled stories and negotiation tag table filed | Both overall negotiation comparisons missed. Reader-marked turn panels and further controls remain. |
 | TP140 | All four negotiation tables landed | Reasons, openings and marked needs missed the .107 likeness margin. The gap comparisons also missed. |
-| TP141 | Six source families reported | The forum increments missed their margins. The talk calibration and source adapter are ready. |
+| TP141 | All seven primary source families reported | Both talk-page increments missed their source margins. Rotations and the smaller topic counts are in Spark block 42. |
 | TP142 | Gate landed · missed | Both expanded jobs closed. |
 | TP143 | Gate, rated contrasts and permutation controls landed | Only the fixed standard passed reader agreement. The three standards cannot be ranked. |
 | TP144 | Gate landed · missed | Both expanded jobs closed. |
@@ -182,8 +193,8 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | TP155 | Word, block-length and topic-count sensitivities filed | Eight blog panels, the three-word writing boundary and the alternate event and negotiation topic counts. |
 | TP156 | Negotiation and event plain-feature comparisons filed | All six negotiation and 81 event comparisons reproduced the parent skills. On events, 30 intervals favoured the readings, 26 favoured plain features and 25 included zero. |
 | TP157 | Landed and ready for the curator | The curator carries the released aggregate file to Sounding Line. |
-| TP158 | All seven TP141 source calibrations filed | The forum and talk tables each contain 306 constructed worlds. |
-| TP159 | Negotiation rotations filed | The tag-history control still awaits compatible saved parent encoder inputs. |
+| TP158 | All seven topic panels and the negotiation trait calibration filed | The negotiation calibration contains 40 constructed worlds. The talk-page award calibration is running. |
+| TP159 | Forum, story, event and negotiation controls filed; talk-page rotations running | The tag-history control is prepared for Spark after the current CPU block. Its full encoder reconstruction has yet to run. |
 
 ### Block receipts, lane time and next wake
 

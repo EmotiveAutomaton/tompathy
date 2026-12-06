@@ -11,33 +11,71 @@ from rapid_gpu import require_pin
 def measure(week, unit, check):
     import op_awards as op
 
-    intake = week / "cards/TP137-intake"
-    source = lane.read(intake / "result.json")
-    require_pin(intake / "rows.npz", source["privateTablePin"])
     test = lane.read(week / "week41/selftests/awards.json")
     require_pin(Path(op.__file__), test["sha256"])
     if not test["passed"]:
         raise ValueError("Award operator selftest failed")
-    with np.load(intake / "rows.npz", allow_pickle=False) as a:
-        author_sizes = np.bincount(a["author"])
-        thread_sizes = np.bincount(a["thread"])
-    if (
-        len(author_sizes) != source["authors"]
-        or len(thread_sizes) != source["threads"]
-        or sum(author_sizes) != sum(thread_sizes)
-    ):
-        raise ValueError("Source shape differs from the registered intake")
+    if unit == "TP158-TP138-talk":
+        source_file = week / "week41/inputs/talk-tp138-shape.json"
+        source = lane.read(source_file)
+        parent = (
+            week.parent.parent / "docs/exchange/r41/block-11/results/TP138-talk.json"
+        )
+        package = lane.read(parent)
+        if source["sourceReceiptPin"] != package["sourceReceiptPin"]:
+            raise ValueError("Different source for the talk-page shape")
+
+        def expand(key):
+            pairs = sorted(
+                (int(size), count) for size, count in source["histograms"][key].items()
+            )
+            if any(size < 1 or count < 1 for size, count in pairs):
+                raise ValueError("Invalid talk-page size histogram")
+            return np.repeat([size for size, _ in pairs], [count for _, count in pairs])
+
+        author_sizes, thread_sizes = expand("speaker"), expand("conversation")
+        observed = package["aggregate"]
+        if (
+            len(author_sizes),
+            len(thread_sizes),
+            sum(author_sizes),
+            sum(thread_sizes),
+        ) != (
+            observed["speakers"],
+            observed["conversations"],
+            observed["messages"],
+            source["messages"],
+        ):
+            raise ValueError("Talk-page messages or groups differ from TP138")
+        source_pin, shape_pin = source["sourceReceiptPin"], lane.pin(source_file)
+    else:
+        intake = week / "cards/TP137-intake"
+        source = lane.read(intake / "result.json")
+        require_pin(intake / "rows.npz", source["privateTablePin"])
+        with np.load(intake / "rows.npz", allow_pickle=False) as a:
+            author_sizes = np.bincount(a["author"])
+            thread_sizes = np.bincount(a["thread"])
+        if (
+            len(author_sizes) != source["authors"]
+            or len(thread_sizes) != source["threads"]
+            or sum(author_sizes) != sum(thread_sizes)
+        ):
+            raise ValueError("Source shape differs from the registered intake")
+        source_pin, shape_pin = (
+            lane.pin(intake / "result.json"),
+            source["privateTablePin"],
+        )
     script = week / "bundle41/pf_awards.py"
     spec = importlib.util.spec_from_file_location("round41_award_world", script)
     sim = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(sim)
     if sim.oa is not op or sim.N_REP != 10:
         raise ValueError("Unexpected simulation configuration")
-    is_relative = unit == "TP158-TP138-forum"
+    is_relative = unit.startswith("TP158-TP138-")
     shape = dict(sim.REAL, n_auth=len(author_sizes))
     pins = {
-        "source": lane.pin(intake / "result.json"),
-        "shape": source["privateTablePin"],
+        "source": source_pin,
+        "shape": shape_pin,
         "operator": test["sha256"],
         "world": lane.pin(script),
     }
@@ -97,8 +135,13 @@ def measure(week, unit, check):
         "pins": pins,
         "rows": rows,
         "worlds": len(rows) * sim.N_REP,
-        "authors": source["authors"],
-        "threads": source["threads"],
-        "replies": source["eligible"],
-        "shapeEdit": "The supplied award generator uses the observed counts of eligible replies per author and per thread. It randomly assigns the synthetic authors to thread slots. All outcome generators, seeds, thresholds and repetitions are the original ones.",
+        "authors": len(author_sizes),
+        "threads": len(thread_sizes),
+        "replies": int(sum(thread_sizes)),
+        "shapeEdit": "The supplied award generator uses the observed counts of eligible replies per author and per thread. It randomly assigns the synthetic authors to thread slots. All outcome generators, seeds, thresholds and repetitions are the original ones."
+        + (
+            " The talk-page source supplies only speaker and conversation size distributions, expanded in ascending size. Simulated awards test the operator at this layout; they do not reproduce admin status."
+            if unit == "TP158-TP138-talk"
+            else ""
+        ),
     }

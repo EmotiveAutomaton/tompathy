@@ -190,6 +190,36 @@ def talk_rows(week, check, with_text=True):
     }
 
 
+def workstation_replies(week):
+    """Load only the two fields used in Q74 and verify the complete ordered panel."""
+    folder = week / "week41/inputs/G45"
+    meta = lane.read(folder / "manifest.json")
+    original = week / "week41/verified/15/Q74.json"
+    require_pin(original, meta["sourceReceiptPin"])
+    data = folder / "replies.jsonl.gz"
+    require_pin(data, meta["sha256"])
+    with gzip.open(data, "rt", encoding="utf8") as stream:
+        rows = list(map(json.loads, stream))
+    if any(set(r) != {"id", "text"} for r in rows):
+        raise ValueError("Unexpected fields in the paired reply input")
+    binding = folder / "input-binding.json"
+    require_pin(binding, lane.read(original)["sourceBinding"])
+    observed = {
+        "rows": len(rows),
+        "orderPin": hash_ids(r["id"] for r in rows),
+        "textPin": hash_ids(
+            hashlib.sha256(r["text"].encode()).hexdigest() for r in rows
+        ),
+    }
+    if (
+        observed != lane.read(binding)
+        or len(rows) != 53628
+        or len({r["id"] for r in rows}) != len(rows)
+    ):
+        raise ValueError("Workstation replies differ from the completed Q74 panel")
+    return rows
+
+
 def filler_rows(week, kind, check):
     if kind == "uncapped-blogs":
         from w39_week41_calendar import uncapped
@@ -215,6 +245,8 @@ def filler_rows(week, kind, check):
                 for i, (_, _, text) in enumerate(map(json.loads, f))
             ]
         expected = 11919
+    elif kind == "replies" and os.name == "nt":
+        return workstation_replies(week)
     elif kind == "replies":
         from w39_leg40_sources import STAGE
 
