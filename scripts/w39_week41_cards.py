@@ -6,7 +6,13 @@ import word_table_lane as lane
 def work(week, name, check):
     out = week / "cards" / name
     out.mkdir(exist_ok=True, parents=True)
-    if name in ("TP152-talk", "TP152-forum"):
+    if name in (
+        "TP152-talk",
+        "TP152-forum",
+        "TP159-TP152-talk",
+        "TP159-TP152-forum",
+        "TP153-TP152-talk",
+    ):
         from w39_week41_public_histories import measure
 
         return measure(week, name, check)
@@ -14,10 +20,30 @@ def work(week, name, check):
         from w39_week41_money import atlases
 
         return atlases(week, check)
+    if name == "TP147-paired":
+        from w39_week41_money import paired
+
+        return paired(week, check)
+    if name in (
+        "TP156-TP139-events-tags",
+        "TP156-TP139-events-B",
+        "TP156-TP139-events-W",
+    ):
+        from w39_week41_plain import event_traits
+
+        return event_traits(week, name, check)
     if name == "TP156-TP139-negotiation-tags":
         from w39_week41_plain import negotiation_traits
 
         return negotiation_traits(week, check)
+    if name == "TP156-TP129-partner":
+        from w39_week41_plain import partner_liking
+
+        return partner_liking(week, check)
+    if name in ("TP156-TP141-waves", "TP156-TP141-support"):
+        from w39_week41_plain import survey_baselines
+
+        return survey_baselines(week, name, check)
     if name == "TP156-TP141-events":
         from w39_week41_plain import events
 
@@ -63,6 +89,8 @@ def work(week, name, check):
             "TP136-tags",
             "TP136-channels",
             "TP154-TP136-needs-W",
+            "TP154-TP155-TP136-needs-5",
+            "TP154-TP155-TP136-needs-20",
         )
         or name.startswith(("TP155-TP136-", "TP153-TP136-"))
         or name == "TP153-TP154-TP136-needs-W"

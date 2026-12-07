@@ -1,0 +1,244 @@
+{
+  "aggregate": {
+    "bands": {
+      "direct": {
+        "Agreeableness": [
+          -0.11560542613960091,
+          0.035510733572352855
+        ],
+        "Conscientiousness": [
+          -0.1250319993943747,
+          0.055760042938638815
+        ],
+        "Extraversion": [
+          -0.10352508629798886,
+          0.03988222086371108
+        ],
+        "Neuroticism": [
+          -0.10676434423636087,
+          0.05039233184335768
+        ],
+        "Openness": [
+          -0.0961824842266188,
+          0.045918929497327225
+        ],
+        "assignment": [
+          -0.2062047801372418,
+          0.16991517077577653
+        ],
+        "diagonal": [
+          -0.07213191917774195,
+          0.0034708302468178286
+        ]
+      },
+      "topic": {
+        "Agreeableness": [
+          -0.09525679541420232,
+          0.03252312396172323
+        ],
+        "Conscientiousness": [
+          -0.13080071944219634,
+          0.04171424979791483
+        ],
+        "Extraversion": [
+          -0.11378085227925991,
+          0.03791596446527421
+        ],
+        "Neuroticism": [
+          -0.09143584791283019,
+          0.04733935440567804
+        ],
+        "Openness": [
+          -0.08713151709248443,
+          0.0357574912166376
+        ],
+        "assignment": [
+          -0.1994371088604777,
+          0.1650664137342246
+        ],
+        "diagonal": [
+          -0.0702326587392574,
+          0.004592239107992038
+        ]
+      }
+    },
+    "dialogueRoles": 2060,
+    "dialogues": 1030,
+    "draws": 200,
+    "limit": "Rotated heads retain their geometry and separate original encoders.",
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "parentPin": "cf4443fd727e05e2f182bae36b9e128c3b8c5e589714f47cc7e18bbaf3c0a803",
+    "people": null,
+    "texts": 11919
+  },
+  "armPin": "f1f4c1bfd02115ceb1d6c69fe816d88cbe52064905acb5eac3613904ba011b0f",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Route",
+      "Statistic",
+      "Observed",
+      "95% lower",
+      "95% upper",
+      "Rotation lower",
+      "Rotation upper",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_trait_rotations.py"
+    ],
+    "headline": "0 of 14 contrasts fell outside the rotation bands.",
+    "limit": "The source identifies roles within each negotiation. A participant may appear in more than one role, and partners can enter different folds. All rule outputs are descriptive for dialogue roles.",
+    "prediction": "Compare both original routes against 200 joint head rotations.",
+    "prior": "The parent comparison is TP139-negotiation-tags.",
+    "question": "Were the original negotiation trait contrasts unusual among rotated readouts?",
+    "rows": [
+      [
+        "direct",
+        "Agreeableness",
+        0.019524657098243983,
+        -0.03136630395329108,
+        0.059174068775325,
+        -0.11560542613960091,
+        0.035510733572352855,
+        "inside"
+      ],
+      [
+        "direct",
+        "Conscientiousness",
+        0.025346957093604197,
+        -0.02281068666929627,
+        0.0639514015839987,
+        -0.1250319993943747,
+        0.055760042938638815,
+        "inside"
+      ],
+      [
+        "direct",
+        "Extraversion",
+        -0.01210163686824483,
+        -0.05449135958966963,
+        0.02472154232604026,
+        -0.10352508629798886,
+        0.03988222086371108,
+        "inside"
+      ],
+      [
+        "direct",
+        "Neuroticism",
+        -0.09655501604086895,
+        -0.15040919951485315,
+        -0.0468283990346888,
+        -0.10676434423636087,
+        0.05039233184335768,
+        "inside"
+      ],
+      [
+        "direct",
+        "Openness",
+        -0.023383293729211295,
+        -0.07519324150458181,
+        0.017470409246390702,
+        -0.0961824842266188,
+        0.045918929497327225,
+        "inside"
+      ],
+      [
+        "direct",
+        "assignment",
+        0.10457694061003682,
+        0.012889316679572462,
+        0.19579798259218675,
+        -0.2062047801372418,
+        0.16991517077577653,
+        "inside"
+      ],
+      [
+        "direct",
+        "diagonal",
+        -0.01743366648929538,
+        -0.04124280927459896,
+        -0.001164713797400745,
+        -0.07213191917774195,
+        0.0034708302468178286,
+        "inside"
+      ],
+      [
+        "topic",
+        "Agreeableness",
+        -0.004323472637908705,
+        -0.05626851659563571,
+        0.034763236123199974,
+        -0.09525679541420232,
+        0.03252312396172323,
+        "inside"
+      ],
+      [
+        "topic",
+        "Conscientiousness",
+        0.014770676967241124,
+        -0.023569208123531575,
+        0.04522977501717814,
+        -0.13080071944219634,
+        0.04171424979791483,
+        "inside"
+      ],
+      [
+        "topic",
+        "Extraversion",
+        0.017054343522695994,
+        -0.026810620360273773,
+        0.04379817997755636,
+        -0.11378085227925991,
+        0.03791596446527421,
+        "inside"
+      ],
+      [
+        "topic",
+        "Neuroticism",
+        -0.08249203632205554,
+        -0.14082964513728685,
+        -0.027732466406813622,
+        -0.09143584791283019,
+        0.04733935440567804,
+        "inside"
+      ],
+      [
+        "topic",
+        "Openness",
+        -0.05209379425890215,
+        -0.10291055430595322,
+        -0.0077335430520070044,
+        -0.08713151709248443,
+        0.0357574912166376,
+        "inside"
+      ],
+      [
+        "topic",
+        "assignment",
+        0.049198242773826124,
+        -0.04728833687639936,
+        0.14895857646968455,
+        -0.1994371088604777,
+        0.1650664137342246,
+        "inside"
+      ],
+      [
+        "topic",
+        "diagonal",
+        -0.021416856545785855,
+        -0.04566608077876037,
+        -0.006094238600898571,
+        -0.0702326587392574,
+        0.004592239107992038,
+        "inside"
+      ]
+    ],
+    "size": "2,060 roles in 1,030 dialogues, 11,919 turns. The number of unique people is unknown.",
+    "source": "CaSiNo negotiations, Chawla et al. (2021), CC BY 4.0.",
+    "verdict": "descriptive rotation reference"
+  },
+  "sourceReceiptPin": "43906b455487fdfcf7504cb62e2d0192c755725e056adb0e62d33f29a0eb6219",
+  "unit": "TP159-TP139-negotiation-tags"
+}

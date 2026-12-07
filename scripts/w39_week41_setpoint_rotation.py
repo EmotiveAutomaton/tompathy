@@ -60,18 +60,40 @@ def measure(week, check, kind="channels"):
 
     if not np.allclose(scores(weights), real[order], rtol=0, atol=1e-5):
         raise ValueError("Saved head outputs failed reconstruction")
+    out = week / "cards" / ("TP159-TP136-" + kind)
+    result = rotation_bands(
+        out, parent, observed, people, day, month, scores, weights, "TP136", check
+    )
+    return {
+        **result,
+        **(
+            {"maxTagDifference": worst, "uniqueReconstructed": 124171}
+            if kind == "tags"
+            else {}
+        ),
+        "limit": "The 19 tag heads were rotated together after reproducing the original outputs on the matched tag encoder. An incomplete draw series cannot provide a band."
+        if kind == "tags"
+        else "The same orthogonal rotation acts on the active channel directions, including PRIDE. Constant columns and biases are retained. A statistic missing on any draw has no full 200-draw band.",
+    }
+
+
+def rotation_bands(
+    out, parent, observed, people, day, month, scores, weights, seed_name, check
+):
+    """Apply the parent forecast and monthly adjustment to each saved head rotation."""
+    import op_setpoint as op
+
     keep = np.bincount(people)[people] >= 150
     seq = np.arange(len(people))
     if int(keep.sum()) != observed["eligibleOpenings"]:
         raise ValueError("Eligible opening count differs")
-    out = week / "cards" / ("TP159-TP136-" + kind)
     parent_pin = lane.pin(parent)
     values = []
     for i in range(200):
         check()
         path = out / f"draw-{i:03}.json"
         if not path.exists():
-            y = scores(heads(weights, "TP136", "rot", i))
+            y = scores(heads(weights, seed_name, "rot", i))
             adjusted, ok = monthly_others(y, people, month)
             drift_keep = ok & (
                 np.bincount(people[ok], minlength=people.max() + 1)[people] >= 150
@@ -123,12 +145,4 @@ def measure(week, check, kind="channels"):
         "statistics": summary,
         "rows": len(people),
         "eligibleWriters": observed["eligibleWriters"],
-        **(
-            {"maxTagDifference": worst, "uniqueReconstructed": 124171}
-            if kind == "tags"
-            else {}
-        ),
-        "limit": "The 19 tag heads were rotated together after reproducing the original outputs on the matched tag encoder. An incomplete draw series cannot provide a band."
-        if kind == "tags"
-        else "The same orthogonal rotation acts on the active channel directions, including PRIDE. Constant columns and biases are retained. A statistic missing on any draw has no full 200-draw band.",
     }

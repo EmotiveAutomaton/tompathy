@@ -1,0 +1,133 @@
+{
+  "aggregate": {
+    "draws": 200,
+    "eligibleWriters": 520,
+    "limit": "The 19 tag heads were rotated together after reproducing the original outputs on the matched tag encoder. An incomplete draw series cannot provide a band.",
+    "maxTagDifference": 8.33949342729512e-06,
+    "parentPin": "d8ee2d2db58d0089c41c1a3a63db38243e7578fd2623813360de4839242db292",
+    "rows": 138833,
+    "statistics": {
+      "adds_to_last": {
+        "band": [
+          0.4413044661608703,
+          0.5115655658115081
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "first_step": {
+        "band": [
+          0.011989224937146757,
+          0.019856636445949313
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "growth": {
+        "band": [
+          0.0389159918889949,
+          0.6841271496215886
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "own_minus_community": {
+        "band": [
+          0.2712034356623563,
+          0.35257939717354164
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "own_minus_stranger": {
+        "band": [
+          0.6305141911151174,
+          0.7790610760128462
+        ],
+        "valid": 200,
+        "void": 0
+      }
+    },
+    "uniqueReconstructed": 124171
+  },
+  "armPin": "232ce268ba17ce036c6f0f44e6f7ee90ad28c02a52bb438facb43c00f7094a0e",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Statistic",
+      "Observed",
+      "Writer 95% lower",
+      "Writer 95% upper",
+      "Rotation lower",
+      "Rotation upper",
+      "Rotations",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_setpoint_rotation.py"
+    ],
+    "headline": "Both own-history gains exceeded their upper rotation bounds. Against the dated community the gain was .352916 and the upper bound was .352579.",
+    "limit": "The 19 tag heads were rotated together after reproducing the original outputs on the matched tag encoder. An incomplete draw series cannot provide a band. Drift remains descriptive.",
+    "prediction": "Compare five original statistics with 200 joint rotations of the 19 tag heads.",
+    "prior": "The original comparison is TP136-tags.",
+    "question": "Does the original blog tag history outperform rotated tag directions?",
+    "rows": [
+      [
+        "adds_to_last",
+        0.42982333608592577,
+        0.41061629192820887,
+        0.44737409271554107,
+        0.4413044661608703,
+        0.5115655658115081,
+        200,
+        "below"
+      ],
+      [
+        "first_step",
+        0.018245061434104093,
+        0.015575982850224318,
+        0.02073477429544205,
+        0.011989224937146757,
+        0.019856636445949313,
+        200,
+        "inside"
+      ],
+      [
+        "growth",
+        0.2980409766823154,
+        0.009046888932562152,
+        0.6131580191881884,
+        0.0389159918889949,
+        0.6841271496215886,
+        200,
+        "inside"
+      ],
+      [
+        "own_minus_community",
+        0.35291586485200066,
+        0.32728041688325243,
+        0.381794814891212,
+        0.2712034356623563,
+        0.35257939717354164,
+        200,
+        "above"
+      ],
+      [
+        "own_minus_stranger",
+        0.7910836922888939,
+        0.7773050561697776,
+        0.805983357286356,
+        0.6305141911151174,
+        0.7790610760128462,
+        200,
+        "above"
+      ]
+    ],
+    "size": "520 writers and 98,703 eligible openings.",
+    "source": "Blog Authorship Corpus.",
+    "verdict": "descriptive rotation reference"
+  },
+  "sourceReceiptPin": "d652b1428d61709888aee84b9a052e10f43d4f8ef0af8420f392c385cd5434d9",
+  "unit": "TP159-TP136-tags"
+}

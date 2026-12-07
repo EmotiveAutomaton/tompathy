@@ -1,5 +1,9 @@
 # ToMpathy status
 
+**December 6, 21:25 Pacific.** Spark was running Q77 in Gear 2 with 169,901 of 391,294 talk-page readings saved. The workstation GPU is reserved in Gear 1 with 268,268 G35 readings saved. The workstation and Spark CPU queues finished at 21:21 and 21:24. The remaining baseline comparisons and the carried blog control still need preparation. The next scheduled check is Monday at 03:15 Pacific. [Lane and release record](docs/exchange/r41/block-56/handoff.json) [Weekly results](docs/exchange/THEORY_RETURN_2026-12-11.md)
+
+**December 6, 12:37 Pacific.** The workstation is in Gear 1. G35 saved 268,268 valid readings out of 304,346 and released the GPU for the owner. Its ordered rows are verified for resumption. Spark remains in Gear 2 with Q77 at 80,781/391,294 readings and its CPU rotation study running. The workstation CPU finished 200 negotiation rotations and released its leases. Aggregate filing is due at the 15:15 Pacific check. [Gear change and saved progress](docs/exchange/r41/workstation-gear-one-2026-12-06.json)
+
 **At 09:33 Pacific on December 6, both GPUs were running in Gear 2. Spark Q77 had saved 50,181/391,294 talk-page readings and workstation G35 had saved 238,301/304,346 blog readings. Both CPU lanes were running their rotation controls. Next scheduled check is 15:15 Pacific.** [Verified lanes](docs/exchange/r41/block-48/handoff.json) [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md)
 
 **At 03:36 Pacific on December 6, both GPUs were running in Gear 2. Spark Q76 had saved 61,841/68,477 readings and workstation G35 had saved 178,761/304,346. Spark CPU was rotating the talk-page tag head, and workstation CPU was running the talk-page simulation. Next scheduled check is 09:15 Pacific.** [Verified lanes](docs/exchange/r41/block-45/handoff.json) [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md)

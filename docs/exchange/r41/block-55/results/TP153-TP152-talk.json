@@ -1,0 +1,323 @@
+{
+  "aggregate": {
+    "halves": [
+      {
+        "half": 0,
+        "openings": 58364,
+        "rules": {
+          "own_beats_community": {
+            "bar": -0.23388797981661702,
+            "estimate": 0.33199291704087325,
+            "hi": 0.42842448928451005,
+            "lo": 0.2550507612424889,
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "met"
+          },
+          "own_beats_stranger": {
+            "bar": 0.07712840600070642,
+            "estimate": 0.6432674762111237,
+            "hi": 0.7027765770452191,
+            "lo": 0.5905386887016648,
+            "shuffle_met": 4,
+            "shuffle_n": 200,
+            "verdict": "met"
+          }
+        },
+        "table": {
+          "adds_to_last": {
+            "est": 0.43631778143015937,
+            "hi": 0.5219727911626314,
+            "lo": 0.3552404191514845,
+            "w": [
+              0.23536654748703023,
+              0.18845301308146342
+            ]
+          },
+          "counts": {
+            "B": 2000,
+            "C": 19,
+            "block": 10,
+            "has_date": true,
+            "match_stretches": true,
+            "n_rows": 58364,
+            "n_shuffle": 200,
+            "n_strangers": 200,
+            "n_targets": 5403,
+            "n_targets_community": 5400,
+            "n_writers": 177,
+            "n_writers_target": 177
+          },
+          "m": null,
+          "own_minus_community": {
+            "est": 0.33199291704087325,
+            "hi": 0.42842448928451005,
+            "lo": 0.2550507612424889
+          },
+          "own_minus_last": {
+            "est": 0.40466785359966156,
+            "hi": 0.5001470617983117,
+            "lo": 0.3141834206217937
+          },
+          "own_minus_stranger": {
+            "est": 0.6432674762111237,
+            "hi": 0.7027765770452191,
+            "lo": 0.5905386887016648,
+            "single_hi": 0.8120757960454037,
+            "single_lo": 0.5362742066691568
+          },
+          "shuffles": {
+            "own_beats_community": {
+              "band_hi": -0.23388797981661702,
+              "met": 0,
+              "n": 200
+            },
+            "own_beats_stranger": {
+              "band_hi": 0.07712840600070642,
+              "met": 4,
+              "n": 200
+            },
+            "standing_mix_adds": {
+              "band_hi": 0.0019552622098874166,
+              "exchange_band_hi": 0.2428406185893604,
+              "met": 0,
+              "n": 200
+            }
+          },
+          "skill": {
+            "blend": {
+              "est": 0.31940353661138476,
+              "hi": 0.4108331272900542,
+              "lo": 0.24294038459866302
+            },
+            "community": {
+              "est": -0.044108207838986946,
+              "hi": -0.024786830790395325,
+              "lo": -0.06127581525615057
+            },
+            "last": {
+              "est": -0.11691424481877477,
+              "hi": 0.0467330532569649,
+              "lo": -0.27192381799577736
+            },
+            "own": {
+              "est": 0.28775360878088696,
+              "hi": 0.3840544852502268,
+              "lo": 0.21247388509443768
+            },
+            "stranger": {
+              "est": -0.35551386743023694,
+              "hi": -0.310114653896662,
+              "lo": -0.4024967197367501
+            }
+          },
+          "void": false
+        },
+        "writers": 177
+      },
+      {
+        "half": 1,
+        "openings": 55204,
+        "rules": {
+          "own_beats_community": {
+            "bar": -0.2582771344485522,
+            "estimate": 0.25855623742129247,
+            "hi": 0.29997863134822034,
+            "lo": 0.21840059855824737,
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "met"
+          },
+          "own_beats_stranger": {
+            "bar": 0.06731142255161808,
+            "estimate": 0.5840826741577002,
+            "hi": 0.632018723322293,
+            "lo": 0.5359782389635972,
+            "shuffle_met": 6,
+            "shuffle_n": 200,
+            "verdict": "met"
+          }
+        },
+        "table": {
+          "adds_to_last": {
+            "est": 0.4834961958165244,
+            "hi": 0.5455704503868568,
+            "lo": 0.41942939187956635,
+            "w": [
+              0.1845201792646232,
+              0.23522759605915097
+            ]
+          },
+          "counts": {
+            "B": 2000,
+            "C": 19,
+            "block": 10,
+            "has_date": true,
+            "match_stretches": true,
+            "n_rows": 55204,
+            "n_shuffle": 200,
+            "n_strangers": 200,
+            "n_targets": 5101,
+            "n_targets_community": 5100,
+            "n_writers": 174,
+            "n_writers_target": 174
+          },
+          "m": null,
+          "own_minus_community": {
+            "est": 0.25855623742129247,
+            "hi": 0.29997863134822034,
+            "lo": 0.21840059855824737
+          },
+          "own_minus_last": {
+            "est": 0.45047230959924417,
+            "hi": 0.5240955177362683,
+            "lo": 0.3744594578815678
+          },
+          "own_minus_stranger": {
+            "est": 0.5840826741577002,
+            "hi": 0.632018723322293,
+            "lo": 0.5359782389635972,
+            "single_hi": 0.7174781301158745,
+            "single_lo": 0.4964402843461373
+          },
+          "shuffles": {
+            "own_beats_community": {
+              "band_hi": -0.2582771344485522,
+              "met": 0,
+              "n": 200
+            },
+            "own_beats_stranger": {
+              "band_hi": 0.06731142255161808,
+              "met": 6,
+              "n": 200
+            },
+            "standing_mix_adds": {
+              "band_hi": 0.002244921986073573,
+              "exchange_band_hi": 0.29352367239213883,
+              "met": 0,
+              "n": 200
+            }
+          },
+          "skill": {
+            "blend": {
+              "est": 0.2527983885580346,
+              "hi": 0.29663616595376346,
+              "lo": 0.2089057259308485
+            },
+            "community": {
+              "est": -0.03874511085025145,
+              "hi": -0.027517063872406305,
+              "lo": -0.04882440708418094
+            },
+            "last": {
+              "est": -0.23069780725848976,
+              "hi": -0.13221391543707414,
+              "lo": -0.33343734254877144
+            },
+            "own": {
+              "est": 0.21977450234075446,
+              "hi": 0.26273318067436735,
+              "lo": 0.17920574144425575
+            },
+            "stranger": {
+              "est": -0.36430817181694564,
+              "hi": -0.3354378820772058,
+              "lo": -0.3954850988175458
+            }
+          },
+          "void": false
+        },
+        "writers": 174
+      }
+    ],
+    "limit": "Halves test the direction of the two original forecasts. Both full-sample gains fell inside the rotated-head bands.",
+    "parentPin": "67bbb74ab9e1d19750ea92709d015d092f84fc48fd98444d9f1bcb8ea058e8d6",
+    "rotationPin": "1519cea3cbaa7710885ecacbc51e2f43bf91728b8797b772d75b26657d64fc90",
+    "sourcePins": {
+      "job": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+      "operator": "f5f18dbfa33725f3bb878d4eb4abe103e28b932f7fe0cbf6d1af49af83b27d69",
+      "source": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41"
+    },
+    "split": "Low bit of SHA-256 of the original talk-page speaker key in UTF-8. Both comparison pools are recomputed within each half."
+  },
+  "armPin": "820ea8f3a93e401e09a06168d45d5a90985d44018558d6074a124a7f9d749a49",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Half",
+      "Speakers",
+      "Messages",
+      "Comparison",
+      "Gain",
+      "95% lower",
+      "95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_public_histories.py"
+    ],
+    "headline": "The gain over the dated community was .3320 in 177 speakers and .2586 in the other 174.",
+    "limit": "Halves test the direction of the two original forecasts. Both full-sample gains fell inside the rotated-head bands.",
+    "prediction": "Low bit of SHA-256 of the original talk-page speaker key in UTF-8. Both comparison pools are recomputed within each half.",
+    "prior": "TP152-talk and its TP159 rotation reference use the whole sample.",
+    "question": "Do both dated talk-page forecast gains keep their direction in each speaker half?",
+    "rows": [
+      [
+        0,
+        177,
+        58364,
+        "own_minus_stranger",
+        0.6432674762111237,
+        0.5905386887016648,
+        0.7027765770452191,
+        0.023,
+        4,
+        200
+      ],
+      [
+        0,
+        177,
+        58364,
+        "own_minus_community",
+        0.33199291704087325,
+        0.2550507612424889,
+        0.42842448928451005,
+        0.019,
+        0,
+        200
+      ],
+      [
+        1,
+        174,
+        55204,
+        "own_minus_stranger",
+        0.5840826741577002,
+        0.5359782389635972,
+        0.632018723322293,
+        0.023,
+        6,
+        200
+      ],
+      [
+        1,
+        174,
+        55204,
+        "own_minus_community",
+        0.25855623742129247,
+        0.21840059855824737,
+        0.29997863134822034,
+        0.019,
+        0,
+        200
+      ]
+    ],
+    "size": "351 speakers and 113,568 messages across two disjoint halves.",
+    "source": "ConvoKit Wikipedia Talk Pages, CC BY-SA 4.0.",
+    "verdict": "same direction in both halves"
+  },
+  "sourceReceiptPin": "591ebe10c12c94047426fea5aa46e859075cbd98fba3225b23fc9cb6180fa145",
+  "unit": "TP153-TP152-talk"
+}

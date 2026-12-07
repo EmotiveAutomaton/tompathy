@@ -1,0 +1,47 @@
+{
+  "atUTC": "2026-12-06T20:37:09.531292+00:00",
+  "workstationGear": 1,
+  "sparkGear": 2,
+  "localCpuEligible": true,
+  "resume": "Owner releases the workstation GPU, followed by fresh admission and validation of the saved rows.",
+  "workstation": {
+    "job": "G35",
+    "block": 31,
+    "parkedAtUTC": "2026-12-06T20:36:23.410854+00:00",
+    "rows": 268268,
+    "valid": 268268,
+    "total": 304346,
+    "ledgerPin": "825fe882d1157c3bdc30893084c8e21eb32bb993d4b5f9e21f40ad7f44ba74d4",
+    "originalPrefixRows": 74259,
+    "protocolPin": "044351aebdfc5d8e420191600a909d84e90a4729a702c20772217b78bfbf4e94",
+    "queuePin": "d5ab947c5370692543cd60a14dc938faa9693388ecfe21b2e3376bcab7d41866",
+    "holdPin": "e2191ca545b7ec490be6637be7f4dfa65f2fb1753b1134cb59dec54271f0bdcb",
+    "parkedExit": 76,
+    "workerExited": true,
+    "dispatcherExited": true,
+    "gpuLeaseReleased": true,
+    "dispatcherLeaseReleased": true
+  },
+  "sparkGpu": {
+    "job": "Q77",
+    "nativeWorkerVerified": true,
+    "gpuLeaseHeld": true,
+    "rows": 80781,
+    "valid": 80317,
+    "total": 391294,
+    "at": "2026-12-06T20:37:06.335766+00:00"
+  },
+  "sparkCpu": {
+    "unit": "TP159-TP136-tags",
+    "state": "running",
+    "nativeWorkerVerified": true
+  },
+  "workstationCpu": {
+    "unit": "TP159-TP139-negotiation-tags",
+    "state": "done",
+    "ended": "2026-12-06T18:13:41.094321+00:00",
+    "rotations": 200,
+    "countedReleaseVerified": true,
+    "aggregateFiling": "Due at the scheduled block check"
+  }
+}

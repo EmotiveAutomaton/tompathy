@@ -18,55 +18,51 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-48/handoff.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-48/handoff.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-56/handoff.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-56/handoff.json",
     "currentLanes": {
       "spark_gpu": {
-        "block": 30,
         "unit": "Q77",
+        "block": 30,
+        "state": "running",
+        "gear": 2,
         "progress": {
-          "at": "2026-12-06T17:33:36.834506+00:00",
+          "at": "2026-12-07T05:25:16.970562+00:00",
           "residentBytes": 21392869292,
-          "rows": 50181,
+          "rows": 169901,
           "total": 391294,
-          "valid": 49898
+          "valid": 167976
         },
-        "observedAt": "2026-12-06T17:33:37.657978+00:00",
-        "next": []
+        "next": [],
+        "observedAt": "2026-12-07T05:25:19.927647+00:00"
       },
       "workstation_gpu": {
-        "block": 31,
         "unit": "G35",
+        "block": 31,
+        "state": "parked",
+        "gear": 1,
         "progress": {
-          "at": "2026-12-06T17:33:36.198444+00:00",
-          "residentBytes": 5994383931,
-          "rows": 238301,
-          "total": 304346,
-          "valid": 238301
+          "rows": 268268,
+          "valid": 268268,
+          "total": 304346
         },
-        "observedAt": "2026-12-06T17:33:37.657978+00:00",
-        "next": []
+        "resume": "Owner releases workstation GPU",
+        "observedAt": "2026-12-07T05:25:19.927647+00:00"
       },
       "spark_cpu": {
-        "block": 48,
-        "unit": "TP159-TP136-tags",
-        "progress": {
-          "encoderBatchesSaved": 261,
-          "originalBatches": 4124,
-          "rotationsSaved": 0,
-          "plannedRotations": 200
-        },
-        "observedAt": "2026-12-06T17:33:37.657978+00:00",
+        "block": 56,
+        "unit": null,
+        "state": "idle after completed queue",
+        "ended": "2026-12-07T05:24:16.811498+00:00",
+        "observedAt": "2026-12-07T05:25:19.927647+00:00",
         "next": []
       },
       "workstation_cpu": {
-        "block": 47,
-        "unit": "TP159-TP139-negotiation-tags",
-        "progress": {
-          "rotationsSaved": 50,
-          "plannedRotations": 200
-        },
-        "observedAt": "2026-12-06T17:33:37.657978+00:00",
+        "block": 55,
+        "unit": null,
+        "state": "idle after completed queue",
+        "ended": "2026-12-07T05:21:13.624634+00:00",
+        "observedAt": "2026-12-07T05:25:19.927647+00:00",
         "next": []
       }
     },
@@ -406,11 +402,68 @@
         "queues": {
           "spark_cpu": "9f2988fd742f21179c7fa241b730ca70aec436f564f817e8a82bc7526ff091ca"
         }
+      },
+      "block-49": {
+        "path": "docs/exchange/r41/block-49/armed.json",
+        "sha256": "f638de3aa8497766712ff2b8b9b3f9828462be5ce765cdf6da9ae6472b42dc44",
+        "queues": {
+          "spark_cpu": "8b953a28f03982123efe82855d7b4c5f58746bbf5d18e80e9083223c8447d96b"
+        }
+      },
+      "block-50": {
+        "path": "docs/exchange/r41/block-50/armed.json",
+        "sha256": "e17a7224d4d370d03a7e188bd68bf294b47c7072f04c53e744a44b1597d4e265",
+        "queues": {
+          "workstation_cpu": "cd745dfeffec82acc5d0032e0ed8230c828087ba160e6a2b4dc37327e85232ea"
+        }
+      },
+      "block-51": {
+        "path": "docs/exchange/r41/block-51/armed.json",
+        "sha256": "5d46132879f40cdceae888f93b78470bbb73731b8553a74832bdb978d4027038",
+        "queues": {
+          "workstation_cpu": "edc3a2eb348c2b8504052df7da66f5ae153a848463e7561b3784cedb78fae824"
+        }
+      },
+      "block-52": {
+        "path": "docs/exchange/r41/block-52/armed.json",
+        "sha256": "ee5f14c87bf3151be23fe73c9062392389d8a293ae172655d78d913eb84c7ea5",
+        "queues": {
+          "spark_cpu": "30e91d944d5cccea82ec775cc69eaaaf922799fd8510de005cc5303c6e8a3207"
+        }
+      },
+      "block-53": {
+        "path": "docs/exchange/r41/block-53/armed.json",
+        "sha256": "751fefca37f038bb5b680a0e44fd96585535a4db16f5f044f0434f8ce6d10974",
+        "queues": {
+          "spark_cpu": "432dd3972e2a6f14a978d8b97897c72e6a88b5665032ae4df71bd513024db927"
+        }
+      },
+      "block-54": {
+        "path": "docs/exchange/r41/block-54/armed.json",
+        "sha256": "130ac1703a06357eac7395f9aa578f7a118b15c7a99d0373dfd012c372c61646",
+        "queues": {
+          "workstation_cpu": "66b2c4eed2d61e839b13d8702ad01eb4a0778c4edc071fb765a6583d5c4c07f9"
+        }
+      },
+      "block-55": {
+        "path": "docs/exchange/r41/block-55/armed.json",
+        "sha256": "820ea8f3a93e401e09a06168d45d5a90985d44018558d6074a124a7f9d749a49",
+        "queues": {
+          "spark_cpu": "9400efba0006dbb41f6647116351e682c04f6cdf2ddfa65585cae8e24af5db21",
+          "workstation_cpu": "b235daa58852229c1c98f7443ba383f7c6ffd5c9700dc3bbca46f0a2860c523f"
+        }
+      },
+      "block-56": {
+        "path": "docs/exchange/r41/block-56/armed.json",
+        "sha256": "d0469cb4212c07276157388cb07500228f9ba345c3e0f3207133d856d79ef487",
+        "queues": {
+          "spark_cpu": "04b3bb0facdb8ccf7bfa7dbdc7ee03d075d5db86075dde6aa604508aa47c83c3"
+        }
       }
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-06T15:15:00-08:00",
+    "nextWakePacific": "2026-12-07T03:15:00-08:00",
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",
@@ -422,7 +475,14 @@
     "round40CloseDueAfterPacific": "2026-12-05T20:06:19-08:00",
     "essayFirstDuePacific": "2026-12-07T03:00:00-08:00",
     "essayRefreshThroughPacific": "2026-12-08T09:00:00-08:00",
-    "weeklyCloseDuePacific": "2026-12-11T20:00:00-08:00"
+    "weeklyCloseDuePacific": "2026-12-11T20:00:00-08:00",
+    "workstationReservation": {
+      "localGear": 1,
+      "sparkGear": 2,
+      "cpuEligible": true,
+      "requiresOwnerRelease": true,
+      "audit": "docs/exchange/r41/workstation-gear-one-2026-12-06.json"
+    }
   },
   "round40": {
     "registration": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",

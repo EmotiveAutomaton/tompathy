@@ -1,0 +1,434 @@
+{
+  "openingUTC": "2026-12-07T05:15:18.635434+00:00",
+  "previousBlockOpeningUTC": "2026-12-06T23:14:28.614749+00:00",
+  "observedUTC": "2026-12-07T05:25:19.927647+00:00",
+  "nextScheduledPacific": "2026-12-07T03:15:00-08:00",
+  "currentLanes": {
+    "spark_gpu": {
+      "unit": "Q77",
+      "block": 30,
+      "state": "running",
+      "gear": 2,
+      "progress": {
+        "at": "2026-12-07T05:25:16.970562+00:00",
+        "residentBytes": 21392869292,
+        "rows": 169901,
+        "total": 391294,
+        "valid": 167976
+      },
+      "next": [],
+      "observedAt": "2026-12-07T05:25:19.927647+00:00"
+    },
+    "workstation_gpu": {
+      "unit": "G35",
+      "block": 31,
+      "state": "parked",
+      "gear": 1,
+      "progress": {
+        "rows": 268268,
+        "valid": 268268,
+        "total": 304346
+      },
+      "resume": "Owner releases workstation GPU",
+      "observedAt": "2026-12-07T05:25:19.927647+00:00"
+    },
+    "spark_cpu": {
+      "block": 56,
+      "unit": null,
+      "state": "idle after completed queue",
+      "ended": "2026-12-07T05:24:16.811498+00:00",
+      "observedAt": "2026-12-07T05:25:19.927647+00:00",
+      "next": []
+    },
+    "workstation_cpu": {
+      "block": 55,
+      "unit": null,
+      "state": "idle after completed queue",
+      "ended": "2026-12-07T05:21:13.624634+00:00",
+      "observedAt": "2026-12-07T05:25:19.927647+00:00",
+      "next": []
+    }
+  },
+  "blocks": {
+    "30": {
+      "spark_gpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "Q72": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:12:32.731428+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:12:31.741685+00:00",
+              "residentBytes": 21392869292,
+              "rows": 600,
+              "total": 600,
+              "valid": 524
+            }
+          },
+          "Q75": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:54:15.175142+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:54:14.370101+00:00",
+              "residentBytes": 21392869292,
+              "rows": 11919,
+              "total": 11919,
+              "valid": 11918
+            }
+          },
+          "Q76": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T12:23:00.631388+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T12:23:00.188373+00:00",
+              "residentBytes": 21392869292,
+              "rows": 68477,
+              "total": 68477,
+              "valid": 68477
+            }
+          },
+          "Q77": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-07T05:25:16.970562+00:00",
+              "residentBytes": 21392869292,
+              "rows": 169901,
+              "total": 391294,
+              "valid": 167976
+            }
+          }
+        }
+      }
+    },
+    "48": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP153-TP136-needs-long": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T17:21:25.919431+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP136-tags": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T21:02:34.479216+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "31": {
+      "workstation_gpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "G35": {
+            "state": "pending",
+            "exit": 76,
+            "ended": "2026-12-06T20:36:23.410854+00:00",
+            "nativeExited": true
+          },
+          "G43": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:11:16.226112+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:11:15.488918+00:00",
+              "residentBytes": 5994383931,
+              "rows": 600,
+              "total": 600,
+              "valid": 524
+            }
+          }
+        }
+      }
+    },
+    "47": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP159-TP139-negotiation-tags": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T18:13:41.094321+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "49": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP152-forum": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:19:27.454530+00:00",
+            "nativeExited": true
+          },
+          "TP152-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:19:08.439027+00:00",
+            "nativeExited": true
+          },
+          "TP155-TP141-waves": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:17:59.408341+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "50": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP139-negotiation-tags": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:16:34.905197+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "51": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP139-events-B": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:20:38.608887+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP156-TP139-events-W": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:21:07.642404+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP156-TP139-events-tags": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:20:09.576724+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "52": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP159-TP152-forum": {
+            "state": "failed",
+            "exit": 1,
+            "ended": "2026-12-06T23:21:57.308008+00:00",
+            "nativeExited": true,
+            "reason": "Worker exit 1"
+          },
+          "TP159-TP152-talk": {
+            "state": "failed",
+            "exit": 1,
+            "ended": "2026-12-06T23:21:56.295525+00:00",
+            "nativeExited": true,
+            "reason": "Worker exit 1"
+          }
+        }
+      }
+    },
+    "53": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP159-TP152-forum": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T00:06:56.856084+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP152-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:58:55.707167+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "54": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP154-TP155-TP136-needs-20": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:30:27.391411+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP154-TP155-TP136-needs-5": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T23:30:22.357741+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "55": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP153-TP152-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T05:21:38.521453+00:00",
+            "nativeExited": true
+          }
+        }
+      },
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP129-partner": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T05:21:13.624634+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "56": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP141-support": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T05:23:52.785675+00:00",
+            "nativeExited": true
+          },
+          "TP156-TP141-waves": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T05:24:16.811498+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    }
+  },
+  "newAggregateUnits": [
+    "TP159-TP139-negotiation-tags",
+    "TP159-TP136-tags",
+    "TP152-forum",
+    "TP152-talk",
+    "TP155-TP141-waves",
+    "TP156-TP139-negotiation-tags",
+    "TP156-TP139-events-B",
+    "TP156-TP139-events-tags",
+    "TP156-TP139-events-W",
+    "TP159-TP152-forum",
+    "TP159-TP152-talk",
+    "TP154-TP155-TP136-needs-20",
+    "TP154-TP155-TP136-needs-5",
+    "TP153-TP152-talk",
+    "TP156-TP129-partner",
+    "TP156-TP141-support",
+    "TP156-TP141-waves"
+  ],
+  "carriedAggregateUnits": [],
+  "idleIntervalsPacific": {
+    "sparkCpu": [
+      [
+        "2026-12-06T13:02:34-08:00",
+        "2026-12-06T15:15:46-08:00"
+      ],
+      [
+        "2026-12-06T15:19:27-08:00",
+        "2026-12-06T15:21:55-08:00"
+      ],
+      [
+        "2026-12-06T15:21:57-08:00",
+        "2026-12-06T15:26:36-08:00"
+      ],
+      [
+        "2026-12-06T16:06:56-08:00",
+        "2026-12-06T21:20:58-08:00"
+      ],
+      [
+        "2026-12-06T21:21:38-08:00",
+        "2026-12-06T21:23:48-08:00"
+      ]
+    ],
+    "workstationCpu": [
+      [
+        "2026-12-06T10:13:41-08:00",
+        "2026-12-06T15:15:58-08:00"
+      ],
+      [
+        "2026-12-06T15:16:34-08:00",
+        "2026-12-06T15:19:23-08:00"
+      ],
+      [
+        "2026-12-06T15:21:07-08:00",
+        "2026-12-06T15:30:09-08:00"
+      ],
+      [
+        "2026-12-06T15:30:27-08:00",
+        "2026-12-06T21:20:58-08:00"
+      ]
+    ]
+  },
+  "repairs": {
+    "block52": "The block 52 worker could not import rapid_head_check on Spark. Both units exited before reading vectors. Block 53 used the original tag head pinned by the retained model registration and completed the original two controls."
+  },
+  "schedule": "The existing single six-hour schedule is active. Its next scheduled check is 03:15 Pacific on Monday. Delivery remains unobserved."
+}

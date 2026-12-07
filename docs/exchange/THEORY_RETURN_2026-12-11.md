@@ -1,5 +1,21 @@
 # ToMpathy weekly return · Round 41
 
+**December 6, 21:25 Pacific.** Spark was running Q77 in Gear 2 with 169,901 of 391,294 talk-page readings saved. The workstation GPU is reserved in Gear 1 with 268,268 G35 readings saved. The workstation and Spark CPU queues finished at 21:21 and 21:24. The remaining baseline comparisons and the carried blog control still need preparation. The next scheduled check is Monday at 03:15 Pacific. [Lane and release record](r41/block-56/handoff.json)
+
+## December 6 · Writer history and what the named tags contribute
+
+Among 351 Wikipedia talk-page speakers, a speaker’s own earlier messages predicted later tag readings better than another speaker’s history by .6208 and better than the community writing on the same dates by .2710. The gains were positive in both disjoint speaker halves. Both full-sample gains fell inside the bands from 200 rotations of the tag heads. The measures capture speaker continuity, but these controls leave its interpretation in terms of the named tags unresolved. The corresponding two forum estimates also fell inside their bands. Only 141 forum speakers qualified. [Talk-page forecasts](r48/R41-TP152-talk.md) · [Speaker halves](r48/R41-TP153-TP152-talk.md) · [Talk-page rotations](r48/R41-TP159-TP152-talk.md) · [Forum rotations](r48/R41-TP159-TP152-forum.md)
+
+Blog tag forecasts cleared both rotation bands on 520 writers. The gain over the dated community was .352916, just above the .352579 upper bound. Reader W also reproduced the two blog need-history gains at both five- and twenty-opening stretches among 454 writers. Monthly drift remains descriptive. [Blog tag rotations](r48/R41-TP159-TP136-tags.md) · [Five openings](r48/R41-TP154-TP155-TP136-needs-5.md) · [Twenty openings](r48/R41-TP154-TP155-TP136-needs-20.md)
+
+Plain text features beat all 12 topic and tag forecasts for the need-support ratings in paired intervals. In Worry Waves, 39 of 63 intervals favoured the original forecasts, and 24 included zero. The comparisons use the original folds and include length and available reader-rated valence. These interval counts share data and outcomes. All 84 Worry Waves topic-count sensitivity estimates are also filed. [Need support](r48/R41-TP156-TP141-support.md) · [Worry Waves](r48/R41-TP156-TP141-waves.md) · [Topic-count sensitivity](r48/R41-TP155-TP141-waves.md)
+
+On 1,030 negotiations, seven of 16 readings predicted the partner’s liking better than turn length in paired intervals, one favoured length, and eight included zero. Both roles in a negotiation were held out together. Across the 50 trait comparisons, 18 intervals favoured length, one favoured the tag reading and 31 included zero. All 14 original negotiation trait statistics fell inside their rotation bands. The recalled-event controls are filed for the tags and both readers. [Partner liking](r48/R41-TP156-TP129-partner.md) · [Negotiation traits](r48/R41-TP156-TP139-negotiation-tags.md) · [Negotiation rotations](r48/R41-TP159-TP139-negotiation-tags.md) · [Event tags](r48/R41-TP156-TP139-events-tags.md) · [Reader B](r48/R41-TP156-TP139-events-B.md) · [Reader W](r48/R41-TP156-TP139-events-W.md)
+
+This return includes the afternoon block, whose public filing was deferred. Between those blocks the Spark CPU lane was idle from 16:06 to 21:20 and the workstation CPU lane from 15:30 to 21:20. The first Spark rotation attempt stopped at import. Its replacement verified the retained head against the model registration before running. For each source, all five reported bands reproduced from its 200 saved draws. [Block record](r41/block-56/handoff.json)
+
+**December 6, 12:37 Pacific.** The owner reserved the workstation GPU. G35 parked in Gear 1 with all 268,268 saved readings verified in their original order. Spark stayed in Gear 2 with Q77 at 80,781/391,294 readings and the tag rotation study running on CPU. The workstation CPU finished all 200 negotiation rotations and released its leases. Its aggregate is due at the 15:15 Pacific check. The workstation GPU completion estimate now depends on owner release. [Gear change and saved progress](r41/workstation-gear-one-2026-12-06.json)
+
 **At 09:33 Pacific on December 6, both GPUs were running in Gear 2. Spark Q77 had saved 50,181/391,294 talk-page readings and workstation G35 had saved 238,301/304,346 blog readings. Both CPU lanes were running their rotation controls. Next scheduled check is 15:15 Pacific.** [Verified lanes](r41/block-48/handoff.json)
 
 ## December 6 · What writers’ histories predict without the opening cap
@@ -174,8 +190,8 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | Q75 | Landed | 11,919 turns, 11,918 valid marks. |
 | Q76 | Landed | 68,477 additional blog readings, all valid. [Coverage](r48/R41-Q76.md) |
 | Q77, G47 | Q77 running on Spark, G47 follows G46 on the workstation | Paired order verified for 391,294 messages from 38,462 speakers. |
-| G33, G35 | G33 landed, G35 running | 274,346 G33 readings and 274,344 valid. G35 has resumed on its original 304,346 openings. |
-| G45, G46 | Follow G35 on the workstation | G45 needs the Q74-matched input roster delivered to the workstation. G46 uses the original negotiation turns. |
+| G33, G35 | G33 landed, G35 parked | 274,346 G33 readings and 274,344 valid. G35 saved 268,268 valid readings on its original 304,346 openings. It can resume after owner release. |
+| G45, G46 | Waiting behind G35 while the owner holds the workstation GPU | G45 needs the Q74-matched input roster delivered to the workstation. G46 uses the original negotiation turns. |
 
 The initial 13:27 forecast used the two then-latest Q74 observations, which implied about 150 rows per minute and roughly six hours for its full direct-reply roster. Combining that rate with the packet’s source-specific ranges gives **Monday, December 7 around 07:00 to Tuesday, December 8 around 09:00 Pacific** for Spark’s listed finite work, assuming continuous eligible input. The original upper estimate included four to five hours for expansions. Both expansions have since closed. The workstation was adding about 142 G33 rows per minute. If that rate also holds on G35, the two carried remainders together take about 31 hours from Saturday afternoon. Adding the listed 42–55 hours gives **Tuesday, December 8 afternoon to Wednesday, December 9 afternoon** for the workstation. A passed gate, a delayed source or a change in text length can shift these estimates. The lock bounds the open-ended talk-page work.
 
@@ -195,19 +211,19 @@ The initial 13:27 forecast used the two then-latest Q74 observations, which impl
 | TP144 | Gate landed · missed | Both expanded jobs closed. |
 | TP145 | Landed · contrasts void | All three comparisons and their 200 shuffles apiece are filed. |
 | TP146 | Source and constructed check landed; paired pilot landed | Paired agreement on the pilot gave praise κ 0.4908, agree κ 0.1891, handover κ 0.2673. All three fell below .60 on 524 paired responses. The two expansion jobs are closed. |
-| TP147 | Atlas comparison filed; paired-blog table outstanding | Respect was the nearest profile in 6/30 source-reader folds. The comparison of the two readers’ blog marks remains. |
+| TP147 | Atlas comparison filed | The paired-blog arm awaits approval for the specific private return of Q45 codes. |
 | TP148 | Source check landed; product blocked · data collection | Needs a source measuring all three requested quantities. |
 | TP149 | Landed unscored | The blind column for the essay uses the saved response. |
 | TP150 | Blocked · calendar | Monday table opens every return from the first wake ≥03:00 December 7 through the first wake ≥09:00 December 8. Friday’s full table is due at the first wake ≥20:00 December 11. |
 | TP151 | Landed · both primary rules met in the observed cohort | 53 eligible writers, 6,079 held-out decisions. Genre-specific gain included zero. |
-| TP152 | Talk and forum adapters built for the next Spark CPU block | Use dated substantive messages with original tag scores. Each speaker needs at least 150 usable messages. |
-| TP153 | Writer halves filed for uptake, blog history and the three event panels | Both uncapped need-history forecasts also cleared their margins in both writer halves. |
-| TP154 | Need-history second reader landed | Both forecast rules passed on 454 eligible writers. |
-| TP155 | Word, block-length and topic-count sensitivities filed across multiple sources | Eight- and sixteen-topic talk-page results are filed. Worry Waves is prepared. |
-| TP156 | Negotiation and event plain-feature comparisons filed | All six negotiation and 81 event comparisons reproduced the parent skills. On events, 30 intervals favoured the readings, 26 favoured plain features and 25 included zero. |
+| TP152 | Talk and forum results filed | 351 talk-page speakers and 141 forum speakers qualified. The forum result is descriptive. |
+| TP153 | Talk-page speaker halves added | Both original talk-page forecast gains were positive in each half. Both full-sample gains were inside their rotation bands. |
+| TP154 | Second-reader forecasts and sensitivities filed | Both gains persisted at five and twenty openings in 454 eligible writers. |
+| TP155 | Worry Waves sensitivity added | 84 comparisons across the two additional topic counts and 21 ratings. |
+| TP156 | Paired baseline results for five source and outcome families | Additional results cover event and negotiation traits, partner liking, need-support scores and Worry Waves. Remaining source-specific controls need preparation. |
 | TP157 | Landed and ready for the curator | The curator carries the released aggregate file to Sounding Line. |
 | TP158 | All seven topic panels, negotiation trait calibration and talk-page award simulation filed | The separate constructed talk-page award study recovered each of four planted relative effects in 10/10 worlds. |
-| TP159 | Talk-page topic rotations filed, blog and negotiation controls running | Spark is rebuilding the original blog tag vectors. The workstation is rotating negotiation tag and worry weights. |
+| TP159 | Blog, talk-page, forum and negotiation rotations filed | Both blog gains exceeded the rotated bounds. Both talk-page and forum gains were inside. All 14 negotiation comparisons were inside. |
 
 ### Block receipts, lane time and next wake
 

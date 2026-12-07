@@ -1,0 +1,137 @@
+{
+  "aggregate": {
+    "draws": 200,
+    "eligibleWriters": 141,
+    "limit": "The reference preserves the fitted geometry of the nineteen tag heads. Writer counts and shuffle gates from the original history comparison still apply.",
+    "parentPin": "7964ebfbae78803b2dc5abc93bf8a2e258d5e9adfe7caeb1969a54024af2737e",
+    "rows": 264826,
+    "sourcePins": {
+      "job": "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05",
+      "operator": "f5f18dbfa33725f3bb878d4eb4abe103e28b932f7fe0cbf6d1af49af83b27d69",
+      "source": "a3be073601ea73055b84ce3963a802677a294a69b232d05b3e7eee21f41771c6"
+    },
+    "statistics": {
+      "adds_to_last": {
+        "band": [
+          0.5014770061679135,
+          0.5982509790890956
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "first_step": {
+        "band": [
+          0.034515782810801546,
+          0.05305323962352712
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "growth": {
+        "band": [
+          0.06716459417764792,
+          0.6717812725167065
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "own_minus_community": {
+        "band": [
+          0.033095057443913944,
+          0.1372048026508254
+        ],
+        "valid": 200,
+        "void": 0
+      },
+      "own_minus_stranger": {
+        "band": [
+          0.20344555324152652,
+          0.3432530434038133
+        ],
+        "valid": 200,
+        "void": 0
+      }
+    },
+    "tagHeadPin": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae"
+  },
+  "armPin": "751fefca37f038bb5b680a0e44fd96585535a4db16f5f044f0434f8ce6d10974",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Statistic",
+      "Observed",
+      "Speaker 95% lower",
+      "Speaker 95% upper",
+      "Rotation lower",
+      "Rotation upper",
+      "Valid draws",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_public_histories.py"
+    ],
+    "headline": "Both forecast gains were inside their rotation bands.",
+    "limit": "The reference preserves the fitted geometry of the nineteen tag heads. Writer counts and shuffle gates from the original history comparison still apply. The forum sample is below 300 speakers.",
+    "prediction": "Compare the five original estimates with 200 joint rotations of the 19 tag heads.",
+    "prior": "The source-specific TP152 comparison supplied the original forecasts.",
+    "question": "Does the dated history forecast depend on the named tag directions?",
+    "rows": [
+      [
+        "adds_to_last",
+        0.5157461447544641,
+        0.4575893508612462,
+        0.5820840897658871,
+        0.5014770061679135,
+        0.5982509790890956,
+        200,
+        "inside"
+      ],
+      [
+        "first_step",
+        0.046772668893334535,
+        0.04052526897587398,
+        0.05312081174638744,
+        0.034515782810801546,
+        0.05305323962352712,
+        200,
+        "inside"
+      ],
+      [
+        "growth",
+        0.47158146869398954,
+        0.15471070016768712,
+        0.8529114301412085,
+        0.06716459417764792,
+        0.6717812725167065,
+        200,
+        "inside"
+      ],
+      [
+        "own_minus_community",
+        0.08737800559022844,
+        0.01740978209441005,
+        0.16989434210278118,
+        0.033095057443913944,
+        0.1372048026508254,
+        200,
+        "inside"
+      ],
+      [
+        "own_minus_stranger",
+        0.2909131493945749,
+        0.23568493948323596,
+        0.3566222994121319,
+        0.20344555324152652,
+        0.3432530434038133,
+        200,
+        "inside"
+      ]
+    ],
+    "size": "141 eligible speakers and 40,922 messages.",
+    "source": "ConvoKit Winning Arguments.",
+    "verdict": "descriptive rotation reference"
+  },
+  "sourceReceiptPin": "0d49d8bc23d56a828aba0dd6015cdd9732b367e108407e2bec09042d5fd35a14",
+  "unit": "TP159-TP152-forum"
+}

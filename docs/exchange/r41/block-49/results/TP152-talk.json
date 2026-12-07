@@ -1,0 +1,456 @@
+{
+  "aggregate": {
+    "drift": {
+      "V": [
+        {
+          "est": 0.2470483487936045,
+          "hi": 0.2537755425175075,
+          "k": 1,
+          "lo": 0.2406314439022422,
+          "n": 351
+        },
+        {
+          "est": 0.26734157203626446,
+          "hi": 0.27581704873848206,
+          "k": 2,
+          "lo": 0.2597137251275734,
+          "n": 351
+        },
+        {
+          "est": 0.27394965373880636,
+          "hi": 0.2828071141923137,
+          "k": 3,
+          "lo": 0.26560774510172586,
+          "n": 351
+        },
+        {
+          "est": 0.28067304926085923,
+          "hi": 0.2900929238800948,
+          "k": 4,
+          "lo": 0.2716147444024619,
+          "n": 351
+        },
+        {
+          "est": 0.28795926917819553,
+          "hi": 0.29845311728157414,
+          "k": 5,
+          "lo": 0.2782183279110911,
+          "n": 351
+        },
+        {
+          "est": 0.29050473146538425,
+          "hi": 0.3029117936180815,
+          "k": 6,
+          "lo": 0.2791305859485641,
+          "n": 351
+        },
+        {
+          "est": 0.29734676768800783,
+          "hi": 0.3105220762027556,
+          "k": 7,
+          "lo": 0.2844732464100774,
+          "n": 351
+        },
+        {
+          "est": 0.30243822344782717,
+          "hi": 0.31766888977135466,
+          "k": 8,
+          "lo": 0.2883320085996585,
+          "n": 351
+        },
+        {
+          "est": 0.30647044570713405,
+          "hi": 0.3239972838811742,
+          "k": 9,
+          "lo": 0.2912516319943722,
+          "n": 351
+        },
+        {
+          "est": 0.3087626597569104,
+          "hi": 0.3278600202293899,
+          "k": 10,
+          "lo": 0.291741002792429,
+          "n": 351
+        },
+        {
+          "est": 0.31709070352434915,
+          "hi": 0.3374874282639049,
+          "k": 11,
+          "lo": 0.298222441693312,
+          "n": 351
+        },
+        {
+          "est": 0.32088177970240406,
+          "hi": 0.3431921053942794,
+          "k": 12,
+          "lo": 0.30076738502516165,
+          "n": 351
+        },
+        {
+          "est": 0.3232510390130478,
+          "hi": 0.3464583301852563,
+          "k": 13,
+          "lo": 0.3018479527061503,
+          "n": 351
+        },
+        {
+          "est": 0.3268423827989908,
+          "hi": 0.35155063188592045,
+          "k": 14,
+          "lo": 0.3043506199156305,
+          "n": 351
+        },
+        {
+          "est": 0.3237912178100143,
+          "hi": 0.3516383856325247,
+          "k": 15,
+          "lo": 0.30015076688695663,
+          "n": 309
+        },
+        {
+          "est": 0.3083300694676661,
+          "hi": 0.33210398330249874,
+          "k": 16,
+          "lo": 0.28809424282817886,
+          "n": 276
+        },
+        {
+          "est": 0.3219447698763641,
+          "hi": 0.34923834895814676,
+          "k": 17,
+          "lo": 0.299821119910382,
+          "n": 253
+        },
+        {
+          "est": 0.3217343324660761,
+          "hi": 0.34863506172219727,
+          "k": 18,
+          "lo": 0.2997632041897388,
+          "n": 232
+        },
+        {
+          "est": 0.30941035694944563,
+          "hi": 0.33572377933089403,
+          "k": 19,
+          "lo": 0.28768390028745505,
+          "n": 206
+        },
+        {
+          "est": 0.3032290972607396,
+          "hi": 0.3264297615576667,
+          "k": 20,
+          "lo": 0.2835285307615471,
+          "n": 188
+        }
+      ],
+      "counts": {
+        "B": 2000,
+        "K": 20,
+        "h": 10,
+        "n_at_K": 188,
+        "n_rows": 113568,
+        "n_shuffle": 200,
+        "n_writers": 351,
+        "n_writers_used": 351
+      },
+      "first_step": {
+        "est": 0.020293223242659975,
+        "hi": 0.024325284637512695,
+        "lo": 0.016737886722336323
+      },
+      "growth": {
+        "est": -0.08069775338680951,
+        "hi": 0.2276719467492972,
+        "lo": -0.34441952164794376
+      },
+      "m": 0.0,
+      "shuffles": {
+        "drifts": {
+          "met": 0,
+          "n": 200
+        },
+        "returns_to_own": {
+          "met": 0,
+          "n": 200
+        },
+        "void": 195
+      },
+      "verdicts": {
+        "drifts": "missed",
+        "returns_to_own": "met"
+      },
+      "void": false
+    },
+    "driftDescriptive": {
+      "drifts": {
+        "first_step": {
+          "est": 0.020293223242659975,
+          "hi": 0.024325284637512695,
+          "lo": 0.016737886722336323
+        },
+        "growth": {
+          "est": -0.08069775338680951,
+          "hi": 0.2276719467492972,
+          "lo": -0.34441952164794376
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "missed"
+      },
+      "returns_to_own": {
+        "first_step": {
+          "est": 0.020293223242659975,
+          "hi": 0.024325284637512695,
+          "lo": 0.016737886722336323
+        },
+        "growth": {
+          "est": -0.08069775338680951,
+          "hi": 0.2276719467492972,
+          "lo": -0.34441952164794376
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "met"
+      }
+    },
+    "driftOpenings": 113568,
+    "driftWriters": 351,
+    "eligibleOpenings": 113568,
+    "eligibleWriters": 351,
+    "excluded": {
+      "missingDate": 2142,
+      "missingText": 6578
+    },
+    "forecast": {
+      "adds_to_last": {
+        "est": 0.45814074314958697,
+        "hi": 0.5135186107701147,
+        "lo": 0.40269905832489566,
+        "w": [
+          0.19225124602686278,
+          0.23452387566509275
+        ]
+      },
+      "counts": {
+        "B": 2000,
+        "C": 19,
+        "block": 10,
+        "has_date": true,
+        "match_stretches": true,
+        "n_rows": 113568,
+        "n_shuffle": 200,
+        "n_strangers": 200,
+        "n_targets": 10504,
+        "n_targets_community": 10501,
+        "n_writers": 351,
+        "n_writers_target": 351
+      },
+      "m": null,
+      "own_minus_community": {
+        "est": 0.2709892190359014,
+        "hi": 0.3322630965795662,
+        "lo": 0.225004085914221
+      },
+      "own_minus_last": {
+        "est": 0.42555399341505135,
+        "hi": 0.48831899228884307,
+        "lo": 0.36278783274335
+      },
+      "own_minus_stranger": {
+        "est": 0.6207837270071113,
+        "hi": 0.6632317743254418,
+        "lo": 0.5834312077481832,
+        "single_hi": 0.7256774132038469,
+        "single_lo": 0.5380800956207741
+      },
+      "shuffles": {
+        "own_beats_community": {
+          "band_hi": -0.29360941804155216,
+          "met": 0,
+          "n": 200
+        },
+        "own_beats_stranger": {
+          "band_hi": 0.0563002376555636,
+          "met": 5,
+          "n": 200
+        },
+        "standing_mix_adds": {
+          "band_hi": 0.0019653044196647346,
+          "exchange_band_hi": 0.26091699920803124,
+          "met": 0,
+          "n": 200
+        }
+      },
+      "skill": {
+        "blend": {
+          "est": 0.2894595671859459,
+          "hi": 0.3491453218957598,
+          "lo": 0.24337991215306204
+        },
+        "community": {
+          "est": -0.014050363638596242,
+          "hi": -0.005927129891291849,
+          "lo": -0.02138822744291402
+        },
+        "last": {
+          "est": -0.16868117596364107,
+          "hi": -0.05948849694187302,
+          "lo": -0.2665656037633262
+        },
+        "own": {
+          "est": 0.25687281745141033,
+          "hi": 0.3173605272943871,
+          "lo": 0.21243918427324596
+        },
+        "stranger": {
+          "est": -0.36391090955570116,
+          "hi": -0.3328401231439989,
+          "lo": -0.39380376407650713
+        }
+      },
+      "void": false
+    },
+    "limit": "The outcome is the original nineteen tag scores on substantive messages. Known forum service accounts and unidentifiable speakers are excluded. Monthly drift is descriptive. A head-specific interpretation awaits the rotation control.",
+    "noOtherWriterMonth": 6,
+    "order": "Positive Unix timestamps in seconds, then opaque message key at a tie. UTC days and calendar months. Only named speakers with at least 150 usable dated messages enter the forecast.",
+    "originalMessages": 391294,
+    "originalScores": 391294,
+    "rules": {
+      "own_beats_community": {
+        "bar": -0.29360941804155216,
+        "estimate": 0.2709892190359014,
+        "hi": 0.3322630965795662,
+        "lo": 0.225004085914221,
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "met"
+      },
+      "own_beats_stranger": {
+        "bar": 0.0563002376555636,
+        "estimate": 0.6207837270071113,
+        "hi": 0.6632317743254418,
+        "lo": 0.5834312077481832,
+        "shuffle_met": 5,
+        "shuffle_n": 200,
+        "verdict": "met"
+      }
+    },
+    "sourcePins": {
+      "job": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+      "operator": "f5f18dbfa33725f3bb878d4eb4abe103e28b932f7fe0cbf6d1af49af83b27d69",
+      "source": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41"
+    },
+    "sourceRows": 382574,
+    "sourceWriters": 35306,
+    "standingMixAddsDescriptive": {
+      "bar": 0.26091699920803124,
+      "estimate": 0.45814074314958697,
+      "hi": 0.5135186107701147,
+      "lo": 0.40269905832489566,
+      "shuffle_met": 0,
+      "shuffle_n": 200,
+      "verdict": "met"
+    },
+    "unit": "TP152-talk"
+  },
+  "armPin": "f638de3aa8497766712ff2b8b9b3f9828462be5ce765cdf6da9ae6472b42dc44",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Comparison",
+      "Gain",
+      "Writer 95% lower",
+      "Writer 95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Shuffles",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_public_histories.py"
+    ],
+    "headline": "Own history gained 0.6208 over another speaker and 0.2710 over the dated community.",
+    "limit": "The outcome is tags on text. Monthly drift is descriptive. The head-specific interpretation awaits its own rotation band.",
+    "prediction": "Compare ten-message stretches with another speaker and with the community writing on the same dates.",
+    "prior": "TP136 applied the same history comparison to blogs.",
+    "question": "Does a speaker’s own tag history predict later messages across dates?",
+    "rows": [
+      [
+        "own_minus_stranger",
+        0.6207837270071113,
+        0.5834312077481832,
+        0.6632317743254418,
+        0.023,
+        5,
+        200,
+        "met"
+      ],
+      [
+        "own_minus_community",
+        0.2709892190359014,
+        0.225004085914221,
+        0.3322630965795662,
+        0.019,
+        0,
+        200,
+        "met"
+      ],
+      [
+        "adds_to_last",
+        0.45814074314958697,
+        0.40269905832489566,
+        0.5135186107701147,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "returns_to_own growth",
+        -0.08069775338680951,
+        -0.34441952164794376,
+        0.2276719467492972,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "returns_to_own first_step",
+        0.020293223242659975,
+        0.016737886722336323,
+        0.024325284637512695,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "drifts growth",
+        -0.08069775338680951,
+        -0.34441952164794376,
+        0.2276719467492972,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "drifts first_step",
+        0.020293223242659975,
+        0.016737886722336323,
+        0.024325284637512695,
+        null,
+        0,
+        200,
+        "descriptive"
+      ]
+    ],
+    "size": "351 eligible speakers, 113,568 dated messages; 35,306 speakers in the dated source.",
+    "source": "ConvoKit Wikipedia Talk Pages, CC BY-SA 4.0.",
+    "verdict": "both primary forecast comparisons met"
+  },
+  "sourceReceiptPin": "67bbb74ab9e1d19750ea92709d015d092f84fc48fd98444d9f1bcb8ea058e8d6",
+  "unit": "TP152-talk"
+}

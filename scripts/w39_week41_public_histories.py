@@ -15,7 +15,7 @@ from w39_leg40_awards import ident
 from w39_leg40_sources import STAGE
 from w39_standing_inputs import Q33_RECEIPT
 from w39_talk_order import SALT_PIN
-from w39_week41_setpoint import history_tables
+from w39_week41_setpoint import forecast_halves, history_tables
 
 Q64 = "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05"
 
@@ -65,6 +65,22 @@ def measure(week, unit, check):
     require_pin(Path(op.__file__), test["sha256"])
     if not test["passed"]:
         raise ValueError("Setpoint operator failed its registered checks")
+    rotate = unit.startswith("TP159-")
+    tag_batches = None
+    tag_vectors = []
+    if rotate:
+        import week_spark as fit
+        from scipy.special import expit
+        from w39_frozen import REG
+        from w39_week41_setpoint_rotation import rotation_bands
+
+        head = fit.MODELS / "tags.npz"
+        registration = fit.ROOT / "registration.json"
+        require_pin(registration, REG)
+        head_pin = lane.read(registration)["models"]["tags.npz"]
+        require_pin(head, head_pin)
+        with np.load(head, allow_pickle=False) as saved_head:
+            weights, bias = saved_head["weights"], saved_head["bias"]
     if slug == "talk":
         job = week.parent / "day-20261128/archive-b/jobs/Q33"
         require_pin(job / "receipt.json", Q33_RECEIPT)
@@ -89,6 +105,15 @@ def measure(week, unit, check):
         }
         expected_total = expected_scored = 391294
         job_pin = Q33_RECEIPT
+        if rotate:
+            tag_job = week / "jobs/Q61"
+            tag_receipt = lane.read(tag_job / "done.json")
+            if (
+                tag_receipt["sourceReceiptPin"] != job_pin
+                or not tag_receipt["originalTagsReproduced"]
+            ):
+                raise ValueError("Talk tag-encoder receipt differs from the source")
+            tag_batches = tag_receipt["batches"]
     elif slug == "forum":
         job = week / "jobs/Q64"
         require_pin(job / "done.json", Q64)
@@ -126,6 +151,20 @@ def measure(week, unit, check):
         require_pin(path, target)
         with np.load(path, allow_pickle=False) as z:
             ids, tags = z["id"].tolist(), z["tags"]
+            if rotate and slug == "forum":
+                x = z["needX"]
+        if rotate and tag_batches is not None:
+            paired = tag_job / "batches" / path.name
+            require_pin(paired, tag_batches[path.name])
+            with np.load(paired, allow_pickle=False) as z:
+                if z["id"].tolist() != ids:
+                    raise ValueError("Talk vector messages are out of order")
+                x = z["needX"]
+        if rotate and (
+            x.shape != (len(ids), weights.shape[1])
+            or not np.allclose(expit(x @ weights.T + bias), tags, rtol=0, atol=1e-5)
+        ):
+            raise ValueError("Tag vectors fail to reproduce the original scores")
         if (
             len(ids) != len(set(ids))
             or seen.intersection(ids)
@@ -145,17 +184,86 @@ def measure(week, unit, check):
                 keys.append(key)
                 keep.append(i)
         if keep:
-            scores.append(tags[keep])
+            if rotate:
+                tag_vectors.append(x[keep])
+            else:
+                scores.append(tags[keep])
     if len(seen) != expected_scored or len(keys) + sum(excluded.values()) != len(
         roster
     ):
         raise ValueError("An eligible dated message is missing its original tag scores")
-    _, who = np.unique(persons, return_inverse=True)
+    speaker_keys, who = np.unique(persons, return_inverse=True)
     time = np.asarray(times)
     order = np.lexsort((keys, time, who))
     days = np.floor(time[order] / 86400).astype(np.int64)
     month = days.astype("datetime64[D]").astype("datetime64[M]").astype(np.int64)
     pins = {"operator": test["sha256"], "source": source_pin, "job": job_pin}
+    if unit == "TP153-TP152-talk":
+        parent = week / "cards/TP152-talk/result.json"
+        rotation = week / "cards/TP159-TP152-talk/result.json"
+        ref = lane.read(parent)
+        if (
+            ref["sourcePins"] != pins
+            or ref["sourceRows"] != len(order)
+            or ref["excluded"] != excluded
+            or ref["eligibleWriters"] < 300
+            or lane.read(rotation)["parentPin"] != lane.pin(parent)
+            or any(
+                ref["rules"][k]["verdict"] != "met"
+                for k in ("own_beats_stranger", "own_beats_community")
+            )
+        ):
+            raise ValueError(
+                "Parent talk-page forecast is ineligible for the halves check"
+            )
+        bits = np.array(
+            [
+                hashlib.sha256(str(key).encode("utf8")).digest()[-1] & 1
+                for key in speaker_keys
+            ]
+        )
+        return {
+            "parentPin": lane.pin(parent),
+            "rotationPin": lane.pin(rotation),
+            "sourcePins": pins,
+            "halves": forecast_halves(
+                np.concatenate(scores)[order], who[order], days, bits, ref, check
+            ),
+            "split": "Low bit of SHA-256 of the original talk-page speaker key in UTF-8. Both comparison pools are recomputed within each half.",
+            "limit": "Halves test the direction of the two original forecasts. Both full-sample gains fell inside the rotated-head bands.",
+        }
+    if rotate:
+        parent = week / "cards" / unit.removeprefix("TP159-") / "result.json"
+        observed = lane.read(parent)
+        if (
+            observed["sourcePins"] != pins
+            or observed["sourceRows"] != len(order)
+            or observed["excluded"] != excluded
+        ):
+            raise ValueError("Dated message panel differs from the original fit")
+        x = np.concatenate(tag_vectors)[order]
+        tag_vectors.clear()
+
+        def rotated_scores(rotated):
+            return expit(x @ rotated.T + bias)
+
+        return {
+            **rotation_bands(
+                week / "cards" / unit,
+                parent,
+                observed,
+                who[order],
+                days,
+                month,
+                rotated_scores,
+                weights,
+                unit.removeprefix("TP159-"),
+                check,
+            ),
+            "sourcePins": pins,
+            "tagHeadPin": head_pin,
+            "limit": "The reference preserves the fitted geometry of the nineteen tag heads. Writer counts and shuffle gates from the original history comparison still apply.",
+        }
     result = history_tables(
         week, unit, check, np.concatenate(scores)[order], who[order], days, month, pins
     )

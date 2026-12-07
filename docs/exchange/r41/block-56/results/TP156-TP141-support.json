@@ -1,0 +1,310 @@
+{
+  "aggregate": {
+    "baseline": "Mean log words per text and mean available reader B pleasantness minus unpleasantness. Missing writer valence receives the scored training fold mean.",
+    "draws": 2000,
+    "limit": "A single recalled episode supplies a coarse topic representation of its writer.",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "d33a585619c36c14c51b2d05dab199455d655e1d97f4e668e3d620e26a40f5ac",
+    "people": 1104,
+    "readerPin": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f",
+    "rows": [
+      {
+        "gain": -0.22407497828348028,
+        "interval": [
+          -0.2860411814515416,
+          -0.1649626091843327
+        ],
+        "original": 0.2642498210779362,
+        "plain": 0.4883247993614165,
+        "reading": "topics",
+        "target": "competence",
+        "topics": 16
+      },
+      {
+        "gain": -0.24335330452992535,
+        "interval": [
+          -0.3018544317955019,
+          -0.1813754151250907
+        ],
+        "original": 0.24497149483149114,
+        "plain": 0.4883247993614165,
+        "reading": "extra",
+        "target": "competence",
+        "topics": 16
+      },
+      {
+        "gain": -0.18927166017574404,
+        "interval": [
+          -0.24927258869961896,
+          -0.12968123812120702
+        ],
+        "original": 0.29905313918567245,
+        "plain": 0.4883247993614165,
+        "reading": "both",
+        "target": "competence",
+        "topics": 16
+      },
+      {
+        "gain": -0.3061167769658824,
+        "interval": [
+          -0.36857745208113124,
+          -0.24398939474363565
+        ],
+        "original": 0.2920443007764632,
+        "plain": 0.5981610777423456,
+        "reading": "topics",
+        "target": "relatedness",
+        "topics": 16
+      },
+      {
+        "gain": -0.2419513201492472,
+        "interval": [
+          -0.3043510301529861,
+          -0.18559378115379574
+        ],
+        "original": 0.3562097575930984,
+        "plain": 0.5981610777423456,
+        "reading": "extra",
+        "target": "relatedness",
+        "topics": 16
+      },
+      {
+        "gain": -0.22902803192861115,
+        "interval": [
+          -0.28846723502253696,
+          -0.17417345083418123
+        ],
+        "original": 0.36913304581373446,
+        "plain": 0.5981610777423456,
+        "reading": "both",
+        "target": "relatedness",
+        "topics": 16
+      },
+      {
+        "gain": -0.301803764660104,
+        "interval": [
+          -0.36861204676834475,
+          -0.23632658095237669
+        ],
+        "original": 0.18652103470131248,
+        "plain": 0.4883247993614165,
+        "reading": "topics",
+        "target": "competence",
+        "topics": 8
+      },
+      {
+        "gain": -0.24335330452992535,
+        "interval": [
+          -0.3018544317955019,
+          -0.1813754151250907
+        ],
+        "original": 0.24497149483149114,
+        "plain": 0.4883247993614165,
+        "reading": "extra",
+        "target": "competence",
+        "topics": 8
+      },
+      {
+        "gain": -0.22833292701963248,
+        "interval": [
+          -0.2886151562786917,
+          -0.16809808136471216
+        ],
+        "original": 0.259991872341784,
+        "plain": 0.4883247993614165,
+        "reading": "both",
+        "target": "competence",
+        "topics": 8
+      },
+      {
+        "gain": -0.3368825254493043,
+        "interval": [
+          -0.39974411890672307,
+          -0.27287888528482707
+        ],
+        "original": 0.2612785522930413,
+        "plain": 0.5981610777423456,
+        "reading": "topics",
+        "target": "relatedness",
+        "topics": 8
+      },
+      {
+        "gain": -0.2419513201492472,
+        "interval": [
+          -0.3043510301529861,
+          -0.18559378115379574
+        ],
+        "original": 0.3562097575930984,
+        "plain": 0.5981610777423456,
+        "reading": "extra",
+        "target": "relatedness",
+        "topics": 8
+      },
+      {
+        "gain": -0.23312719725906328,
+        "interval": [
+          -0.29317070055113165,
+          -0.17606833642067177
+        ],
+        "original": 0.36503388048328234,
+        "plain": 0.5981610777423456,
+        "reading": "both",
+        "target": "relatedness",
+        "topics": 8
+      }
+    ],
+    "texts": 1104,
+    "valenceTexts": 1104,
+    "valenceWriters": 1104
+  },
+  "armPin": "d0469cb4212c07276157388cb07500228f9ba345c3e0f3207133d856d79ef487",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Rating",
+      "Forecast",
+      "Original skill",
+      "Plain skill",
+      "Difference",
+      "Paired 95% lower",
+      "Paired 95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "Of 12 paired intervals, 0 favoured the original forecast, 12 favoured plain features and 0 included zero.",
+    "limit": "A single recalled episode supplies a coarse topic representation of its writer.",
+    "prediction": "Mean log words per text and mean available reader B pleasantness minus unpleasantness. Missing writer valence receives the scored training fold mean.",
+    "prior": "The source-specific TP141 comparison supplied the original held-out results.",
+    "question": "Do the original topic and tag forecasts outperform plain text features?",
+    "rows": [
+      [
+        16,
+        "competence",
+        "topics",
+        0.2642498210779362,
+        0.4883247993614165,
+        -0.22407497828348028,
+        -0.2860411814515416,
+        -0.1649626091843327
+      ],
+      [
+        16,
+        "competence",
+        "extra",
+        0.24497149483149114,
+        0.4883247993614165,
+        -0.24335330452992535,
+        -0.3018544317955019,
+        -0.1813754151250907
+      ],
+      [
+        16,
+        "competence",
+        "both",
+        0.29905313918567245,
+        0.4883247993614165,
+        -0.18927166017574404,
+        -0.24927258869961896,
+        -0.12968123812120702
+      ],
+      [
+        16,
+        "relatedness",
+        "topics",
+        0.2920443007764632,
+        0.5981610777423456,
+        -0.3061167769658824,
+        -0.36857745208113124,
+        -0.24398939474363565
+      ],
+      [
+        16,
+        "relatedness",
+        "extra",
+        0.3562097575930984,
+        0.5981610777423456,
+        -0.2419513201492472,
+        -0.3043510301529861,
+        -0.18559378115379574
+      ],
+      [
+        16,
+        "relatedness",
+        "both",
+        0.36913304581373446,
+        0.5981610777423456,
+        -0.22902803192861115,
+        -0.28846723502253696,
+        -0.17417345083418123
+      ],
+      [
+        8,
+        "competence",
+        "topics",
+        0.18652103470131248,
+        0.4883247993614165,
+        -0.301803764660104,
+        -0.36861204676834475,
+        -0.23632658095237669
+      ],
+      [
+        8,
+        "competence",
+        "extra",
+        0.24497149483149114,
+        0.4883247993614165,
+        -0.24335330452992535,
+        -0.3018544317955019,
+        -0.1813754151250907
+      ],
+      [
+        8,
+        "competence",
+        "both",
+        0.259991872341784,
+        0.4883247993614165,
+        -0.22833292701963248,
+        -0.2886151562786917,
+        -0.16809808136471216
+      ],
+      [
+        8,
+        "relatedness",
+        "topics",
+        0.2612785522930413,
+        0.5981610777423456,
+        -0.3368825254493043,
+        -0.39974411890672307,
+        -0.27287888528482707
+      ],
+      [
+        8,
+        "relatedness",
+        "extra",
+        0.3562097575930984,
+        0.5981610777423456,
+        -0.2419513201492472,
+        -0.3043510301529861,
+        -0.18559378115379574
+      ],
+      [
+        8,
+        "relatedness",
+        "both",
+        0.36503388048328234,
+        0.5981610777423456,
+        -0.23312719725906328,
+        -0.29317070055113165,
+        -0.17606833642067177
+      ]
+    ],
+    "size": "1,104 writers and 1,104 texts. Reader B supplied valence for 1,104 texts from 1,104 writers.",
+    "source": "Foundational Tests of the Need-Support Model (CC0).",
+    "verdict": "descriptive paired baseline"
+  },
+  "sourceReceiptPin": "89a318071585bc0070a912d2b197d06e68db13b4ee3f2fe8c50e1c5472f33179",
+  "unit": "TP156-TP141-support"
+}

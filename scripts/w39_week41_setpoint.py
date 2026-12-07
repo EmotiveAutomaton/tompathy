@@ -208,11 +208,14 @@ def measure(week, unit, check):
 
     halves = unit.startswith("TP153-")
     parent = unit.removeprefix("TP153-")
-    second = parent == "TP154-TP136-needs-W"
+    second_grid = unit in ("TP154-TP155-TP136-needs-5", "TP154-TP155-TP136-needs-20")
+    second = parent == "TP154-TP136-needs-W" or second_grid
     full = parent == "TP136-needs-long"
-    grid = unit.startswith("TP155-TP136-")
+    grid = unit.startswith("TP155-TP136-") or second_grid
     if grid:
-        name, stretch = unit.removeprefix("TP155-TP136-").rsplit("-", 1)
+        name, stretch = (
+            unit.removeprefix("TP154-").removeprefix("TP155-TP136-").rsplit("-", 1)
+        )
         block = int(stretch)
         if block not in (5, 20):
             raise ValueError("Unregistered stretch")
@@ -255,44 +258,7 @@ def measure(week, unit, check):
                 for i in range(int(people.max()) + 1)
             ]
         )
-        eligible = np.bincount(people)[people] >= 150
-        seq = np.arange(len(people))
-        rows = []
-        for bit in (0, 1):
-            check()
-            use = eligible & (groups[people] == bit)
-            fit = op.run(
-                people[use],
-                seq[use],
-                x[use],
-                date=day[use],
-                block=10,
-                match_stretches=True,
-            )
-            if fit["void"]:
-                raise ValueError(
-                    "Expected both writer halves to support the registered forecast"
-                )
-            rows.append(
-                {
-                    "half": bit,
-                    "writers": len(np.unique(people[use])),
-                    "openings": int(use.sum()),
-                    "table": fit,
-                    "rules": {
-                        k: op.verdict(fit, k, m=m)
-                        for k, m in (
-                            ("own_beats_stranger", 0.023),
-                            ("own_beats_community", 0.019),
-                        )
-                    },
-                }
-            )
-        if (
-            sum(r["writers"] for r in rows) != parent_data["eligibleWriters"]
-            or sum(r["openings"] for r in rows) != parent_data["eligibleOpenings"]
-        ):
-            raise ValueError("The split lost parent writers or openings")
+        rows = forecast_halves(x, people, day, groups, parent_data, check)
         return {
             "parentPin": lane.pin(original),
             "sourcePins": parent_data["sourcePins"],
@@ -300,9 +266,62 @@ def measure(week, unit, check):
             "split": "Low bit of SHA-256 of the decimal parent person key in the fixed Q24 roster. Both comparison pools are recomputed within each half.",
         }
     binding = {"timing": TIMING, "pack": source, "operator": test["sha256"]}
+    if second_grid:
+        original_w = week / "cards/TP154-TP136-needs-W/result.json"
+        prior = lane.read(original_w)
+        if (
+            prior["sourcePins"]["pack"] != source
+            or prior["sourcePins"]["timing"] != TIMING
+        ):
+            raise ValueError("Second-reader grid differs from its original W panel")
+        binding["originalW"] = lane.pin(original_w)
     if grid or second:
         binding.update(unit=unit, block=block)
     return history_tables(week, unit, check, x, people, day, month, binding, block)
+
+
+def forecast_halves(x, people, day, groups, parent_data, check):
+    import op_setpoint as op
+
+    eligible = np.bincount(people)[people] >= 150
+    seq = np.arange(len(people))
+    rows = []
+    for bit in (0, 1):
+        check()
+        use = eligible & (groups[people] == bit)
+        fit = op.run(
+            people[use],
+            seq[use],
+            x[use],
+            date=day[use],
+            block=10,
+            match_stretches=True,
+        )
+        if fit["void"]:
+            raise ValueError(
+                "Expected both writer halves to support the registered forecast"
+            )
+        rows.append(
+            {
+                "half": bit,
+                "writers": len(np.unique(people[use])),
+                "openings": int(use.sum()),
+                "table": fit,
+                "rules": {
+                    k: op.verdict(fit, k, m=m)
+                    for k, m in (
+                        ("own_beats_stranger", 0.023),
+                        ("own_beats_community", 0.019),
+                    )
+                },
+            }
+        )
+    if (
+        sum(r["writers"] for r in rows) != parent_data["eligibleWriters"]
+        or sum(r["openings"] for r in rows) != parent_data["eligibleOpenings"]
+    ):
+        raise ValueError("The split lost parent writers or openings")
+    return rows
 
 
 def history_tables(week, unit, check, x, people, day, month, binding, block=10):

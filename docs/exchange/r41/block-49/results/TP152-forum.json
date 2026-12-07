@@ -1,0 +1,471 @@
+{
+  "aggregate": {
+    "drift": {
+      "V": [
+        {
+          "est": 0.30236340013797763,
+          "hi": 0.3115385024868484,
+          "k": 1,
+          "lo": 0.29364725353912596,
+          "n": 141
+        },
+        {
+          "est": 0.34913606903131217,
+          "hi": 0.3595199240278213,
+          "k": 2,
+          "lo": 0.33874584574908884,
+          "n": 141
+        },
+        {
+          "est": 0.3567892265275568,
+          "hi": 0.36920724107524233,
+          "k": 3,
+          "lo": 0.3447821275991082,
+          "n": 141
+        },
+        {
+          "est": 0.3631535637868069,
+          "hi": 0.37641397623136946,
+          "k": 4,
+          "lo": 0.3496665042579577,
+          "n": 141
+        },
+        {
+          "est": 0.3689914837671566,
+          "hi": 0.3813100776318575,
+          "k": 5,
+          "lo": 0.3560566681663639,
+          "n": 141
+        },
+        {
+          "est": 0.36711018918657967,
+          "hi": 0.37951048968055145,
+          "k": 6,
+          "lo": 0.3543235905202189,
+          "n": 141
+        },
+        {
+          "est": 0.36602847921528237,
+          "hi": 0.3787344260382696,
+          "k": 7,
+          "lo": 0.35293143976155894,
+          "n": 141
+        },
+        {
+          "est": 0.3656841435490867,
+          "hi": 0.3792549558441043,
+          "k": 8,
+          "lo": 0.35229957314357907,
+          "n": 141
+        },
+        {
+          "est": 0.36455089995793416,
+          "hi": 0.3777715943859487,
+          "k": 9,
+          "lo": 0.35057044406996074,
+          "n": 141
+        },
+        {
+          "est": 0.35973574552453297,
+          "hi": 0.3731422401655372,
+          "k": 10,
+          "lo": 0.3461507963592523,
+          "n": 141
+        },
+        {
+          "est": 0.36181268833801805,
+          "hi": 0.37624019517430035,
+          "k": 11,
+          "lo": 0.3472087230567792,
+          "n": 141
+        },
+        {
+          "est": 0.36181477324635036,
+          "hi": 0.3763496420320878,
+          "k": 12,
+          "lo": 0.3470949911044157,
+          "n": 141
+        },
+        {
+          "est": 0.35561644367611817,
+          "hi": 0.3705147938268653,
+          "k": 13,
+          "lo": 0.3402168889610752,
+          "n": 141
+        },
+        {
+          "est": 0.347986508287408,
+          "hi": 0.36527930939245357,
+          "k": 14,
+          "lo": 0.3304264714222043,
+          "n": 141
+        },
+        {
+          "est": 0.3571652963030349,
+          "hi": 0.37533537578779297,
+          "k": 15,
+          "lo": 0.3380535345752857,
+          "n": 124
+        },
+        {
+          "est": 0.3650419420122218,
+          "hi": 0.3844363576879934,
+          "k": 16,
+          "lo": 0.3464355262094411,
+          "n": 116
+        },
+        {
+          "est": 0.36835668890533807,
+          "hi": 0.3931167665000304,
+          "k": 17,
+          "lo": 0.3462341071562261,
+          "n": 103
+        },
+        {
+          "est": 0.37313669825935597,
+          "hi": 0.3939983155707845,
+          "k": 18,
+          "lo": 0.3522140577043969,
+          "n": 91
+        },
+        {
+          "est": 0.38053120143275787,
+          "hi": 0.40126511307989055,
+          "k": 19,
+          "lo": 0.35964321642092284,
+          "n": 86
+        },
+        {
+          "est": 0.3809886197539593,
+          "hi": 0.40189855028814825,
+          "k": 20,
+          "lo": 0.3603955991449929,
+          "n": 80
+        },
+        {
+          "est": 0.39271843239562926,
+          "hi": 0.4152154092748932,
+          "k": 21,
+          "lo": 0.3703438048866034,
+          "n": 77
+        },
+        {
+          "est": 0.3926513892444241,
+          "hi": 0.4186003507319839,
+          "k": 22,
+          "lo": 0.36850510704142625,
+          "n": 73
+        }
+      ],
+      "counts": {
+        "B": 2000,
+        "K": 22,
+        "h": 11,
+        "n_at_K": 73,
+        "n_rows": 40922,
+        "n_shuffle": 200,
+        "n_writers": 141,
+        "n_writers_used": 141
+      },
+      "first_step": {
+        "est": 0.046772668893334535,
+        "hi": 0.05312081174638744,
+        "lo": 0.04052526897587398
+      },
+      "growth": {
+        "est": 0.47158146869398954,
+        "hi": 0.8529114301412085,
+        "lo": 0.15471070016768712
+      },
+      "m": 0.0,
+      "shuffles": {
+        "drifts": {
+          "met": 0,
+          "n": 200
+        },
+        "returns_to_own": {
+          "met": 0,
+          "n": 200
+        },
+        "void": 199
+      },
+      "verdicts": {
+        "drifts": "undecided",
+        "returns_to_own": "undecided"
+      },
+      "void": false
+    },
+    "driftDescriptive": {
+      "drifts": {
+        "first_step": {
+          "est": 0.046772668893334535,
+          "hi": 0.05312081174638744,
+          "lo": 0.04052526897587398
+        },
+        "growth": {
+          "est": 0.47158146869398954,
+          "hi": 0.8529114301412085,
+          "lo": 0.15471070016768712
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      },
+      "returns_to_own": {
+        "first_step": {
+          "est": 0.046772668893334535,
+          "hi": 0.05312081174638744,
+          "lo": 0.04052526897587398
+        },
+        "growth": {
+          "est": 0.47158146869398954,
+          "hi": 0.8529114301412085,
+          "lo": 0.15471070016768712
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      }
+    },
+    "driftOpenings": 40922,
+    "driftWriters": 141,
+    "eligibleOpenings": 40922,
+    "eligibleWriters": 141,
+    "excluded": {
+      "missingDate": 3046,
+      "missingPersonOrKnownBot": 17341,
+      "missingText": 8084
+    },
+    "forecast": {
+      "adds_to_last": {
+        "est": 0.5157461447544641,
+        "hi": 0.5820840897658871,
+        "lo": 0.4575893508612462,
+        "w": [
+          0.2206407992156184,
+          0.25184082302830385
+        ]
+      },
+      "counts": {
+        "B": 2000,
+        "C": 19,
+        "block": 10,
+        "has_date": true,
+        "match_stretches": true,
+        "n_rows": 40922,
+        "n_shuffle": 200,
+        "n_strangers": 200,
+        "n_targets": 3750,
+        "n_targets_community": 3750,
+        "n_writers": 141,
+        "n_writers_target": 141
+      },
+      "m": null,
+      "own_minus_community": {
+        "est": 0.08737800559022844,
+        "hi": 0.16989434210278118,
+        "lo": 0.01740978209441005
+      },
+      "own_minus_last": {
+        "est": 0.4676129470406135,
+        "hi": 0.5411892096947257,
+        "lo": 0.40368114937334576
+      },
+      "own_minus_stranger": {
+        "est": 0.2909131493945749,
+        "hi": 0.3566222994121319,
+        "lo": 0.23568493948323596,
+        "single_hi": 0.3483731511185425,
+        "single_lo": 0.2440251519230219
+      },
+      "shuffles": {
+        "own_beats_community": {
+          "band_hi": -0.16739023078358162,
+          "met": 0,
+          "n": 200
+        },
+        "own_beats_stranger": {
+          "band_hi": 0.03614491302076486,
+          "met": 4,
+          "n": 200
+        },
+        "standing_mix_adds": {
+          "band_hi": 0.005274500436447215,
+          "exchange_band_hi": 0.40404098101761005,
+          "met": 0,
+          "n": 200
+        }
+      },
+      "skill": {
+        "blend": {
+          "est": 0.16159902268940296,
+          "hi": 0.2347043399852976,
+          "lo": 0.09461054231246485
+        },
+        "community": {
+          "est": 0.026087819385323896,
+          "hi": 0.04178466264732902,
+          "lo": 0.010282804515550553
+        },
+        "last": {
+          "est": -0.35414712206506116,
+          "hi": -0.2290816279838455,
+          "lo": -0.48240102969306375
+        },
+        "own": {
+          "est": 0.11346582497555235,
+          "hi": 0.18765097296629707,
+          "lo": 0.05058419301619192
+        },
+        "stranger": {
+          "est": -0.17744732441902245,
+          "hi": -0.16685094582426357,
+          "lo": -0.18926544102403675
+        }
+      },
+      "void": false
+    },
+    "limit": "The outcome is the original nineteen tag scores on substantive messages. Known forum service accounts and unidentifiable speakers are excluded. Monthly drift is descriptive. A head-specific interpretation awaits the rotation control.",
+    "noOtherWriterMonth": 0,
+    "order": "Positive Unix timestamps in seconds, then opaque message key at a tie. UTC days and calendar months. Only named speakers with at least 150 usable dated messages enter the forecast.",
+    "originalMessages": 293297,
+    "originalScores": 285213,
+    "rules": {
+      "own_beats_community": {
+        "bar": -0.16739023078358162,
+        "estimate": 0.08737800559022844,
+        "hi": 0.16989434210278118,
+        "lo": 0.01740978209441005,
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "met"
+      },
+      "own_beats_stranger": {
+        "bar": 0.03614491302076486,
+        "estimate": 0.2909131493945749,
+        "hi": 0.3566222994121319,
+        "lo": 0.23568493948323596,
+        "shuffle_met": 4,
+        "shuffle_n": 200,
+        "verdict": "met"
+      }
+    },
+    "sourcePins": {
+      "job": "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05",
+      "operator": "f5f18dbfa33725f3bb878d4eb4abe103e28b932f7fe0cbf6d1af49af83b27d69",
+      "source": "a3be073601ea73055b84ce3963a802677a294a69b232d05b3e7eee21f41771c6"
+    },
+    "sourceRows": 264826,
+    "sourceWriters": 34907,
+    "standingMixAddsDescriptive": {
+      "bar": 0.40404098101761005,
+      "estimate": 0.5157461447544641,
+      "hi": 0.5820840897658871,
+      "lo": 0.4575893508612462,
+      "shuffle_met": 0,
+      "shuffle_n": 200,
+      "verdict": "met"
+    },
+    "unit": "TP152-forum"
+  },
+  "armPin": "f638de3aa8497766712ff2b8b9b3f9828462be5ce765cdf6da9ae6472b42dc44",
+  "pacificDate": "2026-12-06",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Comparison",
+      "Gain",
+      "Writer 95% lower",
+      "Writer 95% upper",
+      "Margin",
+      "Shuffle passes",
+      "Shuffles",
+      "Disposition"
+    ],
+    "files": [
+      "scripts/w39_week41_public_histories.py"
+    ],
+    "headline": "Own history gained 0.2909 over another speaker and 0.0874 over the dated community.",
+    "limit": "The outcome is tags on text. Monthly drift is descriptive. The head-specific interpretation awaits its own rotation band. The 141-person sample falls below the 300-person rule.",
+    "prediction": "Compare ten-message stretches with another speaker and with the community writing on the same dates.",
+    "prior": "TP136 applied the same history comparison to blogs.",
+    "question": "Does a speaker’s own tag history predict later messages across dates?",
+    "rows": [
+      [
+        "own_minus_stranger",
+        0.2909131493945749,
+        0.23568493948323596,
+        0.3566222994121319,
+        0.023,
+        4,
+        200,
+        "descriptive"
+      ],
+      [
+        "own_minus_community",
+        0.08737800559022844,
+        0.01740978209441005,
+        0.16989434210278118,
+        0.019,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "adds_to_last",
+        0.5157461447544641,
+        0.4575893508612462,
+        0.5820840897658871,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "returns_to_own growth",
+        0.47158146869398954,
+        0.15471070016768712,
+        0.8529114301412085,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "returns_to_own first_step",
+        0.046772668893334535,
+        0.04052526897587398,
+        0.05312081174638744,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "drifts growth",
+        0.47158146869398954,
+        0.15471070016768712,
+        0.8529114301412085,
+        null,
+        0,
+        200,
+        "descriptive"
+      ],
+      [
+        "drifts first_step",
+        0.046772668893334535,
+        0.04052526897587398,
+        0.05312081174638744,
+        null,
+        0,
+        200,
+        "descriptive"
+      ]
+    ],
+    "size": "141 eligible speakers, 40,922 dated messages; 34,907 speakers in the dated source.",
+    "source": "Change My View winning arguments, ConvoKit.",
+    "verdict": "descriptive, under 300 speakers"
+  },
+  "sourceReceiptPin": "7964ebfbae78803b2dc5abc93bf8a2e258d5e9adfe7caeb1969a54024af2737e",
+  "unit": "TP152-forum"
+}
