@@ -1,0 +1,71 @@
+{
+  "aggregate": {
+    "combined": {
+      "met": 21,
+      "n": 400
+    },
+    "decisions": 6079,
+    "limit": "Additional permutations use the same 53 writers and the original fitted smoothing. They assess the shuffled comparison, not replication in new writers.",
+    "observed": {
+      "d": 0.034203189796577035,
+      "hi": 0.045868563612923845,
+      "lo": 0.023411605334446455
+    },
+    "operatorPin": "41e4482c30e34c79a3d7e797270e731b77c715a409c633b3e984f3269aeb5bfb",
+    "original": {
+      "met": 11,
+      "n": 200
+    },
+    "parentPin": "24651de684ff3e21e93e5a1cae029253d0b47c29b8719411c0d966805cca3325",
+    "people": 53,
+    "second": {
+      "met": 10,
+      "n": 200
+    },
+    "seed": [
+      41,
+      151,
+      2
+    ]
+  },
+  "armPin": "ab149c0ad13e91257de7a85bf70111e35671e42b5eac2bcb759e8734365f7d80",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Permutation batch",
+      "Passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_choice.py"
+    ],
+    "headline": "The second batch passed 10/200 times. Together the batches passed 21/400 times, below the one-tenth cutoff.",
+    "limit": "Additional permutations use the same 53 writers and the original fitted smoothing. They assess the shuffled comparison, not replication in new writers.",
+    "prediction": "Run another 200 shuffles when the first 200 produced between 10 and 20 passes.",
+    "prior": "This is a history of accepting or editing suggestions in a writing task.",
+    "question": "How often does the writing-history comparison pass in a second batch of author shuffles?",
+    "rows": [
+      [
+        "original",
+        11,
+        200
+      ],
+      [
+        "second",
+        10,
+        200
+      ],
+      [
+        "combined",
+        21,
+        400
+      ]
+    ],
+    "size": "53 eligible writers and 6,079 held-out decisions.",
+    "source": "Stanford CoAuthor, original last-third held-out suggestion decisions.",
+    "verdict": "original comparison retained"
+  },
+  "sourceReceiptPin": "7535d0c9094dff848c768442b225c1fe64ce109711f60fa88929a2d4fd59c982",
+  "unit": "TP151-stranger-shuffles"
+}

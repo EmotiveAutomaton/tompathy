@@ -1,0 +1,177 @@
+{
+  "aggregate": {
+    "baseline": "Writer mean log words per whole recalled story. The original B story and sentence panels supply loss, change and need marks; no paired whole-story pleasantness and unpleasantness was recorded.",
+    "draws": 2000,
+    "intakePin": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+    "limit": "Most writers contributed one recalled story. Both topic counts are descriptive. The same five writer folds and the same reported Openness scores are used for all comparisons.",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "2a67531a7a0da8a4a40618ac707983a3b8b4c1c6ec354a2a23c968f626458600",
+    "people": 2589,
+    "rows": [
+      {
+        "gain": 0.04132052719847833,
+        "interval": [
+          -0.01238244254886361,
+          0.09781432115028928
+        ],
+        "original": 0.026346373071771696,
+        "plain": -0.01497415412670663,
+        "reading": "topics",
+        "target": "Openness",
+        "topics": 8
+      },
+      {
+        "gain": 0.06272646747010717,
+        "interval": [
+          0.009248319362075019,
+          0.12013893071046441
+        ],
+        "original": 0.04775231334340054,
+        "plain": -0.01497415412670663,
+        "reading": "extra",
+        "target": "Openness",
+        "topics": 8
+      },
+      {
+        "gain": 0.043664094364070885,
+        "interval": [
+          -0.010978710810149292,
+          0.10193776261255601
+        ],
+        "original": 0.028689940237364257,
+        "plain": -0.01497415412670663,
+        "reading": "both",
+        "target": "Openness",
+        "topics": 8
+      },
+      {
+        "gain": 0.045537618247921206,
+        "interval": [
+          -0.007700111729330301,
+          0.10309076697229833
+        ],
+        "original": 0.030563464121214575,
+        "plain": -0.01497415412670663,
+        "reading": "topics",
+        "target": "Openness",
+        "topics": 16
+      },
+      {
+        "gain": 0.06272646747010717,
+        "interval": [
+          0.009248319362075019,
+          0.12013893071046441
+        ],
+        "original": 0.04775231334340054,
+        "plain": -0.01497415412670663,
+        "reading": "extra",
+        "target": "Openness",
+        "topics": 16
+      },
+      {
+        "gain": 0.06285746676436949,
+        "interval": [
+          0.009263766306609486,
+          0.12024007096062496
+        ],
+        "original": 0.04788331263766286,
+        "plain": -0.01497415412670663,
+        "reading": "both",
+        "target": "Openness",
+        "topics": 16
+      }
+    ],
+    "texts": 2629,
+    "wholeStoryVectorPin": "3cdd4feaa218a3e51daf061175c81975fa0d2e268603f4c05f589762e35042f8"
+  },
+  "armPin": "2d9649d5879953fcd2709e01fd1dc6fbda317f6f1c97717b744a110b8375f480",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Outcome",
+      "Reading",
+      "Original skill",
+      "Length skill",
+      "Gain",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "Of 6 paired intervals, 3 favoured the reading, 0 favoured length and 3 included zero.",
+    "limit": "Writer mean log words per whole recalled story. The original B story and sentence panels supply loss, change and need marks; no paired whole-story pleasantness and unpleasantness was recorded. Most writers contributed one recalled story. Both topic counts are descriptive. The same five writer folds and the same reported Openness scores are used for all comparisons.",
+    "prediction": "Reproduce the original forecast skills on the same writer folds and estimate each paired difference from the length baseline.",
+    "prior": "Source-shaped calibration is filed beside this result.",
+    "question": "Do topic and tag forecasts beat mean log word count on this held-out panel?",
+    "rows": [
+      [
+        8,
+        "Openness",
+        "topics",
+        0.026346373071771696,
+        -0.01497415412670663,
+        0.04132052719847833,
+        -0.01238244254886361,
+        0.09781432115028928
+      ],
+      [
+        8,
+        "Openness",
+        "extra",
+        0.04775231334340054,
+        -0.01497415412670663,
+        0.06272646747010717,
+        0.009248319362075019,
+        0.12013893071046441
+      ],
+      [
+        8,
+        "Openness",
+        "both",
+        0.028689940237364257,
+        -0.01497415412670663,
+        0.043664094364070885,
+        -0.010978710810149292,
+        0.10193776261255601
+      ],
+      [
+        16,
+        "Openness",
+        "topics",
+        0.030563464121214575,
+        -0.01497415412670663,
+        0.045537618247921206,
+        -0.007700111729330301,
+        0.10309076697229833
+      ],
+      [
+        16,
+        "Openness",
+        "extra",
+        0.04775231334340054,
+        -0.01497415412670663,
+        0.06272646747010717,
+        0.009248319362075019,
+        0.12013893071046441
+      ],
+      [
+        16,
+        "Openness",
+        "both",
+        0.04788331263766286,
+        -0.01497415412670663,
+        0.06285746676436949,
+        0.009263766306609486,
+        0.12024007096062496
+      ]
+    ],
+    "size": "2,589 people, 2,629 texts; 2,000 resamples of people with predictions fixed.",
+    "source": "Hippocorpus V3, recalled-only stories. Held release has no stated dataset licence; aggregate figures reported under R48.",
+    "verdict": "paired baseline comparison"
+  },
+  "sourceReceiptPin": "63d123096920a0327a013ded1acc3c1a449db7477ced7464a0c156f432b5dd4f",
+  "unit": "TP156-TP141-stories"
+}

@@ -1,0 +1,108 @@
+{
+  "aggregate": {
+    "baseline": "Mean log words per direct reply. The saved paired reader panels scored argument strength and needs. They supply no pleasantness and unpleasantness pair for these replies.",
+    "calibrationPin": "8f03370e0b642d7b48902101cf76033f56b9635cc9dee43674678bd21c7ddd47",
+    "draws": 2000,
+    "intakeTablePin": "db6229b8e48093b645371406f816b9b629141bc8988eb753cdd30e6b64182f27",
+    "limit": "Forecasts predict an author's observed award share in threads that author chose. Intervals resample authors with their forecasts fixed.",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "de49db386570420d5966151a992eadaa9fdce15ae61f5eb3d4b7b62db309549e",
+    "people": 1854,
+    "rows": [
+      {
+        "gain": -0.3940159387924492,
+        "interval": [
+          -0.4575244882279979,
+          -0.3348367094101246
+        ],
+        "original": -0.005066701699661126,
+        "plain": 0.3889492370927881,
+        "reading": "topics",
+        "target": "Award share"
+      },
+      {
+        "gain": -0.3284049842453834,
+        "interval": [
+          -0.38358009802786064,
+          -0.2755457259663069
+        ],
+        "original": 0.06054425284740474,
+        "plain": 0.3889492370927881,
+        "reading": "extra",
+        "target": "Award share"
+      },
+      {
+        "gain": -0.34685507671979426,
+        "interval": [
+          -0.40645638538057466,
+          -0.29262703895109077
+        ],
+        "original": 0.042094160372993863,
+        "plain": 0.3889492370927881,
+        "reading": "both",
+        "target": "Award share"
+      }
+    ],
+    "texts": 26282
+  },
+  "armPin": "469fff4ecc229cfef733a734b1e0021f818428459cf920071cdd8f6ca9b491f3",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Outcome",
+      "Reading",
+      "Original skill",
+      "Length skill",
+      "Gain",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "Of 3 paired intervals, 0 favoured the reading, 3 favoured length and 0 included zero.",
+    "limit": "Mean log words per direct reply. The saved paired reader panels scored argument strength and needs. They supply no pleasantness and unpleasantness pair for these replies. Forecasts predict an author's observed award share in threads that author chose. Intervals resample authors with their forecasts fixed.",
+    "prediction": "Reproduce the original forecast skills on the same writer folds and estimate each paired difference from the length baseline.",
+    "prior": "Tan et al. (2016) studied which forum replies received an award.",
+    "question": "Do topic and tag forecasts beat mean log word count on this held-out panel?",
+    "rows": [
+      [
+        32,
+        "Award share",
+        "topics",
+        -0.005066701699661126,
+        0.3889492370927881,
+        -0.3940159387924492,
+        -0.4575244882279979,
+        -0.3348367094101246
+      ],
+      [
+        32,
+        "Award share",
+        "extra",
+        0.06054425284740474,
+        0.3889492370927881,
+        -0.3284049842453834,
+        -0.38358009802786064,
+        -0.2755457259663069
+      ],
+      [
+        32,
+        "Award share",
+        "both",
+        0.042094160372993863,
+        0.3889492370927881,
+        -0.34685507671979426,
+        -0.40645638538057466,
+        -0.29262703895109077
+      ]
+    ],
+    "size": "1,854 people, 26,282 texts; 2,000 resamples of people with predictions fixed.",
+    "source": "ConvoKit Winning Arguments, eligible direct replies.",
+    "verdict": "paired baseline comparison"
+  },
+  "sourceReceiptPin": "e18367354a95eef0e592ac262bff92fea6c9889f776b9e6d19c8e5c063630eee",
+  "unit": "TP156-TP141-forum"
+}

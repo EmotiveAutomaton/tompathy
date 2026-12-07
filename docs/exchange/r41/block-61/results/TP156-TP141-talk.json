@@ -1,0 +1,109 @@
+{
+  "aggregate": {
+    "baseline": "Mean log words per talk-page message. Count an empty message as one word for the logarithm. No paired reader-B valence is available.",
+    "calibrationPin": "415300173f6156474a19db17da892cd12bc0e74c9afcad1356d1384794a7f55d",
+    "draws": 2000,
+    "intakeTablePin": "204d941483c1963ec7b4d642be405f2aacd046385907df9db9ef30cd7bb4e743",
+    "limit": "Only speakers with stable administrator status and at least 20 messages qualify. Intervals resample authors with their forecasts fixed.",
+    "operatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "parentPin": "6d2962a86f136eddb00a0aee044929d027c3a70acaaf9cbd5a25dbe960ebe704",
+    "people": 2948,
+    "rows": [
+      {
+        "gain": 0.17043710382026717,
+        "interval": [
+          0.1221253532539236,
+          0.21783312713270198
+        ],
+        "original": 0.18761020870187378,
+        "plain": 0.01717310488160661,
+        "reading": "topics",
+        "target": "Admin flag"
+      },
+      {
+        "gain": 0.12076661924993201,
+        "interval": [
+          0.07381880650633256,
+          0.16737379353491286
+        ],
+        "original": 0.13793972413153863,
+        "plain": 0.01717310488160661,
+        "reading": "extra",
+        "target": "Admin flag"
+      },
+      {
+        "gain": 0.16798301603095075,
+        "interval": [
+          0.12034218267659759,
+          0.2173658797197078
+        ],
+        "original": 0.18515612091255737,
+        "plain": 0.01717310488160661,
+        "reading": "both",
+        "target": "Admin flag"
+      }
+    ],
+    "texts": 190368,
+    "zeroWordMessages": 2072
+  },
+  "armPin": "60c0382a0f29060a4eb339f5061e896284349b969f3684d8e5eb8420e5e768ab",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Topics",
+      "Outcome",
+      "Reading",
+      "Original skill",
+      "Length skill",
+      "Gain",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "Of 3 paired intervals, 3 favoured the reading, 0 favoured length and 0 included zero.",
+    "limit": "Mean log words per talk-page message. Count an empty message as one word for the logarithm. No paired reader-B valence is available. Only speakers with stable administrator status and at least 20 messages qualify. Intervals resample authors with their forecasts fixed.",
+    "prediction": "Reproduce the original forecast skills on the same writer folds and estimate each paired difference from the length baseline.",
+    "prior": "The TP158 talk-page simulation supplies the margins for this outcome.",
+    "question": "Do topic and tag forecasts beat mean log word count on this held-out panel?",
+    "rows": [
+      [
+        32,
+        "Admin flag",
+        "topics",
+        0.18761020870187378,
+        0.01717310488160661,
+        0.17043710382026717,
+        0.1221253532539236,
+        0.21783312713270198
+      ],
+      [
+        32,
+        "Admin flag",
+        "extra",
+        0.13793972413153863,
+        0.01717310488160661,
+        0.12076661924993201,
+        0.07381880650633256,
+        0.16737379353491286
+      ],
+      [
+        32,
+        "Admin flag",
+        "both",
+        0.18515612091255737,
+        0.01717310488160661,
+        0.16798301603095075,
+        0.12034218267659759,
+        0.2173658797197078
+      ]
+    ],
+    "size": "2,948 people, 190,368 texts; 2,000 resamples of people with predictions fixed.",
+    "source": "ConvoKit Wikipedia Talk Pages, CC BY-SA 4.0.",
+    "verdict": "paired baseline comparison"
+  },
+  "sourceReceiptPin": "a17db39aed325a717d91394f1b2d44c6e76322615bb8664ba809275bc0937b74",
+  "unit": "TP156-TP141-talk"
+}

@@ -9,7 +9,7 @@ import word_table_lane as lane
 from rapid_gpu import require_pin
 
 
-def measure(week, check, halves=False):
+def measure(week, check, halves=False, extra_shuffles=False):
     import op_own_choice as op
 
     test = lane.read(week / "week41/selftests/own_choice.json")
@@ -74,6 +74,31 @@ def measure(week, check, halves=False):
         "dismiss": 4072,
     }:
         raise ValueError("The original 16,959-decision census differs")
+    if extra_shuffles:
+        parent = week / "cards/TP151-own/result.json"
+        prior = lane.read(parent)
+        if (
+            prior["sourcePin"] != lane.pin(complete)
+            or prior["operatorPin"] != test["sha256"]
+        ):
+            raise ValueError("Original source or choice operator differs")
+        table = prior["table"]
+        arrays = list(map(np.asarray, (people, dims, choices, blocks)))
+        seed = [41, 151, 2]
+        if halves:
+            half_path = week / "cards/TP153-TP151-own/result.json"
+            saved = lane.read(half_path)
+            if (
+                saved["parentPin"] != lane.pin(parent)
+                or saved["operatorPin"] != test["sha256"]
+            ):
+                raise ValueError("Original writer halves do not bind")
+            chosen = np.asarray(half_by_writer)[arrays[0]] == 0
+            arrays = [a[chosen] for a in arrays]
+            table = saved["halves"][0]
+            parent = half_path
+            seed = [41, 153, 151, 0, 2]
+        return stranger_shuffles(op, arrays, parent, table, test["sha256"], seed, check)
     if halves:
         parent = week / "cards/TP151-own/result.json"
         prior = lane.read(parent)
@@ -131,4 +156,69 @@ def measure(week, check, halves=False):
         "table": {k: result[k] for k in keep},
         "rules": rules,
         "limit": "The last third rounds up separately for each writer using whole sessions and their original session timestamps. Accept and edit both count as uptake under the original baseline definition. Within-session clock irregularities do not affect the date split. The packet permits met or descriptive here. Uptake is one writing habit.",
+    }
+
+
+def stranger_shuffles(op, arrays, parent, table, operator_pin, seed, check):
+    """Repeat the eligible stranger null with a separate deterministic stream."""
+    ref = table["counts"]
+    first = table["shuffles"]["own_beats_stranger"]
+    if first["n"] != 200 or not 10 <= first["met"] <= 20:
+        raise ValueError("Original stranger verdict does not qualify for more shuffles")
+    people, dims, choices, blocks = arrays
+    writers, people = np.unique(people, return_inverse=True)
+    shape = (len(writers), ref["D"])
+    cells = people * shape[1] + dims
+
+    def counts(side, weights):
+        take = blocks == side
+        return np.bincount(
+            cells[take], weights=weights[take], minlength=np.prod(shape)
+        ).reshape(shape)
+
+    n, hn = (counts(side, np.ones_like(choices)) for side in (0, 1))
+    keep = (n.sum(axis=1) > 0) & (hn.sum(axis=1) > 0)
+    k, hk = (counts(side, choices)[keep] for side in (0, 1))
+    n, hn = n[keep], hn[keep]
+    if (len(n), int(n.sum()), int(hn.sum())) != (
+        ref["n_people"],
+        ref["n_trace"],
+        ref["n_heldout"],
+    ):
+        raise ValueError("Original held-out or trace counts differ")
+    crowd = op._crowd(k, n)
+    rng = np.random.default_rng(seed)
+    passed = 0
+    for _ in range(200):
+        check()
+        perm = rng.permutation(len(n))
+        loss, _, _ = op._core(
+            k[perm],
+            n[perm],
+            hk,
+            hn,
+            ref["a_grid"],
+            ref["n_strangers"],
+            ref["min_trace"],
+            rng,
+            fixed=(crowd[perm], ref["a_hat"]),
+        )
+        per = op._person_loss(loss, hn)
+        delta = per["stranger_plus"] - per["own_plus"]
+        half_width = 1.96 * delta.std(ddof=1) / np.sqrt(len(n))
+        passed += (
+            op._read(delta.mean() - half_width, delta.mean() + half_width, ref["m"])
+            == "met"
+        )
+    return {
+        "parentPin": lane.pin(parent),
+        "operatorPin": operator_pin,
+        "seed": seed,
+        "people": len(n),
+        "decisions": int(hn.sum()),
+        "original": first,
+        "second": {"n": 200, "met": int(passed)},
+        "combined": {"n": 400, "met": first["met"] + int(passed)},
+        "observed": table["own_over_stranger"],
+        "limit": f"Additional permutations use the same {len(n)} eligible writers and the original fitted smoothing. No new writers entered the comparison.",
     }

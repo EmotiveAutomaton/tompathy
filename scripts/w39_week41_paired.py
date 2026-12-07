@@ -165,7 +165,7 @@ def negotiation(week, name, check):
     )
 
 
-def standards(week, check, *, shuffle_controls=False):
+def standards(week, check, *, shuffle_controls=False, second_batch=False):
     import op_cell_contrast as op
     from w39_rosters import staged
     from w39_source import SUPPORT
@@ -227,8 +227,12 @@ def standards(week, check, *, shuffle_controls=False):
     strata = np.zeros(len(y), int)
     writers = [r["writer"] for r in full]
     idx = np.unique(writers, return_inverse=True)[1]
+    start = 200 if second_batch else 0
     rotated = np.stack(
-        [np.random.default_rng([41, i]).permutation(y) for i in range(200)]
+        [
+            np.random.default_rng([41, i]).permutation(y)
+            for i in range(start, start + 200)
+        ]
     )
     tables = {}
     boot = {}
@@ -255,10 +259,22 @@ def standards(week, check, *, shuffle_controls=False):
         ] != lane.pin(payload):
             raise ValueError("Shuffle controls differ from the observed panel")
         controls = {}
+        if second_batch:
+            initial_path = week / "cards/TP143-contrasts-shuffles/result.json"
+            initial = lane.read(initial_path)
+            if (
+                initial["parentPin"] != lane.pin(parent)
+                or initial["operatorPin"] != test["sha256"]
+            ):
+                raise ValueError(
+                    "First shuffle batch differs from the observed comparison"
+                )
         for key, (high, low) in arms.items():
+            if second_batch and not (10 <= initial["controls"][key]["passes"] <= 20):
+                continue
             check()
             draws = []
-            for i, ratings in enumerate(rotated):
+            for i, ratings in enumerate(rotated, start=start):
                 check()
                 result = op.run(ratings, high, low, strata, writers, seed=41 + i)
                 draws.append((result["strat"], op.verdict(result, "higher")["word"]))
@@ -270,6 +286,18 @@ def standards(week, check, *, shuffle_controls=False):
                 else None
             )
             real = observed["tables"][key]
+            if second_batch:
+                if len(estimates) != 200 or initial["controls"][key]["finite"] != 200:
+                    raise ValueError("Incomplete extra permutation batch")
+                first = initial["controls"][key]["passes"]
+                controls[key] = {
+                    "original": first,
+                    "second": passes,
+                    "combined": first + passes,
+                    "combinedDraws": 400,
+                    "originalMargin": initial["controls"][key]["margin"],
+                }
+                continue
             if margin is not None and not np.allclose(
                 np.quantile(estimates, [0.025, 0.975]),
                 [real["band_lo"], real["band_hi"]],
@@ -288,6 +316,14 @@ def standards(week, check, *, shuffle_controls=False):
             "parentPin": lane.pin(parent),
             "controls": controls,
             "operatorPin": test["sha256"],
+            **(
+                {
+                    "firstBatchPin": lane.pin(initial_path),
+                    "permutationRange": [200, 399],
+                }
+                if second_batch
+                else {}
+            ),
         }
     for key, (high, low) in arms.items():
         check()

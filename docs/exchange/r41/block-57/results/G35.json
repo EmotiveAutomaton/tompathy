@@ -1,0 +1,58 @@
+{
+  "aggregate": {
+    "arms": {
+      "W-r40_timing": {
+        "activeSeconds": 109986.61795817711,
+        "protocolPin": "044351aebdfc5d8e420191600a909d84e90a4729a702c20772217b78bfbf4e94",
+        "rows": 304346,
+        "rowsPin": "9189a050b626c706ab35019d75e506b52aa46fee42b1281d11f9d2bd3f137c72",
+        "valid": 304346
+      }
+    },
+    "preservedRows": 268268,
+    "rows": 304346,
+    "rowsPin": "e42128671a74b8d1066a4bc7ec38e97a3406670aea9ce257a2428ee948e9f2e5",
+    "sourceBinding": "bcdd4ae9b4a3b4f060311067b3ea9751df4e283038312b73a8dfc28427eaaaf0",
+    "timingCounts": {
+      "ahead": 76269,
+      "landed": 162006,
+      "neither": 66071
+    }
+  },
+  "armPin": "78e91bc1d97b921d296259620ef3297e22dabafb6dc293d23cc1953bef2946dd",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Timing code",
+      "Openings"
+    ],
+    "files": [
+      "scripts/w39_leg40_gpu.py"
+    ],
+    "headline": "All 304,346 openings received a valid timing code. The final session added 36,078 to the verified prefix of 268,268.",
+    "limit": "These are labels assigned by one reader. Their counts measure coverage and do not establish accuracy against human timing judgments.",
+    "prediction": "Complete the original roster in order and preserve the saved prefix.",
+    "prior": "The earlier timing panel supplied the frozen input order and protocol.",
+    "question": "How many blog openings received a usable timing code from reader W?",
+    "rows": [
+      [
+        "ahead",
+        76269
+      ],
+      [
+        "landed",
+        162006
+      ],
+      [
+        "neither",
+        66071
+      ]
+    ],
+    "size": "304,346 blog openings.",
+    "source": "Open Blog Authorship Corpus. Reader W timing continuation.",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "8e91285a2022ce8622a5a9aadeccfd8d9f35d0df448404c984e5005e8f204c3c",
+  "unit": "G35"
+}

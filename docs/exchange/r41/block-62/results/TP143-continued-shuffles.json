@@ -1,0 +1,52 @@
+{
+  "aggregate": {
+    "controls": {
+      "vs_bar/agreed": {
+        "combined": 12,
+        "combinedDraws": 400,
+        "original": 10,
+        "originalMargin": 0.32548761721556274,
+        "second": 2
+      }
+    },
+    "firstBatchPin": "4d505b620bd1194a4b260d9f2e48a2fe4cc29a6aa53e7db9d15499f20bfd5ae8",
+    "operatorPin": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+    "parentPin": "70de59d14e8f146a57b45c0b215a6d46a969159e259838eae9b1376d82d13652",
+    "permutationRange": [
+      200,
+      399
+    ]
+  },
+  "armPin": "2d9649d5879953fcd2709e01fd1dc6fbda317f6f1c97717b744a110b8375f480",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Original passes / 200",
+      "Additional passes / 200",
+      "Combined passes / 400",
+      "Original margin"
+    ],
+    "files": [
+      "scripts/w39_week41_paired.py"
+    ],
+    "headline": "The second batch passed 2/200 times. The two batches passed 12/400 times.",
+    "limit": "The first batch and its margin remain frozen. This addresses the agreed fixed-standard contrast. The other reference fields did not qualify for paired ranking.",
+    "prediction": "Retain the original field, margin and observed rating difference. Continue with permutation indices 200 through 399.",
+    "prior": "Zell and Alicke (2010) studied how local comparisons influence self-evaluations.",
+    "question": "How frequently does the agreed fixed-standard difference pass under 200 further rating permutations?",
+    "rows": [
+      [
+        10,
+        2,
+        12,
+        0.32548761721556274
+      ]
+    ],
+    "size": "1,104 writers. Both readers agreed on 482 positive and 155 negative fixed-standard cases.",
+    "source": "Foundational Tests of the Need-Support Model, original paired-reader codes and writer competence ratings.",
+    "verdict": "additional shuffle control"
+  },
+  "sourceReceiptPin": "10a50c29d1ee9f46bd9a3f6fdeb7b48484eb3887d1334459c296f8b0b99666d0",
+  "unit": "TP143-continued-shuffles"
+}

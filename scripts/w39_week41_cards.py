@@ -40,6 +40,14 @@ def work(week, name, check):
         from w39_week41_plain import partner_liking
 
         return partner_liking(week, check)
+    if name == "TP156-TP141-stories":
+        from w39_week41_plain import recalled_story_baseline
+
+        return recalled_story_baseline(week, check)
+    if name in ("TP156-TP141-forum", "TP156-TP141-talk"):
+        from w39_week41_plain import public_baseline
+
+        return public_baseline(week, name, check)
     if name in ("TP156-TP141-waves", "TP156-TP141-support"):
         from w39_week41_plain import survey_baselines
 
@@ -56,6 +64,12 @@ def work(week, name, check):
         from w39_week41_atlas import atlas
 
         return atlas(week, check)
+    if name in ("TP151-stranger-shuffles", "TP153-TP151-half0-shuffles"):
+        from w39_week41_choice import measure
+
+        return measure(
+            week, check, extra_shuffles=True, halves=name.startswith("TP153-")
+        )
     if name in ("TP151-own", "TP153-TP151-own"):
         from w39_week41_choice import measure
 
@@ -146,10 +160,19 @@ def work(week, name, check):
         from w39_week41_paired import negotiation
 
         return negotiation(week, name, check)
-    if name in ("TP143-contrasts", "TP143-contrasts-shuffles"):
+    if name in (
+        "TP143-contrasts",
+        "TP143-contrasts-shuffles",
+        "TP143-continued-shuffles",
+    ):
         from w39_week41_paired import standards
 
-        return standards(week, check, shuffle_controls=name.endswith("-shuffles"))
+        return standards(
+            week,
+            check,
+            shuffle_controls=name.endswith("-shuffles"),
+            second_batch=name == "TP143-continued-shuffles",
+        )
     if name.startswith("TP140-"):
         from w39_week41_dyads import measure
 

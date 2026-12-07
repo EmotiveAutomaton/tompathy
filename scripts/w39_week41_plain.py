@@ -279,6 +279,80 @@ def comparison(data, who, scores, text_type, plain, k, names, saved, check):
     return rows
 
 
+def public_baseline(week, name, check):
+    """Compare the original author forecasts with length on the identical source roster."""
+    import op_topics_extra as op
+    from w39_week41_public_topics import source
+
+    slug = name.rsplit("-", 1)[-1]
+    parent = week / f"cards/TP141-{slug}/result.json"
+    original = lane.read(parent)
+    test = lane.read(week / "week41/selftests/topics_extra.json")
+    require_pin(Path(op.__file__), original["operatorPin"])
+    if not test["passed"] or test["sha256"] != original["operatorPin"]:
+        raise ValueError("The registered topic operator has no matching selftest")
+    calibration = week / f"week41/verified/35/TP158-TP141-{slug}.json"
+    require_pin(calibration, original["madePin"])
+    data, who, scores = source(week, slug, lane.read(calibration), check)
+    if slug == "forum":
+        intake = week / "cards/TP137-intake"
+        panel = intake / "rows.npz"
+        require_pin(panel, lane.read(intake / "result.json")["privateTablePin"])
+        with np.load(panel, allow_pickle=False) as rows:
+            author = rows["author"]
+            selected = np.bincount(author)[author] >= 5
+            words = rows["words"][selected]
+        baseline = "Mean log words per direct reply. The saved argument-strength and need marks supply no paired valence."
+        limit = "The award share depends on the threads an author chose."
+    else:
+        folder = week / "copies/TP108"
+        panel = folder / "observed.npz"
+        require_pin(panel, lane.read(folder / "inputs.json")["arrayPin"])
+        with np.load(panel, allow_pickle=False) as rows:
+            author, flag = rows["speaker"], rows["admin"]
+            total = np.bincount(author)
+            positive = np.bincount(author, weights=flag)
+            selected = ((total >= 20) & ((positive == total) | (positive == 0)))[author]
+            words = rows["length"][selected]
+        baseline = "Mean log words per talk-page message. Count an empty message as one word for the logarithm. No paired reader-B valence is available."
+        limit = "Only speakers with stable administrator status and at least 20 messages qualify."
+    authors = np.unique(author[selected], return_inverse=True)[1]
+    if (
+        not np.array_equal(authors, who)
+        or np.any(words < (1 if slug == "forum" else 0))
+        or len(who) != original["texts"]
+        or len(np.unique(who)) != original["people"]
+    ):
+        raise ValueError("Length and topic panels differ")
+    plain = writer_means(
+        np.log(np.maximum(1, words))[:, None], who, np.ones(len(who), bool)
+    )
+    result = comparison(
+        data,
+        who,
+        scores,
+        np.zeros(len(who), int),
+        plain,
+        32,
+        original["scoreNames"],
+        original["tables"]["32"]["combined"],
+        check,
+    )
+    return {
+        "parentPin": lane.pin(parent),
+        "operatorPin": test["sha256"],
+        "intakeTablePin": lane.pin(panel),
+        "calibrationPin": lane.pin(calibration),
+        "people": len(plain),
+        "texts": len(who),
+        "draws": 2000,
+        "zeroWordMessages": int(np.sum(words == 0)),
+        "baseline": baseline,
+        "limit": limit + " Intervals resample authors with their forecasts fixed.",
+        "rows": result,
+    }
+
+
 def survey_baselines(week, name, check):
     import op_topics_extra as op
     from scipy.special import expit
@@ -354,6 +428,54 @@ def survey_baselines(week, name, check):
         "baseline": "Mean log words per text and mean available reader B pleasantness minus unpleasantness. Missing writer valence receives the scored training fold mean.",
         "limit": saved["limit"]
         + (" Reader B rated life-event texts only." if slug == "waves" else ""),
+    }
+
+
+def recalled_story_baseline(week, check):
+    import op_topics_extra as op
+    from w39_rosters import stories
+    from w39_week41_topics import story_panel
+
+    parent = week / "cards/TP141-stories/result.json"
+    prior = lane.read(parent)
+    test = lane.read(week / "week41/selftests/topics_extra.json")
+    require_pin(Path(op.__file__), prior["operatorPin"])
+    if not test["passed"] or test["sha256"] != prior["operatorPin"]:
+        raise ValueError("Missing original topic operator selftest")
+    data, who, ratings, keys = story_panel(week, check)
+    full, _, archive, _ = stories(week)
+    lengths = {row["id"]: len(row["text"].split()) for row in full}
+    words = np.array([lengths[key] for key in keys])
+    if len(lengths) != len(full) or len(who) != prior["texts"] or np.any(words < 1):
+        raise ValueError("Story lengths or eligibility differ from the source panel")
+    plain = writer_means(np.log(words)[:, None], who, np.ones(len(who), bool))
+    if len(plain) != prior["people"]:
+        raise ValueError("Story writer count differs")
+    result = []
+    for k in (8, 16):
+        rows = comparison(
+            data,
+            who,
+            ratings,
+            np.zeros(len(who), int),
+            plain,
+            k,
+            prior["scoreNames"],
+            prior["tables"][str(k)]["combined"],
+            check,
+        )
+        result.extend({"topics": k, **r} for r in rows)
+    return {
+        "parentPin": lane.pin(parent),
+        "operatorPin": test["sha256"],
+        "intakePin": lane.pin(archive / "receipt.json"),
+        "wholeStoryVectorPin": lane.pin(week / "jobs/Q66/done.json"),
+        "people": len(plain),
+        "texts": len(who),
+        "draws": 2000,
+        "rows": result,
+        "baseline": "Writer mean log words per whole recalled story. The original B story and sentence panels supply loss, change and need marks; no paired whole-story pleasantness and unpleasantness was recorded.",
+        "limit": "Most writers contributed one recalled story. Both topic counts are descriptive. The same five writer folds and the same reported Openness scores are used for all comparisons.",
     }
 
 

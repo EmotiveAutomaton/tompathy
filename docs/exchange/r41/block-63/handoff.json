@@ -1,0 +1,311 @@
+{
+  "openingUTC": "2026-12-07T11:20:32.635319+00:00",
+  "sourceNote": "After these runs, three apostrophes in the live topic study’s descriptive labels were restored. The frozen scripts and result receipts retain their recorded hashes.",
+  "observedUTC": "2026-12-07T11:43:47.463141+00:00",
+  "currentLanes": {
+    "spark_gpu": {
+      "gear": 2,
+      "unit": "Q77",
+      "block": 30,
+      "state": "running",
+      "progress": {
+        "at": "2026-12-07T11:41:00.523725+00:00",
+        "residentBytes": 21392869292,
+        "rows": 233681,
+        "total": 391294,
+        "valid": 230368
+      },
+      "observedAt": "2026-12-07T11:41:00.523725+00:00",
+      "next": []
+    },
+    "workstation_gpu": {
+      "gear": 2,
+      "block": 57,
+      "unit": null,
+      "state": "idle awaiting G45 input",
+      "ended": "2026-12-07T09:27:56.570345+00:00",
+      "previous": "G35",
+      "savedRows": 304346,
+      "next": [
+        "G45",
+        "G46",
+        "G47"
+      ],
+      "dependency": "Owner decision on returning 53,628 Q74-matched direct replies and opaque IDs from Spark to the workstation."
+    },
+    "spark_cpu": {
+      "block": 62,
+      "unit": null,
+      "state": "idle after completed queue",
+      "next": [],
+      "observedAt": "2026-12-07T11:41:06.689719+00:00",
+      "ended": "2026-12-07T11:39:47.115236+00:00"
+    },
+    "workstation_cpu": {
+      "block": 63,
+      "unit": null,
+      "state": "idle after completed queue",
+      "next": [],
+      "observedAt": "2026-12-07T11:36:20.928506+00:00",
+      "ended": "2026-12-07T11:35:53.896424+00:00"
+    }
+  },
+  "nextScheduledPacific": "2026-12-07T09:15:00-08:00",
+  "schedule": "One existing six-hour scheduler. The Monday opening arrived at 03:19 Pacific; the next occurrence is scheduled.",
+  "blocks": {
+    "30": {
+      "spark_gpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "Q72": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:12:32.731428+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:12:31.741685+00:00",
+              "residentBytes": 21392869292,
+              "rows": 600,
+              "total": 600,
+              "valid": 524
+            }
+          },
+          "Q75": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:54:15.175142+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:54:14.370101+00:00",
+              "residentBytes": 21392869292,
+              "rows": 11919,
+              "total": 11919,
+              "valid": 11918
+            }
+          },
+          "Q76": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T12:23:00.631388+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T12:23:00.188373+00:00",
+              "residentBytes": 21392869292,
+              "rows": 68477,
+              "total": 68477,
+              "valid": 68477
+            }
+          },
+          "Q77": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-07T11:41:00.523725+00:00",
+              "residentBytes": 21392869292,
+              "rows": 233681,
+              "total": 391294,
+              "valid": 230368
+            }
+          }
+        }
+      }
+    },
+    "56": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP141-support": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T05:23:52.785675+00:00",
+            "nativeExited": true
+          },
+          "TP156-TP141-waves": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T05:24:16.811498+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "57": {
+      "workstation_gpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "G35": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T09:27:56.720566+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-07T09:27:54.396410+00:00",
+              "residentBytes": 5994383931,
+              "rows": 304346,
+              "total": 304346,
+              "valid": 304346
+            }
+          }
+        }
+      }
+    },
+    "55": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP129-partner": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T05:21:13.624634+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "59": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP141-forum": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T11:26:40.225842+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "60": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP151-stranger-shuffles": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T11:27:55.338602+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "61": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP141-talk": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T11:38:28.751840+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "63": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP153-TP151-half0-shuffles": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T11:35:53.896424+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "62": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP143-continued-shuffles": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T11:39:47.115236+00:00",
+            "nativeExited": true
+          },
+          "TP156-TP141-stories": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T11:39:41.103914+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    }
+  },
+  "newAggregateUnits": [
+    "TP156-TP141-forum",
+    "TP150-monday",
+    "TP151-stranger-shuffles",
+    "TP156-TP141-talk",
+    "TP143-continued-shuffles",
+    "TP156-TP141-stories",
+    "TP153-TP151-half0-shuffles"
+  ],
+  "carriedAggregateUnits": [
+    "G35"
+  ],
+  "idleIntervalsPacific": {
+    "workstation_cpu": [
+      [
+        "2026-12-06T21:21:13-08:00",
+        "2026-12-07T03:27:40-08:00"
+      ],
+      [
+        "2026-12-07T03:27:55-08:00",
+        "2026-12-07T03:35:47-08:00"
+      ],
+      [
+        "2026-12-07T03:35:53-08:00",
+        "2026-12-07T03:43:47-08:00"
+      ]
+    ],
+    "spark_cpu": [
+      [
+        "2026-12-06T21:24:16-08:00",
+        "2026-12-07T03:25:34-08:00"
+      ],
+      [
+        "2026-12-07T03:26:40-08:00",
+        "2026-12-07T03:29:56-08:00"
+      ],
+      [
+        "2026-12-07T03:38:28-08:00",
+        "2026-12-07T03:39:33-08:00"
+      ],
+      [
+        "2026-12-07T03:39:47-08:00",
+        "2026-12-07T03:43:47-08:00"
+      ]
+    ],
+    "workstation_gpu": [
+      [
+        "2026-12-07T01:27:56-08:00",
+        "2026-12-07T03:43:47-08:00"
+      ]
+    ]
+  },
+  "preflight": "Block 58 did not arm or score. Its draft referenced the calibration at its producer path; the Spark-held verified copy bound by the original forum fit was used in block 59.",
+  "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md"
+}

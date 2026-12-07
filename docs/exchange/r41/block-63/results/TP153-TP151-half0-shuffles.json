@@ -1,0 +1,73 @@
+{
+  "aggregate": {
+    "combined": {
+      "met": 31,
+      "n": 400
+    },
+    "decisions": 2433,
+    "limit": "Additional permutations use the same 23 eligible writers and the original fitted smoothing. No new writers entered the comparison.",
+    "observed": {
+      "d": 0.03983033033514259,
+      "hi": 0.05674078889372736,
+      "lo": 0.024837222632195118
+    },
+    "operatorPin": "41e4482c30e34c79a3d7e797270e731b77c715a409c633b3e984f3269aeb5bfb",
+    "original": {
+      "met": 17,
+      "n": 200
+    },
+    "parentPin": "b906a75e7a5e2b3d3ed57861315528280bd711eb55342c4b153149ba6aa54d37",
+    "people": 23,
+    "second": {
+      "met": 14,
+      "n": 200
+    },
+    "seed": [
+      41,
+      153,
+      151,
+      0,
+      2
+    ]
+  },
+  "armPin": "78e8d1aea6a95650b78dbd18d14cd4e2b7fbbc95f9e41ba55b8f05b1ab75f542",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Permutation batch",
+      "Passes",
+      "Shuffles"
+    ],
+    "files": [
+      "scripts/w39_week41_choice.py"
+    ],
+    "headline": "The new batch passed 14/200 times and the original passed 17/200. Combined, 31/400 passed.",
+    "limit": "Additional permutations use the same 23 eligible writers and the original fitted smoothing. No new writers entered the comparison.",
+    "prediction": "Repeat only the half whose original stranger comparison passed in 10 to 20 of 200 null draws.",
+    "prior": "The pooled cohort gained .01760 versus the crowd and .03420 versus strangers.",
+    "question": "How often does the eligible writer-half comparison pass a second set of shuffles?",
+    "rows": [
+      [
+        "original",
+        17,
+        200
+      ],
+      [
+        "second",
+        14,
+        200
+      ],
+      [
+        "combined",
+        31,
+        400
+      ]
+    ],
+    "size": "23 eligible writers and 2,433 held-out decisions.",
+    "source": "Stanford CoAuthor, original hash-split writer half zero.",
+    "verdict": "original comparison retained"
+  },
+  "sourceReceiptPin": "ef4bcfcdd9e8066b4563c42b230f7b69d038e6493cfad30f87c62dd88640093f",
+  "unit": "TP153-TP151-half0-shuffles"
+}

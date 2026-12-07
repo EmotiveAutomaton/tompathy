@@ -77,6 +77,45 @@ def event_panel(week, check):
     return data, who, y, text_type, names, rows, event_head
 
 
+def story_panel(week, check):
+    from w39_week41_story_traits import story_roster
+
+    q, _, full, _, all_who, targets, consistent = story_roster(week)
+    job = week / "jobs/Q66"
+    info = lane.read(job / "done.json")["sources"]["recalled-stories"]
+    if (
+        info["sourceReceiptPin"] != lane.pin(q / "receipt.json")
+        or info["unit"] != "whole story"
+    ):
+        raise ValueError("Q66 whole-story binding differs")
+    ids = [r["id"] for r in full]
+    acc = {k: [] for k in ("x", "tags", "needX", "tagLogits")}
+    start = 0
+    for file, p in sorted(info["batches"].items()):
+        check()
+        path = job / "stories/batches" / file
+        require_pin(path, p)
+        with np.load(path, allow_pickle=False) as z:
+            n = len(z["id"])
+            if z["id"].tolist() != ids[start : start + n]:
+                raise ValueError("Q66 whole-story keys differ")
+            for k, chunks in acc.items():
+                chunks.append(z[k])
+            start += n
+    if start != len(full) or start != info["rows"]:
+        raise ValueError("Incomplete whole-story vectors")
+    selected = consistent[all_who]
+    data = {k: np.concatenate(chunks)[selected] for k, chunks in acc.items()}
+    if not all(np.isfinite(x).all() for x in data.values()) or not np.allclose(
+        data["tags"], expit(data["tagLogits"]), atol=1e-6, rtol=0
+    ):
+        raise ValueError("Incomplete or inconsistent story measurements")
+    who = np.unique(all_who[selected], return_inverse=True)[1]
+    y = targets[all_who[selected], None]
+    rows = np.asarray(ids)[selected]
+    return data, who, y, rows
+
+
 def measure(week, name, check):
     import op_topics_extra as op
     import week_spark as fit
@@ -157,41 +196,7 @@ def measure(week, name, check):
         rating_rule = "For each dialogue role use the other side’s liking and satisfaction after that bargain."
         limit = "The release supplies dialogue-local roles. The number of distinct people is unknown. Both partners can occur in different folds, so these estimates are descriptive and do not establish generalization to new people or bargains."
     elif slug == "stories":
-        from w39_week41_story_traits import story_roster
-
-        q, _, full, _, all_who, targets, consistent = story_roster(week)
-        job = week / "jobs/Q66"
-        info = lane.read(job / "done.json")["sources"]["recalled-stories"]
-        if (
-            info["sourceReceiptPin"] != lane.pin(q / "receipt.json")
-            or info["unit"] != "whole story"
-        ):
-            raise ValueError("Q66 whole-story binding differs")
-        ids = [r["id"] for r in full]
-        acc = {k: [] for k in ("x", "tags", "needX", "tagLogits")}
-        start = 0
-        for file, p in sorted(info["batches"].items()):
-            check()
-            path = job / "stories/batches" / file
-            require_pin(path, p)
-            with np.load(path, allow_pickle=False) as z:
-                n = len(z["id"])
-                if z["id"].tolist() != ids[start : start + n]:
-                    raise ValueError("Q66 whole-story keys differ")
-                for k, chunks in acc.items():
-                    chunks.append(z[k])
-                start += n
-        if start != len(full) or start != info["rows"]:
-            raise ValueError("Incomplete whole-story vectors")
-        selected = consistent[all_who]
-        data = {k: np.concatenate(chunks)[selected] for k, chunks in acc.items()}
-        if not all(np.isfinite(x).all() for x in data.values()) or not np.allclose(
-            data["tags"], expit(data["tagLogits"]), atol=1e-6, rtol=0
-        ):
-            raise ValueError("Incomplete or inconsistent story measurements")
-        who = np.unique(all_who[selected], return_inverse=True)[1]
-        y = targets[all_who[selected], None]
-        rows = np.asarray(ids)[selected]
+        data, who, y, rows = story_panel(week, check)
         if len(rows) != proof["observedTexts"] or len(np.unique(who)) != 2589:
             raise ValueError("Real story panel differs from its calibration")
         names = ["Openness"]
@@ -284,11 +289,17 @@ def measure(week, name, check):
             result = op.run(x, who, text_type, y, **tag_blocks(data["tags"]), **args)
             descriptive_reason = None
             if grid:
-                descriptive_reason = "TP155 reports sensitivity to the number of topics."
+                descriptive_reason = (
+                    "TP155 reports sensitivity to the number of topics."
+                )
             elif slug in ("events", "stories"):
-                descriptive_reason = "This mixed-length roster has no registered primary k."
+                descriptive_reason = (
+                    "This mixed-length roster has no registered primary k."
+                )
             elif slug == "negotiation":
-                descriptive_reason = "Distinct people cannot be identified across bargains."
+                descriptive_reason = (
+                    "Distinct people cannot be identified across bargains."
+                )
             rules = {}
             for score in names:
                 rules[score] = {
@@ -297,7 +308,8 @@ def measure(week, name, check):
                         if m is not None and descriptive_reason is None
                         else {
                             "verdict": "descriptive",
-                            "reason": descriptive_reason or "No planted size cleared four worlds in five.",
+                            "reason": descriptive_reason
+                            or "No planted size cleared four worlds in five.",
                         }
                     )
                     for kind, m in margins.items()

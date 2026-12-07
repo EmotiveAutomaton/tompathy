@@ -1,0 +1,40 @@
+{
+  "observedUTC": "2026-12-07T06:01:27.439421+00:00",
+  "localGear": 2,
+  "sparkGear": 2,
+  "previousCheckpoint": "docs/exchange/r41/workstation-gear-one-2026-12-06.json",
+  "workstation": {
+    "job": "G35",
+    "block": 57,
+    "previousRows": 268268,
+    "rows": 268381,
+    "valid": 268381,
+    "total": 304346,
+    "observedAt": "2026-12-07T06:01:19.706672+00:00",
+    "appendedRows": 113,
+    "appendedValid": 113,
+    "preservedPrefixPin": "825fe882d1157c3bdc30893084c8e21eb32bb993d4b5f9e21f40ad7f44ba74d4",
+    "appendedOrderAndProtocolVerified": true,
+    "dispatcherNative": true,
+    "workerNative": true,
+    "deviceLeaseHeld": true,
+    "model": "qwen3.5:9b",
+    "modelPin": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "residentBytes": 5994383931,
+    "queuePin": "0db6e6d2d26198ce4f9fa0cb961aa0f6803eaec78b135caeae3f876561bd417b"
+  },
+  "spark": {
+    "job": "Q77",
+    "block": 30,
+    "workerNative": true,
+    "deviceLeaseHeld": true,
+    "progress": {
+      "at": "2026-12-07T06:01:21.040776+00:00",
+      "residentBytes": 21392869292,
+      "rows": 176061,
+      "total": 391294,
+      "valid": 173986
+    }
+  },
+  "followingLocalJob": "G45 needs its verified workstation copy of the matched forum replies before it can be armed."
+}
