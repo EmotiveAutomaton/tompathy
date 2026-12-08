@@ -1,0 +1,281 @@
+{
+  "observedUTC": "2026-12-07T17:35:34.928584+00:00",
+  "openingUTC": "2026-12-07T17:15:54.557923+00:00",
+  "currentLanes": {
+    "spark_gpu": {
+      "gear": 2,
+      "block": 30,
+      "unit": "Q77",
+      "state": "running",
+      "progress": {
+        "at": "2026-12-07T17:35:27.861615+00:00",
+        "residentBytes": 21392869292,
+        "rows": 293861,
+        "total": 391294,
+        "valid": 289288
+      },
+      "observedAt": "2026-12-07T17:35:27.861615+00:00",
+      "next": []
+    },
+    "workstation_gpu": {
+      "gear": 2,
+      "block": 57,
+      "unit": null,
+      "state": "idle awaiting G45 input",
+      "ended": "2026-12-07T09:27:56.570345+00:00",
+      "previous": "G35",
+      "savedRows": 304346,
+      "next": [
+        "G45",
+        "G46",
+        "G47"
+      ],
+      "dependency": "Owner decision on returning 53,628 Q74-matched direct replies and opaque IDs from Spark to the workstation."
+    },
+    "spark_cpu": {
+      "block": 66,
+      "unit": "TP159-TP139-stories-B",
+      "state": "running",
+      "observedAt": "2026-12-07T17:35:34.928584+00:00",
+      "next": [
+        "TP159-TP139-stories-W",
+        "TP159-TP139-stories-tags"
+      ],
+      "cachedVectorBatches": 197
+    },
+    "workstation_cpu": {
+      "block": 67,
+      "unit": null,
+      "state": "idle after completed calibration",
+      "observedAt": "2026-12-07T17:35:34.928584+00:00",
+      "ended": "2026-12-07T17:34:45.290254+00:00",
+      "next": []
+    }
+  },
+  "nextScheduledPacific": "2026-12-07T15:15:00-08:00",
+  "newAggregateUnits": [
+    {
+      "unit": "TP156-TP117-coso",
+      "block": 64,
+      "sourceReceiptPin": "07fb38169fd501868162ebf72a2f433e9333bb57eee0cfcca784772fe9f47bfd",
+      "packagePin": "35f14b0f17a547ef2452038bb33c955aa5dbc97fe09ebfffe6444664f994fe4d"
+    },
+    {
+      "unit": "TP156-TP117-waves",
+      "block": 64,
+      "sourceReceiptPin": "879a6dd0de541220089d95b8a115d98408199b4543ed296e99ccc4e8ed63082b",
+      "packagePin": "9060e5d1607b2352f260c1667326ce2a68237e42611c7fefd3bfd28a49e3b931"
+    },
+    {
+      "unit": "TP153-TP139-half1-assignment-shuffles",
+      "block": 65,
+      "sourceReceiptPin": "b02bb16bb40f8ee200c8e14b7ea082426c43aa0ecd602099b5ace00c0a8aff50",
+      "packagePin": "6a7ddefab5a5a6e213ea65a981beaf0ffa0f2cb1fec117f163c30ab0d2952f01"
+    },
+    {
+      "unit": "TP158-TP136-needs-long",
+      "block": 65,
+      "sourceReceiptPin": "9bba2c1f743a90dc8dc9cf90eacc220223e7a9d58239ec3ad979dfd481ec2c92",
+      "packagePin": "077b7909b0d1e9e62fd412180a36327d446ea254d7de3845112fdf0e908373b0"
+    },
+    {
+      "unit": "TP137-size-continued-shuffles",
+      "block": 66,
+      "sourceReceiptPin": "b078ca9ea83895847eead3a7ce38fb20bdfdc374447a0dcedff140e618c52f41",
+      "packagePin": "451633278379bea4b610a0190d29604aa724551e425523da8c32f6efadda888f"
+    },
+    {
+      "unit": "TP158-TP136-needs-W",
+      "block": 67,
+      "sourceReceiptPin": "b9a7dbfd468da02c9d119c934c458611129c76e761f2540348c552f170797ee5",
+      "packagePin": "7e6fb6df74aca64b3e98947d05a2da157c7c4119c067b915e98f3583199bf2d4"
+    }
+  ],
+  "blocks": {
+    "64": {
+      "spark_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP156-TP117-coso": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T17:19:22.676283+00:00",
+            "nativeExited": true
+          },
+          "TP156-TP117-waves": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T17:19:53.697610+00:00",
+            "nativeExited": true
+          }
+        }
+      }
+    },
+    "65": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP153-TP139-half1-assignment-shuffles": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T17:22:52.398517+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          },
+          "TP158-TP136-needs-long": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T17:27:12.505975+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    },
+    "30": {
+      "spark_gpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "Q72": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:12:32.731428+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:12:31.741685+00:00",
+              "residentBytes": 21392869292,
+              "rows": 600,
+              "total": 600,
+              "valid": 524
+            }
+          },
+          "Q75": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T03:54:15.175142+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T03:54:14.370101+00:00",
+              "residentBytes": 21392869292,
+              "rows": 11919,
+              "total": 11919,
+              "valid": 11918
+            }
+          },
+          "Q76": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-06T12:23:00.631388+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "progress": {
+              "at": "2026-12-06T12:23:00.188373+00:00",
+              "residentBytes": 21392869292,
+              "rows": 68477,
+              "total": 68477,
+              "valid": 68477
+            }
+          },
+          "Q77": {
+            "state": "running",
+            "workerNative": true,
+            "deviceLeaseHeld": true,
+            "progress": {
+              "at": "2026-12-07T17:35:27.861615+00:00",
+              "residentBytes": 21392869292,
+              "rows": 293861,
+              "total": 391294,
+              "valid": 289288
+            }
+          }
+        }
+      }
+    },
+    "66": {
+      "spark_cpu": {
+        "dispatcherLive": true,
+        "released": false,
+        "units": {
+          "TP137-size-continued-shuffles": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T17:25:00.942780+00:00",
+            "nativeExited": true
+          },
+          "TP159-TP139-stories-B": {
+            "state": "running",
+            "workerNative": true
+          },
+          "TP159-TP139-stories-W": {
+            "state": "pending"
+          },
+          "TP159-TP139-stories-tags": {
+            "state": "pending"
+          }
+        }
+      }
+    },
+    "67": {
+      "workstation_cpu": {
+        "dispatcherLive": false,
+        "released": true,
+        "units": {
+          "TP158-TP136-needs-W": {
+            "state": "done",
+            "exit": 0,
+            "ended": "2026-12-07T17:34:45.290254+00:00",
+            "nativeExited": true,
+            "workerNative": false,
+            "verifiedCountedRelease": true
+          }
+        }
+      }
+    }
+  },
+  "firstIssuePin": "37a54c704dc62cf63fe243de818c0717160543f21d0b743f7cf2797aed2c1fe7",
+  "currentEssayTablePin": "7fad3b1defe2095ebb89657d2bf6280663193c174d100595d7beb1931f492006",
+  "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md",
+  "nextPreparedStudy": "TP156-TP121-support, original 772/332 writer split. Prepared for the next free Spark CPU block.",
+  "remaining": "TP121 transfer comparisons and the carried TP128 adjustments still need work. G45 precedes G46 and G47.",
+  "idleIntervalsPacific": {
+    "workstation_gpu": [
+      [
+        "2026-12-07T01:27:56-08:00",
+        "2026-12-07T09:35:34-08:00"
+      ]
+    ],
+    "workstation_cpu": [
+      [
+        "2026-12-07T03:35:53-08:00",
+        "2026-12-07T09:22:20-08:00"
+      ],
+      [
+        "2026-12-07T09:27:12-08:00",
+        "2026-12-07T09:32:29-08:00"
+      ],
+      [
+        "2026-12-07T09:34:45-08:00",
+        "2026-12-07T09:35:34-08:00"
+      ]
+    ],
+    "spark_cpu": [
+      [
+        "2026-12-07T03:39:47-08:00",
+        "2026-12-07T09:19:18-08:00"
+      ],
+      [
+        "2026-12-07T09:19:53-08:00",
+        "2026-12-07T09:24:43-08:00"
+      ]
+    ]
+  },
+  "idleContext": "Both prior CPU blocks finished during the previous six-hour interval. New comparisons still needed implementation. The next prepared source comparison needs its saved training head and original inputs on Spark.",
+  "schedule": "One existing six-hour checkpoint. The next time is scheduled."
+}

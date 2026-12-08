@@ -431,6 +431,313 @@ def survey_baselines(week, name, check):
     }
 
 
+def saved_topic_forecasts(week, name, check):
+    """Compare TP117's saved writer forecasts to a ridge fit on its original folds."""
+    import op_topics as topic
+    import op_topics_extra as plain_op
+    from w39_leg40_topics import source_panel
+    from w39_source import COSO, WAVES
+    from w39_worry_followup import load_answers
+
+    slug = name.rsplit("-", 1)[1]
+    source = {"waves": WAVES, "coso": COSO}[slug]
+    folder = week / "cards" / ("TP117-" + slug)
+    parent = lane.read(folder / "result.json")
+    require_pin(Path(topic.__file__), parent["operatorPin"])
+    test = lane.read(week / "week41/selftests/topics_extra.json")
+    require_pin(Path(plain_op.__file__), test["sha256"])
+    if not test["passed"]:
+        raise ValueError("Plain-feature operator failed its selftest")
+    records, data, who, _, scores, names, _ = source_panel(week, source, check)
+    n = int(who.max()) + 1
+    if (len(who), n, names) != (
+        parent["counts"]["texts"],
+        parent["counts"]["writers"],
+        parent["counts"]["scoreNames"],
+    ) or not np.isfinite(data["x"]).all():
+        raise ValueError("Writer or topic-input census differs")
+    lengths = np.asarray([len(row["text"].split()) for row in records])
+    if (lengths == 0).any():
+        raise ValueError("Empty source text in the TP117 panel")
+    features = [writer_means(np.log(lengths)[:, None], who, np.ones(len(who), bool))]
+    valence_count = 0
+    source_pins = {}
+    if source == WAVES:
+        mask = np.array([row["kind"] == "event" for row in records])
+        q41 = week / "jobs/Q41" / source
+        answers = load_answers(
+            q41,
+            [r for r, keep in zip(records, mask, strict=True) if keep],
+            "B-features",
+        )
+        features_order = list(lane.core.FEATURES)
+        valence = np.full(len(who), np.nan)
+        valence[mask] = [
+            np.nan
+            if a is None
+            else a[features_order.index("pleasantness")]
+            - a[features_order.index("unpleasantness")]
+            for a in answers
+        ]
+        valence_count = int(np.isfinite(valence).sum())
+        features.append(writer_means(valence[:, None], who, np.isfinite(valence)))
+        source_pins["Q41"] = lane.pin(q41 / "done.json")
+    plain = np.column_stack(features)
+    targets = np.column_stack(
+        [writer_means(s[:, None], who, np.isfinite(s))[:, 0] for s in scores.T]
+    )
+    folds = np.empty(n, int)
+    folds[np.random.default_rng([23, 0]).permutation(n)] = np.arange(n) % 5
+    pred = np.full_like(targets, np.nan)
+    for j, y in enumerate(targets.T):
+        for f in range(5):
+            check()
+            train = (folds != f) & np.isfinite(y)
+            test_rows = folds == f
+            if train.sum() < 3:
+                continue
+            mean = np.nanmean(plain[train], axis=0)
+            if not np.isfinite(mean).all():
+                raise ValueError("A training fold has no observed plain feature")
+            x = np.where(np.isfinite(plain), plain, mean)
+            pred[test_rows, j] = plain_op._fit_predict(
+                [x[train]], [[x[test_rows]]], y[train, None], 1.0
+            )[0].ravel()
+    samples = np.random.default_rng([23, 2]).integers(0, n, (2000, n))
+    counts = np.bincount(
+        (samples + n * np.arange(2000)[:, None]).ravel(), minlength=2000 * n
+    ).reshape(2000, n)
+    rows, void, pins = [], {}, {}
+    for key, cell in parent["tables"].items():
+        result = cell["result"]
+        if result["void"]:
+            void[key] = result["reason"]
+            continue
+        path = folder / "writer-rows" / (key + ".json")
+        saved = lane.read(path)
+        pins[key] = lane.pin(path)
+        if not (
+            saved["ids"] == list(range(n))
+            and np.array_equal(folds, saved["fold"])
+            and np.array_equal(np.bincount(who), saved["n_texts"])
+            and result["score_names"] == names
+        ):
+            raise ValueError(
+                "Saved predictions have different people, folds or outcomes"
+            )
+        for j, target in enumerate(names):
+            check()
+            old = np.asarray(saved["pred"][j], float)
+            y = targets[:, j]
+            ok = np.isfinite(y) & np.isfinite(old)
+            prior = result["stage1"][target]
+            if ok.sum() != prior["n"] or not np.isfinite(pred[ok, j]).all():
+                raise ValueError("Outside-score availability differs")
+            if prior["skill"] is None:
+                void[key + "/" + target] = "The original skill was unavailable."
+                continue
+            old_skill = topic._spear(old[ok], y[ok])
+            if not np.isclose(old_skill, prior["skill"], atol=1e-10, rtol=0):
+                raise ValueError(
+                    "Original topic forecast skill differs for " + key + "/" + target
+                )
+            baseline = pred[ok, j]
+            base_skill = topic._spear(baseline, y[ok])
+            delta = topic._boot_spear(
+                old[ok], y[ok], counts[:, ok]
+            ) - topic._boot_spear(baseline, y[ok], counts[:, ok])
+            if not np.isfinite(delta).all():
+                raise ValueError("Undefined paired bootstrap")
+            rows.append(
+                {
+                    "fit": key,
+                    "target": target,
+                    "people": int(ok.sum()),
+                    "original": float(old_skill),
+                    "plain": float(base_skill),
+                    "gain": float(old_skill - base_skill),
+                    "interval": np.quantile(delta, [0.025, 0.975]).tolist(),
+                }
+            )
+    return {
+        "parentPin": lane.pin(folder / "result.json"),
+        "operatorPin": parent["operatorPin"],
+        "predictions": pins,
+        "sourcePins": source_pins,
+        "people": n,
+        "texts": len(who),
+        "valenceTexts": valence_count,
+        "rows": rows,
+        "void": void,
+        "draws": 2000,
+        "baseline": "Mean log words per text. Worry Waves additionally uses available reader B event valence with training-fold mean imputation.",
+        "limit": "Paired intervals resample writers with their forecasts fixed. Topic counts and text-type adjustments share the same people and folds.",
+    }
+
+
+def heldout_competence_baseline(week, check, *, transfer=False):
+    """Fit the plain model on the original TP121 training writers for either comparison."""
+    import hashlib
+
+    import op_taught
+    import op_topics_extra as op
+    from w39_episodes import number
+    from w39_source import SUPPORT
+    from w39_waves import frozen
+    from w39_worry_followup import load_answers
+
+    parent = week / "cards/TP121/result.json"
+    prior = lane.read(parent)
+    head = parent.parent / "competence-direction.npz"
+    require_pin(head, prior["directionPin"])
+    proof = lane.read(week / "week41/selftests/topics_extra.json")
+    require_pin(Path(op.__file__), proof["sha256"])
+    if not proof["passed"]:
+        raise ValueError("Plain-feature operator failed its selftest")
+    rows, saved = frozen(week, SUPPORT, ("x",), check)
+    ids = [r["writer"] for r in rows]
+    who = np.unique(ids, return_inverse=True)[1]
+    order = sorted(
+        range(len(ids)),
+        key=lambda i: hashlib.sha256(("TP121:23:" + ids[i]).encode()).digest(),
+    )
+    n = prior["counts"]["train"]
+    tr, te = np.array(order[:n]), np.array(order[n:])
+    if len(set(ids)) != len(rows) or (n, len(te)) != (772, 332):
+        raise ValueError("Original competence split differs")
+    with np.load(head, allow_pickle=False) as h:
+        if not np.array_equal(h["train"], who[tr]):
+            raise ValueError("Different writers taught the saved competence direction")
+        mu, sd, direction = h["mu"], h["sd"], h["direction"]
+    q41 = week / "jobs/Q41" / SUPPORT
+    answers = load_answers(q41, rows, "B-features")
+    fields = list(lane.core.FEATURES)
+    valence = np.array(
+        [
+            np.nan
+            if a is None
+            else a[fields.index("pleasantness")] - a[fields.index("unpleasantness")]
+            for a in answers
+        ]
+    )
+    length = np.array([len(r["text"].split()) for r in rows])
+    if np.any(length == 0):
+        raise ValueError("An original competence report is empty")
+    ratings = np.array(
+        [
+            np.mean([number(r["measures"].get("cs" + str(i))) for i in (1, 2, 3)])
+            - np.mean([number(r["measures"].get("cf" + str(i))) for i in (1, 2, 3)])
+            for r in rows
+        ]
+    )
+    study = np.array([int(float(r["measures"]["study"])) for r in rows])
+    train = tr[np.isfinite(ratings[tr])]
+    train_mean = np.nanmean(valence[train])
+    if not np.isfinite(train_mean):
+        raise ValueError("No training-fold valence")
+    x = np.column_stack(
+        (np.log(length), np.where(np.isfinite(valence), valence, train_mean))
+    )
+    target = op_taught._prep_y(ratings[train, None], study[train])
+    binding = {
+        "parentPin": lane.pin(parent),
+        "directionPin": lane.pin(head),
+        "plainOperatorPin": proof["sha256"],
+        "readerPin": lane.pin(q41 / "done.json"),
+        "trainingWriters": len(tr),
+        "trainingWithOutcome": len(train),
+    }
+    if transfer:
+        from w39_cards import event_inputs
+        from w39_event import RATINGS
+
+        events, encoded, _ = event_inputs(week)
+        writers = events["writer"]
+        if len(writers) != prior["counts"]["events"] or (
+            len(writers),
+            len(np.unique(writers)),
+        ) != (6600, 2379):
+            raise ValueError("TP121 event roster differs")
+        plain, source = event_plain_rows(week, events["id"])
+        valid = np.isfinite(plain[:, 1])
+        plain[~valid, 1] = train_mean
+        pred = op._fit_predict([x[train]], [[plain]], target, 1.0)[0].ravel()
+        measured = ((encoded["x"] - mu) / sd) @ direction
+        tables = {}
+        for label in ("self_control", "effort"):
+            actual = events["Y"][:, RATINGS.index(label)]
+            cell = prior["tables"]["events/" + label]["cell"]
+            tables[label] = competence_comparison(
+                measured, pred, actual, writers, cell, check
+            )
+        return {
+            **binding,
+            "sourcePin": lane.pin(source),
+            "eventAnswersPin": lane.pin(week / "copies/events.json"),
+            "eventVectorsManifestPin": lane.pin(week / "copies/carry/manifest.json"),
+            "texts": len(writers),
+            "writers": len(np.unique(writers)),
+            "valenceTexts": int(valid.sum()),
+            "draws": 2000,
+            "tables": tables,
+            "limit": "Both predictions transfer from need-support training writers. The event targets supply only the evaluation. Each paired interval resamples whole event writers with both forecasts fixed.",
+        }
+    measured = ((saved["x"][te].astype(float) - mu) / sd) @ direction
+    simple = op._fit_predict([x[train]], [[x[te]]], target, 1.0)[0].ravel()
+    cell = prior["tables"]["support/competence"]["cell"]
+    result = competence_comparison(
+        measured, simple, ratings[te], np.arange(len(te)), cell, check
+    )
+    return {
+        **binding,
+        **result,
+        "heldoutWriters": len(te),
+        "valenceTexts": int(np.isfinite(valence).sum()),
+        "draws": 2000,
+        "limit": "One episode per writer. Only the original training writers supply outcome centering, missing-valence imputation and the simple-feature fit. This row covers held-out need support. Event transfer has its own targets.",
+    }
+
+
+def competence_comparison(measured, plain, actual, writers, cell, check):
+    import op_topics_extra as op
+
+    if not (np.isfinite(measured).all() and np.isfinite(plain).all()):
+        raise ValueError("Incomplete predictions on the original TP121 roster")
+    good = np.isfinite(actual)
+    y, observed, simple = actual[good], measured[good], plain[good]
+    groups, index = np.unique(writers[good], return_inverse=True)
+    n = len(groups)
+    rho = op._spear(observed, y)
+    if int(good.sum()) != cell["n"] or not np.isclose(
+        rho, cell["own"], atol=1e-10, rtol=0
+    ):
+        raise ValueError(
+            "The saved competence direction failed to reproduce the held-out comparison"
+        )
+    rng = np.random.default_rng(23)
+    differences = []
+    for _ in range(20):
+        check()
+        idx = rng.integers(0, n, size=(100, n))
+        counts = np.bincount(
+            (idx + n * np.arange(100)[:, None]).ravel(), minlength=100 * n
+        ).reshape(100, n)[:, index]
+        differences.extend(
+            op._boot_spear(observed, y, counts) - op._boot_spear(simple, y, counts)
+        )
+    if not np.isfinite(differences).all():
+        raise ValueError("Undefined paired writer resample")
+    base = op._spear(simple, y)
+    return {
+        "scored": len(y),
+        "scoredWriters": n,
+        "original": float(rho),
+        "plain": float(base),
+        "gain": float(rho - base),
+        "interval": np.quantile(differences, [0.025, 0.975]).tolist(),
+    }
+
+
 def recalled_story_baseline(week, check):
     import op_topics_extra as op
     from w39_rosters import stories
@@ -479,7 +786,7 @@ def recalled_story_baseline(week, check):
     }
 
 
-def event_plain_inputs(week, ids, who):
+def event_plain_rows(week, ids):
     from w39_event import FEATURES
 
     raw = week.parent / "rapid-20261127"
@@ -513,7 +820,11 @@ def event_plain_inputs(week, ids, who):
         )
     if set(valence) != set(ids):
         raise ValueError("Reader B roster differs from TP141")
-    row_values = np.array([[lengths[i], valence[i]] for i in ids])
+    return np.array([[lengths[i], valence[i]] for i in ids]), src
+
+
+def event_plain_inputs(week, ids, who):
+    row_values, src = event_plain_rows(week, ids)
     plain = np.column_stack(
         [
             writer_means(col[:, None], who, np.isfinite(col))[:, 0]
@@ -658,6 +969,66 @@ def trait_comparisons(plain, who, target, source, observed, check):
                     }
                 )
     return rows
+
+
+def story_trait_comparisons(week, check):
+    import op_topics_extra as predictors
+    import op_trait_need as op
+    from w39_rosters import marked
+    from w39_week41_story_traits import panel
+
+    parent = week / "cards/TP139-stories/result.json"
+    original = lane.read(parent)
+    for operator, label in ((op, "trait_need"), (predictors, "topics_extra")):
+        receipt = lane.read(week / f"week41/selftests/{label}.json")
+        require_pin(Path(operator.__file__), receipt["sha256"])
+        if not receipt["passed"]:
+            raise ValueError("The registered operator selftest failed")
+    require_pin(Path(op.__file__), original["operatorPin"])
+    x, who, rating, marks, census, ids, _ = panel(week, check, include_alignment=True)
+    eligible = set(ids)
+    sentences = [r for r in marked(week, check) if r["id"] in eligible]
+    if [r["id"] for r in sentences] != ids.tolist() or any(
+        original.get(k) != v for k, v in census.items()
+    ):
+        raise ValueError("Recalled sentence panel changed")
+    lengths = np.array([len(r["text"].split()) for r in sentences])
+    if np.any(lengths == 0):
+        raise ValueError("Missing sentence length")
+    plain = writer_means(np.log(lengths)[:, None], who, np.ones(len(who), bool))
+    tables = {}
+    for role, values in marks.items():
+        check()
+        reading = op.run(
+            x,
+            who,
+            rating,
+            marks=values,
+            pairing=(0,),
+            k=16,
+            direct=True,
+            B=1,
+            n_shuffle=0,
+            n_perm=1,
+            seed=41,
+        )
+        observed = {
+            "traits": ["Openness"],
+            "needs": ["Competence", "Respect", "Acceptance", "Meaning", "Stress"],
+            "routes": {
+                route: {"release25": data["cells"]}
+                for route, data in original["panels"][role].items()
+            },
+        }
+        tables[role] = trait_comparisons(plain, who, rating, reading, observed, check)
+    return {
+        "parentPin": lane.pin(parent),
+        "people": len(rating),
+        "sentences": len(lengths),
+        "pairedDraws": 2000,
+        "tables": tables,
+        "limit": "Reported Openness only. Mean log sentence length uses the original changed recalled sentences. No matching B pleasantness and unpleasantness features were saved. Direct and topic estimates keep their own coverage.",
+    }
 
 
 def event_traits(week, name, check):

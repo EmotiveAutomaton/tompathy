@@ -1,0 +1,105 @@
+{
+  "observedUTC": "2026-12-07T23:20:08.342039+00:00",
+  "currentLanes": {
+    "spark_gpu": {
+      "gear": 2,
+      "block": 30,
+      "unit": "Q77",
+      "state": "running",
+      "progress": {
+        "at": "2026-12-07T23:20:04.109085+00:00",
+        "residentBytes": 21392869292,
+        "rows": 352461,
+        "total": 391294,
+        "valid": 346579
+      },
+      "observedAt": "2026-12-07T23:20:04.109085+00:00",
+      "next": []
+    },
+    "workstation_gpu": {
+      "gear": 2,
+      "block": 57,
+      "unit": null,
+      "state": "idle awaiting G45 input",
+      "ended": "2026-12-07T09:27:56.570345+00:00",
+      "previous": "G35",
+      "savedRows": 304346,
+      "next": [
+        "G45",
+        "G46",
+        "G47"
+      ],
+      "dependency": "Owner decision on returning 53,628 Q74-matched direct replies and opaque IDs from Spark to the workstation.",
+      "observedAt": "2026-12-07T23:20:08.342039+00:00",
+      "hoursIdleForToMpathy": 13.87
+    },
+    "spark_cpu": {
+      "block": 66,
+      "unit": "TP159-TP139-stories-tags",
+      "state": "running",
+      "observedAt": "2026-12-07T23:20:08.342039+00:00",
+      "next": [],
+      "cachedVectorBatches": 246,
+      "progress": {
+        "rotations": 53,
+        "total": 200
+      }
+    },
+    "workstation_cpu": {
+      "block": 67,
+      "unit": null,
+      "state": "idle after completed calibration",
+      "observedAt": "2026-12-07T23:20:08.342039+00:00",
+      "ended": "2026-12-07T17:34:45.290254+00:00",
+      "next": [],
+      "hoursIdleForToMpathy": 5.76
+    }
+  },
+  "nextScheduledPacific": "2026-12-07T21:15:00-08:00",
+  "schedule": "One existing six-hour checkpoint, next scheduled for 21:15 Pacific.",
+  "priorHandoff": "docs/exchange/r41/block-67/handoff.json",
+  "priorHandoffPin": "279ddd318ef6460894f10a66859c31f24d6ffcc17b6c0d73d17bfb98daca9562",
+  "newAggregateUnits": [
+    {
+      "unit": "TP159-TP139-stories-B",
+      "sourceReceiptPin": "817b8ba082b5d8e338ca08ce6ce752d45da7130de96dc6a2d0a49a55c4a8623b",
+      "packagePin": "4947a1c7f16ae41f35b1b1ce46943840df138bf86241e111e9a1d71bcfc6aca3",
+      "sheetPin": "9ab73c5210ca691e32d6580498635bc4b73ae27d2f20914a96a2ce47ba4fe914",
+      "draws": 200,
+      "orderedDrawDigest": "90b1924348bdfac071b6339212f9312030ee41919cc23288567ae7a1e590abf7",
+      "ended": "2026-12-07T20:02:43.579831+00:00",
+      "exit": 0,
+      "nativeExited": true
+    },
+    {
+      "unit": "TP159-TP139-stories-W",
+      "sourceReceiptPin": "5b289f7c81479314d5e3095249f297bd5aa7c604d0cbb7a0de08e9111a8262e2",
+      "packagePin": "67f2b1105903919a4f6ee76dd0484113b4b1feb2c6498ed401b85274e0618cc9",
+      "sheetPin": "c73f81801d0da2c51454799d7ac59f3c1f258981408e005d7a3a69f94ad30c4e",
+      "draws": 200,
+      "orderedDrawDigest": "2a9e2ec87eb255d59fc49c8b0712b34346c58e3e524e1ca1e3f3c8747aab3529",
+      "ended": "2026-12-07T22:27:43.974465+00:00",
+      "exit": 0,
+      "nativeExited": true
+    }
+  ],
+  "firstIssuePin": "37a54c704dc62cf63fe243de818c0717160543f21d0b743f7cf2797aed2c1fe7",
+  "previousEssayTablePin": "7fad3b1defe2095ebb89657d2bf6280663193c174d100595d7beb1931f492006",
+  "currentEssayTablePin": "87238655e1c8fbaff082275bd2e701fcc8388a96aaa083b063c31ea4f35505d4",
+  "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md",
+  "prepared": {
+    "sparkCpu": [
+      "TP156-TP121-support",
+      "TP156-TP121-events"
+    ],
+    "afterQ77": [
+      "TP152-talk-needs-B"
+    ],
+    "armed": false
+  },
+  "fixtures": [
+    "Paired transfer intervals match explicit resampling of whole writers, including missing targets and tied scores, over 2,000 draws.",
+    "The talk-page join preserves time ordering at ties, distinguishes missing and none, and rejects duplicate, missing, unordered and malformed responses."
+  ],
+  "remaining": "The Spark CPU dispatcher still owns block 66. Check its release before arming the comparisons. The Q77 talk-page study requires full verified terminal coverage. The remaining TP128 adjustments need preparation. G45 precedes G46 and G47."
+}

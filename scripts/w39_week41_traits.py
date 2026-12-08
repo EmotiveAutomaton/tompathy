@@ -158,6 +158,88 @@ def inputs(week, kind, check, *, writer_split=False):
     )
 
 
+def assignment_shuffles(week, check):
+    """Continue the unique eligible direct assignment in the original second writer half."""
+    from itertools import permutations
+
+    import op_trait_need as op
+
+    parent = week / "cards/TP153-TP139-events-tags/result.json"
+    full = week / "cards/TP139-events-tags/result.json"
+    saved = lane.read(parent)
+    require_pin(full, saved["parentPin"])
+    require_pin(Path(op.__file__), saved["operatorPin"])
+    test = lane.read(week / "week41/selftests/trait_need.json")
+    if not test["passed"] or test["sha256"] != saved["operatorPin"]:
+        raise ValueError("Source operator differs")
+    half = saved["halves"][1]
+    (row,) = [
+        r for r in half["rows"] if r["route"] == "direct" and r["key"] == "assignment"
+    ]
+    if half["half"] != 1 or row["shuffle"] != {"met": 10, "n": 200}:
+        raise ValueError("The named half does not match the registered continuation")
+    with chdir(week.parent.parent):
+        x, person, traits, marks, census = inputs(
+            week, "tags", check, writer_split=True
+        )
+    if census["sourcePins"] != lane.read(full)["sourcePins"]:
+        raise ValueError("Event inputs changed")
+    keep = census["halves"] == 1
+    mask = keep[person]
+    population = traits[keep]
+    n = len(population)
+    if (n, int(mask.sum())) != (half["people"], half["texts"]) or not np.isfinite(
+        x[mask]
+    ).all():
+        raise ValueError("Original event half differs")
+    ids = np.unique(person[mask], return_inverse=True)[1]
+    # The first return from _direct_shares uses all texts, independently of the odd/even selector.
+    shares, _, _ = op._direct_shares(ids, n, marks[mask], np.zeros(len(ids), bool))
+    cells = op._Cells(shares, np.ones((1, n)))
+    assigns = np.array(list(permutations(range(5))))
+    signs = [1.0] * 5
+    scores = op._assign_scores(cells.point(population), assigns, signs)
+    assert tuple(assigns[0]) == tuple(range(5))
+    if not np.isclose(scores[0], row["estimate"], rtol=0, atol=1e-12):
+        raise ValueError("Saved assignment score differs")
+    rng = np.random.default_rng([41, 3])
+    perm = np.stack([rng.permutation(n) for _ in range(200)])
+    reference = op._assign_scores(cells.perm(population, perm), assigns, signs)[:, 0]
+    _, band = op._pi(reference)
+    rng = np.random.default_rng([41, 4])
+    for _ in range(200):
+        rng.permutation(n)
+    passes = 0
+    for _ in range(200):
+        check()
+        s = op._assign_scores(
+            cells.point(population[rng.permutation(n)]), assigns, signs
+        )
+        info = {
+            "assignment": {
+                "n_assign": len(s),
+                "essay_score": float(s[0]),
+                "band_hi": band,
+                "essay_rank": int(1 + (s > s[0] + 1e-12).sum()),
+            }
+        }
+        passes += int(op._met_core(info, "assignment"))
+    return {
+        "parentPin": lane.pin(parent),
+        "operatorPin": saved["operatorPin"],
+        "people": n,
+        "texts": int(mask.sum()),
+        "original": 10,
+        "second": passes,
+        "combined": 10 + passes,
+        "combinedDraws": 400,
+        "estimate": row["estimate"],
+        "interval": [row["lo"], row["hi"]],
+        "bandHi": band,
+        "limit": "This is the direct five-pair assignment in the second writer half only. The full-cohort diagonal missed.",
+    }
+
+
 def replicate(week, name, check):
     import op_trait_need as op
 

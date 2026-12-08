@@ -88,6 +88,118 @@ def intake(week, check):
     }
 
 
+def size_shuffles(week, check):
+    from pathlib import Path
+
+    import op_awards as op
+    from rapid_gpu import require_pin
+
+    folder = week / "cards"
+    src = folder / "TP137-size/result.json"
+    parent = lane.read(src)
+    require_pin(folder / "TP137-history/result.json", parent["sourceReceiptPin"])
+    history = lane.read(folder / "TP137-history/result.json")
+    require_pin(Path(op.__file__), parent["operatorPin"])
+    test = lane.read(week / "week41/selftests/awards.json")
+    if (
+        not test["passed"]
+        or test["sha256"] != parent["operatorPin"]
+        or parent["shuffles"] != {"n": 200, "met": 10}
+    ):
+        raise ValueError("The original thread-size shuffle control differs")
+    rows = folder / "TP137-intake/rows.npz"
+    require_pin(rows, history["sourcePin"])
+    with np.load(rows, allow_pickle=False) as z:
+        a = {
+            k: z[k]
+            for k in (
+                "award",
+                "rank",
+                "words",
+                "order",
+                "thread_size",
+                "thread",
+                "author",
+            )
+        }
+    if (
+        any(not np.isfinite(col).all() for col in a.values())
+        or (
+            (a["rank"] < 1)
+            | (a["thread_size"] < 1)
+            | (a["author"] == -1)
+            | (a["thread"] == -1)
+        ).any()
+    ):
+        raise ValueError("The registered complete forum roster differs")
+    idx, gid, starts = op._sort_author(a["author"], a["order"])
+    y = (a["award"][idx] > 0).astype(float)
+    sz = a["thread_size"][idx]
+    ls = np.log(sz)
+    design = op._design(
+        gid,
+        starts,
+        y,
+        np.zeros(len(y)),
+        np.log(a["rank"][idx]),
+        np.log(np.maximum(a["words"][idx], 1)),
+        ls,
+        ls - ls.mean(),
+    )
+    _, tix = np.unique(a["thread"][idx], return_inverse=True)
+    sizes = np.zeros(tix.max() + 1)
+    sizes[tix] = sz
+    median = np.median(sizes)
+    if not np.array_equal(sizes[tix], sz) or median != parent["table"]["size_median"]:
+        raise ValueError("Thread-size strata differ")
+    weights = op._boot_counts(np.random.default_rng(41), len(starts), 200)
+    original = op._size_core(design, y, gid, len(starts), sz > median, weights)[
+        "size_difference"
+    ]
+    if not np.isclose(original, parent["table"]["size_difference"], rtol=0, atol=1e-12):
+        raise ValueError("The original size difference does not reproduce")
+    rng = np.random.default_rng([41, 1])
+    for _ in range(200):
+        rng.permutation(len(sizes))
+    passed = 0
+    run = folder / "TP137-size-continued-shuffles"
+    parent_pin = lane.pin(src)
+    for i in range(200, 400):
+        check()
+        perm = sizes[rng.permutation(len(sizes))][tix]
+        file = run / f"draw-{i}.json"
+        if not file.exists():
+            x = design.copy()
+            x[:, 7] = np.log(perm)
+            lo = op._size_core(x, y, gid, len(starts), perm > median, weights)["sd_lo"]
+            lane.write(
+                file,
+                {
+                    "index": i,
+                    "parentPin": parent_pin,
+                    "met": bool(lo is not None and lo > 0),
+                },
+            )
+        result = lane.read(file)
+        if result["parentPin"] != parent_pin or result["index"] != i:
+            raise ValueError("Different forum shuffle checkpoint")
+        passed += int(result["met"])
+    return {
+        "parentPin": parent_pin,
+        "sourcePin": history["sourcePin"],
+        "operatorPin": parent["operatorPin"],
+        "people": len(starts),
+        "texts": len(y),
+        "original": 10,
+        "second": passed,
+        "combined": 10 + passed,
+        "combinedDraws": 400,
+        "estimate": original,
+        "interval": [parent["table"]["sd_lo"], parent["table"]["sd_hi"]],
+        "limit": "Thread sizes are shuffled across threads. The observed comparison and its original interval remain fixed.",
+    }
+
+
 def measure(week, name, check):
     from pathlib import Path
 
@@ -95,6 +207,8 @@ def measure(week, name, check):
 
     if name == "TP137-intake":
         return intake(week, check)
+    if name == "TP137-size-continued-shuffles":
+        return size_shuffles(week, check)
     if name == "TP137-size":
         source = week / "cards/TP137-history/result.json"
         previous = lane.read(source)

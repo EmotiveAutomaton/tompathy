@@ -1,0 +1,77 @@
+{
+  "aggregate": {
+    "counts": {
+      "belonging": 3973,
+      "body": 3842,
+      "competence": 193920,
+      "meaning": 3254,
+      "money": 949,
+      "none": 88033,
+      "respect": 90372,
+      "romance": 196
+    },
+    "rows": 391294,
+    "sourcePin": "2547286f44073be96118ebea4e74f475b142ca1419e3f5ea817f4d82ea4940ed",
+    "valid": 384539
+  },
+  "armPin": "581ad1dc10ea380f1f5c9d727a6b9a63b1e00ca68dfe7582a13a3b3514a9c5f9",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Mark",
+      "Messages"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "384,539 of 391,294 messages received valid answers.",
+    "limit": "Reader B coverage alone does not establish accuracy or agreement with reader W.",
+    "prediction": "Count every message in the frozen order, including absent responses.",
+    "prior": "TP152 tests dated within-speaker forecasts.",
+    "question": "How many talk-page messages received a valid need reading from reader B?",
+    "rows": [
+      [
+        "acceptance",
+        3973
+      ],
+      [
+        "body",
+        3842
+      ],
+      [
+        "competence",
+        193920
+      ],
+      [
+        "meaning",
+        3254
+      ],
+      [
+        "money",
+        949
+      ],
+      [
+        "none",
+        88033
+      ],
+      [
+        "respect",
+        90372
+      ],
+      [
+        "romance",
+        196
+      ],
+      [
+        "missing",
+        6755
+      ]
+    ],
+    "size": "391,294 messages from 38,462 speakers.",
+    "source": "Public Wikipedia talk-page conversations (ConvoKit).",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "2547286f44073be96118ebea4e74f475b142ca1419e3f5ea817f4d82ea4940ed",
+  "unit": "Q77"
+}

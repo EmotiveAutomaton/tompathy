@@ -1,0 +1,115 @@
+{
+  "aggregate": {
+    "controlsPin": "4d505b620bd1194a4b260d9f2e48a2fe4cc29a6aa53e7db9d15499f20bfd5ae8",
+    "draws": 2000,
+    "limit": "Two halves of the same need-support sample. This tests the fixed-standard contrast only. The ranking of the three reference standards remains unresolved.",
+    "operatorPin": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+    "panels": [
+      {
+        "cell": {
+          "B": 2000,
+          "band_hi": 0.32005049019607956,
+          "band_lo": -0.3140264705882327,
+          "n_a": 250,
+          "n_a_all": 250,
+          "n_b": 68,
+          "n_b_all": 68,
+          "n_clusters": 559,
+          "n_rot": 200,
+          "n_strata_used": 1,
+          "n_texts": 559,
+          "pct": 100.0,
+          "raw": 2.090666666666668,
+          "raw_hi": 2.354336483023954,
+          "raw_lo": 1.8353554550942353,
+          "reason": "",
+          "strat": 2.090666666666668,
+          "strat_hi": 2.354336483023954,
+          "strat_lo": 1.8353554550942353,
+          "void": false
+        },
+        "half": 0,
+        "higher": "met",
+        "people": 559,
+        "shufflePasses": 4
+      },
+      {
+        "cell": {
+          "B": 2000,
+          "band_hi": 0.28573395593870177,
+          "band_lo": -0.29319923371647494,
+          "n_a": 232,
+          "n_a_all": 232,
+          "n_b": 87,
+          "n_b_all": 87,
+          "n_clusters": 545,
+          "n_rot": 200,
+          "n_strata_used": 1,
+          "n_texts": 545,
+          "pct": 100.0,
+          "raw": 1.941331417624517,
+          "raw_hi": 2.226798199675796,
+          "raw_lo": 1.656852320675108,
+          "reason": "",
+          "strat": 1.941331417624517,
+          "strat_hi": 2.226798199675796,
+          "strat_lo": 1.656852320675108,
+          "void": false
+        },
+        "half": 1,
+        "higher": "met",
+        "people": 545,
+        "shufflePasses": 4
+      }
+    ],
+    "parentPin": "70de59d14e8f146a57b45c0b215a6d46a969159e259838eae9b1376d82d13652",
+    "shuffles": 200
+  },
+  "armPin": "5434ccd6b57ced4c8e15985c0ddc5a5664f9f4412665d377e178f0aa31d27d3d",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Half",
+      "Writers",
+      "Positive",
+      "Negative",
+      "Contrast",
+      "95% interval",
+      "Shuffle passes"
+    ],
+    "files": [
+      "scripts/w39_week41_paired.py"
+    ],
+    "headline": "Both contrasts were positive and cleared the fixed-standard rule.",
+    "limit": "Two halves of the same need-support sample. This tests the fixed-standard contrast only. The ranking of the three reference standards remains unresolved.",
+    "prediction": "Recompute the contrast and its shuffled control in each person-disjoint half.",
+    "prior": "The parent TP143 rating contrast was 2.01358.",
+    "question": "Does the fixed-standard contrast keep its sign in both writer halves?",
+    "rows": [
+      [
+        0,
+        559,
+        250,
+        68,
+        2.090667,
+        "1.835355 to 2.354336",
+        "4/200"
+      ],
+      [
+        1,
+        545,
+        232,
+        87,
+        1.941331,
+        "1.656852 to 2.226798",
+        "4/200"
+      ]
+    ],
+    "size": "1,104 writers divided into groups of 559 and 545.",
+    "source": "Foundational need-support reports with paired reader codes and writer ratings.",
+    "verdict": "met in both halves"
+  },
+  "sourceReceiptPin": "a2bd740e932b38be4d94777c0219fb36dc50a6b2ceb1daa0bd6f420fd62c2a2b",
+  "unit": "TP153-TP143-fixed-standard"
+}

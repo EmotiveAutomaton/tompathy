@@ -1,0 +1,249 @@
+{
+  "aggregate": {
+    "baseline": "Mean log words per text. Worry Waves additionally uses available reader B event valence with training-fold mean imputation.",
+    "draws": 2000,
+    "limit": "Paired intervals resample writers with their forecasts fixed. Topic counts and text-type adjustments share the same people and folds.",
+    "operatorPin": "bb1aa5269205973eef00f5c33d6ecc78458c8ea338103348273dba4fb5ca0313",
+    "parentPin": "ab079eb3f0a449e630786b72372ed5396ad3de015e88355df7c0f581364ab69b",
+    "people": 1506,
+    "predictions": {
+      "both-k16-adjusted": "0d810c0adfd5650964b0ec41ed2b9fb1bcb180dd5841834b7caecff0170f19f2",
+      "both-k32-adjusted": "3e91db0f48ca7cae230b78a3b517f303cac80dd3481f4f03c4e073a1f05763ac",
+      "both-k8-adjusted": "4d93ab6e4d8bd560eaeaf182baf5404733488c10017288bbcb9e026c2d2be4b1"
+    },
+    "rows": [
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.14953195326198992,
+        "interval": [
+          0.07309670789977202,
+          0.22329163589447976
+        ],
+        "original": 0.1018068060712684,
+        "people": 1261,
+        "plain": -0.047725147190721524,
+        "target": "contact"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.2200704919973221,
+        "interval": [
+          0.14659575024259056,
+          0.2918513669699794
+        ],
+        "original": 0.1564637559223456,
+        "people": 1259,
+        "plain": -0.06360673607497648,
+        "target": "network"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.06796704338175165,
+        "interval": [
+          -0.007046150948220853,
+          0.1376394892910711
+        ],
+        "original": 0.019134477200392068,
+        "people": 1260,
+        "plain": -0.04883256618135958,
+        "target": "loneliness"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.08979127943826963,
+        "interval": [
+          0.01246180166593484,
+          0.16556328353579453
+        ],
+        "original": 0.042066132247548106,
+        "people": 1261,
+        "plain": -0.047725147190721524,
+        "target": "contact"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.22853263712240762,
+        "interval": [
+          0.15463340273872322,
+          0.30416817872848084
+        ],
+        "original": 0.16492590104743113,
+        "people": 1259,
+        "plain": -0.06360673607497648,
+        "target": "network"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.09601571789804983,
+        "interval": [
+          0.02070888793665538,
+          0.17207307628461452
+        ],
+        "original": 0.04718315171669025,
+        "people": 1260,
+        "plain": -0.04883256618135958,
+        "target": "loneliness"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.1389719804735908,
+        "interval": [
+          0.06098095312484498,
+          0.20937568896965086
+        ],
+        "original": 0.09124683328286927,
+        "people": 1261,
+        "plain": -0.047725147190721524,
+        "target": "contact"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.2109194898441878,
+        "interval": [
+          0.1361195307570779,
+          0.2818971522826411
+        ],
+        "original": 0.14731275376921132,
+        "people": 1259,
+        "plain": -0.06360673607497648,
+        "target": "network"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.13657449247954365,
+        "interval": [
+          0.05973238354585641,
+          0.2099463739383351
+        ],
+        "original": 0.08774192629818407,
+        "people": 1260,
+        "plain": -0.04883256618135958,
+        "target": "loneliness"
+      }
+    ],
+    "sourcePins": {},
+    "texts": 8832,
+    "valenceTexts": 0,
+    "void": {}
+  },
+  "armPin": "5fa38522ce6bab6c4b95dad947a8324f101b87b53dca7f83c091fc018d54b6a2",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Original fit",
+      "Outcome",
+      "Writers",
+      "Topic Spearman correlation",
+      "Plain-feature correlation",
+      "Difference",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "8 of 9 intervals favoured topics, 0 favoured the simple baseline and 1 included zero.",
+    "limit": "Mean log words per text. Worry Waves additionally uses available reader B event valence with training-fold mean imputation. Paired intervals resample writers with their forecasts fixed. Topic counts and text-type adjustments share the same people and folds. The 2,000 writer resamples give pointwise intervals across overlapping conditions.",
+    "prediction": "Compare each fixed TP117 forecast with simple features on the same writers and folds.",
+    "prior": "TP117 supplies the original writer-held-out predictions and source-specific outcomes.",
+    "question": "Do the saved topic forecasts predict held-out ratings better than simple text features?",
+    "rows": [
+      [
+        "both-k16-adjusted",
+        "contact",
+        1261,
+        0.1018068060712684,
+        -0.047725147190721524,
+        0.14953195326198992,
+        0.07309670789977202,
+        0.22329163589447976
+      ],
+      [
+        "both-k16-adjusted",
+        "network",
+        1259,
+        0.1564637559223456,
+        -0.06360673607497648,
+        0.2200704919973221,
+        0.14659575024259056,
+        0.2918513669699794
+      ],
+      [
+        "both-k16-adjusted",
+        "loneliness",
+        1260,
+        0.019134477200392068,
+        -0.04883256618135958,
+        0.06796704338175165,
+        -0.007046150948220853,
+        0.1376394892910711
+      ],
+      [
+        "both-k32-adjusted",
+        "contact",
+        1261,
+        0.042066132247548106,
+        -0.047725147190721524,
+        0.08979127943826963,
+        0.01246180166593484,
+        0.16556328353579453
+      ],
+      [
+        "both-k32-adjusted",
+        "network",
+        1259,
+        0.16492590104743113,
+        -0.06360673607497648,
+        0.22853263712240762,
+        0.15463340273872322,
+        0.30416817872848084
+      ],
+      [
+        "both-k32-adjusted",
+        "loneliness",
+        1260,
+        0.04718315171669025,
+        -0.04883256618135958,
+        0.09601571789804983,
+        0.02070888793665538,
+        0.17207307628461452
+      ],
+      [
+        "both-k8-adjusted",
+        "contact",
+        1261,
+        0.09124683328286927,
+        -0.047725147190721524,
+        0.1389719804735908,
+        0.06098095312484498,
+        0.20937568896965086
+      ],
+      [
+        "both-k8-adjusted",
+        "network",
+        1259,
+        0.14731275376921132,
+        -0.06360673607497648,
+        0.2109194898441878,
+        0.1361195307570779,
+        0.2818971522826411
+      ],
+      [
+        "both-k8-adjusted",
+        "loneliness",
+        1260,
+        0.08774192629818407,
+        -0.04883256618135958,
+        0.13657449247954365,
+        0.05973238354585641,
+        0.2099463739383351
+      ]
+    ],
+    "size": "1,506 writers and 8,832 texts. Each row gives the number with the target rating. Reader B valence was available on 0 texts.",
+    "source": "CoSoWELL Release 2. Original TP117 forecasts and held-out outcomes.",
+    "verdict": "paired baseline comparison"
+  },
+  "sourceReceiptPin": "07fb38169fd501868162ebf72a2f433e9333bb57eee0cfcca784772fe9f47bfd",
+  "unit": "TP156-TP117-coso"
+}

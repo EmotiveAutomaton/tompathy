@@ -165,7 +165,7 @@ def negotiation(week, name, check):
     )
 
 
-def standards(week, check, *, shuffle_controls=False, second_batch=False):
+def standards(week, check, *, shuffle_controls=False, second_batch=False, halves=False):
     import op_cell_contrast as op
     from w39_rosters import staged
     from w39_source import SUPPORT
@@ -251,6 +251,73 @@ def standards(week, check, *, shuffle_controls=False, second_batch=False):
         ):
             key = k + "/" + role
             arms[key] = (values == 0, values == 1)
+    if halves:
+        parent = week / "cards/TP143-contrasts/result.json"
+        controls = week / "cards/TP143-contrasts-shuffles/result.json"
+        original, reference = lane.read(parent), lane.read(controls)
+        key = "vs_bar/agreed"
+        if (
+            eligible != ["vs_bar"]
+            or original["payloadPin"] != lane.pin(payload)
+            or original["Breceipt"] != lane.pin(folder / "done.json")
+            or original["operatorPin"] != test["sha256"]
+            or reference["parentPin"] != lane.pin(parent)
+            or reference["controls"][key]["higher"] != "met"
+            or reference["controls"][key]["void"]
+        ):
+            raise ValueError(
+                "The original paired fixed-standard comparison is ineligible"
+            )
+        positive, negative = arms[key]
+        cell = original["tables"][key]
+        if (int(positive.sum()), int(negative.sum())) != (
+            cell["n_a"],
+            cell["n_b"],
+        ) or not np.isclose(
+            y[positive].mean() - y[negative].mean(), cell["strat"], rtol=0, atol=1e-12
+        ):
+            raise ValueError("Original fixed-standard contrast differs")
+        bits = np.array(
+            [hashlib.sha256(writer.encode()).digest()[-1] & 1 for writer in writers]
+        )
+        panels = []
+        for bit in (0, 1):
+            check()
+            keep = bits == bit
+            ratings = y[keep]
+            high, low = positive[keep], negative[keep]
+            who = np.asarray(writers)[keep]
+            strata_half = strata[keep]
+            shuffled = np.stack(
+                [
+                    np.random.default_rng([41, i]).permutation(ratings)
+                    for i in range(200)
+                ]
+            )
+            fit = op.run(ratings, high, low, strata_half, who, y_rot=shuffled, seed=41)
+            passed = 0
+            for i, sample in enumerate(shuffled):
+                check()
+                control = op.run(sample, high, low, strata_half, who, seed=41 + i)
+                passed += op.verdict(control, "higher")["word"] == "met"
+            panels.append(
+                {
+                    "half": bit,
+                    "people": len(who),
+                    "cell": fit,
+                    "shufflePasses": passed,
+                    "higher": op.verdict(fit, "higher")["word"],
+                }
+            )
+        return {
+            "parentPin": lane.pin(parent),
+            "controlsPin": lane.pin(controls),
+            "operatorPin": test["sha256"],
+            "panels": panels,
+            "draws": 2000,
+            "shuffles": 200,
+            "limit": "Two halves of the same need-support sample. This tests the fixed-standard contrast only. The ranking of the three reference standards remains unresolved.",
+        }
     if shuffle_controls:
         parent = week / "cards/TP143-contrasts/result.json"
         observed = lane.read(parent)

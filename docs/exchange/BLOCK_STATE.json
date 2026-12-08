@@ -18,54 +18,51 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-63/handoff.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-63/handoff.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-74/closing-2026-12-07.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-74/closing-2026-12-07.json",
     "currentLanes": {
-      "spark_gpu": {
-        "gear": 2,
-        "unit": "Q77",
-        "block": 30,
-        "state": "running",
-        "progress": {
-          "at": "2026-12-07T11:41:00.523725+00:00",
-          "residentBytes": 21392869292,
-          "rows": 233681,
-          "total": 391294,
-          "valid": 230368
-        },
-        "observedAt": "2026-12-07T11:41:00.523725+00:00",
-        "next": []
-      },
       "workstation_gpu": {
         "gear": 2,
-        "block": 57,
-        "unit": null,
-        "state": "idle awaiting G45 input",
-        "ended": "2026-12-07T09:27:56.570345+00:00",
-        "previous": "G35",
-        "savedRows": 304346,
+        "block": 68,
+        "unit": "G45",
+        "state": "running",
+        "startPacific": "2026-12-07T19:26:59.331599-08:00",
+        "progress": {
+          "at": "2026-12-08T03:50:19.891284+00:00",
+          "residentBytes": 5994383931,
+          "rows": 3461,
+          "total": 53628,
+          "valid": 3221
+        },
+        "deviceLeaseHeld": true,
+        "workerNative": true,
+        "etaPacific": "Tuesday December 8 around 01:28 Pacific at the cumulative measured rate; length and memory waits can shift the finish.",
         "next": [
-          "G45",
           "G46",
           "G47"
-        ],
-        "dependency": "Owner decision on returning 53,628 Q74-matched direct replies and opaque IDs from Spark to the workstation."
+        ]
+      },
+      "spark_gpu": {
+        "gear": 2,
+        "block": 30,
+        "state": "idle after final eligible GPU job",
+        "unit": null,
+        "ended": "2026-12-07T19:09:55-08:00",
+        "next": []
       },
       "spark_cpu": {
-        "block": 62,
+        "block": 74,
+        "state": "idle after all currently bound CPU units completed",
         "unit": null,
-        "state": "idle after completed queue",
-        "next": [],
-        "observedAt": "2026-12-07T11:41:06.689719+00:00",
-        "ended": "2026-12-07T11:39:47.115236+00:00"
+        "ended": "2026-12-08T03:49:56.902078+00:00",
+        "next": []
       },
       "workstation_cpu": {
-        "block": 63,
+        "block": 67,
+        "state": "idle; next currently executable CPU work binds Spark inputs",
         "unit": null,
-        "state": "idle after completed queue",
-        "next": [],
-        "observedAt": "2026-12-07T11:36:20.928506+00:00",
-        "ended": "2026-12-07T11:35:53.896424+00:00"
+        "ended": "2026-12-07T09:34:45.290254-08:00",
+        "next": []
       }
     },
     "arms": {
@@ -503,11 +500,88 @@
         "queues": {
           "workstation_cpu": "240b437e4cad329b49e7dd8d52fbd28c38b585862f20f585f7c043d521bff92c"
         }
+      },
+      "block-64": {
+        "path": "docs/exchange/r41/block-64/armed.json",
+        "sha256": "5fa38522ce6bab6c4b95dad947a8324f101b87b53dca7f83c091fc018d54b6a2",
+        "queues": {
+          "spark_cpu": "ad380e2faa3254a882c2acd972a3716e1bc60712163f75e095b28957a4ed3b1e"
+        }
+      },
+      "block-65": {
+        "path": "docs/exchange/r41/block-65/armed.json",
+        "sha256": "0e068a158ae3a63e2e96d07741c5deb35ec49acdd792faba37bc51cb9abc5858",
+        "queues": {
+          "workstation_cpu": "3e71ffc3bc57e60efeae2f3050a3ae612742a261bcbed3125fb4b6c13747a886"
+        }
+      },
+      "block-66": {
+        "path": "docs/exchange/r41/block-66/armed.json",
+        "sha256": "2926b20266ac25d14c78bf84ced03517e1a45290976e79d449e58fb56512b61f",
+        "queues": {
+          "spark_cpu": "452ec6f56b3193994d30a6c3b9b09c674f223115213079092a796cea47dae002"
+        }
+      },
+      "block-67": {
+        "path": "docs/exchange/r41/block-67/armed.json",
+        "sha256": "62b486a79b7fcc0e5ef435482bd06848623ad71419075c2ff0cb42b41ef8f958",
+        "queues": {
+          "workstation_cpu": "da4cb9fa1414ba291b6382945647cb64b4a6778336c68d72ede0b0387864ca65"
+        }
+      },
+      "block-68": {
+        "path": "docs/exchange/r41/block-68/armed.json",
+        "sha256": "fe422854cd7d1066cb2871e5418a9e298d104338e9f4a09c57f3ae19db7c1626",
+        "queues": {
+          "workstation_gpu": "42c3359a9005425afe869eba9a7de9fd291683f816062fe90a5488f87e600de8"
+        }
+      },
+      "block-69": {
+        "path": "docs/exchange/r41/block-69/armed.json",
+        "sha256": "db34f96cd34f122e229faa548936dd5d8142ce2fb2ea061247c550c724029428",
+        "queues": {
+          "spark_cpu": "b4d5bc83f0e02a89c8ed4593d54159fb45ded2312a5401d5897a4f59fcdc20a7"
+        }
+      },
+      "block-70": {
+        "path": "docs/exchange/r41/block-70/armed.json",
+        "sha256": "5434ccd6b57ced4c8e15985c0ddc5a5664f9f4412665d377e178f0aa31d27d3d",
+        "queues": {
+          "spark_cpu": "a60eb481e9312ab24dfb8b643576dd0a51cf4e9e1cd1b14107f89a5ef0cdf39d"
+        }
+      },
+      "block-71": {
+        "path": "docs/exchange/r41/block-71/armed.json",
+        "sha256": "790b451ec2b4b19480ee863c22a068a4395c310cb3fce1ed3f554ef9187113c1",
+        "queues": {
+          "spark_cpu": "e7cbb9d5b3cf25812b92af4c02f1647936a425057f1bd2747bc21ca32f8bfc3e"
+        }
+      },
+      "block-72": {
+        "path": "docs/exchange/r41/block-72/armed.json",
+        "sha256": "52eb561879d25153cb0d4b2a1b52ef35a2e6baa94494cca73aa422560d99a296",
+        "queues": {
+          "spark_cpu": "51ea59db6447af17f19b631d54c4813a58e7c80843f883964e861824146758bc"
+        }
+      },
+      "block-73": {
+        "path": "docs/exchange/r41/block-73/armed.json",
+        "sha256": "4b56556291676bf515aedf03bda4b3eb0cd3920ed9be9c549588ba3b70bfcceb",
+        "queues": {
+          "spark_cpu": "918fbaa36000f9b37866cb7479045fe4cc1a1febd5bc189a68f9bb1a339bb81d"
+        }
+      },
+      "block-74": {
+        "path": "docs/exchange/r41/block-74/armed.json",
+        "sha256": "3885e7d14bb0081122a9cc7091be433a6cc90916dbd888d333bcfa77310480fc",
+        "queues": {
+          "spark_cpu": "ef14a39aa92374be554264b2eac4aac9c6977e2f1237e984081774b31f986a1e"
+        }
       }
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-07T09:15:00-08:00",
+    "nextWakePacific": "2026-12-07T21:15:00-08:00",
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",
@@ -525,10 +599,11 @@
       "sparkGear": 2,
       "cpuEligible": true,
       "requiresOwnerRelease": false,
-      "audit": "docs/exchange/r41/workstation-gear-two-2026-12-06.json"
+      "audit": "docs/exchange/r41/workstation-gear-two-2026-12-07.json"
     },
-    "latestGpuAudit": "docs/exchange/r41/workstation-gear-two-2026-12-06.json",
-    "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md"
+    "latestGpuAudit": "docs/exchange/r41/block-74/closing-2026-12-07.json",
+    "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md",
+    "checkpointWrittenUTC": "2026-12-08T03:50:19.891284+00:00"
   },
   "round40": {
     "registration": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",

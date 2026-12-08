@@ -30,7 +30,7 @@ def story_roster(week):
     return q, files, full, owners, who, minimum, consistent
 
 
-def panel(week, check):
+def panel(week, check, *, include_alignment=False):
     q, files, full, owners, who, minimum, consistent = story_roster(week)
     sizes = [s["n"] for s in full]
     sentence_who = np.repeat(who, sizes)
@@ -123,7 +123,7 @@ def panel(week, check):
     who = sentence_who[changed]
     has_target = consistent[who]
     seen, person = np.unique(who[has_target], return_inverse=True)
-    return (
+    result = (
         x[has_target],
         person,
         minimum[seen, None],
@@ -138,6 +138,185 @@ def panel(week, check):
             "eligibleChangedWriters": len(seen),
         },
     )
+    if include_alignment:
+        return (*result, selected_ids[has_target], probs[has_target])
+    return result
+
+
+def rotation_vectors(week, texts, ids, component, weights, bias, expected, check):
+    from scipy.special import expit
+    from w39_frozen import REG
+    from w39_leg40_vectors import save_batch
+    from w39_week41_trait_rotations import cpu_encoder
+
+    models = week.parent / "week-20261122/models"
+    registry = models.parent / "registration.json"
+    require_pin(registry, REG)
+    pins = lane.read(registry)["models"]
+    files = [f for f in pins if f.startswith(component + "/")]
+    if not files:
+        raise ValueError("Missing registered encoder")
+    for f in files:
+        check()
+        require_pin(models / f, pins[f])
+    folder = week / "week41/rotation-inputs" / ("recalled-changed-" + component)
+    folder.mkdir(exist_ok=True, parents=True)
+    encode = None
+    vectors = []
+    worst = 0.0
+    for start in range(0, len(ids), 100):
+        check()
+        keys = ids[start : start + 100]
+        path = folder / f"from-{start:05}.npz"
+        if not path.exists():
+            if encode is None:
+                encode = cpu_encoder(models / component, check)
+            block = encode([texts[k] for k in keys])
+            save_batch(path, id=keys, x=block, registration=np.asarray(REG))
+        with np.load(path, allow_pickle=False) as z:
+            if str(z["registration"]) != REG or not np.array_equal(keys, z["id"]):
+                raise ValueError("Misaligned story encoder batch")
+            block = z["x"]
+        raw = block @ weights.T + bias
+        predicted = expit(raw) if component == "need" else raw
+        gap = float(np.max(np.abs(predicted - expected[start : start + len(keys)])))
+        if not np.isfinite(gap) or gap > 1e-4:
+            raise ValueError(
+                f"Original {component} outputs differ in batch {start}: {gap}"
+            )
+        worst = max(worst, gap)
+        vectors.append(block)
+    return np.concatenate(vectors), worst
+
+
+def rotations(week, name, check):
+    import op_trait_need as op
+    from rapid_nulls import heads
+    from scipy.special import expit
+    from w39_frozen import REG
+    from w39_rosters import marked
+
+    role = name.rsplit("-", 1)[1]
+    parent = week / "cards/TP139-stories/result.json"
+    previous = lane.read(parent)
+    require_pin(Path(op.__file__), previous["operatorPin"])
+    test = lane.read(week / "week41/selftests/trait_need.json")
+    if not test["passed"] or test["sha256"] != previous["operatorPin"]:
+        raise ValueError("Trait operator differs")
+    x, person, traits, marks, census, ids, probabilities = panel(
+        week, check, include_alignment=True
+    )
+    if any(previous.get(k) != value for k, value in census.items()):
+        raise ValueError("Source bindings differ from the original Openness panel")
+    eligible = set(ids)
+    rows = [r for r in marked(week, check) if r["id"] in eligible]
+    if [r["id"] for r in rows] != ids.tolist():
+        raise ValueError("Changed, recalled sentences differ from the registered order")
+    texts = {r["id"]: r["text"] for r in rows}
+    models = week.parent / "week-20261122/models"
+    registry = models.parent / "registration.json"
+    require_pin(registry, REG)
+    pins = lane.read(registry)["models"]
+    require_pin(models / "worry.npz", pins["worry.npz"])
+    with np.load(models / "worry.npz", allow_pickle=False) as z:
+        ww, wb = z["weights"].reshape(1, -1), z["bias"].reshape(-1)
+    values = marks[role]
+    worry, wg = rotation_vectors(
+        week, texts, ids, "worry", ww, wb, values[:, -1:], check
+    )
+    joint = ww
+    tag_gap = None
+    if role == "tags":
+        require_pin(models / "tags.npz", pins["tags.npz"])
+        with np.load(models / "tags.npz", allow_pickle=False) as z:
+            tw, tb = z["weights"], z["bias"]
+        tag_x, tag_gap = rotation_vectors(
+            week, texts, ids, "need", tw, tb, probabilities, check
+        )
+        joint = np.vstack([ww, tw])
+        groups = [
+            np.array([TAG_MAP_V2.get(t) == g for t in TAGS])
+            for g in ("N1", "N4", "N3", "N2")
+        ]
+
+    def contrast(draw):
+        result = op.run(
+            x,
+            person,
+            traits,
+            marks=draw,
+            pairing=(0,),
+            k=16,
+            direct=True,
+            B=1,
+            n_perm=1,
+            n_shuffle=0,
+            seed=41,
+            trait_names=["Openness"],
+            need_names=["Competence", "Respect", "Belonging", "Meaning", "Stress"],
+        )
+        if result["void"]:
+            raise ValueError("A required story route is void")
+        pair = [result[r]["contrast"][0] for r in ("topic", "direct")]
+        if not np.isfinite(pair).all():
+            raise ValueError("Incomplete Openness comparison")
+        return pair
+
+    actual = contrast(values)
+    saved = [
+        previous["panels"][role][r]["contrast"]["estimate"] for r in ("topic", "direct")
+    ]
+    if not np.allclose(actual, saved, atol=1e-10, rtol=0):
+        raise ValueError("Original Openness comparisons do not reproduce")
+    parent_pin = lane.pin(parent)
+    folder = week / "cards" / name
+    draws = []
+    for i in range(200):
+        check()
+        path = folder / f"draw-{i:03}.json"
+        if not path.exists():
+            directions = heads(joint, "TP159-TP139-stories", "rot", i)
+            shifted = values.copy()
+            shifted[:, -1] = (worry @ directions[:1].T + wb).ravel()
+            if role == "tags":
+                prob = expit(tag_x @ directions[1:].T + tb)
+                shifted[:, :4] = np.column_stack([prob[:, g].mean(1) for g in groups])
+            lane.write(
+                path,
+                {
+                    "draw": i,
+                    "parentPin": parent_pin,
+                    "role": role,
+                    "pair": contrast(shifted),
+                },
+            )
+        item = lane.read(path)
+        if (item["draw"], item["parentPin"], item["role"]) != (i, parent_pin, role):
+            raise ValueError("Different saved story rotation")
+        draws.append(item["pair"])
+        lane.write(
+            folder / "progress.json", {"role": role, "rotations": i + 1, "total": 200}
+        )
+    a = np.asarray(draws)
+    if a.shape != (200, 2) or not np.isfinite(a).all():
+        raise ValueError("Incomplete story rotation band")
+    return {
+        **census,
+        "role": role,
+        "parentPin": parent_pin,
+        "operatorPin": previous["operatorPin"],
+        "draws": 200,
+        "routes": {
+            r: {
+                "observed": actual[j],
+                "band": np.quantile(a[:, j], [0.025, 0.975]).tolist(),
+            }
+            for j, r in enumerate(("topic", "direct"))
+        },
+        "maxWorryDifference": wg,
+        "maxTagDifference": tag_gap,
+        "limit": "One self-reported trait. Reader marks stay fixed when only the worry head rotates. The tag panel rotates worry and tag heads together on their original encoders.",
+    }
 
 
 def measure(week, check):

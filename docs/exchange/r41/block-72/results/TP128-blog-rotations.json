@@ -1,0 +1,222 @@
+{
+  "aggregate": {
+    "authors": 852,
+    "bootstrap": 2000,
+    "draws": 200,
+    "limit": "Rotated readings of the same words with the original author halves. Topic adjustment is a separate comparison.",
+    "operatorPin": "c235d8d09746c66fc0ca8a32a5f8ca37ed77cbc30398bcdfe12acd778242b9a6",
+    "parentPin": "abbb2b78c632749986999e9d3c58826f8f083571550953bda239784b0c5d6711",
+    "rotationSeed": "TP105b:rot:index",
+    "rows": 207306,
+    "tables": {
+      "FEAR": {
+        "dial": {
+          "band": [
+            0.24944681469862856,
+            0.5368555494920357
+          ],
+          "below": 196,
+          "met": 1,
+          "observed": 0.5419445896874753
+        },
+        "pooled": {
+          "band": [
+            0.00027406778260778133,
+            0.0025695502428119653
+          ],
+          "below": 196,
+          "met": 185,
+          "observed": 0.0027807716032047444
+        }
+      },
+      "PRIDE": {
+        "dial": {
+          "band": [
+            0.21894874712156723,
+            0.5572088706975329
+          ],
+          "below": 192,
+          "met": 4,
+          "observed": 0.5139966038442682
+        },
+        "pooled": {
+          "band": [
+            0.0002747623933454416,
+            0.002802156851107163
+          ],
+          "below": 183,
+          "met": 188,
+          "observed": 0.0020641728007959647
+        }
+      },
+      "RAGE": {
+        "dial": {
+          "band": [
+            0.24386899329282188,
+            0.5607781247525778
+          ],
+          "below": 177,
+          "met": 4,
+          "observed": 0.47836941574993297
+        },
+        "pooled": {
+          "band": [
+            0.00033334179623410227,
+            0.002735521608106217
+          ],
+          "below": 179,
+          "met": 192,
+          "observed": 0.0019424886611383585
+        }
+      },
+      "SADNESS": {
+        "dial": {
+          "band": [
+            0.27152962770355094,
+            0.5493707734662392
+          ],
+          "below": 200,
+          "met": 4,
+          "observed": 0.6284289915236171
+        },
+        "pooled": {
+          "band": [
+            0.00031423548062413956,
+            0.002801117372070357
+          ],
+          "below": 200,
+          "met": 193,
+          "observed": 0.0049617933365869015
+        }
+      },
+      "SEEKING": {
+        "dial": {
+          "band": [
+            0.2732316858411227,
+            0.5395755546841585
+          ],
+          "below": 199,
+          "met": 3,
+          "observed": 0.5983222030522426
+        },
+        "pooled": {
+          "band": [
+            0.00036782862920172935,
+            0.00267399419475079
+          ],
+          "below": 199,
+          "met": 189,
+          "observed": 0.003980079667353722
+        }
+      }
+    }
+  },
+  "armPin": "52eb561879d25153cb0d4b2a1b52ef35a2e6baa94494cca73aa422560d99a296",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Channel",
+      "Measure",
+      "Observed",
+      "95% rotation band",
+      "Rotations below observed",
+      "Rotated fits meeting original rule"
+    ],
+    "files": [
+      "scripts/w39_week41_blog_rotations.py"
+    ],
+    "headline": "The rotation rates quantify how often the original slope and repeat rules can be met by other directions. Read each channel against its own band.",
+    "limit": "Rotated readings of the same words with the original author halves. Topic adjustment is a separate comparison.",
+    "prediction": "Compare each original channel with 200 joint rotations, retaining the original one-event slope fit.",
+    "prior": "TP105(b), carried as TP128. Pooled is the held-out slope-only gain. Dial is the stepped-up repeat across the two original halves.",
+    "question": "Do the original blog channel slopes exceed jointly rotated heads?",
+    "rows": [
+      [
+        "FEAR",
+        "dial",
+        0.541945,
+        "0.249447 to 0.536856",
+        196,
+        1
+      ],
+      [
+        "FEAR",
+        "pooled",
+        0.002781,
+        "0.000274 to 0.002570",
+        196,
+        185
+      ],
+      [
+        "PRIDE",
+        "dial",
+        0.513997,
+        "0.218949 to 0.557209",
+        192,
+        4
+      ],
+      [
+        "PRIDE",
+        "pooled",
+        0.002064,
+        "0.000275 to 0.002802",
+        183,
+        188
+      ],
+      [
+        "RAGE",
+        "dial",
+        0.478369,
+        "0.243869 to 0.560778",
+        177,
+        4
+      ],
+      [
+        "RAGE",
+        "pooled",
+        0.001942,
+        "0.000333 to 0.002736",
+        179,
+        192
+      ],
+      [
+        "SADNESS",
+        "dial",
+        0.628429,
+        "0.271530 to 0.549371",
+        200,
+        4
+      ],
+      [
+        "SADNESS",
+        "pooled",
+        0.004962,
+        "0.000314 to 0.002801",
+        200,
+        193
+      ],
+      [
+        "SEEKING",
+        "dial",
+        0.598322,
+        "0.273232 to 0.539576",
+        199,
+        3
+      ],
+      [
+        "SEEKING",
+        "pooled",
+        0.00398,
+        "0.000368 to 0.002674",
+        199,
+        189
+      ]
+    ],
+    "size": "207,306 dated openings from 852 writers, 200 draws on five channels.",
+    "source": "Blog Authorship Corpus, Q24 reader B pleasantness minus unpleasantness and five trained channel directions.",
+    "verdict": "descriptive control"
+  },
+  "sourceReceiptPin": "2d4a8904625f8ce32cb74a8330da7897a11259669698515dae7ce779b38555ee",
+  "unit": "TP128-blog-rotations"
+}

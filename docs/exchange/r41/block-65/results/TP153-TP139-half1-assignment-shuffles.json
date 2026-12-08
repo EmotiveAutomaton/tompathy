@@ -1,0 +1,55 @@
+{
+  "aggregate": {
+    "bandHi": 0.11350451478245424,
+    "combined": 12,
+    "combinedDraws": 400,
+    "estimate": 0.2088170133708572,
+    "interval": [
+      0.07776340721067199,
+      0.3359022187511197
+    ],
+    "limit": "This is the direct five-pair assignment in the second writer half only. The full-cohort diagonal missed.",
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "original": 10,
+    "parentPin": "a673712bae003aaef25570bc6b5d8c5a455c23f20d6f2b730c27077bef25b6a8",
+    "people": 1173,
+    "second": 2,
+    "texts": 3212
+  },
+  "armPin": "0e068a158ae3a63e2e96d07741c5deb35ec49acdd792faba37bc51cb9abc5858",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Observed effect",
+      "95% lower",
+      "95% upper",
+      "First passes / 200",
+      "Further passes / 200",
+      "Combined passes / 400"
+    ],
+    "files": [
+      "scripts/w39_week41_traits.py"
+    ],
+    "headline": "The first batch passed 10/200 times and the second passed 2/200. Across both, 12/400 passed.",
+    "limit": "Trait rows are shuffled across the writers in this half. The original pooled five-pair result missed. This is the direct five-pair assignment in the second writer half only. The full-cohort diagonal missed.",
+    "prediction": "Run another 200 permutations for a comparison that passed 10 to 20 of its first 200 shuffles.",
+    "prior": "The original event panel and its separate rotated-head reference govern the pooled interpretation.",
+    "question": "How often does the five-pair assignment pass with shuffled trait ratings?",
+    "rows": [
+      [
+        0.2088170133708572,
+        0.07776340721067199,
+        0.3359022187511197,
+        10,
+        2,
+        12
+      ]
+    ],
+    "size": "1,173 writers and 3,212 texts.",
+    "source": "Recalled emotional events from the original writer-held-out event panel.",
+    "verdict": "additional shuffle control"
+  },
+  "sourceReceiptPin": "b02bb16bb40f8ee200c8e14b7ea082426c43aa0ecd602099b5ace00c0a8aff50",
+  "unit": "TP153-TP139-half1-assignment-shuffles"
+}

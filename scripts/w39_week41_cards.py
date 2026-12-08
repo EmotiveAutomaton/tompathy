@@ -6,6 +6,32 @@ import word_table_lane as lane
 def work(week, name, check):
     out = week / "cards" / name
     out.mkdir(exist_ok=True, parents=True)
+    if name == "TP156-TP139-stories":
+        from w39_week41_plain import story_trait_comparisons
+
+        return story_trait_comparisons(week, check)
+    if name == "TP128-blog-topics100":
+        from w39_week41_blog_topics import measure
+
+        return measure(week, name, check)
+    if name == "TP128-blog-rotations":
+        from w39_week41_blog_rotations import measure
+
+        return measure(week, name, check)
+    if name in ("TP156-TP121-support", "TP156-TP121-events"):
+        from w39_week41_plain import heldout_competence_baseline
+
+        return heldout_competence_baseline(
+            week, check, transfer=name.endswith("-events")
+        )
+    if name in ("TP156-TP117-coso", "TP156-TP117-waves"):
+        from w39_week41_plain import saved_topic_forecasts
+
+        return saved_topic_forecasts(week, name, check)
+    if name == "TP152-talk-needs-B":
+        from w39_week41_public_histories import marked_talk_history
+
+        return marked_talk_history(week, name, check)
     if name in (
         "TP152-talk",
         "TP152-forum",
@@ -78,10 +104,10 @@ def work(week, name, check):
         from w39_week41_burst_world import measure
 
         return measure(week, check)
-    if name == "TP158-TP136":
+    if name in ("TP158-TP136", "TP158-TP136-needs-long", "TP158-TP136-needs-W"):
         from w39_week41_setpoint_world import measure
 
-        return measure(week, check)
+        return measure(week, check, unit=name)
     if name == "TP158-TP140":
         from w39_week41_dyad_world import measure
 
@@ -136,6 +162,10 @@ def work(week, name, check):
         from w39_week41_talk import measure
 
         return measure(week, name, check)
+    if name == "TP153-TP139-half1-assignment-shuffles":
+        from w39_week41_traits import assignment_shuffles
+
+        return assignment_shuffles(week, check)
     if name.startswith("TP153-TP139-events-"):
         from w39_week41_traits import replicate
 
@@ -152,6 +182,14 @@ def work(week, name, check):
         from w39_week41_story_traits import measure
 
         return measure(week, check)
+    if name in (
+        "TP159-TP139-stories-B",
+        "TP159-TP139-stories-W",
+        "TP159-TP139-stories-tags",
+    ):
+        from w39_week41_story_traits import rotations
+
+        return rotations(week, name, check)
     if name.startswith("TP159-TP139-events-") or name == "TP159-TP139-negotiation-tags":
         from w39_week41_trait_rotations import measure
 
@@ -164,6 +202,7 @@ def work(week, name, check):
         "TP143-contrasts",
         "TP143-contrasts-shuffles",
         "TP143-continued-shuffles",
+        "TP153-TP143-fixed-standard",
     ):
         from w39_week41_paired import standards
 
@@ -172,6 +211,7 @@ def work(week, name, check):
             check,
             shuffle_controls=name.endswith("-shuffles"),
             second_batch=name == "TP143-continued-shuffles",
+            halves=name == "TP153-TP143-fixed-standard",
         )
     if name.startswith("TP140-"):
         from w39_week41_dyads import measure

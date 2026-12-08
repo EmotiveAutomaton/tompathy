@@ -149,6 +149,10 @@ def talk_input(week):
     return AREA / WIKI
 
 
+def talk_reader_key(message_id):
+    return hashlib.sha256(("R41:talk:41:" + str(message_id)).encode()).hexdigest()
+
+
 def talk_rows(week, check, with_text=True):
     from day_archive_jobs import FILES, WIKI
 
@@ -166,9 +170,7 @@ def talk_rows(week, check, with_text=True):
             person = item["user"]
             if not person or not isinstance(item["text"], str):
                 raise ValueError("Missing original speaker or message field")
-            key = hashlib.sha256(
-                ("R41:talk:41:" + str(item["id"])).encode()
-            ).hexdigest()
+            key = talk_reader_key(item["id"])
             counts[person] += 1
             members.append((person, key, item["text"] if with_text else ""))
     members.sort(key=lambda row: (counts[row[0]] < 150, row[1]))

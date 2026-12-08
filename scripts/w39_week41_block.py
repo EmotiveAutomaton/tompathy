@@ -12,6 +12,7 @@ from w39_lock import END, check
 from w39_week41 import BUNDLE_PIN, CARDS, FILLERS, JOBS, PACKET, PACKET_PIN
 
 CARRIED = {"TP128-blog-plain", "TP132-tag-halves-atob", "TP132-tag-halves-btoa"}
+CARRIED_CONTROLS = {"TP128-blog-rotations", "TP128-blog-topics100"}
 
 
 def registration():
@@ -39,6 +40,7 @@ def unit(plan, name, files, pins):
     elif (
         name != "selftests"
         and name not in CARRIED
+        and name not in CARRIED_CONTROLS
         and (not name.startswith("TP") or int(name[2:].split("-")[0]) not in CARDS)
     ):
         raise ValueError("Unknown CPU unit")
@@ -96,7 +98,14 @@ def start(number, lanes):
     if (folder / "armed.json").exists():
         raise ValueError("Block already armed")
     hosts = sorted({lane.split("_")[0] for lane in lanes})
-    reg.freeze(4100 + number, public, hosts=hosts, draft=True)
+    topic_script = "TP128-blog-topics100" in lanes.get("spark_cpu", {})
+    reg.freeze(
+        4100 + number,
+        public,
+        hosts=hosts,
+        draft=True,
+        extra_scripts=("day_topic",) if topic_script else (),
+    )
     queues = {}
     for label, names in lanes.items():
         host = label.split("_")[0]
@@ -115,6 +124,14 @@ def start(number, lanes):
         )
         for name, refs in names.items():
             carried = None
+            if name in CARRIED_CONTROLS:
+                if label != "spark_cpu":
+                    raise ValueError("The carried blog vectors are held on Spark")
+                if name == "TP128-blog-topics100":
+                    plan["code"]["scripts/day_topic.py"] = code["scripts/day_topic.py"]
+                plan["code"]["scripts/w39_leg40_blog_slopes.py"] = code[
+                    "scripts/w39_leg40_blog_slopes.py"
+                ]
             if name in CARRIED:
                 if label != "spark_cpu":
                     raise ValueError("Carried unit is registered on Spark CPU")

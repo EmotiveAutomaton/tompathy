@@ -1,0 +1,82 @@
+{
+  "observedUTC": "2026-12-08T03:40:19.752102+00:00",
+  "transfer": {
+    "approved": "2026-12-07T19:24:00-08:00",
+    "from": "Spark",
+    "to": "workstation",
+    "source": "Q74 public matched forum replies",
+    "rowCount": 53628,
+    "fields": [
+      "opaque ID",
+      "reply text"
+    ],
+    "deliveryPin": "64834f1c0e7b5aa8fd81f4684f86222c313e39882891aac21efc029e0748dacf",
+    "compressedPayloadPin": "cc93a570c8cfe1ae61324d9616926167f63168739963b07994839841cc9c818c",
+    "orderedIdAndTextVerifiedBothHosts": true
+  },
+  "lanes": {
+    "workstation_gpu": {
+      "gear": 2,
+      "block": 68,
+      "unit": "G45",
+      "state": "running",
+      "startPacific": "2026-12-07T19:26:59.331599-08:00",
+      "progress": {
+        "at": "2026-12-08T03:40:18.060514+00:00",
+        "residentBytes": 5994383931,
+        "rows": 1941,
+        "total": 53628,
+        "valid": 1821
+      },
+      "deviceLeaseHeld": true,
+      "workerNative": true,
+      "etaPacific": "Tuesday December 8 around 01:30, early observed throughput; subject to memory waits and reply length.",
+      "next": [
+        "G46",
+        "G47"
+      ]
+    },
+    "spark_gpu": {
+      "gear": 2,
+      "block": 30,
+      "state": "idle after final eligible GPU job",
+      "unit": null,
+      "ended": "2026-12-07T19:09:55-08:00",
+      "next": []
+    },
+    "spark_cpu": {
+      "block": 72,
+      "state": "running",
+      "unit": "TP128-blog-rotations",
+      "progress": {
+        "channels": 5,
+        "total": 200
+      },
+      "next": []
+    },
+    "workstation_cpu": {
+      "block": 67,
+      "state": "idle; next currently executable CPU work binds Spark inputs",
+      "unit": null,
+      "ended": "2026-12-07T09:34:45.290254-08:00",
+      "next": []
+    }
+  },
+  "preservedG35": {
+    "valid": 304346,
+    "sourceReceiptPin": "8e91285a2022ce8622a5a9aadeccfd8d9f35d0df448404c984e5005e8f204c3c"
+  },
+  "verifiedChecks": {
+    "owner1924-check.json": "370d2d2f7bdd65cc181d071f13f040b33e6f564da0cf829008fe9043cc90aea4",
+    "owner1924-evening.json": "2f75163276190505afd445942dfbef50e9684788c072db29ff829f9a05676cb6",
+    "mon-70-exit.json": "a244f0d187d5363b52c5a622ca24d6acdde07d47a9737acaca96d866df38fed3",
+    "mon-71-exit.json": "f766230b6f3b9adbc707ccc1fc56e74e23f7b370e467a0f819f22d74cf866fbb"
+  },
+  "sparkCpuReleasesPacific": {
+    "66": "17:06:18",
+    "69": "19:28:53",
+    "70": "19:30:34",
+    "71": "19:37:18"
+  },
+  "nextScheduledPacific": "2026-12-07T21:15:00-08:00"
+}

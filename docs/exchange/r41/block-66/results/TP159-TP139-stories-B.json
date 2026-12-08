@@ -1,0 +1,80 @@
+{
+  "aggregate": {
+    "allWriters": 2662,
+    "changedSentences": 25910,
+    "draws": 200,
+    "eligibleChangedSentences": 24563,
+    "eligibleChangedWriters": 2581,
+    "limit": "One self-reported trait. Reader marks stay fixed when only the worry head rotates. The tag panel rotates worry and tag heads together on their original encoders.",
+    "maxTagDifference": null,
+    "maxWorryDifference": 6.67572021484375e-06,
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "parentPin": "f493d9176d3cd3d211354a83f8cb2f145317d8fbf382e2bd0afced702c8299df",
+    "role": "B",
+    "routes": {
+      "direct": {
+        "band": [
+          -0.06810245495201384,
+          -0.05653264571010682
+        ],
+        "observed": -0.05635340593293096
+      },
+      "topic": {
+        "band": [
+          -0.069245371406052,
+          -0.05759182691764917
+        ],
+        "observed": -0.06383886136476272
+      }
+    },
+    "sourceReceipts": {
+      "G20": "d714188ecb61e34d9315e475ebe9d2aaffe69a3ef3cc35312ca48e8e0a38548a",
+      "Q30": "50ee468762c6507745ef66e0a99808ad832775f01078096ef88d9a0f8da0f4e1",
+      "Q37s": "918a1fd879a8f9ddce3888283a66b3f39ad0d2334f9d94b3490a619a2a39ab25",
+      "Q43": "82962f6bf701fe79c491e56060ae60be0056808eb196718ee90cef588ef0c8fb"
+    },
+    "stableOpennessWriters": 2589,
+    "stories": 2779
+  },
+  "armPin": "2926b20266ac25d14c78bf84ced03517e1a45290976e79d449e58fb56512b61f",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Route",
+      "Observed",
+      "Rotation lower",
+      "Rotation upper",
+      "Position"
+    ],
+    "files": [
+      "scripts/w39_week41_story_traits.py"
+    ],
+    "headline": "The topic contrast was inside its band and the direct contrast was above its band.",
+    "limit": "One self-reported trait. Reader marks stay fixed when only the worry head rotates. The tag panel rotates worry and tag heads together on their original encoders.",
+    "prediction": "Compare the observed topic and direct contrasts to the 2.5th and 97.5th percentiles of 200 preregistered rotations.",
+    "prior": "Dörendahl, Greiff and Niepel (2021) compared traits and motives using questionnaires. This study uses one trait and language about recalled events.",
+    "question": "Where does the recalled-story Openness contrast fall among rotations of its trained heads?",
+    "rows": [
+      [
+        "direct",
+        -0.05635340593293096,
+        -0.06810245495201384,
+        -0.05653264571010682,
+        "above"
+      ],
+      [
+        "topic",
+        -0.06383886136476272,
+        -0.069245371406052,
+        -0.05759182691764917,
+        "inside"
+      ]
+    ],
+    "size": "2,779 recalled stories. Stable Openness was available for 2,589 writers, of whom 2,581 had eligible changed sentences (24,563). Each route has its own usable count.",
+    "source": "Recalled-only Hippocorpus stories. Statistics follow R48.",
+    "verdict": "rotation reference"
+  },
+  "sourceReceiptPin": "817b8ba082b5d8e338ca08ce6ce752d45da7130de96dc6a2d0a49a55c4a8623b",
+  "unit": "TP159-TP139-stories-B"
+}

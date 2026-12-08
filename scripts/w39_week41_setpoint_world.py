@@ -22,10 +22,10 @@ def with_shapes(source, shapes):
     return source
 
 
-def measure(week, check):
+def measure(week, check, *, unit="TP158-TP136"):
     import op_setpoint as op
 
-    out = week / "cards/TP158-TP136"
+    out = week / "cards" / unit
     source = week / "bundle41/pf_setpoint.py"
     require_pin(
         source, "1acad308f8800208297f57738313728bf5b1a9eedecd46f8397ea907c244e397"
@@ -36,8 +36,25 @@ def measure(week, check):
         raise ValueError("Setpoint selftest failed")
     shapes = {}
     all_pins = {"bundleWorld": lane.pin(source), "operator": proof["sha256"]}
-    for arm in ("needs", "topics"):
-        path = week / f"cards/TP136-{arm}/result.json"
+    sources = {
+        "needs": week / "cards/TP136-needs/result.json",
+        "topics": week / "cards/TP136-topics/result.json",
+    }
+    if unit == "TP158-TP136-needs-long":
+        path = week / "week41/verified/46/TP136-needs-long.json"
+        require_pin(
+            path, "d60432da6b341d10cdffd79433a1ee6e73b3524a7b13df78082df8eca72abc08"
+        )
+        sources = {"needs-long": path}
+    elif unit == "TP158-TP136-needs-W":
+        path = week / "cards/TP154-TP136-needs-W/result.json"
+        require_pin(
+            path, "995837e8a8e9293deb0563ef0ccd0e74062812f022c5fcf482f769616ee2d01c"
+        )
+        sources = {"needs-W": path}
+    elif unit != "TP158-TP136":
+        raise ValueError("Unknown set-point calibration")
+    for arm, path in sources.items():
         rec = lane.read(path)
         if rec["sourcePins"]["operator"] != proof["sha256"]:
             raise ValueError("Real study used a different operator")
@@ -132,5 +149,5 @@ def measure(week, check):
         "pins": all_pins,
         "rows": tables,
         "worlds": ordinal,
-        "shapeEdit": "Only the shape selectors in the three supplied tables changed. Each real table uses its eligible writers and rounded mean openings per writer. Main retains blocks 10 and 20, matched and drift retain block 10. The Q57 cohort shape applies to its topic, tag and channel panels.",
+        "shapeEdit": "Only the shape selectors in the three supplied tables changed. Each real table uses its eligible writers and rounded mean openings per writer. Main retains blocks 10 and 20, matched and drift retain block 10.",
     }

@@ -38,9 +38,7 @@ def observations(groups, sources, half, lookup, features, check):
     return np.asarray(selected, dtype=np.int64).reshape(-1, 4), valid
 
 
-def measure(week, check):
-    import op_person_slopes as op
-
+def frozen_inputs(week, check):
     intake = week / "cards/TP128-blog-intake/result.json"
     require_pin(intake, "124882b591b16e974b7a53606ab5840fd37f3e3d4f7dafbeb8a461057d692f1e")
     parent = lane.read(intake)
@@ -75,6 +73,11 @@ def measure(week, check):
     labels = manifest["source"]["panels"]["ed"]["channels"]
     with np.load(weights, allow_pickle=False) as f:
         directions = outside_tags(f["channels"], f["tags"])[[labels.index(ch) for ch in CHANNELS]]
+    proof = {"intakePin": lane.pin(intake), "parityPin": MASK, "vectorsPin": pins["vectors"], "headSourcePin": lane.pin(weights)}
+    return matrix, indices, directions, event, people, halves, proof
+
+
+def project(matrix, indices, directions, check):
     # Repeated wording retains its occurrence count and its own author's date parity.
     scores = np.empty((len(indices), len(CHANNELS)), dtype=float)
     for start in range(0, len(indices), 4096):
@@ -84,10 +87,16 @@ def measure(week, check):
     sd = scores.std(axis=0)
     if not np.all(np.isfinite(sd) & (sd > 0)):
         raise ValueError("Missing or constant channel scores")
-    scores = (scores - scores.mean(axis=0)) / sd
+    return (scores - scores.mean(axis=0)) / sd
+
+
+def measure(week, check):
+    import op_person_slopes as op
+
+    matrix, indices, directions, event, people, halves, proof = frozen_inputs(week, check)
+    scores = project(matrix, indices, directions, check)
     folder = week / "cards/TP128-blog-plain"
-    proof = dict(intakePin=lane.pin(intake), parityPin=MASK, operatorPin=lane.pin(Path(op.__file__)),
-                 vectorsPin=pins["vectors"], headSourcePin=lane.pin(weights))
+    proof["operatorPin"] = lane.pin(Path(op.__file__))
     tables = {}
     for j, ch in enumerate(CHANNELS):
         check()
@@ -98,12 +107,12 @@ def measure(week, check):
             aggregate["dial"] = r["repeat"].get("dial", {})
             aggregate["pooledVerdict"] = op.verdict(r, None, "pooled_slopes_beat_group")
             aggregate["dialVerdict"] = op.verdict(r, "dial", "repeats", bar=.5)
-            write(path, dict(channel=ch, proof=proof, aggregate=aggregate))
+            write(path, {"channel": ch, "proof": proof, "aggregate": aggregate})
         held = lane.read(path)
         if held["proof"] != proof or held["channel"] != ch:
             raise ValueError("Checkpoint belongs to another channel fit")
         tables[ch] = held["aggregate"]
         write(folder / "progress.json", {"channels": len(tables), "total": len(CHANNELS)})
-    write(folder / "result.json", dict(card=folder.name, **proof, tables=tables, rows=len(data),
-          authors=c["eligibleAuthors"], limit="The events are a reader's marks and the feelings are a head's readings of the same words. A repeat shows something of the author persists and does not say it is how she reacts."))
+    write(folder / "result.json", dict(card=folder.name, **proof, tables=tables, rows=len(indices),
+          authors=len(np.unique(people)), limit="The events are a reader's marks and the feelings are a head's readings of the same words. A repeat shows something of the author persists and does not say it is how she reacts."))
     return 0

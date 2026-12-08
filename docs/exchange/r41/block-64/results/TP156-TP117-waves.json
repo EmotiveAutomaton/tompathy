@@ -1,0 +1,2828 @@
+{
+  "aggregate": {
+    "baseline": "Mean log words per text. Worry Waves additionally uses available reader B event valence with training-fold mean imputation.",
+    "draws": 2000,
+    "limit": "Paired intervals resample writers with their forecasts fixed. Topic counts and text-type adjustments share the same people and folds.",
+    "operatorPin": "bb1aa5269205973eef00f5c33d6ecc78458c8ea338103348273dba4fb5ca0313",
+    "parentPin": "5e996077c59217b3aedaf2fdb5e52b0cf14e1b90edb9fdf6309441d5fccddda1",
+    "people": 1152,
+    "predictions": {
+      "both-k16-adjusted": "fa549e391f285ff9d1e368d512214acdbc800fdbbeb01f4f130615dc913024f3",
+      "both-k16-unadjusted": "a79fd6d31e0752748c685c48b927e5efaf9d7da7d8ecb60066455fe5d5a63f33",
+      "both-k32-adjusted": "32be277104e96f0bae7ddf52f9b330cd60eb29cfd6ec1fd498025c652bfada16",
+      "both-k32-unadjusted": "840f08e08f285970d8ce014d08396e37911801c94249324b642377388cffeee0",
+      "both-k8-adjusted": "967760efeeae1e44a8578826b6a7a61239ab32456f476435e5bf3920026ed336",
+      "both-k8-unadjusted": "dfc7bace517325fe4de2ee0b2f9067ac5cafe6c1d4f4cae595443650dc18d623"
+    },
+    "rows": [
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.09452064877624564,
+        "interval": [
+          0.010247507496618801,
+          0.17287813941338626
+        ],
+        "original": 0.02045043499776177,
+        "people": 1152,
+        "plain": -0.07407021377848387,
+        "target": "domviolence"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.08139959889473213,
+        "interval": [
+          -0.0031555441707397233,
+          0.16236899663478296
+        ],
+        "original": 0.14272386269316933,
+        "people": 1152,
+        "plain": 0.06132426379843721,
+        "target": "financial"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.11592358660718444,
+        "interval": [
+          0.03684887991629398,
+          0.19524204527919667
+        ],
+        "original": 0.1391070132917013,
+        "people": 1152,
+        "plain": 0.023183426684516863,
+        "target": "gettingbasics"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": -0.021112238712637777,
+        "interval": [
+          -0.10076750390495488,
+          0.0603147871890282
+        ],
+        "original": 0.015057832976252902,
+        "people": 1152,
+        "plain": 0.03617007168889068,
+        "target": "losingjob"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.05437597056757812,
+        "interval": [
+          -0.022725072584707164,
+          0.12944897917351653
+        ],
+        "original": 0.09937854652158438,
+        "people": 1152,
+        "plain": 0.045002575954006266,
+        "target": "mental_lovedones"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.07313700781753765,
+        "interval": [
+          -0.008758794131950045,
+          0.15089222777073286
+        ],
+        "original": 0.14806836840090107,
+        "people": 1152,
+        "plain": 0.07493136058336342,
+        "target": "mental_own"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.03924396568449309,
+        "interval": [
+          -0.040119356449745236,
+          0.11007323624219618
+        ],
+        "original": 0.10718449794100253,
+        "people": 1152,
+        "plain": 0.06794053225650944,
+        "target": "physical_lovedones"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.11617680891299102,
+        "interval": [
+          0.038743716273629915,
+          0.19707762290954503
+        ],
+        "original": 0.17642625444405968,
+        "people": 1152,
+        "plain": 0.06024944553106866,
+        "target": "physical_own"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.05580412317336368,
+        "interval": [
+          -0.024674093836406875,
+          0.13772382204737357
+        ],
+        "original": 0.11095884257924293,
+        "people": 1152,
+        "plain": 0.05515471940587925,
+        "target": "safety_lovedones"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.04466911504949271,
+        "interval": [
+          -0.032030593494396443,
+          0.12902120578171677
+        ],
+        "original": 0.13826586536377283,
+        "people": 1152,
+        "plain": 0.09359675031428012,
+        "target": "safety_own"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.026260422306528863,
+        "interval": [
+          -0.0507348984807914,
+          0.10402417114816621
+        ],
+        "original": 0.10175761223965436,
+        "people": 1152,
+        "plain": 0.0754971899331255,
+        "target": "separatedfamily"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.06755884873492063,
+        "interval": [
+          -0.012011327141127126,
+          0.14827514725286237
+        ],
+        "original": 0.026087933608430987,
+        "people": 1152,
+        "plain": -0.04147091512648965,
+        "target": "socialunrest"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.22770525229014196,
+        "interval": [
+          0.15254995634976,
+          0.3013484232599768
+        ],
+        "original": 0.2943735951331885,
+        "people": 1152,
+        "plain": 0.06666834284304654,
+        "target": "worry"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.24146452693920975,
+        "interval": [
+          0.1606427385638309,
+          0.3162625613311773
+        ],
+        "original": 0.27709242753180624,
+        "people": 1152,
+        "plain": 0.03562790059259648,
+        "target": "anger"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.18895468427252987,
+        "interval": [
+          0.10823419416850882,
+          0.2691668354151474
+        ],
+        "original": 0.2549280654685929,
+        "people": 1152,
+        "plain": 0.06597338119606305,
+        "target": "disgust"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.1548685589845978,
+        "interval": [
+          0.07868013131235883,
+          0.23116575011942034
+        ],
+        "original": 0.19556795265228724,
+        "people": 1152,
+        "plain": 0.04069939366768943,
+        "target": "fear"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.090598428281818,
+        "interval": [
+          0.012459494775957472,
+          0.1658791538812777
+        ],
+        "original": 0.20290639589525578,
+        "people": 1152,
+        "plain": 0.11230796761343778,
+        "target": "anxiety"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.12765881270000845,
+        "interval": [
+          0.05116627339250894,
+          0.2016214270982193
+        ],
+        "original": 0.2042001573355371,
+        "people": 1152,
+        "plain": 0.07654134463552864,
+        "target": "sadness"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.03543139227146991,
+        "interval": [
+          -0.03681357855709276,
+          0.11317018386146653
+        ],
+        "original": 0.08114323464303017,
+        "people": 1152,
+        "plain": 0.04571184237156026,
+        "target": "happiness"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.10134701794607791,
+        "interval": [
+          0.025987319291085217,
+          0.1826596150336993
+        ],
+        "original": 0.17718586337546716,
+        "people": 1152,
+        "plain": 0.07583884542938925,
+        "target": "relaxation"
+      },
+      {
+        "fit": "both-k16-adjusted",
+        "gain": 0.04239334955588486,
+        "interval": [
+          -0.039452685285354665,
+          0.12512543307393967
+        ],
+        "original": 0.0774352206107941,
+        "people": 1152,
+        "plain": 0.03504187105490923,
+        "target": "desire"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.14316056312398268,
+        "interval": [
+          0.06299903490760132,
+          0.21794761249711403
+        ],
+        "original": 0.06909034934549879,
+        "people": 1152,
+        "plain": -0.07407021377848387,
+        "target": "domviolence"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.09500822895761867,
+        "interval": [
+          0.010239810538745354,
+          0.1756979053028475
+        ],
+        "original": 0.15633249275605587,
+        "people": 1152,
+        "plain": 0.06132426379843721,
+        "target": "financial"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.08295302459113375,
+        "interval": [
+          0.0059848753803615675,
+          0.1614995647581072
+        ],
+        "original": 0.10613645127565062,
+        "people": 1152,
+        "plain": 0.023183426684516863,
+        "target": "gettingbasics"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.05246124981201927,
+        "interval": [
+          -0.028432311660505888,
+          0.1331493062345857
+        ],
+        "original": 0.08863132150090995,
+        "people": 1152,
+        "plain": 0.03617007168889068,
+        "target": "losingjob"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.11997945937849731,
+        "interval": [
+          0.04322107405208952,
+          0.19635567104109852
+        ],
+        "original": 0.16498203533250358,
+        "people": 1152,
+        "plain": 0.045002575954006266,
+        "target": "mental_lovedones"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.1482115143174817,
+        "interval": [
+          0.06970596205596935,
+          0.2284245966450144
+        ],
+        "original": 0.2231428749008451,
+        "people": 1152,
+        "plain": 0.07493136058336342,
+        "target": "mental_own"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.11124101641780328,
+        "interval": [
+          0.034612597028435284,
+          0.18483582949327146
+        ],
+        "original": 0.1791815486743127,
+        "people": 1152,
+        "plain": 0.06794053225650944,
+        "target": "physical_lovedones"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.15010203639825376,
+        "interval": [
+          0.07693089235525656,
+          0.2294857543370915
+        ],
+        "original": 0.2103514819293224,
+        "people": 1152,
+        "plain": 0.06024944553106866,
+        "target": "physical_own"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.13442991541603766,
+        "interval": [
+          0.0581663646467083,
+          0.21174538178723823
+        ],
+        "original": 0.18958463482191693,
+        "people": 1152,
+        "plain": 0.05515471940587925,
+        "target": "safety_lovedones"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.10227858131074379,
+        "interval": [
+          0.028000205572095902,
+          0.1778538963132539
+        ],
+        "original": 0.1958753316250239,
+        "people": 1152,
+        "plain": 0.09359675031428012,
+        "target": "safety_own"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.09040954103652353,
+        "interval": [
+          0.014426342413677878,
+          0.16668337488879673
+        ],
+        "original": 0.16590673096964903,
+        "people": 1152,
+        "plain": 0.0754971899331255,
+        "target": "separatedfamily"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.15402359197125737,
+        "interval": [
+          0.07478344775135137,
+          0.23501607196291383
+        ],
+        "original": 0.11255267684476773,
+        "people": 1152,
+        "plain": -0.04147091512648965,
+        "target": "socialunrest"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.23360944445146206,
+        "interval": [
+          0.15918070090905315,
+          0.30623480138987846
+        ],
+        "original": 0.3002777872945086,
+        "people": 1152,
+        "plain": 0.06666834284304654,
+        "target": "worry"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.2303826435313757,
+        "interval": [
+          0.15508380980617809,
+          0.30589121764576616
+        ],
+        "original": 0.2660105441239722,
+        "people": 1152,
+        "plain": 0.03562790059259648,
+        "target": "anger"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.17220885356022142,
+        "interval": [
+          0.0949179555818869,
+          0.25266691101390704
+        ],
+        "original": 0.23818223475628447,
+        "people": 1152,
+        "plain": 0.06597338119606305,
+        "target": "disgust"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.2022939397287949,
+        "interval": [
+          0.12962918366002443,
+          0.27601723386526383
+        ],
+        "original": 0.24299333339648432,
+        "people": 1152,
+        "plain": 0.04069939366768943,
+        "target": "fear"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.13251953969300803,
+        "interval": [
+          0.05696201500933541,
+          0.20591125225334117
+        ],
+        "original": 0.2448275073064458,
+        "people": 1152,
+        "plain": 0.11230796761343778,
+        "target": "anxiety"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.16040037191598816,
+        "interval": [
+          0.08553116781864163,
+          0.23511557031784372
+        ],
+        "original": 0.2369417165515168,
+        "people": 1152,
+        "plain": 0.07654134463552864,
+        "target": "sadness"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.12686466182912717,
+        "interval": [
+          0.053605578780641774,
+          0.19795451762137245
+        ],
+        "original": 0.17257650420068743,
+        "people": 1152,
+        "plain": 0.04571184237156026,
+        "target": "happiness"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.16679019901470987,
+        "interval": [
+          0.0957070268435907,
+          0.2404724968537663
+        ],
+        "original": 0.2426290444440991,
+        "people": 1152,
+        "plain": 0.07583884542938925,
+        "target": "relaxation"
+      },
+      {
+        "fit": "both-k16-unadjusted",
+        "gain": 0.11250238122026711,
+        "interval": [
+          0.03338466964001269,
+          0.19203396351803295
+        ],
+        "original": 0.14754425227517634,
+        "people": 1152,
+        "plain": 0.03504187105490923,
+        "target": "desire"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.12494622010088766,
+        "interval": [
+          0.037774822512252344,
+          0.20487825957300257
+        ],
+        "original": 0.05087600632240379,
+        "people": 1152,
+        "plain": -0.07407021377848387,
+        "target": "domviolence"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.06821213823782517,
+        "interval": [
+          -0.016386108710715483,
+          0.1491142426277158
+        ],
+        "original": 0.12953640203626238,
+        "people": 1152,
+        "plain": 0.06132426379843721,
+        "target": "financial"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.08975940289359746,
+        "interval": [
+          0.009432741242999339,
+          0.17168500873531448
+        ],
+        "original": 0.11294282957811433,
+        "people": 1152,
+        "plain": 0.023183426684516863,
+        "target": "gettingbasics"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.032367913162732784,
+        "interval": [
+          -0.04712515980358039,
+          0.11420859916106417
+        ],
+        "original": 0.06853798485162346,
+        "people": 1152,
+        "plain": 0.03617007168889068,
+        "target": "losingjob"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.03502488292516215,
+        "interval": [
+          -0.04267204427471845,
+          0.10723146359433697
+        ],
+        "original": 0.08002745887916841,
+        "people": 1152,
+        "plain": 0.045002575954006266,
+        "target": "mental_lovedones"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.07968538933333971,
+        "interval": [
+          -0.0002513687236088769,
+          0.15902100186249626
+        ],
+        "original": 0.15461674991670313,
+        "people": 1152,
+        "plain": 0.07493136058336342,
+        "target": "mental_own"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.0698422352621484,
+        "interval": [
+          -0.008370299953335464,
+          0.1449094710864033
+        ],
+        "original": 0.13778276751865784,
+        "people": 1152,
+        "plain": 0.06794053225650944,
+        "target": "physical_lovedones"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.13277973879489563,
+        "interval": [
+          0.05439419246328021,
+          0.20752029582360354
+        ],
+        "original": 0.1930291843259643,
+        "people": 1152,
+        "plain": 0.06024944553106866,
+        "target": "physical_own"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.054902002952182186,
+        "interval": [
+          -0.025164920754286717,
+          0.13850060472176023
+        ],
+        "original": 0.11005672235806144,
+        "people": 1152,
+        "plain": 0.05515471940587925,
+        "target": "safety_lovedones"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.08972378106231237,
+        "interval": [
+          0.010376154952443761,
+          0.17057336964814873
+        ],
+        "original": 0.1833205313765925,
+        "people": 1152,
+        "plain": 0.09359675031428012,
+        "target": "safety_own"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.02134717289808881,
+        "interval": [
+          -0.05513472013829037,
+          0.10127951573567322
+        ],
+        "original": 0.09684436283121431,
+        "people": 1152,
+        "plain": 0.0754971899331255,
+        "target": "separatedfamily"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.09027744232580351,
+        "interval": [
+          0.007526865745690966,
+          0.17223551651123947
+        ],
+        "original": 0.048806527199313866,
+        "people": 1152,
+        "plain": -0.04147091512648965,
+        "target": "socialunrest"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.2363434321764236,
+        "interval": [
+          0.16084256441378283,
+          0.3097228799958605
+        ],
+        "original": 0.30301177501947013,
+        "people": 1152,
+        "plain": 0.06666834284304654,
+        "target": "worry"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.2567404790301784,
+        "interval": [
+          0.17870735102241112,
+          0.3316456622124014
+        ],
+        "original": 0.29236837962277484,
+        "people": 1152,
+        "plain": 0.03562790059259648,
+        "target": "anger"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.19884417441450886,
+        "interval": [
+          0.11497349929155096,
+          0.2795835037731794
+        ],
+        "original": 0.2648175556105719,
+        "people": 1152,
+        "plain": 0.06597338119606305,
+        "target": "disgust"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.18462123307657738,
+        "interval": [
+          0.11107261111971488,
+          0.2624284496084801
+        ],
+        "original": 0.2253206267442668,
+        "people": 1152,
+        "plain": 0.04069939366768943,
+        "target": "fear"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.12327154255885225,
+        "interval": [
+          0.04157365030834751,
+          0.19908796396772807
+        ],
+        "original": 0.23557951017229004,
+        "people": 1152,
+        "plain": 0.11230796761343778,
+        "target": "anxiety"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.15264252698407765,
+        "interval": [
+          0.07680415860620382,
+          0.230672286233428
+        ],
+        "original": 0.2291838716196063,
+        "people": 1152,
+        "plain": 0.07654134463552864,
+        "target": "sadness"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.08287846961573081,
+        "interval": [
+          0.006901538164039345,
+          0.15995871403467288
+        ],
+        "original": 0.12859031198729107,
+        "people": 1152,
+        "plain": 0.04571184237156026,
+        "target": "happiness"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.12093146097703074,
+        "interval": [
+          0.049026707892649166,
+          0.1998922859176894
+        ],
+        "original": 0.19677030640642,
+        "people": 1152,
+        "plain": 0.07583884542938925,
+        "target": "relaxation"
+      },
+      {
+        "fit": "both-k32-adjusted",
+        "gain": 0.07112452051861608,
+        "interval": [
+          -0.0059536474852218925,
+          0.15039572744810312
+        ],
+        "original": 0.10616639157352531,
+        "people": 1152,
+        "plain": 0.03504187105490923,
+        "target": "desire"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.14810381486028384,
+        "interval": [
+          0.06805326098852223,
+          0.22669536947452726
+        ],
+        "original": 0.07403360108179999,
+        "people": 1152,
+        "plain": -0.07407021377848387,
+        "target": "domviolence"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.1172528301787918,
+        "interval": [
+          0.029245337300905453,
+          0.20168451826277112
+        ],
+        "original": 0.178577093977229,
+        "people": 1152,
+        "plain": 0.06132426379843721,
+        "target": "financial"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.058432971780765314,
+        "interval": [
+          -0.023802729272800822,
+          0.13975918315547772
+        ],
+        "original": 0.08161639846528218,
+        "people": 1152,
+        "plain": 0.023183426684516863,
+        "target": "gettingbasics"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.06359132372535622,
+        "interval": [
+          -0.01611902425814326,
+          0.14380905410001807
+        ],
+        "original": 0.0997613954142469,
+        "people": 1152,
+        "plain": 0.03617007168889068,
+        "target": "losingjob"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.09881609372959403,
+        "interval": [
+          0.02218382956217678,
+          0.17540120535135237
+        ],
+        "original": 0.1438186696836003,
+        "people": 1152,
+        "plain": 0.045002575954006266,
+        "target": "mental_lovedones"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.1255176878449074,
+        "interval": [
+          0.04358004759547171,
+          0.20272750354701946
+        ],
+        "original": 0.20044904842827083,
+        "people": 1152,
+        "plain": 0.07493136058336342,
+        "target": "mental_own"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.11521229473898152,
+        "interval": [
+          0.03457272696872285,
+          0.18660322129208542
+        ],
+        "original": 0.18315282699549096,
+        "people": 1152,
+        "plain": 0.06794053225650944,
+        "target": "physical_lovedones"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.13421285279897227,
+        "interval": [
+          0.058999703933737005,
+          0.2143006834188315
+        ],
+        "original": 0.19446229833004094,
+        "people": 1152,
+        "plain": 0.06024944553106866,
+        "target": "physical_own"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.09828468777485595,
+        "interval": [
+          0.020813824237540548,
+          0.17919015201152766
+        ],
+        "original": 0.1534394071807352,
+        "people": 1152,
+        "plain": 0.05515471940587925,
+        "target": "safety_lovedones"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.10115566144959352,
+        "interval": [
+          0.024668501518923993,
+          0.18363701216528522
+        ],
+        "original": 0.19475241176387365,
+        "people": 1152,
+        "plain": 0.09359675031428012,
+        "target": "safety_own"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.09932411885608032,
+        "interval": [
+          0.02618440606430521,
+          0.17474744875966372
+        ],
+        "original": 0.17482130878920582,
+        "people": 1152,
+        "plain": 0.0754971899331255,
+        "target": "separatedfamily"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.08995096773690622,
+        "interval": [
+          0.008933946341688892,
+          0.16857307438201927
+        ],
+        "original": 0.04848005261041658,
+        "people": 1152,
+        "plain": -0.04147091512648965,
+        "target": "socialunrest"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.2777540838059511,
+        "interval": [
+          0.20469895413329278,
+          0.3474008753836606
+        ],
+        "original": 0.34442242664899764,
+        "people": 1152,
+        "plain": 0.06666834284304654,
+        "target": "worry"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.260750132988165,
+        "interval": [
+          0.18678494675537854,
+          0.335191609278221
+        ],
+        "original": 0.2963780335807615,
+        "people": 1152,
+        "plain": 0.03562790059259648,
+        "target": "anger"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.20715791153067964,
+        "interval": [
+          0.13186179885477314,
+          0.2841149402652967
+        ],
+        "original": 0.2731312927267427,
+        "people": 1152,
+        "plain": 0.06597338119606305,
+        "target": "disgust"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.24883566803511953,
+        "interval": [
+          0.17437421878170825,
+          0.326664887964131
+        ],
+        "original": 0.28953506170280896,
+        "people": 1152,
+        "plain": 0.04069939366768943,
+        "target": "fear"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.18362117615952692,
+        "interval": [
+          0.10732514056614416,
+          0.25838543485394094
+        ],
+        "original": 0.2959291437729647,
+        "people": 1152,
+        "plain": 0.11230796761343778,
+        "target": "anxiety"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.1838864727473833,
+        "interval": [
+          0.1012006512404868,
+          0.26659213330739284
+        ],
+        "original": 0.26042781738291193,
+        "people": 1152,
+        "plain": 0.07654134463552864,
+        "target": "sadness"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.14502986358086614,
+        "interval": [
+          0.07144487216017784,
+          0.22192693081281056
+        ],
+        "original": 0.1907417059524264,
+        "people": 1152,
+        "plain": 0.04571184237156026,
+        "target": "happiness"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.19428282515781964,
+        "interval": [
+          0.11757613004687108,
+          0.27007836284971926
+        ],
+        "original": 0.2701216705872089,
+        "people": 1152,
+        "plain": 0.07583884542938925,
+        "target": "relaxation"
+      },
+      {
+        "fit": "both-k32-unadjusted",
+        "gain": 0.10235840094464714,
+        "interval": [
+          0.026262256537047054,
+          0.18043748887014543
+        ],
+        "original": 0.13740027199955637,
+        "people": 1152,
+        "plain": 0.03504187105490923,
+        "target": "desire"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.10835836840955992,
+        "interval": [
+          0.024627037489424304,
+          0.1885292019950382
+        ],
+        "original": 0.034288154631076054,
+        "people": 1152,
+        "plain": -0.07407021377848387,
+        "target": "domviolence"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.0917973879838392,
+        "interval": [
+          0.007835126736611964,
+          0.17294481783079782
+        ],
+        "original": 0.1531216517822764,
+        "people": 1152,
+        "plain": 0.06132426379843721,
+        "target": "financial"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.08967436391788314,
+        "interval": [
+          0.00903853179773704,
+          0.17035522092042363
+        ],
+        "original": 0.1128577906024,
+        "people": 1152,
+        "plain": 0.023183426684516863,
+        "target": "gettingbasics"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": -0.03462910976844069,
+        "interval": [
+          -0.11210408888495627,
+          0.04398841863742641
+        ],
+        "original": 0.0015409619204499868,
+        "people": 1152,
+        "plain": 0.03617007168889068,
+        "target": "losingjob"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.023676549202635205,
+        "interval": [
+          -0.05398802239584699,
+          0.10074864246124676
+        ],
+        "original": 0.06867912515664147,
+        "people": 1152,
+        "plain": 0.045002575954006266,
+        "target": "mental_lovedones"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.09696663880583714,
+        "interval": [
+          0.014588099061600244,
+          0.17892858485397298
+        ],
+        "original": 0.17189799938920056,
+        "people": 1152,
+        "plain": 0.07493136058336342,
+        "target": "mental_own"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": -0.0011590968679263958,
+        "interval": [
+          -0.08037556750227862,
+          0.07341664835259129
+        ],
+        "original": 0.06678143538858304,
+        "people": 1152,
+        "plain": 0.06794053225650944,
+        "target": "physical_lovedones"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.06568195361884809,
+        "interval": [
+          -0.01573902092693341,
+          0.1450831307571526
+        ],
+        "original": 0.12593139914991675,
+        "people": 1152,
+        "plain": 0.06024944553106866,
+        "target": "physical_own"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.056517486805243544,
+        "interval": [
+          -0.02250170863844171,
+          0.1327557789155143
+        ],
+        "original": 0.1116722062111228,
+        "people": 1152,
+        "plain": 0.05515471940587925,
+        "target": "safety_lovedones"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.017073937974773593,
+        "interval": [
+          -0.06319722160351351,
+          0.10276182284755483
+        ],
+        "original": 0.11067068828905371,
+        "people": 1152,
+        "plain": 0.09359675031428012,
+        "target": "safety_own"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.028216684896212027,
+        "interval": [
+          -0.051887817966426796,
+          0.11140792367914487
+        ],
+        "original": 0.10371387482933753,
+        "people": 1152,
+        "plain": 0.0754971899331255,
+        "target": "separatedfamily"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.10866602214801649,
+        "interval": [
+          0.024416152559537257,
+          0.18749943329755922
+        ],
+        "original": 0.06719510702152684,
+        "people": 1152,
+        "plain": -0.04147091512648965,
+        "target": "socialunrest"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.17766300731438048,
+        "interval": [
+          0.09873126942304858,
+          0.25171840030840126
+        ],
+        "original": 0.24433135015742702,
+        "people": 1152,
+        "plain": 0.06666834284304654,
+        "target": "worry"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.22867747517701745,
+        "interval": [
+          0.14863306496451228,
+          0.30537458913442517
+        ],
+        "original": 0.26430537576961394,
+        "people": 1152,
+        "plain": 0.03562790059259648,
+        "target": "anger"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.21139445513905014,
+        "interval": [
+          0.13125897112812296,
+          0.291371152928552
+        ],
+        "original": 0.2773678363351132,
+        "people": 1152,
+        "plain": 0.06597338119606305,
+        "target": "disgust"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.1720403026449793,
+        "interval": [
+          0.09552240235115217,
+          0.24870928847119414
+        ],
+        "original": 0.21273969631266873,
+        "people": 1152,
+        "plain": 0.04069939366768943,
+        "target": "fear"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.10808546099388247,
+        "interval": [
+          0.028125528418449706,
+          0.18367106942664066
+        ],
+        "original": 0.22039342860732025,
+        "people": 1152,
+        "plain": 0.11230796761343778,
+        "target": "anxiety"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.14499070563160352,
+        "interval": [
+          0.06490583821896129,
+          0.22307378824610574
+        ],
+        "original": 0.22153205026713216,
+        "people": 1152,
+        "plain": 0.07654134463552864,
+        "target": "sadness"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.06193524372415299,
+        "interval": [
+          -0.018061164554275925,
+          0.1395278008817699
+        ],
+        "original": 0.10764708609571325,
+        "people": 1152,
+        "plain": 0.04571184237156026,
+        "target": "happiness"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.11096633398958129,
+        "interval": [
+          0.032870937907784,
+          0.18917037456320773
+        ],
+        "original": 0.18680517941897054,
+        "people": 1152,
+        "plain": 0.07583884542938925,
+        "target": "relaxation"
+      },
+      {
+        "fit": "both-k8-adjusted",
+        "gain": 0.04012843566940216,
+        "interval": [
+          -0.04537261845126838,
+          0.12679335647105602
+        ],
+        "original": 0.0751703067243114,
+        "people": 1152,
+        "plain": 0.03504187105490923,
+        "target": "desire"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.11754360977416303,
+        "interval": [
+          0.03412207981206619,
+          0.19546335825839584
+        ],
+        "original": 0.04347339599567916,
+        "people": 1152,
+        "plain": -0.07407021377848387,
+        "target": "domviolence"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.07694089388638718,
+        "interval": [
+          -0.007674468459265273,
+          0.15942176460989552
+        ],
+        "original": 0.1382651576848244,
+        "people": 1152,
+        "plain": 0.06132426379843721,
+        "target": "financial"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.018582478534027714,
+        "interval": [
+          -0.059635424207001755,
+          0.09965790518778046
+        ],
+        "original": 0.04176590521854458,
+        "people": 1152,
+        "plain": 0.023183426684516863,
+        "target": "gettingbasics"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.041304529859555655,
+        "interval": [
+          -0.03624419530199914,
+          0.11795274798798519
+        ],
+        "original": 0.07747460154844633,
+        "people": 1152,
+        "plain": 0.03617007168889068,
+        "target": "losingjob"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.08500549770425912,
+        "interval": [
+          0.0012176332001778225,
+          0.17046076821826597
+        ],
+        "original": 0.1300080736582654,
+        "people": 1152,
+        "plain": 0.045002575954006266,
+        "target": "mental_lovedones"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.12621202385192754,
+        "interval": [
+          0.044252232319391994,
+          0.21638024030765565
+        ],
+        "original": 0.20114338443529095,
+        "people": 1152,
+        "plain": 0.07493136058336342,
+        "target": "mental_own"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.04424131267956301,
+        "interval": [
+          -0.035734667169225395,
+          0.12108027054601321
+        ],
+        "original": 0.11218184493607244,
+        "people": 1152,
+        "plain": 0.06794053225650944,
+        "target": "physical_lovedones"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.10096467328210292,
+        "interval": [
+          0.015500457950906031,
+          0.18171411797841044
+        ],
+        "original": 0.16121411881317158,
+        "people": 1152,
+        "plain": 0.06024944553106866,
+        "target": "physical_own"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.060628102222976946,
+        "interval": [
+          -0.02054666289604217,
+          0.1448490192361138
+        ],
+        "original": 0.1157828216288562,
+        "people": 1152,
+        "plain": 0.05515471940587925,
+        "target": "safety_lovedones"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.07663929586401504,
+        "interval": [
+          -0.009539053453733565,
+          0.1580074117690667
+        ],
+        "original": 0.17023604617829516,
+        "people": 1152,
+        "plain": 0.09359675031428012,
+        "target": "safety_own"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.05917682364831765,
+        "interval": [
+          -0.02014054945909435,
+          0.13807848094158606
+        ],
+        "original": 0.13467401358144315,
+        "people": 1152,
+        "plain": 0.0754971899331255,
+        "target": "separatedfamily"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.1377876048514894,
+        "interval": [
+          0.05874589084484001,
+          0.21520308439750116
+        ],
+        "original": 0.09631668972499974,
+        "people": 1152,
+        "plain": -0.04147091512648965,
+        "target": "socialunrest"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.1884438159391679,
+        "interval": [
+          0.1055271946126679,
+          0.2694733139523196
+        ],
+        "original": 0.25511215878221444,
+        "people": 1152,
+        "plain": 0.06666834284304654,
+        "target": "worry"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.23544241482581382,
+        "interval": [
+          0.1551775269056526,
+          0.3170620538605875
+        ],
+        "original": 0.2710703154184103,
+        "people": 1152,
+        "plain": 0.03562790059259648,
+        "target": "anger"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.1797684604511149,
+        "interval": [
+          0.09689939895393936,
+          0.2570030701451989
+        ],
+        "original": 0.24574184164717794,
+        "people": 1152,
+        "plain": 0.06597338119606305,
+        "target": "disgust"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.173756706849323,
+        "interval": [
+          0.09267321658011712,
+          0.256386711292533
+        ],
+        "original": 0.21445610051701244,
+        "people": 1152,
+        "plain": 0.04069939366768943,
+        "target": "fear"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.11640559196580602,
+        "interval": [
+          0.03268187165158435,
+          0.19435398942278925
+        ],
+        "original": 0.2287135595792438,
+        "people": 1152,
+        "plain": 0.11230796761343778,
+        "target": "anxiety"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.14600974893810043,
+        "interval": [
+          0.06455269982689707,
+          0.2281076055188498
+        ],
+        "original": 0.22255109357362907,
+        "people": 1152,
+        "plain": 0.07654134463552864,
+        "target": "sadness"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.055868379323788867,
+        "interval": [
+          -0.019283915840731494,
+          0.1344836235821901
+        ],
+        "original": 0.10158022169534912,
+        "people": 1152,
+        "plain": 0.04571184237156026,
+        "target": "happiness"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": 0.09298843245833092,
+        "interval": [
+          0.013883562702572358,
+          0.1749850685808115
+        ],
+        "original": 0.16882727788772017,
+        "people": 1152,
+        "plain": 0.07583884542938925,
+        "target": "relaxation"
+      },
+      {
+        "fit": "both-k8-unadjusted",
+        "gain": -0.007587355166670362,
+        "interval": [
+          -0.09148424149761088,
+          0.07333895937692952
+        ],
+        "original": 0.02745451588823887,
+        "people": 1152,
+        "plain": 0.03504187105490923,
+        "target": "desire"
+      }
+    ],
+    "sourcePins": {
+      "Q41": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+    },
+    "texts": 7299,
+    "valenceTexts": 606,
+    "void": {}
+  },
+  "armPin": "5fa38522ce6bab6c4b95dad947a8324f101b87b53dca7f83c091fc018d54b6a2",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Original fit",
+      "Outcome",
+      "Writers",
+      "Topic Spearman correlation",
+      "Plain-feature correlation",
+      "Difference",
+      "95% lower",
+      "95% upper"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "86 of 126 intervals favoured topics, 0 favoured the simple baseline and 40 included zero.",
+    "limit": "Mean log words per text. Worry Waves additionally uses available reader B event valence with training-fold mean imputation. Paired intervals resample writers with their forecasts fixed. Topic counts and text-type adjustments share the same people and folds. The 2,000 writer resamples give pointwise intervals across overlapping conditions.",
+    "prediction": "Compare each fixed TP117 forecast with simple features on the same writers and folds.",
+    "prior": "TP117 supplies the original writer-held-out predictions and source-specific outcomes.",
+    "question": "Do the saved topic forecasts predict held-out ratings better than simple text features?",
+    "rows": [
+      [
+        "both-k16-adjusted",
+        "domviolence",
+        1152,
+        0.02045043499776177,
+        -0.07407021377848387,
+        0.09452064877624564,
+        0.010247507496618801,
+        0.17287813941338626
+      ],
+      [
+        "both-k16-adjusted",
+        "financial",
+        1152,
+        0.14272386269316933,
+        0.06132426379843721,
+        0.08139959889473213,
+        -0.0031555441707397233,
+        0.16236899663478296
+      ],
+      [
+        "both-k16-adjusted",
+        "gettingbasics",
+        1152,
+        0.1391070132917013,
+        0.023183426684516863,
+        0.11592358660718444,
+        0.03684887991629398,
+        0.19524204527919667
+      ],
+      [
+        "both-k16-adjusted",
+        "losingjob",
+        1152,
+        0.015057832976252902,
+        0.03617007168889068,
+        -0.021112238712637777,
+        -0.10076750390495488,
+        0.0603147871890282
+      ],
+      [
+        "both-k16-adjusted",
+        "mental_lovedones",
+        1152,
+        0.09937854652158438,
+        0.045002575954006266,
+        0.05437597056757812,
+        -0.022725072584707164,
+        0.12944897917351653
+      ],
+      [
+        "both-k16-adjusted",
+        "mental_own",
+        1152,
+        0.14806836840090107,
+        0.07493136058336342,
+        0.07313700781753765,
+        -0.008758794131950045,
+        0.15089222777073286
+      ],
+      [
+        "both-k16-adjusted",
+        "physical_lovedones",
+        1152,
+        0.10718449794100253,
+        0.06794053225650944,
+        0.03924396568449309,
+        -0.040119356449745236,
+        0.11007323624219618
+      ],
+      [
+        "both-k16-adjusted",
+        "physical_own",
+        1152,
+        0.17642625444405968,
+        0.06024944553106866,
+        0.11617680891299102,
+        0.038743716273629915,
+        0.19707762290954503
+      ],
+      [
+        "both-k16-adjusted",
+        "safety_lovedones",
+        1152,
+        0.11095884257924293,
+        0.05515471940587925,
+        0.05580412317336368,
+        -0.024674093836406875,
+        0.13772382204737357
+      ],
+      [
+        "both-k16-adjusted",
+        "safety_own",
+        1152,
+        0.13826586536377283,
+        0.09359675031428012,
+        0.04466911504949271,
+        -0.032030593494396443,
+        0.12902120578171677
+      ],
+      [
+        "both-k16-adjusted",
+        "separatedfamily",
+        1152,
+        0.10175761223965436,
+        0.0754971899331255,
+        0.026260422306528863,
+        -0.0507348984807914,
+        0.10402417114816621
+      ],
+      [
+        "both-k16-adjusted",
+        "socialunrest",
+        1152,
+        0.026087933608430987,
+        -0.04147091512648965,
+        0.06755884873492063,
+        -0.012011327141127126,
+        0.14827514725286237
+      ],
+      [
+        "both-k16-adjusted",
+        "worry",
+        1152,
+        0.2943735951331885,
+        0.06666834284304654,
+        0.22770525229014196,
+        0.15254995634976,
+        0.3013484232599768
+      ],
+      [
+        "both-k16-adjusted",
+        "anger",
+        1152,
+        0.27709242753180624,
+        0.03562790059259648,
+        0.24146452693920975,
+        0.1606427385638309,
+        0.3162625613311773
+      ],
+      [
+        "both-k16-adjusted",
+        "disgust",
+        1152,
+        0.2549280654685929,
+        0.06597338119606305,
+        0.18895468427252987,
+        0.10823419416850882,
+        0.2691668354151474
+      ],
+      [
+        "both-k16-adjusted",
+        "fear",
+        1152,
+        0.19556795265228724,
+        0.04069939366768943,
+        0.1548685589845978,
+        0.07868013131235883,
+        0.23116575011942034
+      ],
+      [
+        "both-k16-adjusted",
+        "anxiety",
+        1152,
+        0.20290639589525578,
+        0.11230796761343778,
+        0.090598428281818,
+        0.012459494775957472,
+        0.1658791538812777
+      ],
+      [
+        "both-k16-adjusted",
+        "sadness",
+        1152,
+        0.2042001573355371,
+        0.07654134463552864,
+        0.12765881270000845,
+        0.05116627339250894,
+        0.2016214270982193
+      ],
+      [
+        "both-k16-adjusted",
+        "happiness",
+        1152,
+        0.08114323464303017,
+        0.04571184237156026,
+        0.03543139227146991,
+        -0.03681357855709276,
+        0.11317018386146653
+      ],
+      [
+        "both-k16-adjusted",
+        "relaxation",
+        1152,
+        0.17718586337546716,
+        0.07583884542938925,
+        0.10134701794607791,
+        0.025987319291085217,
+        0.1826596150336993
+      ],
+      [
+        "both-k16-adjusted",
+        "desire",
+        1152,
+        0.0774352206107941,
+        0.03504187105490923,
+        0.04239334955588486,
+        -0.039452685285354665,
+        0.12512543307393967
+      ],
+      [
+        "both-k16-unadjusted",
+        "domviolence",
+        1152,
+        0.06909034934549879,
+        -0.07407021377848387,
+        0.14316056312398268,
+        0.06299903490760132,
+        0.21794761249711403
+      ],
+      [
+        "both-k16-unadjusted",
+        "financial",
+        1152,
+        0.15633249275605587,
+        0.06132426379843721,
+        0.09500822895761867,
+        0.010239810538745354,
+        0.1756979053028475
+      ],
+      [
+        "both-k16-unadjusted",
+        "gettingbasics",
+        1152,
+        0.10613645127565062,
+        0.023183426684516863,
+        0.08295302459113375,
+        0.0059848753803615675,
+        0.1614995647581072
+      ],
+      [
+        "both-k16-unadjusted",
+        "losingjob",
+        1152,
+        0.08863132150090995,
+        0.03617007168889068,
+        0.05246124981201927,
+        -0.028432311660505888,
+        0.1331493062345857
+      ],
+      [
+        "both-k16-unadjusted",
+        "mental_lovedones",
+        1152,
+        0.16498203533250358,
+        0.045002575954006266,
+        0.11997945937849731,
+        0.04322107405208952,
+        0.19635567104109852
+      ],
+      [
+        "both-k16-unadjusted",
+        "mental_own",
+        1152,
+        0.2231428749008451,
+        0.07493136058336342,
+        0.1482115143174817,
+        0.06970596205596935,
+        0.2284245966450144
+      ],
+      [
+        "both-k16-unadjusted",
+        "physical_lovedones",
+        1152,
+        0.1791815486743127,
+        0.06794053225650944,
+        0.11124101641780328,
+        0.034612597028435284,
+        0.18483582949327146
+      ],
+      [
+        "both-k16-unadjusted",
+        "physical_own",
+        1152,
+        0.2103514819293224,
+        0.06024944553106866,
+        0.15010203639825376,
+        0.07693089235525656,
+        0.2294857543370915
+      ],
+      [
+        "both-k16-unadjusted",
+        "safety_lovedones",
+        1152,
+        0.18958463482191693,
+        0.05515471940587925,
+        0.13442991541603766,
+        0.0581663646467083,
+        0.21174538178723823
+      ],
+      [
+        "both-k16-unadjusted",
+        "safety_own",
+        1152,
+        0.1958753316250239,
+        0.09359675031428012,
+        0.10227858131074379,
+        0.028000205572095902,
+        0.1778538963132539
+      ],
+      [
+        "both-k16-unadjusted",
+        "separatedfamily",
+        1152,
+        0.16590673096964903,
+        0.0754971899331255,
+        0.09040954103652353,
+        0.014426342413677878,
+        0.16668337488879673
+      ],
+      [
+        "both-k16-unadjusted",
+        "socialunrest",
+        1152,
+        0.11255267684476773,
+        -0.04147091512648965,
+        0.15402359197125737,
+        0.07478344775135137,
+        0.23501607196291383
+      ],
+      [
+        "both-k16-unadjusted",
+        "worry",
+        1152,
+        0.3002777872945086,
+        0.06666834284304654,
+        0.23360944445146206,
+        0.15918070090905315,
+        0.30623480138987846
+      ],
+      [
+        "both-k16-unadjusted",
+        "anger",
+        1152,
+        0.2660105441239722,
+        0.03562790059259648,
+        0.2303826435313757,
+        0.15508380980617809,
+        0.30589121764576616
+      ],
+      [
+        "both-k16-unadjusted",
+        "disgust",
+        1152,
+        0.23818223475628447,
+        0.06597338119606305,
+        0.17220885356022142,
+        0.0949179555818869,
+        0.25266691101390704
+      ],
+      [
+        "both-k16-unadjusted",
+        "fear",
+        1152,
+        0.24299333339648432,
+        0.04069939366768943,
+        0.2022939397287949,
+        0.12962918366002443,
+        0.27601723386526383
+      ],
+      [
+        "both-k16-unadjusted",
+        "anxiety",
+        1152,
+        0.2448275073064458,
+        0.11230796761343778,
+        0.13251953969300803,
+        0.05696201500933541,
+        0.20591125225334117
+      ],
+      [
+        "both-k16-unadjusted",
+        "sadness",
+        1152,
+        0.2369417165515168,
+        0.07654134463552864,
+        0.16040037191598816,
+        0.08553116781864163,
+        0.23511557031784372
+      ],
+      [
+        "both-k16-unadjusted",
+        "happiness",
+        1152,
+        0.17257650420068743,
+        0.04571184237156026,
+        0.12686466182912717,
+        0.053605578780641774,
+        0.19795451762137245
+      ],
+      [
+        "both-k16-unadjusted",
+        "relaxation",
+        1152,
+        0.2426290444440991,
+        0.07583884542938925,
+        0.16679019901470987,
+        0.0957070268435907,
+        0.2404724968537663
+      ],
+      [
+        "both-k16-unadjusted",
+        "desire",
+        1152,
+        0.14754425227517634,
+        0.03504187105490923,
+        0.11250238122026711,
+        0.03338466964001269,
+        0.19203396351803295
+      ],
+      [
+        "both-k32-adjusted",
+        "domviolence",
+        1152,
+        0.05087600632240379,
+        -0.07407021377848387,
+        0.12494622010088766,
+        0.037774822512252344,
+        0.20487825957300257
+      ],
+      [
+        "both-k32-adjusted",
+        "financial",
+        1152,
+        0.12953640203626238,
+        0.06132426379843721,
+        0.06821213823782517,
+        -0.016386108710715483,
+        0.1491142426277158
+      ],
+      [
+        "both-k32-adjusted",
+        "gettingbasics",
+        1152,
+        0.11294282957811433,
+        0.023183426684516863,
+        0.08975940289359746,
+        0.009432741242999339,
+        0.17168500873531448
+      ],
+      [
+        "both-k32-adjusted",
+        "losingjob",
+        1152,
+        0.06853798485162346,
+        0.03617007168889068,
+        0.032367913162732784,
+        -0.04712515980358039,
+        0.11420859916106417
+      ],
+      [
+        "both-k32-adjusted",
+        "mental_lovedones",
+        1152,
+        0.08002745887916841,
+        0.045002575954006266,
+        0.03502488292516215,
+        -0.04267204427471845,
+        0.10723146359433697
+      ],
+      [
+        "both-k32-adjusted",
+        "mental_own",
+        1152,
+        0.15461674991670313,
+        0.07493136058336342,
+        0.07968538933333971,
+        -0.0002513687236088769,
+        0.15902100186249626
+      ],
+      [
+        "both-k32-adjusted",
+        "physical_lovedones",
+        1152,
+        0.13778276751865784,
+        0.06794053225650944,
+        0.0698422352621484,
+        -0.008370299953335464,
+        0.1449094710864033
+      ],
+      [
+        "both-k32-adjusted",
+        "physical_own",
+        1152,
+        0.1930291843259643,
+        0.06024944553106866,
+        0.13277973879489563,
+        0.05439419246328021,
+        0.20752029582360354
+      ],
+      [
+        "both-k32-adjusted",
+        "safety_lovedones",
+        1152,
+        0.11005672235806144,
+        0.05515471940587925,
+        0.054902002952182186,
+        -0.025164920754286717,
+        0.13850060472176023
+      ],
+      [
+        "both-k32-adjusted",
+        "safety_own",
+        1152,
+        0.1833205313765925,
+        0.09359675031428012,
+        0.08972378106231237,
+        0.010376154952443761,
+        0.17057336964814873
+      ],
+      [
+        "both-k32-adjusted",
+        "separatedfamily",
+        1152,
+        0.09684436283121431,
+        0.0754971899331255,
+        0.02134717289808881,
+        -0.05513472013829037,
+        0.10127951573567322
+      ],
+      [
+        "both-k32-adjusted",
+        "socialunrest",
+        1152,
+        0.048806527199313866,
+        -0.04147091512648965,
+        0.09027744232580351,
+        0.007526865745690966,
+        0.17223551651123947
+      ],
+      [
+        "both-k32-adjusted",
+        "worry",
+        1152,
+        0.30301177501947013,
+        0.06666834284304654,
+        0.2363434321764236,
+        0.16084256441378283,
+        0.3097228799958605
+      ],
+      [
+        "both-k32-adjusted",
+        "anger",
+        1152,
+        0.29236837962277484,
+        0.03562790059259648,
+        0.2567404790301784,
+        0.17870735102241112,
+        0.3316456622124014
+      ],
+      [
+        "both-k32-adjusted",
+        "disgust",
+        1152,
+        0.2648175556105719,
+        0.06597338119606305,
+        0.19884417441450886,
+        0.11497349929155096,
+        0.2795835037731794
+      ],
+      [
+        "both-k32-adjusted",
+        "fear",
+        1152,
+        0.2253206267442668,
+        0.04069939366768943,
+        0.18462123307657738,
+        0.11107261111971488,
+        0.2624284496084801
+      ],
+      [
+        "both-k32-adjusted",
+        "anxiety",
+        1152,
+        0.23557951017229004,
+        0.11230796761343778,
+        0.12327154255885225,
+        0.04157365030834751,
+        0.19908796396772807
+      ],
+      [
+        "both-k32-adjusted",
+        "sadness",
+        1152,
+        0.2291838716196063,
+        0.07654134463552864,
+        0.15264252698407765,
+        0.07680415860620382,
+        0.230672286233428
+      ],
+      [
+        "both-k32-adjusted",
+        "happiness",
+        1152,
+        0.12859031198729107,
+        0.04571184237156026,
+        0.08287846961573081,
+        0.006901538164039345,
+        0.15995871403467288
+      ],
+      [
+        "both-k32-adjusted",
+        "relaxation",
+        1152,
+        0.19677030640642,
+        0.07583884542938925,
+        0.12093146097703074,
+        0.049026707892649166,
+        0.1998922859176894
+      ],
+      [
+        "both-k32-adjusted",
+        "desire",
+        1152,
+        0.10616639157352531,
+        0.03504187105490923,
+        0.07112452051861608,
+        -0.0059536474852218925,
+        0.15039572744810312
+      ],
+      [
+        "both-k32-unadjusted",
+        "domviolence",
+        1152,
+        0.07403360108179999,
+        -0.07407021377848387,
+        0.14810381486028384,
+        0.06805326098852223,
+        0.22669536947452726
+      ],
+      [
+        "both-k32-unadjusted",
+        "financial",
+        1152,
+        0.178577093977229,
+        0.06132426379843721,
+        0.1172528301787918,
+        0.029245337300905453,
+        0.20168451826277112
+      ],
+      [
+        "both-k32-unadjusted",
+        "gettingbasics",
+        1152,
+        0.08161639846528218,
+        0.023183426684516863,
+        0.058432971780765314,
+        -0.023802729272800822,
+        0.13975918315547772
+      ],
+      [
+        "both-k32-unadjusted",
+        "losingjob",
+        1152,
+        0.0997613954142469,
+        0.03617007168889068,
+        0.06359132372535622,
+        -0.01611902425814326,
+        0.14380905410001807
+      ],
+      [
+        "both-k32-unadjusted",
+        "mental_lovedones",
+        1152,
+        0.1438186696836003,
+        0.045002575954006266,
+        0.09881609372959403,
+        0.02218382956217678,
+        0.17540120535135237
+      ],
+      [
+        "both-k32-unadjusted",
+        "mental_own",
+        1152,
+        0.20044904842827083,
+        0.07493136058336342,
+        0.1255176878449074,
+        0.04358004759547171,
+        0.20272750354701946
+      ],
+      [
+        "both-k32-unadjusted",
+        "physical_lovedones",
+        1152,
+        0.18315282699549096,
+        0.06794053225650944,
+        0.11521229473898152,
+        0.03457272696872285,
+        0.18660322129208542
+      ],
+      [
+        "both-k32-unadjusted",
+        "physical_own",
+        1152,
+        0.19446229833004094,
+        0.06024944553106866,
+        0.13421285279897227,
+        0.058999703933737005,
+        0.2143006834188315
+      ],
+      [
+        "both-k32-unadjusted",
+        "safety_lovedones",
+        1152,
+        0.1534394071807352,
+        0.05515471940587925,
+        0.09828468777485595,
+        0.020813824237540548,
+        0.17919015201152766
+      ],
+      [
+        "both-k32-unadjusted",
+        "safety_own",
+        1152,
+        0.19475241176387365,
+        0.09359675031428012,
+        0.10115566144959352,
+        0.024668501518923993,
+        0.18363701216528522
+      ],
+      [
+        "both-k32-unadjusted",
+        "separatedfamily",
+        1152,
+        0.17482130878920582,
+        0.0754971899331255,
+        0.09932411885608032,
+        0.02618440606430521,
+        0.17474744875966372
+      ],
+      [
+        "both-k32-unadjusted",
+        "socialunrest",
+        1152,
+        0.04848005261041658,
+        -0.04147091512648965,
+        0.08995096773690622,
+        0.008933946341688892,
+        0.16857307438201927
+      ],
+      [
+        "both-k32-unadjusted",
+        "worry",
+        1152,
+        0.34442242664899764,
+        0.06666834284304654,
+        0.2777540838059511,
+        0.20469895413329278,
+        0.3474008753836606
+      ],
+      [
+        "both-k32-unadjusted",
+        "anger",
+        1152,
+        0.2963780335807615,
+        0.03562790059259648,
+        0.260750132988165,
+        0.18678494675537854,
+        0.335191609278221
+      ],
+      [
+        "both-k32-unadjusted",
+        "disgust",
+        1152,
+        0.2731312927267427,
+        0.06597338119606305,
+        0.20715791153067964,
+        0.13186179885477314,
+        0.2841149402652967
+      ],
+      [
+        "both-k32-unadjusted",
+        "fear",
+        1152,
+        0.28953506170280896,
+        0.04069939366768943,
+        0.24883566803511953,
+        0.17437421878170825,
+        0.326664887964131
+      ],
+      [
+        "both-k32-unadjusted",
+        "anxiety",
+        1152,
+        0.2959291437729647,
+        0.11230796761343778,
+        0.18362117615952692,
+        0.10732514056614416,
+        0.25838543485394094
+      ],
+      [
+        "both-k32-unadjusted",
+        "sadness",
+        1152,
+        0.26042781738291193,
+        0.07654134463552864,
+        0.1838864727473833,
+        0.1012006512404868,
+        0.26659213330739284
+      ],
+      [
+        "both-k32-unadjusted",
+        "happiness",
+        1152,
+        0.1907417059524264,
+        0.04571184237156026,
+        0.14502986358086614,
+        0.07144487216017784,
+        0.22192693081281056
+      ],
+      [
+        "both-k32-unadjusted",
+        "relaxation",
+        1152,
+        0.2701216705872089,
+        0.07583884542938925,
+        0.19428282515781964,
+        0.11757613004687108,
+        0.27007836284971926
+      ],
+      [
+        "both-k32-unadjusted",
+        "desire",
+        1152,
+        0.13740027199955637,
+        0.03504187105490923,
+        0.10235840094464714,
+        0.026262256537047054,
+        0.18043748887014543
+      ],
+      [
+        "both-k8-adjusted",
+        "domviolence",
+        1152,
+        0.034288154631076054,
+        -0.07407021377848387,
+        0.10835836840955992,
+        0.024627037489424304,
+        0.1885292019950382
+      ],
+      [
+        "both-k8-adjusted",
+        "financial",
+        1152,
+        0.1531216517822764,
+        0.06132426379843721,
+        0.0917973879838392,
+        0.007835126736611964,
+        0.17294481783079782
+      ],
+      [
+        "both-k8-adjusted",
+        "gettingbasics",
+        1152,
+        0.1128577906024,
+        0.023183426684516863,
+        0.08967436391788314,
+        0.00903853179773704,
+        0.17035522092042363
+      ],
+      [
+        "both-k8-adjusted",
+        "losingjob",
+        1152,
+        0.0015409619204499868,
+        0.03617007168889068,
+        -0.03462910976844069,
+        -0.11210408888495627,
+        0.04398841863742641
+      ],
+      [
+        "both-k8-adjusted",
+        "mental_lovedones",
+        1152,
+        0.06867912515664147,
+        0.045002575954006266,
+        0.023676549202635205,
+        -0.05398802239584699,
+        0.10074864246124676
+      ],
+      [
+        "both-k8-adjusted",
+        "mental_own",
+        1152,
+        0.17189799938920056,
+        0.07493136058336342,
+        0.09696663880583714,
+        0.014588099061600244,
+        0.17892858485397298
+      ],
+      [
+        "both-k8-adjusted",
+        "physical_lovedones",
+        1152,
+        0.06678143538858304,
+        0.06794053225650944,
+        -0.0011590968679263958,
+        -0.08037556750227862,
+        0.07341664835259129
+      ],
+      [
+        "both-k8-adjusted",
+        "physical_own",
+        1152,
+        0.12593139914991675,
+        0.06024944553106866,
+        0.06568195361884809,
+        -0.01573902092693341,
+        0.1450831307571526
+      ],
+      [
+        "both-k8-adjusted",
+        "safety_lovedones",
+        1152,
+        0.1116722062111228,
+        0.05515471940587925,
+        0.056517486805243544,
+        -0.02250170863844171,
+        0.1327557789155143
+      ],
+      [
+        "both-k8-adjusted",
+        "safety_own",
+        1152,
+        0.11067068828905371,
+        0.09359675031428012,
+        0.017073937974773593,
+        -0.06319722160351351,
+        0.10276182284755483
+      ],
+      [
+        "both-k8-adjusted",
+        "separatedfamily",
+        1152,
+        0.10371387482933753,
+        0.0754971899331255,
+        0.028216684896212027,
+        -0.051887817966426796,
+        0.11140792367914487
+      ],
+      [
+        "both-k8-adjusted",
+        "socialunrest",
+        1152,
+        0.06719510702152684,
+        -0.04147091512648965,
+        0.10866602214801649,
+        0.024416152559537257,
+        0.18749943329755922
+      ],
+      [
+        "both-k8-adjusted",
+        "worry",
+        1152,
+        0.24433135015742702,
+        0.06666834284304654,
+        0.17766300731438048,
+        0.09873126942304858,
+        0.25171840030840126
+      ],
+      [
+        "both-k8-adjusted",
+        "anger",
+        1152,
+        0.26430537576961394,
+        0.03562790059259648,
+        0.22867747517701745,
+        0.14863306496451228,
+        0.30537458913442517
+      ],
+      [
+        "both-k8-adjusted",
+        "disgust",
+        1152,
+        0.2773678363351132,
+        0.06597338119606305,
+        0.21139445513905014,
+        0.13125897112812296,
+        0.291371152928552
+      ],
+      [
+        "both-k8-adjusted",
+        "fear",
+        1152,
+        0.21273969631266873,
+        0.04069939366768943,
+        0.1720403026449793,
+        0.09552240235115217,
+        0.24870928847119414
+      ],
+      [
+        "both-k8-adjusted",
+        "anxiety",
+        1152,
+        0.22039342860732025,
+        0.11230796761343778,
+        0.10808546099388247,
+        0.028125528418449706,
+        0.18367106942664066
+      ],
+      [
+        "both-k8-adjusted",
+        "sadness",
+        1152,
+        0.22153205026713216,
+        0.07654134463552864,
+        0.14499070563160352,
+        0.06490583821896129,
+        0.22307378824610574
+      ],
+      [
+        "both-k8-adjusted",
+        "happiness",
+        1152,
+        0.10764708609571325,
+        0.04571184237156026,
+        0.06193524372415299,
+        -0.018061164554275925,
+        0.1395278008817699
+      ],
+      [
+        "both-k8-adjusted",
+        "relaxation",
+        1152,
+        0.18680517941897054,
+        0.07583884542938925,
+        0.11096633398958129,
+        0.032870937907784,
+        0.18917037456320773
+      ],
+      [
+        "both-k8-adjusted",
+        "desire",
+        1152,
+        0.0751703067243114,
+        0.03504187105490923,
+        0.04012843566940216,
+        -0.04537261845126838,
+        0.12679335647105602
+      ],
+      [
+        "both-k8-unadjusted",
+        "domviolence",
+        1152,
+        0.04347339599567916,
+        -0.07407021377848387,
+        0.11754360977416303,
+        0.03412207981206619,
+        0.19546335825839584
+      ],
+      [
+        "both-k8-unadjusted",
+        "financial",
+        1152,
+        0.1382651576848244,
+        0.06132426379843721,
+        0.07694089388638718,
+        -0.007674468459265273,
+        0.15942176460989552
+      ],
+      [
+        "both-k8-unadjusted",
+        "gettingbasics",
+        1152,
+        0.04176590521854458,
+        0.023183426684516863,
+        0.018582478534027714,
+        -0.059635424207001755,
+        0.09965790518778046
+      ],
+      [
+        "both-k8-unadjusted",
+        "losingjob",
+        1152,
+        0.07747460154844633,
+        0.03617007168889068,
+        0.041304529859555655,
+        -0.03624419530199914,
+        0.11795274798798519
+      ],
+      [
+        "both-k8-unadjusted",
+        "mental_lovedones",
+        1152,
+        0.1300080736582654,
+        0.045002575954006266,
+        0.08500549770425912,
+        0.0012176332001778225,
+        0.17046076821826597
+      ],
+      [
+        "both-k8-unadjusted",
+        "mental_own",
+        1152,
+        0.20114338443529095,
+        0.07493136058336342,
+        0.12621202385192754,
+        0.044252232319391994,
+        0.21638024030765565
+      ],
+      [
+        "both-k8-unadjusted",
+        "physical_lovedones",
+        1152,
+        0.11218184493607244,
+        0.06794053225650944,
+        0.04424131267956301,
+        -0.035734667169225395,
+        0.12108027054601321
+      ],
+      [
+        "both-k8-unadjusted",
+        "physical_own",
+        1152,
+        0.16121411881317158,
+        0.06024944553106866,
+        0.10096467328210292,
+        0.015500457950906031,
+        0.18171411797841044
+      ],
+      [
+        "both-k8-unadjusted",
+        "safety_lovedones",
+        1152,
+        0.1157828216288562,
+        0.05515471940587925,
+        0.060628102222976946,
+        -0.02054666289604217,
+        0.1448490192361138
+      ],
+      [
+        "both-k8-unadjusted",
+        "safety_own",
+        1152,
+        0.17023604617829516,
+        0.09359675031428012,
+        0.07663929586401504,
+        -0.009539053453733565,
+        0.1580074117690667
+      ],
+      [
+        "both-k8-unadjusted",
+        "separatedfamily",
+        1152,
+        0.13467401358144315,
+        0.0754971899331255,
+        0.05917682364831765,
+        -0.02014054945909435,
+        0.13807848094158606
+      ],
+      [
+        "both-k8-unadjusted",
+        "socialunrest",
+        1152,
+        0.09631668972499974,
+        -0.04147091512648965,
+        0.1377876048514894,
+        0.05874589084484001,
+        0.21520308439750116
+      ],
+      [
+        "both-k8-unadjusted",
+        "worry",
+        1152,
+        0.25511215878221444,
+        0.06666834284304654,
+        0.1884438159391679,
+        0.1055271946126679,
+        0.2694733139523196
+      ],
+      [
+        "both-k8-unadjusted",
+        "anger",
+        1152,
+        0.2710703154184103,
+        0.03562790059259648,
+        0.23544241482581382,
+        0.1551775269056526,
+        0.3170620538605875
+      ],
+      [
+        "both-k8-unadjusted",
+        "disgust",
+        1152,
+        0.24574184164717794,
+        0.06597338119606305,
+        0.1797684604511149,
+        0.09689939895393936,
+        0.2570030701451989
+      ],
+      [
+        "both-k8-unadjusted",
+        "fear",
+        1152,
+        0.21445610051701244,
+        0.04069939366768943,
+        0.173756706849323,
+        0.09267321658011712,
+        0.256386711292533
+      ],
+      [
+        "both-k8-unadjusted",
+        "anxiety",
+        1152,
+        0.2287135595792438,
+        0.11230796761343778,
+        0.11640559196580602,
+        0.03268187165158435,
+        0.19435398942278925
+      ],
+      [
+        "both-k8-unadjusted",
+        "sadness",
+        1152,
+        0.22255109357362907,
+        0.07654134463552864,
+        0.14600974893810043,
+        0.06455269982689707,
+        0.2281076055188498
+      ],
+      [
+        "both-k8-unadjusted",
+        "happiness",
+        1152,
+        0.10158022169534912,
+        0.04571184237156026,
+        0.055868379323788867,
+        -0.019283915840731494,
+        0.1344836235821901
+      ],
+      [
+        "both-k8-unadjusted",
+        "relaxation",
+        1152,
+        0.16882727788772017,
+        0.07583884542938925,
+        0.09298843245833092,
+        0.013883562702572358,
+        0.1749850685808115
+      ],
+      [
+        "both-k8-unadjusted",
+        "desire",
+        1152,
+        0.02745451588823887,
+        0.03504187105490923,
+        -0.007587355166670362,
+        -0.09148424149761088,
+        0.07333895937692952
+      ]
+    ],
+    "size": "1,152 writers and 7,299 texts. Each row gives the number with the target rating. Reader B valence was available on 606 texts.",
+    "source": "Real World Worry Waves. Original TP117 forecasts and held-out outcomes.",
+    "verdict": "paired baseline comparison"
+  },
+  "sourceReceiptPin": "879a6dd0de541220089d95b8a115d98408199b4543ed296e99ccc4e8ed63082b",
+  "unit": "TP156-TP117-waves"
+}

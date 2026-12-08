@@ -210,13 +210,16 @@ def measure(week, unit, check):
     parent = unit.removeprefix("TP153-")
     second_grid = unit in ("TP154-TP155-TP136-needs-5", "TP154-TP155-TP136-needs-20")
     second = parent == "TP154-TP136-needs-W" or second_grid
-    full = parent == "TP136-needs-long"
+    full_grid = unit in ("TP155-TP136-needs-long-5", "TP155-TP136-needs-long-20")
+    full = parent == "TP136-needs-long" or full_grid
     grid = unit.startswith("TP155-TP136-") or second_grid
     if grid:
         name, stretch = (
             unit.removeprefix("TP154-").removeprefix("TP155-TP136-").rsplit("-", 1)
         )
         block = int(stretch)
+        if full_grid:
+            name = "needs"
         if block not in (5, 20):
             raise ValueError("Unregistered stretch")
     else:
@@ -266,6 +269,11 @@ def measure(week, unit, check):
             "split": "Low bit of SHA-256 of the decimal parent person key in the fixed Q24 roster. Both comparison pools are recomputed within each half.",
         }
     binding = {"timing": TIMING, "pack": source, "operator": test["sha256"]}
+    if full_grid:
+        original = week / "cards/TP136-needs-long/result.json"
+        if lane.read(original)["sourcePins"] != binding:
+            raise ValueError("Uncapped grid differs from the original reader B panel")
+        binding["originalB"] = lane.pin(original)
     if second_grid:
         original_w = week / "cards/TP154-TP136-needs-W/result.json"
         prior = lane.read(original_w)

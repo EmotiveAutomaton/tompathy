@@ -1,0 +1,418 @@
+{
+  "aggregate": {
+    "datedMissingAnswer": 176,
+    "datedNone": 87375,
+    "descriptiveForecastChecks": {
+      "own_beats_community": {
+        "bar": -0.22946971270107752,
+        "estimate": 0.28351447215976266,
+        "hi": 0.3311048626227953,
+        "lo": 0.2381806685241682,
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "met"
+      },
+      "own_beats_stranger": {
+        "bar": 0.11357194966484996,
+        "estimate": 0.6263158523238719,
+        "hi": 0.6711797661266559,
+        "lo": 0.5825882302301965,
+        "shuffle_met": 6,
+        "shuffle_n": 200,
+        "verdict": "met"
+      }
+    },
+    "descriptiveOnly": true,
+    "drift": {
+      "V": [
+        {
+          "est": 0.1248748080750748,
+          "hi": 0.1319747806961226,
+          "k": 1,
+          "lo": 0.11736931790628267,
+          "n": 218
+        },
+        {
+          "est": 0.13609172648813753,
+          "hi": 0.14454533928295438,
+          "k": 2,
+          "lo": 0.12799277181092478,
+          "n": 218
+        },
+        {
+          "est": 0.1430740676283439,
+          "hi": 0.1524505786245621,
+          "k": 3,
+          "lo": 0.13418893067308663,
+          "n": 218
+        },
+        {
+          "est": 0.13909070932111214,
+          "hi": 0.14854319205138794,
+          "k": 4,
+          "lo": 0.12983820000715365,
+          "n": 218
+        },
+        {
+          "est": 0.1393571034168647,
+          "hi": 0.1480744235002103,
+          "k": 5,
+          "lo": 0.13084867262011524,
+          "n": 218
+        },
+        {
+          "est": 0.14320750722863093,
+          "hi": 0.152315065079562,
+          "k": 6,
+          "lo": 0.13416685567544812,
+          "n": 218
+        },
+        {
+          "est": 0.14163336942363394,
+          "hi": 0.15121541766328936,
+          "k": 7,
+          "lo": 0.13209241692644177,
+          "n": 218
+        },
+        {
+          "est": 0.14510918783241106,
+          "hi": 0.15465646475056302,
+          "k": 8,
+          "lo": 0.1354294667510847,
+          "n": 218
+        },
+        {
+          "est": 0.14859190101235362,
+          "hi": 0.15958941322737155,
+          "k": 9,
+          "lo": 0.1381578454229647,
+          "n": 218
+        },
+        {
+          "est": 0.14870419430594822,
+          "hi": 0.15925990383283042,
+          "k": 10,
+          "lo": 0.13863782465259025,
+          "n": 218
+        },
+        {
+          "est": 0.14691630245248813,
+          "hi": 0.1575694338529474,
+          "k": 11,
+          "lo": 0.13672361243447992,
+          "n": 218
+        },
+        {
+          "est": 0.1448457173845565,
+          "hi": 0.1565929234315578,
+          "k": 12,
+          "lo": 0.1338070909678432,
+          "n": 218
+        },
+        {
+          "est": 0.1445581627585696,
+          "hi": 0.15737817046457117,
+          "k": 13,
+          "lo": 0.13253720710008388,
+          "n": 218
+        },
+        {
+          "est": 0.1492148805284567,
+          "hi": 0.16505999724349654,
+          "k": 14,
+          "lo": 0.13452028888393172,
+          "n": 218
+        },
+        {
+          "est": 0.14972961512794428,
+          "hi": 0.16474447443525597,
+          "k": 15,
+          "lo": 0.1365520753192623,
+          "n": 200
+        },
+        {
+          "est": 0.14824613444635437,
+          "hi": 0.16495708166389972,
+          "k": 16,
+          "lo": 0.13395241688095355,
+          "n": 175
+        },
+        {
+          "est": 0.15194053211049313,
+          "hi": 0.17209111576256622,
+          "k": 17,
+          "lo": 0.1349114676079275,
+          "n": 160
+        },
+        {
+          "est": 0.15419419205880608,
+          "hi": 0.17571177981891645,
+          "k": 18,
+          "lo": 0.1356900630092696,
+          "n": 148
+        },
+        {
+          "est": 0.16341575663384178,
+          "hi": 0.18924235061618339,
+          "k": 19,
+          "lo": 0.14131390860210566,
+          "n": 137
+        },
+        {
+          "est": 0.17294607697169356,
+          "hi": 0.2045160493351996,
+          "k": 20,
+          "lo": 0.14740020704849097,
+          "n": 129
+        },
+        {
+          "est": 0.16979871894286863,
+          "hi": 0.2022659320329338,
+          "k": 21,
+          "lo": 0.14420191689536982,
+          "n": 119
+        },
+        {
+          "est": 0.17931797939223867,
+          "hi": 0.21858804079475125,
+          "k": 22,
+          "lo": 0.14888607129076709,
+          "n": 109
+        }
+      ],
+      "counts": {
+        "B": 2000,
+        "K": 22,
+        "h": 11,
+        "n_at_K": 109,
+        "n_rows": 69346,
+        "n_shuffle": 200,
+        "n_writers": 218,
+        "n_writers_used": 218
+      },
+      "first_step": {
+        "est": 0.01121691841306273,
+        "hi": 0.01624601718590519,
+        "lo": 0.006127387415227593
+      },
+      "growth": {
+        "est": 1.3363916910920706,
+        "hi": 2.877685095742725,
+        "lo": 0.2050478787971795
+      },
+      "m": 0.0,
+      "shuffles": {
+        "drifts": {
+          "met": 0,
+          "n": 200
+        },
+        "returns_to_own": {
+          "met": 0,
+          "n": 200
+        },
+        "void": 198
+      },
+      "verdicts": {
+        "drifts": "undecided",
+        "returns_to_own": "undecided"
+      },
+      "void": false
+    },
+    "driftDescriptive": {
+      "drifts": {
+        "first_step": {
+          "est": 0.01121691841306273,
+          "hi": 0.01624601718590519,
+          "lo": 0.006127387415227593
+        },
+        "growth": {
+          "est": 1.3363916910920706,
+          "hi": 2.877685095742725,
+          "lo": 0.2050478787971795
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      },
+      "returns_to_own": {
+        "first_step": {
+          "est": 0.01121691841306273,
+          "hi": 0.01624601718590519,
+          "lo": 0.006127387415227593
+        },
+        "growth": {
+          "est": 1.3363916910920706,
+          "hi": 2.877685095742725,
+          "lo": 0.2050478787971795
+        },
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      }
+    },
+    "driftOpenings": 69346,
+    "driftWriters": 218,
+    "eligibleOpenings": 69346,
+    "eligibleWriters": 218,
+    "excluded": {
+      "missingDate": 2142,
+      "missingText": 6578
+    },
+    "forecast": {
+      "adds_to_last": {
+        "est": 0.4854118464218233,
+        "hi": 0.5308457300174656,
+        "lo": 0.44270538536293114,
+        "w": [
+          0.21185597719537932,
+          0.13617135980667558
+        ]
+      },
+      "counts": {
+        "B": 2000,
+        "C": 7,
+        "block": 10,
+        "has_date": true,
+        "match_stretches": true,
+        "n_rows": 69346,
+        "n_shuffle": 200,
+        "n_strangers": 200,
+        "n_targets": 6404,
+        "n_targets_community": 6402,
+        "n_writers": 218,
+        "n_writers_target": 218
+      },
+      "m": null,
+      "own_minus_community": {
+        "est": 0.28351447215976266,
+        "hi": 0.3311048626227953,
+        "lo": 0.2381806685241682
+      },
+      "own_minus_last": {
+        "est": 0.4651611317583538,
+        "hi": 0.5154741563078669,
+        "lo": 0.4176635583319024
+      },
+      "own_minus_stranger": {
+        "est": 0.6263158523238719,
+        "hi": 0.6711797661266559,
+        "lo": 0.5825882302301965,
+        "single_hi": 0.7656856525501504,
+        "single_lo": 0.5082336852626254
+      },
+      "shuffles": {
+        "own_beats_community": {
+          "band_hi": -0.22946971270107752,
+          "met": 0,
+          "n": 200
+        },
+        "own_beats_stranger": {
+          "band_hi": 0.11357194966484996,
+          "met": 6,
+          "n": 200
+        },
+        "standing_mix_adds": {
+          "band_hi": 0.0036644255034313533,
+          "exchange_band_hi": 0.2873149982574836,
+          "met": 0,
+          "n": 200
+        }
+      },
+      "skill": {
+        "blend": {
+          "est": 0.28530684398687667,
+          "hi": 0.32834444072595764,
+          "lo": 0.24160006244305682
+        },
+        "community": {
+          "est": -0.01900576283133759,
+          "hi": -0.004473195834831201,
+          "lo": -0.03462611126887077
+        },
+        "last": {
+          "est": -0.20010500243494644,
+          "hi": -0.12304648009915974,
+          "lo": -0.28108315135630024
+        },
+        "own": {
+          "est": 0.2650561293234073,
+          "hi": 0.3097494823564937,
+          "lo": 0.2195344760153518
+        },
+        "stranger": {
+          "est": -0.3612597230004648,
+          "hi": -0.3345896196983727,
+          "lo": -0.3929338268272738
+        }
+      },
+      "void": false
+    },
+    "limit": "The forecast describes reader B’s named marks on dated, substantive talk-page messages. Speakers need 150 usable marked messages. The earlier tag panel used all eligible dated messages.",
+    "markedMessages": 295023,
+    "noOtherWriterMonth": 3,
+    "originalMessages": 391294,
+    "sourcePins": {
+      "Q77": "2547286f44073be96118ebea4e74f475b142ca1419e3f5ea817f4d82ea4940ed",
+      "operator": "f5f18dbfa33725f3bb878d4eb4abe103e28b932f7fe0cbf6d1af49af83b27d69",
+      "order": "5ac65f9d2f08838de508a2ca4526cafe7b1f34c16b3a097a683ca7f845414dd5",
+      "parent": "67bbb74ab9e1d19750ea92709d015d092f84fc48fd98444d9f1bcb8ea058e8d6",
+      "source": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41"
+    },
+    "sourceRows": 295023,
+    "sourceWriters": 30531,
+    "standingMixAddsDescriptive": {
+      "bar": 0.2873149982574836,
+      "estimate": 0.4854118464218233,
+      "hi": 0.5308457300174656,
+      "lo": 0.44270538536293114,
+      "shuffle_met": 0,
+      "shuffle_n": 200,
+      "verdict": "met"
+    },
+    "validAnswers": 384539
+  },
+  "armPin": "db34f96cd34f122e229faa548936dd5d8142ce2fb2ea061247c550c724029428",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Forecast comparison",
+      "Gain",
+      "95% interval",
+      "Shuffle passes"
+    ],
+    "files": [
+      "scripts/w39_week41_public_histories.py"
+    ],
+    "headline": "Both history gains were positive. The 300-person threshold was missed. Both drift verdicts were undecided.",
+    "limit": "The forecast describes reader B’s named marks on dated, substantive talk-page messages. Speakers need 150 usable marked messages. The earlier tag panel used all eligible dated messages.",
+    "prediction": "Compare the speaker’s history with another speaker and the dated community.",
+    "prior": "The original TP152 talk-page tag panel had 351 eligible speakers.",
+    "question": "Do earlier named needs predict a speaker’s later named needs?",
+    "rows": [
+      [
+        "own_beats_community",
+        0.283514,
+        "0.238181 to 0.331105",
+        "0/200"
+      ],
+      [
+        "own_beats_stranger",
+        0.626316,
+        "0.582588 to 0.671180",
+        "6/200"
+      ],
+      [
+        "standing_mix_adds",
+        0.485412,
+        "0.442705 to 0.530846",
+        "0/200"
+      ]
+    ],
+    "size": "295,023 dated named marks. 218 eligible speakers supplied 69,346 messages.",
+    "source": "Public Wikipedia talk pages, dated messages with named Q77 reader B marks.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "07cbebb1c27a55114845563ce69d39938f3a85846bd2d10254ca99eed88696e4",
+  "unit": "TP152-talk-needs-B"
+}

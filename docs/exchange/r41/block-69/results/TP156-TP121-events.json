@@ -1,0 +1,83 @@
+{
+  "aggregate": {
+    "directionPin": "af8855eefa9250b45bf1061ecc99981bfb6f380007d411f0a78e1d90bb55f644",
+    "draws": 2000,
+    "eventAnswersPin": "fc7525d427e87c5d212c0899392cf2d2e233c84b9c947987372c5c48a75a0228",
+    "eventVectorsManifestPin": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+    "limit": "Both predictions transfer from need-support training writers. The event targets supply only the evaluation. Each paired interval resamples whole event writers with both forecasts fixed.",
+    "parentPin": "b8824414f72811d0baeec91c0da3baee91647a015bed1a51d0600dcff5af64ad",
+    "plainOperatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "readerPin": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f",
+    "sourcePin": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+    "tables": {
+      "effort": {
+        "gain": 0.11115189973061163,
+        "interval": [
+          0.0854184929005224,
+          0.13665011027007676
+        ],
+        "original": -0.13479155085679617,
+        "plain": -0.2459434505874078,
+        "scored": 6600,
+        "scoredWriters": 2379
+      },
+      "self_control": {
+        "gain": -0.06805127052619156,
+        "interval": [
+          -0.09243415030590199,
+          -0.042894008427739064
+        ],
+        "original": 0.1532571537550113,
+        "plain": 0.22130842428120287,
+        "scored": 6600,
+        "scoredWriters": 2379
+      }
+    },
+    "texts": 6600,
+    "trainingWithOutcome": 772,
+    "trainingWriters": 772,
+    "valenceTexts": 6600,
+    "writers": 2379
+  },
+  "armPin": "db34f96cd34f122e229faa548936dd5d8142ce2fb2ea061247c550c724029428",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Outcome",
+      "Saved correlation",
+      "Plain correlation",
+      "Saved minus plain",
+      "95% interval"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "Plain features gave a higher correlation with self-control. Both correlations with effort were negative.",
+    "limit": "Both predictions transfer from need-support training writers. The event targets supply only the evaluation. Each paired interval resamples whole event writers with both forecasts fixed.",
+    "prediction": "Compare fixed predictions using 2,000 paired whole-writer resamples.",
+    "prior": "The registered TP121 competence direction supplies the saved comparator.",
+    "question": "Does the learned competence direction improve on plain features?",
+    "rows": [
+      [
+        "effort",
+        -0.134792,
+        -0.245943,
+        0.111152,
+        "0.085418 to 0.136650"
+      ],
+      [
+        "self_control",
+        0.153257,
+        0.221308,
+        -0.068051,
+        "-0.092434 to -0.042894"
+      ]
+    ],
+    "size": "6,600 events from 2,379 writers, 772 separate training writers.",
+    "source": "Feeling-elicited events, evaluated with two models fitted on need-support reports",
+    "verdict": "mixed"
+  },
+  "sourceReceiptPin": "54767bc364ebc5bddcb1d6e365e5823d7e0967cfa81bcbc03f5628506c286580",
+  "unit": "TP156-TP121-events"
+}

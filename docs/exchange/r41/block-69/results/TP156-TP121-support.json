@@ -1,0 +1,57 @@
+{
+  "aggregate": {
+    "directionPin": "af8855eefa9250b45bf1061ecc99981bfb6f380007d411f0a78e1d90bb55f644",
+    "draws": 2000,
+    "gain": 0.009153153875601672,
+    "heldoutWriters": 332,
+    "interval": [
+      -0.0684916597349384,
+      0.08969862599677715
+    ],
+    "limit": "One episode per writer. Only the original training writers supply outcome centering, missing-valence imputation and the simple-feature fit. This row covers held-out need support. Event transfer has its own targets.",
+    "original": 0.41717761997495845,
+    "parentPin": "b8824414f72811d0baeec91c0da3baee91647a015bed1a51d0600dcff5af64ad",
+    "plain": 0.4080244660993568,
+    "plainOperatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "readerPin": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f",
+    "scored": 332,
+    "scoredWriters": 332,
+    "trainingWithOutcome": 772,
+    "trainingWriters": 772,
+    "valenceTexts": 1104
+  },
+  "armPin": "db34f96cd34f122e229faa548936dd5d8142ce2fb2ea061247c550c724029428",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Outcome",
+      "Saved correlation",
+      "Plain correlation",
+      "Saved minus plain",
+      "95% interval"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "The paired interval includes zero on held-out competence.",
+    "limit": "One episode per writer. Only the original training writers supply outcome centering, missing-valence imputation and the simple-feature fit. This row covers held-out need support. Event transfer has its own targets.",
+    "prediction": "Compare fixed predictions using 2,000 paired whole-writer resamples.",
+    "prior": "The registered TP121 competence direction supplies the saved comparator.",
+    "question": "Does the learned competence direction improve on plain features?",
+    "rows": [
+      [
+        "Competence",
+        0.417178,
+        0.408024,
+        0.009153,
+        "-0.068492 to 0.089699"
+      ]
+    ],
+    "size": "332 held-out writers, 772 training writers.",
+    "source": "Foundational need-support reports",
+    "verdict": "undecided"
+  },
+  "sourceReceiptPin": "28b5a30c05184e4c3ea75a14cabd0f5d3ecf2cf8750a908ee33c833336033d3a",
+  "unit": "TP156-TP121-support"
+}

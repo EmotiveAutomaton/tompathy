@@ -20,6 +20,122 @@ from w39_week41_setpoint import forecast_halves, history_tables
 Q64 = "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05"
 
 
+def join_talk_marks(answers, roster, tie_keys, order_pin):
+    """Consume each source message once and retain the original chronological tie key."""
+    from day_need import validate
+    from w39_leg40_gpu import hash_ids
+    from w39_week41_atlas import NEEDS
+
+    order, kept = [], []
+    missing = none = 0
+    for row in answers:
+        key, value = row["id"], row["values"]
+        order.append(key)
+        if key not in roster:
+            raise ValueError("Repeated or unknown Q77 message")
+        person_time = roster.pop(key)
+        if value is not None and validate(value) is None:
+            raise ValueError("Invalid Q77 mark on the original message")
+        if person_time is None:
+            continue
+        if value is None:
+            missing += 1
+        elif value["need"] == "none":
+            none += 1
+        else:
+            kept.append((*person_time, tie_keys[key], NEEDS.index(value["need"])))
+    if roster or hash_ids(order) != order_pin:
+        raise ValueError("Q77 answers differ from their complete ordered panel")
+    return sorted(kept), missing, none
+
+
+def marked_talk_history(week, unit, check):
+    """Apply the TP152 chronology to the terminal Q77 reader panel."""
+    import op_setpoint as op
+    from w39_leg40_reader_roster import ordered_rows
+    from w39_week41_atlas import NEEDS
+    from w39_week41_gpu import talk_reader_key
+
+    job = week / "jobs/Q77"
+    done = lane.read(job / "done.json")
+    binding = job / "input-binding.json"
+    require_pin(binding, done["sourceBinding"])
+    intake = lane.read(binding)
+    parent = week / "cards/TP152-talk/result.json"
+    previous = lane.read(parent)
+    proof = lane.read(week / "week41/selftests/setpoint.json")
+    require_pin(Path(op.__file__), proof["sha256"])
+    if not proof["passed"] or previous["sourcePins"] != {
+        "operator": proof["sha256"],
+        "source": FILES[WIKI],
+        "job": Q33_RECEIPT,
+    }:
+        raise ValueError("Original talk-page comparison or operator differs")
+    salt = week.parent / "day-20261128/archive/Q33-private-salt"
+    require_pin(salt, SALT_PIN)
+    secret = salt.read_bytes()
+    require_pin(AREA / WIKI, FILES[WIKI])
+    tie_keys = {}
+
+    def reader_id(raw):
+        key = talk_reader_key(raw)
+        tie_keys[key] = opaque(secret, "message", raw)
+        return key
+
+    with (
+        zipfile.ZipFile(AREA / WIKI) as archive,
+        archive.open("wiki-corpus/utterances.jsonl") as stream,
+    ):
+        roster, excluded = metadata(stream, "talk", reader_id, check)
+    arm = done["arms"]["B-need"]
+    if (
+        (len(roster), done["rows"], arm["rows"], intake["rows"]) != (391294,) * 4
+        or previous["excluded"] != excluded
+        or previous["sourceRows"] != len(roster) - sum(excluded.values())
+        or intake["orderPin"]
+        != "5ac65f9d2f08838de508a2ca4526cafe7b1f34c16b3a097a683ca7f845414dd5"
+    ):
+        raise ValueError("Q77 and TP152 source coverage differ")
+    answers = ordered_rows(job / "B-need", arm, check, False)
+    kept, missing, none = join_talk_marks(answers, roster, tie_keys, intake["orderPin"])
+    if len(kept) + missing + none != previous["sourceRows"]:
+        raise ValueError("Q77 dated-message accounting differs from TP152")
+    pins = {
+        "operator": proof["sha256"],
+        "Q77": lane.pin(job / "done.json"),
+        "source": FILES[WIKI],
+        "parent": lane.pin(parent),
+        "order": intake["orderPin"],
+    }
+    result = {
+        "sourcePins": pins,
+        "originalMessages": done["rows"],
+        "validAnswers": arm["valid"],
+        "excluded": excluded,
+        "datedMissingAnswer": missing,
+        "datedNone": none,
+        "markedMessages": len(kept),
+        "limit": "The forecast describes reader B’s named marks on dated, substantive talk-page messages. Speakers need 150 usable marked messages. The earlier tag panel used all eligible dated messages.",
+    }
+    if not kept:
+        return {
+            **result,
+            "void": True,
+            "eligibleWriters": 0,
+            "reason": "No named marks on eligible dated messages.",
+        }
+    people, times, _, codes = zip(*kept, strict=True)
+    who = np.unique(people, return_inverse=True)[1]
+    days = np.floor(np.asarray(times) / 86400).astype(np.int64)
+    months = days.astype("datetime64[D]").astype("datetime64[M]").astype(np.int64)
+    x = np.eye(len(NEEDS))[np.asarray(codes)]
+    fitted = history_tables(week, unit, check, x, who, days, months, pins)
+    if fitted["eligibleWriters"] < 300:
+        fitted["descriptiveOnly"] = True
+        fitted["descriptiveForecastChecks"] = fitted.pop("rules")
+    return {**fitted, **result}
+
+
 def metadata(records, source, key_for, check):
     roster = {}
     excluded = Counter()

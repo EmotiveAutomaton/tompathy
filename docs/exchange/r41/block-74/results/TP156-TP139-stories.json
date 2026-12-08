@@ -1,0 +1,676 @@
+{
+  "aggregate": {
+    "limit": "Reported Openness only. Mean log sentence length uses the original changed recalled sentences. No matching B pleasantness and unpleasantness features were saved. Direct and topic estimates keep their own coverage.",
+    "pairedDraws": 2000,
+    "parentPin": "f493d9176d3cd3d211354a83f8cb2f145317d8fbf382e2bd0afced702c8299df",
+    "people": 2581,
+    "sentences": 24563,
+    "tables": {
+      "B": [
+        {
+          "gain": -0.009677914116014277,
+          "interval": [
+            -0.06359678422592445,
+            0.04609331384629194
+          ],
+          "need": "Competence",
+          "plain": -0.03565596544872343,
+          "reading": -0.04533387956473771,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.024794790623761838,
+          "interval": [
+            -0.03065434487887959,
+            0.07829154455807845
+          ],
+          "need": "Respect",
+          "plain": -0.03565596544872343,
+          "reading": -0.010861174824961595,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.059827194900426275,
+          "interval": [
+            0.008063308600511406,
+            0.11341326335287268
+          ],
+          "need": "Acceptance",
+          "plain": -0.03565596544872343,
+          "reading": 0.02417122945170284,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.022821489087885154,
+          "interval": [
+            -0.031240689430309176,
+            0.07856076627756084
+          ],
+          "need": "Meaning",
+          "plain": -0.03565596544872343,
+          "reading": -0.012834476360838277,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.061809012011320746,
+          "interval": [
+            0.008059032506944879,
+            0.11715051045782089
+          ],
+          "need": "Stress",
+          "plain": -0.03565596544872343,
+          "reading": 0.02615304656259732,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": -0.011927502738613184,
+          "interval": [
+            -0.06416481400833646,
+            0.04139078333755822
+          ],
+          "need": "Competence",
+          "plain": -0.035742205230835836,
+          "reading": -0.04766970796944902,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.05269546440552831,
+          "interval": [
+            -0.0016434081474667045,
+            0.10672233738096626
+          ],
+          "need": "Respect",
+          "plain": -0.035742205230835836,
+          "reading": 0.016953259174692474,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.05190336109868204,
+          "interval": [
+            -0.0008672579845381069,
+            0.10434214652915229
+          ],
+          "need": "Acceptance",
+          "plain": -0.035742205230835836,
+          "reading": 0.0161611558678462,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.034569685047661454,
+          "interval": [
+            -0.018320853034217665,
+            0.08950552367420359
+          ],
+          "need": "Meaning",
+          "plain": -0.035742205230835836,
+          "reading": -0.00117252018317438,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.03529434860262114,
+          "interval": [
+            -0.020646872366803588,
+            0.09243716401873832
+          ],
+          "need": "Stress",
+          "plain": -0.035742205230835836,
+          "reading": -0.00044785662821469885,
+          "route": "direct",
+          "trait": "Openness"
+        }
+      ],
+      "W": [
+        {
+          "gain": 0.007548049280515532,
+          "interval": [
+            -0.04633207770450257,
+            0.06334370830241712
+          ],
+          "need": "Competence",
+          "plain": -0.03565596544872343,
+          "reading": -0.0281079161682079,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.03032193708449337,
+          "interval": [
+            -0.02383468823004405,
+            0.08464744932974262
+          ],
+          "need": "Respect",
+          "plain": -0.03565596544872343,
+          "reading": -0.0053340283642300595,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.057796095954168986,
+          "interval": [
+            0.006054486492122108,
+            0.11087486169152927
+          ],
+          "need": "Acceptance",
+          "plain": -0.03565596544872343,
+          "reading": 0.02214013050544555,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.028372008227822463,
+          "interval": [
+            -0.024834360366831128,
+            0.08524457103742693
+          ],
+          "need": "Meaning",
+          "plain": -0.03565596544872343,
+          "reading": -0.007283957220900967,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.061809012011320746,
+          "interval": [
+            0.008059032506944879,
+            0.11715051045782089
+          ],
+          "need": "Stress",
+          "plain": -0.03565596544872343,
+          "reading": 0.02615304656259732,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": -0.010904159538969657,
+          "interval": [
+            -0.06332654987515636,
+            0.041036373476296815
+          ],
+          "need": "Competence",
+          "plain": -0.03558499437617396,
+          "reading": -0.04648915391514362,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.04062763142075081,
+          "interval": [
+            -0.011057927718270332,
+            0.09495019012134384
+          ],
+          "need": "Respect",
+          "plain": -0.03558499437617396,
+          "reading": 0.005042637044576845,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.04059148523731884,
+          "interval": [
+            -0.013955549028510436,
+            0.09213974528314176
+          ],
+          "need": "Acceptance",
+          "plain": -0.03558499437617396,
+          "reading": 0.00500649086114488,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.048971171702432204,
+          "interval": [
+            -0.005681973576723762,
+            0.10610117029132879
+          ],
+          "need": "Meaning",
+          "plain": -0.03558499437617396,
+          "reading": 0.013386177326258245,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.036166318074600114,
+          "interval": [
+            -0.020899275371948755,
+            0.09262015311974693
+          ],
+          "need": "Stress",
+          "plain": -0.03558499437617396,
+          "reading": 0.000581323698426153,
+          "route": "direct",
+          "trait": "Openness"
+        }
+      ],
+      "tags": [
+        {
+          "gain": 0.011004116647299882,
+          "interval": [
+            -0.04336705966899139,
+            0.06523232160612885
+          ],
+          "need": "Competence",
+          "plain": -0.03565596544872343,
+          "reading": -0.02465184880142355,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.0069738874534413416,
+          "interval": [
+            -0.04826859845269915,
+            0.061508947433415756
+          ],
+          "need": "Respect",
+          "plain": -0.03565596544872343,
+          "reading": -0.02868207799528209,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.06653123966465277,
+          "interval": [
+            0.015363289255168645,
+            0.11914505014398946
+          ],
+          "need": "Acceptance",
+          "plain": -0.03565596544872343,
+          "reading": 0.030875274215929338,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": -0.0006611607727052479,
+          "interval": [
+            -0.05441972833696578,
+            0.053875326034580666
+          ],
+          "need": "Meaning",
+          "plain": -0.03565596544872343,
+          "reading": -0.03631712622142868,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.061809012011320746,
+          "interval": [
+            0.008059032506944879,
+            0.11715051045782089
+          ],
+          "need": "Stress",
+          "plain": -0.03565596544872343,
+          "reading": 0.02615304656259732,
+          "route": "topic",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.03054620242676653,
+          "interval": [
+            -0.025725432956087507,
+            0.0807669846068286
+          ],
+          "need": "Competence",
+          "plain": -0.03565596544872343,
+          "reading": -0.005109763021956902,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": -0.00652020380608713,
+          "interval": [
+            -0.06112257256873653,
+            0.047986051324356335
+          ],
+          "need": "Respect",
+          "plain": -0.03565596544872343,
+          "reading": -0.04217616925481056,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.07462824652815911,
+          "interval": [
+            0.023837408285807476,
+            0.12782218382015287
+          ],
+          "need": "Acceptance",
+          "plain": -0.03565596544872343,
+          "reading": 0.03897228107943567,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.013924517586755558,
+          "interval": [
+            -0.040425432368289764,
+            0.06787720593737875
+          ],
+          "need": "Meaning",
+          "plain": -0.03565596544872343,
+          "reading": -0.021731447861967873,
+          "route": "direct",
+          "trait": "Openness"
+        },
+        {
+          "gain": 0.036368426066368455,
+          "interval": [
+            -0.020652479953499298,
+            0.09248915093185897
+          ],
+          "need": "Stress",
+          "plain": -0.03565596544872343,
+          "reading": 0.0007124606176450233,
+          "route": "direct",
+          "trait": "Openness"
+        }
+      ]
+    }
+  },
+  "armPin": "3885e7d14bb0081122a9cc7091be433a6cc90916dbd888d333bcfa77310480fc",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Reading",
+      "Route",
+      "Need",
+      "Reading correlation",
+      "Length correlation",
+      "Difference",
+      "95% interval"
+    ],
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ],
+    "headline": "Seven of 30 pointwise intervals were above zero. Two came from B, two from W and three from trained tags. The other 23 included zero.",
+    "limit": "Reported Openness only. Mean log sentence length uses the original changed recalled sentences. No matching B pleasantness and unpleasantness features were saved. Direct and topic estimates keep their own coverage. The comparisons overlap and have pointwise intervals.",
+    "prediction": "Use identical writer folds and pair both predictions in 2,000 writer resamples.",
+    "prior": "Original TP139 recalled-story Openness panel; TP156 uses sentence length as the simple prediction.",
+    "question": "Do recalled-sentence need readings predict Openness beyond sentence length?",
+    "rows": [
+      [
+        "B",
+        "topic",
+        "Competence",
+        -0.045334,
+        -0.035656,
+        -0.009678,
+        "-0.063597 to 0.046093"
+      ],
+      [
+        "B",
+        "topic",
+        "Respect",
+        -0.010861,
+        -0.035656,
+        0.024795,
+        "-0.030654 to 0.078292"
+      ],
+      [
+        "B",
+        "topic",
+        "Acceptance",
+        0.024171,
+        -0.035656,
+        0.059827,
+        "0.008063 to 0.113413"
+      ],
+      [
+        "B",
+        "topic",
+        "Meaning",
+        -0.012834,
+        -0.035656,
+        0.022821,
+        "-0.031241 to 0.078561"
+      ],
+      [
+        "B",
+        "topic",
+        "Stress",
+        0.026153,
+        -0.035656,
+        0.061809,
+        "0.008059 to 0.117151"
+      ],
+      [
+        "B",
+        "direct",
+        "Competence",
+        -0.04767,
+        -0.035742,
+        -0.011928,
+        "-0.064165 to 0.041391"
+      ],
+      [
+        "B",
+        "direct",
+        "Respect",
+        0.016953,
+        -0.035742,
+        0.052695,
+        "-0.001643 to 0.106722"
+      ],
+      [
+        "B",
+        "direct",
+        "Acceptance",
+        0.016161,
+        -0.035742,
+        0.051903,
+        "-0.000867 to 0.104342"
+      ],
+      [
+        "B",
+        "direct",
+        "Meaning",
+        -0.001173,
+        -0.035742,
+        0.03457,
+        "-0.018321 to 0.089506"
+      ],
+      [
+        "B",
+        "direct",
+        "Stress",
+        -0.000448,
+        -0.035742,
+        0.035294,
+        "-0.020647 to 0.092437"
+      ],
+      [
+        "W",
+        "topic",
+        "Competence",
+        -0.028108,
+        -0.035656,
+        0.007548,
+        "-0.046332 to 0.063344"
+      ],
+      [
+        "W",
+        "topic",
+        "Respect",
+        -0.005334,
+        -0.035656,
+        0.030322,
+        "-0.023835 to 0.084647"
+      ],
+      [
+        "W",
+        "topic",
+        "Acceptance",
+        0.02214,
+        -0.035656,
+        0.057796,
+        "0.006054 to 0.110875"
+      ],
+      [
+        "W",
+        "topic",
+        "Meaning",
+        -0.007284,
+        -0.035656,
+        0.028372,
+        "-0.024834 to 0.085245"
+      ],
+      [
+        "W",
+        "topic",
+        "Stress",
+        0.026153,
+        -0.035656,
+        0.061809,
+        "0.008059 to 0.117151"
+      ],
+      [
+        "W",
+        "direct",
+        "Competence",
+        -0.046489,
+        -0.035585,
+        -0.010904,
+        "-0.063327 to 0.041036"
+      ],
+      [
+        "W",
+        "direct",
+        "Respect",
+        0.005043,
+        -0.035585,
+        0.040628,
+        "-0.011058 to 0.094950"
+      ],
+      [
+        "W",
+        "direct",
+        "Acceptance",
+        0.005006,
+        -0.035585,
+        0.040591,
+        "-0.013956 to 0.092140"
+      ],
+      [
+        "W",
+        "direct",
+        "Meaning",
+        0.013386,
+        -0.035585,
+        0.048971,
+        "-0.005682 to 0.106101"
+      ],
+      [
+        "W",
+        "direct",
+        "Stress",
+        0.000581,
+        -0.035585,
+        0.036166,
+        "-0.020899 to 0.092620"
+      ],
+      [
+        "tags",
+        "topic",
+        "Competence",
+        -0.024652,
+        -0.035656,
+        0.011004,
+        "-0.043367 to 0.065232"
+      ],
+      [
+        "tags",
+        "topic",
+        "Respect",
+        -0.028682,
+        -0.035656,
+        0.006974,
+        "-0.048269 to 0.061509"
+      ],
+      [
+        "tags",
+        "topic",
+        "Acceptance",
+        0.030875,
+        -0.035656,
+        0.066531,
+        "0.015363 to 0.119145"
+      ],
+      [
+        "tags",
+        "topic",
+        "Meaning",
+        -0.036317,
+        -0.035656,
+        -0.000661,
+        "-0.054420 to 0.053875"
+      ],
+      [
+        "tags",
+        "topic",
+        "Stress",
+        0.026153,
+        -0.035656,
+        0.061809,
+        "0.008059 to 0.117151"
+      ],
+      [
+        "tags",
+        "direct",
+        "Competence",
+        -0.00511,
+        -0.035656,
+        0.030546,
+        "-0.025725 to 0.080767"
+      ],
+      [
+        "tags",
+        "direct",
+        "Respect",
+        -0.042176,
+        -0.035656,
+        -0.00652,
+        "-0.061123 to 0.047986"
+      ],
+      [
+        "tags",
+        "direct",
+        "Acceptance",
+        0.038972,
+        -0.035656,
+        0.074628,
+        "0.023837 to 0.127822"
+      ],
+      [
+        "tags",
+        "direct",
+        "Meaning",
+        -0.021731,
+        -0.035656,
+        0.013925,
+        "-0.040425 to 0.067877"
+      ],
+      [
+        "tags",
+        "direct",
+        "Stress",
+        0.000712,
+        -0.035656,
+        0.036368,
+        "-0.020652 to 0.092489"
+      ]
+    ],
+    "size": "24,563 sentences from 2,581 writers.",
+    "source": "Recalled stories, original change-marked sentences and stable self-reported Openness.",
+    "verdict": "descriptive"
+  },
+  "sourceReceiptPin": "43c2197068f847968496c3be0e814df3b236fd6bc70698196997e949aa99cb45",
+  "unit": "TP156-TP139-stories"
+}

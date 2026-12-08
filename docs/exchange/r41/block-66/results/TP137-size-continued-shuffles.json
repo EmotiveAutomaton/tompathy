@@ -1,0 +1,55 @@
+{
+  "aggregate": {
+    "combined": 14,
+    "combinedDraws": 400,
+    "estimate": 0.06151800459176385,
+    "interval": [
+      -0.13890182974067386,
+      0.25490621510881495
+    ],
+    "limit": "Thread sizes are shuffled across threads. The observed comparison and its original interval remain fixed.",
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "original": 10,
+    "parentPin": "297f38a09887b047003f43978ef0574b1bc923c40ab019ae1ad30df7fc958119",
+    "people": 17497,
+    "second": 4,
+    "sourcePin": "db6229b8e48093b645371406f816b9b629141bc8988eb753cdd30e6b64182f27",
+    "texts": 48669
+  },
+  "armPin": "2926b20266ac25d14c78bf84ced03517e1a45290976e79d449e58fb56512b61f",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Observed effect",
+      "95% lower",
+      "95% upper",
+      "First passes / 200",
+      "Further passes / 200",
+      "Combined passes / 400"
+    ],
+    "files": [
+      "scripts/w39_week41_awards.py"
+    ],
+    "headline": "The first batch passed 10/200 times and the second passed 4/200. Across both, 14/400 passed.",
+    "limit": "The registered history margin was .024. The interval for the observed size difference includes zero. Thread sizes are shuffled across threads. The observed comparison and its original interval remain fixed.",
+    "prediction": "Run another 200 permutations for a comparison that passed 10 to 20 of its first 200 shuffles.",
+    "prior": "Tan et al. (2016) found a strong entry-order association in the same forum.",
+    "question": "How often does the thread-size contrast pass after thread sizes are reassigned?",
+    "rows": [
+      [
+        0.06151800459176385,
+        -0.13890182974067386,
+        0.25490621510881495,
+        10,
+        4,
+        14
+      ]
+    ],
+    "size": "17,497 writers and 48,669 texts.",
+    "source": "ConvoKit Winning Arguments, eligible direct replies.",
+    "verdict": "additional shuffle control"
+  },
+  "sourceReceiptPin": "b078ca9ea83895847eead3a7ce38fb20bdfdc374447a0dcedff140e618c52f41",
+  "unit": "TP137-size-continued-shuffles"
+}

@@ -1,0 +1,320 @@
+{
+  "aggregate": {
+    "authors": 852,
+    "limit": "TP80 subtracts each held opening's topic mean fitted on other authors. The original reader-marked event is fixed. Topic-specific writing by a single writer cannot be separated from that writer.",
+    "operatorPin": "c235d8d09746c66fc0ca8a32a5f8ca37ed77cbc30398bcdfe12acd778242b9a6",
+    "parentPin": "abbb2b78c632749986999e9d3c58826f8f083571550953bda239784b0c5d6711",
+    "rows": 207306,
+    "tables": {
+      "FEAR": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 755,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.25317585500549844,
+          "r_hi": 0.31322427293135346,
+          "r_lo": 0.1858343899037696,
+          "repeat_sb": 0.4040547924606919,
+          "sb_hi": 0.47703089165749335,
+          "sb_lo": 0.31342384988320343
+        },
+        "dialVerdict": {
+          "reason": "sb_hi 0.4770 < bar 0.5000",
+          "verdict": "missed"
+        },
+        "pooled": {
+          "d": 0.0010032795844908526,
+          "d_hi": 0.00145968853173863,
+          "d_lo": 0.0005860253419538183
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0006, 0.0015] above zero",
+          "verdict": "met"
+        }
+      },
+      "PRIDE": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 75,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.26441056523421347,
+          "r_hi": 0.3278113387731676,
+          "r_lo": 0.19650035990518178,
+          "repeat_sb": 0.418235298730259,
+          "sb_hi": 0.4937619211416724,
+          "sb_lo": 0.3284585053041751
+        },
+        "dialVerdict": {
+          "reason": "sb_hi 0.4938 < bar 0.5000",
+          "verdict": "missed"
+        },
+        "pooled": {
+          "d": 0.0011272780919123386,
+          "d_hi": 0.0015805782172634013,
+          "d_lo": 0.0006988195255203215
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0007, 0.0016] above zero",
+          "verdict": "met"
+        }
+      },
+      "RAGE": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 848,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.21696772313485488,
+          "r_hi": 0.27981834487478735,
+          "r_lo": 0.15022759573885694,
+          "repeat_sb": 0.3565710396590563,
+          "sb_hi": 0.43727822154661133,
+          "sb_lo": 0.26121368726570526
+        },
+        "dialVerdict": {
+          "reason": "sb_hi 0.4373 < bar 0.5000",
+          "verdict": "missed"
+        },
+        "pooled": {
+          "d": 0.0005686293567051109,
+          "d_hi": 0.0008161911960133944,
+          "d_lo": 0.0003363410875815551
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0003, 0.0008] above zero",
+          "verdict": "met"
+        }
+      },
+      "SADNESS": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 815,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.28544583217798103,
+          "r_hi": 0.34736163454474256,
+          "r_lo": 0.2209125414690524,
+          "repeat_sb": 0.44411958097734705,
+          "sb_hi": 0.5156175233713136,
+          "sb_lo": 0.3618810258157252
+        },
+        "dialVerdict": {
+          "reason": "interval [0.3619, 0.5156] spans bar 0.5000",
+          "verdict": "undecided"
+        },
+        "pooled": {
+          "d": 0.0014735625974766457,
+          "d_hi": 0.002141670074919201,
+          "d_lo": 0.0008385387156554045
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0008, 0.0021] above zero",
+          "verdict": "met"
+        }
+      },
+      "SEEKING": {
+        "counts": {
+          "B": 2000,
+          "K": 1,
+          "dial_pooling": "direct",
+          "median_obs": 171.0,
+          "n_fit": 852,
+          "n_heldout": 852,
+          "n_left_out_repeat": 0,
+          "n_obs": 207306,
+          "n_people": 852,
+          "n_repeat": 852,
+          "n_strata": 0,
+          "n_undefined_share": 74,
+          "sigma": "pooled",
+          "skill": "person_mean",
+          "sst": "test_mean",
+          "strata": false
+        },
+        "dial": {
+          "n": 852,
+          "r": 0.24791897369285343,
+          "r_hi": 0.31048917011267424,
+          "r_lo": 0.17710139059714242,
+          "repeat_sb": 0.39733184432513163,
+          "sb_hi": 0.47385232506115066,
+          "sb_lo": 0.30091102093983435
+        },
+        "dialVerdict": {
+          "reason": "sb_hi 0.4739 < bar 0.5000",
+          "verdict": "missed"
+        },
+        "pooled": {
+          "d": 0.0010638419898620233,
+          "d_hi": 0.0015440846169641914,
+          "d_lo": 0.0005967031523993909
+        },
+        "pooledVerdict": {
+          "reason": "pooled_minus_group_slopes interval [0.0006, 0.0015] above zero",
+          "verdict": "met"
+        }
+      }
+    },
+    "tp80Pin": "088fe4bf748bc79c1ba1ca3572a56d5056636431196047716f7b9ebcbbfa606d"
+  },
+  "armPin": "4b56556291676bf515aedf03bda4b3eb0cd3920ed9be9c549588ba3b70bfcceb",
+  "pacificDate": "2026-12-07",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Channel",
+      "Measure",
+      "Estimate",
+      "95% interval",
+      "Verdict"
+    ],
+    "files": [
+      "scripts/w39_week41_blog_topics.py",
+      "scripts/day_topic.py"
+    ],
+    "headline": "All five pooled slope gains remained above zero. Four stepped-up repeat intervals missed .5 and SADNESS was undecided.",
+    "limit": "TP80 subtracts each held opening's topic mean fitted on other authors. The original reader-marked event is fixed. Topic-specific writing by a single writer cannot be separated from that writer.",
+    "prediction": "Reproduce TP80’s two writer-held topic fits, subtract training topic means and repeat the five original slope fits.",
+    "prior": "Original TP105(b) unadjusted estimates and TP80 trained topic subtraction.",
+    "question": "Do the original channel slope comparisons survive holding 100 topics fixed?",
+    "rows": [
+      [
+        "FEAR",
+        "pooled",
+        0.001003,
+        "0.000586 to 0.001460",
+        "met"
+      ],
+      [
+        "FEAR",
+        "dial",
+        0.404055,
+        "0.313424 to 0.477031",
+        "missed"
+      ],
+      [
+        "PRIDE",
+        "pooled",
+        0.001127,
+        "0.000699 to 0.001581",
+        "met"
+      ],
+      [
+        "PRIDE",
+        "dial",
+        0.418235,
+        "0.328459 to 0.493762",
+        "missed"
+      ],
+      [
+        "RAGE",
+        "pooled",
+        0.000569,
+        "0.000336 to 0.000816",
+        "met"
+      ],
+      [
+        "RAGE",
+        "dial",
+        0.356571,
+        "0.261214 to 0.437278",
+        "missed"
+      ],
+      [
+        "SADNESS",
+        "pooled",
+        0.001474,
+        "0.000839 to 0.002142",
+        "met"
+      ],
+      [
+        "SADNESS",
+        "dial",
+        0.44412,
+        "0.361881 to 0.515618",
+        "undecided"
+      ],
+      [
+        "SEEKING",
+        "pooled",
+        0.001064,
+        "0.000597 to 0.001544",
+        "met"
+      ],
+      [
+        "SEEKING",
+        "dial",
+        0.397332,
+        "0.300911 to 0.473852",
+        "missed"
+      ]
+    ],
+    "size": "207,306 openings from 852 eligible writers. Topic fits retain all 372,842 original opening occurrences.",
+    "source": "Blog Authorship Corpus with Q24 pleasantness minus unpleasantness and original channel heads.",
+    "verdict": "mixed"
+  },
+  "sourceReceiptPin": "5719c6263a1de951faf7a8ff3a2d32f75e99e49625a96fb28187bb2f319ebab2",
+  "unit": "TP128-blog-topics100"
+}
