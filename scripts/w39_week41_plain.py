@@ -868,7 +868,7 @@ def events(week, check):
     }
 
 
-def negotiation_traits(week, check):
+def negotiation_traits(week, check, kind="tags"):
     """Pair the original trait correlations with length predictions on the same role folds."""
     import op_topics_extra as predictors
     import op_trait_need as traits_op
@@ -878,9 +878,11 @@ def negotiation_traits(week, check):
     require_pin(Path(predictors.__file__), control["sha256"])
     if not control["passed"]:
         raise ValueError("Plain prediction operator failed its selftest")
-    parent = week / "cards/TP139-negotiation-tags/result.json"
+    parent = week / "cards" / f"TP139-negotiation-{kind}" / "result.json"
     observed = lane.read(parent)
-    data, who, target, marks, _, _, _, pins = panel_inputs(week, check)
+    data, who, target, marks, _, _, _, pins = panel_inputs(
+        week, check, None if kind == "tags" else kind
+    )
     if any(observed[k] != h for k, h in pins.items()) or observed["void"]:
         raise ValueError("Original trait panel differs or was void")
     check()

@@ -1,0 +1,71 @@
+{
+  "observedPacific": "2026-12-07T21:18:51.967568-08:00",
+  "privateObservationSHA256": "be68338dee1d70a6a86a7797b96a630558e7b1a0428886324504a2465e3bad2e",
+  "lanes": {
+    "workstation_gpu": {
+      "gear": 2,
+      "block": 68,
+      "unit": "G45",
+      "state": "running",
+      "startPacific": "2026-12-07T19:26:59.331599-08:00",
+      "progress": {
+        "at": "2026-12-08T05:18:46.216404+00:00",
+        "residentBytes": 5994383931,
+        "rows": 17061,
+        "total": 53628,
+        "valid": 15884
+      },
+      "deviceLeaseHeld": true,
+      "workerNative": true,
+      "etaPacific": "Tuesday December 8 around 01:18 Pacific if the cumulative pace holds.",
+      "next": [
+        "G46",
+        "G47"
+      ]
+    },
+    "spark_gpu": {
+      "gear": 2,
+      "block": 30,
+      "state": "idle after final eligible GPU job",
+      "unit": null,
+      "ended": "2026-12-07T19:09:55-08:00",
+      "next": []
+    },
+    "spark_cpu": {
+      "block": 74,
+      "state": "idle after all currently bound CPU units completed",
+      "unit": null,
+      "ended": "2026-12-08T03:49:56.902078+00:00",
+      "next": []
+    },
+    "workstation_cpu": {
+      "block": 67,
+      "state": "idle; next currently executable CPU work binds Spark inputs",
+      "unit": null,
+      "ended": "2026-12-07T09:34:45.290254-08:00",
+      "next": []
+    }
+  },
+  "workstationGpuReservationActive": false,
+  "previousReceipt": "75c8be3236c04b9ed92b21fe32aaac368f1d7d47a3310677c8b7d3dfd030fdcc",
+  "completedStudiesSincePreviousReturn": 0,
+  "preparedNegotiationComparisons": {
+    "state": "constructed checks passed; real B and W arms await bound inputs",
+    "arms": [
+      "B",
+      "W"
+    ],
+    "comparisons": [
+      "TP139 primary",
+      "TP159 worry rotations",
+      "TP156 length baseline"
+    ],
+    "queueDraftPins": {
+      "after-G46-negotiation-W.json": "612189b0f382687833e3414260157a4512a120188426c75e355d6d475f2922e3",
+      "after-TP139-negotiation-W-controls.json": "a87471d5fe44fa1ac83267d10746aa1c39e8b23d0e486275112db64599be978f",
+      "after-Q75-negotiation-B.json": "5cb929bd7dba872bd4d2877ef840fbf8d2001d8f5f2fe97fbcaefd55945a665d",
+      "after-TP139-negotiation-B-controls.json": "20e3153d628a1524b0b112a48ed63c7097fccbea945baeb9ca8efa47073bf10b"
+    }
+  },
+  "nextWakePacific": "2026-12-08T03:15:00-08:00"
+}

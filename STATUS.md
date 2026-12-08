@@ -1,6 +1,6 @@
 # ToMpathy status
 
-**TP150 · Monday’s essay table, 19:50 Pacific.** Reader W began G45 at 19:26:59. The workstation verified all 53,628 Q74 replies and opaque IDs and has saved 3,461 answers (3,221 valid). At the observed rate it should finish around 01:28 Pacific Tuesday. Spark GPU’s finite queue ended at 19:09. The CPU queue ran dry at 19:49:56 Pacific after Spark finished the recalled-story comparison. The local CPU lane had finished at 09:34. Next scheduled check 21:15 Pacific. [Card and job inventory](docs/exchange/THEORY_RETURN_2026-12-11.md#gpu-jobs-and-estimated-end-of-listed-work) · [Lane receipts](docs/exchange/r41/block-74/closing-2026-12-07.json)
+**TP150 · Monday’s essay table, 21:18 Pacific.** The CPU queue ran dry at 19:49:56 after the recalled-story comparison. Spark GPU’s finite queue ended at 19:09. Workstation G45 is running in Gear 2 with 17,061 of 53,628 replies saved (15,884 valid). At the cumulative pace it should finish near 01:18 Tuesday Pacific. G46 and G47 follow in order, subject to the block’s six-hour admission window. Next scheduled check 03:15 Tuesday Pacific. [Card and job inventory](docs/exchange/THEORY_RETURN_2026-12-11.md#gpu-jobs-and-estimated-end-of-listed-work) · [Lane receipts](docs/exchange/r41/block-74/checkpoint-2115-2026-12-07.json)
 
 **December 7, 19:17 Pacific.** The workstation GPU reservation was released. Both machines are in Gear 2. The workstation GPU lane awaits the G45 forum-reply input. All 304,346 G35 readings are recorded. [Gear change](docs/exchange/r41/workstation-gear-two-2026-12-07.json)
 

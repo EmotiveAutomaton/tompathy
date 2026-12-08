@@ -58,10 +58,14 @@ def work(week, name, check):
         from w39_week41_plain import event_traits
 
         return event_traits(week, name, check)
-    if name == "TP156-TP139-negotiation-tags":
+    if name in (
+        "TP156-TP139-negotiation-tags",
+        "TP156-TP139-negotiation-B",
+        "TP156-TP139-negotiation-W",
+    ):
         from w39_week41_plain import negotiation_traits
 
-        return negotiation_traits(week, check)
+        return negotiation_traits(week, check, name.rsplit("-", 1)[1])
     if name == "TP156-TP129-partner":
         from w39_week41_plain import partner_liking
 
@@ -174,6 +178,10 @@ def work(week, name, check):
         from w39_week41_negotiation_traits import trait_panel
 
         return trait_panel(week, check)
+    if name in ("TP139-negotiation-B", "TP139-negotiation-W"):
+        from w39_week41_negotiation_traits import trait_panel
+
+        return trait_panel(week, check, reader=name.rsplit("-", 1)[1])
     if name.startswith("TP139-events-"):
         from w39_week41_traits import measure
 
@@ -190,7 +198,11 @@ def work(week, name, check):
         from w39_week41_story_traits import rotations
 
         return rotations(week, name, check)
-    if name.startswith("TP159-TP139-events-") or name == "TP159-TP139-negotiation-tags":
+    if name.startswith("TP159-TP139-events-") or name in (
+        "TP159-TP139-negotiation-tags",
+        "TP159-TP139-negotiation-B",
+        "TP159-TP139-negotiation-W",
+    ):
         from w39_week41_trait_rotations import measure
 
         return measure(week, name, check)

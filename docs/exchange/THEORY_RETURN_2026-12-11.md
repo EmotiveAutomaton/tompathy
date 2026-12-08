@@ -2,7 +2,7 @@
 
 <!-- monday-essay-opener -->
 
-**TP150 · Monday’s essay table, 19:50 Pacific.** Reader W began G45 at 19:26:59. The workstation verified all 53,628 Q74 replies and opaque IDs and has saved 3,461 answers (3,221 valid). At the observed rate it should finish around 01:28 Pacific Tuesday. Spark GPU’s finite queue ended at 19:09. The CPU queue ran dry at 19:49:56 Pacific after Spark finished the recalled-story comparison. The local CPU lane had finished at 09:34. Next scheduled check 21:15 Pacific. [Essay table](ESSAY_TABLE_2026-12-07.md) · [Lane receipts](r41/block-74/closing-2026-12-07.json)
+**TP150 · Monday’s essay table, 21:18 Pacific.** The CPU queue ran dry at 19:49:56 after the recalled-story comparison. Spark GPU’s finite queue ended at 19:09. Workstation G45 is running in Gear 2 with 17,061 of 53,628 replies saved (15,884 valid). At the cumulative pace it should finish near 01:18 Tuesday Pacific. G46 and G47 follow in order, subject to the block’s six-hour admission window. Next scheduled check 03:15 Tuesday Pacific. [Essay table](ESSAY_TABLE_2026-12-07.md) · [Lane receipts](r41/block-74/checkpoint-2115-2026-12-07.json)
 
 | Card | Essay sentence or study question | Verdict | Main estimate, 95% interval and sample | Margin | Shuffles | 200-rotation band | Limit | Nearest in print or parent study | Blind guess (G37) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -222,7 +222,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | Q74, Q75, Q76 | Landed | Forum replies 53,628 (49,491 valid), negotiation turns 11,919 (11,918 valid), additional blog readings 68,477 (all valid). |
 | Q77 | Landed | 391,294 unique talk-page messages, 384,539 valid readings and 6,755 missing. Spark’s finite GPU queue ended Monday at 19:09:55 Pacific. [Coverage](r48/R41-Q77.md) |
 | G37 | Landed | The original blind essay forecasts are on record. |
-| G45 | Running | Workstation Gear 2, native worker and GPU lease verified. Start Monday 19:26:59 Pacific. 3,461 of 53,628 saved at 19:50, 3,221 valid. Early throughput puts completion near Tuesday 01:28 Pacific. Memory waits and later reply lengths can shift this estimate. |
+| G45 | Running | Workstation Gear 2, native worker and GPU lease verified. Start Monday 19:26:59 Pacific. 17,061 of 53,628 saved at 21:18, 15,884 valid. Cumulative throughput puts completion near Tuesday 01:18 Pacific. Memory waits and later reply lengths can shift this estimate. |
 | G46 | Runnable after G45 | Workstation queue position two, 11,919 negotiation turns. Packet estimate 1.1–1.4 hours once started. |
 | G47 | Runnable after G46 | Workstation queue position three. Repeat on the Q77 roster. Packet estimate 36.2–46.9 hours once started, subject to the time lock and block re-arming. |
 | G33, G35 (carried) | Landed | G35 retained all 304,346 original valid readings. [Coverage](r48/R41-G35.md) |
@@ -235,7 +235,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | TP136 | Landed | Blog need histories predict subsequent marks. Calibration missed the threshold for interpreting drift. |
 | TP137 | Landed | Award waits, history, size and reader B need marks filed. The W comparison requires G45. |
 | TP138 | Landed | Forum and talk-page panels, controls and simulations filed. W forum marks depend on G45. |
-| TP139 | Landed in part | Events, recalled stories and negotiation tags filed. B negotiation is blocked on the split source holdings. Spark has Q75 marks. The workstation has the qualifying CaSiNo source, TP129 binding and Q62 vector receipt. Owner approval for G45 covers forum replies only. W awaits G46. |
+| TP139 | Landed in part | Events, recalled stories and negotiation tags filed. B negotiation is blocked on the split source holdings. Spark has Q75 marks. The workstation has the qualifying CaSiNo source, TP129 binding and Q62 vector receipt. Owner approval for G45 covers forum replies only. W awaits G46. The source-bound B and W analyses, worry rotation controls and length comparisons are ready for their inputs. Constructed checks covered both reader formats and rejected a changed text binding. |
 | TP140 | Landed | All four negotiation tables filed. |
 | TP141 | Landed | All seven primary source families reported with their original controls. |
 | TP142 | Landed | Standing agreement missed. Expansion closed. |

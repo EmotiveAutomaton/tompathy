@@ -127,7 +127,9 @@ def measure(week, name, check):
     if source == "negotiation":
         from w39_week41_negotiation_traits import panel_inputs
 
-        data, who, traits, marks, worry, ww, wb, pins = panel_inputs(week, check)
+        data, who, traits, marks, worry, ww, wb, pins = panel_inputs(
+            week, check, None if kind == "tags" else kind
+        )
         if any(summary.get(key) != value for key, value in pins.items()):
             raise ValueError("Negotiation control and parent input bindings differ")
         x, tag_vectors = data["x"], data["needX"]

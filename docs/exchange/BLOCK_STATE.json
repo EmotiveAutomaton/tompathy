@@ -18,8 +18,8 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-74/closing-2026-12-07.json",
-    "sparkCpuAudit": "docs/exchange/r41/block-74/closing-2026-12-07.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-74/checkpoint-2115-2026-12-07.json",
+    "sparkCpuAudit": "docs/exchange/r41/block-74/checkpoint-2115-2026-12-07.json",
     "currentLanes": {
       "workstation_gpu": {
         "gear": 2,
@@ -28,15 +28,15 @@
         "state": "running",
         "startPacific": "2026-12-07T19:26:59.331599-08:00",
         "progress": {
-          "at": "2026-12-08T03:50:19.891284+00:00",
+          "at": "2026-12-08T05:18:46.216404+00:00",
           "residentBytes": 5994383931,
-          "rows": 3461,
+          "rows": 17061,
           "total": 53628,
-          "valid": 3221
+          "valid": 15884
         },
         "deviceLeaseHeld": true,
         "workerNative": true,
-        "etaPacific": "Tuesday December 8 around 01:28 Pacific at the cumulative measured rate; length and memory waits can shift the finish.",
+        "etaPacific": "Tuesday December 8 around 01:18 Pacific if the cumulative pace holds.",
         "next": [
           "G46",
           "G47"
@@ -581,7 +581,7 @@
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-07T21:15:00-08:00",
+    "nextWakePacific": "2026-12-08T03:15:00-08:00",
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",
@@ -601,9 +601,9 @@
       "requiresOwnerRelease": false,
       "audit": "docs/exchange/r41/workstation-gear-two-2026-12-07.json"
     },
-    "latestGpuAudit": "docs/exchange/r41/block-74/closing-2026-12-07.json",
+    "latestGpuAudit": "docs/exchange/r41/block-74/checkpoint-2115-2026-12-07.json",
     "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md",
-    "checkpointWrittenUTC": "2026-12-08T03:50:19.891284+00:00"
+    "checkpointWrittenUTC": "2026-12-08T05:18:51.967568+00:00"
   },
   "round40": {
     "registration": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
