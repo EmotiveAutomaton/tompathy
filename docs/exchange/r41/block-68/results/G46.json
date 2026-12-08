@@ -1,0 +1,84 @@
+{
+  "aggregate": {
+    "activeSeconds": 4270.2772528951755,
+    "combinedRowsPin": "63666e6518d436f551d695d5bed6039b3f03f6c9730ecc4e6a68c0f36f6c7d9b",
+    "counts": {
+      "acceptance": 383,
+      "body": 7645,
+      "competence": 199,
+      "meaning": 5,
+      "money": 846,
+      "none": 2703,
+      "respect": 124,
+      "romance": 14
+    },
+    "ended": "2026-12-08T10:18:01.223509+00:00",
+    "missing": 0,
+    "pairedInputPin": "9004e0c39c8f859c11aa7196a4a96be34fef5442142e941cd9564eb3db98253e",
+    "readerProtocolPin": "be2078e60ed6ec3e091c303636fe6543d0d81ccbc3b320590aa747344740a39b",
+    "readerRowsPin": "8b571a782a08a30e818ac535af9b65f3875f1975f005eb7cc2de2c2b4d548a5b",
+    "rows": 11919,
+    "started": "2026-12-08T09:05:43.160260+00:00",
+    "valid": 11919
+  },
+  "armPin": "fe422854cd7d1066cb2871e5418a9e298d104338e9f4a09c57f3ae19db7c1626",
+  "pacificDate": "2026-12-08",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Mark",
+      "Count"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "11,919 valid readings from 11,919 rows.",
+    "limit": "These are coverage counts. Paired agreement requires both readers’ codes for the same row.",
+    "prediction": "Count all original rows, including missing answers.",
+    "prior": "The Q75 source receipt binds the identical text and row order.",
+    "question": "How many negotiation turns received a valid need reading from reader W?",
+    "rows": [
+      [
+        "acceptance",
+        383
+      ],
+      [
+        "body",
+        7645
+      ],
+      [
+        "competence",
+        199
+      ],
+      [
+        "meaning",
+        5
+      ],
+      [
+        "money",
+        846
+      ],
+      [
+        "none",
+        2703
+      ],
+      [
+        "respect",
+        124
+      ],
+      [
+        "romance",
+        14
+      ],
+      [
+        "missing",
+        0
+      ]
+    ],
+    "size": "11,919 matched negotiation turns.",
+    "source": "Ordinary turns in the released CaSiNo dialogues.",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "9e5b6a373df398b9c8f1f6909e849915bb3f903863cf28b0320eae79a7adfa6c",
+  "unit": "G46"
+}

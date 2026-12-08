@@ -1,0 +1,84 @@
+{
+  "aggregate": {
+    "activeSeconds": 19977.252397191827,
+    "combinedRowsPin": "6289e7d35ec31fcf6bfa96b46a8ddbe29e76097175300d573057f827fe836254",
+    "counts": {
+      "acceptance": 2315,
+      "body": 8739,
+      "competence": 6479,
+      "meaning": 5750,
+      "money": 4862,
+      "none": 10114,
+      "respect": 10398,
+      "romance": 834
+    },
+    "ended": "2026-12-08T09:05:43.133127+00:00",
+    "missing": 4137,
+    "pairedInputPin": "fd3d194a7a12a075f6b9fca01396582411fb58087c8c1a7fbc6b8db3362725bd",
+    "readerProtocolPin": "4cf8fbdd8ae20eab99a7b23539769dbe05232ef6a65026b365e99edbfb2ef95d",
+    "readerRowsPin": "1ec132dc3a93cef36346c6539978babf5d1a775630477359a65679ba0e35f5d3",
+    "rows": 53628,
+    "started": "2026-12-08T03:26:59.331599+00:00",
+    "valid": 49491
+  },
+  "armPin": "fe422854cd7d1066cb2871e5418a9e298d104338e9f4a09c57f3ae19db7c1626",
+  "pacificDate": "2026-12-08",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Mark",
+      "Count"
+    ],
+    "files": [
+      "scripts/w39_week41_gpu.py"
+    ],
+    "headline": "49,491 valid readings from 53,628 rows.",
+    "limit": "These are coverage counts. Paired agreement requires both readers’ codes for the same row.",
+    "prediction": "Count all original rows, including missing answers.",
+    "prior": "The Q74 source receipt binds the identical text and row order.",
+    "question": "How many forum replies received a valid need reading from reader W?",
+    "rows": [
+      [
+        "acceptance",
+        2315
+      ],
+      [
+        "body",
+        8739
+      ],
+      [
+        "competence",
+        6479
+      ],
+      [
+        "meaning",
+        5750
+      ],
+      [
+        "money",
+        4862
+      ],
+      [
+        "none",
+        10114
+      ],
+      [
+        "respect",
+        10398
+      ],
+      [
+        "romance",
+        834
+      ],
+      [
+        "missing",
+        4137
+      ]
+    ],
+    "size": "53,628 matched forum replies.",
+    "source": "Public Winning Arguments direct forum replies.",
+    "verdict": "panel complete"
+  },
+  "sourceReceiptPin": "ed313cba30de3f629322e46e37b3e881a89c335594417ec71c9b6bd709d7bfeb",
+  "unit": "G45"
+}

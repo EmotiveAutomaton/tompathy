@@ -1,0 +1,131 @@
+{
+  "atUTC": "2026-12-08T11:32:19.144374+00:00",
+  "currentLanes": {
+    "workstation_gpu": {
+      "gear": 2,
+      "block": 68,
+      "state": "running",
+      "unit": "G47",
+      "startPacific": "2026-12-08T02:18:01.235191-08:00",
+      "workerNative": true,
+      "deviceLeaseHeld": true,
+      "progress": {
+        "at": "2026-12-08T11:32:12.303353+00:00",
+        "residentBytes": 5994383931,
+        "rows": 11701,
+        "total": 391294,
+        "valid": 11637
+      },
+      "etaPacific": "Wed Dec 09 19:38 Pacific if cumulative throughput holds",
+      "next": []
+    },
+    "spark_gpu": {
+      "gear": 2,
+      "block": 30,
+      "state": "idle after final eligible GPU job",
+      "unit": null,
+      "ended": "2026-12-07T19:09:55-08:00",
+      "next": []
+    },
+    "spark_cpu": {
+      "block": 74,
+      "state": "idle after all currently bound CPU units completed",
+      "unit": null,
+      "ended": "2026-12-07T19:49:56.902078-08:00",
+      "next": []
+    },
+    "workstation_cpu": {
+      "block": 76,
+      "unit": "TP159-TP139-negotiation-W",
+      "state": "running",
+      "countedLeaseHeld": true,
+      "verifiedDraws": 21,
+      "totalDraws": 200,
+      "startPacific": "2026-12-08T03:26:40-08:00",
+      "next": []
+    }
+  },
+  "landed": {
+    "G45": {
+      "path": "docs/exchange/r41/block-68/results/G45.json",
+      "sourceReceiptPin": "ed313cba30de3f629322e46e37b3e881a89c335594417ec71c9b6bd709d7bfeb",
+      "sha256": "beccb59cbf6b782cb0b3aefd9bb220c04e739761d13e7d154fc6211bf51a4582"
+    },
+    "G46": {
+      "path": "docs/exchange/r41/block-68/results/G46.json",
+      "sourceReceiptPin": "9e5b6a373df398b9c8f1f6909e849915bb3f903863cf28b0320eae79a7adfa6c",
+      "sha256": "43a158cc9d29d5b8079ae3637bcdad69944b4396d58414a62b03125f1e250b66"
+    },
+    "TP139-negotiation-W": {
+      "path": "docs/exchange/r41/block-75/results/TP139-negotiation-W.json",
+      "sourceReceiptPin": "0eb77151983bd70fa3baa4240deaf982d6b6c7c4bbcf8ad5d7d85ed3d7eb2e07",
+      "sha256": "73140985a3dbaf92589b6e995571514031f238690b44f02c5a7ecc2bd30bfab8"
+    }
+  },
+  "results": {
+    "G45": {
+      "started": "2026-12-08T03:26:59.331599+00:00",
+      "ended": "2026-12-08T09:05:43.133127+00:00",
+      "rows": 53628,
+      "valid": 49491,
+      "missing": 4137,
+      "combinedRowsPin": "6289e7d35ec31fcf6bfa96b46a8ddbe29e76097175300d573057f827fe836254",
+      "readerProtocolPin": "4cf8fbdd8ae20eab99a7b23539769dbe05232ef6a65026b365e99edbfb2ef95d"
+    },
+    "G46": {
+      "started": "2026-12-08T09:05:43.160260+00:00",
+      "ended": "2026-12-08T10:18:01.223509+00:00",
+      "rows": 11919,
+      "valid": 11919,
+      "missing": 0,
+      "combinedRowsPin": "63666e6518d436f551d695d5bed6039b3f03f6c9730ecc4e6a68c0f36f6c7d9b",
+      "readerProtocolPin": "be2078e60ed6ec3e091c303636fe6543d0d81ccbc3b320590aa747344740a39b"
+    },
+    "TP139-negotiation-W": {
+      "direct": {
+        "contrast_all": -0.015934251222731233,
+        "contrast_all_lo": -0.042288414805942365,
+        "contrast_all_hi": -0.0029668406625865894,
+        "diagonalMargin": 0.0596,
+        "n": [
+          2059,
+          2059,
+          2059,
+          2059,
+          2059
+        ]
+      },
+      "topic": {
+        "contrast_all": -0.035552458599131344,
+        "contrast_all_lo": -0.061242623625234784,
+        "contrast_all_hi": -0.02044791940261959,
+        "diagonalMargin": 0.0341,
+        "n": [
+          2060,
+          2060,
+          2060,
+          2060,
+          2060
+        ]
+      }
+    }
+  },
+  "engineering": {
+    "originalStatus": "failed",
+    "originalLogPin": "c9445576c2f943a8b4cc830d45d733cbe6d5e03280cd5fb915172134d083f1b3",
+    "exactCountedRelease": true,
+    "nativeExited": true,
+    "attempt": 1,
+    "sourceCodePin": "8cf29f4aff1f2ed4a699c699ffcb9dffa2238794b29ca5a340ce680b94a9b1cc",
+    "unit": "TP156-TP139-negotiation-W",
+    "cause": "At least one original paired bootstrap difference was undefined. The first attempt produced no study table.",
+    "repairedScriptPin": "138a9ad33e9cd5a709d0f0010a1b6b299de719b3260db3552942bcf2068eb6de",
+    "rule": "Report finite and undefined counts out of the original 2,000 draws. Withhold any interval with an undefined draw. An infinite difference remains an error.",
+    "next": "One retry prepared after the block 76 dispatcher exits.",
+    "inputsPin": "e39c93981926d3c2e3c4fbf058b79cf96a9c1e91c5135c41de812a6762aec9de"
+  },
+  "rotationParentPin": "0eb77151983bd70fa3baa4240deaf982d6b6c7c4bbcf8ad5d7d85ed3d7eb2e07",
+  "preservedG35Readings": 304346,
+  "agreement": "Paired forum and turn panels await separate code-only transfer decisions.",
+  "nextWakePacific": "2026-12-08T09:15:00-08:00"
+}

@@ -6,6 +6,10 @@ import word_table_lane as lane
 def work(week, name, check):
     out = week / "cards" / name
     out.mkdir(exist_ok=True, parents=True)
+    if name in ("TP154-forum-need-agreement", "TP154-turns-need-agreement"):
+        from w39_week41_paired_needs import measure
+
+        return measure(week, name.split("-")[1], check)
     if name == "TP156-TP139-stories":
         from w39_week41_plain import story_trait_comparisons
 

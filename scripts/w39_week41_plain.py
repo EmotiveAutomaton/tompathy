@@ -901,7 +901,9 @@ def negotiation_traits(week, check, kind="tags"):
     plain, turn_pin = negotiation_lengths(week, who)
     if len(target) != 2060:
         raise ValueError("Unexpected dialogue-role census")
-    rows = trait_comparisons(plain, who, target, source, observed, check)
+    rows = trait_comparisons(
+        plain, who, target, source, observed, check, report_undefined=kind in ("B", "W")
+    )
     return {
         "parentPin": lane.pin(parent),
         "turnPin": turn_pin,
@@ -917,7 +919,28 @@ def negotiation_traits(week, check, kind="tags"):
     }
 
 
-def trait_comparisons(plain, who, target, source, observed, check):
+def paired_interval(delta, report_undefined=False):
+    """Keep all original draws. An undefined draw withholds the complete-draw interval."""
+    finite = np.isfinite(delta)
+    if np.isinf(delta).any():
+        raise ValueError("Infinite paired bootstrap difference")
+    if not finite.all() and not report_undefined:
+        raise ValueError("Missing paired bootstrap predictions")
+    result = {
+        "interval": np.quantile(delta, [0.025, 0.975]).tolist()
+        if finite.all()
+        else None
+    }
+    if report_undefined:
+        result.update(
+            finiteDraws=int(finite.sum()), undefinedDraws=int((~finite).sum())
+        )
+    return result
+
+
+def trait_comparisons(
+    plain, who, target, source, observed, check, *, report_undefined=False
+):
     import op_topics_extra as predictors
 
     n = len(target)
@@ -957,8 +980,6 @@ def trait_comparisons(plain, who, target, source, observed, check):
                 ):
                     raise ValueError("Original trait correlation did not reproduce")
                 delta = predictors._boot_spear(x, truth, counts[:, keep]) - base
-                if not np.isfinite(delta).all():
-                    raise ValueError("Missing paired bootstrap predictions")
                 rows.append(
                     {
                         "route": route,
@@ -967,7 +988,7 @@ def trait_comparisons(plain, who, target, source, observed, check):
                         "reading": float(r),
                         "plain": float(simple),
                         "gain": float(r - simple),
-                        "interval": np.quantile(delta, [0.025, 0.975]).tolist(),
+                        **paired_interval(delta, report_undefined),
                     }
                 )
     return rows

@@ -18,29 +18,26 @@
       "WEEK/bundle40/ops",
       "WEEK/bundle/ops"
     ],
-    "nativeLaneAudit": "docs/exchange/r41/block-74/checkpoint-2115-2026-12-07.json",
+    "nativeLaneAudit": "docs/exchange/r41/block-76/checkpoint-0315-2026-12-08.json",
     "sparkCpuAudit": "docs/exchange/r41/block-74/checkpoint-2115-2026-12-07.json",
     "currentLanes": {
       "workstation_gpu": {
         "gear": 2,
         "block": 68,
-        "unit": "G45",
         "state": "running",
-        "startPacific": "2026-12-07T19:26:59.331599-08:00",
-        "progress": {
-          "at": "2026-12-08T05:18:46.216404+00:00",
-          "residentBytes": 5994383931,
-          "rows": 17061,
-          "total": 53628,
-          "valid": 15884
-        },
-        "deviceLeaseHeld": true,
+        "unit": "G47",
+        "startPacific": "2026-12-08T02:18:01.235191-08:00",
         "workerNative": true,
-        "etaPacific": "Tuesday December 8 around 01:18 Pacific if the cumulative pace holds.",
-        "next": [
-          "G46",
-          "G47"
-        ]
+        "deviceLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-08T11:32:12.303353+00:00",
+          "residentBytes": 5994383931,
+          "rows": 11701,
+          "total": 391294,
+          "valid": 11637
+        },
+        "etaPacific": "Wed Dec 09 19:38 Pacific if cumulative throughput holds",
+        "next": []
       },
       "spark_gpu": {
         "gear": 2,
@@ -54,14 +51,17 @@
         "block": 74,
         "state": "idle after all currently bound CPU units completed",
         "unit": null,
-        "ended": "2026-12-08T03:49:56.902078+00:00",
+        "ended": "2026-12-07T19:49:56.902078-08:00",
         "next": []
       },
       "workstation_cpu": {
-        "block": 67,
-        "state": "idle; next currently executable CPU work binds Spark inputs",
-        "unit": null,
-        "ended": "2026-12-07T09:34:45.290254-08:00",
+        "block": 76,
+        "unit": "TP159-TP139-negotiation-W",
+        "state": "running",
+        "countedLeaseHeld": true,
+        "verifiedDraws": 21,
+        "totalDraws": 200,
+        "startPacific": "2026-12-08T03:26:40-08:00",
         "next": []
       }
     },
@@ -577,11 +577,25 @@
         "queues": {
           "spark_cpu": "ef14a39aa92374be554264b2eac4aac9c6977e2f1237e984081774b31f986a1e"
         }
+      },
+      "block-75": {
+        "path": "docs/exchange/r41/block-75/armed.json",
+        "sha256": "19245a78bf901f739112bf59bd6b1535affbe139d9a3fd76607e44019c3ce15d",
+        "queues": {
+          "workstation_cpu": "5e3c33734dd9b55959c7f19970fe3725af2d6fb4bab71dd9383bed8b88fe689d"
+        }
+      },
+      "block-76": {
+        "path": "docs/exchange/r41/block-76/armed.json",
+        "sha256": "dffb2a27aff9d7a0df22fa1879e88677991d54e5ce9b05696e2e20d3224a15c0",
+        "queues": {
+          "workstation_cpu": "94c8926024071a7bf0e8531295f4c1b9bb908caa474d29d84313947c30c6171f"
+        }
       }
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-08T03:15:00-08:00",
+    "nextWakePacific": "2026-12-08T09:15:00-08:00",
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",
@@ -601,9 +615,9 @@
       "requiresOwnerRelease": false,
       "audit": "docs/exchange/r41/workstation-gear-two-2026-12-07.json"
     },
-    "latestGpuAudit": "docs/exchange/r41/block-74/checkpoint-2115-2026-12-07.json",
+    "latestGpuAudit": "docs/exchange/r41/block-76/checkpoint-0315-2026-12-08.json",
     "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md",
-    "checkpointWrittenUTC": "2026-12-08T05:18:51.967568+00:00"
+    "checkpointWrittenUTC": "2026-12-08T11:32:19.144374+00:00"
   },
   "round40": {
     "registration": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
