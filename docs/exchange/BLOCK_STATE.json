@@ -1,6 +1,6 @@
 {
-  "currentRound": "R41",
-  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-11.md",
+  "currentRound": "R42",
+  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-18.md",
   "round41": {
     "registration": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
     "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-05.md",
@@ -5003,5 +5003,81 @@
     "Read the afternoon review. Q24b had 123,681 of 131,703 continuation rows. On completion verify the original native worker and dispatcher release and the ordered results against their frozen roster. Account separately for the earlier complete-author prefix, the saved partial author and the new continuation; report only verified totals. If it is still running, preserve it. G26 and the other completed work are already among 218 filed reports.",
     "The four Block 12 drafts await committed registration and current admission. Compare the final queues and snapshots to the preparation receipt, accounting for snapshot location. Spark CPU has the CoSoWELL social atlas, G27 prefix preparation and two source-specific length sensitivity checks. The CPU transfer, fetch and handoff run serially on the workstation; let that handoff start G27 exactly once. Launch Q46 only after the Q24b worker and original Spark GPU dispatcher have exited and their leases are verified free. If conditions or order change, re-rank pending work under section 6.",
     "Keep one six-hour scheduler entry. Set the final pre-close wake for Friday 03:00 Pacific and file the closing table by 04:00. Retain the Saturday 08:00 Pacific machine cutoff."
-  ]
+  ],
+  "round42": {
+    "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+    "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-09.md",
+    "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+    "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+    "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
+    "endUnix": 1797868800,
+    "firstWakePacific": "2026-12-10T05:11:37-08:00",
+    "nextCheckPacific": "2026-12-10T11:15:00-08:00",
+    "registrationArms": {
+      "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
+      "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
+      "block-03": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
+      "block-04": "13f98a68ad0a87f623ceb25da5a14e5bc8e5219f027fbf8ade248fbf55b0f552"
+    },
+    "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
+    "fullReplay": "running on Spark",
+    "progressAtReceipt": {
+      "spark": {
+        "progress": {
+          "at": "2026-12-10T14:10:00.387016+00:00",
+          "residentBytes": 21392869292,
+          "rows": 1401,
+          "total": 8536,
+          "valid": 1396
+        },
+        "started": "2026-12-10T13:38:22.183505+00:00"
+      },
+      "workstation": {
+        "progress": {
+          "at": "2026-12-10T14:09:37.775548+00:00",
+          "residentBytes": 5994383931,
+          "rows": 1401,
+          "total": 2779,
+          "valid": 1391
+        },
+        "started": "2026-12-10T13:38:26.469455+00:00"
+      }
+    },
+    "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
+    "calibrationCensus": {
+      "waves-events": [
+        606,
+        511
+      ],
+      "support": [
+        1104,
+        1104
+      ],
+      "events": [
+        6600,
+        2379
+      ]
+    },
+    "nextPriority": "At 11:15 safely park the active Spark appraisal at its durable prefix and run Q84; resume the appraisal afterward. G59 awaits a verified local source. Preserve the independent R41 TP150 closing wake.",
+    "workstationCPU": "TP163-cal running, followed by TP161-writer, TP161-text, TP161-apart and TP161-plain",
+    "gate": {
+      "opened": [
+        "finished"
+      ],
+      "warm": false,
+      "report": "docs/exchange/r48/R42-TP162-gate.md"
+    },
+    "reports": [
+      "G48",
+      "Q78",
+      "Q86",
+      "TP139-negotiation-B",
+      "TP147-paired",
+      "TP154-forum-need-agreement",
+      "TP154-turns-need-agreement",
+      "TP156-TP139-negotiation-W",
+      "TP162-gate",
+      "TP167-selftests"
+    ]
+  }
 }

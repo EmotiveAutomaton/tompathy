@@ -1,0 +1,118 @@
+{
+  "unit": "TP167-selftests",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
+  "sourceReceiptPin": "a6bbc4059957a5830fc437fe8a88e5ece36aca75da25e463bd9a4b17fcefccbf",
+  "aggregate": {
+    "Spark": {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.12.3, numpy 2.5.5, scipy 1.18.1",
+        "op_blocks.py: selftest ok",
+        "op_lead.py: selftest ok",
+        "op_rater.py: selftest ok"
+      ],
+      "mode": "--selftests",
+      "operators": {
+        "blocks": {
+          "passed": true,
+          "sha256": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+        },
+        "lead": {
+          "passed": true,
+          "sha256": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+        },
+        "rater": {
+          "passed": true,
+          "sha256": "19c4f27259ce2c203fbf924f4e10a86fd2b9abbcce891dd8d48d254b25fab822"
+        }
+      },
+      "seconds": 21.134822548134252
+    },
+    "Workstation": {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.13.2, numpy 2.5.4, scipy 1.18.1",
+        "op_blocks.py: selftest ok",
+        "op_lead.py: selftest ok",
+        "op_rater.py: selftest ok"
+      ],
+      "mode": "--selftests",
+      "operators": {
+        "blocks": {
+          "passed": true,
+          "sha256": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+        },
+        "lead": {
+          "passed": true,
+          "sha256": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+        },
+        "rater": {
+          "passed": true,
+          "sha256": "19c4f27259ce2c203fbf924f4e10a86fd2b9abbcce891dd8d48d254b25fab822"
+        }
+      },
+      "seconds": 25.62200590001885
+    }
+  },
+  "sheet": {
+    "question": "Do the three supplied operators pass their constructed selftests on both hosts?",
+    "prediction": "A failing selftest holds only the studies that require its operator.",
+    "source": "The supplied Round 42 operator files and replay driver, unpacked independently on both hosts.",
+    "size": "Three operators on each of two machines. No human observations.",
+    "columns": [
+      "Operator",
+      "Host",
+      "Selftest",
+      "Operator SHA-256"
+    ],
+    "rows": [
+      [
+        "blocks",
+        "Spark",
+        "passed",
+        "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+      ],
+      [
+        "lead",
+        "Spark",
+        "passed",
+        "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+      ],
+      [
+        "rater",
+        "Spark",
+        "passed",
+        "19c4f27259ce2c203fbf924f4e10a86fd2b9abbcce891dd8d48d254b25fab822"
+      ],
+      [
+        "blocks",
+        "Workstation",
+        "passed",
+        "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+      ],
+      [
+        "lead",
+        "Workstation",
+        "passed",
+        "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+      ],
+      [
+        "rater",
+        "Workstation",
+        "passed",
+        "19c4f27259ce2c203fbf924f4e10a86fd2b9abbcce891dd8d48d254b25fab822"
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "All six checks passed. The full replay is a separate run.",
+    "limit": "Selftests check the implementation on constructed inputs. They provide no evidence about a human study outcome.",
+    "prior": "The supplied Round 42 preflight tables are the reference for the separate full replay.",
+    "files": [
+      "scripts/w39_week42.py"
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "unit": "TP154-turns-need-agreement",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
+  "sourceReceiptPin": "00d7f1aec41e991a0d4a0690df3a930512a90960d3e196fd7b031cbb1056276b",
+  "aggregate": {
+    "bothMissing": 0,
+    "bothValid": 11918,
+    "change": {
+      "BbyW": [
+        [
+          805,
+          622,
+          137
+        ],
+        [
+          77,
+          5425,
+          380
+        ],
+        [
+          104,
+          1744,
+          2624
+        ]
+      ],
+      "kappa": 0.5470700902911494,
+      "labels": [
+        "loss",
+        "gain",
+        "neither"
+      ],
+      "paired": 11918
+    },
+    "limit": "Agreement on common valid rows describes the two readers. Human accuracy requires an external answer key.",
+    "need": {
+      "BbyW": [
+        [
+          167,
+          8,
+          17,
+          0,
+          377,
+          1,
+          119,
+          208
+        ],
+        [
+          4,
+          85,
+          10,
+          0,
+          16,
+          0,
+          15,
+          100
+        ],
+        [
+          2,
+          4,
+          207,
+          0,
+          44,
+          0,
+          4,
+          38
+        ],
+        [
+          2,
+          0,
+          5,
+          4,
+          9,
+          0,
+          0,
+          4
+        ],
+        [
+          2,
+          1,
+          35,
+          0,
+          6200,
+          1,
+          142,
+          21
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          6,
+          0,
+          1
+        ],
+        [
+          2,
+          5,
+          5,
+          0,
+          382,
+          2,
+          484,
+          110
+        ],
+        [
+          20,
+          21,
+          104,
+          1,
+          616,
+          4,
+          82,
+          2220
+        ]
+      ],
+      "kappa": 0.6373864855320827,
+      "labels": [
+        "competence",
+        "respect",
+        "acceptance",
+        "meaning",
+        "body",
+        "romance",
+        "money",
+        "none"
+      ],
+      "paired": 11918
+    },
+    "onlyBValid": 0,
+    "onlyWValid": 1,
+    "readerB": "f86cadfb5b595a9ee2663d30587d9d7758ef2b3dbd0411e46c87313f1269abdf",
+    "readerW": "9e5b6a373df398b9c8f1f6909e849915bb3f903863cf28b0320eae79a7adfa6c",
+    "rows": 11919
+  },
+  "sheet": {
+    "question": "Do both readers assign the same needs and changes to negotiation turns?",
+    "prediction": "Describe chance-corrected agreement on need and direction of change separately.",
+    "source": "CaSiNo ordinary turns. Q75 and G46 answer codes in matching chronological order.",
+    "size": "11,919 turns from 1,030 dialogues, with 11,918 valid answers in common. One turn had only W’s answer.",
+    "columns": [
+      "Field",
+      "Paired turns",
+      "Same label",
+      "Cohen κ"
+    ],
+    "rows": [
+      [
+        "need",
+        11918,
+        9373,
+        0.6373864855320827
+      ],
+      [
+        "change",
+        11918,
+        8854,
+        0.5470700902911494
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Reader agreement was κ .6374 for needs and .5471 for changes.",
+    "limit": "Agreement on common valid rows describes the two readers. Human accuracy requires an external answer key.",
+    "prior": "Chawla et al. (2021) describe the CaSiNo negotiation data. Cohen (1960) defines the chance-corrected coefficient.",
+    "files": [
+      "scripts/w39_week41_paired_needs.py"
+    ]
+  },
+  "carriedFrom": "R41"
+}

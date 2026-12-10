@@ -1,0 +1,176 @@
+{
+  "block": 3,
+  "code": {
+    "code.json": "0bf6528a42114caae60b47e7642f19358a9d5e6c97b0b3d4e51bb76f455d2120",
+    "scripts/w39_blog_prefix.py": "a4dd3a7dbf3730e5efa0dbb1b7130ece0984139fb235825e686994f75d10520f",
+    "scripts/w39_cpu.py": "599f3b6d7765ed904b07c25be1c18518ff7e263d6fc12f796845a4cd0e783e61",
+    "scripts/w39_lock.py": "1f47f2030a6f5cb496d49aa706b76617dcbec63c24d20b2852927e470ce4897c",
+    "scripts/w39_runner.py": "39e20654ff50b8716240bb174b59ab094ec4d4a8ca607fd5b8a611ff9d612654",
+    "scripts/w39_week42.py": "869daeb479460810e3cbab37337aec1a2982411ae3082d4fea54116ed79716aa",
+    "scripts/w39_week42_block.py": "4167e62b5abf9dee08332f95c7e5574ce5e5306ba38f2d5b2288f30c2a2f320a",
+    "scripts/w39_week42_cards.py": "02e0fd923f82fa7ae2213346c7e8f08d3e2260402e82c338daa98a9bb8f375d1",
+    "scripts/w39_week42_delivery.py": "7623d660b6c5471b0babb2d692b4f83356b14530abbfae8b890d99d3ec7c9b8a",
+    "scripts/w39_week42_gpu.py": "2934f0de4e0597f213db510ca486625f387c6472938096c53f680e089f64e9f7",
+    "scripts/w39_week42_rosters.py": "07085c4a0202db9e63fd66f6d350b5c96b2ea6b88670c0a3d5540630aae549e7",
+    "scripts/w39_week42_transfer.py": "ccdaf85cdd27ee2ce96620b5719f98e46f4cffed985fb201a7e197baf9193a4c"
+  },
+  "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-4203-workstation-81e03adc32924408",
+  "deadline_unix": 1797868800,
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-4203-workstation-81e03adc32924408/scripts;E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-4203-workstation-81e03adc32924408/engine",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "workstation_cpu",
+  "state_dir": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/blocks/03/workstation_cpu",
+  "units": [
+    {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "card42",
+        "TP162-gate"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-4203-workstation-81e03adc32924408",
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/cards/TP162-gate/result.json"
+      ],
+      "filler": false,
+      "id": "TP162-gate",
+      "inputPins": {
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/G48/codes.jsonl": "df5ea7367677de154ad5e7f04c203bba476ce9407a52f74e97bba5270e117a17",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/G48/manifest.json": "de266ebf39d8f77d086c1da5474ad8becf1e522fecf1283635918e5d596d7a87",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/Q78/codes.jsonl": "e1b3ce8787c77388f3a31168f1825600f0a70cf33bb6db78a0a9b6d406ab7c38",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/Q78/manifest.json": "f68d2c79066186d436c7dc79280b25389c64b81decf5eac1a004b15117e686aa"
+      },
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/Q78/manifest.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/Q78/codes.jsonl",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/G48/manifest.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week42/inputs/pilot/G48/codes.jsonl"
+      ],
+      "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+      "report": "docs/exchange/r48/R42-TP162-gate.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "599f3b6d7765ed904b07c25be1c18518ff7e263d6fc12f796845a4cd0e783e61"
+    },
+    {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "card41",
+        "TP154-turns-need-agreement"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-4203-workstation-81e03adc32924408",
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/cards/TP154-turns-need-agreement/result.json"
+      ],
+      "filler": false,
+      "id": "TP166-TP154-negotiation",
+      "inputPins": {
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G46/done.json": "9e5b6a373df398b9c8f1f6909e849915bb3f903863cf28b0320eae79a7adfa6c",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/codes.bin": "335fa52fa1f24a9a2dd40990f8f48c37778281ac98e2318b2a3c44eb066c0624",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/delivery.json": "29365c07df8c02c07e126c05cc358fd595f16d75703fbc03c44336a09280a918",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/manifest.json": "3d4e1a43da408070df5332849e1f8d1d0b40a0d3c4639e2fdcd62bc8f74e48f7"
+      },
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G46/done.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/manifest.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/codes.bin",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/delivery.json"
+      ],
+      "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+      "report": "docs/exchange/r48/R41-TP154-turns-need-agreement.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "599f3b6d7765ed904b07c25be1c18518ff7e263d6fc12f796845a4cd0e783e61"
+    },
+    {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "card41",
+        "TP147-paired"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-4203-workstation-81e03adc32924408",
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/cards/TP147-paired/result.json"
+      ],
+      "filler": false,
+      "id": "TP166-TP147-blogs",
+      "inputPins": {
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/blog-order.jsonl.gz": "e11fd8c64bc579495271a3d7096fa26a5ed53ed56ab931a5b275e60e3f531785",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G24/done.json": "33eb8eadec9a6555d1919cf8dc671ad2e8cf3805a248efa0f591738bb3ed056b",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G33/done.json": "b1c0286b065a121bacf4d86719d4e80acd566a7af407071ad753b523a3f3d5c4",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/leg40/inputs/filler-order.json": "1f6d57174f232bddd118f060fda2835388eacd9040bbf157e0ec5670e5a05467",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/q45-need-only.json": "98ce5cb0b091838b9382e4d276fe11e74727e0d951685fb131bf72a9dca76ae1",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/q45-need-only.u8": "ab96c67e19b7d797b8b66d5094814080da7a452ffa182acad0b8b951898df71f"
+      },
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/q45-need-only.u8",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/q45-need-only.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G24/done.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/jobs/G33/done.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/leg40/inputs/filler-order.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/copies/blog-order.jsonl.gz"
+      ],
+      "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+      "report": "docs/exchange/r48/R41-TP147-paired.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "599f3b6d7765ed904b07c25be1c18518ff7e263d6fc12f796845a4cd0e783e61"
+    },
+    {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cmd": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/readers-venv/Scripts/python.exe",
+        "-B",
+        "scripts/w39_cpu.py",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129",
+        "card41",
+        "TP139-negotiation-B"
+      ],
+      "cwd": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/draft-block-4203-workstation-81e03adc32924408",
+      "expected": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/cards/TP139-negotiation-B/result.json"
+      ],
+      "filler": false,
+      "id": "TP166-TP139-negotiation-B",
+      "inputPins": {
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/cards/TP129-binding/result.json": "edb1ea573547f44f707a6c3e10a228cdb409dc90e897c47a951b217a24a51a86",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/leg40/inputs/Q62-source/done.json": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/leg40/inputs/q62-turns.json": "4839624f97d60da1fcf135fbd09a7f8faf718506597f74fc7de8e36bfa2e8c6c",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/codes.bin": "335fa52fa1f24a9a2dd40990f8f48c37778281ac98e2318b2a3c44eb066c0624",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/delivery.json": "29365c07df8c02c07e126c05cc358fd595f16d75703fbc03c44336a09280a918",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/manifest.json": "3d4e1a43da408070df5332849e1f8d1d0b40a0d3c4639e2fdcd62bc8f74e48f7",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/selftests/trait_need.json": "af8710ad9bf3b27606e85012cdc29849e6d0141f3e66491d195c4a808ac3d099"
+      },
+      "needs": [],
+      "needs_files": [
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/cards/TP129-binding/result.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/leg40/inputs/q62-turns.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/leg40/inputs/Q62-source/done.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/selftests/trait_need.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/manifest.json",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/codes.bin",
+        "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129/week41/inputs/paired-need-codes/Q75/delivery.json"
+      ],
+      "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+      "report": "docs/exchange/r48/R41-TP139-negotiation-B.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "599f3b6d7765ed904b07c25be1c18518ff7e263d6fc12f796845a4cd0e783e61"
+    }
+  ],
+  "week": "E:/EmotiveAutomaton/Projects/ToMpathy/.local/week-20261129"
+}

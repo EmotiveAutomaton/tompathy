@@ -1,0 +1,92 @@
+{
+  "block": 2,
+  "code": {
+    "code.json": "073d54f66023a960b0b05573c04e7fe2d4ac4cad9045ca0c294c98b9f0710bd2",
+    "scripts/w39_frozen.py": "3a2f505d07696da453a0fdcf5defc3d35d659c43a348c85c2912d29f4ac45f64",
+    "scripts/w39_gpu.py": "a2ff39cbf0c1ef0807e01e55bac889252ce567351bbe0e0aae5b2128e22e151d",
+    "scripts/w39_lock.py": "1f47f2030a6f5cb496d49aa706b76617dcbec63c24d20b2852927e470ce4897c",
+    "scripts/w39_runner.py": "39e20654ff50b8716240bb174b59ab094ec4d4a8ca607fd5b8a611ff9d612654",
+    "scripts/w39_week42.py": "be0f2166e06d8e52eb3d0b46786a8d3711d6fb55ce822e7ef0e635da5ac0c432",
+    "scripts/w39_week42_block.py": "4167e62b5abf9dee08332f95c7e5574ce5e5306ba38f2d5b2288f30c2a2f320a",
+    "scripts/w39_week42_delivery.py": "7623d660b6c5471b0babb2d692b4f83356b14530abbfae8b890d99d3ec7c9b8a",
+    "scripts/w39_week42_gpu.py": "2934f0de4e0597f213db510ca486625f387c6472938096c53f680e089f64e9f7",
+    "scripts/w39_week42_rosters.py": "07085c4a0202db9e63fd66f6d350b5c96b2ea6b88670c0a3d5540630aae549e7",
+    "scripts/w39_week42_transfer.py": "ccdaf85cdd27ee2ce96620b5719f98e46f4cffed985fb201a7e197baf9193a4c"
+  },
+  "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4202-spark-fffbdeba4b159ee2",
+  "deadline_unix": 1797868800,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/agent/tompathy-open/week-20261129/draft-block-4202-spark-fffbdeba4b159ee2/scripts:/home/agent/tompathy-open/week-20261129/draft-block-4202-spark-fffbdeba4b159ee2/engine:/home/agent/tompathy-open/week-20261129/draft-block-4202-spark-fffbdeba4b159ee2/engine/tompathy_engine/eval/readers:/home/agent/tompathy-open/week-20261122/deps",
+    "PYTHONUTF8": "1"
+  },
+  "lane": "spark_gpu",
+  "state_dir": "/home/agent/tompathy-open/week-20261129/week42/blocks/02/spark_gpu",
+  "units": [
+    {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_gpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "Q79"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4202-spark-fffbdeba4b159ee2",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/jobs/Q79/done.json"
+      ],
+      "filler": false,
+      "id": "Q79",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP137-intake/result.json": "5ff2a89e9f980bb676dee7c271572cabc6483f2560a99e0476a9c432852d65bb",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q66/done.json": "3cdd4feaa218a3e51daf061175c81975fa0d2e268603f4c05f589762e35042f8",
+        "/home/agent/tompathy-open/week-20261129/leg40/inputs/q62-turns.json": "4839624f97d60da1fcf135fbd09a7f8faf718506597f74fc7de8e36bfa2e8c6c",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json": "f47e302ce3b998233945deffabc44ff93fed4ea32267b2f0a2394afdcdfbd81c",
+        "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/jobs/Q66/done.json",
+        "/home/agent/tompathy-open/week-20261129/sources/cosowell-release-2.json",
+        "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json",
+        "/home/agent/tompathy-open/week-20261129/leg40/inputs/q62-turns.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP137-intake/result.json"
+      ],
+      "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+      "report": "docs/exchange/r48/R42-Q79.md",
+      "script": "scripts/w39_gpu.py",
+      "scriptPin": "a2ff39cbf0c1ef0807e01e55bac889252ce567351bbe0e0aae5b2128e22e151d"
+    },
+    {
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_gpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "Q80"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4202-spark-fffbdeba4b159ee2",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/jobs/Q80/done.json"
+      ],
+      "filler": false,
+      "id": "Q80",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/../day-20261128/archive-b/jobs/Q33/receipt.json": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/inputs.json": "8161debcc175d923277c310d263ecab50bb07df5e4125a0dfa54eb3960ef5465"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/inputs.json",
+        "/home/agent/tompathy-open/week-20261129/../day-20261128/archive-b/jobs/Q33/receipt.json"
+      ],
+      "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+      "report": "docs/exchange/r48/R42-Q80.md",
+      "script": "scripts/w39_gpu.py",
+      "scriptPin": "a2ff39cbf0c1ef0807e01e55bac889252ce567351bbe0e0aae5b2128e22e151d"
+    }
+  ],
+  "week": "/home/agent/tompathy-open/week-20261129"
+}

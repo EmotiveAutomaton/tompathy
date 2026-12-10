@@ -27,8 +27,8 @@ PILOT_KINDS = {
 }
 
 
-def reports(store, report):
-    for path in sorted(store.files(ROOT)):
+def reports(store, report, *, root=ROOT, prefix="R41-"):
+    for path in sorted(store.files(root)):
         if "/results/" not in path or not path.endswith(".json"):
             continue
         package = json.loads(store.read(path))
@@ -131,7 +131,7 @@ def reports(store, report):
             )
             quantities += "\n\nThe permutation bands above shuffle trait rows across writers. The separate 200-head rotation control governs interpretation of the worry score and trained tags."
         yield report(
-            "R41-" + unit,
+            ("R41-" if package.get("carriedFrom") == "R41" else prefix) + unit,
             package["pacificDate"],
             sheet["question"],
             sheet["prediction"],

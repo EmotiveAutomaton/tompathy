@@ -1,0 +1,173 @@
+{
+  "unit": "TP154-forum-need-agreement",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
+  "sourceReceiptPin": "82acc34423cdd3f62cafd2a5e46cf04b4514c0fde33abc20b103dc27010f4d8e",
+  "aggregate": {
+    "bothMissing": 4137,
+    "bothValid": 49491,
+    "change": {
+      "BbyW": [
+        [
+          9032,
+          1992,
+          3036
+        ],
+        [
+          684,
+          7581,
+          2322
+        ],
+        [
+          4541,
+          6083,
+          14220
+        ]
+      ],
+      "kappa": 0.4217019348390304,
+      "labels": [
+        "loss",
+        "gain",
+        "neither"
+      ],
+      "paired": 49491
+    },
+    "limit": "Agreement on common valid rows describes the two readers. Human accuracy requires an external answer key.",
+    "need": {
+      "BbyW": [
+        [
+          4349,
+          880,
+          144,
+          494,
+          1296,
+          20,
+          682,
+          1628
+        ],
+        [
+          599,
+          6285,
+          388,
+          408,
+          762,
+          145,
+          452,
+          1373
+        ],
+        [
+          6,
+          76,
+          679,
+          9,
+          22,
+          19,
+          4,
+          13
+        ],
+        [
+          1027,
+          2353,
+          722,
+          4574,
+          1960,
+          132,
+          1028,
+          3208
+        ],
+        [
+          46,
+          127,
+          94,
+          30,
+          3306,
+          20,
+          117,
+          117
+        ],
+        [
+          2,
+          30,
+          68,
+          2,
+          21,
+          400,
+          11,
+          5
+        ],
+        [
+          33,
+          32,
+          11,
+          4,
+          92,
+          5,
+          1910,
+          34
+        ],
+        [
+          417,
+          615,
+          209,
+          229,
+          1280,
+          93,
+          658,
+          3736
+        ]
+      ],
+      "kappa": 0.4212111999050734,
+      "labels": [
+        "competence",
+        "respect",
+        "acceptance",
+        "meaning",
+        "body",
+        "romance",
+        "money",
+        "none"
+      ],
+      "paired": 49491
+    },
+    "onlyBValid": 0,
+    "onlyWValid": 0,
+    "readerB": "cea9a869219597cd518402db7d189fa8bf36f579cf77d6b738a9efd91beba0c2",
+    "readerW": "ed313cba30de3f629322e46e37b3e881a89c335594417ec71c9b6bd709d7bfeb",
+    "rows": 53628
+  },
+  "sheet": {
+    "question": "Do both readers assign the same need and change to a forum reply?",
+    "prediction": "Report each field separately on the same valid rows.",
+    "source": "Matched Round 41 forum replies, paired in the original Q74 and G45 order.",
+    "size": "53,628 replies. Both readers supplied usable labels for 49,491; both were missing on 4,137. A distinct-writer count is unavailable in this receipt.",
+    "columns": [
+      "Field",
+      "Paired replies",
+      "Same label",
+      "Cohen κ"
+    ],
+    "rows": [
+      [
+        "need",
+        49491,
+        25239,
+        0.4212111999050734
+      ],
+      [
+        "change",
+        49491,
+        30833,
+        0.4217019348390304
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Agreement beyond chance was κ = 0.4212 for the need and 0.4217 for its change.",
+    "limit": "Agreement on common valid rows describes the two readers. Human accuracy requires an external answer key.",
+    "prior": "Cohen (1960) defines the chance-corrected coefficient. R41-TP154 uses it separately for the two categories.",
+    "files": [
+      "scripts/w39_week41_paired_needs.py"
+    ]
+  },
+  "carriedFrom": "R41"
+}

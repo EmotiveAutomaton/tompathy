@@ -26,7 +26,7 @@ The **0.3 beta** adds a Python engine and an optional local research preview. Th
 | Do writers pause longer when the next sentence changes direction? | The within-session correlation was small, **ρ = .039** (95% interval .013–.060). Only 53 writers contributed to the estimate, below the planned minimum of 300. Planning the next sentence could also account for a pause. [Writing-pause study](docs/exchange/r48/R41-TP135-boundaries.md) |
 | Do negotiation partners like each other more when they start with similar reasons? | Across **1,030 dialogues**, the adjusted slope was .011 (95% interval −.036 to .061). Similarity missed the study’s threshold. [Negotiation study](docs/exchange/r48/R41-TP140-likeness-reasons.md) |
 
-The weekly return tracks the current studies. Each result sheet gives the question, sample, comparison, uncertainty, and limits. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-11.md) · [Result index](docs/exchange/HELD_RESULTS_DIGEST.md) · [Run status](STATUS.md)
+The December 10–18 round asks how much a reading adds beyond text length and pleasantness. A separate study asks whether giving a finished answer predicts which reply a person prefers. Its first result establishes that two readers can recognize a finished answer on the pilot. The preference test follows. [Current research return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Previous round](docs/exchange/THEORY_RETURN_2026-12-11.md) · [Result index](docs/exchange/HELD_RESULTS_DIGEST.md) · [Run status](STATUS.md)
 
 ## The model behind the questions
 

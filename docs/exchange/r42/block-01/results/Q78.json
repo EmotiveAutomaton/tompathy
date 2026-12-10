@@ -1,0 +1,53 @@
+{
+  "unit": "Q78",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
+  "sourceReceiptPin": "0b606fc1386a2b35dbc454f257230bd1d89c219fb92c90550739449823491d42",
+  "aggregate": {
+    "arms": {
+      "B-r42_battle": {
+        "activeSeconds": 457.12154289428145,
+        "protocolPin": "5ebfb1c3db0edf91cd89744cf075781eec5652c3c65655f5c9ec9a8a7ada1342",
+        "rows": 600,
+        "rowsPin": "c9a6651dca25b8a64f4c2a1916bcc7f223e5c2fe1cd102836c2e93d72ecf6e3a",
+        "valid": 465
+      }
+    },
+    "at": "2026-12-10T13:35:32.773749+00:00",
+    "blindedSourcePin": "22cf7d7b35a93815e43b7eb7ea2412cb9ec0dafe8f2fdc637e885bb6dc2dd060",
+    "rows": 600,
+    "rowsPin": "75577510eb05cca959ad6c0423999e1b8fa4e89e27d083434428e3f116ec9b19",
+    "sourceBinding": "8d3ee8e12e5127b9f2ea1f5da81afb80ae012b2698e5b66332cbc25d0cae7ac2",
+    "sourceOrderPin": "f46eb14e276776087118879b4f6a469e31751148d2034920e2162043cbf81a34"
+  },
+  "sheet": {
+    "question": "How often did reader B return a usable six-field response on the blinded comparison pilot?",
+    "prediction": "Both readers must complete the same pilot before a field can be evaluated for its expansion.",
+    "source": "The fixed Arena pilot used in R41-TP146-source. Two answers per prompt, each shown separately to the reader.",
+    "size": "300 battles and 600 answer sides. A distinct-person count is unavailable.",
+    "columns": [
+      "Reader",
+      "Responses",
+      "Usable",
+      "Missing",
+      "Active seconds"
+    ],
+    "rows": [
+      [
+        "B",
+        600,
+        465,
+        135,
+        457.122
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "465 of 600 responses supplied all six fields.",
+    "limit": "Coverage is an operational result. TP162-gate measures agreement field by field.",
+    "prior": "Sharma et al. (2023, revised 2025) examined how agreement with users affects preferences. Human preference is outside the scope of this pilot.",
+    "files": [
+      "scripts/w39_week42_gpu.py"
+    ]
+  }
+}

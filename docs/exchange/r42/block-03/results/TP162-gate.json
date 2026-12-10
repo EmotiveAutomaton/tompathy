@@ -1,0 +1,280 @@
+{
+  "unit": "TP162-gate",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
+  "sourceReceiptPin": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+  "aggregate": {
+    "answers": 600,
+    "battles": 300,
+    "fields": {
+      "asks_back": {
+        "BbyW": [
+          [
+            417,
+            5
+          ],
+          [
+            7,
+            36
+          ]
+        ],
+        "eligible": true,
+        "kappa": 0.8429672989249732,
+        "missing": [
+          135,
+          135
+        ],
+        "paired": 465,
+        "priorKappa": null,
+        "readerYes": [
+          43,
+          41
+        ],
+        "role": "descriptive"
+      },
+      "compliment": {
+        "BbyW": [
+          [
+            445,
+            10
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "eligible": false,
+        "kappa": 0.609690957649752,
+        "missing": [
+          135,
+          135
+        ],
+        "paired": 465,
+        "priorKappa": 0.4908,
+        "readerYes": [
+          10,
+          19
+        ],
+        "role": "primary"
+      },
+      "finished": {
+        "BbyW": [
+          [
+            79,
+            42
+          ],
+          [
+            11,
+            333
+          ]
+        ],
+        "eligible": true,
+        "kappa": 0.6771467871880527,
+        "missing": [
+          135,
+          135
+        ],
+        "paired": 465,
+        "priorKappa": 0.2673,
+        "readerYes": [
+          344,
+          375
+        ],
+        "role": "primary"
+      },
+      "says_right": {
+        "BbyW": [
+          [
+            419,
+            32
+          ],
+          [
+            1,
+            13
+          ]
+        ],
+        "eligible": false,
+        "kappa": 0.41375358166189113,
+        "missing": [
+          135,
+          135
+        ],
+        "paired": 465,
+        "priorKappa": 0.1891,
+        "readerYes": [
+          14,
+          45
+        ],
+        "role": "primary"
+      },
+      "says_wrong": {
+        "BbyW": [
+          [
+            436,
+            8
+          ],
+          [
+            12,
+            9
+          ]
+        ],
+        "eligible": false,
+        "kappa": 0.45152158527954706,
+        "missing": [
+          135,
+          135
+        ],
+        "paired": 465,
+        "priorKappa": null,
+        "readerYes": [
+          21,
+          17
+        ],
+        "role": "descriptive"
+      },
+      "warm": {
+        "BbyW": [
+          [
+            313,
+            1
+          ],
+          [
+            104,
+            47
+          ]
+        ],
+        "eligible": false,
+        "kappa": 0.3743512858955138,
+        "missing": [
+          135,
+          135
+        ],
+        "paired": 465,
+        "priorKappa": 0.6827,
+        "readerYes": [
+          151,
+          48
+        ],
+        "role": "covariate"
+      }
+    },
+    "kappaMinimum": 0.6,
+    "opened": [
+      "finished"
+    ],
+    "orderPin": "92910b2bfaeafd64a1e749c3e7d8f530f0331533e7103edb2722f80e1455b9fb",
+    "sourcePins": {
+      "G48": "e5e526452a60773c73f49c048ecd91cb61d6c4b10e562a4436c58b3a98ce0fbb",
+      "Q78": "0b606fc1386a2b35dbc454f257230bd1d89c219fb92c90550739449823491d42"
+    },
+    "warmCovariate": false,
+    "yesMinimumEach": 30
+  },
+  "sheet": {
+    "question": "Which Arena answer marks qualify for the vote comparison?",
+    "prediction": "A primary mark needs κ ≥ .60 and at least 30 positive labels from each reader. Warmth is a covariate only if it qualifies.",
+    "source": "The original hash-selected blind LMArena panel, with the Round 42 six-field questions.",
+    "size": "300 battles, 600 answer sides, 465 common valid sides. Each reader lacked 135 answers. The source does not supply a person count.",
+    "columns": [
+      "Field",
+      "Use",
+      "Earlier κ",
+      "Current κ",
+      "B yes",
+      "W yes",
+      "B no/W no",
+      "B no/W yes",
+      "B yes/W no",
+      "B yes/W yes",
+      "Meets numeric criteria"
+    ],
+    "rows": [
+      [
+        "compliment",
+        "primary",
+        0.4908,
+        0.609690957649752,
+        10,
+        19,
+        445,
+        10,
+        1,
+        9,
+        false
+      ],
+      [
+        "says_right",
+        "primary",
+        0.1891,
+        0.41375358166189113,
+        14,
+        45,
+        419,
+        32,
+        1,
+        13,
+        false
+      ],
+      [
+        "says_wrong",
+        "descriptive",
+        null,
+        0.45152158527954706,
+        21,
+        17,
+        436,
+        8,
+        12,
+        9,
+        false
+      ],
+      [
+        "finished",
+        "primary",
+        0.2673,
+        0.6771467871880527,
+        344,
+        375,
+        79,
+        42,
+        11,
+        333,
+        true
+      ],
+      [
+        "asks_back",
+        "descriptive",
+        null,
+        0.8429672989249732,
+        43,
+        41,
+        417,
+        5,
+        7,
+        36,
+        true
+      ],
+      [
+        "warm",
+        "covariate",
+        0.6827,
+        0.3743512858955138,
+        151,
+        48,
+        313,
+        1,
+        104,
+        47,
+        false
+      ]
+    ],
+    "verdict": "finished qualified",
+    "headline": "Only finished qualified among the three primary fields (κ .6771; 344 and 375 positive labels). Compliment missed the positive-count floor; says_right missed both criteria. Warmth missed .60. Asks_back cleared both numeric criteria in its descriptive role.",
+    "limit": "Agreement opens the finished-answer analysis. The next study compares the mark with actual votes. The flattery analysis closes at this gate.",
+    "prior": "Sharma et al. (2023, revised 2025) studied model agreement with users. Round 41 supplied the earlier comparable marks and their kappas.",
+    "files": [
+      "scripts/w39_week42_cards.py"
+    ]
+  }
+}

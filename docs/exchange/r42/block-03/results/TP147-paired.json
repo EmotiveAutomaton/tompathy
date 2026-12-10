@@ -1,0 +1,249 @@
+{
+  "unit": "TP147-paired",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
+  "sourceReceiptPin": "7e5b6129c9552d370aa3b36659987495e575a2b1c1873f5243aacbb83f9fc039",
+  "aggregate": {
+    "draws": 2000,
+    "labels": [
+      "competence",
+      "respect",
+      "acceptance",
+      "meaning",
+      "body",
+      "romance",
+      "money",
+      "none"
+    ],
+    "limit": "Valid explicit none answers remain in the table. The two readers label text; income and independently rated respect are unavailable.",
+    "missingB": 19,
+    "missingW": 2,
+    "paired": 304344,
+    "shares": [
+      {
+        "either": 101649,
+        "interval": [
+          0.034241505476389954,
+          0.03723433116722242
+        ],
+        "mixed": 3634,
+        "other": 0,
+        "share": 0.03575047467264803
+      },
+      {
+        "either": 66621,
+        "interval": [
+          0.015733166960328743,
+          0.017939523820100216
+        ],
+        "mixed": 1119,
+        "other": 1,
+        "share": 0.016796505606340342
+      },
+      {
+        "either": 89235,
+        "interval": [
+          0.007983178227799485,
+          0.009249261741688079
+        ],
+        "mixed": 768,
+        "other": 2,
+        "share": 0.00860648848545974
+      },
+      {
+        "either": 55082,
+        "interval": [
+          0.012628873092524,
+          0.014852870111447454
+        ],
+        "mixed": 757,
+        "other": 3,
+        "share": 0.013743146581460369
+      },
+      {
+        "either": 126603,
+        "interval": [
+          0.017614082123162192,
+          0.019298461501469813
+        ],
+        "mixed": 2337,
+        "other": 4,
+        "share": 0.018459278216156016
+      },
+      {
+        "either": 43740,
+        "interval": [
+          0.004621539195516016,
+          0.005950100270581446
+        ],
+        "mixed": 231,
+        "other": 5,
+        "share": 0.005281207133058985
+      }
+    ],
+    "sourcePins": {
+      "B": "ac8c35a33a370e40ffad51eceeb55a28d7f4316d4d44d12fb669c9e09911fb23",
+      "Bcodes": "ab96c67e19b7d797b8b66d5094814080da7a452ffa182acad0b8b951898df71f",
+      "G24": "33eb8eadec9a6555d1919cf8dc671ad2e8cf3805a248efa0f591738bb3ed056b",
+      "G33": "b1c0286b065a121bacf4d86719d4e80acd566a7af407071ad753b523a3f3d5c4",
+      "Worder": "99d4edc457a8c5c6cfb3befa16f1909a0d712e073e9c99e13877420ae5e29b69",
+      "commonOrder": "e11fd8c64bc579495271a3d7096fa26a5ed53ed56ab931a5b275e60e3f531785"
+    },
+    "table": [
+      [
+        33616,
+        3828,
+        6074,
+        736,
+        25089,
+        734,
+        3408,
+        4375
+      ],
+      [
+        1122,
+        19913,
+        5080,
+        320,
+        4134,
+        1332,
+        944,
+        2285
+      ],
+      [
+        439,
+        1165,
+        33167,
+        119,
+        5827,
+        1358,
+        472,
+        317
+      ],
+      [
+        2437,
+        3795,
+        4913,
+        9437,
+        7084,
+        1189,
+        747,
+        3461
+      ],
+      [
+        404,
+        502,
+        2170,
+        66,
+        44955,
+        497,
+        747,
+        297
+      ],
+      [
+        64,
+        233,
+        3004,
+        55,
+        1072,
+        11190,
+        126,
+        91
+      ],
+      [
+        226,
+        175,
+        296,
+        10,
+        1590,
+        105,
+        10238,
+        114
+      ],
+      [
+        1778,
+        1959,
+        4649,
+        517,
+        13553,
+        1968,
+        1755,
+        11021
+      ]
+    ],
+    "writers": 5426
+  },
+  "sheet": {
+    "question": "Which needs do the readers pair with money on the same blog opening?",
+    "prediction": "Report each cross-reader pairing with a whole-writer interval, including valid explicit none answers in the population.",
+    "source": "Two fixed readers on the original capped public blog openings in their verified order.",
+    "size": "304,344 paired openings from 5,426 writers. B was missing on 19 and W on 2.",
+    "columns": [
+      "Other need",
+      "Money/other disagreements",
+      "Openings marked with either",
+      "Share",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "competence",
+        3634,
+        101649,
+        0.03575047467264803,
+        0.034241505476389954,
+        0.03723433116722242
+      ],
+      [
+        "respect",
+        1119,
+        66621,
+        0.016796505606340342,
+        0.015733166960328743,
+        0.017939523820100216
+      ],
+      [
+        "acceptance",
+        768,
+        89235,
+        0.00860648848545974,
+        0.007983178227799485,
+        0.009249261741688079
+      ],
+      [
+        "meaning",
+        757,
+        55082,
+        0.013743146581460369,
+        0.012628873092524,
+        0.014852870111447454
+      ],
+      [
+        "body",
+        2337,
+        126603,
+        0.018459278216156016,
+        0.017614082123162192,
+        0.019298461501469813
+      ],
+      [
+        "romance",
+        231,
+        43740,
+        0.005281207133058985,
+        0.004621539195516016,
+        0.005950100270581446
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Money and competence were paired on 3,634 of 101,649 openings marked with either category (3.58%, writer interval 3.42–3.72%). The sheet gives all six pairings.",
+    "limit": "Valid explicit none answers remain in the table. The two readers label text; income and independently rated respect are unavailable.",
+    "prior": "R41-TP147-atlases compares money with the other marked needs across topics. Here the unit is an individual blog opening.",
+    "files": [
+      "scripts/w39_week41_money.py"
+    ]
+  },
+  "carriedFrom": "R41"
+}

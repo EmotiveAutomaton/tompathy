@@ -137,9 +137,10 @@ def upload(week, name):
     )
 
 
-def guarded_child(cmd, guard):
-    # Run only the supplied offline replay and its descendants in this private process group.
-    with subprocess.Popen(cmd, start_new_session=True) as proc:
+def guarded_child(cmd, guard, *, env=None):
+    # The counted parent holds its lease and checks resource floors throughout the child fit.
+    flags = subprocess.BELOW_NORMAL_PRIORITY_CLASS if os.name == "nt" else 0
+    with subprocess.Popen(cmd, start_new_session=os.name != "nt", creationflags=flags, env=env) as proc:
         try:
             while True:
                 guard()
@@ -149,12 +150,17 @@ def guarded_child(cmd, guard):
                     continue
         finally:
             if proc.poll() is None:
-                os.killpg(proc.pid, signal.SIGTERM)
-                try:
-                    proc.wait(timeout=10)
-                except subprocess.TimeoutExpired:
-                    os.killpg(proc.pid, signal.SIGKILL)
+                if os.name == "nt":
+                    subprocess.run(["taskkill", "/PID", str(proc.pid), "/T", "/F"], check=False,
+                                   stdout=subprocess.DEVNULL)
                     proc.wait()
+                else:
+                    os.killpg(proc.pid, signal.SIGTERM)
+                    try:
+                        proc.wait(timeout=10)
+                    except subprocess.TimeoutExpired:
+                        os.killpg(proc.pid, signal.SIGKILL)
+                        proc.wait()
 
 
 def work(week, kind, name):

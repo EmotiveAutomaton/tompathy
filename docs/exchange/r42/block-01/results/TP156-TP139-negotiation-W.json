@@ -1,0 +1,1347 @@
+{
+  "unit": "TP156-TP139-negotiation-W",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
+  "sourceReceiptPin": "1250c517c7f529c62697f73380c410130b318f30787a7779aa61041a1ec8a6fb",
+  "aggregate": {
+    "baseline": "The original signed Spearman correlation for each cell is compared with held-out trait predictions from the role’s mean log turn length, using the same five role folds and ridge convention as the other plain comparisons. No paired B valence was saved.",
+    "controlOperatorPin": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+    "dialogueRoles": 2060,
+    "dialogues": 1030,
+    "limit": "Descriptive. Bootstraps resample dialogue roles. Unique people across dialogues are unavailable and partners can be in different folds.",
+    "pairedDraws": 2000,
+    "parentPin": "0eb77151983bd70fa3baa4240deaf982d6b6c7c4bbcf8ad5d7d85ed3d7eb2e07",
+    "rows": [
+      {
+        "finiteDraws": 2000,
+        "gain": -0.017271478143194796,
+        "interval": [
+          -0.09012691630594687,
+          0.054649484450808736
+        ],
+        "need": "Competence",
+        "plain": 0.008002582679351895,
+        "reading": -0.0092688954638429,
+        "route": "topic",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.01262220140710971,
+        "interval": [
+          -0.05848789238251168,
+          0.081322377632172
+        ],
+        "need": "Respect",
+        "plain": 0.008002582679351895,
+        "reading": 0.020624784086461605,
+        "route": "topic",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.056246909401565126,
+        "interval": [
+          -0.11794321219960874,
+          0.00856386051214474
+        ],
+        "need": "Acceptance",
+        "plain": 0.008002582679351895,
+        "reading": -0.04824432672221323,
+        "route": "topic",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.03385045161339658,
+        "interval": [
+          -0.09762431734538946,
+          0.03380459464900962
+        ],
+        "need": "Meaning",
+        "plain": 0.008002582679351895,
+        "reading": -0.025847868934044685,
+        "route": "topic",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.009832564132088658,
+        "interval": [
+          -0.062496972200734635,
+          0.08110234664963219
+        ],
+        "need": "Stress",
+        "plain": 0.008002582679351895,
+        "reading": 0.017835146811440553,
+        "route": "topic",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.01953214456654922,
+        "interval": [
+          -0.04551869811769566,
+          0.08278701930312189
+        ],
+        "need": "Competence",
+        "plain": 0.008013590633197041,
+        "reading": 0.02754573519974626,
+        "route": "direct",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.025013361987943405,
+        "interval": [
+          -0.08328857081189228,
+          0.032306905948920495
+        ],
+        "need": "Respect",
+        "plain": 0.008013590633197041,
+        "reading": -0.016999771354746365,
+        "route": "direct",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.0062781584625836604,
+        "interval": [
+          -0.0647963731913582,
+          0.051282664368950195
+        ],
+        "need": "Acceptance",
+        "plain": 0.008013590633197041,
+        "reading": 0.0017354321706133803,
+        "route": "direct",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 1987,
+        "gain": 0.04228004170614054,
+        "interval": null,
+        "need": "Meaning",
+        "plain": 0.008013590633197041,
+        "reading": 0.05029363233933758,
+        "route": "direct",
+        "trait": "Openness",
+        "undefinedDraws": 13
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.023953689343121757,
+        "interval": [
+          -0.04994089866149278,
+          0.09565332016888049
+        ],
+        "need": "Stress",
+        "plain": 0.008013590633197041,
+        "reading": 0.0319672799763188,
+        "route": "direct",
+        "trait": "Openness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.030923807266815345,
+        "interval": [
+          -0.018462856012485103,
+          0.0767700937528083
+        ],
+        "need": "Competence",
+        "plain": 0.024769634449660925,
+        "reading": 0.05569344171647627,
+        "route": "topic",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.046904695105685255,
+        "interval": [
+          -0.0038204690178862953,
+          0.09167924723956541
+        ],
+        "need": "Respect",
+        "plain": 0.024769634449660925,
+        "reading": 0.07167432955534618,
+        "route": "topic",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.01338588127791937,
+        "interval": [
+          -0.041059314326518104,
+          0.0646015412210193
+        ],
+        "need": "Acceptance",
+        "plain": 0.024769634449660925,
+        "reading": 0.038155515727580296,
+        "route": "topic",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.05539381184670493,
+        "interval": [
+          -0.10392349373276381,
+          -0.007463104678261777
+        ],
+        "need": "Meaning",
+        "plain": 0.024769634449660925,
+        "reading": -0.030624177397044008,
+        "route": "topic",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.026375786064408078,
+        "interval": [
+          -0.0762600836968499,
+          0.021258173682324903
+        ],
+        "need": "Stress",
+        "plain": 0.024769634449660925,
+        "reading": -0.0016061516147471535,
+        "route": "topic",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.00046683568538767595,
+        "interval": [
+          -0.06285825797847132,
+          0.05969675596488803
+        ],
+        "need": "Competence",
+        "plain": 0.02512194474270137,
+        "reading": 0.024655109057313693,
+        "route": "direct",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.021902195433868836,
+        "interval": [
+          -0.08202339637583093,
+          0.0403597836895098
+        ],
+        "need": "Respect",
+        "plain": 0.02512194474270137,
+        "reading": 0.003219749308832533,
+        "route": "direct",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.013370079590685428,
+        "interval": [
+          -0.07902995425983163,
+          0.049087562884857695
+        ],
+        "need": "Acceptance",
+        "plain": 0.02512194474270137,
+        "reading": 0.011751865152015942,
+        "route": "direct",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 1987,
+        "gain": 0.005887853726870448,
+        "interval": null,
+        "need": "Meaning",
+        "plain": 0.02512194474270137,
+        "reading": 0.031009798469571817,
+        "route": "direct",
+        "trait": "Extraversion",
+        "undefinedDraws": 13
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.06138265463642542,
+        "interval": [
+          0.013412835149557774,
+          0.10644448559094191
+        ],
+        "need": "Stress",
+        "plain": 0.02512194474270137,
+        "reading": 0.08650459937912679,
+        "route": "direct",
+        "trait": "Extraversion",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.08229871630392685,
+        "interval": [
+          -0.15621649061188542,
+          -0.007351246957454438
+        ],
+        "need": "Competence",
+        "plain": 0.07190227147756284,
+        "reading": -0.010396444826364015,
+        "route": "topic",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.07025233642861917,
+        "interval": [
+          -0.14513921277178857,
+          0.006727725383419051
+        ],
+        "need": "Respect",
+        "plain": 0.07190227147756284,
+        "reading": 0.001649935048943673,
+        "route": "topic",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.04814475823222774,
+        "interval": [
+          -0.11720836976493557,
+          0.02607361439824812
+        ],
+        "need": "Acceptance",
+        "plain": 0.07190227147756284,
+        "reading": 0.0237575132453351,
+        "route": "topic",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.06381685785150995,
+        "interval": [
+          -0.13436076202793468,
+          0.010523784410784248
+        ],
+        "need": "Meaning",
+        "plain": 0.07190227147756284,
+        "reading": 0.008085413626052888,
+        "route": "topic",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.09682598139637408,
+        "interval": [
+          -0.17358646128800156,
+          -0.02367282752442377
+        ],
+        "need": "Stress",
+        "plain": 0.07190227147756284,
+        "reading": -0.024923709918811234,
+        "route": "topic",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.0574019708585293,
+        "interval": [
+          -0.11695682295080366,
+          0.003962543879411315
+        ],
+        "need": "Competence",
+        "plain": 0.07260199114481572,
+        "reading": 0.015200020286286416,
+        "route": "direct",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.07838463190224812,
+        "interval": [
+          -0.13851640418792865,
+          -0.019431556666976418
+        ],
+        "need": "Respect",
+        "plain": 0.07260199114481572,
+        "reading": -0.005782640757432404,
+        "route": "direct",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.03501067582401531,
+        "interval": [
+          -0.09487097774339528,
+          0.024102556898404116
+        ],
+        "need": "Acceptance",
+        "plain": 0.07260199114481572,
+        "reading": 0.03759131532080041,
+        "route": "direct",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 1987,
+        "gain": -0.07376936359147944,
+        "interval": null,
+        "need": "Meaning",
+        "plain": 0.07260199114481572,
+        "reading": -0.001167372446663715,
+        "route": "direct",
+        "trait": "Agreeableness",
+        "undefinedDraws": 13
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.10621160544732189,
+        "interval": [
+          -0.17735217716918578,
+          -0.030283827868485953
+        ],
+        "need": "Stress",
+        "plain": 0.07260199114481572,
+        "reading": -0.03360961430250616,
+        "route": "direct",
+        "trait": "Agreeableness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.07908616573004393,
+        "interval": [
+          -0.1507523286335955,
+          -0.005386708197149478
+        ],
+        "need": "Competence",
+        "plain": 0.06613782060307138,
+        "reading": -0.012948345126972544,
+        "route": "topic",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.0985334104259527,
+        "interval": [
+          -0.17190357574033338,
+          -0.02561928656945359
+        ],
+        "need": "Respect",
+        "plain": 0.06613782060307138,
+        "reading": -0.032395589822881314,
+        "route": "topic",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.1337844238856844,
+        "interval": [
+          -0.20147237084242015,
+          -0.0687798306944914
+        ],
+        "need": "Acceptance",
+        "plain": 0.06613782060307138,
+        "reading": -0.06764660328261302,
+        "route": "topic",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.14373747306810464,
+        "interval": [
+          -0.2125255128767776,
+          -0.0748685702092282
+        ],
+        "need": "Meaning",
+        "plain": 0.06613782060307138,
+        "reading": -0.07759965246503327,
+        "route": "topic",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.08018037261266736,
+        "interval": [
+          -0.15484884216567757,
+          -0.004820800521295301
+        ],
+        "need": "Stress",
+        "plain": 0.06613782060307138,
+        "reading": -0.014042552009595978,
+        "route": "topic",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.08617243237955495,
+        "interval": [
+          -0.14669506550725672,
+          -0.02364381309078403
+        ],
+        "need": "Competence",
+        "plain": 0.06565051039971381,
+        "reading": -0.020521921979841137,
+        "route": "direct",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.045467248602604204,
+        "interval": [
+          -0.10829078841654227,
+          0.016019920200653803
+        ],
+        "need": "Respect",
+        "plain": 0.06565051039971381,
+        "reading": 0.020183261797109612,
+        "route": "direct",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.054243430664462806,
+        "interval": [
+          -0.1150794597463628,
+          0.008770450622715083
+        ],
+        "need": "Acceptance",
+        "plain": 0.06565051039971381,
+        "reading": 0.011407079735251008,
+        "route": "direct",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 1987,
+        "gain": -0.05739109229690218,
+        "interval": null,
+        "need": "Meaning",
+        "plain": 0.06565051039971381,
+        "reading": 0.00825941810281163,
+        "route": "direct",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 13
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.08183004402015932,
+        "interval": [
+          -0.1559743066976863,
+          -0.010856517892113234
+        ],
+        "need": "Stress",
+        "plain": 0.06565051039971381,
+        "reading": -0.016179533620445507,
+        "route": "direct",
+        "trait": "Conscientiousness",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.06915570934902442,
+        "interval": [
+          -0.14162929836405858,
+          0.0015724843016952257
+        ],
+        "need": "Competence",
+        "plain": 0.02223134473498242,
+        "reading": -0.046924364614041994,
+        "route": "topic",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.09573525716586814,
+        "interval": [
+          -0.17035265857580256,
+          -0.024756037103123397
+        ],
+        "need": "Respect",
+        "plain": 0.02223134473498242,
+        "reading": -0.07350391243088572,
+        "route": "topic",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.0662851123261215,
+        "interval": [
+          -0.13527087387260303,
+          0.0005390906016378451
+        ],
+        "need": "Acceptance",
+        "plain": 0.02223134473498242,
+        "reading": -0.04405376759113908,
+        "route": "topic",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.04819372670633617,
+        "interval": [
+          -0.11686349456498175,
+          0.016762151516296033
+        ],
+        "need": "Meaning",
+        "plain": 0.02223134473498242,
+        "reading": -0.02596238197135375,
+        "route": "topic",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.058265824282528494,
+        "interval": [
+          -0.13062985974652744,
+          0.012989095136130654
+        ],
+        "need": "Stress",
+        "plain": 0.02223134473498242,
+        "reading": -0.03603447954754608,
+        "route": "topic",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": 0.0002897585864613736,
+        "interval": [
+          -0.06185027389721849,
+          0.06005976443093102
+        ],
+        "need": "Competence",
+        "plain": 0.023628817781669205,
+        "reading": 0.02391857636813058,
+        "route": "direct",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.03128159197602654,
+        "interval": [
+          -0.08740958756441464,
+          0.02721416312130189
+        ],
+        "need": "Respect",
+        "plain": 0.023628817781669205,
+        "reading": -0.007652774194357334,
+        "route": "direct",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.05847781339262276,
+        "interval": [
+          -0.1199514882770737,
+          -0.0008685181076691322
+        ],
+        "need": "Acceptance",
+        "plain": 0.023628817781669205,
+        "reading": -0.03484899561095355,
+        "route": "direct",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      },
+      {
+        "finiteDraws": 1987,
+        "gain": -0.036169532307659805,
+        "interval": null,
+        "need": "Meaning",
+        "plain": 0.023628817781669205,
+        "reading": -0.012540714525990603,
+        "route": "direct",
+        "trait": "Neuroticism",
+        "undefinedDraws": 13
+      },
+      {
+        "finiteDraws": 2000,
+        "gain": -0.0654337934465131,
+        "interval": [
+          -0.1392004234876765,
+          0.004033786586444256
+        ],
+        "need": "Stress",
+        "plain": 0.023628817781669205,
+        "reading": -0.04180497566484388,
+        "route": "direct",
+        "trait": "Neuroticism",
+        "undefinedDraws": 0
+      }
+    ],
+    "sourcePins": {
+      "namedMarks": 9216,
+      "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+      "readerJobPin": "9e5b6a373df398b9c8f1f6909e849915bb3f903863cf28b0320eae79a7adfa6c",
+      "readerProtocolPin": "be2078e60ed6ec3e091c303636fe6543d0d81ccbc3b320590aa747344740a39b",
+      "readerRowsPin": "8b571a782a08a30e818ac535af9b65f3875f1975f005eb7cc2de2c2b4d548a5b",
+      "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+      "tagHeadPin": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+      "turnManifestPin": "4839624f97d60da1fcf135fbd09a7f8faf718506597f74fc7de8e36bfa2e8c6c",
+      "turnVectorReceiptPin": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+      "validAnswers": 11919,
+      "worryHeadPin": "a8769895cff71ba61bf5a29262a8bac97c94377f11e39760c845f7d7055411b1",
+      "worryRegistration": "22e90646c03230dd8c00fe1cb98ff38149adc445467fd11c8050916ca8fcfbb9"
+    },
+    "turnPin": "ef6479b18fd9e575ea5761cb7fe2cb083dbf40e6e67e5111b443f810cc6cc913",
+    "turns": 11919
+  },
+  "sheet": {
+    "question": "Do negotiation need readings outperform a predictor using turn length?",
+    "prediction": "The original signed Spearman correlation for each cell is compared with held-out trait predictions from the role’s mean log turn length, using the same five role folds and ridge convention as the other plain comparisons. No paired B valence was saved.",
+    "source": "Ordinary CaSiNo turns and the completed reader W marks.",
+    "size": "2,060 dialogue roles from 1,030 negotiations.",
+    "columns": [
+      "Trait",
+      "Route",
+      "Need",
+      "Reading",
+      "Length",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%",
+      "Finite draws",
+      "Undefined draws"
+    ],
+    "rows": [
+      [
+        "Openness",
+        "topic",
+        "Competence",
+        -0.0092688954638429,
+        0.008002582679351895,
+        -0.017271478143194796,
+        -0.09012691630594687,
+        0.054649484450808736,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "topic",
+        "Respect",
+        0.020624784086461605,
+        0.008002582679351895,
+        0.01262220140710971,
+        -0.05848789238251168,
+        0.081322377632172,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "topic",
+        "Acceptance",
+        -0.04824432672221323,
+        0.008002582679351895,
+        -0.056246909401565126,
+        -0.11794321219960874,
+        0.00856386051214474,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "topic",
+        "Meaning",
+        -0.025847868934044685,
+        0.008002582679351895,
+        -0.03385045161339658,
+        -0.09762431734538946,
+        0.03380459464900962,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "topic",
+        "Stress",
+        0.017835146811440553,
+        0.008002582679351895,
+        0.009832564132088658,
+        -0.062496972200734635,
+        0.08110234664963219,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "direct",
+        "Competence",
+        0.02754573519974626,
+        0.008013590633197041,
+        0.01953214456654922,
+        -0.04551869811769566,
+        0.08278701930312189,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "direct",
+        "Respect",
+        -0.016999771354746365,
+        0.008013590633197041,
+        -0.025013361987943405,
+        -0.08328857081189228,
+        0.032306905948920495,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "direct",
+        "Acceptance",
+        0.0017354321706133803,
+        0.008013590633197041,
+        -0.0062781584625836604,
+        -0.0647963731913582,
+        0.051282664368950195,
+        2000,
+        0
+      ],
+      [
+        "Openness",
+        "direct",
+        "Meaning",
+        0.05029363233933758,
+        0.008013590633197041,
+        0.04228004170614054,
+        null,
+        null,
+        1987,
+        13
+      ],
+      [
+        "Openness",
+        "direct",
+        "Stress",
+        0.0319672799763188,
+        0.008013590633197041,
+        0.023953689343121757,
+        -0.04994089866149278,
+        0.09565332016888049,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "topic",
+        "Competence",
+        0.05569344171647627,
+        0.024769634449660925,
+        0.030923807266815345,
+        -0.018462856012485103,
+        0.0767700937528083,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "topic",
+        "Respect",
+        0.07167432955534618,
+        0.024769634449660925,
+        0.046904695105685255,
+        -0.0038204690178862953,
+        0.09167924723956541,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "topic",
+        "Acceptance",
+        0.038155515727580296,
+        0.024769634449660925,
+        0.01338588127791937,
+        -0.041059314326518104,
+        0.0646015412210193,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "topic",
+        "Meaning",
+        -0.030624177397044008,
+        0.024769634449660925,
+        -0.05539381184670493,
+        -0.10392349373276381,
+        -0.007463104678261777,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "topic",
+        "Stress",
+        -0.0016061516147471535,
+        0.024769634449660925,
+        -0.026375786064408078,
+        -0.0762600836968499,
+        0.021258173682324903,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "direct",
+        "Competence",
+        0.024655109057313693,
+        0.02512194474270137,
+        -0.00046683568538767595,
+        -0.06285825797847132,
+        0.05969675596488803,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "direct",
+        "Respect",
+        0.003219749308832533,
+        0.02512194474270137,
+        -0.021902195433868836,
+        -0.08202339637583093,
+        0.0403597836895098,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "direct",
+        "Acceptance",
+        0.011751865152015942,
+        0.02512194474270137,
+        -0.013370079590685428,
+        -0.07902995425983163,
+        0.049087562884857695,
+        2000,
+        0
+      ],
+      [
+        "Extraversion",
+        "direct",
+        "Meaning",
+        0.031009798469571817,
+        0.02512194474270137,
+        0.005887853726870448,
+        null,
+        null,
+        1987,
+        13
+      ],
+      [
+        "Extraversion",
+        "direct",
+        "Stress",
+        0.08650459937912679,
+        0.02512194474270137,
+        0.06138265463642542,
+        0.013412835149557774,
+        0.10644448559094191,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "topic",
+        "Competence",
+        -0.010396444826364015,
+        0.07190227147756284,
+        -0.08229871630392685,
+        -0.15621649061188542,
+        -0.007351246957454438,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "topic",
+        "Respect",
+        0.001649935048943673,
+        0.07190227147756284,
+        -0.07025233642861917,
+        -0.14513921277178857,
+        0.006727725383419051,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "topic",
+        "Acceptance",
+        0.0237575132453351,
+        0.07190227147756284,
+        -0.04814475823222774,
+        -0.11720836976493557,
+        0.02607361439824812,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "topic",
+        "Meaning",
+        0.008085413626052888,
+        0.07190227147756284,
+        -0.06381685785150995,
+        -0.13436076202793468,
+        0.010523784410784248,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "topic",
+        "Stress",
+        -0.024923709918811234,
+        0.07190227147756284,
+        -0.09682598139637408,
+        -0.17358646128800156,
+        -0.02367282752442377,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "direct",
+        "Competence",
+        0.015200020286286416,
+        0.07260199114481572,
+        -0.0574019708585293,
+        -0.11695682295080366,
+        0.003962543879411315,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "direct",
+        "Respect",
+        -0.005782640757432404,
+        0.07260199114481572,
+        -0.07838463190224812,
+        -0.13851640418792865,
+        -0.019431556666976418,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "direct",
+        "Acceptance",
+        0.03759131532080041,
+        0.07260199114481572,
+        -0.03501067582401531,
+        -0.09487097774339528,
+        0.024102556898404116,
+        2000,
+        0
+      ],
+      [
+        "Agreeableness",
+        "direct",
+        "Meaning",
+        -0.001167372446663715,
+        0.07260199114481572,
+        -0.07376936359147944,
+        null,
+        null,
+        1987,
+        13
+      ],
+      [
+        "Agreeableness",
+        "direct",
+        "Stress",
+        -0.03360961430250616,
+        0.07260199114481572,
+        -0.10621160544732189,
+        -0.17735217716918578,
+        -0.030283827868485953,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "topic",
+        "Competence",
+        -0.012948345126972544,
+        0.06613782060307138,
+        -0.07908616573004393,
+        -0.1507523286335955,
+        -0.005386708197149478,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "topic",
+        "Respect",
+        -0.032395589822881314,
+        0.06613782060307138,
+        -0.0985334104259527,
+        -0.17190357574033338,
+        -0.02561928656945359,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "topic",
+        "Acceptance",
+        -0.06764660328261302,
+        0.06613782060307138,
+        -0.1337844238856844,
+        -0.20147237084242015,
+        -0.0687798306944914,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "topic",
+        "Meaning",
+        -0.07759965246503327,
+        0.06613782060307138,
+        -0.14373747306810464,
+        -0.2125255128767776,
+        -0.0748685702092282,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "topic",
+        "Stress",
+        -0.014042552009595978,
+        0.06613782060307138,
+        -0.08018037261266736,
+        -0.15484884216567757,
+        -0.004820800521295301,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "direct",
+        "Competence",
+        -0.020521921979841137,
+        0.06565051039971381,
+        -0.08617243237955495,
+        -0.14669506550725672,
+        -0.02364381309078403,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "direct",
+        "Respect",
+        0.020183261797109612,
+        0.06565051039971381,
+        -0.045467248602604204,
+        -0.10829078841654227,
+        0.016019920200653803,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "direct",
+        "Acceptance",
+        0.011407079735251008,
+        0.06565051039971381,
+        -0.054243430664462806,
+        -0.1150794597463628,
+        0.008770450622715083,
+        2000,
+        0
+      ],
+      [
+        "Conscientiousness",
+        "direct",
+        "Meaning",
+        0.00825941810281163,
+        0.06565051039971381,
+        -0.05739109229690218,
+        null,
+        null,
+        1987,
+        13
+      ],
+      [
+        "Conscientiousness",
+        "direct",
+        "Stress",
+        -0.016179533620445507,
+        0.06565051039971381,
+        -0.08183004402015932,
+        -0.1559743066976863,
+        -0.010856517892113234,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "topic",
+        "Competence",
+        -0.046924364614041994,
+        0.02223134473498242,
+        -0.06915570934902442,
+        -0.14162929836405858,
+        0.0015724843016952257,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "topic",
+        "Respect",
+        -0.07350391243088572,
+        0.02223134473498242,
+        -0.09573525716586814,
+        -0.17035265857580256,
+        -0.024756037103123397,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "topic",
+        "Acceptance",
+        -0.04405376759113908,
+        0.02223134473498242,
+        -0.0662851123261215,
+        -0.13527087387260303,
+        0.0005390906016378451,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "topic",
+        "Meaning",
+        -0.02596238197135375,
+        0.02223134473498242,
+        -0.04819372670633617,
+        -0.11686349456498175,
+        0.016762151516296033,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "topic",
+        "Stress",
+        -0.03603447954754608,
+        0.02223134473498242,
+        -0.058265824282528494,
+        -0.13062985974652744,
+        0.012989095136130654,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "direct",
+        "Competence",
+        0.02391857636813058,
+        0.023628817781669205,
+        0.0002897585864613736,
+        -0.06185027389721849,
+        0.06005976443093102,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "direct",
+        "Respect",
+        -0.007652774194357334,
+        0.023628817781669205,
+        -0.03128159197602654,
+        -0.08740958756441464,
+        0.02721416312130189,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "direct",
+        "Acceptance",
+        -0.03484899561095355,
+        0.023628817781669205,
+        -0.05847781339262276,
+        -0.1199514882770737,
+        -0.0008685181076691322,
+        2000,
+        0
+      ],
+      [
+        "Neuroticism",
+        "direct",
+        "Meaning",
+        -0.012540714525990603,
+        0.023628817781669205,
+        -0.036169532307659805,
+        null,
+        null,
+        1987,
+        13
+      ],
+      [
+        "Neuroticism",
+        "direct",
+        "Stress",
+        -0.04180497566484388,
+        0.023628817781669205,
+        -0.0654337934465131,
+        -0.1392004234876765,
+        0.004033786586444256,
+        2000,
+        0
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Paired intervals are defined in 45 of 50 comparisons. In the other 5, at least one original draw was undefined.",
+    "limit": "Descriptive. Bootstraps resample dialogue roles. Unique people across dialogues are unavailable and partners can be in different folds.",
+    "prior": "The signed correlations come from R41-TP139-negotiation-W. Chawla et al. (2021) describe the CaSiNo negotiation task.",
+    "files": [
+      "scripts/w39_week41_plain.py"
+    ]
+  },
+  "carriedFrom": "R41"
+}

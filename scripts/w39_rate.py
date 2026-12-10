@@ -14,6 +14,10 @@ from w39_source import SCALES
 
 
 def protocol(kind):
+    if kind in ("r42_finished", "r42_learn"):
+        from w39_week42_battles import protocol as expansion_protocol
+
+        return expansion_protocol(kind)
     if kind == "r42_battle":
         from w39_week42_gpu import battle_protocol
 

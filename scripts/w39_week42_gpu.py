@@ -123,6 +123,10 @@ def appraisal_inputs(week, job, check):
 
 
 def run(week, out, job, guard):
+    if job in ("Q84", "G59"):
+        from w39_week42_battles import expansion
+
+        return expansion(week, out, job, guard)
     if job == "Q86":
         return inventory(week, guard.check)
     pilot = job in ("Q78", "G48")

@@ -31,7 +31,7 @@ def sequence(value):
     return None
 
 
-def prepare(week, count=300):
+def prepare(week, count=300, *, source_root=None):
     """Prepare only the blinded, selected pilot. Never include a vote or a model ID."""
     if count not in (300, 20000):
         raise ValueError("Unregistered Arena roster size")
@@ -39,7 +39,8 @@ def prepare(week, count=300):
         week / "week41/inputs" / ("arena-pilot" if count == 300 else "arena-expanded")
     )
     target.mkdir(mode=0o700, parents=True, exist_ok=True)
-    marker = ARENA / "STAGED.json"
+    root = ARENA if source_root is None else Path(source_root)
+    marker = root / "STAGED.json"
     if file_pin(marker) != MARKER:
         raise ValueError("Unexpected Arena staging receipt")
     meta = json.loads(marker.read_bytes())
@@ -51,14 +52,14 @@ def prepare(week, count=300):
         "REPORTING_R48.md",
         "CARD.md",
     ):
-        if file_pin(ARENA / key) != lookup[key]["sha256"]:
+        if file_pin(root / key) != lookup[key]["sha256"]:
             raise ValueError("Arena source differs from its staged release")
-    fields = json.loads((ARENA / "SCHEMA.json").read_bytes())["fields"]
+    fields = json.loads((root / "SCHEMA.json").read_bytes())["fields"]
     if meta["terms"] != "apache-2.0" or meta["slug"] != ARENA.name:
         raise ValueError("Arena release or terms differ from the commissioned source")
     csv.field_size_limit(16 * 1024 * 1024)
     roster = {}
-    with (ARENA / "train.csv").open(encoding="utf-8-sig", newline="") as f:
+    with (root / "train.csv").open(encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         if reader.fieldnames != fields:
             raise ValueError("Unexpected released columns")
@@ -75,7 +76,7 @@ def prepare(week, count=300):
     rows = []
     unusable = 0
     multi = 0
-    with (ARENA / "train.csv").open(encoding="utf-8-sig", newline="") as f:
+    with (root / "train.csv").open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             key = hashlib.sha256(
                 ("R41:TP146:41:" + row["id"]).encode("utf8")

@@ -1,0 +1,93 @@
+{
+  "unit": "Q86",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
+  "sourceReceiptPin": "90d112c9469514569cd0cc047e82f6fcb7f197e56d752d9866d523990b1c3229",
+  "aggregate": {
+    "at": "2026-12-10T13:27:42.053281+00:00",
+    "newlyEncoded": 0,
+    "rows": 22957,
+    "scope": "Verified retained arrays for the listed four sources. Event heads are distributed across the two hosts.",
+    "sources": {
+      "cosowell-release-2": {
+        "rows": 11775,
+        "sourceReceiptPin": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+        "tagEncoderReceiptPin": "8e5b6a0b1abdc89546419260240e3de76e5cd1c11a7a23b7140aed6238175fc4",
+        "widths": {
+          "tags": 19,
+          "ten": 10,
+          "x": 384
+        }
+      },
+      "foundational-need-support": {
+        "rows": 1104,
+        "sourceReceiptPin": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+        "widths": {
+          "tags": 19,
+          "ten": 10,
+          "x": 384
+        }
+      },
+      "real-world-worry-waves": {
+        "rows": 7299,
+        "sourceReceiptPin": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "widths": {
+          "tags": 19,
+          "ten": 10,
+          "x": 384
+        }
+      },
+      "recalled-stories": {
+        "rows": 2779,
+        "sourceReceiptPin": "3cdd4feaa218a3e51daf061175c81975fa0d2e268603f4c05f589762e35042f8"
+      }
+    },
+    "priorEventBinding": {
+      "basePin": "4d6cf79076e7b2490441c8ccea97f0fdd321809afea69690bb5b4824a805e49a",
+      "rows": 6600,
+      "tenPin": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df",
+      "workstationTagPin": "9c60dccf71a0aea3dde05615c68a78490a2b322e14a8cf391f2dc06b3bf0b56d"
+    }
+  },
+  "sheet": {
+    "question": "Which frozen encodings had to be computed for the newly registered comparisons?",
+    "prediction": "Verify existing base vectors, ten channels and nineteen tags before scheduling additional encoding.",
+    "source": "Retained CoSoWELL, Worry Waves, need-support and recalled-story feature receipts.",
+    "size": "22,957 texts across four holdings. The separately recorded recalled-event bindings cover 6,600 texts.",
+    "columns": [
+      "Holding",
+      "Texts",
+      "Original receipt SHA-256"
+    ],
+    "rows": [
+      [
+        "cosowell-release-2",
+        11775,
+        "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84"
+      ],
+      [
+        "foundational-need-support",
+        1104,
+        "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036"
+      ],
+      [
+        "real-world-worry-waves",
+        7299,
+        "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e"
+      ],
+      [
+        "recalled-stories",
+        2779,
+        "3cdd4feaa218a3e51daf061175c81975fa0d2e268603f4c05f589762e35042f8"
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "All 11,775 CoSoWELL narratives had the required saved features. New encodings required in the four holdings surveyed: zero.",
+    "limit": "Source coverage permits the downstream comparisons. It measures neither prediction accuracy nor head specificity.",
+    "prior": "R39-TP97a-block4-stop identified missing vectors in the then-available batches. Later receipts supply the arrays used here.",
+    "files": [
+      "scripts/w39_week42_gpu.py"
+    ]
+  }
+}

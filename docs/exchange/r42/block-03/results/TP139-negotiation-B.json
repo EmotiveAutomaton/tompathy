@@ -1,0 +1,1077 @@
+{
+  "unit": "TP139-negotiation-B",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
+  "sourceReceiptPin": "977e4853a062379ff8450ab68095cd824c7e604c23abeb150c594bf922421477",
+  "aggregate": {
+    "dialogueRoles": 2060,
+    "dialogues": 1030,
+    "limit": "The source identifies roles within each negotiation. A participant may appear in more than one role, and partners can enter different folds. All rule outputs are descriptive for dialogue roles.",
+    "namedMarks": 8850,
+    "needs": [
+      "Competence",
+      "Respect",
+      "Acceptance",
+      "Meaning",
+      "Stress"
+    ],
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "people": null,
+    "readerCodesPin": "335fa52fa1f24a9a2dd40990f8f48c37778281ac98e2318b2a3c44eb066c0624",
+    "readerJobPin": "f86cadfb5b595a9ee2663d30587d9d7758ef2b3dbd0411e46c87313f1269abdf",
+    "reason": "",
+    "routes": {
+      "direct": {
+        "assignment": {
+          "band_hi": 0.09242302816563946,
+          "band_lo": -0.09949509289847248,
+          "best": [
+            3,
+            4,
+            2,
+            1,
+            0
+          ],
+          "essay_rank": 42,
+          "essay_score": 0.017534624883602766,
+          "n_assign": 120,
+          "p_perm": 0.36,
+          "score_hi": 0.11836113314893806,
+          "score_lo": -0.07612892644503624
+        },
+        "contrast_all": -0.01892113805065454,
+        "contrast_all_band_hi": 0.0005251677681477068,
+        "contrast_all_band_lo": -0.03927400852714811,
+        "contrast_all_hi": -0.0049207485939916275,
+        "contrast_all_lo": -0.046116436726464115,
+        "diagonalMargin": 0.0596,
+        "n": [
+          2059,
+          2059,
+          2059,
+          2059,
+          2059
+        ],
+        "release25": [
+          {
+            "ceiling": 0.2472065153120434,
+            "cell": 1,
+            "estimate": 0.01855652881268227,
+            "lower": -0.02413186147868779,
+            "n": 2059,
+            "rotation_lower": -0.041855443072322744,
+            "rotation_upper": 0.03926373686507136,
+            "split_half": 0.03151859809512705,
+            "upper": 0.06202636122519783
+          },
+          {
+            "ceiling": 0.34782080019623823,
+            "cell": 2,
+            "estimate": -0.011978967184479324,
+            "lower": -0.05230930682580099,
+            "n": 2059,
+            "rotation_lower": -0.044841997695459164,
+            "rotation_upper": 0.04558033154232725,
+            "split_half": 0.06438423463444239,
+            "upper": 0.031755670111579336
+          },
+          {
+            "ceiling": 0.3793392442830417,
+            "cell": 3,
+            "estimate": -0.01242869551027363,
+            "lower": -0.05519048739011742,
+            "n": 2059,
+            "rotation_lower": -0.04199180968642805,
+            "rotation_upper": 0.04671767873985917,
+            "split_half": 0.07752714160373322,
+            "upper": 0.03077953315502442
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 4,
+            "estimate": -0.004371464915467425,
+            "lower": -0.05196052889066323,
+            "n": 2059,
+            "rotation_lower": -0.04662514038732411,
+            "rotation_upper": 0.04345781810557362,
+            "split_half": -0.005784048192816178,
+            "upper": 0.04538725505316793
+          },
+          {
+            "ceiling": 0.7066569385197944,
+            "cell": 5,
+            "estimate": 0.030982020164539936,
+            "lower": -0.013092770655219774,
+            "n": 2059,
+            "rotation_lower": -0.03760679482471938,
+            "rotation_upper": 0.04614505422320927,
+            "split_half": 0.33276826514089647,
+            "upper": 0.07485975877284236
+          },
+          {
+            "ceiling": 0.2472065153120434,
+            "cell": 6,
+            "estimate": -0.005782185531009995,
+            "lower": -0.04763174602653957,
+            "n": 2059,
+            "rotation_lower": -0.04361586203765343,
+            "rotation_upper": 0.03810996833475279,
+            "split_half": 0.03151859809512705,
+            "upper": 0.034212088437415925
+          },
+          {
+            "ceiling": 0.34782080019623823,
+            "cell": 7,
+            "estimate": 0.018232029087149368,
+            "lower": -0.02250394205106564,
+            "n": 2059,
+            "rotation_lower": -0.04368314783529014,
+            "rotation_upper": 0.04062863617792586,
+            "split_half": 0.06438423463444239,
+            "upper": 0.06129712113945497
+          },
+          {
+            "ceiling": 0.3793392442830417,
+            "cell": 8,
+            "estimate": -0.0073268449531088175,
+            "lower": -0.04964211325155285,
+            "n": 2059,
+            "rotation_lower": -0.04290749154791109,
+            "rotation_upper": 0.045114055592113615,
+            "split_half": 0.07752714160373322,
+            "upper": 0.035980418486085686
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 9,
+            "estimate": 0.019541121988753376,
+            "lower": -0.020795418945633082,
+            "n": 2059,
+            "rotation_lower": -0.039393267258983754,
+            "rotation_upper": 0.04008914468197007,
+            "split_half": -0.005784048192816178,
+            "upper": 0.0586894242625364
+          },
+          {
+            "ceiling": 0.7066569385197944,
+            "cell": 10,
+            "estimate": 0.08619705544956795,
+            "lower": 0.04225329439331825,
+            "n": 2059,
+            "rotation_lower": -0.046007169714915606,
+            "rotation_upper": 0.03930574015926574,
+            "split_half": 0.33276826514089647,
+            "upper": 0.1288320790367123
+          },
+          {
+            "ceiling": 0.2472065153120434,
+            "cell": 11,
+            "estimate": 0.013603370666088098,
+            "lower": -0.030953457732446527,
+            "n": 2059,
+            "rotation_lower": -0.039678525884687094,
+            "rotation_upper": 0.051363609436342314,
+            "split_half": 0.03151859809512705,
+            "upper": 0.05867279169196491
+          },
+          {
+            "ceiling": 0.34782080019623823,
+            "cell": 12,
+            "estimate": -0.007474981158516388,
+            "lower": -0.05105602252105771,
+            "n": 2059,
+            "rotation_lower": -0.04279652536013951,
+            "rotation_upper": 0.04036016824225719,
+            "split_half": 0.06438423463444239,
+            "upper": 0.03404322386002709
+          },
+          {
+            "ceiling": 0.3793392442830417,
+            "cell": 13,
+            "estimate": 0.019553661641133896,
+            "lower": -0.0224497887433118,
+            "n": 2059,
+            "rotation_lower": -0.038807553322930066,
+            "rotation_upper": 0.037912233633168695,
+            "split_half": 0.07752714160373322,
+            "upper": 0.06319511685136897
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 14,
+            "estimate": -0.01805490451947613,
+            "lower": -0.06620703940149364,
+            "n": 2059,
+            "rotation_lower": -0.04920858023761426,
+            "rotation_upper": 0.0511071912720322,
+            "split_half": -0.005784048192816178,
+            "upper": 0.03110733066933224
+          },
+          {
+            "ceiling": 0.7066569385197944,
+            "cell": 15,
+            "estimate": -0.03287876479299816,
+            "lower": -0.07554023126639796,
+            "n": 2059,
+            "rotation_lower": -0.03980016874734842,
+            "rotation_upper": 0.03996012270185888,
+            "split_half": 0.33276826514089647,
+            "upper": 0.010143518787468298
+          },
+          {
+            "ceiling": 0.2472065153120434,
+            "cell": 16,
+            "estimate": -0.01675521800905799,
+            "lower": -0.06048142858829833,
+            "n": 2059,
+            "rotation_lower": -0.038302904432711914,
+            "rotation_upper": 0.04602604205844257,
+            "split_half": 0.03151859809512705,
+            "upper": 0.0265862628108469
+          },
+          {
+            "ceiling": 0.34782080019623823,
+            "cell": 17,
+            "estimate": 0.009873725168527909,
+            "lower": -0.03495903331100592,
+            "n": 2059,
+            "rotation_lower": -0.04392914624307278,
+            "rotation_upper": 0.035283685591524463,
+            "split_half": 0.06438423463444239,
+            "upper": 0.05338000166226532
+          },
+          {
+            "ceiling": 0.3793392442830417,
+            "cell": 18,
+            "estimate": -0.04080798083418178,
+            "lower": -0.08456785678509246,
+            "n": 2059,
+            "rotation_lower": -0.04698124164646083,
+            "rotation_upper": 0.04998941855899949,
+            "split_half": 0.07752714160373322,
+            "upper": 0.0038558478258880753
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 19,
+            "estimate": 0.0015362366799407125,
+            "lower": -0.04047269972259742,
+            "n": 2059,
+            "rotation_lower": -0.046515159686819206,
+            "rotation_upper": 0.0418167020011773,
+            "split_half": -0.005784048192816178,
+            "upper": 0.04620058001094325
+          },
+          {
+            "ceiling": 0.7066569385197944,
+            "cell": 20,
+            "estimate": -0.017241271159259153,
+            "lower": -0.05887893622258955,
+            "n": 2059,
+            "rotation_lower": -0.040330646693045445,
+            "rotation_upper": 0.036054971920197576,
+            "split_half": 0.33276826514089647,
+            "upper": 0.022525487251048464
+          },
+          {
+            "ceiling": 0.2472065153120434,
+            "cell": 21,
+            "estimate": 0.046655603839535265,
+            "lower": 0.005142211574712158,
+            "n": 2059,
+            "rotation_lower": -0.04867564943857405,
+            "rotation_upper": 0.0324482412933021,
+            "split_half": 0.03151859809512705,
+            "upper": 0.09020041071642264
+          },
+          {
+            "ceiling": 0.34782080019623823,
+            "cell": 22,
+            "estimate": -0.03368152343139793,
+            "lower": -0.07576257992676953,
+            "n": 2059,
+            "rotation_lower": -0.04081626227055138,
+            "rotation_upper": 0.0421787098619342,
+            "split_half": 0.06438423463444239,
+            "upper": 0.008343186548145462
+          },
+          {
+            "ceiling": 0.3793392442830417,
+            "cell": 23,
+            "estimate": -0.030481424144686218,
+            "lower": -0.07211554846653961,
+            "n": 2059,
+            "rotation_lower": -0.04630343892914711,
+            "rotation_upper": 0.04123741061621053,
+            "split_half": 0.07752714160373322,
+            "upper": 0.013511397642404648
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 24,
+            "estimate": 0.00244413712657641,
+            "lower": -0.03921580599671436,
+            "n": 2059,
+            "rotation_lower": -0.04022490579097487,
+            "rotation_upper": 0.04450604434511985,
+            "split_half": -0.005784048192816178,
+            "upper": 0.04154738645103342
+          },
+          {
+            "ceiling": 0.7066569385197944,
+            "cell": 25,
+            "estimate": -0.04034383133730348,
+            "lower": -0.08310711131103372,
+            "n": 2059,
+            "rotation_lower": -0.03566899073005784,
+            "rotation_upper": 0.046878996601763215,
+            "split_half": 0.33276826514089647,
+            "upper": 0.0012272358918414222
+          }
+        ],
+        "release5": [
+          {
+            "ceiling": 0.2472065153120434,
+            "cell": 1,
+            "estimate": 0.0036162418689921934,
+            "lower": -0.05158270990766445,
+            "n": 2059,
+            "rotation_lower": -0.06170375096701698,
+            "rotation_upper": 0.01891462211622663,
+            "split_half": 0.03151859809512705,
+            "upper": 0.04082448097851064
+          },
+          {
+            "ceiling": 0.34782080019623823,
+            "cell": 2,
+            "estimate": -0.011479772893460666,
+            "lower": -0.06296714773652573,
+            "n": 2059,
+            "rotation_lower": -0.06611517075480046,
+            "rotation_upper": 0.028428221617631966,
+            "split_half": 0.06438423463444239,
+            "upper": 0.02725348856231792
+          },
+          {
+            "ceiling": 0.3793392442830417,
+            "cell": 3,
+            "estimate": 0.0015506563568642023,
+            "lower": -0.04711376029803729,
+            "n": 2059,
+            "rotation_lower": -0.05489325458313939,
+            "rotation_upper": 0.021302808535805615,
+            "split_half": 0.07752714160373322,
+            "upper": 0.039006027977927286
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 4,
+            "estimate": -0.019633312112815996,
+            "lower": -0.06983563143874921,
+            "n": 2059,
+            "rotation_lower": -0.06166410183820767,
+            "rotation_upper": 0.03023678459469871,
+            "split_half": -0.005784048192816178,
+            "upper": 0.022069214587133755
+          },
+          {
+            "ceiling": 0.7066569385197944,
+            "cell": 5,
+            "estimate": -0.06865950347285243,
+            "lower": -0.11897820353888916,
+            "n": 2059,
+            "rotation_lower": -0.057885553990360994,
+            "rotation_upper": 0.028056199036974983,
+            "split_half": 0.33276826514089647,
+            "upper": -0.028772801044673137
+          }
+        ],
+        "shuffles": {
+          "assignment": {
+            "met": 6,
+            "n": 200
+          },
+          "diagonal": {
+            "met": 0,
+            "n": 200
+          },
+          "pair_0": {
+            "met": 1,
+            "n": 200
+          },
+          "pair_1": {
+            "met": 0,
+            "n": 200
+          },
+          "pair_2": {
+            "met": 1,
+            "n": 200
+          },
+          "pair_3": {
+            "met": 0,
+            "n": 200
+          },
+          "pair_4": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "verdicts": {
+          "assignment": {
+            "reason": "essay rank 42 of 120, score 0.0175 [-0.0761, 0.1184], band_hi 0.0924",
+            "verdict": "undecided"
+          },
+          "diagonal": {
+            "reason": "contrast_hi -0.0049 below m 0.0596",
+            "verdict": "missed"
+          },
+          "pair_0": {
+            "reason": "contrast 0.0036 [-0.0516, 0.0408], band_hi 0.0189",
+            "verdict": "undecided"
+          },
+          "pair_1": {
+            "reason": "contrast -0.0115 [-0.0630, 0.0273], band_hi 0.0284",
+            "verdict": "undecided"
+          },
+          "pair_2": {
+            "reason": "contrast 0.0016 [-0.0471, 0.0390], band_hi 0.0213",
+            "verdict": "undecided"
+          },
+          "pair_3": {
+            "reason": "contrast -0.0196 [-0.0698, 0.0221], band_hi 0.0302",
+            "verdict": "undecided"
+          },
+          "pair_4": {
+            "reason": "contrast -0.0687 [-0.1190, -0.0288], band_hi 0.0281",
+            "verdict": "undecided"
+          }
+        }
+      },
+      "topic": {
+        "assignment": {
+          "band_hi": 0.13129043658181175,
+          "band_lo": -0.14122635657862348,
+          "best": [
+            4,
+            1,
+            3,
+            0,
+            2
+          ],
+          "essay_rank": 25,
+          "essay_score": -0.027039267235251692,
+          "n_assign": 120,
+          "p_perm": 0.69,
+          "score_hi": 0.07722237175556688,
+          "score_lo": -0.13100483045939584
+        },
+        "contrast_all": -0.03720473934835029,
+        "contrast_all_band_hi": 0.0018371572883058857,
+        "contrast_all_band_lo": -0.04795523297596066,
+        "contrast_all_hi": -0.02114888562816416,
+        "contrast_all_lo": -0.06425628710539896,
+        "diagonalMargin": 0.0341,
+        "n": [
+          2060,
+          2060,
+          2060,
+          2060,
+          2060
+        ],
+        "release25": [
+          {
+            "ceiling": 0.0,
+            "cell": 1,
+            "estimate": -0.02018337871809465,
+            "lower": -0.06392286494246747,
+            "n": 2060,
+            "rotation_lower": -0.04146886375795341,
+            "rotation_upper": 0.04031574345590505,
+            "split_half": -0.02940444291666082,
+            "upper": 0.023402935662760825
+          },
+          {
+            "ceiling": 0.345481214984113,
+            "cell": 2,
+            "estimate": -0.007024662582058763,
+            "lower": -0.05226523729040197,
+            "n": 2060,
+            "rotation_lower": -0.03845459059019904,
+            "rotation_upper": 0.03956660637426356,
+            "split_half": 0.06346621184183672,
+            "upper": 0.03800278107501146
+          },
+          {
+            "ceiling": 0.6735571885329407,
+            "cell": 3,
+            "estimate": -0.05493040715591825,
+            "lower": -0.09487344835431313,
+            "n": 2060,
+            "rotation_lower": -0.04732538919384084,
+            "rotation_upper": 0.050281065989543856,
+            "split_half": 0.29339274975930796,
+            "upper": -0.013380711455552355
+          },
+          {
+            "ceiling": 0.5006250806875323,
+            "cell": 4,
+            "estimate": -0.04003072007291975,
+            "lower": -0.08161818214073423,
+            "n": 2060,
+            "rotation_lower": -0.046615722405226594,
+            "rotation_upper": 0.0491996195527116,
+            "split_half": 0.14326576002903724,
+            "upper": 0.0020326633202607247
+          },
+          {
+            "ceiling": 0.47853503496787697,
+            "cell": 5,
+            "estimate": 0.017835146811440553,
+            "lower": -0.028861107599791984,
+            "n": 2060,
+            "rotation_lower": -0.03913355250531906,
+            "rotation_upper": 0.03939221585755056,
+            "split_half": 0.1293027859932734,
+            "upper": 0.06158446383152797
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 6,
+            "estimate": 0.05733754487372136,
+            "lower": 0.013892346086345464,
+            "n": 2060,
+            "rotation_lower": -0.04583752508177551,
+            "rotation_upper": 0.042603157843674355,
+            "split_half": -0.02940444291666082,
+            "upper": 0.10113569134363155
+          },
+          {
+            "ceiling": 0.345481214984113,
+            "cell": 7,
+            "estimate": 0.05025558143345584,
+            "lower": 0.004554594992218533,
+            "n": 2060,
+            "rotation_lower": -0.04432543570361773,
+            "rotation_upper": 0.04839995250697348,
+            "split_half": 0.06346621184183672,
+            "upper": 0.09324178798591685
+          },
+          {
+            "ceiling": 0.6735571885329407,
+            "cell": 8,
+            "estimate": 0.012975503469638156,
+            "lower": -0.03163699163960529,
+            "n": 2060,
+            "rotation_lower": -0.03844126102310391,
+            "rotation_upper": 0.04646513416909209,
+            "split_half": 0.29339274975930796,
+            "upper": 0.05711623829533969
+          },
+          {
+            "ceiling": 0.5006250806875323,
+            "cell": 9,
+            "estimate": 0.03816697013292575,
+            "lower": -0.00513878380752636,
+            "n": 2060,
+            "rotation_lower": -0.033718188913352404,
+            "rotation_upper": 0.04231205590515876,
+            "split_half": 0.14326576002903724,
+            "upper": 0.08201899402276715
+          },
+          {
+            "ceiling": 0.47853503496787697,
+            "cell": 10,
+            "estimate": -0.0016061516147471535,
+            "lower": -0.04449303375890554,
+            "n": 2060,
+            "rotation_lower": -0.042518079666248654,
+            "rotation_upper": 0.04163075676968638,
+            "split_half": 0.1293027859932734,
+            "upper": 0.04114856966864758
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 11,
+            "estimate": -0.024020179219811783,
+            "lower": -0.06828866821189152,
+            "n": 2060,
+            "rotation_lower": -0.037072221640230385,
+            "rotation_upper": 0.049583918450053006,
+            "split_half": -0.02940444291666082,
+            "upper": 0.018634982547399342
+          },
+          {
+            "ceiling": 0.345481214984113,
+            "cell": 12,
+            "estimate": -0.004102850710530879,
+            "lower": -0.04908322836359187,
+            "n": 2060,
+            "rotation_lower": -0.042515113875422304,
+            "rotation_upper": 0.04653101900534442,
+            "split_half": 0.06346621184183672,
+            "upper": 0.03842760908139503
+          },
+          {
+            "ceiling": 0.6735571885329407,
+            "cell": 13,
+            "estimate": 0.02821017990981139,
+            "lower": -0.014759509157696337,
+            "n": 2060,
+            "rotation_lower": -0.03993385416971201,
+            "rotation_upper": 0.04280743384464297,
+            "split_half": 0.29339274975930796,
+            "upper": 0.07241063031234159
+          },
+          {
+            "ceiling": 0.5006250806875323,
+            "cell": 14,
+            "estimate": 0.027107247736796982,
+            "lower": -0.017520990657357287,
+            "n": 2060,
+            "rotation_lower": -0.04314740414714771,
+            "rotation_upper": 0.04615884100008785,
+            "split_half": 0.14326576002903724,
+            "upper": 0.07141378464536467
+          },
+          {
+            "ceiling": 0.47853503496787697,
+            "cell": 15,
+            "estimate": -0.024923709918811234,
+            "lower": -0.07101046625982163,
+            "n": 2060,
+            "rotation_lower": -0.043197978333785796,
+            "rotation_upper": 0.041745135391956296,
+            "split_half": 0.1293027859932734,
+            "upper": 0.017829126563906936
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 16,
+            "estimate": -0.021687486804538247,
+            "lower": -0.06328701462823093,
+            "n": 2060,
+            "rotation_lower": -0.03883604220565414,
+            "rotation_upper": 0.04525125995344906,
+            "split_half": -0.02940444291666082,
+            "upper": 0.0219329529155889
+          },
+          {
+            "ceiling": 0.345481214984113,
+            "cell": 17,
+            "estimate": -0.048192583624414934,
+            "lower": -0.08903802720519052,
+            "n": 2060,
+            "rotation_lower": -0.03685337867661245,
+            "rotation_upper": 0.036628984369915636,
+            "split_half": 0.06346621184183672,
+            "upper": -0.005988309965882018
+          },
+          {
+            "ceiling": 0.6735571885329407,
+            "cell": 18,
+            "estimate": -0.06952012192475202,
+            "lower": -0.11267733959648105,
+            "n": 2060,
+            "rotation_lower": -0.03893993006555358,
+            "rotation_upper": 0.04329489193875432,
+            "split_half": 0.29339274975930796,
+            "upper": -0.02620925151928209
+          },
+          {
+            "ceiling": 0.5006250806875323,
+            "cell": 19,
+            "estimate": -0.049287170312878194,
+            "lower": -0.09220790384392119,
+            "n": 2060,
+            "rotation_lower": -0.0407513787574932,
+            "rotation_upper": 0.03970920077990381,
+            "split_half": 0.14326576002903724,
+            "upper": -0.006999540899398766
+          },
+          {
+            "ceiling": 0.47853503496787697,
+            "cell": 20,
+            "estimate": -0.014042552009595978,
+            "lower": -0.05610670624531044,
+            "n": 2060,
+            "rotation_lower": -0.04700418475105616,
+            "rotation_upper": 0.04106112275558793,
+            "split_half": 0.1293027859932734,
+            "upper": 0.028372902534453553
+          },
+          {
+            "ceiling": 0.0,
+            "cell": 21,
+            "estimate": -0.030184901637625525,
+            "lower": -0.0721591894778551,
+            "n": 2060,
+            "rotation_lower": -0.04043833714698604,
+            "rotation_upper": 0.04558245075602253,
+            "split_half": -0.02940444291666082,
+            "upper": 0.012250552540806786
+          },
+          {
+            "ceiling": 0.345481214984113,
+            "cell": 22,
+            "estimate": -0.06360350228528944,
+            "lower": -0.10637008197451257,
+            "n": 2060,
+            "rotation_lower": -0.043000877064446365,
+            "rotation_upper": 0.04674224726075806,
+            "split_half": 0.06346621184183672,
+            "upper": -0.020698592537983822
+          },
+          {
+            "ceiling": 0.6735571885329407,
+            "cell": 23,
+            "estimate": -0.03227757932982632,
+            "lower": -0.07500128593418846,
+            "n": 2060,
+            "rotation_lower": -0.04292712841209905,
+            "rotation_upper": 0.04355453877741246,
+            "split_half": 0.29339274975930796,
+            "upper": 0.011351780350908114
+          },
+          {
+            "ceiling": 0.5006250806875323,
+            "cell": 24,
+            "estimate": -0.046367896110635846,
+            "lower": -0.08956294427065473,
+            "n": 2060,
+            "rotation_lower": -0.04326264909563334,
+            "rotation_upper": 0.04270866367045421,
+            "split_half": 0.14326576002903724,
+            "upper": -0.002102979786954885
+          },
+          {
+            "ceiling": 0.47853503496787697,
+            "cell": 25,
+            "estimate": -0.03603447954754608,
+            "lower": -0.07818631181754383,
+            "n": 2060,
+            "rotation_lower": -0.040096020017886584,
+            "rotation_upper": 0.05165306856021252,
+            "split_half": 0.1293027859932734,
+            "upper": 0.00604530731755356
+          }
+        ],
+        "release5": [
+          {
+            "ceiling": 0.0,
+            "cell": 1,
+            "estimate": -0.050138612873678975,
+            "lower": -0.10827491709846071,
+            "n": 2060,
+            "rotation_lower": -0.06549195579328179,
+            "rotation_upper": 0.019427298933042365,
+            "split_half": -0.02940444291666082,
+            "upper": -0.006265389772033926
+          },
+          {
+            "ceiling": 0.345481214984113,
+            "cell": 2,
+            "estimate": 0.022734038910697734,
+            "lower": -0.0240169305578956,
+            "n": 2060,
+            "rotation_lower": -0.07420057359977414,
+            "rotation_upper": 0.022992190147878927,
+            "split_half": 0.06346621184183672,
+            "upper": 0.051238742642377204
+          },
+          {
+            "ceiling": 0.6735571885329407,
+            "cell": 3,
+            "estimate": 0.008171683013323671,
+            "lower": -0.04272627599717591,
+            "n": 2060,
+            "rotation_lower": -0.06950793237213362,
+            "rotation_upper": 0.02340533871869927,
+            "split_half": 0.29339274975930796,
+            "upper": 0.044139836082505664
+          },
+          {
+            "ceiling": 0.5006250806875323,
+            "cell": 4,
+            "estimate": -0.08764785640370348,
+            "lower": -0.1488283222667197,
+            "n": 2060,
+            "rotation_lower": -0.06066547763743923,
+            "rotation_upper": 0.017164466357357987,
+            "split_half": 0.14326576002903724,
+            "upper": -0.03533756709168872
+          },
+          {
+            "ceiling": 0.47853503496787697,
+            "cell": 5,
+            "estimate": -0.07914294938839037,
+            "lower": -0.13420924213141724,
+            "n": 2060,
+            "rotation_lower": -0.06010532024968928,
+            "rotation_upper": 0.032844885037601065,
+            "split_half": 0.1293027859932734,
+            "upper": -0.02750139196665142
+          }
+        ],
+        "shuffles": {
+          "assignment": {
+            "met": 1,
+            "n": 200
+          },
+          "diagonal": {
+            "met": 0,
+            "n": 200
+          },
+          "pair_0": {
+            "met": 0,
+            "n": 200
+          },
+          "pair_1": {
+            "met": 0,
+            "n": 200
+          },
+          "pair_2": {
+            "met": 1,
+            "n": 200
+          },
+          "pair_3": {
+            "met": 0,
+            "n": 200
+          },
+          "pair_4": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "verdicts": {
+          "assignment": {
+            "reason": "essay rank 25 of 120, score -0.0270 [-0.1310, 0.0772], band_hi 0.1313",
+            "verdict": "undecided"
+          },
+          "diagonal": {
+            "reason": "contrast_hi -0.0211 below m 0.0341",
+            "verdict": "missed"
+          },
+          "pair_0": {
+            "reason": "contrast -0.0501 [-0.1083, -0.0063], band_hi 0.0194",
+            "verdict": "undecided"
+          },
+          "pair_1": {
+            "reason": "contrast 0.0227 [-0.0240, 0.0512], band_hi 0.0230",
+            "verdict": "undecided"
+          },
+          "pair_2": {
+            "reason": "contrast 0.0082 [-0.0427, 0.0441], band_hi 0.0234",
+            "verdict": "undecided"
+          },
+          "pair_3": {
+            "reason": "contrast -0.0876 [-0.1488, -0.0353], band_hi 0.0172",
+            "verdict": "undecided"
+          },
+          "pair_4": {
+            "reason": "contrast -0.0791 [-0.1342, -0.0275], band_hi 0.0328",
+            "verdict": "undecided"
+          }
+        }
+      }
+    },
+    "scope": "Table M. The first four columns use reader B's named need marks. Missing and none answers contribute no named mark. Stress uses the separately trained worry encoder and linear head. Neuroticism is eight minus the released emotional-stability rating.",
+    "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "tagHeadPin": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+    "texts": 11919,
+    "traits": [
+      "Openness",
+      "Extraversion",
+      "Agreeableness",
+      "Conscientiousness",
+      "Neuroticism"
+    ],
+    "turnManifestPin": "4839624f97d60da1fcf135fbd09a7f8faf718506597f74fc7de8e36bfa2e8c6c",
+    "turnVectorReceiptPin": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+    "validAnswers": 11918,
+    "void": false,
+    "worryHeadPin": "a8769895cff71ba61bf5a29262a8bac97c94377f11e39760c845f7d7055411b1",
+    "worryRegistration": "22e90646c03230dd8c00fe1cb98ff38149adc445467fd11c8050916ca8fcfbb9"
+  },
+  "sheet": {
+    "question": "Do five personality–need pairs align under reader B’s negotiation marks?",
+    "prediction": "Table M. The first four columns use reader B's named need marks. Missing and none answers contribute no named mark. Stress uses the separately trained worry encoder and linear head. Neuroticism is eight minus the released emotional-stability rating.",
+    "source": "CaSiNo role-level Big Five ratings and ordinary negotiation turns.",
+    "size": "2,060 roles in 1,030 dialogues, 11,919 turns. Global person identifiers are unavailable.",
+    "columns": [
+      "Route",
+      "Comparison",
+      "Estimate",
+      "Lower 95%",
+      "Upper 95%",
+      "Overall margin",
+      "Disposition",
+      "Shuffle passes",
+      "Shuffles"
+    ],
+    "rows": [
+      [
+        "direct",
+        "Openness / Competence",
+        0.0036162418689921934,
+        -0.05158270990766445,
+        0.04082448097851064,
+        null,
+        "undecided",
+        1,
+        200
+      ],
+      [
+        "direct",
+        "Extraversion / Respect",
+        -0.011479772893460666,
+        -0.06296714773652573,
+        0.02725348856231792,
+        null,
+        "undecided",
+        0,
+        200
+      ],
+      [
+        "direct",
+        "Agreeableness / Acceptance",
+        0.0015506563568642023,
+        -0.04711376029803729,
+        0.039006027977927286,
+        null,
+        "undecided",
+        1,
+        200
+      ],
+      [
+        "direct",
+        "Conscientiousness / Meaning",
+        -0.019633312112815996,
+        -0.06983563143874921,
+        0.022069214587133755,
+        null,
+        "undecided",
+        0,
+        200
+      ],
+      [
+        "direct",
+        "Neuroticism / Stress",
+        -0.06865950347285243,
+        -0.11897820353888916,
+        -0.028772801044673137,
+        null,
+        "undecided",
+        0,
+        200
+      ],
+      [
+        "direct",
+        "Five proposed pairs",
+        -0.01892113805065454,
+        -0.046116436726464115,
+        -0.0049207485939916275,
+        0.0596,
+        "missed",
+        0,
+        200
+      ],
+      [
+        "direct",
+        "Assignment score",
+        0.017534624883602766,
+        -0.07612892644503624,
+        0.11836113314893806,
+        null,
+        "undecided",
+        6,
+        200
+      ],
+      [
+        "topic",
+        "Openness / Competence",
+        -0.050138612873678975,
+        -0.10827491709846071,
+        -0.006265389772033926,
+        null,
+        "undecided",
+        0,
+        200
+      ],
+      [
+        "topic",
+        "Extraversion / Respect",
+        0.022734038910697734,
+        -0.0240169305578956,
+        0.051238742642377204,
+        null,
+        "undecided",
+        0,
+        200
+      ],
+      [
+        "topic",
+        "Agreeableness / Acceptance",
+        0.008171683013323671,
+        -0.04272627599717591,
+        0.044139836082505664,
+        null,
+        "undecided",
+        1,
+        200
+      ],
+      [
+        "topic",
+        "Conscientiousness / Meaning",
+        -0.08764785640370348,
+        -0.1488283222667197,
+        -0.03533756709168872,
+        null,
+        "undecided",
+        0,
+        200
+      ],
+      [
+        "topic",
+        "Neuroticism / Stress",
+        -0.07914294938839037,
+        -0.13420924213141724,
+        -0.02750139196665142,
+        null,
+        "undecided",
+        0,
+        200
+      ],
+      [
+        "topic",
+        "Five proposed pairs",
+        -0.03720473934835029,
+        -0.06425628710539896,
+        -0.02114888562816416,
+        0.0341,
+        "missed",
+        0,
+        200
+      ],
+      [
+        "topic",
+        "Assignment score",
+        -0.027039267235251692,
+        -0.13100483045939584,
+        0.07722237175556688,
+        null,
+        "undecided",
+        1,
+        200
+      ]
+    ],
+    "verdict": "both overall pairings missed",
+    "headline": "The five-pair contrast was −.0189 directly (margin .0596) and −.0372 through topics (margin .0341). Both missed. Each passed on 0 of 200 shuffled copies.",
+    "limit": "The source identifies roles within each negotiation. A participant may appear in more than one role, and partners can enter different folds. All rule outputs are descriptive for dialogue roles.",
+    "prior": "Dörendahl, Greiff and Niepel (2021) measured questionnaire motives and traits. Here the need marks come from the negotiation text.",
+    "files": [
+      "scripts/w39_week41_negotiation_traits.py"
+    ]
+  },
+  "carriedFrom": "R41"
+}

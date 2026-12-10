@@ -101,6 +101,26 @@ def reader_marks(week, reader, worry, check):
     from w39_leg40_gpu import hash_ids
 
     job = week / "jobs" / {"B": "Q75", "W": "G46"}[reader]
+    if reader == "B" and not (job / "done.json").exists():
+        from w39_week41_gpu import filler_rows
+        from w39_week41_paired_needs import NEED, decode, delivered
+
+        blob, receipt = delivered(week, "Q75")
+        turns = filler_rows(week, "turns", check)
+        if receipt["input"] != {
+            "rows": len(turns),
+            "orderPin": hash_ids(r["id"] for r in turns),
+            "textPin": hash_ids(hashlib.sha256(r["text"].encode()).hexdigest() for r in turns),
+        }:
+            raise ValueError("Delivered reader B codes differ from the workstation's original turn order")
+        need, _ = decode(blob, receipt)
+        values = [None if i < 0 else NEED[i] for i in need]
+        return reader_columns(values, worry), {
+            "readerJobPin": receipt["sourceReceiptPin"],
+            "readerCodesPin": receipt["codesPin"],
+            "validAnswers": receipt["valid"],
+            "namedMarks": sum(c is not None and c != "none" for c in values),
+        }
     receipt = lane.read(job / "done.json")
     binding_file = job / "input-binding.json"
     require_pin(binding_file, receipt["sourceBinding"])

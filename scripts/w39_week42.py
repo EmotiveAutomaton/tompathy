@@ -72,7 +72,7 @@ CARRIED = {
     "TP166-TP139-negotiation-B": "TP139-negotiation-B",
     "TP166-TP137-forum": "TP154-TP137-needs",
     "TP166-TP138-forum": "TP154-TP138-forum-marks",
-    "TP166-TP147-blogs": "TP147-blogs",
+    "TP166-TP147-blogs": "TP147-paired",
 }
 
 
