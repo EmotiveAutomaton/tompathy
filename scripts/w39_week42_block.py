@@ -1,0 +1,114 @@
+"""Bind Round 42 blocks to the packet commit and arm the existing supervised lanes."""
+
+import json
+import sys
+from pathlib import Path
+
+import w39_register as reg
+from w39_leg40 import shafile
+from w39_leg40_block import dump, launch, remote
+from w39_lock import END, check
+from w39_week42 import (
+    BUNDLE_PIN,
+    CARDS,
+    CARRIED,
+    FILLERS,
+    JOBS,
+    PACKET_PIN,
+    registration,
+)
+
+
+def unit(plan, name, refs, pins):
+    host, device = plan["lane"].split("_")
+    gpu = device == "gpu"
+    if gpu:
+        if name not in JOBS or (host == "spark") != name.startswith("Q"):
+            raise ValueError("Invalid Round 42 GPU lane: " + name)
+    elif not name.startswith("TP") or int(name[2:].split("-")[0]) not in CARDS:
+        raise ValueError("Invalid Round 42 card: " + name)
+    wk = plan["week"]
+    actual = CARRIED.get(name, name)
+    kind = "card41" if name in CARRIED else "card42"
+    script = reg.DRIVERS[device]
+    exe = (
+        "/home/agent/venvs/engine/bin/python"
+        if host == "spark"
+        else (reg.WEEK.parent / "readers-venv/Scripts/python.exe").as_posix()
+    )
+    target = f"jobs/{name}/done.json" if gpu else f"cards/{actual}/result.json"
+    return {
+        "id": name,
+        "cmd": [exe, "-B", script, wk, *([name] if gpu else [kind, actual])],
+        "cwd": plan["cwd"],
+        "script": script,
+        "scriptPin": plan["code"][script],
+        "needs": [],
+        "expected": [wk + "/" + target],
+        "needs_files": [wk + "/" + path for path in refs],
+        "inputPins": pins,
+        "packetPin": PACKET_PIN,
+        "bundlePin": BUNDLE_PIN,
+        "filler": name in FILLERS,
+        "report": "docs/exchange/r48/"
+        + ("R41-" if name in CARRIED else "R42-")
+        + actual
+        + ".md",
+    }
+
+
+def start(number, lanes):
+    check(reg.WEEK)
+    revision = registration(reg.ROOT)
+    if (
+        not lanes
+        or not all(lanes.values())
+        or set(lanes) - {"workstation_cpu", "workstation_gpu", "spark_cpu", "spark_gpu"}
+    ):
+        raise ValueError("Invalid or empty lane")
+    folder = reg.WEEK / f"week42/blocks/{number:02d}"
+    public = reg.ROOT / f"docs/exchange/r42/block-{number:02d}"
+    if (folder / "armed.json").exists():
+        raise ValueError("Round 42 block already armed")
+    hosts = sorted({label.split("_")[0] for label in lanes})
+    reg.freeze(4200 + number, public, hosts=hosts, draft=True)
+    queues = {}
+    for label, entries in lanes.items():
+        host = label.split("_")[0]
+        plan = reg.build(
+            label, PACKET_PIN, BUNDLE_PIN, 4200 + number, public, draft=True
+        )
+        plan.update(
+            block=number,
+            deadline_unix=END,
+            units=[],
+            state_dir=plan["week"] + f"/week42/blocks/{number:02d}/" + label,
+        )
+        code = json.loads((public / (host + "-code.json")).read_bytes())
+        plan["code"].update(
+            {k: v for k, v in code.items() if k.startswith("scripts/w39_week42")}
+        )
+        files = sorted({path for refs in entries.values() for path in refs})
+        if host == "spark":
+            pins = remote(
+                "import hashlib,json\nfrom pathlib import Path\nw=Path("
+                + repr(plan["week"])
+                + ")\nprint(json.dumps({str(w/p):hashlib.file_digest((w/p).open('rb'),'sha256').hexdigest() for p in "
+                + repr(files)
+                + "}))"
+            )
+        else:
+            pins = {(reg.WEEK / p).as_posix(): shafile(reg.WEEK / p) for p in files}
+        for name, refs in entries.items():
+            selected = {
+                plan["week"] + "/" + p: pins[plan["week"] + "/" + p] for p in refs
+            }
+            plan["units"].append(unit(plan, name, refs, selected))
+        queues[label] = plan
+        dump(folder / (label + ".json"), plan)
+        dump(public / (label + ".json"), plan)
+    launch(number, lanes, folder, public, queues, revision, "week42")
+
+
+if __name__ == "__main__":
+    start(int(sys.argv[1]), json.loads(Path(sys.argv[2]).read_bytes()))

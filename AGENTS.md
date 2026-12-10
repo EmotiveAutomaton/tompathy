@@ -51,4 +51,4 @@ can be built and the preceding dispatcher has exited. Keep one runner per
 lane and one wake. Record replay differences. A failed operator selftest
 holds only cards that use it. Keep the Round 39 closing table at its own time.
 
-The current packet is `TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-05.md`, registered by its own commit, with amendments GA to GJ.
+The current packet is `TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-09.md`, registered by its own commit, with amendments HB to HI.

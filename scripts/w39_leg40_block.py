@@ -498,7 +498,7 @@ def launch(number, lanes, block, public, queues, revision, series):
     if "workstation_gpu" in queues and (w / "workstation-gpu-hold.json").exists():
         raise ValueError("Owner workstation GPU reservation active")
     # Every lane must finish its previous dispatcher before taking another queue.
-    for p in (p for root in ("leg40/blocks", "week41/blocks") for p in (w / root).glob("*/workstation_*/owner.json")):
+    for p in (p for root in ("leg40/blocks", "week41/blocks", "week42/blocks") for p in (w / root).glob("*/workstation_*/owner.json")):
         if p.parent.name in lanes and not (p.parent / "runner-exit.json").exists():
             raise ValueError("Earlier local dispatcher still owns " + p.parent.name)
     remote_lanes = [k for k in queues if k.startswith("spark")]
@@ -531,7 +531,7 @@ def launch(number, lanes, block, public, queues, revision, series):
             + repr(stamp)
             + """
 assert shutil.disk_usage(w).free>20*2**30 and not any((w/n).exists() for n in ['STOP','SAFETY_STOP'])
-for owner in (o for root in ('leg40/blocks','week41/blocks') for o in (w/root).glob('*/spark_*/owner.json')):
+for owner in (o for root in ('leg40/blocks','week41/blocks','week42/blocks') for o in (w/root).glob('*/spark_*/owner.json')):
     if owner.parent.name+'.json' in [Path(a).name for a in allowed]:
         assert (owner.parent/'runner-exit.json').exists(), 'Earlier Spark dispatcher still active'
 with tarfile.open(p) as tar:

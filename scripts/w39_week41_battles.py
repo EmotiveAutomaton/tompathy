@@ -156,10 +156,9 @@ def prepare(week, count=300):
     return proof
 
 
-def pilot(week, out, job, guard):
+def pilot_inputs(week):
     import word_table_lane as lane
     from w39_leg40_gpu import hash_ids
-    from w39_rate import arm
 
     folder = week / "week41/inputs/arena-pilot"
     proof = lane.read(folder / "source.json")
@@ -180,6 +179,13 @@ def pilot(week, out, job, guard):
         or any(set(r) != {"id", "prompt", "a", "b"} for r in rows)
     ):
         raise ValueError("Unblinded or incomplete pilot fields")
+    return folder, proof, rows
+
+
+def pilot(week, out, job, guard):
+    from w39_rate import arm
+
+    folder, proof, rows = pilot_inputs(week)
     role = "B" if job == "Q72" else "W"
     panels = {
         "prompt": [{"id": r["id"], "text": r["prompt"]} for r in rows],

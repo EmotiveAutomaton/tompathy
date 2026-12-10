@@ -174,6 +174,12 @@ def run(week, job, name):
             def work():
                 from w39_leg40 import JOBS
                 from w39_week41 import JOBS as week41_jobs
+                from w39_week42 import JOBS as week42_jobs
+
+                if job in week42_jobs:
+                    from w39_week42_gpu import run as week42_run
+
+                    return week42_run(week, out, job, guard)
 
                 if job in week41_jobs and job not in JOBS:
                     from w39_week41_gpu import run as week41_run

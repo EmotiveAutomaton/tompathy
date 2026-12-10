@@ -14,6 +14,10 @@ from w39_source import SCALES
 
 
 def protocol(kind):
+    if kind == "r42_battle":
+        from w39_week42_gpu import battle_protocol
+
+        return battle_protocol()
     if kind.startswith("r41_"):
         from w39_week41_gpu import field
 

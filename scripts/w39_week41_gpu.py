@@ -74,7 +74,10 @@ QUESTIONS = {
 
 
 def field(name):
-    fields = QUESTIONS[name]
+    return closed_fields(QUESTIONS[name])
+
+
+def closed_fields(fields):
     schema = {
         "type": "object",
         "properties": {

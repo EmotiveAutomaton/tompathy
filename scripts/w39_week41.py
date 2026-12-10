@@ -34,8 +34,8 @@ def install(week, archive):
            handoff="THEORY_HANDOFF_R41.md", handoff_pin=HANDOFF_PIN)
 
 
-def use_operators(week):
-    folders = [str((week / name / "ops").resolve()) for name in ("bundle41", "bundle40", "bundle")]
+def use_operators(week, names=("bundle41", "bundle40", "bundle")):
+    folders = [str((week / name / "ops").resolve()) for name in names]
     sys.path[:] = folders + [p for p in sys.path if p not in folders]
     original = os.environ.get("PYTHONPATH", "").split(os.pathsep)
     os.environ["PYTHONPATH"] = os.pathsep.join(folders + [p for p in original if p and p not in folders])
