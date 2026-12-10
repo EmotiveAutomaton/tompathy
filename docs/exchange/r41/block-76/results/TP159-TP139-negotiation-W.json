@@ -1,0 +1,184 @@
+{
+  "aggregate": {
+    "bands": {
+      "direct": {
+        "Agreeableness": [
+          0.011432540897261038,
+          0.031521772261197116
+        ],
+        "Conscientiousness": [
+          -0.02839142528227706,
+          -0.005278107771278876
+        ],
+        "Extraversion": [
+          -0.0363448441840404,
+          -0.013944005769060812
+        ],
+        "Neuroticism": [
+          -0.09535474984017066,
+          0.05766410871197576
+        ],
+        "Openness": [
+          -0.009008458893577492,
+          0.009977129438562885
+        ],
+        "assignment": [
+          0.0010017332668781874,
+          0.1540205918190246
+        ],
+        "diagonal": [
+          -0.020515287724695765,
+          0.01137859790032968
+        ]
+      },
+      "topic": {
+        "Agreeableness": [
+          0.004090332478001907,
+          0.018535625813931592
+        ],
+        "Conscientiousness": [
+          -0.12640773941505293,
+          -0.10650924917212605
+        ],
+        "Extraversion": [
+          0.020005575888350183,
+          0.040297463007513454
+        ],
+        "Neuroticism": [
+          -0.10995301910344418,
+          0.020498321835051358
+        ],
+        "Openness": [
+          -0.04737297960205081,
+          -0.0331873580188813
+        ],
+        "assignment": [
+          -0.05377861757978392,
+          0.07667272335871161
+        ],
+        "diagonal": [
+          -0.044838977911110564,
+          -0.017797762463150738
+        ]
+      }
+    },
+    "dialogueRoles": 2060,
+    "dialogues": 1030,
+    "draws": 200,
+    "limit": "Rotated heads retain their geometry and separate original encoders.",
+    "operatorPin": "f9db9e97230850caaa94fe06d04c4b8e194ae903a4b7260d48f91a99e8dae2cf",
+    "parentPin": "0eb77151983bd70fa3baa4240deaf982d6b6c7c4bbcf8ad5d7d85ed3d7eb2e07",
+    "people": null,
+    "texts": 11919
+  },
+  "armPin": "dffb2a27aff9d7a0df22fa1879e88677991d54e5ce9b05696e2e20d3224a15c0",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "sheet": {
+    "columns": [
+      "Route",
+      "Comparison",
+      "Rotation lower",
+      "Rotation upper"
+    ],
+    "files": [
+      "scripts/w39_week41_trait_rotations.py"
+    ],
+    "headline": "Both overall estimates fell inside the rotation bands: direct -0.01593 and topic -0.03555.",
+    "limit": "Rotated heads retain their geometry and separate original encoders.",
+    "prediction": "Compare original estimates against the 200 registered rotations.",
+    "prior": "The original TP139 negotiation W fit missed both overall margins.",
+    "question": "Where do the reader W negotiation estimates fall against the rotation control?",
+    "rows": [
+      [
+        "direct",
+        "Agreeableness",
+        0.011432540897261038,
+        0.031521772261197116
+      ],
+      [
+        "direct",
+        "Conscientiousness",
+        -0.02839142528227706,
+        -0.005278107771278876
+      ],
+      [
+        "direct",
+        "Extraversion",
+        -0.0363448441840404,
+        -0.013944005769060812
+      ],
+      [
+        "direct",
+        "Neuroticism",
+        -0.09535474984017066,
+        0.05766410871197576
+      ],
+      [
+        "direct",
+        "Openness",
+        -0.009008458893577492,
+        0.009977129438562885
+      ],
+      [
+        "direct",
+        "assignment",
+        0.0010017332668781874,
+        0.1540205918190246
+      ],
+      [
+        "direct",
+        "diagonal",
+        -0.020515287724695765,
+        0.01137859790032968
+      ],
+      [
+        "topic",
+        "Agreeableness",
+        0.004090332478001907,
+        0.018535625813931592
+      ],
+      [
+        "topic",
+        "Conscientiousness",
+        -0.12640773941505293,
+        -0.10650924917212605
+      ],
+      [
+        "topic",
+        "Extraversion",
+        0.020005575888350183,
+        0.040297463007513454
+      ],
+      [
+        "topic",
+        "Neuroticism",
+        -0.10995301910344418,
+        0.020498321835051358
+      ],
+      [
+        "topic",
+        "Openness",
+        -0.04737297960205081,
+        -0.0331873580188813
+      ],
+      [
+        "topic",
+        "assignment",
+        -0.05377861757978392,
+        0.07667272335871161
+      ],
+      [
+        "topic",
+        "diagonal",
+        -0.044838977911110564,
+        -0.017797762463150738
+      ]
+    ],
+    "size": "11,919 turns in 1,030 dialogues and 2,060 roles.",
+    "source": "CaSiNo negotiations.",
+    "verdict": "both overall contrasts inside bands"
+  },
+  "sourceReceiptPin": "516030f2e0f5cae0794ab35bfe213287c3c1c0f1292551cccd62404ae1ee7607",
+  "unit": "TP159-TP139-negotiation-W"
+}

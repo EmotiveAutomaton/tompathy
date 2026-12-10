@@ -1,5 +1,7 @@
 # ToMpathy weekly return · Round 41
 
+**December 10, 03:15 Pacific.** Both workstation lanes are idle. G47 stopped Tuesday at 17:26 when the local reader service refused a connection. Its saved output contains 143,233 of 391,294 responses, including 141,908 valid readings. The negotiation control finished Tuesday at 04:18. All 200 saved rotations reproduced the 14 reported bands. Both overall contrasts fell inside their bands. [Control](r48/R41-TP159-TP139-negotiation-W.md) · [Partial panel](r41/block-68/G47-interrupted.json)
+
 <!-- monday-essay-opener -->
 
 **TP150 · Tuesday’s essay table, 03:32 Pacific.** Reader W’s negotiation results missed both personality–need margins. G45 finished at 01:05 and G46 at 02:18. G47 has saved 11,701 of 391,294 talk-page readings. The workstation CPU has saved 21 of 200 negotiation rotations. Spark’s GPU finished its listed jobs Monday at 19:09:55. Its CPU queue ran dry at 19:49:56. The next scheduled check is 09:15 Pacific. [Essay table](ESSAY_TABLE_2026-12-07.md) · [Lane receipts](r41/block-76/checkpoint-0315-2026-12-08.json)
@@ -224,7 +226,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | G37 | Landed | The original blind essay forecasts are on record. |
 | G45 | Landed | Monday 19:26:59 to Tuesday 01:05:43 Pacific, ahead of the 01:18 estimate. W returned 49,491 valid answers on 53,628 matched replies. [Coverage](r48/R41-G45.md) |
 | G46 | Landed | Tuesday 01:05:43–02:18:01 Pacific. All 11,919 turns received a valid W answer. [Coverage](r48/R41-G46.md) |
-| G47 | Running | Started Tuesday at 02:18:01 Pacific. At 03:32, 11,701 of 391,294 rows were saved, including 11,637 valid. Estimated finish Wed Dec 09 19:38 Pacific at the observed rate. This registered filler continues under the packet time lock. |
+| G47 | Interrupted | Local reader unavailable. 143,233 rows retained, including 141,908 valid. |
 | G33, G35 (carried) | Landed | G35 retained all 304,346 original valid readings. [Coverage](r48/R41-G35.md) |
 
 ### CPU cards and dependencies
@@ -255,7 +257,7 @@ The field census and the TP148 source sheet retain the file bindings. [Source ch
 | TP156 | Landed for the available comparisons | On recalled stories, seven of 30 pointwise intervals favoured a need reading over sentence length, with 2,581 writers. [Story comparisons](r48/R41-TP156-TP139-stories.md) The learned direction gained .00915 over plain features on held-out competence, interval [−.06849, .08970]. Plain features did better on external self-control. Both effort predictions were negatively correlated with reported effort. [Support](r48/R41-TP156-TP121-support.md) · [Event transfer](r48/R41-TP156-TP121-events.md) The W negotiation length comparison stopped at 03:26 on an undefined bootstrap difference. The repaired reporting path is ready for one retry after the rotation worker releases the CPU. |
 | TP157 | Landed | Aggregate atlas delivered and independently hashed by Sounding Line. |
 | TP158 | Landed for available panels | Constructed checks include all seven topic panels and both extended blog histories. New eligible forms retain their own checks. |
-| TP159 | Running for negotiation W | The workstation has saved 21 of 200 rotations. The earlier B, W and trained-tag story rotations are filed. [Story tags](r48/R41-TP159-TP139-stories-tags.md) |
+| TP159 | Landed for negotiation W | All 200 rotations verified. Both overall estimates fell inside the rotation bands. [Results](r48/R41-TP159-TP139-negotiation-W.md) |
 | TP128 and TP132 (carried) | Landed for the original blog slopes, rotations, K=100 and both tag halves | Spark verified 200 rotations of five original channel heads. With topics held, all five pooled slope gains stayed above zero. Four dial repeats missed .5 and SADNESS was undecided. [Rotation bands](r48/R41-TP128-blog-rotations.md) · [K=100](r48/R41-TP128-blog-topics100.md) |
 
 The workstation CPU queue ran dry at **09:34:45 Pacific**. Spark CPU ran dry at **17:06:18** and resumed at **19:28:29**. It filed the two TP156 comparisons and TP152 named-need panel at 19:28, TP153 writer halves at 19:30, and both TP155 grids at 19:37. The carried 200-rotation study ended at 19:44:52 and its K=100 topic check at 19:45:55. Spark CPU started the final ready TP156 comparison at 19:48 and ran dry at **19:49:56 Pacific**. Its next dependency is an eligible source-bound replication or the forthcoming addendum. The workstation CPU resumed Tuesday at 03:21:10 when G46 made the negotiation fit possible. The primary fit ended at 03:24:52. The first length comparison stopped at 03:26:40, and the rotation control started immediately. Spark CPU remains idle pending eligible inputs or an addendum. [Current lane receipts](r41/block-74/closing-2026-12-07.json)

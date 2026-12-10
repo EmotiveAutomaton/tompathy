@@ -24,20 +24,9 @@
       "workstation_gpu": {
         "gear": 2,
         "block": 68,
-        "state": "running",
-        "unit": "G47",
-        "startPacific": "2026-12-08T02:18:01.235191-08:00",
-        "workerNative": true,
-        "deviceLeaseHeld": true,
-        "progress": {
-          "at": "2026-12-08T11:32:12.303353+00:00",
-          "residentBytes": 5994383931,
-          "rows": 11701,
-          "total": 391294,
-          "valid": 11637
-        },
-        "etaPacific": "Wed Dec 09 19:38 Pacific if cumulative throughput holds",
-        "next": []
+        "state": "idle after G47 reader service failure",
+        "saved": 143233,
+        "valid": 141908
       },
       "spark_gpu": {
         "gear": 2,
@@ -56,13 +45,8 @@
       },
       "workstation_cpu": {
         "block": 76,
-        "unit": "TP159-TP139-negotiation-W",
-        "state": "running",
-        "countedLeaseHeld": true,
-        "verifiedDraws": 21,
-        "totalDraws": 200,
-        "startPacific": "2026-12-08T03:26:40-08:00",
-        "next": []
+        "state": "idle after negotiation rotations",
+        "draws": 200
       }
     },
     "arms": {
@@ -595,7 +579,7 @@
     },
     "sourceChecks": "docs/exchange/r41/source-checks.json",
     "privateContinuation": ".local/week-20261129/week41/continuation.json",
-    "nextWakePacific": "2026-12-08T09:15:00-08:00",
+    "nextWakePacific": null,
     "scheduler": "tompathy-weekly-six-hour-blocks",
     "schedulePacific": [
       "03:15",
