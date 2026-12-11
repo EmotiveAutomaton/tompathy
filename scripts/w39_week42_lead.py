@@ -63,6 +63,35 @@ def answer_panel(week, job, count):
 
 
 def sample_writers(week, source, check=lambda: None):
+    if source == "waves":
+        from w39_rosters import staged
+        from w39_source import WAVES
+        from w39_week42_rosters import sample
+
+        rows = [r for r in staged(week, WAVES) if r["kind"] in ("long", "short")]
+        if len(rows) != 6693 or len({r["writer"] for r in rows}) != 1152:
+            raise ValueError("The Worry Waves non-event roster differs from TP94a")
+        selected = sample(rows, source)
+        manifest = week / "week42/rosters/agree-waves.json"
+        ids = [r["id"] for r in selected]
+        info = lane.read(manifest)
+        if len(ids) != info["rows"] or hash_ids(ids) != info["orderPin"]:
+            raise ValueError("The reconstructed Worry Waves agreement sample differs from Q79")
+        return ids, np.array([r["writer"] for r in selected]), lane.pin(manifest)
+    if source == "talk":
+        from w39_week42_rosters import digest, talk
+
+        first, _ = talk(week, check)
+        chosen = set(sorted({r["writer"] for r in first},
+                            key=lambda k: (digest("R42:agree:talk:" + k), k))[:300])
+        selected = [r for r in first if r["writer"] in chosen]
+        ids = [r["id"] for r in selected]
+        who = np.asarray([r["writer"] for r in selected])
+        manifest = week / "week42/rosters/talk-sample.json"
+        if (hash_ids(ids) != lane.read(manifest)["orderPin"] or len(ids) != 6000
+                or not np.all(np.unique(who, return_counts=True)[1] == 20)):
+            raise ValueError("Talk agreement sample differs from its frozen 300-by-20 roster")
+        return ids, who, lane.pin(manifest)
     if source in ("negotiation", "forum"):
         from w39_week42_rosters import all_turns, forum, sample
 
@@ -121,7 +150,7 @@ def sample_writers(week, source, check=lambda: None):
 
 def new_calibration(week, name, check):
     qualified(week, "lead")
-    source = name.removeprefix("TP160-cal-")
+    source = "waves" if name == "TP163-cal-waves" else name.removeprefix("TP160-cal-")
     job, count, shape, parent = {
         "stories": (
             "G49",
@@ -148,14 +177,23 @@ def new_calibration(week, name, check):
             1854,
             "e18367354a95eef0e592ac262bff92fea6c9889f776b9e6d19c8e5c063630eee",
         ),
+        "talk": ("G53", 6000, 2948,
+                 "a17db39aed325a717d91394f1b2d44c6e76322615bb8664ba809275bc0937b74"),
+        "waves": ("G54", 6693, 1152,
+                  "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6"),
     }[source]
     parent_unit = "TP156-TP117-coso" if source == "coso" else "TP156-TP141-" + source
+    if source == "waves":
+        parent_unit = "TP94a"
     require_pin(week / "cards" / parent_unit / "result.json", parent)
     ids, who, roster_pin = sample_writers(week, source, check)
     arrays, pins = [], {"sample": roster_pin, "parent": parent}
-    for reader_job, total in (("Q79", 8536), (job, count)):
+    first = ("Q80", 58960) if source == "talk" else ("Q79", 8536)
+    for reader_job, total in (first, (job, count)):
         check()
         panel, pins[reader_job] = answer_panel(week, reader_job, total)
+        if reader_job == "G53" and list(panel) != ids:
+            raise ValueError("G53 answer order differs from the registered agreement sample")
         arrays.append(np.asarray([panel[key] for key in ids], dtype=float))
     stats = agreement_stats(who, *arrays)
     stats["sampleTexts"] = len(ids)
@@ -168,6 +206,33 @@ def new_calibration(week, name, check):
         "simulationPin": lane.pin(week / "bundle42/pf_lead.py"),
         "operatorPin": lane.pin(week / "bundle42/ops/op_lead.py"),
     }
+
+
+def agreement_table(week, check):
+    """Five new samples and three historical panels; every pair stays on its source."""
+    rows, pins = {}, {}
+    for key in ("stories", "coso", "negotiation", "forum", "talk", "events", "waves-events", "support"):
+        check()
+        if key in ("events", "waves-events", "support"):
+            people, ids, b, w, source_pins = old_panels(week, key)
+            job_b, job_w = {"events": ("prior B", "prior W")}.get(key, ("Q41", "G22"))
+        else:
+            ids, people, roster = sample_writers(week, key, check)
+            job_b, n_b = ("Q80", 58960) if key == "talk" else ("Q79", 8536)
+            job_w, n_w = {"stories": ("G49", 2779), "coso": ("G50", 8832),
+                          "negotiation": ("G51", 11919), "forum": ("G52", 26282),
+                          "talk": ("G53", 6000)}[key]
+            b_panel, b_pins = answer_panel(week, job_b, n_b)
+            w_panel, w_pins = answer_panel(week, job_w, n_w)
+            if key == "talk" and list(w_panel) != ids:
+                raise ValueError("Talk agreement answer order differs from the paired sample")
+            b, w = (np.array([panel[i] for i in ids], dtype=float) for panel in (b_panel, w_panel))
+            source_pins = {"sample": roster, job_b: b_pins, job_w: w_pins}
+        rows[key] = {"agreement": agreement_stats(people, b, w), "sampleWriters": len(set(people)),
+                     "sampleTexts": len(ids), "readers": [job_b, job_w]}
+        pins[key] = source_pins
+    return {"sources": rows, "pins": pins, "readerOrder": ["B", "W"],
+            "measure": "Signed pleasantness; both readers observed on the same texts. Means and standard deviations across equally weighted writers."}
 
 
 def margins(entry):
@@ -293,10 +358,11 @@ def fit_source(week, name, check):
 
     source = name.removeprefix("TP160-")
     op = qualified(week, "lead")
-    current = source in ("coso", "stories", "negotiation", "forum")
-    cal_unit = "TP160-cal-" + source if current else "TP163-cal"
+    family = source.removesuffix("-early")
+    current = family in ("coso", "stories", "negotiation", "forum", "talk")
+    cal_unit = "TP160-cal-" + family if current else "TP163-cal"
     cal_path = week / "cards" / cal_unit / "result.json"
-    historical_key = "waves-events" if source == "waves" else source
+    historical_key = "waves-events" if source == "waves" else family
     op_pin = lane.pin(week / "bundle42/ops/op_lead.py")
     simulation_pin = lane.pin(week / "bundle42/pf_lead.py")
     split = source in ("waves", "support") and not cal_path.is_file()
@@ -377,6 +443,8 @@ def fit_source(week, name, check):
     }
     if source == "waves":
         measurement["originalForecastWriters"] = len(y)
+    if source == "talk-early":
+        measurement["provisionalFor"] = "TP160-talk"
     if split:
         return dict(measurement, readerAgreement=agreement)
     return finish_with_calibration(op, measurement, entry, lane.pin(cal_path))

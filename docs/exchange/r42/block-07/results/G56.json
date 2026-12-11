@@ -1,0 +1,57 @@
+{
+  "unit": "G56",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+  "sourceReceiptPin": "d81b05c7cafddb2bcb8116859bc1cd1caa1c121b0169147d2af363f827552d86",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 4929.19488949934,
+        "protocolPin": "632170cc02238c546714ec7b09a20dd7dd355583662cdbe4124ac4af4da22717",
+        "rows": 2943,
+        "rowsPin": "b3d6c57c52e817b74ed2b76385e79bb73480534e5ec3344f35654dd2240c6dc6",
+        "valid": 2930
+      }
+    },
+    "at": "2026-12-11T17:05:54.557397+00:00",
+    "rows": 2943,
+    "rowsPin": "07749441878f9953905652b41dfac979253dc92779cbda67a88bef6e0d58beb4",
+    "sourceBinding": "055c410f99c9412decce6b408bb21e637b629406dfc90223138ea10d00a54266",
+    "nativeExitVerified": true,
+    "finishedUTC": "2026-12-11T17:05:54.789509+00:00",
+    "T1manifests": {
+      "0-2943": "fbe65b68b47dbaaf586e2ce0cba53c39661dca9fdbd74c00cda9092a46e99a92"
+    }
+  },
+  "sheet": {
+    "question": "How many texts on the original roster received eight usable appraisal answers?",
+    "prediction": "W read the registered complement in original order.",
+    "source": "The 2,943 additional CoSoWELL narratives outside the original TP117 panel.",
+    "size": "2,943 selected texts.",
+    "columns": [
+      "Reader",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Accumulated active seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        2943,
+        2930,
+        13,
+        4929.19488949934
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "2,930 of 2,943 readings were usable; 13 remain missing. This pass supplies appraisal codes for the extended CoSoWELL comparisons; it does not measure a social or seasonal association.",
+    "limit": "Coverage alone establishes neither predictive skill nor the construct represented by an answer. No missing reading was replaced.",
+    "prior": "Source order and reader protocol were pinned; contiguous T1 code deliveries reproduce the original keyed roster.",
+    "files": [
+      "scripts/w39_week42_rosters.py",
+      "scripts/w39_week42_gpu.py"
+    ]
+  }
+}

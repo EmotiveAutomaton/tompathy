@@ -11,6 +11,8 @@ from w39_week41_topics import writer_means
 from w39_week42_lead import answer_panel
 
 PRIOR = {
+    "talk": ("TP156-TP141-talk",
+             "a17db39aed325a717d91394f1b2d44c6e76322615bb8664ba809275bc0937b74"),
     "forum": (
         "TP156-TP141-forum",
         "e18367354a95eef0e592ac262bff92fea6c9889f776b9e6d19c8e5c063630eee",
@@ -61,9 +63,40 @@ def plain_from_rows(who, records, ratings):
     )
 
 
+def talk_plain(first, rest, first_codes, rest_codes, original_who, original_words):
+    """Length always uses the full original corpus; only the rating sample changes."""
+    records = first + rest
+    if list(first_codes) != [r["id"] for r in first] or (
+        rest_codes is not None and list(rest_codes) != [r["id"] for r in rest]
+    ) or len({r["id"] for r in records}) != len(records):
+        raise ValueError("Talk appraisal order or message membership differs")
+    keys, groups = np.unique([r["writer"] for r in records], return_inverse=True)
+    if (len(original_words) != len(records) or
+            not np.array_equal(np.bincount(original_who), np.bincount(groups))):
+        raise ValueError("Talk speaker counts differ from the original forecasts")
+    lengths = np.log(np.maximum(1, original_words))
+    reconstructed = np.log([max(1, len(r["text"].split())) for r in records])
+    if not np.allclose(np.bincount(original_who, weights=lengths),
+                       np.bincount(groups, weights=reconstructed), rtol=1e-12, atol=1e-10):
+        raise ValueError("Talk message lengths do not reproduce the original speaker groups")
+    counts = np.bincount(original_who)
+    keep = first if rest_codes is None else records
+    values = list(first_codes.values()) + ([] if rest_codes is None else list(rest_codes.values()))
+    pos, neg = FEATURES.index("pleasantness"), FEATURES.index("unpleasantness")
+    signed = np.array([np.nan if v[pos] is None else v[pos] - v[neg] for v in values])
+    group = groups[:len(keep)]
+    valid = np.isfinite(signed)
+    sums = np.bincount(group[valid], weights=signed[valid], minlength=len(keys))
+    nvalid = np.bincount(group[valid], minlength=len(keys))
+    return np.column_stack((np.bincount(original_who, weights=lengths) / counts,
+                            np.divide(sums, nvalid, out=np.full(len(keys), np.nan), where=nvalid > 0)))
+
+
 def source_data(week, source, check):
     import op_topics_extra as topics
 
+    early = source == "talk-early"
+    source = source.removesuffix("-early")
     n, expected = PRIOR[source]
     prior_path = week / "cards" / n / "result.json"
     require_pin(prior_path, expected)
@@ -88,6 +121,29 @@ def source_data(week, source, check):
             )
         ratings, pins["G51"] = answer_panel(week, "G51", 11919)
         plain = plain_from_rows(who, records, ratings)
+        types, names, ks = np.zeros(len(who), int), original["scoreNames"], [32]
+    elif source == "talk":
+        from w39_week41_public_topics import source as public_source
+        from w39_week42_rosters import talk
+
+        calibration = week / "week41/verified/35/TP158-TP141-talk.json"
+        require_pin(calibration, original["madePin"])
+        data, who, scores = public_source(week, source, lane.read(calibration), check)
+        first, rest = talk(week, check)
+        first_codes, pins["Q80"] = answer_panel(week, "Q80", 58960)
+        rest_codes = None
+        if not early:
+            rest_codes, pins["Q81"] = answer_panel(week, "Q81", 131408)
+        raw = week / "copies/TP108/observed.npz"
+        require_pin(raw, lane.read(raw.parent / "inputs.json")["arrayPin"])
+        with np.load(raw, allow_pickle=False) as rows:
+            people, flags = rows["speaker"], rows["admin"]
+            counts, positives = np.bincount(people), np.bincount(people, weights=flags)
+            select = ((counts >= 20) & ((positives == counts) | (positives == 0)))[people]
+            if not np.array_equal(who, np.unique(people[select], return_inverse=True)[1]):
+                raise ValueError("Talk forecast rows differ from original administrator outcomes")
+            plain = talk_plain(first, rest, first_codes, rest_codes, who, rows["length"][select])
+        pins.update(intake=lane.pin(raw), roster=lane.pin(week / "week42/rosters/talk-full.json"))
         types, names, ks = np.zeros(len(who), int), original["scoreNames"], [32]
     elif source == "forum":
         from w39_week41_public_topics import source as public_source

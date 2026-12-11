@@ -1,0 +1,59 @@
+{
+  "unit": "Q80",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "8beb34a93c79cae6cfdab9d8f44b9f3a7a3cfbb7fd452d58a761bb3859ed9f8a",
+  "sourceReceiptPin": "f7840dddadf8e5572d3b961a6b914830cd26133996c2c88bb8ca29e9a432cfe8",
+  "aggregate": {
+    "arms": {
+      "B-features": {
+        "activeSeconds": 71309.36242141458,
+        "protocolPin": "19d44ea148952cda9becaa37df46777cd0456c6e76c572303049e28f6bc3ecf0",
+        "rows": 58960,
+        "rowsPin": "f8a90672f2d3485798cd576639f5c21c46033d5aebe64c5e1ee1916c69038a0c",
+        "valid": 58176
+      }
+    },
+    "at": "2026-12-11T18:30:01.985770+00:00",
+    "rows": 58960,
+    "rowsPin": "1db97b9b83410ded6c9b26910fe895ae0a1ee7c82a0149658230d700046fb058",
+    "sourceBinding": "5c24ad951b4b80b4960a49e001774750d507fc0b56fa2764a92fd40dc7c5cfde",
+    "nativeExitVerified": true,
+    "finishedUTC": "2026-12-11T18:30:02.376301+00:00",
+    "T1manifests": {
+      "0-8141": "52a997f21f868eea2eb4c08b545036d063a19decd87a5cdde29c503e25f682a3",
+      "8141-8541": "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+      "8541-58960": "3286ce08b0d27690bb0063b174d3018377d7c9ec1247ee0c6b182fd2f51d8431"
+    }
+  },
+  "sheet": {
+    "question": "How many texts on the original roster received eight usable appraisal answers?",
+    "prediction": "B read the 20 registered messages of each of 2,948 eligible speakers.",
+    "source": "Public Wikipedia talk-page corpus (CC BY-SA 4.0).",
+    "size": "58,960 selected texts.",
+    "columns": [
+      "Reader",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Accumulated active seconds"
+    ],
+    "rows": [
+      [
+        "B",
+        58960,
+        58176,
+        784,
+        71309.36242141458
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "58,176 of 58,960 readings were usable; 784 remain missing. The original 8,145 parked rows were preserved. The remaining 131,408 messages belong to Q81.",
+    "limit": "Coverage alone establishes neither predictive skill nor the construct represented by an answer. No missing reading was replaced.",
+    "prior": "Source order and reader protocol were pinned; contiguous T1 code deliveries reproduce the original keyed roster.",
+    "files": [
+      "scripts/w39_week42_rosters.py",
+      "scripts/w39_week42_gpu.py"
+    ]
+  }
+}

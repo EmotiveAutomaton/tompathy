@@ -14,18 +14,18 @@ from w39_week42_parent_pairs import signed
 PARENT = "7768c57030c09771b87da8c52898a5e89626048e1203375f931e0b213647d59f"
 
 
-def folds(people):
+def folds(people, parent="TP97b"):
     ordered = sorted(
         set(people),
-        key=lambda p: hashlib.sha256(("R42:TP97b:fold:" + str(p)).encode()).digest(),
+        key=lambda p: hashlib.sha256(("R42:" + parent + ":fold:" + str(p)).encode()).digest(),
     )
     lookup = {person: i % 4 for i, person in enumerate(ordered)}
     return np.asarray([lookup[p] for p in people])
 
 
-def adjust(reading, plain, group, people):
+def adjust(reading, plain, group, people, parent="TP97b"):
     """Subtract only the held-out prediction's plain-feature contribution."""
-    fold = folds(people)
+    fold = folds(people, parent)
     adjusted = np.empty_like(reading, dtype=float)
     for held in range(4):
         train, test = fold != held, fold == held

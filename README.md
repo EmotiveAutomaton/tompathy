@@ -32,6 +32,8 @@ The latest comparisons also test whether simpler features explain a result. Text
 
 Do people prefer an answer that reads as finished? In a sample of 20,000 Arena contests, 437 had a decisive vote, two nearly equal-length answers and exactly one answer marked finished by the reader. Voters chose that answer **332 times (76%, 95% interval 72–80%)**. The association also held after accounting for length, formatting and refusals. The votes tell us which answer people preferred on that site. They cannot tell us why. [Arena vote study](docs/exchange/r48/R42-TP162-fit-20000.md) · [Current return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Previous round](docs/exchange/THEORY_RETURN_2026-12-11.md) · [Result index](docs/exchange/HELD_RESULTS_DIGEST.md) · [Run status](STATUS.md)
 
+On a forum where replies can earn an award, what did the text readings add? Across 26,282 replies from 1,854 authors, length and pleasantness predicted an author’s award share better than topics and need tags. Adding the latter to the former changed predictive skill by just .0012 (95% interval −.0032 to .0058). The result concerns awards in these threads; it does not tell us why an individual reply persuaded someone. [Forum study](docs/exchange/r48/R42-TP160-forum.md)
+
 ## The model behind the questions
 
 [![Round 41 theory map linking learned habits, heuristics, values and identities to bodily signals, social needs and action in the world](docs/assets/TheWholeShebang.png)](docs/assets/TheWholeShebang.png?raw=true)

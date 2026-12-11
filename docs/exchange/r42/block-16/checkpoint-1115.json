@@ -1,0 +1,165 @@
+{
+  "wakePacific": "2026-12-11T11:15:00-08:00",
+  "nextScheduledPacific": "2026-12-11T17:15:00-08:00",
+  "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "arms": {
+    "block-14": "da81b8e7d1d8bc77b4ebdfe722fd0c895b09b304532071b102a7c315e5ae5775",
+    "block-15": "d3c039f07868dd684338891756e1aac7917b9e5586b84b0f80a8e473ccd154fe",
+    "block-16": "dddd428803a52f29ee82bea7505f7ebdb8abe448f61f363ef915b0457211a91f"
+  },
+  "lanes": {
+    "spark_gpu": {
+      "job": "Q81",
+      "block": 14,
+      "state": "running at last native check; later SSH unavailable",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "progress": {
+        "at": "2026-12-11T19:23:22.287692+00:00",
+        "residentBytes": 21392869292,
+        "rows": 281,
+        "total": 131408,
+        "valid": 279
+      },
+      "priorExit": "2026-12-11T18:30:02.376301+00:00",
+      "next": "Q82"
+    },
+    "workstation_gpu": {
+      "job": "G54",
+      "block": 7,
+      "state": "running",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T17:05:55.398879+00:00",
+      "progress": {
+        "at": "2026-12-11T19:15:23.656455+00:00",
+        "residentBytes": 5994383931,
+        "rows": 3261,
+        "total": 6693,
+        "valid": 3260
+      },
+      "next": "G55, G57, G58"
+    },
+    "spark_cpu": {
+      "job": "TP160-cal-talk",
+      "block": 16,
+      "state": "running at last native check; later SSH unavailable",
+      "nativeWorkerVerified": true,
+      "startedBlock": "2026-12-11T19:26:39.939301+00:00",
+      "next": "TP160-talk-early",
+      "priorIdleSince": "2026-12-11T14:06:17.958516+00:00"
+    },
+    "workstation_cpu": {
+      "job": "TP168-TP163-TP95",
+      "block": 15,
+      "state": "waiting for counted memory",
+      "nativeDispatcherVerified": true,
+      "startedBlock": "2026-12-11T19:23:54.940742+00:00",
+      "lastAdmission": {
+        "at": "2026-12-11T19:22:28.514584+00:00",
+        "countedLeases": 1,
+        "capacity": 8,
+        "reservedHeadroomGiB": 3.9949989318847656,
+        "headroom": {
+          "ramGiB": 44.968841552734375,
+          "commitGiB": 14.40142822265625
+        },
+        "smallRequiredGiB": 17.994998931884766,
+        "localLockPresent": false,
+        "eligible": false
+      },
+      "priorFailure": "2026-12-11T15:44:04.685645+00:00",
+      "lastUnitState": "retry_wait"
+    }
+  },
+  "newResults": {
+    "TP160-cal-forum": {
+      "aggregate": "docs/exchange/r42/block-12/results/TP160-cal-forum.json",
+      "aggregateSHA256": "d28dbef7e403d69db1f407ca85bec5e9bd71ae5cc1537044dde4e700aad0dc62",
+      "sourceReceiptPin": "4b1c91b3ea6ccfa19d0c48a0eca9e856175a4a27c0af323b600d5a29c00ee8f4",
+      "verdict": "calibration complete"
+    },
+    "TP160-forum": {
+      "aggregate": "docs/exchange/r42/block-12/results/TP160-forum.json",
+      "aggregateSHA256": "8c0669848e1c0bc5a28907b55a400270a57af81993e5c5b6a2cfeb9a39ec1279",
+      "sourceReceiptPin": "cb966dd7836ad0147e59e2ef1363653f06bc697520162e31f6550ae4a47aaf69",
+      "verdict": "gone"
+    },
+    "Q80": {
+      "aggregate": "docs/exchange/r42/block-05/results/Q80.json",
+      "aggregateSHA256": "cea711f9329ae34be581ad59a2eeb58a23bdf963c3d75aec83dea6407c9e2556",
+      "sourceReceiptPin": "f7840dddadf8e5572d3b961a6b914830cd26133996c2c88bb8ca29e9a432cfe8",
+      "verdict": "descriptive"
+    },
+    "G53": {
+      "aggregate": "docs/exchange/r42/block-07/results/G53.json",
+      "aggregateSHA256": "56d666207e68415d23ef4d3fde4424271288d62cdcb04cdcf9cf0bfd7a18d8f0",
+      "sourceReceiptPin": "ca4337173fddee1023e287744740955928ed6d082c1d8d78d22e42bfdcb3f9d1",
+      "verdict": "descriptive"
+    },
+    "G56": {
+      "aggregate": "docs/exchange/r42/block-07/results/G56.json",
+      "aggregateSHA256": "d1bbc707f233280f7a89c5282f22f7ca4573bb912ddb2a7620a0961674e0763b",
+      "sourceReceiptPin": "d81b05c7cafddb2bcb8116859bc1cd1caa1c121b0169147d2af363f827552d86",
+      "verdict": "descriptive"
+    },
+    "TP160-agree": {
+      "aggregate": "docs/exchange/r42/block-16/results/TP160-agree.json",
+      "aggregateSHA256": "c711b516f33f4c665914cb286b3c81c9586a641eb593fd737de6d56d22075078",
+      "sourceReceiptPin": "94a512dfd1d86d7d6e9e29e27c68e06c5e7574ef2e2cfce0f85ba939d11a3fe7",
+      "verdict": "descriptive"
+    }
+  },
+  "inventory": {
+    "Landed": 48,
+    "Running": 3,
+    "Runnable": 4,
+    "Blocked": 79
+  },
+  "digestReports": 525,
+  "sourceAgreement": {
+    "sources": 8,
+    "talkSampleSpeakers": 300,
+    "talkPairedSpeakers": 299,
+    "talkPairedMessages": 5897
+  },
+  "idle": {
+    "sparkCPU": "06:06:18–11:26:40 Pacific (5 h 20 min); work was buildable.",
+    "sparkGPU": "10:30:02–11:17:23 (47 min 21 s).",
+    "workstationCPU": "Original worker exited at 07:44:04; replacement dispatcher started at 11:23:55 and waits for counted memory.",
+    "workstationGPU": "Continued through G53 and G56 into G54 in block 07."
+  },
+  "T1": "Q80 rows 8541:58960 to workstation; G53 0:6000, G56 0:2943, G54 0:3261 to Spark. Recipient code and manifest hashes verified.",
+  "failedAttempt": {
+    "block": 13,
+    "registeredUnit": "TP168-TP163-TP95",
+    "reason": "Missing directory at first half-specific form save",
+    "nativeExitAndExactRelease": true,
+    "durableHalfForms": 0,
+    "priorFullDataPreserved": true,
+    "fix": "Create each half directory before writing. Block 15 is the bounded engineering continuation, using the same parent, operator, input pins and packet deadline."
+  },
+  "sparkConnectivity": {
+    "at": "2026-12-11T19:36:12+00:00",
+    "operation": "Read-only next-block input check over SSH",
+    "attempts": 2,
+    "result": "Both connections timed out before the remote check ran. Earlier native verification remains the last observation. No exit, reboot or stopped worker is inferred. No relaunch."
+  },
+  "externalInputs": {
+    "G59": "Independent workstation Arena input remains absent.",
+    "TP165-source": "PRISM staging marker remains absent."
+  },
+  "nativeAuditPins": {
+    "wake-1115-20261211.json": "873903fc6eac2ac7b15ae44a62bab5cc610cec717802ad44f09631bd6c97dba6",
+    "13/failure-verified.json": "72473f0e841ae0174bdcfd7bedb09524a4a7e6d80f74039a8eb99fcebef0af5e",
+    "source-proof-1115-20261211.json": "ea02b0c5b096480e935daec7f428c235f0768c28237c7a30b8a00954a646e52c",
+    "q81-admission-1115.json": "570b2d5e29f7c6421d59134bf9255ac046a1dc00445506e7080b52ce38099e86",
+    "14/startup.json": "052a8fe556fee78eceb1a494952cb02cd6a743332286617b92ce453daefba0e2",
+    "15/startup.json": "c5b2790514e46a4f35af48935f32b95725091e651a5996dcf3e17a28586515e9",
+    "16/startup.json": "119a5653a66c2e8367f4528c56883fcfa171586fa777eefcb66ebf616d9fe383",
+    "agree-prerequisites-1115.json": "c6c0a6c2fb3a0a03472b778ce5850134a8855ac0cbb489b17a7daeb0b0d804f7",
+    "talk-prerequisites-1115.json": "5aeee16f6ac80998b6572dacf2cfeb939a7e4775386fbc2f8baf5b919373f0f0",
+    "admission-1115.json": "b1cb649ac6e5a14e72f110328b4cb6c1cc2d7173e6b5fa33e161c7813fb1616e",
+    "spark-connectivity-1115.json": "fd91811554affc8d7a538d87eb52b0ce66404655f6a43edeadee25b3bacdb3cb"
+  },
+  "nextPriority": "At 17:15 Pacific check Spark connectivity once; verify boot ID, exact worker identities, GPU/runner leases and saved states before any recovery. Do not duplicate a worker if remote state is unknown. File verified block 16 calibration/early comparison or block 15 event halves. Preserve immutable block 07 (G54 then G55/G57/G58) and 14 (Q81 then Q82). Transfer finished allowed T1 answer codes. Give the completed G54 and Q79 non-event calibration priority when available; run prepared-97d/waves checks for the seasonal contrast and joint rotations before arming a fresh free lane. Other original parent adapters remain commissioned. Check PRISM staging and independent local Arena inputs once. At Friday 23:15 file the prior round’s closing table. One six-hour schedule."
+}

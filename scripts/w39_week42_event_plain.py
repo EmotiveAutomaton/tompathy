@@ -29,6 +29,12 @@ def half_mask(people, half):
     return np.asarray([selected[key] == half for key in people])
 
 
+def checkpoint_folder(week, unit):
+    folder = week / "cards" / unit
+    folder.mkdir(parents=True, exist_ok=True)
+    return folder
+
+
 def fit(week, check, *, half=None):
     unit = "TP163-TP95" if half is None else f"TP168-TP163-TP95/half-{half}"
     op = qualified(week, "lead")
@@ -78,6 +84,7 @@ def fit(week, check, *, half=None):
     }
     result = {}
     selected = half_mask(people, half)
+    base = checkpoint_folder(week, unit)
     check()
     for reader, codes in (("B", b), ("W", w)):
         for field in ("pleasantness", "self_responsblt"):
@@ -93,7 +100,6 @@ def fit(week, check, *, half=None):
                     f"Parent skill differs for {reader}/{field}: {observed} versus {old_pair['own']}"
                 )
             good &= selected
-            base = week / "cards" / unit
             forms = {}
             for label, x, reliability in (
                 ("length", plain[:, :1], [1.0]),

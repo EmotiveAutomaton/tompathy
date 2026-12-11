@@ -331,6 +331,47 @@ def test_event_halves_keep_repeated_writers_and_are_order_independent():
         half_mask(people, 2)
 
 
+def test_event_checkpoint_writes_both_new_halves_and_preserves_existing_form(tmp_path):
+    from w39_week42_event_plain import checkpoint_folder
+
+    for h in (0, 1):
+        unit = f"TP168-TP163-TP95/half-{h}"
+        folder = checkpoint_folder(tmp_path, unit)
+        saved = folder / "B-pleasantness-length.json"
+        lane.write(saved, {"half": h})
+        assert checkpoint_folder(tmp_path, unit) == folder
+        assert lane.read(saved) == {"half": h}
+
+
+def test_talk_prefix_changes_only_pleasantness_and_checks_original_speakers():
+    from w39_week42_forecasts import talk_plain
+
+    def row(key, person, text):
+        return {"id": key, "writer": person, "text": text}
+
+    def rating(pos, neg):
+        v = [3] * len(FEATURES)
+        v[FEATURES.index("pleasantness")], v[FEATURES.index("unpleasantness")] = pos, neg
+        return v
+
+    first = [row("x", "a", ""), row("y", "b", "one two three")]
+    rest = [row("z", "a", "four five"), row("w", "b", "six")]
+    ratings = {"x": rating(4, 2), "y": [None] * 8}
+    tail = {"z": rating(1, 3), "w": rating(5, 2)}
+    who = np.array([1, 0, 1, 0])
+    words = np.array([1, 2, 3, 0])
+    early = talk_plain(first, rest, ratings, None, who, words)
+    full = talk_plain(first, rest, ratings, tail, who, words)
+    np.testing.assert_allclose(early[:, 0], np.log([2, 3]) / 2)
+    np.testing.assert_array_equal(early[:, 0], full[:, 0])
+    np.testing.assert_allclose(early[:, 1], [2, np.nan])
+    np.testing.assert_allclose(full[:, 1], [0, 3])
+    with pytest.raises(ValueError, match="speaker groups"):
+        talk_plain(first, rest, ratings, None, 1 - who, words)
+    with pytest.raises(ValueError, match="order"):
+        talk_plain(first, rest, dict(reversed(ratings.items())), None, who, words)
+
+
 def test_plain_adjustment_preserves_group_signal_and_has_an_independent_build():
     from sklearn.linear_model import LinearRegression
     from w39_week42_contrasts import adjust, folds
@@ -353,3 +394,25 @@ def test_plain_adjustment_preserves_group_signal_and_has_an_independent_build():
     altered[fold == 0] += 9
     updated, _ = adjust(altered, x, group, people)
     np.testing.assert_allclose(updated[fold == 0] - a[fold == 0], 9, atol=1e-12)
+
+
+def test_coso_season_cells_and_two_reader_passes_keep_the_original_order(monkeypatch):
+    import w39_week42_seasons as seasonal
+
+    kinds = np.array(["cookie", "future", "past", "yesterday", "past", "yesterday"])
+    times = np.array(["t2", "t1", "t2", "t2", "t1", "t3"])
+    groups = seasonal.season_groups(kinds, times)
+    assert [x.nonzero()[0].tolist() for x in groups["yesterdayAndFuture"]] == [[3], [1]]
+    assert [x.nonzero()[0].tolist() for x in groups["distantPast"]] == [[2], [4]]
+    rows = [{"id": str(i), "kind": k, "text": "one two"} for i, k in enumerate(kinds)]
+    panels = {}
+    for i, k in enumerate(kinds):
+        v = [3] * 8
+        v[FEATURES.index("pleasantness")] = 1 + i % 5
+        panels.setdefault("G56" if k == "cookie" else "G50", {})[str(i)] = v
+    monkeypatch.setattr(seasonal, "answer_panel", lambda w, j, n: (panels[j], {}))
+    p, _ = seasonal.seasonal_plain(None, rows)
+    np.testing.assert_allclose(p[:, 1], [-2, -1, 0, 1, 2, -2])
+    panels["G50"] = dict(reversed(panels["G50"].items()))
+    with pytest.raises(ValueError, match="original roster"):
+        seasonal.seasonal_plain(None, rows)

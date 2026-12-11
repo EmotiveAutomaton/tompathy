@@ -1,0 +1,57 @@
+{
+  "unit": "G53",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+  "sourceReceiptPin": "ca4337173fddee1023e287744740955928ed6d082c1d8d78d22e42bfdcb3f9d1",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 14532.338792705326,
+        "protocolPin": "3f7bfbae89685c64c9cd1d4064b04df92362abaa21141b9012617555f1ec149d",
+        "rows": 6000,
+        "rowsPin": "e62084b92d051a4dda8a29db7789e40a39c4a1452a2a243b523a86d73050508b",
+        "valid": 5897
+      }
+    },
+    "at": "2026-12-11T15:43:10.472170+00:00",
+    "rows": 6000,
+    "rowsPin": "06cd14708392956a1c7e0083a0eab61e338297244a94337f27cc27a8f46e0545",
+    "sourceBinding": "4391d272ef4cef90a8668ba09d0545c3aa5b1291acadf353681b95b800183f54",
+    "nativeExitVerified": true,
+    "finishedUTC": "2026-12-11T15:43:10.995357+00:00",
+    "T1manifests": {
+      "0-6000": "1986785f2dd9dacb9af2c7c6a5495af5c2fdad2f3ae3f1cdfbbe2d1f7fddcb15"
+    }
+  },
+  "sheet": {
+    "question": "How many texts on the original roster received eight usable appraisal answers?",
+    "prediction": "W read the same 20 selected messages per sampled speaker.",
+    "source": "The registered 300-speaker sample of the same public Wikipedia talk-page roster.",
+    "size": "6,000 selected texts.",
+    "columns": [
+      "Reader",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Accumulated active seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        6000,
+        5897,
+        103,
+        14532.338792705326
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "5,897 of 6,000 readings were usable; 103 remain missing. The paired agreement table retains only messages for which both readers returned eight valid ratings.",
+    "limit": "Coverage alone establishes neither predictive skill nor the construct represented by an answer. No missing reading was replaced.",
+    "prior": "Source order and reader protocol were pinned; contiguous T1 code deliveries reproduce the original keyed roster.",
+    "files": [
+      "scripts/w39_week42_rosters.py",
+      "scripts/w39_week42_gpu.py"
+    ]
+  }
+}

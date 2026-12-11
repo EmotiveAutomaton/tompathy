@@ -1,0 +1,394 @@
+{
+  "unit": "TP160-agree",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dddd428803a52f29ee82bea7505f7ebdb8abe448f61f363ef915b0457211a91f",
+  "sourceReceiptPin": "94a512dfd1d86d7d6e9e29e27c68e06c5e7574ef2e2cfce0f85ba939d11a3fe7",
+  "aggregate": {
+    "measure": "Signed pleasantness; both readers observed on the same texts. Means and standard deviations across equally weighted writers.",
+    "pins": {
+      "coso": {
+        "G50": {
+          "0-8832": "aba2a22f1fd949e6a5e48bbb8a0738283782de9eccff2f2111f460c6a50c1cf1"
+        },
+        "Q79": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "sample": "12b9ab1d361c049afe7fb56e3af30ef606905507eecd715a92d8397597a72263"
+      },
+      "events": {
+        "eventPanel": "fc7525d427e87c5d212c0899392cf2d2e233c84b9c947987372c5c48a75a0228"
+      },
+      "forum": {
+        "G52": {
+          "0-26282": "76b2b2695f0428d59e0b256e418d873e65c9971543068679d5ef2c71fac6264e"
+        },
+        "Q79": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "sample": "e85cbc4148237999fdc42782263598850fa2fc560063ad1656b4db85d4d19b02"
+      },
+      "negotiation": {
+        "G51": {
+          "0-4961": "7823c68888819ed0d6fc68c9403792dc9f4dcb1cb625ab47007a63c5ef4b0187",
+          "4961-11919": "ec13334cd10fd7660361adff4ee21842a006eb93b86bc516e2283c0f571b595e"
+        },
+        "Q79": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "sample": "696416490675f4a41d0f10f5bd6935e09f0bf534c04ddc954bc916111174dede"
+      },
+      "stories": {
+        "G49": {
+          "0-481": "c3a7e4a839deaab4b0bc325f571f2f0e9e1417650f179a7f3e03802d4e198756",
+          "481-2779": "51e3c9610589832c15b8f71e17c942e40ca2583fa74052c440594d06eb4c1233"
+        },
+        "Q79": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "sample": "5a2a7a1d62daa91746a77dd6c40500f6d0c429e5fc1fca5ad6c6adb672010053"
+      },
+      "support": {
+        "G22": "b3afbb21ee01ac12c8b585632b6905e0a525165cd103c5d08dd683b404f39766",
+        "Q41": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f"
+      },
+      "talk": {
+        "G53": {
+          "0-6000": "1986785f2dd9dacb9af2c7c6a5495af5c2fdad2f3ae3f1cdfbbe2d1f7fddcb15"
+        },
+        "Q80": {
+          "0-8141": "52a997f21f868eea2eb4c08b545036d063a19decd87a5cdde29c503e25f682a3",
+          "8141-8541": "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+          "8541-58960": "3286ce08b0d27690bb0063b174d3018377d7c9ec1247ee0c6b182fd2f51d8431"
+        },
+        "sample": "bb1ce5e44c48b84a98c1dccb1dd4625292e82e481091963746f2b475535f2ba9"
+      },
+      "waves-events": {
+        "G22": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "Q41": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+      }
+    },
+    "readerOrder": [
+      "B",
+      "W"
+    ],
+    "sources": {
+      "coso": {
+        "agreement": {
+          "textPearson": 0.9442265772557537,
+          "texts": 1745,
+          "writerMeans": [
+            0.9885925925925926,
+            1.099375
+          ],
+          "writerPearson": 0.9643960940569348,
+          "writerSD": [
+            1.7900672058637677,
+            1.6919091313688086
+          ],
+          "writers": 300
+        },
+        "readers": [
+          "Q79",
+          "G50"
+        ],
+        "sampleTexts": 1754,
+        "sampleWriters": 300
+      },
+      "events": {
+        "agreement": {
+          "textPearson": 0.9302262322400783,
+          "texts": 6600,
+          "writerMeans": [
+            -0.19144079825811555,
+            -0.14660916453212824
+          ],
+          "writerPearson": 0.9332842155333257,
+          "writerSD": [
+            2.891968678024817,
+            2.9387272692256996
+          ],
+          "writers": 2379
+        },
+        "readers": [
+          "prior B",
+          "prior W"
+        ],
+        "sampleTexts": 6600,
+        "sampleWriters": 2379
+      },
+      "forum": {
+        "agreement": {
+          "textPearson": 0.7049304224135889,
+          "texts": 2953,
+          "writerMeans": [
+            -0.8796071151071152,
+            -0.030739277406460066
+          ],
+          "writerPearson": 0.7313394183757506,
+          "writerSD": [
+            1.0540847912293538,
+            1.0933301339026853
+          ],
+          "writers": 300
+        },
+        "readers": [
+          "Q79",
+          "G52"
+        ],
+        "sampleTexts": 3041,
+        "sampleWriters": 300
+      },
+      "negotiation": {
+        "agreement": {
+          "textPearson": 0.7148943859316874,
+          "texts": 1673,
+          "writerMeans": [
+            1.6213011063011065,
+            1.968657287157287
+          ],
+          "writerPearson": 0.78889142285489,
+          "writerSD": [
+            1.3111185605734275,
+            1.330705739196727
+          ],
+          "writers": 300
+        },
+        "readers": [
+          "Q79",
+          "G51"
+        ],
+        "sampleTexts": 1673,
+        "sampleWriters": 300
+      },
+      "stories": {
+        "agreement": {
+          "textPearson": 0.9721176010762885,
+          "texts": 312,
+          "writerMeans": [
+            0.9616666666666667,
+            0.9294444444444444
+          ],
+          "writerPearson": 0.9728915167867428,
+          "writerSD": [
+            3.3574837635083545,
+            3.3044755938903956
+          ],
+          "writers": 300
+        },
+        "readers": [
+          "Q79",
+          "G49"
+        ],
+        "sampleTexts": 312,
+        "sampleWriters": 300
+      },
+      "support": {
+        "agreement": {
+          "textPearson": 0.9515417639815926,
+          "texts": 1104,
+          "writerMeans": [
+            1.1358695652173914,
+            1.2817028985507246
+          ],
+          "writerPearson": 0.9515417639815927,
+          "writerSD": [
+            3.244228370832917,
+            3.1647673172921094
+          ],
+          "writers": 1104
+        },
+        "readers": [
+          "Q41",
+          "G22"
+        ],
+        "sampleTexts": 1104,
+        "sampleWriters": 1104
+      },
+      "talk": {
+        "agreement": {
+          "textPearson": 0.7719687461266568,
+          "texts": 5897,
+          "writerMeans": [
+            0.5605361833168403,
+            0.7596503780764786
+          ],
+          "writerPearson": 0.9142452128172752,
+          "writerSD": [
+            1.241940210300322,
+            1.2516335793590243
+          ],
+          "writers": 299
+        },
+        "readers": [
+          "Q80",
+          "G53"
+        ],
+        "sampleTexts": 6000,
+        "sampleWriters": 300
+      },
+      "waves-events": {
+        "agreement": {
+          "textPearson": 0.9641896773046235,
+          "texts": 606,
+          "writerMeans": [
+            -0.2964774951076321,
+            -0.19569471624266144
+          ],
+          "writerPearson": 0.9584241331281327,
+          "writerSD": [
+            3.4640546301138633,
+            3.51177235385703
+          ],
+          "writers": 511
+        },
+        "readers": [
+          "Q41",
+          "G22"
+        ],
+        "sampleTexts": 606,
+        "sampleWriters": 511
+      }
+    }
+  },
+  "sheet": {
+    "question": "How closely do B and W agree on signed pleasantness within each source?",
+    "prediction": "Subtract unpleasantness from pleasantness, pair the same texts and weight each writer equally in the writer correlation. Keep the text correlation and both readers’ distributions.",
+    "source": "Five current agreement samples plus the three historical appraisal panels.",
+    "size": "Eight separate source rows; no pooling. See the paired counts for each row.",
+    "columns": [
+      "Source",
+      "Sample writers",
+      "Paired writers",
+      "Sample texts",
+      "Paired texts",
+      "Writer r",
+      "Text r",
+      "B writer mean",
+      "B writer SD",
+      "W writer mean",
+      "W writer SD"
+    ],
+    "rows": [
+      [
+        "stories",
+        300,
+        300,
+        312,
+        312,
+        0.9728915167867428,
+        0.9721176010762885,
+        0.9616666666666667,
+        3.3574837635083545,
+        0.9294444444444444,
+        3.3044755938903956
+      ],
+      [
+        "coso",
+        300,
+        300,
+        1754,
+        1745,
+        0.9643960940569348,
+        0.9442265772557537,
+        0.9885925925925926,
+        1.7900672058637677,
+        1.099375,
+        1.6919091313688086
+      ],
+      [
+        "negotiation",
+        300,
+        300,
+        1673,
+        1673,
+        0.78889142285489,
+        0.7148943859316874,
+        1.6213011063011065,
+        1.3111185605734275,
+        1.968657287157287,
+        1.330705739196727
+      ],
+      [
+        "forum",
+        300,
+        300,
+        3041,
+        2953,
+        0.7313394183757506,
+        0.7049304224135889,
+        -0.8796071151071152,
+        1.0540847912293538,
+        -0.030739277406460066,
+        1.0933301339026853
+      ],
+      [
+        "talk",
+        300,
+        299,
+        6000,
+        5897,
+        0.9142452128172752,
+        0.7719687461266568,
+        0.5605361833168403,
+        1.241940210300322,
+        0.7596503780764786,
+        1.2516335793590243
+      ],
+      [
+        "events",
+        2379,
+        2379,
+        6600,
+        6600,
+        0.9332842155333257,
+        0.9302262322400783,
+        -0.19144079825811555,
+        2.891968678024817,
+        -0.14660916453212824,
+        2.9387272692256996
+      ],
+      [
+        "waves-events",
+        511,
+        511,
+        606,
+        606,
+        0.9584241331281327,
+        0.9641896773046235,
+        -0.2964774951076321,
+        3.4640546301138633,
+        -0.19569471624266144,
+        3.51177235385703
+      ],
+      [
+        "support",
+        1104,
+        1104,
+        1104,
+        1104,
+        0.9515417639815927,
+        0.9515417639815926,
+        1.1358695652173914,
+        3.244228370832917,
+        1.2817028985507246,
+        3.1647673172921094
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "All eight writer correlations are positive. On the talk sample, 299 of 300 speakers supplied paired readings on 5,897 of 6,000 messages: writer r=.9142, text r=.7720.",
+    "limit": "Agreement is not accuracy. Both readers can share an error; averaging over the writer’s texts can raise agreement relative to the text-level correlation.",
+    "prior": "Seven source agreements reproduce earlier calibration inputs; the talk sample supplies the new agreement.",
+    "files": [
+      "scripts/w39_week42_lead.py",
+      "docs/exchange/r42/block-16/tables/TP160-agree-agreement.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-16/tables/TP160-agree-agreement.csv": "1e9489ebbd119afb8025f223dadfd97949bb975478dca83dd63dc9b819a86807"
+  }
+}
