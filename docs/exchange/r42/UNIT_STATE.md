@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 17:25–17:26 and block 08 at 17:31. Each blocked unit names its remaining dependency or owner. Runnable units can wait behind a higher-priority item in the same lane.
+Updated at the 23:15 Pacific wake on Thursday, December 10, through 23:46. Blocks 09–11 filed five quick Spark results. Both GPUs were healthy at inspection. Workstation block 09 awaits memory admission. Each blocked unit names its dependency or owner.
 
 ## Reader and encoder jobs
 
@@ -10,7 +10,7 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 | G49 | Landed | 2,763 of 2,779 recalled stories had complete answers. The source and its original denominator were verified. [Sheet](../r48/R42-G49.md) |
 | G50 | Landed | 8,766 of 8,832 CoSoWELL narratives had complete answers. The source roster covers 1,506 writers. [Sheet](../r48/R42-G50.md) |
 | G51 | Landed | All 11,919 ordinary negotiation turns returned eight valid ratings. The final T1 delivery completes the matching panel on Spark. [Sheet](../r48/R42-G51.md) |
-| G52 | Running | Workstation GPU from 17:26. The verified input is 26,282 ordered forum replies. G53 follows. |
+| G52 | Running | At 23:18, 17,761/26,282 forum replies were saved, 17,249 valid. Exact native identity and GPU lease verified. Estimated finish near 02:10 Friday if the measured pace holds. The next block admits G53 and the following passes. |
 | G53 | Runnable | Follows G52. The 6,000 selected talk-page IDs are verified under T3. The messages are already held locally. |
 | G54 | Runnable | Workstation order after G56. Source and input references prepared for 6,693 Worry Waves texts. |
 | G55 | Runnable | Workstation order after G54. Source and input references prepared for 24,850 chat situations. |
@@ -21,7 +21,7 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
-| Q80 | Running | Spark GPU resumed at 17:12:53. All 8,145 original rows matched the saved prefix. It had reached 8,541/58,960 with 8,434 valid at 17:21. |
+| Q80 | Running | At 23:18, 26,021/58,960 talk-page readings were saved, 25,635 valid. Exact native identity and GPU lease verified. The original 8,145-row prefix remains bound. Estimated finish near 10:30 Friday if the measured pace holds. |
 | Q81 | Blocked | Spark GPU completes the remaining Q80 first-reader rows first. Q81 covers the remaining 131,408 messages. |
 | Q82 | Blocked | Spark’s four-source second-reader pass follows Q81. |
 | Q83 | Blocked | Spark’s remaining second-reader pass follows Q82 and needs its cross-source roster bound by the engine. |
@@ -39,17 +39,17 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 | TP160-stories | Landed | Undecided on 2,589 writers. Corrected lead .03822 (−.01606 to .07736), margin .06561, 0/200 corrected shuffles. [Sheet](../r48/R42-TP160-stories.md) |
 | TP160-cal-coso | Landed | 300 paired writers, 1,745 paired texts of 1,754 sampled, 240 worlds. Ordinary/corrected margins .059753/.055957. All four null conditions had zero false keeps. [Sheet](../r48/R42-TP160-cal-coso.md) |
 | TP160-coso | Landed | Undecided. Three outcomes covered 1,259–1,261 writers. Corrected lead .03102 (−.01677 to .06821), margin .05596, 0/200 shuffles. The length-only replay was void at 44/200. [Sheet](../r48/R42-TP160-coso.md) |
-| TP160-cal-negotiation | Running | Workstation CPU from 17:26. The bound Q79/G51 sample contains 300 dialogue roles and 1,673 ordinary turns. |
-| TP160-negotiation | Blocked | Armed next in workstation block 07. Its calibration must finish before its margins can be applied. |
-| TP160-cal-forum | Blocked | Engine needs the G52 panel paired to completed Q79 and the original forum outcomes. The G52 roster is verified. |
-| TP160-forum | Blocked | Engine CPU needs TP160-cal-forum. |
+| TP160-cal-negotiation | Landed | Finished 18:12. 300 roles, 1,673 turns and 240 worlds. Margins .077473/.095188. Writer-role agreement .78889. All four null conditions had 0/20 false keeps. [Sheet](../r48/R42-TP160-cal-negotiation.md) |
+| TP160-negotiation | Blocked | Resource admission owns the wait. Rearmed in workstation block 09 after exact block 07 exit. Commit headroom was 14.55 GiB against 17.99 required. The calibration is complete. Numerical work has yet to start. |
+| TP160-cal-forum | Blocked | Engine has built the guarded adapter and its prerequisite checks. It waits for completed G52 answers, their T1 delivery and paired Q79 rows. Production calibration has yet to run. |
+| TP160-forum | Blocked | Engine has built the original-forecast adapter and source-binding checks. It waits for TP160-cal-forum and completed G52. Production acceptance remains pending. |
 | TP160-cal-talk | Blocked | Engine needs G53 plus the matching Q80 answers. Both T3 talk rosters are available. |
 | TP160-talk | Blocked | Engine CPU needs TP160-cal-talk and full talk roster Q81. |
 | TP160-talk-early | Blocked | Engine CPU needs Q80, G53 and the talk calibration. Only the full talk result counts in the five-source table. |
 | TP160-agree | Blocked | Engine needs the five source samples and their matching first-reader rows. |
-| TP160-waves | Runnable | Armed behind need-support in Spark block 08. Reproduce all 1,152 original forecasts and restrict the comparison to the 511 writers with observed event pleasantness. |
+| TP160-waves | Landed | Kept on 511 writers with observed event pleasantness. Corrected lead .07271 [.02760, .11598], 0/200 shuffles. Length replay void at 38/200 and nonlinear adds void at 29/200. Outside the primary five. [Sheet](../r48/R42-TP160-waves.md) |
 | TP160-events | Landed | Additional historical comparison kept on 2,379 writers. Corrected lead .01554 (.00132 to .02937), smaller than .05464. The nonlinear interval crossed zero. Outside the primary five. [Sheet](../r48/R42-TP160-events.md) |
-| TP160-support | Running | Spark CPU block 08 from 17:31. The original forecasts, outcomes and both readers’ held panels are available. Workstation filing checks the original TP163-cal receipt. |
+| TP160-support | Landed | Gone by trails on 1,104 writers. Corrected lead −.22307 [−.27694, −.16901]. Length and pleasantness predicted better. Outside the five primary sources. [Sheet](../r48/R42-TP160-support.md) |
 
 ## TP161
 
@@ -77,16 +77,16 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 | TP163-TP92a | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
 | TP163-TP92b | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
 | TP163-TP119-support | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
-| TP163-TP94h | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
-| TP163-TP95 | Runnable | Armed in workstation block 07 after the negotiation comparison. The original four reference correlations and workstation inputs are bound. |
+| TP163-TP94h | Landed | 603 events from 509 contributing writers. Pleasantness versus impact kept. PLAY−SADNESS gone after plain-feature adjustment. Its adds control was void at 30/200. [Sheet](../r48/R42-TP163-TP94h.md) |
+| TP163-TP95 | Blocked | Resource admission owns the wait in workstation block 09. Original four correlations and source inputs are bound. Numerical work has yet to start. |
 | TP163-TP102c-events | Blocked | The event panel is held. Engine must bind the parent’s groups and outcomes to the form B adjusted contrast. |
 | TP163-TP94a | Blocked | Engine CPU needs G54, Q79 and TP163-cal-waves. |
 | TP163-TP94b | Blocked | Engine CPU needs G54, Q79 and TP163-cal-waves. |
 | TP163-TP94g | Blocked | Engine CPU needs G54, Q79 and TP163-cal-waves. |
 | TP163-TP119-waves | Blocked | Engine CPU needs G54, Q79 and TP163-cal-waves. |
 | TP163-TP97a | Blocked | CoSoWELL calibration has landed. Engine must verify the earlier source statistic and matched outcome rows. G56 supplies any required outside-roster data. |
-| TP163-TP104a | Blocked | The story calibration and G49 have landed. Engine must bind the earlier statistic and its exact report-level inputs. |
-| TP163-TP97b | Blocked | CoSoWELL calibration and G50 have landed. Engine must bind the earlier statistic, groups and adjusted comparison. |
+| TP163-TP104a | Landed | FEAR and worry both gone beyond length and pleasantness, 2,779 stories from 2,662 writers. Worry replay differs by 1.85e−10. Sixteen missing pleasantness values use training-fold means. [Sheet](../r48/R42-TP163-TP104a.md) |
+| TP163-TP97b | Landed | All three adjusted time-prompt intervals cleared zero on 5,888 texts from 1,506 writers. Four writer-disjoint adjustment folds. Form B is descriptive. [Sheet](../r48/R42-TP163-TP97b.md) |
 | TP163-TP97d | Blocked | Engine CPU needs G50 and G56 and the corresponding frozen parent statistic. |
 | TP163-TP102c-chat | Blocked | Engine CPU needs G55 and the corresponding frozen parent statistic. |
 | TP163-TP104b | Blocked | Engine CPU needs G57 and the corresponding frozen parent statistic. |
@@ -107,7 +107,7 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 | TP164-TP94h | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP95 | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP97a | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP97b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP97b | Landed | All 200 joint rotations verified. SEEKING, SADNESS and LUST above their bands, FEAR and SHAME below, five others inside. [Sheet](../r48/R42-TP164-TP97b.md) |
 | TP164-TP97d | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP100-events | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP100-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
@@ -117,7 +117,7 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 | TP164-TP104b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP114-b-events | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP114-b-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP97b-adj | Blocked | Engine CPU needs the matching TP163-TP97b adjusted statistic. |
+| TP164-TP97b-adj | Landed | All 200 adjusted rotations verified. SEEKING above its band, SADNESS and PRIDE inside. [Sheet](../r48/R42-TP164-TP97b-adj.md) |
 | TP164-TP97d-adj | Blocked | Engine CPU needs the matching TP163-TP97d adjusted statistic. |
 | TP164-TP102c-chat-adj | Blocked | Engine CPU needs the matching TP163-TP102c-chat adjusted statistic. |
 | TP164-TP102c-events-adj | Blocked | Engine CPU needs the matching TP163-TP102c-events adjusted statistic. |
@@ -161,13 +161,13 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP168 | Runnable | TP161 writer halves are armed in workstation block 07. A person-halves check for the Arena vote result is unavailable because the source lacks voter identities. The engine also owes the historical event halves wherever the card applies. |
+| TP168 | Blocked | Resource admission holds the prepared TP161 writer-halves fit in workstation block 09. Engine still owes applicable historical-source halves. Arena has no voter identities for that split. |
 
 ## TP169
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP169 | Blocked | Requires a reported verdict with 10–20 shuffle passes. The two primary source comparisons and the vote fits had 0/200. CoSoWELL’s length-only replay was void at 44/200. |
+| TP169 | Blocked | Requires a verdict with 10–20 shuffle passes out of 200. The newly reported primary controls fall outside this interval. Voided controls remain reported in their source sheets. |
 
 ## TP170
 
@@ -201,7 +201,7 @@ Updated at the 17:15 Pacific wake on Thursday, December 10. Block 07 started at 
 | TP172-forum-eight-fields | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
 | TP172-talk-two-valences | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
 | TP172-talk-eight-fields | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
-| TP172-TP161-ridge-0.3 | Runnable | Armed in workstation block 07 after the registered TP161 writer-halves check. Optional setting. |
-| TP172-TP161-ridge-3 | Runnable | Armed in workstation block 07 after the registered TP161 writer-halves check. Optional setting. |
-| TP172-TP161-ten-folds | Runnable | Armed in workstation block 07 after the registered TP161 writer-halves check. Optional setting. |
-| TP172-TP161-no-feeling | Runnable | Armed in workstation block 07 after the registered TP161 writer-halves check. Optional setting. |
+| TP172-TP161-ridge-0.3 | Blocked | Resource admission owns the wait in workstation block 09, behind the source comparison and writer-halves check. Optional setting. Numerical work has yet to start. |
+| TP172-TP161-ridge-3 | Blocked | Resource admission owns the wait in workstation block 09, behind the source comparison and writer-halves check. Optional setting. Numerical work has yet to start. |
+| TP172-TP161-ten-folds | Blocked | Resource admission owns the wait in workstation block 09, behind the source comparison and writer-halves check. Optional setting. Numerical work has yet to start. |
+| TP172-TP161-no-feeling | Blocked | Resource admission owns the wait in workstation block 09, behind the source comparison and writer-halves check. Optional setting. Numerical work has yet to start. |

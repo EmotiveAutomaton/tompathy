@@ -11,6 +11,10 @@ from w39_week41_topics import writer_means
 from w39_week42_lead import answer_panel
 
 PRIOR = {
+    "forum": (
+        "TP156-TP141-forum",
+        "e18367354a95eef0e592ac262bff92fea6c9889f776b9e6d19c8e5c063630eee",
+    ),
     "negotiation": (
         "TP156-TP141-negotiation",
         "28fa30221714e31880b9601b5d60136eed95012295b86952b63b46badbed281c",
@@ -84,6 +88,29 @@ def source_data(week, source, check):
             )
         ratings, pins["G51"] = answer_panel(week, "G51", 11919)
         plain = plain_from_rows(who, records, ratings)
+        types, names, ks = np.zeros(len(who), int), original["scoreNames"], [32]
+    elif source == "forum":
+        from w39_week41_public_topics import source as public_source
+        from w39_week42_rosters import forum
+
+        calibration = week / "week41/verified/35/TP158-TP141-forum.json"
+        require_pin(calibration, original["madePin"])
+        data, who, scores = public_source(week, source, lane.read(calibration), check)
+        records = forum(week, check)
+        if not np.array_equal(np.unique([row["writer"] for row in records], return_inverse=True)[1], who):
+            raise ValueError("Forum reply authors differ from the original forecasts")
+        intake = week / "cards/TP137-intake"
+        raw = intake / "rows.npz"
+        require_pin(raw, lane.read(intake / "result.json")["privateTablePin"])
+        with np.load(raw, allow_pickle=False) as rows:
+            selected = np.bincount(rows["author"])[rows["author"]] >= 5
+            if not np.array_equal(rows["words"][selected], [len(row["text"].split()) for row in records]):
+                raise ValueError("Forum lengths differ from the original reply order")
+        ratings, pins["G52"] = answer_panel(week, "G52", 26282)
+        if list(ratings) != [row["id"] for row in records]:
+            raise ValueError("Forum appraisals differ from the original reply order")
+        plain = plain_from_rows(who, records, ratings)
+        pins["intake"] = lane.pin(raw)
         types, names, ks = np.zeros(len(who), int), original["scoreNames"], [32]
     elif source == "events":
         from w39_week41_plain import event_plain_inputs

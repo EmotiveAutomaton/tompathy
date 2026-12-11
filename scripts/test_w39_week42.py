@@ -261,3 +261,79 @@ def test_vote_ledger_refuses_a_reversed_side(tmp_path):
     assert values[0] == 1 and np.isnan(values[1])
     with pytest.raises(ValueError, match="order"):
         read_arm(tmp_path, done, ids[::-1], "finished")
+
+
+def test_parent_pair_forms_preserve_grouping_missingness_and_saved_work(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    import w39_week42_parent_pairs as pairs
+
+    operator = tmp_path / "bundle42/ops/op_lead.py"
+    operator.parent.mkdir(parents=True)
+    operator.write_text("constructed operator")
+    (operator.parent.parent / "pf_lead.py").write_text("constructed simulation")
+    (tmp_path / "cards/TP163-TP94h").mkdir(parents=True)
+    y = np.array([1., 2., np.nan, 4.])
+    reading = np.array([1., 2., 3., 4.])
+    plain = np.array([[2., -1.], [3., np.nan], [4., 1.], [5., 2.]])
+    group = np.array(["a", "a", "b", "b"])
+    calls = []
+
+    def run(target, x, features, **kwargs):
+        calls.append((target.copy(), x.copy(), features.copy(), kwargs))
+        return {"constructed": True}
+
+    mock = SimpleNamespace(__file__=str(operator), _spear=lambda a, b: 1., run=run)
+    monkeypatch.setattr(pairs, "qualified", lambda week, kind: mock)
+    source = (y, {"B-pleasantness": reading, "PLAY-minus-SADNESS": reading}, plain,
+              group, {"B-pleasantness": .9, "PLAY-minus-SADNESS": 1.},
+              {"agreement": {"textPearson": .8}}, "TP163-cal", "waves-events", {"parent": "old"})
+    monkeypatch.setattr(pairs, "inputs", lambda *args: source)
+    result = pairs.fit(tmp_path, "TP163-TP94h", lambda: None)
+    assert len(calls) == 3 and [v[2].shape[1] for v in calls] == [1, 1, 2]
+    assert [v[3]["rel_b"] for v in calls] == [[1.], [1.], [1., .8]]
+    for target, _, _, kwargs in calls:
+        np.testing.assert_array_equal(target, [1., 2., 4.])
+        np.testing.assert_array_equal(kwargs["group"], ["a", "a", "b"])
+    assert np.isnan(calls[-1][2][1, 1])
+    assert result["pairs"]["B-pleasantness"]["replay"]["matches"] is False
+    assert result["pairs"]["B-pleasantness"]["registered"] == "length"
+    assert result["pairs"]["PLAY-minus-SADNESS"]["plainObserved"] == [3, 2]
+    assert pairs.fit(tmp_path, "TP163-TP94h", lambda: None) == result
+    assert len(calls) == 3
+    source[-1]["parent"] = "changed"
+    with pytest.raises(ValueError, match="different inputs"):
+        pairs.fit(tmp_path, "TP163-TP94h", lambda: None)
+
+
+def test_signed_appraisal_uses_the_original_field_order():
+    from w39_week42_parent_pairs import signed
+
+    ratings = np.zeros((2, len(FEATURES)))
+    ratings[:, FEATURES.index("pleasantness")] = [5, np.nan]
+    ratings[:, FEATURES.index("unpleasantness")] = [2, np.nan]
+    assert signed(ratings)[0] == 3 and np.isnan(signed(ratings)[1])
+
+
+def test_plain_adjustment_preserves_group_signal_and_has_an_independent_build():
+    from sklearn.linear_model import LinearRegression
+    from w39_week42_contrasts import adjust, folds
+
+    rng = np.random.default_rng(23)
+    people = np.repeat(np.arange(120), 2)
+    group = np.tile([False, True], 120)
+    x = rng.normal(size=(240, 2))
+    y = x @ [2., -3.] + group * 5. + 7.
+    a, fold = adjust(y, x, group, people)
+    np.testing.assert_allclose(a, group * 5. + 7., atol=1e-12)
+    np.testing.assert_array_equal(folds(people[::-1]), fold[::-1])
+    independent = np.empty(len(y))
+    for k in range(4):
+        train, test = fold != k, fold == k
+        model = LinearRegression().fit(np.column_stack((group[train], x[train])), y[train])
+        independent[test] = y[test] - x[test] @ model.coef_[1:]
+    np.testing.assert_allclose(a, independent, atol=1e-12)
+    altered = y.copy()
+    altered[fold == 0] += 9
+    updated, _ = adjust(altered, x, group, people)
+    np.testing.assert_allclose(updated[fold == 0] - a[fold == 0], 9, atol=1e-12)

@@ -62,11 +62,11 @@ def answer_panel(week, job, count):
     return ratings, pins
 
 
-def sample_writers(week, source):
-    if source == "negotiation":
-        from w39_week42_rosters import all_turns, sample
+def sample_writers(week, source, check=lambda: None):
+    if source in ("negotiation", "forum"):
+        from w39_week42_rosters import all_turns, forum, sample
 
-        turns = all_turns(week)
+        turns = all_turns(week) if source == "negotiation" else forum(week, check)
         selected = sample(turns, source)
         ids = [r["id"] for r in selected]
         roster, _ = answer_panel(week, "Q79", 8536)
@@ -142,10 +142,16 @@ def new_calibration(week, name, check):
             2060,
             "28fa30221714e31880b9601b5d60136eed95012295b86952b63b46badbed281c",
         ),
+        "forum": (
+            "G52",
+            26282,
+            1854,
+            "e18367354a95eef0e592ac262bff92fea6c9889f776b9e6d19c8e5c063630eee",
+        ),
     }[source]
     parent_unit = "TP156-TP117-coso" if source == "coso" else "TP156-TP141-" + source
     require_pin(week / "cards" / parent_unit / "result.json", parent)
-    ids, who, roster_pin = sample_writers(week, source)
+    ids, who, roster_pin = sample_writers(week, source, check)
     arrays, pins = [], {"sample": roster_pin, "parent": parent}
     for reader_job, total in (("Q79", 8536), (job, count)):
         check()
@@ -287,7 +293,7 @@ def fit_source(week, name, check):
 
     source = name.removeprefix("TP160-")
     op = qualified(week, "lead")
-    current = source in ("coso", "stories", "negotiation")
+    current = source in ("coso", "stories", "negotiation", "forum")
     cal_unit = "TP160-cal-" + source if current else "TP163-cal"
     cal_path = week / "cards" / cal_unit / "result.json"
     historical_key = "waves-events" if source == "waves" else source

@@ -1,0 +1,933 @@
+{
+  "unit": "TP163-TP94h",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "86693c7000b0f86eb56e83fb862859d93951dad484827baecda6da5dbb477f56",
+  "sourceReceiptPin": "7ba05ce38dffc4246e2f5e565f5363304487cba81cef964fc985c5172591cfef",
+  "aggregate": {
+    "calibrationUnit": "TP163-cal",
+    "limit": "The calibration uses a sixteen-column reading. Its margins stand in for these one-column readings. Retrospective reports establish an association with the writer's rating. Missing plain features receive the supplied operator's training-fold mean.",
+    "pairs": {
+      "B-pleasantness": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 603,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.6885826194262479,
+                "hi": 0.74013943367298,
+                "lo": 0.5949343924952483
+              },
+              "lead": {
+                "est": 0.6906463931857747,
+                "hi": 0.7429984209587204,
+                "lo": 0.5970183910757774
+              },
+              "lead_corrected": {
+                "est": 0.6906463931857747,
+                "hi": 0.7429984209587204,
+                "lo": 0.5970183910757774
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "B-pleasantness"
+            ],
+            "scores": {
+              "B-pleasantness": {
+                "adds": {
+                  "est": 0.6885826194262479,
+                  "hi": 0.74013943367298,
+                  "lo": 0.5949343924952483
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.6906463931857747,
+                  "hi": 0.7429984209587204,
+                  "lo": 0.5970183910757774
+                },
+                "lead_corrected": {
+                  "est": 0.6906463931857747,
+                  "hi": 0.7429984209587204,
+                  "lo": 0.5970183910757774
+                },
+                "n": 603,
+                "skill_a": 0.7130364177417783,
+                "skill_ab": 0.7109726439822515,
+                "skill_b": 0.02239002455600359
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "B-pleasantness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "plainObserved": [
+          603,
+          603
+        ],
+        "registered": "length",
+        "replay": {
+          "matches": true,
+          "original": 0.7887282709989385,
+          "reproduced": 0.7887282709989385
+        },
+        "texts": 603,
+        "writers": 509,
+        "rule": {
+          "operator": {
+            "word": "kept",
+            "reason": "the corrected lead's interval lies above 0"
+          },
+          "forClaim": "kept",
+          "reason": "the corrected lead's interval lies above 0",
+          "trails": false,
+          "lengthReplayVerdict": {
+            "verdict": "met",
+            "reason": "interval above 0 and estimate at least m"
+          },
+          "handoffLeads": {
+            "verdict": "met",
+            "reason": "interval above 0"
+          },
+          "mLeads": 0.133747,
+          "mCorrected": 0.129428,
+          "nullKeptCounts": {
+            "NOTHING": 1,
+            "SAME": 0,
+            "CLEANER": 0,
+            "LENGTH": 0
+          }
+        },
+        "verdicts": {
+          "leads": {
+            "verdict": "met",
+            "reason": "interval above 0 and estimate at least m"
+          },
+          "leads_corrected": {
+            "verdict": "met",
+            "reason": "interval above 0 and estimate at least m"
+          },
+          "adds": {
+            "verdict": "met",
+            "reason": "interval above 0"
+          },
+          "trails": {
+            "verdict": "undecided",
+            "reason": "the interval reaches 0"
+          }
+        }
+      },
+      "PLAY-minus-SADNESS": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 603,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.5050284262581263,
+                "hi": 0.5603022484260647,
+                "lo": 0.4183812118120795
+              },
+              "lead": {
+                "est": 0.4921963098963763,
+                "hi": 0.5606098443012436,
+                "lo": 0.3875650297444049
+              },
+              "lead_corrected": {
+                "est": 0.4921963098963763,
+                "hi": 0.5606098443012436,
+                "lo": 0.3875650297444049
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "PLAY-minus-SADNESS"
+            ],
+            "scores": {
+              "PLAY-minus-SADNESS": {
+                "adds": {
+                  "est": 0.5050284262581263,
+                  "hi": 0.5603022484260647,
+                  "lo": 0.4183812118120795
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.4921963098963763,
+                  "hi": 0.5606098443012436,
+                  "lo": 0.3875650297444049
+                },
+                "lead_corrected": {
+                  "est": 0.4921963098963763,
+                  "hi": 0.5606098443012436,
+                  "lo": 0.3875650297444049
+                },
+                "n": 603,
+                "skill_a": 0.5145863344523799,
+                "skill_ab": 0.5274184508141299,
+                "skill_b": 0.02239002455600359
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "PLAY-minus-SADNESS": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "signed": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 603,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.02910396473543886,
+                "hi": 0.05174118409090889,
+                "lo": 0.008561337132103506
+              },
+              "lead": {
+                "est": -0.1964116432808164,
+                "hi": -0.13300414275554673,
+                "lo": -0.2686655829494073
+              },
+              "lead_corrected": {
+                "est": -0.20948795280147492,
+                "hi": -0.1459079474980955,
+                "lo": -0.28209988818030585
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9641896773046235
+            ],
+            "score_names": [
+              "PLAY-minus-SADNESS"
+            ],
+            "scores": {
+              "PLAY-minus-SADNESS": {
+                "adds": {
+                  "est": 0.02910396473543886,
+                  "hi": 0.05174118409090889,
+                  "lo": 0.008561337132103506
+                },
+                "factor": 1.0183914862350922,
+                "lead": {
+                  "est": -0.1964116432808164,
+                  "hi": -0.13300414275554673,
+                  "lo": -0.2686655829494073
+                },
+                "lead_corrected": {
+                  "est": -0.20948795280147492,
+                  "hi": -0.1459079474980955,
+                  "lo": -0.28209988818030585
+                },
+                "n": 603,
+                "skill_a": 0.5145863344523799,
+                "skill_ab": 0.7401019424686351,
+                "skill_b": 0.7109979777331963
+              }
+            },
+            "shuffles": {
+              "adds": 30,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "PLAY-minus-SADNESS": {
+                "adds": 30,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "plainObserved": [
+          603,
+          603
+        ],
+        "registered": "signed",
+        "replay": {
+          "matches": true,
+          "original": 0.5398693551863639,
+          "reproduced": 0.5398693551863639
+        },
+        "texts": 603,
+        "writers": 509,
+        "rule": {
+          "operator": {
+            "word": "gone",
+            "reason": "the lead's interval lies below 0: the plain features predict better"
+          },
+          "forClaim": "gone",
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "trails": true,
+          "lengthReplayVerdict": {
+            "verdict": "met",
+            "reason": "interval above 0 and estimate at least m"
+          },
+          "handoffLeads": {
+            "verdict": "undecided",
+            "reason": "interval not clear of 0 or of m"
+          },
+          "mLeads": 0.133747,
+          "mCorrected": 0.129428,
+          "nullKeptCounts": {
+            "NOTHING": 1,
+            "SAME": 0,
+            "CLEANER": 0,
+            "LENGTH": 0
+          }
+        },
+        "verdicts": {
+          "leads": {
+            "verdict": "missed",
+            "reason": "the interval's high end is below m"
+          },
+          "leads_corrected": {
+            "verdict": "missed",
+            "reason": "the interval's high end is below m"
+          },
+          "adds": {
+            "verdict": "void",
+            "reason": "met on 30 of 200 shuffles"
+          },
+          "trails": {
+            "verdict": "met",
+            "reason": "the lead's interval lies below 0"
+          }
+        }
+      }
+    },
+    "pins": {
+      "frozen": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "f33706e95bdd1987b6aaa335c0aa78b59cf15ceb882c073b2e2e3611052263af",
+      "readers": {
+        "G22": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "Q41": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+      },
+      "simulation": "3edf230d5edcccdb1624bacc5a0d6db0fcc4e4b568c53f91e1a15b18502391e0",
+      "calibration": "806ea8da8754a0d19c27658dc791951289069d473f7fe249e9e2ed9f90701df5"
+    },
+    "readerAgreement": {
+      "agreement": {
+        "textPearson": 0.9641896773046235,
+        "texts": 606,
+        "writerMeans": [
+          -0.2964774951076321,
+          -0.19569471624266144
+        ],
+        "writerPearson": 0.9584241331281327,
+        "writerSD": [
+          3.4640546301138633,
+          3.51177235385703
+        ],
+        "writers": 511
+      },
+      "shape": 511,
+      "sourcePins": {
+        "G22": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "Q41": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+      }
+    },
+    "source": "waves-events",
+    "sourceRows": 606,
+    "unit": "TP163-TP94h",
+    "calibration": {
+      "agreement": {
+        "textPearson": 0.9641896773046232,
+        "texts": 606,
+        "writerMeans": [
+          -0.2964774951076321,
+          -0.19569471624266144
+        ],
+        "writerPearson": 0.958424133128136,
+        "writerSD": [
+          3.4640546301138633,
+          3.51177235385703
+        ],
+        "writers": 511
+      },
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cells": [
+        {
+          "N_REP": "20",
+          "adds_med": "0.000000",
+          "adds_met": "0.1000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "NOTHING",
+          "corr_med": "0.005689",
+          "corr_met": "0.0500",
+          "corr_missed": "0.8000",
+          "corr_void": "0.0000",
+          "factor_med": "1.007222",
+          "gone": "0.8000",
+          "kept": "0.0500",
+          "lead_hi_med": "0.083493",
+          "lead_lo_med": "-0.013856",
+          "lead_med": "0.005714",
+          "leads_met": "0.0500",
+          "leads_missed": "0.8000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.958221",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "107",
+          "shuf_corr": "121",
+          "shuf_leads": "122",
+          "skill_a": "0.006833",
+          "skill_ab": "-0.009969",
+          "skill_b": "-0.043907",
+          "trails_met": "0.0000",
+          "undecided": "0.1500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.027902",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "SAME",
+          "corr_med": "-0.040236",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.014415",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.007896",
+          "lead_lo_med": "-0.077207",
+          "lead_med": "-0.035047",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.959320",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "1",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.295620",
+          "skill_ab": "0.298224",
+          "skill_b": "0.319048",
+          "trails_met": "0.3000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.018453",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "CLEANER",
+          "corr_med": "-0.033109",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.015749",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.013202",
+          "lead_lo_med": "-0.073666",
+          "lead_med": "-0.028101",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.958281",
+          "rho_v": "0.979212",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "1",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.325294",
+          "skill_ab": "0.324917",
+          "skill_b": "0.354919",
+          "trails_met": "0.3500",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.012599",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0.1",
+          "cell": "EXTRA_0.1",
+          "corr_med": "-0.018632",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.015905",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.041368",
+          "lead_lo_med": "-0.066497",
+          "lead_med": "-0.014471",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.957688",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.310145",
+          "skill_ab": "0.312232",
+          "skill_b": "0.327780",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.010149",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0.2",
+          "cell": "EXTRA_0.2",
+          "corr_med": "0.006486",
+          "corr_met": "0.0000",
+          "corr_missed": "0.9500",
+          "corr_void": "0.0000",
+          "factor_med": "1.014091",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.063456",
+          "lead_lo_med": "-0.037724",
+          "lead_med": "0.011342",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.959102",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "1",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.343276",
+          "skill_ab": "0.342827",
+          "skill_b": "0.337663",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.052999",
+          "adds_met": "0.3500",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "EXTRA_0.3",
+          "corr_med": "0.052474",
+          "corr_met": "0.2500",
+          "corr_missed": "0.7500",
+          "corr_void": "0.0000",
+          "factor_med": "1.015120",
+          "gone": "0.6000",
+          "kept": "0.2500",
+          "lead_hi_med": "0.115263",
+          "lead_lo_med": "-0.006041",
+          "lead_med": "0.056913",
+          "leads_met": "0.3500",
+          "leads_missed": "0.7500",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.957066",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.369721",
+          "skill_ab": "0.379710",
+          "skill_b": "0.327340",
+          "trails_met": "0.0000",
+          "undecided": "0.1500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.135900",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.4",
+          "cell": "EXTRA_0.4",
+          "corr_med": "0.129428",
+          "corr_met": "0.9000",
+          "corr_missed": "0.1000",
+          "corr_void": "0.0000",
+          "factor_med": "1.015412",
+          "gone": "0.0500",
+          "kept": "0.9000",
+          "lead_hi_med": "0.201984",
+          "lead_lo_med": "0.062689",
+          "lead_med": "0.133747",
+          "leads_met": "0.9500",
+          "leads_missed": "0.1000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.957742",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.473575",
+          "skill_ab": "0.473646",
+          "skill_b": "0.332801",
+          "trails_met": "0.0000",
+          "undecided": "0.0500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.178103",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.5",
+          "cell": "EXTRA_0.5",
+          "corr_med": "0.175970",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.016021",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.256030",
+          "lead_lo_med": "0.110454",
+          "lead_med": "0.180179",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.958735",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.503354",
+          "skill_ab": "0.500177",
+          "skill_b": "0.325890",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.245456",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.6",
+          "cell": "EXTRA_0.6",
+          "corr_med": "0.241328",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.014652",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.318454",
+          "lead_lo_med": "0.174109",
+          "lead_med": "0.246638",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.957856",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.580609",
+          "skill_ab": "0.579576",
+          "skill_b": "0.344220",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.057505",
+          "adds_met": "0.5000",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "COARSE_EXTRA",
+          "corr_med": "0.039068",
+          "corr_met": "0.3500",
+          "corr_missed": "0.7000",
+          "corr_void": "0.0000",
+          "factor_med": "1.024330",
+          "gone": "0.6000",
+          "kept": "0.3500",
+          "lead_hi_med": "0.105521",
+          "lead_lo_med": "-0.014185",
+          "lead_med": "0.045956",
+          "leads_met": "0.4000",
+          "leads_missed": "0.6500",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.929154",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.387083",
+          "skill_ab": "0.391669",
+          "skill_b": "0.330370",
+          "trails_met": "0.0000",
+          "undecided": "0.0500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.031413",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "LENGTH",
+          "corr_med": "-0.188050",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.014400",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "-0.094846",
+          "lead_lo_med": "-0.276912",
+          "lead_med": "-0.183842",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.957520",
+          "rho_v": "0",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "1",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.126302",
+          "skill_ab": "0.306140",
+          "skill_b": "0.332884",
+          "trails_met": "1.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.162750",
+          "adds_met": "0.8500",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "ONLYX_0.3",
+          "corr_med": "0.172824",
+          "corr_met": "0.9000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.011896",
+          "gone": "0.0000",
+          "kept": "0.9000",
+          "lead_hi_med": "0.255059",
+          "lead_lo_med": "0.076156",
+          "lead_med": "0.172949",
+          "leads_met": "0.9000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.129428",
+          "m_leads": "0.133747",
+          "n": "511",
+          "rel_med": "0.957764",
+          "rho_v": "0.958424",
+          "rv": "0.958424",
+          "sh_n": "4000",
+          "shuf_adds": "105",
+          "shuf_corr": "150",
+          "shuf_leads": "150",
+          "skill_a": "0.190170",
+          "skill_ab": "0.180921",
+          "skill_b": "-0.067609",
+          "trails_met": "0.0000",
+          "undecided": "0.1000",
+          "void_word": "0.0000"
+        }
+      ],
+      "shape": 511,
+      "sourcePins": {
+        "G22": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "Q41": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+      },
+      "state": "complete",
+      "tablePin": "6aad3412796c576aeeeee3cc0987b8c6f964a76bf59b4775fb0772070c70995c"
+    },
+    "completion": {
+      "sha256": "7ba05ce38dffc4246e2f5e565f5363304487cba81cef964fc985c5172591cfef",
+      "ended": "2026-12-11T07:32:55.642175+00:00",
+      "seconds": 42.009766817092896,
+      "nativeExited": true
+    },
+    "adjudicatedAggregatePin": "f5ca0d6ad44af00e1861bc653051a7bae3cd899e951a4b23f238f0616de51eec"
+  },
+  "sheet": {
+    "question": "Do event readings predict impact beyond the registered plain features?",
+    "prediction": "Use each parent’s original reading and outside rating. Apply the supplied lead, correction, null guard and source calibration, keeping writers together.",
+    "source": "Real World Worry Waves released life events and writer-rated impact.",
+    "size": "603 impact-rated events from 509 contributing writers. The source and agreement census contains 606 events from 511 writers, including two writers with no usable impact outcome.",
+    "columns": [
+      "Pair",
+      "Texts",
+      "Writers",
+      "Registered plain features",
+      "Word",
+      "Lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Corrected lead",
+      "Lower corrected 95%",
+      "Upper corrected 95%",
+      "Lead shuffles / 200",
+      "Corrected shuffles / 200",
+      "Adds shuffles / 200"
+    ],
+    "rows": [
+      [
+        "B-pleasantness",
+        603,
+        509,
+        "length",
+        "kept",
+        0.6906463931857747,
+        0.5970183910757774,
+        0.7429984209587204,
+        0.6906463931857747,
+        0.5970183910757774,
+        0.7429984209587204,
+        0,
+        0,
+        0
+      ],
+      [
+        "PLAY-minus-SADNESS",
+        603,
+        509,
+        "signed",
+        "gone",
+        -0.1964116432808164,
+        -0.2686655829494073,
+        -0.13300414275554673,
+        -0.20948795280147492,
+        -0.28209988818030585,
+        -0.1459079474980955,
+        0,
+        0,
+        30
+      ]
+    ],
+    "verdict": "mixed",
+    "headline": "Reader B’s signed pleasantness held beyond length, with a predictive lead of .69065 [.59702, .74300]. PLAY minus SADNESS trailed length and pleasantness by .19641 [.13300, .26867]. Its apparent addition to the plain features was void because 30/200 shuffles passed. Both original associations reproduced exactly.",
+    "limit": "The event text and impact rating describe the same retrospective report. This comparison has no causal direction. The sixteen-column calibration at 511 writers supplies stand-in margins for these one-column readings at 509 writers.",
+    "prior": "The parent’s published association is retained beside its replay. This sheet answers the Round 42 comparison with plain features.",
+    "files": [
+      "scripts/w39_week42_parent_pairs.py",
+      "scripts/test_w39_week42.py",
+      "docs/exchange/r42/block-09/tables/TP163-TP94h-comparisons.csv",
+      "docs/exchange/r42/block-09/tables/TP163-TP94h-replay.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-09/tables/TP163-TP94h-comparisons.csv": "14423fe059038abb8cb26c09e2d0285f715ed4e2308d62d2dd0c071333d6742a",
+    "docs/exchange/r42/block-09/tables/TP163-TP94h-replay.csv": "a195a8ac9352be35e3e8ede24fc037b7320769fea0fc7693edacc347001dffed"
+  }
+}

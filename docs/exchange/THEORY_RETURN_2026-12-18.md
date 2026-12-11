@@ -1,5 +1,53 @@
 # Round 42 · December 10–18
 
+**Thursday, December 10, 23:15 Pacific wake. Both GPUs are progressing in Gear 2. Spark's CPU block ended at 23:46:06, with further parent adapters still buildable. The workstation CPU is waiting for memory admission.** The story-worry replay differs from its parent by +1.85 × 10⁻¹⁰, retained under the packet's replay rule. Eight new reports are filed, bringing the inventory to 35 landed, 2 running, 6 runnable and 91 blocked units or jobs. Next scheduled check is Friday, December 11, 05:15 Pacific. [Every unit and job](r42/UNIT_STATE.md) · [Source hashes and lane evidence](r42/block-11/checkpoint-2315.json)
+
+### Predictive comparisons with plain features
+
+The five primary sources still have two undecided results, recalled stories and CoSoWELL, with negotiation, forum replies and talk pages pending. The following historical sources add evidence outside that five-source count.
+
+| Comparison | People and records | Lead corrected for reader agreement, with 95% interval | Ordinary / corrected margin | Lead / corrected shuffle passes | Registered word |
+| --- | --- | --- | --- | --- | --- |
+| Need-support ratings from topics and need tags | 1,104 writers, one episode each | −.22307 [−.27694, −.16901] | .063241 / .057616 | 0/200 / 0/200 | Gone by trails |
+| Worry Waves ratings from topics and need tags | 511 writers with observed event pleasantness, 21 outcomes | .07271 [.02760, .11598] | .133747 / .129428 | 0/200 / 0/200 | Kept |
+| Event impact from reader B's pleasantness, beyond length | 603 events, 509 contributing writers | .69065 [.59702, .74300] | .133747 / .129428 | 0/200 / 0/200 | Kept |
+| Event impact from PLAY less SADNESS, beyond length and pleasantness | Same 603 events and 509 writers | −.20949 [−.28210, −.14591] | .133747 / .129428 | 0/200 / 0/200 | Gone by trails |
+| Story stress from FEAR, beyond length and pleasantness | 2,779 recalled stories, 2,662 writers | −.24650 [−.28383, −.20688] | .068522 / .065610 | 0/200 / 0/200 | Gone by trails |
+| Story stress from worry, beyond length and pleasantness | Same stories and writers | −.21525 [−.25318, −.17501] | .068522 / .065610 | 0/200 / 0/200 | Gone by trails |
+
+Length and pleasantness predicted better on need-support. Its ordinary lead was −.20915 [−.26258, −.15559], and its nonlinear comparison also trailed. On Worry Waves the ordinary lead was .07417 [.02949, .11707]. The corrected interval cleared zero but lay below the calibrated .129428 difference. Its nonlinear lead also cleared zero. The length-only replay was void at 38/200 passing shuffles and the nonlinear adds comparison was void at 29/200. Original forecasts were verified on all 1,152 writers before restricting this comparison to the 511 with observed event pleasantness. Earlier full-panel figures therefore have a different cohort. [Need-support report and all controls](r48/R42-TP160-support.md) · [Worry Waves report and all controls](r48/R42-TP160-waves.md)
+
+Reader B's pleasantness retained its association with rated event impact beyond length. PLAY less SADNESS trailed the plain features, and its apparent addition to them was void at 30/200 shuffled passes. The event source has 511 writers, of whom 509 supplied usable impact outcomes. The sixteen-column calibration at 511 writers supplies stand-in margins for these one-column readings. Both original associations reproduced. [Event-impact pairs](r48/R42-TP163-TP94h.md)
+
+Both story-stress pairs trailed length and pleasantness. Their adds intervals included zero, with 1/200 and 2/200 shuffled passes. FEAR's original association reproduced, and the small worry discrepancy is printed beside its parent. Sixteen missing pleasantness values received the supplied operator's training-fold means. The source calibration uses 2,589 writers and sixteen reading columns, so its margins are a stand-in for these one-column comparisons on 2,662 writers. The retrospective stress rating and the text describe the same recalled event. [Story-stress pairs](r48/R42-TP163-TP104a.md)
+
+The negotiation calibration finished at 18:12 with 300 dialogue roles, 1,673 turns and 240 simulated worlds. Text-level reader agreement was .71489 and role-level agreement .78889. Its ordinary and corrected margins are .077473 and .095188. Each of the four null conditions returned 0/20 false keeps. The dependent numerical comparison is waiting for resource admission. [Calibration and all worlds](r48/R42-TP160-cal-negotiation.md)
+
+### Time prompts after adjustment and rotated controls
+
+All three adjusted intervals were clear of zero at equal length and pleasantness. These are descriptive comparisons on 5,888 texts from 1,506 writers, with 2,944 texts per prompt and 2,000 whole-writer resamples. The adjustment used four writer-disjoint folds. Fifty-seven missing pleasantness values received training-fold means. In the paired sample, pleasantness agreement was .94423 over 1,745 texts and .96440 over 300 writer means. Shared reader error can leave too little adjustment. [All four contrasts and group correlations](r48/R42-TP163-TP97b.md)
+
+| Channel and direction | Original contrast | Adjusted contrast, 95% interval | Adjusted 200-rotation band | Position |
+| --- | --- | --- | --- | --- |
+| SEEKING, future less past | .07847 | .06779 [.06445, .07109] | [−.07360, .06452] | Above |
+| SADNESS, past less future | .07725 | .02903 [.02029, .03791] | [−.08044, .04078] | Inside |
+| PRIDE, past less future | .02381 | .05272 [.04688, .05876] | [−.04247, .05519] | Inside |
+
+The unadjusted ten-channel control placed SEEKING, SADNESS and LUST above their bands, FEAR and SHAME below, and five others inside. After adjustment, SADNESS and PRIDE sit inside their bands, which supports the shared vector's contribution under this card's interpretation. SEEKING exceeds the adjusted band. Named channel meanings require separate evidence. Each control preserves the original heads and biases and files all 200 aggregate draws. [Original ten-channel bands](r48/R42-TP164-TP97b.md) · [Adjusted bands](r48/R42-TP164-TP97b-adj.md)
+
+### Lanes, implementation and the next block
+
+| Lane | Last verified state |
+| --- | --- |
+| Spark GPU | Q80 had 26,021/58,960 saved readings, 25,635 valid, at 23:18. Its exact native identity and GPU lease matched. The measured pace suggests completion near 10:30 Friday. Q81 is next in the packet order. |
+| Workstation GPU | G52 had 17,761/26,282 saved readings, 17,249 valid, at 23:18. Its exact native identity and GPU lease matched. The measured pace suggests completion near 02:10 Friday. After its current block ends, the next block admits G53, G56, G54, G55, G57 and G58 in order. |
+| Workstation CPU | Seven prepared units are armed in block 09. At the counted check, commit headroom was 14.55 GiB against 17.99 required. Their admission waits have begun no numerical work. The negotiation comparison precedes the event control, writer halves and optional settings. |
+| Spark CPU | Blocks 09–11 filed five newly built comparisons. The last control finished at 23:46:06. Native exits and exact releases were verified after every block. Forum calibration and its original-forecast adapter are prepared for G52's completed answer rows. Remaining parent adapters still require engine implementation. |
+
+Spark's CPU waited from 19:21:46 to 23:32:13 (4 h 10 min) with buildable work available. Between this wake's blocks it waited another 6 min 25 s and 4 min 19 s. It is idle again from 23:46:06. The workstation CPU finished its calibration at 18:12 and subsequently failed memory admission. Its expired dispatcher released exactly before block 09 was armed at 23:32. GPU work remained active at inspection.
+
+Twelve targeted checks and Ruff passed. The new four-fold adjustment agreed with an independent scikit-learn implementation on a constructed case. Original forecasts, prior scientific gates and frozen running code retain their bindings. The two rotation controls took 15 and 16 seconds despite the packet's longer sizing, so both were filed in this wake. The forum adapter still requires production prerequisite checks and its measured run. The PRISM staging marker and the independent workstation Arena source were absent. The single six-hour schedule remains active. Friday's 23:15 wake will also file the prior round's closing table. [Block 09](r42/block-09/armed.json) · [Block 10](r42/block-10/armed.json) · [Block 11](r42/block-11/armed.json)
+
 **Thursday, December 10, 17:15 Pacific wake. Both GPUs and both CPU lanes are running in Gear 2.** Spark’s GPU resumed Q80 within a second of finishing Q84 at 17:12:53. The workstation GPU waited from 13:29 to 17:26 (3 h 57 min), its CPU from 16:18 to 17:26 (1 h 7 min), and Spark’s CPU from 13:24 to 17:25 (4 h 2 min). Each had buildable work during the gap. Spark’s CPU waited another 5 min 18 s between filing the vote fits and starting the next comparison. Next scheduled check is 23:15 Pacific. [All units and jobs](r42/UNIT_STATE.md) · [Checkpoint and result hashes](r42/block-08/checkpoint-1715.json)
 
 ### Did people prefer the answer marked finished?

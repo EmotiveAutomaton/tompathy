@@ -286,7 +286,19 @@ def work(week, name, check):
         from w39_week42_event_plain import measure
 
         return measure(week, check)
-    if name in ("TP160-cal-stories", "TP160-cal-coso", "TP160-cal-negotiation"):
+    if name in ("TP163-TP94h", "TP163-TP104a"):
+        from w39_week42_parent_pairs import measure
+
+        return measure(week, name, check)
+    if name == "TP163-TP97b":
+        from w39_week42_contrasts import measure
+
+        return measure(week, check)
+    if name in ("TP164-TP97b", "TP164-TP97b-adj"):
+        from w39_week42_time_bands import measure
+
+        return measure(week, name, check)
+    if name in ("TP160-cal-stories", "TP160-cal-coso", "TP160-cal-negotiation", "TP160-cal-forum"):
         from w39_week42_lead import new_calibration
 
         return new_calibration(week, name, check)
@@ -297,6 +309,7 @@ def work(week, name, check):
         "TP160-negotiation",
         "TP160-support",
         "TP160-waves",
+        "TP160-forum",
     ):
         from w39_week42_lead import measure
 
