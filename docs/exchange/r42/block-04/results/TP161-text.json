@@ -1,0 +1,2454 @@
+{
+  "unit": "TP161-text",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "13f98a68ad0a87f623ceb25da5a14e5bc8e5219f027fbf8ade248fbf55b0f552",
+  "sourceReceiptPin": "e262d404887f06f5788c49ea3e4ac20171fdbb27e7325ec448ef8c3552f976f8",
+  "aggregate": {
+    "nAboveBand": 14,
+    "operatorPin": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "registeredStepRows": [
+      {
+        "above_band": false,
+        "band_lower": -0.027259287906120058,
+        "band_upper": 0.017701603007033988,
+        "cell": "Openness",
+        "estimate": -0.011596540740639719,
+        "lower": -0.031170822115271925,
+        "n": 6600,
+        "upper": 0.009395016512715182
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.016409371238316043,
+        "band_upper": 0.0308958573383731,
+        "cell": "Extraversion",
+        "estimate": 0.006874212455237459,
+        "lower": -0.012322746148906449,
+        "n": 6600,
+        "upper": 0.02714260231711203
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.02026912804071617,
+        "band_upper": 0.042611141127233805,
+        "cell": "Agreeableness",
+        "estimate": 0.03561039332092134,
+        "lower": 0.012212435023295463,
+        "n": 6600,
+        "upper": 0.05833962520453747
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.016624071950473624,
+        "band_upper": 0.0259597803436804,
+        "cell": "Conscientiousness",
+        "estimate": 0.014004446377649395,
+        "lower": -0.006900892473615527,
+        "n": 6600,
+        "upper": 0.03370729541242365
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.011746076964164683,
+        "band_upper": 0.05055398459067271,
+        "cell": "Neuroticism",
+        "estimate": 0.027146912169611258,
+        "lower": 0.005286814402456053,
+        "n": 6600,
+        "upper": 0.04766273613615378
+      },
+      {
+        "above_band": false,
+        "band_lower": 0.0036202064605058842,
+        "band_upper": 0.024356100684013164,
+        "cell": "suddenness",
+        "estimate": 0.020998642048513427,
+        "lower": 0.013784705131136374,
+        "n": 6600,
+        "upper": 0.027991401598467514
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.012963032983344789,
+        "band_upper": 0.0504279182572846,
+        "cell": "familiarity",
+        "estimate": 0.05076254796720775,
+        "lower": 0.03633678736439723,
+        "n": 6600,
+        "upper": 0.06402849682646278
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.003321315788107389,
+        "band_upper": 0.02809626036794445,
+        "cell": "predict_event",
+        "estimate": 0.03211222506607825,
+        "lower": 0.021844202119490133,
+        "n": 6600,
+        "upper": 0.041736278656193115
+      },
+      {
+        "above_band": true,
+        "band_lower": -0.0005929661639685806,
+        "band_upper": 0.003974257773787818,
+        "cell": "pleasantness",
+        "estimate": 0.004443824926212536,
+        "lower": 0.0021299024280013595,
+        "n": 6600,
+        "upper": 0.006728992902185994
+      },
+      {
+        "above_band": true,
+        "band_lower": -0.0005426460237684115,
+        "band_upper": 0.004504335711878866,
+        "cell": "unpleasantness",
+        "estimate": 0.0049726391510863666,
+        "lower": 0.0024029756862241902,
+        "n": 6600,
+        "upper": 0.007793871266263054
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.01511980215138681,
+        "band_upper": 0.057907672489960406,
+        "cell": "goal_relevance",
+        "estimate": 0.06028384085701505,
+        "lower": 0.04732959467548767,
+        "n": 6600,
+        "upper": 0.07341667532993336
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.002261032982892726,
+        "band_upper": 0.03532534603335375,
+        "cell": "chance_responsblt",
+        "estimate": 0.037771070370454296,
+        "lower": 0.02324787535555753,
+        "n": 6600,
+        "upper": 0.05280619130320559
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.012830922936437478,
+        "band_upper": 0.04992118038728521,
+        "cell": "self_responsblt",
+        "estimate": 0.0592481787725303,
+        "lower": 0.048760577980204924,
+        "n": 6600,
+        "upper": 0.06979991107432441
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.02116575650512996,
+        "band_upper": 0.07475718610113803,
+        "cell": "other_responsblt",
+        "estimate": 0.0973124471898345,
+        "lower": 0.08166711146615584,
+        "n": 6600,
+        "upper": 0.11333336272248518
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.0013800163166106465,
+        "band_upper": 0.02192307471947891,
+        "cell": "predict_conseq",
+        "estimate": 0.0186817409239369,
+        "lower": 0.008530241429982018,
+        "n": 6600,
+        "upper": 0.029555278535145876
+      },
+      {
+        "above_band": false,
+        "band_lower": 0.0006938308319344305,
+        "band_upper": 0.012434245188256253,
+        "cell": "goal_support",
+        "estimate": 0.011954451708456992,
+        "lower": 0.007336978714363071,
+        "n": 6600,
+        "upper": 0.016733442237489123
+      },
+      {
+        "above_band": false,
+        "band_lower": 0.0004472595254366292,
+        "band_upper": 0.02952588364183066,
+        "cell": "urgency",
+        "estimate": 0.025593922837398142,
+        "lower": 0.012159071936567572,
+        "n": 6600,
+        "upper": 0.0388304463630369
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.012403133392971112,
+        "band_upper": 0.05159344268103988,
+        "cell": "self_control",
+        "estimate": 0.05269444489744257,
+        "lower": 0.03953512529765055,
+        "n": 6600,
+        "upper": 0.06642302840095743
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.011253161731419499,
+        "band_upper": 0.060874131758300566,
+        "cell": "other_control",
+        "estimate": 0.08045961008990454,
+        "lower": 0.06358264237656691,
+        "n": 6600,
+        "upper": 0.09711396655861228
+      },
+      {
+        "above_band": false,
+        "band_lower": 0.00804382321286894,
+        "band_upper": 0.04925619743878358,
+        "cell": "chance_control",
+        "estimate": 0.04436091728596375,
+        "lower": 0.029025074930994276,
+        "n": 6600,
+        "upper": 0.05915098853979066
+      },
+      {
+        "above_band": true,
+        "band_lower": -0.00784014217799527,
+        "band_upper": 0.003985289170146874,
+        "cell": "accept_conseq",
+        "estimate": 0.008451331613450463,
+        "lower": -0.00021362789386089042,
+        "n": 6600,
+        "upper": 0.01703487760543783
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.0024756231260623014,
+        "band_upper": 0.005429107883379225,
+        "cell": "standards",
+        "estimate": 0.003517535120180715,
+        "lower": -0.0009487271462931962,
+        "n": 6600,
+        "upper": 0.008061243813067387
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.0058652129750385515,
+        "band_upper": 0.013984772378868934,
+        "cell": "social_norms",
+        "estimate": 0.011357976336651476,
+        "lower": 0.003064897401769924,
+        "n": 6600,
+        "upper": 0.01976669838624765
+      },
+      {
+        "above_band": true,
+        "band_lower": -0.0005432670434003831,
+        "band_upper": 0.024682905767619154,
+        "cell": "attention",
+        "estimate": 0.02829455941004394,
+        "lower": 0.017197221783353846,
+        "n": 6600,
+        "upper": 0.039842385601002867
+      },
+      {
+        "above_band": false,
+        "band_lower": -0.002204027450300461,
+        "band_upper": 0.0041097060279706495,
+        "cell": "not_consider",
+        "estimate": 0.0015491081972377474,
+        "lower": -0.002218585158005404,
+        "n": 6600,
+        "upper": 0.005092090980963088
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.0006898857006872833,
+        "band_upper": 0.021178024119899292,
+        "cell": "effort",
+        "estimate": 0.025189283566446397,
+        "lower": 0.01591086090148123,
+        "n": 6600,
+        "upper": 0.0342874282351515
+      },
+      {
+        "above_band": true,
+        "band_lower": 0.005177529972349095,
+        "band_upper": 0.033040246740439774,
+        "cell": "intensity",
+        "estimate": 0.03317354282166829,
+        "lower": 0.02262743775794417,
+        "n": 6600,
+        "upper": 0.044075737430562784
+      }
+    ],
+    "result": {
+      "counts": {
+        "B": 2000,
+        "R": 200,
+        "m": 27,
+        "n_folds": 5,
+        "n_rows": 6600,
+        "n_shuffle": 200,
+        "n_used": {
+          "Agreeableness": 6600,
+          "Conscientiousness": 6600,
+          "Extraversion": 6600,
+          "Neuroticism": 6600,
+          "Openness": 6600,
+          "accept_conseq": 6600,
+          "attention": 6600,
+          "chance_control": 6600,
+          "chance_responsblt": 6600,
+          "effort": 6600,
+          "familiarity": 6600,
+          "goal_relevance": 6600,
+          "goal_support": 6600,
+          "intensity": 6600,
+          "not_consider": 6600,
+          "other_control": 6600,
+          "other_responsblt": 6600,
+          "pleasantness": 6600,
+          "predict_conseq": 6600,
+          "predict_event": 6600,
+          "self_control": 6600,
+          "self_responsblt": 6600,
+          "social_norms": 6600,
+          "standards": 6600,
+          "suddenness": 6600,
+          "unpleasantness": 6600,
+          "urgency": 6600
+        },
+        "n_writers": 2379,
+        "ridge": 1.0
+      },
+      "groups": {
+        "all": [
+          "Openness",
+          "Extraversion",
+          "Agreeableness",
+          "Conscientiousness",
+          "Neuroticism",
+          "suddenness",
+          "familiarity",
+          "predict_event",
+          "pleasantness",
+          "unpleasantness",
+          "goal_relevance",
+          "chance_responsblt",
+          "self_responsblt",
+          "other_responsblt",
+          "predict_conseq",
+          "goal_support",
+          "urgency",
+          "self_control",
+          "other_control",
+          "chance_control",
+          "accept_conseq",
+          "standards",
+          "social_norms",
+          "attention",
+          "not_consider",
+          "effort",
+          "intensity"
+        ],
+        "appraisals": [
+          "suddenness",
+          "familiarity",
+          "predict_event",
+          "pleasantness",
+          "unpleasantness",
+          "goal_relevance",
+          "chance_responsblt",
+          "self_responsblt",
+          "other_responsblt",
+          "predict_conseq",
+          "goal_support",
+          "urgency",
+          "self_control",
+          "other_control",
+          "chance_control",
+          "accept_conseq",
+          "standards",
+          "social_norms",
+          "attention",
+          "not_consider",
+          "effort",
+          "intensity"
+        ],
+        "traits": [
+          "Openness",
+          "Extraversion",
+          "Agreeableness",
+          "Conscientiousness",
+          "Neuroticism"
+        ]
+      },
+      "reason": "",
+      "score_names": [
+        "Openness",
+        "Extraversion",
+        "Agreeableness",
+        "Conscientiousness",
+        "Neuroticism",
+        "suddenness",
+        "familiarity",
+        "predict_event",
+        "pleasantness",
+        "unpleasantness",
+        "goal_relevance",
+        "chance_responsblt",
+        "self_responsblt",
+        "other_responsblt",
+        "predict_conseq",
+        "goal_support",
+        "urgency",
+        "self_control",
+        "other_control",
+        "chance_control",
+        "accept_conseq",
+        "standards",
+        "social_norms",
+        "attention",
+        "not_consider",
+        "effort",
+        "intensity"
+      ],
+      "shuffles": {
+        "channel_after_need": {
+          "met": 0,
+          "met_no_band": 0,
+          "n": 200
+        },
+        "channel_first": {
+          "met": 18,
+          "met_no_band": 18,
+          "n": 200
+        },
+        "need_after_all": {
+          "met": 0,
+          "met_no_band": 0,
+          "n": 200
+        },
+        "need_first": {
+          "met": 0,
+          "met_no_band": 0,
+          "n": 200
+        }
+      },
+      "skill": {
+        "feeling": {
+          "Agreeableness": -0.024925094275101735,
+          "Conscientiousness": -0.0012844654051406004,
+          "Extraversion": -0.016696049553478167,
+          "Neuroticism": -0.022701036368370547,
+          "Openness": -0.020142214036518283,
+          "accept_conseq": 0.2768802415688058,
+          "attention": 0.25498250692696295,
+          "chance_control": 0.21048194709207904,
+          "chance_responsblt": 0.17966983381593607,
+          "effort": 0.36780390038797384,
+          "familiarity": 0.2751153926278149,
+          "goal_relevance": 0.30230061444348916,
+          "goal_support": 0.5886845778262287,
+          "intensity": 0.38495504680135334,
+          "not_consider": 0.5633791813642424,
+          "other_control": 0.24518842130365598,
+          "other_responsblt": 0.3295989448024225,
+          "pleasantness": 0.7492425172591495,
+          "predict_conseq": 0.1912757535429998,
+          "predict_event": 0.32858433249706614,
+          "self_control": 0.28756406275136465,
+          "self_responsblt": 0.43756664738233764,
+          "social_norms": 0.4322847524095317,
+          "standards": 0.5702728703035894,
+          "suddenness": 0.41331449295988254,
+          "unpleasantness": 0.7254676256233821,
+          "urgency": 0.23827464556272385
+        },
+        "feeling+channel": {
+          "Agreeableness": -0.013217930042261591,
+          "Conscientiousness": 0.02665313403221884,
+          "Extraversion": 0.006162308990856429,
+          "Neuroticism": -0.007032615278913953,
+          "Openness": 0.02242115031211915,
+          "accept_conseq": 0.2962755197405854,
+          "attention": 0.2676343527280321,
+          "chance_control": 0.2597394555377335,
+          "chance_responsblt": 0.2540604397565638,
+          "effort": 0.3946137786286777,
+          "familiarity": 0.30533034936088593,
+          "goal_relevance": 0.3674922991016075,
+          "goal_support": 0.6177658807037095,
+          "intensity": 0.42143599464043724,
+          "not_consider": 0.580153960864177,
+          "other_control": 0.27876714075641856,
+          "other_responsblt": 0.3596798972934468,
+          "pleasantness": 0.7729750039375134,
+          "predict_conseq": 0.21950682065930688,
+          "predict_event": 0.3575811660313576,
+          "self_control": 0.31602553724127475,
+          "self_responsblt": 0.4810651504661052,
+          "social_norms": 0.46064442708922265,
+          "standards": 0.5955714836301069,
+          "suddenness": 0.46491346825440955,
+          "unpleasantness": 0.7576816211061468,
+          "urgency": 0.2783197726672512
+        },
+        "feeling+channel+need": {
+          "Agreeableness": 0.02239246327865975,
+          "Conscientiousness": 0.040657580409868235,
+          "Extraversion": 0.013036521446093888,
+          "Neuroticism": 0.020114296890697304,
+          "Openness": 0.010824609571479432,
+          "accept_conseq": 0.3047268513540359,
+          "attention": 0.29592891213807604,
+          "chance_control": 0.30410037282369723,
+          "chance_responsblt": 0.2918315101270181,
+          "effort": 0.4198030621951241,
+          "familiarity": 0.3560928973280937,
+          "goal_relevance": 0.42777613995862257,
+          "goal_support": 0.6297203324121665,
+          "intensity": 0.45460953746210553,
+          "not_consider": 0.5817030690614148,
+          "other_control": 0.3592267508463231,
+          "other_responsblt": 0.4569923444832813,
+          "pleasantness": 0.7774188288637259,
+          "predict_conseq": 0.23818856158324378,
+          "predict_event": 0.38969339109743584,
+          "self_control": 0.3687199821387173,
+          "self_responsblt": 0.5403133292386355,
+          "social_norms": 0.47200240342587413,
+          "standards": 0.5990890187502876,
+          "suddenness": 0.485912110302923,
+          "unpleasantness": 0.7626542602572332,
+          "urgency": 0.30391369550464936
+        },
+        "feeling+need": {
+          "Agreeableness": 0.016344322305837582,
+          "Conscientiousness": 0.022975819588846168,
+          "Extraversion": -0.0030623687862189864,
+          "Neuroticism": 0.0174791431188365,
+          "Openness": -0.008634431668574586,
+          "accept_conseq": 0.29705729160092215,
+          "attention": 0.29611564735841334,
+          "chance_control": 0.29605355471195666,
+          "chance_responsblt": 0.2749367617872563,
+          "effort": 0.4128107049988508,
+          "familiarity": 0.3521582870981564,
+          "goal_relevance": 0.41404405524397697,
+          "goal_support": 0.6242961127143878,
+          "intensity": 0.4486330411402972,
+          "not_consider": 0.5764271236780443,
+          "other_control": 0.33929116682532745,
+          "other_responsblt": 0.4470191984937322,
+          "pleasantness": 0.7697573892842589,
+          "predict_conseq": 0.22633199531651457,
+          "predict_event": 0.3810107385725261,
+          "self_control": 0.36322863889233226,
+          "self_responsblt": 0.5374304569474523,
+          "social_norms": 0.46943955346758903,
+          "standards": 0.5954810804311693,
+          "suddenness": 0.4656202231076335,
+          "unpleasantness": 0.7505597555139166,
+          "urgency": 0.2956617385321064
+        }
+      },
+      "steps": {
+        "channel_after_need": {
+          "add": [
+            "channel"
+          ],
+          "groups": {
+            "all": {
+              "mean_gain": {
+                "above_band": null,
+                "band_hi": null,
+                "band_lo": null,
+                "est": 0.0092213271360717,
+                "hi": 0.01118225047891345,
+                "lo": 0.007348365824509013,
+                "n_scores": 27
+              },
+              "n_above_band": null,
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            },
+            "appraisals": {
+              "mean_gain": {
+                "above_band": null,
+                "band_hi": null,
+                "band_lo": null,
+                "est": 0.008502402074357455,
+                "hi": 0.010154076640127442,
+                "lo": 0.006847627905899058,
+                "n_scores": 22
+              },
+              "n_above_band": null,
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            },
+            "traits": {
+              "mean_gain": {
+                "above_band": null,
+                "band_hi": null,
+                "band_lo": null,
+                "est": 0.012384597407614387,
+                "hi": 0.019908756696986486,
+                "lo": 0.0054950308085522665,
+                "n_scores": 5
+              },
+              "n_above_band": null,
+              "shuffles": {
+                "met": 6,
+                "met_no_band": 6,
+                "n": 200
+              }
+            }
+          },
+          "have": [
+            "need"
+          ],
+          "mean_gain": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.0092213271360717,
+            "hi": 0.01118225047891345,
+            "lo": 0.007348365824509013,
+            "n_scores": 27
+          },
+          "n_above_band": null,
+          "scores": {
+            "Agreeableness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.02239246327865975,
+              "gain": 0.006048140972822167,
+              "have_skill": 0.016344322305837582,
+              "hi": 0.01679487242138313,
+              "lo": -0.004999558732953129,
+              "n": 6600
+            },
+            "Conscientiousness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.040657580409868235,
+              "gain": 0.017681760821022068,
+              "have_skill": 0.022975819588846168,
+              "hi": 0.03245688652608655,
+              "lo": 0.003923835263869273,
+              "n": 6600
+            },
+            "Extraversion": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.013036521446093888,
+              "gain": 0.016098890232312875,
+              "have_skill": -0.0030623687862189864,
+              "hi": 0.0336283953401066,
+              "lo": -0.002338849006047164,
+              "n": 6600
+            },
+            "Neuroticism": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.020114296890697304,
+              "gain": 0.0026351537718608056,
+              "have_skill": 0.0174791431188365,
+              "hi": 0.012077725711397185,
+              "lo": -0.006769103714534533,
+              "n": 6600
+            },
+            "Openness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.010824609571479432,
+              "gain": 0.019459041240054018,
+              "have_skill": -0.008634431668574586,
+              "hi": 0.037378316306246946,
+              "lo": 0.0016547301880802021,
+              "n": 6600
+            },
+            "accept_conseq": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3047268513540359,
+              "gain": 0.0076695597531137305,
+              "have_skill": 0.29705729160092215,
+              "hi": 0.013793402832006946,
+              "lo": 0.001735195581693709,
+              "n": 6600
+            },
+            "attention": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.29592891213807604,
+              "gain": -0.0001867352203372974,
+              "have_skill": 0.29611564735841334,
+              "hi": 0.003780043553423725,
+              "lo": -0.004138459215314203,
+              "n": 6600
+            },
+            "chance_control": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.30410037282369723,
+              "gain": 0.008046818111740572,
+              "have_skill": 0.29605355471195666,
+              "hi": 0.014647549105058777,
+              "lo": 0.0015599488961775625,
+              "n": 6600
+            },
+            "chance_responsblt": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.2918315101270181,
+              "gain": 0.01689474833976179,
+              "have_skill": 0.2749367617872563,
+              "hi": 0.025569067893944652,
+              "lo": 0.008254195450054451,
+              "n": 6600
+            },
+            "effort": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.4198030621951241,
+              "gain": 0.00699235719627328,
+              "have_skill": 0.4128107049988508,
+              "hi": 0.01133579703432378,
+              "lo": 0.002137277701055454,
+              "n": 6600
+            },
+            "familiarity": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3560928973280937,
+              "gain": 0.0039346102299372965,
+              "have_skill": 0.3521582870981564,
+              "hi": 0.009655758828739112,
+              "lo": -0.0015255320839586515,
+              "n": 6600
+            },
+            "goal_relevance": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.42777613995862257,
+              "gain": 0.013732084714645598,
+              "have_skill": 0.41404405524397697,
+              "hi": 0.020114982870997868,
+              "lo": 0.007480813824943322,
+              "n": 6600
+            },
+            "goal_support": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.6297203324121665,
+              "gain": 0.005424219697778732,
+              "have_skill": 0.6242961127143878,
+              "hi": 0.008878512081500551,
+              "lo": 0.0021708187357373536,
+              "n": 6600
+            },
+            "intensity": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.45460953746210553,
+              "gain": 0.0059764963218083555,
+              "have_skill": 0.4486330411402972,
+              "hi": 0.011413867766298517,
+              "lo": 0.0002830832786936022,
+              "n": 6600
+            },
+            "not_consider": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.5817030690614148,
+              "gain": 0.005275945383370506,
+              "have_skill": 0.5764271236780443,
+              "hi": 0.009115524303332396,
+              "lo": 0.0017710385710795473,
+              "n": 6600
+            },
+            "other_control": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3592267508463231,
+              "gain": 0.019935584020995656,
+              "have_skill": 0.33929116682532745,
+              "hi": 0.027027844661470925,
+              "lo": 0.01205190827300819,
+              "n": 6600
+            },
+            "other_responsblt": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.4569923444832813,
+              "gain": 0.009973145989549126,
+              "have_skill": 0.4470191984937322,
+              "hi": 0.015179321922863987,
+              "lo": 0.004378181139867275,
+              "n": 6600
+            },
+            "pleasantness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.7774188288637259,
+              "gain": 0.0076614395794670775,
+              "have_skill": 0.7697573892842589,
+              "hi": 0.010016263212108072,
+              "lo": 0.005329656567284821,
+              "n": 6600
+            },
+            "predict_conseq": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.23818856158324378,
+              "gain": 0.011856566266729207,
+              "have_skill": 0.22633199531651457,
+              "hi": 0.0187608852069998,
+              "lo": 0.004104870289982667,
+              "n": 6600
+            },
+            "predict_event": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.38969339109743584,
+              "gain": 0.00868265252490974,
+              "have_skill": 0.3810107385725261,
+              "hi": 0.01364297833124686,
+              "lo": 0.003788754468034487,
+              "n": 6600
+            },
+            "self_control": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3687199821387173,
+              "gain": 0.005491343246385061,
+              "have_skill": 0.36322863889233226,
+              "hi": 0.009575230520621784,
+              "lo": 0.0016648064344923885,
+              "n": 6600
+            },
+            "self_responsblt": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.5403133292386355,
+              "gain": 0.002882872291183225,
+              "have_skill": 0.5374304569474523,
+              "hi": 0.00536949133148001,
+              "lo": 0.0004570451253971431,
+              "n": 6600
+            },
+            "social_norms": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.47200240342587413,
+              "gain": 0.002562849958285096,
+              "have_skill": 0.46943955346758903,
+              "hi": 0.006053128958068353,
+              "lo": -0.0009775501054148316,
+              "n": 6600
+            },
+            "standards": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.5990890187502876,
+              "gain": 0.00360793831911832,
+              "have_skill": 0.5954810804311693,
+              "hi": 0.006399920963846052,
+              "lo": 0.0006448180324817116,
+              "n": 6600
+            },
+            "suddenness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.485912110302923,
+              "gain": 0.02029188719528946,
+              "have_skill": 0.4656202231076335,
+              "hi": 0.02630780794175469,
+              "lo": 0.01403210012090161,
+              "n": 6600
+            },
+            "unpleasantness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.7626542602572332,
+              "gain": 0.012094504743316525,
+              "have_skill": 0.7505597555139166,
+              "hi": 0.01512855874365798,
+              "lo": 0.009077088740515387,
+              "n": 6600
+            },
+            "urgency": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.30391369550464936,
+              "gain": 0.00825195697254294,
+              "have_skill": 0.2956617385321064,
+              "hi": 0.015922814034933966,
+              "lo": 0.0012063584380329964,
+              "n": 6600
+            }
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          }
+        },
+        "channel_first": {
+          "add": [
+            "channel"
+          ],
+          "groups": {
+            "all": {
+              "mean_gain": {
+                "above_band": null,
+                "band_hi": null,
+                "band_lo": null,
+                "est": 0.03241037476276319,
+                "hi": 0.03590300139911481,
+                "lo": 0.029015078866108258,
+                "n_scores": 27
+              },
+              "n_above_band": null,
+              "shuffles": {
+                "met": 18,
+                "met_no_band": 18,
+                "n": 200
+              }
+            },
+            "appraisals": {
+              "mean_gain": {
+                "above_band": null,
+                "band_hi": null,
+                "band_lo": null,
+                "est": 0.03428841867918082,
+                "hi": 0.03761704388348384,
+                "lo": 0.03073254884383832,
+                "n_scores": 22
+              },
+              "n_above_band": null,
+              "shuffles": {
+                "met": 3,
+                "met_no_band": 3,
+                "n": 200
+              }
+            },
+            "traits": {
+              "mean_gain": {
+                "above_band": null,
+                "band_hi": null,
+                "band_lo": null,
+                "est": 0.024146981530525642,
+                "hi": 0.03471942209945063,
+                "lo": 0.013633106023991919,
+                "n_scores": 5
+              },
+              "n_above_band": null,
+              "shuffles": {
+                "met": 28,
+                "met_no_band": 28,
+                "n": 200
+              }
+            }
+          },
+          "have": [],
+          "mean_gain": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.03241037476276319,
+            "hi": 0.03590300139911481,
+            "lo": 0.029015078866108258,
+            "n_scores": 27
+          },
+          "n_above_band": null,
+          "scores": {
+            "Agreeableness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": -0.013217930042261591,
+              "gain": 0.011707164232840144,
+              "have_skill": -0.024925094275101735,
+              "hi": 0.029486050067467646,
+              "lo": -0.007099151987048538,
+              "n": 6600
+            },
+            "Conscientiousness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.02665313403221884,
+              "gain": 0.02793759943735944,
+              "have_skill": -0.0012844654051406004,
+              "hi": 0.04755191765231279,
+              "lo": 0.008691824997319058,
+              "n": 6600
+            },
+            "Extraversion": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.006162308990856429,
+              "gain": 0.022858358544334597,
+              "have_skill": -0.016696049553478167,
+              "hi": 0.04550605395390624,
+              "lo": 0.0003322178240567656,
+              "n": 6600
+            },
+            "Neuroticism": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": -0.007032615278913953,
+              "gain": 0.015668421089456593,
+              "have_skill": -0.022701036368370547,
+              "hi": 0.03620361459339557,
+              "lo": -0.005426064527249972,
+              "n": 6600
+            },
+            "Openness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.02242115031211915,
+              "gain": 0.04256336434863743,
+              "have_skill": -0.020142214036518283,
+              "hi": 0.06802178014899346,
+              "lo": 0.016193186304233782,
+              "n": 6600
+            },
+            "accept_conseq": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.2962755197405854,
+              "gain": 0.019395278171779606,
+              "have_skill": 0.2768802415688058,
+              "hi": 0.02940221766798357,
+              "lo": 0.010011066597952848,
+              "n": 6600
+            },
+            "attention": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.2676343527280321,
+              "gain": 0.01265184580106915,
+              "have_skill": 0.25498250692696295,
+              "hi": 0.020423015636254555,
+              "lo": 0.004286901287763936,
+              "n": 6600
+            },
+            "chance_control": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.2597394555377335,
+              "gain": 0.049257508445654435,
+              "have_skill": 0.21048194709207904,
+              "hi": 0.06527486353874823,
+              "lo": 0.03165232532022463,
+              "n": 6600
+            },
+            "chance_responsblt": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.2540604397565638,
+              "gain": 0.07439060594062771,
+              "have_skill": 0.17966983381593607,
+              "hi": 0.09172578443472987,
+              "lo": 0.05656380462696278,
+              "n": 6600
+            },
+            "effort": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3946137786286777,
+              "gain": 0.026809878240703855,
+              "have_skill": 0.36780390038797384,
+              "hi": 0.03368788686183206,
+              "lo": 0.019815517750557905,
+              "n": 6600
+            },
+            "familiarity": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.30533034936088593,
+              "gain": 0.030214956733071008,
+              "have_skill": 0.2751153926278149,
+              "hi": 0.041872491191096275,
+              "lo": 0.019548728348225054,
+              "n": 6600
+            },
+            "goal_relevance": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3674922991016075,
+              "gain": 0.06519168465811837,
+              "have_skill": 0.30230061444348916,
+              "hi": 0.07868761543728323,
+              "lo": 0.0513276505485295,
+              "n": 6600
+            },
+            "goal_support": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.6177658807037095,
+              "gain": 0.029081302877480786,
+              "have_skill": 0.5886845778262287,
+              "hi": 0.035814213215522854,
+              "lo": 0.02246479262084742,
+              "n": 6600
+            },
+            "intensity": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.42143599464043724,
+              "gain": 0.0364809478390839,
+              "have_skill": 0.38495504680135334,
+              "hi": 0.04796176425827125,
+              "lo": 0.02427834065754379,
+              "n": 6600
+            },
+            "not_consider": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.580153960864177,
+              "gain": 0.016774779499934667,
+              "have_skill": 0.5633791813642424,
+              "hi": 0.02218031411519921,
+              "lo": 0.011466715497664825,
+              "n": 6600
+            },
+            "other_control": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.27876714075641856,
+              "gain": 0.033578719452762584,
+              "have_skill": 0.24518842130365598,
+              "hi": 0.044083929619553694,
+              "lo": 0.022448887578579636,
+              "n": 6600
+            },
+            "other_responsblt": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3596798972934468,
+              "gain": 0.03008095249102427,
+              "have_skill": 0.3295989448024225,
+              "hi": 0.03970921565626332,
+              "lo": 0.019794159261924286,
+              "n": 6600
+            },
+            "pleasantness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.7729750039375134,
+              "gain": 0.023732486678363918,
+              "have_skill": 0.7492425172591495,
+              "hi": 0.027917166145888246,
+              "lo": 0.019253659285934227,
+              "n": 6600
+            },
+            "predict_conseq": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.21950682065930688,
+              "gain": 0.028231067116307074,
+              "have_skill": 0.1912757535429998,
+              "hi": 0.03880757856726818,
+              "lo": 0.01737540818451181,
+              "n": 6600
+            },
+            "predict_event": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.3575811660313576,
+              "gain": 0.028996833534291444,
+              "have_skill": 0.32858433249706614,
+              "hi": 0.038691348763641914,
+              "lo": 0.01963967800115119,
+              "n": 6600
+            },
+            "self_control": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.31602553724127475,
+              "gain": 0.0284614744899101,
+              "have_skill": 0.28756406275136465,
+              "hi": 0.03722671928194584,
+              "lo": 0.019306803007483005,
+              "n": 6600
+            },
+            "self_responsblt": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.4810651504661052,
+              "gain": 0.04349850308376757,
+              "have_skill": 0.43756664738233764,
+              "hi": 0.051857901461376296,
+              "lo": 0.03557369468914905,
+              "n": 6600
+            },
+            "social_norms": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.46064442708922265,
+              "gain": 0.02835967467969097,
+              "have_skill": 0.4322847524095317,
+              "hi": 0.037236011960599426,
+              "lo": 0.019367578446003206,
+              "n": 6600
+            },
+            "standards": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.5955714836301069,
+              "gain": 0.025298613326517505,
+              "have_skill": 0.5702728703035894,
+              "hi": 0.03112213685813044,
+              "lo": 0.019381997752120756,
+              "n": 6600
+            },
+            "suddenness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.46491346825440955,
+              "gain": 0.051598975294527005,
+              "have_skill": 0.41331449295988254,
+              "hi": 0.06129014886181741,
+              "lo": 0.04170375093298325,
+              "n": 6600
+            },
+            "unpleasantness": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.7576816211061468,
+              "gain": 0.03221399548276471,
+              "have_skill": 0.7254676256233821,
+              "hi": 0.03717418131828706,
+              "lo": 0.02711364377610303,
+              "n": 6600
+            },
+            "urgency": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "full_skill": 0.2783197726672512,
+              "gain": 0.04004512710452737,
+              "have_skill": 0.23827464556272385,
+              "hi": 0.05381636878496631,
+              "lo": 0.026443698579707395,
+              "n": 6600
+            }
+          },
+          "shuffles": {
+            "met": 18,
+            "met_no_band": 18,
+            "n": 200
+          }
+        },
+        "need_after_all": {
+          "add": [
+            "need"
+          ],
+          "groups": {
+            "all": {
+              "mean_gain": {
+                "above_band": true,
+                "band_hi": 0.019855193097370938,
+                "band_lo": 0.010314812070167793,
+                "est": 0.029082343138536818,
+                "hi": 0.03210539954072915,
+                "lo": 0.02578405866906097,
+                "n_scores": 27
+              },
+              "n_above_band": 14,
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            },
+            "appraisals": {
+              "mean_gain": {
+                "above_band": true,
+                "band_hi": 0.022443166383245585,
+                "band_lo": 0.010963621990201896,
+                "est": 0.03241744732535065,
+                "hi": 0.03575994104835546,
+                "lo": 0.02903825685847918,
+                "n_scores": 22
+              },
+              "n_above_band": 14,
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            },
+            "traits": {
+              "mean_gain": {
+                "above_band": false,
+                "band_hi": 0.019058758021744556,
+                "band_lo": -0.006604495147811168,
+                "est": 0.014407884716555946,
+                "hi": 0.02353445683252773,
+                "lo": 0.005682638973719217,
+                "n_scores": 5
+              },
+              "n_above_band": 0,
+              "shuffles": {
+                "met": 5,
+                "met_no_band": 5,
+                "n": 200
+              }
+            }
+          },
+          "have": [
+            "channel"
+          ],
+          "mean_gain": {
+            "above_band": true,
+            "band_hi": 0.019855193097370938,
+            "band_lo": 0.010314812070167793,
+            "est": 0.029082343138536818,
+            "hi": 0.03210539954072915,
+            "lo": 0.02578405866906097,
+            "n_scores": 27
+          },
+          "n_above_band": 14,
+          "scores": {
+            "Agreeableness": {
+              "above_band": false,
+              "band_hi": 0.042611141127233805,
+              "band_lo": -0.02026912804071617,
+              "full_skill": 0.02239246327865975,
+              "gain": 0.03561039332092134,
+              "have_skill": -0.013217930042261591,
+              "hi": 0.05833962520453747,
+              "lo": 0.012212435023295463,
+              "n": 6600
+            },
+            "Conscientiousness": {
+              "above_band": false,
+              "band_hi": 0.0259597803436804,
+              "band_lo": -0.016624071950473624,
+              "full_skill": 0.040657580409868235,
+              "gain": 0.014004446377649395,
+              "have_skill": 0.02665313403221884,
+              "hi": 0.03370729541242365,
+              "lo": -0.006900892473615527,
+              "n": 6600
+            },
+            "Extraversion": {
+              "above_band": false,
+              "band_hi": 0.0308958573383731,
+              "band_lo": -0.016409371238316043,
+              "full_skill": 0.013036521446093888,
+              "gain": 0.006874212455237459,
+              "have_skill": 0.006162308990856429,
+              "hi": 0.02714260231711203,
+              "lo": -0.012322746148906449,
+              "n": 6600
+            },
+            "Neuroticism": {
+              "above_band": false,
+              "band_hi": 0.05055398459067271,
+              "band_lo": -0.011746076964164683,
+              "full_skill": 0.020114296890697304,
+              "gain": 0.027146912169611258,
+              "have_skill": -0.007032615278913953,
+              "hi": 0.04766273613615378,
+              "lo": 0.005286814402456053,
+              "n": 6600
+            },
+            "Openness": {
+              "above_band": false,
+              "band_hi": 0.017701603007033988,
+              "band_lo": -0.027259287906120058,
+              "full_skill": 0.010824609571479432,
+              "gain": -0.011596540740639719,
+              "have_skill": 0.02242115031211915,
+              "hi": 0.009395016512715182,
+              "lo": -0.031170822115271925,
+              "n": 6600
+            },
+            "accept_conseq": {
+              "above_band": true,
+              "band_hi": 0.003985289170146874,
+              "band_lo": -0.00784014217799527,
+              "full_skill": 0.3047268513540359,
+              "gain": 0.008451331613450463,
+              "have_skill": 0.2962755197405854,
+              "hi": 0.01703487760543783,
+              "lo": -0.00021362789386089042,
+              "n": 6600
+            },
+            "attention": {
+              "above_band": true,
+              "band_hi": 0.024682905767619154,
+              "band_lo": -0.0005432670434003831,
+              "full_skill": 0.29592891213807604,
+              "gain": 0.02829455941004394,
+              "have_skill": 0.2676343527280321,
+              "hi": 0.039842385601002867,
+              "lo": 0.017197221783353846,
+              "n": 6600
+            },
+            "chance_control": {
+              "above_band": false,
+              "band_hi": 0.04925619743878358,
+              "band_lo": 0.00804382321286894,
+              "full_skill": 0.30410037282369723,
+              "gain": 0.04436091728596375,
+              "have_skill": 0.2597394555377335,
+              "hi": 0.05915098853979066,
+              "lo": 0.029025074930994276,
+              "n": 6600
+            },
+            "chance_responsblt": {
+              "above_band": true,
+              "band_hi": 0.03532534603335375,
+              "band_lo": 0.002261032982892726,
+              "full_skill": 0.2918315101270181,
+              "gain": 0.037771070370454296,
+              "have_skill": 0.2540604397565638,
+              "hi": 0.05280619130320559,
+              "lo": 0.02324787535555753,
+              "n": 6600
+            },
+            "effort": {
+              "above_band": true,
+              "band_hi": 0.021178024119899292,
+              "band_lo": 0.0006898857006872833,
+              "full_skill": 0.4198030621951241,
+              "gain": 0.025189283566446397,
+              "have_skill": 0.3946137786286777,
+              "hi": 0.0342874282351515,
+              "lo": 0.01591086090148123,
+              "n": 6600
+            },
+            "familiarity": {
+              "above_band": true,
+              "band_hi": 0.0504279182572846,
+              "band_lo": 0.012963032983344789,
+              "full_skill": 0.3560928973280937,
+              "gain": 0.05076254796720775,
+              "have_skill": 0.30533034936088593,
+              "hi": 0.06402849682646278,
+              "lo": 0.03633678736439723,
+              "n": 6600
+            },
+            "goal_relevance": {
+              "above_band": true,
+              "band_hi": 0.057907672489960406,
+              "band_lo": 0.01511980215138681,
+              "full_skill": 0.42777613995862257,
+              "gain": 0.06028384085701505,
+              "have_skill": 0.3674922991016075,
+              "hi": 0.07341667532993336,
+              "lo": 0.04732959467548767,
+              "n": 6600
+            },
+            "goal_support": {
+              "above_band": false,
+              "band_hi": 0.012434245188256253,
+              "band_lo": 0.0006938308319344305,
+              "full_skill": 0.6297203324121665,
+              "gain": 0.011954451708456992,
+              "have_skill": 0.6177658807037095,
+              "hi": 0.016733442237489123,
+              "lo": 0.007336978714363071,
+              "n": 6600
+            },
+            "intensity": {
+              "above_band": true,
+              "band_hi": 0.033040246740439774,
+              "band_lo": 0.005177529972349095,
+              "full_skill": 0.45460953746210553,
+              "gain": 0.03317354282166829,
+              "have_skill": 0.42143599464043724,
+              "hi": 0.044075737430562784,
+              "lo": 0.02262743775794417,
+              "n": 6600
+            },
+            "not_consider": {
+              "above_band": false,
+              "band_hi": 0.0041097060279706495,
+              "band_lo": -0.002204027450300461,
+              "full_skill": 0.5817030690614148,
+              "gain": 0.0015491081972377474,
+              "have_skill": 0.580153960864177,
+              "hi": 0.005092090980963088,
+              "lo": -0.002218585158005404,
+              "n": 6600
+            },
+            "other_control": {
+              "above_band": true,
+              "band_hi": 0.060874131758300566,
+              "band_lo": 0.011253161731419499,
+              "full_skill": 0.3592267508463231,
+              "gain": 0.08045961008990454,
+              "have_skill": 0.27876714075641856,
+              "hi": 0.09711396655861228,
+              "lo": 0.06358264237656691,
+              "n": 6600
+            },
+            "other_responsblt": {
+              "above_band": true,
+              "band_hi": 0.07475718610113803,
+              "band_lo": 0.02116575650512996,
+              "full_skill": 0.4569923444832813,
+              "gain": 0.0973124471898345,
+              "have_skill": 0.3596798972934468,
+              "hi": 0.11333336272248518,
+              "lo": 0.08166711146615584,
+              "n": 6600
+            },
+            "pleasantness": {
+              "above_band": true,
+              "band_hi": 0.003974257773787818,
+              "band_lo": -0.0005929661639685806,
+              "full_skill": 0.7774188288637259,
+              "gain": 0.004443824926212536,
+              "have_skill": 0.7729750039375134,
+              "hi": 0.006728992902185994,
+              "lo": 0.0021299024280013595,
+              "n": 6600
+            },
+            "predict_conseq": {
+              "above_band": false,
+              "band_hi": 0.02192307471947891,
+              "band_lo": -0.0013800163166106465,
+              "full_skill": 0.23818856158324378,
+              "gain": 0.0186817409239369,
+              "have_skill": 0.21950682065930688,
+              "hi": 0.029555278535145876,
+              "lo": 0.008530241429982018,
+              "n": 6600
+            },
+            "predict_event": {
+              "above_band": true,
+              "band_hi": 0.02809626036794445,
+              "band_lo": 0.003321315788107389,
+              "full_skill": 0.38969339109743584,
+              "gain": 0.03211222506607825,
+              "have_skill": 0.3575811660313576,
+              "hi": 0.041736278656193115,
+              "lo": 0.021844202119490133,
+              "n": 6600
+            },
+            "self_control": {
+              "above_band": true,
+              "band_hi": 0.05159344268103988,
+              "band_lo": 0.012403133392971112,
+              "full_skill": 0.3687199821387173,
+              "gain": 0.05269444489744257,
+              "have_skill": 0.31602553724127475,
+              "hi": 0.06642302840095743,
+              "lo": 0.03953512529765055,
+              "n": 6600
+            },
+            "self_responsblt": {
+              "above_band": true,
+              "band_hi": 0.04992118038728521,
+              "band_lo": 0.012830922936437478,
+              "full_skill": 0.5403133292386355,
+              "gain": 0.0592481787725303,
+              "have_skill": 0.4810651504661052,
+              "hi": 0.06979991107432441,
+              "lo": 0.048760577980204924,
+              "n": 6600
+            },
+            "social_norms": {
+              "above_band": false,
+              "band_hi": 0.013984772378868934,
+              "band_lo": -0.0058652129750385515,
+              "full_skill": 0.47200240342587413,
+              "gain": 0.011357976336651476,
+              "have_skill": 0.46064442708922265,
+              "hi": 0.01976669838624765,
+              "lo": 0.003064897401769924,
+              "n": 6600
+            },
+            "standards": {
+              "above_band": false,
+              "band_hi": 0.005429107883379225,
+              "band_lo": -0.0024756231260623014,
+              "full_skill": 0.5990890187502876,
+              "gain": 0.003517535120180715,
+              "have_skill": 0.5955714836301069,
+              "hi": 0.008061243813067387,
+              "lo": -0.0009487271462931962,
+              "n": 6600
+            },
+            "suddenness": {
+              "above_band": false,
+              "band_hi": 0.024356100684013164,
+              "band_lo": 0.0036202064605058842,
+              "full_skill": 0.485912110302923,
+              "gain": 0.020998642048513427,
+              "have_skill": 0.46491346825440955,
+              "hi": 0.027991401598467514,
+              "lo": 0.013784705131136374,
+              "n": 6600
+            },
+            "unpleasantness": {
+              "above_band": true,
+              "band_hi": 0.004504335711878866,
+              "band_lo": -0.0005426460237684115,
+              "full_skill": 0.7626542602572332,
+              "gain": 0.0049726391510863666,
+              "have_skill": 0.7576816211061468,
+              "hi": 0.007793871266263054,
+              "lo": 0.0024029756862241902,
+              "n": 6600
+            },
+            "urgency": {
+              "above_band": false,
+              "band_hi": 0.02952588364183066,
+              "band_lo": 0.0004472595254366292,
+              "full_skill": 0.30391369550464936,
+              "gain": 0.025593922837398142,
+              "have_skill": 0.2783197726672512,
+              "hi": 0.0388304463630369,
+              "lo": 0.012159071936567572,
+              "n": 6600
+            }
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          }
+        },
+        "need_first": {
+          "add": [
+            "need"
+          ],
+          "groups": {
+            "all": {
+              "mean_gain": {
+                "above_band": true,
+                "band_hi": 0.03723153540152893,
+                "band_lo": 0.022566010649842566,
+                "est": 0.05227139076522831,
+                "hi": 0.05620842339154314,
+                "lo": 0.048042013146441624,
+                "n_scores": 27
+              },
+              "n_above_band": 19,
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            },
+            "appraisals": {
+              "mean_gain": {
+                "above_band": true,
+                "band_hi": 0.04002462188256615,
+                "band_lo": 0.023975486564599746,
+                "est": 0.05820346393017401,
+                "hi": 0.06243113538475945,
+                "lo": 0.05387733700812919,
+                "n_scores": 22
+              },
+              "n_above_band": 19,
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            },
+            "traits": {
+              "mean_gain": {
+                "above_band": false,
+                "band_hi": 0.03523248017345911,
+                "band_lo": 0.002809505085602497,
+                "est": 0.026170268839467204,
+                "hi": 0.03745399867822494,
+                "lo": 0.014887596002375545,
+                "n_scores": 5
+              },
+              "n_above_band": 0,
+              "shuffles": {
+                "met": 7,
+                "met_no_band": 7,
+                "n": 200
+              }
+            }
+          },
+          "have": [],
+          "mean_gain": {
+            "above_band": true,
+            "band_hi": 0.03723153540152893,
+            "band_lo": 0.022566010649842566,
+            "est": 0.05227139076522831,
+            "hi": 0.05620842339154314,
+            "lo": 0.048042013146441624,
+            "n_scores": 27
+          },
+          "n_above_band": 19,
+          "scores": {
+            "Agreeableness": {
+              "above_band": false,
+              "band_hi": 0.05025140770402843,
+              "band_lo": -0.02210257544992769,
+              "full_skill": 0.016344322305837582,
+              "gain": 0.041269416580939314,
+              "have_skill": -0.024925094275101735,
+              "hi": 0.06719376823378995,
+              "lo": 0.015080206635493528,
+              "n": 6600
+            },
+            "Conscientiousness": {
+              "above_band": false,
+              "band_hi": 0.04346980753742838,
+              "band_lo": -0.011967410018814907,
+              "full_skill": 0.022975819588846168,
+              "gain": 0.024260284993986768,
+              "have_skill": -0.0012844654051406004,
+              "hi": 0.04951462591747305,
+              "lo": -0.0010063722595224302,
+              "n": 6600
+            },
+            "Extraversion": {
+              "above_band": false,
+              "band_hi": 0.04751207984079756,
+              "band_lo": -0.014595072585248335,
+              "full_skill": -0.0030623687862189864,
+              "gain": 0.01363368076725918,
+              "have_skill": -0.016696049553478167,
+              "hi": 0.03715026978556506,
+              "lo": -0.009519266535040793,
+              "n": 6600
+            },
+            "Neuroticism": {
+              "above_band": false,
+              "band_hi": 0.06287002346618244,
+              "band_lo": -0.014238976476535483,
+              "full_skill": 0.0174791431188365,
+              "gain": 0.04018017948720705,
+              "have_skill": -0.022701036368370547,
+              "hi": 0.06565407078091737,
+              "lo": 0.013931482895036694,
+              "n": 6600
+            },
+            "Openness": {
+              "above_band": false,
+              "band_hi": 0.053011252562866464,
+              "band_lo": -0.006309992280891582,
+              "full_skill": -0.008634431668574586,
+              "gain": 0.011507782367943697,
+              "have_skill": -0.020142214036518283,
+              "hi": 0.03900145122491607,
+              "lo": -0.01570900568844046,
+              "n": 6600
+            },
+            "accept_conseq": {
+              "above_band": true,
+              "band_hi": 0.013755015261410507,
+              "band_lo": -0.0013878498844217889,
+              "full_skill": 0.29705729160092215,
+              "gain": 0.02017705003211634,
+              "have_skill": 0.2768802415688058,
+              "hi": 0.030353616306254185,
+              "lo": 0.009666473465108507,
+              "n": 6600
+            },
+            "attention": {
+              "above_band": true,
+              "band_hi": 0.03267197080731038,
+              "band_lo": 0.0038389641827790994,
+              "full_skill": 0.29611564735841334,
+              "gain": 0.04113314043145039,
+              "have_skill": 0.25498250692696295,
+              "hi": 0.05476531643139502,
+              "lo": 0.027748975376133602,
+              "n": 6600
+            },
+            "chance_control": {
+              "above_band": true,
+              "band_hi": 0.07809283079759742,
+              "band_lo": 0.017171130603459223,
+              "full_skill": 0.29605355471195666,
+              "gain": 0.08557160761987762,
+              "have_skill": 0.21048194709207904,
+              "hi": 0.10539603807695681,
+              "lo": 0.06436837439968235,
+              "n": 6600
+            },
+            "chance_responsblt": {
+              "above_band": true,
+              "band_hi": 0.08132384039846975,
+              "band_lo": 0.0201346615730441,
+              "full_skill": 0.2749367617872563,
+              "gain": 0.09526692797132022,
+              "have_skill": 0.17966983381593607,
+              "hi": 0.11501226265701961,
+              "lo": 0.07471241494902335,
+              "n": 6600
+            },
+            "effort": {
+              "above_band": true,
+              "band_hi": 0.034865746185642435,
+              "band_lo": 0.008878063194468636,
+              "full_skill": 0.4128107049988508,
+              "gain": 0.04500680461087697,
+              "have_skill": 0.36780390038797384,
+              "hi": 0.05573158065241935,
+              "lo": 0.034292947441077186,
+              "n": 6600
+            },
+            "familiarity": {
+              "above_band": true,
+              "band_hi": 0.06634995962949662,
+              "band_lo": 0.022986350962530214,
+              "full_skill": 0.3521582870981564,
+              "gain": 0.07704289447034146,
+              "have_skill": 0.2751153926278149,
+              "hi": 0.09304633954063528,
+              "lo": 0.06023488456496669,
+              "n": 6600
+            },
+            "goal_relevance": {
+              "above_band": true,
+              "band_hi": 0.10386895088062967,
+              "band_lo": 0.04769126028194263,
+              "full_skill": 0.41404405524397697,
+              "gain": 0.11174344080048781,
+              "have_skill": 0.30230061444348916,
+              "hi": 0.12858860599876856,
+              "lo": 0.09502142510970063,
+              "n": 6600
+            },
+            "goal_support": {
+              "above_band": true,
+              "band_hi": 0.03289595117233148,
+              "band_lo": 0.012254869756430656,
+              "full_skill": 0.6242961127143878,
+              "gain": 0.03561153488815905,
+              "have_skill": 0.5886845778262287,
+              "hi": 0.042977882188547825,
+              "lo": 0.02814783640269743,
+              "n": 6600
+            },
+            "intensity": {
+              "above_band": true,
+              "band_hi": 0.051493500332544836,
+              "band_lo": 0.015560045820186257,
+              "full_skill": 0.4486330411402972,
+              "gain": 0.06367799433894383,
+              "have_skill": 0.38495504680135334,
+              "hi": 0.07865684438783106,
+              "lo": 0.04949176224169913,
+              "n": 6600
+            },
+            "not_consider": {
+              "above_band": false,
+              "band_hi": 0.014896085205227042,
+              "band_lo": 0.004888389563810197,
+              "full_skill": 0.5764271236780443,
+              "gain": 0.013047942313801908,
+              "have_skill": 0.5633791813642424,
+              "hi": 0.018135226844076403,
+              "lo": 0.007736840849052759,
+              "n": 6600
+            },
+            "other_control": {
+              "above_band": true,
+              "band_hi": 0.08232203629196616,
+              "band_lo": 0.01775867054982961,
+              "full_skill": 0.33929116682532745,
+              "gain": 0.09410274552167147,
+              "have_skill": 0.24518842130365598,
+              "hi": 0.11237484206827612,
+              "lo": 0.07527912509432551,
+              "n": 6600
+            },
+            "other_responsblt": {
+              "above_band": true,
+              "band_hi": 0.09393365770704508,
+              "band_lo": 0.030197787300452857,
+              "full_skill": 0.4470191984937322,
+              "gain": 0.11742025369130965,
+              "have_skill": 0.3295989448024225,
+              "hi": 0.13554483903738915,
+              "lo": 0.10031735976557232,
+              "n": 6600
+            },
+            "pleasantness": {
+              "above_band": true,
+              "band_hi": 0.017357845673017045,
+              "band_lo": 0.006024356273397197,
+              "full_skill": 0.7697573892842589,
+              "gain": 0.020514872025109376,
+              "have_skill": 0.7492425172591495,
+              "hi": 0.024825068032347578,
+              "lo": 0.016025974860625306,
+              "n": 6600
+            },
+            "predict_conseq": {
+              "above_band": false,
+              "band_hi": 0.036892907319650295,
+              "band_lo": 0.00518791311879,
+              "full_skill": 0.22633199531651457,
+              "gain": 0.03505624177351477,
+              "have_skill": 0.1912757535429998,
+              "hi": 0.048432978989250725,
+              "lo": 0.022005890836152776,
+              "n": 6600
+            },
+            "predict_event": {
+              "above_band": true,
+              "band_hi": 0.04200139530249092,
+              "band_lo": 0.011753176289937686,
+              "full_skill": 0.3810107385725261,
+              "gain": 0.05242640607545995,
+              "have_skill": 0.32858433249706614,
+              "hi": 0.06457396548364375,
+              "lo": 0.040159155170824155,
+              "n": 6600
+            },
+            "self_control": {
+              "above_band": true,
+              "band_hi": 0.06265875966176311,
+              "band_lo": 0.01621768011834364,
+              "full_skill": 0.36322863889233226,
+              "gain": 0.07566457614096761,
+              "have_skill": 0.28756406275136465,
+              "hi": 0.0917140458487899,
+              "lo": 0.060194055493288684,
+              "n": 6600
+            },
+            "self_responsblt": {
+              "above_band": true,
+              "band_hi": 0.0777531979407219,
+              "band_lo": 0.026001794939326105,
+              "full_skill": 0.5374304569474523,
+              "gain": 0.09986380956511465,
+              "have_skill": 0.43756664738233764,
+              "hi": 0.11248157744984548,
+              "lo": 0.08701758246044997,
+              "n": 6600
+            },
+            "social_norms": {
+              "above_band": true,
+              "band_hi": 0.029601751900947815,
+              "band_lo": 0.0037531857706020206,
+              "full_skill": 0.46943955346758903,
+              "gain": 0.03715480105805735,
+              "have_skill": 0.4322847524095317,
+              "hi": 0.04880561817535154,
+              "lo": 0.025827365297033604,
+              "n": 6600
+            },
+            "standards": {
+              "above_band": true,
+              "band_hi": 0.024378698345778597,
+              "band_lo": 0.010385549619840275,
+              "full_skill": 0.5954810804311693,
+              "gain": 0.0252082101275799,
+              "have_skill": 0.5702728703035894,
+              "hi": 0.03214973293473225,
+              "lo": 0.018377612432064393,
+              "n": 6600
+            },
+            "suddenness": {
+              "above_band": false,
+              "band_hi": 0.05538690697337751,
+              "band_lo": 0.015255275459838815,
+              "full_skill": 0.4656202231076335,
+              "gain": 0.05230573014775097,
+              "have_skill": 0.41331449295988254,
+              "hi": 0.06200953906272681,
+              "lo": 0.04183189998077764,
+              "n": 6600
+            },
+            "unpleasantness": {
+              "above_band": true,
+              "band_hi": 0.02111172602551349,
+              "band_lo": 0.006643094984897144,
+              "full_skill": 0.7505597555139166,
+              "gain": 0.025092129890534554,
+              "have_skill": 0.7254676256233821,
+              "hi": 0.03013336665290027,
+              "lo": 0.019791643779000775,
+              "n": 6600
+            },
+            "urgency": {
+              "above_band": true,
+              "band_hi": 0.05531423819337415,
+              "band_lo": 0.015731006332221412,
+              "full_skill": 0.2956617385321064,
+              "gain": 0.057387092969382575,
+              "have_skill": 0.23827464556272385,
+              "hi": 0.07544575965423955,
+              "lo": 0.04076363641134235,
+              "n": 6600
+            }
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          }
+        }
+      },
+      "steps_spec": [
+        [
+          "need_after_all",
+          [
+            "channel"
+          ],
+          [
+            "need"
+          ]
+        ],
+        [
+          "need_first",
+          [],
+          [
+            "need"
+          ]
+        ],
+        [
+          "channel_after_need",
+          [
+            "need"
+          ],
+          [
+            "channel"
+          ]
+        ],
+        [
+          "channel_first",
+          [],
+          [
+            "channel"
+          ]
+        ]
+      ],
+      "void": false
+    },
+    "role": "descriptive",
+    "sourcePins": {
+      "Q21": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "eventRatings": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "head": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+      "ten": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df"
+    },
+    "unit": "TP161-text"
+  },
+  "sheet": {
+    "question": "How much do the mapped need tags add to predictions of the writers’ ratings?",
+    "prediction": "For the primary mean gain, require an interval above zero, a gain of at least .010 and a result above the rotated-head band. Each event is a row. Folds and interval draws keep writers together.",
+    "source": "Crowd-enVENT recalled events. Thirteen assigned feelings, ten channel readings, seventeen mapped tags and 27 outside ratings (five traits and 22 appraisal/intensity ratings).",
+    "size": "6,600 events from 2,379 writers. Each event is a row. Folds and interval draws keep writers together.",
+    "columns": [
+      "Rating",
+      "N",
+      "Base skill",
+      "Full skill",
+      "Gain",
+      "Lower 95%",
+      "Upper 95%",
+      "Rotation lower",
+      "Rotation upper",
+      "Above band"
+    ],
+    "rows": [
+      [
+        "Openness",
+        6600,
+        0.02242115031211915,
+        0.010824609571479432,
+        -0.011596540740639719,
+        -0.031170822115271925,
+        0.009395016512715182,
+        -0.027259287906120058,
+        0.017701603007033988,
+        false
+      ],
+      [
+        "Extraversion",
+        6600,
+        0.006162308990856429,
+        0.013036521446093888,
+        0.006874212455237459,
+        -0.012322746148906449,
+        0.02714260231711203,
+        -0.016409371238316043,
+        0.0308958573383731,
+        false
+      ],
+      [
+        "Agreeableness",
+        6600,
+        -0.013217930042261591,
+        0.02239246327865975,
+        0.03561039332092134,
+        0.012212435023295463,
+        0.05833962520453747,
+        -0.02026912804071617,
+        0.042611141127233805,
+        false
+      ],
+      [
+        "Conscientiousness",
+        6600,
+        0.02665313403221884,
+        0.040657580409868235,
+        0.014004446377649395,
+        -0.006900892473615527,
+        0.03370729541242365,
+        -0.016624071950473624,
+        0.0259597803436804,
+        false
+      ],
+      [
+        "Neuroticism",
+        6600,
+        -0.007032615278913953,
+        0.020114296890697304,
+        0.027146912169611258,
+        0.005286814402456053,
+        0.04766273613615378,
+        -0.011746076964164683,
+        0.05055398459067271,
+        false
+      ],
+      [
+        "suddenness",
+        6600,
+        0.46491346825440955,
+        0.485912110302923,
+        0.020998642048513427,
+        0.013784705131136374,
+        0.027991401598467514,
+        0.0036202064605058842,
+        0.024356100684013164,
+        false
+      ],
+      [
+        "familiarity",
+        6600,
+        0.30533034936088593,
+        0.3560928973280937,
+        0.05076254796720775,
+        0.03633678736439723,
+        0.06402849682646278,
+        0.012963032983344789,
+        0.0504279182572846,
+        true
+      ],
+      [
+        "predict_event",
+        6600,
+        0.3575811660313576,
+        0.38969339109743584,
+        0.03211222506607825,
+        0.021844202119490133,
+        0.041736278656193115,
+        0.003321315788107389,
+        0.02809626036794445,
+        true
+      ],
+      [
+        "pleasantness",
+        6600,
+        0.7729750039375134,
+        0.7774188288637259,
+        0.004443824926212536,
+        0.0021299024280013595,
+        0.006728992902185994,
+        -0.0005929661639685806,
+        0.003974257773787818,
+        true
+      ],
+      [
+        "unpleasantness",
+        6600,
+        0.7576816211061468,
+        0.7626542602572332,
+        0.0049726391510863666,
+        0.0024029756862241902,
+        0.007793871266263054,
+        -0.0005426460237684115,
+        0.004504335711878866,
+        true
+      ],
+      [
+        "goal_relevance",
+        6600,
+        0.3674922991016075,
+        0.42777613995862257,
+        0.06028384085701505,
+        0.04732959467548767,
+        0.07341667532993336,
+        0.01511980215138681,
+        0.057907672489960406,
+        true
+      ],
+      [
+        "chance_responsblt",
+        6600,
+        0.2540604397565638,
+        0.2918315101270181,
+        0.037771070370454296,
+        0.02324787535555753,
+        0.05280619130320559,
+        0.002261032982892726,
+        0.03532534603335375,
+        true
+      ],
+      [
+        "self_responsblt",
+        6600,
+        0.4810651504661052,
+        0.5403133292386355,
+        0.0592481787725303,
+        0.048760577980204924,
+        0.06979991107432441,
+        0.012830922936437478,
+        0.04992118038728521,
+        true
+      ],
+      [
+        "other_responsblt",
+        6600,
+        0.3596798972934468,
+        0.4569923444832813,
+        0.0973124471898345,
+        0.08166711146615584,
+        0.11333336272248518,
+        0.02116575650512996,
+        0.07475718610113803,
+        true
+      ],
+      [
+        "predict_conseq",
+        6600,
+        0.21950682065930688,
+        0.23818856158324378,
+        0.0186817409239369,
+        0.008530241429982018,
+        0.029555278535145876,
+        -0.0013800163166106465,
+        0.02192307471947891,
+        false
+      ],
+      [
+        "goal_support",
+        6600,
+        0.6177658807037095,
+        0.6297203324121665,
+        0.011954451708456992,
+        0.007336978714363071,
+        0.016733442237489123,
+        0.0006938308319344305,
+        0.012434245188256253,
+        false
+      ],
+      [
+        "urgency",
+        6600,
+        0.2783197726672512,
+        0.30391369550464936,
+        0.025593922837398142,
+        0.012159071936567572,
+        0.0388304463630369,
+        0.0004472595254366292,
+        0.02952588364183066,
+        false
+      ],
+      [
+        "self_control",
+        6600,
+        0.31602553724127475,
+        0.3687199821387173,
+        0.05269444489744257,
+        0.03953512529765055,
+        0.06642302840095743,
+        0.012403133392971112,
+        0.05159344268103988,
+        true
+      ],
+      [
+        "other_control",
+        6600,
+        0.27876714075641856,
+        0.3592267508463231,
+        0.08045961008990454,
+        0.06358264237656691,
+        0.09711396655861228,
+        0.011253161731419499,
+        0.060874131758300566,
+        true
+      ],
+      [
+        "chance_control",
+        6600,
+        0.2597394555377335,
+        0.30410037282369723,
+        0.04436091728596375,
+        0.029025074930994276,
+        0.05915098853979066,
+        0.00804382321286894,
+        0.04925619743878358,
+        false
+      ],
+      [
+        "accept_conseq",
+        6600,
+        0.2962755197405854,
+        0.3047268513540359,
+        0.008451331613450463,
+        -0.00021362789386089042,
+        0.01703487760543783,
+        -0.00784014217799527,
+        0.003985289170146874,
+        true
+      ],
+      [
+        "standards",
+        6600,
+        0.5955714836301069,
+        0.5990890187502876,
+        0.003517535120180715,
+        -0.0009487271462931962,
+        0.008061243813067387,
+        -0.0024756231260623014,
+        0.005429107883379225,
+        false
+      ],
+      [
+        "social_norms",
+        6600,
+        0.46064442708922265,
+        0.47200240342587413,
+        0.011357976336651476,
+        0.003064897401769924,
+        0.01976669838624765,
+        -0.0058652129750385515,
+        0.013984772378868934,
+        false
+      ],
+      [
+        "attention",
+        6600,
+        0.2676343527280321,
+        0.29592891213807604,
+        0.02829455941004394,
+        0.017197221783353846,
+        0.039842385601002867,
+        -0.0005432670434003831,
+        0.024682905767619154,
+        true
+      ],
+      [
+        "not_consider",
+        6600,
+        0.580153960864177,
+        0.5817030690614148,
+        0.0015491081972377474,
+        -0.002218585158005404,
+        0.005092090980963088,
+        -0.002204027450300461,
+        0.0041097060279706495,
+        false
+      ],
+      [
+        "effort",
+        6600,
+        0.3946137786286777,
+        0.4198030621951241,
+        0.025189283566446397,
+        0.01591086090148123,
+        0.0342874282351515,
+        0.0006898857006872833,
+        0.021178024119899292,
+        true
+      ],
+      [
+        "intensity",
+        6600,
+        0.42143599464043724,
+        0.45460953746210553,
+        0.03317354282166829,
+        0.02262743775794417,
+        0.044075737430562784,
+        0.005177529972349095,
+        0.033040246740439774,
+        true
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "The mean gain was 0.02908 (95% interval 0.02578 to 0.03211). The rotated-head band was 0.01031 to 0.01986. 14 of 27 ratings exceeded their own bands. The mean passed on 0 of 200 shuffles.",
+    "limit": "All three sets of readings use one encoder. A gain above rotated directions does not establish the psychological meaning of an individual tag. Intervals use whole writers and fixed forecasts.",
+    "prior": "The Crowd-enVENT source paper compared appraisal profiles across assigned feelings. The source comparison concerns appraisal profiles. This test asks about the predictive increment of the mapped directions.",
+    "files": [
+      "scripts/w39_week42_blocks.py",
+      "docs/exchange/r42/block-04/tables/TP161-text-steps.csv",
+      "docs/exchange/r42/block-04/tables/TP161-text-ratings.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-04/tables/TP161-text-steps.csv": "84fb2265d3812f162b0d7abf266665f4830c69ceb97345e98b51ade9dd588052",
+    "docs/exchange/r42/block-04/tables/TP161-text-ratings.csv": "f01e29acf15e5f66a0aa083c44483e78afc45f85ee5874c710c983b74b192303"
+  }
+}

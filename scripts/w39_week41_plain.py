@@ -191,7 +191,7 @@ def negotiation_lengths(week, who):
     return plain, meta["sha256"]
 
 
-def comparison(data, who, scores, text_type, plain, k, names, saved, check):
+def comparison(data, who, scores, text_type, plain, k, names, saved, check, *, retain_forecasts=False):
     import op_topics_extra as op
 
     tags = writer_means(data["tags"], who, np.ones(len(who), dtype=bool))
@@ -241,6 +241,23 @@ def comparison(data, who, scores, text_type, plain, k, names, saved, check):
                     y[available, j : j + 1],
                     1.0,
                 )[0].ravel()
+    if retain_forecasts:
+        folds = np.full(len(y), -1, dtype=int)
+        for i, fold in enumerate(pf["folds"]):
+            if np.any(folds[fold["wte"]] != -1):
+                raise ValueError("Writer appears twice in original test folds")
+            folds[fold["wte"]] = i
+        if np.any(folds < 0):
+            raise ValueError("Original test folds omit a writer")
+        for j, target in enumerate(names):
+            mask = np.isfinite(y[:, j])
+            for key in ("topics", "extra", "both"):
+                pred = predictions[key][mask, j]
+                skill = op._spear(pred, y[mask, j])
+                expected = saved[target][key]
+                if not np.isfinite(pred).all() or not np.isclose(skill, expected, rtol=0, atol=1e-10):
+                    raise ValueError(f"Rebuilt {target}/{key} skill {skill!r} differs from original {expected!r}")
+        return y, folds, {key: predictions[key] for key in ("topics", "extra", "both")}
     n = len(y)
     draws = np.random.default_rng([41, 2]).integers(0, n, (2000, n))
     counts = np.bincount(

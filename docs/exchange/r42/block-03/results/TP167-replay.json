@@ -1,0 +1,61 @@
+{
+  "unit": "TP167-replay",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
+  "sourceReceiptPin": "61a9bd4bba5821f8dec97999f3689e0e99cafa5a1a2487d028a7fc2a5ee34b86",
+  "aggregate": {
+    "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+    "exit": 0,
+    "lines": [
+      "replay on python 3.12.3, numpy 2.5.5, scipy 1.18.1",
+      "pf_blocks.txt: identical (3791 s)",
+      "pf_lead.txt: identical (6893 s)",
+      "pf_lead_cal.txt: identical (3464 s)",
+      "pf_rater.txt: identical (1288 s)",
+      "pf_rater_cold.txt: identical (1288 s)",
+      "replay of 4 made worlds: 5 tables identical, 0 within one run, 0 differ, 0 scripts failed"
+    ],
+    "mode": "--all",
+    "seconds": 15436.856755014975
+  },
+  "sheet": {
+    "question": "Do the supplied simulations reproduce their five published tables?",
+    "prediction": "Run the bundle’s full replay unchanged and compare each output with its supplied table.",
+    "source": "Four constructed simulations from the Round 42 preflight bundle, executed on Spark.",
+    "size": "Five tables. No human observations.",
+    "columns": [
+      "Reference table",
+      "Comparison"
+    ],
+    "rows": [
+      [
+        "pf_blocks.txt",
+        "Identical"
+      ],
+      [
+        "pf_lead.txt",
+        "Identical"
+      ],
+      [
+        "pf_lead_cal.txt",
+        "Identical"
+      ],
+      [
+        "pf_rater.txt",
+        "Identical"
+      ],
+      [
+        "pf_rater_cold.txt",
+        "Identical"
+      ]
+    ],
+    "verdict": "all five reproduced",
+    "headline": "All five tables matched exactly. The four simulations took 15,437 seconds in total.",
+    "limit": "Reproduction checks implementation and the supplied simulation settings. It supplies no result about people.",
+    "prior": "The reference is the Round 42 implementation thread’s preflight on the same constructed worlds.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-09.md"
+    ]
+  }
+}

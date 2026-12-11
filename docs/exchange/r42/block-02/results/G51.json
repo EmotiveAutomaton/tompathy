@@ -1,0 +1,59 @@
+{
+  "unit": "G51",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
+  "sourceReceiptPin": "540ea68841d4822d055871117dff6d7641b1e7d20bcaabfb95c6b09dde1447e7",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 13566.37043460051,
+        "protocolPin": "adf419be76aa483975c7a45e640be442c8ea3421c9ac52113990d1de0a60aad6",
+        "rows": 11919,
+        "rowsPin": "e31d191f0fd8ccc07c4aa6f5570aa64d40e3a46944baccbd7bccaf6ebfc89192",
+        "valid": 11919
+      }
+    },
+    "at": "2026-12-10T21:29:25.269683+00:00",
+    "rows": 11919,
+    "rowsPin": "d83515246f1d1edb838457c8e21dd298c1ffdef21aa34ea26cbc101ad99fbd95",
+    "sourceBinding": "9004e0c39c8f859c11aa7196a4a96be34fef5442142e941cd9564eb3db98253e",
+    "checkpointManifests": {
+      "0-4961": "7823c68888819ed0d6fc68c9403792dc9f4dcb1cb625ab47007a63c5ef4b0187",
+      "4961-11919": "ec13334cd10fd7660361adff4ee21842a006eb93b86bc516e2283c0f571b595e"
+    },
+    "nativeExitVerified": true,
+    "wallSeconds": 13680.629175662994
+  },
+  "sheet": {
+    "question": "How many negotiation turns yielded all eight appraisal ratings?",
+    "prediction": "Apply the unchanged W appraisal reader to ordinary turns in source order.",
+    "source": "Released CaSiNo negotiations.",
+    "size": "11,919 ordinary turns and 2,060 dialogue roles. A participant could appear in more than one dialogue.",
+    "columns": [
+      "Reader",
+      "Scheduled turns",
+      "Usable",
+      "Missing",
+      "Active seconds",
+      "Wall seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        11919,
+        11919,
+        0,
+        13566.37043460051,
+        13680.629175662994
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Every one of the 11,919 turns yielded all eight ratings.",
+    "limit": "Coverage supplies the input to the comparison with negotiation outcomes. It establishes no interpersonal effect.",
+    "prior": "The registered reference is the Round 41 comparison of topics and tags with length.",
+    "files": [
+      "scripts/w39_week42_gpu.py"
+    ]
+  }
+}

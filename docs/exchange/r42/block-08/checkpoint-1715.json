@@ -1,0 +1,180 @@
+{
+  "wakePacific": "2026-12-10T17:19:48-08:00",
+  "nextScheduledPacific": "2026-12-10T23:15:00-08:00",
+  "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "arms": {
+    "block-07": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+    "block-08": "eef280abb8b7434156aa798dda7593a34aaea761c68319e13fab36e24adc2886"
+  },
+  "lanes": {
+    "spark_gpu": {
+      "job": "Q80",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T01:12:53.618850+00:00",
+      "progress": {
+        "at": "2026-12-11T01:21:16.957573+00:00",
+        "residentBytes": 21392869292,
+        "rows": 8541,
+        "total": 58960,
+        "valid": 8434
+      },
+      "originalPrefix": {
+        "prefixPin": "9419f52581b4927b89d26e47337d8723cd2c92c2e8560d479300ac0e398f4f06",
+        "bytes": 2728506,
+        "previousParkedRows": 8145
+      },
+      "idle": [
+        {
+          "from": "2026-12-11T01:12:53.526119+00:00",
+          "to": "2026-12-11T01:12:53.618850+00:00",
+          "seconds": 0.093
+        }
+      ]
+    },
+    "workstation_gpu": {
+      "job": "G52",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T01:26:02.543755+00:00",
+      "progress": {
+        "at": "2026-12-11T01:26:13.155472+00:00",
+        "residentBytes": 5994383931,
+        "rows": 1,
+        "total": 26282,
+        "valid": 0
+      },
+      "idle": [
+        {
+          "from": "2026-12-10T21:29:26.125448+00:00",
+          "to": "2026-12-11T01:26:02.543755+00:00",
+          "seconds": 14196.418
+        }
+      ]
+    },
+    "workstation_cpu": {
+      "job": "TP160-cal-negotiation",
+      "nativeVerified": true,
+      "countedLeaseVerified": true,
+      "started": "2026-12-11T01:26:02.296249+00:00",
+      "idle": [
+        {
+          "from": "2026-12-11T00:18:48.334016+00:00",
+          "to": "2026-12-11T01:26:02.296249+00:00",
+          "seconds": 4033.962
+        }
+      ]
+    },
+    "spark_cpu": {
+      "job": "TP160-support",
+      "nativeVerified": true,
+      "queueStarted": "2026-12-11T01:31:33.085556+00:00",
+      "idle": [
+        {
+          "from": "2026-12-10T21:24:14.988784+00:00",
+          "to": "2026-12-11T01:25:56.644579+00:00",
+          "seconds": 14501.656
+        },
+        {
+          "from": "2026-12-11T01:26:14.698256+00:00",
+          "to": "2026-12-11T01:31:33.085556+00:00",
+          "seconds": 318.387
+        }
+      ]
+    }
+  },
+  "sourceBoundResults": {
+    "G51": {
+      "aggregate": "docs/exchange/r42/block-02/results/G51.json",
+      "aggregateSHA256": "acc53ef504c7437d4cfbde409726c767d7993f7595efa955b937c72a0617bfc0",
+      "sourceReceiptPin": "540ea68841d4822d055871117dff6d7641b1e7d20bcaabfb95c6b09dde1447e7",
+      "verdict": "descriptive"
+    },
+    "Q84": {
+      "aggregate": "docs/exchange/r42/block-05/results/Q84.json",
+      "aggregateSHA256": "5156afb63b93a3955702c4a69b2b3d12de9e7fa0c37258712258aa4a2aeceffe",
+      "sourceReceiptPin": "21005d6ba1de332d328337d247507ea002f139581627e10fcbeca3021262e692",
+      "verdict": "descriptive"
+    },
+    "TP160-events": {
+      "aggregate": "docs/exchange/r42/block-06/results/TP160-events.json",
+      "aggregateSHA256": "3737fa329f5a21faa5c32d9b463d49257541e6053fac7b734cc315a5a075c4c2",
+      "sourceReceiptPin": "6bf72281532e98a395866704be4cf8b38978cba4644ffac1b0927069e60a1ab7",
+      "verdict": "kept"
+    },
+    "TP160-cal-coso": {
+      "aggregate": "docs/exchange/r42/block-06/results/TP160-cal-coso.json",
+      "aggregateSHA256": "829ffac699c37bcd00a6988b0f0f7f5da45289dea758edf696b9d1716b684079",
+      "sourceReceiptPin": "4f3e7c060056f8adae10e2ec22c16abbd9c9d5b170f1334a6e1b6323ed96430b",
+      "verdict": "calibration complete"
+    },
+    "TP160-cal-stories": {
+      "aggregate": "docs/exchange/r42/block-06/results/TP160-cal-stories.json",
+      "aggregateSHA256": "e3be43c63fe0e052914162fa4be7106b3641c6534c896f2988713b30bfee6cea",
+      "sourceReceiptPin": "f357980d0667ed7884c17ba43c93903427e666debae90988592c29183d306ae2",
+      "verdict": "calibration complete"
+    },
+    "TP160-stories": {
+      "aggregate": "docs/exchange/r42/block-06/results/TP160-stories.json",
+      "aggregateSHA256": "984a81f3ab4360b3a9cac019ad5d29c2c309bdce3ab9bd9a7ef4093feec23eb9",
+      "sourceReceiptPin": "7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f",
+      "verdict": "undecided"
+    },
+    "TP160-coso": {
+      "aggregate": "docs/exchange/r42/block-06/results/TP160-coso.json",
+      "aggregateSHA256": "700c94a8fafc95b44b1aa71b0d0988a19553e1b01e022f600204c67dad2a3830",
+      "sourceReceiptPin": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
+      "verdict": "undecided"
+    },
+    "TP162-fit-5000": {
+      "aggregate": "docs/exchange/r42/block-07/results/TP162-fit-5000.json",
+      "aggregateSHA256": "0379ffe63863678303c71959f2432d03e5e1f335bc0a8110643d33e89ae4ecc8",
+      "sourceReceiptPin": "189b2cf1fb5246f1f78794bb16c9a76294592b4b20b8bd30e40ce5312ff5bfa9",
+      "verdict": "met"
+    },
+    "TP162-fit-20000": {
+      "aggregate": "docs/exchange/r42/block-07/results/TP162-fit-20000.json",
+      "aggregateSHA256": "d933d6484a017228f263e619eeda85d6f785604fc91f3e8ca91e4cef226c1b3a",
+      "sourceReceiptPin": "109f2aca59f6855e01767d086bffedcee59bd8d216c2dabb7a621d06f1102cbf",
+      "verdict": "met"
+    }
+  },
+  "T1Deliveries": {
+    "G51": {
+      "start": 4961,
+      "stop": 11919,
+      "rows": 6958,
+      "manifestPin": "ec13334cd10fd7660361adff4ee21842a006eb93b86bc516e2283c0f571b595e",
+      "codesPin": "b51c82be8d35f5a046a321b8159b090219e866925f53cb11822db2b3424c9069"
+    },
+    "Q80": {
+      "start": 8141,
+      "stop": 8541,
+      "rows": 400,
+      "manifestPin": "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+      "codesPin": "d150ff13002c53d5b4c59e04ad10687f18ae659a3df1eb5f2360457d5a76bfac"
+    }
+  },
+  "inventory": {
+    "Landed": 27,
+    "Running": 4,
+    "Runnable": 13,
+    "Blocked": 90
+  },
+  "primaryFive": {
+    "stories": "undecided",
+    "coso": "undecided",
+    "negotiation": "pending",
+    "forum": "pending",
+    "talk": "pending"
+  },
+  "historicalEvents": "kept",
+  "votes": {
+    "prefix5000": "met",
+    "full20000": "met",
+    "overlap": true,
+    "voterIdentity": false
+  },
+  "externalInputs": {
+    "G59": "Independent local Arena source absent.",
+    "TP165-source": "No staged PRISM marker."
+  }
+}

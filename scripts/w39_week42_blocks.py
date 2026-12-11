@@ -1,5 +1,6 @@
 """TP161. Compare the mapped tags and channels on original recalled-event ratings."""
 
+import hashlib
 import os
 import sys
 from contextlib import chdir
@@ -18,6 +19,90 @@ STEPS = [
     ("channel_after_need", ["need"], ["channel"]),
     ("channel_first", [], ["channel"]),
 ]
+WRITER_PARENT = "2f5b714a5b97973035165b8460a8801d12a097b055624a4867877f71f82cee89"
+GRIDS = {
+    "TP172-TP161-ridge-0.3": (0.3, 5, True),
+    "TP172-TP161-ridge-3": (3.0, 5, True),
+    "TP172-TP161-ten-folds": (1.0, 10, True),
+    "TP172-TP161-no-feeling": (1.0, 5, False),
+}
+
+
+def writer_halves(keys):
+    if len(set(keys)) != len(keys) or any(not k for k in keys):
+        raise ValueError("Each parent writer must supply one distinct key")
+    order = sorted(
+        range(len(keys)),
+        key=lambda i: hashlib.sha256(("R42:half:" + keys[i]).encode()).digest(),
+    )
+    half = np.ones(len(keys), dtype=int)
+    half[order[: len(keys) // 2]] = 0
+    return half
+
+
+def replicated_halves(week, op, y, blocks, who, names, ids, rotations, check):
+    p = week / "cards/TP161-writer/result.json"
+    require_pin(p, WRITER_PARENT)
+    parent = lane.read(p)
+    if (
+        parent["verdict"]["verdict"] != "met"
+        or parent["result"]["score_names"] != names
+    ):
+        raise ValueError("An eligible TP161 primary result is required for the halves")
+    source = week / "copies/events.npz"
+    require_pin(source, parent["sourcePins"]["eventRatings"])
+    with np.load(source, allow_pickle=False) as f:
+        by_key = dict(zip(f["id"].tolist(), f["writer"].tolist(), strict=True))
+    keys = [set() for _ in range(len(y))]
+    for writer, text in zip(who, ids, strict=True):
+        keys[writer].add(by_key[text])
+    if any(len(cell) != 1 for cell in keys):
+        raise ValueError("A parent writer maps to multiple opaque event keys")
+    halves = writer_halves([next(iter(cell)) for cell in keys])
+    unit = "TP168-TP161-writer"
+    out = {}
+    for h in range(2):
+        check()
+        mask = halves == h
+        dest = week / "cards" / unit / f"half-{h}.json"
+        binding = {
+            "parent": WRITER_PARENT,
+            "operator": parent["operatorPin"],
+            "half": h,
+            "writers": int(mask.sum()),
+        }
+        if dest.exists():
+            saved = lane.read(dest)
+            if saved["binding"] != binding:
+                raise ValueError("The saved half has different inputs")
+            result = saved["result"]
+        else:
+            result = op.run(
+                y[mask],
+                {k: v[mask] for k, v in blocks.items()},
+                np.arange(mask.sum()),
+                base=["feeling"],
+                steps=STEPS,
+                rot={"need": rotations[:, mask]},
+                score_names=names,
+                score_groups={"traits": names[:5], "appraisals": names[5:]},
+            )
+            lane.write(dest, {"binding": binding, "result": result})
+        verdict = op.verdict(result, "adds", m=0.01, step="need_after_all", group="all")
+        out[str(h)] = {"writers": int(mask.sum()), "result": result, "verdict": verdict}
+    gains = [
+        x["result"]["steps"]["need_after_all"]["groups"]["all"]["mean_gain"]["est"]
+        for x in out.values()
+    ]
+    return {
+        "unit": unit,
+        "operatorPin": parent["operatorPin"],
+        "parentPin": WRITER_PARENT,
+        "halves": out,
+        "oppositeSigns": bool(gains[0] * gains[1] < 0),
+        "sourcePins": parent["sourcePins"],
+        "membership": "Sort the original opaque event-writer keys by SHA-256 of R42:half: plus the key. Put the first floor(n/2) in the first half and the remainder in the second.",
+    }
 
 
 def averages(values, who):
@@ -106,7 +191,14 @@ def fit(week, unit, check):
     from w39_week41_plain import event_plain_rows
     from w39_week41_topics import event_panel
 
-    if unit not in ("TP161-writer", "TP161-text", "TP161-apart", "TP161-plain"):
+    if unit not in (
+        "TP161-writer",
+        "TP161-text",
+        "TP161-apart",
+        "TP161-plain",
+        "TP168-TP161-writer",
+        *GRIDS,
+    ):
         raise ValueError("Unregistered block comparison")
     op = qualified(week, "blocks")
     d, who, repeated, feeling, names, ids, head = event_panel(week, check)
@@ -123,7 +215,10 @@ def fit(week, unit, check):
         "channel": ten,
         "need": d["tags"][:, mapped],
     }
-    base = ["feeling"]
+    ridge, folds, hold_feeling = GRIDS.get(unit, (1.0, 5, True))
+    base = ["feeling"] if hold_feeling else []
+    if unit in GRIDS:
+        require_pin(week / "cards/TP161-writer/result.json", WRITER_PARENT)
     steps = list(STEPS)
     if unit == "TP161-apart":
         blocks["apart"] = d["tags"][:, apart]
@@ -144,6 +239,8 @@ def fit(week, unit, check):
         rotated = expit(d["needX"] @ heads(weights, "TP161", "rot", i).T + bias)
         rotations[i] = averages(rotated, who) if by_writer else rotated
     check()
+    if unit == "TP168-TP161-writer":
+        return replicated_halves(week, op, y, blocks, who, names, ids, rotations, check)
     result = op.run(
         y,
         blocks,
@@ -151,6 +248,8 @@ def fit(week, unit, check):
         base=base,
         steps=steps,
         rot={"need": rotations},
+        ridge=ridge,
+        n_folds=folds,
         score_names=names,
         score_groups={"traits": names[:5], "appraisals": names[5:]},
     )
@@ -178,6 +277,9 @@ def fit(week, unit, check):
             names,
             ["acceptance" if TAGS[i] == "belonging" else TAGS[i] for i in mapped],
         )
+    if unit in GRIDS:
+        out["parentPin"] = WRITER_PARENT
+        out["base"] = base
     return out
 
 

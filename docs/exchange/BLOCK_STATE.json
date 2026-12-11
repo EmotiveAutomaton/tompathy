@@ -5012,16 +5012,150 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-10T11:15:00-08:00",
+    "nextCheckPacific": "2026-12-10T23:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
       "block-03": "dda06cb2a7de30bf6df5436173d911e230ed2ddf1c8e7d29a7c287d5cd4270cc",
-      "block-04": "13f98a68ad0a87f623ceb25da5a14e5bc8e5219f027fbf8ade248fbf55b0f552"
+      "block-04": "13f98a68ad0a87f623ceb25da5a14e5bc8e5219f027fbf8ade248fbf55b0f552",
+      "block-05": "8beb34a93c79cae6cfdab9d8f44b9f3a7a3cfbb7fd452d58a761bb3859ed9f8a",
+      "block-06": "43fe5a3e62defbd7820b0f99ad8642750f60f0a7ae0ffa5796873f7408d1edb2",
+      "block-07": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+      "block-08": "eef280abb8b7434156aa798dda7593a34aaea761c68319e13fab36e24adc2886"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
-    "fullReplay": "running on Spark",
+    "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
+      "spark_gpu": {
+        "job": "Q80",
+        "verifiedGPUOwner": true,
+        "started": "2026-12-11T01:12:53.618850+00:00",
+        "progress": {
+          "at": "2026-12-11T01:21:16.957573+00:00",
+          "residentBytes": 21392869292,
+          "rows": 8541,
+          "total": 58960,
+          "valid": 8434
+        },
+        "originalPrefix": {
+          "prefixPin": "9419f52581b4927b89d26e47337d8723cd2c92c2e8560d479300ac0e398f4f06",
+          "bytes": 2728506,
+          "previousParkedRows": 8145
+        },
+        "idle": [
+          {
+            "from": "2026-12-11T01:12:53.526119+00:00",
+            "to": "2026-12-11T01:12:53.618850+00:00",
+            "seconds": 0.093
+          }
+        ]
+      },
+      "workstation_gpu": {
+        "job": "G52",
+        "verifiedGPUOwner": true,
+        "started": "2026-12-11T01:26:02.543755+00:00",
+        "progress": {
+          "at": "2026-12-11T01:26:13.155472+00:00",
+          "residentBytes": 5994383931,
+          "rows": 1,
+          "total": 26282,
+          "valid": 0
+        },
+        "idle": [
+          {
+            "from": "2026-12-10T21:29:26.125448+00:00",
+            "to": "2026-12-11T01:26:02.543755+00:00",
+            "seconds": 14196.418
+          }
+        ]
+      },
+      "workstation_cpu": {
+        "job": "TP160-cal-negotiation",
+        "nativeVerified": true,
+        "countedLeaseVerified": true,
+        "started": "2026-12-11T01:26:02.296249+00:00",
+        "idle": [
+          {
+            "from": "2026-12-11T00:18:48.334016+00:00",
+            "to": "2026-12-11T01:26:02.296249+00:00",
+            "seconds": 4033.962
+          }
+        ]
+      },
+      "spark_cpu": {
+        "job": "TP160-support",
+        "nativeVerified": true,
+        "queueStarted": "2026-12-11T01:31:33.085556+00:00",
+        "idle": [
+          {
+            "from": "2026-12-10T21:24:14.988784+00:00",
+            "to": "2026-12-11T01:25:56.644579+00:00",
+            "seconds": 14501.656
+          },
+          {
+            "from": "2026-12-11T01:26:14.698256+00:00",
+            "to": "2026-12-11T01:31:33.085556+00:00",
+            "seconds": 318.387
+          }
+        ]
+      }
+    },
+    "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
+    "calibrationCensus": {
+      "waves-events": [
+        606,
+        511
+      ],
+      "support": [
+        1104,
+        1104
+      ],
+      "events": [
+        6600,
+        2379
+      ]
+    },
+    "nextPriority": "Verify block 07/08 completions. Bind historical comparisons to the original TP163-cal receipt. Advance source comparisons and remaining parent fits in packet order. Check PRISM and independent local Arena source staging.",
+    "workstationCPU": "Block 07 negotiation calibration and comparison, then TP95, eligible TP161 halves and optional settings.",
+    "gate": {
+      "opened": [
+        "finished"
+      ],
+      "warm": false,
+      "report": "docs/exchange/r48/R42-TP162-gate.md"
+    },
+    "reports": [
+      "G48",
+      "G49",
+      "G50",
+      "G51",
+      "Q78",
+      "Q79",
+      "Q84",
+      "Q86",
+      "TP139-negotiation-B",
+      "TP147-paired",
+      "TP154-forum-need-agreement",
+      "TP154-turns-need-agreement",
+      "TP156-TP139-negotiation-W",
+      "TP160-cal-coso",
+      "TP160-cal-stories",
+      "TP160-coso",
+      "TP160-events",
+      "TP160-stories",
+      "TP161-apart",
+      "TP161-plain",
+      "TP161-text",
+      "TP161-writer",
+      "TP162-fit-20000",
+      "TP162-fit-5000",
+      "TP162-gate",
+      "TP163-cal",
+      "TP167-replay",
+      "TP167-selftests"
+    ],
+    "lastCheckpoint": "docs/exchange/r42/block-08/checkpoint-1715.json",
+    "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
           "at": "2026-12-10T14:10:00.387016+00:00",
@@ -5042,42 +5176,6 @@
         },
         "started": "2026-12-10T13:38:26.469455+00:00"
       }
-    },
-    "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
-    "calibrationCensus": {
-      "waves-events": [
-        606,
-        511
-      ],
-      "support": [
-        1104,
-        1104
-      ],
-      "events": [
-        6600,
-        2379
-      ]
-    },
-    "nextPriority": "At 11:15 safely park the active Spark appraisal at its durable prefix and run Q84; resume the appraisal afterward. G59 awaits a verified local source. Preserve the independent R41 TP150 closing wake.",
-    "workstationCPU": "TP163-cal running, followed by TP161-writer, TP161-text, TP161-apart and TP161-plain",
-    "gate": {
-      "opened": [
-        "finished"
-      ],
-      "warm": false,
-      "report": "docs/exchange/r48/R42-TP162-gate.md"
-    },
-    "reports": [
-      "G48",
-      "Q78",
-      "Q86",
-      "TP139-negotiation-B",
-      "TP147-paired",
-      "TP154-forum-need-agreement",
-      "TP154-turns-need-agreement",
-      "TP156-TP139-negotiation-W",
-      "TP162-gate",
-      "TP167-selftests"
-    ]
+    }
   }
 }

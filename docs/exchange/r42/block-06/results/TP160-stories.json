@@ -1,0 +1,2286 @@
+{
+  "unit": "TP160-stories",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "43fe5a3e62defbd7820b0f99ad8642750f60f0a7ae0ffa5796873f7408d1edb2",
+  "sourceReceiptPin": "7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f",
+  "aggregate": {
+    "calibration": {
+      "agreement": {
+        "sampleTexts": 312,
+        "sampleWriters": 300,
+        "textPearson": 0.9721176010762885,
+        "texts": 312,
+        "writerMeans": [
+          0.9616666666666667,
+          0.9294444444444444
+        ],
+        "writerPearson": 0.9728915167867428,
+        "writerSD": [
+          3.3574837635083545,
+          3.3044755938903956
+        ],
+        "writers": 300
+      },
+      "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+      "cells": [
+        {
+          "N_REP": "20",
+          "adds_med": "0.000939",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "NOTHING",
+          "corr_med": "0.000000",
+          "corr_met": "0.0000",
+          "corr_missed": "0.9500",
+          "corr_void": "0.0000",
+          "factor_med": "1.006539",
+          "gone": "0.9500",
+          "kept": "0.0000",
+          "lead_hi_med": "0.034211",
+          "lead_lo_med": "-0.009188",
+          "lead_med": "0.000000",
+          "leads_met": "0.0000",
+          "leads_missed": "0.9500",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.972818",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "107",
+          "shuf_corr": "152",
+          "shuf_leads": "152",
+          "skill_a": "-0.003762",
+          "skill_ab": "-0.003666",
+          "skill_b": "-0.023486",
+          "trails_met": "0.0000",
+          "undecided": "0.0500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.005770",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "SAME",
+          "corr_med": "-0.012682",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.009700",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.002916",
+          "lead_lo_med": "-0.020836",
+          "lead_med": "-0.009294",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.972695",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.329607",
+          "skill_ab": "0.329178",
+          "skill_b": "0.336701",
+          "trails_met": "0.2500",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.005427",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "CLEANER",
+          "corr_med": "-0.010417",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.010052",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.004700",
+          "lead_lo_med": "-0.018082",
+          "lead_med": "-0.006790",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.972630",
+          "rho_v": "0.986446",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.333371",
+          "skill_ab": "0.335940",
+          "skill_b": "0.342103",
+          "trails_met": "0.2000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.005720",
+          "adds_met": "0.1000",
+          "adds_void": "0.0000",
+          "bx": "0.1",
+          "cell": "EXTRA_0.1",
+          "corr_med": "0.002165",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.009225",
+          "gone": "0.9500",
+          "kept": "0.0000",
+          "lead_hi_med": "0.020226",
+          "lead_lo_med": "-0.009731",
+          "lead_med": "0.005322",
+          "leads_met": "0.0500",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.973410",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.351080",
+          "skill_ab": "0.352185",
+          "skill_b": "0.350922",
+          "trails_met": "0.0000",
+          "undecided": "0.0500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.029194",
+          "adds_met": "0.9500",
+          "adds_void": "0.0000",
+          "bx": "0.2",
+          "cell": "EXTRA_0.2",
+          "corr_med": "0.024729",
+          "corr_met": "0.6500",
+          "corr_missed": "0.9500",
+          "corr_void": "0.0000",
+          "factor_med": "1.009104",
+          "gone": "0.2500",
+          "kept": "0.6500",
+          "lead_hi_med": "0.046478",
+          "lead_lo_med": "0.009305",
+          "lead_med": "0.028086",
+          "leads_met": "0.7500",
+          "leads_missed": "0.9500",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.973130",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.369568",
+          "skill_ab": "0.371276",
+          "skill_b": "0.342769",
+          "trails_met": "0.0000",
+          "undecided": "0.1000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.072149",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "EXTRA_0.3",
+          "corr_med": "0.065610",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.009381",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.092325",
+          "lead_lo_med": "0.043622",
+          "lead_med": "0.068522",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.973113",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "1",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.411102",
+          "skill_ab": "0.414254",
+          "skill_b": "0.341967",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.122575",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.4",
+          "cell": "EXTRA_0.4",
+          "corr_med": "0.117750",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.009609",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.147620",
+          "lead_lo_med": "0.092423",
+          "lead_med": "0.120813",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.972880",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "1",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.460672",
+          "skill_ab": "0.464294",
+          "skill_b": "0.339015",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.176204",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.5",
+          "cell": "EXTRA_0.5",
+          "corr_med": "0.172466",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.009516",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.205227",
+          "lead_lo_med": "0.145763",
+          "lead_med": "0.175828",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.973189",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.527351",
+          "skill_ab": "0.528438",
+          "skill_b": "0.346908",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.251789",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.6",
+          "cell": "EXTRA_0.6",
+          "corr_med": "0.247880",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.009209",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.284400",
+          "lead_lo_med": "0.218336",
+          "lead_med": "0.250973",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.972926",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.597065",
+          "skill_ab": "0.598606",
+          "skill_b": "0.343941",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.079574",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "COARSE_EXTRA",
+          "corr_med": "0.071172",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.021147",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.105087",
+          "lead_lo_med": "0.052121",
+          "lead_med": "0.078122",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.941785",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.411647",
+          "skill_ab": "0.414530",
+          "skill_b": "0.332292",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.008324",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "LENGTH",
+          "corr_med": "-0.178576",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.009461",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "-0.135798",
+          "lead_lo_med": "-0.211462",
+          "lead_med": "-0.175168",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.972792",
+          "rho_v": "0",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.164212",
+          "skill_ab": "0.332749",
+          "skill_b": "0.338247",
+          "trails_met": "1.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.210429",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "ONLYX_0.3",
+          "corr_med": "0.212301",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.006623",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.249113",
+          "lead_lo_med": "0.170608",
+          "lead_med": "0.212344",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.065610",
+          "m_leads": "0.068522",
+          "n": "2589",
+          "rel_med": "0.972844",
+          "rho_v": "0.972892",
+          "rv": "0.972892",
+          "sh_n": "4000",
+          "shuf_adds": "104",
+          "shuf_corr": "125",
+          "shuf_leads": "125",
+          "skill_a": "0.213825",
+          "skill_ab": "0.212576",
+          "skill_b": "-0.019553",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        }
+      ],
+      "shape": 2589,
+      "sourcePins": {
+        "G49": {
+          "0-481": "c3a7e4a839deaab4b0bc325f571f2f0e9e1417650f179a7f3e03802d4e198756",
+          "481-2779": "51e3c9610589832c15b8f71e17c942e40ca2583fa74052c440594d06eb4c1233"
+        },
+        "Q79": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "parent": "63d123096920a0327a013ded1acc3c1a449db7477ced7464a0c156f432b5dd4f",
+        "sample": "5a2a7a1d62daa91746a77dd6c40500f6d0c429e5fc1fca5ad6c6adb672010053"
+      },
+      "state": "complete",
+      "tablePin": "27da323a2c08268a2731ec974f6ed4469060a25ada90bb904538ac8f69f4cfc9"
+    },
+    "calibrationUnit": "TP160-cal-stories",
+    "counts": [
+      2589
+    ],
+    "limit": "Both readers can share measurement error. A predictive lead does not identify what in the text produced it.",
+    "panels": {
+      "both-16": {
+        "previous": {
+          "Openness": {
+            "gain": 0.06285746676436949,
+            "interval": [
+              0.009263766306609486,
+              0.12024007096062496
+            ],
+            "original": 0.04788331263766286,
+            "plain": -0.01497415412670663,
+            "reading": "both",
+            "target": "Openness",
+            "topics": 16
+          }
+        },
+        "results": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.034324964852656355,
+                "hi": 0.06910772314649884,
+                "lo": 0.0
+              },
+              "lead": {
+                "est": 0.04788331263766286,
+                "hi": 0.08285115171019997,
+                "lo": 0.005363612860566203
+              },
+              "lead_corrected": {
+                "est": 0.04788331263766286,
+                "hi": 0.08285115171019997,
+                "lo": 0.005363612860566203
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.034324964852656355,
+                  "hi": 0.06910772314649884,
+                  "lo": 0.0
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.04788331263766286,
+                  "hi": 0.08285115171019997,
+                  "lo": 0.005363612860566203
+                },
+                "lead_corrected": {
+                  "est": 0.04788331263766286,
+                  "hi": 0.08285115171019997,
+                  "lo": 0.005363612860566203
+                },
+                "n": 2589,
+                "skill_a": 0.04788331263766286,
+                "skill_ab": 0.034324964852656355,
+                "skill_b": -0.01497415412670663
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 1,
+              "leads_corrected": 1,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 3,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "nonlinear": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.027058276320415502,
+                "hi": 0.055450613448891926,
+                "lo": -0.004700448685353205
+              },
+              "lead": {
+                "est": 0.03009480949273283,
+                "hi": 0.07171464564448449,
+                "lo": -0.022293000504710853
+              },
+              "lead_corrected": null
+            },
+            "reason": "",
+            "rel_b": null,
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.027058276320415502,
+                  "hi": 0.055450613448891926,
+                  "lo": -0.004700448685353205
+                },
+                "factor": null,
+                "lead": {
+                  "est": 0.03009480949273283,
+                  "hi": 0.07171464564448449,
+                  "lo": -0.022293000504710853
+                },
+                "lead_corrected": null,
+                "n": 2589,
+                "skill_a": 0.04788331263766286,
+                "skill_ab": 0.04484677946534553,
+                "skill_b": 0.017788503144930027
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 3,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.02449522034520419,
+                "hi": 0.053164176204878816,
+                "lo": -0.01180730529901022
+              },
+              "lead": {
+                "est": 0.0383295719893686,
+                "hi": 0.07742397838267309,
+                "lo": -0.01571167188264859
+              },
+              "lead_corrected": {
+                "est": 0.038219136677473536,
+                "hi": 0.07736145326230605,
+                "lo": -0.016059056116772313
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9728915167867428
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.02449522034520419,
+                  "hi": 0.053164176204878816,
+                  "lo": -0.01180730529901022
+                },
+                "factor": 1.0115593793007955,
+                "lead": {
+                  "est": 0.0383295719893686,
+                  "hi": 0.07742397838267309,
+                  "lo": -0.01571167188264859
+                },
+                "lead_corrected": {
+                  "est": 0.038219136677473536,
+                  "hi": 0.07736145326230605,
+                  "lo": -0.016059056116772313
+                },
+                "n": 2589,
+                "skill_a": 0.04788331263766286,
+                "skill_ab": 0.034048960993498446,
+                "skill_b": 0.009553740648294258
+              }
+            },
+            "shuffles": {
+              "adds": 2,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 2,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "rule": {
+          "countsTowardFive": true,
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "mCorrected": 0.06561,
+          "mLeads": 0.068522,
+          "nonlinearVerdicts": {
+            "adds": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "leads": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "trails": {
+              "reason": "the interval reaches 0",
+              "verdict": "undecided"
+            }
+          },
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          },
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "trails": false
+        },
+        "verdicts": {
+          "adds": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads_corrected": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        }
+      },
+      "both-8": {
+        "previous": {
+          "Openness": {
+            "gain": 0.043664094364070885,
+            "interval": [
+              -0.010978710810149292,
+              0.10193776261255601
+            ],
+            "original": 0.028689940237364257,
+            "plain": -0.01497415412670663,
+            "reading": "both",
+            "target": "Openness",
+            "topics": 8
+          }
+        },
+        "results": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.012664797846758826,
+                "hi": 0.04690596077534861,
+                "lo": -0.004289522803984189
+              },
+              "lead": {
+                "est": 0.028689940237364257,
+                "hi": 0.06604067438750576,
+                "lo": -0.005110260454243588
+              },
+              "lead_corrected": {
+                "est": 0.028689940237364257,
+                "hi": 0.06604067438750576,
+                "lo": -0.005110260454243588
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.012664797846758826,
+                  "hi": 0.04690596077534861,
+                  "lo": -0.004289522803984189
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.028689940237364257,
+                  "hi": 0.06604067438750576,
+                  "lo": -0.005110260454243588
+                },
+                "lead_corrected": {
+                  "est": 0.028689940237364257,
+                  "hi": 0.06604067438750576,
+                  "lo": -0.005110260454243588
+                },
+                "n": 2589,
+                "skill_a": 0.028689940237364257,
+                "skill_ab": 0.012664797846758826,
+                "skill_b": -0.01497415412670663
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 3,
+              "leads_corrected": 3,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 3,
+                "leads": 3,
+                "leads_corrected": 3,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "nonlinear": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.012377486102347499,
+                "hi": 0.035206220188230775,
+                "lo": -0.011835103539445443
+              },
+              "lead": {
+                "est": 0.01090143709243423,
+                "hi": 0.052811884829595986,
+                "lo": -0.0379308330934557
+              },
+              "lead_corrected": null
+            },
+            "reason": "",
+            "rel_b": null,
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.012377486102347499,
+                  "hi": 0.035206220188230775,
+                  "lo": -0.011835103539445443
+                },
+                "factor": null,
+                "lead": {
+                  "est": 0.01090143709243423,
+                  "hi": 0.052811884829595986,
+                  "lo": -0.0379308330934557
+                },
+                "lead_corrected": null,
+                "n": 2589,
+                "skill_a": 0.028689940237364257,
+                "skill_ab": 0.030165989247277526,
+                "skill_b": 0.017788503144930027
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.013325341444665595,
+                "hi": 0.03744518484163171,
+                "lo": -0.014166742741297762
+              },
+              "lead": {
+                "est": 0.01913619958907,
+                "hi": 0.059885816748622665,
+                "lo": -0.031116438478471883
+              },
+              "lead_corrected": {
+                "est": 0.019025764277174936,
+                "hi": 0.059885816748622665,
+                "lo": -0.0315766456423598
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9728915167867428
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.013325341444665595,
+                  "hi": 0.03744518484163171,
+                  "lo": -0.014166742741297762
+                },
+                "factor": 1.0115593793007955,
+                "lead": {
+                  "est": 0.01913619958907,
+                  "hi": 0.059885816748622665,
+                  "lo": -0.031116438478471883
+                },
+                "lead_corrected": {
+                  "est": 0.019025764277174936,
+                  "hi": 0.059885816748622665,
+                  "lo": -0.0315766456423598
+                },
+                "n": 2589,
+                "skill_a": 0.028689940237364257,
+                "skill_ab": 0.022879082092959854,
+                "skill_b": 0.009553740648294258
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "rule": {
+          "countsTowardFive": false,
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "mCorrected": 0.06561,
+          "mLeads": 0.068522,
+          "nonlinearVerdicts": {
+            "adds": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "leads": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "trails": {
+              "reason": "the interval reaches 0",
+              "verdict": "undecided"
+            }
+          },
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+            "word": "gone"
+          },
+          "reason": "Gone by the interval, uncounted because the length replay missed its registered margin.",
+          "trails": false
+        },
+        "verdicts": {
+          "adds": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "leads_corrected": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        }
+      },
+      "extra-16": {
+        "previous": {
+          "Openness": {
+            "gain": 0.06272646747010717,
+            "interval": [
+              0.009248319362075019,
+              0.12013893071046441
+            ],
+            "original": 0.04775231334340054,
+            "plain": -0.01497415412670663,
+            "reading": "extra",
+            "target": "Openness",
+            "topics": 16
+          }
+        },
+        "results": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.03416145795667463,
+                "hi": 0.06961407644147444,
+                "lo": 0.0
+              },
+              "lead": {
+                "est": 0.04775231334340054,
+                "hi": 0.08612373302808309,
+                "lo": 0.004163186425720387
+              },
+              "lead_corrected": {
+                "est": 0.04775231334340054,
+                "hi": 0.08612373302808309,
+                "lo": 0.004163186425720387
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.03416145795667463,
+                  "hi": 0.06961407644147444,
+                  "lo": 0.0
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.04775231334340054,
+                  "hi": 0.08612373302808309,
+                  "lo": 0.004163186425720387
+                },
+                "lead_corrected": {
+                  "est": 0.04775231334340054,
+                  "hi": 0.08612373302808309,
+                  "lo": 0.004163186425720387
+                },
+                "n": 2589,
+                "skill_a": 0.04775231334340054,
+                "skill_ab": 0.03416145795667463,
+                "skill_b": -0.01497415412670663
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 1,
+              "leads_corrected": 1,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 3,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "nonlinear": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.02779040850430645,
+                "hi": 0.056855928561820014,
+                "lo": -0.004880802907324344
+              },
+              "lead": {
+                "est": 0.029963810198470515,
+                "hi": 0.0737418213022229,
+                "lo": -0.022304684397780588
+              },
+              "lead_corrected": null
+            },
+            "reason": "",
+            "rel_b": null,
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.02779040850430645,
+                  "hi": 0.056855928561820014,
+                  "lo": -0.004880802907324344
+                },
+                "factor": null,
+                "lead": {
+                  "est": 0.029963810198470515,
+                  "hi": 0.0737418213022229,
+                  "lo": -0.022304684397780588
+                },
+                "lead_corrected": null,
+                "n": 2589,
+                "skill_a": 0.04775231334340054,
+                "skill_ab": 0.04557891164923648,
+                "skill_b": 0.017788503144930027
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.031201999028127578,
+                "hi": 0.06148123205608977,
+                "lo": -0.0057265332204746245
+              },
+              "lead": {
+                "est": 0.038198572695106285,
+                "hi": 0.07858675553826618,
+                "lo": -0.016225146845472143
+              },
+              "lead_corrected": {
+                "est": 0.03808813738321122,
+                "hi": 0.07855791003616298,
+                "lo": -0.016590440862923213
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9728915167867428
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.031201999028127578,
+                  "hi": 0.06148123205608977,
+                  "lo": -0.0057265332204746245
+                },
+                "factor": 1.0115593793007955,
+                "lead": {
+                  "est": 0.038198572695106285,
+                  "hi": 0.07858675553826618,
+                  "lo": -0.016225146845472143
+                },
+                "lead_corrected": {
+                  "est": 0.03808813738321122,
+                  "hi": 0.07855791003616298,
+                  "lo": -0.016590440862923213
+                },
+                "n": 2589,
+                "skill_a": 0.04775231334340054,
+                "skill_ab": 0.040755739676421834,
+                "skill_b": 0.009553740648294258
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "rule": {
+          "countsTowardFive": false,
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "mCorrected": 0.06561,
+          "mLeads": 0.068522,
+          "nonlinearVerdicts": {
+            "adds": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "leads": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "trails": {
+              "reason": "the interval reaches 0",
+              "verdict": "undecided"
+            }
+          },
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          },
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "trails": false
+        },
+        "verdicts": {
+          "adds": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads_corrected": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        }
+      },
+      "extra-8": {
+        "previous": {
+          "Openness": {
+            "gain": 0.06272646747010717,
+            "interval": [
+              0.009248319362075019,
+              0.12013893071046441
+            ],
+            "original": 0.04775231334340054,
+            "plain": -0.01497415412670663,
+            "reading": "extra",
+            "target": "Openness",
+            "topics": 8
+          }
+        },
+        "results": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.03416145795667463,
+                "hi": 0.06961407644147444,
+                "lo": 0.0
+              },
+              "lead": {
+                "est": 0.04775231334340054,
+                "hi": 0.08612373302808309,
+                "lo": 0.004163186425720387
+              },
+              "lead_corrected": {
+                "est": 0.04775231334340054,
+                "hi": 0.08612373302808309,
+                "lo": 0.004163186425720387
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.03416145795667463,
+                  "hi": 0.06961407644147444,
+                  "lo": 0.0
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.04775231334340054,
+                  "hi": 0.08612373302808309,
+                  "lo": 0.004163186425720387
+                },
+                "lead_corrected": {
+                  "est": 0.04775231334340054,
+                  "hi": 0.08612373302808309,
+                  "lo": 0.004163186425720387
+                },
+                "n": 2589,
+                "skill_a": 0.04775231334340054,
+                "skill_ab": 0.03416145795667463,
+                "skill_b": -0.01497415412670663
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 1,
+              "leads_corrected": 1,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 3,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "nonlinear": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.02779040850430645,
+                "hi": 0.056855928561820014,
+                "lo": -0.004880802907324344
+              },
+              "lead": {
+                "est": 0.029963810198470515,
+                "hi": 0.0737418213022229,
+                "lo": -0.022304684397780588
+              },
+              "lead_corrected": null
+            },
+            "reason": "",
+            "rel_b": null,
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.02779040850430645,
+                  "hi": 0.056855928561820014,
+                  "lo": -0.004880802907324344
+                },
+                "factor": null,
+                "lead": {
+                  "est": 0.029963810198470515,
+                  "hi": 0.0737418213022229,
+                  "lo": -0.022304684397780588
+                },
+                "lead_corrected": null,
+                "n": 2589,
+                "skill_a": 0.04775231334340054,
+                "skill_ab": 0.04557891164923648,
+                "skill_b": 0.017788503144930027
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.031201999028127578,
+                "hi": 0.06148123205608977,
+                "lo": -0.0057265332204746245
+              },
+              "lead": {
+                "est": 0.038198572695106285,
+                "hi": 0.07858675553826618,
+                "lo": -0.016225146845472143
+              },
+              "lead_corrected": {
+                "est": 0.03808813738321122,
+                "hi": 0.07855791003616298,
+                "lo": -0.016590440862923213
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9728915167867428
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.031201999028127578,
+                  "hi": 0.06148123205608977,
+                  "lo": -0.0057265332204746245
+                },
+                "factor": 1.0115593793007955,
+                "lead": {
+                  "est": 0.038198572695106285,
+                  "hi": 0.07858675553826618,
+                  "lo": -0.016225146845472143
+                },
+                "lead_corrected": {
+                  "est": 0.03808813738321122,
+                  "hi": 0.07855791003616298,
+                  "lo": -0.016590440862923213
+                },
+                "n": 2589,
+                "skill_a": 0.04775231334340054,
+                "skill_ab": 0.040755739676421834,
+                "skill_b": 0.009553740648294258
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "rule": {
+          "countsTowardFive": false,
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "mCorrected": 0.06561,
+          "mLeads": 0.068522,
+          "nonlinearVerdicts": {
+            "adds": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "leads": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "trails": {
+              "reason": "the interval reaches 0",
+              "verdict": "undecided"
+            }
+          },
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          },
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "trails": false
+        },
+        "verdicts": {
+          "adds": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads_corrected": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        }
+      },
+      "topics-16": {
+        "previous": {
+          "Openness": {
+            "gain": 0.045537618247921206,
+            "interval": [
+              -0.007700111729330301,
+              0.10309076697229833
+            ],
+            "original": 0.030563464121214575,
+            "plain": -0.01497415412670663,
+            "reading": "topics",
+            "target": "Openness",
+            "topics": 16
+          }
+        },
+        "results": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.009921762486629317,
+                "hi": 0.041539419952874655,
+                "lo": -0.005577046648904641
+              },
+              "lead": {
+                "est": 0.030563464121214575,
+                "hi": 0.06748717269123145,
+                "lo": -0.005599885557078911
+              },
+              "lead_corrected": {
+                "est": 0.030563464121214575,
+                "hi": 0.06748717269123145,
+                "lo": -0.005599885557078911
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.009921762486629317,
+                  "hi": 0.041539419952874655,
+                  "lo": -0.005577046648904641
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.030563464121214575,
+                  "hi": 0.06748717269123145,
+                  "lo": -0.005599885557078911
+                },
+                "lead_corrected": {
+                  "est": 0.030563464121214575,
+                  "hi": 0.06748717269123145,
+                  "lo": -0.005599885557078911
+                },
+                "n": 2589,
+                "skill_a": 0.030563464121214575,
+                "skill_ab": 0.009921762486629317,
+                "skill_b": -0.01497415412670663
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 1,
+              "leads_corrected": 1,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "nonlinear": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.01122323925235946,
+                "hi": 0.031317451007363495,
+                "lo": -0.008123553294571336
+              },
+              "lead": {
+                "est": 0.012774960976284548,
+                "hi": 0.05719061670187855,
+                "lo": -0.03604908178762428
+              },
+              "lead_corrected": null
+            },
+            "reason": "",
+            "rel_b": null,
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.01122323925235946,
+                  "hi": 0.031317451007363495,
+                  "lo": -0.008123553294571336
+                },
+                "factor": null,
+                "lead": {
+                  "est": 0.012774960976284548,
+                  "hi": 0.05719061670187855,
+                  "lo": -0.03604908178762428
+                },
+                "lead_corrected": null,
+                "n": 2589,
+                "skill_a": 0.030563464121214575,
+                "skill_ab": 0.029011742397289486,
+                "skill_b": 0.017788503144930027
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.0061724849403500415,
+                "hi": 0.026957800052253757,
+                "lo": -0.016015175812320672
+              },
+              "lead": {
+                "est": 0.021009723472920315,
+                "hi": 0.05873490447164663,
+                "lo": -0.027703072636143838
+              },
+              "lead_corrected": {
+                "est": 0.020899288161025258,
+                "hi": 0.0585791325362854,
+                "lo": -0.028031139969856848
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9728915167867428
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.0061724849403500415,
+                  "hi": 0.026957800052253757,
+                  "lo": -0.016015175812320672
+                },
+                "factor": 1.0115593793007955,
+                "lead": {
+                  "est": 0.021009723472920315,
+                  "hi": 0.05873490447164663,
+                  "lo": -0.027703072636143838
+                },
+                "lead_corrected": {
+                  "est": 0.020899288161025258,
+                  "hi": 0.0585791325362854,
+                  "lo": -0.028031139969856848
+                },
+                "n": 2589,
+                "skill_a": 0.030563464121214575,
+                "skill_ab": 0.0157262255886443,
+                "skill_b": 0.009553740648294258
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "rule": {
+          "countsTowardFive": false,
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "mCorrected": 0.06561,
+          "mLeads": 0.068522,
+          "nonlinearVerdicts": {
+            "adds": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "leads": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "trails": {
+              "reason": "the interval reaches 0",
+              "verdict": "undecided"
+            }
+          },
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+            "word": "gone"
+          },
+          "reason": "Gone by the interval, uncounted because the length replay missed its registered margin.",
+          "trails": false
+        },
+        "verdicts": {
+          "adds": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "leads_corrected": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        }
+      },
+      "topics-8": {
+        "previous": {
+          "Openness": {
+            "gain": 0.04132052719847833,
+            "interval": [
+              -0.01238244254886361,
+              0.09781432115028928
+            ],
+            "original": 0.026346373071771696,
+            "plain": -0.01497415412670663,
+            "reading": "topics",
+            "target": "Openness",
+            "topics": 8
+          }
+        },
+        "results": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.0,
+                "hi": 0.01634921099290471,
+                "lo": -0.009642153067935168
+              },
+              "lead": {
+                "est": 0.026346373071771696,
+                "hi": 0.062895439213046,
+                "lo": -0.009175175469723367
+              },
+              "lead_corrected": {
+                "est": 0.026346373071771696,
+                "hi": 0.062895439213046,
+                "lo": -0.009175175469723367
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": 0.0,
+                  "hi": 0.01634921099290471,
+                  "lo": -0.009642153067935168
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.026346373071771696,
+                  "hi": 0.062895439213046,
+                  "lo": -0.009175175469723367
+                },
+                "lead_corrected": {
+                  "est": 0.026346373071771696,
+                  "hi": 0.062895439213046,
+                  "lo": -0.009175175469723367
+                },
+                "n": 2589,
+                "skill_a": 0.026346373071771696,
+                "skill_ab": -0.010836521791503493,
+                "skill_b": -0.01497415412670663
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 1,
+              "leads_corrected": 1,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "nonlinear": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": -0.007315961565175907,
+                "hi": 0.005127040625128642,
+                "lo": -0.019693339471153655
+              },
+              "lead": {
+                "est": 0.008557869926841669,
+                "hi": 0.05212291389460611,
+                "lo": -0.03882502631707072
+              },
+              "lead_corrected": null
+            },
+            "reason": "",
+            "rel_b": null,
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": -0.007315961565175907,
+                  "hi": 0.005127040625128642,
+                  "lo": -0.019693339471153655
+                },
+                "factor": null,
+                "lead": {
+                  "est": 0.008557869926841669,
+                  "hi": 0.05212291389460611,
+                  "lo": -0.03882502631707072
+                },
+                "lead_corrected": null,
+                "n": 2589,
+                "skill_a": 0.026346373071771696,
+                "skill_ab": 0.01047254157975412,
+                "skill_b": 0.017788503144930027
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 3,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 2589,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": -0.006278338136376235,
+                "hi": 0.007279749680733543,
+                "lo": -0.019436011849880887
+              },
+              "lead": {
+                "est": 0.016792632423477435,
+                "hi": 0.056189316132828786,
+                "lo": -0.03145621708136514
+              },
+              "lead_corrected": {
+                "est": 0.016682197111582378,
+                "hi": 0.0560424759072177,
+                "lo": -0.03179355866489169
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9728915167867428
+            ],
+            "score_names": [
+              "Openness"
+            ],
+            "scores": {
+              "Openness": {
+                "adds": {
+                  "est": -0.006278338136376235,
+                  "hi": 0.007279749680733543,
+                  "lo": -0.019436011849880887
+                },
+                "factor": 1.0115593793007955,
+                "lead": {
+                  "est": 0.016792632423477435,
+                  "hi": 0.056189316132828786,
+                  "lo": -0.03145621708136514
+                },
+                "lead_corrected": {
+                  "est": 0.016682197111582378,
+                  "hi": 0.0560424759072177,
+                  "lo": -0.03179355866489169
+                },
+                "n": 2589,
+                "skill_a": 0.026346373071771696,
+                "skill_ab": 0.0032754025119180238,
+                "skill_b": 0.009553740648294258
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "Openness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "rule": {
+          "countsTowardFive": false,
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "mCorrected": 0.06561,
+          "mLeads": 0.068522,
+          "nonlinearVerdicts": {
+            "adds": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "leads": {
+              "reason": "interval not clear of 0 or of m",
+              "verdict": "undecided"
+            },
+            "trails": {
+              "reason": "the interval reaches 0",
+              "verdict": "undecided"
+            }
+          },
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+            "word": "gone"
+          },
+          "reason": "Gone by the interval, uncounted because the length replay missed its registered margin.",
+          "trails": false
+        },
+        "verdicts": {
+          "adds": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "leads": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "leads_corrected": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        }
+      }
+    },
+    "pins": {
+      "G49": {
+        "0-481": "c3a7e4a839deaab4b0bc325f571f2f0e9e1417650f179a7f3e03802d4e198756",
+        "481-2779": "51e3c9610589832c15b8f71e17c942e40ca2583fa74052c440594d06eb4c1233"
+      },
+      "baseline": "63d123096920a0327a013ded1acc3c1a449db7477ced7464a0c156f432b5dd4f",
+      "calibration": "f357980d0667ed7884c17ba43c93903427e666debae90988592c29183d306ae2",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "2a67531a7a0da8a4a40618ac707983a3b8b4c1c6ec354a2a23c968f626458600"
+    },
+    "plainObserved": [
+      2589,
+      2574
+    ],
+    "primary": "both-16",
+    "scoreNames": [
+      "Openness"
+    ],
+    "unit": "TP160-stories",
+    "writers": 2589
+  },
+  "sheet": {
+    "question": "Do recalled stories readings beat length and pleasantness on outside ratings?",
+    "prediction": "Preserve the parent’s held-out forecasts and folds. Apply the supplied word, length replay and null-world guards. A kept word requires a positive corrected interval.",
+    "source": "Recalled stories.",
+    "size": "2,589 eligible writers, 2,629 stories, one outside score (Openness).",
+    "columns": [
+      "Quantity",
+      "Mean",
+      "Lower 95%",
+      "Upper 95%",
+      "Passes / 200 shuffles"
+    ],
+    "rows": [
+      [
+        "lead",
+        0.0383295719893686,
+        -0.01571167188264859,
+        0.07742397838267309,
+        0
+      ],
+      [
+        "lead_corrected",
+        0.038219136677473536,
+        -0.016059056116772313,
+        0.07736145326230605,
+        0
+      ],
+      [
+        "adds",
+        0.02449522034520419,
+        -0.01180730529901022,
+        0.053164176204878816,
+        2
+      ]
+    ],
+    "verdict": "undecided",
+    "headline": "The corrected mean lead was 0.03822 (95% interval -0.01606 to 0.07736). The uncorrected lead was 0.03833 (95% interval -0.01571 to 0.07742). The lead and corrected-lead controls passed on 0/200 and 0/200 shuffles. Source margins from TP160-cal-stories were 0.068522 and 0.065610. The length-only replay lead was 0.04788 (95% interval 0.00536 to 0.08285). At the registered margin its verdict was undecided (interval not clear of 0 or of m). With squared features and their product, the lead was 0.03009 (95% interval -0.02229 to 0.07171). The corrected interval includes zero and the calibrated corrected size. This source contributes an undecided word to the five-source table.",
+    "limit": "Writer intervals use 2,000 whole-person resamples of fixed forecasts. The correction assumes independent reader errors. Negative skills enter paired leads at zero; the replay table shows where earlier estimates used negative skills.",
+    "prior": "The earlier length or plain-feature comparison is printed beside the replay for every panel and outcome.",
+    "files": [
+      "scripts/w39_week42_lead.py",
+      "scripts/w39_week42_forecasts.py",
+      "docs/exchange/r42/block-06/tables/TP160-stories-panels.csv",
+      "docs/exchange/r42/block-06/tables/TP160-stories-scores.csv",
+      "docs/exchange/r42/block-06/tables/TP160-stories-replay.csv",
+      "docs/exchange/r42/block-06/tables/TP160-stories-calibration.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-06/tables/TP160-stories-panels.csv": "9fae5508621dcd5a9d230408bda9e2b9457ace43fecf5b265716c97128b41bdb",
+    "docs/exchange/r42/block-06/tables/TP160-stories-scores.csv": "5072a4bd990ae1a8c687f0b256f32cbb9dd0056edf12aa1a85ae435b208a44ea",
+    "docs/exchange/r42/block-06/tables/TP160-stories-replay.csv": "e980f1ee255a3e84e88eb78d23aee6ba8130a39531c052d70ecb7145130bf327",
+    "docs/exchange/r42/block-06/tables/TP160-stories-calibration.csv": "410b9efb2f723f6f7588d89d2290c7faf71640f1b7aa32097363c12879231f12"
+  }
+}

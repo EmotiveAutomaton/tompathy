@@ -122,3 +122,142 @@ def test_expansion_matches_landed_primary_gate_and_pilots():
     assert parse({"finished": "yes"}) == {"finished": "yes"}
     assert parse({"finished": "yes", "warm": "no"}) is None
     assert protocol("r42_learn")[1]["required"] == ["wants_to_learn"]
+
+
+def test_slices_require_an_unbroken_source_order(tmp_path):
+    from w39_week42_lead import answer_panel
+
+    keys = [hashlib.sha256(x).hexdigest() for x in (b"a", b"b")]
+    job = "G49"
+    for i, key in enumerate(keys):
+        folder = tmp_path / "week42/inputs/appraisals" / job / str(i)
+        folder.mkdir(parents=True)
+        lane.append(
+            folder / "codes.jsonl",
+            {"id": key, **dict.fromkeys(FEATURES, 4 if i == 0 else None)},
+        )
+        lane.write(
+            folder / "manifest.json",
+            {
+                "job": job,
+                "fields": list(FEATURES),
+                "start": i,
+                "stop": i + 1,
+                "protocolPin": "same",
+                "codesPin": lane.pin(folder / "codes.jsonl"),
+                "sourceOrderPin": hash_ids(keys),
+                "orderPin": hash_ids([key]),
+            },
+        )
+    ratings, manifests = answer_panel(tmp_path, job, 2)
+    assert (
+        list(ratings) == keys and ratings[keys[1]] == [None] * 8 and len(manifests) == 2
+    )
+    dest = folder / "manifest.json"
+    data = lane.read(dest)
+    lane.write(dest, {**data, "protocolPin": "new"})
+    with pytest.raises(ValueError, match="mixed"):
+        answer_panel(tmp_path, job, 2)
+    lane.write(dest, {**data, "start": 2})
+    with pytest.raises(ValueError, match="Gapped"):
+        answer_panel(tmp_path, job, 2)
+
+
+def test_third_false_kept_blocks_calibration_but_second_does_not():
+    from w39_week42_lead import claim_word
+
+    class FixedOperator:
+        @staticmethod
+        def word(result, m, mc):
+            return {"word": "kept", "reason": "clear corrected interval"}
+
+        @staticmethod
+        def verdict(result, kind, m=None):
+            return {"verdict": "undecided"}
+
+    cells = [
+        {"cell": c, "kept": 0, "N_REP": 20, "m_corr": ".03", "m_leads": ".04"}
+        for c in ("SAME", "CLEANER", "LENGTH", "NOTHING")
+    ]
+    data = {"state": "complete", "cells": cells}
+    cells[0]["kept"] = 0.1
+    assert claim_word(FixedOperator, None, None, data)["forClaim"] == "kept"
+    cells[0]["kept"] = 0.15
+    rule = claim_word(FixedOperator, None, None, data)
+    assert rule["operator"]["word"] == "kept" and rule["forClaim"] == "undecided"
+
+
+def test_writer_halves_do_not_depend_on_input_order():
+    from w39_week42_blocks import writer_halves
+
+    keys = ["alpha", "beta", "gamma", "delta", "epsilon"]
+    half = writer_halves(keys)
+    np.testing.assert_array_equal(half[::-1], writer_halves(keys[::-1]))
+    assert sorted(np.bincount(half).tolist()) == [2, 3]
+    with pytest.raises(ValueError, match="distinct"):
+        writer_halves(["a", "a"])
+
+
+def test_historical_verdict_requires_the_same_reader_sources_and_agreement():
+    from w39_week42_lead import finish_with_calibration
+
+    agreement = {"writerPearson": 0.8, "texts": 20, "writers": 12}
+    measurement = {
+        "unit": "TP160-support", "primary": "both-16", "panels": {}, "pins": {},
+        "readerAgreement": {"shape": 12, "sourcePins": {"Q41": "a", "G22": "b"}, "agreement": agreement},
+    }
+    entry = dict(measurement["readerAgreement"], state="correction unavailable")
+    result = finish_with_calibration(None, measurement, entry, "receipt")
+    assert result["pins"]["calibration"] == "receipt" and "calibration" not in measurement
+    with pytest.raises(ValueError, match="different reader panels"):
+        finish_with_calibration(None, measurement, dict(entry, sourcePins={"Q41": "x"}), "receipt")
+    with pytest.raises(ValueError, match="agreement differs"):
+        finish_with_calibration(None, measurement, dict(entry, agreement=dict(agreement, writerPearson=0.81)), "receipt")
+
+
+def test_vote_layout_and_rarity_margin():
+    from w39_week42_votes import layout, margin_for
+
+    x, n = layout(
+        [
+            "# Two ideas\n- **First** item\n2. __Second__ item",
+            "I’m sorry, but I cannot provide that.",
+        ]
+    )
+    assert x[1:] == [1, 2, 2, 1] and np.isclose(x[0], np.log(n))
+    assert layout(["You said that I cannot provide it."])[0][-1] == 0
+    assert not np.isfinite(layout(None)[1])
+    assert margin_for(5000, 0.075) == 0.404 and margin_for(5000, 0.1) == 0.374
+    assert margin_for(20000, 0.05) == 0.413 and margin_for(20000, 0.1) == 0.187
+
+
+def test_vote_ledger_refuses_a_reversed_side(tmp_path):
+    from w39_week42_votes import read_arm
+
+    ids = ["opaque-a", "opaque-b"]
+    lane.write(
+        tmp_path / "protocol.json",
+        {"inputPin": hash_ids(ids), "schema": {"required": ["finished"]}},
+    )
+    binding = lane.pin(tmp_path / "protocol.json")
+    for i, key in enumerate(ids):
+        lane.append(
+            tmp_path / "rows.jsonl",
+            {
+                "id": key,
+                "index": i,
+                "binding": binding,
+                "values": {"finished": "yes"} if i == 0 else None,
+            },
+        )
+    done = {
+        "rows": 2,
+        "valid": 1,
+        "protocolPin": binding,
+        "rowsPin": lane.pin(tmp_path / "rows.jsonl"),
+    }
+    lane.write(tmp_path / "done.json", done)
+    values = read_arm(tmp_path, done, ids, "finished")
+    assert values[0] == 1 and np.isnan(values[1])
+    with pytest.raises(ValueError, match="order"):
+        read_arm(tmp_path, done, ids[::-1], "finished")

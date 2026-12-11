@@ -1,0 +1,62 @@
+{
+  "unit": "G49",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
+  "sourceReceiptPin": "51253cfa1b883a50c36b7dd0b35ae2cfbe7b5936593d33d9527cfa76b446423a",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 3647.3784513045102,
+        "protocolPin": "db885ae949b8d4726c343ffdb5a5e2331efc56d70f10b85bc6072116f765b90d",
+        "rows": 2779,
+        "rowsPin": "f8f1cb2a866b4d119ca360170b1eca986f888b40698b4b9afb4150666607025f",
+        "valid": 2763
+      }
+    },
+    "at": "2026-12-10T14:39:39.346841+00:00",
+    "rows": 2779,
+    "rowsPin": "697adadc0e9e41baae3b87c2def6ec8c689ac2ba2ae8e0177858c120a0657b05",
+    "sourceBinding": "984a68dccca35870c2442bd26d1953c4477877def334a62dd87175f12a71da2c",
+    "nativeExitVerified": true,
+    "checkpointManifests": {
+      "0-481": "c3a7e4a839deaab4b0bc325f571f2f0e9e1417650f179a7f3e03802d4e198756",
+      "481-2779": "51e3c9610589832c15b8f71e17c942e40ca2583fa74052c440594d06eb4c1233"
+    },
+    "wallSeconds": 3673.4473400115967
+  },
+  "sheet": {
+    "question": "How many usable eight-field readings did reader W return?",
+    "prediction": "Read the registered source order and keep every response, including missing values.",
+    "source": "Whole recalled stories. The locked local appraisal reader assigned eight ratings from one to five.",
+    "size": "2,779 recalled stories, including stories outside the later Openness fit. The registered prediction panel has 2,589 eligible writers.",
+    "columns": [
+      "Reader",
+      "Source",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Active seconds",
+      "Wall seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        "Whole recalled stories",
+        2779,
+        2763,
+        16,
+        3647.3784513045102,
+        3673.4473400115967
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Reader W returned all eight fields on 2,763 of 2,779 texts.",
+    "limit": "Coverage alone establishes neither reader agreement nor prediction of a writer’s ratings. The source comparisons use their own eligible rosters.",
+    "prior": "Round 41 TP156 compared these frozen readings with simple text features. The present pass supplies pleasantness and unpleasantness for Round 42.",
+    "files": [
+      "scripts/w39_week42_gpu.py",
+      "scripts/w39_week42_delivery.py"
+    ]
+  }
+}

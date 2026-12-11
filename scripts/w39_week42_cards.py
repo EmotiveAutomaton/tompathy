@@ -208,62 +208,63 @@ def agreement_stats(people, first, second):
     }
 
 
-def calibration(week, check):
-    qualified(week, "lead")
+def calibrate_shape(week, dest, source, shape, stats, pins, check):
     from w39_cpu import guarded_child
 
+    core = {
+        "shape": shape,
+        "agreement": stats,
+        "sourcePins": pins,
+        "bundlePin": BUNDLE_PIN,
+    }
+    agree = stats["writerPearson"]
+    if stats["writers"] < 100 or agree is None or agree <= 0:
+        return dict(core, state="correction unavailable")
+    table = dest / (source + ".tsv")
+    rec = dest / (source + ".json")
+    if rec.exists():
+        prior = lane.read(rec)
+        require_pin(table, prior["tablePin"])
+        if prior["binding"] != core:
+            raise ValueError("Saved calibration refers to another panel")
+    else:
+        tmp = table.with_suffix(".partial")
+        # Invoke the supplied script unchanged with its own 12 cells and 20 worlds per cell.
+        env = {
+            **os.environ,
+            "PF_SHAPES": str(shape),
+            "PF_REL": repr(agree),
+            "PF_PROCS": "1",
+            "PF_OUT": str(tmp),
+            "PYTHONDONTWRITEBYTECODE": "1",
+        }
+        cmd = [sys.executable, "-B", str(week / "bundle42/pf_lead.py")]
+        if guarded_child(cmd, check, env=env):
+            raise RuntimeError("Calibration did not finish: " + source)
+        tmp.replace(table)
+        lane.write(rec, {"binding": core, "tablePin": lane.pin(table)})
+    with table.open(encoding="utf8") as f:
+        cells = list(
+            csv.DictReader((s for s in f if not s.startswith("#")), delimiter="\t")
+        )
+    if len(cells) != 12 or any(
+        int(r["n"]) != shape or int(r["N_REP"]) != 20 for r in cells
+    ):
+        raise ValueError("Incomplete supplied calibration table")
+    return dict(core, state="complete", tablePin=lane.pin(table), cells=cells)
+
+
+def calibration(week, check):
+    qualified(week, "lead")
     dest = week / "cards/TP163-cal"
     results = {}
     for source, shape in (("waves-events", 511), ("support", 1104), ("events", 2379)):
         check()
         who, ids, b, w, pins = old_panels(week, source)
         stats = agreement_stats(who, b, w)
-        agree = stats["writerPearson"]
         if len(set(who)) != shape or len(set(ids)) != len(ids):
             raise ValueError("Calibration source membership differs: " + source)
-        core = {
-            "shape": shape,
-            "agreement": stats,
-            "sourcePins": pins,
-            "bundlePin": BUNDLE_PIN,
-        }
-        if stats["writers"] < 100 or agree is None or agree <= 0:
-            results[source] = dict(core, state="correction unavailable")
-            continue
-        table = dest / (source + ".tsv")
-        rec = dest / (source + ".json")
-        if rec.exists():
-            prior = lane.read(rec)
-            require_pin(table, prior["tablePin"])
-            if prior["binding"] != core:
-                raise ValueError("Saved calibration refers to another panel")
-        else:
-            tmp = table.with_suffix(".partial")
-            # Invoke the supplied script unchanged with its own 12 cells and 20 worlds per cell.
-            env = {
-                **os.environ,
-                "PF_SHAPES": str(shape),
-                "PF_REL": repr(agree),
-                "PF_PROCS": "1",
-                "PF_OUT": str(tmp),
-                "PYTHONDONTWRITEBYTECODE": "1",
-            }
-            cmd = [sys.executable, "-B", str(week / "bundle42/pf_lead.py")]
-            if guarded_child(cmd, check, env=env):
-                raise RuntimeError("Calibration did not finish: " + source)
-            tmp.replace(table)
-            lane.write(rec, {"binding": core, "tablePin": lane.pin(table)})
-        with table.open(encoding="utf8") as f:
-            cells = list(
-                csv.DictReader((s for s in f if not s.startswith("#")), delimiter="\t")
-            )
-        if len(cells) != 12 or any(
-            int(r["n"]) != shape or int(r["N_REP"]) != 20 for r in cells
-        ):
-            raise ValueError("Incomplete supplied calibration table")
-        results[source] = dict(
-            core, state="complete", tablePin=lane.pin(table), cells=cells
-        )
+        results[source] = calibrate_shape(week, dest, source, shape, stats, pins, check)
     return {
         "sources": results,
         "operatorPin": lane.pin(week / "bundle42/ops/op_lead.py"),
@@ -275,9 +276,32 @@ def calibration(week, check):
 def work(week, name, check):
     if name == "TP162-gate":
         return gate(week, check)
+    if name in ("TP162-fit-5000", "TP162-fit-20000"):
+        from w39_week42_votes import measure
+
+        return measure(week, name, check)
     if name == "TP163-cal":
         return calibration(week, check)
-    if name.startswith("TP161-"):
+    if name == "TP163-TP95":
+        from w39_week42_event_plain import measure
+
+        return measure(week, check)
+    if name in ("TP160-cal-stories", "TP160-cal-coso", "TP160-cal-negotiation"):
+        from w39_week42_lead import new_calibration
+
+        return new_calibration(week, name, check)
+    if name in (
+        "TP160-events",
+        "TP160-stories",
+        "TP160-coso",
+        "TP160-negotiation",
+        "TP160-support",
+        "TP160-waves",
+    ):
+        from w39_week42_lead import measure
+
+        return measure(week, name, check)
+    if name.startswith(("TP161-", "TP172-TP161-")) or name == "TP168-TP161-writer":
         from w39_week42_blocks import measure
 
         return measure(week, name, check)

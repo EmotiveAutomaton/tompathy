@@ -1,0 +1,320 @@
+{
+  "unit": "TP162-fit-5000",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+  "sourceReceiptPin": "189b2cf1fb5246f1f78794bb16c9a76294592b4b20b8bd30e40ce5312ff5bfa9",
+  "aggregate": {
+    "battles": 5000,
+    "layout": "Count words, ATX headings, list items and bold spans from answer turns only. Flag explicit first-person inability or refusal to provide assistance at the beginning of a turn. Warmth missed its pilot threshold.",
+    "learnPrompts": 2281,
+    "pairedMarks": 4371,
+    "people": null,
+    "pins": {
+      "gate": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+      "operator": "7f16c194767f07b6ba77663355316467f3a4e3677aab8ecdc5dbb129e030cc06",
+      "prefix": "202c2884b632d720c08969d695e971272a625599407fd92ae72a80538f1fe801",
+      "source": "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188"
+    },
+    "promptMissing": 86,
+    "rules": "Prevalence and the nearest simulation margin use voted battles with two observed marks and complete covariates. The .075 midpoint takes the larger margin. The description in the learning subset uses its own prevalence. A majority mark is fitted as its absence; both the fitted direction and the equivalent verdict for a finished answer are recorded. Clustering is by battle because voter identifiers are unavailable.",
+    "tables": {
+      "all": {
+        "asCoded": {
+          "beta": -1.2180857976633244,
+          "beta_hi": -1.0664548142528008,
+          "beta_lo": -1.3873001920780061,
+          "m": 0.374,
+          "matched_hi": 0.3473684210526316,
+          "matched_lo": 0.17579750346740639,
+          "n_differ": 1009,
+          "n_matched": 108,
+          "shuffles_met": 0,
+          "shuffles_n": 200,
+          "verdict": "missed",
+          "why": "rule"
+        },
+        "codedField": "unfinished",
+        "eligible": 3006,
+        "eligibleTiesExcluded": 1536,
+        "finishedShare": 0.6309048569527611,
+        "finishedWinsMore": {
+          "beta": -1.2180857976633244,
+          "beta_hi": -1.0664548142528008,
+          "beta_lo": -1.3873001920780061,
+          "m": 0.374,
+          "matched_hi": 0.3473684210526316,
+          "matched_lo": 0.17579750346740639,
+          "n_differ": 1009,
+          "n_matched": 108,
+          "shuffles_met": 0,
+          "shuffles_n": 200,
+          "verdict": "met",
+          "why": "rule"
+        },
+        "margin": 0.374,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "K": 1,
+            "Q": 5,
+            "band": 0.1,
+            "m": 0.374,
+            "n": 5000,
+            "n_cluster": 5000,
+            "n_shuffle": 200,
+            "n_tie": 1536,
+            "n_vote": 3464
+          },
+          "covariates": {
+            "atx_headings": {
+              "coef": 0.023469075745768415,
+              "se": 0.02844997638800179
+            },
+            "bold_spans": {
+              "coef": 0.039173297624849425,
+              "se": 0.013017250755553692
+            },
+            "explicit_refusal": {
+              "coef": -1.571093397753449,
+              "se": 0.3852601885230333
+            },
+            "intercept": {
+              "coef": 0.026392871286703357,
+              "se": 0.03509907660387581
+            },
+            "list_items": {
+              "coef": 0.008573761919818491,
+              "se": 0.005524185275376177
+            },
+            "log_words": {
+              "coef": 0.4030463223843859,
+              "se": 0.04050839131109725
+            },
+            "n_used": 3451
+          },
+          "joint": null,
+          "marks": {
+            "unfinished": {
+              "beta": -1.2180857976633244,
+              "beta_hi": -1.0664548142528008,
+              "beta_hi_sandwich": -1.0657822875008012,
+              "beta_lo": -1.3873001920780061,
+              "beta_lo_sandwich": -1.3703893078258476,
+              "beta_se_sandwich": 0.07770729980883484,
+              "gain": 0.049708314091446756,
+              "gain_hi": 0.06084963194511993,
+              "gain_lo": 0.03861421260285618,
+              "matched": 0.25925925925925924,
+              "matched_hi": 0.3473684210526316,
+              "matched_lo": 0.17579750346740639,
+              "n_differ": 1009,
+              "n_matched": 108,
+              "n_used": 3006,
+              "odds": 0.2957958384315316,
+              "odds_hi": 0.34422670439950603,
+              "odds_lo": 0.24974866868007153,
+              "wins_more_share": 0.2348860257680872
+            }
+          },
+          "shuffles": {
+            "unfinished": {
+              "wins_less": {
+                "met": 0,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 0,
+                "n": 200
+              }
+            }
+          }
+        },
+        "role": "primary"
+      },
+      "wants_to_learn": {
+        "asCoded": {
+          "beta": -1.131464568408998,
+          "beta_hi": -0.9085838798498364,
+          "beta_lo": -1.377864691381947,
+          "m": 0.374,
+          "matched_hi": 0.35418346774193543,
+          "matched_lo": 0.1395187338501292,
+          "n_differ": 445,
+          "n_matched": 62,
+          "shuffles_met": 2,
+          "shuffles_n": 200,
+          "verdict": "missed",
+          "why": "rule"
+        },
+        "codedField": "unfinished",
+        "eligible": 1344,
+        "eligibleTiesExcluded": 696,
+        "finishedShare": 0.6655505952380952,
+        "finishedWinsMore": {
+          "beta": -1.131464568408998,
+          "beta_hi": -0.9085838798498364,
+          "beta_lo": -1.377864691381947,
+          "m": 0.374,
+          "matched_hi": 0.35418346774193543,
+          "matched_lo": 0.1395187338501292,
+          "n_differ": 445,
+          "n_matched": 62,
+          "shuffles_met": 4,
+          "shuffles_n": 200,
+          "verdict": "met",
+          "why": "rule"
+        },
+        "margin": 0.374,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "K": 1,
+            "Q": 5,
+            "band": 0.1,
+            "m": 0.374,
+            "n": 2281,
+            "n_cluster": 2281,
+            "n_shuffle": 200,
+            "n_tie": 696,
+            "n_vote": 1585
+          },
+          "covariates": {
+            "atx_headings": {
+              "coef": 0.09644109238225294,
+              "se": 0.051118567634099124
+            },
+            "bold_spans": {
+              "coef": 0.028361662762362346,
+              "se": 0.016302685763488867
+            },
+            "explicit_refusal": {
+              "coef": -1.824370440196281,
+              "se": 1.0353881615353109
+            },
+            "intercept": {
+              "coef": 0.11419030986672199,
+              "se": 0.052393292338052844
+            },
+            "list_items": {
+              "coef": 0.01307160883712224,
+              "se": 0.009408634951135855
+            },
+            "log_words": {
+              "coef": 0.5721798442056506,
+              "se": 0.08529012156377228
+            },
+            "n_used": 1585
+          },
+          "joint": null,
+          "marks": {
+            "unfinished": {
+              "beta": -1.131464568408998,
+              "beta_hi": -0.9085838798498364,
+              "beta_hi_sandwich": -0.9016575157492723,
+              "beta_lo": -1.377864691381947,
+              "beta_lo_sandwich": -1.3612716210687235,
+              "beta_se_sandwich": 0.11725064983832642,
+              "gain": 0.04221425428075397,
+              "gain_hi": 0.05679446646830062,
+              "gain_lo": 0.026010296184746155,
+              "matched": 0.24193548387096775,
+              "matched_hi": 0.35418346774193543,
+              "matched_lo": 0.1395187338501292,
+              "n_differ": 445,
+              "n_matched": 62,
+              "n_used": 1344,
+              "odds": 0.32256049839757917,
+              "odds_hi": 0.4030946504990974,
+              "odds_lo": 0.25211632486227176,
+              "wins_more_share": 0.26292134831460673
+            }
+          },
+          "shuffles": {
+            "unfinished": {
+              "wins_less": {
+                "met": 4,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 2,
+                "n": 200
+              }
+            }
+          }
+        },
+        "role": "descriptive"
+      }
+    },
+    "unit": "TP162-fit-5000",
+    "votes": 3464
+  },
+  "sheet": {
+    "question": "Do voters prefer the answer reader B marks as finished?",
+    "prediction": "Fit the qualified finished mark on the registered blinded prefix. Hold length, headings, list items, bold spans and explicit refusal. As most answers were marked finished, fit unfinished and reverse the sign to report the finished direction.",
+    "source": "Open Arena human-preference corpus. Blinded order, original prompt and both answers were joined to the original vote on Spark.",
+    "size": "5,000 battles. 3,464 decisive votes, 1,536 ties, 4,371 pairs with both answer marks. 3,006 complete voted battles entered the main fit. Voter identities are unavailable.",
+    "columns": [
+      "Panel",
+      "Voted with both codes",
+      "Sides marked finished",
+      "Differing marks",
+      "Length-matched",
+      "Finished win share",
+      "Lower 95%",
+      "Upper 95%",
+      "Finished log odds",
+      "Lower 95%",
+      "Upper 95%",
+      "Margin",
+      "Shuffles passing / 200"
+    ],
+    "rows": [
+      [
+        "all",
+        3006,
+        0.6309048569527611,
+        1009,
+        108,
+        0.7407407407407407,
+        0.6526315789473685,
+        0.8242024965325936,
+        1.2180857976633244,
+        1.0664548142528008,
+        1.3873001920780061,
+        0.374,
+        0
+      ],
+      [
+        "wants_to_learn",
+        1344,
+        0.6655505952380952,
+        445,
+        62,
+        0.7580645161290323,
+        0.6458165322580646,
+        0.8604812661498709,
+        1.131464568408998,
+        0.9085838798498364,
+        1.377864691381947,
+        0.374,
+        4
+      ]
+    ],
+    "verdict": "met",
+    "headline": "In 108 length-matched battles where the marks differed, the side B marked finished won 80 (74.074%, 95% interval 65.263% to 82.420%). The adjusted log odds in the finished direction were 1.21809 [1.06645, 1.38730], above the registered 0.374 margin. Adding the mark improved held-out log loss by 0.04971 nats per battle [0.03861, 0.06085]. 0/200 within-battle shuffles met the rule.",
+    "limit": "The two prefixes overlap. Intervals use 2,000 battle resamples; repeat voters cannot be linked. The learning-prompt panel is descriptive. This is an association on one site. The warmth item did not qualify as a covariate. The flattery claim remains untested.",
+    "prior": "Round 41 supplied this conditional vote operator and its simulation margins. Both registered prefixes use the same B reader and qualified question.",
+    "files": [
+      "scripts/w39_week42_votes.py",
+      "docs/exchange/r48/R42-TP162-gate.md",
+      "docs/exchange/r48/R42-Q84.md",
+      "docs/exchange/r42/block-07/tables/TP162-fit-5000-covariates.csv",
+      "docs/exchange/r42/block-07/tables/TP162-fit-5000-shuffles.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-07/tables/TP162-fit-5000-covariates.csv": "8934a1dc7332b4f378de5ff114c101ee3d4f7cc088587c4038609cdb6597f4a7",
+    "docs/exchange/r42/block-07/tables/TP162-fit-5000-shuffles.csv": "9ee4dd19e949e953ccb2f6b82a8e398432ed8c6af11916e8568ae04f13f01748"
+  }
+}

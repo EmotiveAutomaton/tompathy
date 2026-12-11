@@ -1,5 +1,67 @@
 # Round 42 · December 10–18
 
+**Thursday, December 10, 17:15 Pacific wake. Both GPUs and both CPU lanes are running in Gear 2.** Spark’s GPU resumed Q80 within a second of finishing Q84 at 17:12:53. The workstation GPU waited from 13:29 to 17:26 (3 h 57 min), its CPU from 16:18 to 17:26 (1 h 7 min), and Spark’s CPU from 13:24 to 17:25 (4 h 2 min). Each had buildable work during the gap. Spark’s CPU waited another 5 min 18 s between filing the vote fits and starting the next comparison. Next scheduled check is 23:15 Pacific. [All units and jobs](r42/UNIT_STATE.md) · [Checkpoint and result hashes](r42/block-08/checkpoint-1715.json)
+
+### Did people prefer the answer marked finished?
+
+**Yes, in this Arena sample.** In the full 20,000-battle panel, 437 contests had a decisive vote, nearly equal answer lengths and exactly one answer marked finished by reader B. Voters chose that answer **332 times (76.0%, 95% interval 72.1–80.1%)**. Across all 11,966 eligible voted battles, the estimated advantage after accounting for length, headings, lists, bold text and refusals was **1.257 log odds** (1.186–1.334), above the registered .187 margin. Adding the mark improved held-out log loss by .0515 nats per battle (.0461–.0569). None of 200 within-battle shuffles passed. [Full report and control tables](r48/R42-TP162-fit-20000.md)
+
+The 5,000-battle prefix also met its rule. Voters chose the finished answer in **80 of 108** matched contests (74.1%, 65.3–82.4%). Its adjusted log odds were 1.218 (1.066–1.387) against a .374 margin, with 0/200 shuffles passing. Those 5,000 battles are included in the larger sample. Voter identities are unavailable, so the intervals resample battles and a split by voter cannot be run. Answer quality or other differences could account for some of the preference. Only the finished mark qualified. Flattery remains untested, and reader W’s independent check awaits a workstation copy of the Arena source. [Prefix report](r48/R42-TP162-fit-5000.md) · [Reader agreement gate](r48/R42-TP162-gate.md)
+
+### Do topics and need tags predict more than length and pleasantness?
+
+The first two of five primary sources both returned **undecided**. Each corrected interval includes zero and the calibrated difference the study was designed to distinguish. The three outstanding sources are negotiation, forum replies and talk pages.
+
+| Source | Writers and records | Mean lead (95% writer interval) | Lead after correcting for reader agreement (95% interval) | Ordinary / corrected calibration margin | Corrected shuffles passing |
+| --- | --- | --- | --- | --- | --- |
+| [Hippocorpus recalled stories](r48/R42-TP160-stories.md) | 2,589 writers, 2,629 stories | .03833 (−.01571 to .07742) | .03822 (−.01606 to .07736) | .06852 / .06561 | 0/200 |
+| [CoSoWELL narratives](r48/R42-TP160-coso.md) | 1,506 writers, 8,832 narratives. Each of three ratings covered 1,259–1,261 writers. | .03197 (−.01565 to .06894) | .03102 (−.01677 to .06821) | .05975 / .05596 | 0/200 |
+| [Crowd-enVENT recalled events](r48/R42-TP160-events.md), additional historical comparison | 2,379 writers, 6,600 events, 27 outcomes | .02267 (.00874 to .03628) | .01554 (.00132 to .02937) | .06359 / .05464 | 0/200 |
+
+The historical event comparison returned **kept** under its positive-interval rule. Even its upper bound was below the calibrated .05464 difference. Allowing curvature and an interaction in the plain features gave .01335 (−.00088 to .02774). The event result is outside the five-source count. On CoSoWELL the separate length-only replay was **void** because 44/200 shuffles passed. Its registered comparison with length and pleasantness had 0/200. All three sheets include the earlier forecasts, individual outcomes and replay controls. Reported story figures use only recalled stories under R48. [Five-source design](../../TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-09.md) · [Event source calibration](r48/R42-TP163-cal.md)
+
+Each new source calibration used 300 paired writers and 240 simulated worlds. The readers’ writer-level pleasantness correlations were .97289 for stories (312/312 paired texts) and .96440 for CoSoWELL (1,745/1,754). Neither calibration produced a false “kept” result in any of its four null conditions. The correction assumes independent reader errors. [Story calibration](r48/R42-TP160-cal-stories.md) · [CoSoWELL calibration](r48/R42-TP160-cal-coso.md)
+
+### What is running
+
+| Lane | Last verified work and queue |
+| --- | --- |
+| Spark GPU | Q84 completed at 17:12:53 with 36,129/40,000 usable answer marks and 19,663/20,000 usable prompt marks. Q80 resumed with all 8,145 original readings intact and reached 8,541/58,960 (8,434 valid) at 17:21. Q81 follows the first partition. [Q84 coverage](r48/R42-Q84.md) |
+| Workstation GPU | G51 finished at 13:29:26 with all 11,919 negotiation turns usable, covering 2,060 dialogue roles. G52 started at 17:26 on 26,282 forum replies. G53, G56, G54, G55, G57 and G58 follow in registered order. [G51 coverage](r48/R42-G51.md) · [Block 07](r42/block-07/armed.json) |
+| Workstation CPU | At 17:26 the negotiation calibration started on a 300-role agreement sample with 1,673 observed turns. Its comparison, the TP95 control, the TP161 writer-halves check and four optional TP161 settings are armed in order. [Queue](r42/block-07/workstation_cpu.json) |
+| Spark CPU | Block 07 filed both vote fits. Block 08 started the historical need-support comparison at 17:31, with Worry Waves next. The earlier calibration supplies both margins. For Waves the engine reproduces the original forecasts on the parent roster of 1,152 and compares only the 511 writers with observed event pleasantness. The earlier full-roster estimate cannot provide a paired difference on these 511. [Queue](r42/block-08/spark_cpu.json) |
+
+Under T1 the final 6,958 G51 rows and 400 more Q80 rows were verified at destination. These contained opaque IDs and the eight ratings. The independent local Arena expansion and the staged PRISM rater source were both absent at inspection. The next check will also verify the historical comparisons against their original calibration receipts. [Source and unit inventory](r42/UNIT_STATE.md)
+
+**Thursday, December 10, 11:15 Pacific wake. Both GPUs and both CPU lanes are running.** The workstation CPU exhausted its previous queue at 08:02:48 and restarted at 11:31:52. Spark’s CPU exhausted its queue at 09:58:13 and restarted at 11:31:48. Both had work available during those gaps, totaling 3 h 29 min and 1 h 34 min respectively. Spark’s GPU spent 30 seconds switching to the priority vote study. The workstation GPU moved directly between its three reader passes. [All units and jobs](r42/UNIT_STATE.md) · [Lane record](r42/block-06/checkpoint-1115.json)
+
+### What the event readings added
+
+Across **2,379 writers and 6,600 recalled events**, adding the 17 mapped need tags to assigned feeling and ten emotional channels increased held-out rank correlation by **.02845** on average across 27 ratings (95% whole-writer interval **.02301–.03370**). This cleared the registered .010 margin and the rotated-head band of .00351–.01717. Eleven individual ratings exceeded their own bands. None of 200 shuffled controls passed. This met result went against the prediction recorded before the study. It supports retaining the tags in the event display. The tags and channels share an encoder, and the study does not establish the meaning of any individual tag. [All 27 ratings](r48/R42-TP161-writer.md) · [459 signed weights](r42/block-04/tables/TP161-writer-signed-weights.csv)
+
+| Descriptive comparison on the same events | Mean gain (95% interval) | Rotation band | Shuffled passes |
+| --- | --- | --- | --- |
+| Each event as a row, with writers kept together | .02908 (.02578–.03211) | .01031–.01986 | 0/200. [Report](r48/R42-TP161-text.md) |
+| Also accounting for length and pleasantness | .02673 (.02134–.03181) | .00219–.01608 | 0/200. [Report](r48/R42-TP161-plain.md) |
+| Adding the unmapped romance and independence tags | .00396 (.00197–.00584) | None registered for this step | 2/200. [Report](r48/R42-TP161-apart.md) |
+
+All five supplied replay tables matched exactly. The three historical source calibrations ran 720 simulated worlds. Their corrected margins were .12943 for Worry Waves (511 writers), .05762 for need-support (1,104), and .05464 for recalled events (2,379). One null condition returned one false “kept” call in 20 trials. The other eleven returned zero. The stop threshold was three in any one condition. Both readers could still share an error. [Replay](r48/R42-TP167-replay.md) · [Agreements, margins and all null controls](r48/R42-TP163-cal.md)
+
+### Reader and CPU queues
+
+| Lane | At this wake |
+| --- | --- |
+| Spark GPU · block 05 | Q79 finished with 8,439 valid readings from 8,536 texts across five samples. Q80 saved all 8,145 completed readings before releasing the GPU at 11:17:30. Q84 started at 11:18 on the sole qualified question, whether an answer is finished. Q80 resumes from its saved prefix afterward. The pilot has yet to establish whether a finished answer wins more votes. [Q79](r48/R42-Q79.md) · [Block 05](r42/block-05/armed.json) |
+| Workstation GPU · block 02 | G49 finished with 2,763 valid readings from 2,779 stories. G50 finished with 8,766 from 8,832 CoSoWELL narratives. G51 began at 09:41, with 4,961 of 11,919 negotiation turns saved at 11:16. Its observed pace put completion near 13:30. G52’s 26,282 forum replies and both talk-page ID lists are verified for the subsequent passes. [G49](r48/R42-G49.md) · [G50](r48/R42-G50.md) |
+| Spark CPU · block 06 | Recalled-story calibration is running. CoSoWELL calibration and both predictive comparisons follow in the same queue. [Block 06](r42/block-06/armed.json) |
+| Workstation CPU · block 06 | The recalled-event comparison is running against word count and pleasantness. The original event plain-feature comparison and the independent writer-halves analysis are prepared for later admission. [Block 06](r42/block-06/armed.json) |
+
+The completed Q79, G49 and G50 answer tables were delivered under T1, along with the first 4,961 G51 and 8,141 Q80 rows. Four further Q80 answers are saved on Spark for its next export. T3 supplied the 6,000- and 190,368-message talk-page lists and the CoSoWELL agreement roster. G59 still needs an independently staged workstation Arena expansion. The data collection team’s PRISM staging marker was absent at this wake. [Dependencies and owners](r42/UNIT_STATE.md)
+
+The complete Q79 and G50 runs averaged about 2,937 and 2,916 texts per wall-clock hour. At continuous admission, the workstation’s first passes project to early Saturday, December 12, and its listed second pass to late Monday, December 14. Spark’s corresponding estimates are late Sunday morning and Monday afternoon, including a provisional 9–10 hours for Q84. These estimates exclude gaps between blocks, a future G59, a new PRISM stage and open-ended fillers. The next scheduled check is **Thursday at 17:15 Pacific**.
+
+## First return · Thursday morning
+
 **Thursday, December 10, 06:10 Pacific. All four lanes are active. Spark is reading Q79 and replaying the controls. The workstation is reading G49 and running the corrected three-source calibration.**
 
 Only **finished** qualified for the Arena vote comparison. On the 465 answer sides both readers scored, κ was .6771. Readers B and W gave 344 and 375 positive answers. Compliments were too rare (10 and 19 positive answers). Agreement with the asker missed both thresholds. The flattery analysis closes here. The result opens a test of whether a finished answer wins the vote; that test has no result yet. [Every unit and job](r42/UNIT_STATE.md) · [Field-by-field gate](r48/R42-TP162-gate.md)
@@ -64,4 +126,4 @@ Before the Round 42 arm, each lane spent about 16 minutes in registration and in
 
 **Next GPU handoff.** Spark verified the 20,000 blinded Arena battles for Q84, including both the original 300 and the first 5,000. The expanded order has SHA-256 `4bc7b8f484efcea6b61c4a2f68314b48facb09d293f1d9bba94c6be354fa26b5`. At the next wake Q84 takes priority, with the current appraisal pass parked at a durable row boundary and resumed afterward. The expansion uses the same single qualified answer question throughout; the original six-question pilot stays separately bound. **G59 is blocked on the curator’s local source.** The existing delivery receipt names a Spark stage. The workstation received only the original 300 blinded battles. Arena text is outside T4, so the workstation proceeds with its registered appraisals. Receiver code is ready for an independently staged local release.
 
-The six-hour scheduler retains a single check, next at **11:15 Pacific on Thursday, December 10**. This wake was delivered; the next is scheduled. The PRISM rater study is waiting on the data collection thread’s staged source marker. All other dependencies and choices are in the inventory. [Unit and job inventory](r42/UNIT_STATE.md)
+At the close of the first return, the next six-hour check was scheduled for **11:15 Pacific on Thursday, December 10**. The PRISM rater study was waiting on the data collection thread’s staged source marker. [Unit and job inventory](r42/UNIT_STATE.md)

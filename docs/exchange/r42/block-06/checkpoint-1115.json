@@ -1,0 +1,162 @@
+{
+  "wakePacific": "2026-12-10T11:15:43-08:00",
+  "nextScheduledPacific": "2026-12-10T17:15:00-08:00",
+  "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "arms": {
+    "block-05": "8beb34a93c79cae6cfdab9d8f44b9f3a7a3cfbb7fd452d58a761bb3859ed9f8a",
+    "block-06": "43fe5a3e62defbd7820b0f99ad8642750f60f0a7ae0ffa5796873f7408d1edb2"
+  },
+  "queues": {
+    "block-05": {
+      "spark_gpu": "4cf3f3e8e657014a17af202b1421f0d32066104c97b2c59a7ac71be410724c95"
+    },
+    "block-06": {
+      "spark_cpu": "0a7a9bcd58364304a16197f9743aa7951bc0f7a98fec996dfa8afa85e2f6faa8",
+      "workstation_cpu": "66f7554ead12dc649f80d34847315bd3f05d158d3e4860463f1812d60443424a"
+    }
+  },
+  "sourceBoundResults": {
+    "TP163-cal": {
+      "aggregate": "docs/exchange/r42/block-04/results/TP163-cal.json",
+      "aggregateSHA256": "4dfcd626b62776d1e7c4367126ccc4a8dbd20f998084e4855ca56308bdf02054",
+      "sourceReceiptPin": "806ea8da8754a0d19c27658dc791951289069d473f7fe249e9e2ed9f90701df5"
+    },
+    "TP161-writer": {
+      "aggregate": "docs/exchange/r42/block-04/results/TP161-writer.json",
+      "aggregateSHA256": "732510886fec93c77f90dc33b5defdf840de5dd43cf7c972e0445af446d0eca0",
+      "sourceReceiptPin": "2f5b714a5b97973035165b8460a8801d12a097b055624a4867877f71f82cee89"
+    },
+    "TP161-text": {
+      "aggregate": "docs/exchange/r42/block-04/results/TP161-text.json",
+      "aggregateSHA256": "2ca71781f2e3c0c5c4c8fccde179bacf2097a507f9e1f535013e43da272cd214",
+      "sourceReceiptPin": "e262d404887f06f5788c49ea3e4ac20171fdbb27e7325ec448ef8c3552f976f8"
+    },
+    "TP161-apart": {
+      "aggregate": "docs/exchange/r42/block-04/results/TP161-apart.json",
+      "aggregateSHA256": "9efa1ae25d224d495ea35b6ae2b300f0afb7c1e1cab12561b4ef1b6ab634fc63",
+      "sourceReceiptPin": "0143eabd1f75ced2652adc6e740e013525dd21659c71c3a3e8755eeef7360284"
+    },
+    "TP161-plain": {
+      "aggregate": "docs/exchange/r42/block-04/results/TP161-plain.json",
+      "aggregateSHA256": "939ddbc8c21347cbd925c2322049bf3b82e3c4511b623285cab0d88ea9821245",
+      "sourceReceiptPin": "0f0294057d47b308b37a410fdc1633ac148922b2b4983ce14e83c950eeda20dc"
+    },
+    "G49": {
+      "aggregate": "docs/exchange/r42/block-02/results/G49.json",
+      "aggregateSHA256": "9904db1508e1cae3551253087873b0b00d02c646b6471e0e73b82d3798e87362",
+      "sourceReceiptPin": "51253cfa1b883a50c36b7dd0b35ae2cfbe7b5936593d33d9527cfa76b446423a"
+    },
+    "G50": {
+      "aggregate": "docs/exchange/r42/block-02/results/G50.json",
+      "aggregateSHA256": "4caac50330ee6a5322145f24f1a31af557a9d07a91345898c4c6dbe7c8a930c4",
+      "sourceReceiptPin": "c6d6874c34b8c9c1ca741bbfcebcf4ad26de3d8e7e6619aeba20f7f73f6c82c0"
+    },
+    "Q79": {
+      "aggregate": "docs/exchange/r42/block-02/results/Q79.json",
+      "aggregateSHA256": "bf4e2adc230575b658ec2bf585886c049f84295df31a79330cef741baadb953e",
+      "sourceReceiptPin": "d34f902e26ef56f1ac87cec366fc3fea53fddca9d508f8df85e6b91577a61d40"
+    },
+    "TP167-replay": {
+      "aggregate": "docs/exchange/r42/block-03/results/TP167-replay.json",
+      "aggregateSHA256": "63e0f1218cb5bc497923f6b9bbad1a21eb1e22127d8041e21edf0044cf52f217",
+      "sourceReceiptPin": "61a9bd4bba5821f8dec97999f3689e0e99cafa5a1a2487d028a7fc2a5ee34b86"
+    }
+  },
+  "replay": {
+    "simulations": 4,
+    "tablesIdentical": 5,
+    "different": 0
+  },
+  "TP161": {
+    "writers": 2379,
+    "events": 6600,
+    "ratings": 27,
+    "signedTagWeights": 459,
+    "aboveOwnRotationBand": 11,
+    "passingPrimaryShuffles": 0,
+    "shuffles": 200
+  },
+  "lanes": {
+    "spark_gpu": {
+      "job": "Q84",
+      "started": "2026-12-10T19:18:00.583627+00:00",
+      "progress": {
+        "at": "2026-12-10T19:18:31.454886+00:00",
+        "residentBytes": 21392869292,
+        "rows": 81,
+        "total": 10000,
+        "valid": 61
+      },
+      "verifiedGPUOwner": true,
+      "parked": {
+        "job": "Q80",
+        "rows": 8145,
+        "valid": 8038,
+        "prefixPin": "9419f52581b4927b89d26e47337d8723cd2c92c2e8560d479300ac0e398f4f06",
+        "ended": "2026-12-10T19:17:30.355940+00:00",
+        "nativeExited": true,
+        "leaseFreeAtExit": true
+      }
+    },
+    "workstation_gpu": {
+      "job": "G51",
+      "started": "2026-12-10T17:41:25.803799+00:00",
+      "progress": {
+        "at": "2026-12-10T19:16:44.010169+00:00",
+        "residentBytes": 5994383931,
+        "rows": 4961,
+        "total": 11919,
+        "valid": 4961
+      },
+      "verifiedGPUOwner": true
+    },
+    "spark_cpu": {
+      "job": "TP160-cal-stories",
+      "queueStarted": "2026-12-10T19:31:48.834638+00:00",
+      "nativeVerified": true,
+      "priorQueueEndedPacific": "09:58:13",
+      "idleBesideBuildableSeconds": 5615
+    },
+    "workstation_cpu": {
+      "job": "TP160-events",
+      "queueStarted": "2026-12-10T19:31:52.436796+00:00",
+      "nativeVerified": true,
+      "countedLeaseVerified": true,
+      "priorQueueEndedPacific": "08:02:48",
+      "idleBesideBuildableSeconds": 12544
+    }
+  },
+  "T1RowsDelivered": {
+    "Q79": 8536,
+    "G49": 2779,
+    "G50": 8832,
+    "G51": 4961,
+    "Q80": 8141
+  },
+  "T3RosterSizes": {
+    "talkSample": 6000,
+    "talkFull": 190368,
+    "cosoAgreementWriters": 300
+  },
+  "sourceDependencies": {
+    "G59": "Independent local Arena expansion absent; original 300 held.",
+    "TP165-source": "No PRISM staging marker at this wake."
+  },
+  "preparedOnly": {
+    "workstationGPU": [
+      "G52",
+      "G53",
+      "G56",
+      "G54",
+      "G55",
+      "G57",
+      "G58"
+    ],
+    "workstationCPU": [
+      "TP163-TP95",
+      "TP168-TP161-writer",
+      "four TP172-TP161 settings"
+    ],
+    "precedence": "Section 6 and any newly available qualifying source or gate take priority at the next wake."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "unit": "Q79",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
+  "sourceReceiptPin": "d34f902e26ef56f1ac87cec366fc3fea53fddca9d508f8df85e6b91577a61d40",
+  "aggregate": {
+    "arms": {
+      "B-features": {
+        "activeSeconds": 10344.212012833916,
+        "protocolPin": "22ef4a8d97c8b5653a361847259ad3162678618b0ccc896c4463c5f001dc423e",
+        "rows": 8536,
+        "rowsPin": "b1345015c949553f680f264700d6474bc4a1d3786cb1c26fcefdf31c1a48a66f",
+        "valid": 8439
+      }
+    },
+    "at": "2026-12-10T16:32:43.726407+00:00",
+    "rows": 8536,
+    "rowsPin": "3bf97ddc2a2705d788fe0f527b226939472090bef7c9277faa5f240df9d476ae",
+    "sourceBinding": "9288513135c8804264f3ae2776f5f4fa66a041fddbc60652122a1f9b2ae29c8f",
+    "nativeExitVerified": true,
+    "checkpointManifests": {
+      "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+      "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+    },
+    "wallSeconds": 10462.119950294495
+  },
+  "sheet": {
+    "question": "How many usable eight-field readings did reader B return?",
+    "prediction": "Read the registered source order and keep every response, including missing values.",
+    "source": "Five agreement samples. The locked local appraisal reader assigned eight ratings from one to five.",
+    "size": "Five independently selected samples of 300 source identities each, from recalled stories, CoSoWELL, negotiations, forum replies and Worry Waves. A negotiation identity is a role. Identities across sources were not linked.",
+    "columns": [
+      "Reader",
+      "Source",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Active seconds",
+      "Wall seconds"
+    ],
+    "rows": [
+      [
+        "B",
+        "Five agreement samples",
+        8536,
+        8439,
+        97,
+        10344.212012833916,
+        10462.119950294495
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Reader B returned all eight fields on 8,439 of 8,536 texts.",
+    "limit": "Coverage alone establishes neither reader agreement nor prediction of a writer’s ratings. The source comparisons use their own eligible rosters.",
+    "prior": "Round 41 TP156 compared these frozen readings with simple text features. The present pass supplies pleasantness and unpleasantness for Round 42.",
+    "files": [
+      "scripts/w39_week42_gpu.py",
+      "scripts/w39_week42_delivery.py"
+    ]
+  }
+}

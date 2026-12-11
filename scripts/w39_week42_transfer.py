@@ -91,7 +91,7 @@ def transfer(job, plan):
             "week42/inputs/appraisals/" + historical,
             ("codes.jsonl", "manifest.json"),
         )
-    for roster in ("people-support", "people-waves"):
+    for roster in ("people-support", "people-waves", "people-agree-coso"):
         names[roster] = (
             "week42/inputs/rosters/" + roster,
             ("roster.jsonl", "manifest.json"),
@@ -207,7 +207,8 @@ def transfer(job, plan):
 
 
 if __name__ == "__main__":
-    plan = lane.read(WEEK / "week42/blocks/01/spark_gpu.json")
+    # Block 02 froze the source selectors used for Q79 and Q80.
+    plan = lane.read(WEEK / "week42/blocks/02/spark_gpu.json")
     for job in sys.argv[1:]:
         if job in ("forum", "talk-sample", "talk-full"):
             print(

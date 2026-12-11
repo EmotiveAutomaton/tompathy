@@ -88,7 +88,20 @@ def start(number, lanes):
         plan["code"].update(
             {k: v for k, v in code.items() if k.startswith("scripts/w39_week42")}
         )
-        files = sorted({path for refs in entries.values() for path in refs})
+        expected = {}
+        dependencies = {}
+        external = set()
+        for name, refs in entries.items():
+            dependencies[name] = [expected[p] for p in refs if p in expected]
+            external.update(p for p in refs if p not in expected)
+            actual = CARRIED.get(name, name)
+            product = (
+                "jobs/" + name + "/done.json"
+                if label.endswith("_gpu")
+                else "cards/" + actual + "/result.json"
+            )
+            expected[product] = name
+        files = sorted(external)
         if host == "spark":
             pins = remote(
                 "import hashlib,json\nfrom pathlib import Path\nw=Path("
@@ -101,9 +114,13 @@ def start(number, lanes):
             pins = {(reg.WEEK / p).as_posix(): shafile(reg.WEEK / p) for p in files}
         for name, refs in entries.items():
             selected = {
-                plan["week"] + "/" + p: pins[plan["week"] + "/" + p] for p in refs
+                plan["week"] + "/" + p: pins[plan["week"] + "/" + p]
+                for p in refs
+                if p in external
             }
-            plan["units"].append(unit(plan, name, refs, selected))
+            entry = unit(plan, name, refs, selected)
+            entry["needs"] = dependencies[name]
+            plan["units"].append(entry)
         queues[label] = plan
         dump(folder / (label + ".json"), plan)
         dump(public / (label + ".json"), plan)

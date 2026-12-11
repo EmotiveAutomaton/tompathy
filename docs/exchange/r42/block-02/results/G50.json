@@ -1,0 +1,61 @@
+{
+  "unit": "G50",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
+  "sourceReceiptPin": "c6d6874c34b8c9c1ca741bbfcebcf4ad26de3d8e7e6619aeba20f7f73f6c82c0",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 10826.912504498265,
+        "protocolPin": "a1b3269aff189f4b69d90df261f2739c31d8f76e513b7c4339ed0af2aa38aecd",
+        "rows": 8832,
+        "rowsPin": "143e2b9576683c54bde79d9cf018d642889008ecf175bdae0b07e13a51e619a1",
+        "valid": 8766
+      }
+    },
+    "at": "2026-12-10T17:41:24.712026+00:00",
+    "rows": 8832,
+    "rowsPin": "dc9b3c2780e604c73c7b68389abb01a7b463323ab70153f27027ea9bedfba669",
+    "sourceBinding": "91a9da426774e57d5fc679e65de4268945859b84e443410a9ad49665e3c5ee84",
+    "nativeExitVerified": true,
+    "checkpointManifests": {
+      "0-8832": "aba2a22f1fd949e6a5e48bbb8a0738283782de9eccff2f2111f460c6a50c1cf1"
+    },
+    "wallSeconds": 10905.521352529526
+  },
+  "sheet": {
+    "question": "How many usable eight-field readings did reader W return?",
+    "prediction": "Read the registered source order and keep every response, including missing values.",
+    "source": "CoSoWELL narratives. The locked local appraisal reader assigned eight ratings from one to five.",
+    "size": "8,832 narratives from the 1,506 writers of the TP117 roster. Each outside rating has its own available-writer count.",
+    "columns": [
+      "Reader",
+      "Source",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Active seconds",
+      "Wall seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        "CoSoWELL narratives",
+        8832,
+        8766,
+        66,
+        10826.912504498265,
+        10905.521352529526
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Reader W returned all eight fields on 8,766 of 8,832 texts.",
+    "limit": "Coverage alone establishes neither reader agreement nor prediction of a writer’s ratings. The source comparisons use their own eligible rosters.",
+    "prior": "Round 41 TP156 compared these frozen readings with simple text features. The present pass supplies pleasantness and unpleasantness for Round 42.",
+    "files": [
+      "scripts/w39_week42_gpu.py",
+      "scripts/w39_week42_delivery.py"
+    ]
+  }
+}

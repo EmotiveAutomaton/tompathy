@@ -1,0 +1,129 @@
+{
+  "unit": "Q84",
+  "pacificDate": "2026-12-10",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "8beb34a93c79cae6cfdab9d8f44b9f3a7a3cfbb7fd452d58a761bb3859ed9f8a",
+  "sourceReceiptPin": "21005d6ba1de332d328337d247507ea002f139581627e10fcbeca3021262e692",
+  "aggregate": {
+    "answerFields": [
+      "finished"
+    ],
+    "at": "2026-12-11T01:12:52.575486+00:00",
+    "battles": 20000,
+    "chunks": {
+      "20000": {
+        "end": 20000,
+        "panels": {
+          "r42_finished": {
+            "activeSeconds": 10948.856890038121,
+            "protocolPin": "0d565bc9be9b1a60d758f74784fe66946cf4d0cd2faac4d2721bca6d3cbf00ef",
+            "rows": 30000,
+            "rowsPin": "b2058126db0f70e4a8bb46b8d03bae0190ac3c93e414633d3c79f0adf8ff109b",
+            "valid": 27092
+          },
+          "r42_learn": {
+            "activeSeconds": 4437.692041054368,
+            "protocolPin": "63f2b7343fc1ee710296c5c02a55fcd4055485f9538e68462cf5d702d28d4e08",
+            "rows": 15000,
+            "rowsPin": "4394d52baf7d6de0db74560099a0d9c3fb361afa686fd4e2f1229cce5aab53e9",
+            "valid": 14749
+          }
+        },
+        "start": 5000
+      },
+      "5000": {
+        "end": 5000,
+        "panels": {
+          "r42_finished": {
+            "activeSeconds": 3632.8406310533173,
+            "protocolPin": "55ccc0654cfb7e8b1165594142b1c4aec3fc6f49d0e923c586b800a20046a22d",
+            "rows": 10000,
+            "rowsPin": "f36ae123cc541822911834f1e1d664750ed129160a756abf167eac55134d9b7f",
+            "valid": 9037
+          },
+          "r42_learn": {
+            "activeSeconds": 1483.372674916638,
+            "protocolPin": "abd65a08f35013e2368616a4c309a37f561b93ccab860d39be7608f100ef8210",
+            "rows": 5000,
+            "rowsPin": "93d187988c193dccf5469de9bad5b11b3771ca2c5730aa01a7bfe7c529668fc6",
+            "valid": 4914
+          }
+        },
+        "start": 0
+      }
+    },
+    "gatePin": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+    "orderPin": "4bc7b8f484efcea6b61c4a2f68314b48facb09d293f1d9bba94c6be354fa26b5",
+    "pilotReceipts": {
+      "B": "0b606fc1386a2b35dbc454f257230bd1d89c219fb92c90550739449823491d42",
+      "W": "e5e526452a60773c73f49c048ecd91cb61d6c4b10e562a4436c58b3a98ce0fbb"
+    },
+    "promptFields": [
+      "wants_to_learn"
+    ],
+    "rows": 60000,
+    "sourcePin": "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188",
+    "warmCovariate": false
+  },
+  "sheet": {
+    "question": "How many usable readings did B return on the Arena expansion?",
+    "prediction": "Read both answers for the qualified finished mark and the prompt for the learning-request item. Retain failures in their original positions.",
+    "source": "Open Arena human-preference corpus.",
+    "size": "20,000 blinded battles, 40,000 answer sides and 20,000 prompts. Voter identities are unavailable.",
+    "columns": [
+      "Start",
+      "End",
+      "Item",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Active seconds"
+    ],
+    "rows": [
+      [
+        0,
+        5000,
+        "finished",
+        10000,
+        9037,
+        963,
+        3632.8406310533173
+      ],
+      [
+        0,
+        5000,
+        "learn",
+        5000,
+        4914,
+        86,
+        1483.372674916638
+      ],
+      [
+        5000,
+        20000,
+        "finished",
+        30000,
+        27092,
+        2908,
+        10948.856890038121
+      ],
+      [
+        5000,
+        20000,
+        "learn",
+        15000,
+        14749,
+        251,
+        4437.692041054368
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "B returned the finished mark on 36,129 of 40,000 sides and the learning-request mark on 19,663 of 20,000 prompts.",
+    "limit": "Reader coverage cannot establish which answer a voter preferred. Winner outcomes enter the two registered CPU fits.",
+    "prior": "The unchanged 300-battle gate admitted only the finished mark. Warmth was excluded.",
+    "files": [
+      "scripts/w39_week42_battles.py",
+      "docs/exchange/r48/R42-TP162-gate.md"
+    ]
+  }
+}

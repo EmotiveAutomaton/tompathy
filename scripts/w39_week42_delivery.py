@@ -101,7 +101,43 @@ def appraisal_slice(week, job, start, stop, check):
 
 
 def codes(week, job, check):
-    if job in ("people-support", "people-waves"):
+    if job == "people-agree-coso":
+        import gzip
+
+        from w39_leg40_gpu import hash_ids
+        from w39_rosters import staged
+        from w39_source import COSO
+        from w39_week42_rosters import sample
+
+        root = week / "week42/rosters"
+        marker = lane.read(root / "agree-coso.json")
+        path = root / "agree-coso.jsonl.gz"
+        require_pin(path, marker["sha256"])
+        with gzip.open(path, "rt", encoding="utf8") as stream:
+            ids = [r["id"] for r in map(json.loads, stream)]
+        candidates = [r for r in staged(week, COSO) if r["kind"] != "cookie"]
+        members = sample(candidates, "coso")
+        rows = [{"id": r["id"], "writer": r["writer"]} for r in members]
+        if (
+            [r["id"] for r in rows] != ids
+            or len(set(ids)) != len(ids)
+            or hash_ids(ids) != marker["orderPin"]
+            or len({r["writer"] for r in rows}) != 300
+            or any(
+                not re.fullmatch("[0-9a-f]{64}", v) for r in rows for v in r.values()
+            )
+        ):
+            raise ValueError("CoSoWELL writer roster differs from Q79")
+        encoded = b"".join(document(row) for row in rows)
+        dest = week / "week42/inputs/rosters" / job
+        meta = {
+            "scope": "T3",
+            "rows": len(ids),
+            "orderPin": marker["orderPin"],
+            "sha256": hashlib.sha256(encoded).hexdigest(),
+        }
+        files = {dest / "roster.jsonl": encoded, dest / "manifest.json": document(meta)}
+    elif job in ("people-support", "people-waves"):
         from w39_leg40_gpu import hash_ids
         from w39_rosters import staged
         from w39_source import SUPPORT, WAVES
