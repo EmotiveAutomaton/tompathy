@@ -315,6 +315,22 @@ def test_signed_appraisal_uses_the_original_field_order():
     assert signed(ratings)[0] == 3 and np.isnan(signed(ratings)[1])
 
 
+def test_event_halves_keep_repeated_writers_and_are_order_independent():
+    import hashlib
+
+    from w39_week42_event_plain import half_mask
+
+    people = np.array(["c", "a", "c", "e", "b", "a", "d"])
+    independent = sorted(set(people), key=lambda k: hashlib.sha256(("R42:half:" + k).encode()).hexdigest())
+    expected = np.array([p in independent[:2] for p in people])
+    np.testing.assert_array_equal(half_mask(people, 0), expected)
+    np.testing.assert_array_equal(half_mask(people, 1), ~expected)
+    np.testing.assert_array_equal(half_mask(people[::-1], 0)[::-1], expected)
+    assert half_mask(people, None).all()
+    with pytest.raises(ValueError, match="half"):
+        half_mask(people, 2)
+
+
 def test_plain_adjustment_preserves_group_signal_and_has_an_independent_build():
     from sklearn.linear_model import LinearRegression
     from w39_week42_contrasts import adjust, folds

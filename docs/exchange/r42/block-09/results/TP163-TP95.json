@@ -1,0 +1,771 @@
+{
+  "unit": "TP163-TP95",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "86693c7000b0f86eb56e83fb862859d93951dad484827baecda6da5dbb477f56",
+  "sourceReceiptPin": "e83b8df95dd9347b43ac6654a6363a2a629dba061b3c94b92b34d4aec62b9ceb",
+  "aggregate": {
+    "agreement": 0.930226232240081,
+    "limit": "The outcome is the writer’s retrospective rating of an event. Folds, intervals and donor shuffles keep writers together.",
+    "marginSource": "ba0b7557e547d9be4c3c30c1dad3becaac0c5c04254bbf21d23e591b0f68a990",
+    "pairs": {
+      "B-pleasantness": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 6600,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.6810955986242702,
+                "hi": 0.7096336929142281,
+                "lo": 0.6528620984133056
+              },
+              "lead": {
+                "est": 0.6780241351230614,
+                "hi": 0.7087919291984506,
+                "lo": 0.6470433249105896
+              },
+              "lead_corrected": {
+                "est": 0.6780241351230614,
+                "hi": 0.7087919291984506,
+                "lo": 0.6470433249105896
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "pleasantness"
+            ],
+            "scores": {
+              "pleasantness": {
+                "adds": {
+                  "est": 0.6810955986242702,
+                  "hi": 0.7096336929142281,
+                  "lo": 0.6528620984133056
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.6780241351230614,
+                  "hi": 0.7087919291984506,
+                  "lo": 0.6470433249105896
+                },
+                "lead_corrected": {
+                  "est": 0.6780241351230614,
+                  "hi": 0.7087919291984506,
+                  "lo": 0.6470433249105896
+                },
+                "n": 6600,
+                "skill_a": 0.7166889289598757,
+                "skill_ab": 0.7197603924610845,
+                "skill_b": 0.03866479383681432
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "pleasantness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentAssociation": 0.7651835987870974,
+        "plainReliability": [
+          1.0
+        ],
+        "registered": "length",
+        "role": "primary",
+        "rule": {
+          "forClaim": "kept",
+          "handoffLeads": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "mCorrected": 0.054641,
+          "mLeads": 0.063586,
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          },
+          "reason": "the corrected lead's interval lies above 0",
+          "trails": false
+        },
+        "texts": 6600,
+        "verdicts": {
+          "adds": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "leads": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "leads_corrected": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        },
+        "writers": 2379
+      },
+      "B-self_responsblt": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 6600,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.560204750011826,
+                "hi": 0.5899386890330653,
+                "lo": 0.5302585274206935
+              },
+              "lead": {
+                "est": 0.561290684701818,
+                "hi": 0.5914038682148542,
+                "lo": 0.5306067071557884
+              },
+              "lead_corrected": {
+                "est": 0.561290684701818,
+                "hi": 0.5914038682148542,
+                "lo": 0.5306067071557884
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "self_responsblt"
+            ],
+            "scores": {
+              "self_responsblt": {
+                "adds": {
+                  "est": 0.560204750011826,
+                  "hi": 0.5899386890330653,
+                  "lo": 0.5302585274206935
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.561290684701818,
+                  "hi": 0.5914038682148542,
+                  "lo": 0.5306067071557884
+                },
+                "lead_corrected": {
+                  "est": 0.561290684701818,
+                  "hi": 0.5914038682148542,
+                  "lo": 0.5306067071557884
+                },
+                "n": 6600,
+                "skill_a": 0.5916365921375629,
+                "skill_ab": 0.590550657447571,
+                "skill_b": 0.030345907435744904
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "self_responsblt": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "signed": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 6600,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.33178639022036244,
+                "hi": 0.35438264390370744,
+                "lo": 0.30847826983003057
+              },
+              "lead": {
+                "est": 0.30240635838647983,
+                "hi": 0.3274327623902126,
+                "lo": 0.2762596685234602
+              },
+              "lead_corrected": {
+                "est": 0.2918945270421374,
+                "hi": 0.3176537011774758,
+                "lo": 0.26518961763424664
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.930226232240081
+            ],
+            "score_names": [
+              "self_responsblt"
+            ],
+            "scores": {
+              "self_responsblt": {
+                "adds": {
+                  "est": 0.33178639022036244,
+                  "hi": 0.35438264390370744,
+                  "lo": 0.30847826983003057
+                },
+                "factor": 1.0363441650204144,
+                "lead": {
+                  "est": 0.30240635838647983,
+                  "hi": 0.3274327623902126,
+                  "lo": 0.2762596685234602
+                },
+                "lead_corrected": {
+                  "est": 0.2918945270421374,
+                  "hi": 0.3176537011774758,
+                  "lo": 0.26518961763424664
+                },
+                "n": 6600,
+                "skill_a": 0.5916365921375629,
+                "skill_ab": 0.6210166239714455,
+                "skill_b": 0.2892302337510831
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "self_responsblt": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentAssociation": 0.6142660736298009,
+        "plainReliability": [
+          1.0,
+          0.930226232240081
+        ],
+        "registered": "signed",
+        "role": "descriptive",
+        "rule": {
+          "forClaim": "kept",
+          "handoffLeads": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "mCorrected": 0.054641,
+          "mLeads": 0.063586,
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          },
+          "reason": "the corrected lead's interval lies above 0",
+          "trails": false
+        },
+        "texts": 6600,
+        "verdicts": {
+          "adds": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "leads": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "leads_corrected": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        },
+        "writers": 2379
+      },
+      "W-pleasantness": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 6600,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.647040028784096,
+                "hi": 0.6753234978761076,
+                "lo": 0.6198157455394935
+              },
+              "lead": {
+                "est": 0.6386776619990819,
+                "hi": 0.6698352168363636,
+                "lo": 0.6087262488543652
+              },
+              "lead_corrected": {
+                "est": 0.6386776619990819,
+                "hi": 0.6698352168363636,
+                "lo": 0.6087262488543652
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "pleasantness"
+            ],
+            "scores": {
+              "pleasantness": {
+                "adds": {
+                  "est": 0.647040028784096,
+                  "hi": 0.6753234978761076,
+                  "lo": 0.6198157455394935
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.6386776619990819,
+                  "hi": 0.6698352168363636,
+                  "lo": 0.6087262488543652
+                },
+                "lead_corrected": {
+                  "est": 0.6386776619990819,
+                  "hi": 0.6698352168363636,
+                  "lo": 0.6087262488543652
+                },
+                "n": 6600,
+                "skill_a": 0.6773424558358963,
+                "skill_ab": 0.6857048226209104,
+                "skill_b": 0.03866479383681432
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "pleasantness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentAssociation": 0.7343981805765237,
+        "plainReliability": [
+          1.0
+        ],
+        "registered": "length",
+        "role": "primary",
+        "rule": {
+          "forClaim": "kept",
+          "handoffLeads": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "mCorrected": 0.054641,
+          "mLeads": 0.063586,
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          },
+          "reason": "the corrected lead's interval lies above 0",
+          "trails": false
+        },
+        "texts": 6600,
+        "verdicts": {
+          "adds": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "leads": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "leads_corrected": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        },
+        "writers": 2379
+      },
+      "W-self_responsblt": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 6600,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.5499345220857872,
+                "hi": 0.5816788993937062,
+                "lo": 0.5184141520670239
+              },
+              "lead": {
+                "est": 0.5515752280387468,
+                "hi": 0.581558537851957,
+                "lo": 0.5207121116272619
+              },
+              "lead_corrected": {
+                "est": 0.5515752280387468,
+                "hi": 0.581558537851957,
+                "lo": 0.5207121116272619
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "self_responsblt"
+            ],
+            "scores": {
+              "self_responsblt": {
+                "adds": {
+                  "est": 0.5499345220857872,
+                  "hi": 0.5816788993937062,
+                  "lo": 0.5184141520670239
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.5515752280387468,
+                  "hi": 0.581558537851957,
+                  "lo": 0.5207121116272619
+                },
+                "lead_corrected": {
+                  "est": 0.5515752280387468,
+                  "hi": 0.581558537851957,
+                  "lo": 0.5207121116272619
+                },
+                "n": 6600,
+                "skill_a": 0.5819211354744918,
+                "skill_ab": 0.5802804295215321,
+                "skill_b": 0.030345907435744904
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "self_responsblt": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "signed": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 6600,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.3176127613971164,
+                "hi": 0.3380004921190789,
+                "lo": 0.2963329868083401
+              },
+              "lead": {
+                "est": 0.29269090172340867,
+                "hi": 0.31552433457370405,
+                "lo": 0.2679876695366176
+              },
+              "lead_corrected": {
+                "est": 0.28217907037906625,
+                "hi": 0.3057183782599659,
+                "lo": 0.256937178830891
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.930226232240081
+            ],
+            "score_names": [
+              "self_responsblt"
+            ],
+            "scores": {
+              "self_responsblt": {
+                "adds": {
+                  "est": 0.3176127613971164,
+                  "hi": 0.3380004921190789,
+                  "lo": 0.2963329868083401
+                },
+                "factor": 1.0363441650204144,
+                "lead": {
+                  "est": 0.29269090172340867,
+                  "hi": 0.31552433457370405,
+                  "lo": 0.2679876695366176
+                },
+                "lead_corrected": {
+                  "est": 0.28217907037906625,
+                  "hi": 0.3057183782599659,
+                  "lo": 0.256937178830891
+                },
+                "n": 6600,
+                "skill_a": 0.5819211354744918,
+                "skill_ab": 0.6068429951481995,
+                "skill_b": 0.2892302337510831
+              }
+            },
+            "shuffles": {
+              "adds": 2,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "self_responsblt": {
+                "adds": 2,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentAssociation": 0.6037043337712262,
+        "plainReliability": [
+          1.0,
+          0.930226232240081
+        ],
+        "registered": "signed",
+        "role": "descriptive",
+        "rule": {
+          "forClaim": "kept",
+          "handoffLeads": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "mCorrected": 0.054641,
+          "mLeads": 0.063586,
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          },
+          "reason": "the corrected lead's interval lies above 0",
+          "trails": false
+        },
+        "texts": 6600,
+        "verdicts": {
+          "adds": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          },
+          "leads": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "leads_corrected": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "trails": {
+            "reason": "the interval reaches 0",
+            "verdict": "undecided"
+          }
+        },
+        "writers": 2379
+      }
+    },
+    "pins": {
+      "calibration": "806ea8da8754a0d19c27658dc791951289069d473f7fe249e9e2ed9f90701df5",
+      "events": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "lengthSource": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "944855230e79df51f78df664dd1a9e67e3d468eb5426118faebe55ab1e9ac6cb"
+    },
+    "textRows": 6600,
+    "unit": "TP163-TP95",
+    "writers": 2379
+  },
+  "sheet": {
+    "question": "Do event appraisal readings retain their relationship to the writer’s own rating beyond plain features?",
+    "prediction": "Compare each reader’s pleasantness with length alone. Compare own responsibility with length and first-reader signed pleasantness as a descriptive companion.",
+    "source": "Crowd-enVENT recalled events and the writers’ retrospective appraisals.",
+    "size": "6,600 events from 2,379 writers, all four original correlations reproduced.",
+    "columns": [
+      "Pair",
+      "Role",
+      "Prior correlation",
+      "Plain features",
+      "Corrected lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Adds",
+      "Lower 95%",
+      "Upper 95%",
+      "Word"
+    ],
+    "rows": [
+      [
+        "B-pleasantness",
+        "primary",
+        0.7651835987870974,
+        "length",
+        0.6780241351230614,
+        0.6470433249105896,
+        0.7087919291984506,
+        0.6810955986242702,
+        0.6528620984133056,
+        0.7096336929142281,
+        "kept"
+      ],
+      [
+        "B-self_responsblt",
+        "descriptive",
+        0.6142660736298009,
+        "signed",
+        0.2918945270421374,
+        0.26518961763424664,
+        0.3176537011774758,
+        0.33178639022036244,
+        0.30847826983003057,
+        0.35438264390370744,
+        "kept"
+      ],
+      [
+        "W-pleasantness",
+        "primary",
+        0.7343981805765237,
+        "length",
+        0.6386776619990819,
+        0.6087262488543652,
+        0.6698352168363636,
+        0.647040028784096,
+        0.6198157455394935,
+        0.6753234978761076,
+        "kept"
+      ],
+      [
+        "W-self_responsblt",
+        "descriptive",
+        0.6037043337712262,
+        "signed",
+        0.28217907037906625,
+        0.256937178830891,
+        0.3057183782599659,
+        0.3176127613971164,
+        0.2963329868083401,
+        0.3380004921190789,
+        "kept"
+      ]
+    ],
+    "verdict": "kept; responsibility descriptive",
+    "headline": "Both pleasantness readings held beyond length: corrected leads .67802 for B and .63868 for W. Both descriptive responsibility comparisons held beyond length and pleasantness, with corrected leads .29189 and .28218. All four corrected-lead controls returned 0/200 passes; adds controls returned 0, 0, 1 and 2 passes.",
+    "limit": "These are the writers’ retrospective event ratings, not independent observation of responsibility. Folds, intervals and shuffles hold writers together. The .063586 ordinary and .054641 corrected margins came from a sixteen-column made-world reading and stand in for the one-column comparisons. Shared reader error remains possible.",
+    "prior": "Original correlations were .765184/.734398 for pleasantness and .614266/.603704 for own responsibility.",
+    "files": [
+      "scripts/w39_week42_event_plain.py",
+      "docs/exchange/r48/R42-TP163-cal.md",
+      "docs/exchange/r42/block-09/tables/TP163-TP95-forms.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-09/tables/TP163-TP95-forms.csv": "73b79d8c04794e9a0cbafe2f2e5e8e8b3d863e7511afd14650d918560a735919"
+  }
+}

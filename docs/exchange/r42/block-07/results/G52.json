@@ -1,0 +1,54 @@
+{
+  "unit": "G52",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+  "sourceReceiptPin": "3d2b1a8f7dcbcccf45f80432cae6f7fef988bd8840ea450b6d2426fcdb26f4f0",
+  "aggregate": {
+    "job": "G52",
+    "rows": 26282,
+    "valid": 25495,
+    "missing": 787,
+    "rowsPin": "2638033bdab0ae5d0bb86e69f73932ba6c10c2b7c4734506f709db4f69ef95e8",
+    "protocolPin": "ef064fd22e93bdc87f43cc903fe8919104f9f67159763292e9f16aa820d41cfa",
+    "sourceBinding": "94e31ed6564247ad3a2815a84a18338e917acd08f1f218e0daeb68d61559506e",
+    "activeSeconds": 36578.92826628906,
+    "wallSeconds": 36823.60949087143,
+    "nativeExitVerified": true,
+    "successor": "G53",
+    "T1ManifestPin": "76b2b2695f0428d59e0b256e418d873e65c9971543068679d5ef2c71fac6264e",
+    "T1CodesPin": "337bbe701365dd73facbd5628da4d81ffee729018670ef99c2e676fe8876448f"
+  },
+  "sheet": {
+    "question": "How many forum replies yielded all eight appraisal ratings?",
+    "prediction": "Apply the unchanged W appraisal reader once in the registered source order and retain missing answers.",
+    "source": "The registered public forum-reply panel.",
+    "size": "26,282 replies; 25,495 usable and 787 missing.",
+    "columns": [
+      "Reader",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Active seconds",
+      "Wall seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        26282,
+        25495,
+        787,
+        36578.92826628906,
+        36823.60949087143
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "The pass finished at 03:39:45 Pacific. Its exact native exit was verified; the same dispatcher continued to G53. All answer rows were delivered and hash-verified on Spark under T1.",
+    "limit": "Coverage is an input check. It supplies no evidence that a reading measures a writer’s traits or needs.",
+    "prior": "TP160-forum retains the earlier forum forecasts and source-specific calibration.",
+    "files": [
+      "scripts/w39_week42_gpu.py",
+      "scripts/w39_week42_transfer.py"
+    ]
+  }
+}

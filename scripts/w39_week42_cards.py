@@ -286,6 +286,10 @@ def work(week, name, check):
         from w39_week42_event_plain import measure
 
         return measure(week, check)
+    if name == "TP168-TP163-TP95":
+        from w39_week42_event_halves import measure
+
+        return measure(week, check)
     if name in ("TP163-TP94h", "TP163-TP104a"):
         from w39_week42_parent_pairs import measure
 

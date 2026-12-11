@@ -5012,7 +5012,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-11T05:15:00-08:00",
+    "nextCheckPacific": "2026-12-11T11:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5024,7 +5024,9 @@
       "block-08": "eef280abb8b7434156aa798dda7593a34aaea761c68319e13fab36e24adc2886",
       "block-09": "86693c7000b0f86eb56e83fb862859d93951dad484827baecda6da5dbb477f56",
       "block-10": "2f0de3813dd0d9524195338f5083f01785f7dbd0db48f9d7f2cfcc5f3595f6d4",
-      "block-11": "0091f235e1287fd7a11bae0f9d895c7d4462d15b376268325dcf9d6f2a2265bd"
+      "block-11": "0091f235e1287fd7a11bae0f9d895c7d4462d15b376268325dcf9d6f2a2265bd",
+      "block-12": "d811dd3e1c5e356364d4c1eaab850922a204706c2ef4cd7cb95f7ed18e9f05fb",
+      "block-13": "3422f33eec6708eb011ec53dfa7f7ea181043aa7a29528ba6772f6b6989c9d9b"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
@@ -5036,80 +5038,68 @@
         "verifiedGPUOwner": true,
         "started": "2026-12-11T01:12:53.618850+00:00",
         "progress": {
-          "at": "2026-12-11T07:18:39.244783+00:00",
+          "at": "2026-12-11T13:20:43.689765+00:00",
           "residentBytes": 21392869292,
-          "rows": 26021,
+          "rows": 43721,
           "total": 58960,
-          "valid": 25635
+          "valid": 43146
         }
       },
       "workstation_gpu": {
-        "job": "G52",
+        "job": "G53",
         "block": 7,
         "state": "running",
         "verifiedGPUOwner": true,
-        "started": "2026-12-11T01:26:02.543755+00:00",
+        "started": "2026-12-11T11:39:46.364669+00:00",
         "progress": {
-          "at": "2026-12-11T07:18:54.956702+00:00",
+          "at": "2026-12-11T13:20:45.599274+00:00",
           "residentBytes": 5994383931,
-          "rows": 17761,
-          "total": 26282,
-          "valid": 17249
+          "rows": 2521,
+          "total": 6000,
+          "valid": 2450
         }
       },
+      "spark_cpu": {
+        "block": 12,
+        "state": "running",
+        "job": "TP160-cal-forum",
+        "next": "TP160-forum",
+        "nativeDispatcherVerified": true,
+        "nativeWorkerVerified": true,
+        "started": "2026-12-11T13:23:53.187018+00:00",
+        "priorIdleSince": "2026-12-11T07:46:06.373838+00:00",
+        "buildableWorkDuringIdle": true,
+        "priorIdleSeconds": 20266.81318
+      },
       "workstation_cpu": {
-        "block": 9,
+        "block": 13,
         "state": "waiting for memory admission",
-        "dispatcherNativeVerified": true,
-        "started": "2026-12-11T07:32:16.990340+00:00",
-        "pending": [
-          "TP160-negotiation",
-          "TP163-TP95",
-          "TP168-TP161-writer",
-          "TP172-TP161-no-feeling",
-          "TP172-TP161-ridge-0.3",
-          "TP172-TP161-ridge-3",
-          "TP172-TP161-ten-folds"
-        ],
-        "admission": {
-          "at": "2026-12-11T07:20:54.160557+00:00",
+        "job": "TP168-TP163-TP95",
+        "nativeDispatcherVerified": true,
+        "started": "2026-12-11T13:33:18.352345+00:00",
+        "lastAdmission": {
+          "at": "2026-12-11T13:32:46.772909+00:00",
           "countedLeases": 1,
           "capacity": 8,
-          "reservedHeadroomGiB": 3.9886131286621094,
+          "reservedHeadroomGiB": 3.9768753051757812,
           "headroom": {
-            "ramGiB": 38.87462615966797,
-            "commitGiB": 14.545429229736328
+            "ramGiB": 43.64198303222656,
+            "commitGiB": 16.144390106201172
           },
-          "smallRequiredGiB": 17.98861312866211,
+          "smallRequiredGiB": 17.97687530517578,
           "localLockPresent": false,
           "eligible": false
         },
-        "previousCalibrationEnded": "2026-12-11T02:12:27.275911+00:00"
-      },
-      "spark_cpu": {
-        "block": 11,
-        "state": "idle",
-        "since": "2026-12-11T07:46:06.373838+00:00",
-        "exactExitAndReleaseVerified": true,
-        "reason": "The implemented CPU block is complete. Forum calibration awaits G52. Remaining parent adapters need engine implementation.",
-        "buildableWorkDuringIdle": true,
-        "idle": [
-          {
-            "from": "2026-12-11T03:21:46.890795+00:00",
-            "to": "2026-12-11T07:32:13.616115+00:00",
-            "seconds": 15026.72532
-          },
-          {
-            "from": "2026-12-11T07:34:49.698761+00:00",
-            "to": "2026-12-11T07:41:14.365498+00:00",
-            "seconds": 384.666737
-          },
-          {
-            "from": "2026-12-11T07:41:16.390331+00:00",
-            "to": "2026-12-11T07:45:35.320260+00:00",
-            "seconds": 258.929929
-          }
-        ]
+        "lastUnitStatus": {
+          "state": "retry_wait",
+          "exit": 75,
+          "seconds": 3.0016891956329346,
+          "ended": "2026-12-11T13:35:21.455615+00:00",
+          "nativeExited": true,
+          "pid": 178368
+        },
+        "priorBlockEnded": "2026-12-11T11:53:32.330395+00:00",
+        "productiveIdleSince": "2026-12-11T11:53:32.330395+00:00"
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5127,8 +5117,8 @@
         2379
       ]
     },
-    "nextPriority": "Verify G52 and the expired block 07 GPU dispatcher when terminal. Deliver completed answers under T1 and admit G53, G56, G54, G55, G57 and G58 in order. Run the prepared forum calibration and comparison after real prerequisites. Inspect Q80 once. File any admitted workstation block 09 results. Build remaining parent adapters in packet order. Check PRISM and independent local Arena staging once. Friday 23:15 files the Round 41 closing table.",
-    "workstationCPU": "Block 09 has seven prepared units waiting on counted memory admission. Its guards retain the original floors.",
+    "nextPriority": "Inspect the immutable GPU queues once; G53 now owns workstation block 07 and Q80 continues Spark block 05. Verify and file any block 12 forum/calibration and block 13 writer-half completions, with exact native exits/releases. Deliver newly finished appraisal rows only under T1. Build source comparisons as their inputs land, then remaining parent adapters. Preserve the packet order and original failed gates. Check PRISM and independent workstation Arena staging once. At Friday 23:15 file the Round 41 closing table. Keep this one six-hour schedule.",
+    "workstationCPU": "Block 13 has the original event-appraisal comparisons prepared on two whole-writer halves. Its dispatcher awaits counted memory admission; floors unchanged.",
     "gate": {
       "opened": [
         "finished"
@@ -5141,6 +5131,7 @@
       "G49",
       "G50",
       "G51",
+      "G52",
       "Q78",
       "Q79",
       "Q84",
@@ -5155,6 +5146,7 @@
       "TP160-cal-stories",
       "TP160-coso",
       "TP160-events",
+      "TP160-negotiation",
       "TP160-stories",
       "TP160-support",
       "TP160-waves",
@@ -5167,14 +5159,20 @@
       "TP162-gate",
       "TP163-TP104a",
       "TP163-TP94h",
+      "TP163-TP95",
       "TP163-TP97b",
       "TP163-cal",
       "TP164-TP97b",
       "TP164-TP97b-adj",
       "TP167-replay",
-      "TP167-selftests"
+      "TP167-selftests",
+      "TP168-TP161-writer",
+      "TP172-TP161-no-feeling",
+      "TP172-TP161-ridge-0.3",
+      "TP172-TP161-ridge-3",
+      "TP172-TP161-ten-folds"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-11/checkpoint-2315.json",
+    "lastCheckpoint": "docs/exchange/r42/block-13/checkpoint-0515.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {

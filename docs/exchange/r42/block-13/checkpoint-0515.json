@@ -1,0 +1,168 @@
+{
+  "wakePacific": "2026-12-11T05:20:01-08:00",
+  "nextScheduledPacific": "2026-12-11T11:15:00-08:00",
+  "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "arms": {
+    "block-12": "d811dd3e1c5e356364d4c1eaab850922a204706c2ef4cd7cb95f7ed18e9f05fb",
+    "block-13": "3422f33eec6708eb011ec53dfa7f7ea181043aa7a29528ba6772f6b6989c9d9b"
+  },
+  "lanes": {
+    "spark_gpu": {
+      "job": "Q80",
+      "block": 5,
+      "state": "running",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T01:12:53.618850+00:00",
+      "progress": {
+        "at": "2026-12-11T13:20:43.689765+00:00",
+        "residentBytes": 21392869292,
+        "rows": 43721,
+        "total": 58960,
+        "valid": 43146
+      }
+    },
+    "workstation_gpu": {
+      "job": "G53",
+      "block": 7,
+      "state": "running",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T11:39:46.364669+00:00",
+      "progress": {
+        "at": "2026-12-11T13:20:45.599274+00:00",
+        "residentBytes": 5994383931,
+        "rows": 2521,
+        "total": 6000,
+        "valid": 2450
+      }
+    },
+    "spark_cpu": {
+      "block": 12,
+      "state": "running",
+      "job": "TP160-cal-forum",
+      "next": "TP160-forum",
+      "nativeDispatcherVerified": true,
+      "nativeWorkerVerified": true,
+      "started": "2026-12-11T13:23:53.187018+00:00",
+      "priorIdleSince": "2026-12-11T07:46:06.373838+00:00",
+      "buildableWorkDuringIdle": true,
+      "priorIdleSeconds": 20266.81318
+    },
+    "workstation_cpu": {
+      "block": 13,
+      "state": "waiting for memory admission",
+      "job": "TP168-TP163-TP95",
+      "nativeDispatcherVerified": true,
+      "started": "2026-12-11T13:33:18.352345+00:00",
+      "lastAdmission": {
+        "at": "2026-12-11T13:32:46.772909+00:00",
+        "countedLeases": 1,
+        "capacity": 8,
+        "reservedHeadroomGiB": 3.9768753051757812,
+        "headroom": {
+          "ramGiB": 43.64198303222656,
+          "commitGiB": 16.144390106201172
+        },
+        "smallRequiredGiB": 17.97687530517578,
+        "localLockPresent": false,
+        "eligible": false
+      },
+      "lastUnitStatus": {
+        "state": "retry_wait",
+        "exit": 75,
+        "seconds": 3.0016891956329346,
+        "ended": "2026-12-11T13:35:21.455615+00:00",
+        "nativeExited": true,
+        "pid": 178368
+      },
+      "priorBlockEnded": "2026-12-11T11:53:32.330395+00:00",
+      "productiveIdleSince": "2026-12-11T11:53:32.330395+00:00"
+    }
+  },
+  "sourceBoundResults": {
+    "TP160-negotiation": {
+      "aggregate": "docs/exchange/r42/block-09/results/TP160-negotiation.json",
+      "aggregateSHA256": "fa8ce2ba123fc2c38a586aca1db41db34c632d975c58fe037cf4cce984d37253",
+      "sourceReceiptPin": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
+      "verdict": "gone"
+    },
+    "TP163-TP95": {
+      "aggregate": "docs/exchange/r42/block-09/results/TP163-TP95.json",
+      "aggregateSHA256": "b6a0a008d9098d9915665226800f4b57a887ce190334ea8072eaa88f7f7d0475",
+      "sourceReceiptPin": "e83b8df95dd9347b43ac6654a6363a2a629dba061b3c94b92b34d4aec62b9ceb",
+      "verdict": "kept; responsibility descriptive"
+    },
+    "TP168-TP161-writer": {
+      "aggregate": "docs/exchange/r42/block-09/results/TP168-TP161-writer.json",
+      "aggregateSHA256": "771edc8b208b431154954aa31fcc2e8b2d110936825845493ace81db83385a71",
+      "sourceReceiptPin": "0ed0fc91d273e9922cfc6b14363835644fd697c5d3e3f132167e99851c3381d0",
+      "verdict": "met in both halves"
+    },
+    "TP172-TP161-no-feeling": {
+      "aggregate": "docs/exchange/r42/block-09/results/TP172-TP161-no-feeling.json",
+      "aggregateSHA256": "a64451d483cf941c1021cfb567bc0c31a9a4b5a494aaeaab58cf1d6d7e3a86a5",
+      "sourceReceiptPin": "ff92f69b0b760f52c776629477bb7d400c513872f68dbb569ed2cc6ae5830540",
+      "verdict": "descriptive"
+    },
+    "TP172-TP161-ridge-0.3": {
+      "aggregate": "docs/exchange/r42/block-09/results/TP172-TP161-ridge-0.3.json",
+      "aggregateSHA256": "4454578cbf59b8a42ad64705b08ab15c983cac2a7dee5f2fbe290408195dc706",
+      "sourceReceiptPin": "c78eeb2f6eeb59d4fb35ec9b268a9738842ed066747d555acd046d755deec6ce",
+      "verdict": "descriptive"
+    },
+    "TP172-TP161-ridge-3": {
+      "aggregate": "docs/exchange/r42/block-09/results/TP172-TP161-ridge-3.json",
+      "aggregateSHA256": "0fa79ed017b516ef4e5edf5b637f5b5bb65c0305a4da5e85c9a4dc800c2f766c",
+      "sourceReceiptPin": "84a04f9cac914e7ce6f742ac01ae0594f72d05d7dbdf7fa1e9b2ef1f5bd521ea",
+      "verdict": "descriptive"
+    },
+    "TP172-TP161-ten-folds": {
+      "aggregate": "docs/exchange/r42/block-09/results/TP172-TP161-ten-folds.json",
+      "aggregateSHA256": "185f6d5b39329138f96875a60159ccef0e6006d64692259066e9c3864c5faed5",
+      "sourceReceiptPin": "6eb9754c2da5a6d4e8bc228e5a0852ee7dd34f0397a3c32df971fcf6534fd468",
+      "verdict": "descriptive"
+    },
+    "G52": {
+      "aggregate": "docs/exchange/r42/block-07/results/G52.json",
+      "aggregateSHA256": "99443c50845a7485ba1b277c0b1a9b7edb508acb12480a9b58de0c49791488aa",
+      "sourceReceiptPin": "3d2b1a8f7dcbcccf45f80432cae6f7fef988bd8840ea450b6d2426fcdb26f4f0",
+      "verdict": "descriptive"
+    }
+  },
+  "inventory": {
+    "Landed": 42,
+    "Running": 3,
+    "Runnable": 5,
+    "Blocked": 84
+  },
+  "reportsInDigest": 519,
+  "primaryFive": {
+    "stories": "undecided",
+    "coso": "undecided",
+    "negotiation": "gone",
+    "forum": "pending",
+    "talk": "pending"
+  },
+  "checks": {
+    "targetedTestsPassed": 13,
+    "ruffPassed": true,
+    "eventHalfAssignmentIndependentConstructedCheck": true,
+    "G52AllOriginalAnswersVerified": true,
+    "G52T1DestinationVerified": true,
+    "allSevenLocalNativeExitsAndCountedReleasesVerified": true
+  },
+  "earlierEstimateCorrection": "Block 07 continued from G52 to G53 in its original dispatcher. The previous return incorrectly anticipated a new block admission at that boundary. The actual transition occurred at 03:39:46 Pacific.",
+  "externalInputs": {
+    "G59": "Independent workstation Arena source absent.",
+    "TP165-source": "PRISM staging marker absent."
+  },
+  "nativeAuditPins": {
+    "wake-0515-20261211.json": "20ba712f58c79ff6042c82faea10c702a0d89b5f4d5552848033b106ad665db6",
+    "09/completion-0515.json": "d684788bc6093d4580b32895580ee221835053c0fc40ed479f9840142bdec51a",
+    "source-proof-0515.json": "dc2300ec7baf69604594eef5418f6b7de7fcc3c9e9e0ce63fca886dc70f52ed1",
+    "12/startup.json": "5f558f929c8a4d660e01fe2ff858255a5f97672ab9ea37538a6fd947b1601f79",
+    "13/startup.json": "9ceb5306bf9b49ef12e00ff7f177a54eb29d85912a7df059975fd0b60e2379a2",
+    "admission-0515.json": "a97871ab2bddbd3acc260234e9f426468216f36e485d6f1cc00933ebc760738c",
+    "forum-prerequisites-0515.json": "df09bfc817831ce98f65bfbb2f20e61f1a6f7d11e1750de77d3520203b166313"
+  },
+  "implementation": "TP168-TP163-TP95 retains original source/operator/calibration pins and all four parent comparisons; stable whole-writer halves, durable per-form saves, counted guarded child. No changed scientific gate."
+}

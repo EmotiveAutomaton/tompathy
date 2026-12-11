@@ -1,5 +1,52 @@
 # Round 42 · December 10–18
 
+**Friday, December 11, 05:15 Pacific wake. Both GPUs are running in Gear 2. Spark's CPU started the forum block at 05:23:53 after being idle since 23:46:06. The workstation CPU completed its prior queue at 03:53:32 and is waiting for memory admission to the next comparison.** Eight new reports are filed. The inventory now has 42 landed, 3 running, 5 runnable and 84 blocked units or jobs; the report digest contains 519 sheets. Remaining parent adapters are still buildable. Next scheduled check is **11:15 Pacific**. [Every unit and job](r42/UNIT_STATE.md) · [Source bindings and lane evidence](r42/block-13/checkpoint-0515.json)
+
+### Negotiation readings against plain features
+
+Length and pleasantness predicted partner liking and satisfaction better than the combined topic and need readings. Across 2,060 dialogue roles, the corrected mean lead was **−.12317 [−.17052, −.07551]**, giving the registered word **gone by trails**. The ordinary lead was −.08950 [−.13362, −.04559]. Adding the topic and need readings to the plain features nevertheless improved prediction by **.01642 [.00533, .02724]**, with 1/200 shuffled controls passing. Thus a small addition remains even though the readings alone lose this comparison. [Full negotiation report](r48/R42-TP160-negotiation.md)
+
+The length-only replay cleared its .077473 margin; the corrected margin was .095188. Every null simulation condition had 0/20 false keeps. The nonlinear comparison also favored plain features. Intervals resample dialogue roles, and the source lacks global identities to join a participant across dialogues. The primary five-source table now has **two undecided, one gone and two pending**: forum replies and talk pages remain. This is not a completed five-source verdict.
+
+### Event readings and the need-tag controls
+
+All four original event correlations reproduced on 6,600 reports from 2,379 writers. Both readers' pleasantness readings held beyond text length. Their responsibility readings also held beyond length and pleasantness, as descriptive companions.
+
+| Event comparison | Prior correlation | Corrected predictive lead, 95% writer interval | Corrected shuffle passes | Role and word |
+| --- | --- | --- | --- | --- |
+| B pleasantness, beyond length | .76518 | .67802 [.64704, .70879] | 0/200 | Primary; kept |
+| W pleasantness, beyond length | .73440 | .63868 [.60873, .66984] | 0/200 | Primary; kept |
+| B own responsibility, beyond length and pleasantness | .61427 | .29189 [.26519, .31765] | 0/200 | Descriptive; kept |
+| W own responsibility, beyond length and pleasantness | .60370 | .28218 [.25694, .30572] | 0/200 | Descriptive; kept |
+
+The outcomes are the writers' retrospective appraisals of those same events. Agreement with a responsibility rating does not independently establish who was responsible. The .063586 ordinary and .054641 corrected margins use the source's sixteen-column simulation as a stand-in for these one-column readings. [All forms, increments and controls](r48/R42-TP163-TP95.md)
+
+The need-tag increment also met its original rule in both disjoint halves of the event writers. Gains were **.02720 [.01940, .03518]** among 1,189 writers and **.02235 [.01488, .03020]** among 1,190. Both exceeded .010 and their rotation bands, with 0/200 primary shuffle passes and no sign reversal. These halves partition the original population; they are not two new source replications. [Writer halves](r48/R42-TP168-TP161-writer.md)
+
+| Optional TP161 setting | Need-after-all gain, 95% interval | Rotation band | Primary shuffle passes |
+| --- | --- | --- | --- |
+| Ridge 0.3 | .02835 [.02292, .03362] | [.00345, .01710] | 0/200 |
+| Ridge 3 | .02872 [.02332, .03396] | [.00367, .01732] | 0/200 |
+| Ten writer-disjoint folds | .02827 [.02278, .03357] | [.00411, .01809] | 0/200 |
+| Feeling omitted from the base | .05887 [.04972, .06845] | [.01277, .03892] | 0/200 |
+
+Each optional setting retained the positive need-tag increment. In the last setting, the separate **channels-first step was void**, with 192/200 shuffled controls meeting its rule. All steps, outcome groups and individual ratings are filed, including that failure. Optional settings do not replace the registered primary result or establish the meaning of individual tags. [Ridge 0.3](r48/R42-TP172-TP161-ridge-0.3.md) · [Ridge 3](r48/R42-TP172-TP161-ridge-3.md) · [Ten folds](r48/R42-TP172-TP161-ten-folds.md) · [Without feeling](r48/R42-TP172-TP161-no-feeling.md)
+
+### Active lanes and preparation
+
+| Lane | Verified state and next work |
+| --- | --- |
+| Spark GPU | Q80 had 43,721/58,960 readings, 43,146 valid, at 05:20. Exact native identity and GPU lease matched. The measured pace suggests completion near 10:32 Friday. Q81 follows in the existing queue. |
+| Workstation GPU | G52 completed at 03:39:45 with 25,495 valid and 787 missing replies. Its exact native exit and all 26,282 original rows verified. G53 started at 03:39:46 in the same dispatcher and had 2,521/6,000 readings, 2,450 valid, at 05:20. Its measured pace suggests completion near 07:40. G56, G54, G55, G57 and G58 follow in order. |
+| Spark CPU | Block 12 began at 05:23:53. The forum calibration's native worker was verified, and the forum comparison is queued behind it. All original forecasts, roster hashes and the paired reader sample passed prerequisites. |
+| Workstation CPU | All seven block 09 results have exact native exits and counted releases verified. Block 13 is armed for the original event-appraisal comparisons on two writer halves. At 05:32, commit headroom was 16.14 GiB against 17.98 required. At startup verification the dispatcher was waiting after a resource refusal, with no numerical result claimed. |
+
+Spark's CPU idle interval was 5 h 38 min between 23:46:06 and 05:23:53; parent work was buildable during that interval. The workstation's productive CPU queue has been idle since 03:53:32. Its new block was armed at 05:33, but counted memory admission owns the current wait. G52's final answers were delivered under T1 with only opaque IDs and eight fields, and the destination hashes matched. [G52 coverage](r48/R42-G52.md) · [Spark block](r42/block-12/armed.json) · [Workstation block](r42/block-13/armed.json)
+
+The prior return incorrectly expected a fresh block after G52. The observed dispatcher transition to G53 at 03:39:46 corrects that expectation; its running queue and original snapshots remain intact. The forum preflight initially selected a system interpreter without NumPy; selecting the existing pinned environment resolved the check before any study ran. No scientific retry was used.
+
+The new writer-half adapter retains the original operator, calibration, data and parent pins; all reports of one writer remain in one half. Thirteen targeted checks and Ruff passed, including an independent hash-split construction. Durable per-form checkpoints and the existing counted resource guards are retained. Remaining historical parent adapters still need implementation. PRISM staging and the independent workstation Arena source were absent. The one six-hour schedule remains in place; **Friday's 23:15 wake also files the Round 41 closing table**. No new wake or publication timer was added.
+
 **Thursday, December 10, 23:15 Pacific wake. Both GPUs are progressing in Gear 2. Spark's CPU block ended at 23:46:06, with further parent adapters still buildable. The workstation CPU is waiting for memory admission.** The story-worry replay differs from its parent by +1.85 × 10⁻¹⁰, retained under the packet's replay rule. Eight new reports are filed, bringing the inventory to 35 landed, 2 running, 6 runnable and 91 blocked units or jobs. Next scheduled check is Friday, December 11, 05:15 Pacific. [Every unit and job](r42/UNIT_STATE.md) · [Source hashes and lane evidence](r42/block-11/checkpoint-2315.json)
 
 ### Predictive comparisons with plain features

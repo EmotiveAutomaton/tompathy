@@ -16,8 +16,21 @@ PARENT_FILE = "docs/exchange/r39/block-01/results/TP95.json"
 PARENT_PIN = "944855230e79df51f78df664dd1a9e67e3d468eb5426118faebe55ab1e9ac6cb"
 
 
-def fit(week, check):
-    unit = "TP163-TP95"
+def half_mask(people, half):
+    """Select whole writers using the packet's fixed, row-order-independent split."""
+    from w39_week42_blocks import writer_halves
+
+    if half is None:
+        return np.ones(len(people), dtype=bool)
+    if half not in (0, 1):
+        raise ValueError("Writer half must be zero or one")
+    keys = sorted(set(people.tolist()))
+    selected = dict(zip(keys, writer_halves(keys), strict=True))
+    return np.asarray([selected[key] == half for key in people])
+
+
+def fit(week, check, *, half=None):
+    unit = "TP163-TP95" if half is None else f"TP168-TP163-TP95/half-{half}"
     op = qualified(week, "lead")
     parent_file = week.parent.parent / PARENT_FILE
     require_pin(parent_file, PARENT_PIN)
@@ -64,6 +77,7 @@ def fit(week, check):
         "operator": calibration["operatorPin"],
     }
     result = {}
+    selected = half_mask(people, half)
     check()
     for reader, codes in (("B", b), ("W", w)):
         for field in ("pleasantness", "self_responsblt"):
@@ -78,6 +92,7 @@ def fit(week, check):
                 raise ValueError(
                     f"Parent skill differs for {reader}/{field}: {observed} versus {old_pair['own']}"
                 )
+            good &= selected
             base = week / "cards" / unit
             forms = {}
             for label, x, reliability in (
@@ -93,6 +108,7 @@ def fit(week, check):
                     "reader": reader,
                     "field": field,
                     "form": label,
+                    **({"half": half} if half is not None else {}),
                 }
                 if checkpoint.exists():
                     saved = lane.read(checkpoint)
@@ -136,8 +152,8 @@ def fit(week, check):
         "pairs": result,
         "pins": pins,
         "agreement": agreement,
-        "textRows": len(ids),
-        "writers": len(set(people)),
+        "textRows": int(selected.sum()),
+        "writers": len(set(people[selected])),
         "marginSource": calibration["sources"]["events"]["tablePin"],
         "limit": "The outcome is the writer’s retrospective rating of an event. Folds, intervals and donor shuffles keep writers together.",
     }
