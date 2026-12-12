@@ -1,0 +1,114 @@
+{
+  "unit": "TP164-TP104a",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f",
+  "sourceReceiptPin": "5a8496da026ceb39479f61c938775826d05d90bd32daf90080f796c5c720258e",
+  "aggregate": {
+    "bands": {
+      "FEAR/stress": {
+        "bandLower": -0.1884219398084985,
+        "bandUpper": 0.16300563618873426,
+        "count": 2779,
+        "lower95": 0.15532051730808807,
+        "parent": 0.19261215376393073,
+        "position": "above",
+        "upper95": 0.22833072018769596
+      },
+      "SADNESS/return-frequency": {
+        "bandLower": -0.06316124479181545,
+        "bandUpper": 0.06357302938570018,
+        "count": 2779,
+        "lower95": -0.03091502106273828,
+        "parent": 0.005270515208020197,
+        "position": "inside",
+        "upper95": 0.042872037371636
+      },
+      "worry/stress": {
+        "bandLower": -0.19221438610689487,
+        "bandUpper": 0.20991981490446654,
+        "count": 2779,
+        "lower95": 0.1837625704472999,
+        "parent": 0.2211233733363273,
+        "position": "above",
+        "replayDifference": 1.8545628921451396e-10,
+        "replayed": 0.2211233735217836,
+        "upper95": 0.25670824144764953
+      }
+    },
+    "limit": "The writer recalled the event after it happened. Associations between her ratings and story scores do not identify the order of feelings during the event.",
+    "maximumAbsoluteScalarReplayError": 4.291534423828125e-06,
+    "method": "Retain the original channel bands and writer intervals. Recover the separate worry encoder's vectors on CPU, check all original worry scores, rotate its head 200 times using the parent's seeded rotations, and recompute the registered statistic on the original rows.",
+    "pins": {
+      "crossOperator": "682011bc03b64b024b517c63313ca43399df751b681371e42de5ca87e461f66e",
+      "frozen": "918a1fd879a8f9ddce3888283a66b3f39ad0d2334f9d94b3490a619a2a39ab25",
+      "models": "22e90646c03230dd8c00fe1cb98ff38149adc445467fd11c8050916ca8fcfbb9",
+      "parent": "65e0986e9179a43a12d76ddd9ce87952dc8e8edc9fff82c044de1e4dcb638b45",
+      "waveOperator": "0c720172aa7806164ff04c30981505875ebe0e600ea7177e0d72e5fd989229ff"
+    },
+    "rotations": 200,
+    "texts": 2779,
+    "unit": "TP164-TP104a",
+    "writers": 2662
+  },
+  "sheet": {
+    "question": "Which recalled-story associations exceed their frozen heads’ direction bands?",
+    "prediction": "Retain the original channel bands and writer intervals. Recover the separate worry encoder's vectors on CPU, check all original worry scores, rotate its head 200 times using the parent's seeded rotations, and recompute the registered statistic on the original rows.",
+    "source": "Hippocorpus V3. Recalled stories under the curator’s local-test approval.",
+    "size": "2,779 texts from 2,662 writers. The table gives the original number of observations in each comparison.",
+    "columns": [
+      "Reading and outcome",
+      "Observations",
+      "Original association",
+      "Lower writer interval",
+      "Upper writer interval",
+      "Direction lower",
+      "Direction upper",
+      "Position",
+      "Worry replay"
+    ],
+    "rows": [
+      [
+        "FEAR/stress",
+        2779,
+        0.19261215376393073,
+        0.15532051730808807,
+        0.22833072018769596,
+        -0.1884219398084985,
+        0.16300563618873426,
+        "above",
+        null
+      ],
+      [
+        "SADNESS/return-frequency",
+        2779,
+        0.005270515208020197,
+        -0.03091502106273828,
+        0.042872037371636,
+        -0.06316124479181545,
+        0.06357302938570018,
+        "inside",
+        null
+      ],
+      [
+        "worry/stress",
+        2779,
+        0.2211233733363273,
+        0.1837625704472999,
+        0.25670824144764953,
+        -0.19221438610689487,
+        0.20991981490446654,
+        "above",
+        0.2211233735217836
+      ]
+    ],
+    "verdict": "direction control",
+    "headline": "The worry association of 0.22112 was above its 200-direction band (-0.19221 to 0.20992).",
+    "limit": "The writer recalled the event after it happened. Associations between her ratings and story scores do not identify the order of feelings during the event. A position outside the direction band shows specificity within this vector space.",
+    "prior": "The frozen parent supplies the point estimate and writer confidence interval. Every tested direction uses the same inputs.",
+    "files": [
+      "scripts/w39_week42_worry_bands.py",
+      "docs/exchange/r48/R39-TP104a.md"
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "unit": "TP164-TP94b",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f",
+  "sourceReceiptPin": "88fa12ae1966ace22497ea1f54bb31745cff0d28ede605fa271a7dd9f51ef50b",
+  "aggregate": {
+    "bands": {
+      "channels/reliability-0.6/DISGUST/disgust": {
+        "bandLower": -0.10629558943448054,
+        "bandUpper": 0.12419544095255332,
+        "count": 3456,
+        "lower95": 0.04415220677089755,
+        "parent": 0.08357072495707704,
+        "position": "inside",
+        "upper95": 0.12481475169834959
+      },
+      "channels/reliability-0.6/FEAR/anxiety": {
+        "bandLower": -0.22446961889298805,
+        "bandUpper": 0.25421156510104115,
+        "count": 3456,
+        "lower95": 0.3048352709558162,
+        "parent": 0.3399207376862726,
+        "position": "above",
+        "upper95": 0.37349952560385574
+      },
+      "channels/reliability-0.6/FEAR/fear": {
+        "bandLower": -0.24361092348033353,
+        "bandUpper": 0.27444568787497103,
+        "count": 3456,
+        "lower95": 0.31371875959455287,
+        "parent": 0.3517403138006454,
+        "position": "above",
+        "upper95": 0.38684752433628683
+      },
+      "channels/reliability-0.6/PLAY/happiness": {
+        "bandLower": -0.19107347888066628,
+        "bandUpper": 0.16931718557769637,
+        "count": 3456,
+        "lower95": 0.04515359540960736,
+        "parent": 0.08646127891580481,
+        "position": "inside",
+        "upper95": 0.12902996346733683
+      },
+      "channels/reliability-0.6/RAGE/anger": {
+        "bandLower": -0.12286196276261849,
+        "bandUpper": 0.13792141053638968,
+        "count": 3456,
+        "lower95": 0.19354054200333554,
+        "parent": 0.2321268475416302,
+        "position": "above",
+        "upper95": 0.27016859780800784
+      },
+      "channels/reliability-0.6/SADNESS/anxiety": {
+        "bandLower": -0.22006670824213248,
+        "bandUpper": 0.25502481041209624,
+        "count": 3456,
+        "lower95": 0.11586434211559296,
+        "parent": 0.15513851227353614,
+        "position": "inside",
+        "upper95": 0.1928213352888622
+      },
+      "channels/reliability-0.6/SADNESS/sadness": {
+        "bandLower": -0.19620223214902327,
+        "bandUpper": 0.20736095594883536,
+        "count": 3456,
+        "lower95": 0.21096093018346815,
+        "parent": 0.25011631598533185,
+        "position": "above",
+        "upper95": 0.2860706722344277
+      },
+      "channels/reliability-0.8/DISGUST/disgust": {
+        "bandLower": -0.10629558943448054,
+        "bandUpper": 0.12419544095255332,
+        "count": 3456,
+        "lower95": 0.04415220677089755,
+        "parent": 0.08357072495707704,
+        "position": "inside",
+        "upper95": 0.12481475169834959
+      },
+      "channels/reliability-0.8/FEAR/anxiety": {
+        "bandLower": -0.22446961889298805,
+        "bandUpper": 0.25421156510104115,
+        "count": 3456,
+        "lower95": 0.3048352709558162,
+        "parent": 0.3399207376862726,
+        "position": "above",
+        "upper95": 0.37349952560385574
+      },
+      "channels/reliability-0.8/FEAR/fear": {
+        "bandLower": -0.24361092348033353,
+        "bandUpper": 0.27444568787497103,
+        "count": 3456,
+        "lower95": 0.31371875959455287,
+        "parent": 0.3517403138006454,
+        "position": "above",
+        "upper95": 0.38684752433628683
+      },
+      "channels/reliability-0.8/PLAY/happiness": {
+        "bandLower": -0.19107347888066628,
+        "bandUpper": 0.16931718557769637,
+        "count": 3456,
+        "lower95": 0.04515359540960736,
+        "parent": 0.08646127891580481,
+        "position": "inside",
+        "upper95": 0.12902996346733683
+      },
+      "channels/reliability-0.8/RAGE/anger": {
+        "bandLower": -0.12286196276261849,
+        "bandUpper": 0.13792141053638968,
+        "count": 3456,
+        "lower95": 0.19354054200333554,
+        "parent": 0.2321268475416302,
+        "position": "above",
+        "upper95": 0.27016859780800784
+      },
+      "channels/reliability-0.8/SADNESS/anxiety": {
+        "bandLower": -0.22006670824213248,
+        "bandUpper": 0.25502481041209624,
+        "count": 3456,
+        "lower95": 0.11586434211559296,
+        "parent": 0.15513851227353614,
+        "position": "inside",
+        "upper95": 0.1928213352888622
+      },
+      "channels/reliability-0.8/SADNESS/sadness": {
+        "bandLower": -0.19620223214902327,
+        "bandUpper": 0.20736095594883536,
+        "count": 3456,
+        "lower95": 0.21096093018346815,
+        "parent": 0.25011631598533185,
+        "position": "above",
+        "upper95": 0.2860706722344277
+      },
+      "scalar/reliability-0.6/worry/worry": {
+        "bandLower": -0.5220516197140536,
+        "bandUpper": 0.546838695327737,
+        "count": 3456,
+        "lower95": 0.5898742194315106,
+        "parent": 0.6160503800490447,
+        "position": "above",
+        "replayDifference": 0.0,
+        "replayed": 0.6160503800490447,
+        "upper95": 0.6417279496126054
+      },
+      "scalar/reliability-0.8/worry/worry": {
+        "bandLower": -0.5220516197140536,
+        "bandUpper": 0.546838695327737,
+        "count": 3456,
+        "lower95": 0.5898742194315106,
+        "parent": 0.6160503800490447,
+        "position": "above",
+        "replayDifference": 0.0,
+        "replayed": 0.6160503800490447,
+        "upper95": 0.6417279496126054
+      }
+    },
+    "limit": "Pandemic prompts and single-item ratings accompany the same writing. Within-person change and lagged change are distinct from cross-sectional agreement.",
+    "maximumAbsoluteScalarReplayError": 6.198883056640625e-06,
+    "method": "Retain the original channel bands and writer intervals. Recover the separate worry encoder's vectors on CPU, check all original worry scores, rotate its head 200 times using the parent's seeded rotations, and recompute the registered statistic on the original rows.",
+    "pins": {
+      "crossOperator": "682011bc03b64b024b517c63313ca43399df751b681371e42de5ca87e461f66e",
+      "frozen": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+      "models": "22e90646c03230dd8c00fe1cb98ff38149adc445467fd11c8050916ca8fcfbb9",
+      "parent": "9c7e88e8d790c51b4d708f5f2ab17af32e750b377f1b7dfa0874ff687a5ff48d",
+      "roster": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+      "waveOperator": "0c720172aa7806164ff04c30981505875ebe0e600ea7177e0d72e5fd989229ff"
+    },
+    "rotations": 200,
+    "texts": 6693,
+    "unit": "TP164-TP94b",
+    "writers": 1152
+  },
+  "sheet": {
+    "question": "Which within-writer changes exceed their frozen heads’ direction bands?",
+    "prediction": "Retain the original channel bands and writer intervals. Recover the separate worry encoder's vectors on CPU, check all original worry scores, rotate its head 200 times using the parent's seeded rotations, and recompute the registered statistic on the original rows.",
+    "source": "Real World Worry Waves, OSF 9b85r, CC BY 4.0.",
+    "size": "6,693 texts from 1,152 writers. The table gives the original number of observations in each comparison.",
+    "columns": [
+      "Reading and outcome",
+      "Observations",
+      "Original association",
+      "Lower writer interval",
+      "Upper writer interval",
+      "Direction lower",
+      "Direction upper",
+      "Position",
+      "Worry replay"
+    ],
+    "rows": [
+      [
+        "channels/reliability-0.6/DISGUST/disgust",
+        3456,
+        0.08357072495707704,
+        0.04415220677089755,
+        0.12481475169834959,
+        -0.10629558943448054,
+        0.12419544095255332,
+        "inside",
+        null
+      ],
+      [
+        "channels/reliability-0.6/FEAR/anxiety",
+        3456,
+        0.3399207376862726,
+        0.3048352709558162,
+        0.37349952560385574,
+        -0.22446961889298805,
+        0.25421156510104115,
+        "above",
+        null
+      ],
+      [
+        "channels/reliability-0.6/FEAR/fear",
+        3456,
+        0.3517403138006454,
+        0.31371875959455287,
+        0.38684752433628683,
+        -0.24361092348033353,
+        0.27444568787497103,
+        "above",
+        null
+      ],
+      [
+        "channels/reliability-0.6/PLAY/happiness",
+        3456,
+        0.08646127891580481,
+        0.04515359540960736,
+        0.12902996346733683,
+        -0.19107347888066628,
+        0.16931718557769637,
+        "inside",
+        null
+      ],
+      [
+        "channels/reliability-0.6/RAGE/anger",
+        3456,
+        0.2321268475416302,
+        0.19354054200333554,
+        0.27016859780800784,
+        -0.12286196276261849,
+        0.13792141053638968,
+        "above",
+        null
+      ],
+      [
+        "channels/reliability-0.6/SADNESS/anxiety",
+        3456,
+        0.15513851227353614,
+        0.11586434211559296,
+        0.1928213352888622,
+        -0.22006670824213248,
+        0.25502481041209624,
+        "inside",
+        null
+      ],
+      [
+        "channels/reliability-0.6/SADNESS/sadness",
+        3456,
+        0.25011631598533185,
+        0.21096093018346815,
+        0.2860706722344277,
+        -0.19620223214902327,
+        0.20736095594883536,
+        "above",
+        null
+      ],
+      [
+        "channels/reliability-0.8/DISGUST/disgust",
+        3456,
+        0.08357072495707704,
+        0.04415220677089755,
+        0.12481475169834959,
+        -0.10629558943448054,
+        0.12419544095255332,
+        "inside",
+        null
+      ],
+      [
+        "channels/reliability-0.8/FEAR/anxiety",
+        3456,
+        0.3399207376862726,
+        0.3048352709558162,
+        0.37349952560385574,
+        -0.22446961889298805,
+        0.25421156510104115,
+        "above",
+        null
+      ],
+      [
+        "channels/reliability-0.8/FEAR/fear",
+        3456,
+        0.3517403138006454,
+        0.31371875959455287,
+        0.38684752433628683,
+        -0.24361092348033353,
+        0.27444568787497103,
+        "above",
+        null
+      ],
+      [
+        "channels/reliability-0.8/PLAY/happiness",
+        3456,
+        0.08646127891580481,
+        0.04515359540960736,
+        0.12902996346733683,
+        -0.19107347888066628,
+        0.16931718557769637,
+        "inside",
+        null
+      ],
+      [
+        "channels/reliability-0.8/RAGE/anger",
+        3456,
+        0.2321268475416302,
+        0.19354054200333554,
+        0.27016859780800784,
+        -0.12286196276261849,
+        0.13792141053638968,
+        "above",
+        null
+      ],
+      [
+        "channels/reliability-0.8/SADNESS/anxiety",
+        3456,
+        0.15513851227353614,
+        0.11586434211559296,
+        0.1928213352888622,
+        -0.22006670824213248,
+        0.25502481041209624,
+        "inside",
+        null
+      ],
+      [
+        "channels/reliability-0.8/SADNESS/sadness",
+        3456,
+        0.25011631598533185,
+        0.21096093018346815,
+        0.2860706722344277,
+        -0.19620223214902327,
+        0.20736095594883536,
+        "above",
+        null
+      ],
+      [
+        "scalar/reliability-0.6/worry/worry",
+        3456,
+        0.6160503800490447,
+        0.5898742194315106,
+        0.6417279496126054,
+        -0.5220516197140536,
+        0.546838695327737,
+        "above",
+        0.6160503800490447
+      ],
+      [
+        "scalar/reliability-0.8/worry/worry",
+        3456,
+        0.6160503800490447,
+        0.5898742194315106,
+        0.6417279496126054,
+        -0.5220516197140536,
+        0.546838695327737,
+        "above",
+        0.6160503800490447
+      ]
+    ],
+    "verdict": "direction control",
+    "headline": "The worry association of 0.61605 was above its 200-direction band (-0.52205 to 0.54684).",
+    "limit": "Pandemic prompts and single-item ratings accompany the same writing. Within-person change and lagged change are distinct from cross-sectional agreement. A position outside the direction band shows specificity within this vector space.",
+    "prior": "The frozen parent supplies the point estimate and writer confidence interval. Every tested direction uses the same inputs.",
+    "files": [
+      "scripts/w39_week42_worry_bands.py",
+      "docs/exchange/r48/R39-TP94b.md"
+    ]
+  }
+}

@@ -1,5 +1,11 @@
 # Round 42 · December 10–18
 
+**December 12, 08:35 Pacific · Block 31 completion.** The Spark CPU queue finished at 06:18:50 Pacific. All three direction controls landed. The next scheduled check is 11:15 Pacific. [Completion receipt](r42/block-31/completion.json)
+
+- [TP164-TP104a](r48/R42-TP164-TP104a.md) — The worry association of 0.22112 was above its 200-direction band (-0.19221 to 0.20992).
+- [TP164-TP94a](r48/R42-TP164-TP94a.md) — The worry association of 0.51624 was above its 200-direction band (-0.43084 to 0.44466).
+- [TP164-TP94b](r48/R42-TP164-TP94b.md) — The worry association of 0.61605 was above its 200-direction band (-0.52205 to 0.54684).
+
 **Saturday, December 12, 05:15 Pacific wake. Both GPU readers are running in Gear 2. The workstation CPU queue emptied at 05:44:24 Pacific after the negotiation comparisons. The next direction controls use original survey and story inputs held on Spark.** Spark’s CPU was running TP164-TP94a at 06:02:02 Pacific. 24 new reports are filed. Of the 134 inventory entries, 84 have landed, 3 are running, 6 are runnable and 41 have a named dependency. The next scheduled check is **11:15 Pacific today**. [Every unit and job](r42/UNIT_STATE.md) · [Results, native verification and idle intervals](r42/block-29/checkpoint-0515.json)
 
 ### What held up in a second comparison?

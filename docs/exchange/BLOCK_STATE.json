@@ -5110,21 +5110,17 @@
       },
       "spark_cpu": {
         "block": 31,
-        "job": "TP164-TP94a",
-        "state": "running at native verification",
-        "verifiedUTC": "2026-12-12T14:02:02.730318+00:00",
-        "verifiedNativeWorker": true,
+        "job": null,
+        "state": "released",
+        "verifiedUTC": "2026-12-12T16:35:24.222987+00:00",
+        "verifiedNativeWorker": false,
         "startedBlock": "2026-12-12T14:01:12.219765+00:00",
-        "lastCompletedUTC": null,
+        "lastCompletedUTC": "2026-12-12T14:18:50.765601+00:00",
         "frozenFiles": 195,
         "queue": {
-          "TP164-TP104a": "pending",
-          "TP164-TP94a": "running",
-          "TP164-TP94b": "pending"
-        },
-        "progress": {
-          "cachedBatches": 4,
-          "totalBatches": 67
+          "TP164-TP104a": "done",
+          "TP164-TP94a": "done",
+          "TP164-TP94b": "done"
         }
       }
     },
@@ -5218,9 +5214,12 @@
       "TP164-TP102c-chat-adj",
       "TP164-TP102c-events",
       "TP164-TP102c-events-adj",
+      "TP164-TP104a",
       "TP164-TP114-b-events",
       "TP164-TP114-b-events-adj",
       "TP164-TP92b",
+      "TP164-TP94a",
+      "TP164-TP94b",
       "TP164-TP94g",
       "TP164-TP94h",
       "TP164-TP95",
@@ -5268,6 +5267,7 @@
         },
         "started": "2026-12-10T13:38:26.469455+00:00"
       }
-    }
+    },
+    "latestCompletion": "docs/exchange/r42/block-31/completion.json"
   }
 }

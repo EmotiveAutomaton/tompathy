@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Updated at the December 12, 05:15 Pacific wake. The [checkpoint](block-29/checkpoint-0515.json) binds the two GPU readings, three answer deliveries, completed studies and CPU idle times.
+Updated after the December 12, 08:35 Pacific verification of block 31. The [checkpoint](block-29/checkpoint-0515.json) binds the two GPU readings, three answer deliveries, completed studies and CPU idle times.
 
 ## Reader and encoder jobs
 
@@ -101,8 +101,8 @@ Updated at the December 12, 05:15 Pacific wake. The [checkpoint](block-29/checkp
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
 | TP164-TP92b | Landed | Whole-writer shuffle passes were B-acceptance 1/200, B-competence 1/200, W-acceptance 0/200, W-competence 1/200. [Sheet](../r48/R42-TP164-TP92b.md) |
-| TP164-TP94a | Running | Spark CPU block 31 is evaluating the registered comparison on its original source. |
-| TP164-TP94b | Runnable | Registered in Spark CPU block 31. Its named predecessor must finish first. |
+| TP164-TP94a | Landed | The worry association of 0.51624 was above its 200-direction band (-0.43084 to 0.44466). [Sheet](../r48/R42-TP164-TP94a.md) |
+| TP164-TP94b | Landed | The worry association of 0.61605 was above its 200-direction band (-0.52205 to 0.54684). [Sheet](../r48/R42-TP164-TP94b.md) |
 | TP164-TP94g | Landed | Spark block 23 uses 200 complete writer reassignments. Each applies the original parent rule with 2,000 writer resamples. [Sheet](../r48/R42-TP164-TP94g.md) |
 | TP164-TP94h | Landed | The rating rule passed 4 of 200 within-wave shuffles. The original PLAY minus SADNESS correlation fell above its direction band (-0.31978 to 0.29089). [Sheet](../r48/R42-TP164-TP94h.md) |
 | TP164-TP95 | Landed | Both leaders together in both readers passed 0/200 joint shuffles within feeling. Pleasantness passed all 200 in each reader. W’s responsibility and two-leader rows passed 30/200 and are void. [Sheet](../r48/R42-TP164-TP95.md) |
@@ -113,7 +113,7 @@ Updated at the December 12, 05:15 Pacific wake. The [checkpoint](block-29/checkp
 | TP164-TP100-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP102c-chat | Landed | Both readers’ differences lay above their direction bands. The original 200-direction results were retained from the parent receipt. [Sheet](../r48/R42-TP164-TP102c-chat.md) |
 | TP164-TP102c-events | Landed | The pinned parent already held 200 rotations. The SADNESS difference was above the direction band for each reader, .80582 for B and .91258 for W. [Sheet](../r48/R42-TP164-TP102c-events.md) |
-| TP164-TP104a | Runnable | Registered in Spark CPU block 31. Its named predecessor must finish first. |
+| TP164-TP104a | Landed | The worry association of 0.22112 was above its 200-direction band (-0.19221 to 0.20992). [Sheet](../r48/R42-TP164-TP104a.md) |
 | TP164-TP104b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP114-b-events | Landed | Of 54 available comparisons, 0 lay above their bands, 54 inside, and 0 below. [Sheet](../r48/R42-TP164-TP114-b-events.md) |
 | TP164-TP114-b-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
