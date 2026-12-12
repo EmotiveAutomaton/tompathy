@@ -1,5 +1,11 @@
 # Round 42 · December 10–18
 
+**December 12, 11:15 Pacific. The workstation CPU queue has been idle since 05:44 Pacific while it awaits local inputs. Both GPUs are running in Gear 2.** Spark resumed CPU studies at 11:16 after a gap beginning at 06:18. Its first study finished and the recalled-story appraisal comparison started.
+
+In CoSoWELL, social content predicted network size better than length and pleasantness in both writer halves. The corrected leads were .127 and .128, with both 95% intervals above zero. For contact, the first half retained a lead (.159, interval .080 to .238). The second half was inconclusive (.085, −.017 to .172). [Writer-half results](r48/R42-TP168-TP163-TP97a.md)
+
+Spark had saved 71,841 of 131,408 talk messages. The workstation had saved 18,661 of 49,395 story sentences. Both answer transfers were verified. The next scheduled check is 17:15 Pacific. [Checkpoint](r42/block-32/checkpoint-1115.json) · [All 134 unit and job states](r42/UNIT_STATE.md)
+
 **December 12, 08:35 Pacific · Block 31 completion.** The Spark CPU queue finished at 06:18:50 Pacific. All three direction controls landed. The next scheduled check is 11:15 Pacific. [Completion receipt](r42/block-31/completion.json)
 
 - [TP164-TP104a](r48/R42-TP164-TP104a.md) — The worry association of 0.22112 was above its 200-direction band (-0.19221 to 0.20992).

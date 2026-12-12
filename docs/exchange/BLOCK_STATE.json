@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-12T11:15:00-08:00",
+    "nextCheckPacific": "2026-12-12T17:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5054,7 +5054,8 @@
       "block-28": "8ed8331abf14e10da416270030c770094146433dc4f00606a5f23a4e5a2d8ccd",
       "block-29": "545c151cb1a58b77eb72d8166295907a08c1699d1335a4e9a87ce92f76924afe",
       "block-30": "d56581d61144904f6c367391d1bc53761dcb6df92fc3a09e2efae1d4cb954021",
-      "block-31": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f"
+      "block-31": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f",
+      "block-32": "5741d5dd81f91159e0e8ec6c8b2a88f37126453029691eb60e0011e17badaab7"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
@@ -5063,34 +5064,34 @@
         "block": 14,
         "job": "Q81",
         "progress": {
-          "at": "2026-12-12T13:14:32.651297+00:00",
+          "at": "2026-12-12T19:13:40.556273+00:00",
           "residentBytes": 21392869292,
-          "rows": 53801,
+          "rows": 71841,
           "total": 131408,
-          "valid": 53275
+          "valid": 70958
         },
         "verifiedGPUOwner": true,
         "state": "running at native verification",
         "started": "2026-12-11T19:17:23.437325+00:00",
-        "rowsPerHour": 2972.56,
-        "estimatedFinishPacific": "2026-12-13T07:21-08:00",
+        "rowsPerHour": 3013.94,
+        "estimatedFinishPacific": "2026-12-13T06:59-08:00",
         "next": "Q82, then prepared Q83"
       },
       "workstation_gpu": {
         "block": 7,
         "job": "G57",
         "progress": {
-          "at": "2026-12-12T13:14:47.065606+00:00",
+          "at": "2026-12-12T19:13:51.104159+00:00",
           "residentBytes": 5994383931,
-          "rows": 6241,
+          "rows": 18661,
           "total": 49395,
-          "valid": 6241
+          "valid": 18661
         },
         "verifiedGPUOwner": true,
         "state": "running at native verification",
         "started": "2026-12-12T09:23:31.639305+00:00",
-        "rowsPerHour": 1619.24,
-        "estimatedFinishPacific": "2026-12-13T07:53-08:00",
+        "rowsPerHour": 2075.38,
+        "estimatedFinishPacific": "2026-12-13T02:02-08:00",
         "next": "G58"
       },
       "workstation_cpu": {
@@ -5109,19 +5110,22 @@
         }
       },
       "spark_cpu": {
-        "block": 31,
-        "job": null,
-        "state": "released",
-        "verifiedUTC": "2026-12-12T16:35:24.222987+00:00",
-        "verifiedNativeWorker": false,
-        "startedBlock": "2026-12-12T14:01:12.219765+00:00",
-        "lastCompletedUTC": "2026-12-12T14:18:50.765601+00:00",
-        "frozenFiles": 195,
+        "block": 32,
+        "job": "TP172-stories-two-valences",
+        "verifiedUTC": "2026-12-12T19:20:40.339574+00:00",
+        "verifiedNativeWorker": true,
+        "state": "running at native verification",
         "queue": {
-          "TP164-TP104a": "done",
-          "TP164-TP94a": "done",
-          "TP164-TP94b": "done"
-        }
+          "TP168-TP163-TP97a": "done",
+          "TP172-coso-eight-fields": "pending",
+          "TP172-coso-two-valences": "pending",
+          "TP172-forum-eight-fields": "pending",
+          "TP172-forum-two-valences": "pending",
+          "TP172-stories-eight-fields": "pending",
+          "TP172-stories-two-valences": "running"
+        },
+        "startedBlock": "2026-12-12T19:16:25.307087+00:00",
+        "frozenFiles": 195
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5237,6 +5241,7 @@
       "TP168-TP163-TP94a",
       "TP168-TP163-TP94b",
       "TP168-TP163-TP95",
+      "TP168-TP163-TP97a",
       "TP169-TP168-TP95-adds",
       "TP172-TP161-no-feeling",
       "TP172-TP161-ridge-0.3",
@@ -5245,7 +5250,7 @@
       "TP172-negotiation-eight-fields",
       "TP172-negotiation-two-valences"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-29/checkpoint-0515.json",
+    "lastCheckpoint": "docs/exchange/r42/block-32/checkpoint-1115.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {

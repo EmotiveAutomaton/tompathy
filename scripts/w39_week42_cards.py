@@ -290,7 +290,7 @@ def work(week, name, check):
         from w39_week42_worry_halves import measure
 
         return measure(week, name, check)
-    if name in ("TP163-TP97a", "TP164-TP97a"):
+    if name in ("TP163-TP97a", "TP164-TP97a", "TP168-TP163-TP97a"):
         from w39_week42_social_pairs import measure
 
         return measure(week, name, check)
@@ -326,11 +326,11 @@ def work(week, name, check):
         from w39_week42_event_repeat import measure
 
         return measure(week, check)
-    if name in ("TP168-TP160-events", "TP168-TP160-talk-early", "TP168-TP160-negotiation"):
+    if name in ("TP168-TP160-events", "TP168-TP160-talk-early", "TP168-TP160-negotiation", "TP168-TP160-forum", "TP168-TP160-coso"):
         from w39_week42_event_forecast_halves import measure
 
         return measure(week, name, check)
-    if name in ("TP172-negotiation-two-valences", "TP172-negotiation-eight-fields"):
+    if name.startswith(("TP172-negotiation-", "TP172-forum-", "TP172-coso-", "TP172-stories-")) and name.endswith(("-two-valences", "-eight-fields")):
         from w39_week42_negotiation_grid import measure
 
         return measure(week, name, check)

@@ -1,5 +1,11 @@
 # ToMpathy status
 
+**December 12, 11:15 Pacific. The workstation CPU queue has been idle since 05:44 Pacific while it awaits local inputs. Both GPUs are running in Gear 2.** Spark resumed CPU studies at 11:16 after a gap beginning at 06:18. Its first study finished and the recalled-story appraisal comparison started.
+
+In CoSoWELL, social content predicted network size better than length and pleasantness in both writer halves. The corrected leads were .127 and .128, with both 95% intervals above zero. For contact, the first half retained a lead (.159, interval .080 to .238). The second half was inconclusive (.085, −.017 to .172). [Writer-half results](docs/exchange/r48/R42-TP168-TP163-TP97a.md)
+
+Spark had saved 71,841 of 131,408 talk messages. The workstation had saved 18,661 of 49,395 story sentences. Both answer transfers were verified. The next scheduled check is 17:15 Pacific. [Checkpoint](docs/exchange/r42/block-32/checkpoint-1115.json) · [All 134 unit and job states](docs/exchange/r42/UNIT_STATE.md)
+
 **December 12, 08:35 Pacific.** The Spark CPU queue finished at 06:18:50 Pacific. All three direction controls landed. The next scheduled check is 11:15 Pacific. [Results](docs/exchange/THEORY_RETURN_2026-12-18.md)
 
 **December 12, 05:15 Pacific wake · Round 42.** Both GPUs are running in Gear 2. G55 finished all 24,850 chat situations. The workstation moved to G57, and Spark continued Q81. Social content predicted contact and network size beyond length and pleasantness in CoSoWELL. Length and pleasantness predicted loneliness better. 24 new reports are filed. The workstation CPU queue emptied at 05:44:24 Pacific. Spark’s CPU was running TP164-TP94a at 06:02:02 Pacific. Next check **11:15 Pacific today**. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [All 134 unit and job states](docs/exchange/r42/UNIT_STATE.md)

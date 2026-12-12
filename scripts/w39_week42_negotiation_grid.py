@@ -1,4 +1,4 @@
-"""Sensitivity of the negotiation forecasts to separate valence or all eight ratings."""
+"""Sensitivity of source forecasts to separate valence or all eight ratings."""
 
 import os
 import sys
@@ -10,10 +10,12 @@ from rapid_gpu import require_pin
 from w39_event import FEATURES
 from w39_week41_topics import writer_means
 from w39_week42_cards import qualified
-from w39_week42_event_forecast_halves import PARENTS
 from w39_week42_forecasts import source_data
 from w39_week42_lead import answer_panel, sample_writers
 from w39_week42_rosters import all_turns
+
+PARENT_PINS = {'forum': 'cb966dd7836ad0147e59e2ef1363653f06bc697520162e31f6550ae4a47aaf69', 'stories': '7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f', 'coso': '9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344', 'negotiation': '14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360'}
+JOBS = {"negotiation": ("G51", 11919), "forum": ("G52", 26282), "stories": ("G49", 2779), "coso": ("G50", 8832)}
 
 
 def field_agreement(first, second, who):
@@ -29,25 +31,45 @@ def field_agreement(first, second, who):
 
 def run(week, unit, check):
     op = qualified(week, "lead")
-    parent_path = week / "cards/TP160-negotiation/result.json"
-    require_pin(parent_path, PARENTS["TP168-TP160-negotiation"])
+    source = unit.split("-")[1]
+    job, total = JOBS[source]
+    parent_path = week / "cards" / ("TP160-" + source) / "result.json"
+    require_pin(parent_path, PARENT_PINS[source])
     parent = lane.read(parent_path)
-    y, folds, plain, names, panels, main, pins = source_data(week, "negotiation", check)
+    y, folds, plain, names, panels, main, pins = source_data(week, source, check)
     if main != parent["primary"] or names != parent["scoreNames"] or len(y) != parent["writers"]:
         raise ValueError("The forecast or outcome roster differs from TP160")
-    sample, who, sample_pin = sample_writers(week, "negotiation", check)
-    first, first_pin = answer_panel(week, "G51", 11919)
+    sample, who, sample_pin = sample_writers(week, source, check)
+    first, first_pin = answer_panel(week, job, total)
     second, second_pin = answer_panel(week, "Q79", 8536)
     entry = parent["calibration"]
-    if (first_pin, second_pin, sample_pin) != tuple(entry["sourcePins"][k] for k in ("G51", "Q79", "sample")):
+    if (first_pin, second_pin, sample_pin) != tuple(entry["sourcePins"][k] for k in (job, "Q79", "sample")):
         raise ValueError("The two reader bindings or role sample changed")
     a, b = [np.asarray([role[k] for k in sample], float) for role in (first, second)]
-    records = all_turns(week)
-    if list(first) != [row["id"] for row in records]:
-        raise ValueError("Reader W and turn order differ")
-    role = np.array([int(row["writer"]) for row in records])
-    ratings = np.asarray(list(first.values()), float)
+    if source == "negotiation":
+        records = all_turns(week)
+        role = np.array([int(r["writer"]) for r in records])
+    elif source == "forum":
+        from w39_week42_rosters import forum
+        records = forum(week, check)
+        role = np.unique([r["writer"] for r in records], return_inverse=True)[1]
+    elif source == "coso":
+        from w39_leg40_topics import source_panel
+        from w39_source import COSO
+        records, _, role, *_ = source_panel(week, COSO, check)
+    else:
+        from w39_week41_topics import story_panel
+        _, role, _, ids = story_panel(week, check)
+        records = [{"id": key} for key in ids]
+    ids = [row["id"] for row in records]
+    if len(set(ids)) != len(ids) or (source != "stories" and list(first) != ids):
+        raise ValueError("First reader and original forecast roster differ")
+    ratings = np.asarray([first[key] for key in ids], float)
     pos, neg = (FEATURES.index(k) for k in ("pleasantness", "unpleasantness"))
+    signed = ratings[:, pos] - ratings[:, neg]
+    prior_plain = writer_means(signed[:, None], role, np.isfinite(signed))[:, 0]
+    if not np.allclose(prior_plain, plain[:, 1], atol=1e-10, rtol=0, equal_nan=True):
+        raise ValueError("Original signed writer means do not reproduce")
     replay = field_agreement(a[:, pos] - a[:, neg], b[:, pos] - b[:, neg], who)
     if not np.isclose(replay["pearson"], entry["agreement"]["writerPearson"], atol=1e-12, rtol=0):
         raise ValueError("Original writer-level signed agreement did not reproduce")
@@ -85,8 +107,8 @@ def run(week, unit, check):
     return {"unit": unit, "pins": pins, "writers": len(y), "texts": len(records), "scores": names,
             "fields": list(fields), "primary": main, "panels": results, "agreement": agreement,
             "signedAgreementReproduced": replay, "correctionEligible": corrected,
-            "method": "Keep log word count and substitute the indicated appraisal fields for signed pleasantness. Use each field's correlation across paired reader means for the same sampled dialogue roles. Reuse the original five-fold forecasts, writer resamples and shuffles.",
-            "limit": "These are sensitivity estimates. Two roles can belong to the same dialogue, and global participant identity is unavailable."}
+            "method": "Keep log word count and substitute the indicated appraisal fields for signed pleasantness. Use each field's correlation across paired reader means for the same sampled writers or dialogue roles. Reuse the original five-fold forecasts, writer resamples and shuffles.",
+            "limit": parent.get("limit", "These are source-specific sensitivity estimates.")}
 
 
 def measure(week, unit, check):
@@ -96,7 +118,7 @@ def measure(week, unit, check):
     if not dest.exists() and guarded_child([sys.executable, "-B", str(Path(__file__).resolve()), str(week), unit], check):
         raise RuntimeError("Negotiation grid stopped before its aggregate")
     result = lane.read(dest)
-    if result["unit"] != unit or result["pins"]["original"] != PARENTS["TP168-TP160-negotiation"]:
+    if result["unit"] != unit or result["pins"]["original"] != PARENT_PINS[unit.split("-")[1]]:
         raise ValueError("Negotiation grid parent differs")
     return result
 

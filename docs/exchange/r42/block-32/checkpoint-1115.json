@@ -1,0 +1,114 @@
+{
+  "wakePacific": "2026-12-12T11:15:00-08:00",
+  "nextScheduledPacific": "2026-12-12T17:15:00-08:00",
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q81",
+      "progress": {
+        "at": "2026-12-12T19:13:40.556273+00:00",
+        "residentBytes": 21392869292,
+        "rows": 71841,
+        "total": 131408,
+        "valid": 70958
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 3013.94,
+      "estimatedFinishPacific": "2026-12-13T06:59-08:00",
+      "next": "Q82, then prepared Q83"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T19:13:51.104159+00:00",
+        "residentBytes": 5994383931,
+        "rows": 18661,
+        "total": 49395,
+        "valid": 18661
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": 2075.38,
+      "estimatedFinishPacific": "2026-12-13T02:02-08:00",
+      "next": "G58"
+    },
+    "workstation_cpu": {
+      "block": 28,
+      "job": null,
+      "state": "released",
+      "verifiedUTC": "2026-12-12T13:45:20.810639+00:00",
+      "verifiedNativeWorker": false,
+      "startedBlock": "2026-12-12T13:32:58.320609+00:00",
+      "lastCompletedUTC": "2026-12-12T13:44:24.605303+00:00",
+      "frozenFiles": 743,
+      "queue": {
+        "TP168-TP160-negotiation": "done",
+        "TP172-negotiation-eight-fields": "done",
+        "TP172-negotiation-two-valences": "done"
+      }
+    },
+    "spark_cpu": {
+      "block": 32,
+      "job": "TP172-stories-two-valences",
+      "verifiedUTC": "2026-12-12T19:20:40.339574+00:00",
+      "verifiedNativeWorker": true,
+      "state": "running at native verification",
+      "queue": {
+        "TP168-TP163-TP97a": "done",
+        "TP172-coso-eight-fields": "pending",
+        "TP172-coso-two-valences": "pending",
+        "TP172-forum-eight-fields": "pending",
+        "TP172-forum-two-valences": "pending",
+        "TP172-stories-eight-fields": "pending",
+        "TP172-stories-two-valences": "running"
+      },
+      "startedBlock": "2026-12-12T19:16:25.307087+00:00",
+      "frozenFiles": 195
+    }
+  },
+  "T1": {
+    "Q81": {
+      "range": "53801-71841",
+      "manifestSHA256": "545377cbf7a026f9369ce520c1ee5d9e7dacc704a070e05380973c02a16626bc",
+      "codesSHA256": "eb38ded2430bd48762edcebacbb53dc14a96245a3e10f01eddfe66c892a61d41",
+      "verifiedAfterCopy": true,
+      "destination": "workstation"
+    },
+    "G57": {
+      "range": "6241-18661",
+      "manifestSHA256": "384829a55543e5c0f2d4596e607ea448ff963907dcf3ed842c5ba3e410329cc8",
+      "codesSHA256": "7b068f14c4991b46b9f025efcb151d0bd22f1a26ecb6743f9de1291d52975fc8",
+      "verifiedAfterCopy": true,
+      "destination": "Spark"
+    }
+  },
+  "inventory": {
+    "Landed": 87,
+    "Running": 3,
+    "Runnable": 9,
+    "Blocked": 35
+  },
+  "newResults": {
+    "TP168-TP163-TP97a": {
+      "sourceReceiptPin": "d51660ec001e4a343ddd3ce4bcfcb9010a1fbe80d4ec96b6b463cff8e763722c",
+      "aggregate": "docs/exchange/r42/block-32/results/TP168-TP163-TP97a.json",
+      "aggregateSHA256": "650314286d0634f1362b9bdfbbf158a267d474204213e90b56d946fca56f1af7",
+      "ended": "2026-12-12T19:17:55.342701+00:00",
+      "verdict": "writer-half sensitivity"
+    }
+  },
+  "nativeAuditPins": {
+    "wake-1115-20261212-spark.json": "480a3917ad9c6e94dafaea3dd078db2676f3e6fb0739b490ea838b83deb446e9",
+    "wake-1115-20261212-workstation.json": "83be769ce1699d3cc9d46a3600eba122c51ee65ae698b20fa9834e583060b762",
+    "32/2026-12-12T192040.339574_0000.json": "e316959bd41729fc1780e090d13e5841e60849a809ec5d075bc55c6f8b399f8b"
+  },
+  "idlePacific": {
+    "workstationCPU": "Since 05:44:24, awaiting local inputs",
+    "sparkCPU": "06:18:50 to 11:16:25"
+  },
+  "registeredCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c"
+}

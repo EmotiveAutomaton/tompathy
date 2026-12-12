@@ -58,6 +58,41 @@ def fit(week, name, check):
     agreement = cal["agreement"]
     if agreement["writers"] < 100 or not 0 < agreement["writerPearson"] <= 1:
         raise ValueError("The calibrated CoSoWELL agreement is unavailable")
+    if name == "TP168-TP163-TP97a":
+        from w39_week42_blocks import writer_halves
+        parent_path = week / "cards/TP163-TP97a/result.json"
+        require_pin(parent_path, "10ae32b40b85e9b90e5dee6ec9ef7220d909c34a9ac054c754d7c55ef253b99c")
+        parent = lane.read(parent_path)
+        if pins != parent["pins"]:
+            raise ValueError("Parent inputs differ for the social halves")
+        result = {}
+        for label in ("contact", "network"):
+            target = y[:, SCORES.index(label)]
+            reading = readings["frozen"]
+            keep = np.isfinite(target) & np.isfinite(reading)
+            pair = parent["pairs"]["frozen-" + label]
+            if pair["rule"]["forClaim"] != "kept" or keep.sum() != pair["writers"]:
+                raise ValueError("The outcome lacks its original eligible comparison")
+            halves = writer_halves(people[keep].tolist())
+            for half in (0, 1):
+                mask = keep.copy()
+                mask[keep] = halves == half
+                forms = {}
+                for field, cols, rel in (("length", plain[:, :1], [1.]), ("signed", plain, [1., agreement["writerPearson"]])):
+                    check()
+                    file = week / "cards" / name / f"{label}-{half}-{field}.json"
+                    binding = {"parent": lane.pin(parent_path), "pins": pins, "outcome": label, "half": half, "form": field}
+                    if file.exists():
+                        data = lane.read(file)
+                        if data["binding"] != binding:
+                            raise ValueError("Social half source changed")
+                    else:
+                        data = {"binding": binding, "result": op.run(target[mask], reading[mask], cols[mask], group=people[mask], rel_b=rel, score_names=[label])}
+                        lane.write(file, data)
+                    forms[field] = data["result"]
+                result[f"{label}-{half}"] = {"writers": int(mask.sum()), "forms": forms, "rule": claim_word(op, forms["signed"], forms["length"], cal)}
+        return {"unit": name, "pins": pins, "parentPin": lane.pin(parent_path), "halves": result, "limit": old["limit"],
+                "method": "Split the original eligible writers for each outcome by the registered hash and repeat the same comparisons and calibration."}
     pairs = {}
     for role, reading in readings.items():
         for j, label in enumerate(SCORES):

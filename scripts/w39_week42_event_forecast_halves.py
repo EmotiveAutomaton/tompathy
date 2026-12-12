@@ -14,6 +14,8 @@ from w39_week42_forecasts import source_data
 from w39_week42_lead import claim_word
 
 PARENTS = {
+    "TP168-TP160-forum": "cb966dd7836ad0147e59e2ef1363653f06bc697520162e31f6550ae4a47aaf69",
+    "TP168-TP160-coso": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
     "TP168-TP160-negotiation": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
     "TP168-TP160-events": "6bf72281532e98a395866704be4cf8b38978cba4644ffac1b0927069e60a1ab7",
     "TP168-TP160-talk-early": "1bae09948497d54c4ae0ba95bc8b3d27f8f4460741f430521074f9569ea0144e",
@@ -43,6 +45,21 @@ def run(week, unit, check):
         halves = event_writer_halves(week, source_pin, who, inputs[5], len(y))
         source_binding = {"eventSource": source_pin}
         method = "The parent procedure reconstructs the held-out 16-topic plus need-tag forecasts and checks all 27 original correlations."
+    elif source in ("forum", "coso"):
+        if source == "forum":
+            from w39_week42_rosters import forum
+            records = forum(week, check)
+        else:
+            from w39_rosters import staged
+            from w39_source import COSO
+            records = [row for row in staged(week, COSO) if row["kind"] != "cookie"]
+        keys, who = np.unique([r["writer"] for r in records], return_inverse=True)
+        y, folds, plain, names, panels, main, pins = source_data(week, source, check)
+        if len(keys) != len(y):
+            raise ValueError("Writer census differs from the forecast")
+        halves = writer_halves(keys.tolist())
+        source_binding = {"writerCount": len(keys)}
+        method = "Split all original writers by the registered hash, preserving their full text histories and original forecast folds."
     elif source == "negotiation":
         from w39_week42_rosters import all_turns
 
@@ -69,20 +86,11 @@ def run(week, unit, check):
         operator=lane.pin(week / "bundle42/ops/op_lead.py"),
     )
     entry = lane.read(calibration)["sources"][family]
-    if (
-        pins != parent["pins"]
-        or parent["calibration"] != entry
-        or (
-            main != parent["primary"]
-            or (source != "negotiation" and parent["panels"][main]["rule"]["forClaim"] != "kept")
-            or (source == "negotiation" and not all(
-                parent["panels"][main]["verdicts"][k]["verdict"] == "met" for k in ("trails", "adds")
-            ))
-        )
-    ):
-        raise ValueError(
-            "The original eligible comparison and calibration are required"
-        )
+    checks = {"negotiation": ("trails", "adds"), "coso": ("adds",), "forum": ("trails",)}.get(source, ())
+    primary = parent["panels"][main]
+    eligible = all(primary["verdicts"][k]["verdict"] == "met" for k in checks) if checks else primary["rule"]["forClaim"] == "kept"
+    if pins != parent["pins"] or parent["calibration"] != entry or main != parent["primary"] or not eligible:
+        raise ValueError("The original eligible comparison and calibration are required")
     if names != parent["scoreNames"] or len(y) != parent["writers"]:
         raise ValueError("Original score names or writer count changed")
     forecast, earlier = panels[main]
@@ -137,8 +145,8 @@ def run(week, unit, check):
             "texts": int(keep[who].sum()),
             "forms": cell,
             "rule": claim_word(op, cell["registered"], cell["length"], entry),
-            **({"parentVerdicts": {k: op.verdict(cell["registered"], k) for k in ("trails", "adds")}}
-               if source == "negotiation" else {}),
+            **({"parentVerdicts": {k: op.verdict(cell["registered"], k) for k in checks}}
+               if checks else {}),
         }
     estimates = [
         x["forms"]["registered"]["mean"]["lead_corrected"]["est"] for x in rows.values()

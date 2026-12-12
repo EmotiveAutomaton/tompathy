@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Updated after the December 12, 08:35 Pacific verification of block 31. The [checkpoint](block-29/checkpoint-0515.json) binds the two GPU readings, three answer deliveries, completed studies and CPU idle times.
+Updated December 12 at the 11:15 Pacific wake. The [checkpoint](block-32/checkpoint-1115.json) records both GPU readings, the two verified answer transfers and the Spark CPU queue.
 
 ## Reader and encoder jobs
 
@@ -15,14 +15,14 @@ Updated after the December 12, 08:35 Pacific verification of block 31. The [chec
 | G54 | Landed | W returned complete ratings for 6,692 of 6,693 Worry Waves narratives from 1,152 writers. Finished at 13:05:34 Pacific. Both T1 segments were verified on Spark. [Sheet](../r48/R42-G54.md) |
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
-| G57 | Running | The workstation started the 49,395 recalled-story sentences at 01:23 Pacific. At 05:14:47 it had saved 6,241, all valid. Spark verified the first T1 answer segment. G58 follows. |
+| G57 | Running | 18,661 of 49,395 recalled-story sentences saved, all valid. G58 follows. |
 | G58 | Runnable | Follows G57. The full T3 roster of 190,368 talk-page messages is verified. The local corpus and its original message-order binding are held. |
 | G59 | Blocked | Curator owns the missing local expansion input. The workstation holds the 300-battle pilot. The archive team documented the full stage on Spark; Arena text is outside T4. Workstation first-reader jobs continue. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
-| Q81 | Running | The original Spark GPU worker had saved 53,801 of 131,408 remaining talk messages at 05:14:32, with 53,275 valid. The workstation verified the new T1 segment. Q82 follows. |
+| Q81 | Running | 71,841 of 131,408 talk messages saved, with 70,958 valid. Q82 follows. |
 | Q82 | Runnable | Four registered second-reader sources, 49,812 texts. Queued behind Q81 in Spark block 14 under the same GPU guard. |
 | Q83 | Runnable | All 37,486 unique, ordered inputs are bound across the four registered groups, including the 3,000 selected recalled-story sentences. Ready for the Spark GPU after Q81 and Q82. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
@@ -161,7 +161,7 @@ Updated after the December 12, 08:35 Pacific verification of block 31. The [chec
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP168 | Runnable | Filed the whole-writer or role checks for events, provisional talk pages, negotiations and eligible Worry Waves outcomes. The CoSoWELL contact/network findings and other eligible parent tests have their own remaining half checks. |
+| TP168 | Runnable | Network size retained its lead in both CoSoWELL writer halves. Contact retained its lead in one half. Further eligible parent comparisons remain. [Sheet](../r48/R42-TP168-TP163-TP97a.md) |
 
 ## TP169
 
@@ -191,14 +191,14 @@ Updated after the December 12, 08:35 Pacific verification of block 31. The [chec
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP172-stories-two-valences | Blocked | The source comparison has landed. Engine must bind the field-specific eligible agreements and the alternative features. Lowest priority. |
-| TP172-stories-eight-fields | Blocked | The source comparison has landed. Engine must bind the field-specific eligible agreements and the alternative features. Lowest priority. |
-| TP172-coso-two-valences | Blocked | The source comparison has landed. Engine must bind the field-specific eligible agreements and the alternative features. Lowest priority. |
-| TP172-coso-eight-fields | Blocked | The source comparison has landed. Engine must bind the field-specific eligible agreements and the alternative features. Lowest priority. |
+| TP172-stories-two-valences | Running | Spark CPU block 32. Native worker verified. |
+| TP172-stories-eight-fields | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
+| TP172-coso-two-valences | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
+| TP172-coso-eight-fields | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
 | TP172-negotiation-two-valences | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01624 (0.00535 to 0.02699). [Sheet](../r48/R42-TP172-negotiation-two-valences.md) |
 | TP172-negotiation-eight-fields | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01240 (0.00335 to 0.02159). [Sheet](../r48/R42-TP172-negotiation-eight-fields.md) |
-| TP172-forum-two-valences | Blocked | The forum comparison landed. Engine must bind field-specific agreements and split pleasantness/unpleasantness. Lowest priority. |
-| TP172-forum-eight-fields | Blocked | The forum comparison landed. Engine must bind the agreements for all eight appraisal fields. Lowest priority. |
+| TP172-forum-two-valences | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
+| TP172-forum-eight-fields | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
 | TP172-talk-two-valences | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
 | TP172-talk-eight-fields | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
 | TP172-TP161-ridge-0.3 | Landed | Descriptive need-after-all gain .02835; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ridge-0.3.md) |
