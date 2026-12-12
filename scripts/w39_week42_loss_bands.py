@@ -1,4 +1,4 @@
-"""Rotate the residual SADNESS direction on the two original recalled-event loss contrasts."""
+"""Compare named-loss SADNESS with rotated directions on the parent's original narratives."""
 
 from pathlib import Path
 
@@ -10,11 +10,11 @@ from w39_anxiety_loss import standardized
 from w39_week42_named_loss import PARENTS, adjusted_contrast, intake
 
 
-def adjusted_scores(op, values, groups, people, plain):
+def adjusted_scores(op, values, groups, people, plain, parent):
     out = {}
     for role, (need, anxious, marks) in groups.items():
         left, right, y = adjusted_contrast(
-            values, plain, people, need, anxious, marks, "TP102c-events"
+            values, plain, people, need, anxious, marks, parent
         )
         result = op.run(y, left, right, need, people, B=0, seed=23)
         if result["void"] or not np.isfinite(result["strat"]):
@@ -33,37 +33,39 @@ def band_row(point, lo, hi):
 def measure(week, name, check):
     import op_cell_contrast as op
 
-    parent = week / "cards/TP102c-events/result.json"
-    require_pin(parent, PARENTS["events"])
+    base = name.removeprefix("TP164-").removesuffix("-adj")
+    source = base.removeprefix("TP102c-")
+    parent = week / "cards" / base / "result.json"
+    require_pin(parent, PARENTS[source])
     original = lane.read(parent)
     counts = original["counts"]
     common = {"unit": name, "rotations": 200, "texts": counts["texts"], "writers": counts["writers"],
               "anxiousEvents": counts["anxious"],
               "limit": "The band compares SADNESS with arbitrary directions on the same text. Both the named loss and the channel come from the writer’s account."}
-    if name == "TP164-TP102c-events":
+    if not name.endswith("-adj"):
         table = {}
         for role in ("B", "W"):
             saved = original["tables"][role + "/named-loss/SADNESS"]["result"]
             if saved["n_rot"] != 200 or saved["void"]:
                 raise ValueError("The original 200-rotation band is unavailable")
             table[role] = band_row(saved["strat"], saved["band_lo"], saved["band_hi"])
-        return {**common, "pins": {"parent": PARENTS["events"]}, "table": table,
+        return {**common, "pins": {"parent": PARENTS[source]}, "table": table,
                 "adjusted": False, "method": "Read the original 200-rotation bands from the pinned parent receipt."}
     test = lane.read(week / "week41/selftests/cell_contrast.json")
     require_pin(Path(op.__file__), test["sha256"])
     if not test["passed"]:
         raise ValueError("The parent contrast operator failed its selftest")
-    panel, vectors, head = intake(week, "events", with_direction=True)
+    panel, vectors, head = intake(week, source, with_direction=True)
     observed, people, anxious, need, marks, plain, pins, _ = panel
-    pins.update(parent=PARENTS["events"], operator=test["sha256"])
+    pins.update(parent=PARENTS[source], operator=test["sha256"])
     groups = {r: (need[r], anxious, marks[r]) for r in need}
-    parent_path = week / "cards/TP163-TP102c-events/result.json"
+    parent_path = week / "cards" / ("TP163-" + base) / "result.json"
     comparison = lane.read(parent_path)
     if comparison["pins"] != pins:
         raise ValueError("The original adjustment used a different roster or operator")
     pins["adjustedParent"] = lane.pin(parent_path)
     point = {r: comparison["comparisons"][r]["forms"]["adjusted"]["strat"] for r in groups}
-    reproduced = adjusted_scores(op, observed, groups, people, plain)
+    reproduced = adjusted_scores(op, observed, groups, people, plain, base)
     if any(not np.isclose(point[r], reproduced[r], atol=1e-10, rtol=0) for r in point):
         raise ValueError("The original matched contrast did not reproduce")
     draws = []
@@ -79,7 +81,7 @@ def measure(week, name, check):
             # A shared rotation preserves the projection outside the span of the tag heads.
             rotated = heads(head, "TP102", "rot", i)
             y = standardized(vectors @ rotated.T)[:, 0]
-            saved = {"draw": i, "pins": pins, "values": adjusted_scores(op, y, groups, people, plain)}
+            saved = {"draw": i, "pins": pins, "values": adjusted_scores(op, y, groups, people, plain, base)}
             lane.write(path, saved)
         draws.append(saved["values"])
         lane.write(folder / "progress.json", {"at": lane.now(), "draws": i + 1, "total": 200})

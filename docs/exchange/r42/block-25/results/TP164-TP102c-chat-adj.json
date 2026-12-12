@@ -1,0 +1,85 @@
+{
+  "unit": "TP164-TP102c-chat-adj",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "fa07be8e33fa49cfcd567cea0d387ce0f2b9980e675836057bd0ffeee7843591",
+  "sourceReceiptPin": "f7b1397245ffe9b1f203c5dc688c6b61c0268913f3ef5b526a8cc77f625c6725",
+  "aggregate": {
+    "adjusted": true,
+    "anxiousEvents": 1382,
+    "limit": "The band compares SADNESS with arbitrary directions on the same text. Both the named loss and the channel come from the writer’s account.",
+    "method": "Refit the held-out length and pleasantness adjustment for each original TP102 rotation.",
+    "originalReproduced": true,
+    "pins": {
+      "G19": "2d1cd9ad5cf0a00f12d0770772a00238e5e1c40e0e724a1581a166ccf70527c2",
+      "Q42": "92b49fdfabdf85fabe536535c4517697de8301a1c04a65c3cc99a8009ce55374",
+      "adjustedParent": "c8edc9635d3f855d1845da0e49a34466e287052c9dc9e9fb01ad0f6195b52614",
+      "appraisals": {
+        "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+        "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+        "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+      },
+      "carry": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+      "fieldGate": "d035a3cef7ed613bc2b1d9dd00e180cc01f35ed6d0eb2975be7f35c10743c429",
+      "key-timing": "6a3945ad489d5ceedf536e5c83868fa1e5b701a5d07dcad9bacae08fb72de2bc",
+      "operator": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+      "parent": "df2de13ae3fb2e5bf462a37e3612c71446c23d3ae30e6bdba579f171f06fc324",
+      "textManifest": "83534f034bd19546448fad6e0437ecd4d4397ebb0b576ec9ddd3ee2ace331ce2"
+    },
+    "rotations": 200,
+    "table": {
+      "B": {
+        "bandLower": -0.49609225863831696,
+        "bandUpper": 0.4584099346866844,
+        "parent": 0.5113500612498345,
+        "position": "above"
+      },
+      "W": {
+        "bandLower": -0.4459841229553799,
+        "bandUpper": 0.440268433679458,
+        "parent": 0.5327082144115628,
+        "position": "above"
+      }
+    },
+    "texts": 24850,
+    "unit": "TP164-TP102c-chat-adj",
+    "writers": 810
+  },
+  "sheet": {
+    "question": "Where does the named-loss SADNESS difference fall among 200 rotated directions?",
+    "prediction": "Refit the held-out length and pleasantness adjustment for each original TP102 rotation.",
+    "source": "EmpatheticDialogues, CC BY-NC 4.0. Research use.",
+    "size": "24,850 situations from 810 writers, including 1,382 labelled anxious or apprehensive.",
+    "columns": [
+      "Reader",
+      "Matched difference",
+      "2.5th percentile",
+      "97.5th percentile",
+      "Position"
+    ],
+    "rows": [
+      [
+        "B",
+        0.5113500612498345,
+        -0.49609225863831696,
+        0.4584099346866844,
+        "above"
+      ],
+      [
+        "W",
+        0.5327082144115628,
+        -0.4459841229553799,
+        0.440268433679458,
+        "above"
+      ]
+    ],
+    "verdict": "both above",
+    "headline": "Both readers’ differences lay above their direction bands. The length- and pleasantness-adjusted differences were .51135 for B and .53271 for W.",
+    "limit": "The band compares SADNESS with arbitrary directions on the same text. Both the named loss and the channel come from the writer’s account.",
+    "prior": "Round 39 supplied the directions and the original loss marks.",
+    "files": [
+      "scripts/w39_week42_loss_bands.py",
+      "docs/exchange/r48/R42-TP163-TP102c-chat.md"
+    ]
+  }
+}

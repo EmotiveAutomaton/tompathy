@@ -1,0 +1,94 @@
+{
+  "unit": "TP164-TP94h",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "d56581d61144904f6c367391d1bc53761dcb6df92fc3a09e2efae1d4cb954021",
+  "sourceReceiptPin": "ba05b9c9bc966a6fce8be24ca84e5448b3955f84a49be12a6ceaa7a10a0dad22",
+  "aggregate": {
+    "channels": {
+      "bandLower": -0.3197784584777318,
+      "bandUpper": 0.290888082619192,
+      "parent": 0.5398693551863639,
+      "position": "above"
+    },
+    "draws": 200,
+    "limit": "Impact and text describe the same reported life event. This is a descriptive comparison.",
+    "method": "Move a whole signed rating to a different event within the same wave, preserving the parent's 2,000 writer resamples and positive lower-limit rule. Rotate PLAY and SADNESS jointly for the separate channel difference, keeping both original intercepts.",
+    "pins": {
+      "channels": "0280d3b4739466b020e91ab0f21ce2c7ad17435ff8cbfe000c8f497d32b0c9a1",
+      "frozen": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+      "operator": "682011bc03b64b024b517c63313ca43399df751b681371e42de5ca87e461f66e",
+      "parent": "f33706e95bdd1987b6aaa335c0aa78b59cf15ceb882c073b2e2e3611052263af",
+      "readers": {
+        "G22": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "Q41": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+      }
+    },
+    "rating": {
+      "met": 4,
+      "share": 0.02,
+      "void": false
+    },
+    "replay": {
+      "channels": {
+        "matches": true,
+        "original": 0.5398693551863639,
+        "reproduced": 0.539869355186364,
+        "texts": 603,
+        "writers": 509
+      },
+      "signed": {
+        "matches": true,
+        "original": 0.7887282709989385,
+        "reproduced": 0.7887282709989386,
+        "texts": 603,
+        "writers": 509
+      }
+    },
+    "unit": "TP164-TP94h"
+  },
+  "sheet": {
+    "question": "Do the event-impact correlations survive within-wave shuffles and joint channel rotations?",
+    "prediction": "Move a whole signed rating to a different event within the same wave, preserving the parent's 2,000 writer resamples and positive lower-limit rule. Rotate PLAY and SADNESS jointly for the separate channel difference, keeping both original intercepts.",
+    "source": "Real World Worry Waves event narratives and writers’ impact ratings.",
+    "size": "603 rated events. Each row lists its own eligible events and writers.",
+    "columns": [
+      "Reading",
+      "Events",
+      "Writers",
+      "Original correlation",
+      "Replayed correlation",
+      "Replay matched"
+    ],
+    "rows": [
+      [
+        "channels",
+        603,
+        509,
+        0.5398693551863639,
+        0.539869355186364,
+        true
+      ],
+      [
+        "signed",
+        603,
+        509,
+        0.7887282709989385,
+        0.7887282709989386,
+        true
+      ]
+    ],
+    "verdict": "direction and shuffle control",
+    "headline": "The rating rule passed 4 of 200 within-wave shuffles. The original PLAY minus SADNESS correlation fell above its direction band (-0.31978 to 0.29089).",
+    "limit": "Impact and text describe the same reported life event. This is a descriptive comparison.",
+    "prior": "The two controls address distinct readings of the same reported event impact.",
+    "files": [
+      "scripts/w39_week42_impact_controls.py",
+      "docs/exchange/r48/R39-TP94h.md",
+      "docs/exchange/r42/block-30/tables/TP164-TP94h-controls.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-30/tables/TP164-TP94h-controls.csv": "c66e1c654963dbb0a5afd7edcad43c0c4c40e47886c1b707b48c25524c7f8c9d"
+  }
+}

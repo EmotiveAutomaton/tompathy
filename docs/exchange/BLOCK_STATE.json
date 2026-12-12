@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-12T05:15:00-08:00",
+    "nextCheckPacific": "2026-12-12T11:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5047,60 +5047,85 @@
       "block-21": "63e1d883146208b948c057ae050d2f7c0e5404947b858fb2f8df0d4b9e4a37e5",
       "block-22": "82ccf84e45c44a0ac5f00c81debc945d72ff31d197f80ad9727a297e1127ccf4",
       "block-23": "e518fee9bb0998ed6a1983c155da397833a2c5740f8cee482ff4bab40aaa8787",
-      "block-24": "ab0856526c83f6bcd3c56a986eadd8d48b181cf4eb31f08ff43fda6aaaab1ce9"
+      "block-24": "ab0856526c83f6bcd3c56a986eadd8d48b181cf4eb31f08ff43fda6aaaab1ce9",
+      "block-25": "fa07be8e33fa49cfcd567cea0d387ce0f2b9980e675836057bd0ffeee7843591",
+      "block-26": "3232ebabc0830d8217308f712ed2e3d23db61aa99b188e7c5715da97b496435a",
+      "block-27": "0a3c12637f75b21e39627f77792a96590d5e03019cc3ef064cd54f4536277814",
+      "block-28": "8ed8331abf14e10da416270030c770094146433dc4f00606a5f23a4e5a2d8ccd",
+      "block-29": "545c151cb1a58b77eb72d8166295907a08c1699d1335a4e9a87ce92f76924afe",
+      "block-30": "d56581d61144904f6c367391d1bc53761dcb6df92fc3a09e2efae1d4cb954021",
+      "block-31": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
       "spark_gpu": {
-        "job": "Q81",
         "block": 14,
-        "state": "running at native verification",
-        "verifiedGPUOwner": true,
+        "job": "Q81",
         "progress": {
-          "at": "2026-12-12T07:15:39.663097+00:00",
+          "at": "2026-12-12T13:14:32.651297+00:00",
           "residentBytes": 21392869292,
-          "rows": 36021,
+          "rows": 53801,
           "total": 131408,
-          "valid": 35699
+          "valid": 53275
         },
+        "verifiedGPUOwner": true,
+        "state": "running at native verification",
         "started": "2026-12-11T19:17:23.437325+00:00",
-        "rowsPerHour": 3009.26,
-        "estimatedFinishPacific": "2026-12-13T06:57-08:00",
+        "rowsPerHour": 2972.56,
+        "estimatedFinishPacific": "2026-12-13T07:21-08:00",
         "next": "Q82, then prepared Q83"
       },
       "workstation_gpu": {
-        "job": "G55",
         "block": 7,
-        "state": "running at native verification",
-        "verifiedGPUOwner": true,
+        "job": "G57",
         "progress": {
-          "at": "2026-12-12T07:15:50.722807+00:00",
+          "at": "2026-12-12T13:14:47.065606+00:00",
           "residentBytes": 5994383931,
-          "rows": 21061,
-          "total": 24850,
-          "valid": 21061
+          "rows": 6241,
+          "total": 49395,
+          "valid": 6241
         },
-        "started": "2026-12-11T21:05:35.090018+00:00",
-        "rowsPerHour": 1802.6,
-        "estimatedFinishPacific": "2026-12-12T01:21-08:00",
-        "next": "G57 then G58"
-      },
-      "spark_cpu": {
-        "block": 24,
-        "job": "TP168-TP160-talk-early",
+        "verifiedGPUOwner": true,
         "state": "running at native verification",
-        "nativeWorkerVerified": true,
-        "frozenFiles": 187,
-        "startedBlock": "2026-12-12T07:58:00.488158+00:00"
+        "started": "2026-12-12T09:23:31.639305+00:00",
+        "rowsPerHour": 1619.24,
+        "estimatedFinishPacific": "2026-12-13T07:53-08:00",
+        "next": "G58"
       },
       "workstation_cpu": {
-        "block": 22,
-        "job": "TP168-TP160-events",
+        "block": 28,
+        "job": null,
+        "state": "released",
+        "verifiedUTC": "2026-12-12T13:45:20.810639+00:00",
+        "verifiedNativeWorker": false,
+        "startedBlock": "2026-12-12T13:32:58.320609+00:00",
+        "lastCompletedUTC": "2026-12-12T13:44:24.605303+00:00",
+        "frozenFiles": 743,
+        "queue": {
+          "TP168-TP160-negotiation": "done",
+          "TP172-negotiation-eight-fields": "done",
+          "TP172-negotiation-two-valences": "done"
+        }
+      },
+      "spark_cpu": {
+        "block": 31,
+        "job": "TP164-TP94a",
         "state": "running at native verification",
-        "nativeWorkerVerified": true,
-        "frozenFiles": 737,
-        "startedBlock": "2026-12-12T07:31:48.086118+00:00"
+        "verifiedUTC": "2026-12-12T14:02:02.730318+00:00",
+        "verifiedNativeWorker": true,
+        "startedBlock": "2026-12-12T14:01:12.219765+00:00",
+        "lastCompletedUTC": null,
+        "frozenFiles": 195,
+        "queue": {
+          "TP164-TP104a": "pending",
+          "TP164-TP94a": "running",
+          "TP164-TP94b": "pending"
+        },
+        "progress": {
+          "cachedBatches": 4,
+          "totalBatches": 67
+        }
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5118,8 +5143,8 @@
         2379
       ]
     },
-    "nextPriority": "Verify both original GPU owners once. File completed units with their native releases. File the two active forecast half checks after verifying their exits. The three Worry Waves controls and both recalled-event loss bands are filed. Full G55 plus its final T1 segment opens the prepared chat named-loss comparison on Spark. Keep Q81 then Q82 and G55 then G57/G58. Full Q81 supersedes the early talk result. Next eligible historical source fits include the need-support parent comparisons and the CoSoWELL social measures. Continue TP164 directions, TP168 halves and any eligible TP169 follow-up. Check the PRISM staging marker and the independent G59 input once. Keep this single six-hour schedule.",
-    "workstationCPU": "Block 20 filed the additional 200 shuffles for each reader. Block 22 evaluates the event forecast in two writer halves.",
+    "nextPriority": "Verify original GPU owners once. Retain Q81 then Q82 and prepared Q83, G57 then G58. File new completed CPU work with its native release and check any engineering stop. The full Q81 result supersedes the early talk result. Prioritize remaining original and adjusted direction bands on their source host, source-qualified writer halves and eligible extra shuffles, then the remaining five-source grids. PRISM and the workstation Arena expansion require independent staging.",
+    "workstationCPU": "Block 28 released at 05:44:24 Pacific. The next direction controls use original models and survey or story inputs held on Spark.",
     "gate": {
       "opened": [
         "finished"
@@ -5135,6 +5160,7 @@
       "G52",
       "G53",
       "G54",
+      "G55",
       "G56",
       "Q78",
       "Q79",
@@ -5167,37 +5193,60 @@
       "TP162-fit-20000",
       "TP162-fit-5000",
       "TP162-gate",
+      "TP163-TP100-events",
+      "TP163-TP102c-chat",
       "TP163-TP102c-events",
       "TP163-TP104a",
+      "TP163-TP114-b-events",
+      "TP163-TP119-support",
       "TP163-TP119-waves",
+      "TP163-TP92a",
+      "TP163-TP92b",
       "TP163-TP94a",
       "TP163-TP94b",
       "TP163-TP94g",
       "TP163-TP94h",
       "TP163-TP95",
+      "TP163-TP97a",
       "TP163-TP97b",
       "TP163-TP97d",
       "TP163-cal",
       "TP163-cal-waves",
+      "TP164-TP100-events",
+      "TP164-TP100-events-adj",
+      "TP164-TP102c-chat",
+      "TP164-TP102c-chat-adj",
       "TP164-TP102c-events",
       "TP164-TP102c-events-adj",
+      "TP164-TP114-b-events",
+      "TP164-TP114-b-events-adj",
+      "TP164-TP92b",
       "TP164-TP94g",
+      "TP164-TP94h",
       "TP164-TP95",
+      "TP164-TP97a",
       "TP164-TP97b",
       "TP164-TP97b-adj",
       "TP164-TP97d",
       "TP164-TP97d-adj",
       "TP167-replay",
       "TP167-selftests",
+      "TP168-TP160-events",
+      "TP168-TP160-negotiation",
+      "TP168-TP160-talk-early",
       "TP168-TP161-writer",
+      "TP168-TP163-TP94a",
+      "TP168-TP163-TP94b",
       "TP168-TP163-TP95",
       "TP169-TP168-TP95-adds",
       "TP172-TP161-no-feeling",
       "TP172-TP161-ridge-0.3",
       "TP172-TP161-ridge-3",
-      "TP172-TP161-ten-folds"
+      "TP172-TP161-ten-folds",
+      "TP172-negotiation-eight-fields",
+      "TP172-negotiation-two-valences"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-23/checkpoint-2315.json",
+    "lastCheckpoint": "docs/exchange/r42/block-29/checkpoint-0515.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {

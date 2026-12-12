@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is filed. Spark and the workstation both have verified GPU readers. The [checkpoint](block-23/checkpoint-2315.json) binds the CPU receipts, both transfer segments and all idle intervals.
+Updated at the December 12, 05:15 Pacific wake. The [checkpoint](block-29/checkpoint-0515.json) binds the two GPU readings, three answer deliveries, completed studies and CPU idle times.
 
 ## Reader and encoder jobs
 
@@ -13,16 +13,16 @@ Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is fi
 | G52 | Landed | Finished at 03:39:45 Pacific: 25,495 valid and 787 missing in 26,282 original replies. Exact native exit, original order and T1 destination hashes verified. G53 followed in the same block. [Sheet](../r48/R42-G52.md) |
 | G53 | Landed | Finished 07:43:11 Pacific. Of 6,000 selected talk messages, 5,897 had all eight answers and 103 were missing. The verified T1 copy matches on Spark. [Sheet](../r48/R42-G53.md) |
 | G54 | Landed | W returned complete ratings for 6,692 of 6,693 Worry Waves narratives from 1,152 writers. Finished at 13:05:34 Pacific. Both T1 segments were verified on Spark. [Sheet](../r48/R42-G54.md) |
-| G55 | Running | Verified workstation GPU at 23:15:50 Pacific, with 21,061 of 24,850 chat situations saved and all valid. The new T1 checkpoint was verified on Spark. G57 and G58 follow. |
+| G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
-| G57 | Runnable | Workstation order after G55. Source and input references prepared for 49,395 recalled-story sentences. |
+| G57 | Running | The workstation started the 49,395 recalled-story sentences at 01:23 Pacific. At 05:14:47 it had saved 6,241, all valid. Spark verified the first T1 answer segment. G58 follows. |
 | G58 | Runnable | Follows G57. The full T3 roster of 190,368 talk-page messages is verified. The local corpus and its original message-order binding are held. |
 | G59 | Blocked | Curator owns the missing local expansion input. The workstation holds the 300-battle pilot. The archive team documented the full stage on Spark; Arena text is outside T4. Workstation first-reader jobs continue. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
-| Q81 | Running | Verified original Spark boot and GPU owner at 23:15:39 Pacific. Of 131,408 remaining talk messages, 36,021 were saved and 35,699 valid. The new T1 checkpoint was verified on the workstation. Q82 follows. |
+| Q81 | Running | The original Spark GPU worker had saved 53,801 of 131,408 remaining talk messages at 05:14:32, with 53,275 valid. The workstation verified the new T1 segment. Q82 follows. |
 | Q82 | Runnable | Four registered second-reader sources, 49,812 texts. Queued behind Q81 in Spark block 14 under the same GPU guard. |
 | Q83 | Runnable | All 37,486 unique, ordered inputs are bound across the four registered groups, including the 3,000 selected recalled-story sentences. Ready for the Spark GPU after Q81 and Q82. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
@@ -74,9 +74,9 @@ Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is fi
 | --- | --- | --- |
 | TP163-cal | Landed | 720 constructed worlds. The writer agreements were .95842, .95154 and .93328 for the three historical sources. No null condition tripped its guard. [Sheet](../r48/R42-TP163-cal.md) |
 | TP163-cal-waves | Landed | 1,152 simulated writers per world. Agreement on 1,756 paired texts from 300 writers gave writer r .91340 and text r .85676. Margins .065827 and .097484. [Sheet](../r48/R42-TP163-cal-waves.md) |
-| TP163-TP92a | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
-| TP163-TP92b | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
-| TP163-TP119-support | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
+| TP163-TP92a | Landed | The acceptance tag trailed length and pleasantness in predicting reported relatedness. The corrected difference was −.38099 (−.45184 to −.31092). [Sheet](../r48/R42-TP163-TP92a.md) |
+| TP163-TP92b | Landed | Both readers’ acceptance marks trailed length and pleasantness. Corrected differences were −.53995 (−.60683 to −.47078) for B and −.44524 (−.51515 to −.38233) for W. Competence was a descriptive comparison. [Sheet](../r48/R42-TP163-TP92b.md) |
+| TP163-TP119-support | Landed | The acceptance reading trailed length and pleasantness both before topic adjustment, −.38022 (−.45122 to −.31167), and afterward, −.46196 (−.53283 to −.39358). [Sheet](../r48/R42-TP163-TP119-support.md) |
 | TP163-TP94h | Landed | 603 events from 509 contributing writers. Pleasantness versus impact kept. PLAY−SADNESS gone after plain-feature adjustment. Its adds control was void at 30/200. [Sheet](../r48/R42-TP163-TP94h.md) |
 | TP163-TP95 | Landed | Both pleasantness pairs kept beyond length. Corrected leads .67802/.63868. Both descriptive responsibility pairs kept beyond length and pleasantness, .29189/.28218. Original correlations reproduced. [Sheet](../r48/R42-TP163-TP95.md) |
 | TP163-TP102c-events | Landed | At equal length and pleasantness the named-loss difference in SADNESS was .52807 for B and .70741 for W. Both writer intervals cleared zero. Descriptive. [Sheet](../r48/R42-TP163-TP102c-events.md) |
@@ -84,47 +84,47 @@ Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is fi
 | TP163-TP94b | Landed | For changes within the same 1,152 writers, worry kept a corrected lead of .09170 [.05800, .12546]. The three direct emotion channels again trailed length and pleasantness. [Sheet](../r48/R42-TP163-TP94b.md) |
 | TP163-TP94g | Landed | Body and money need marks trailed the plain features on 1,152 third-wave reports. The corrected leads were −.20727 and −.15440. Acceptance remains descriptive. [Sheet](../r48/R42-TP163-TP94g.md) |
 | TP163-TP119-waves | Landed | The three original acceptance and topic statistics reproduced. The adjusted 32-topic residual is a descriptive comparison in all 1,152 writers. [Sheet](../r48/R42-TP163-TP119-waves.md) |
-| TP163-TP97a | Blocked | G50, G56 and the source calibration have landed. Engine must bind the original matched outcomes, social readings and each reader-mark arm before fitting. |
+| TP163-TP97a | Landed | For the frozen reading, corrected predictive leads were contact 0.11018 (0.03465 to 0.17772), network 0.12646 (0.05316 to 0.19042), loneliness -0.09243 (-0.16168 to -0.02119). [Sheet](../r48/R42-TP163-TP97a.md) |
 | TP163-TP104a | Landed | FEAR and worry both gone beyond length and pleasantness, 2,779 stories from 2,662 writers. Worry replay differs by 1.85e−10. Sixteen missing pleasantness values use training-fold means. [Sheet](../r48/R42-TP163-TP104a.md) |
 | TP163-TP97b | Landed | All three adjusted time-prompt intervals cleared zero on 5,888 texts from 1,506 writers. Four writer-disjoint adjustment folds. Form B is descriptive. [Sheet](../r48/R42-TP163-TP97b.md) |
 | TP163-TP97d | Landed | Original estimates reproduced for all four contrasts. The adjusted spring-minus-earlier FEAR difference for yesterday/future prompts was .01720 [.00623, .02755]. The other three adjusted intervals include zero. [Study](../r48/R42-TP163-TP97d.md) |
-| TP163-TP102c-chat | Blocked | The adapter and original source are verified, including 1,382 high-anxiety situations in 24,850. Engine needs the rest of G55 and the verified T1 answer return for its plain adjustment. |
+| TP163-TP102c-chat | Landed | The adjusted difference was .51135 (.32592 to .69505) for B and .53271 (.35478 to .70152) for W. Both intervals cleared zero. [Sheet](../r48/R42-TP163-TP102c-chat.md) |
 | TP163-TP104b | Blocked | Engine CPU needs G57 and the corresponding frozen parent statistic. |
-| TP163-TP100-events | Blocked | Engine CPU needs G55 and the corresponding frozen parent statistic. |
-| TP163-TP100-stories | Blocked | Engine CPU needs G55 and G57 and the corresponding frozen parent statistic. |
-| TP163-TP114-b-events | Blocked | Engine CPU needs G55 and the corresponding frozen parent statistic. |
-| TP163-TP114-b-stories | Blocked | Engine CPU needs G55 and G57 and the corresponding frozen parent statistic. |
-| TP163-TP114-a | Blocked | Engine CPU needs both TP114-b units and the corresponding frozen parent statistic. |
+| TP163-TP100-events | Landed | Across 18 reader–channel comparisons, 16 several-minus-none intervals and 12 several-minus-one intervals lay wholly above zero. All four original positive controls passed with both plain features present. Both sources had complete comparator values. [Sheet](../r48/R42-TP163-TP100-events.md) |
+| TP163-TP100-stories | Blocked | Engine needs G57’s full story-sentence panel and the original frozen story fit. G55’s chat training panel is complete. |
+| TP163-TP114-b-events | Landed | Across 27 reader–channel comparisons, the adjusted result favored several needs in 18, rated one as equivalent in 3, and was undecided in 6. [Sheet](../r48/R42-TP163-TP114-b-events.md) |
+| TP163-TP114-b-stories | Blocked | The chat training panel is complete. Engine needs G57’s story-sentence panel and the source-specific masks for the frozen story fit. |
+| TP163-TP114-a | Blocked | Engine needs both story and event masked tables for the registered comparison. The story table waits on G57. |
 
 ## TP164
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP164-TP92b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP94a | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP94b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP92b | Landed | Whole-writer shuffle passes were B-acceptance 1/200, B-competence 1/200, W-acceptance 0/200, W-competence 1/200. [Sheet](../r48/R42-TP164-TP92b.md) |
+| TP164-TP94a | Running | Spark CPU block 31 is evaluating the registered comparison on its original source. |
+| TP164-TP94b | Runnable | Registered in Spark CPU block 31. Its named predecessor must finish first. |
 | TP164-TP94g | Landed | Spark block 23 uses 200 complete writer reassignments. Each applies the original parent rule with 2,000 writer resamples. [Sheet](../r48/R42-TP164-TP94g.md) |
-| TP164-TP94h | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP94h | Landed | The rating rule passed 4 of 200 within-wave shuffles. The original PLAY minus SADNESS correlation fell above its direction band (-0.31978 to 0.29089). [Sheet](../r48/R42-TP164-TP94h.md) |
 | TP164-TP95 | Landed | Both leaders together in both readers passed 0/200 joint shuffles within feeling. Pleasantness passed all 200 in each reader. W’s responsibility and two-leader rows passed 30/200 and are void. [Sheet](../r48/R42-TP164-TP95.md) |
-| TP164-TP97a | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP97a | Landed | The contact correlation was above its band, the network correlation was above and loneliness was inside. [Sheet](../r48/R42-TP164-TP97a.md) |
 | TP164-TP97b | Landed | All 200 joint rotations verified. SEEKING, SADNESS and LUST above their bands, FEAR and SHAME below, five others inside. [Sheet](../r48/R42-TP164-TP97b.md) |
 | TP164-TP97d | Landed | The primary seasonal FEAR difference .01737 was inside the band from 200 rotations. Distant-past SADNESS fell below its band. [Sheet](../r48/R42-TP164-TP97d.md) |
-| TP164-TP100-events | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP100-events | Landed | 0 of 36 observed gains lay above their direction band, 36 inside and 0 below. The largest absolute difference from the original several-minus-none band endpoints was 0. [Sheet](../r48/R42-TP164-TP100-events.md) |
 | TP164-TP100-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP102c-chat | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP102c-chat | Landed | Both readers’ differences lay above their direction bands. The original 200-direction results were retained from the parent receipt. [Sheet](../r48/R42-TP164-TP102c-chat.md) |
 | TP164-TP102c-events | Landed | The pinned parent already held 200 rotations. The SADNESS difference was above the direction band for each reader, .80582 for B and .91258 for W. [Sheet](../r48/R42-TP164-TP102c-events.md) |
-| TP164-TP104a | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP104a | Runnable | Registered in Spark CPU block 31. Its named predecessor must finish first. |
 | TP164-TP104b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP114-b-events | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP114-b-events | Landed | Of 54 available comparisons, 0 lay above their bands, 54 inside, and 0 below. [Sheet](../r48/R42-TP164-TP114-b-events.md) |
 | TP164-TP114-b-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP97b-adj | Landed | All 200 adjusted rotations verified. SEEKING above its band, SADNESS and PRIDE inside. [Sheet](../r48/R42-TP164-TP97b-adj.md) |
 | TP164-TP97d-adj | Landed | The adjusted seasonal FEAR difference .01720 was inside its direction band [−.01544, .02324]. The distant-past SADNESS difference was below its band. [Sheet](../r48/R42-TP164-TP97d-adj.md) |
-| TP164-TP102c-chat-adj | Blocked | Engine CPU needs the matching TP163-TP102c-chat adjusted statistic. |
+| TP164-TP102c-chat-adj | Landed | Both readers’ differences lay above their direction bands. The length- and pleasantness-adjusted differences were .51135 for B and .53271 for W. [Sheet](../r48/R42-TP164-TP102c-chat-adj.md) |
 | TP164-TP102c-events-adj | Landed | Both adjusted SADNESS differences also cleared their original 200 rotated directions after refitting the adjustment on each draw. B .52807 exceeded .34869 and W .70741 exceeded .42302. [Sheet](../r48/R42-TP164-TP102c-events-adj.md) |
 | TP164-TP104b-adj | Blocked | Engine CPU needs the matching TP163-TP104b adjusted statistic. |
-| TP164-TP100-events-adj | Blocked | Engine CPU needs the matching TP163-TP100-events adjusted statistic. |
+| TP164-TP100-events-adj | Landed | 0 of 36 observed gains lay above their direction band, 36 inside and 0 below. Every rule included log word count and signed pleasantness. [Sheet](../r48/R42-TP164-TP100-events-adj.md) |
 | TP164-TP100-stories-adj | Blocked | Engine CPU needs the matching TP163-TP100-stories adjusted statistic. |
-| TP164-TP114-b-events-adj | Blocked | Engine CPU needs the matching TP163-TP114-b-events adjusted statistic. |
+| TP164-TP114-b-events-adj | Landed | Of 54 available comparisons, 0 lay above their bands, 54 inside, and 0 below. [Sheet](../r48/R42-TP164-TP114-b-events-adj.md) |
 | TP164-TP114-b-stories-adj | Blocked | Engine CPU needs the matching TP163-TP114-b-stories adjusted statistic. |
 
 ## TP165
@@ -161,7 +161,7 @@ Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is fi
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP168 | Running | The original event forecasts and writer folds are reconstructed and checked against all 27 original correlations for the 16-topic plus tag comparison. Engine runs the two whole-writer halves in workstation block 22. Other met comparisons retain their own half checks. Spark block 24 checks the provisional talk-page result in two halves of 1,474 speakers. The final Q81 comparison supersedes the early sample. |
+| TP168 | Runnable | Filed the whole-writer or role checks for events, provisional talk pages, negotiations and eligible Worry Waves outcomes. The CoSoWELL contact/network findings and other eligible parent tests have their own remaining half checks. |
 
 ## TP169
 
@@ -185,7 +185,7 @@ Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is fi
 | TP171-forum | Blocked | First-reader comparison landed. Spark Q82 must finish its second-reader forum pass. |
 | TP171-talk | Blocked | Early first-reader result and calibration filed. Engine needs full Q81 and the other reader’s G58 for the paired full-source comparison. |
 | TP171-waves | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q83. |
-| TP171-chat | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q83. |
+| TP171-chat | Blocked | The W panel and first-reader named-loss analysis are filed. Engine needs reader B’s full chat arm from Q83. |
 
 ## TP172
 
@@ -195,8 +195,8 @@ Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is fi
 | TP172-stories-eight-fields | Blocked | The source comparison has landed. Engine must bind the field-specific eligible agreements and the alternative features. Lowest priority. |
 | TP172-coso-two-valences | Blocked | The source comparison has landed. Engine must bind the field-specific eligible agreements and the alternative features. Lowest priority. |
 | TP172-coso-eight-fields | Blocked | The source comparison has landed. Engine must bind the field-specific eligible agreements and the alternative features. Lowest priority. |
-| TP172-negotiation-two-valences | Blocked | The source comparison has landed. Engine must bind field-specific sample agreements and alternative features. Lowest priority. |
-| TP172-negotiation-eight-fields | Blocked | The source comparison has landed. Engine must bind field-specific sample agreements and alternative features. Lowest priority. |
+| TP172-negotiation-two-valences | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01624 (0.00535 to 0.02699). [Sheet](../r48/R42-TP172-negotiation-two-valences.md) |
+| TP172-negotiation-eight-fields | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01240 (0.00335 to 0.02159). [Sheet](../r48/R42-TP172-negotiation-eight-fields.md) |
 | TP172-forum-two-valences | Blocked | The forum comparison landed. Engine must bind field-specific agreements and split pleasantness/unpleasantness. Lowest priority. |
 | TP172-forum-eight-fields | Blocked | The forum comparison landed. Engine must bind the agreements for all eight appraisal fields. Lowest priority. |
 | TP172-talk-two-valences | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |

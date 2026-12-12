@@ -1,0 +1,71 @@
+{
+  "unit": "TP164-TP102c-chat",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "fa07be8e33fa49cfcd567cea0d387ce0f2b9980e675836057bd0ffeee7843591",
+  "sourceReceiptPin": "e791013e1c781019f76ed6375cbe54660bf265103bd7905ffacc7d2bab86e789",
+  "aggregate": {
+    "adjusted": false,
+    "anxiousEvents": 1382,
+    "limit": "The band compares SADNESS with arbitrary directions on the same text. Both the named loss and the channel come from the writer’s account.",
+    "method": "Read the original 200-rotation bands from the pinned parent receipt.",
+    "pins": {
+      "parent": "df2de13ae3fb2e5bf462a37e3612c71446c23d3ae30e6bdba579f171f06fc324"
+    },
+    "rotations": 200,
+    "table": {
+      "B": {
+        "bandLower": -0.4533775724477496,
+        "bandUpper": 0.4787763554248773,
+        "parent": 0.5998070413984519,
+        "position": "above"
+      },
+      "W": {
+        "bandLower": -0.4548952907136997,
+        "bandUpper": 0.4526379602957371,
+        "parent": 0.6338059516329185,
+        "position": "above"
+      }
+    },
+    "texts": 24850,
+    "unit": "TP164-TP102c-chat",
+    "writers": 810
+  },
+  "sheet": {
+    "question": "Where does the named-loss SADNESS difference fall among 200 rotated directions?",
+    "prediction": "Read the original 200-rotation bands from the pinned parent receipt.",
+    "source": "EmpatheticDialogues, CC BY-NC 4.0. Research use.",
+    "size": "24,850 situations from 810 writers, including 1,382 labelled anxious or apprehensive.",
+    "columns": [
+      "Reader",
+      "Matched difference",
+      "2.5th percentile",
+      "97.5th percentile",
+      "Position"
+    ],
+    "rows": [
+      [
+        "B",
+        0.5998070413984519,
+        -0.4533775724477496,
+        0.4787763554248773,
+        "above"
+      ],
+      [
+        "W",
+        0.6338059516329185,
+        -0.4548952907136997,
+        0.4526379602957371,
+        "above"
+      ]
+    ],
+    "verdict": "both above",
+    "headline": "Both readers’ differences lay above their direction bands. The original 200-direction results were retained from the parent receipt.",
+    "limit": "The band compares SADNESS with arbitrary directions on the same text. Both the named loss and the channel come from the writer’s account.",
+    "prior": "Round 39 supplied the directions and the original loss marks.",
+    "files": [
+      "scripts/w39_week42_loss_bands.py",
+      "docs/exchange/r48/R42-TP163-TP102c-chat.md"
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-"""Repeat a kept forecast comparison on the two registered halves of its writers."""
+"""Repeat eligible primary forecast findings on the two registered writer halves."""
 
 import os
 import sys
@@ -14,6 +14,7 @@ from w39_week42_forecasts import source_data
 from w39_week42_lead import claim_word
 
 PARENTS = {
+    "TP168-TP160-negotiation": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
     "TP168-TP160-events": "6bf72281532e98a395866704be4cf8b38978cba4644ffac1b0927069e60a1ab7",
     "TP168-TP160-talk-early": "1bae09948497d54c4ae0ba95bc8b3d27f8f4460741f430521074f9569ea0144e",
 }
@@ -42,6 +43,17 @@ def run(week, unit, check):
         halves = event_writer_halves(week, source_pin, who, inputs[5], len(y))
         source_binding = {"eventSource": source_pin}
         method = "The parent procedure reconstructs the held-out 16-topic plus need-tag forecasts and checks all 27 original correlations."
+    elif source == "negotiation":
+        from w39_week42_rosters import all_turns
+
+        records = all_turns(week)
+        who = np.array([int(row["writer"]) for row in records])
+        y, folds, plain, names, panels, main, pins = source_data(week, source, check)
+        if not np.array_equal(np.unique(who), np.arange(len(y))):
+            raise ValueError("Negotiation role keys differ from the original forecast rows")
+        halves = writer_halves([str(k) for k in range(len(y))])
+        source_binding = {"turnRoster": lane.pin(week / "leg40/inputs/q62-turns.json")}
+        method = "Split the original dialogue-role keys by the registered hash. The parent met its trails and adds rules. Global participant identities are unavailable."
     else:
         from w39_week42_rosters import talk
 
@@ -62,11 +74,14 @@ def run(week, unit, check):
         or parent["calibration"] != entry
         or (
             main != parent["primary"]
-            or parent["panels"][main]["rule"]["forClaim"] != "kept"
+            or (source != "negotiation" and parent["panels"][main]["rule"]["forClaim"] != "kept")
+            or (source == "negotiation" and not all(
+                parent["panels"][main]["verdicts"][k]["verdict"] == "met" for k in ("trails", "adds")
+            ))
         )
     ):
         raise ValueError(
-            "The original kept comparison and calibration are required"
+            "The original eligible comparison and calibration are required"
         )
     if names != parent["scoreNames"] or len(y) != parent["writers"]:
         raise ValueError("Original score names or writer count changed")
@@ -122,6 +137,8 @@ def run(week, unit, check):
             "texts": int(keep[who].sum()),
             "forms": cell,
             "rule": claim_word(op, cell["registered"], cell["length"], entry),
+            **({"parentVerdicts": {k: op.verdict(cell["registered"], k) for k in ("trails", "adds")}}
+               if source == "negotiation" else {}),
         }
     estimates = [
         x["forms"]["registered"]["mean"]["lead_corrected"]["est"] for x in rows.values()

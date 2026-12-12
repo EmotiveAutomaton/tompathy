@@ -274,6 +274,34 @@ def calibration(week, check):
 
 
 def work(week, name, check):
+    if name in ("TP164-TP94a", "TP164-TP94b", "TP164-TP104a"):
+        from w39_week42_worry_bands import measure
+
+        return measure(week, name, check)
+    if name in ("TP163-TP114-b-events", "TP164-TP114-b-events", "TP164-TP114-b-events-adj"):
+        from w39_week42_masked_keys import measure
+
+        return measure(week, name, check)
+    if name == "TP164-TP94h":
+        from w39_week42_impact_controls import measure
+
+        return measure(week, name, check)
+    if name in ("TP168-TP163-TP94a", "TP168-TP163-TP94b"):
+        from w39_week42_worry_halves import measure
+
+        return measure(week, name, check)
+    if name in ("TP163-TP97a", "TP164-TP97a"):
+        from w39_week42_social_pairs import measure
+
+        return measure(week, name, check)
+    if name in ("TP163-TP92a", "TP163-TP92b", "TP163-TP119-support", "TP164-TP92b"):
+        from w39_week42_support_pairs import measure
+
+        return measure(week, name, check)
+    if name in ("TP163-TP100-events", "TP164-TP100-events", "TP164-TP100-events-adj"):
+        from w39_week42_key_adjustment import measure
+
+        return measure(week, name, check)
     if name == "TP162-gate":
         return gate(week, check)
     if name in ("TP162-fit-5000", "TP162-fit-20000"):
@@ -298,8 +326,12 @@ def work(week, name, check):
         from w39_week42_event_repeat import measure
 
         return measure(week, check)
-    if name in ("TP168-TP160-events", "TP168-TP160-talk-early"):
+    if name in ("TP168-TP160-events", "TP168-TP160-talk-early", "TP168-TP160-negotiation"):
         from w39_week42_event_forecast_halves import measure
+
+        return measure(week, name, check)
+    if name in ("TP172-negotiation-two-valences", "TP172-negotiation-eight-fields"):
+        from w39_week42_negotiation_grid import measure
 
         return measure(week, name, check)
     if name in ("TP163-TP94h", "TP163-TP104a"):
@@ -334,7 +366,8 @@ def work(week, name, check):
         from w39_week42_named_loss import measure
 
         return measure(week, name, check)
-    if name in ("TP164-TP102c-events", "TP164-TP102c-events-adj"):
+    if name in ("TP164-TP102c-events", "TP164-TP102c-events-adj",
+                "TP164-TP102c-chat", "TP164-TP102c-chat-adj"):
         from w39_week42_loss_bands import measure
 
         return measure(week, name, check)

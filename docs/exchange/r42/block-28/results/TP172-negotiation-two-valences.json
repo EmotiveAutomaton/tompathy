@@ -1,0 +1,495 @@
+{
+  "unit": "TP172-negotiation-two-valences",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "8ed8331abf14e10da416270030c770094146433dc4f00606a5f23a4e5a2d8ccd",
+  "sourceReceiptPin": "cde655425fa62e836c8d176ca70893f1dd3f1923cf6a6b4ac6d31bc79f3b6afd",
+  "aggregate": {
+    "agreement": {
+      "pleasantness": {
+        "pearson": 0.7951772803101214,
+        "texts": 1673,
+        "writers": 300
+      },
+      "unpleasantness": {
+        "pearson": 0.7298139121576772,
+        "texts": 1673,
+        "writers": 300
+      }
+    },
+    "correctionEligible": true,
+    "fields": [
+      "pleasantness",
+      "unpleasantness"
+    ],
+    "limit": "These are sensitivity estimates. Two roles can belong to the same dialogue, and global participant identity is unavailable.",
+    "method": "Keep log word count and substitute the indicated appraisal fields for signed pleasantness. Use each field's correlation across paired reader means for the same sampled dialogue roles. Reuse the original five-fold forecasts, writer resamples and shuffles.",
+    "panels": {
+      "both-32": {
+        "parentSigned": {
+          "adds": {
+            "est": 0.01641567320870871,
+            "hi": 0.02724296018552877,
+            "lo": 0.005327082578583218
+          },
+          "lead": {
+            "est": -0.08949523232339511,
+            "hi": -0.0455866284527732,
+            "lo": -0.13362425729540964
+          },
+          "lead_corrected": {
+            "est": -0.12316616011512949,
+            "hi": -0.07551154852511009,
+            "lo": -0.17052331836715853
+          }
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 2,
+            "n": 2060,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.016239131307141316,
+              "hi": 0.02698917886773619,
+              "lo": 0.005352386960912397
+            },
+            "lead": {
+              "est": -0.08614680656871407,
+              "hi": -0.041272598446951254,
+              "lo": -0.13001391827173997
+            },
+            "lead_corrected": {
+              "est": -0.8208882140528924,
+              "hi": -0.7835923815122497,
+              "lo": -0.8595929441529141
+            }
+          },
+          "reason": "",
+          "rel_b": [
+            1.0,
+            0.7951772803101214,
+            0.7298139121576772
+          ],
+          "score_names": [
+            "Partner's liking",
+            "Partner's satisfaction"
+          ],
+          "scores": {
+            "Partner's liking": {
+              "adds": {
+                "est": 0.025001334403129405,
+                "hi": 0.03902697920124327,
+                "lo": 0.010573685075808983
+              },
+              "factor": null,
+              "lead": {
+                "est": -0.06560609413339294,
+                "hi": -0.01752189845415304,
+                "lo": -0.1134093478571979
+              },
+              "lead_corrected": {
+                "est": -0.7714789335012846,
+                "hi": -0.7320429421552106,
+                "lo": -0.8134733790632308
+              },
+              "n": 2060,
+              "skill_a": 0.22852106649871542,
+              "skill_ab": 0.31912849503523777,
+              "skill_b": 0.29412716063210836
+            },
+            "Partner's satisfaction": {
+              "adds": {
+                "est": 0.007476928211153228,
+                "hi": 0.01725265501649488,
+                "lo": -0.0023761178128746986
+              },
+              "factor": null,
+              "lead": {
+                "est": -0.1066875190040352,
+                "hi": -0.057376636743373,
+                "lo": -0.15724549109410466
+              },
+              "lead_corrected": {
+                "est": -0.8702974946045002,
+                "hi": -0.8276757317580903,
+                "lo": -0.9122534004168187
+              },
+              "n": 2060,
+              "skill_a": 0.12970250539549974,
+              "skill_ab": 0.24386695261068816,
+              "skill_b": 0.23639002439953494
+            }
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Partner's liking": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "Partner's satisfaction": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "extra-32": {
+        "parentSigned": {
+          "adds": {
+            "est": 0.010243494537405487,
+            "hi": 0.019868450124232176,
+            "lo": 0.0007971444912532475
+          },
+          "lead": {
+            "est": -0.1068822411862233,
+            "hi": -0.06250934380947258,
+            "lo": -0.14996499176449374
+          },
+          "lead_corrected": {
+            "est": -0.14055316897795767,
+            "hi": -0.09317241352376904,
+            "lo": -0.18668757749374257
+          }
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 2,
+            "n": 2060,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.009795259667941147,
+              "hi": 0.019271810487871213,
+              "lo": 0.00048609015413103416
+            },
+            "lead": {
+              "est": -0.10353381543154226,
+              "hi": -0.05909271994379103,
+              "lo": -0.14614084591593965
+            },
+            "lead_corrected": {
+              "est": -0.8382752229157207,
+              "hi": -0.7990910267233237,
+              "lo": -0.8754986716757798
+            }
+          },
+          "reason": "",
+          "rel_b": [
+            1.0,
+            0.7951772803101214,
+            0.7298139121576772
+          ],
+          "score_names": [
+            "Partner's liking",
+            "Partner's satisfaction"
+          ],
+          "scores": {
+            "Partner's liking": {
+              "adds": {
+                "est": 0.015980331452982555,
+                "hi": 0.028189241060718993,
+                "lo": 0.004216282969847438
+              },
+              "factor": null,
+              "lead": {
+                "est": -0.09976919725850308,
+                "hi": -0.05192031071939909,
+                "lo": -0.14755480110585875
+              },
+              "lead_corrected": {
+                "est": -0.8056420366263948,
+                "hi": -0.7639520027918123,
+                "lo": -0.8470483104440156
+              },
+              "n": 2060,
+              "skill_a": 0.19435796337360528,
+              "skill_ab": 0.3101074920850909,
+              "skill_b": 0.29412716063210836
+            },
+            "Partner's satisfaction": {
+              "adds": {
+                "est": 0.0036101878828997402,
+                "hi": 0.012749812971071134,
+                "lo": -0.005547242316228632
+              },
+              "factor": null,
+              "lead": {
+                "est": -0.10729843360458144,
+                "hi": -0.05896082801511615,
+                "lo": -0.15465853476834676
+              },
+              "lead_corrected": {
+                "est": -0.8709084092050465,
+                "hi": -0.8277330378946739,
+                "lo": -0.9112333623217602
+              },
+              "n": 2060,
+              "skill_a": 0.1290915907949535,
+              "skill_ab": 0.24000021228243468,
+              "skill_b": 0.23639002439953494
+            }
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Partner's liking": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "Partner's satisfaction": {
+              "adds": 2,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "topics-32": {
+        "parentSigned": {
+          "adds": {
+            "est": 0.017738328697011738,
+            "hi": 0.02921445314651821,
+            "lo": 0.006670900054613165
+          },
+          "lead": {
+            "est": -0.08975864943947127,
+            "hi": -0.04481115850076853,
+            "lo": -0.13449958361011746
+          },
+          "lead_corrected": {
+            "est": -0.12342957723120565,
+            "hi": -0.07541417674332414,
+            "lo": -0.17067808845992116
+          }
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 2,
+            "n": 2060,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.017615068621134808,
+              "hi": 0.029006324224849885,
+              "lo": 0.006564344854654208
+            },
+            "lead": {
+              "est": -0.08641022368479023,
+              "hi": -0.04167376643127373,
+              "lo": -0.13105984965885312
+            },
+            "lead_corrected": {
+              "est": -0.8211516311689686,
+              "hi": -0.7839509849010214,
+              "lo": -0.8595703488003835
+            }
+          },
+          "reason": "",
+          "rel_b": [
+            1.0,
+            0.7951772803101214,
+            0.7298139121576772
+          ],
+          "score_names": [
+            "Partner's liking",
+            "Partner's satisfaction"
+          ],
+          "scores": {
+            "Partner's liking": {
+              "adds": {
+                "est": 0.022575220392984874,
+                "hi": 0.03592592174824785,
+                "lo": 0.009213040021099676
+              },
+              "factor": null,
+              "lead": {
+                "est": -0.07987315654440011,
+                "hi": -0.030415362245138952,
+                "lo": -0.12728098385455303
+              },
+              "lead_corrected": {
+                "est": -0.7857459959122918,
+                "hi": -0.7454127579053972,
+                "lo": -0.8274643549710476
+              },
+              "n": 2060,
+              "skill_a": 0.21425400408770826,
+              "skill_ab": 0.31670238102509324,
+              "skill_b": 0.29412716063210836
+            },
+            "Partner's satisfaction": {
+              "adds": {
+                "est": 0.012654916849284742,
+                "hi": 0.023719853150096944,
+                "lo": 0.0013541816820550627
+              },
+              "factor": null,
+              "lead": {
+                "est": -0.09294729082518036,
+                "hi": -0.04268736950487233,
+                "lo": -0.14448064887281462
+              },
+              "lead_corrected": {
+                "est": -0.8565572664256454,
+                "hi": -0.8132389806226354,
+                "lo": -0.899889762747295
+              },
+              "n": 2060,
+              "skill_a": 0.14344273357435458,
+              "skill_ab": 0.24904494124881968,
+              "skill_b": 0.23639002439953494
+            }
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Partner's liking": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "Partner's satisfaction": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      }
+    },
+    "pins": {
+      "G51": {
+        "0-4961": "7823c68888819ed0d6fc68c9403792dc9f4dcb1cb625ab47007a63c5ef4b0187",
+        "4961-11919": "ec13334cd10fd7660361adff4ee21842a006eb93b86bc516e2283c0f571b595e"
+      },
+      "Q79": {
+        "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+        "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+      },
+      "baseline": "28fa30221714e31880b9601b5d60136eed95012295b86952b63b46badbed281c",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "original": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
+      "parent": "93904e30e45b89c17b57db983b88882a574c90723713698e9e593d06b48d2d03",
+      "sample": "696416490675f4a41d0f10f5bd6935e09f0bf534c04ddc954bc916111174dede"
+    },
+    "primary": "both-32",
+    "scores": [
+      "Partner's liking",
+      "Partner's satisfaction"
+    ],
+    "signedAgreementReproduced": {
+      "pearson": 0.7888914228548901,
+      "texts": 1673,
+      "writers": 300
+    },
+    "texts": 11919,
+    "unit": "TP172-negotiation-two-valences",
+    "writers": 2060
+  },
+  "sheet": {
+    "question": "How sensitive is the negotiation forecast to the fields included in the plain comparison?",
+    "prediction": "Keep log word count and substitute the indicated appraisal fields for signed pleasantness. Use each field's correlation across paired reader means for the same sampled dialogue roles. Reuse the original five-fold forecasts, writer resamples and shuffles.",
+    "source": "CaSiNo negotiations, ordinary turns only.",
+    "size": "11,919 ordinary turns in 1,030 dialogues, 2,060 dialogue roles. A prespecified sample of 300 roles supplies field-specific agreements.",
+    "columns": [
+      "Forecast",
+      "Lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Corrected lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Added predictive skill",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "both-32",
+        -0.08614680656871407,
+        -0.13001391827173997,
+        -0.041272598446951254,
+        -0.8208882140528924,
+        -0.8595929441529141,
+        -0.7835923815122497,
+        0.016239131307141316,
+        0.005352386960912397,
+        0.02698917886773619
+      ],
+      [
+        "extra-32",
+        -0.10353381543154226,
+        -0.14614084591593965,
+        -0.05909271994379103,
+        -0.8382752229157207,
+        -0.8754986716757798,
+        -0.7990910267233237,
+        0.009795259667941147,
+        0.00048609015413103416,
+        0.019271810487871213
+      ],
+      [
+        "topics-32",
+        -0.08641022368479023,
+        -0.13105984965885312,
+        -0.04167376643127373,
+        -0.8211516311689686,
+        -0.8595703488003835,
+        -0.7839509849010214,
+        0.017615068621134808,
+        0.006564344854654208,
+        0.029006324224849885
+      ]
+    ],
+    "verdict": "descriptive sensitivity",
+    "headline": "For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01624 (0.00535 to 0.02699).",
+    "limit": "These are sensitivity estimates. Two roles can belong to the same dialogue, and global participant identity is unavailable.",
+    "prior": "TP160-negotiation supplies the original folds, forecast and two-column comparator.",
+    "files": [
+      "scripts/w39_week42_negotiation_grid.py",
+      "docs/exchange/r48/R42-TP160-negotiation.md",
+      "docs/exchange/r42/block-28/tables/TP172-negotiation-two-valences-field-agreements.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-28/tables/TP172-negotiation-two-valences-field-agreements.csv": "992dfdd65816108f6e91c7e1d34a59413df0343e57b91f87e5fe5c07cc3f937d"
+  }
+}

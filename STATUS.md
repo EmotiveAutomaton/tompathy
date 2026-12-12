@@ -1,5 +1,9 @@
 # ToMpathy status
 
+**December 12, 05:15 Pacific wake · Round 42.** Both GPUs are running in Gear 2. G55 finished all 24,850 chat situations. The workstation moved to G57, and Spark continued Q81. Social content predicted contact and network size beyond length and pleasantness in CoSoWELL. Length and pleasantness predicted loneliness better. 24 new reports are filed. The workstation CPU queue emptied at 05:44:24 Pacific. Spark’s CPU was running TP164-TP94a at 06:02:02 Pacific. Next check **11:15 Pacific today**. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [All 134 unit and job states](docs/exchange/r42/UNIT_STATE.md)
+
+<!-- end dec12-0515 -->
+
 **December 11, 23:15 Pacific wake · Round 42.** Both GPUs were verified in Gear 2. The worry score retained a corrected predictive lead over length and pleasantness across 1,152 writers, both for levels (.05257) and within-writer changes (.09170). Fear, sadness and anger channels trailed the plain features. The spring FEAR contrast fell inside both rotation bands. 13 current reports and the Round 41 closing table are filed. The next scheduled check is **Saturday at 05:15 Pacific**. [Round 42 return and lane times](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Unit inventory](docs/exchange/r42/UNIT_STATE.md) · [Round 41 close](docs/exchange/WEEK_TABLE_2026-12-11.md)
 
 <!-- end 2315 -->

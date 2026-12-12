@@ -1,0 +1,122 @@
+{
+  "unit": "TP164-TP92b",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "0a3c12637f75b21e39627f77792a96590d5e03019cc3ef064cd54f4536277814",
+  "sourceReceiptPin": "9d06ef0e0f6442e432e9a4389e6b197f40bba6d7c9ba1007c3f270572cc505b1",
+  "aggregate": {
+    "draws": 200,
+    "method": "Both readers' acceptance and competence marks move together to another writer. The original study covariates, three balance columns, two contrasts, and 2,000 writer resamples are retained for each draw.",
+    "original": {
+      "B": [
+        {
+          "reason": "band not given",
+          "verdict": "met"
+        },
+        {
+          "reason": "band not given",
+          "verdict": "undecided"
+        }
+      ],
+      "W": [
+        {
+          "reason": "band not given",
+          "verdict": "met"
+        },
+        {
+          "reason": "band not given",
+          "verdict": "undecided"
+        }
+      ]
+    },
+    "pins": {
+      "appraisal": {
+        "G22": "b3afbb21ee01ac12c8b585632b6905e0a525165cd103c5d08dd683b404f39766",
+        "Q41": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f"
+      },
+      "frozen": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+      "marks": {
+        "G18": "d03afded4fed91914cbc1ead7d08b00e85d05d707b85502aedb2107d1912dca1",
+        "Q39": "452630985bad378dfee39970e084d2d31ab24322913f467433fa73d2b509e1bc"
+      },
+      "operator": "682011bc03b64b024b517c63313ca43399df751b681371e42de5ca87e461f66e",
+      "parent": "dc17c9dce5058a299a393946e736b98101744aec0db4fbd18acabad330d9ced7",
+      "source": "9b9168c27cf529b2d8de0b0476dc1cf0cc1e3c042d933c6cfa6bd8e7719b2360"
+    },
+    "rows": {
+      "B-acceptance": {
+        "passed": 1,
+        "share": 0.005,
+        "void": false
+      },
+      "B-competence": {
+        "passed": 1,
+        "share": 0.005,
+        "void": false
+      },
+      "W-acceptance": {
+        "passed": 0,
+        "share": 0.0,
+        "void": false
+      },
+      "W-competence": {
+        "passed": 1,
+        "share": 0.005,
+        "void": false
+      }
+    },
+    "unit": "TP164-TP92b",
+    "writers": 1104
+  },
+  "sheet": {
+    "question": "How often does the original signed-need rule pass after marks move to other writers?",
+    "prediction": "Both readers' acceptance and competence marks move together to another writer. The original study covariates, three balance columns, two contrasts, and 2,000 writer resamples are retained for each draw.",
+    "source": "Foundational Tests of the Need-Support Model, CC0.",
+    "size": "1,104 writers each contribute one recalled narrative.",
+    "columns": [
+      "Reader and comparison",
+      "Rule passes",
+      "Shuffles",
+      "Pass share",
+      "Void above one tenth"
+    ],
+    "rows": [
+      [
+        "B-acceptance",
+        1,
+        200,
+        0.005,
+        false
+      ],
+      [
+        "B-competence",
+        1,
+        200,
+        0.005,
+        false
+      ],
+      [
+        "W-acceptance",
+        0,
+        200,
+        0.0,
+        false
+      ],
+      [
+        "W-competence",
+        1,
+        200,
+        0.005,
+        false
+      ]
+    ],
+    "verdict": "writer shuffle control",
+    "headline": "Whole-writer shuffle passes were B-acceptance 1/200, B-competence 1/200, W-acceptance 0/200, W-competence 1/200.",
+    "limit": "This measures chance passes of the original rule when the link between a writer and the reader’s marks is broken.",
+    "prior": "TP92b supplies the original marks, three balance scores, study adjustments and comparison rule.",
+    "files": [
+      "scripts/w39_week42_support_pairs.py",
+      "docs/exchange/r48/R39-TP92b.md"
+    ]
+  }
+}

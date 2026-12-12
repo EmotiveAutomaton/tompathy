@@ -1,0 +1,61 @@
+{
+  "unit": "G55",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+  "sourceReceiptPin": "281e3b2321086446eb4d4764cf5d6147b132a44073567089d7bb613d19a7c5d0",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 44037.57541079284,
+        "protocolPin": "3ae9b7516da695fb286754b38af15cbe70b30332ca854a87d1d9d31256f00e0a",
+        "rows": 24850,
+        "rowsPin": "1f3a29d87ff9bb1bf8bb91d5ef18356b42b678c0b9ca0f0c2e4232e11141d2de",
+        "valid": 24850
+      }
+    },
+    "at": "2026-12-12T09:23:30.231479+00:00",
+    "rows": 24850,
+    "rowsPin": "c2a06d3efe440caf043af4926e9c5081255968014570ee0b487f150abac636dd",
+    "sourceBinding": "b9108bbf389601a5f2611b860466a8b6a82f47cc3613528be15a48ddf78caaf7",
+    "finishedUTC": "2026-12-12T09:23:31.140889+00:00",
+    "nativeExitVerified": true,
+    "T1manifests": {
+      "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+      "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+      "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+    }
+  },
+  "sheet": {
+    "question": "How many chat situations yielded all eight appraisal ratings?",
+    "prediction": "Reader W rates each original situation in release order.",
+    "source": "EmpatheticDialogues, CC BY-NC 4.0. Research use.",
+    "size": "24,850 situations from 810 writers.",
+    "columns": [
+      "Reader",
+      "Scheduled",
+      "Eight valid ratings",
+      "Missing",
+      "Active seconds",
+      "Elapsed seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        24850,
+        24850,
+        0,
+        44037.57541079284,
+        44276.331037044525
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "All 24,850 situations yielded eight valid ratings. All three answer-only deliveries matched their original positions on Spark.",
+    "limit": "Coverage measures whether the reader gave an answer. Accuracy against an outside rating requires a separate test.",
+    "prior": "The separate named-loss and chat-trained channel comparisons use this panel.",
+    "files": [
+      "scripts/w39_week42_gpu.py",
+      "scripts/w39_week42_rosters.py"
+    ]
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "wakePacific": "2026-12-12T05:15:00-08:00",
+  "nextScheduledPacific": "2026-12-12T11:15:00-08:00",
+  "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "arms": {
+    "block-25": "fa07be8e33fa49cfcd567cea0d387ce0f2b9980e675836057bd0ffeee7843591",
+    "block-26": "3232ebabc0830d8217308f712ed2e3d23db61aa99b188e7c5715da97b496435a",
+    "block-27": "0a3c12637f75b21e39627f77792a96590d5e03019cc3ef064cd54f4536277814",
+    "block-28": "8ed8331abf14e10da416270030c770094146433dc4f00606a5f23a4e5a2d8ccd",
+    "block-29": "545c151cb1a58b77eb72d8166295907a08c1699d1335a4e9a87ce92f76924afe",
+    "block-30": "d56581d61144904f6c367391d1bc53761dcb6df92fc3a09e2efae1d4cb954021",
+    "block-31": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f"
+  },
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q81",
+      "progress": {
+        "at": "2026-12-12T13:14:32.651297+00:00",
+        "residentBytes": 21392869292,
+        "rows": 53801,
+        "total": 131408,
+        "valid": 53275
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 2972.56,
+      "estimatedFinishPacific": "2026-12-13T07:21-08:00",
+      "next": "Q82, then prepared Q83"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T13:14:47.065606+00:00",
+        "residentBytes": 5994383931,
+        "rows": 6241,
+        "total": 49395,
+        "valid": 6241
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": 1619.24,
+      "estimatedFinishPacific": "2026-12-13T07:53-08:00",
+      "next": "G58"
+    },
+    "workstation_cpu": {
+      "block": 28,
+      "job": null,
+      "state": "released",
+      "verifiedUTC": "2026-12-12T13:45:20.810639+00:00",
+      "verifiedNativeWorker": false,
+      "startedBlock": "2026-12-12T13:32:58.320609+00:00",
+      "lastCompletedUTC": "2026-12-12T13:44:24.605303+00:00",
+      "frozenFiles": 743,
+      "queue": {
+        "TP168-TP160-negotiation": "done",
+        "TP172-negotiation-eight-fields": "done",
+        "TP172-negotiation-two-valences": "done"
+      }
+    },
+    "spark_cpu": {
+      "block": 31,
+      "job": "TP164-TP94a",
+      "state": "running at native verification",
+      "verifiedUTC": "2026-12-12T14:02:02.730318+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-12T14:01:12.219765+00:00",
+      "lastCompletedUTC": null,
+      "frozenFiles": 195,
+      "queue": {
+        "TP164-TP104a": "pending",
+        "TP164-TP94a": "running",
+        "TP164-TP94b": "pending"
+      },
+      "progress": {
+        "cachedBatches": 4,
+        "totalBatches": 67
+      }
+    }
+  },
+  "newResults": {
+    "G55": {
+      "sourceReceiptPin": "281e3b2321086446eb4d4764cf5d6147b132a44073567089d7bb613d19a7c5d0",
+      "aggregate": "docs/exchange/r42/block-07/results/G55.json",
+      "aggregateSHA256": "68e0692d90ca194e5199086405dd1591292178b9e3bd47a23c03dcc566c6c592",
+      "ended": "2026-12-12T09:23:31.140889+00:00",
+      "verdict": "descriptive"
+    },
+    "TP168-TP160-events": {
+      "sourceReceiptPin": "c26ea056fef86ffec0898ff33641cbd54cf9fbbbf0b095feebbb9d8690ee6c5a",
+      "aggregate": "docs/exchange/r42/block-22/results/TP168-TP160-events.json",
+      "aggregateSHA256": "7eb017f53b70bdf792d94e2dedd1bf06a3b592060180b4ca1ef5dba0a4e0e5c9",
+      "ended": "2026-12-12T08:55:07.827116+00:00",
+      "verdict": "writer-half sensitivity"
+    },
+    "TP168-TP160-talk-early": {
+      "sourceReceiptPin": "f62d1875565477873d7dd56846c66406fd007d933c0ddea85a4fffe34836b155",
+      "aggregate": "docs/exchange/r42/block-24/results/TP168-TP160-talk-early.json",
+      "aggregateSHA256": "b215ac828cabb03eb04dd1ba54ed66d3b531bf6ca17d61effcf9d9b63e9e2f15",
+      "ended": "2026-12-12T08:09:23.816334+00:00",
+      "verdict": "writer-half sensitivity"
+    },
+    "TP163-TP102c-chat": {
+      "sourceReceiptPin": "c8edc9635d3f855d1845da0e49a34466e287052c9dc9e9fb01ad0f6195b52614",
+      "aggregate": "docs/exchange/r42/block-25/results/TP163-TP102c-chat.json",
+      "aggregateSHA256": "40027ce569f823ff94919fbf91e9aeb965a5497739a2a2022e22132190ed9777",
+      "ended": "2026-12-12T13:17:35.859883+00:00",
+      "verdict": "descriptive"
+    },
+    "TP164-TP102c-chat": {
+      "sourceReceiptPin": "e791013e1c781019f76ed6375cbe54660bf265103bd7905ffacc7d2bab86e789",
+      "aggregate": "docs/exchange/r42/block-25/results/TP164-TP102c-chat.json",
+      "aggregateSHA256": "69646e4271f37e445d5390a025a2f1b1e80caf19d18fc4c33de58294620e089f",
+      "ended": "2026-12-12T13:17:36.879277+00:00",
+      "verdict": "both above"
+    },
+    "TP164-TP102c-chat-adj": {
+      "sourceReceiptPin": "f7b1397245ffe9b1f203c5dc688c6b61c0268913f3ef5b526a8cc77f625c6725",
+      "aggregate": "docs/exchange/r42/block-25/results/TP164-TP102c-chat-adj.json",
+      "aggregateSHA256": "a5d69a90613daf1322f3dc2ba124fe71eaef3195e45b08cc9647358ffe45cc07",
+      "ended": "2026-12-12T13:17:47.934656+00:00",
+      "verdict": "both above"
+    },
+    "TP163-TP100-events": {
+      "sourceReceiptPin": "24409b016355732cbfc1ca978bdfa40d712744c7c0b9ca5575e4e3b68ac8805c",
+      "aggregate": "docs/exchange/r42/block-26/results/TP163-TP100-events.json",
+      "aggregateSHA256": "ec1788421910627485d456d6418f19f21f43a5adf0e717100f865f29f1bae450",
+      "ended": "2026-12-12T13:26:03.318176+00:00",
+      "verdict": "descriptive"
+    },
+    "TP164-TP100-events": {
+      "sourceReceiptPin": "3931bd5a8f133db5c4b4a7577cd6c68cc38a471dc652ad6cf28b8548841c1888",
+      "aggregate": "docs/exchange/r42/block-26/results/TP164-TP100-events.json",
+      "aggregateSHA256": "1b7c77e772e165132fd6f95b47aba6999d78c8f6b0fc979f13d871f29c76db9c",
+      "ended": "2026-12-12T13:27:37.428788+00:00",
+      "verdict": "direction control"
+    },
+    "TP164-TP100-events-adj": {
+      "sourceReceiptPin": "a94de734011d81d716e2538a2a33d74338a2a94773d8ec12bb696eee0df5d618",
+      "aggregate": "docs/exchange/r42/block-26/results/TP164-TP100-events-adj.json",
+      "aggregateSHA256": "c05aeb79706b7fd52427c1ac208b7420b71384112f33b22bf8d9030e53a63a64",
+      "ended": "2026-12-12T13:29:28.550084+00:00",
+      "verdict": "direction control"
+    },
+    "TP163-TP119-support": {
+      "sourceReceiptPin": "52a51ccccdeb002c99724f3f35178b36eda3c5094039133068889cc7c3caa7aa",
+      "aggregate": "docs/exchange/r42/block-27/results/TP163-TP119-support.json",
+      "aggregateSHA256": "138f3d039dfe7e46a723e6b497832a96cc30a531762ff4d7ea3c38b278b0bcff",
+      "ended": "2026-12-12T13:31:39.238526+00:00",
+      "verdict": "gone; gone"
+    },
+    "TP163-TP92a": {
+      "sourceReceiptPin": "568531c3aa797a4d4b05d507cc315d322995d9f85beb510763f5990c083d65a7",
+      "aggregate": "docs/exchange/r42/block-27/results/TP163-TP92a.json",
+      "aggregateSHA256": "5e394d1f9c3f3ac7fa80a424976dfeb99ad2d5562af5a0f692a0335d8f352ea2",
+      "ended": "2026-12-12T13:29:09.169228+00:00",
+      "verdict": "gone"
+    },
+    "TP163-TP92b": {
+      "sourceReceiptPin": "4a19bb2829f2e409015bdceafad13562953eac049d75239e36861f3ca2bb3a43",
+      "aggregate": "docs/exchange/r42/block-27/results/TP163-TP92b.json",
+      "aggregateSHA256": "307572591c9d8853c8d08b3811be7f574573426b492b8ab51395028cdf3e2923",
+      "ended": "2026-12-12T13:30:37.200386+00:00",
+      "verdict": "gone; descriptive; gone; descriptive"
+    },
+    "TP164-TP92b": {
+      "sourceReceiptPin": "9d06ef0e0f6442e432e9a4389e6b197f40bba6d7c9ba1007c3f270572cc505b1",
+      "aggregate": "docs/exchange/r42/block-27/results/TP164-TP92b.json",
+      "aggregateSHA256": "7fa74b1db6eba7d9f2b3854c3bbabd1a82c46c892730b6f20a68688dce7fbdb7",
+      "ended": "2026-12-12T13:35:51.329173+00:00",
+      "verdict": "writer shuffle control"
+    },
+    "TP168-TP160-negotiation": {
+      "sourceReceiptPin": "b2c608468650849507021aa99f604a39bbcfb014e8eeda08c85e11fd555d5d5e",
+      "aggregate": "docs/exchange/r42/block-28/results/TP168-TP160-negotiation.json",
+      "aggregateSHA256": "ea14249f3ab57c2b9b8a70c406fa6355450b3a8556aff94a27b68995d82de698",
+      "ended": "2026-12-12T13:37:14.425135+00:00",
+      "verdict": "writer-half sensitivity"
+    },
+    "TP172-negotiation-eight-fields": {
+      "sourceReceiptPin": "dd910df4132c0e807e45d7ef3dc91d5dbb472122141beb54240fae4090e95c57",
+      "aggregate": "docs/exchange/r42/block-28/results/TP172-negotiation-eight-fields.json",
+      "aggregateSHA256": "f00ab3723d9050b8e7ff2fea1f7e83ac20ffb3c54657b58edfbafb89324e5d7b",
+      "ended": "2026-12-12T13:44:24.605303+00:00",
+      "verdict": "descriptive sensitivity"
+    },
+    "TP172-negotiation-two-valences": {
+      "sourceReceiptPin": "cde655425fa62e836c8d176ca70893f1dd3f1923cf6a6b4ac6d31bc79f3b6afd",
+      "aggregate": "docs/exchange/r42/block-28/results/TP172-negotiation-two-valences.json",
+      "aggregateSHA256": "ee5fe8c4ff6d6a902b7a5a29634a8914736d82dbd523b4176bf88ece4fd62d99",
+      "ended": "2026-12-12T13:40:32.512889+00:00",
+      "verdict": "descriptive sensitivity"
+    },
+    "TP163-TP97a": {
+      "sourceReceiptPin": "10ae32b40b85e9b90e5dee6ec9ef7220d909c34a9ac054c754d7c55ef253b99c",
+      "aggregate": "docs/exchange/r42/block-29/results/TP163-TP97a.json",
+      "aggregateSHA256": "58a501811e9142a3dd4292d6240a0285e67869e976a138e11a2b4acd7c375d86",
+      "ended": "2026-12-12T13:45:12.365366+00:00",
+      "verdict": "social-reading comparison"
+    },
+    "TP164-TP97a": {
+      "sourceReceiptPin": "ccbec022e315f3c039e71e7e4c4c30d3c51b7e1872a3ca13da8f6a80f43e1364",
+      "aggregate": "docs/exchange/r42/block-29/results/TP164-TP97a.json",
+      "aggregateSHA256": "b47a1c8607e1cf89d12eb9d2bea811e3b8b82d6f97eb5eb35798ba9a8aa4c45d",
+      "ended": "2026-12-12T13:40:24.247551+00:00",
+      "verdict": "direction control"
+    },
+    "TP168-TP163-TP94a": {
+      "sourceReceiptPin": "8c093541532b4cffb5897ffacc95273d735cbfa98cee2aa92d9962b4e9aad250",
+      "aggregate": "docs/exchange/r42/block-29/results/TP168-TP163-TP94a.json",
+      "aggregateSHA256": "a8f6558adbdda6c6e10157ab88ad7bfc743d9196bc2f080e078ed286c2a48904",
+      "ended": "2026-12-12T13:46:13.404592+00:00",
+      "verdict": "writer-half sensitivity"
+    },
+    "TP168-TP163-TP94b": {
+      "sourceReceiptPin": "ec27b19050d7f1e37d6a727a9c9dfafa0b91b3333b2ad62a28589c48e72c6ffe",
+      "aggregate": "docs/exchange/r42/block-29/results/TP168-TP163-TP94b.json",
+      "aggregateSHA256": "87cf287abf729c8f9958f45ed349e0001003c5f18e66aaf81e312f06769dd9ba",
+      "ended": "2026-12-12T13:50:02.502059+00:00",
+      "verdict": "writer-half sensitivity"
+    },
+    "TP163-TP114-b-events": {
+      "sourceReceiptPin": "3a4bed4bc01978548632e4feb255d7999461e24794f47ab15e80e991b59fe637",
+      "aggregate": "docs/exchange/r42/block-30/results/TP163-TP114-b-events.json",
+      "aggregateSHA256": "1ff05f09bd44d0a979d0cb3671a239f5305d8805f98c75e960fbc2ff39ebc0c5",
+      "ended": "2026-12-12T13:54:35.274899+00:00",
+      "verdict": "masked comparison"
+    },
+    "TP164-TP114-b-events": {
+      "sourceReceiptPin": "9ce534d8847c8b9a0b8b5cf18ad1c16892dd72a94ced7033b9bdbd98e3dfd07c",
+      "aggregate": "docs/exchange/r42/block-30/results/TP164-TP114-b-events.json",
+      "aggregateSHA256": "65d1710011dfd5e33ffd62d6f9fa0633a7c28217d2de48f41ecbdd83c3bfff60",
+      "ended": "2026-12-12T13:56:32.409686+00:00",
+      "verdict": "direction control"
+    },
+    "TP164-TP114-b-events-adj": {
+      "sourceReceiptPin": "8eb535b460e5fa1e43e86b6eaffd42666c4520e4cd849eb39f01c9d3a2f654cf",
+      "aggregate": "docs/exchange/r42/block-30/results/TP164-TP114-b-events-adj.json",
+      "aggregateSHA256": "71ee6ddb836c908131288d215f93a10a017243fb24992617ba6777527d9a0575",
+      "ended": "2026-12-12T13:58:11.515815+00:00",
+      "verdict": "direction control"
+    },
+    "TP164-TP94h": {
+      "sourceReceiptPin": "ba05b9c9bc966a6fce8be24ca84e5448b3955f84a49be12a6ceaa7a10a0dad22",
+      "aggregate": "docs/exchange/r42/block-30/results/TP164-TP94h.json",
+      "aggregateSHA256": "74929b85a8d65c9b27555cbaf97dd6bc035beed32ce883d49f3cc40f0d2ff3ca",
+      "ended": "2026-12-12T13:55:05.302884+00:00",
+      "verdict": "direction and shuffle control"
+    }
+  },
+  "idle": {
+    "workstation_cpu": [
+      {
+        "fromUTC": "2026-12-12T08:55:07.827116+00:00",
+        "toUTC": "2026-12-12T13:25:21.210895+00:00",
+        "seconds": 16213.384
+      },
+      {
+        "fromUTC": "2026-12-12T13:29:28.550084+00:00",
+        "toUTC": "2026-12-12T13:32:58.320609+00:00",
+        "seconds": 209.771
+      },
+      {
+        "fromUTC": "2026-12-12T13:44:24.605303+00:00",
+        "toUTC": null,
+        "state": "idle at return"
+      }
+    ],
+    "spark_cpu": [
+      {
+        "fromUTC": "2026-12-12T08:09:23.816334+00:00",
+        "toUTC": "2026-12-12T13:17:32.781538+00:00",
+        "seconds": 18488.965
+      },
+      {
+        "fromUTC": "2026-12-12T13:17:47.934656+00:00",
+        "toUTC": "2026-12-12T13:28:44.139253+00:00",
+        "seconds": 656.205
+      },
+      {
+        "fromUTC": "2026-12-12T13:35:51.329173+00:00",
+        "toUTC": "2026-12-12T13:40:22.236058+00:00",
+        "seconds": 270.907
+      },
+      {
+        "fromUTC": "2026-12-12T13:50:02.502059+00:00",
+        "toUTC": "2026-12-12T13:54:11.209312+00:00",
+        "seconds": 248.707
+      },
+      {
+        "fromUTC": "2026-12-12T13:58:11.515815+00:00",
+        "toUTC": "2026-12-12T14:01:12.219765+00:00",
+        "seconds": 180.704
+      }
+    ]
+  },
+  "inventory": {
+    "Landed": 84,
+    "Running": 3,
+    "Runnable": 6,
+    "Blocked": 41
+  },
+  "T1": {
+    "G55": {
+      "range": "21061-24850",
+      "manifestSHA256": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7",
+      "codesSHA256": "d5b11b4ea7a9404cc43ec270ce2ad2e59e157ec8e63cf080c8635899e00aed92",
+      "destination": "Spark",
+      "verifiedAfterCopy": true
+    },
+    "G57": {
+      "range": "0-6241",
+      "manifestSHA256": "6beb218306367a0a509734c6779241768c09dfbea60313637b856320eb77d3fe",
+      "codesSHA256": "1b919244adf4ef5b3ccf1a7407c43051cfc62c0fbdc62a23bb946ce50a9ac38f",
+      "destination": "Spark",
+      "verifiedAfterCopy": true
+    },
+    "Q81": {
+      "range": "36021-53801",
+      "manifestSHA256": "2045b13b3c654a26e09749ff52d46fa2b0cd2246ac2e5054b28f600fc4d4c40c",
+      "codesSHA256": "b35d15705dd4bde6cb35f81ba75d6d02238fef416154d60afee4e5fffdfebc7d",
+      "destination": "workstation",
+      "verifiedAfterCopy": true
+    }
+  },
+  "primaryFive": {
+    "stories": {
+      "registeredWord": "undecided",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "coso": {
+      "registeredWord": "undecided",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "negotiation": {
+      "registeredWord": "gone",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "forum": {
+      "registeredWord": "gone",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "talk-early": {
+      "registeredWord": "kept",
+      "handoffLeads": "met",
+      "provisional": true
+    }
+  },
+  "pendingShuffleChecks": [],
+  "digestReports": 568,
+  "nextPriority": "Verify original GPU owners once. Retain Q81 then Q82 and prepared Q83, G57 then G58. File new completed CPU work with its native release and check any engineering stop. The full Q81 result supersedes the early talk result. Prioritize remaining original and adjusted direction bands on their source host, source-qualified writer halves and eligible extra shuffles, then the remaining five-source grids. PRISM and the workstation Arena expansion require independent staging.",
+  "externalInputs": {
+    "PRISM": "Data collection owns the missing staging marker.",
+    "G59": "The workstation has the pilot, and an independent local expansion is still missing. Arena text is outside T4."
+  },
+  "nativeAuditPins": {
+    "25/at-wake.json": "0202a3ec502bde2edd38a9de66faccda6a1dbc3674ba2da5ecfea7472502515b",
+    "26/startup.json": "db68e2e3307e0569c13a0d04e2843daf396fc211566e4748d820ec53c3c25551",
+    "27/exit.json": "2708faa80a12fa9cbff26e05e9d9476f9cd66c0d52d34fb0d8ab8c25d7170c24",
+    "28/exit.json": "86512201dd0a3458b59bbea9c642015c96fde0b4e9b844156f12449bd9691a5c",
+    "29/exit.json": "d8a86d7a70de332ab529ea93feff2b25f883cbed03b88c2bca72495bc031a626",
+    "30/exit.json": "17c7649f472907f9eecdca30c299261552ce51439cd47e6dcbf1ddac24f300e7",
+    "31/startup.json": "5718b8d80f154bd7eaac5f4c745fa768c31249bf49828a6664a6bf9c3c917a78",
+    "source-proof-0515-20261212.json": "4f52ee99c5f6728858fa206fd6fcf73d306c0b5a2d98ff3455da6f8f589f5c71",
+    "wake-0515-20261212-spark.json": "95cb2e99ac6487942f3a36ad4ebfff91727bb6b05dcd87f4aa148fdc99fc69d0",
+    "wake-0515-20261212-workstation.json": "29686c9f421d6ffc5b608f8dc386d391c217e540882a93ad4ca503bad04d7433",
+    "prerequisites-30.json": "9eab5b628ba3e0cd0d5b859a546ee386e4cd4bd341e333051b92940b830b473d",
+    "prerequisites-31.json": "957bae38b0045c9750ad54feca3d26ee9ed88d394846c7f72b1b28312626ab61",
+    "prerequisites-25.json": "bed03028ebd7d9a7f12b376867e0a0a22e3fb98c7d88c169370b77c983100d1d",
+    "prerequisites-26.json": "65ef8479db5cae4656d9e21b22c6832086c740edd59e8404e48cf4c7fae9b098",
+    "prerequisites-27.json": "a865128175780db499e9db11ab3873f0f28ff539bf11bb331b4bc4cad6834f3f",
+    "prerequisites-28.json": "89ec2cb5859a10b905321c992c6411643123359209ad9ce52ee90a11e5b2a04e",
+    "prerequisites-29.json": "aa35d153af29e87a1c3f72c17082f1ca15ee8f05330a7d80334194ee2ec6afe9",
+    "admission-26.json": "9f5c0f205db37199ae6d56996b93f73a12e4375a77ceb7a00485fd655821bd89"
+  }
+}

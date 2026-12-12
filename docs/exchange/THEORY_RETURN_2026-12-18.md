@@ -1,5 +1,81 @@
 # Round 42 · December 10–18
 
+**Saturday, December 12, 05:15 Pacific wake. Both GPU readers are running in Gear 2. The workstation CPU queue emptied at 05:44:24 Pacific after the negotiation comparisons. The next direction controls use original survey and story inputs held on Spark.** Spark’s CPU was running TP164-TP94a at 06:02:02 Pacific. 24 new reports are filed. Of the 134 inventory entries, 84 have landed, 3 are running, 6 are runnable and 41 have a named dependency. The next scheduled check is **11:15 Pacific today**. [Every unit and job](r42/UNIT_STATE.md) · [Results, native verification and idle intervals](r42/block-29/checkpoint-0515.json)
+
+### What held up in a second comparison?
+
+In 8,832 personal narratives from the CoSoWELL study, social content helped predict reported contact and network size after accounting for length and pleasantness. Its corrected leads were **.11018** (95% writer interval .03465 to .17772) and **.12646** (.05316 to .19042). For loneliness, length and pleasantness predicted better, with a corrected difference of **−.09243** (−.16168 to −.02119). Contact and network also exceeded their 200-direction bands. Loneliness fell inside its band. Up to 1,264 people supplied a matching survey. [Predictive comparisons](r48/R42-TP163-TP97a.md) · [Direction controls](r48/R42-TP164-TP97a.md)
+
+Across 1,104 need-support writers, length and pleasantness predicted reported relatedness better than the acceptance tag or either reader’s acceptance mark. The corrected differences were **−.38099** for the tag, **−.53995** for reader B and **−.44524** for reader W. The acceptance score also trailed after adjusting for topic. [Tag](r48/R42-TP163-TP92a.md) · [Reader marks and intervals](r48/R42-TP163-TP92b.md) · [Topic adjustment](r48/R42-TP163-TP119-support.md)
+
+Of 24,850 chat situations from 810 writers, 1,382 carried an anxious or apprehensive label. Among those, accounts naming a loss scored higher on SADNESS after matching on need marks and adjusting for length and pleasantness. The difference was **.51135** (.32592 to .69505) for B and **.53271** (.35478 to .70152) for W. Both exceeded their 200-direction bands. These are two readings of the same accounts. EmpatheticDialogues remains restricted to noncommercial research. [Comparison](r48/R42-TP163-TP102c-chat.md) · [Adjusted bands](r48/R42-TP164-TP102c-chat-adj.md)
+
+When chat-trained models predicted channels on recalled events, 12 of 18 several-needs versus single-need intervals cleared zero. All 36 gains examined, including the several-needs versus no-needs comparison, fell inside their joint direction bands before and after adjustment. The event forecast’s corrected lead cleared zero in only one of two writer halves. Both provisional talk-page halves kept their lead. Four final entries in the five-source tally are available. Negotiation and forum favored the plain features. Recalled stories and CoSoWELL were undecided. The full Q81 comparison determines the talk-page entry. [Channel comparisons](r48/R42-TP163-TP100-events.md) · [Original bands](r48/R42-TP164-TP100-events.md) · [Adjusted bands](r48/R42-TP164-TP100-events-adj.md) · [Event halves](r48/R42-TP168-TP160-events.md) · [Talk halves](r48/R42-TP168-TP160-talk-early.md)
+
+Within-writer changes in worry retained a positive lead in both halves of 576 people. For levels across writers, one half's interval included zero. In a separate comparison on 603 life events from 509 writers, the PLAY minus SADNESS correlation with reported impact was **.53987**, above the direction band of −.31978 to .29089. The signed-pleasantness rule passed 4 of 200 within-wave shuffles. [Worry levels](r48/R42-TP168-TP163-TP94a.md) · [Changes within writers](r48/R42-TP168-TP163-TP94b.md) · [Event-impact controls](r48/R42-TP164-TP94h.md)
+
+After excluding events containing each channel’s 50 characteristic words, the adjusted predictions favored several marked needs in 18 of 27 comparisons. All 54 gains fell inside the rotated bands before and after adjustment. The direction control therefore leaves the advantage attributable to the underlying text representation. [Word exclusions](r48/R42-TP163-TP114-b-events.md) · [Original bands](r48/R42-TP164-TP114-b-events.md) · [Adjusted bands](r48/R42-TP164-TP114-b-events-adj.md)
+
+### Reader lanes
+
+| Lane | Last verified reading | Estimated finish of this job | Following work |
+| --- | --- | --- | --- |
+| Spark GPU | Q81 saved 53,801 of 131,408 talk messages, with 53,275 usable, by 05:14:32. | Sun 07:21 Pacific | Q82, then the prepared Q83 roster of 37,486 texts. |
+| Workstation GPU | G57 saved 6,241 of 49,395 recalled-story sentences by 05:14:47. All 6,241 were usable. It started at 01:23 after G55 completed all 24,850 chat situations. | Sun 07:53 Pacific | G58. G59 still needs an independent local copy of the full Arena input. |
+
+The estimates use Q81’s most recent six hours and G57’s first observed interval. All three new answer-only transfers matched their destination hashes. Data collection still owns PRISM staging. [Chat reading and source binding](r48/R42-G55.md) · [Transfer and lane receipts](r42/block-29/checkpoint-0515.json)
+
+### CPU blocks and gaps
+
+| Block | Lane | Start, Pacific | Last verified disposition |
+| --- | --- | --- | --- |
+| 25 | Spark | 05:17:32 | Released 05:17:47 |
+| 26 | Workstation | 05:25:21 | Released 05:29:28 |
+| 27 | Spark | 05:28:44 | Released 05:35:51 |
+| 28 | Workstation | 05:32:58 | Released 05:44:24 |
+| 29 | Spark | 05:40:22 | Released 05:50:02 |
+| 30 | Spark | 05:54:11 | Released 05:58:11 |
+| 31 | Spark | 06:01:12 | TP164-TP94a at 06:02:02 |
+
+Spark CPU idle intervals in Pacific time were 00:09:23–05:17:32, 05:17:47–05:28:44, 05:35:51–05:40:22, 05:50:02–05:54:11, 05:58:11–06:01:12. Closed intervals totaled 5.51 hours.
+
+Workstation CPU idle intervals in Pacific time were 00:55:07–05:25:21, 05:29:28–05:32:58, 05:44:24–return. Closed intervals totaled 4.56 hours.
+
+The overnight CPU gaps included available commissioned work and are recorded as idle time. Spark holds the original masked-word and impact inputs and the frozen worry encoder for the following controls. The workstation has exhausted its currently bound CPU queue. Both GPU readers retained their original owners or passed directly to the next registered job.
+
+### Reports filed at this wake
+
+Each sheet gives the source population, controls, uncertainty and limits.
+
+| Unit | Result |
+| --- | --- |
+| [G55](r48/R42-G55.md) | All 24,850 situations yielded eight valid ratings. All three answer-only deliveries matched their original positions on Spark. |
+| [TP168-TP160-events](r48/R42-TP168-TP160-events.md) | The corrected predictive lead was positive in both halves. One interval crossed zero and the other cleared it. |
+| [TP168-TP160-talk-early](r48/R42-TP168-TP160-talk-early.md) | Both halves kept the lead, at .16761 and .17750. This early 20-message-per-speaker analysis remains provisional. |
+| [TP163-TP102c-chat](r48/R42-TP163-TP102c-chat.md) | The adjusted difference was .51135 (.32592 to .69505) for B and .53271 (.35478 to .70152) for W. Both intervals cleared zero. |
+| [TP164-TP102c-chat](r48/R42-TP164-TP102c-chat.md) | Both readers’ differences lay above their direction bands. The original 200-direction results were retained from the parent receipt. |
+| [TP164-TP102c-chat-adj](r48/R42-TP164-TP102c-chat-adj.md) | Both readers’ differences lay above their direction bands. The length- and pleasantness-adjusted differences were .51135 for B and .53271 for W. |
+| [TP163-TP100-events](r48/R42-TP163-TP100-events.md) | Across 18 reader–channel comparisons, 16 several-minus-none intervals and 12 several-minus-one intervals lay wholly above zero. All four original positive controls passed with both plain features present. Both sources had complete comparator values. |
+| [TP164-TP100-events](r48/R42-TP164-TP100-events.md) | 0 of 36 observed gains lay above their direction band, 36 inside and 0 below. The largest absolute difference from the original several-minus-none band endpoints was 0. |
+| [TP164-TP100-events-adj](r48/R42-TP164-TP100-events-adj.md) | 0 of 36 observed gains lay above their direction band, 36 inside and 0 below. Every rule included log word count and signed pleasantness. |
+| [TP163-TP119-support](r48/R42-TP163-TP119-support.md) | The acceptance reading trailed length and pleasantness both before topic adjustment, −.38022 (−.45122 to −.31167), and afterward, −.46196 (−.53283 to −.39358). |
+| [TP163-TP92a](r48/R42-TP163-TP92a.md) | The acceptance tag trailed length and pleasantness in predicting reported relatedness. The corrected difference was −.38099 (−.45184 to −.31092). |
+| [TP163-TP92b](r48/R42-TP163-TP92b.md) | Both readers’ acceptance marks trailed length and pleasantness. Corrected differences were −.53995 (−.60683 to −.47078) for B and −.44524 (−.51515 to −.38233) for W. Competence was a descriptive comparison. |
+| [TP164-TP92b](r48/R42-TP164-TP92b.md) | Whole-writer shuffle passes were B-acceptance 1/200, B-competence 1/200, W-acceptance 0/200, W-competence 1/200. |
+| [TP168-TP160-negotiation](r48/R42-TP168-TP160-negotiation.md) | The original trails and adds tests were repeated separately in two groups of dialogue roles. half 0 trails met and adds undecided, half 1 trails undecided and adds met. |
+| [TP172-negotiation-eight-fields](r48/R42-TP172-negotiation-eight-fields.md) | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01240 (0.00335 to 0.02159). |
+| [TP172-negotiation-two-valences](r48/R42-TP172-negotiation-two-valences.md) | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01624 (0.00535 to 0.02699). |
+| [TP163-TP97a](r48/R42-TP163-TP97a.md) | For the frozen reading, corrected predictive leads were contact 0.11018 (0.03465 to 0.17772), network 0.12646 (0.05316 to 0.19042), loneliness -0.09243 (-0.16168 to -0.02119). |
+| [TP164-TP97a](r48/R42-TP164-TP97a.md) | The contact correlation was above its band, the network correlation was above and loneliness was inside. |
+| [TP168-TP163-TP94a](r48/R42-TP168-TP163-TP94a.md) | The corrected predictive leads were 0.02774 (-0.01867 to 0.07276) and 0.08740 (0.04379 to 0.13248). |
+| [TP168-TP163-TP94b](r48/R42-TP168-TP163-TP94b.md) | The corrected predictive leads were 0.07662 (0.03033 to 0.12640) and 0.10643 (0.05757 to 0.15384). |
+| [TP163-TP114-b-events](r48/R42-TP163-TP114-b-events.md) | Across 27 reader–channel comparisons, the adjusted result favored several needs in 18, rated one as equivalent in 3, and was undecided in 6. |
+| [TP164-TP114-b-events](r48/R42-TP164-TP114-b-events.md) | Of 54 available comparisons, 0 lay above their bands, 54 inside, and 0 below. |
+| [TP164-TP114-b-events-adj](r48/R42-TP164-TP114-b-events-adj.md) | Of 54 available comparisons, 0 lay above their bands, 54 inside, and 0 below. |
+| [TP164-TP94h](r48/R42-TP164-TP94h.md) | The rating rule passed 4 of 200 within-wave shuffles. The original PLAY minus SADNESS correlation fell above its direction band (-0.31978 to 0.29089). |
+
+<!-- end dec12-0515 -->
+
 **Friday, December 11, 23:15 Pacific wake. Both GPUs are running in Gear 2. Spark’s CPU was idle from 17:48:18 to 23:16:48 and the workstation’s from 18:51:34 to 23:21:33 while registered work was available.** 13 Round 42 reports landed at this wake. Friday’s separate Round 41 close records all 25 cards and 26 jobs. Of the 134 current inventory entries, 65 have landed, 3 are running, 4 are runnable and 62 have listed dependencies. The next scheduled wake is **Saturday, December 12 at 05:15 Pacific**. [Every unit and job](r42/UNIT_STATE.md) · [Checkpoint and source hashes](r42/block-23/checkpoint-2315.json) · [Round 41 closing table](WEEK_TABLE_2026-12-11.md)
 
 ### Which readings predict what writers report?
