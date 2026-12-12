@@ -30,7 +30,7 @@ def adjusted_contrast(y, plain, people, need, anxious, mark, parent):
     return left, right, adjusted
 
 
-def intake(week, source):
+def intake(week, source, *, with_direction=False):
     panel = {"events": "envent", "chat": "ed"}[source]
     carry = week / "copies/carry"
     manifest = lane.read(carry / "manifest.json")
@@ -43,7 +43,8 @@ def intake(week, source):
     with np.load(carry / files[1], allow_pickle=False) as d:
         channel = manifest["source"]["panels"][panel]["channels"].index("SADNESS")
         head = outside_tags(d["channels"][[channel]], d["tags"])
-        y = standardized(d["x"] @ head.T)[:, 0]
+        vectors = d["x"]
+        y = standardized(vectors @ head.T)[:, 0]
         people, b_need = d["writer"], d["mark"][:, 0]
     refs = {"carry": lane.pin(carry / "manifest.json")}
 
@@ -110,7 +111,8 @@ def intake(week, source):
     for role, job in (("B", "Q42"), ("W", "G19")):
         marks[role] = named(week, panel, job, role, ids)
         refs[job] = lane.pin(week / "jobs" / job / panel / "done.json")
-    return y, people, anxious, need, marks, plain, refs, rel
+    panel_inputs = y, people, anxious, need, marks, plain, refs, rel
+    return (panel_inputs, vectors, head) if with_direction else panel_inputs
 
 
 def measure(week, unit, check):

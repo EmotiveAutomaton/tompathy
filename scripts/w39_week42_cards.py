@@ -294,10 +294,30 @@ def work(week, name, check):
         from w39_week42_event_halves import measure
 
         return measure(week, check)
+    if name == "TP169-TP168-TP95-adds":
+        from w39_week42_event_repeat import measure
+
+        return measure(week, check)
+    if name in ("TP168-TP160-events", "TP168-TP160-talk-early"):
+        from w39_week42_event_forecast_halves import measure
+
+        return measure(week, name, check)
     if name in ("TP163-TP94h", "TP163-TP104a"):
         from w39_week42_parent_pairs import measure
 
         return measure(week, name, check)
+    if name in ("TP163-TP94a", "TP163-TP94b"):
+        from w39_week42_wave_pairs import measure
+
+        return measure(week, name, check)
+    if name in ("TP163-TP94g", "TP164-TP94g"):
+        from w39_week42_concerns import measure
+
+        return measure(week, name, check)
+    if name == "TP163-TP119-waves":
+        from w39_week42_wave_residual import measure
+
+        return measure(week, check)
     if name == "TP163-TP97b":
         from w39_week42_contrasts import measure
 
@@ -312,6 +332,10 @@ def work(week, name, check):
         return measure(week, name, check)
     if name in ("TP163-TP102c-events", "TP163-TP102c-chat"):
         from w39_week42_named_loss import measure
+
+        return measure(week, name, check)
+    if name in ("TP164-TP102c-events", "TP164-TP102c-events-adj"):
+        from w39_week42_loss_bands import measure
 
         return measure(week, name, check)
     if name == "TP160-agree":

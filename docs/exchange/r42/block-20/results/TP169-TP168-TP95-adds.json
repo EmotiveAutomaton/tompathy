@@ -1,0 +1,108 @@
+{
+  "unit": "TP169-TP168-TP95-adds",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "8d441d72d6940186391ab7b1a92ec91bb29d057977581d195b21426099662874",
+  "sourceReceiptPin": "c49c893bacbfe381574a73ec6a12fe1e9f9a5d9ed2586ca6667038d305b486ce",
+  "aggregate": {
+    "method": "Writer half 1, signed plain features and the original fixed folds. The second batch starts after the first 200 donor permutations. Only the descriptive additions for own responsibility entered this check.",
+    "operatorPin": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+    "parentPin": "48c7c944a495db7862fbb0737895a1c421e8b3107abc421f32f66541d62e3737",
+    "rows": {
+      "B": {
+        "combined": 25,
+        "first": 11,
+        "firstForm": "a954e29f1184c3f34ebf7f7779ed95c169dd1dc04fdc0bce624388410568a48a",
+        "increment": {
+          "est": 0.3224977052544277,
+          "hi": 0.3556026055925359,
+          "lo": 0.29192273833058074
+        },
+        "second": 14,
+        "secondCheckpoint": "8c605d9fecd3fec54b03eeb233ca32c902858120092d100238490b5826211a5d",
+        "texts": 3235,
+        "total": 400,
+        "verdict": {
+          "reason": "interval above 0",
+          "verdict": "met"
+        },
+        "writers": 1190
+      },
+      "W": {
+        "combined": 27,
+        "first": 10,
+        "firstForm": "607f10cc59986d2a3c6d294411e48e67a9b6a72de124ad0c3feff9ff3b344ced",
+        "increment": {
+          "est": 0.31395480098016876,
+          "hi": 0.3448184773383537,
+          "lo": 0.2824367062950705
+        },
+        "second": 17,
+        "secondCheckpoint": "fb639256629ce92e7862a29cb805f15945db1014592c46ae1394bc09f7a58a9c",
+        "texts": 3235,
+        "total": 400,
+        "verdict": {
+          "reason": "interval above 0",
+          "verdict": "met"
+        },
+        "writers": 1190
+      }
+    },
+    "unit": "TP169-TP168-TP95-adds"
+  },
+  "sheet": {
+    "question": "Do two borderline shuffle counts change the responsibility increments?",
+    "prediction": "Continue with the next 200 whole-writer shuffles and read all 400 together. Keep the original forecasts and intervals.",
+    "source": "Crowd-enVENT recalled events, CC BY 4.0. Only the two eligible signed-feature responsibility increments in writer half 1 enter.",
+    "size": "3,235 events from 1,190 writers for each reader. The 200 new assignments follow the exact original random stream.",
+    "columns": [
+      "Reader",
+      "Events",
+      "Writers",
+      "Increment",
+      "Lower 95%",
+      "Upper 95%",
+      "First passes",
+      "Additional passes",
+      "Combined passes",
+      "Total draws",
+      "Increment verdict"
+    ],
+    "rows": [
+      [
+        "B",
+        3235,
+        1190,
+        0.3224977052544277,
+        0.29192273833058074,
+        0.3556026055925359,
+        11,
+        14,
+        25,
+        400,
+        "met"
+      ],
+      [
+        "W",
+        3235,
+        1190,
+        0.31395480098016876,
+        0.2824367062950705,
+        0.3448184773383537,
+        10,
+        17,
+        27,
+        400,
+        "met"
+      ]
+    ],
+    "verdict": "both descriptive increments met",
+    "headline": "B passed 11 then 14 shuffles (25/400). W passed 10 then 17 (27/400). Each increment remains positive with fewer than a tenth of shuffles passing.",
+    "limit": "These descriptive increments concern reported responsibility. Adding a cleaner measure of pleasantness can also improve a prediction. They do not enter the primary pleasantness claim.",
+    "prior": "The half-panel and the two original intervals are in TP168-TP163-TP95.",
+    "files": [
+      "scripts/w39_week42_event_repeat.py",
+      "docs/exchange/r48/R42-TP168-TP163-TP95.md"
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "unit": "TP163-TP119-waves",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e518fee9bb0998ed6a1983c155da397833a2c5740f8cee482ff4bab40aaa8787",
+  "sourceReceiptPin": "2703a2a5601bdb3d9be97303e473d868706c5cb1f7d2da9763e691cea40d2a89",
+  "aggregate": {
+    "agreement": {
+      "pairedTexts": 1900,
+      "pearson": 0.9168996712390243,
+      "writers": 300
+    },
+    "folds": 5,
+    "forms": {
+      "length": {
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1152,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "mean": {
+          "adds": {
+            "est": 0.0320893357640453,
+            "hi": 0.0730657273347244,
+            "lo": -0.01441046427611872
+          },
+          "lead": {
+            "est": 0.005225279820812764,
+            "hi": 0.07837984064594378,
+            "lo": -0.06656226840314557
+          },
+          "lead_corrected": {
+            "est": 0.005225279820812764,
+            "hi": 0.07837984064594378,
+            "lo": -0.06656226840314557
+          }
+        },
+        "reason": "",
+        "rel_b": [
+          1.0
+        ],
+        "score_names": [
+          "separatedfamily"
+        ],
+        "scores": {
+          "separatedfamily": {
+            "adds": {
+              "est": 0.0320893357640453,
+              "hi": 0.0730657273347244,
+              "lo": -0.01441046427611872
+            },
+            "factor": 1.0,
+            "lead": {
+              "est": 0.005225279820812764,
+              "hi": 0.07837984064594378,
+              "lo": -0.06656226840314557
+            },
+            "lead_corrected": {
+              "est": 0.005225279820812764,
+              "hi": 0.07837984064594378,
+              "lo": -0.06656226840314557
+            },
+            "n": 1152,
+            "skill_a": 0.04302014416747605,
+            "skill_ab": 0.06988420011070859,
+            "skill_b": 0.037794864346663286
+          }
+        },
+        "shuffles": {
+          "adds": 1,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "shuffles_by_score": {
+          "separatedfamily": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          }
+        },
+        "void": false
+      },
+      "signed": {
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1152,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "mean": {
+          "adds": {
+            "est": 0.028896633695271373,
+            "hi": 0.05358048415120605,
+            "lo": 0.0029744366055099703
+          },
+          "lead": {
+            "est": -0.10410009781011403,
+            "hi": -0.018440089248134027,
+            "lo": -0.17932083639783644
+          },
+          "lead_corrected": {
+            "est": -0.10958524276462275,
+            "hi": -0.022062127830256264,
+            "lo": -0.1866813690459946
+          }
+        },
+        "reason": "",
+        "rel_b": [
+          1.0,
+          0.9168996712390243
+        ],
+        "score_names": [
+          "separatedfamily"
+        ],
+        "scores": {
+          "separatedfamily": {
+            "adds": {
+              "est": 0.028896633695271373,
+              "hi": 0.05358048415120605,
+              "lo": 0.0029744366055099703
+            },
+            "factor": 1.037283414442346,
+            "lead": {
+              "est": -0.10410009781011403,
+              "hi": -0.018440089248134027,
+              "lo": -0.17932083639783644
+            },
+            "lead_corrected": {
+              "est": -0.10958524276462275,
+              "hi": -0.022062127830256264,
+              "lo": -0.1866813690459946
+            },
+            "n": 1152,
+            "skill_a": 0.04302014416747605,
+            "skill_ab": 0.17601687567286145,
+            "skill_b": 0.14712024197759008
+          }
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "shuffles_by_score": {
+          "separatedfamily": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          }
+        },
+        "void": false
+      }
+    },
+    "margins": [
+      0.065827,
+      0.097484
+    ],
+    "method": "Use the saved 32-topic, text-type-adjusted residual and the five original folds. Average log length over all texts and signed pleasantness over available readings for each writer. The packet assigns W to long and short narratives and B to event texts. Agreement exchanges those readers on the same available texts of the sampled writers.",
+    "pins": {
+      "calibration": "1669e7b4bc9f69cc850fcfa47ae90f223f1d959f085b63bb5e6f3b63389c3a6b",
+      "eventReaders": {
+        "G22": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "Q41": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+      },
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "b021208426a8a3b2aa2d409040f43e6910c61dae8c232d8711aba3800fca77c1",
+      "readerB": {
+        "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+        "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+      },
+      "readerW": {
+        "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+        "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+      },
+      "sample": "264b142fc8ea7877f147459a4c400aee204927a845186cd1772a3421590e4a8e",
+      "source": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+      "writerRows": "8d5497be4f17ede0c62d022bdf3c4d51527e1f56b7481feb8c9cc5b6e4ff88d1"
+    },
+    "replay": {
+      "raw": {
+        "matches": true,
+        "observed": -0.05972944136055768,
+        "parent": -0.05972944136055769
+      },
+      "resid": {
+        "matches": true,
+        "observed": -0.07313422805643692,
+        "parent": -0.07313422805643692
+      },
+      "topic": {
+        "matches": true,
+        "observed": 0.0968443628312143,
+        "parent": 0.09684436283121431
+      }
+    },
+    "texts": 7299,
+    "unit": "TP163-TP119-waves",
+    "word": "descriptive",
+    "writers": 1152
+  },
+  "sheet": {
+    "question": "How does the saved acceptance residual compare with length and pleasantness?",
+    "prediction": "Use the saved 32-topic, text-type-adjusted residual and the five original folds. Average log length over all texts and signed pleasantness over available readings for each writer. The packet assigns W to long and short narratives and B to event texts. Agreement exchanges those readers on the same available texts of the sampled writers.",
+    "source": "Real World Worry Waves, CC BY 4.0. Writers reported how much separation from family concerned them.",
+    "size": "7,299 original texts from 1,152 writers. The two-reader agreement sample paired 1,900 texts from 300 writers.",
+    "columns": [
+      "Plain features",
+      "Quantity",
+      "Estimate",
+      "Lower 95%",
+      "Upper 95%",
+      "Shuffle passes",
+      "Total shuffles"
+    ],
+    "rows": [
+      [
+        "length",
+        "lead",
+        0.005225279820812764,
+        -0.06656226840314557,
+        0.07837984064594378,
+        0,
+        200
+      ],
+      [
+        "length",
+        "lead_corrected",
+        0.005225279820812764,
+        -0.06656226840314557,
+        0.07837984064594378,
+        0,
+        200
+      ],
+      [
+        "length",
+        "adds",
+        0.0320893357640453,
+        -0.01441046427611872,
+        0.0730657273347244,
+        1,
+        200
+      ],
+      [
+        "signed",
+        "lead",
+        -0.10410009781011403,
+        -0.17932083639783644,
+        -0.018440089248134027,
+        0,
+        200
+      ],
+      [
+        "signed",
+        "lead_corrected",
+        -0.10958524276462275,
+        -0.1866813690459946,
+        -0.022062127830256264,
+        0,
+        200
+      ],
+      [
+        "signed",
+        "adds",
+        0.028896633695271373,
+        0.0029744366055099703,
+        0.05358048415120605,
+        0,
+        200
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "The signed parent correlation reproduced at −.07313. The corrected predictive lead is -0.10959 (95% interval -0.18668 to -0.02206). The original acceptance comparison missed.",
+    "limit": "This follow-up is descriptive under its registration. The study averages available readings over each writer’s original texts. Paired writer agreement was 0.91690. A fitted prediction can use a negative association.",
+    "prior": "TP119-waves supplies the original residual, raw acceptance and topic forecast. All three signed associations reproduced.",
+    "files": [
+      "scripts/w39_week42_wave_residual.py",
+      "docs/exchange/r48/R40-TP119-waves.md",
+      "docs/exchange/r48/R42-TP163-cal-waves.md"
+    ]
+  }
+}

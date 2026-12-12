@@ -485,3 +485,122 @@ def test_named_loss_adjustment_uses_only_anxious_texts_with_known_marks_and_need
     assert not np.any(left & right)
     assert np.isnan(adjusted[~eligible]).all()
     np.testing.assert_allclose(adjusted[eligible], 2.1 + 0.8 * left[eligible], atol=1e-12)
+
+
+def test_event_shuffle_extension_matches_uninterrupted_registered_operator(tmp_path):
+    from importlib.util import module_from_spec, spec_from_file_location
+    from pathlib import Path
+    from zipfile import ZipFile
+
+    from w39_week42_event_repeat import adds_draws
+
+    with ZipFile(Path(__file__).resolve().parents[1] / "docs/exchange/PREFLIGHT_2026-12-09.zip") as source:
+        path = tmp_path / "op_lead.py"
+        path.write_bytes(source.read("PREFLIGHT_2026-12-09/ops/op_lead.py"))
+    spec = spec_from_file_location("fixture_op_lead", path)
+    op = module_from_spec(spec)
+    spec.loader.exec_module(op)
+    rng = np.random.default_rng(403)
+    people = np.repeat(np.arange(70), 1 + np.arange(70) % 3)
+    x = rng.normal(size=(len(people), 2))
+    a = rng.normal(size=len(people))
+    # Plant the signal on precisely the first donor assignment of the new batch.
+    members = [np.flatnonzero(people == i) for i in range(70)]
+    donor_rng = np.random.default_rng([0, 4])
+    for _ in range(8):
+        donors = donor_rng.permutation(70)
+    perm = np.concatenate([members[j][np.arange(len(members[i])) % len(members[j])]
+                           for i, j in enumerate(donors)])
+    y = a[perm] + x[:, 0] * .3 + rng.normal(scale=.05, size=len(people))
+    args = {"group": people, "B": 16, "rel_b": [1, .76]}
+    first = op.run(y, a, x, n_shuffle=7, **args)
+    whole = op.run(y, a, x, n_shuffle=30, **args)
+    def check():
+        pass
+
+    tail = list(adds_draws(op, y, a, x, people, skip=7, count=23, bootstrap=16, check=check))
+    assert sum(tail) == whole["shuffles"]["adds"] - first["shuffles"]["adds"]
+    assert tail[0]
+    assert 0 < sum(tail) < len(tail)
+    assert list(adds_draws(op, y, a, x, people, skip=24, count=6, bootstrap=16, check=check)) == tail[-6:]
+
+
+def test_wave_adjustment_uses_other_writers_and_centers_paired_waves():
+    from w39_week42_wave_pairs import centered_by_writer, crossfit_wave_adjustment
+
+    scores = np.array([[1., 5., 7.], [2., np.nan, np.nan], [4., 8., 2.]])
+    mask = np.array([[True, True, False], [True, False, False], [True, False, True]])
+    np.testing.assert_allclose(centered_by_writer(scores, mask),
+                               [[-2, 2, np.nan], [np.nan]*3, [1, np.nan, -1]], equal_nan=True)
+    values = np.arange(45, dtype=float) % 9
+    wave = np.tile(np.arange(3), 15)
+    folds = np.repeat(np.arange(15) % 5, 3)
+    base = crossfit_wave_adjustment(values, wave, folds)
+    changed = values.copy()
+    changed[0] = 1000
+    same_fold_other_rows = (folds == folds[0]) & (np.arange(len(folds)) != 0)
+    np.testing.assert_array_equal(crossfit_wave_adjustment(changed, wave, folds)[same_fold_other_rows],
+                                  base[same_fold_other_rows])
+    for i in range(len(values)):
+        train = values[folds != folds[i]]
+        def midrank(x, train=train):
+            return (sum(train < x) + .5 * sum(train == x) + .5) / len(train)
+        other = values[(folds != folds[i]) & (wave == wave[i])]
+        assert np.isclose(base[i], midrank(values[i]) - np.mean([midrank(x) for x in other]))
+
+
+def test_event_forecast_half_identity(tmp_path):
+    import hashlib
+
+    import numpy as np
+    import pytest
+    from w39_week42_blocks import event_writer_halves, writer_halves
+
+    source = tmp_path / "copies/events.npz"
+    source.parent.mkdir()
+    np.savez(source, id=["c", "b", "a"], writer=["second", "first", "first"])
+    pin = hashlib.sha256(source.read_bytes()).hexdigest()
+    mapped = event_writer_halves(tmp_path, pin, [0, 1, 1], ["c", "a", "b"], 2)
+    assert np.array_equal(mapped, writer_halves(["second", "first"]))
+    with pytest.raises(ValueError, match="multiple opaque"):
+        event_writer_halves(tmp_path, pin, [0, 0, 1], ["a", "c", "b"], 2)
+
+
+def test_concern_shuffle_preserves_whole_vectors():
+    import numpy as np
+    from w39_week42_event_shuffles import donors
+
+    group = np.zeros(30, dtype=int)
+    order = donors(group, 3, unit="TP164-TP94g")
+    assert np.array_equal(np.sort(order), np.arange(len(group)))
+    assert np.all(order != np.arange(len(group)))
+    assert np.array_equal(order, donors(group, 3, unit="TP164-TP94g"))
+    assert not np.array_equal(order, donors(group, 4, unit="TP164-TP94g"))
+
+
+def test_talk_halves_bind_opaque_speaker_order_to_the_twenty_message_sample():
+    from w39_week42_blocks import writer_halves
+    from w39_week42_event_forecast_halves import talk_halves
+
+    first = [{"writer": speaker} for speaker in ["z", "a"] for _ in range(20)]
+    rest = [{"writer": "a"}, {"writer": "z"}, {"writer": "a"}]
+    halves, groups = talk_halves(first, rest, 2)
+    np.testing.assert_array_equal(halves, writer_halves(["a", "z"]))
+    np.testing.assert_array_equal(groups, [1] * 20 + [0] * 20 + [0, 1, 0])
+    with pytest.raises(ValueError, match="speaker roster"):
+        talk_halves(first[1:], rest, 2)
+
+
+def test_joint_rotation_preserves_the_tag_residual_and_its_band_endpoints():
+    from rapid_nulls import heads
+    from w39_anxiety_loss import outside_tags
+    from w39_week42_loss_bands import band_row
+
+    rng = np.random.default_rng(162)
+    tag, sadness = rng.normal(size=(3, 12)), rng.normal(size=(1, 12))
+    original = outside_tags(sadness, tag)
+    rotated = heads(np.vstack([sadness, tag]), "TP102", "rot", 3)
+    np.testing.assert_allclose(outside_tags(rotated[:1], rotated[1:]),
+                               heads(original, "TP102", "rot", 3), atol=1e-12)
+    assert band_row(.25, -.15, .25)["position"] == "inside"
+    assert band_row(.26, -.15, .25)["position"] == "above"

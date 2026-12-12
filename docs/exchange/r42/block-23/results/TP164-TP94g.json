@@ -1,0 +1,120 @@
+{
+  "unit": "TP164-TP94g",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "e518fee9bb0998ed6a1983c155da397833a2c5740f8cee482ff4bab40aaa8787",
+  "sourceReceiptPin": "89c6d35c18bc6b59704cabe7c1413829936a45c320b0ae045a7e0890d179d890",
+  "aggregate": {
+    "method": "Each writer donated her full vector of marks to another writer. The original three cross comparisons and 2,000 writer resamples were retained in every draw.",
+    "original": {
+      "acceptance": {
+        "reason": "band not given",
+        "verdict": "undecided"
+      },
+      "body": {
+        "reason": "band not given",
+        "verdict": "met"
+      },
+      "money": {
+        "reason": "band not given",
+        "verdict": "met"
+      }
+    },
+    "pins": {
+      "mapping": "13c32cd30b4a67c50434864ffbf6a93e172e0e458bbe81396a073b346e626aac",
+      "needAnswers": "6e7dc20e1e0c13b4df1baedf1a924f7d366071dacd76c9c6d1250a600f9c4fbf",
+      "operator": "682011bc03b64b024b517c63313ca43399df751b681371e42de5ca87e461f66e",
+      "parent": "3d1d86506894bd5cb254a995e5b10e6f488961383c7f368795a6aa5748957fb4",
+      "source": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00"
+    },
+    "replay": {
+      "acceptance": {
+        "matches": true,
+        "observed": 0.06719350366263692,
+        "parent": 0.06719350366263693
+      },
+      "body": {
+        "matches": true,
+        "observed": 0.13602090903741726,
+        "parent": 0.13602090903741726
+      },
+      "money": {
+        "matches": true,
+        "observed": 0.09182619655945498,
+        "parent": 0.091826196559455
+      }
+    },
+    "rows": {
+      "acceptance": {
+        "met": 1,
+        "share": 0.005,
+        "void": false
+      },
+      "body": {
+        "met": 1,
+        "share": 0.005,
+        "void": false
+      },
+      "money": {
+        "met": 3,
+        "share": 0.015,
+        "void": false
+      }
+    },
+    "shuffles": 200,
+    "unit": "TP164-TP94g",
+    "writers": 1152
+  },
+  "sheet": {
+    "question": "How often do the original need–concern comparisons pass after reassigning writers?",
+    "prediction": "Each writer donated her full vector of marks to another writer. The original three cross comparisons and 2,000 writer resamples were retained in every draw.",
+    "source": "Real World Worry Waves, CC BY 4.0. Each writer supplied one long third-wave narrative and contemporaneous concerns.",
+    "size": "1,152 writers, 200 whole-writer reassignments, 2,000 writer resamples within each reassignment.",
+    "columns": [
+      "Concern",
+      "Original correlation",
+      "Original rule",
+      "Shuffle passes",
+      "Draws",
+      "Pass share",
+      "Void"
+    ],
+    "rows": [
+      [
+        "acceptance",
+        0.06719350366263693,
+        "undecided",
+        1,
+        200,
+        0.005,
+        false
+      ],
+      [
+        "body",
+        0.13602090903741726,
+        "met",
+        1,
+        200,
+        0.005,
+        false
+      ],
+      [
+        "money",
+        0.091826196559455,
+        "met",
+        3,
+        200,
+        0.015,
+        false
+      ]
+    ],
+    "verdict": "writer-shuffle control",
+    "headline": "Passes of the original rule in 200 reassigned panels were acceptance 1, body 1, money 3.",
+    "limit": "The control preserves frequencies and dependencies among a writer’s need marks. It assesses the pairing with the observed concern responses.",
+    "prior": "TP94g defines its three original own-versus-cross comparisons. A share above one tenth voids a row under this check.",
+    "files": [
+      "scripts/w39_week42_concerns.py",
+      "docs/exchange/r48/R39-TP94g.md"
+    ]
+  }
+}

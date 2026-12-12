@@ -1,0 +1,157 @@
+{
+  "unit": "TP164-TP95",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "0348fa7331914a0458da21ea76758c34370e51bd132d9e079ae0cd4945aa1e0f",
+  "sourceReceiptPin": "acbf3d2a81248e7c8650c7d58b0844559c05c75c683950f6fc162f190e61906e",
+  "aggregate": {
+    "feelings": 13,
+    "method": "Each draw reassigns complete B and W rating vectors together within assigned feeling. Every donor is another text. The writer ratings and resampling clusters stay fixed. Both readers use the original 2,000 whole-writer resamples and seed 23.",
+    "original": {
+      "B": {
+        "both": true,
+        "pleasantness": true,
+        "self_responsblt": true
+      },
+      "W": {
+        "both": true,
+        "pleasantness": true,
+        "self_responsblt": true
+      }
+    },
+    "pins": {
+      "events": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "operator": "682011bc03b64b024b517c63313ca43399df751b681371e42de5ca87e461f66e",
+      "parent": "944855230e79df51f78df664dd1a9e67e3d468eb5426118faebe55ab1e9ac6cb"
+    },
+    "rows": {
+      "B": {
+        "both": {
+          "met": 0,
+          "share": 0.0,
+          "void": false
+        },
+        "pleasantness": {
+          "met": 200,
+          "share": 1.0,
+          "void": true
+        },
+        "self_responsblt": {
+          "met": 0,
+          "share": 0.0,
+          "void": false
+        }
+      },
+      "W": {
+        "both": {
+          "met": 30,
+          "share": 0.15,
+          "void": true
+        },
+        "pleasantness": {
+          "met": 200,
+          "share": 1.0,
+          "void": true
+        },
+        "self_responsblt": {
+          "met": 30,
+          "share": 0.15,
+          "void": true
+        }
+      },
+      "joint": {
+        "both": {
+          "met": 0,
+          "share": 0.0,
+          "void": false
+        }
+      }
+    },
+    "rule": "Each leading field must be above by the original operator and its lower interval endpoint must exceed the upper endpoints for both suddenness and social norms. The joint rule requires both fields for both readers. More than 20 passes in 200 returns void for that row.",
+    "shuffles": 200,
+    "texts": 6600,
+    "unit": "TP164-TP95",
+    "writers": 2379
+  },
+  "sheet": {
+    "question": "How often do the event criteria pass after ratings are reassigned within feelings?",
+    "prediction": "Reassign the two readers’ complete rating vectors together within each elicited feeling. Repeat the original rule and its 2,000 writer resamples on every draw. Over 20 passes in 200 voids a row.",
+    "source": "Crowd-enVENT recalled events, CC BY 4.0. The original writer, report, elicited feeling and outcome remain bound.",
+    "size": "6,600 events from 2,379 writers across 13 feelings. Both readers share each of the 200 donor assignments.",
+    "columns": [
+      "Reader",
+      "Parent rule",
+      "Passed",
+      "Draws",
+      "Pass share",
+      "Void"
+    ],
+    "rows": [
+      [
+        "B",
+        "both",
+        0,
+        200,
+        0.0,
+        false
+      ],
+      [
+        "B",
+        "pleasantness",
+        200,
+        200,
+        1.0,
+        true
+      ],
+      [
+        "B",
+        "self_responsblt",
+        0,
+        200,
+        0.0,
+        false
+      ],
+      [
+        "W",
+        "both",
+        30,
+        200,
+        0.15,
+        true
+      ],
+      [
+        "W",
+        "pleasantness",
+        200,
+        200,
+        1.0,
+        true
+      ],
+      [
+        "W",
+        "self_responsblt",
+        30,
+        200,
+        0.15,
+        true
+      ],
+      [
+        "joint",
+        "both",
+        0,
+        200,
+        0.0,
+        false
+      ]
+    ],
+    "verdict": "joint control passed, component results mixed",
+    "headline": "The joint two-reader rule passed 0/200 shuffles. The pleasantness row alone passed 200/200 for each reader. W’s responsibility and two-leader rows each passed 30/200 and are void under this control.",
+    "limit": "Retaining the assigned feeling preserves its association with both the writer and reader ratings. A joint pass count cannot confer event-specificity on a component whose control was void.",
+    "prior": "R39-TP95 supplied the original leaders, comparison fields and writer bootstrap. TP163-TP95 supplied the separate prediction against length and pleasantness.",
+    "files": [
+      "scripts/w39_week42_event_shuffles.py",
+      "docs/exchange/r48/R39-TP95.md",
+      "docs/exchange/r48/R42-TP163-TP95.md"
+    ]
+  }
+}

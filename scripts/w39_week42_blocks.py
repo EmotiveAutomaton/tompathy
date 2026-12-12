@@ -40,6 +40,21 @@ def writer_halves(keys):
     return half
 
 
+def event_writer_halves(week, source_pin, who, ids, writer_count):
+    source = week / "copies/events.npz"
+    require_pin(source, source_pin)
+    with np.load(source, allow_pickle=False) as f:
+        by_key = dict(zip(f["id"].tolist(), f["writer"].tolist(), strict=True))
+    if len(set(ids)) != len(ids) or set(ids) != set(by_key):
+        raise ValueError("The event reports differ from the pinned source")
+    keys = [set() for _ in range(writer_count)]
+    for writer, text in zip(who, ids, strict=True):
+        keys[writer].add(by_key[text])
+    if any(len(cell) != 1 for cell in keys):
+        raise ValueError("A parent writer maps to multiple opaque event keys")
+    return writer_halves([next(iter(cell)) for cell in keys])
+
+
 def replicated_halves(week, op, y, blocks, who, names, ids, rotations, check):
     p = week / "cards/TP161-writer/result.json"
     require_pin(p, WRITER_PARENT)
@@ -49,16 +64,7 @@ def replicated_halves(week, op, y, blocks, who, names, ids, rotations, check):
         or parent["result"]["score_names"] != names
     ):
         raise ValueError("An eligible TP161 primary result is required for the halves")
-    source = week / "copies/events.npz"
-    require_pin(source, parent["sourcePins"]["eventRatings"])
-    with np.load(source, allow_pickle=False) as f:
-        by_key = dict(zip(f["id"].tolist(), f["writer"].tolist(), strict=True))
-    keys = [set() for _ in range(len(y))]
-    for writer, text in zip(who, ids, strict=True):
-        keys[writer].add(by_key[text])
-    if any(len(cell) != 1 for cell in keys):
-        raise ValueError("A parent writer maps to multiple opaque event keys")
-    halves = writer_halves([next(iter(cell)) for cell in keys])
+    halves = event_writer_halves(week, parent["sourcePins"]["eventRatings"], who, ids, len(y))
     unit = "TP168-TP161-writer"
     out = {}
     for h in range(2):

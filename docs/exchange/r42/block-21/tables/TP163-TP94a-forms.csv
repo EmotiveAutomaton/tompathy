@@ -1,0 +1,61 @@
+Pair,Role,Form,Quantity,Estimate or verdict,Lower 95% or reason,Upper 95%,Shuffle passes,Shuffles
+FEAR-fear,primary,length,lead,0.22852161723761344,0.19375045940916957,0.2631826206963884,0,200
+FEAR-fear,primary,length,lead_corrected,0.22852161723761344,0.19375045940916957,0.2631826206963884,0,200
+FEAR-fear,primary,length,adds,0.22847679622999034,0.19407144010990526,0.2628573022247629,0,200
+FEAR-fear,primary,signed,lead,-0.16069799380827254,-0.20438467721113363,-0.11995691860608423,0,200
+FEAR-fear,primary,signed,lead_corrected,-0.18171454938911308,-0.22679659315834935,-0.13986371510322165,0,200
+FEAR-fear,primary,signed,adds,0.023520168799063657,0.011345567057786532,0.03560764592046194,0,200
+FEAR-fear,primary,signed verdict,adds,met,interval above 0,,,
+FEAR-fear,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+FEAR-fear,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+FEAR-fear,primary,signed verdict,trails,met,the lead's interval lies below 0,,,
+PLAY-happiness,descriptive,length,lead,0.0,-0.013491738301647703,0.005032443846392171,0,200
+PLAY-happiness,descriptive,length,lead_corrected,0.0,-0.013491738301647703,0.005032443846392171,0,200
+PLAY-happiness,descriptive,length,adds,0.0,-0.002540787955428675,0.01613252411143767,0,200
+PLAY-happiness,descriptive,signed,lead,-0.32998110192148994,-0.360860053383146,-0.2981517045622212,0,200
+PLAY-happiness,descriptive,signed,lead_corrected,-0.3477290567585649,-0.3803346022683646,-0.31420131548331004,0,200
+PLAY-happiness,descriptive,signed,adds,-0.0011424324791283191,-0.0027989256739092278,0.0003969151042422673,0,200
+PLAY-happiness,descriptive,signed verdict,adds,undecided,interval not clear of 0 or of m,,,
+PLAY-happiness,descriptive,signed verdict,leads,missed,the interval's high end is below m,,,
+PLAY-happiness,descriptive,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+PLAY-happiness,descriptive,signed verdict,trails,met,the lead's interval lies below 0,,,
+RAGE-anger,primary,length,lead,0.2648559332612198,0.2302877554211138,0.2974632291199786,0,200
+RAGE-anger,primary,length,lead_corrected,0.2648559332612198,0.2302877554211138,0.2974632291199786,0,200
+RAGE-anger,primary,length,adds,0.2646268139690848,0.22974340004219837,0.29702644432295044,0,200
+RAGE-anger,primary,signed,lead,-0.1316976662616982,-0.16752373481536026,-0.09736303750894353,0,200
+RAGE-anger,primary,signed,lead_corrected,-0.15308666153780648,-0.18933942083309005,-0.11785814862558457,0,200
+RAGE-anger,primary,signed,adds,0.01396611952368565,0.005294994189587213,0.021906963801743458,1,200
+RAGE-anger,primary,signed verdict,adds,met,interval above 0,,,
+RAGE-anger,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+RAGE-anger,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+RAGE-anger,primary,signed verdict,trails,met,the lead's interval lies below 0,,,
+SADNESS-anxiety,descriptive,length,lead,0.039205492354045086,0.005066951304866347,0.07146334710167554,1,200
+SADNESS-anxiety,descriptive,length,lead_corrected,0.039205492354045086,0.005066951304866347,0.07146334710167554,1,200
+SADNESS-anxiety,descriptive,length,adds,0.03813817586222966,0.003057338395039311,0.07076454556308154,1,200
+SADNESS-anxiety,descriptive,signed,lead,-0.3774384404444481,-0.41890726720328947,-0.33751232917417623,0,200
+SADNESS-anxiety,descriptive,signed,lead_corrected,-0.3999676128918974,-0.4422961723986926,-0.35892562548866924,0,200
+SADNESS-anxiety,descriptive,signed,adds,-0.001359546330962913,-0.0034721282270352163,0.0007160893144557283,0,200
+SADNESS-anxiety,descriptive,signed verdict,adds,undecided,interval not clear of 0 or of m,,,
+SADNESS-anxiety,descriptive,signed verdict,leads,missed,the interval's high end is below m,,,
+SADNESS-anxiety,descriptive,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+SADNESS-anxiety,descriptive,signed verdict,trails,met,the lead's interval lies below 0,,,
+SADNESS-sadness,primary,length,lead,0.17560569109985033,0.1291262584065211,0.212795737411323,0,200
+SADNESS-sadness,primary,length,lead_corrected,0.17560569109985033,0.1291262584065211,0.212795737411323,0,200
+SADNESS-sadness,primary,length,adds,0.1775268710918817,0.13488739542661915,0.21181593556888462,1,200
+SADNESS-sadness,primary,signed,lead,-0.19726435371802695,-0.2395184364591527,-0.15349597518086666,0,200
+SADNESS-sadness,primary,signed,lead_corrected,-0.21787549262402814,-0.26146973928529177,-0.17265643846196257,0,200
+SADNESS-sadness,primary,signed,adds,0.019561967216914777,0.009564888792184163,0.029961179327100754,0,200
+SADNESS-sadness,primary,signed verdict,adds,met,interval above 0,,,
+SADNESS-sadness,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+SADNESS-sadness,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+SADNESS-sadness,primary,signed verdict,trails,met,the lead's interval lies below 0,,,
+worry-worry,primary,length,lead,0.49627615409680487,0.46499137682067765,0.5252346552967222,0,200
+worry-worry,primary,length,lead_corrected,0.49627615409680487,0.46499137682067765,0.5252346552967222,0,200
+worry-worry,primary,length,adds,0.49736950364067634,0.46714327769156605,0.5262229290084742,0,200
+worry-worry,primary,signed,lead,0.07530698817496728,0.0435157110923095,0.10574353682928653,0,200
+worry-worry,primary,signed,lead_corrected,0.052566822206517705,0.019621144301894555,0.0838789325132273,0,200
+worry-worry,primary,signed,adds,0.09914548429477893,0.075986955715507,0.12063425320639493,0,200
+worry-worry,primary,signed verdict,adds,met,interval above 0,,,
+worry-worry,primary,signed verdict,leads,met,interval above 0 and estimate at least m,,,
+worry-worry,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+worry-worry,primary,signed verdict,trails,undecided,the interval reaches 0,,,

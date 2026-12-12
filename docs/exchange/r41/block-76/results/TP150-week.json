@@ -1,0 +1,60 @@
+{
+  "unit": "TP150-week",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
+  "armPin": "dffb2a27aff9d7a0df22fa1879e88677991d54e5ce9b05696e2e20d3224a15c0",
+  "sourceReceiptPin": "abfbe290aaa920ce6fab413acec0a1ad204503ce8aa1ee328445da03f4a4c328",
+  "releasedFilePins": {
+    "docs/exchange/WEEK_TABLE_2026-12-11.md": "4d2a20a0055ba04d49610b2b5c6983acd5891a1116fdd89f8619a11b34c53474"
+  },
+  "aggregate": {
+    "cards": 25,
+    "jobs": 26,
+    "landedJobs": 19,
+    "closedGateJobs": 6,
+    "interruptedJobs": 1,
+    "earlierPackages": 176,
+    "tablePin": "4d2a20a0055ba04d49610b2b5c6983acd5891a1116fdd89f8619a11b34c53474",
+    "blindPin": "617ef61e761657ae465c7315b017a798237719ff7c699b9a08cc581d8af4ec06",
+    "previousTablePin": "76994c3fbd6030a4694e40cf09ba7ddd13a1f9e2451906b21e9ccf841e69c872",
+    "asOfWakePacific": "2026-12-11T23:15:00-08:00"
+  },
+  "sheet": {
+    "question": "Which Round 41 predictions and jobs reached a recorded outcome?",
+    "prediction": "Close at the first scheduled wake after Friday 20:00 Pacific. Preserve the original forecast beside each study.",
+    "source": "Previously filed aggregate studies, job receipts, the original blind response and the partial G47 receipt.",
+    "size": "25 cards and 26 jobs. Each study retains its own sample and unit of analysis.",
+    "columns": [
+      "Inventory",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Cards summarized",
+        25
+      ],
+      [
+        "Jobs completed",
+        19
+      ],
+      [
+        "Jobs closed by their gate",
+        6
+      ],
+      [
+        "Jobs interrupted",
+        1
+      ]
+    ],
+    "verdict": "closing table filed",
+    "headline": "The pause result rests on 53 contributing writers. Personal blog histories predicted later need labels. Both readers missed the overall personality–need predictions in negotiations.",
+    "limit": "The study populations, units and registered margins differ. The close supplies no pooled estimate.",
+    "prior": "The December 7–8 table preserves the original essay rows and blind forecasts. The Friday table adds late results and job dispositions.",
+    "files": [
+      "docs/exchange/WEEK_TABLE_2026-12-11.md",
+      "docs/exchange/ESSAY_TABLE_2026-12-07.md",
+      "docs/exchange/r41/BLIND_G37.tsv",
+      "docs/exchange/r41/block-68/G47-interrupted.json"
+    ]
+  }
+}

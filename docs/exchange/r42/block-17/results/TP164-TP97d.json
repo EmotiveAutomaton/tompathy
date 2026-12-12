@@ -1,0 +1,105 @@
+{
+  "unit": "TP164-TP97d",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "071ddd5464f0972d7d3a0c4577697b10c4630d87e3d81837f1d473ad2b965863",
+  "sourceReceiptPin": "da3a6f9310c2658678ba4127509661bf25f2e654e2884988be5de8e9e46468b7",
+  "aggregate": {
+    "headReproductionPassed": true,
+    "limit": "Arbitrary directions of these same vectors are the reference. A band cannot establish what a named direction measures.",
+    "pins": {
+      "channels": "0280d3b4739466b020e91ab0f21ce2c7ad17435ff8cbfe000c8f497d32b0c9a1",
+      "frozen": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+      "operator": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+      "parent": "4ff67aa8a9f722b42a29ffadf4d43cace801830c9b9e50c1f6fe93be00ab2f63"
+    },
+    "primary": "yesterdayAndFuture/FEAR",
+    "rotations": 200,
+    "table": {
+      "distantPast/FEAR": {
+        "bandLower": -0.013945652251662425,
+        "bandUpper": 0.011209371686404243,
+        "parent": -0.010026632171740504,
+        "position": "inside"
+      },
+      "distantPast/SADNESS": {
+        "bandLower": -0.013900567227385295,
+        "bandUpper": 0.011228980399085197,
+        "parent": -0.019470237847601615,
+        "position": "below"
+      },
+      "yesterdayAndFuture/FEAR": {
+        "bandLower": -0.016248881609749355,
+        "bandUpper": 0.024907742544083913,
+        "parent": 0.017374081255890204,
+        "position": "inside"
+      },
+      "yesterdayAndFuture/SADNESS": {
+        "bandLower": -0.014794004218990988,
+        "bandUpper": 0.017047644915213395,
+        "parent": -0.002893535316602129,
+        "position": "inside"
+      }
+    },
+    "texts": 11775,
+    "unit": "TP164-TP97d",
+    "writers": 1506
+  },
+  "sheet": {
+    "question": "Is the seasonal FEAR contrast unusual among rotated narrative readings?",
+    "prediction": "Apply 200 shared rotations to the reading directions and repeat the original contrast on the original readings.",
+    "source": "CoSoWELL repeated narratives, with the original time-prompt groups and comparison sessions.",
+    "size": "11,775 source narratives from 1,506 writers. The time-prompt contrasts exclude the picture descriptions.",
+    "columns": [
+      "Prompt group",
+      "Channel",
+      "Seasonal difference",
+      "2.5th percentile",
+      "97.5th percentile",
+      "Position"
+    ],
+    "rows": [
+      [
+        "distantPast",
+        "FEAR",
+        -0.010026632171740504,
+        -0.013945652251662425,
+        0.011209371686404243,
+        "inside"
+      ],
+      [
+        "distantPast",
+        "SADNESS",
+        -0.019470237847601615,
+        -0.013900567227385295,
+        0.011228980399085197,
+        "below"
+      ],
+      [
+        "yesterdayAndFuture",
+        "FEAR",
+        0.017374081255890204,
+        -0.016248881609749355,
+        0.024907742544083913,
+        "inside"
+      ],
+      [
+        "yesterdayAndFuture",
+        "SADNESS",
+        -0.002893535316602129,
+        -0.014794004218990988,
+        0.017047644915213395,
+        "inside"
+      ]
+    ],
+    "verdict": "primary inside rotation band",
+    "headline": "The primary FEAR difference of 0.01737 lies inside the rotation band [-0.01625, 0.02491]. The distant-past SADNESS difference of -0.01947 lies below its band. The other two contrasts are inside.",
+    "limit": "The band describes arbitrary directions of the same text vectors. It gives no sampling interval or interpretation of a direction’s psychological meaning. Season overlaps the onset of the pandemic.",
+    "prior": "TP97d defined the seasonal comparisons. The length and pleasantness adjustment and its writer intervals are in TP163-TP97d.",
+    "files": [
+      "scripts/w39_week42_seasons.py",
+      "docs/exchange/r48/R42-TP163-TP97d.md",
+      "docs/exchange/r48/R39-TP97d.md"
+    ]
+  }
+}

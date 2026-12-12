@@ -1,0 +1,41 @@
+Pair,Role,Form,Quantity,Estimate or verdict,Lower 95% or reason,Upper 95%,Shuffle passes,Shuffles
+FEAR-fear,primary,length,lead,0.30114852681967674,0.251156448798081,0.35183378091982964,200,200
+FEAR-fear,primary,length,lead_corrected,0.30114852681967674,0.251156448798081,0.35183378091982964,200,200
+FEAR-fear,primary,length,adds,0.30228575246745204,0.25418486112694094,0.35174899480286914,200,200
+FEAR-fear,primary,signed,lead,-0.09505932646440729,-0.13382137177113965,-0.054920774522455404,0,200
+FEAR-fear,primary,signed,lead_corrected,-0.12223844968744219,-0.16189202981389567,-0.08105005356053306,0,200
+FEAR-fear,primary,signed,adds,0.03838461677704125,0.02445150226246526,0.05248557501472524,200,200
+FEAR-fear,primary,signed verdict,adds,void,met on 200 of 200 shuffles,,,
+FEAR-fear,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+FEAR-fear,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+FEAR-fear,primary,signed verdict,trails,met,the lead's interval lies below 0,,,
+RAGE-anger,primary,length,lead,0.21050146592365304,0.15539665201865424,0.2587161109152566,143,200
+RAGE-anger,primary,length,lead_corrected,0.21050146592365304,0.15539665201865424,0.2587161109152566,143,200
+RAGE-anger,primary,length,adds,0.21021856055268276,0.15751220266451527,0.2562470463922563,155,200
+RAGE-anger,primary,signed,lead,-0.11806872563702137,-0.15969566220385858,-0.07528030031259994,0,200
+RAGE-anger,primary,signed,lead_corrected,-0.1395237624923052,-0.18227753546022424,-0.0956103311001873,0,200
+RAGE-anger,primary,signed,adds,0.012050314238583881,-0.0012475080168582412,0.02485613420205461,7,200
+RAGE-anger,primary,signed verdict,adds,undecided,interval not clear of 0 or of m,,,
+RAGE-anger,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+RAGE-anger,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+RAGE-anger,primary,signed verdict,trails,met,the lead's interval lies below 0,,,
+SADNESS-sadness,primary,length,lead,0.18086323185417646,0.12941754566920324,0.2384804770647584,103,200
+SADNESS-sadness,primary,length,lead_corrected,0.18086323185417646,0.12941754566920324,0.2384804770647584,103,200
+SADNESS-sadness,primary,length,adds,0.18309691540507,0.1385465767167111,0.23171256265149742,198,200
+SADNESS-sadness,primary,signed,lead,-0.16415787909457583,-0.21185065987414486,-0.11702913182558636,0,200
+SADNESS-sadness,primary,signed,lead_corrected,-0.1889912292068913,-0.2377658560748844,-0.1396293571822146,0,200
+SADNESS-sadness,primary,signed,adds,0.03525433967812064,0.02242082134982879,0.04882096645797149,148,200
+SADNESS-sadness,primary,signed verdict,adds,void,met on 148 of 200 shuffles,,,
+SADNESS-sadness,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+SADNESS-sadness,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+SADNESS-sadness,primary,signed verdict,trails,met,the lead's interval lies below 0,,,
+worry-worry,primary,length,lead,0.5624408827928227,0.5147076830759217,0.6086143711414409,200,200
+worry-worry,primary,length,lead_corrected,0.5624408827928227,0.5147076830759217,0.6086143711414409,200,200
+worry-worry,primary,length,adds,0.5625760321862034,0.5154398545210068,0.6084327617180982,200,200
+worry-worry,primary,signed,lead,0.12181228548575096,0.08922433707194069,0.1541644640089876,0,200
+worry-worry,primary,signed,lead_corrected,0.09170084876818618,0.05799989428575087,0.1254638842109032,0,200
+worry-worry,primary,signed,adds,0.1449466736504873,0.12110924538315727,0.1682731691553276,200,200
+worry-worry,primary,signed verdict,adds,void,met on 200 of 200 shuffles,,,
+worry-worry,primary,signed verdict,leads,met,interval above 0 and estimate at least m,,,
+worry-worry,primary,signed verdict,leads_corrected,undecided,interval not clear of 0 or of m,,,
+worry-worry,primary,signed verdict,trails,undecided,the interval reaches 0,,,

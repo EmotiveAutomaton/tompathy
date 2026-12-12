@@ -601,7 +601,17 @@
     },
     "latestGpuAudit": "docs/exchange/r41/block-76/checkpoint-0315-2026-12-08.json",
     "essayTable": "docs/exchange/ESSAY_TABLE_2026-12-07.md",
-    "checkpointWrittenUTC": "2026-12-08T11:32:19.144374+00:00"
+    "checkpointWrittenUTC": "2026-12-08T11:32:19.144374+00:00",
+    "weeklyClose": {
+      "table": "docs/exchange/WEEK_TABLE_2026-12-11.md",
+      "receipt": "docs/exchange/r41/block-76/results/TP150-week.json",
+      "sourceReceiptPin": "abfbe290aaa920ce6fab413acec0a1ad204503ce8aa1ee328445da03f4a4c328",
+      "tableSHA256": "4d2a20a0055ba04d49610b2b5c6983acd5891a1116fdd89f8619a11b34c53474",
+      "cards": 25,
+      "jobs": 26,
+      "state": "filed",
+      "asOfWakePacific": "2026-12-11T23:15:00-08:00"
+    }
   },
   "round40": {
     "registration": "f5fe1e04c4e38234bd4dce836dbcfd816a59b43f",
@@ -5012,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-11T23:15:00-08:00",
+    "nextCheckPacific": "2026-12-12T05:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5031,7 +5041,13 @@
       "block-15": "d3c039f07868dd684338891756e1aac7917b9e5586b84b0f80a8e473ccd154fe",
       "block-16": "dddd428803a52f29ee82bea7505f7ebdb8abe448f61f363ef915b0457211a91f",
       "block-17": "071ddd5464f0972d7d3a0c4577697b10c4630d87e3d81837f1d473ad2b965863",
-      "block-18": "0348fa7331914a0458da21ea76758c34370e51bd132d9e079ae0cd4945aa1e0f"
+      "block-18": "0348fa7331914a0458da21ea76758c34370e51bd132d9e079ae0cd4945aa1e0f",
+      "block-19": "60057f3e85c116fb567c14a8a45e8692bc1cba5392d1794165f74cfb467a4ab9",
+      "block-20": "8d441d72d6940186391ab7b1a92ec91bb29d057977581d195b21426099662874",
+      "block-21": "63e1d883146208b948c057ae050d2f7c0e5404947b858fb2f8df0d4b9e4a37e5",
+      "block-22": "82ccf84e45c44a0ac5f00c81debc945d72ff31d197f80ad9727a297e1127ccf4",
+      "block-23": "e518fee9bb0998ed6a1983c155da397833a2c5740f8cee482ff4bab40aaa8787",
+      "block-24": "ab0856526c83f6bcd3c56a986eadd8d48b181cf4eb31f08ff43fda6aaaab1ce9"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
@@ -5039,50 +5055,52 @@
       "spark_gpu": {
         "job": "Q81",
         "block": 14,
-        "state": "running at native verification; later SSH connection timed out",
+        "state": "running at native verification",
         "verifiedGPUOwner": true,
-        "started": "2026-12-11T19:17:23.437325+00:00",
         "progress": {
-          "at": "2026-12-12T01:14:46.490027+00:00",
+          "at": "2026-12-12T07:15:39.663097+00:00",
           "residentBytes": 21392869292,
-          "rows": 17921,
+          "rows": 36021,
           "total": 131408,
-          "valid": 17735
+          "valid": 35699
         },
-        "next": "Q82, then the prepared Q83 roster"
+        "started": "2026-12-11T19:17:23.437325+00:00",
+        "rowsPerHour": 3009.26,
+        "estimatedFinishPacific": "2026-12-13T06:57-08:00",
+        "next": "Q82, then prepared Q83"
       },
       "workstation_gpu": {
         "job": "G55",
         "block": 7,
-        "state": "running",
+        "state": "running at native verification",
         "verifiedGPUOwner": true,
-        "started": "2026-12-11T21:05:35.090018+00:00",
         "progress": {
-          "at": "2026-12-12T01:15:02.034309+00:00",
+          "at": "2026-12-12T07:15:50.722807+00:00",
           "residentBytes": 5994383931,
-          "rows": 10221,
+          "rows": 21061,
           "total": 24850,
-          "valid": 10221
+          "valid": 21061
         },
+        "started": "2026-12-11T21:05:35.090018+00:00",
+        "rowsPerHour": 1802.6,
+        "estimatedFinishPacific": "2026-12-12T01:21-08:00",
         "next": "G57 then G58"
       },
       "spark_cpu": {
-        "job": "TP163-cal-waves",
-        "block": 17,
-        "state": "running at native verification; later SSH connection timed out",
+        "block": 24,
+        "job": "TP168-TP160-talk-early",
+        "state": "running at native verification",
         "nativeWorkerVerified": true,
-        "startedBlock": "2026-12-12T01:17:57.621997+00:00",
-        "quickUnit": "TP163-TP97d",
-        "next": "TP164-TP97d then TP164-TP97d-adj"
+        "frozenFiles": 187,
+        "startedBlock": "2026-12-12T07:58:00.488158+00:00"
       },
       "workstation_cpu": {
-        "job": "TP164-TP95",
-        "block": 18,
-        "state": "running at verified startup",
+        "block": 22,
+        "job": "TP168-TP160-events",
+        "state": "running at native verification",
         "nativeWorkerVerified": true,
-        "countedLeaseVerified": true,
-        "startedBlock": "2026-12-12T01:22:12.960840+00:00",
-        "frozenFiles": 733
+        "frozenFiles": 737,
+        "startedBlock": "2026-12-12T07:31:48.086118+00:00"
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5100,8 +5118,8 @@
         2379
       ]
     },
-    "nextPriority": "Re-establish Spark connectivity and verify the exact owners or terminal receipts before changing its queues. At 23:15 Pacific close the previous round’s TP150 table at its registered time. Check native receipts once on both hosts. File new complete results and continue the permitted T1 answer segments. Keep Q81 then Q82 and G55 then G57/G58. Q83’s exact roster is prepared for its turn. After the non-event calibration, advance the eligible Worry Waves parent units in packet order. The named-loss event adjustment is ready for a free Spark CPU slot; its chat companion waits for G55/T1. Continue writer halves and the two flagged descriptive shuffle follow-ups in their registered priorities. Check PRISM staging and local independent Arena availability once. Keep the single six-hour schedule.",
-    "workstationCPU": "Block 15 recovered both writer halves. Block 18 owns a counted workstation CPU slot for the 200 event reassignments.",
+    "nextPriority": "Verify both original GPU owners once. File completed units with their native releases. File the two active forecast half checks after verifying their exits. The three Worry Waves controls and both recalled-event loss bands are filed. Full G55 plus its final T1 segment opens the prepared chat named-loss comparison on Spark. Keep Q81 then Q82 and G55 then G57/G58. Full Q81 supersedes the early talk result. Next eligible historical source fits include the need-support parent comparisons and the CoSoWELL social measures. Continue TP164 directions, TP168 halves and any eligible TP169 follow-up. Check the PRISM staging marker and the independent G59 input once. Keep this single six-hour schedule.",
+    "workstationCPU": "Block 20 filed the additional 200 shuffles for each reader. Block 22 evaluates the event forecast in two writer halves.",
     "gate": {
       "opened": [
         "finished"
@@ -5149,24 +5167,37 @@
       "TP162-fit-20000",
       "TP162-fit-5000",
       "TP162-gate",
+      "TP163-TP102c-events",
       "TP163-TP104a",
+      "TP163-TP119-waves",
+      "TP163-TP94a",
+      "TP163-TP94b",
+      "TP163-TP94g",
       "TP163-TP94h",
       "TP163-TP95",
       "TP163-TP97b",
       "TP163-TP97d",
       "TP163-cal",
+      "TP163-cal-waves",
+      "TP164-TP102c-events",
+      "TP164-TP102c-events-adj",
+      "TP164-TP94g",
+      "TP164-TP95",
       "TP164-TP97b",
       "TP164-TP97b-adj",
+      "TP164-TP97d",
+      "TP164-TP97d-adj",
       "TP167-replay",
       "TP167-selftests",
       "TP168-TP161-writer",
       "TP168-TP163-TP95",
+      "TP169-TP168-TP95-adds",
       "TP172-TP161-no-feeling",
       "TP172-TP161-ridge-0.3",
       "TP172-TP161-ridge-3",
       "TP172-TP161-ten-folds"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-18/checkpoint-1715.json",
+    "lastCheckpoint": "docs/exchange/r42/block-23/checkpoint-2315.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {

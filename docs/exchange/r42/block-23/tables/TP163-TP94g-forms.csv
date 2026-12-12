@@ -1,0 +1,31 @@
+Pair,Role,Form,Quantity,Estimate or verdict,Lower 95% or reason,Upper 95%,Shuffle passes,Shuffles
+acceptance,descriptive,length,lead,0.0,-0.01694136122341604,0.0166721151972932,0,200
+acceptance,descriptive,length,lead_corrected,0.0,-0.01694136122341604,0.0166721151972932,0,200
+acceptance,descriptive,length,adds,0.0,-0.011180651921947534,0.005231202176418019,0,200
+acceptance,descriptive,signed,lead,-0.062126893328117154,-0.11794038995951282,-0.003139130004507902,0,200
+acceptance,descriptive,signed,lead_corrected,-0.06423955116613224,-0.12181378865351637,-0.0032453068804002504,0,200
+acceptance,descriptive,signed,adds,0.011641861060625792,-0.010427058792343898,0.03545308822811571,2,200
+acceptance,descriptive,signed verdict,leads,missed,the interval's high end is below m,,,
+acceptance,descriptive,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+acceptance,descriptive,signed verdict,adds,undecided,interval not clear of 0 or of m,,,
+acceptance,descriptive,signed verdict,trails,met,the lead's interval lies below 0,,,
+body,primary,length,lead,0.0672955942648528,0.006204899147577194,0.12447562220884274,1,200
+body,primary,length,lead_corrected,0.0672955942648528,0.006204899147577194,0.12447562220884274,1,200
+body,primary,length,adds,0.061393437486266446,0.0004386781549746647,0.11524283806095578,0,200
+body,primary,signed,lead,-0.19778471600683506,-0.2794202495918811,-0.1183301573638304,0,200
+body,primary,signed,lead_corrected,-0.20727437567682855,-0.2899322035984161,-0.12513953810226733,0,200
+body,primary,signed,adds,0.04354617081964968,0.014601533580233333,0.07357566294913759,0,200
+body,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+body,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+body,primary,signed verdict,adds,met,interval above 0,,,
+body,primary,signed verdict,trails,met,the lead's interval lies below 0,,,
+money,primary,length,lead,0.0,-0.029486140498727862,0.02945777531801972,0,200
+money,primary,length,lead_corrected,0.0,-0.029486140498727862,0.02945777531801972,0,200
+money,primary,length,adds,0.00019425377569134904,0.0,0.035142099562825053,0,200
+money,primary,signed,lead,-0.14917843589034024,-0.202479848180459,-0.08760614152093507,0,200
+money,primary,signed,lead_corrected,-0.15440225006910757,-0.2095125955084963,-0.09136310406482216,0,200
+money,primary,signed,adds,0.012010612710527446,-0.003920670254736193,0.029142707957615692,1,200
+money,primary,signed verdict,leads,missed,the interval's high end is below m,,,
+money,primary,signed verdict,leads_corrected,missed,the interval's high end is below m,,,
+money,primary,signed verdict,adds,undecided,interval not clear of 0 or of m,,,
+money,primary,signed verdict,trails,met,the lead's interval lies below 0,,,

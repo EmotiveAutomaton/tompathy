@@ -92,7 +92,7 @@ def talk_plain(first, rest, first_codes, rest_codes, original_who, original_word
                             np.divide(sums, nvalid, out=np.full(len(keys), np.nan), where=nvalid > 0)))
 
 
-def source_data(week, source, check):
+def source_data(week, source, check, *, event_inputs=None, talk_inputs=None):
     import op_topics_extra as topics
 
     early = source == "talk-early"
@@ -129,7 +129,7 @@ def source_data(week, source, check):
         calibration = week / "week41/verified/35/TP158-TP141-talk.json"
         require_pin(calibration, original["madePin"])
         data, who, scores = public_source(week, source, lane.read(calibration), check)
-        first, rest = talk(week, check)
+        first, rest = talk(week, check) if talk_inputs is None else talk_inputs
         first_codes, pins["Q80"] = answer_panel(week, "Q80", 58960)
         rest_codes = None
         if not early:
@@ -172,7 +172,9 @@ def source_data(week, source, check):
         from w39_week41_plain import event_plain_inputs
         from w39_week41_topics import event_panel
 
-        data, who, scores, types, names, ids, _ = event_panel(week, check)
+        data, who, scores, types, names, ids, _ = (
+            event_panel(week, check) if event_inputs is None else event_inputs
+        )
         plain, path, _ = event_plain_inputs(week, ids, who)
         require_pin(path, baseline["sourcePin"])
         ks = [16]

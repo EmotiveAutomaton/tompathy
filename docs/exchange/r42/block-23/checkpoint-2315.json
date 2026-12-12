@@ -1,0 +1,289 @@
+{
+  "wakePacific": "2026-12-11T23:15:00-08:00",
+  "nextScheduledPacific": "2026-12-12T05:15:00-08:00",
+  "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "arms": {
+    "block-19": "60057f3e85c116fb567c14a8a45e8692bc1cba5392d1794165f74cfb467a4ab9",
+    "block-20": "8d441d72d6940186391ab7b1a92ec91bb29d057977581d195b21426099662874",
+    "block-21": "63e1d883146208b948c057ae050d2f7c0e5404947b858fb2f8df0d4b9e4a37e5",
+    "block-22": "82ccf84e45c44a0ac5f00c81debc945d72ff31d197f80ad9727a297e1127ccf4",
+    "block-23": "e518fee9bb0998ed6a1983c155da397833a2c5740f8cee482ff4bab40aaa8787",
+    "block-24": "ab0856526c83f6bcd3c56a986eadd8d48b181cf4eb31f08ff43fda6aaaab1ce9"
+  },
+  "lanes": {
+    "spark_gpu": {
+      "job": "Q81",
+      "block": 14,
+      "state": "running at native verification",
+      "verifiedGPUOwner": true,
+      "progress": {
+        "at": "2026-12-12T07:15:39.663097+00:00",
+        "residentBytes": 21392869292,
+        "rows": 36021,
+        "total": 131408,
+        "valid": 35699
+      },
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 3009.26,
+      "estimatedFinishPacific": "2026-12-13T06:57-08:00",
+      "next": "Q82, then prepared Q83"
+    },
+    "workstation_gpu": {
+      "job": "G55",
+      "block": 7,
+      "state": "running at native verification",
+      "verifiedGPUOwner": true,
+      "progress": {
+        "at": "2026-12-12T07:15:50.722807+00:00",
+        "residentBytes": 5994383931,
+        "rows": 21061,
+        "total": 24850,
+        "valid": 21061
+      },
+      "started": "2026-12-11T21:05:35.090018+00:00",
+      "rowsPerHour": 1802.6,
+      "estimatedFinishPacific": "2026-12-12T01:21-08:00",
+      "next": "G57 then G58"
+    },
+    "spark_cpu": {
+      "block": 24,
+      "job": "TP168-TP160-talk-early",
+      "state": "running at native verification",
+      "nativeWorkerVerified": true,
+      "frozenFiles": 187,
+      "startedBlock": "2026-12-12T07:58:00.488158+00:00"
+    },
+    "workstation_cpu": {
+      "block": 22,
+      "job": "TP168-TP160-events",
+      "state": "running at native verification",
+      "nativeWorkerVerified": true,
+      "frozenFiles": 737,
+      "startedBlock": "2026-12-12T07:31:48.086118+00:00"
+    }
+  },
+  "newResults": {
+    "TP163-cal-waves": {
+      "sourceReceiptPin": "1669e7b4bc9f69cc850fcfa47ae90f223f1d959f085b63bb5e6f3b63389c3a6b",
+      "aggregate": "docs/exchange/r42/block-17/results/TP163-cal-waves.json",
+      "aggregateSHA256": "5d31a16fb6170b1ceba924c679402efbf0514f5459fc0915ac93ebaacd8cd9c0",
+      "ended": "2026-12-12T01:47:52.085391+00:00",
+      "verdict": "calibration complete"
+    },
+    "TP164-TP97d": {
+      "sourceReceiptPin": "da3a6f9310c2658678ba4127509661bf25f2e654e2884988be5de8e9e46468b7",
+      "aggregate": "docs/exchange/r42/block-17/results/TP164-TP97d.json",
+      "aggregateSHA256": "724e256cbd8a87f36db6e633e66e837884c844764b1706c052ecac6cfe40ab56",
+      "ended": "2026-12-12T01:48:04.107102+00:00",
+      "verdict": "primary inside rotation band"
+    },
+    "TP164-TP97d-adj": {
+      "sourceReceiptPin": "174a8a71bc9b306c4f7b4535b9f24d07e426865f551251157f0e9c0f7cd6099b",
+      "aggregate": "docs/exchange/r42/block-17/results/TP164-TP97d-adj.json",
+      "aggregateSHA256": "e581606d38f670a33c721e0924ee241716dee71b04c33ca347e5974c542a1baa",
+      "ended": "2026-12-12T01:48:18.125094+00:00",
+      "verdict": "primary inside rotation band"
+    },
+    "TP163-TP102c-events": {
+      "sourceReceiptPin": "50d4eb439b69029999d803caa3f97aed96b4ac6d4b0f5142737c541d957dc078",
+      "aggregate": "docs/exchange/r42/block-19/results/TP163-TP102c-events.json",
+      "aggregateSHA256": "1269080ba69b33319e4fb7f21bb6efaf1ccdc8b2a9a8579368b2ccd392239631",
+      "ended": "2026-12-12T07:16:50.584350+00:00",
+      "verdict": "descriptive, both adjusted intervals clear"
+    },
+    "TP164-TP95": {
+      "sourceReceiptPin": "acbf3d2a81248e7c8650c7d58b0844559c05c75c683950f6fc162f190e61906e",
+      "aggregate": "docs/exchange/r42/block-18/results/TP164-TP95.json",
+      "aggregateSHA256": "18aa1b07eba36b71ac880bc23e03b519a1728d8f409541442b461433cf955135",
+      "ended": "2026-12-12T02:51:33.860664+00:00",
+      "verdict": "joint control passed, component results mixed"
+    },
+    "TP169-TP168-TP95-adds": {
+      "sourceReceiptPin": "c49c893bacbfe381574a73ec6a12fe1e9f9a5d9ed2586ca6667038d305b486ce",
+      "aggregate": "docs/exchange/r42/block-20/results/TP169-TP168-TP95-adds.json",
+      "aggregateSHA256": "9907aa70bcca3a2e3a8394e280717973143f51a68e86d81478a81a947959641f",
+      "ended": "2026-12-12T07:23:05.522299+00:00",
+      "verdict": "both descriptive increments met"
+    },
+    "TP163-TP94a": {
+      "sourceReceiptPin": "983d1276cb3704822d499b57c5b6384c1a098ed427557c00b079342ce45bc3bb",
+      "aggregate": "docs/exchange/r42/block-21/results/TP163-TP94a.json",
+      "aggregateSHA256": "b35be70009a99e3aac0f7f6f6e1079bc0cbffff7e24bd55607c77b86f8c469aa",
+      "ended": "2026-12-12T07:29:52.525248+00:00",
+      "verdict": "source-specific plain-feature comparison"
+    },
+    "TP163-TP94b": {
+      "sourceReceiptPin": "288110e61a4833e3b0f6f27c64934f4595047d2d155d716af8efbc735c7ca4e5",
+      "aggregate": "docs/exchange/r42/block-21/results/TP163-TP94b.json",
+      "aggregateSHA256": "348336c2b0f5a7288b8b600d4bc32d10be0c85e9a39d7e44cac771493836e2f4",
+      "ended": "2026-12-12T07:41:10.706465+00:00",
+      "verdict": "source-specific plain-feature comparison"
+    },
+    "TP163-TP119-waves": {
+      "sourceReceiptPin": "2703a2a5601bdb3d9be97303e473d868706c5cb1f7d2da9763e691cea40d2a89",
+      "aggregate": "docs/exchange/r42/block-23/results/TP163-TP119-waves.json",
+      "aggregateSHA256": "718aa1656ef458abfbc9469e075126f7ff5f086b64df33f4fb65263bef0f03c2",
+      "ended": "2026-12-12T07:45:06.980530+00:00",
+      "verdict": "descriptive"
+    },
+    "TP163-TP94g": {
+      "sourceReceiptPin": "b5976b7e0adfdf81da1b073b93ff6c751cd2556e9f4eccc1febed3aab4f8ef77",
+      "aggregate": "docs/exchange/r42/block-23/results/TP163-TP94g.json",
+      "aggregateSHA256": "cc60631147471a6f4a6c361582f69f0bd1f0bbc14180579f381db203e8cf9437",
+      "ended": "2026-12-12T07:44:32.947729+00:00",
+      "verdict": "source-specific plain-feature comparison"
+    },
+    "TP164-TP94g": {
+      "sourceReceiptPin": "89c6d35c18bc6b59704cabe7c1413829936a45c320b0ae045a7e0890d179d890",
+      "aggregate": "docs/exchange/r42/block-23/results/TP164-TP94g.json",
+      "aggregateSHA256": "b180dd386393b27d959fd06ca03c4c64c63eae06430cefbfec456b0d76980b6f",
+      "ended": "2026-12-12T07:47:01.051204+00:00",
+      "verdict": "writer-shuffle control"
+    },
+    "TP164-TP102c-events": {
+      "sourceReceiptPin": "f7310f3ca8f335890b4037ff08fe5a56eedf7e4ac18ed54be2004b84230ac6a1",
+      "aggregate": "docs/exchange/r42/block-24/results/TP164-TP102c-events.json",
+      "aggregateSHA256": "3659b47a759164449520ef877e0b9ffe93a48bfb58b741fe039d10f3e4583450",
+      "ended": "2026-12-12T07:58:01.500072+00:00",
+      "verdict": "both contrasts above their direction bands"
+    },
+    "TP164-TP102c-events-adj": {
+      "sourceReceiptPin": "370b979cbb095fcc22b1fe052313c485549063fca56064c7cb5a0999cf5000ee",
+      "aggregate": "docs/exchange/r42/block-24/results/TP164-TP102c-events-adj.json",
+      "aggregateSHA256": "a01323e64424dfc218779f7b61c7a00372ffa3043441b4268b52881da5739588",
+      "ended": "2026-12-12T07:58:11.534735+00:00",
+      "verdict": "both contrasts above their direction bands"
+    }
+  },
+  "priorRoundClose": {
+    "table": "docs/exchange/WEEK_TABLE_2026-12-11.md",
+    "receipt": "docs/exchange/r41/block-76/results/TP150-week.json",
+    "sourceReceiptPin": "abfbe290aaa920ce6fab413acec0a1ad204503ce8aa1ee328445da03f4a4c328",
+    "tableSHA256": "4d2a20a0055ba04d49610b2b5c6983acd5891a1116fdd89f8619a11b34c53474",
+    "cards": 25,
+    "jobs": 26
+  },
+  "idle": {
+    "spark_cpu": [
+      {
+        "fromUTC": "2026-12-12T01:48:18.125094+00:00",
+        "toUTC": "2026-12-12T07:16:48.549188+00:00",
+        "seconds": 19710.424
+      },
+      {
+        "fromUTC": "2026-12-12T07:16:50.584350+00:00",
+        "toUTC": "2026-12-12T07:25:48.402059+00:00",
+        "seconds": 537.818
+      },
+      {
+        "fromUTC": "2026-12-12T07:41:10.706465+00:00",
+        "toUTC": "2026-12-12T07:43:22.897639+00:00",
+        "seconds": 132.191
+      },
+      {
+        "fromUTC": "2026-12-12T07:47:01.051204+00:00",
+        "toUTC": "2026-12-12T07:58:00.488158+00:00",
+        "seconds": 659.437
+      }
+    ],
+    "workstation_cpu": [
+      {
+        "fromUTC": "2026-12-12T02:51:33.860664+00:00",
+        "toUTC": "2026-12-12T07:21:33.470164+00:00",
+        "seconds": 16199.61
+      },
+      {
+        "fromUTC": "2026-12-12T07:23:05.522299+00:00",
+        "toUTC": "2026-12-12T07:31:48.086118+00:00",
+        "seconds": 522.564
+      }
+    ]
+  },
+  "inventory": {
+    "Landed": 65,
+    "Running": 3,
+    "Runnable": 4,
+    "Blocked": 62
+  },
+  "digestReports": 544,
+  "T1": {
+    "G55": {
+      "range": "10221-21061",
+      "manifestSHA256": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+      "codesSHA256": "d5c6ed5a7066ad5da0428bcdd0340edc6f9a31b175eed49fd9366ab8defb6594",
+      "destination": "Spark",
+      "verifiedAfterCopy": true
+    },
+    "Q81": {
+      "range": "17921-36021",
+      "manifestSHA256": "ad3c832e34a9c80d05da4affd677925d15cd412092f96abb57f02915e93af191",
+      "codesSHA256": "1de013565545275ba56194a0dfc49a27eac2ae8c6702e515d457f0d40b5f7152",
+      "destination": "workstation",
+      "verifiedAfterCopy": true
+    }
+  },
+  "pendingShuffleChecks": [],
+  "primaryFive": {
+    "stories": {
+      "registeredWord": "undecided",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "coso": {
+      "registeredWord": "undecided",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "negotiation": {
+      "registeredWord": "gone",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "forum": {
+      "registeredWord": "gone",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "talk-early": {
+      "registeredWord": "kept",
+      "handoffLeads": "met",
+      "provisional": true
+    }
+  },
+  "nextPriority": "Verify both original GPU owners once. File completed units with their native releases. File the two active forecast half checks after verifying their exits. The three Worry Waves controls and both recalled-event loss bands are filed. Full G55 plus its final T1 segment opens the prepared chat named-loss comparison on Spark. Keep Q81 then Q82 and G55 then G57/G58. Full Q81 supersedes the early talk result. Next eligible historical source fits include the need-support parent comparisons and the CoSoWELL social measures. Continue TP164 directions, TP168 halves and any eligible TP169 follow-up. Check the PRISM staging marker and the independent G59 input once. Keep this single six-hour schedule.",
+  "externalInputs": {
+    "PRISM": "Spark staging marker absent at the wake. Data collection owns delivery.",
+    "G59": "Independent workstation expansion absent. Arena text is outside T4."
+  },
+  "nativeAuditPins": {
+    "source-proof-2315-20261211.json": "ecd58e483f9766c01193389b9c60d436bf775050584806392114d374cb042d61",
+    "source-proof-2315-supplement.json": "37ebd319cb58c125acc07bf87bee2b4fa45b79e19598fbdcdc558a33ebb9bc38",
+    "wake-2315-20261211-spark.json": "b20888e8a1fafada5767141ddc447cb0c3c564753092e152087c0c70be61da05",
+    "wake-2315-20261211-workstation.json": "2ceca4bc9dbfd95bcf764dcc13fb345b4db632632ff5a8de7a0475f3decb8b0d",
+    "19/at-wake.json": "bbc2bec4d6749582c49a5517983a0ec5f39546d57c3eb35528e68d0362e6fc46",
+    "20/at-wake.json": "493da3a7052090296b81e380b8d4a189ba4bf6bb49c0026ea8142cabad822848",
+    "21/startup.json": "20a833953a36bb409092f582647fd800940685efe5c900f6c19be178852a7b2e",
+    "21/exit.json": "1863aca2fc3e8909b1dd511ee7b04232fe73e5d47c4a2a471b9673527365036f",
+    "22/startup.json": "9fb12442253d9e4cdcb40b37790d583946393ad5bda07cf1039ad6dc8654d59f",
+    "23/verified-at-return.json": "0614adb9c99cb849e177fa5fe36d65e599d6026fb63c4fdff0345a91e33106ac",
+    "prerequisites-20.json": "5c3aa015a3e26ebeba9f8979d7c9e27765fa787bb4e34f5ccf4ec888171e36f1",
+    "prerequisites-21.json": "a48412665191b5568bdcbd23b395d114046704fa80b273918f3aa67164caa0d6",
+    "prerequisites-22.json": "2193c2b2a5d176a4afea84b801a2dbaa1a72a220cb31d95d51cd60e988d3894d",
+    "prerequisites-23.json": "08ad90196d021c4cdbee3d35a040d6f52c247cd8590d08bca17922244b6ece4b",
+    "prerequisites-23-residual.json": "eaed62caabba097cdb7de4030b20d86523e3510fea6d12b80fbb591dfa3743d3",
+    "admission-19.json": "49ecf4398f801afc8f67182854a947f8a1dca3a0d8ba8aff78b4d4e0ddd0a1de",
+    "admission-20.json": "94c79ef89a6b01fe131ada6e75b4505eae6942a90e06194dd88742e396f6fea2",
+    "admission-22.json": "453953ac6c24ae676b6af289351452581b7142988dffdb69171f041020a30a02",
+    "23/post-quick.json": "69fd912c0cda399728a1074bfb76cea52471e828e8b676a146eabd52d54e97e7",
+    "prerequisites-24.json": "6a8a85362b4854af412b9e3f4df2dc1b581869093e741479b516d4c9aee1b01d",
+    "24/startup.json": "a03926c84478df4c7e7ea4fcffab2fa9598f8d8b38ad99d92697097241abfa74",
+    "22/extra-at-return.json": "13cda5a10e9abe20fd5602a1e9773e3f1827e79cbdf495b1d7c8abf4fe379092"
+  },
+  "historicalWaveRoster": {
+    "writers": 1152,
+    "personWaves": 3456,
+    "longOrShortTexts": 6693,
+    "agreementWriters": 300,
+    "agreementPersonWaves": 900
+  }
+}

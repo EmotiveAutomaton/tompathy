@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Updated at the December 11, 17:15 Pacific wake. Five more reports are filed. Both hosts had verified GPU and CPU workers at the wake. Two subsequent SSH connections timed out before Spark could report a later state. The two separate CPU idle intervals and every result binding are in the [checkpoint](block-18/checkpoint-1715.json).
+Updated at the December 11, 23:15 Pacific wake. The Round 41 closing table is filed. Spark and the workstation both have verified GPU readers. The [checkpoint](block-23/checkpoint-2315.json) binds the CPU receipts, both transfer segments and all idle intervals.
 
 ## Reader and encoder jobs
 
@@ -13,7 +13,7 @@ Updated at the December 11, 17:15 Pacific wake. Five more reports are filed. Bot
 | G52 | Landed | Finished at 03:39:45 Pacific: 25,495 valid and 787 missing in 26,282 original replies. Exact native exit, original order and T1 destination hashes verified. G53 followed in the same block. [Sheet](../r48/R42-G52.md) |
 | G53 | Landed | Finished 07:43:11 Pacific. Of 6,000 selected talk messages, 5,897 had all eight answers and 103 were missing. The verified T1 copy matches on Spark. [Sheet](../r48/R42-G53.md) |
 | G54 | Landed | W returned complete ratings for 6,692 of 6,693 Worry Waves narratives from 1,152 writers. Finished at 13:05:34 Pacific. Both T1 segments were verified on Spark. [Sheet](../r48/R42-G54.md) |
-| G55 | Running | Started at 13:05:35 Pacific. The verified workstation GPU owner had saved 10,221 of 24,850 chat situations by 17:15, all valid. The T1 checkpoint was verified on Spark. G57 and G58 follow. |
+| G55 | Running | Verified workstation GPU at 23:15:50 Pacific, with 21,061 of 24,850 chat situations saved and all valid. The new T1 checkpoint was verified on Spark. G57 and G58 follow. |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
 | G57 | Runnable | Workstation order after G55. Source and input references prepared for 49,395 recalled-story sentences. |
 | G58 | Runnable | Follows G57. The full T3 roster of 190,368 talk-page messages is verified. The local corpus and its original message-order binding are held. |
@@ -22,7 +22,7 @@ Updated at the December 11, 17:15 Pacific wake. Five more reports are filed. Bot
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
-| Q81 | Running | Spark’s GPU owner and original boot identity were verified. By 17:14:46, it had saved 17,921 of 131,408 remaining talk messages, 17,735 usable. The T1 checkpoint was verified on the workstation. Q82 follows. |
+| Q81 | Running | Verified original Spark boot and GPU owner at 23:15:39 Pacific. Of 131,408 remaining talk messages, 36,021 were saved and 35,699 valid. The new T1 checkpoint was verified on the workstation. Q82 follows. |
 | Q82 | Runnable | Four registered second-reader sources, 49,812 texts. Queued behind Q81 in Spark block 14 under the same GPU guard. |
 | Q83 | Runnable | All 37,486 unique, ordered inputs are bound across the four registered groups, including the 3,000 selected recalled-story sentences. Ready for the Spark GPU after Q81 and Q82. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
@@ -73,17 +73,17 @@ Updated at the December 11, 17:15 Pacific wake. Five more reports are filed. Bot
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
 | TP163-cal | Landed | 720 constructed worlds. The writer agreements were .95842, .95154 and .93328 for the three historical sources. No null condition tripped its guard. [Sheet](../r48/R42-TP163-cal.md) |
-| TP163-cal-waves | Running | Spark block 17. The 1,152-writer calibration uses 1,756 sampled texts from 300 writers with both readers present. Full G54 and its T1 return are verified. |
+| TP163-cal-waves | Landed | 1,152 simulated writers per world. Agreement on 1,756 paired texts from 300 writers gave writer r .91340 and text r .85676. Margins .065827 and .097484. [Sheet](../r48/R42-TP163-cal-waves.md) |
 | TP163-TP92a | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
 | TP163-TP92b | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
 | TP163-TP119-support | Blocked | Engine must bind the parent’s original outside outcomes, held-out predictions and the matching plain-feature form. The TP163-cal margins are available. |
 | TP163-TP94h | Landed | 603 events from 509 contributing writers. Pleasantness versus impact kept. PLAY−SADNESS gone after plain-feature adjustment. Its adds control was void at 30/200. [Sheet](../r48/R42-TP163-TP94h.md) |
 | TP163-TP95 | Landed | Both pleasantness pairs kept beyond length. Corrected leads .67802/.63868. Both descriptive responsibility pairs kept beyond length and pleasantness, .29189/.28218. Original correlations reproduced. [Sheet](../r48/R42-TP163-TP95.md) |
-| TP163-TP102c-events | Runnable | Engine verified the original named-loss groups, source order, outcomes and adjustment operator on Spark. There are 2,401 high-anxiety events in 6,600 reports. Prepared for the next eligible Spark CPU slot. |
-| TP163-TP94a | Blocked | G54 and the paired Q79 sample are verified. Engine needs the finished non-event Worry Waves calibration and the registered parent fit. |
-| TP163-TP94b | Blocked | G54 and the paired Q79 sample are verified. Engine needs the finished non-event Worry Waves calibration and the registered parent fit. |
-| TP163-TP94g | Blocked | G54 and the paired Q79 sample are verified. Engine needs the finished non-event Worry Waves calibration and the registered parent fit. |
-| TP163-TP119-waves | Blocked | G54 and the paired Q79 sample are verified. Engine needs the finished non-event Worry Waves calibration and the registered parent fit. |
+| TP163-TP102c-events | Landed | At equal length and pleasantness the named-loss difference in SADNESS was .52807 for B and .70741 for W. Both writer intervals cleared zero. Descriptive. [Sheet](../r48/R42-TP163-TP102c-events.md) |
+| TP163-TP94a | Landed | Across 3,456 person-waves, the worry reading kept a corrected lead of .05257 [.01962, .08388]. Length and pleasantness predicted fear, sadness and anger better than their channel readings. [Sheet](../r48/R42-TP163-TP94a.md) |
+| TP163-TP94b | Landed | For changes within the same 1,152 writers, worry kept a corrected lead of .09170 [.05800, .12546]. The three direct emotion channels again trailed length and pleasantness. [Sheet](../r48/R42-TP163-TP94b.md) |
+| TP163-TP94g | Landed | Body and money need marks trailed the plain features on 1,152 third-wave reports. The corrected leads were −.20727 and −.15440. Acceptance remains descriptive. [Sheet](../r48/R42-TP163-TP94g.md) |
+| TP163-TP119-waves | Landed | The three original acceptance and topic statistics reproduced. The adjusted 32-topic residual is a descriptive comparison in all 1,152 writers. [Sheet](../r48/R42-TP163-TP119-waves.md) |
 | TP163-TP97a | Blocked | G50, G56 and the source calibration have landed. Engine must bind the original matched outcomes, social readings and each reader-mark arm before fitting. |
 | TP163-TP104a | Landed | FEAR and worry both gone beyond length and pleasantness, 2,779 stories from 2,662 writers. Worry replay differs by 1.85e−10. Sixteen missing pleasantness values use training-fold means. [Sheet](../r48/R42-TP163-TP104a.md) |
 | TP163-TP97b | Landed | All three adjusted time-prompt intervals cleared zero on 5,888 texts from 1,506 writers. Four writer-disjoint adjustment folds. Form B is descriptive. [Sheet](../r48/R42-TP163-TP97b.md) |
@@ -103,24 +103,24 @@ Updated at the December 11, 17:15 Pacific wake. Five more reports are filed. Bot
 | TP164-TP92b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP94a | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP94b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP94g | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP94g | Landed | Spark block 23 uses 200 complete writer reassignments. Each applies the original parent rule with 2,000 writer resamples. [Sheet](../r48/R42-TP164-TP94g.md) |
 | TP164-TP94h | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP95 | Running | Workstation block 18. The 16 original correlations and the two-reader decision reproduced. The worker has counted memory and both leases for 200 within-feeling joint reassignments on 6,600 events. |
+| TP164-TP95 | Landed | Both leaders together in both readers passed 0/200 joint shuffles within feeling. Pleasantness passed all 200 in each reader. W’s responsibility and two-leader rows passed 30/200 and are void. [Sheet](../r48/R42-TP164-TP95.md) |
 | TP164-TP97a | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP97b | Landed | All 200 joint rotations verified. SEEKING, SADNESS and LUST above their bands, FEAR and SHAME below, five others inside. [Sheet](../r48/R42-TP164-TP97b.md) |
-| TP164-TP97d | Runnable | Original FEAR and SADNESS contrasts, Q37 vectors and the retained heads were verified. Queued after the Worry Waves calibration in Spark block 17. |
+| TP164-TP97d | Landed | The primary seasonal FEAR difference .01737 was inside the band from 200 rotations. Distant-past SADNESS fell below its band. [Sheet](../r48/R42-TP164-TP97d.md) |
 | TP164-TP100-events | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP100-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP102c-chat | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
-| TP164-TP102c-events | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP102c-events | Landed | The pinned parent already held 200 rotations. The SADNESS difference was above the direction band for each reader, .80582 for B and .91258 for W. [Sheet](../r48/R42-TP164-TP102c-events.md) |
 | TP164-TP104a | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP104b | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP114-b-events | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP114-b-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
 | TP164-TP97b-adj | Landed | All 200 adjusted rotations verified. SEEKING above its band, SADNESS and PRIDE inside. [Sheet](../r48/R42-TP164-TP97b-adj.md) |
-| TP164-TP97d-adj | Runnable | TP163-TP97d has landed. The adjusted 200 joint rotations follow the unadjusted rotations in Spark block 17. |
+| TP164-TP97d-adj | Landed | The adjusted seasonal FEAR difference .01720 was inside its direction band [−.01544, .02324]. The distant-past SADNESS difference was below its band. [Sheet](../r48/R42-TP164-TP97d-adj.md) |
 | TP164-TP102c-chat-adj | Blocked | Engine CPU needs the matching TP163-TP102c-chat adjusted statistic. |
-| TP164-TP102c-events-adj | Blocked | Engine CPU needs the matching TP163-TP102c-events adjusted statistic. |
+| TP164-TP102c-events-adj | Landed | Both adjusted SADNESS differences also cleared their original 200 rotated directions after refitting the adjustment on each draw. B .52807 exceeded .34869 and W .70741 exceeded .42302. [Sheet](../r48/R42-TP164-TP102c-events-adj.md) |
 | TP164-TP104b-adj | Blocked | Engine CPU needs the matching TP163-TP104b adjusted statistic. |
 | TP164-TP100-events-adj | Blocked | Engine CPU needs the matching TP163-TP100-events adjusted statistic. |
 | TP164-TP100-stories-adj | Blocked | Engine CPU needs the matching TP163-TP100-stories adjusted statistic. |
@@ -161,13 +161,13 @@ Updated at the December 11, 17:15 Pacific wake. Five more reports are filed. Bot
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP168 | Blocked | Need-tag and event writer halves have landed. Both readers kept their pleasantness lead in each event half. Descriptive responsibility also held in both. Further parent-specific halves remain with the engine, including the provisional talk result. Arena lacks voter IDs. [Events](../r48/R42-TP168-TP163-TP95.md) · [Need tags](../r48/R42-TP168-TP161-writer.md) |
+| TP168 | Running | The original event forecasts and writer folds are reconstructed and checked against all 27 original correlations for the 16-topic plus tag comparison. Engine runs the two whole-writer halves in workstation block 22. Other met comparisons retain their own half checks. Spark block 24 checks the provisional talk-page result in two halves of 1,474 speakers. The final Q81 comparison supersedes the early sample. |
 
 ## TP169
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP169 | Blocked | Engine must implement second batches for two descriptive event-half increments with 11/200 (B) and 10/200 (W) first-batch shuffle passes. Both occur in half 1 for responsibility. All early talk counts are outside the 10–20 range. [Event forms](block-15/tables/TP168-TP163-TP95-forms.csv) |
+| TP169 | Landed | The two eligible event-half responsibility increments passed 25/400 shuffles for B and 27/400 for W. Each includes the original 200. Future eligible parent rows enter separately. [Sheet](../r48/R42-TP169-TP168-TP95-adds.md) |
 
 ## TP170
 

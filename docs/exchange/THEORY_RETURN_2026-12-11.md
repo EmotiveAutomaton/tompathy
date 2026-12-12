@@ -1,5 +1,7 @@
 # ToMpathy weekly return · Round 41
 
+**Friday closing table · December 11, 23:15 Pacific wake.** All 25 cards and 26 jobs have a recorded disposition. Nineteen jobs completed, six expansions closed at their agreement gates, and G47 preserved 143,233 messages before the reader service stopped. Later code-only comparisons are included. The two W forum analyses continue under Round 42. [Complete closing table](WEEK_TABLE_2026-12-11.md) · [TP150 receipt](r41/block-76/results/TP150-week.json)
+
 **December 10, 03:15 Pacific.** Both workstation lanes are idle. G47 stopped Tuesday at 17:26 when the local reader service refused a connection. Its saved output contains 143,233 of 391,294 responses, including 141,908 valid readings. The negotiation control finished Tuesday at 04:18. All 200 saved rotations reproduced the 14 reported bands. Both overall contrasts fell inside their bands. [Control](r48/R41-TP159-TP139-negotiation-W.md) · [Partial panel](r41/block-68/G47-interrupted.json)
 
 <!-- monday-essay-opener -->

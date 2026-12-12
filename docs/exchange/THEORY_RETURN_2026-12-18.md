@@ -1,5 +1,38 @@
 # Round 42 · December 10–18
 
+**Friday, December 11, 23:15 Pacific wake. Both GPUs are running in Gear 2. Spark’s CPU was idle from 17:48:18 to 23:16:48 and the workstation’s from 18:51:34 to 23:21:33 while registered work was available.** 13 Round 42 reports landed at this wake. Friday’s separate Round 41 close records all 25 cards and 26 jobs. Of the 134 current inventory entries, 65 have landed, 3 are running, 4 are runnable and 62 have listed dependencies. The next scheduled wake is **Saturday, December 12 at 05:15 Pacific**. [Every unit and job](r42/UNIT_STATE.md) · [Checkpoint and source hashes](r42/block-23/checkpoint-2315.json) · [Round 41 closing table](WEEK_TABLE_2026-12-11.md)
+
+### Which readings predict what writers report?
+
+Across 1,152 Worry Waves writers with three waves each, the worry score predicted self-reported worry beyond length and signed pleasantness. Its corrected lead in predictive skill was **.05257** (95% writer interval **.01962 to .08388**) after accounting for wave and **.09170** (**.05800 to .12546**) for changes within writers. Both intervals cleared zero under the packet’s kept rule. Both point estimates were below the separate corrected margin of .097484. Length and pleasantness predicted self-reported fear, sadness and anger better than their corresponding channel readings in both analyses. All ten original correlations reproduced. [Wave levels](r48/R42-TP163-TP94a.md) · [Within-writer changes](r48/R42-TP163-TP94b.md) · [Calibration](r48/R42-TP163-cal-waves.md)
+
+The original associations of body and money marks with third-wave concerns also reproduced. In held-out prediction both marks trailed length and pleasantness. The corrected differences were **−.20727** (−.28993 to −.12514) for body and **−.15440** (−.20951 to −.09136) for money. Acceptance was registered as descriptive. [Three concern comparisons](r48/R42-TP163-TP94g.md)
+
+### What survived the controls?
+
+In CoSoWELL, the primary seasonal FEAR difference lay inside the band from 200 rotated directions both before adjustment (.01737 within −.01625 to .02491) and afterward (.01720 within −.01544 to .02324). Distant-past SADNESS fell below both bands. Among the recalled high-anxiety events, accounts naming a loss carried higher SADNESS at equal length and pleasantness for both readers. The adjusted differences were **.52807** (.43021 to .62532) and **.70741** (.61801 to .79583). Both labels come from the same account. [Original seasonal band](r48/R42-TP164-TP97d.md) · [Adjusted band](r48/R42-TP164-TP97d-adj.md) · [Named-loss contrasts](r48/R42-TP163-TP102c-events.md)
+
+The two-reader event rule passed **0/200** within-feeling shuffles, while pleasantness alone passed **200/200** for each reader. W’s responsibility and its two-leader rule passed 30/200 and were void. In a separate writer-half analysis, adding a second 200 shuffles gave **25/400** for B’s descriptive responsibility increment and **27/400** for W’s. Both increments retained their original positive intervals. [Event shuffles](r48/R42-TP164-TP95.md) · [Second batches](r48/R42-TP169-TP168-TP95-adds.md)
+
+### Lanes at this wake
+
+| Lane | Verified work | Next dependency |
+| --- | --- | --- |
+| Spark GPU | Q81 had saved 36,021 of 131,408 talk messages by 23:15:39, with 35,699 usable. Its previous six-hour rate gives a finish near 2026-12-13 06:57 Pacific. | Q82, then Q83 with its original 37,486-input roster. |
+| Workstation GPU | G55 had saved 21,061 of 24,850 chat situations by 23:15:50, all usable. Its previous six-hour rate gives a finish near 2026-12-12 01:21 Pacific. | G57 then G58. The finished G55 answer panel also opens the chat loss comparison. |
+| Spark CPU | The adjusted named-loss study ended 23:16:50. The wave comparisons ran from 23:25:48 to 23:41:10. Block 23 ran from 23:43:22 to 23:47:01. Block 24 began at 23:58:00 and filed both loss bands. | The verified worker is checking the provisional talk-page lead in two halves of 1,474 speakers. |
+| Workstation CPU | The extra shuffles finished 23:23:05. Block 22 began 23:31:48 using a counted lease. | The event-forecast halves reconstruct the parent procedure and verify each original correlation. All 27 outcomes and the parent’s calibration are retained. |
+
+The additional Spark CPU gaps were 23:16:50–23:25:48, 23:41:10–23:43:22 and 23:47:01–23:58:00. The workstation gap was 23:23:05–23:31:48. Both CPU workers held their lanes at 23:59. Spark connectivity recovered. Both answer-only T1 increments were verified at their destinations. PRISM still lacks a staging receipt, and G59 lacks an independent local Arena source. [Job and transfer receipts](r42/block-23/checkpoint-2315.json)
+
+The original named-loss receipt already contained the rotation bands. For both B and W, the observed SADNESS differences exceeded those bands. They still exceeded them after the length and pleasantness adjustment was fit again for each direction. B’s adjusted difference was .52807 (band −.32329 to .34869) and W’s was .70741 (−.37733 to .42302). This comparison concerns words in the writer’s account. [Original bands](r48/R42-TP164-TP102c-events.md) · [Adjusted bands](r48/R42-TP164-TP102c-events-adj.md)
+
+The original family-separation residual correlation reproduced at −.07313. Its corrected predictive lead was -0.10959 (-0.18668 to -0.02206). The packet registered this row as descriptive. [Saved 32-topic residual](r48/R42-TP163-TP119-waves.md)
+
+The registered need–concern control passed acceptance 1/200, body 1/200, money 3/200. [Whole-writer reassignments](r48/R42-TP164-TP94g.md)
+
+<!-- end 2315 -->
+
 **Friday, December 11, 17:15 Pacific wake. Both GPUs were verified in Gear 2 and both CPU lanes started work. Later SSH attempts to Spark timed out. Spark’s CPU was idle from 12:34:46 to 17:17:57 and the workstation’s from 12:36:52 to 17:22:13, with work available in both gaps.** Five new sheets bring the digest to 530. Of 134 units and jobs, 52 have landed, 4 are running, 7 are runnable and 71 have recorded dependencies. The next scheduled wake is **23:15 Pacific**, when the prior round’s closing table is due. [Every unit, job and owner](r42/UNIT_STATE.md) · [Checkpoint and source bindings](r42/block-18/checkpoint-1715.json)
 
 ### Do talk-page readings add to length and pleasantness?

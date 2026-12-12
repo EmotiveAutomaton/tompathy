@@ -57,9 +57,7 @@ def load_answers(folder, rows, arm, *, separate=False):
     return result
 
 
-def concern_table(rows, answers, mapping):
-    import op_own_cross as op
-
+def concern_arrays(rows, answers, mapping):
     needs = list(NEEDS)
     named = sorted({v for v in mapping.values() if v is not None})
     if set(named) != {"belonging", "body", "money"} or len(mapping) != 12:
@@ -95,9 +93,16 @@ def concern_table(rows, answers, mapping):
     if len(people) != len(set(people)) or not people:
         raise ValueError("Expected one third-wave long report per writer")
     pairs = [(needs.index(n), j) for j, n in enumerate(named)]
+    return needs, named, np.asarray(marks), np.asarray(outcomes), people, pairs
+
+
+def concern_table(rows, answers, mapping):
+    import op_own_cross as op
+
+    needs, named, marks, outcomes, people, pairs = concern_arrays(rows, answers, mapping)
     result = op.run(
-        np.asarray(marks),
-        np.asarray(outcomes),
+        marks,
+        outcomes,
         pairs,
         np.arange(len(people)),
         B=2000,

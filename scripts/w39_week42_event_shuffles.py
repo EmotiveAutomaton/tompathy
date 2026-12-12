@@ -17,9 +17,9 @@ LEADERS = ("pleasantness", "self_responsblt")
 COMPARATORS = ("suddenness", "social_norms")
 
 
-def donors(feelings, draw):
+def donors(feelings, draw, *, unit=UNIT):
     """Draw a uniform derangement within each feeling, shared by the two readers."""
-    seed = int.from_bytes(hashlib.sha256(f"R42:{UNIT}:{draw}".encode()).digest(), "big")
+    seed = int.from_bytes(hashlib.sha256(f"R42:{unit}:{draw}".encode()).digest(), "big")
     rng = np.random.default_rng(seed)
     order = np.empty(len(feelings), dtype=int)
     for feeling in np.unique(feelings):
