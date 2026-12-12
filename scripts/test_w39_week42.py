@@ -416,3 +416,72 @@ def test_coso_season_cells_and_two_reader_passes_keep_the_original_order(monkeyp
     panels["G50"] = dict(reversed(panels["G50"].items()))
     with pytest.raises(ValueError, match="original roster"):
         seasonal.seasonal_plain(None, rows)
+
+
+def test_event_shuffle_preserves_feeling_rating_pairs_and_has_no_self_donors():
+    from w39_week42_event_shuffles import donors
+
+    feelings = np.array(["a", "b", "a", "c", "b", "c", "b", "a", "a", "b"])
+    original = np.arange(len(feelings))
+    for draw in (0, 19, 199):
+        donor = donors(feelings, draw)
+        np.testing.assert_array_equal(feelings[donor], feelings)
+        np.testing.assert_array_equal(np.sort(donor), original)
+        np.testing.assert_array_equal(donors(feelings, draw), donor)
+        assert (donor != original).all()
+    with pytest.raises(ValueError, match="no other text"):
+        donors(np.array(["a", "b", "b"]), 0)
+
+
+def test_event_shuffle_requires_both_parent_interval_comparisons_and_above_verdict():
+    from types import SimpleNamespace
+
+    from w39_week42_event_shuffles import parent_rules
+
+    pairs = [{"j": i, "q": i, "own_lo": 0.7, "own_hi": 0.8} for i in range(len(FEATURES))]
+    for field in ("suddenness", "social_norms"):
+        pairs[FEATURES.index(field)].update(own_lo=0.1, own_hi=0.3)
+    op = SimpleNamespace(verdict=lambda *args: {"verdict": "met"})
+    assert parent_rules(op, {"pairs": pairs})["both"]
+    pairs[FEATURES.index("pleasantness")]["own_lo"] = 0.3
+    assert parent_rules(op, {"pairs": pairs}) == {
+        "pleasantness": False, "self_responsblt": True, "both": False
+    }
+    op.verdict = lambda *args: {"verdict": "undecided"}
+    assert not any(parent_rules(op, {"pairs": pairs}).values())
+
+
+def test_q83_selects_smallest_prefixed_sentence_digests_independent_of_input_order():
+    import hashlib
+
+    from w39_week42_rosters import sentence_sample
+
+    rows = [{"id": str(i)} for i in range(15)]
+    reference = sorted(
+        (hashlib.sha256(f"R42:agree:sentences:{i}".encode()).digest(), str(i))
+        for i in range(15)
+    )
+    assert [r["id"] for r in sentence_sample(rows[::-1], 4)] == [i for _, i in reference[:4]]
+    with pytest.raises(ValueError, match="Repeated sentence"):
+        sentence_sample(rows + rows[:1], 4)
+
+
+def test_named_loss_adjustment_uses_only_anxious_texts_with_known_marks_and_need():
+    from w39_week42_named_loss import adjusted_contrast
+
+    rng = np.random.default_rng(273)
+    people = np.repeat(np.arange(80), 2)
+    marks = np.tile([0, 1], 80)
+    need = np.zeros(len(marks), int)
+    anxious = np.ones(len(marks), bool)
+    need[1], marks[3], anxious[5] = -1, -1, False
+    eligible = np.ones(len(marks), bool)
+    eligible[[1, 3, 5]] = False
+    x = rng.normal(size=(len(marks), 2))
+    y = 2.1 + 0.8 * (marks == 1) + x @ [1.4, -2.5]
+    y[~eligible] = 10000
+    left, right, adjusted = adjusted_contrast(y, x, people, need, anxious, marks, "test")
+    np.testing.assert_array_equal(left | right, eligible)
+    assert not np.any(left & right)
+    assert np.isnan(adjusted[~eligible]).all()
+    np.testing.assert_allclose(adjusted[eligible], 2.1 + 0.8 * left[eligible], atol=1e-12)

@@ -286,6 +286,10 @@ def work(week, name, check):
         from w39_week42_event_plain import measure
 
         return measure(week, check)
+    if name == "TP164-TP95":
+        from w39_week42_event_shuffles import measure
+
+        return measure(week, check)
     if name == "TP168-TP163-TP95":
         from w39_week42_event_halves import measure
 
@@ -304,6 +308,10 @@ def work(week, name, check):
         return measure(week, name, check)
     if name in ("TP163-TP97d", "TP164-TP97d", "TP164-TP97d-adj"):
         from w39_week42_seasons import measure
+
+        return measure(week, name, check)
+    if name in ("TP163-TP102c-events", "TP163-TP102c-chat"):
+        from w39_week42_named_loss import measure
 
         return measure(week, name, check)
     if name == "TP160-agree":

@@ -1,0 +1,61 @@
+{
+  "unit": "G54",
+  "pacificDate": "2026-12-11",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "3912278289d5fdaadb94d12d90b4b1cb195cb395837948826cd479bc4d2a503e",
+  "sourceReceiptPin": "1d3335ea4df9aeb0c1272848bc55b74638e5bac31fdca8b754127b750e85dc11",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 14305.154864100507,
+        "protocolPin": "44ea9b79ccb316856c854ce7a71594d3f2d619df87af48e44eb9355532628854",
+        "rows": 6693,
+        "rowsPin": "14957fb909015a7f61f5738b8abda7c3056fa9bf95348011c10f5535fe377f19",
+        "valid": 6692
+      }
+    },
+    "at": "2026-12-11T21:05:34.239262+00:00",
+    "rows": 6693,
+    "rowsPin": "77afb320dc8fbfe2e426606d28ab16e9be8d5878091890a5cf80a0c9a8130dfc",
+    "sourceBinding": "6039eef1e57e77b8cc0e85143c5ab329edcbce3a250d91d57034ad5a8a838986",
+    "finishedUTC": "2026-12-11T21:05:34.781689+00:00",
+    "nativeExitVerified": true,
+    "T1manifests": {
+      "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+      "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+    }
+  },
+  "sheet": {
+    "question": "How many Worry Waves narratives yielded eight usable appraisal ratings?",
+    "prediction": "Apply reader W to the original long and short narratives in release order.",
+    "source": "Real World Worry Waves. Each writer could contribute narratives at several waves.",
+    "size": "6,693 narratives from 1,152 writers. The separate event texts belong to their own comparison.",
+    "columns": [
+      "Reader",
+      "Scheduled",
+      "Usable",
+      "Missing",
+      "Active seconds",
+      "Elapsed seconds"
+    ],
+    "rows": [
+      [
+        "W",
+        6693,
+        6692,
+        1,
+        14305.154864100507,
+        14379.915271282196
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "W returned all eight ratings for 6,692 narratives. One reading was missing. The two contiguous T1 deliveries reproduce all 6,693 original positions.",
+    "limit": "Coverage measures how often the reader produced an answer. It supplies no test of whether a rating matches the writer.",
+    "prior": "TP94a supplied the original panel. The separate method comparison in TP163-cal-waves uses the prespecified sample read by both readers.",
+    "files": [
+      "scripts/w39_week42_rosters.py",
+      "scripts/w39_week42_gpu.py",
+      "docs/exchange/r48/R39-TP94a.md"
+    ]
+  }
+}

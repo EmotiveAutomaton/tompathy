@@ -176,6 +176,13 @@ def all_turns(week):
     return rows
 
 
+def sentence_sample(rows, count=3000):
+    ids = [row["id"] for row in rows]
+    if len(set(ids)) != len(ids) or not 0 < count <= len(ids):
+        raise ValueError("Repeated sentence ID or incomplete sentence roster")
+    return sorted(rows, key=lambda row: (digest("R42:agree:sentences:" + row["id"]), row["id"]))[:count]
+
+
 def job_rows(week, job, check):
     if job == "G49":
         return transferred(week, "stories"), 2779
@@ -202,6 +209,17 @@ def job_rows(week, job, check):
     if job in ("Q80", "Q81"):
         first, rest = talk(week, check)
         return (first, 58960) if job == "Q80" else (rest, 131408)
+    if job == "Q83":
+        from w39_week42_gpu import appraisal_inputs
+
+        rows = []
+        for original in ("G54", "G55", "G56"):
+            check()
+            rows.extend(appraisal_inputs(week, original, check))
+        _, sentences, _, _ = stories(week)
+        selected = sentence_sample(sentences)
+        save_roster(week, "agree-sentences", selected)
+        return rows + selected, 37486
     if job in ("Q79", "Q82"):
         full, _, _, _ = stories(week)
         panels = [

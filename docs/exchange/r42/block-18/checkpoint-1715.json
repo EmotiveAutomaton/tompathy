@@ -1,0 +1,239 @@
+{
+  "wakePacific": "2026-12-11T17:15:00-08:00",
+  "nextScheduledPacific": "2026-12-11T23:15:00-08:00",
+  "registration": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "arms": {
+    "block-17": "071ddd5464f0972d7d3a0c4577697b10c4630d87e3d81837f1d473ad2b965863",
+    "block-18": "0348fa7331914a0458da21ea76758c34370e51bd132d9e079ae0cd4945aa1e0f"
+  },
+  "lanes": {
+    "spark_gpu": {
+      "job": "Q81",
+      "block": 14,
+      "state": "running at native verification; later SSH connection timed out",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "progress": {
+        "at": "2026-12-12T01:14:46.490027+00:00",
+        "residentBytes": 21392869292,
+        "rows": 17921,
+        "total": 131408,
+        "valid": 17735
+      },
+      "next": "Q82, then the prepared Q83 roster"
+    },
+    "workstation_gpu": {
+      "job": "G55",
+      "block": 7,
+      "state": "running",
+      "verifiedGPUOwner": true,
+      "started": "2026-12-11T21:05:35.090018+00:00",
+      "progress": {
+        "at": "2026-12-12T01:15:02.034309+00:00",
+        "residentBytes": 5994383931,
+        "rows": 10221,
+        "total": 24850,
+        "valid": 10221
+      },
+      "next": "G57 then G58"
+    },
+    "spark_cpu": {
+      "job": "TP163-cal-waves",
+      "block": 17,
+      "state": "running at native verification; later SSH connection timed out",
+      "nativeWorkerVerified": true,
+      "startedBlock": "2026-12-12T01:17:57.621997+00:00",
+      "quickUnit": "TP163-TP97d",
+      "next": "TP164-TP97d then TP164-TP97d-adj"
+    },
+    "workstation_cpu": {
+      "job": "TP164-TP95",
+      "block": 18,
+      "state": "running at verified startup",
+      "nativeWorkerVerified": true,
+      "countedLeaseVerified": true,
+      "startedBlock": "2026-12-12T01:22:12.960840+00:00",
+      "frozenFiles": 733
+    }
+  },
+  "newResults": {
+    "TP160-cal-talk": {
+      "aggregate": "docs/exchange/r42/block-16/results/TP160-cal-talk.json",
+      "aggregateSHA256": "bd8ee13efe54df340fac13c89e08e9d62ac9b535ac01eb14ce0a25cd47a2092d",
+      "sourceReceiptPin": "ec3f46ee7c67f06bdee68a89c3e853096c88b669f5d11783f5bebe2db59a90ec",
+      "ended": "2026-12-11T20:20:42.940899+00:00",
+      "verdict": "calibration complete"
+    },
+    "TP160-talk-early": {
+      "aggregate": "docs/exchange/r42/block-16/results/TP160-talk-early.json",
+      "aggregateSHA256": "274852e5f24ec4eafe15264df2b94052bc0193358915aea58565ea1e972b290e",
+      "sourceReceiptPin": "1bae09948497d54c4ae0ba95bc8b3d27f8f4460741f430521074f9569ea0144e",
+      "ended": "2026-12-11T20:34:46.237043+00:00",
+      "verdict": "kept (early)"
+    },
+    "TP168-TP163-TP95": {
+      "aggregate": "docs/exchange/r42/block-15/results/TP168-TP163-TP95.json",
+      "aggregateSHA256": "9862273e8462c402f796303eb63893386e738981999fbf1821266a8485522e1c",
+      "sourceReceiptPin": "48c7c944a495db7862fbb0737895a1c421e8b3107abc421f32f66541d62e3737",
+      "ended": "2026-12-11T20:36:51.963512+00:00",
+      "verdict": "kept in both halves"
+    },
+    "G54": {
+      "aggregate": "docs/exchange/r42/block-07/results/G54.json",
+      "aggregateSHA256": "21ae92279a9414dea12fbaab6e6ba6d62855479190ce560c6e5db9016b78bcbb",
+      "sourceReceiptPin": "1d3335ea4df9aeb0c1272848bc55b74638e5bac31fdca8b754127b750e85dc11",
+      "ended": "2026-12-11T21:05:34.781689+00:00",
+      "verdict": "descriptive"
+    },
+    "TP163-TP97d": {
+      "aggregate": "docs/exchange/r42/block-17/results/TP163-TP97d.json",
+      "aggregateSHA256": "54c87567ab4842b14de8f1b315c6902d7269505bb313b84c924d7c2012d0dfb5",
+      "sourceReceiptPin": "fb90e48cbead47943232157153f0e478467a3deb7450e6c5d843338ae2533a25",
+      "ended": "2026-12-12T01:17:59.650317+00:00",
+      "verdict": "descriptive"
+    }
+  },
+  "inventory": {
+    "Landed": 52,
+    "Running": 4,
+    "Runnable": 7,
+    "Blocked": 71
+  },
+  "digestReports": 530,
+  "primaryFive": {
+    "stories": {
+      "registeredWord": "undecided",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "coso": {
+      "registeredWord": "undecided",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "negotiation": {
+      "registeredWord": "gone",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "forum": {
+      "registeredWord": "gone",
+      "handoffLeads": "undecided",
+      "provisional": false
+    },
+    "talk-early": {
+      "registeredWord": "kept",
+      "handoffLeads": "met",
+      "provisional": true
+    }
+  },
+  "pendingShuffleChecks": [
+    [
+      "1",
+      "B-self_responsblt",
+      "signed",
+      "adds",
+      11
+    ],
+    [
+      "1",
+      "W-self_responsblt",
+      "signed",
+      "adds",
+      10
+    ]
+  ],
+  "idle": {
+    "sparkCPU": "12:34:46–17:17:57 Pacific, 4 h 43 min 11 s with work buildable.",
+    "workstationCPU": "12:36:52–17:22:13 Pacific, 4 h 45 min 21 s with work buildable.",
+    "sparkGPU": "Same native Q81 worker held the GPU through the wake.",
+    "workstationGPU": "G54 finished at 13:05:34.782 Pacific, G55 started at 13:05:35.090."
+  },
+  "T1": {
+    "workstationToSpark": {
+      "G54:3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135",
+      "G55:0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989"
+    },
+    "sparkToWorkstation": {
+      "Q81:0-17921": "913f215152a0d0153219dd7ec3f73d8fff34a404d608c2fb71a39b15a3baf6a1"
+    },
+    "payload": "Opaque IDs and permitted answer fields. Verified both ends."
+  },
+  "prepared": {
+    "Q83": {
+      "texts": 37486,
+      "orderSHA256": "17b14695eb05b3233c59312ccd61c9bb6a24b23c175e73ecfda8053d8f08aafd",
+      "follows": "Q82"
+    },
+    "namedLoss": {
+      "events": {
+        "rows": 6600,
+        "writers": 2379,
+        "eligibleAnxious": 2401,
+        "matched": {
+          "B": [
+            620,
+            1780
+          ],
+          "W": [
+            561,
+            1828
+          ]
+        },
+        "emptyTexts": 0
+      },
+      "chat": {
+        "rows": 24850,
+        "writers": 810,
+        "eligibleAnxious": 1382,
+        "matched": {
+          "B": [
+            92,
+            1038
+          ],
+          "W": [
+            96,
+            926
+          ]
+        },
+        "emptyTexts": 0
+      }
+    }
+  },
+  "repair": {
+    "unit": "TP168-TP163-TP95",
+    "originalBlock": 13,
+    "successfulContinuation": 15,
+    "completeForms": 12,
+    "originalFullPanelPreserved": true
+  },
+  "externalInputs": {
+    "PRISM": "Staging marker absent at the wake. Data collection owns delivery.",
+    "G59": "Independent workstation expansion absent. Spark Arena text is outside T4."
+  },
+  "nativeAuditPins": {
+    "wake-1715-20261211-spark.json": "f9cd727e5278119abb0f1281d47cef10451daf793de70ae7cc3aa34e6ac79324",
+    "wake-1715-20261211-workstation.json": "639ae40995880ae6bf99498143e53f6f3a651b521e720b8d79840c6f1c6e1e99",
+    "source-proof-1715-20261211.json": "ade0a8ce1bd3c21bee3d8d889d09d3e4af40daacfa201dbff7590b8e84100344",
+    "17/startup.json": "158be0f77e21fc0ec392bfeb81ab01c5fcc0bda3cf5aade1052774a6ee5894d6",
+    "18/startup.json": "234ca8ee7f23ee404f37a8bcd8dfe8f5a3876add3f0d986f65dfe706b117def4",
+    "prerequisites-17.json": "cd16e4004b7c3e3fc7d371d110ebf46485e61e1f93b3bc553a4f0207f674973b",
+    "prerequisites-18.json": "5517be668b8a58508138ae15878b730d1bdda944bba50c90fef474a4430a406e",
+    "admission-18.json": "ad97e973a86d535d562b9cbac6b79f6485014de532e8c204dff1763c20f1c41e",
+    "q83-prerequisites-1715.json": "63b4e67df89c14296db166142103b1fb875c18d92d7cbdd0b65c11142457fb57",
+    "named-loss-inputs-1715.json": "c3e463ebed7f8f0da585d067fd5cdb4f043c198c9fb31ca428122b0ed3659a89",
+    "spark-connectivity-late-1715.json": "f3c206c7d386ad1e551e088d211069d7bcf79d95acdcd5341ca423ed3c00b832"
+  },
+  "nextPriority": "Re-establish Spark connectivity and verify the exact owners or terminal receipts before changing its queues. At 23:15 Pacific close the previous round’s TP150 table at its registered time. Check native receipts once on both hosts. File new complete results and continue the permitted T1 answer segments. Keep Q81 then Q82 and G55 then G57/G58. Q83’s exact roster is prepared for its turn. After the non-event calibration, advance the eligible Worry Waves parent units in packet order. The named-loss event adjustment is ready for a free Spark CPU slot; its chat companion waits for G55/T1. Continue writer halves and the two flagged descriptive shuffle follow-ups in their registered priorities. Check PRISM staging and local independent Arena availability once. Keep the single six-hour schedule.",
+  "sparkConnectivity": {
+    "recordedAt": "2026-12-12T01:38:17.361747+00:00",
+    "operation": "Read the aggregate exit marker for Spark CPU block 17 before admitting the prepared successor.",
+    "earlierNativeOwnersVerified": true,
+    "attempts": 2,
+    "connectTimeoutsSeconds": [
+      8,
+      10
+    ],
+    "outcome": "Both SSH connections timed out before remote command execution. Latest state unknown. No successor was started and no job was restarted."
+  }
+}
