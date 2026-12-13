@@ -14,18 +14,42 @@ from w39_leg40_gpu import hash_ids
 from w39_week42_cards import agreement_stats, calibrate_shape, old_panels, qualified
 
 
+def answer_segment(manifest, meta):
+    """Validate one complete interval, including missing rows, in its original order."""
+    if meta["fields"] != list(FEATURES):
+        raise ValueError("Unexpected appraisal schema")
+    codes = manifest.parent / "codes.jsonl"
+    require_pin(codes, meta["codesPin"])
+    result = {}
+    with codes.open(encoding="utf8") as stream:
+        for row in map(json.loads, stream):
+            key = row["id"]
+            if set(row) != {"id", *FEATURES} or key in result:
+                raise ValueError("Unexpected appraisal fields or repeated key")
+            values = [row[f] for f in FEATURES]
+            if not (
+                all(v is None for v in values)
+                or all(type(v) is int and 1 <= v <= 5 for v in values)
+            ):
+                raise ValueError("Invalid or partly missing appraisal")
+            result[key] = values
+    if len(result) != meta["stop"] - meta["start"] or hash_ids(result) != meta["orderPin"]:
+        raise ValueError("Delivered order differs from the source interval")
+    return result
+
+
 def answer_panel(week, job, count):
     """Read contiguous T1 deliveries and prove that they reconstruct the entire source order."""
     root = week / "week42/inputs/appraisals" / job
     chunks = [(lane.read(path), path) for path in root.glob("*/manifest.json")]
     chunks.sort(key=lambda item: item[0]["start"])
-    ids, ratings, pins = [], {}, {}
+    ratings, pins = {}, {}
     order, protocol = None, None
     for meta, path in chunks:
         if (
             meta["job"] != job
             or meta["fields"] != list(FEATURES)
-            or meta["start"] != len(ids)
+            or meta["start"] != len(ratings)
             or meta["stop"] > count
             or (
                 order is not None
@@ -34,35 +58,17 @@ def answer_panel(week, job, count):
         ):
             raise ValueError("Gapped, overlapping or mixed answer delivery for " + job)
         order, protocol = meta["sourceOrderPin"], meta["protocolPin"]
-        codes = path.parent / "codes.jsonl"
-        require_pin(codes, meta["codesPin"])
-        segment = []
-        with codes.open(encoding="utf8") as stream:
-            for row in map(json.loads, stream):
-                key = row["id"]
-                if set(row) != {"id", *FEATURES} or key in ratings:
-                    raise ValueError("Unexpected appraisal fields or repeated key")
-                values = [row[f] for f in FEATURES]
-                if not (
-                    all(v is None for v in values)
-                    or all(type(v) is int and 1 <= v <= 5 for v in values)
-                ):
-                    raise ValueError("Invalid or partly missing appraisal")
-                segment.append(key)
-                ratings[key] = values
-        if (
-            len(segment) != meta["stop"] - meta["start"]
-            or hash_ids(segment) != meta["orderPin"]
-        ):
-            raise ValueError("Delivered order differs from the source interval")
-        ids.extend(segment)
+        segment = answer_segment(path, meta)
+        if not ratings.keys().isdisjoint(segment):
+            raise ValueError("Repeated key across appraisal intervals")
+        ratings.update(segment)
         pins[path.parent.name] = lane.pin(path)
-    if len(ids) != count or hash_ids(ids) != order:
+    if len(ratings) != count or hash_ids(ratings) != order:
         raise ValueError("Incomplete original appraisal roster: " + job)
     return ratings, pins
 
 
-def sample_writers(week, source, check=lambda: None):
+def sample_writers(week, source, check=lambda: None, *, talk_inputs=None):
     if source == "waves":
         from w39_rosters import staged
         from w39_source import WAVES
@@ -81,7 +87,7 @@ def sample_writers(week, source, check=lambda: None):
     if source == "talk":
         from w39_week42_rosters import digest, talk
 
-        first, _ = talk(week, check)
+        first, _ = talk(week, check) if talk_inputs is None else talk_inputs
         chosen = set(sorted({r["writer"] for r in first},
                             key=lambda k: (digest("R42:agree:talk:" + k), k))[:300])
         selected = [r for r in first if r["writer"] in chosen]
@@ -355,6 +361,15 @@ def finish_historical(week, measurement, receipt_pin):
 
 def fit_source(week, name, check):
     from w39_week42_forecasts import source_data
+
+    if name == "TP160-talk-missing":
+        from w39_week42_talk_sensitivity import fit
+
+        return fit(week, check)
+    if name.startswith("TP171-"):
+        from w39_week42_second import fit
+
+        return fit(week, name, check)
 
     source = name.removeprefix("TP160-")
     op = qualified(week, "lead")

@@ -1,0 +1,16 @@
+{
+  "unit": "TP160-talk-missing",
+  "parent": "TP160-talk-coverage",
+  "parentPin": "bf8e56ce7c176aa9fc1ca63664d5769bda3473d50f819ea6ed69ade2fbce324b",
+  "forecast": "TP160-talk",
+  "forecastPin": "24a2b5e9479630fa766e987d5a234127ecc6d3826ec920ff327f56fedb3a2368",
+  "registeredPacificDate": "2026-12-13",
+  "design": "Exploratory, specified after the coverage bounds crossed zero and before any of the five comparisons below.",
+  "question": "Is the original predictive lead over length and pleasantness sensitive to the treatment of missing reader B answers?",
+  "why": "Three speakers have no usable pleasantness. Even a small number of unavailable answers can reverse the descriptive difference between roles. That difference does not bound held-out predictive skill.",
+  "population": "The same 2,948 speakers and 190,368 Wikipedia messages as TP160-talk. Use its original five speaker folds, administrator flag and fixed joint forecast from 32 topics and need tags. Verify the full-population forecast against its recorded skill.",
+  "comparison": "Keep the original observed mean and (1) omit only the three wholly unscored speakers or (2) give the plain model the unscored fraction as an additional predictor. On the full roster (3–5) separately assign every missing signed rating -4, 0 or +4, then average within speaker. Apply each rule identically to both roles. Refit the plain predictors in the original training folds.",
+  "interpretation": "Report ordinary held-out Spearman skill, lead, 95% interval and shuffle count for all five scenarios with the qualified op_lead, seed 0, 2,000 speaker draws and 200 shuffles. Call the direction stable across these scenarios only if each ordinary lead meets the original zero-margin lead test. Imputed ratings have unknown reliability. Do not correct the new leads, infer a calibrated added gain or replace the TP160 word.",
+  "resources": "Next available Spark CPU block after the commissioned simulations. Expected 10–20 minutes from the nine original comparisons. One scorer, no new GPU time, data transfer or change in allowance.",
+  "reopen": "If a scenario loses the positive lead or its shuffle control fails, examine coverage in the already commissioned paired reader comparison once G58 is available. Otherwise close this branch. The five scenarios do not bound all possible patterns of missing answers."
+}

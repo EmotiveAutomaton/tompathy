@@ -1,0 +1,68 @@
+{
+  "unit": "Q81",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "da81b8e7d1d8bc77b4ebdfe722fd0c895b09b304532071b102a7c315e5ae5775",
+  "sourceReceiptPin": "65201ea5d50106c012a7308c19cf66b9d4ecd56b79a5f9486a49d6d7b40c7de5",
+  "aggregate": {
+    "arms": {
+      "B-features": {
+        "activeSeconds": 155740.73215705552,
+        "protocolPin": "e186b3083be1622e8bb10985bf032ac627bdd666822893ca7e2a55ba9474d367",
+        "rows": 131408,
+        "rowsPin": "b1fceab3f11918ea306083382777457709e5531ec5fda106b4d908bd1b509e7b",
+        "valid": 130016
+      }
+    },
+    "at": "2026-12-13T15:02:04.316624+00:00",
+    "rows": 131408,
+    "rowsPin": "abb04e17273dd5fdcb1dbc8eee2db74e99fe6dbeb7b857418500564c1733e2a6",
+    "sourceBinding": "d41eb4bb5afb5c856327ffdd126ee3bad636b178fafca75fff56b3124a1378c8",
+    "nativeExitVerified": true,
+    "finishedUTC": "2026-12-13T15:02:05.012477+00:00",
+    "T1manifests": {
+      "0-17921": "913f215152a0d0153219dd7ec3f73d8fff34a404d608c2fb71a39b15a3baf6a1",
+      "17921-36021": "ad3c832e34a9c80d05da4affd677925d15cd412092f96abb57f02915e93af191",
+      "36021-53801": "2045b13b3c654a26e09749ff52d46fa2b0cd2246ac2e5054b28f600fc4d4c40c",
+      "53801-71841": "545377cbf7a026f9369ce520c1ee5d9e7dacc704a070e05380973c02a16626bc",
+      "71841-131408": "f5e1b85a63f94013f34437f30e160b02beef631c4670b7a2ce790d36b9cf1a3a"
+    },
+    "combinedRows": 190368,
+    "combinedUsable": 188192,
+    "combinedOrderPin": "be78061874be764da681ae1f8a8ef34d71c5a54578d302856f5096f2e7ef1dc9"
+  },
+  "sheet": {
+    "question": "How many of the remaining Wikipedia talk-page messages received usable appraisal answers?",
+    "prediction": "Reader B reads the complement of the first 20 messages per eligible speaker under the original appraisal protocol.",
+    "source": "Wikipedia talk-page corpus (CC BY-SA 4.0). Eligible speakers contributed at least 20 messages with consistent administrator status.",
+    "size": "131,408 supplemental messages on the registered roster. Together Q80 and Q81 cover 190,368 unique messages.",
+    "columns": [
+      "Panel",
+      "Scheduled",
+      "Usable",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "Q81 complement",
+        131408,
+        130016,
+        1392
+      ],
+      [
+        "Q80 and Q81",
+        190368,
+        188192,
+        2176
+      ]
+    ],
+    "verdict": "reader pass complete",
+    "headline": "Reader B returned eight usable scores on 130,016 of 131,408 supplemental messages. The combined panel has 188,192 usable messages and 2,176 missing.",
+    "limit": "These counts measure response coverage. The separate TP160-talk comparison tests predictive skill at speaker level.",
+    "prior": "Five contiguous answer-code deliveries matched the original supplemental roster. Joining Q80 and Q81 reproduced the entire registered order.",
+    "files": [
+      "scripts/w39_week42_delivery.py",
+      "docs/exchange/r48/R42-Q80.md"
+    ]
+  }
+}

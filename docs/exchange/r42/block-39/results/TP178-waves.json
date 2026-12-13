@@ -1,0 +1,99 @@
+{
+  "unit": "TP178-waves",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "c89cd8fe301d90e46c08bea0dea21031182b713c7ebd9c8b3a815b3c8a5f55ef",
+  "sourceReceiptPin": "1d633aa8b00a89f745642d429d4387d91ac71d296b75bef97db3e6100a9cff68",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "fits": {
+      "current-score": {
+        "current": 0.17564967564278783,
+        "difference": -0.7723895813965198,
+        "draws": 2000,
+        "hi": -0.7263283595805845,
+        "later": -0.5967399057537319,
+        "lo": -0.8181395757814358,
+        "zeroDraws": 0
+      },
+      "primary": {
+        "current": 0.17564967564278783,
+        "difference": -0.05586748653100709,
+        "draws": 2000,
+        "hi": -0.02343625688566628,
+        "later": 0.11978218911178073,
+        "lo": -0.0889161865568809,
+        "zeroDraws": 0
+      }
+    },
+    "limit": "Two adjacent transitions per writer share a bootstrap draw and a fold. A shared wave trend or unmeasured stable trait can affect a lagged association.",
+    "margin": 0.097484,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "calibration": "9c5fb0870a2012bd8074683f32859206dafb211fe175fa1983a2911249669e96",
+      "seed": 0,
+      "source": {
+        "calibration": "1669e7b4bc9f69cc850fcfa47ae90f223f1d959f085b63bb5e6f3b63389c3a6b",
+        "frozen": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "parent": "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6",
+        "readerB": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "readerW": {
+          "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+          "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+        },
+        "roster": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+        "sample": "264b142fc8ea7877f147459a4c400aee204927a845186cd1772a3421590e4a8e"
+      }
+    },
+    "transitions": 2304,
+    "unit": "TP178-waves",
+    "verdict": "loses",
+    "writers": 1152
+  },
+  "sheet": {
+    "question": "Does the worry reading gain a predictive advantage at the next survey wave?",
+    "prediction": "Estimate its lead in held-out rank correlation over log length and signed pleasantness, correcting for reader disagreement. Fit current and next worry on the same texts and five writer folds. Subtract current from later for the same 2,000 whole-writer resamples. A second fit adds the current score to the later baseline.",
+    "source": "Real World Worry Waves, CC BY 4.0. The outcomes are the writers’ own worry ratings. The original 6,693 narratives supply 6,692 usable meter ratings.",
+    "size": "1,152 writers observed three times. Each writer contributes two transitions, for 2,304 rows. Each transition uses only texts from its earlier wave.",
+    "columns": [
+      "Later baseline",
+      "Current corrected lead",
+      "Later corrected lead",
+      "Later minus current",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "primary",
+        0.17564967564278783,
+        0.11978218911178073,
+        -0.05586748653100709,
+        -0.0889161865568809,
+        -0.02343625688566628
+      ],
+      [
+        "current-score",
+        0.17564967564278783,
+        -0.5967399057537319,
+        -0.7723895813965198,
+        -0.8181395757814358,
+        -0.7263283595805845
+      ]
+    ],
+    "verdict": "predicted increase loses",
+    "headline": "The primary lead fell from .175650 to .119782. The change of −.055867 has a paired interval of −.088916 to −.023436. The prediction of an increase loses by the below-zero rule. The interval also lies within ±.097484 in magnitude.",
+    "limit": "The primary result applies to two adjacent survey transitions. Stable writer differences and a common wave trend can contribute. The conditional arm assumes across-wave repeatability (.257462) measures current-score reliability, which can exaggerate the correction if worry genuinely changes.",
+    "prior": "TP178-cal recovered a planted coefficient of .20 in 20/20 panels and .10 in 0/20 at the positive margin .097484. Apply the specified directional loss first. The size of the negative effect has no separate calibrated claim.",
+    "files": [
+      "scripts/w39_week42_topup_lag.py",
+      "docs/exchange/r48/R42-TP178-cal.md",
+      "docs/exchange/r48/R42-TP163-TP94a.md",
+      "scripts/w39_week42_worry_sensitivity_registration.json"
+    ]
+  }
+}

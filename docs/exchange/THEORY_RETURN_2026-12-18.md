@@ -1,6 +1,52 @@
-**Workstation CPU active since 03:48 Pacific Sunday, December 13, after a one-minute wait at 03:47. Spark CPU active since 16:39 Pacific Saturday, December 12.**
+**Neither CPU lane is dry. Workstation CPU active since 03:48 Pacific Sunday, December 13. Spark CPU active since 12:05, after four idle gaps totaling 3.14 hours.**
 
 # Round 42 · December 10–18
+
+## December 13 · 11:15 Pacific wake
+
+The full Wikipedia study retained its lead in predicting **administrator status**. In the three-wave worry study, the reader’s advantage **decreased** when predicting the next survey. The first result is about a recorded role. The second is about a writer’s own ratings over time. [Full talk-page study](r48/R42-TP160-talk.md) · [Worry transitions](r48/R42-TP178-waves.md)
+
+### Questionnaire and reader order
+
+**TP177-list was filed at 11:26:08 Pacific.** The approved exchange combined 33 workstation questions and 27 Spark questions. Both machines verified the same wording, opaque IDs, order and reader manifest. The workstation linked the 60 questions to 58 TP160 outcomes and two further TP163 outcomes, including 38 uses of these questions across 11 forecast units. The first full talk-page comparison started at 11:26:22. It qualifies for the prospective sort. The early 20-message comparison and earlier scores enter the descriptive sort. Agreement and sorting await independent model labels. [Filing](r48/R42-TP177-list.md) · [Checksums and times](r42/block-39/checkpoint-1115-20261213.json)
+
+Spark finished Q81 and started Q82 at 07:02, before the list was filed. At 11:19, Q82 had saved 11,921 of 49,812 answers, including 11,839 valid. At 2,775 rows/hour the estimated finish is **01:00 Pacific Monday**. Q89 is first at the next reader boundary, followed by Q83 and Q90. The workstation GPU is reserved in Gear 1 with all 23,012 G57 answers saved. G61, G62 and G63 have verified inputs for the first eligible local boundary. [Q81](r48/R42-Q81.md) · [Job inventory](r42/UNIT_STATE.md)
+
+### Comparisons and their limits
+
+| Registered comparison | People | Estimate and 95% interval | Interpretation |
+| --- | ---: | --- | --- |
+| Wikipedia administrator status, corrected lead of topics and need tags over length and pleasantness | 2,948 | .17515 [.12537, .21379] | Kept, margin .059904 and 0/200 corrected shuffle passes. Topics alone gave .17760. |
+| Wikipedia, adding topics and tags to the two plain features | 2,948 | .17231 [.12483, .20937] | 1/200 shuffle passes. The separate TP173 added-skill margin is unavailable. |
+| Wikipedia, corrected lead in each speaker half | 1,474 each | .16761 [.10125, .21105] and .18228 [.10630, .24292] | Both kept. Shuffle passes were 0/200 and 1/200. [Halves](r48/R42-TP168-TP160-talk.md) |
+| Worry, next-wave minus current-wave corrected lead | 1,152 | −.05587 [−.08892, −.02344] | The predicted increase loses by the below-zero rule. Both leads were positive, .17565 and .11978. |
+| Worry, adding the current score to the next-wave baseline | 1,152 | −.77239 [−.81814, −.72633] | Descriptive. The calculation assumes across-wave repeatability measures current-score reliability. |
+
+In the five designated sources, the full talk result replaces the provisional one. Talk is kept. Negotiation and forum count as losses because the plain features predicted better. Recalled stories and CoSoWELL are undecided. The three-loss condition is unmet. These dispositions describe the individual comparisons. [Panel estimates and controls](r48/R42-TP160-talk.md) · [All source words](r42/UNIT_STATE.md#tp160)
+
+**TP178 used both adjacent transitions from each writer.** The same writer folds and 2,000 paired writer draws entered both estimates. The identical-input test gave zero on all 200 draws. At the candidate positive margin .097484, both simulated nulls gave 0/20 positives. Planted coefficients .10, .20 and .30 gave 0/20, 20/20 and 20/20. The real interval lies below zero and wholly within ±.097484. We applied the directional loss first and make no calibrated claim about the size of a negative effect. [Operator check](r48/R42-TP178-build.md) · [Simulation choices and six cells](r48/R42-TP178-cal.md) · [Survey results](r48/R42-TP178-waves.md)
+
+### Other top-up results
+
+| Unit | Count | Result |
+| --- | ---: | --- |
+| [TP173 forum](r48/R42-TP173-cal-forum.md) | 1,854 | Added-skill margin .046496. Smallest recovered planted gain .121269. |
+| [TP173 need support](r48/R42-TP173-cal-support.md) | 1,104 | Added-skill margin .049114. Smallest recovered planted gain .088684. |
+| [CoSoWELL](r48/R42-TP173-cal-coso.md), [worry narratives](r48/R42-TP173-cal-waves.md), [worry events](r48/R42-TP173-cal-waves-events.md) | 1,260 / 1,152 / 511 | Each measured coefficient falls outside the simulation’s nonnegative domain. Zero panels and no calibrated margin. |
+| [TP179 second-draw simulation](r48/R42-TP179-cal.md) | 20,000 battles per trial | At prevalence .05 and .10 the margins were .413258 and .187141 in log odds. The empirical comparison awaits Q90 and uses the larger of .187 and the applicable margin. |
+| [TP180 source check](r48/R42-TP180-bind.md) | 7,299 texts | The 19-output head includes acceptance and lacks compassion. The association closes unmeasured. |
+
+### Exploratory follow-ups
+
+**Q81 → TP160-talk-coverage** took 7.00 seconds. There were 188,192 usable answers in 190,368 messages. Three speakers had none. The observed administrator-minus-other difference in mean signed pleasantness was −.00437. Opposite extreme values for the missing ratings bound the full difference between −.12478 and +.08603. The sign could reverse. **TP160-talk-coverage → TP160-talk-missing** started on the Spark CPU at 12:17 and held the lane at 12:19. It tests the predictive lead under five role-blind ways to handle missing answers. A lost direction or failed control would warrant further checking with G58. [Coverage](r48/R42-TP160-talk-coverage.md) · [Sensitivity registration](../../scripts/w39_week42_talk_sensitivity_registration.json)
+
+**TP178-waves → TP178-waves-sensitivity** is built for the next Spark CPU block. It separates the two transitions and treats the current score as exact in a third comparison. Opposite transition signs would warrant a paired comparison of the two intervals. The estimated cost is 15–45 seconds, with zero spent so far. All three follow-ups fit the existing allowances. [Worry sensitivity registration](../../scripts/w39_week42_worry_sensitivity_registration.json)
+
+### Operations
+
+Spark CPU was idle with runnable work from 08:26:37 to 11:24:19 and between dispatchers at 11:24:21–11:26:22, 11:40:04–11:43:21 and 12:00:32–12:05:54. This is a **3.14-hour scheduling fault** under HR. The Q82 prefix binds all 2,779 recalled stories and 8,832 CoSoWELL narratives in the original order. Spark block 39 includes the full talk-page halves, missing-answer check, whole-story comparison and two appraisal controls. The corrected story calibration on the workstation precedes TP173-reread, the ISEAR and writer-versus-observer fits, and the TP181 feature audit. PRISM still awaits the archive’s staging marker.
+
+Thirty-eight top-up units have a filed result or input disposition. The next single scheduled check is **17:15 Pacific Sunday**. [Top-up inventory](r42/TOPUP_UNIT_STATE.md) · [All units and jobs](r42/UNIT_STATE.md) · [Verified checkpoint](r42/block-39/checkpoint-1115-20261213.json)
 
 ## December 13 · 05:15 Pacific checkpoint
 

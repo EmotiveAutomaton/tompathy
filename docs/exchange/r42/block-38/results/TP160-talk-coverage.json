@@ -1,0 +1,125 @@
+{
+  "unit": "TP160-talk-coverage",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ae29a20365089d7aec6b65813469afcf2e2fd84ea29b512a9922c33ca5a5cdd1",
+  "sourceReceiptPin": "bf8e56ce7c176aa9fc1ca63664d5769bda3473d50f819ea6ed69ade2fbce324b",
+  "aggregate": {
+    "availableMeanDifference": -0.004369680828554323,
+    "bootstrapDraws": 2000,
+    "fullDifferenceBounds": [
+      -0.12477818018038278,
+      0.08602950099601159
+    ],
+    "groups": {
+      "administrator": {
+        "availableSpeakerMean": 0.4961215902888177,
+        "equalSpeakerMissing": 0.013323656421660227,
+        "fullMeanBounds": [
+          0.4238802752740968,
+          0.5304695266473786
+        ],
+        "fullyUnscoredSpeakers": 0,
+        "messageMissing": 0.016674870785134136,
+        "messages": 16252,
+        "speakers": 203,
+        "usable": 15981
+      },
+      "other": {
+        "availableSpeakerMean": 0.500491271117372,
+        "equalSpeakerMissing": 0.013027303725389069,
+        "fullMeanBounds": [
+          0.444440025651367,
+          0.5486584554544796
+        ],
+        "fullyUnscoredSpeakers": 3,
+        "messageMissing": 0.010940981874152864,
+        "messages": 174116,
+        "speakers": 2745,
+        "usable": 172211
+      }
+    },
+    "missingDifference": 0.0002963526962711585,
+    "missingInterval": [
+      -0.008193983380037378,
+      0.012869652966675327
+    ],
+    "parent": "Q81",
+    "pins": {
+      "Q80manifests": {
+        "0-8141": "52a997f21f868eea2eb4c08b545036d063a19decd87a5cdde29c503e25f682a3",
+        "8141-8541": "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+        "8541-58960": "3286ce08b0d27690bb0063b174d3018377d7c9ec1247ee0c6b182fd2f51d8431"
+      },
+      "Q81manifests": {
+        "0-17921": "913f215152a0d0153219dd7ec3f73d8fff34a404d608c2fb71a39b15a3baf6a1",
+        "17921-36021": "ad3c832e34a9c80d05da4affd677925d15cd412092f96abb57f02915e93af191",
+        "36021-53801": "2045b13b3c654a26e09749ff52d46fa2b0cd2246ac2e5054b28f600fc4d4c40c",
+        "53801-71841": "545377cbf7a026f9369ce520c1ee5d9e7dacc704a070e05380973c02a16626bc",
+        "71841-131408": "f5e1b85a63f94013f34437f30e160b02beef631c4670b7a2ce790d36b9cf1a3a"
+      },
+      "Q81receipt": "65201ea5d50106c012a7308c19cf66b9d4ecd56b79a5f9486a49d6d7b40c7de5",
+      "archive": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41",
+      "registration": "0203b4277f5d7a9f7f97f09d97b6a8f93c2852b53fa022c968aaaff6f50d5169",
+      "roster": "e9464364c45f297c2b3796bf270c5c6c908e176ba57902e081fd6a0089de76b2"
+    },
+    "status": "exploratory",
+    "unit": "TP160-talk-coverage",
+    "zeroInBounds": true
+  },
+  "sheet": {
+    "question": "Could missing ratings reverse the pleasantness difference between administrators and other speakers?",
+    "prediction": "Exploratory follow-up to Q81. Weight speakers equally within each role. Bound the full means by assigning the opposite scale endpoints to the missing messages in the two groups. Separately resample whole speakers within role 2,000 times for the missing-rate difference.",
+    "source": "The public Wikipedia talk-page administrator flag and reader B scores from Q80 and Q81. ConvoKit Wiki corpus, CC BY-SA 4.0.",
+    "size": "190,368 messages from 2,948 speakers. Signed pleasantness ranges from −4 to +4. The available means use 203 administrators and 2,742 other speakers.",
+    "columns": [
+      "Role",
+      "Speakers",
+      "Messages",
+      "Usable",
+      "Unscored speakers",
+      "Missing, equal speaker weight",
+      "Missing, equal message weight",
+      "Available mean",
+      "Full mean minimum",
+      "Full mean maximum"
+    ],
+    "rows": [
+      [
+        "administrator",
+        203,
+        16252,
+        15981,
+        0,
+        0.013323656421660227,
+        0.016674870785134136,
+        0.4961215902888177,
+        0.4238802752740968,
+        0.5304695266473786
+      ],
+      [
+        "other",
+        2745,
+        174116,
+        172211,
+        3,
+        0.013027303725389069,
+        0.010940981874152864,
+        0.500491271117372,
+        0.444440025651367,
+        0.5486584554544796
+      ]
+    ],
+    "verdict": "descriptive sign can reverse",
+    "headline": "Administrators averaged .00437 points lower on the available readings. Possible differences across the full roster range from −.12478 to +.08603. The sign can reverse. Their missing fraction averaged .00030 higher per speaker (95% speaker interval −.00819 to +.01287).",
+    "limit": "The range covers extreme completions of the signed scale for a descriptive group mean. It gives no bound for the held-out predictive lead. The bootstrap interval describes only the difference in missing fractions.",
+    "prior": "The full TP160-talk verdict stands. TP160-talk-missing was registered to test the ordinary predictive lead under five ways of handling missing answers that are the same for both roles.",
+    "files": [
+      "scripts/w39_week42_talk_coverage_registration.json",
+      "scripts/w39_week42_talk_coverage.py",
+      "docs/exchange/r48/R42-Q81.md",
+      "docs/exchange/r48/R42-TP160-talk.md",
+      "scripts/w39_week42_talk_sensitivity_registration.json"
+    ]
+  }
+}

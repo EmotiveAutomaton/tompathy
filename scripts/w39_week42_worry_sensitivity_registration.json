@@ -1,0 +1,14 @@
+{
+  "unit": "TP178-waves-sensitivity",
+  "parent": "TP178-waves",
+  "parentPin": "1d633aa8b00a89f745642d429d4387d91ac71d296b75bef97db3e6100a9cff68",
+  "registeredPacificDate": "2026-12-13",
+  "design": "Exploratory. Registered after the pooled difference was observed and before the comparisons below.",
+  "question": "Is the decrease in corrected lead specific to one transition? How much of the large conditional decrease depends on treating across-wave worry repeatability as the reliability of the current score?",
+  "why": "Pooling can hide transitions with opposite signs. Real changes in worry can lower across-wave repeatability even when writers report their current state accurately.",
+  "population": "The same 1,152 writers with all three Real World Worry Waves, using the same two adjacent transitions, frozen readings, length, signed pleasantness and five writer folds as TP178-waves.",
+  "comparison": "Report the primary comparison separately on waves 1 to 2 and 2 to 3. For pooled transitions retain the conditional comparison with the current self-report in the later baseline, changing only its assumed reliability to 1. Use 2,000 paired whole-writer draws and seed 0. Include the two existing pooled results by reference.",
+  "interpretation": "Report later minus current corrected lead and its pointwise interval for each arm. Opposite transition signs limit the pooled interpretation. A smaller conditional difference in magnitude at reliability 1 indicates dependence on the repeatability assumption. These are descriptive checks without a new margin, claim or display change.",
+  "resources": "Next available Spark CPU block. Expected 15–45 seconds from the original 15-second two-arm fit. No change in allowance, reader pass or transfer.",
+  "reopen": "Only if the transitions reverse sign, consider a paired contrast between transitions before attributing the pooled change to either interval. Resolving the current score's reliability requires independent repeated measures."
+}

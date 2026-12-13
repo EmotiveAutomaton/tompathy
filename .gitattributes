@@ -10,6 +10,7 @@ src/content/essays-source.txt whitespace=-blank-at-eol,-blank-at-eof
 docs/sounding-line-engine-features-2026-10-20/** -text
 # Received aggregate evidence and ledger snapshots retain their delivery hashes.
 docs/exchange/** -text whitespace=cr-at-eol
+scripts/w39_week42_*_registration.json -text
 docs/ghost-v*/** -text whitespace=cr-at-eol
 docs/claims/*.json -text whitespace=cr-at-eol
 # Preserve the received package README's terminal blank line as part of its bytes.

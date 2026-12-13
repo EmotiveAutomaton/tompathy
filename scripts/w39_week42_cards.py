@@ -274,6 +274,10 @@ def calibration(week, check):
 
 
 def work(week, name, check):
+    if name == "TP160-talk-coverage":
+        from w39_week42_talk_coverage import measure
+
+        return measure(week, check)
     if name in ("TP164-TP94a", "TP164-TP94b", "TP164-TP104a"):
         from w39_week42_worry_bands import measure
 
@@ -326,11 +330,13 @@ def work(week, name, check):
         from w39_week42_event_repeat import measure
 
         return measure(week, check)
-    if name in ("TP168-TP160-events", "TP168-TP160-talk-early", "TP168-TP160-negotiation", "TP168-TP160-forum", "TP168-TP160-coso"):
+    if name in ("TP168-TP160-events", "TP168-TP160-talk-early", "TP168-TP160-talk",
+                "TP168-TP160-negotiation", "TP168-TP160-forum", "TP168-TP160-coso"):
         from w39_week42_event_forecast_halves import measure
 
         return measure(week, name, check)
-    if name.startswith(("TP172-negotiation-", "TP172-forum-", "TP172-coso-", "TP172-stories-")) and name.endswith(("-two-valences", "-eight-fields")):
+    if name.startswith(("TP172-negotiation-", "TP172-forum-", "TP172-coso-", "TP172-stories-",
+                        "TP172-talk-")) and name.endswith(("-two-valences", "-eight-fields")):
         from w39_week42_negotiation_grid import measure
 
         return measure(week, name, check)
@@ -389,6 +395,10 @@ def work(week, name, check):
         "TP160-forum",
         "TP160-talk-early",
         "TP160-talk",
+        "TP160-talk-missing",
+        "TP171-stories",
+        "TP171-negotiation",
+        "TP171-forum",
     ):
         from w39_week42_lead import measure
 

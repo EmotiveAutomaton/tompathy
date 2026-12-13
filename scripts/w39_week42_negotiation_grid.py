@@ -12,10 +12,17 @@ from w39_week41_topics import writer_means
 from w39_week42_cards import qualified
 from w39_week42_forecasts import source_data
 from w39_week42_lead import answer_panel, sample_writers
-from w39_week42_rosters import all_turns
+from w39_week42_rosters import all_turns, talk
 
-PARENT_PINS = {'forum': 'cb966dd7836ad0147e59e2ef1363653f06bc697520162e31f6550ae4a47aaf69', 'stories': '7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f', 'coso': '9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344', 'negotiation': '14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360'}
-JOBS = {"negotiation": ("G51", 11919), "forum": ("G52", 26282), "stories": ("G49", 2779), "coso": ("G50", 8832)}
+PARENT_PINS = {
+    "forum": "cb966dd7836ad0147e59e2ef1363653f06bc697520162e31f6550ae4a47aaf69",
+    "stories": "7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f",
+    "coso": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
+    "negotiation": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
+    "talk": "24a2b5e9479630fa766e987d5a234127ecc6d3826ec920ff327f56fedb3a2368",
+}
+JOBS = {"negotiation": ("G51", 11919), "forum": ("G52", 26282), "stories": ("G49", 2779),
+        "coso": ("G50", 8832), "talk": ("Q80", 58960)}
 
 
 def field_agreement(first, second, who):
@@ -36,19 +43,28 @@ def run(week, unit, check):
     parent_path = week / "cards" / ("TP160-" + source) / "result.json"
     require_pin(parent_path, PARENT_PINS[source])
     parent = lane.read(parent_path)
-    y, folds, plain, names, panels, main, pins = source_data(week, source, check)
+    messages = talk(week, check) if source == "talk" else None
+    y, folds, plain, names, panels, main, pins = source_data(week, source, check, talk_inputs=messages)
     if main != parent["primary"] or names != parent["scoreNames"] or len(y) != parent["writers"]:
         raise ValueError("The forecast or outcome roster differs from TP160")
-    sample, who, sample_pin = sample_writers(week, source, check)
+    sample, who, sample_pin = sample_writers(week, source, check, talk_inputs=messages)
     first, first_pin = answer_panel(week, job, total)
-    second, second_pin = answer_panel(week, "Q79", 8536)
+    other, n_other = ("G53", 6000) if source == "talk" else ("Q79", 8536)
+    second, second_pin = answer_panel(week, other, n_other)
     entry = parent["calibration"]
-    if (first_pin, second_pin, sample_pin) != tuple(entry["sourcePins"][k] for k in (job, "Q79", "sample")):
+    if (first_pin, second_pin, sample_pin) != tuple(entry["sourcePins"][k] for k in (job, other, "sample")):
         raise ValueError("The two reader bindings or role sample changed")
     a, b = [np.asarray([role[k] for k in sample], float) for role in (first, second)]
     if source == "negotiation":
         records = all_turns(week)
         role = np.array([int(r["writer"]) for r in records])
+    elif source == "talk":
+        rest, rest_pin = answer_panel(week, "Q81", 131408)
+        if rest_pin != parent["pins"]["Q81"] or first.keys() & rest.keys():
+            raise ValueError("The talk complement differs from the full comparison")
+        first.update(rest)
+        records = messages[0] + messages[1]
+        role = np.unique([r["writer"] for r in records], return_inverse=True)[1]
     elif source == "forum":
         from w39_week42_rosters import forum
         records = forum(week, check)
@@ -83,7 +99,8 @@ def run(week, unit, check):
         features.append(writer_means(col[:, None], role, np.isfinite(col))[:, 0])
     rel = [1.] + [agreement[k]["pearson"] for k in fields]
     corrected = all(v["writers"] >= 100 and v["pearson"] is not None and v["pearson"] > 0 for v in agreement.values())
-    pins.update(original=lane.pin(parent_path), sample=sample_pin, Q79=second_pin, operator=lane.pin(Path(op.__file__)))
+    pins.update(original=lane.pin(parent_path), sample=sample_pin, operator=lane.pin(Path(op.__file__)))
+    pins[other] = second_pin
     results = {}
     for label, (forecast, expected) in panels.items():
         prior = parent["panels"][label]

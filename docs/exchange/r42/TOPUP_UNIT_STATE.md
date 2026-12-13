@@ -1,6 +1,6 @@
 # December 12 top-up inventory
 
-Workstation CPU active since 03:48 Pacific December 13 after a one-minute wait at 03:47. Spark CPU active since 16:39 Pacific December 12. Twenty-seven top-up units are filed. A runnable unit has work the named owner can advance. A running unit has a verified worker. [Current checkpoint](block-35/checkpoint-0515-20261213.json) · [Workstation queue](block-35/armed.json) · [Original registered queues](block-33/armed.json)
+December 13, 11:15 Pacific wake. Workstation CPU active since 03:48. Spark CPU active since 12:05 after four idle gaps totaling 3.14 hours. Thirty-eight top-up units have filed results or input dispositions. [Current checkpoint](block-39/checkpoint-1115-20261213.json) · [Workstation queue](block-35/armed.json) · [Spark queue](block-39/armed.json)
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -14,10 +14,10 @@ Workstation CPU active since 03:48 Pacific December 13 after a one-minute wait a
 | TP173-cal-stories | Landed | Diagnostic at the superseded 2,574-case count. The margin was .037875 and the smallest recovered planted add was .075351. The corrected census supplies the registered comparison. [Report](../r48/R42-TP173-cal-stories.md) |
 | TP173-cal-talk-census | Blocked | Terminal input check. The original talk-page length coefficient is −.03492. The registered simulation rejects this sign, so it produced zero simulations and no margin. [Disposition](../r48/R42-TP173-cal-talk-census.md) |
 | TP173-cal-stories-census | Running | The 2,589-writer calibration restarted at 03:48 after an admission exit. The first worker saved no simulation table. The replacement holds both leases. [Checkpoint](block-35/checkpoint-0515-20261213.json) |
-| TP173-cal-forum | Running | Spark’s verified CPU worker picked up the forum calibration after the first story run. |
-| TP173-cal-support | Runnable | Its weights fall in the supplied simulation’s domain. It is in the Spark CPU queue. |
-| TP173-cal-coso, TP173-cal-waves, TP173-cal-waves-events | Blocked | The queued guards will record their dispositions. Each source has a measured negative weight outside the supplied simulation’s domain. |
-| TP173-reread | Blocked | Engine has both corrected bindings and the corrected talk disposition. The corrected story calibration and remaining Spark dispositions must finish before the nine-source reread. |
+| TP173-cal-forum | Landed | 1,854 people. Added-skill margin .046496 and smallest recovered planted gain .121269. [Report](../r48/R42-TP173-cal-forum.md) |
+| TP173-cal-support | Landed | 1,104 people. Added-skill margin .049114 and smallest recovered planted gain .088684. [Report](../r48/R42-TP173-cal-support.md) |
+| TP173-cal-coso, TP173-cal-waves, TP173-cal-waves-events | Blocked | Final input checks. Each measured coefficient falls outside the simulation’s nonnegative domain. Margins are unavailable. [CoSoWELL](../r48/R42-TP173-cal-coso.md) · [Worry narratives](../r48/R42-TP173-cal-waves.md) · [Worry events](../r48/R42-TP173-cal-waves-events.md) |
+| TP173-reread | Blocked | Engine awaits the workstation’s 2,589-writer story calibration. All eight other calibration dispositions and the full talk-page comparison are filed. |
 | TP174-bind | Landed | Each of anger, fear and sadness had 550 events. [Report](../r48/R42-TP174-bind.md) |
 | TP174-cal | Landed | Single-rating margin .092023, paired margin .136205, smallest recovered planted difference .2. [Report](../r48/R42-TP174-cal.md) |
 | TP174-pairs | Landed | Both anger–sadness predictions and the fear–anger prediction met their margins. The fear–sadness interval included zero. [All four outcomes](../r48/R42-TP174-pairs.md) |
@@ -28,25 +28,33 @@ Workstation CPU active since 03:48 Pacific December 13 after a one-minute wait a
 | TP176-bind | Landed | 1,200 writers supplied 1,200 events. Five independent human ratings cover every event. [Report](../r48/R42-TP176-bind.md) |
 | TP176-cal | Landed | Simulation margins were .064313 for ordinary lead, .056436 for corrected lead and .054740 for added skill. Planted added skill of .072268 was recovered. [Report](../r48/R42-TP176-cal.md) |
 | TP176-writer, TP176-readers | Runnable | Both fits are built. The 1,200 writers each gave one response on all 22 appraisals and each event has five independent responses on all 22. Both arms use identical event folds and plain controls. The registered fits await the next workstation block. [Inputs](block-35/checkpoint-0515-20261213.json) |
-| TP177-list | Runnable | The 60 blind questions match on both machines after the approved exchange. They cover all 58 TP160 outcomes and 38 forecast links from 11 TP163 units. The list is prepared for counted filing in the next workstation block. [Checksums](block-35/checkpoint-0515-20261213.json) |
+| TP177-list | Landed | Filed at 11:26:08 Pacific December 13. Both hosts verified the same 60 blind questions and activation manifest. They cover all 58 TP160 outcomes and 38 forecast links from 11 TP163 units. [Report](../r48/R42-TP177-list.md) |
 | TP177-agree | Blocked | Engine needs both G61 and Q89 on that same list. |
-| TP177-sort | Blocked | Engine needs paired labels. The registered arm additionally needs corrected leads first obtained after the list was filed. Older leads are descriptive. |
-| TP178-build | Runnable | Engine owns the shared-writer bootstrap and made-panel implementation. Its first check must give exactly zero for identical leads in every draw. |
-| TP178-cal | Blocked | Engine needs TP178-build and its passing selftest. |
-| TP178-waves | Blocked | Engine needs the calibration's false-positive and recovery rules to pass before loading the real panel. |
+| TP177-sort | Blocked | Engine needs paired labels and qualifying agreement. The full talk comparison started after filing and is eligible for the prospective arm. Prior leads are descriptive. |
+| TP178-build | Landed | Identical targets gave zero in 200 of 200 paired writer draws. [Selftest](../r48/R42-TP178-build.md) |
+| TP178-cal | Landed | Zero positives in each 20-panel null. The smallest recovered planted coefficient was .20. The positive difference threshold is .097484. [All six cells](../r48/R42-TP178-cal.md) |
+| TP178-waves | Landed | The next-wave lead decreased by .05587. The paired 95% interval for later minus current was −.08892 to −.02344. The prediction of an increase loses. [Report](../r48/R42-TP178-waves.md) |
 | TP179-draw | Landed | Spark froze the disjoint second draw of 20,000. T6 delivered its first 300 battles to the workstation with matching checksums. [Report](../r48/R42-TP179-draw.md) |
-| TP179-cal | Runnable | The second draw’s source counts are available. Engine owns the simulation at the new counts. |
+| TP179-cal | Landed | At 20,000 battles the fitted log-odds margins are .413258 for the 5% cell and .187141 for the 10% cell. The larger of the applicable margin and .187 governs the fit. [All 17 cells](../r48/R42-TP179-cal.md) |
 | TP179-fit, TP179-back | Blocked | Engine needs Q90's second-draw marks. The fit also requires TP179-cal. G63 supplies the new gate when available. The turn-back comparison is descriptive. |
-| TP180-bind | Runnable | The first Spark process exited on an unrelated pandas import before inspecting the tags. The import was narrowed to the function that uses it. A fresh Spark attempt is due at the next CPU boundary. |
-| TP180-cotravel | Blocked | Engine needs both tags under their registered names and the writer or wave thirds. |
+| TP180-bind | Landed | The repaired binding checked the 19 outputs on 7,299 saved texts. Acceptance is present and compassion is absent. [Source check](../r48/R42-TP180-bind.md) |
+| TP180-cotravel | Blocked | Closed at binding. The original tag reader lacks the compassion output. |
 | TP181-class | Landed | All 50 rows match their original results. Seventeen already have controls and 33 remain for review, six of them involving blog openings. [Classification](../r48/R42-TP181-class.md) |
 | TP181-E-TP10-features | Runnable | All 1,200 held-out reports match their eight saved forecasts, word counts and pleasantness ratings. The original training set contained other reports from 567 of those writers. The audit is prepared for the next workstation block. [Input checks](block-35/checkpoint-2315.json) |
 | Remaining TP181 audit rows | Blocked | Engine must bind the controls and exact original outcome for each refit. The earliest writing-pause row still needs a word-aligned control. The six blog rows need G60 or Q85. The classification itself gives no new verdict. |
-| G61 | Blocked | Engine needs the filed TP177-list and the workstation GPU's first eligible boundary. The owner has the workstation GPU reserved. |
-| Q89 | Blocked | Engine needs the filed TP177-list and Spark's first job boundary thereafter. Q81 is running. |
+| G61 | Blocked | The blind list is ready. The owner has the workstation GPU reserved. G57 is parked with 23,012 answers. |
+| Q89 | Runnable | Next at the first Spark GPU boundary after the list was filed. Q82 began at 07:02, before filing. Q83 follows the questionnaire. |
 | Q90 | Blocked | Spark runs the second draw's three passes after Q83 and TP179-draw. |
 | G62 | Blocked | Producer delivered the 616 verified events. Reader W needs a workstation GPU boundary after the owner releases Gear 1. |
 | G63 | Blocked | Both endpoints verified T6’s 300 battles and 600 sides. Reader W awaits the workstation GPU boundary after owner release. |
 | G59, carried from December 9 | Runnable | T7 delivered all 20,000 blind battles. G59 keeps its registered first 5,000 analysis roster and place in the workstation queue. |
 
 The release file for G62 contains 616 old/new pairs. All new sentences have text. In 261 pairs the old sentence is empty. All 1,232 positions stay in the return, and an empty side receives eight missing values. The private return to T92-meter consists of event ID, side and the eight appraisal scores, with a schema and checksum.
+
+## Exploratory units outside the original counts
+
+| Parent and follow-up | State | Evidence or next step |
+| --- | --- | --- |
+| Q81 → TP160-talk-coverage | Landed | Three speakers lack ratings. Extreme values for the missing ratings can reverse the descriptive difference in pleasantness. [Report](../r48/R42-TP160-talk-coverage.md) |
+| TP160-talk-coverage → TP160-talk-missing | Running | Spark CPU started at 12:17. Five treatments of missing ratings test the ordinary predictive lead. [Registration](../../../scripts/w39_week42_talk_sensitivity_registration.json) |
+| TP178-waves → TP178-waves-sensitivity | Runnable | Separate the two transitions and vary the assumed reliability of the current score. Prepared for the next Spark CPU block. [Registration](../../../scripts/w39_week42_worry_sensitivity_registration.json) |

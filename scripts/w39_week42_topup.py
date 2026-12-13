@@ -118,10 +118,30 @@ def measure(week, name, dest, check):
         from w39_week42_topup_labels import measure as outcome_list
 
         data = outcome_list(week, check)
+    elif name == "TP178-build":
+        from w39_week42_topup_lag import build
+
+        data = build(week, check)
+    elif name == "TP178-cal":
+        from w39_week42_topup_lag_worlds import measure as lag_calibration
+
+        data = lag_calibration(week, dest, check)
+    elif name == "TP178-waves":
+        from w39_week42_topup_lag import measured_waves
+
+        data = measured_waves(week, dest, check)
+    elif name == "TP178-waves-sensitivity":
+        from w39_week42_topup_lag import sensitivity
+
+        data = sensitivity(week, dest, check)
     elif name == "TP179-draw":
         from w39_week42_topup_battles import second_draw
 
         data = second_draw(week, check)
+    elif name == "TP179-cal":
+        from w39_week42_topup_vote_cal import measure as vote_calibration
+
+        data = vote_calibration(week, dest, check)
     elif name == "TP181-class":
         from w39_week42_topup_audit import classify
 

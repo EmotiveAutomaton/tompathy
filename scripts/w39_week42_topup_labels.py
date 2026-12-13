@@ -168,6 +168,8 @@ def seal(rows, coverage):
 def measure(week, check):
     """File the compiled instrument through the regular CPU runner without loading a reader."""
     folder = week / ROOT
+    if os.name != "nt" and not (folder / "coverage.json").exists():
+        return verify_reader_copy(folder, check)
     manifest = json.loads((folder / "prepared.json").read_bytes())
     if (
         manifest["unit"] != "TP177-list"
@@ -198,6 +200,41 @@ def measure(week, check):
     }
 
 
+def verify_reader_copy(folder, check):
+    """Verify the Spark copy against the instrument sealed on both hosts at the 05:15 checkpoint."""
+    manifest = bound(folder / "prepared.json", "5f97b60f5d40b7ec01f227123e51f3c944742b3cbfc7b767c54ec4fc1e1de52e")
+    rows = []
+    for host, count, pin in (
+        ("workstation", 33, "04e8b5991bef6d8c4a9c1b8dc69642f9b4a208ce7f169f960a7a3941c6511bfe"),
+        ("spark", 27, "370787eef3357bd08b67e924f017381bd8b345fe5af28045a739ef0ad58a1d96"),
+    ):
+        check()
+        raw = (folder / f"{host}-questions.jsonl").read_bytes()
+        if digest(raw) != pin or len(raw.splitlines()) != count:
+            raise ValueError(f"Changed {host} questionnaire fragment")
+        rows.extend(json.loads(line) for line in raw.splitlines())
+    rows.sort(key=lambda r: r["id"])
+    ids = [row["id"] for row in rows]
+    payload = encode_rows(rows)
+    if (
+        manifest["unit"] != "TP177-list" or manifest["state"] != "prepared"
+        or manifest["sourcePins"] != LOCAL_FILES | SPARK_FILES
+        or manifest["coveragePin"] != COVERAGE_PIN
+        or manifest["rows"] != len(set(ids)) or len(set(ids)) != len(rows)
+        or any(set(row) != {"id", "wording"} or not row["wording"].strip() for row in rows)
+        or digest("\n".join(ids).encode()) != manifest["orderPin"]
+        or digest(payload) != manifest["payloadPin"] or payload != (folder / "blind.jsonl").read_bytes()
+    ):
+        raise ValueError("The combined reader instrument differs from the registered list")
+    return {
+        **{key: manifest[key] for key in (
+            "rows", "payloadPin", "orderPin", "tp160Outcomes", "additionalTP163Outcomes", "sourcePins", "coveragePin",
+        )},
+        "verification": "Original blind fragments and combined reader input verified on Spark. "
+        "The source-to-outcome crosswalk is verified on the workstation before either reader is enabled.",
+    }
+
+
 def publish_reader_manifest(folder, source_receipt, private_receipt):
     """Enable a reader only after an aggregate-bound receipt for the list has landed."""
     envelope = json.loads(Path(source_receipt).read_bytes())
@@ -224,6 +261,13 @@ def publish_reader_manifest(folder, source_receipt, private_receipt):
             raise ValueError("The landed list and prepared reader input differ")
     if digest((folder / "blind.jsonl").read_bytes()) != prepared["payloadPin"]:
         raise ValueError("Changed blind reader payload")
+    if "verification" in aggregate:
+        # The receiving workstation has the private outcome crosswalk used at registration.
+        coverage = bound(folder / "coverage.json", aggregate["coveragePin"])
+        raw = (folder / "blind.jsonl").read_bytes()
+        canonical, info = seal([json.loads(line) for line in raw.splitlines()], coverage)
+        if canonical != raw or any(aggregate[k] != value for k, value in info.items()):
+            raise ValueError("Spark roster differs from the source-to-outcome crosswalk")
     record = {
         **prepared,
         "state": "filed",

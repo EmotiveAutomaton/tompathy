@@ -1,0 +1,14 @@
+{
+  "unit": "TP160-talk-coverage",
+  "parent": "Q81",
+  "study": "TP160-talk",
+  "registeredPacificDate": "2026-12-13",
+  "design": "Exploratory response-coverage sensitivity. Registered after seeing the overall Q81 response count and before examining missingness by administrator role.",
+  "question": "Could loss of reader B answers differ between administrator roles enough to change the sign of the descriptive difference in mean signed pleasantness?",
+  "population": "All 190368 registered public talk-page messages from the same 2948 eligible speakers. Use Q80 plus Q81 in their pinned order. Retain every speaker.",
+  "comparison": "Report scheduled and usable messages, fully unscored speakers, and message-weighted and equal-speaker missing fractions for each role. Estimate the administrator-minus-other difference in equal-speaker missing fraction. Resample whole speakers within each role 2000 times with seed 42181 and report the 2.5th and 97.5th percentiles.",
+  "sensitivity": "For each fully or partly observed speaker, bound the full-message mean signed pleasantness by assigning the scale endpoints -4 and 4 to missing messages. Average the two bounds separately within each role with equal speaker weight. Subtract opposing endpoints across roles to bound the descriptive difference. Retain the available-case estimate and its speaker denominators separately.",
+  "interpretation": "If the bounds span zero, an admissible pattern of the unobserved answers can remove the direction of the descriptive role contrast. Otherwise its direction survives every allowed value for missing replies. This does not bound predictive skill or change the parent verdict.",
+  "resources": "One registered Spark CPU slot. Expected under 10 minutes for one scan of the existing public archive and 2000 in-memory speaker resamples. No model calls, new source, GPU time or increase in the block resource allowance.",
+  "reopen": "Revisit the model comparison only if the descriptive contrast is direction-sensitive or a whole-speaker exclusion matters for the fitted sample, and a prespecified forecast sensitivity can distinguish the explanations."
+}

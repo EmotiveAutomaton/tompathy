@@ -1,0 +1,68 @@
+{
+  "unit": "TP180-bind",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "63bd70f56f473ea67601c3de41c28225cb223739e25a2143c1e7b44b4a1251c1",
+  "sourceReceiptPin": "2506bd28f4584680a0811fcf773d88f8da834388dcb7ab59ce57da7872879ab0",
+  "aggregate": {
+    "absent": [
+      "compassion"
+    ],
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "disposition": "closed at binding",
+    "limit": "The held tag head has no Compassion output. The registered pair cannot be measured.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "readerPin": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+    "rows": 7299,
+    "source": "real-world-worry-waves",
+    "tagNames": [
+      "contact",
+      "order",
+      "status",
+      "family",
+      "approval",
+      "curiosity",
+      "tranquility",
+      "competition",
+      "savings",
+      "indep",
+      "food",
+      "health",
+      "power",
+      "romance",
+      "honor",
+      "serenity",
+      "idealism",
+      "rest",
+      "belonging"
+    ],
+    "unit": "TP180-bind"
+  },
+  "sheet": {
+    "question": "Can the held Worry Waves tag panel measure compassion alongside acceptance?",
+    "prediction": "Require both named outputs from the original tag head before fitting their association in the registered thirds.",
+    "source": "Original Worry Waves Q37 tag panel. The export name for the belonging tag is acceptance.",
+    "size": "7,299 texts in the bound reader panel and 19 output names.",
+    "columns": [
+      "Original outputs",
+      "Acceptance (internal belonging)",
+      "Compassion",
+      "Eligible tag pairs"
+    ],
+    "rows": [
+      [
+        19,
+        "present",
+        "absent",
+        0
+      ]
+    ],
+    "verdict": "closed at binding",
+    "headline": "The original head has an acceptance output. It has no compassion output, so the co-travel study closes at the source check.",
+    "limit": "No relationship between compassion and acceptance was measured. A study using a different tag head would require separate registration.",
+    "prior": "An earlier process exited during an unused dependency import. The repaired dependency scope allowed this check on the original reader receipt.",
+    "files": [
+      "scripts/w39_week42_topup_bindings.py"
+    ]
+  }
+}

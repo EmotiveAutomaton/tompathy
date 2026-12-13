@@ -163,6 +163,61 @@ def test_slices_require_an_unbroken_source_order(tmp_path):
         answer_panel(tmp_path, job, 2)
 
 
+def test_second_reader_requires_whole_matching_source_across_checkpoints(tmp_path, monkeypatch):
+    import w39_week42_second as second
+
+    monkeypatch.setitem(second.JOBS, "coso", ("G50", 3))
+    monkeypatch.setitem(second.Q82_START, "coso", 1)
+    keys = [hashlib.sha256(bytes([i])).hexdigest() for i in range(5)]
+
+    def save(start, stop):
+        folder = tmp_path / "week42/inputs/appraisals/Q82" / f"{start}-{stop}"
+        folder.mkdir(parents=True)
+        for i in range(start, stop):
+            lane.append(folder / "codes.jsonl", {
+                "id": keys[i], **dict.fromkeys(FEATURES, None if i == 2 else i + 1),
+            })
+        dest = folder / "manifest.json"
+        lane.write(dest, {
+            "job": "Q82", "start": start, "stop": stop, "fields": list(FEATURES),
+            "orderPin": hash_ids(keys[start:stop]), "sourceOrderPin": second.Q82_ORDER,
+            "protocolPin": second.Q82_PROTOCOL, "codesPin": lane.pin(folder / "codes.jsonl"),
+        })
+        return dest
+
+    save(0, 3)
+    with pytest.raises(ValueError, match="not completed"):
+        second.second_answers(tmp_path, "coso", keys[1:4])
+    last = save(3, 5)
+    values, pins = second.second_answers(tmp_path, "coso", keys[1:4])
+    assert list(pins) == ["0-3", "3-5"]
+    np.testing.assert_array_equal(values[:, 0], [2, np.nan, 4])
+    with pytest.raises(ValueError, match="different texts or orders"):
+        second.second_answers(tmp_path, "coso", keys[3:0:-1])
+    lane.write(last, {**lane.read(last), "protocolPin": "different"})
+    with pytest.raises(ValueError, match="mixed"):
+        second.second_answers(tmp_path, "coso", keys[1:4])
+
+
+def test_paired_controls_use_common_ratings_and_full_pass_reliability():
+    from w39_week42_second import paired_controls
+
+    groups = np.arange(130)
+    first = np.full((len(groups), 8), 3.)
+    first[:, FEATURES.index("pleasantness")] = 1 + groups % 5
+    second = first.copy()
+    first[0] = np.nan
+    second[::7, FEATURES.index("unpleasantness")] = 1
+    scores, stats, precision = paired_controls(first, second, groups)
+    assert stats["writers"] == 129
+    assert np.isnan(scores["mean"][0]) and np.isfinite(scores["B"][0])
+    for key, estimates in precision.items():
+        assert 0 < estimates["B"] == stats[key] < 1
+        assert estimates["mean"] == pytest.approx(2 * stats[key] / (1 + stats[key]))
+    _, _, constant = paired_controls(first, np.full_like(second, 3), groups)
+    assert all(v == {"B": None, "mean": None} for v in constant.values())
+
+
 def test_third_false_kept_blocks_calibration_but_second_does_not():
     from w39_week42_lead import claim_word
 
@@ -604,3 +659,37 @@ def test_joint_rotation_preserves_the_tag_residual_and_its_band_endpoints():
                                heads(original, "TP102", "rot", 3), atol=1e-12)
     assert band_row(.25, -.15, .25)["position"] == "inside"
     assert band_row(.26, -.15, .25)["position"] == "above"
+
+
+def test_talk_coverage_weights_speakers_and_bounds_every_missing_answer():
+    from w39_week42_talk_coverage import compare
+
+    # Two possible extremes are attained by reversing the missing answers across roles.
+    groups = {"other": [(8, 8, 0), (2, 0, 0)], "administrator": [(2, 1, 2), (3, 3, 6)]}
+    result = compare(groups, lambda: None)
+    other = result["groups"]["other"]
+    assert other["fullyUnscoredSpeakers"] == 1
+    assert other["equalSpeakerMissing"] == .5 and other["messageMissing"] == .2
+    assert result["missingDifference"] == -.25
+    assert result["availableMeanDifference"] == 2
+    assert result["fullDifferenceBounds"] == [-1.5, 4.5]
+    assert result["zeroInBounds"] and result["bootstrapDraws"] == 2000
+    complete = compare({"other": [(2, 2, -4)], "administrator": [(4, 4, 8)]}, lambda: None)
+    assert complete["missingInterval"] == [0, 0]
+    assert complete["fullDifferenceBounds"] == [4, 4] and not complete["zeroInBounds"]
+
+
+def test_talk_missing_scenarios_keep_complete_and_partial_scores_separate():
+    from w39_week42_talk_sensitivity import scenarios
+
+    controls = np.array([[1, 2], [3, np.nan], [5, -2]])
+    sizes, usable = np.array([2, 3, 4]), np.array([2, 0, 3])
+    runs = {name: (keep, x) for name, keep, x in scenarios(controls, sizes, usable)}
+    np.testing.assert_array_equal(runs["scored-speakers"][0], [True, False, True])
+    np.testing.assert_array_equal(runs["coverage-feature"][1][:, 2], [0, 1, .25])
+    for name, expected in (("low", [2, -4, -2.5]), ("neutral", [2, 0, -1.5]), ("high", [2, 4, -.5])):
+        assert runs[name][0].all()
+        np.testing.assert_array_equal(runs[name][1][:, 0], controls[:, 0])
+        np.testing.assert_array_equal(runs[name][1][:, 1], expected)
+    with pytest.raises(ValueError, match="coverage"):
+        list(scenarios(controls, sizes, sizes))

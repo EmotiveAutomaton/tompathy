@@ -19,6 +19,7 @@ PARENTS = {
     "TP168-TP160-negotiation": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
     "TP168-TP160-events": "6bf72281532e98a395866704be4cf8b38978cba4644ffac1b0927069e60a1ab7",
     "TP168-TP160-talk-early": "1bae09948497d54c4ae0ba95bc8b3d27f8f4460741f430521074f9569ea0144e",
+    "TP168-TP160-talk": "24a2b5e9479630fa766e987d5a234127ecc6d3826ec920ff327f56fedb3a2368",
 }
 
 
@@ -78,7 +79,11 @@ def run(week, unit, check):
         y, folds, plain, names, panels, main, pins = source_data(week, source, check, talk_inputs=inputs)
         halves, who = talk_halves(*inputs, len(y))
         source_binding = {"talkRoster": pins["roster"]}
-        method = "The parent procedure reconstructs the held-out 32-topic plus need-tag administrator forecasts and checks the original correlation. Pleasantness covers 20 selected messages per speaker. The full-message comparison supersedes this provisional result."
+        method = "The parent procedure reconstructs the held-out 32-topic plus need-tag administrator forecasts and checks the original correlation."
+        if source == "talk-early":
+            method += " Pleasantness covers 20 selected messages per speaker. The full-message comparison supersedes this provisional result."
+        else:
+            method += " Pleasantness covers all usable responses on the full Q80 and Q81 roster."
     family = source.removesuffix("-early")
     calibration = week / "cards" / parent["calibrationUnit"] / "result.json"
     pins.update(

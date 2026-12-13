@@ -1,0 +1,137 @@
+{
+  "unit": "TP178-cal",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ae29a20365089d7aec6b65813469afcf2e2fd84ea29b512a9922c33ca5a5cdd1",
+  "sourceReceiptPin": "9c5fb0870a2012bd8074683f32859206dafb211fe175fa1983a2911249669e96",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "cells": {
+      "cleaner": {
+        "belowZero": 2,
+        "medianDifference": -5.618335323158419e-05,
+        "positive": 0,
+        "worlds": 20
+      },
+      "current-score": {
+        "belowZero": 12,
+        "medianDifference": -0.1921645261890304,
+        "positive": 0,
+        "worlds": 20
+      },
+      "forward-0.1": {
+        "belowZero": 0,
+        "medianDifference": 0.06580319161922868,
+        "positive": 0,
+        "worlds": 20
+      },
+      "forward-0.2": {
+        "belowZero": 0,
+        "medianDifference": 0.12534642183659744,
+        "positive": 20,
+        "worlds": 20
+      },
+      "forward-0.3": {
+        "belowZero": 0,
+        "medianDifference": 0.1981695597322184,
+        "positive": 20,
+        "worlds": 20
+      },
+      "stable": {
+        "belowZero": 0,
+        "medianDifference": 0.0013954765505606315,
+        "positive": 0,
+        "worlds": 20
+      }
+    },
+    "drawsPerWorld": 2000,
+    "gate": {
+      "maxNullPositive": 0,
+      "nullsPass": true,
+      "passed": true,
+      "smallestDetected": 0.2
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "6302eaebc759517cf7216aba36eb2571969f0be2c19f88e6effba5207ac1c099",
+    "shape": {
+      "agreement": 0.900091377144317,
+      "levelReceipt": "983d1276cb3704822d499b57c5b6384c1a098ed427557c00b079342ce45bc3bb",
+      "longTexts": 3456,
+      "margin": 0.097484,
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "repeatReceipt": "9c7e88e8d790c51b4d708f5f2ab17af32e750b377f1b7dfa0874ff687a5ff48d",
+      "scoreRepeat": 0.2574616725121931,
+      "shortTexts": 3237,
+      "usableMeterTexts": 6692,
+      "waves": 3,
+      "writers": 1152
+    },
+    "unit": "TP178-cal"
+  },
+  "sheet": {
+    "question": "Can the paired comparison distinguish a future signal from denoising or stable differences between writers?",
+    "prediction": "Count a positive result when the lower paired interval exceeds zero and the point estimate reaches .097484. Require fewer than two positives in each null cell and at least sixteen at one planted size.",
+    "source": "Simulated panels matched to the counts, agreement and worry repeatability in Real World Worry Waves.",
+    "size": "Six conditions of 20 panels. Each represents 1,152 writers, three waves and 2,304 adjacent transitions. Two thousand paired writer draws per panel.",
+    "columns": [
+      "Condition",
+      "Panels",
+      "Positive at margin",
+      "Interval below zero",
+      "Median change in corrected lead"
+    ],
+    "rows": [
+      [
+        "cleaner",
+        20,
+        0,
+        2,
+        -5.618335323158419e-05
+      ],
+      [
+        "stable",
+        20,
+        0,
+        0,
+        0.0013954765505606315
+      ],
+      [
+        "forward-0.1",
+        20,
+        0,
+        0,
+        0.06580319161922868
+      ],
+      [
+        "forward-0.2",
+        20,
+        20,
+        0,
+        0.12534642183659744
+      ],
+      [
+        "forward-0.3",
+        20,
+        20,
+        0,
+        0.1981695597322184
+      ],
+      [
+        "current-score",
+        20,
+        0,
+        12,
+        -0.1921645261890304
+      ]
+    ],
+    "verdict": "calibration passed",
+    "headline": "The two nulls each gave 0/20 positives. Recovery was 0/20 at .10, 20/20 at .20 and 20/20 at .30. The smallest detected planted coefficient was .20. The real comparison qualified to run.",
+    "limit": "The .20 coefficient multiplies the next-wave innovation in the generator. The .097484 threshold is in corrected rank correlation. The conditional cell assumes the repeated-score correlation measures reliability.",
+    "prior": "TP178-build fixed the conditions. The .097484 candidate came from the original Worry Waves level comparison. The panel seeds use 178, condition and replicate. The paired draw seed is 178000 plus the zero-based panel index.",
+    "files": [
+      "scripts/w39_week42_topup_lag_worlds.py",
+      "scripts/w39_week42_topup_lag.py",
+      "docs/exchange/r48/R42-TP178-build.md"
+    ]
+  }
+}

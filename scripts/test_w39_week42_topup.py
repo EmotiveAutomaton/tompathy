@@ -539,3 +539,104 @@ def test_writer_and_observers_use_same_features_and_keep_completed_ratings(tmp_p
     assert calls == [("first", 0.), ("second", 0.), ("first", 1.), ("second", 1.)]
     assert both["kept"] == {"writer": 0, "readers": 2} and both["readersKeptWriterGone"] == ["first", "second"]
     assert both["margins"] == {"lead": .1, "corrected": .15, "adds": .2}
+
+
+def test_vote_calibration_uses_first_recovered_plant_at_each_prevalence():
+    from w39_week42_topup_vote_cal import margins
+
+    rows = []
+    for rate, cutoff in ((.05, 1.5), (.1, 1.2)):
+        for odds, beta in ((1., 0.), (1.1, .08), (1.2, .19), (1.5, .4), (2., .7)):
+            met = .8 if odds >= cutoff else .75
+            rows.append({"world": "PRAISE", "prev": rate, "covs": 1, "N_REP": 20,
+                         "odds_planted": odds, "met": 1. if odds == 1. else met, "med_beta": beta})
+    result = margins(list(reversed(rows)))
+    assert result["0.05"]["logOddsMargin"] == .4 and result["0.10"]["logOddsMargin"] == .19
+    assert all(cell["met"] == 16 for cell in result.values())
+    with pytest.raises(ValueError, match="grid"):
+        margins(rows[1:])
+    for row in rows:
+        row["met"] = 0
+    assert margins(rows) == {"0.05": None, "0.10": None}
+
+def test_paired_lag_draws_match_supplied_operator_and_zero_identity(tmp_path):
+    import zipfile
+
+    from w39_week42_topup_lag import corrected, operator, paired, writer_draws
+
+    bundle = Path(__file__).resolve().parents[1] / "docs/exchange/PREFLIGHT_2026-12-12.zip"
+    path = tmp_path / "bundle43/ops/op_lead.py"
+    path.parent.mkdir(parents=True)
+    with zipfile.ZipFile(bundle) as archive:
+        name, = [n for n in archive.namelist() if n.endswith("ops/op_lead.py")]
+        path.write_bytes(archive.read(name))
+    op = operator(tmp_path)
+    rng = np.random.default_rng(178)
+    people = np.repeat(np.arange(60), 2)
+    folds = people % 5
+    score = rng.normal(size=len(people))
+    reading = score + rng.normal(size=len(people))
+    plain = rng.normal(size=(len(people), 2))
+    draws = writer_draws(people, 10, 40)
+    assert np.array_equal(draws[:, 1::2], draws[:, ::2] + 1)
+    point, values = corrected(op, score, reading, plain, [1., .9], people, folds, draws)
+    ref = op.run(score, reading, plain, group=people, folds=folds, rel_b=[1., .9], seed=10, B=40, n_shuffle=0)
+    original = ref["mean"]["lead_corrected"]
+    assert np.allclose([point, *np.quantile(values, [.025, .975])], [original["est"], original["lo"], original["hi"]])
+    same = paired(op, score, score, reading, plain, people, folds, .9, seed=10, n_draws=40)
+    assert same["zeroDraws"] == 40 and same["lo"] == same["hi"] == 0
+
+
+def test_lag_gate_counts_positive_recovery_and_both_nulls():
+    from w39_week42_topup_lag_worlds import conditions, gate
+
+    cells = {name: {"worlds": 20, "positive": 0} for name in conditions()}
+    cells["forward-0.2"]["positive"] = 16
+    assert gate(cells)["passed"] and gate(cells)["smallestDetected"] == .2
+    cells["stable"]["positive"] = 2
+    assert not gate(cells)["passed"]
+    cells["stable"]["positive"] = 1
+    cells["forward-0.2"]["positive"] = 15
+    assert not gate(cells)["passed"]
+
+
+def test_failed_lag_calibration_closes_before_loading_any_worry_panel(tmp_path):
+    import word_table_lane as lane
+    from w39_week42_topup_lag import measured_waves
+    from w39_week42_topup_lag_worlds import conditions, gate
+
+    cells = {name: {"worlds": 20, "positive": 0} for name in conditions()}
+    receipt = tmp_path / "cards/TP178-cal/result.json"
+    receipt.parent.mkdir(parents=True)
+    lane.write(receipt, {"cells": cells, "gate": gate(cells)})
+    with pytest.raises(ValueError, match="passing TP178 calibration"):
+        measured_waves(tmp_path, tmp_path, lambda: None)
+
+
+def test_transition_arms_keep_original_people_folds_and_scoring_order(tmp_path, monkeypatch):
+    import w39_week42_topup_lag as lag
+
+    current = np.arange(20)
+    people = np.repeat(np.arange(10), 2)
+    panel = (current, current + 1, current[:, None], current[:, None], people, people % 5)
+    observed = []
+
+    def compare(op, now, later, reading, plain, groups, folds, agreement, **kw):
+        np.testing.assert_array_equal(later, now + 1)
+        np.testing.assert_array_equal(groups, people[now])
+        np.testing.assert_array_equal(folds, groups % 5)
+        if kw["later_plain"] is not None:
+            np.testing.assert_array_equal(kw["later_plain"][:, -1], now)
+        observed.append((list(now), kw["repeat"]))
+        return {"difference": 0.1}
+
+    monkeypatch.setattr(lag, "paired", compare)
+    tests = {"from-1": (slice(0, None, 2), None), "from-2": (slice(1, None, 2), None),
+             "pooled": (slice(None), 1.0)}
+    def run(pin):
+        return lag.measure_arms(None, panel, 0.9, tests, {"parent": pin}, tmp_path, lambda: None)
+
+    assert run("first") == run("first")
+    assert observed == [(list(current[::2]), None), (list(current[1::2]), None), (list(current), 1.0)]
+    with pytest.raises(ValueError, match="another source"):
+        run("second")

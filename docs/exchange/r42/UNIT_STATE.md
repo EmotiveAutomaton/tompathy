@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-December 13, 05:15 Pacific checkpoint. Workstation CPU active since 03:48 after a one-minute wait at 03:47. Spark CPU active since 16:39 on December 12. The top-up has 27 filed units. The workstation is calibrating the corrected story cohort. Its GPU remains reserved in Gear 1. Spark is calibrating the forum and running Q81. [Every top-up unit and reader](TOPUP_UNIT_STATE.md) · [Verified checkpoint](block-35/checkpoint-0515-20261213.json) · [Earlier source bindings](block-33/checkpoint-1715.json) · [Six parent-packet sensitivity comparisons](block-33/startup.json)
+December 13, 11:15 Pacific wake. Workstation CPU active since 03:48. Spark CPU active since 12:05 after four idle gaps totaling 3.14 hours. The top-up has 38 filed results or input dispositions. The workstation is calibrating the corrected story cohort in Gear 1. Spark is comparing two readers’ results in Gear 2. [Top-up inventory](TOPUP_UNIT_STATE.md) · [Verified checkpoint](block-39/checkpoint-1115-20261213.json) · [Earlier source bindings](block-33/checkpoint-1715.json)
 
 ## Reader and encoder jobs
 
@@ -16,15 +16,15 @@ December 13, 05:15 Pacific checkpoint. Workstation CPU active since 03:48 after 
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
 | G57 | Blocked | Owner reserved the workstation GPU in Gear 1. All 23,012 saved story sentences are valid. Resume from that row on release. |
-| G58 | Runnable | Follows G57. The full T3 roster of 190,368 talk-page messages is verified. The local corpus and its original message-order binding are held. |
+| G58 | Runnable | The full T3 roster of 190,368 messages matches the local corpus. G57 and the three boundary jobs G61–G63 precede it after the owner releases the GPU. |
 | G59 | Runnable | T7 delivered and verified the 20,000 blind battles. Reader W retains its registered first 5,000 arm and lane order. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
-| Q81 | Running | At 05:13 Pacific on December 13, Spark reader B held the GPU and had saved 125,881 of 131,408 supplemental talk messages, with 124,544 valid answers. Its observed rate gives an estimated 07:03 Sunday finish. |
-| Q82 | Runnable | Four registered second-reader sources, 49,812 texts. Queued behind Q81. Q89 takes the first eligible boundary after TP177-list is filed. |
-| Q83 | Runnable | All 37,486 unique, ordered inputs are bound across the four registered groups, including the 3,000 selected recalled-story sentences. Ready for the Spark GPU after Q81 and Q82. |
+| Q81 | Landed | Finished at 07:02 Pacific December 13. Of 131,408 messages, 130,016 had usable ratings. The verified full T1 panel includes 188,192 usable answers across Q80 and Q81. [Report](../r48/R42-Q81.md) |
+| Q82 | Running | Started at 07:02. Reader B had saved 11,921 of 49,812 answers at 11:19, including 11,839 valid. The verified T1 prefix contains all 2,779 recalled stories and 8,832 CoSoWELL texts. At that pace the GPU reaches its next boundary near 01:00 on Monday. |
+| Q83 | Runnable | Follows Q89. All 37,486 inputs are bound across the four groups, including 3,000 selected recalled-story sentences. Q90 follows Q83. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
 | Q85 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
@@ -44,8 +44,8 @@ December 13, 05:15 Pacific checkpoint. Workstation CPU active since 03:48 after 
 | TP160-cal-forum | Landed | At 1,854 authors the ordinary/corrected margins were .074992/.103168. Paired 2,953/3,041 sampled replies, 300 authors; writer r=.73134. One false keep in 20 nothing worlds, zero in the other three null conditions. [Sheet](../r48/R42-TP160-cal-forum.md) |
 | TP160-forum | Landed | Gone by trails. Corrected lead −.34886 [−.39999, −.29622]; joint increment .00122 [−.00317, .00578]. Each primary shuffle count was 0/200. Counts toward the five-source comparison. [Sheet](../r48/R42-TP160-forum.md) |
 | TP160-cal-talk | Landed | 5,897 paired messages from 299 speakers. Ordinary/corrected margins .02837/.05990. One false keep in 20 no-signal worlds and zero in each of the other three null conditions. [Calibration](../r48/R42-TP160-cal-talk.md) |
-| TP160-talk | Blocked | Engine has the full-source adapter and calibration. Spark Q81 must finish the 131,408-message complement before the provisional talk word can be replaced. |
-| TP160-talk-early | Landed | Provisional kept on 2,948 speakers. Corrected lead .17688 [.12704, .21416] and joint increment .17487 [.12738, .21093]. The full Q81 result replaces this single source word. [Study](../r48/R42-TP160-talk-early.md) |
+| TP160-talk | Landed | Kept on 2,948 speakers. Corrected lead .17515 [.12537, .21379], margin .059904, 0/200 shuffle passes. Joint increment .17231 [.12483, .20937]. The source counts once. [Full comparison](../r48/R42-TP160-talk.md) |
+| TP160-talk-early | Landed | Superseded by the full comparison. The 20-message estimate was .17688 [.12704, .21416] for corrected lead and .17487 [.12738, .21093] for the joint increment. [Study](../r48/R42-TP160-talk-early.md) |
 | TP160-agree | Landed | Eight separate source rows with paired writer and text counts, correlations, and reader means and SDs. On talk pages, 5,897 messages from 299 paired speakers; writer/text r=.9142/.7720. [Sheet](../r48/R42-TP160-agree.md) |
 | TP160-waves | Landed | Kept on 511 writers with observed event pleasantness. Corrected lead .07271 [.02760, .11598], 0/200 shuffles. Length replay void at 38/200 and nonlinear adds void at 29/200. Outside the primary five. [Sheet](../r48/R42-TP160-waves.md) |
 | TP160-events | Landed | Additional historical comparison kept on 2,379 writers. Corrected lead .01554 (.00132 to .02937), smaller than .05464. The nonlinear interval crossed zero. Outside the primary five. [Sheet](../r48/R42-TP160-events.md) |
@@ -162,6 +162,7 @@ December 13, 05:15 Pacific checkpoint. Workstation CPU active since 03:48 after 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
 | TP168 | Runnable | Network size retained its lead in both CoSoWELL writer halves. Contact retained its lead in one half. Further eligible parent comparisons remain. [Sheet](../r48/R42-TP168-TP163-TP97a.md) |
+| TP168-TP160-talk | Landed | Both halves of 1,474 speakers kept their corrected lead. Estimates were .16761 [.10125, .21105] and .18228 [.10630, .24292]. [Report](../r48/R42-TP168-TP160-talk.md) |
 
 ## TP169
 
@@ -179,11 +180,11 @@ December 13, 05:15 Pacific checkpoint. Workstation CPU active since 03:48 after 
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP171-stories | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q82. |
-| TP171-coso | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q82 and the additional CoSoWELL rows of Q83. |
-| TP171-negotiation | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q82. |
+| TP171-stories | Runnable | All 2,779 whole stories match W’s original order. Block 39 compares Openness and self-reported stress. Separate sentence comparisons require G57 and Q83. |
+| TP171-coso | Blocked | All 8,832 second-reader narratives in the original forecast roster are present. The additional CoSoWELL answers await Spark Q83. |
+| TP171-negotiation | Blocked | The adapter is ready. Spark’s Q82 must reach 23,530 saved positions to cover all 11,919 dialogue turns. |
 | TP171-forum | Blocked | First-reader comparison landed. Spark Q82 must finish its second-reader forum pass. |
-| TP171-talk | Blocked | Early first-reader result and calibration filed. Engine needs full Q81 and the other reader’s G58 for the paired full-source comparison. |
+| TP171-talk | Blocked | The full first-reader comparison is filed. The paired comparison needs the workstation’s G58. |
 | TP171-waves | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q83. |
 | TP171-chat | Blocked | The W panel and first-reader named-loss analysis are filed. Engine needs reader B’s full chat arm from Q83. |
 
@@ -199,8 +200,8 @@ December 13, 05:15 Pacific checkpoint. Workstation CPU active since 03:48 after 
 | TP172-negotiation-eight-fields | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01240 (0.00335 to 0.02159). [Sheet](../r48/R42-TP172-negotiation-eight-fields.md) |
 | TP172-forum-two-valences | Landed | The primary corrected lead was -0.95791 (-1.00000 to -0.91341). Added skill was 0.00139 (-0.00305 to 0.00592). [Sheet](../r48/R42-TP172-forum-two-valences.md) |
 | TP172-forum-eight-fields | Landed | The primary corrected lead was -0.95791 (-1.00000 to -0.91341). Added skill was 0.00116 (-0.00316 to 0.00576). [Sheet](../r48/R42-TP172-forum-eight-fields.md) |
-| TP172-talk-two-valences | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
-| TP172-talk-eight-fields | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
+| TP172-talk-two-valences | Runnable | Bound to the full Q80 and Q81 panel with agreement from the G53 sample. Queued in Spark block 39. |
+| TP172-talk-eight-fields | Runnable | Same full panel and field-specific agreement sample. Queued after the two-valence comparison. |
 | TP172-TP161-ridge-0.3 | Landed | Descriptive need-after-all gain .02835; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ridge-0.3.md) |
 | TP172-TP161-ridge-3 | Landed | Descriptive need-after-all gain .02872; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ridge-3.md) |
 | TP172-TP161-ten-folds | Landed | Descriptive need-after-all gain .02827; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ten-folds.md) |

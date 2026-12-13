@@ -1,0 +1,61 @@
+{
+  "unit": "TP177-list",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "63bd70f56f473ea67601c3de41c28225cb223739e25a2143c1e7b44b4a1251c1",
+  "sourceReceiptPin": "eed1d8ef718f128108769a6d1846990a109cbad34a1277e86ad55fb47c86e7c6",
+  "aggregate": {
+    "additionalTP163Outcomes": 2,
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coveragePin": "740162a0f94429e723ae1d44b615a47ac1d5de9203be84cafcc943f31de82585",
+    "orderPin": "59b87f31146f443a13f428c8a68dd2dcaa898ec3727614fbd2da848de4208e8d",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "payloadPin": "3ee1dc4de1190a896d4bbcbf8f90ad61094378e67c504c5bcca9ec470a7be2fa",
+    "rows": 60,
+    "sourcePins": {
+      "coso-items.review1.json": "0313f9ae210b3aa36f1024275e38c92220fa870b280e735c7825641575ead759",
+      "event-traits.review1.json": "38437cf744392ab469795d0a2fa0ceb1ec86f2663fecb74ebd76f8b10224eef6",
+      "recorded-outcomes.review1.json": "1a84cef95f9af5a831099ffad2e7fd87c22416f3379d424b0235399b380439ed",
+      "source-bindings.partial.json": "fa3494ad2a1d91882c5f2533723b4b3f985ffb8e31d90aaf947de999b7b8c03f",
+      "story-outcomes.review1.json": "47c99529913a91c7798c758a00f060e97075ace4da6f2b8403d968751869269e",
+      "support-items.review1.json": "92fd5dc94677cfb3500eeaee26f0cb3d1bbe7f745a079223057008847804fe30",
+      "wave-impact-both.review1.json": "84fb9a41f94f3da5bb93a04d80b6d35ff20a680c00a9d3688acd575caa7db5cd",
+      "wave-items.review1.json": "3198cd43b202557f1a963c5b747203d361d68d733261879805812713e4b3c54d"
+    },
+    "tp160Outcomes": 58,
+    "unit": "TP177-list",
+    "verification": "Original blind fragments and combined reader input verified on Spark. The source-to-outcome crosswalk is verified on the workstation before either reader is enabled."
+  },
+  "sheet": {
+    "question": "Which source outcomes will the two readers classify?",
+    "prediction": "Before further corrected-lead comparisons, fix one question per distinct source outcome. Link every eligible forecast to its source question.",
+    "source": "Eight source instruments with an independent outcome. The private wording stays on the two study hosts.",
+    "size": "60 distinct questions from 58 TP160 outcomes and two additional TP163 outcomes.",
+    "columns": [
+      "Scored TP160 outcomes",
+      "Additional outcomes",
+      "Distinct blind questions",
+      "TP163 forecast links",
+      "Linked TP163 units",
+      "Model labels received at filing"
+    ],
+    "rows": [
+      [
+        58,
+        2,
+        60,
+        38,
+        11,
+        0
+      ]
+    ],
+    "verdict": "instrument filed",
+    "headline": "Both hosts have the same 60 questions in the same order. The workstation verified all 38 forecast links across 11 units.",
+    "limit": "Earlier corrected leads enter the descriptive comparison. Eligibility for the prospective comparison begins when this roster is filed. Reader agreement and group sizes govern interpretation.",
+    "prior": "The original preparation was recorded at the 05:15 checkpoint. Spark rebuilt the ordered roster from both blind fragments. The workstation independently checked which source outcome each question represents.",
+    "files": [
+      "scripts/w39_week42_topup_labels.py",
+      "docs/exchange/r42/block-35/checkpoint-0515-20261213.json"
+    ]
+  }
+}

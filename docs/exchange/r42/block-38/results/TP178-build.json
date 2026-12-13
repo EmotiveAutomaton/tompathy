@@ -1,0 +1,85 @@
+{
+  "unit": "TP178-build",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ae29a20365089d7aec6b65813469afcf2e2fd84ea29b512a9922c33ca5a5cdd1",
+  "sourceReceiptPin": "6302eaebc759517cf7216aba36eb2571969f0be2c19f88e6effba5207ac1c099",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "conditions": "Two null worlds, three future-change sizes and a current-score-adjusted description.",
+    "conditionsBuilt": [
+      "cleaner",
+      "stable",
+      "forward-0.1",
+      "forward-0.2",
+      "forward-0.3",
+      "current-score"
+    ],
+    "identicalLeadSelftest": {
+      "current": 0.008950460323548959,
+      "difference": 0.0,
+      "draws": 200,
+      "hi": 0.0,
+      "later": 0.008950460323548959,
+      "lo": 0.0,
+      "zeroDraws": 200
+    },
+    "limit": "The single worry reading predicts reported worry. The observed across-wave repeat is a proxy for score noise in the conditional simulation.",
+    "marginChoice": "Use the pre-existing .097484 corrected-lead margin as a candidate threshold for the difference, then validate that threshold separately in the new null and planted worlds.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "shape": {
+      "agreement": 0.900091377144317,
+      "levelReceipt": "983d1276cb3704822d499b57c5b6384c1a098ed427557c00b079342ce45bc3bb",
+      "longTexts": 3456,
+      "margin": 0.097484,
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "repeatReceipt": "9c7e88e8d790c51b4d708f5f2ab17af32e750b377f1b7dfa0874ff687a5ff48d",
+      "scoreRepeat": 0.2574616725121931,
+      "shortTexts": 3237,
+      "usableMeterTexts": 6692,
+      "waves": 3,
+      "writers": 1152
+    },
+    "simulationChoices": "The 1,152 writers contribute two adjacent transitions each. All three worry ratings are present. Each world omits 219 short narratives and one remaining meter answer at random. The stable null raises the stable variance share by .20 each wave. Planted sizes multiply the next wave's innovation. The review cell has zero planted signal and supplies the noisy current score only to the future fit.",
+    "unit": "TP178-build"
+  },
+  "sheet": {
+    "question": "Does the paired test return exactly zero when it compares a corrected lead with itself?",
+    "prediction": "Use the same five folds and whole-writer draws for current and next-wave worry. Construct two null conditions, three sizes of next-wave change and a condition with the noisy current score in the baseline. Check the paired difference on identical targets.",
+    "source": "Simulated ratings. Prior Worry Waves estimates supply the source counts, repeated-score correlation and reader agreement.",
+    "size": "Each simulated panel represents 1,152 writers, three waves, 2,304 adjacent transitions, 6,693 texts and 6,692 usable meter ratings.",
+    "columns": [
+      "Test writers",
+      "Transitions",
+      "Whole-writer draws",
+      "Draws exactly zero",
+      "Current lead",
+      "Other lead",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        75,
+        150,
+        200,
+        200,
+        0.008950460323548959,
+        0.008950460323548959,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "verdict": "constructed check passed",
+    "headline": "All 200 paired differences were exactly zero. All six simulated conditions reproduced the required panel size. TP178-cal tests the candidate .097484 margin before any comparison on real transitions.",
+    "limit": "Identical inputs check the pairing. False positives and recovery of planted signals require the separate 120-panel calibration.",
+    "prior": "TP163-TP94a supplies agreement .900091 and the original corrected-lead margin. TP94bcde supplies worry repeatability .257462. The simulation treats that repeatability as a proxy for rating reliability.",
+    "files": [
+      "scripts/w39_week42_topup_lag.py",
+      "scripts/w39_week42_topup_lag_worlds.py",
+      "docs/exchange/r48/R42-TP163-TP94a.md"
+    ]
+  }
+}

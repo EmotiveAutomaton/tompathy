@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-13T11:15:00-08:00",
+    "nextCheckPacific": "2026-12-13T17:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5058,28 +5058,32 @@
       "block-32": "5741d5dd81f91159e0e8ec6c8b2a88f37126453029691eb60e0011e17badaab7",
       "block-33": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
       "block-34": "f27eae2333925a9cd05cae2e458e31b624d33cc78b0c4ec19b4fd3cbb0bf7109",
-      "block-35": "a5267f2ebede6ada153d9a0926e0906d43dbccad74e798c00822de5c80612a83"
+      "block-35": "a5267f2ebede6ada153d9a0926e0906d43dbccad74e798c00822de5c80612a83",
+      "block-36": "63bd70f56f473ea67601c3de41c28225cb223739e25a2143c1e7b44b4a1251c1",
+      "block-37": "61804a15fe1fbba3cc7c02916a3a696eaa2cba6c543dcfee6d96b2300c8e838f",
+      "block-38": "ae29a20365089d7aec6b65813469afcf2e2fd84ea29b512a9922c33ca5a5cdd1",
+      "block-39": "c89cd8fe301d90e46c08bea0dea21031182b713c7ebd9c8b3a815b3c8a5f55ef"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
       "spark_gpu": {
         "block": 14,
-        "job": "Q81",
+        "job": "Q82",
         "progress": {
-          "at": "2026-12-13T13:13:05.952549+00:00",
+          "at": "2026-12-13T19:19:50.564344+00:00",
           "residentBytes": 21392869292,
-          "rows": 125881,
-          "total": 131408,
-          "valid": 124544
+          "rows": 11921,
+          "total": 49812,
+          "valid": 11839
         },
         "verifiedGPUOwner": true,
         "state": "running at native verification",
-        "started": "2026-12-11T19:17:23.437325+00:00",
-        "rowsPerHour": 3002.28,
-        "estimatedFinishPacific": "2026-12-13T07:03-08:00",
-        "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
-        "verifiedUTC": "2026-12-13T13:13:29.194112+00:00"
+        "started": "2026-12-13T15:02:05.090761+00:00",
+        "rowsPerHour": 2774.93,
+        "estimatedFinishPacific": "2026-12-14T00:59-08:00",
+        "next": "Q89, Q83 and Q90 are prepared. Arm after the Q82 dispatcher exits.",
+        "verifiedUTC": "2026-12-13T19:20:10.816737+00:00"
       },
       "workstation_gpu": {
         "block": 7,
@@ -5095,13 +5099,13 @@
         "started": "2026-12-12T09:23:31.639305+00:00",
         "rowsPerHour": null,
         "estimatedFinishPacific": null,
-        "next": "G57 resumes upon owner release. The G62 and G63 inputs are verified. G61 uses the common 60-question list at the first eligible boundary after filing."
+        "next": "G57 resumes on owner release. G61, G62 and G63 have verified inputs for the next boundary before G58."
       },
       "workstation_cpu": {
         "block": 35,
         "job": "TP173-cal-stories-census",
         "state": "active at native verification",
-        "verifiedUTC": "2026-12-13T13:13:29.194112+00:00",
+        "verifiedUTC": "2026-12-13T19:20:10.816737+00:00",
         "verifiedNativeWorker": true,
         "countedLeaseHeld": true,
         "startedBlock": "2026-12-13T07:32:47.939588+00:00",
@@ -5123,34 +5127,24 @@
         "previousAttemptExitAndReleaseVerified": true
       },
       "spark_cpu": {
-        "block": 33,
-        "job": "TP173-cal-forum",
-        "verifiedUTC": "2026-12-13T13:13:29.194112+00:00",
-        "verifiedNativeWorker": true,
-        "startedBlock": "2026-12-13T00:39:01.679327+00:00",
+        "block": 39,
+        "job": "TP160-talk-missing",
         "state": "active at native verification",
-        "queue": {
-          "TP173-bind-coso": "done",
-          "TP173-bind-forum": "done",
-          "TP173-bind-stories": "done",
-          "TP173-bind-support": "done",
-          "TP173-bind-talk": "done",
-          "TP173-bind-waves": "done",
-          "TP173-bind-waves-events": "done",
-          "TP173-cal-coso": "pending",
-          "TP173-cal-forum": "running",
-          "TP173-cal-stories": "done",
-          "TP173-cal-support": "pending",
-          "TP173-cal-talk": "done",
-          "TP173-cal-waves": "pending",
-          "TP173-cal-waves-events": "pending",
-          "TP179-draw": "done",
-          "TP180-bind": "failed",
-          "TP182-qualify-spark": "done"
-        },
-        "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847",
+        "verifiedUTC": "2026-12-13T20:19:11.089754+00:00",
+        "startedBlock": "2026-12-13T20:05:54.837843+00:00",
+        "workerStarted": "2026-12-13T20:17:32.214781+00:00",
+        "verifiedNativeWorker": true,
         "countedLeaseHeld": true,
-        "previousUnitEnded": "2026-12-13T11:41:26.927509+00:00"
+        "queue": {
+          "TP160-talk-missing": "running",
+          "TP168-TP160-talk": "done",
+          "TP171-stories": "pending",
+          "TP172-talk-eight-fields": "pending",
+          "TP172-talk-two-valences": "pending",
+          "TP178-waves": "done"
+        },
+        "frozenManifestPin": "fdc48500ae3ff97b33735040930689c727e3a234980b7bbcd9192070efa04949",
+        "frozenFiles": 217
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5168,8 +5162,8 @@
         2379
       ]
     },
-    "nextPriority": "Continue forum and corrected story calibrations. The next workstation draft binds ISEAR, the blind questionnaire, the two writer-versus-observer fits and the TP181 audit. Q89 and G61 follow the filed questionnaire at the first eligible reader boundary.",
-    "workstationCPU": "Active from 03:48 Pacific after a 60-second admission wait. The corrected story calibration still needs its native result.",
+    "nextPriority": "File verified completions. After the corrected story calibration, run TP173-reread on the workstation before the ISEAR, writer and audit fits. Spark reader Q89 follows Q82. Complete the paired source and missing-answer checks and the separate worry sensitivity.",
+    "workstationCPU": "Active on corrected story calibration since 03:48 Pacific. The reread and ISEAR fits are next.",
     "gate": {
       "opened": [
         "finished"
@@ -5190,6 +5184,7 @@
       "Q78",
       "Q79",
       "Q80",
+      "Q81",
       "Q84",
       "Q86",
       "TP139-negotiation-B",
@@ -5209,6 +5204,8 @@
       "TP160-negotiation",
       "TP160-stories",
       "TP160-support",
+      "TP160-talk",
+      "TP160-talk-coverage",
       "TP160-talk-early",
       "TP160-waves",
       "TP161-apart",
@@ -5261,6 +5258,7 @@
       "TP167-selftests",
       "TP168-TP160-events",
       "TP168-TP160-negotiation",
+      "TP168-TP160-talk",
       "TP168-TP160-talk-early",
       "TP168-TP161-writer",
       "TP168-TP163-TP94a",
@@ -5291,11 +5289,16 @@
       "TP173-bind-talk-census",
       "TP173-bind-waves",
       "TP173-bind-waves-events",
+      "TP173-cal-coso",
       "TP173-cal-events",
+      "TP173-cal-forum",
       "TP173-cal-negotiation",
       "TP173-cal-stories",
+      "TP173-cal-support",
       "TP173-cal-talk",
       "TP173-cal-talk-census",
+      "TP173-cal-waves",
+      "TP173-cal-waves-events",
       "TP174-bind",
       "TP174-cal",
       "TP174-pairs",
@@ -5303,12 +5306,18 @@
       "TP175-cal",
       "TP176-bind",
       "TP176-cal",
+      "TP177-list",
+      "TP178-build",
+      "TP178-cal",
+      "TP178-waves",
+      "TP179-cal",
       "TP179-draw",
+      "TP180-bind",
       "TP181-class",
       "TP182-qualify-spark",
       "TP182-qualify-workstation"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-35/checkpoint-0515-20261213.json",
+    "lastCheckpoint": "docs/exchange/r42/block-39/checkpoint-1115-20261213.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5332,12 +5341,33 @@
       }
     },
     "latestCompletion": {
-      "block": 33,
-      "newUnits": [
-        "TP173-cal-stories"
+      "blocks": [
+        14,
+        33,
+        36,
+        37,
+        38,
+        39
       ],
-      "verified": "docs/exchange/r42/block-35/checkpoint-0515-20261213.json",
-      "topupReports": 27
+      "newUnits": [
+        "Q81",
+        "TP173-cal-coso",
+        "TP173-cal-forum",
+        "TP173-cal-support",
+        "TP173-cal-waves-events",
+        "TP173-cal-waves",
+        "TP177-list",
+        "TP180-bind",
+        "TP160-talk",
+        "TP160-talk-coverage",
+        "TP178-build",
+        "TP178-cal",
+        "TP179-cal",
+        "TP168-TP160-talk",
+        "TP178-waves"
+      ],
+      "verified": "docs/exchange/r42/block-39/checkpoint-1115-20261213.json",
+      "topupReports": 38
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5358,7 +5388,30 @@
       },
       "spark": {
         "dry": false,
-        "activeSince": "2026-12-13T00:39:01.679327+00:00"
+        "activeSince": "2026-12-13T20:05:54.837843+00:00",
+        "idleWithWork": [
+          {
+            "from": "2026-12-13T16:26:37.689546+00:00",
+            "to": "2026-12-13T19:24:19.946963+00:00",
+            "seconds": 10662.257
+          },
+          {
+            "from": "2026-12-13T19:24:21.989488+00:00",
+            "to": "2026-12-13T19:26:22.162552+00:00",
+            "seconds": 120.173
+          },
+          {
+            "from": "2026-12-13T19:40:04.524759+00:00",
+            "to": "2026-12-13T19:43:21.178814+00:00",
+            "seconds": 196.654
+          },
+          {
+            "from": "2026-12-13T20:00:32.533852+00:00",
+            "to": "2026-12-13T20:05:54.837843+00:00",
+            "seconds": 322.304
+          }
+        ],
+        "idleHours": 3.1393
       }
     }
   }

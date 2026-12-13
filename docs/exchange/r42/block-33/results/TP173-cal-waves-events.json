@@ -1,0 +1,55 @@
+{
+  "unit": "TP173-cal-waves-events",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "b96ee297d88d43d8e6ec2266dc7329a2de2d266748b72bb1838c5309c811a6f4",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "binding": "10b7383827313730346c6d50137229e88c2972b550d1c8383b7bb5bf1ce1cdf1",
+      "qualification": "5d7e98bb435118d89ca232313842c5767d86372b476acdbc38ceea697624e314",
+      "script": "9fc487d9da7c6159545ef47678c1a557f914539ba672050fa35eca8bacead2e8"
+    },
+    "reason": "The measured coefficient is negative. The supplied script rejects negative weights.",
+    "settings": {
+      "PF_BL": -0.012610592421109722,
+      "PF_BV": -0.11074493487872153,
+      "PF_N": 511,
+      "PF_REL": 0.9584241331281327
+    },
+    "state": "blocked",
+    "unit": "TP173-cal-waves-events"
+  },
+  "sheet": {
+    "question": "What gain from adding the readings can the supplied simulation distinguish for this source?",
+    "prediction": "Retain the source’s measured signed coefficients and reader agreement. Use the largest null-cell 95th percentile as the source margin and require recovery in at least 16 of 20 planted worlds.",
+    "source": "Worry Waves event-only sample.",
+    "size": "511 scored people in the bound source. Zero worlds ran.",
+    "columns": [
+      "Source count",
+      "Signed pleasantness coefficient",
+      "Signed length coefficient",
+      "Reader agreement",
+      "Simulation worlds"
+    ],
+    "rows": [
+      [
+        511,
+        -0.11074493487872153,
+        -0.012610592421109722,
+        0.9584241331281327,
+        0
+      ]
+    ],
+    "verdict": "blocked at simulation input",
+    "headline": "The supplied simulation rejects a measured negative coefficient. This source has no calibrated added-skill margin.",
+    "limit": "The simulation guard gives no estimate of empirical added skill. The source-specific decision stays unavailable.",
+    "prior": "The original fitted signs and the registered simulator are retained.",
+    "files": [
+      "scripts/w39_week42_topup_cal.py",
+      "docs/exchange/r48/R42-TP173-bind-waves-events.md"
+    ]
+  }
+}
