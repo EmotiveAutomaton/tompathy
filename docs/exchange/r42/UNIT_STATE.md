@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Updated December 12 at the 11:15 Pacific wake. The [checkpoint](block-32/checkpoint-1115.json) records both GPU readings, the two verified answer transfers and the Spark CPU queue.
+December 12, afternoon. The [top-up inventory](TOPUP_UNIT_STATE.md) covers the new units. The [verified block record](block-33/startup.json) includes the six completed sensitivity comparisons.
 
 ## Reader and encoder jobs
 
@@ -15,14 +15,14 @@ Updated December 12 at the 11:15 Pacific wake. The [checkpoint](block-32/checkpo
 | G54 | Landed | W returned complete ratings for 6,692 of 6,693 Worry Waves narratives from 1,152 writers. Finished at 13:05:34 Pacific. Both T1 segments were verified on Spark. [Sheet](../r48/R42-G54.md) |
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
-| G57 | Running | 18,661 of 49,395 recalled-story sentences saved, all valid. G58 follows. |
+| G57 | Blocked | Owner reserved the workstation GPU in Gear 1. All 23,012 saved story sentences are valid. Resume from that row on release. |
 | G58 | Runnable | Follows G57. The full T3 roster of 190,368 talk-page messages is verified. The local corpus and its original message-order binding are held. |
-| G59 | Blocked | Curator owns the missing local expansion input. The workstation holds the 300-battle pilot. The archive team documented the full stage on Spark; Arena text is outside T4. Workstation first-reader jobs continue. |
+| G59 | Runnable | T7 delivered and verified the 20,000 blind battles. Reader W retains its registered first 5,000 arm and lane order. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
-| Q81 | Running | 71,841 of 131,408 talk messages saved, with 70,958 valid. Q82 follows. |
+| Q81 | Running | At 16:39 Pacific, 87,941 of 131,408 supplemental talk messages were saved, 86,904 valid. |
 | Q82 | Runnable | Four registered second-reader sources, 49,812 texts. Queued behind Q81 in Spark block 14 under the same GPU guard. |
 | Q83 | Runnable | All 37,486 unique, ordered inputs are bound across the four registered groups, including the 3,000 selected recalled-story sentences. Ready for the Spark GPU after Q81 and Q82. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
@@ -191,14 +191,14 @@ Updated December 12 at the 11:15 Pacific wake. The [checkpoint](block-32/checkpo
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP172-stories-two-valences | Running | Spark CPU block 32. Native worker verified. |
-| TP172-stories-eight-fields | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
-| TP172-coso-two-valences | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
-| TP172-coso-eight-fields | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
+| TP172-stories-two-valences | Landed | The primary corrected lead was 0.02420 (-0.05930 to 0.07286). Added skill was 0.01911 (-0.01302 to 0.04792). [Sheet](../r48/R42-TP172-stories-two-valences.md) |
+| TP172-stories-eight-fields | Landed | The primary corrected lead was -0.95212 (-0.99004 to -0.91506). Added skill was 0.00307 (-0.01525 to 0.02044). [Sheet](../r48/R42-TP172-stories-eight-fields.md) |
+| TP172-coso-two-valences | Landed | The primary corrected lead was -0.91527 (-0.94240 to 0.05130). Added skill was 0.04463 (0.02096 to 0.05958). [Sheet](../r48/R42-TP172-coso-two-valences.md) |
+| TP172-coso-eight-fields | Landed | The primary corrected lead was -0.91527 (-0.94614 to -0.87859). Added skill was 0.02400 (0.00837 to 0.03991). [Sheet](../r48/R42-TP172-coso-eight-fields.md) |
 | TP172-negotiation-two-valences | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01624 (0.00535 to 0.02699). [Sheet](../r48/R42-TP172-negotiation-two-valences.md) |
 | TP172-negotiation-eight-fields | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01240 (0.00335 to 0.02159). [Sheet](../r48/R42-TP172-negotiation-eight-fields.md) |
-| TP172-forum-two-valences | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
-| TP172-forum-eight-fields | Runnable | Spark CPU block 32. Queued behind the preceding comparison. |
+| TP172-forum-two-valences | Landed | The primary corrected lead was -0.95791 (-1.00000 to -0.91341). Added skill was 0.00139 (-0.00305 to 0.00592). [Sheet](../r48/R42-TP172-forum-two-valences.md) |
+| TP172-forum-eight-fields | Landed | The primary corrected lead was -0.95791 (-1.00000 to -0.91341). Added skill was 0.00116 (-0.00316 to 0.00576). [Sheet](../r48/R42-TP172-forum-eight-fields.md) |
 | TP172-talk-two-valences | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
 | TP172-talk-eight-fields | Blocked | Engine CPU needs the source’s TP160 table and field-specific sample agreements. Lowest priority. |
 | TP172-TP161-ridge-0.3 | Landed | Descriptive need-after-all gain .02835; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ridge-0.3.md) |

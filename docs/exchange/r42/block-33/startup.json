@@ -1,0 +1,230 @@
+{
+  "at": "2026-12-13T00:39:50.385805+00:00",
+  "registration": {
+    "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
+    "bundle": "docs/exchange/PREFLIGHT_2026-12-12.zip",
+    "registration": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+    "amendments": "HN–HS",
+    "unitInventory": "docs/exchange/r42/TOPUP_UNIT_STATE.md",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1"
+  },
+  "nativeAuditPin": "5bfb89b44835be64dab00bef519ca52f86b3a78fb076e255cfd046619c10e96c",
+  "admission": {
+    "workstation": {
+      "headroom": {
+        "ramGiB": 55.10439682006836,
+        "commitGiB": 36.95499038696289
+      },
+      "reserveGiB": 4.644976043701172,
+      "smallRequiredGiB": 18.64497604370117,
+      "leases": 2,
+      "capacity": 8,
+      "localLock": false,
+      "admitted": true
+    },
+    "spark": {
+      "ramGiB": 87.33244705200195,
+      "previousEnded": "2026-12-12T19:39:59.920121+00:00",
+      "admitted": true
+    }
+  },
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q81",
+      "progress": {
+        "at": "2026-12-13T00:39:45.637847+00:00",
+        "residentBytes": 21392869292,
+        "rows": 87941,
+        "total": 131408,
+        "valid": 86904
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 2993.96,
+      "estimatedFinishPacific": "2026-12-13T07:10-08:00",
+      "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
+      "verifiedUTC": "2026-12-13T00:39:50.385805+00:00"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T21:27:54.041580+00:00",
+        "rows": 23012,
+        "valid": 23012,
+        "total": 49395
+      },
+      "verifiedGPUOwner": false,
+      "state": "parked by owner; GPU released",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": null,
+      "estimatedFinishPacific": null,
+      "next": "Resume G57 on owner release. G62 is ready for the next eligible boundary. Insert G61 on filed list and G63 on verified gate."
+    },
+    "workstation_cpu": {
+      "block": 33,
+      "job": "TP182-qualify-workstation",
+      "verifiedUTC": "2026-12-13T00:39:50.385805+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-13T00:39:05.580337+00:00",
+      "state": "running the full replay",
+      "queue": {
+        "TP173-bind-events": "pending",
+        "TP173-bind-negotiation": "pending",
+        "TP173-cal-events": "pending",
+        "TP173-cal-negotiation": "pending",
+        "TP174-bind": "pending",
+        "TP174-cal": "pending",
+        "TP175-bind": "pending",
+        "TP175-cal": "pending",
+        "TP176-bind": "pending",
+        "TP182-qualify-workstation": "running"
+      },
+      "frozenManifestPin": "2b9b0f9de6f865c42fb3581eecefab515f6c08c266c33a059854a54a8c68e261"
+    },
+    "spark_cpu": {
+      "block": 33,
+      "job": "TP182-qualify-spark",
+      "verifiedUTC": "2026-12-13T00:39:50.385805+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-13T00:39:01.679327+00:00",
+      "state": "running the full replay",
+      "queue": {
+        "TP173-bind-coso": "pending",
+        "TP173-bind-forum": "pending",
+        "TP173-bind-stories": "pending",
+        "TP173-bind-support": "pending",
+        "TP173-bind-talk": "pending",
+        "TP173-bind-waves": "pending",
+        "TP173-bind-waves-events": "pending",
+        "TP173-cal-coso": "pending",
+        "TP173-cal-forum": "pending",
+        "TP173-cal-stories": "pending",
+        "TP173-cal-support": "pending",
+        "TP173-cal-talk": "pending",
+        "TP173-cal-waves": "pending",
+        "TP173-cal-waves-events": "pending",
+        "TP179-draw": "pending",
+        "TP180-bind": "pending",
+        "TP182-qualify-spark": "running"
+      },
+      "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847"
+    }
+  },
+  "previousDrySincePacific": {
+    "workstation_cpu": "2026-12-12T05:44:24-08:00",
+    "spark_cpu": "2026-12-12T11:39:59-08:00"
+  },
+  "operatorSelftests": {
+    "workstation": {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.13.2, numpy 2.5.4, scipy 1.18.1",
+        "op_blocks.py: selftest ok",
+        "op_diff.py: selftest ok",
+        "op_lead.py: selftest ok"
+      ],
+      "mode": "--selftests",
+      "operators": {
+        "blocks": {
+          "passed": true,
+          "sha256": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+        },
+        "diff": {
+          "passed": true,
+          "sha256": "979737a534c8a76b4d8c84e3977dd33ec779d1b6f7397c846e464806e00b8318"
+        },
+        "lead": {
+          "passed": true,
+          "sha256": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+        }
+      },
+      "seconds": 23.95823400001973
+    },
+    "spark": {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.12.3, numpy 2.5.5, scipy 1.18.1",
+        "op_blocks.py: selftest ok",
+        "op_diff.py: selftest ok",
+        "op_lead.py: selftest ok"
+      ],
+      "mode": "--selftests",
+      "operators": {
+        "blocks": {
+          "passed": true,
+          "sha256": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+        },
+        "diff": {
+          "passed": true,
+          "sha256": "979737a534c8a76b4d8c84e3977dd33ec779d1b6f7397c846e464806e00b8318"
+        },
+        "lead": {
+          "passed": true,
+          "sha256": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+        }
+      },
+      "seconds": 21.288684381870553
+    }
+  },
+  "newPriorResults": {
+    "TP172-coso-eight-fields": {
+      "sourceReceiptPin": "8cafed4d82bde015a13ef6b72645405c1741a5bf3df6722e7fbf48e7b203ad5c",
+      "aggregate": "docs/exchange/r42/block-32/results/TP172-coso-eight-fields.json",
+      "aggregateSHA256": "fdd9f625524d35dc7f01f4ce0bb77988534c4cd85500c9fcdd613a706300e70f"
+    },
+    "TP172-coso-two-valences": {
+      "sourceReceiptPin": "6f82d6ac4df95207563503a06c38d807d1ff637d152a97feaad0852477aa4a72",
+      "aggregate": "docs/exchange/r42/block-32/results/TP172-coso-two-valences.json",
+      "aggregateSHA256": "804fd0b2b0189109ebe9edf26be8f634ca3e7619ee7cfafe9fd701c7d09dbaf4"
+    },
+    "TP172-forum-eight-fields": {
+      "sourceReceiptPin": "aa5374fd04819c2e705ef63773ade3e8869016577c6f24ff64b685ed859b0b3b",
+      "aggregate": "docs/exchange/r42/block-32/results/TP172-forum-eight-fields.json",
+      "aggregateSHA256": "9ddad390d3554ea4abd4f50c0b938bd273171aedc3d8f9c0fa1161dcf9e40b8a"
+    },
+    "TP172-forum-two-valences": {
+      "sourceReceiptPin": "b953780352c94757b1ab2b910d61a7d816f461753ec107ca3cef2f583afb9b62",
+      "aggregate": "docs/exchange/r42/block-32/results/TP172-forum-two-valences.json",
+      "aggregateSHA256": "9d5a0877afd22c1fde418a8609ee3c830231d3f84b08eac4290d6105e4debe3e"
+    },
+    "TP172-stories-eight-fields": {
+      "sourceReceiptPin": "b6b6ef17a7738c5f415533b20987392defe157015ab1589c48e7d3ddb8ce1984",
+      "aggregate": "docs/exchange/r42/block-32/results/TP172-stories-eight-fields.json",
+      "aggregateSHA256": "17229a5e716c6f2f8dac26d68015f27e4b5f2818625bc414a7f53f088611ea36"
+    },
+    "TP172-stories-two-valences": {
+      "sourceReceiptPin": "94780470d611e9022e25fbb9b5ee365f353edb1fbdf7cb06bda5cf841f6abdb6",
+      "aggregate": "docs/exchange/r42/block-32/results/TP172-stories-two-valences.json",
+      "aggregateSHA256": "08daa292778c24e0191c3350871c85fc757bc59af58f2f44662988919c47647f"
+    }
+  },
+  "verifiedTransfers": {
+    "T7": {
+      "transfer": "T7",
+      "verifiedDestination": true,
+      "rows": 20000,
+      "sha256": "9bea195dfdfba74d019945406441821cd05babf35e67b8cf88d79740c29d5d6e",
+      "orderPin": "4bc7b8f484efcea6b61c4a2f68314b48facb09d293f1d9bba94c6be354fa26b5"
+    }
+  },
+  "revisionsReceived": {
+    "events": 616,
+    "sides": 1232,
+    "sourcePin": "18951a2ec8c4b63b11d6a30d8e03658a3569a9729d6ae8bc90d1ddb57876201c",
+    "emptyOld": 261,
+    "emptyNew": 0
+  },
+  "originalInventory": {
+    "Landed": 93,
+    "Blocked": 35,
+    "Runnable": 5,
+    "Running": 1
+  },
+  "nextScheduledPacific": "2026-12-12T17:15:00-08:00"
+}

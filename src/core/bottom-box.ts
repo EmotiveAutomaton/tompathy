@@ -1,7 +1,7 @@
 import { z } from "zod";
 import names from "./reader-names.json";
 
-export const readerNames = { ...names, N4: "Respect", C4: "wanting", C6: "SADNESS", C7: "amusement" };
+export const readerNames = { ...names, C4: "wanting", C6: "SADNESS", C7: "amusement" };
 export const shameScope = "SHAME is silent outside chat in the saved readings.";
 export const tagLabel = (name: string) => name === "belonging" ? "acceptance" : name;
 export function researchGroup(id: PageReading["id"], label: string) {

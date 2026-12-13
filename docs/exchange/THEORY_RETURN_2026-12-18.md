@@ -1,4 +1,56 @@
+**Workstation CPU active since 16:39 Pacific on December 12. Spark CPU active since 16:39 Pacific on December 12.**
+
 # Round 42 · December 10–18
+
+## December 12 afternoon · first top-up return
+
+The workstation CPU had been dry since 05:44:24 and Spark's since 11:39:59, after its morning block finished. With the top-up dated 14:20, 2 hours 19 minutes elapsed before the new queues started. Block 33 began on Spark at 16:39:01 and on the workstation at 16:39:05. Each host verified its dispatcher, scoring worker and lease. The current-packet line in AGENTS.md now names both the December 9 packet and the December 12 top-up. [Registration and queue hashes](r42/block-33/armed.json) · [Startup and qualification evidence](r42/block-33/startup.json)
+
+Both hosts passed the selftests for `op_blocks`, `op_diff` and `op_lead`. The full made-world replays are running. Source bindings follow them, then nine separately calibrated margins. No top-up margin or empirical verdict has landed in this first return. The current display decision withholds readings for negotiations and forum replies, retains the provisional talk-page reading and shows need tags for single recalled events. The later decision about displaying readings beside the meter requires TP173's source-specific margins.
+
+Spark reader B had saved **87,941 of 131,408** supplemental talk messages, with 86,904 usable answers, at 16:39 Pacific. Its cumulative rate puts Q81's finish around 07:10 Sunday if that rate holds. Workstation reader W is parked in Gear 1 with all **23,012** saved G57 answers valid. No finish estimate runs while the owner holds its GPU. The existing six-hour schedule next checks at **17:15 Pacific, December 12**.
+
+T7 arrived on the workstation. All **20,000** first-draw battles match Spark's hash, order and four-field blind schema. The original 300 match the original pilot byte for byte. The workstation also verified Sounding Line's **616** revision events for G62. **261** old sentences are empty and all 616 new sentences contain text. Those empty sides retain missing scores. The new 300-battle transfer T6 follows the second draw. [Input evidence](r42/block-33/startup.json)
+
+### Six completed comparisons from the December 9 packet
+
+These comparisons replaced the original signed pleasantness measure with either two pleasantness ratings or all eight appraisal ratings. Each interval below is the registered 95% interval. For CoSoWELL the combined topic and tag forecast still added skill after either adjustment. The six estimates describe sensitivity to the choice of controls. TP173 supplies the source margins for its separate registered comparison.
+
+| Source | Gain with two ratings | Gain with eight ratings |
+| --- | --- | --- |
+| CoSoWELL | .04463 [.02096, .05958] · [report](r48/R42-TP172-coso-two-valences.md) | .02400 [.00837, .03991] · [report](r48/R42-TP172-coso-eight-fields.md) |
+| Recalled stories | .01911 [−.01302, .04792] · [report](r48/R42-TP172-stories-two-valences.md) | .00307 [−.01525, .02044] · [report](r48/R42-TP172-stories-eight-fields.md) |
+| Forum replies | .00139 [−.00305, .00592] · [report](r48/R42-TP172-forum-two-valences.md) | .00116 [−.00316, .00576] · [report](r48/R42-TP172-forum-eight-fields.md) |
+
+### First-return status of every top-up unit and reader job
+
+| Unit or job | State at first return | Dependency or disposition |
+| --- | --- | --- |
+| TP182-qualify-workstation, TP182-qualify-spark | Running | All six host/operator selftest checks passed. Both hosts started their table replay. |
+| TP173-bind across nine source components | Runnable, armed | Workstation has events and negotiation. Spark has stories, CoSoWELL, forum, talk, Worry Waves narratives, Worry Waves events and need support. |
+| TP173-cal-stories, -coso, -negotiation, -forum, -talk, -waves-events, -events, -support, -waves | Blocked, armed | Each CPU needs its own source binding and operator qualification. |
+| TP173-reread | Blocked | Engine needs the source-specific margins. |
+| TP174-bind, TP175-bind, TP176-bind | Runnable, armed | Workstation has all three source inputs. The curator approved TP176. |
+| TP174-cal, TP175-cal | Blocked, armed | Workstation needs its bound counts and scale steps. |
+| TP174-pairs | Blocked | Engine needs the two TP174-cal margins. |
+| TP175-event, TP175-halves, TP175-respondent | Blocked | Engine needs the calibration pass, saved readings, tags and rotation inputs. |
+| TP176-cal, TP176-writer, TP176-readers | Blocked | Engine needs the human-reader binding for the calibration, then matched writer-disjoint forecasts. |
+| TP177-list | Runnable | Original wording is verified for 24 of the 58 TP160 outcomes. The remaining 34 and the TP163 outcomes are due before filing. |
+| TP177-agree, TP177-sort | Blocked | Engine needs the two independent label files. Only first results obtained after the list is filed can enter the prospective sort. |
+| TP178-build | Runnable | Engine owns the paired bootstrap and made-panel build. |
+| TP178-cal, TP178-waves | Blocked | Engine needs the selftested build for calibration. The real panel requires a passing calibration. |
+| TP179-draw | Runnable, armed | Spark has the original Arena roster and its first draw. |
+| TP179-cal, TP179-fit, TP179-back | Blocked | Engine needs the new draw's counts for calibration and Q90's marks for the fit and description. |
+| TP180-bind | Runnable, armed | Spark checks the exact saved vocabulary and concern items. |
+| TP180-cotravel | Blocked | Engine needs both registered tags and bound concern thirds. |
+| TP181-class, `TP181-<row>` (up to 33) | Blocked | The Results thread filed the source CSV on its shelf. The engine has yet to locate a local copy. Classification identifies the actual row units. Some will also need marked blog openings. |
+| G61, Q89 | Blocked | Engine needs TP177-list and the next eligible boundary on each GPU. |
+| Q90 | Blocked | Spark needs Q83's boundary and TP179-draw. |
+| G62 | Blocked | Input verified. Workstation GPU is reserved by the owner. |
+| G63 | Blocked | Engine needs TP179-draw, verified T6 delivery and a workstation boundary. |
+| G59 (carried) | Runnable | T7 verified. Reader W retains its existing place and registered analysis prefix. |
+
+The [detailed top-up inventory](r42/TOPUP_UNIT_STATE.md) records the host components, source-specific conditions and handoff. The [December 9 inventory](r42/UNIT_STATE.md) retains every earlier unit.
 
 **December 12, 11:15 Pacific. The workstation CPU queue has been idle since 05:44 Pacific while it awaits local inputs. Both GPUs are running in Gear 2.** Spark resumed CPU studies at 11:16 after a gap beginning at 06:18. Its first study finished and the recalled-story appraisal comparison started.
 

@@ -5055,7 +5055,8 @@
       "block-29": "545c151cb1a58b77eb72d8166295907a08c1699d1335a4e9a87ce92f76924afe",
       "block-30": "d56581d61144904f6c367391d1bc53761dcb6df92fc3a09e2efae1d4cb954021",
       "block-31": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f",
-      "block-32": "5741d5dd81f91159e0e8ec6c8b2a88f37126453029691eb60e0011e17badaab7"
+      "block-32": "5741d5dd81f91159e0e8ec6c8b2a88f37126453029691eb60e0011e17badaab7",
+      "block-33": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
@@ -5064,68 +5065,84 @@
         "block": 14,
         "job": "Q81",
         "progress": {
-          "at": "2026-12-12T19:13:40.556273+00:00",
+          "at": "2026-12-13T00:39:45.637847+00:00",
           "residentBytes": 21392869292,
-          "rows": 71841,
+          "rows": 87941,
           "total": 131408,
-          "valid": 70958
+          "valid": 86904
         },
         "verifiedGPUOwner": true,
         "state": "running at native verification",
         "started": "2026-12-11T19:17:23.437325+00:00",
-        "rowsPerHour": 3013.94,
-        "estimatedFinishPacific": "2026-12-13T06:59-08:00",
-        "next": "Q82, then prepared Q83"
+        "rowsPerHour": 2993.96,
+        "estimatedFinishPacific": "2026-12-13T07:10-08:00",
+        "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
+        "verifiedUTC": "2026-12-13T00:39:50.385805+00:00"
       },
       "workstation_gpu": {
         "block": 7,
         "job": "G57",
         "progress": {
-          "at": "2026-12-12T19:13:51.104159+00:00",
-          "residentBytes": 5994383931,
-          "rows": 18661,
-          "total": 49395,
-          "valid": 18661
+          "at": "2026-12-12T21:27:54.041580+00:00",
+          "rows": 23012,
+          "valid": 23012,
+          "total": 49395
         },
-        "verifiedGPUOwner": true,
-        "state": "running at native verification",
+        "verifiedGPUOwner": false,
+        "state": "parked by owner; GPU released",
         "started": "2026-12-12T09:23:31.639305+00:00",
-        "rowsPerHour": 2075.38,
-        "estimatedFinishPacific": "2026-12-13T02:02-08:00",
-        "next": "G58"
+        "rowsPerHour": null,
+        "estimatedFinishPacific": null,
+        "next": "Resume G57 on owner release. G62 is ready for the next eligible boundary. Insert G61 on filed list and G63 on verified gate."
       },
       "workstation_cpu": {
-        "block": 28,
-        "job": null,
-        "state": "released",
-        "verifiedUTC": "2026-12-12T13:45:20.810639+00:00",
-        "verifiedNativeWorker": false,
-        "startedBlock": "2026-12-12T13:32:58.320609+00:00",
-        "lastCompletedUTC": "2026-12-12T13:44:24.605303+00:00",
-        "frozenFiles": 743,
+        "block": 33,
+        "job": "TP182-qualify-workstation",
+        "verifiedUTC": "2026-12-13T00:39:50.385805+00:00",
+        "verifiedNativeWorker": true,
+        "startedBlock": "2026-12-13T00:39:05.580337+00:00",
+        "state": "running the full replay",
         "queue": {
-          "TP168-TP160-negotiation": "done",
-          "TP172-negotiation-eight-fields": "done",
-          "TP172-negotiation-two-valences": "done"
-        }
+          "TP173-bind-events": "pending",
+          "TP173-bind-negotiation": "pending",
+          "TP173-cal-events": "pending",
+          "TP173-cal-negotiation": "pending",
+          "TP174-bind": "pending",
+          "TP174-cal": "pending",
+          "TP175-bind": "pending",
+          "TP175-cal": "pending",
+          "TP176-bind": "pending",
+          "TP182-qualify-workstation": "running"
+        },
+        "frozenManifestPin": "2b9b0f9de6f865c42fb3581eecefab515f6c08c266c33a059854a54a8c68e261"
       },
       "spark_cpu": {
-        "block": 32,
-        "job": "TP172-stories-two-valences",
-        "verifiedUTC": "2026-12-12T19:20:40.339574+00:00",
+        "block": 33,
+        "job": "TP182-qualify-spark",
+        "verifiedUTC": "2026-12-13T00:39:50.385805+00:00",
         "verifiedNativeWorker": true,
-        "state": "running at native verification",
+        "startedBlock": "2026-12-13T00:39:01.679327+00:00",
+        "state": "running the full replay",
         "queue": {
-          "TP168-TP163-TP97a": "done",
-          "TP172-coso-eight-fields": "pending",
-          "TP172-coso-two-valences": "pending",
-          "TP172-forum-eight-fields": "pending",
-          "TP172-forum-two-valences": "pending",
-          "TP172-stories-eight-fields": "pending",
-          "TP172-stories-two-valences": "running"
+          "TP173-bind-coso": "pending",
+          "TP173-bind-forum": "pending",
+          "TP173-bind-stories": "pending",
+          "TP173-bind-support": "pending",
+          "TP173-bind-talk": "pending",
+          "TP173-bind-waves": "pending",
+          "TP173-bind-waves-events": "pending",
+          "TP173-cal-coso": "pending",
+          "TP173-cal-forum": "pending",
+          "TP173-cal-stories": "pending",
+          "TP173-cal-support": "pending",
+          "TP173-cal-talk": "pending",
+          "TP173-cal-waves": "pending",
+          "TP173-cal-waves-events": "pending",
+          "TP179-draw": "pending",
+          "TP180-bind": "pending",
+          "TP182-qualify-spark": "running"
         },
-        "startedBlock": "2026-12-12T19:16:25.307087+00:00",
-        "frozenFiles": 195
+        "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847"
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5143,8 +5160,8 @@
         2379
       ]
     },
-    "nextPriority": "Verify original GPU owners once. Retain Q81 then Q82 and prepared Q83, G57 then G58. File new completed CPU work with its native release and check any engineering stop. The full Q81 result supersedes the early talk result. Prioritize remaining original and adjusted direction bands on their source host, source-qualified writer halves and eligible extra shuffles, then the remaining five-source grids. PRISM and the workstation Arena expansion require independent staging.",
-    "workstationCPU": "Block 28 released at 05:44:24 Pacific. The next direction controls use original models and survey or story inputs held on Spark.",
+    "nextPriority": "Finish qualification on each host, file all source bindings and run source-shaped calibrations. The top-up inventory lists all dependencies.",
+    "workstationCPU": "Block 33 qualification and source bindings",
     "gate": {
       "opened": [
         "finished"
@@ -5247,10 +5264,16 @@
       "TP172-TP161-ridge-0.3",
       "TP172-TP161-ridge-3",
       "TP172-TP161-ten-folds",
+      "TP172-coso-eight-fields",
+      "TP172-coso-two-valences",
+      "TP172-forum-eight-fields",
+      "TP172-forum-two-valences",
       "TP172-negotiation-eight-fields",
-      "TP172-negotiation-two-valences"
+      "TP172-negotiation-two-valences",
+      "TP172-stories-eight-fields",
+      "TP172-stories-two-valences"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-32/checkpoint-1115.json",
+    "lastCheckpoint": "docs/exchange/r42/block-33/startup.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5273,6 +5296,26 @@
         "started": "2026-12-10T13:38:26.469455+00:00"
       }
     },
-    "latestCompletion": "docs/exchange/r42/block-31/completion.json"
+    "latestCompletion": {
+      "block": 32,
+      "newUnits": [
+        "TP172-coso-eight-fields",
+        "TP172-coso-two-valences",
+        "TP172-forum-eight-fields",
+        "TP172-forum-two-valences",
+        "TP172-stories-eight-fields",
+        "TP172-stories-two-valences"
+      ],
+      "verified": "docs/exchange/r42/block-33/startup.json"
+    },
+    "topup": {
+      "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
+      "bundle": "docs/exchange/PREFLIGHT_2026-12-12.zip",
+      "registration": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+      "amendments": "HN–HS",
+      "unitInventory": "docs/exchange/r42/TOPUP_UNIT_STATE.md",
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1"
+    }
   }
 }

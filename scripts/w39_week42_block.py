@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 import w39_register as reg
+import w39_week42_topup as topup
 from w39_leg40 import shafile
 from w39_leg40_block import dump, launch, remote
 from w39_lock import END, check
@@ -23,9 +24,9 @@ def unit(plan, name, refs, pins):
     host, device = plan["lane"].split("_")
     gpu = device == "gpu"
     if gpu:
-        if name not in JOBS or (host == "spark") != name.startswith("Q"):
+        if name not in (JOBS.keys() | topup.READER_JOBS) or (host == "spark") != name.startswith("Q"):
             raise ValueError("Invalid Round 42 GPU lane: " + name)
-    elif not name.startswith("TP") or int(name[2:].split("-")[0]) not in CARDS:
+    elif not name.startswith("TP") or (int(name[2:].split("-")[0]) not in CARDS and not topup.is_unit(name)):
         raise ValueError("Invalid Round 42 card: " + name)
     wk = plan["week"]
     actual = CARRIED.get(name, name)
@@ -47,9 +48,9 @@ def unit(plan, name, refs, pins):
         "expected": [wk + "/" + target],
         "needs_files": [wk + "/" + path for path in refs],
         "inputPins": pins,
-        "packetPin": PACKET_PIN,
-        "bundlePin": BUNDLE_PIN,
-        "filler": name in FILLERS,
+        "packetPin": topup.PACKET_PIN if topup.is_unit(name) else PACKET_PIN,
+        "bundlePin": topup.BUNDLE_PIN if topup.is_unit(name) else BUNDLE_PIN,
+        "filler": name in FILLERS or name.split("-")[0] == "TP181",
         "report": "docs/exchange/r48/"
         + ("R41-" if name in CARRIED else "R42-")
         + actual
@@ -60,6 +61,9 @@ def unit(plan, name, refs, pins):
 def start(number, lanes):
     check(reg.WEEK)
     revision = registration(reg.ROOT)
+    has_topup = any(topup.is_unit(name) for entries in lanes.values() for name in entries)
+    if has_topup:
+        revision = topup.registration(reg.ROOT)
     if (
         not lanes
         or not all(lanes.values())
@@ -84,6 +88,11 @@ def start(number, lanes):
             units=[],
             state_dir=plan["week"] + f"/week42/blocks/{number:02d}/" + label,
         )
+        if has_topup:
+            plan["topupPacketPin"] = topup.PACKET_PIN
+            plan["topupBundlePin"] = topup.BUNDLE_PIN
+            if label.endswith("_cpu"):
+                plan["fillerFamily"] = "TP181"
         code = json.loads((public / (host + "-code.json")).read_bytes())
         plan["code"].update(
             {k: v for k, v in code.items() if k.startswith("scripts/w39_week42")}

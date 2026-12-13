@@ -8,7 +8,7 @@ export const needDescriptions: Record<NeedDetailId, string> = {
   N1: "Competence concerns confidence in one's understanding of the situation and in one's plans.",
   N2: "Meaning names the theory's end output: what is not traded away by choice.",
   N3: "Belonging concerns connection and a place among others.",
-  N4: "Visibly respectable concerns being seen as someone worthy of respect.",
+  N4: "Status concerns how others judge a person's standing.",
   N5: "Visibly compassionate concerns being seen as responsive to the needs of others.",
   N6: "The body includes needs such as food, warmth and sleep. These are distinct from the emotional channels.",
   heat: "Heat concerns the body's thermal needs and a workable temperature.",

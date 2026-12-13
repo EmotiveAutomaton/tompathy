@@ -1,0 +1,735 @@
+{
+  "block": 33,
+  "code": {
+    "code.json": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847",
+    "scripts/w39_age.py": "41584971b6f7fd91296f2dbe9437f25f51d17056d06248d3f4ee5eeaa3aa1961",
+    "scripts/w39_cards.py": "0c7cf6d72e110b4dfc68c669e087efbafc5942022f2818e4ac41ac6a146a205b",
+    "scripts/w39_carry.py": "69a370396cc2125f3f25d17f7ee5d9ac6cc6a9688e9d5d886f5e31ba61134cf5",
+    "scripts/w39_cpu.py": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50",
+    "scripts/w39_episodes.py": "15f67daebfb611b2f10b12c1526b81a5995b0fd87edf5053b69ecc87762456cd",
+    "scripts/w39_event.py": "bd21a8037bd4625742403f54ec7bf80bc2ea9bc7078d1627226380594eaa111f",
+    "scripts/w39_field_gate.py": "db9b451e8752333e5853d56836ae7801f602277225c30f0046a6fa15869b8ca0",
+    "scripts/w39_lock.py": "1f47f2030a6f5cb496d49aa706b76617dcbec63c24d20b2852927e470ce4897c",
+    "scripts/w39_loss_comparison.py": "80f87fd9d302074e8decceb9bcc676211f1d8edb296571d7d81cc5c6773b8a58",
+    "scripts/w39_meaning.py": "34f43d62a009e90e0d7235beb835f2cd8e69e08a32707200b5dd404f858ee7cd",
+    "scripts/w39_rosters.py": "27356bc4040f411086749907c2a4891f416b4d968803fdaa91269cf13d1777e8",
+    "scripts/w39_runner.py": "39e20654ff50b8716240bb174b59ab094ec4d4a8ca607fd5b8a611ff9d612654",
+    "scripts/w39_source.py": "0e291f64a40b53c1ba74e1c0ec981b4a1d54ff43e90ddd03eb563fa4fac98301",
+    "scripts/w39_story.py": "8215ee9a307d194f103e9844d5777cfbe60e05e880f3287e7794c5a76a4dfb4a",
+    "scripts/w39_week42.py": "374c70a8b0245b4120e6a69374d30e09e09c953c6f95e441593a343664dccbac",
+    "scripts/w39_week42_battles.py": "b2a54adbb9f75a7dcd5c219d0df0b883e03bcf88009b5ce7c2df309316847573",
+    "scripts/w39_week42_block.py": "fbb130080cae05591193c3c9d03bd4781411ecf356e9b5650ecec6122d5fb36a",
+    "scripts/w39_week42_blocks.py": "4733919dd50fc714b2e4eceb86739200d328533ef1dc59b78e53dbbee34cfadd",
+    "scripts/w39_week42_cards.py": "6ee7cf2e019e804e0e800a8dded9afca2df09125f0bfcfdb14667d33a8a8e879",
+    "scripts/w39_week42_concerns.py": "c71891db124efb5bff4725ab54356fba6cbd07d3744f9f36e0b34c1bbe338513",
+    "scripts/w39_week42_contrasts.py": "2a859e2e7bf9750943e4545996b929c72d30dcf21f4b57dba0a98f346c505d30",
+    "scripts/w39_week42_delivery.py": "e8b16462a4c767bb2c197e6dade203532fd126ee48d704de5a645fdfd5ba8c19",
+    "scripts/w39_week42_event_forecast_halves.py": "4ae5e50431e4b70bb59fccd17a80c0bbe660079639724d06e54ee859abf32b18",
+    "scripts/w39_week42_event_halves.py": "baa0ad3a10f024717293822da5ed8504dff0531e85d801af3016ce337c83f79a",
+    "scripts/w39_week42_event_plain.py": "029150ebc34b2f1d501b72359ab664366c8f0555a8b229bf0ca6f4964e02591e",
+    "scripts/w39_week42_event_repeat.py": "f149b643dd106977569ff746c0c71ca4a2f33fd11ae85bb93107a156de0df99d",
+    "scripts/w39_week42_event_shuffles.py": "a8335fd010c8a7e4b3857dbbfacaf2cb96e4d3b87a34d62c0298ae66da59fbed",
+    "scripts/w39_week42_forecasts.py": "f2cc50b33e19335bea41a074fcd9d2249ed9e95ebba9a68f812f5065bc5edc6a",
+    "scripts/w39_week42_gpu.py": "50fdc609da046281ab83cd8774a15675ef4f3df5834900c999cf3a5e9ffa89d8",
+    "scripts/w39_week42_impact_controls.py": "daa77f5bae6f617c0c9d730fe5ab2e138d0ab9ee51b4037639b11a5f003ed94e",
+    "scripts/w39_week42_key_adjustment.py": "90189ae445101018acc3fb3ec7e0d94665a6333afd4afaefa20b085e3343a703",
+    "scripts/w39_week42_lead.py": "ad8bb1c181a48f132aaa50ab051dc5eb61e0df08d2dd73660283572a618ec560",
+    "scripts/w39_week42_loss_bands.py": "ebf1a03cefd8e34c2f4faa750e3695f84a0c793abea825ad5494836db79fc9ee",
+    "scripts/w39_week42_masked_keys.py": "814dd62d277a1351eb2d4725f1bfebae585e9089a2d731e97c7ca1171a4f9fbe",
+    "scripts/w39_week42_named_loss.py": "b79c386d82d89dcf921ea1d48d9b438633039f92c8fed8bee8c16b428cbce63b",
+    "scripts/w39_week42_negotiation_grid.py": "582f0d5656a51ff4df698c165156bdc29e583dfe586f38a2f193452073fabcee",
+    "scripts/w39_week42_parent_pairs.py": "3b5cdb4dadc82f84796252ec4488686d8432a46d6f9f27fbec1d6ec5816ec2c6",
+    "scripts/w39_week42_rosters.py": "5a12f801d6ab7bac90ea4cb7319c8b7694679bd0b9a7a8701875ea12dbd21802",
+    "scripts/w39_week42_seasons.py": "104ada324ee7b9acb9a1a2751ec7da85d04a5b96b93f649f2431df66baa108d8",
+    "scripts/w39_week42_social_pairs.py": "9f9cbe1899e5c4b5dbe83989792ff20e50741f88d5877b4feab2c66ce4c09b40",
+    "scripts/w39_week42_support_pairs.py": "599ef49fe88409157d27d74560c548b617d9f5d8deae0e938822348feb914c42",
+    "scripts/w39_week42_time_bands.py": "f131284655a43211ed3fb5384e50920667ae77655a458b97937a4d413f732ca0",
+    "scripts/w39_week42_topup.py": "91542ed0bf73244ac2843c4d03c665688c51315fa3fe0dd88c3115e8c16fc9ae",
+    "scripts/w39_week42_topup_battles.py": "7719442d4cf748d62683933a1b78bccb96902ce727fb6bcf1602c1196f4c0dd5",
+    "scripts/w39_week42_topup_bindings.py": "d8a422bf3be79e3f54d2cd77bc31559b1685e27a36f5c4c8f693b0f75e42c438",
+    "scripts/w39_week42_topup_cal.py": "2c95ea52361586db9ad3567223f80e3528af1d52675bbe1d3bff832b7b2b985b",
+    "scripts/w39_week42_topup_shapes.py": "0ca4a3f2066e27ce4feec01abed1bacc0e3bf2df39b0e9c908983639977872a6",
+    "scripts/w39_week42_transfer.py": "28f930e092ee2d73fccc56e2c5a4e749c52f614067961bd6da747f98112e4c87",
+    "scripts/w39_week42_votes.py": "5ba2c157146429a2bb04fa8e67c5128fd13607aa1a2e8247c6a22f334e360100",
+    "scripts/w39_week42_wave_pairs.py": "a87a8a24bdf9a8daf6e4cdef8e4aa64d2b37ca7ef221fb12926d356b8fbc7384",
+    "scripts/w39_week42_wave_residual.py": "33e00125021cbb796aaed1beaab63ccd160ac6f4c5e0fe741d56f6d11217065c",
+    "scripts/w39_week42_worry_bands.py": "77a3a90b5d9048165615666f24fe21210b5571483dc3c8f9727dae0632d4f11d",
+    "scripts/w39_week42_worry_halves.py": "4b339327ed3e5b74b755e00d80d76844755164f69790233f7a487b11c8860974"
+  },
+  "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+  "deadline_unix": 1797868800,
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a/scripts:/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a/engine:/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a/engine/tompathy_engine/eval/readers:/home/agent/tompathy-open/week-20261122/deps",
+    "PYTHONUTF8": "1"
+  },
+  "fillerFamily": "TP181",
+  "lane": "spark_cpu",
+  "state_dir": "/home/agent/tompathy-open/week-20261129/week42/blocks/33/spark_cpu",
+  "topupBundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+  "topupPacketPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+  "units": [
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP182-qualify-spark"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json"
+      ],
+      "filler": false,
+      "id": "TP182-qualify-spark",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/week42/intake/PREFLIGHT_2026-12-12.zip": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1"
+      },
+      "needs": [],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/week42/intake/PREFLIGHT_2026-12-12.zip"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP182-qualify-spark.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-bind-talk"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-talk/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-bind-talk",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py": "3edf230d5edcccdb1624bacc5a0d6db0fcc4e4b568c53f91e1a15b18502391e0",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-talk/result.json": "6d2962a86f136eddb00a0aee044929d027c3a70acaaf9cbd5a25dbe960ebe704",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-talk/result.json": "a17db39aed325a717d91394f1b2d44c6e76322615bb8664ba809275bc0937b74",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-talk/result.json": "ec3f46ee7c67f06bdee68a89c3e853096c88b669f5d11783f5bebe2db59a90ec",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-talk-early/result.json": "1bae09948497d54c4ae0ba95bc8b3d27f8f4460741f430521074f9569ea0144e",
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/inputs.json": "8161debcc175d923277c310d263ecab50bb07df5e4125a0dfa54eb3960ef5465",
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/observed.npz": "204d941483c1963ec7b4d642be405f2aacd046385907df9db9ef30cd7bb4e743",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q61/done.json": "d1faf9b4bb691d2a66ac7f228a951e7a0a7db422de5e09227d10516cfc7d6f88",
+        "/home/agent/tompathy-open/week-20261129/week41/verified/35/TP158-TP141-talk.json": "415300173f6156474a19db17da892cd12bc0e74c9afcad1356d1384794a7f55d",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G53/0-6000/codes.jsonl": "54277fd844966fa4faf855fd313b1fa42c880f6cfbec8eeeff034a91b86c2a01",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G53/0-6000/manifest.json": "1986785f2dd9dacb9af2c7c6a5495af5c2fdad2f3ae3f1cdfbbe2d1f7fddcb15",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/0-8141/codes.jsonl": "25f3432b1b8e67719443dc5d18e744526040b243a7cb9474ae38ff91a34a63b0",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/0-8141/manifest.json": "52a997f21f868eea2eb4c08b545036d063a19decd87a5cdde29c503e25f682a3",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8141-8541/codes.jsonl": "d150ff13002c53d5b4c59e04ad10687f18ae659a3df1eb5f2360457d5a76bfac",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8141-8541/manifest.json": "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8541-58960/codes.jsonl": "c91a85b49cebbdc3696607561a9cbb71cb469028fd4e41349fc0ffa68a5ee000",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8541-58960/manifest.json": "3286ce08b0d27690bb0063b174d3018377d7c9ec1247ee0c6b182fd2f51d8431",
+        "/home/agent/tompathy-open/week-20261129/week42/rosters/talk-full.json": "e9464364c45f297c2b3796bf270c5c6c908e176ba57902e081fd6a0089de76b2",
+        "/home/agent/tompathy-open/week-20261129/week42/rosters/talk-sample.json": "bb1ce5e44c48b84a98c1dccb1dd4625292e82e481091963746f2b475535f2ba9"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-talk/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-talk/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-talk/result.json",
+        "/home/agent/tompathy-open/week-20261129/week41/verified/35/TP158-TP141-talk.json",
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/inputs.json",
+        "/home/agent/tompathy-open/week-20261129/copies/TP108/observed.npz",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q61/done.json",
+        "/home/agent/tompathy-open/week-20261129/week42/rosters/talk-sample.json",
+        "/home/agent/tompathy-open/week-20261129/week42/rosters/talk-full.json",
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/0-8141/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/0-8141/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8141-8541/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8141-8541/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8541-58960/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q80/8541-58960/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G53/0-6000/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G53/0-6000/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-talk-early/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-bind-talk.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-bind-stories"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-stories/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-bind-stories",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-stories/result.json": "2a67531a7a0da8a4a40618ac707983a3b8b4c1c6ec354a2a23c968f626458600",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-stories/result.json": "63d123096920a0327a013ded1acc3c1a449db7477ced7464a0c156f432b5dd4f",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-stories/result.json": "f357980d0667ed7884c17ba43c93903427e666debae90988592c29183d306ae2",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-stories/result.json": "7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json": "36850a73ee24a2c0185c6f7ba1a0e21f55b1d71ab7fa830857296713d30266d4",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q66/done.json": "3cdd4feaa218a3e51daf061175c81975fa0d2e268603f4c05f589762e35042f8",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G49/0-481/manifest.json": "c3a7e4a839deaab4b0bc325f571f2f0e9e1417650f179a7f3e03802d4e198756",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G49/481-2779/manifest.json": "51e3c9610589832c15b8f71e17c942e40ca2583fa74052c440594d06eb4c1233"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-stories/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-stories/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-stories/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q66/done.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G49/0-481/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G49/481-2779/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-stories/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-bind-stories.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-bind-forum"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-forum/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-bind-forum",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP137-intake/result.json": "5ff2a89e9f980bb676dee7c271572cabc6483f2560a99e0476a9c432852d65bb",
+        "/home/agent/tompathy-open/week-20261129/cards/TP137-intake/rows.npz": "db6229b8e48093b645371406f816b9b629141bc8988eb753cdd30e6b64182f27",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-forum/result.json": "de49db386570420d5966151a992eadaa9fdce15ae61f5eb3d4b7b62db309549e",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-forum/result.json": "e18367354a95eef0e592ac262bff92fea6c9889f776b9e6d19c8e5c063630eee",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-forum/result.json": "4b1c91b3ea6ccfa19d0c48a0eca9e856175a4a27c0af323b600d5a29c00ee8f4",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-forum/result.json": "cb966dd7836ad0147e59e2ef1363653f06bc697520162e31f6550ae4a47aaf69",
+        "/home/agent/tompathy-open/week-20261129/week41/verified/35/TP158-TP141-forum.json": "8f03370e0b642d7b48902101cf76033f56b9635cc9dee43674678bd21c7ddd47",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G52/0-26282/codes.jsonl": "337bbe701365dd73facbd5628da4d81ffee729018670ef99c2e676fe8876448f",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G52/0-26282/manifest.json": "76b2b2695f0428d59e0b256e418d873e65c9971543068679d5ef2c71fac6264e"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-forum/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-forum/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-forum/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP137-intake/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP137-intake/rows.npz",
+        "/home/agent/tompathy-open/week-20261129/week41/verified/35/TP158-TP141-forum.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G52/0-26282/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G52/0-26282/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-forum/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-bind-forum.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-bind-coso"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-coso/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-bind-coso",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/cards/TP117-coso/result.json": "ab079eb3f0a449e630786b72372ed5396ad3de015e88355df7c0f581364ab69b",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP117-coso/result.json": "07fb38169fd501868162ebf72a2f433e9333bb57eee0cfcca784772fe9f47bfd",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-coso/result.json": "4f3e7c060056f8adae10e2ec22c16abbd9c9d5b170f1334a6e1b6323ed96430b",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-coso/result.json": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json": "36850a73ee24a2c0185c6f7ba1a0e21f55b1d71ab7fa830857296713d30266d4",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G50/0-8832/manifest.json": "aba2a22f1fd949e6a5e48bbb8a0738283782de9eccff2f2111f460c6a50c1cf1"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-cal-coso/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP117-coso/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP117-coso/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/cosowell-release-2/done.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G50/0-8832/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-coso/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-bind-coso.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-bind-waves"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-waves/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-bind-waves",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py": "3edf230d5edcccdb1624bacc5a0d6db0fcc4e4b568c53f91e1a15b18502391e0",
+        "/home/agent/tompathy-open/week-20261129/cards/TP163-TP94a/result.json": "983d1276cb3704822d499b57c5b6384c1a098ed427557c00b079342ce45bc3bb",
+        "/home/agent/tompathy-open/week-20261129/cards/TP163-cal-waves/result.json": "1669e7b4bc9f69cc850fcfa47ae90f223f1d959f085b63bb5e6f3b63389c3a6b",
+        "/home/agent/tompathy-open/week-20261129/cards/TP94a/result.json": "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/0-3261/codes.jsonl": "4ba72eff4e2f2ed3eef543d3cbe8ab51c18cee567c06ff642cef8a8167bf9a39",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/0-3261/manifest.json": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/3261-6693/codes.jsonl": "7f81fd98748fcccb0000d1210c5627fd0d3bc79d42af1ca478f9ff438d51b8d8",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/3261-6693/manifest.json": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/0-481/codes.jsonl": "85c42a980eb7f022dfbcc2dba6364d23455d5e433811cfdffde163f8486e2b73",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/0-481/manifest.json": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/481-8536/codes.jsonl": "fc7547ac480ab944eecf96d017ab052c634783bde68f6862eda21ecfd1f10fd2",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/481-8536/manifest.json": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47",
+        "/home/agent/tompathy-open/week-20261129/week42/rosters/agree-waves.json": "264b142fc8ea7877f147459a4c400aee204927a845186cd1772a3421590e4a8e"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP94a/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP163-cal-waves/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json",
+        "/home/agent/tompathy-open/week-20261129/sources/real-world-worry-waves.json",
+        "/home/agent/tompathy-open/week-20261129/week42/rosters/agree-waves.json",
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/0-3261/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/0-3261/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/3261-6693/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/G54/3261-6693/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/0-481/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/0-481/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/481-8536/manifest.json",
+        "/home/agent/tompathy-open/week-20261129/week42/inputs/appraisals/Q79/481-8536/codes.jsonl",
+        "/home/agent/tompathy-open/week-20261129/cards/TP163-TP94a/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-bind-waves.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-bind-support"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-support/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-bind-support",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py": "3edf230d5edcccdb1624bacc5a0d6db0fcc4e4b568c53f91e1a15b18502391e0",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-support/result.json": "d33a585619c36c14c51b2d05dab199455d655e1d97f4e668e3d620e26a40f5ac",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-support/result.json": "89a318071585bc0070a912d2b197d06e68db13b4ee3f2fe8c50e1c5472f33179",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-support/result.json": "fcf9b234b1bf4acc57ef762bba301fa40c8508b21895a4140c1a67da4a03e4fe",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json": "36850a73ee24a2c0185c6f7ba1a0e21f55b1d71ab7fa830857296713d30266d4",
+        "/home/agent/tompathy-open/week-20261129/jobs/G22/foundational-need-support/done.json": "b3afbb21ee01ac12c8b585632b6905e0a525165cd103c5d08dd683b404f39766",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/foundational-need-support/done.json": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/foundational-need-support/done.json": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py",
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-support/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-support/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/foundational-need-support/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G22/foundational-need-support/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/foundational-need-support/done.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-support/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-bind-support.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-bind-waves-events"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-waves-events/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-bind-waves-events",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py": "3edf230d5edcccdb1624bacc5a0d6db0fcc4e4b568c53f91e1a15b18502391e0",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-waves/result.json": "5499457e02e32fa0cff18bb2dc34387b6c2530ece3a75245a8fa0f8e3a6d6e1b",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-waves/result.json": "c675680c6cef782c39f9b6ac57b429564106f5d9703ec7cdb631cdb0ef3960e6",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-waves/result.json": "140e541f23576e68028d1bf47adbcb688baf82d2d1de3df93b4957ea5e031a60",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json": "36850a73ee24a2c0185c6f7ba1a0e21f55b1d71ab7fa830857296713d30266d4",
+        "/home/agent/tompathy-open/week-20261129/jobs/G22/real-world-worry-waves/done.json": "335f7802448a54d58eb10fb287f898c3bf53cb4a899abaa231748150d1b096df",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/real-world-worry-waves/done.json": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP167-selftests/result.json",
+        "/home/agent/tompathy-open/week-20261129/bundle42/pf_lead.py",
+        "/home/agent/tompathy-open/week-20261129/bundle42/ops/op_lead.py",
+        "/home/agent/tompathy-open/week-20261129/cards/TP141-waves/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP156-TP141-waves/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q41/real-world-worry-waves/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/G22/real-world-worry-waves/done.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP160-waves/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-bind-waves-events.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP179-draw"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP179-draw/result.json"
+      ],
+      "filler": false,
+      "id": "TP179-draw",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/week41/inputs/arena-expanded/blind.jsonl": "9bea195dfdfba74d019945406441821cd05babf35e67b8cf88d79740c29d5d6e",
+        "/home/agent/tompathy-open/week-20261129/week41/inputs/arena-expanded/source.json": "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/week41/inputs/arena-expanded/source.json",
+        "/home/agent/tompathy-open/week-20261129/week41/inputs/arena-expanded/blind.jsonl"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP179-draw.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP180-bind"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP180-bind/result.json"
+      ],
+      "filler": false,
+      "id": "TP180-bind",
+      "inputPins": {
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e"
+      },
+      "needs": [
+        "TP182-qualify-spark"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/jobs/Q37/real-world-worry-waves/done.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP180-bind.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-cal-talk"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-cal-talk/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-cal-talk",
+      "inputPins": {},
+      "needs": [
+        "TP182-qualify-spark",
+        "TP173-bind-talk"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-talk/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-cal-talk.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-cal-stories"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-cal-stories/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-cal-stories",
+      "inputPins": {},
+      "needs": [
+        "TP182-qualify-spark",
+        "TP173-bind-stories"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-stories/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-cal-stories.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-cal-forum"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-cal-forum/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-cal-forum",
+      "inputPins": {},
+      "needs": [
+        "TP182-qualify-spark",
+        "TP173-bind-forum"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-forum/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-cal-forum.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-cal-coso"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-cal-coso/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-cal-coso",
+      "inputPins": {},
+      "needs": [
+        "TP182-qualify-spark",
+        "TP173-bind-coso"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-coso/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-cal-coso.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-cal-waves"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-cal-waves/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-cal-waves",
+      "inputPins": {},
+      "needs": [
+        "TP182-qualify-spark",
+        "TP173-bind-waves"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-waves/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-cal-waves.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-cal-support"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-cal-support/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-cal-support",
+      "inputPins": {},
+      "needs": [
+        "TP182-qualify-spark",
+        "TP173-bind-support"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-support/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-cal-support.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    },
+    {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "cmd": [
+        "/home/agent/venvs/engine/bin/python",
+        "-B",
+        "scripts/w39_cpu.py",
+        "/home/agent/tompathy-open/week-20261129",
+        "card42",
+        "TP173-cal-waves-events"
+      ],
+      "cwd": "/home/agent/tompathy-open/week-20261129/draft-block-4233-spark-35b9ade91666c84a",
+      "expected": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-cal-waves-events/result.json"
+      ],
+      "filler": false,
+      "id": "TP173-cal-waves-events",
+      "inputPins": {},
+      "needs": [
+        "TP182-qualify-spark",
+        "TP173-bind-waves-events"
+      ],
+      "needs_files": [
+        "/home/agent/tompathy-open/week-20261129/cards/TP182-qualify-spark/result.json",
+        "/home/agent/tompathy-open/week-20261129/cards/TP173-bind-waves-events/result.json"
+      ],
+      "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+      "report": "docs/exchange/r48/R42-TP173-cal-waves-events.md",
+      "script": "scripts/w39_cpu.py",
+      "scriptPin": "0b7015377ba31d8b9f8bf5d2df78c8425bcf2b89edbcae59bb0b46f470639e50"
+    }
+  ],
+  "week": "/home/agent/tompathy-open/week-20261129"
+}

@@ -1,0 +1,110 @@
+"""The December 12 addendum uses the existing counted Round 42 lanes."""
+
+import hashlib
+import subprocess
+
+import word_table_lane as lane
+from rapid_gpu import require_pin
+
+PACKET = "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md"
+PACKET_PIN = "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec"
+BUNDLE = "PREFLIGHT_2026-12-12.zip"
+BUNDLE_PIN = "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1"
+READER_JOBS = {"G61", "G62", "G63", "Q89", "Q90"}
+
+
+def is_unit(name):
+    prefix = name.partition("-")[0]
+    return name in READER_JOBS or (prefix.startswith("TP") and prefix[2:].isdigit()
+                                   and 173 <= int(prefix[2:]) <= 182)
+
+
+def registration(root):
+    commit = subprocess.check_output(
+        ["git", "log", "--diff-filter=A", "-1", "--format=%H", "--", PACKET],
+        cwd=root, text=True,
+    ).strip()
+    for path, pin in [(PACKET, PACKET_PIN), ("docs/exchange/" + BUNDLE, BUNDLE_PIN)]:
+        require_pin(root / path, pin)
+        data = subprocess.check_output(["git", "show", commit + ":" + path], cwd=root)
+        if hashlib.sha256(data).hexdigest() != pin:
+            raise ValueError("Top-up registration differs: " + path)
+    return commit
+
+
+def qualify(week, dest, check):
+    from zipfile import ZipFile
+
+    from w39_leg40_bundle import unpack
+    from w39_week42 import suite
+
+    archive = week / "week42/intake" / BUNDLE
+    require_pin(archive, BUNDLE_PIN)
+    with ZipFile(archive) as bundle:
+        readme = bundle.read("PREFLIGHT_2026-12-12/README.txt")
+    unpack(week, archive, pin=BUNDLE_PIN, folder="bundle43", prefix="PREFLIGHT_2026-12-12",
+           handoff="README.txt", handoff_pin=hashlib.sha256(readme).hexdigest())
+    result = {}
+    for label, mode in [("selftests", "--selftests"), ("replay", "--all")]:
+        folder = dest / label
+        folder.mkdir(exist_ok=True)
+        receipt = folder / "receipt.json"
+        if receipt.exists():
+            row = lane.read(receipt)
+            if row["mode"] != mode or row["bundlePin"] != BUNDLE_PIN:
+                raise ValueError("Unbound previous qualification receipt")
+        else:
+            row = suite(week, folder, mode, check, topup=True)
+            lane.write(receipt, row)
+        result[label] = row
+    return result
+
+
+def event_bind(week):
+    import numpy as np
+    from w39_event import RATINGS
+
+    path = week / "copies/events.npz"
+    require_pin(path, lane.read(path.with_suffix(".json"))["pin"])
+    with np.load(path, allow_pickle=False) as data:
+        writers, feelings, ratings = data["writer"], data["emotion"], data["Y"]
+    counts = {}
+    for emotion in ("anger", "sadness", "fear"):
+        mask = feelings == emotion
+        counts[emotion] = {"events": int(mask.sum()), "writers": len(set(writers[mask]))}
+    _, n = np.unique(writers, return_counts=True)
+    if ratings.shape != (6600, len(RATINGS)) or len(n) != 2379 or min(x["events"] for x in counts.values()) < 2:
+        raise ValueError("Original event intake differs")
+    return {"feelings": counts, "writers": len(n), "repeatedWriters": int(sum(n >= 2)),
+            "ratingLevels": {k: np.unique(col[np.isfinite(col)]).tolist() for k, col in zip(RATINGS, ratings.T, strict=True)},
+            "sourcePin": lane.pin(path)}
+
+
+def measure(week, name, dest, check):
+    if name.startswith("TP182-qualify"):
+        data = qualify(week, dest, check)
+    elif name == "TP174-bind":
+        data = event_bind(week)
+    elif name == "TP174-pairs":
+        from w39_week42_topup_pairs import event_pairs
+
+        data = event_pairs(week, check)
+    elif name.startswith("TP173-bind-"):
+        from w39_week42_topup_shapes import bind
+
+        data = bind(week, name.removeprefix("TP173-bind-"), check)
+    elif name in ("TP175-bind", "TP176-bind", "TP180-bind"):
+        from w39_week42_topup_bindings import measure as bind_other
+
+        data = bind_other(week, name, check)
+    elif name == "TP179-draw":
+        from w39_week42_topup_battles import second_draw
+
+        data = second_draw(week, check)
+    elif name.startswith("TP173-cal-") or name in ("TP174-cal", "TP175-cal"):
+        from w39_week42_topup_cal import calibrate
+
+        data = calibrate(week, name, dest, check)
+    else:
+        raise ValueError("Unimplemented top-up unit: " + name)
+    return dict(data, unit=name, bundlePin=BUNDLE_PIN, packetPin=PACKET_PIN)

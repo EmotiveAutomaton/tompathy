@@ -31,13 +31,15 @@ def sequence(value):
     return None
 
 
-def prepare(week, count=300, *, source_root=None):
+def prepare(week, count=300, *, source_root=None, second_draw=False):
     """Prepare only the blinded, selected pilot. Never include a vote or a model ID."""
-    if count not in (300, 20000):
+    if count not in (300, 20000) or (second_draw and count != 20000):
         raise ValueError("Unregistered Arena roster size")
     target = (
         week / "week41/inputs" / ("arena-pilot" if count == 300 else "arena-expanded")
     )
+    if second_draw:
+        target = week / "week42/inputs/arena-second"
     target.mkdir(mode=0o700, parents=True, exist_ok=True)
     root = ARENA if source_root is None else Path(source_root)
     marker = root / "STAGED.json"
@@ -72,7 +74,17 @@ def prepare(week, count=300, *, source_root=None):
             roster[key] = None
     if len(roster) != 57477:
         raise ValueError("Arena release coverage differs")
-    selected = set(sorted(roster)[:count])
+    ordered = sorted(roster)
+    selected = set(ordered[:count])
+    if second_draw:
+        first = week / "week41/inputs/arena-expanded"
+        earlier = json.loads((first / "source.json").read_bytes())
+        if file_pin(first / "blind.jsonl") != earlier["payloadPin"]:
+            raise ValueError("First draw lost its original binding")
+        with (first / "blind.jsonl").open(encoding="utf8") as f:
+            if [json.loads(row)["id"] for row in f] != ordered[:count]:
+                raise ValueError("First draw differs from the original selection rule")
+        selected = set(ordered[count:2 * count])
     rows = []
     unusable = 0
     multi = 0
@@ -127,7 +139,10 @@ def prepare(week, count=300, *, source_root=None):
         "payloadPin": hashlib.sha256(raw).hexdigest(),
         "selection": "First 300 SHA-256 keys from R41:TP146:41: plus the released battle ID. Whole turn sequences; no replacements. Ties and both sides retained in the blind pilot.",
     }
-    if count > 300:
+    if second_draw:
+        proof.update(selection="First 20,000 original hash keys among the 37,477 outside the first draw.",
+                     firstDrawPin=file_pin(first / "source.json"))
+    elif count > 300:
         pilot_folder = week / "week41/inputs/arena-pilot"
         pilot_proof = json.loads((pilot_folder / "source.json").read_bytes())
         if (

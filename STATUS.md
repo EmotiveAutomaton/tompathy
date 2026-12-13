@@ -1,5 +1,9 @@
 # ToMpathy status
 
+**December 12 afternoon. Workstation CPU active since 16:39 Pacific. Spark CPU active since 16:39 Pacific.** Both started the December 12 top-up, passed all three operator selftests and began the full replay. Six completed comparisons from the December 9 packet have been filed. Spark's Q81 was at 87,941/131,408. The workstation GPU is reserved in Gear 1 with 23,012 G57 answers saved. T7's 20,000 blind battles and the 616 revision events for G62 have been verified on the workstation. The next scheduled check is 17:15 Pacific. [First return and all top-up units](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Startup evidence](docs/exchange/r42/block-33/startup.json) · [Detailed inventory](docs/exchange/r42/TOPUP_UNIT_STATE.md)
+
+**December 12, 13:28 Pacific.** The workstation is in Gear 1. G57 parked with 23,012 of 49,395 story sentences saved and verified, all valid. Its worker and dispatcher exited and released the GPU. G58 is queued behind G57 for the next owner-authorized resumption. Spark remains in Gear 2. Q81 had saved 78,441 of 131,408 talk messages.
+
 **December 12, 11:15 Pacific. The workstation CPU queue has been idle since 05:44 Pacific while it awaits local inputs. Both GPUs are running in Gear 2.** Spark resumed CPU studies at 11:16 after a gap beginning at 06:18. Its first study finished and the recalled-story appraisal comparison started.
 
 In CoSoWELL, social content predicted network size better than length and pleasantness in both writer halves. The corrected leads were .127 and .128, with both 95% intervals above zero. For contact, the first half retained a lead (.159, interval .080 to .238). The second half was inconclusive (.085, −.017 to .172). [Writer-half results](docs/exchange/r48/R42-TP168-TP163-TP97a.md)

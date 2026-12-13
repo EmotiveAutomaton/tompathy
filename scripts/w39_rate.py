@@ -14,6 +14,10 @@ from w39_source import SCALES
 
 
 def protocol(kind):
+    if kind in ("r43_outcome", "r43_asks_back"):
+        from w39_week42_topup_gpu import protocol as topup_protocol
+
+        return topup_protocol(kind)
     if kind in ("r42_finished", "r42_learn"):
         from w39_week42_battles import protocol as expansion_protocol
 
@@ -236,15 +240,16 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
             values = None
             response_hash = None
             reason = "empty or full context uncertified"
+            text = prompt.replace("[wording]", item["text"], 1) if kind == "r43_outcome" else prompt + item["text"]
             if (
                 item["text"].strip()
-                and len((prompt + item["text"]).encode()) + 320 <= 4096
+                and len(text.encode()) + 320 <= 4096
             ):
                 raw = lane.core.guarded_generate(
                     {
                         "model": model,
-                        "prompt": prompt + item["text"],
-                        "format": schema,
+                        "prompt": text,
+                        **({"format": schema} if schema is not None else {}),
                         "think": False,
                         "stream": False,
                         "keep_alive": "10m",
@@ -255,7 +260,7 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
                 reply = raw.get("response", "")
                 response_hash = gpu.marks.digest(reply)
                 try:
-                    values = parse(json.loads(reply))
+                    values = parse(reply.strip() if kind == "r43_outcome" else json.loads(reply))
                 except (ValueError, TypeError):
                     pass
                 reason = None if values is not None else "outside registered answers"

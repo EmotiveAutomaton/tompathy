@@ -42,6 +42,11 @@ JOBS = {
     "Q86": "frozen-inventory",
     "Q87": "rater-vectors",
     "Q88": "rater-appraisals",
+    "G61": "outcome-labels",
+    "Q89": "outcome-labels",
+    "G62": "revision-appraisals",
+    "G63": "second-battle-gate",
+    "Q90": "second-battle-draw",
 }
 FILLERS = {"Q85", "G60"}
 CARDS = dict(
@@ -113,11 +118,11 @@ def registration(root):
     return commit
 
 
-def suite(week, dest, mode, check):
+def suite(week, dest, mode, check, *, topup=False):
     import signal
     import time
 
-    bundle = week / "bundle42"
+    bundle = week / ("bundle43" if topup else "bundle42")
     env = {
         **os.environ,
         "PF_PROCS": "1",
@@ -125,10 +130,12 @@ def suite(week, dest, mode, check):
         "MKL_NUM_THREADS": "1",
         "OMP_NUM_THREADS": "1",
         "PYTHONUTF8": "1",
+        "PYTHONUNBUFFERED": "1",
     }
-    if mode == "--all" and os.name == "nt":
+    if not topup and mode == "--all" and os.name == "nt":
         raise ValueError("Long replay is registered on the Spark CPU lane")
-    cmd = [sys.executable, "-B", str(bundle / "tools42/replay.py"), mode]
+    replay = bundle / ("tools43" if topup else "tools42") / "replay.py"
+    cmd = [sys.executable, "-B", str(replay), mode]
     before = time.monotonic()
     check()
     with (dest / "replay.log").open("w", encoding="utf8") as log, subprocess.Popen(
@@ -163,7 +170,7 @@ def suite(week, dest, mode, check):
         "exit": child.returncode,
         "lines": lines,
         "seconds": time.monotonic() - before,
-        "bundlePin": BUNDLE_PIN,
+        "bundlePin": lane.pin(week / "week42/intake/PREFLIGHT_2026-12-12.zip") if topup else BUNDLE_PIN,
     }
     if mode == "--selftests":
         result["operators"] = {
@@ -174,7 +181,7 @@ def suite(week, dest, mode, check):
                 ),
                 "sha256": lane.pin(bundle / "ops" / ("op_" + name + ".py")),
             }
-            for name in OPERATORS
+            for name in (("blocks", "diff", "lead") if topup else OPERATORS)
         }
     return result
 
@@ -183,7 +190,11 @@ def card(week, name, check):
     use_operators(week)
     dest = week / "cards" / name
     dest.mkdir(exist_ok=True, parents=True)
-    if name in ("TP167-selftests", "TP167-replay"):
+    if name.startswith("TP") and 173 <= int(name[2:].split("-")[0]) <= 182:
+        from w39_week42_topup import measure
+
+        result = measure(week, name, dest, check)
+    elif name in ("TP167-selftests", "TP167-replay"):
         result = suite(
             week, dest, "--selftests" if name.endswith("selftests") else "--all", check
         )

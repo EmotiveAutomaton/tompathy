@@ -123,6 +123,12 @@ def appraisal_inputs(week, job, check):
 
 
 def run(week, out, job, guard):
+    from w39_week42_topup import READER_JOBS
+
+    if job in READER_JOBS:
+        from w39_week42_topup_gpu import run as topup_reader
+
+        return topup_reader(week, out, job, guard)
     if job in ("Q84", "G59"):
         from w39_week42_battles import expansion
 

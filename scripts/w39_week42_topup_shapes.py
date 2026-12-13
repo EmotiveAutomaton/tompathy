@@ -1,0 +1,64 @@
+"""Reconstruct the original writer-level plain fit before an add calibration."""
+
+import numpy as np
+import word_table_lane as lane
+
+
+def coefficients(scores, plain, names, reliability):
+    if not 0 < reliability <= 1 or plain.shape != (len(scores), 2):
+        raise ValueError("Unusable plain design or measured agreement")
+    rows = {}
+    for score, name in zip(scores.T, names, strict=True):
+        mask = np.isfinite(score) & np.isfinite(plain).all(axis=1)
+        values = np.column_stack((plain[mask], score[mask]))
+        scales = values.std(axis=0)
+        if len(values) < 3 or min(scales) <= 0:
+            raise ValueError("Insufficient complete or varying rows for " + name)
+        z = (values - values.mean(axis=0)) / scales
+        weights, _, rank, _ = np.linalg.lstsq(z[:, :2], z[:, 2], rcond=None)
+        if rank != 2:
+            raise ValueError("Singular plain design for " + name)
+        rows[name] = {"writers": int(mask.sum()), "length": float(weights[0]),
+                      "pleasantness": float(weights[1])}
+    def median(key):
+        return float(np.median([v[key] for v in rows.values()]))
+
+    bv = median("pleasantness") / np.sqrt(reliability)
+    bl = median("length")
+    factor = min(1., np.sqrt(.5 / (bv * bv + bl * bl))) if bv or bl else 1.
+    return rows, {"PF_N": int(median("writers")), "PF_REL": reliability,
+                  "PF_BV": float(bv * factor), "PF_BL": bl * factor}
+
+
+def bind(week, source, check):
+    from w39_week42_forecasts import source_data
+
+    if source == "waves":
+        from w39_source import SCALES
+        from w39_week42_wave_pairs import prepare
+
+        parent = "TP163-TP94a"
+        _, cal, _, targets, design, _, _, _ = prepare(week, parent, check)
+        # This shape is over writers, with equal weight for each of her three waves.
+        scores = np.nanmean(targets, axis=1)
+        plain = np.column_stack([np.nanmean(x, axis=1) for x in design])
+        names = SCALES
+        reliability = cal["agreement"]["writerPearson"]
+    else:
+        original = {"talk": "talk-early", "waves-events": "waves"}.get(source, source)
+        parent = "TP160-" + original
+        receipt = lane.read(week / "cards" / parent / "result.json")
+        entry = receipt.get("calibration") or receipt["readerAgreement"]
+        reliability = entry["agreement"]["writerPearson"]
+        scores, _, plain, names, forecasts, primary, _ = source_data(week, original, check)
+        if names != receipt["scoreNames"] or primary != receipt["primary"] or primary not in forecasts:
+            raise ValueError("Reconstructed primary panel differs from " + parent)
+    rows, settings = coefficients(scores, plain, names, reliability)
+    shape = (cal if source == "waves" else entry)["shape"]
+    # The original calibrations use the middle score count on multi-outcome sources.
+    if abs(settings["PF_N"] - shape) > .5:
+        settings["originalShape"] = shape
+    path = week / "cards" / parent / "result.json"
+    return {"source": source, "parent": parent, "sourceReceiptPin": lane.pin(path),
+            "coefficients": rows, "settings": settings,
+            "scriptAcceptsWeights": min(settings["PF_BL"], settings["PF_BV"]) >= 0}
