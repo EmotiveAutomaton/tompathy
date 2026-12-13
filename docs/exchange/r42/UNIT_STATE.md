@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-December 12, 23:34 Pacific. Both CPU lanes are active. The workstation resumed at 23:32 after going idle at 20:38. Spark has been active since 16:39. The top-up has 26 filed units. The workstation is calibrating the corrected story cohort. Its GPU remains reserved in Gear 1. [Every top-up unit and reader](TOPUP_UNIT_STATE.md) · [Verified checkpoint](block-35/checkpoint-2315.json) · [Earlier source bindings](block-33/checkpoint-1715.json) · [Six parent-packet sensitivity comparisons](block-33/startup.json)
+December 13, 05:15 Pacific checkpoint. Workstation CPU active since 03:48 after a one-minute wait at 03:47. Spark CPU active since 16:39 on December 12. The top-up has 27 filed units. The workstation is calibrating the corrected story cohort. Its GPU remains reserved in Gear 1. Spark is calibrating the forum and running Q81. [Every top-up unit and reader](TOPUP_UNIT_STATE.md) · [Verified checkpoint](block-35/checkpoint-0515-20261213.json) · [Earlier source bindings](block-33/checkpoint-1715.json) · [Six parent-packet sensitivity comparisons](block-33/startup.json)
 
 ## Reader and encoder jobs
 
@@ -22,7 +22,7 @@ December 12, 23:34 Pacific. Both CPU lanes are active. The workstation resumed a
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
-| Q81 | Running | At 23:20 Pacific on December 12, Spark reader B held the GPU and had saved 108,061 of 131,408 supplemental talk messages, with 106,823 valid answers. Its observed rate gives an estimated 07:07 Sunday finish. |
+| Q81 | Running | At 05:13 Pacific on December 13, Spark reader B held the GPU and had saved 125,881 of 131,408 supplemental talk messages, with 124,544 valid answers. Its observed rate gives an estimated 07:03 Sunday finish. |
 | Q82 | Runnable | Four registered second-reader sources, 49,812 texts. Queued behind Q81. Q89 takes the first eligible boundary after TP177-list is filed. |
 | Q83 | Runnable | All 37,486 unique, ordered inputs are bound across the four registered groups, including the 3,000 selected recalled-story sentences. Ready for the Spark GPU after Q81 and Q82. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |

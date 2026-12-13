@@ -1,6 +1,16 @@
-**Both CPU lanes are active. The workstation resumed at 23:32 Pacific on December 12 after going idle at 20:38. Spark has been active since 16:39 Pacific on December 12.**
+**Workstation CPU active since 03:48 Pacific Sunday, December 13, after a one-minute wait at 03:47. Spark CPU active since 16:39 Pacific Saturday, December 12.**
 
 # Round 42 · December 10–18
+
+## December 13 · 05:15 Pacific checkpoint
+
+Spark completed the first recalled-story calibration at 03:41. In 1,220 simulated data sets of 2,574 writers each, the added-skill margin was **.037875**. The smallest reliably recovered planted gain was **.075351**, detected in 19 of 20 runs. Fifteen additional writers had the Openness outcome. The earlier simulation is filed as a diagnostic. The registered comparison awaits the 2,589-writer calibration. This brings the top-up to **27 filed units**. [Calibration report and all 17 simulation cells](r48/R42-TP173-cal-stories.md) · [Corrected census](r48/R42-TP173-bind-stories-census.md)
+
+The workstation’s first calibration process released its slot at 03:47 with admission exit 75. Its dispatcher started a new process at 03:48 and both local and shared leases were verified. The first process saved no simulation table. Spark moved on to the forum calibration. At 05:13 its GPU held **125,881 of 131,408** Q81 talk-message answers, including **124,544 valid**. Its measured pace of 3,002 rows per hour puts the estimated finish near **07:03 Pacific**. The workstation GPU remains reserved in Gear 1 with 23,012 G57 answers saved. PRISM’s staging marker was still absent. The next scheduled check is **11:15 Pacific Sunday**. [Lane checks and receipts](r42/block-35/checkpoint-0515-20261213.json) · [Every top-up unit and job](r42/TOPUP_UNIT_STATE.md)
+
+**TP177’s blind questionnaire is prepared on both machines.** The curator authorized the exchange of 33 workstation questions and 27 Spark questions. The merged files match byte for byte in the same order. The 60 questions cover all 58 TP160 outcomes and two additional scored outcomes from TP163. Repeated uses of an outcome share its question, preserving all 38 forecast links across the 11 units with external scores. The ten contrast or model-prediction units and two simulations had no external questionnaire outcome to label. The next workstation CPU block will file the list. That filing date sets the cutoff for prospective comparisons. Q89 and G61 then label it independently at their first eligible reader boundaries. [Roster checksum and source coverage](r42/block-35/checkpoint-0515-20261213.json)
+
+**TP176’s two fits are prepared.** All 1,200 events have the writer’s own response and all five human responses on each of 22 appraisals. Both fits use the same 19 saved tag scores, 16 topics fitted inside each training fold, and the same word-count and pleasantness controls. Each completed appraisal will be saved separately. The next CPU block includes these fits, the three ISEAR units, the questionnaire filing and the TP181 feature audit. The writer-versus-readers result is pending. [Source binding](r48/R42-TP176-bind.md) · [Fit implementation](../../scripts/w39_week42_topup_writer.py)
 
 ## December 12 · 23:15 Pacific checkpoint
 

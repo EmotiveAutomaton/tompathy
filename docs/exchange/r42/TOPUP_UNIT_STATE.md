@@ -1,6 +1,6 @@
 # December 12 top-up inventory
 
-Both CPU lanes were active at the December 12 checkpoint. The workstation resumed at 23:32 Pacific after going idle at 20:38. Spark has been active since 16:39 Pacific. Twenty-six top-up units are filed. “Runnable” includes an eligible commissioned implementation. “Running” requires an observed worker. [Current checkpoint](block-35/checkpoint-2315.json) · [Workstation queue](block-35/armed.json) · [Original registered queues](block-33/armed.json)
+Workstation CPU active since 03:48 Pacific December 13 after a one-minute wait at 03:47. Spark CPU active since 16:39 Pacific December 12. Twenty-seven top-up units are filed. A runnable unit has work the named owner can advance. A running unit has a verified worker. [Current checkpoint](block-35/checkpoint-0515-20261213.json) · [Workstation queue](block-35/armed.json) · [Original registered queues](block-33/armed.json)
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -11,10 +11,11 @@ Both CPU lanes were active at the December 12 checkpoint. The workstation resume
 | TP173-bind-talk, TP173-bind-stories | Landed | The first bindings used 2,944 and 2,574 complete cases. Their original outcomes have 2,948 and 2,589 scored people. |
 | TP173-bind-talk-census, TP173-bind-stories-census | Landed | Verified original aggregates give 2,948 scored talk speakers and 2,589 scored story writers. The original fits used 2,944 and 2,574 people with both controls. [Talk](../r48/R42-TP173-bind-talk-census.md) · [Stories](../r48/R42-TP173-bind-stories-census.md) |
 | TP173-cal-events, TP173-cal-negotiation, TP173-cal-talk | Blocked | Each returned its input disposition. The supplied simulation rejects the measured negative weight. The talk attempt also used the smaller count. |
-| TP173-cal-stories | Running | Spark is finishing the first 2,574-case attempt. It cannot supply the registered margin. |
+| TP173-cal-stories | Landed | Diagnostic at the superseded 2,574-case count. The margin was .037875 and the smallest recovered planted add was .075351. The corrected census supplies the registered comparison. [Report](../r48/R42-TP173-cal-stories.md) |
 | TP173-cal-talk-census | Blocked | Terminal input check. The original talk-page length coefficient is −.03492. The registered simulation rejects this sign, so it produced zero simulations and no margin. [Disposition](../r48/R42-TP173-cal-talk-census.md) |
-| TP173-cal-stories-census | Running | The workstation is calibrating the full 2,589-writer census in block 35. [Handoff](block-35/checkpoint-2315.json) |
-| TP173-cal-forum, TP173-cal-support | Runnable | The weights fall in the supplied simulation’s domain. Both are in the Spark queue. |
+| TP173-cal-stories-census | Running | The 2,589-writer calibration restarted at 03:48 after an admission exit. The first worker saved no simulation table. The replacement holds both leases. [Checkpoint](block-35/checkpoint-0515-20261213.json) |
+| TP173-cal-forum | Running | Spark’s verified CPU worker picked up the forum calibration after the first story run. |
+| TP173-cal-support | Runnable | Its weights fall in the supplied simulation’s domain. It is in the Spark CPU queue. |
 | TP173-cal-coso, TP173-cal-waves, TP173-cal-waves-events | Blocked | The queued guards will record their dispositions. Each source has a measured negative weight outside the supplied simulation’s domain. |
 | TP173-reread | Blocked | Engine has both corrected bindings and the corrected talk disposition. The corrected story calibration and remaining Spark dispositions must finish before the nine-source reread. |
 | TP174-bind | Landed | Each of anger, fear and sadness had 550 events. [Report](../r48/R42-TP174-bind.md) |
@@ -26,8 +27,8 @@ Both CPU lanes were active at the December 12 checkpoint. The workstation resume
 | TP175-halves, TP175-respondent | Blocked | Both implementations passed constructed checks. They await TP175-event’s verified input cache. The respondent analysis is descriptive. |
 | TP176-bind | Landed | 1,200 writers supplied 1,200 events. Five independent human ratings cover every event. [Report](../r48/R42-TP176-bind.md) |
 | TP176-cal | Landed | Simulation margins were .064313 for ordinary lead, .056436 for corrected lead and .054740 for added skill. Planted added skill of .072268 was recovered. [Report](../r48/R42-TP176-cal.md) |
-| TP176-writer, TP176-readers | Runnable | With calibration complete, Engine can build the matched writer-disjoint forecasts for the writer and five-reader targets. The observed comparison is pending. |
-| TP177-list | Runnable | All 58 TP160 outcome definitions are bound. The source describes story Openness as a recorded continuous score. There are 32 verified links from eight TP163 units. Engine must bind the remaining TP163 outcomes to finish the blind roster. |
+| TP176-writer, TP176-readers | Runnable | Both fits are built. The 1,200 writers each gave one response on all 22 appraisals and each event has five independent responses on all 22. Both arms use identical event folds and plain controls. The registered fits await the next workstation block. [Inputs](block-35/checkpoint-0515-20261213.json) |
+| TP177-list | Runnable | The 60 blind questions match on both machines after the approved exchange. They cover all 58 TP160 outcomes and 38 forecast links from 11 TP163 units. The list is prepared for counted filing in the next workstation block. [Checksums](block-35/checkpoint-0515-20261213.json) |
 | TP177-agree | Blocked | Engine needs both G61 and Q89 on that same list. |
 | TP177-sort | Blocked | Engine needs paired labels. The registered arm additionally needs corrected leads first obtained after the list was filed. Older leads are descriptive. |
 | TP178-build | Runnable | Engine owns the shared-writer bootstrap and made-panel implementation. Its first check must give exactly zero for identical leads in every draw. |

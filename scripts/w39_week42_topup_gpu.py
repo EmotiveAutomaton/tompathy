@@ -139,9 +139,13 @@ def run(week, out, job, guard):
         guard.check()
         return {"arm": panel, "rows": panel["rows"], "sourcePin": REVISION_PIN}
     if job in ("G61", "Q89"):
+        from w39_week42_topup_labels import COVERAGE_PIN
+
         folder = root / "outcome-labels"
         source = lane.read(folder / "manifest.json")
-        if source["unit"] != "TP177-list" or source["state"] != "filed" or source["rows"] < 58:
+        if (source["unit"] != "TP177-list" or source["state"] != "filed" or source["rows"] != 60
+                or source.get("coveragePin") != COVERAGE_PIN
+                or not re.fullmatch(r"[0-9a-f]{64}", source.get("sourceReceiptPin", ""))):
             raise ValueError("The registered outcome list has not been filed")
         pin = source["payloadPin"]
         rows = inputs(folder / "blind.jsonl", pin, source["rows"], ("wording",))

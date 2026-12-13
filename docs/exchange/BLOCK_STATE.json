@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-13T05:15:00-08:00",
+    "nextCheckPacific": "2026-12-13T11:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5067,19 +5067,19 @@
         "block": 14,
         "job": "Q81",
         "progress": {
-          "at": "2026-12-13T07:20:22.728984+00:00",
+          "at": "2026-12-13T13:13:05.952549+00:00",
           "residentBytes": 21392869292,
-          "rows": 108061,
+          "rows": 125881,
           "total": 131408,
-          "valid": 106823
+          "valid": 124544
         },
         "verifiedGPUOwner": true,
         "state": "running at native verification",
         "started": "2026-12-11T19:17:23.437325+00:00",
-        "rowsPerHour": 2997.55,
-        "estimatedFinishPacific": "2026-12-13T07:07-08:00",
+        "rowsPerHour": 3002.28,
+        "estimatedFinishPacific": "2026-12-13T07:03-08:00",
         "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
-        "verifiedUTC": "2026-12-13T07:20:40.463379+00:00"
+        "verifiedUTC": "2026-12-13T13:13:29.194112+00:00"
       },
       "workstation_gpu": {
         "block": 7,
@@ -5095,13 +5095,13 @@
         "started": "2026-12-12T09:23:31.639305+00:00",
         "rowsPerHour": null,
         "estimatedFinishPacific": null,
-        "next": "On owner release resume G57. G62 and G63 have verified inputs and await eligible boundaries. G61 also needs the complete TP177 roster."
+        "next": "G57 resumes upon owner release. The G62 and G63 inputs are verified. G61 uses the common 60-question list at the first eligible boundary after filing."
       },
       "workstation_cpu": {
         "block": 35,
         "job": "TP173-cal-stories-census",
         "state": "active at native verification",
-        "verifiedUTC": "2026-12-13T07:34:19.056541+00:00",
+        "verifiedUTC": "2026-12-13T13:13:29.194112+00:00",
         "verifiedNativeWorker": true,
         "countedLeaseHeld": true,
         "startedBlock": "2026-12-13T07:32:47.939588+00:00",
@@ -5114,12 +5114,18 @@
           "TP173-cal-talk-census": "done"
         },
         "frozenManifestPin": "91b8786fc2600e8f20e32b29a511c31e0400f4bade7a75330831b8b9313c1bb2",
-        "frozenFiles": 759
+        "frozenFiles": 759,
+        "workerStarted": "2026-12-13T11:48:29.621599+00:00",
+        "previousAttemptEnded": "2026-12-13T11:47:29.536948+00:00",
+        "previousAttemptReleased": "2026-12-13T11:47:28.992085+00:00",
+        "previousAttemptExit": 75,
+        "workerGapSeconds": 60.085,
+        "previousAttemptExitAndReleaseVerified": true
       },
       "spark_cpu": {
         "block": 33,
-        "job": "TP173-cal-stories",
-        "verifiedUTC": "2026-12-13T07:20:40.463379+00:00",
+        "job": "TP173-cal-forum",
+        "verifiedUTC": "2026-12-13T13:13:29.194112+00:00",
         "verifiedNativeWorker": true,
         "startedBlock": "2026-12-13T00:39:01.679327+00:00",
         "state": "active at native verification",
@@ -5132,8 +5138,8 @@
           "TP173-bind-waves": "done",
           "TP173-bind-waves-events": "done",
           "TP173-cal-coso": "pending",
-          "TP173-cal-forum": "pending",
-          "TP173-cal-stories": "running",
+          "TP173-cal-forum": "running",
+          "TP173-cal-stories": "done",
           "TP173-cal-support": "pending",
           "TP173-cal-talk": "done",
           "TP173-cal-waves": "pending",
@@ -5142,7 +5148,9 @@
           "TP180-bind": "failed",
           "TP182-qualify-spark": "done"
         },
-        "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847"
+        "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847",
+        "countedLeaseHeld": true,
+        "previousUnitEnded": "2026-12-13T11:41:26.927509+00:00"
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5160,8 +5168,8 @@
         2379
       ]
     },
-    "nextPriority": "Finish outstanding TP173 calibrations. At the next workstation boundary admit TP175 event, halves and respondent fits with the eligible TP181 feature-audit filler. Finish TP163 blind wording before Q89. Keep G62 at its eligible local GPU boundary.",
-    "workstationCPU": "Block 35 is running the corrected 2,589-writer story calibration, following the release of block 34 at 20:38 Pacific. Three quick corrected-source units finished.",
+    "nextPriority": "Continue forum and corrected story calibrations. The next workstation draft binds ISEAR, the blind questionnaire, the two writer-versus-observer fits and the TP181 audit. Q89 and G61 follow the filed questionnaire at the first eligible reader boundary.",
+    "workstationCPU": "Active from 03:48 Pacific after a 60-second admission wait. The corrected story calibration still needs its native result.",
     "gate": {
       "opened": [
         "finished"
@@ -5285,6 +5293,7 @@
       "TP173-bind-waves-events",
       "TP173-cal-events",
       "TP173-cal-negotiation",
+      "TP173-cal-stories",
       "TP173-cal-talk",
       "TP173-cal-talk-census",
       "TP174-bind",
@@ -5299,7 +5308,7 @@
       "TP182-qualify-spark",
       "TP182-qualify-workstation"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-35/checkpoint-2315.json",
+    "lastCheckpoint": "docs/exchange/r42/block-35/checkpoint-0515-20261213.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5323,16 +5332,12 @@
       }
     },
     "latestCompletion": {
-      "block": 35,
+      "block": 33,
       "newUnits": [
-        "TP173-bind-stories-census",
-        "TP173-bind-talk-census",
-        "TP173-cal-talk-census",
-        "TP176-cal",
-        "TP181-class"
+        "TP173-cal-stories"
       ],
-      "verified": "docs/exchange/r42/block-35/checkpoint-2315.json",
-      "topupReports": 26
+      "verified": "docs/exchange/r42/block-35/checkpoint-0515-20261213.json",
+      "topupReports": 27
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5342,6 +5347,19 @@
       "unitInventory": "docs/exchange/r42/TOPUP_UNIT_STATE.md",
       "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
       "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1"
+    },
+    "cpuDry": {
+      "workstation": {
+        "dry": false,
+        "activeSince": "2026-12-13T11:48:29.621599+00:00",
+        "previousIdleSince": "2026-12-13T11:47:29.536948+00:00",
+        "previousIdleSeconds": 60.085,
+        "blockStarted": "2026-12-13T07:32:47.939588+00:00"
+      },
+      "spark": {
+        "dry": false,
+        "activeSince": "2026-12-13T00:39:01.679327+00:00"
+      }
     }
   }
 }

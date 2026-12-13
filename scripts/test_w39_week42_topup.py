@@ -392,3 +392,150 @@ def test_writer_calibration_reuses_completed_table_and_reconstructs_rater_agreem
     assert cal.source_table(tmp_path, tmp_path, "lead", settings, {"binding": "test"}, lambda: None) == first
     with pytest.raises(ValueError, match="different source"):
         cal.source_table(tmp_path, tmp_path, "lead", settings, {"binding": "changed"}, lambda: None)
+
+
+def test_blind_outcome_list_binds_the_two_source_rosters_routes_and_landing(tmp_path, monkeypatch):
+    import w39_week42_topup_labels as labels
+    from w39_week42_topup import BUNDLE_PIN, PACKET_PIN
+
+    questions = {("source", str(i)): f"Question {i}?" for i in range(60)}
+    rows = labels.blind_rows(questions)
+    outcomes = [{"source": s, "outcome": k, "id": labels.question_id(s, k),
+                 "tp160": [s] if i < 58 else [], "tp163": []} for i, (s, k) in enumerate(questions)]
+    forms = {f"group{j}": {"routes": {}} for j in range(11)}
+    for i in range(38):
+        item, unit, forecast = outcomes[59 - i], f"group{i % 11}", str(i)
+        item["tp163"].append({"unit": unit, "forecast": forecast})
+        forms[unit]["routes"][forecast] = item["id"]
+    other = {str(i): {"classification": v} for i, v in enumerate(["form B"]*5 + ["form C"]*5 + ["qualification"]*2)}
+    coverage = {"outcomes": outcomes, "sourceCounts": {"source": 60}, "formA": forms, "otherUnits": other}
+    blind, info = labels.seal(list(reversed(rows)), coverage)
+    assert blind == labels.encode_rows(rows) and info["rows"] == 60 and info["additionalTP163Outcomes"] == 2
+    with pytest.raises(ValueError, match="duplicate"):
+        labels.seal(rows + [rows[0]], coverage)
+    with pytest.raises(ValueError, match="coverage"):
+        labels.seal(rows[:-1], coverage)
+    with pytest.raises(ValueError, match="Invalid"):
+        labels.seal([dict(rows[0], previousLead=.9), *rows[1:]], coverage)
+    real = forms["group0"]["routes"]["0"]
+    forms["group0"]["routes"]["0"] = rows[0]["id"] if rows[0]["id"] != real else rows[1]["id"]
+    with pytest.raises(ValueError, match="routes"):
+        labels.seal(rows, coverage)
+    forms["group0"]["routes"]["0"] = real
+    folder = tmp_path / labels.ROOT
+    folder.mkdir(parents=True)
+    lane.write(folder / "coverage.json", coverage)
+    coverage_pin = lane.pin(folder / "coverage.json")
+    monkeypatch.setattr(labels, "COVERAGE_PIN", coverage_pin)
+    prepared = {"state": "prepared", "unit": "TP177-list", **info, "coveragePin": coverage_pin,
+                "sourcePins": labels.LOCAL_FILES | labels.SPARK_FILES}
+    lane.write(folder / "prepared.json", prepared)
+    (folder / "blind.jsonl").write_bytes(blind)
+    aggregate = dict(labels.measure(tmp_path, lambda: None), unit="TP177-list", packetPin=PACKET_PIN, bundlePin=BUNDLE_PIN)
+    assert aggregate["routes"] == 38 and not (folder / "manifest.json").exists()
+    source = tmp_path / "result.json"
+    lane.write(source, aggregate)
+    public = tmp_path / "block/results/TP177-list.json"
+    public.parent.mkdir(parents=True)
+    arm = public.parent.parent / "armed.json"
+    lane.write(arm, {"block": 1})
+    lane.write(public, {"unit": "TP177-list", "sourceReceiptPin": lane.pin(source), "armPin": lane.pin(arm),
+                        "aggregate": aggregate})
+    assert labels.publish_reader_manifest(folder, public, source)["state"] == "filed"
+    assert labels.publish_reader_manifest(folder, public, source)["sourceReceiptPin"] == lane.pin(source)
+    lane.write(source, {"changed": True})
+    with pytest.raises(ValueError, match="binding"):
+        labels.publish_reader_manifest(folder, public, source)
+
+
+def test_event_topic_blocks_reuse_exact_writer_folds_and_cannot_rebind(tmp_path, monkeypatch):
+    import sys
+    from types import SimpleNamespace
+
+    from w39_week42_topup_writer import positions, topic_reading
+
+    writers = np.arange(40)
+    fold = writers % 5
+    hot = np.eye(16)[writers % 16]
+    split = [{"wtr": np.flatnonzero(fold != j), "wte": np.flatnonzero(fold == j), "Mall": hot} for j in range(5)]
+    def prepare(x, people, feelings, **options):
+        assert options == {"k": 16, "n_folds": 5, "seed": 41}
+        assert np.array_equal(people, writers)
+        return {"keep": np.ones(40, bool), "uid": writers, "folds": split, "fold_w": fold,
+                "reason": "", "void": False, "topics": {"size_min": 12}}
+    mock = SimpleNamespace(prepare=prepare)
+    monkeypatch.setitem(sys.modules, "op_topics_extra", mock)
+    assert positions(["c", "b", "a"], ["a", "c"]) == [2, 0]
+    with pytest.raises(ValueError):
+        positions(["a", "a"], ["a"])
+    args = (tmp_path, writers, hot, writers % 3)
+    first = topic_reading(*args, {"eventOrder": "same"}, lambda: None)
+    assert np.array_equal(first[1], fold)
+    mock.prepare = lambda *a, **k: pytest.fail("Completed topic folds were fitted a second time")
+    second = topic_reading(*args, {"eventOrder": "same"}, lambda: None)
+    assert first[-1] == second[-1] and np.array_equal(first[0], second[0])
+    with pytest.raises(ValueError, match="different source"):
+        topic_reading(*args, {"eventOrder": "changed"}, lambda: None)
+
+
+def test_writer_and_observers_use_same_features_and_keep_completed_ratings(tmp_path, monkeypatch):
+    import sys
+    from types import SimpleNamespace
+
+    import w39_week42_topup_writer as study
+
+    folder = tmp_path / "cards"
+    def put(path, data):
+        path.parent.mkdir(exist_ok=True, parents=True)
+        lane.write(path, data)
+        return lane.pin(path)
+    def record(unit, data):
+        return put(folder / unit / "result.json", data)
+
+    topic_path = tmp_path / "topics.py"
+    lead_path = tmp_path / "lead.py"
+    topic_pin, lead_pin = put(topic_path, {"toy": 1}), put(lead_path, {"toy": 2})
+    shared = tmp_path / "shared-topics.py"
+    shared.write_text("toy operator")
+    parent = record("TP141-events", {"operatorPin": topic_pin})
+    record("TP160-events", {"primary": "both-16", "pins": {"parent": parent}})
+    put(tmp_path / "week41/selftests/topics_extra.json", {"passed": True, "sha256": topic_pin})
+    qual = record("TP182-qualify-workstation", {"toy": 3})
+    controls = {kind: {"tablePin": put(folder / f"TP176-cal/pf_{kind}.tsv", kind)} for kind in ("lead","adds")}
+    controls["lead"]["rows"] = [{"cell": k, "kept": 0, "N_REP": 20, "m_leads": .1, "m_corr": .15}
+                                for k in ("NOTHING","SAME","CLEANER","LENGTH")]
+    controls["adds"]["notes"] = ["# m_adds\t0.2"]
+    cal = dict(controls, readerAgreement=.9, pins={"ops/op_lead.py": lead_pin, "qualification": qual})
+    groups, tags, plain = np.arange(10), np.zeros((10, 19)), np.ones((10, 2))
+    folds = groups % 5
+    blocks = [np.zeros((10,16))] * 5
+    def bound(*args):
+        return groups, tags, tags, groups, plain, np.zeros((10,2)), np.ones((10,2)), {"input": "same"}, cal
+    monkeypatch.setattr(study, "panel", bound)
+    monkeypatch.setattr(study, "topic_reading", lambda *a: (blocks, folds, "", 12, "fixed-folds"))
+    monkeypatch.setattr(study, "RATINGS", ["first", "second"])
+    monkeypatch.setattr(study, "TOPIC_BASE_PIN", lane.pin(shared))
+    monkeypatch.setitem(sys.modules, "op_topics_extra", SimpleNamespace(__file__=str(topic_path), _ot=SimpleNamespace(__file__=str(shared))))
+    calls = []
+    def run(y, readings, meter, **options):
+        k, = options["score_names"]
+        assert readings["topics"] is blocks and readings["tags"] is tags and meter is plain
+        assert options["folds"] is folds and options["group"] is groups and options["rel_b"] == [1., .9]
+        calls.append((k, y[0]))
+        return {"scores": {k: {"median": float(y[0])}}, "counts": {"n": 10}}
+    def word(v, ordinary, corrected, k):
+        assert (ordinary, corrected) == (.1, .15)
+        return {"word": "kept" if v["scores"][k]["median"] else "gone"}
+    monkeypatch.setitem(sys.modules, "op_lead", SimpleNamespace(__file__=str(lead_path), run=run, word=word,
+                        verdict=lambda *args: {"verdict":"undecided"}))
+    monkeypatch.setattr("w39_week41.use_operators", lambda *args: None)
+    writer, readers = folder / "TP176-writer", folder / "TP176-readers"
+    writer.mkdir()
+    readers.mkdir()
+    own = study.fit(tmp_path, writer.name, writer, lambda: None)
+    assert study.fit(tmp_path, writer.name, writer, lambda: None) == own
+    record(writer.name, dict(own, unit=writer.name))
+    both = study.fit(tmp_path, readers.name, readers, lambda: None)
+    assert calls == [("first", 0.), ("second", 0.), ("first", 1.), ("second", 1.)]
+    assert both["kept"] == {"writer": 0, "readers": 2} and both["readersKeptWriterGone"] == ["first", "second"]
+    assert both["margins"] == {"lead": .1, "corrected": .15, "adds": .2}

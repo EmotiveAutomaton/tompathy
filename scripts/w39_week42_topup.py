@@ -106,10 +106,18 @@ def measure(week, name, dest, check):
         from w39_week42_topup_writer_cal import calibrate_writer
 
         data = calibrate_writer(week, dest, check)
+    elif name in ("TP176-writer", "TP176-readers"):
+        from w39_week42_topup_writer import fit as writer_comparison
+
+        data = writer_comparison(week, name, dest, check)
     elif name in ("TP175-event", "TP175-halves", "TP175-respondent"):
         from w39_week42_topup_isear import measure as isear
 
         data = isear(week, name, check)
+    elif name == "TP177-list":
+        from w39_week42_topup_labels import measure as outcome_list
+
+        data = outcome_list(week, check)
     elif name == "TP179-draw":
         from w39_week42_topup_battles import second_draw
 

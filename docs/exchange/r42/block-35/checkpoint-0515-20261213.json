@@ -1,0 +1,202 @@
+{
+  "at": "2026-12-13T13:13:29.194112+00:00",
+  "previousCheckpoint": "docs/exchange/r42/block-35/checkpoint-2315.json",
+  "previousCheckpointPin": "9a5aec07f5eacee2fce8d5de4753c4d06e4ae928495f9819f660ea52b63f9c9c",
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q81",
+      "progress": {
+        "at": "2026-12-13T13:13:05.952549+00:00",
+        "residentBytes": 21392869292,
+        "rows": 125881,
+        "total": 131408,
+        "valid": 124544
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 3002.28,
+      "estimatedFinishPacific": "2026-12-13T07:03-08:00",
+      "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
+      "verifiedUTC": "2026-12-13T13:13:29.194112+00:00"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T21:27:54.041580+00:00",
+        "rows": 23012,
+        "valid": 23012,
+        "total": 49395
+      },
+      "verifiedGPUOwner": false,
+      "state": "parked by owner; GPU released",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": null,
+      "estimatedFinishPacific": null,
+      "next": "G57 resumes upon owner release. The G62 and G63 inputs are verified. G61 uses the common 60-question list at the first eligible boundary after filing."
+    },
+    "workstation_cpu": {
+      "block": 35,
+      "job": "TP173-cal-stories-census",
+      "state": "active at native verification",
+      "verifiedUTC": "2026-12-13T13:13:29.194112+00:00",
+      "verifiedNativeWorker": true,
+      "countedLeaseHeld": true,
+      "startedBlock": "2026-12-13T07:32:47.939588+00:00",
+      "previousBlockExited": "2026-12-13T04:38:29.972400+00:00",
+      "idleSeconds": 10457.97,
+      "queue": {
+        "TP173-bind-stories-census": "done",
+        "TP173-bind-talk-census": "done",
+        "TP173-cal-stories-census": "running",
+        "TP173-cal-talk-census": "done"
+      },
+      "frozenManifestPin": "91b8786fc2600e8f20e32b29a511c31e0400f4bade7a75330831b8b9313c1bb2",
+      "frozenFiles": 759,
+      "workerStarted": "2026-12-13T11:48:29.621599+00:00",
+      "previousAttemptEnded": "2026-12-13T11:47:29.536948+00:00",
+      "previousAttemptReleased": "2026-12-13T11:47:28.992085+00:00",
+      "previousAttemptExit": 75,
+      "workerGapSeconds": 60.085,
+      "previousAttemptExitAndReleaseVerified": true
+    },
+    "spark_cpu": {
+      "block": 33,
+      "job": "TP173-cal-forum",
+      "verifiedUTC": "2026-12-13T13:13:29.194112+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-13T00:39:01.679327+00:00",
+      "state": "active at native verification",
+      "queue": {
+        "TP173-bind-coso": "done",
+        "TP173-bind-forum": "done",
+        "TP173-bind-stories": "done",
+        "TP173-bind-support": "done",
+        "TP173-bind-talk": "done",
+        "TP173-bind-waves": "done",
+        "TP173-bind-waves-events": "done",
+        "TP173-cal-coso": "pending",
+        "TP173-cal-forum": "running",
+        "TP173-cal-stories": "done",
+        "TP173-cal-support": "pending",
+        "TP173-cal-talk": "done",
+        "TP173-cal-waves": "pending",
+        "TP173-cal-waves-events": "pending",
+        "TP179-draw": "done",
+        "TP180-bind": "failed",
+        "TP182-qualify-spark": "done"
+      },
+      "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847",
+      "countedLeaseHeld": true,
+      "previousUnitEnded": "2026-12-13T11:41:26.927509+00:00"
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-13T11:48:29.621599+00:00",
+      "previousIdleSince": "2026-12-13T11:47:29.536948+00:00",
+      "previousIdleSeconds": 60.085,
+      "blockStarted": "2026-12-13T07:32:47.939588+00:00"
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-13T00:39:01.679327+00:00"
+    }
+  },
+  "topupReportCount": 27,
+  "newReports": {
+    "TP173-cal-stories": {
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-cal-stories.json",
+      "sourceReceiptPin": "82e84014416788b7a420eba2f7fd09eb425925307e85f657bc845b3a7fc71f50",
+      "aggregatePin": "83f0c6780d362a7290c3f7f0bd3408bce352d29a4b702a94f82b0e758ca26e6f",
+      "disposition": "superseded 2,574-writer simulation"
+    }
+  },
+  "workstationArmPin": "a5267f2ebede6ada153d9a0926e0906d43dbccad74e798c00822de5c80612a83",
+  "workstationQueuePin": "710e33ae7a774937f70edb3a13f9ccfb0d6263e7c98ef4d54bccaf93ae5bd7d6",
+  "storyDiagnostic": {
+    "writers": 2574,
+    "registeredCensus": 2589,
+    "worlds": 1220,
+    "margin": 0.037875,
+    "recoveredPlantedAdd": 0.075351,
+    "replicatesRecovering": 19,
+    "plantedReplicates": 20,
+    "releasedTablePins": {
+      "docs/exchange/r42/block-33/tables/TP173-cal-stories-worlds.csv": "972e3c528723655378a20af06131b099c6cf7fb2b8fa19b77101179d8f3132e0"
+    },
+    "eligibleForReread": false
+  },
+  "questionnaire": {
+    "status": "prepared on both hosts, CPU unit awaits a slot",
+    "rows": 60,
+    "formAUnits": 11,
+    "routes": 38,
+    "coveragePin": "740162a0f94429e723ae1d44b615a47ac1d5de9203be84cafcc943f31de82585",
+    "payloadPin": "3ee1dc4de1190a896d4bbcbf8f90ad61094378e67c504c5bcca9ec470a7be2fa",
+    "preparedPin": "5f97b60f5d40b7ec01f227123e51f3c944742b3cbfc7b767c54ec4fc1e1de52e",
+    "bytes": 9927,
+    "shards": {
+      "workstationToSpark": {
+        "fields": [
+          "id",
+          "wording"
+        ],
+        "rows": 33,
+        "bytes": 4606,
+        "sha256": "04e8b5991bef6d8c4a9c1b8dc69642f9b4a208ce7f169f960a7a3941c6511bfe"
+      },
+      "sparkToWorkstation": {
+        "fields": [
+          "id",
+          "wording"
+        ],
+        "rows": 27,
+        "bytes": 5321,
+        "sha256": "370787eef3357bd08b67e924f017381bd8b345fe5af28045a739ef0ad58a1d96"
+      }
+    },
+    "orderPin": "59b87f31146f443a13f428c8a68dd2dcaa898ec3727614fbd2da848de4208e8d",
+    "sourceOutcomes": 58,
+    "additionalExternalOutcomes": 2,
+    "prospectiveBoundary": "filed TP177-list",
+    "readerResults": 0,
+    "pairedRosterVerified": true
+  },
+  "nextWorkstation": {
+    "units": [
+      "TP175-event",
+      "TP175-halves",
+      "TP175-respondent",
+      "TP177-list",
+      "TP176-writer",
+      "TP176-readers",
+      "TP181-E-TP10-features"
+    ],
+    "draftPin": "715c007c382f1abdfe48a90982ccee89fc9f6431191d9ae573e066a847d6a1a1",
+    "conditionalReaderEntriesPin": "c6b823f58a8ef4ace6368a0b02d86851fed93d4ccf68993d9af42a62395d0456",
+    "writerAgainstReaders": {
+      "distinctWriters": 1200,
+      "events": 1200,
+      "humanRatings": 6000,
+      "appraisals": 22,
+      "eventsWithAllFiveResponsesForEachAppraisal": 1200,
+      "plainColumns": 2,
+      "savedTagColumns": 19,
+      "savedVectorColumns": 384,
+      "empiricalFitsRun": 0
+    }
+  },
+  "PRISM": {
+    "stagingAreaVisible": true,
+    "completionMarkerPresent": false
+  },
+  "checks": {
+    "constructedTopupTestsPassed": 18,
+    "ruffPassed": true
+  },
+  "nextCheckPacific": "2026-12-13T11:15:00-08:00"
+}
