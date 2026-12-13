@@ -1,0 +1,64 @@
+{
+  "unit": "TP173-bind-stories-census",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "a5267f2ebede6ada153d9a0926e0906d43dbccad74e798c00822de5c80612a83",
+  "sourceReceiptPin": "ca971d415a1190e6293f5a7fad8298ad27945184a3aa23fb6d0f7dca54002f34",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "Openness": {
+        "length": 0.01837262636331097,
+        "plainFitWriters": 2574,
+        "pleasantness": 0.031393368977086035,
+        "writers": 2589
+      }
+    },
+    "firstBindingPin": "8a4101232a8e97cb61d3ae1502f454ce144c53636b3cbab33f87d4f66a09e6b6",
+    "firstSize": 2574,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP160-stories",
+    "scriptAcceptsWeights": true,
+    "settings": {
+      "PF_BL": 0.01837262636331097,
+      "PF_BV": 0.03182773373758828,
+      "PF_N": 2589,
+      "PF_REL": 0.9728915167867428
+    },
+    "source": "stories",
+    "sourceReceiptPin": "7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f",
+    "unit": "TP173-bind-stories-census"
+  },
+  "sheet": {
+    "question": "How many people had the scored outcome for the recalled stories add calibration?",
+    "prediction": "Recover the outcome count from the original receipt and preserve the original complete-case fit.",
+    "source": "The signed Round 42 recalled stories panel and its existing reader-agreement receipt.",
+    "size": "2,589 scored people, including 2,574 with both plain controls.",
+    "columns": [
+      "Outcome",
+      "People with a score",
+      "People with both controls",
+      "Reader agreement",
+      "Length weight",
+      "Pleasantness weight"
+    ],
+    "rows": [
+      [
+        "Openness",
+        2589,
+        2574,
+        0.9728915167867428,
+        0.01837262636331097,
+        0.03182773373758828
+      ]
+    ],
+    "verdict": "corrected source count",
+    "headline": "The registered simulation size is 2,589. The signed weights and reader agreement reproduce the first binding.",
+    "limit": "This count correction measures neither added predictive skill nor an empirical effect.",
+    "prior": "The earlier binding used the complete-control count. Both inputs retain their original checksums.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP173-bind-stories.md"
+    ]
+  }
+}

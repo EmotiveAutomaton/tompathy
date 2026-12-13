@@ -226,6 +226,21 @@ def test_calibration_counts_scored_writers_when_a_plain_rating_is_missing(tmp_pa
         "writers": 20, "plainFitWriters": 19, "length": .2, "pleasantness": .3}
     assert repaired["firstBindingPin"] == lane.pin(first)
 
+    # The other host can use the exact archived receipts without copying any rows.
+    week = tmp_path / ".local/week"
+    bind_copy = week / "week42/verified/33/TP173-bind-stories.json"
+    parent_copy = week / "week42/verified/06/TP160-stories.json"
+    public = tmp_path / "docs/exchange/r42/block-33/results/TP173-bind-stories.json"
+    for copy, original in ((bind_copy, first), (parent_copy, parent)):
+        copy.parent.mkdir(parents=True)
+        copy.write_bytes(original.read_bytes())
+    public.parent.mkdir(parents=True)
+    lane.write(public, {"sourceReceiptPin": lane.pin(first)})
+    assert correct_census(week, "stories") == repaired
+    bind_copy.write_bytes(bind_copy.read_bytes() + b" ")
+    with pytest.raises(ValueError, match="Registered file differs"):
+        correct_census(week, "stories")
+
 
 def test_event_calibration_decides_from_all_null_cells_and_the_planted_arm():
     import csv
@@ -250,6 +265,108 @@ def test_event_calibration_decides_from_all_null_cells_and_the_planted_arm():
     assert event_gate(rows)["smallestPlantedFound"] is None and not event_gate(rows)["passed"]
     with pytest.raises(ValueError, match="Incomplete"):
         event_gate(rows[1:])
+
+
+def test_isear_targets_preserve_steps_and_missing_causes(tmp_path):
+    from w39_week42_topup_bindings import isear_rows
+    from w39_week42_topup_isear import targets
+
+    meta = tmp_path / "meta.json"
+    lane.write(meta, [["r", "p", "unused-a", "unused-b", "joy", "1", "0", "4", "0"]])
+    rows = isear_rows(meta)
+    assert rows == [("r", "p", "joy", "1", "0", "4", "0")]
+    codes = [rows[0][3:], [2, 3, 1, 1], [3, 2, 2, 2], [0, 1, 3, 3], [1, 2, 4, 4]]
+    assert np.allclose(targets(codes), [
+        [1, np.nan, 4, np.nan, np.nan], [2, 3, 1, 1, 0], [3, 2, 2, 0, 1],
+        [np.nan, 1, 3, 0, 1], [1, 2, 4, 0, 0]], equal_nan=True)
+    with pytest.raises(ValueError, match="response code"):
+        targets([[4, 0, 0, 0]])
+
+
+def test_isear_supplement_reuses_the_exact_historical_batch(tmp_path):
+    from scipy.special import expit
+    from w39_week42_topup_isear import checked_vectors
+
+    path = tmp_path / "0000000.npz"
+    rows = [{"id": "one", "text": "One."}, {"id": "two", "text": "Two."}]
+    x = np.eye(2)
+    bias = np.array([.1, .2])
+    historical = expit(x + bias)
+    args = (path, rows, historical, x, bias, "bound")
+    got, gap = checked_vectors(*args, lambda texts: x)
+    assert gap == 0 and np.array_equal(got, x)
+    def no_encoder(texts):
+        pytest.fail("A completed vector batch was encoded again")
+    assert np.array_equal(checked_vectors(*args, no_encoder)[0], got)
+    with pytest.raises(ValueError, match="different inputs"):
+        checked_vectors(path, list(reversed(rows)), historical, x, bias, "bound", no_encoder)
+    with pytest.raises(ValueError, match="different inputs"):
+        checked_vectors(*args[:-1], "other-registration", no_encoder)
+    with pytest.raises(ValueError, match="does not reproduce"):
+        checked_vectors(path, rows, historical + .02, x, bias, "bound", no_encoder)
+
+
+def test_green_feature_audit_aligns_each_original_writer_and_held_out_forecast():
+    import hashlib
+    import hmac
+
+    from w39_week42_topup_audit_features import align
+
+    secret = b"synthetic audit"
+    ids = [17, 23]
+    corpus = [lane.string_pin(f"R37:23:envent:{key}") for key in reversed(ids)]
+    people = np.array([hmac.new(secret, name, hashlib.sha256).hexdigest() for name in (b"B", b"A")])
+    assert align(ids, ["A", "B"], corpus, people, secret) == [1, 0]
+    with pytest.raises(ValueError, match="forecast order"):
+        align(ids, ["B", "A"], corpus, people, secret)
+    with pytest.raises(ValueError, match="Duplicate"):
+        align(ids * 2, ["A", "B"] * 2, corpus, people, secret)
+
+
+def test_isear_registered_calls_keep_both_rows_of_each_respondent(tmp_path, monkeypatch):
+    import w39_week42_topup_isear as study
+
+    op = tmp_path / "bundle43/ops/op_blocks.py"
+    op.parent.mkdir(parents=True)
+    op.write_text(
+        "def run(y,blocks,group,base,steps,rot,**kw):\n"
+        "    assert base == ['feeling'] and steps[0] == ('need_after_all',['channel'],['need'])\n"
+        "    assert kw == dict(n_folds=5,ridge=1.,B=2000,n_shuffle=200,seed=0,score_names="
+        "['PLEA','EXPC','INTS','CAUS-self','CAUS-another'])\n"
+        "    assert rot['need'].shape == (200, *blocks['need'].shape)\n"
+        "    return dict(people=sorted(set(group.tolist())), rows=len(y), steps=len(steps))\n"
+        "def verdict(result,kind,m,step,group):\n"
+        "    assert (kind,m,step,group) == ('adds',.01,'need_after_all','all')\n"
+        "    return {'verdict':'undecided'}\n", encoding="utf8")
+    cards = tmp_path / "cards"
+    for name in (*study.UNITS, "TP175-bind", "TP175-cal", "TP182-qualify-workstation"):
+        (cards / name).mkdir(parents=True)
+    bound, qual = cards / "TP175-bind/result.json", cards / "TP182-qualify-workstation/result.json"
+    lane.write(bound, {})
+    lane.write(qual, {"selftests": {"operators": {"blocks": {"sha256": lane.pin(op), "passed": True}}}})
+    table = cards / "TP175-cal/pf_events.tsv"
+    table.write_text("constructed", encoding="utf8")
+    lane.write(table.parent / "result.json", {"bundlePin": study.BUNDLE_PIN, "state": "complete", "table": [],
+               "tablePin": lane.pin(table), "pins": {"binding": lane.pin(bound), "qualification": lane.pin(qual)}})
+    rng = np.random.default_rng(42)
+    keys = [f"person-{i}" for i in range(20)]
+    who = np.repeat(np.arange(20), 2)
+    x = rng.normal(size=(40, 2))
+    arrays = (rng.normal(size=(40, 5)), {"feeling": np.tile(np.eye(2), (20, 1)), "need": x, "channel": x},
+              keys, who, x, np.eye(2), np.zeros(2), {"batch": "pin"}, 0.)
+    monkeypatch.setattr(study, "inputs", lambda *args: arrays)
+    monkeypatch.setattr(study, "event_gate", lambda rows: {"passed": False})
+    with pytest.raises(ValueError, match="gate did not pass"):
+        study.fit(tmp_path, "TP175-event", lambda: None)
+    monkeypatch.setattr(study, "event_gate", lambda rows: {"passed": True})
+    primary = study.fit(tmp_path, "TP175-event", lambda: None)
+    assert primary["fits"]["all"]["rows"] == 40
+    lane.write(cards / "TP175-event/result.json", primary)
+    halves = study.fit(tmp_path, "TP175-halves", lambda: None)["fits"]
+    assert all((half["people"], half["rows"]) == (10, 20) for half in halves.values())
+    assert set(halves["0"]["result"]["people"]).isdisjoint(halves["1"]["result"]["people"])
+    description = study.fit(tmp_path, "TP175-respondent", lambda: None)
+    assert description["role"] == "descriptive" and description["fits"]["all"]["rows"] == 20
 
 
 def test_writer_calibration_reuses_completed_table_and_reconstructs_rater_agreement(tmp_path, monkeypatch):

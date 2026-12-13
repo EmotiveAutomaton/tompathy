@@ -106,6 +106,10 @@ def measure(week, name, dest, check):
         from w39_week42_topup_writer_cal import calibrate_writer
 
         data = calibrate_writer(week, dest, check)
+    elif name in ("TP175-event", "TP175-halves", "TP175-respondent"):
+        from w39_week42_topup_isear import measure as isear
+
+        data = isear(week, name, check)
     elif name == "TP179-draw":
         from w39_week42_topup_battles import second_draw
 
@@ -115,6 +119,10 @@ def measure(week, name, dest, check):
 
         check()
         data = classify(week)
+    elif name == "TP181-E-TP10-features":
+        from w39_week42_topup_audit_features import measure as audit_features
+
+        data = audit_features(week, check)
     elif name == "TP173-reread":
         from w39_week42_topup_reread import reread
 

@@ -1,6 +1,21 @@
-**Workstation CPU active since 17:55 Pacific on December 12. Spark CPU active since 16:39 Pacific on December 12.**
+**Both CPU lanes are active. The workstation resumed at 23:32 Pacific on December 12 after going idle at 20:38. Spark has been active since 16:39 Pacific on December 12.**
 
 # Round 42 · December 10–18
+
+## December 12 · 23:15 Pacific checkpoint
+
+Five new reports bring the December 12 top-up to **26 filed units**. The previous workstation block released its CPU at 20:38:30. It was idle for 2 hours 54 minutes between blocks. At 23:32:48 it began the next block using source receipts already on the workstation. All 759 files in the frozen code matched. On Spark, Q81 had saved **108,061 of 131,408** talk messages at 23:20, with **106,823 valid** answers. Its cumulative rate points to an estimated **07:07 Sunday** finish. The next scheduled check is **05:15 Pacific Sunday, December 13**. [Verified lanes and checksums](r42/block-35/checkpoint-2315.json) · [All top-up units and jobs](r42/TOPUP_UNIT_STATE.md)
+
+| Study | What landed | What follows |
+| --- | --- | --- |
+| TP173, recalled stories | 2,589 writers had an Openness score. The original plain-feature fit used the 2,574 who also had both controls. | The workstation is running the calibration at 2,589. Spark is finishing the previously started 2,574-case simulation, which is excluded from the registered reread. [Story census](r48/R42-TP173-bind-stories-census.md) |
+| TP173, talk pages | 2,948 speakers had an administrator status. The fit used 2,944 with both controls. Its length coefficient was −.03492. | The supplied simulation rejects that sign. Its input check closed with zero simulations and the source has no calibrated added-skill margin. [Talk census](r48/R42-TP173-bind-talk-census.md) · [Calibration disposition](r48/R42-TP173-cal-talk-census.md) |
+| TP176, writer against five readers | At 1,200 writers, the simulation set margins of .064313 for the ordinary lead, .056436 for the corrected lead and .054740 for added skill. It recovered a planted add of .072268. | The writer and human-reader fits are pending. The paired simulations alone give no verdict about whose rating the model predicts. [Calibration and paired simulations](r48/R42-TP176-cal.md) |
+| TP181, audit of earlier positive results | Of 50 rows, 17 already have their controls and 33 remain for review. Six of the 33 include blog openings. | The original forecasts, writer identities and both plain controls match for all 1,200 TP10 test reports. That audit is prepared. The older writing-pause row still lacks a word-aligned control. No new audit verdict has landed. [Classification and original reports](r48/R42-TP181-class.md) |
+
+The three ISEAR comparisons are built for the next workstation CPU block. The existing need and base encoder manifests agree on the inference files. The new implementation can therefore share one CPU encoding per report, verify it against the 19 saved tag scores, and use it for PRIDE and the 200 rotation controls. It retains the nine saved channel readings. The primary comparison, two respondent halves and respondent-level description have been checked on constructed inputs. The empirical fits on 7,666 reports are pending. [ISEAR source and four answers](r48/R42-TP175-bind.md) · [Qualified calibration](r48/R42-TP175-cal.md) · [Study implementation](../../scripts/w39_week42_topup_isear.py)
+
+For the blind label list, the Hippocorpus V3 documentation identifies Openness as a recorded continuous score. That completes the source definitions for all **58 TP160 outcomes**. Thirty-two forecast-to-outcome links from **eight TP163 units** now resolve to verified definitions. The remaining TP163 outcomes must be bound before Q89 and G61 can label the roster. The workstation GPU remains reserved in Gear 1 with 23,012 G57 answers saved. The local G62 handoff has 616 verified revision pairs, and G63's 300-battle gate sample is ready. The Spark CPU and GPU keep their existing jobs. [Reader inventory](r42/UNIT_STATE.md) · [Next-block input checks](r42/block-35/checkpoint-2315.json)
 
 ## December 12 · 17:15 Pacific checkpoint
 

@@ -1,0 +1,1112 @@
+{
+  "unit": "TP176-cal",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "f27eae2333925a9cd05cae2e458e31b624d33cc78b0c4ec19b4fd3cbb0bf7109",
+  "sourceReceiptPin": "9d3c6a63e1f9d021e298eb3dc0c16fb763acebb81d9725a4558cce17667797f6",
+  "aggregate": {
+    "adds": {
+      "notes": [
+        "# pf_adds.py (round 43): the add of op_lead where nothing is planted. n 1200, agreement 0.933757, bv 0.3000, bl 0.2000; B 2000, n_shuffle 200. Column meanings are in the docstring of pf_adds.py.",
+        "# m_adds\t0.054740\tset by cell\tNOTHING",
+        "# smallest planted add recovered\t0.072268\tin cell\tEXTRA_0.3"
+      ],
+      "rows": [
+        {
+          "adds_max": "0.073610",
+          "adds_med": "0.000000",
+          "adds_p90": "0.040422",
+          "adds_p95": "0.054740",
+          "bx": "0",
+          "cell": "NOTHING",
+          "met_at_margin": "0.0200",
+          "n": "1200",
+          "rel_med": "0.933710",
+          "rho_v": "0.933757",
+          "rule_met": "0.0200",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.002432",
+          "skill_b": "-0.028768",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.005890",
+          "adds_med": "-0.017620",
+          "adds_p90": "-0.004434",
+          "adds_p95": "-0.001437",
+          "bx": "0",
+          "cell": "LENGTH",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.934744",
+          "rho_v": "0",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.319205",
+          "skill_b": "0.332098",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.015606",
+          "adds_med": "-0.006760",
+          "adds_p90": "0.006333",
+          "adds_p95": "0.006877",
+          "bx": "0",
+          "cell": "SAME_0.8338",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.833160",
+          "rho_v": "0.8338",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.8338",
+          "skill_ab": "0.308875",
+          "skill_b": "0.318440",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.028839",
+          "adds_med": "-0.003012",
+          "adds_p90": "0.014225",
+          "adds_p95": "0.019501",
+          "bx": "0",
+          "cell": "CLEANER_0.8338",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.834706",
+          "rho_v": "0.9169",
+          "rule_met": "0.0200",
+          "rule_void": "0.0000",
+          "rv": "0.8338",
+          "skill_ab": "0.317803",
+          "skill_b": "0.319326",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.035254",
+          "adds_med": "0.004810",
+          "adds_p90": "0.022580",
+          "adds_p95": "0.024198",
+          "bx": "0",
+          "cell": "PERFECT_0.8338",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.834255",
+          "rho_v": "0.99",
+          "rule_met": "0.0400",
+          "rule_void": "0.0000",
+          "rv": "0.8338",
+          "skill_ab": "0.327873",
+          "skill_b": "0.323245",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.013305",
+          "adds_med": "-0.013584",
+          "adds_p90": "-0.000376",
+          "adds_p95": "0.004144",
+          "bx": "0",
+          "cell": "SAME_0.9338",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.934098",
+          "rho_v": "0.9338",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.9338",
+          "skill_ab": "0.318692",
+          "skill_b": "0.335755",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.016133",
+          "adds_med": "-0.011676",
+          "adds_p90": "0.005270",
+          "adds_p95": "0.007957",
+          "bx": "0",
+          "cell": "CLEANER_0.9338",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.933712",
+          "rho_v": "0.9669",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.9338",
+          "skill_ab": "0.319048",
+          "skill_b": "0.328592",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.022962",
+          "adds_med": "-0.009974",
+          "adds_p90": "0.004500",
+          "adds_p95": "0.009520",
+          "bx": "0",
+          "cell": "PERFECT_0.9338",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.933452",
+          "rho_v": "0.99",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.9338",
+          "skill_ab": "0.321495",
+          "skill_b": "0.329830",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.007011",
+          "adds_med": "-0.015124",
+          "adds_p90": "-0.002841",
+          "adds_p95": "-0.001423",
+          "bx": "0",
+          "cell": "SAME_0.95",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.949375",
+          "rho_v": "0.95",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.95",
+          "skill_ab": "0.316010",
+          "skill_b": "0.332053",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.009216",
+          "adds_med": "-0.012269",
+          "adds_p90": "-0.000888",
+          "adds_p95": "0.002683",
+          "bx": "0",
+          "cell": "CLEANER_0.95",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.949881",
+          "rho_v": "0.975",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.95",
+          "skill_ab": "0.322411",
+          "skill_b": "0.336386",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.017128",
+          "adds_med": "-0.011702",
+          "adds_p90": "0.002589",
+          "adds_p95": "0.006383",
+          "bx": "0",
+          "cell": "PERFECT_0.95",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.949714",
+          "rho_v": "0.99",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.95",
+          "skill_ab": "0.326752",
+          "skill_b": "0.336453",
+          "worlds": "100"
+        },
+        {
+          "adds_max": "0.020727",
+          "adds_med": "-0.004830",
+          "adds_p90": "0.013749",
+          "adds_p95": "0.018914",
+          "bx": "0.05",
+          "cell": "EXTRA_0.05",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.935597",
+          "rho_v": "0.966879",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.324307",
+          "skill_b": "0.333701",
+          "worlds": "20"
+        },
+        {
+          "adds_max": "0.016510",
+          "adds_med": "0.001065",
+          "adds_p90": "0.012798",
+          "adds_p95": "0.014021",
+          "bx": "0.1",
+          "cell": "EXTRA_0.1",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.934621",
+          "rho_v": "0.966879",
+          "rule_met": "0.0000",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.342982",
+          "skill_b": "0.346272",
+          "worlds": "20"
+        },
+        {
+          "adds_max": "0.044673",
+          "adds_med": "0.007584",
+          "adds_p90": "0.022507",
+          "adds_p95": "0.024538",
+          "bx": "0.15",
+          "cell": "EXTRA_0.15",
+          "met_at_margin": "0.0000",
+          "n": "1200",
+          "rel_med": "0.935092",
+          "rho_v": "0.966879",
+          "rule_met": "0.0500",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.329849",
+          "skill_b": "0.327708",
+          "worlds": "20"
+        },
+        {
+          "adds_max": "0.070565",
+          "adds_med": "0.023710",
+          "adds_p90": "0.049886",
+          "adds_p95": "0.054035",
+          "bx": "0.2",
+          "cell": "EXTRA_0.2",
+          "met_at_margin": "0.0500",
+          "n": "1200",
+          "rel_med": "0.935416",
+          "rho_v": "0.966879",
+          "rule_met": "0.4000",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.368980",
+          "skill_b": "0.339085",
+          "worlds": "20"
+        },
+        {
+          "adds_max": "0.133808",
+          "adds_med": "0.072268",
+          "adds_p90": "0.086902",
+          "adds_p95": "0.116256",
+          "bx": "0.3",
+          "cell": "EXTRA_0.3",
+          "met_at_margin": "0.8500",
+          "n": "1200",
+          "rel_med": "0.934165",
+          "rho_v": "0.966879",
+          "rule_met": "1.0000",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.414865",
+          "skill_b": "0.344160",
+          "worlds": "20"
+        },
+        {
+          "adds_max": "0.166044",
+          "adds_med": "0.127376",
+          "adds_p90": "0.139551",
+          "adds_p95": "0.145123",
+          "bx": "0.4",
+          "cell": "EXTRA_0.4",
+          "met_at_margin": "1.0000",
+          "n": "1200",
+          "rel_med": "0.934787",
+          "rho_v": "0.966879",
+          "rule_met": "1.0000",
+          "rule_void": "0.0000",
+          "rv": "0.933757",
+          "skill_ab": "0.460592",
+          "skill_b": "0.339754",
+          "worlds": "20"
+        }
+      ],
+      "settings": {
+        "PF_BL": 0.2,
+        "PF_BV": 0.3,
+        "PF_N": 1200,
+        "PF_REL": 0.9337570718932905
+      },
+      "tablePin": "619973f74e42e2c8137d9a1f6c21d81d9d33f3330d66cbce9663aa3ea9278ac4"
+    },
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "lead": {
+      "notes": [
+        "# pf_lead.py (round 42): made world for op_lead. N_REP 20 a row, B 2000, n_shuffle 200. Score = 0.3 V + 0.2 L + bx X + noise (NOTHING: no link).",
+        "# Plain = L and reader 1's rating of V (reliability rv); reading = 16 columns (V at rho_v, L, X, noise). Column meanings are in the docstring of pf_lead.py. CALIBRATION cells; PF_REL = 0.933757 for shapes 1200."
+      ],
+      "rows": [
+        {
+          "N_REP": "20",
+          "adds_med": "0.000000",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "NOTHING",
+          "corr_med": "0.000000",
+          "corr_met": "0.0000",
+          "corr_missed": "0.6000",
+          "corr_void": "0.0000",
+          "factor_med": "1.020014",
+          "gone": "0.6500",
+          "kept": "0.0000",
+          "lead_hi_med": "0.046451",
+          "lead_lo_med": "0.000000",
+          "lead_med": "0.000000",
+          "leads_met": "0.0000",
+          "leads_missed": "0.6500",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.931633",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "114",
+          "shuf_corr": "164",
+          "shuf_leads": "164",
+          "skill_a": "-0.010791",
+          "skill_ab": "-0.006752",
+          "skill_b": "-0.052817",
+          "trails_met": "0.0000",
+          "undecided": "0.3500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.012096",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "SAME",
+          "corr_med": "-0.025772",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.024091",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.005470",
+          "lead_lo_med": "-0.042107",
+          "lead_med": "-0.018648",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.933340",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.312234",
+          "skill_ab": "0.316785",
+          "skill_b": "0.322160",
+          "trails_met": "0.3000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.009742",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "CLEANER",
+          "corr_med": "-0.019853",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.024030",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.011007",
+          "lead_lo_med": "-0.035201",
+          "lead_med": "-0.011891",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.933860",
+          "rho_v": "0.966879",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.325100",
+          "skill_ab": "0.327187",
+          "skill_b": "0.336372",
+          "trails_met": "0.1000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.001423",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0.1",
+          "cell": "EXTRA_0.1",
+          "corr_med": "-0.019586",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.021966",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "0.014778",
+          "lead_lo_med": "-0.040275",
+          "lead_med": "-0.011377",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.933299",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.324232",
+          "skill_ab": "0.338947",
+          "skill_b": "0.334492",
+          "trails_met": "0.2000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.021522",
+          "adds_met": "0.4000",
+          "adds_void": "0.0000",
+          "bx": "0.2",
+          "cell": "EXTRA_0.2",
+          "corr_med": "0.012095",
+          "corr_met": "0.0500",
+          "corr_missed": "0.7500",
+          "corr_void": "0.0000",
+          "factor_med": "1.023562",
+          "gone": "0.7000",
+          "kept": "0.0500",
+          "lead_hi_med": "0.053637",
+          "lead_lo_med": "-0.013309",
+          "lead_med": "0.020515",
+          "leads_met": "0.2500",
+          "leads_missed": "0.7500",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.933634",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.350112",
+          "skill_ab": "0.353051",
+          "skill_b": "0.327575",
+          "trails_met": "0.0000",
+          "undecided": "0.2500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.069786",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "EXTRA_0.3",
+          "corr_med": "0.056436",
+          "corr_met": "0.8500",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.024732",
+          "gone": "0.0000",
+          "kept": "0.8500",
+          "lead_hi_med": "0.101904",
+          "lead_lo_med": "0.024176",
+          "lead_med": "0.064313",
+          "leads_met": "0.9500",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.932178",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.406020",
+          "skill_ab": "0.408770",
+          "skill_b": "0.339448",
+          "trails_met": "0.0000",
+          "undecided": "0.1500",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.118416",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.4",
+          "cell": "EXTRA_0.4",
+          "corr_med": "0.107436",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.022738",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.158631",
+          "lead_lo_med": "0.073814",
+          "lead_med": "0.116555",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.933892",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.454163",
+          "skill_ab": "0.456915",
+          "skill_b": "0.337000",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.194149",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.5",
+          "cell": "EXTRA_0.5",
+          "corr_med": "0.182953",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.022914",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.237254",
+          "lead_lo_med": "0.139384",
+          "lead_med": "0.189394",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.934768",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.510518",
+          "skill_ab": "0.516390",
+          "skill_b": "0.329024",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.255404",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.6",
+          "cell": "EXTRA_0.6",
+          "corr_med": "0.245048",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.023661",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.302486",
+          "lead_lo_med": "0.204954",
+          "lead_med": "0.254102",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.934751",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.591968",
+          "skill_ab": "0.596002",
+          "skill_b": "0.342174",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.079302",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "COARSE_EXTRA",
+          "corr_med": "0.063999",
+          "corr_met": "0.9000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.033311",
+          "gone": "0.0000",
+          "kept": "0.9000",
+          "lead_hi_med": "0.116679",
+          "lead_lo_med": "0.036587",
+          "lead_med": "0.076348",
+          "leads_met": "0.9500",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.903471",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "1",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.402634",
+          "skill_ab": "0.402006",
+          "skill_b": "0.320072",
+          "trails_met": "0.0000",
+          "undecided": "0.1000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "-0.013560",
+          "adds_met": "0.0000",
+          "adds_void": "0.0000",
+          "bx": "0",
+          "cell": "LENGTH",
+          "corr_med": "-0.182749",
+          "corr_met": "0.0000",
+          "corr_missed": "1.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.024102",
+          "gone": "1.0000",
+          "kept": "0.0000",
+          "lead_hi_med": "-0.119315",
+          "lead_lo_med": "-0.230951",
+          "lead_med": "-0.174743",
+          "leads_met": "0.0000",
+          "leads_missed": "1.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.932524",
+          "rho_v": "0",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "0",
+          "shuf_corr": "0",
+          "shuf_leads": "0",
+          "skill_a": "0.160798",
+          "skill_ab": "0.304530",
+          "skill_b": "0.317190",
+          "trails_met": "1.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        },
+        {
+          "N_REP": "20",
+          "adds_med": "0.208126",
+          "adds_met": "1.0000",
+          "adds_void": "0.0000",
+          "bx": "0.3",
+          "cell": "ONLYX_0.3",
+          "corr_med": "0.209803",
+          "corr_met": "1.0000",
+          "corr_missed": "0.0000",
+          "corr_void": "0.0000",
+          "factor_med": "1.023295",
+          "gone": "0.0000",
+          "kept": "1.0000",
+          "lead_hi_med": "0.264300",
+          "lead_lo_med": "0.151033",
+          "lead_med": "0.209803",
+          "leads_met": "1.0000",
+          "leads_missed": "0.0000",
+          "leads_void": "0.0000",
+          "m_corr": "0.056436",
+          "m_leads": "0.064313",
+          "n": "1200",
+          "rel_med": "0.933321",
+          "rho_v": "0.933757",
+          "rv": "0.933757",
+          "sh_n": "4000",
+          "shuf_adds": "88",
+          "shuf_corr": "122",
+          "shuf_leads": "124",
+          "skill_a": "0.212565",
+          "skill_ab": "0.213119",
+          "skill_b": "-0.029094",
+          "trails_met": "0.0000",
+          "undecided": "0.0000",
+          "void_word": "0.0000"
+        }
+      ],
+      "settings": {
+        "PF_REL": 0.9337570718932905,
+        "PF_SHAPES": 1200
+      },
+      "tablePin": "1b4c015d111b30630cf5130cb70f6cb71dd7f13b1027134d0aeeff9fb7b85fbf"
+    },
+    "limit": "Both simulations use the bound event count and model agreement. The common .3 and .2 plain weights are the calibration script defaults. The target-noise comparison uses constructed ratings.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "binding": "049c2a930531e6f774d1bd73c0ac1b3955b3ef6dca3a4b1404d64d53dc5ff8c4",
+      "ops/op_lead.py": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "pf_adds.py": "9fc487d9da7c6159545ef47678c1a557f914539ba672050fa35eca8bacead2e8",
+      "pf_lead.py": "3edf230d5edcccdb1624bacc5a0d6db0fcc4e4b568c53f91e1a15b18502391e0",
+      "qualification": "260115749817faa7563f0b5e0a43c3d841702a97796e2a2680d01343160eac57"
+    },
+    "readerAgreement": 0.9337570718932905,
+    "state": "complete",
+    "targetNoise": {
+      "assumption": "Both targets share a latent score. Rating errors are independent with equal variance at the median of the human two-versus-three estimates. Writer repeat reliability is unmeasured.",
+      "fiveRatingReliability": 0.7743084310769177,
+      "medianFiveMinusOne": {
+        "adds": -0.0021066195184858,
+        "lead": -0.004399992638883771,
+        "lead_corrected": -0.0054515420157651845
+      },
+      "noiseToSignalVariance": 1.45737512252829,
+      "oneRatingReliability": 0.40693827769003454,
+      "perWorld": [
+        {
+          "five": {
+            "adds": -0.03932072869495046,
+            "lead": -0.038426915574246906,
+            "lead_corrected": -0.04536599494591145
+          },
+          "one": {
+            "adds": -0.02241273778662345,
+            "lead": -0.019816631817105412,
+            "lead_corrected": -0.024033265716022517
+          }
+        },
+        {
+          "five": {
+            "adds": -0.01158263304349516,
+            "lead": -0.013875030468771143,
+            "lead_corrected": -0.019613412769961203
+          },
+          "one": {
+            "adds": -0.013290821729737307,
+            "lead": -0.010498819790847075,
+            "lead_corrected": -0.015906503067802696
+          }
+        },
+        {
+          "five": {
+            "adds": -0.02355699552569132,
+            "lead": -0.016603275418941243,
+            "lead_corrected": -0.023158928870633477
+          },
+          "one": {
+            "adds": -0.020925708976186785,
+            "lead": -0.019069186853601983,
+            "lead_corrected": -0.02550595466062633
+          }
+        },
+        {
+          "five": {
+            "adds": -0.01848131838980449,
+            "lead": -0.019234867524213606,
+            "lead_corrected": -0.02718563386474354
+          },
+          "one": {
+            "adds": -0.016402851668646995,
+            "lead": -0.012542883710335906,
+            "lead_corrected": -0.01835754046117566
+          }
+        },
+        {
+          "five": {
+            "adds": -0.0015978969429840117,
+            "lead": -0.0047391005132642605,
+            "lead_corrected": -0.0120229252196275
+          },
+          "one": {
+            "adds": 0.0024435155857747137,
+            "lead": 0.001336466205879322,
+            "lead_corrected": -0.0035587651084155736
+          }
+        },
+        {
+          "five": {
+            "adds": -0.0011762508168408625,
+            "lead": -0.0030230298771040665,
+            "lead_corrected": -0.00982542158160088
+          },
+          "one": {
+            "adds": 0.005353691217841128,
+            "lead": 0.007717776192900122,
+            "lead_corrected": 0.0021818223138962145
+          }
+        },
+        {
+          "five": {
+            "adds": -0.024114780635264343,
+            "lead": -0.027419671819216562,
+            "lead_corrected": -0.033751623411644394
+          },
+          "one": {
+            "adds": -0.009778527623977518,
+            "lead": -0.01777955401357917,
+            "lead_corrected": -0.020719636186878637
+          }
+        },
+        {
+          "five": {
+            "adds": -0.0022757238025859494,
+            "lead": -0.010180812625564306,
+            "lead_corrected": -0.017052287775819575
+          },
+          "one": {
+            "adds": -0.03625842795724166,
+            "lead": -0.0449651840036,
+            "lead_corrected": -0.04876667107585522
+          }
+        },
+        {
+          "five": {
+            "adds": -0.039145152184133475,
+            "lead": -0.047566720532444845,
+            "lead_corrected": -0.05459793311408198
+          },
+          "one": {
+            "adds": -0.03701037986831937,
+            "lead": -0.0354561149000798,
+            "lead_corrected": -0.040303869433743034
+          }
+        },
+        {
+          "five": {
+            "adds": -0.02280387694713676,
+            "lead": -0.02216630011548615,
+            "lead_corrected": -0.029095639432814957
+          },
+          "one": {
+            "adds": -0.01841486695476871,
+            "lead": -0.015989240270305738,
+            "lead_corrected": -0.020256042478156905
+          }
+        },
+        {
+          "five": {
+            "adds": -0.025506337157178594,
+            "lead": -0.02506048962534002,
+            "lead_corrected": -0.03210967048031721
+          },
+          "one": {
+            "adds": -0.02394520412861398,
+            "lead": -0.01963671502549655,
+            "lead_corrected": -0.024913496150945347
+          }
+        },
+        {
+          "five": {
+            "adds": -0.024725676892831172,
+            "lead": -0.0265907198546666,
+            "lead_corrected": -0.033836955366805255
+          },
+          "one": {
+            "adds": -0.01740444264197405,
+            "lead": -0.030585812906814502,
+            "lead_corrected": -0.03686837115139041
+          }
+        },
+        {
+          "five": {
+            "adds": -0.0137050859063097,
+            "lead": -0.04151273021717378,
+            "lead_corrected": -0.049310871746608476
+          },
+          "one": {
+            "adds": -0.04584512905911742,
+            "lead": -0.057798748471353106,
+            "lead_corrected": -0.06153119949716471
+          }
+        },
+        {
+          "five": {
+            "adds": 0.01142460515597582,
+            "lead": 0.0011420077375053905,
+            "lead_corrected": -0.005298045853000477
+          },
+          "one": {
+            "adds": -0.017195386941240925,
+            "lead": -0.020581743459544055,
+            "lead_corrected": -0.026406947274211057
+          }
+        },
+        {
+          "five": {
+            "adds": -0.01714110912577027,
+            "lead": -0.03318158554276776,
+            "lead_corrected": -0.039357154786152176
+          },
+          "one": {
+            "adds": 0.03477638526137866,
+            "lead": 0.02696273400189861,
+            "lead_corrected": 0.023491967913173706
+          }
+        },
+        {
+          "five": {
+            "adds": -0.009730694257426564,
+            "lead": -0.0052750453298925915,
+            "lead_corrected": -0.012162261021194887
+          },
+          "one": {
+            "adds": -0.013687794227634886,
+            "lead": -0.007472595467080179,
+            "lead_corrected": -0.01101393072399362
+          }
+        },
+        {
+          "five": {
+            "adds": -0.014400558611499026,
+            "lead": -0.01504153127884117,
+            "lead_corrected": -0.022893042703764577
+          },
+          "one": {
+            "adds": -0.025977788873464497,
+            "lead": -0.020119840361000257,
+            "lead_corrected": -0.023457168242049714
+          }
+        },
+        {
+          "five": {
+            "adds": -0.002769057478512138,
+            "lead": 0.0002066320879389183,
+            "lead_corrected": -0.006248058806703816
+          },
+          "one": {
+            "adds": -0.01970180534847596,
+            "lead": -0.013581564987197925,
+            "lead_corrected": -0.018205425460467745
+          }
+        },
+        {
+          "five": {
+            "adds": -0.023180752208855737,
+            "lead": -0.02308482158668168,
+            "lead_corrected": -0.029683264819161004
+          },
+          "one": {
+            "adds": 0.024969565951087458,
+            "lead": 0.029647583088599355,
+            "lead_corrected": 0.0250481196073066
+          }
+        },
+        {
+          "five": {
+            "adds": -0.024081655612260888,
+            "lead": -0.024367607199727248,
+            "lead_corrected": -0.0320458534547689
+          },
+          "one": {
+            "adds": -0.03455565594142773,
+            "lead": -0.035575871927688824,
+            "lead_corrected": -0.0402407548836477
+          }
+        }
+      ],
+      "worlds": 20
+    },
+    "unit": "TP176-cal",
+    "writers": 1200
+  },
+  "sheet": {
+    "question": "What effects could the writer versus five-reader comparison detect?",
+    "prediction": "Run the supplied lead and add calibrations at the source size and model agreement. Compare one synthetic rating with the mean of five independent ratings of the same latent outcome in twenty paired simulations.",
+    "source": "Constructed event panels with the size and agreement bound from the Crowd-enVENT validation sample.",
+    "size": "1,200 writers with one event each. Model-reader agreement .933757. The lead table has 20 worlds per cell. The add table has 100 per null cell and 20 per planted cell.",
+    "columns": [
+      "Calibrated quantity",
+      "Value"
+    ],
+    "rows": [
+      [
+        "Ordinary lead",
+        "0.064313"
+      ],
+      [
+        "Noise-corrected lead",
+        "0.056436"
+      ],
+      [
+        "Added skill",
+        "0.054740"
+      ],
+      [
+        "Smallest planted add recovered",
+        "0.072268"
+      ],
+      [
+        "Constructed five-reader mean minus one rating, adds",
+        -0.0021066195184858
+      ],
+      [
+        "Constructed five-reader mean minus one rating, lead",
+        -0.004399992638883771
+      ],
+      [
+        "Constructed five-reader mean minus one rating, lead_corrected",
+        -0.0054515420157651845
+      ]
+    ],
+    "verdict": "calibration complete",
+    "headline": "The ordinary and corrected lead margins were .064313 and .056436. The add margin was .054740. The smallest recovered planted add was .072268, at a planted coefficient of .3.",
+    "limit": "The one- and five-rating reliabilities, .40694 and .77431, are constructed under independent, equal-variance rating errors. Writer repeat reliability is unmeasured. These numbers cannot tell whether the model predicts the writer or outside readers.",
+    "prior": "Both simulations kept the supplied .3 and .2 pleasantness and length weights. The median corrected lead for five ratings minus one was −.005452 in the paired worlds with no writer-specific signal.",
+    "files": [
+      "scripts/w39_week42_topup_writer_cal.py",
+      "docs/exchange/r48/R42-TP176-bind.md",
+      "docs/exchange/r42/block-34/tables/TP176-cal-lead.csv",
+      "docs/exchange/r42/block-34/tables/TP176-cal-adds.csv",
+      "docs/exchange/r42/block-34/tables/TP176-cal-target-noise.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-34/tables/TP176-cal-lead.csv": "f26f7018386a1648c179515089b9d21cd6bf1150f2a722e28b8c34c258948da2",
+    "docs/exchange/r42/block-34/tables/TP176-cal-adds.csv": "b33d6b787b0ad8036292d067acc67025e1bfe1297cd68e72e3c70cdf42cdced6",
+    "docs/exchange/r42/block-34/tables/TP176-cal-target-noise.csv": "ccb2016facd985dda8b436b0a9ae9d0d052a245b2e8a02cfc036d82efaeb5b5f"
+  }
+}

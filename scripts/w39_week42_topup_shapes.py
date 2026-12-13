@@ -74,10 +74,19 @@ def correct_census(week, source):
     if source not in ("stories", "talk"):
         raise ValueError("No census correction is registered for " + source)
     path = week / "cards" / ("TP173-bind-" + source) / "result.json"
+    mirrored = not path.is_file()
+    if mirrored:
+        name = "TP173-bind-" + source
+        envelope = week.parents[1] / "docs/exchange/r42/block-33/results" / (name + ".json")
+        path = week / "week42/verified/33" / (name + ".json")
+        require_pin(path, lane.read(envelope)["sourceReceiptPin"])
     attempt = lane.read(path)
     if attempt["source"] != source or attempt["unit"] != "TP173-bind-" + source:
         raise ValueError("Wrong original binding")
     parent = week / "cards" / attempt["parent"] / "result.json"
+    if mirrored:
+        block = "06" if source == "stories" else "16"
+        parent = week / "week42/verified" / block / (attempt["parent"] + ".json")
     require_pin(parent, attempt["sourceReceiptPin"])
     receipt = lane.read(parent)
     names, counts = receipt["scoreNames"], receipt["counts"]

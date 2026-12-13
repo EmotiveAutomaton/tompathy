@@ -1,0 +1,64 @@
+{
+  "unit": "TP173-bind-talk-census",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "a5267f2ebede6ada153d9a0926e0906d43dbccad74e798c00822de5c80612a83",
+  "sourceReceiptPin": "a99d14016e52fe061150a405e8b820716d451f9a48f011940c1b5798c5a4ee25",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "Admin flag": {
+        "length": -0.03492042541047684,
+        "plainFitWriters": 2944,
+        "pleasantness": 0.010398646502384219,
+        "writers": 2948
+      }
+    },
+    "firstBindingPin": "0bf80d16938583304a204b8a854212cf79220691a85f161553c8e58bc6ddcb14",
+    "firstSize": 2944,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP160-talk-early",
+    "scriptAcceptsWeights": false,
+    "settings": {
+      "PF_BL": -0.03492042541047684,
+      "PF_BV": 0.010875405707898932,
+      "PF_N": 2948,
+      "PF_REL": 0.9142452128172752
+    },
+    "source": "talk",
+    "sourceReceiptPin": "1bae09948497d54c4ae0ba95bc8b3d27f8f4460741f430521074f9569ea0144e",
+    "unit": "TP173-bind-talk-census"
+  },
+  "sheet": {
+    "question": "How many people had the scored outcome for the talk pages add calibration?",
+    "prediction": "Recover the outcome count from the original receipt and preserve the original complete-case fit.",
+    "source": "The signed Round 42 talk pages panel and its existing reader-agreement receipt.",
+    "size": "2,948 scored people, including 2,944 with both plain controls.",
+    "columns": [
+      "Outcome",
+      "People with a score",
+      "People with both controls",
+      "Reader agreement",
+      "Length weight",
+      "Pleasantness weight"
+    ],
+    "rows": [
+      [
+        "Admin flag",
+        2948,
+        2944,
+        0.9142452128172752,
+        -0.03492042541047684,
+        0.010875405707898932
+      ]
+    ],
+    "verdict": "corrected source count",
+    "headline": "The registered simulation size is 2,948. The signed weights and reader agreement reproduce the first binding.",
+    "limit": "This count correction measures neither added predictive skill nor an empirical effect.",
+    "prior": "The earlier binding used the complete-control count. Both inputs retain their original checksums.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP173-bind-talk.md"
+    ]
+  }
+}

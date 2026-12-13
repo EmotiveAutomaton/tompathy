@@ -1,0 +1,55 @@
+{
+  "unit": "TP173-cal-talk-census",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "a5267f2ebede6ada153d9a0926e0906d43dbccad74e798c00822de5c80612a83",
+  "sourceReceiptPin": "2a13f971f684450f30b1ad374a2c690407982d28ef7607014f09410d576c293c",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "binding": "a99d14016e52fe061150a405e8b820716d451f9a48f011940c1b5798c5a4ee25",
+      "qualification": "260115749817faa7563f0b5e0a43c3d841702a97796e2a2680d01343160eac57",
+      "script": "9fc487d9da7c6159545ef47678c1a557f914539ba672050fa35eca8bacead2e8"
+    },
+    "reason": "The measured coefficient is negative. The supplied script rejects negative weights.",
+    "settings": {
+      "PF_BL": -0.03492042541047684,
+      "PF_BV": 0.010875405707898932,
+      "PF_N": 2948,
+      "PF_REL": 0.9142452128172752
+    },
+    "state": "blocked",
+    "unit": "TP173-cal-talk-census"
+  },
+  "sheet": {
+    "question": "Can the supplied simulation set an added-skill margin for the corrected talk-page cohort?",
+    "prediction": "Use the corrected score count, observed signed coefficients and reader agreement in the unchanged simulation.",
+    "source": "Wikipedia talk pages, Round 42 early reader sample.",
+    "size": "2,948 speakers with status and 2,944 with both controls.",
+    "columns": [
+      "Scored speakers",
+      "Reader agreement",
+      "Length weight",
+      "Pleasantness weight",
+      "Simulated datasets"
+    ],
+    "rows": [
+      [
+        2948,
+        0.9142452128172752,
+        -0.03492042541047684,
+        0.010875405707898932,
+        0
+      ]
+    ],
+    "verdict": "blocked at input check",
+    "headline": "The simulation rejects the measured negative length weight. The talk-page margin remains unavailable.",
+    "limit": "The disposition supplies no estimate of sensitivity. The original empirical talk-page result is retained.",
+    "prior": "The earlier smaller binding had the same signed coefficients.",
+    "files": [
+      "scripts/w39_week42_topup_cal.py",
+      "docs/exchange/r48/R42-TP173-bind-talk-census.md"
+    ]
+  }
+}

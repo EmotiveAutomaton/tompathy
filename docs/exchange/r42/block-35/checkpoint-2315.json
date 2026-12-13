@@ -1,0 +1,193 @@
+{
+  "at": "2026-12-13T07:34:19.056541+00:00",
+  "previousCheckpoint": "docs/exchange/r42/block-34/workstation-handoff.json",
+  "previousCheckpointPin": "3ef379263dd73a7ced2654e55d1d47aa296d211bfbbae7eeae28a1e9b22e60f1",
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q81",
+      "progress": {
+        "at": "2026-12-13T07:20:22.728984+00:00",
+        "residentBytes": 21392869292,
+        "rows": 108061,
+        "total": 131408,
+        "valid": 106823
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 2997.55,
+      "estimatedFinishPacific": "2026-12-13T07:07-08:00",
+      "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
+      "verifiedUTC": "2026-12-13T07:20:40.463379+00:00"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T21:27:54.041580+00:00",
+        "rows": 23012,
+        "valid": 23012,
+        "total": 49395
+      },
+      "verifiedGPUOwner": false,
+      "state": "parked by owner; GPU released",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": null,
+      "estimatedFinishPacific": null,
+      "next": "On owner release resume G57. G62 and G63 have verified inputs and await eligible boundaries. G61 also needs the complete TP177 roster."
+    },
+    "workstation_cpu": {
+      "block": 35,
+      "job": "TP173-cal-stories-census",
+      "state": "active at native verification",
+      "verifiedUTC": "2026-12-13T07:34:19.056541+00:00",
+      "verifiedNativeWorker": true,
+      "countedLeaseHeld": true,
+      "startedBlock": "2026-12-13T07:32:47.939588+00:00",
+      "previousBlockExited": "2026-12-13T04:38:29.972400+00:00",
+      "idleSeconds": 10457.97,
+      "queue": {
+        "TP173-bind-stories-census": "done",
+        "TP173-bind-talk-census": "done",
+        "TP173-cal-stories-census": "running",
+        "TP173-cal-talk-census": "done"
+      },
+      "frozenManifestPin": "91b8786fc2600e8f20e32b29a511c31e0400f4bade7a75330831b8b9313c1bb2",
+      "frozenFiles": 759
+    },
+    "spark_cpu": {
+      "block": 33,
+      "job": "TP173-cal-stories",
+      "verifiedUTC": "2026-12-13T07:20:40.463379+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-13T00:39:01.679327+00:00",
+      "state": "active at native verification",
+      "queue": {
+        "TP173-bind-coso": "done",
+        "TP173-bind-forum": "done",
+        "TP173-bind-stories": "done",
+        "TP173-bind-support": "done",
+        "TP173-bind-talk": "done",
+        "TP173-bind-waves": "done",
+        "TP173-bind-waves-events": "done",
+        "TP173-cal-coso": "pending",
+        "TP173-cal-forum": "pending",
+        "TP173-cal-stories": "running",
+        "TP173-cal-support": "pending",
+        "TP173-cal-talk": "done",
+        "TP173-cal-waves": "pending",
+        "TP173-cal-waves-events": "pending",
+        "TP179-draw": "done",
+        "TP180-bind": "failed",
+        "TP182-qualify-spark": "done"
+      },
+      "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847"
+    }
+  },
+  "topupReportCount": 26,
+  "newReports": {
+    "TP176-cal": {
+      "aggregate": "docs/exchange/r42/block-34/results/TP176-cal.json",
+      "aggregatePin": "9a49f42da08700c2f55497441d1aa641c0712cf644c20b393f562399325ad812",
+      "sourceReceiptPin": "9d3c6a63e1f9d021e298eb3dc0c16fb763acebb81d9725a4558cce17667797f6"
+    },
+    "TP181-class": {
+      "aggregate": "docs/exchange/r42/block-34/results/TP181-class.json",
+      "aggregatePin": "242ca2caa436616a674abb78b367b078c0b4f465221285cc8854a23c07db7d68",
+      "sourceReceiptPin": "5f5d35f52c3e06e1b8fe49848d7f9baad143dafd75ecc13de71689cbe68f22da"
+    },
+    "TP173-bind-stories-census": {
+      "aggregate": "docs/exchange/r42/block-35/results/TP173-bind-stories-census.json",
+      "aggregatePin": "66b4f0b070427536b09f7abfadb6904cc2f4ba4444ce7527fe24341fdd229f0b",
+      "sourceReceiptPin": "ca971d415a1190e6293f5a7fad8298ad27945184a3aa23fb6d0f7dca54002f34"
+    },
+    "TP173-bind-talk-census": {
+      "aggregate": "docs/exchange/r42/block-35/results/TP173-bind-talk-census.json",
+      "aggregatePin": "e71c81d00b326412551694a3cf095b4d9fffb6f1105542e9bb26e00325a428b0",
+      "sourceReceiptPin": "a99d14016e52fe061150a405e8b820716d451f9a48f011940c1b5798c5a4ee25"
+    },
+    "TP173-cal-talk-census": {
+      "aggregate": "docs/exchange/r42/block-35/results/TP173-cal-talk-census.json",
+      "aggregatePin": "62ab18063c9996d8afd5962038bd971c262fde2fc5d19c809420aa073dbe7711",
+      "sourceReceiptPin": "2a13f971f684450f30b1ad374a2c690407982d28ef7607014f09410d576c293c"
+    }
+  },
+  "workstationArmPin": "a5267f2ebede6ada153d9a0926e0906d43dbccad74e798c00822de5c80612a83",
+  "workstationQueuePin": "710e33ae7a774937f70edb3a13f9ccfb0d6263e7c98ef4d54bccaf93ae5bd7d6",
+  "previousWorkstationNativeExitAndReleasesVerified": true,
+  "workstationAdmission": {
+    "at": "2026-12-13T07:32:20.449235+00:00",
+    "headroomGiB": {
+      "ramGiB": 46.54524230957031,
+      "commitGiB": 19.295047760009766
+    },
+    "requiredGiB": 17.908313751220703,
+    "reservedGiB": 3.908313751220703,
+    "leases": 1,
+    "capacity": 8
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-13T07:32:47.939588+00:00",
+      "previousIdleSince": "2026-12-13T04:38:29.972400+00:00",
+      "previousIdleSeconds": 10457.97
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-13T00:39:01.679327+00:00"
+    }
+  },
+  "nextInputs": {
+    "isear": {
+      "reports": 7666,
+      "people": 1096,
+      "historicalBatches": 60,
+      "originalPackAndBaseFilesMatch": true,
+      "historicalNeedHeads": 19,
+      "mappedNeedHeads": 17,
+      "prideDimensions": 384,
+      "empiricalRowsEncoded": 0
+    },
+    "tp177": {
+      "tp160Definitions": 58,
+      "source": "Hippocorpus V3 README, openness and stressful",
+      "sourcePin": "3b07ab940b6ea5df7c44a33624d13a7377f6211e136ffd86dc2bcc931c112916",
+      "storyFragmentPin": "47c99529913a91c7798c758a00f060e97075ace4da6f2b8403d968751869269e",
+      "partialTP163Units": 8,
+      "mappedForecasts": 32,
+      "routeManifestPin": "f03c8ebfb928a511751b7e2dfb07089d9f6414457198e418e6050daf63bbe519",
+      "frozenLabelRoster": false
+    },
+    "featureAudit": {
+      "study": "TP181-E-TP10-features",
+      "eligibleReports": 1200,
+      "writers": 1200,
+      "ratings": 8,
+      "pairedControls": 1200,
+      "sourcePins": {
+        "original": "ac5aa48a1e9a83d681969eadf9c7a8268831be97f8fbbc42b259ff72c226b759",
+        "forecast": "a70b3b03612687af41204103fe87216b47026a9dff733743239cff1f0796265d",
+        "split": "91db5a4bc70af4275ecd21562f44196351053c0d3d59ea0e6d9cad6c9f29e756",
+        "eventSource": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+        "wordCounts": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92"
+      },
+      "previousTrainingWriterOverlap": 567,
+      "olderPending": "E-attention-row1 needs word-aligned plain controls for original CoAuthor pause decisions. The G62 revision sides have a different observation unit.",
+      "actualAuditFit": false,
+      "draftPin": "b01b43a30011a444339e8ef2b68a86f48adc18c85d08cbc4457c37440118e24b"
+    },
+    "nextWorkstationDraftPin": "b01b43a30011a444339e8ef2b68a86f48adc18c85d08cbc4457c37440118e24b",
+    "remainingSparkDraftPin": "4bdb47b94ce1d708a64124ff700935468c2900b4687bf77b8441a21b161dfea6"
+  },
+  "PRISM": {
+    "stagingAreaVisible": true,
+    "completionMarkerPresent": false
+  },
+  "checks": {
+    "constructedTopupTestsPassed": 15,
+    "ruffPassed": true
+  },
+  "nextCheckPacific": "2026-12-13T05:15:00-08:00"
+}

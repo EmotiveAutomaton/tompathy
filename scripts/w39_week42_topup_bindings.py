@@ -10,15 +10,19 @@ from rapid_gpu import require_pin
 from w39_event import FEATURES, RATINGS
 
 
+def isear_rows(meta):
+    """Project the opaque keys, assigned feeling and four registered answers."""
+    columns = ", ".join(f"json_extract(value,'$[{i}]')" for i in (0, 1, 4, 5, 6, 7, 8))
+    with sqlite3.connect(":memory:") as db:
+        return db.execute(f"SELECT {columns} FROM json_each(?) ORDER BY key", (meta.read_text("utf8"),)).fetchall()
+
+
 def isear(week, check):
     root = week.parent / "person-teacher/cb"
     info = lane.read(root / "inputs.json")["isear"]
     meta = root / "isear-meta.json"
     require_pin(meta, info["metadata"])
-    # Use only the existing opaque person key, feeling and four responses.
-    columns = ", ".join(f"json_extract(value,'$[{i}]')" for i in (0, 1, 4, 5, 6, 7, 8))
-    with sqlite3.connect(":memory:") as db:
-        rows = db.execute(f"SELECT {columns} FROM json_each(?) ORDER BY key", (meta.read_text("utf8"),)).fetchall()
+    rows = isear_rows(meta)
     ids, people, feeling, pleasant, expected, intensity, cause = zip(*rows, strict=True)
     if len(set(ids)) != 7666 or len(set(zip(people, feeling))) != 7666:
         raise ValueError("ISEAR person-event census differs")
