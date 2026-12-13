@@ -2,6 +2,7 @@
 
 import numpy as np
 import word_table_lane as lane
+from rapid_gpu import require_pin
 
 
 def coefficients(scores, plain, names, reliability):
@@ -9,7 +10,8 @@ def coefficients(scores, plain, names, reliability):
         raise ValueError("Unusable plain design or measured agreement")
     rows = {}
     for score, name in zip(scores.T, names, strict=True):
-        mask = np.isfinite(score) & np.isfinite(plain).all(axis=1)
+        observed = np.isfinite(score)
+        mask = observed & np.isfinite(plain).all(axis=1)
         values = np.column_stack((plain[mask], score[mask]))
         scales = values.std(axis=0)
         if len(values) < 3 or min(scales) <= 0:
@@ -18,7 +20,7 @@ def coefficients(scores, plain, names, reliability):
         weights, _, rank, _ = np.linalg.lstsq(z[:, :2], z[:, 2], rcond=None)
         if rank != 2:
             raise ValueError("Singular plain design for " + name)
-        rows[name] = {"writers": int(mask.sum()), "length": float(weights[0]),
+        rows[name] = {"writers": int(observed.sum()), "plainFitWriters": int(mask.sum()), "length": float(weights[0]),
                       "pleasantness": float(weights[1])}
     def median(key):
         return float(np.median([v[key] for v in rows.values()]))
@@ -53,6 +55,9 @@ def bind(week, source, check):
         scores, _, plain, names, forecasts, primary, _ = source_data(week, original, check)
         if names != receipt["scoreNames"] or primary != receipt["primary"] or primary not in forecasts:
             raise ValueError("Reconstructed primary panel differs from " + parent)
+        if source == "waves-events":
+            selected = np.isfinite(plain[:, 1])
+            scores, plain = scores[selected], plain[selected]
     rows, settings = coefficients(scores, plain, names, reliability)
     shape = (cal if source == "waves" else entry)["shape"]
     # The original calibrations use the middle score count on multi-outcome sources.
@@ -62,3 +67,31 @@ def bind(week, source, check):
     return {"source": source, "parent": parent, "sourceReceiptPin": lane.pin(path),
             "coefficients": rows, "settings": settings,
             "scriptAcceptsWeights": min(settings["PF_BL"], settings["PF_BV"]) >= 0}
+
+
+def correct_census(week, source):
+    """Keep the measured fit and recover the score census from its original receipt."""
+    if source not in ("stories", "talk"):
+        raise ValueError("No census correction is registered for " + source)
+    path = week / "cards" / ("TP173-bind-" + source) / "result.json"
+    attempt = lane.read(path)
+    if attempt["source"] != source or attempt["unit"] != "TP173-bind-" + source:
+        raise ValueError("Wrong original binding")
+    parent = week / "cards" / attempt["parent"] / "result.json"
+    require_pin(parent, attempt["sourceReceiptPin"])
+    receipt = lane.read(parent)
+    names, counts = receipt["scoreNames"], receipt["counts"]
+    if len(names) != 1 or names != list(attempt["coefficients"]) or len(counts) != 1:
+        raise ValueError("The two corrected source panels each have one outcome")
+    name, count = names[0], counts[0]
+    fit = attempt["coefficients"][name]
+    original_n = fit["writers"]
+    primary = receipt["panels"][receipt["primary"]]["results"]["registered"]
+    if (original_n != attempt["settings"]["PF_N"] or primary["scores"][name]["n"] != count
+            or receipt["plainObserved"][1] != original_n or not 0 < original_n < count):
+        raise ValueError("The score census and complete control census do not reproduce")
+    settings = {k: v for k, v in attempt["settings"].items() if k.startswith("PF_")}
+    return {"source": source, "parent": attempt["parent"], "sourceReceiptPin": lane.pin(parent),
+            "firstBindingPin": lane.pin(path), "firstSize": original_n, "settings": {**settings, "PF_N": count},
+            "coefficients": {name: {**fit, "plainFitWriters": original_n, "writers": count}},
+            "scriptAcceptsWeights": attempt["scriptAcceptsWeights"]}

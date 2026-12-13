@@ -1,0 +1,68 @@
+{
+  "unit": "TP173-bind-support",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "6e6f41d1a4a93b6537f33182645bf458f79691457660a97250771e40eb8b8bf5",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "competence": {
+        "length": 0.07262553158217114,
+        "pleasantness": 0.5214614186491271,
+        "writers": 1104
+      },
+      "relatedness": {
+        "length": 0.03489807205665458,
+        "pleasantness": 0.620181508710136,
+        "writers": 1104
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP160-support",
+    "scriptAcceptsWeights": true,
+    "settings": {
+      "PF_BL": 0.053761801819412855,
+      "PF_BV": 0.5851758134617147,
+      "PF_N": 1104,
+      "PF_REL": 0.9515417639815927
+    },
+    "source": "support",
+    "sourceReceiptPin": "fcf9b234b1bf4acc57ef762bba301fa40c8508b21895a4140c1a67da4a03e4fe",
+    "unit": "TP173-bind-support"
+  },
+  "sheet": {
+    "question": "Which measured settings does this source supply for the added-skill calibration?",
+    "prediction": "Fit the standardized score on log length and signed reader pleasantness. Use the median over scores and adjust the pleasantness weight for measured reader agreement.",
+    "source": "Foundational Tests of the Need-Support Model.",
+    "size": "2 score(s). The first binding used 1,104 complete cases at the median score.",
+    "columns": [
+      "Outcome",
+      "Complete cases in fit",
+      "Length coefficient",
+      "Pleasantness coefficient"
+    ],
+    "rows": [
+      [
+        "competence",
+        1104,
+        0.07262553158217114,
+        0.5214614186491271
+      ],
+      [
+        "relatedness",
+        1104,
+        0.03489807205665458,
+        0.620181508710136
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "The measured agreement was 0.951542. The signed pleasantness and length weights were 0.585176 and 0.053762.",
+    "limit": "These coefficients describe the calibration design. A source margin requires a completed simulation at the registered score count.",
+    "prior": "Original held-out comparison and separate agreement sample.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP160-support.md"
+    ]
+  }
+}

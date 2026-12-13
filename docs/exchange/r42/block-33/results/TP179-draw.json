@@ -1,0 +1,61 @@
+{
+  "unit": "TP179-draw",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "d05da647c28be81c98cee234234f9acf97c3bcc67122bf197b2d7a1e36b0b05d",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "drawPin": "014b23c87db7c58f3a9065ee52fe814f5d1d4a2699d17b41ca8fc87ea159c824",
+    "gateBattles": 300,
+    "gatePin": "dbfe14567cb1ee84681e939a34ec8a2519ebb95c058dd658f0fe6f23a45f17a2",
+    "gateRule": "First 300 keys of the second draw in original hash order.",
+    "gateSides": 600,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "source": {
+      "battles": 20000,
+      "edition": "18c298340948c0e7f7727399fd459cca6ce0ca6f",
+      "firstDrawPin": "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188",
+      "license": "apache-2.0",
+      "multiTurn": 2570,
+      "orderPin": "700f693427f05fceb5fe5948eca279224b29b47e33c24af75705918e771dec82",
+      "payloadPin": "85d45fcc543a5face1109b1bf0c04f4f956a41191819ef7225cc849ba780f9d1",
+      "released": 57477,
+      "selection": "First 20,000 original hash keys among the 37,477 outside the first draw.",
+      "source": "LMArena Arena Human Preference 55K",
+      "sourceMarkerPin": "1bdcf37a38a66721934145dfa378023f74afe85f5520402faea9106e3bb33b36",
+      "sourceTablePin": "0692154aaf20fc6649090c3f49b6b5dd1e693a765ecb5f0856ae0da5946f5be2",
+      "unusable": 76
+    },
+    "unit": "TP179-draw"
+  },
+  "sheet": {
+    "question": "Which blind battles form the independent second draw and its reader gate?",
+    "prediction": "Take the next 20,000 original hash keys from the complement of the first draw. Freeze its first 300 as the gate with both sides retained.",
+    "source": "LMArena Arena Human Preference 55K. The held release is licensed Apache-2.0.",
+    "size": "57,477 released battles. The second draw came from the remaining 37,477.",
+    "columns": [
+      "Second draw",
+      "Gate battles",
+      "Gate sides",
+      "Multi-turn battles",
+      "Unusable blind sequences"
+    ],
+    "rows": [
+      [
+        20000,
+        300,
+        600,
+        2570,
+        76
+      ]
+    ],
+    "verdict": "roster filed",
+    "headline": "The second draw contains 20,000 battles, including 2,570 multi-turn battles. Its 300-battle gate contains 600 answer sides.",
+    "limit": "This records selection and delivery. The reader marks and second-draw preference comparison are pending.",
+    "prior": "The first draw used the same hash order and response rules.",
+    "files": [
+      "scripts/w39_week42_topup_battles.py"
+    ]
+  }
+}

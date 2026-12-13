@@ -1,0 +1,182 @@
+{
+  "unit": "TP174-cal",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "c3e9dc1ad26478ca4cd69a7a5d31e283d5a5d562969fac71c89626ddacfd62d6",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "notes": [
+      "# pf_diff.py (round 43): made recalled events for op_diff. N_REP 40, B 1000, n_shuffle 100. Column meanings are in the docstring of pf_diff.py.",
+      "# m_d\t0.092023",
+      "# read higher at m_d\tNOTHING\t0.0000\tD_0.1\t0.3750\tD_0.2\t0.9250\tD_0.3\t1.0000\tPAIR\t1.0000\tEQUAL\t1.0000",
+      "# smallest planted difference found\tD_0.2",
+      "# m_built\t0.094017",
+      "# built column read higher at m_d\tNOTHING\t0.0000\tD_0.1\t0.1750\tD_0.2\t0.6250\tD_0.3\t0.8500\tPAIR\t1.0000\tEQUAL\t0.9000",
+      "# m_pair\t0.136205\tset by cell\tEQUAL",
+      "# separates better at m_pair\tNOTHING\t0.0000\tD_0.1\t0.0000\tD_0.2\t0.4000\tD_0.3\t0.9250\tPAIR\t1.0000\tEQUAL\t0.0500"
+    ],
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "binding": "debe13a59aca39104540f62f535ee10a85d63e3c129d0326d2d5c161bf8ce2a8",
+      "qualification": "260115749817faa7563f0b5e0a43c3d841702a97796e2a2680d01343160eac57",
+      "script": "5be708a72035eb93d458fcc41b4d19ed879fe92ec835bdd34fa9cce33cace44f"
+    },
+    "settings": {
+      "PF_EVENTS": "550,550"
+    },
+    "state": "complete",
+    "table": [
+      {
+        "N_REP": "40",
+        "built_med": "0.015513",
+        "cell": "NOTHING",
+        "d0": "0",
+        "d1": "0",
+        "d_med": "-0.002381",
+        "d_p05": "-0.079185",
+        "d_p95": "0.058508",
+        "events_a_med": "704",
+        "events_b_med": "701",
+        "higher_met": "0.0000",
+        "lower_met": "0.0250",
+        "pair_med": "-0.004591",
+        "pair_met": "0.0000",
+        "shuffles_mean": "43.15",
+        "void": "0.0250"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.068570",
+        "cell": "D_0.1",
+        "d0": "0.1",
+        "d1": "0",
+        "d_med": "0.110691",
+        "d_p05": "0.028936",
+        "d_p95": "0.160290",
+        "events_a_med": "699",
+        "events_b_med": "696",
+        "higher_met": "0.3750",
+        "lower_met": "0.0000",
+        "pair_med": "0.063243",
+        "pair_met": "0.0000",
+        "shuffles_mean": "18.25",
+        "void": "0.1500"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.118168",
+        "cell": "D_0.2",
+        "d0": "0.2",
+        "d1": "0",
+        "d_med": "0.184604",
+        "d_p05": "0.127295",
+        "d_p95": "0.287088",
+        "events_a_med": "687",
+        "events_b_med": "706",
+        "higher_met": "0.9250",
+        "lower_met": "0.0000",
+        "pair_med": "0.144060",
+        "pair_met": "0.4250",
+        "shuffles_mean": "2.17",
+        "void": "0.0500"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.189213",
+        "cell": "D_0.3",
+        "d0": "0.3",
+        "d1": "0",
+        "d_med": "0.281395",
+        "d_p05": "0.212362",
+        "d_p95": "0.380269",
+        "events_a_med": "707",
+        "events_b_med": "699",
+        "higher_met": "1.0000",
+        "lower_met": "0.0000",
+        "pair_med": "0.246083",
+        "pair_met": "0.9250",
+        "shuffles_mean": "0.03",
+        "void": "0.0000"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.224265",
+        "cell": "PAIR",
+        "d0": "0.4",
+        "d1": "0.1",
+        "d_med": "0.366160",
+        "d_p05": "0.279122",
+        "d_p95": "0.459733",
+        "events_a_med": "691",
+        "events_b_med": "693",
+        "higher_met": "1.0000",
+        "lower_met": "0.0000",
+        "pair_med": "0.284287",
+        "pair_met": "1.0000",
+        "shuffles_mean": "0.00",
+        "void": "0.0000"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.202494",
+        "cell": "EQUAL",
+        "d0": "0.3",
+        "d1": "0.3",
+        "d_med": "0.304225",
+        "d_p05": "0.196879",
+        "d_p95": "0.372540",
+        "events_a_med": "696",
+        "events_b_med": "702",
+        "higher_met": "1.0000",
+        "lower_met": "0.0000",
+        "pair_med": "0.008795",
+        "pair_met": "0.1000",
+        "shuffles_mean": "0.00",
+        "void": "0.0000"
+      }
+    ],
+    "tablePin": "b27b9d63fe06e02c2b5a1b137990ecdc5200b69146ae4af06e1fa7372cdcad0d",
+    "unit": "TP174-cal"
+  },
+  "sheet": {
+    "question": "What rating difference can the contrast distinguish at the observed group sizes?",
+    "prediction": "Run the supplied contrast simulation with two groups of 550, holding the original effects, resampling and controls fixed.",
+    "source": "Constructed data at the Crowd-enVENT event counts.",
+    "size": "550 events per group and 40 made datasets per cell.",
+    "columns": [
+      "Quantity",
+      "Value"
+    ],
+    "rows": [
+      [
+        "m_d",
+        "0.092023"
+      ],
+      [
+        "m_pair",
+        "0.136205"
+      ],
+      [
+        "m_built",
+        "0.094017"
+      ],
+      [
+        "smallest planted difference found",
+        "D_0.2"
+      ]
+    ],
+    "verdict": "calibration complete",
+    "headline": "The single-rating margin was .092023 and the paired-difference margin was .136205. The first planted single-rating difference recovered in at least 80% of worlds was .2.",
+    "limit": "These are thresholds for the subsequent event comparison. A planted .1 difference was detected in 15 of 40 worlds.",
+    "prior": "The reference simulation used the default counts. This run used the observed 550 and 550.",
+    "files": [
+      "scripts/w39_week42_topup_cal.py",
+      "docs/exchange/r48/R42-TP174-bind.md",
+      "docs/exchange/r42/block-33/tables/TP174-cal-worlds.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-33/tables/TP174-cal-worlds.csv": "87d984eee37db7e2871c5bd788ac04ed0c8017a3e57fdccfb1b2971249c114fe"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "unit": "TP173-bind-waves-events",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "10b7383827313730346c6d50137229e88c2972b550d1c8383b7bb5bf1ce1cdf1",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "anger": {
+        "length": -0.004164809709863859,
+        "pleasantness": -0.052151245934815904,
+        "writers": 511
+      },
+      "anxiety": {
+        "length": -0.02845897676979727,
+        "pleasantness": -0.17194210238964103,
+        "writers": 511
+      },
+      "desire": {
+        "length": -0.006037848061551498,
+        "pleasantness": 0.09739719591742271,
+        "writers": 511
+      },
+      "disgust": {
+        "length": -0.016498216875802996,
+        "pleasantness": -0.07101692788959019,
+        "writers": 511
+      },
+      "domviolence": {
+        "length": 0.016842579227763336,
+        "pleasantness": 0.00130221775596731,
+        "writers": 511
+      },
+      "fear": {
+        "length": 0.012460817244295624,
+        "pleasantness": -0.12538779230940292,
+        "writers": 511
+      },
+      "financial": {
+        "length": -0.00010616378892377842,
+        "pleasantness": -0.1114849125182159,
+        "writers": 511
+      },
+      "gettingbasics": {
+        "length": -0.06843321986509261,
+        "pleasantness": -0.10127327971648376,
+        "writers": 511
+      },
+      "happiness": {
+        "length": 0.019908917676429643,
+        "pleasantness": 0.16619132776189016,
+        "writers": 511
+      },
+      "losingjob": {
+        "length": -0.017082933491037858,
+        "pleasantness": 0.0016803043753851436,
+        "writers": 511
+      },
+      "mental_lovedones": {
+        "length": 0.008647547945556947,
+        "pleasantness": -0.13491373972297677,
+        "writers": 511
+      },
+      "mental_own": {
+        "length": -0.03846449713729634,
+        "pleasantness": -0.12465239258618267,
+        "writers": 511
+      },
+      "physical_lovedones": {
+        "length": 0.018062476879644396,
+        "pleasantness": -0.15622317734794874,
+        "writers": 511
+      },
+      "physical_own": {
+        "length": -0.044191738962068856,
+        "pleasantness": -0.12200897079420205,
+        "writers": 511
+      },
+      "relaxation": {
+        "length": -0.012610592421109722,
+        "pleasantness": 0.20403455964358,
+        "writers": 511
+      },
+      "sadness": {
+        "length": 0.030911137203397762,
+        "pleasantness": -0.15542574184911176,
+        "writers": 511
+      },
+      "safety_lovedones": {
+        "length": -0.07017646996974532,
+        "pleasantness": -0.07257318945494357,
+        "writers": 511
+      },
+      "safety_own": {
+        "length": -0.0857153588921855,
+        "pleasantness": -0.10841833724787989,
+        "writers": 511
+      },
+      "separatedfamily": {
+        "length": -0.03533387597363196,
+        "pleasantness": -0.12175703039037827,
+        "writers": 511
+      },
+      "socialunrest": {
+        "length": -0.06457927245062174,
+        "pleasantness": 0.009929281610341463,
+        "writers": 511
+      },
+      "worry": {
+        "length": 0.012510497909179519,
+        "pleasantness": -0.20001207979862828,
+        "writers": 511
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP160-waves",
+    "scriptAcceptsWeights": false,
+    "settings": {
+      "PF_BL": -0.012610592421109722,
+      "PF_BV": -0.11074493487872153,
+      "PF_N": 511,
+      "PF_REL": 0.9584241331281327
+    },
+    "source": "waves-events",
+    "sourceReceiptPin": "140e541f23576e68028d1bf47adbcb688baf82d2d1de3df93b4957ea5e031a60",
+    "unit": "TP173-bind-waves-events"
+  },
+  "sheet": {
+    "question": "Which measured settings does this source supply for the added-skill calibration?",
+    "prediction": "Fit the standardized score on log length and signed reader pleasantness. Use the median over scores and adjust the pleasantness weight for measured reader agreement.",
+    "source": "Real World Worry Waves with observed life-event text ratings.",
+    "size": "21 score(s). The first binding used 511 complete cases at the median score.",
+    "columns": [
+      "Outcome",
+      "Complete cases in fit",
+      "Length coefficient",
+      "Pleasantness coefficient"
+    ],
+    "rows": [
+      [
+        "anger",
+        511,
+        -0.004164809709863859,
+        -0.052151245934815904
+      ],
+      [
+        "anxiety",
+        511,
+        -0.02845897676979727,
+        -0.17194210238964103
+      ],
+      [
+        "desire",
+        511,
+        -0.006037848061551498,
+        0.09739719591742271
+      ],
+      [
+        "disgust",
+        511,
+        -0.016498216875802996,
+        -0.07101692788959019
+      ],
+      [
+        "domviolence",
+        511,
+        0.016842579227763336,
+        0.00130221775596731
+      ],
+      [
+        "fear",
+        511,
+        0.012460817244295624,
+        -0.12538779230940292
+      ],
+      [
+        "financial",
+        511,
+        -0.00010616378892377842,
+        -0.1114849125182159
+      ],
+      [
+        "gettingbasics",
+        511,
+        -0.06843321986509261,
+        -0.10127327971648376
+      ],
+      [
+        "happiness",
+        511,
+        0.019908917676429643,
+        0.16619132776189016
+      ],
+      [
+        "losingjob",
+        511,
+        -0.017082933491037858,
+        0.0016803043753851436
+      ],
+      [
+        "mental_lovedones",
+        511,
+        0.008647547945556947,
+        -0.13491373972297677
+      ],
+      [
+        "mental_own",
+        511,
+        -0.03846449713729634,
+        -0.12465239258618267
+      ],
+      [
+        "physical_lovedones",
+        511,
+        0.018062476879644396,
+        -0.15622317734794874
+      ],
+      [
+        "physical_own",
+        511,
+        -0.044191738962068856,
+        -0.12200897079420205
+      ],
+      [
+        "relaxation",
+        511,
+        -0.012610592421109722,
+        0.20403455964358
+      ],
+      [
+        "sadness",
+        511,
+        0.030911137203397762,
+        -0.15542574184911176
+      ],
+      [
+        "safety_lovedones",
+        511,
+        -0.07017646996974532,
+        -0.07257318945494357
+      ],
+      [
+        "safety_own",
+        511,
+        -0.0857153588921855,
+        -0.10841833724787989
+      ],
+      [
+        "separatedfamily",
+        511,
+        -0.03533387597363196,
+        -0.12175703039037827
+      ],
+      [
+        "socialunrest",
+        511,
+        -0.06457927245062174,
+        0.009929281610341463
+      ],
+      [
+        "worry",
+        511,
+        0.012510497909179519,
+        -0.20001207979862828
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "The measured agreement was 0.958424. The signed pleasantness and length weights were -0.110745 and -0.012611. The supplied simulation rejects a negative weight.",
+    "limit": "These coefficients describe the calibration design. A source margin requires a completed simulation at the registered score count.",
+    "prior": "Original held-out comparison and separate agreement sample.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP160-waves.md"
+    ]
+  }
+}

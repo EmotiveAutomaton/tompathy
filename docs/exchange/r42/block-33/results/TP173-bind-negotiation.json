@@ -1,0 +1,68 @@
+{
+  "unit": "TP173-bind-negotiation",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "364694f27b10f6d324f5842ced241a051b29e8a0fac42c4c7c5fd1f8ff0b5b61",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "Partner's liking": {
+        "length": -0.03511225686875315,
+        "pleasantness": 0.33560966509438417,
+        "writers": 2060
+      },
+      "Partner's satisfaction": {
+        "length": -0.10020840036755484,
+        "pleasantness": 0.27011269787534026,
+        "writers": 2060
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP160-negotiation",
+    "scriptAcceptsWeights": false,
+    "settings": {
+      "PF_BL": -0.06766032861815399,
+      "PF_BV": 0.3409847804669083,
+      "PF_N": 2060,
+      "PF_REL": 0.7888914228548901
+    },
+    "source": "negotiation",
+    "sourceReceiptPin": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
+    "unit": "TP173-bind-negotiation"
+  },
+  "sheet": {
+    "question": "Which measured settings does this source supply for the added-skill calibration?",
+    "prediction": "Fit the standardized score on log length and signed reader pleasantness. Use the median over scores and adjust the pleasantness weight for measured reader agreement.",
+    "source": "CaSiNo post-negotiation ratings for dialogue roles.",
+    "size": "2 score(s). The first binding used 2,060 complete cases at the median score.",
+    "columns": [
+      "Outcome",
+      "Complete cases in fit",
+      "Length coefficient",
+      "Pleasantness coefficient"
+    ],
+    "rows": [
+      [
+        "Partner's liking",
+        2060,
+        -0.03511225686875315,
+        0.33560966509438417
+      ],
+      [
+        "Partner's satisfaction",
+        2060,
+        -0.10020840036755484,
+        0.27011269787534026
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "The measured agreement was 0.788891. The signed pleasantness and length weights were 0.340985 and -0.067660. The supplied simulation rejects a negative weight.",
+    "limit": "These coefficients describe the calibration design. A source margin requires a completed simulation at the registered score count.",
+    "prior": "Original held-out comparison and separate agreement sample.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP160-negotiation.md"
+    ]
+  }
+}

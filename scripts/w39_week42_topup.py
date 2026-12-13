@@ -89,6 +89,11 @@ def measure(week, name, dest, check):
         from w39_week42_topup_pairs import event_pairs
 
         data = event_pairs(week, check)
+    elif name in ("TP173-bind-stories-census", "TP173-bind-talk-census"):
+        from w39_week42_topup_shapes import correct_census
+
+        check()
+        data = correct_census(week, name.removeprefix("TP173-bind-").removesuffix("-census"))
     elif name.startswith("TP173-bind-"):
         from w39_week42_topup_shapes import bind
 
@@ -97,10 +102,23 @@ def measure(week, name, dest, check):
         from w39_week42_topup_bindings import measure as bind_other
 
         data = bind_other(week, name, check)
+    elif name == "TP176-cal":
+        from w39_week42_topup_writer_cal import calibrate_writer
+
+        data = calibrate_writer(week, dest, check)
     elif name == "TP179-draw":
         from w39_week42_topup_battles import second_draw
 
         data = second_draw(week, check)
+    elif name == "TP181-class":
+        from w39_week42_topup_audit import classify
+
+        check()
+        data = classify(week)
+    elif name == "TP173-reread":
+        from w39_week42_topup_reread import reread
+
+        data = reread(week, check)
     elif name.startswith("TP173-cal-") or name in ("TP174-cal", "TP175-cal"):
         from w39_week42_topup_cal import calibrate
 

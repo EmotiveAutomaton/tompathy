@@ -112,3 +112,166 @@ def test_source_calibration_preserves_the_sign_of_the_measured_coefficient():
     measured, settings = coefficients(y, x, ["score"], 0.8)
     assert measured["score"]["length"] < 0 and settings["PF_BL"] < 0
     assert settings["PF_N"] == 100
+
+
+def test_audit_preserves_source_order_mixed_colours_and_reviewed_controls(tmp_path, monkeypatch):
+    import csv
+
+    import w39_week42_topup_audit as audit
+
+    intake = tmp_path / "week42/intake"
+    intake.mkdir(parents=True)
+    table = intake / audit.TABLE
+    rows = []
+    with table.open("w", newline="", encoding="utf8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["repository", "study", "colour"])
+        writer.writerow(["another repository", "unrelated", "green"])
+        writer.writerow(["tompathy (engine)", "unrelated", "evergreen"])
+        for number, (key, (form, metric)) in enumerate(audit.QUANTITIES.items(), 3):
+            writer.writerow(["tompathy (engine)", key, "red and green"])
+            rows.append({"study": key, "sourceRecord": number, "sourceColour": "red and green",
+                         "date": "2026-12-12", "form": form, "registeredQuantity": metric,
+                         "blogOpenings": key in audit.BLOG, "disposition": "example"})
+    monkeypatch.setattr(audit, "TABLE_PIN", lane.pin(table))
+    review = intake / audit.REGISTRY
+    lane.write(review, {"sourcePin": audit.TABLE_PIN, "rows": rows})
+    monkeypatch.setattr(audit, "REGISTRY_PIN", lane.pin(review))
+    result = audit.classify(tmp_path)
+    assert (result["total"], result["round42"], result["blogRows"], result["auditVerdicts"]) == (50, 9, 6, 0)
+    assert result["rows"][0]["sourceRecord"] == 3
+    rows[0]["disposition"] = "use filed controls"
+    lane.write(review, {"sourcePin": audit.TABLE_PIN, "rows": rows})
+    with pytest.raises(ValueError, match="TP181-sources"):
+        audit.classify(tmp_path)
+
+
+def test_reread_distinguishes_margin_void_and_missing_calibration(tmp_path):
+    import importlib.util
+    from zipfile import ZipFile
+
+    from w39_week42_topup import BUNDLE, BUNDLE_PIN, PACKET_PIN
+    from w39_week42_topup_reread import calibration, display_count, parents, read_add
+
+    bundle = Path(__file__).resolve().parents[1] / "docs/exchange" / BUNDLE
+    with ZipFile(bundle) as archive:
+        source = tmp_path / "op_lead.py"
+        source.write_bytes(archive.read("PREFLIGHT_2026-12-12/ops/op_lead.py"))
+    spec = importlib.util.spec_from_file_location("test_topup_lead", source)
+    op = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(op)
+    result = {"scores": {"rating": {"n": 100}}, "shuffles": {"adds": 0, "n": 200},
+              "mean": {"adds": {"est": 0.04, "lo": 0.01, "hi": 0.06}}}
+    assert read_add(op, result, "mean", {"margin": .04})["call"] == "adds"
+    assert read_add(op, result, "mean", {"margin": .05})["call"] == "could not say"
+    assert read_add(op, result, "mean", {"margin": None})["call"] == "unavailable"
+    result["shuffles"]["adds"] = 21
+    void = read_add(op, result, "mean", {"margin": .01})
+    assert void["call"] == "void" and "21 of 200" in void["operatorReason"]
+    empty = {"void": True, "mean": None, "scores": {}, "reason": "too few writers"}
+    for target in ("mean", "rating"):
+        assert read_add(op, empty, target, {"margin": .01})["call"] == "void"
+    assert display_count(["adds"] * 2 + ["unavailable"] + ["could not say"] * 5)["rule"].startswith("unresolved")
+    assert display_count(["adds"] * 3 + ["void"] * 5)["rule"].startswith("three or more")
+    assert display_count(["void"] + ["could not say"] * 7)["rule"].startswith("fewer than three")
+    assert "TP160-talk" in parents(True) and "TP160-talk-early" not in parents(True)
+    assert "TP160-talk-early" in parents(False) and "TP160-talk" not in parents(False)
+    bound = {"state": "complete", "bundlePin": BUNDLE_PIN, "packetPin": PACKET_PIN,
+             "notes": ["# m_adds\t0.035000\tset by cell\tNOTHING",
+                       "# smallest planted add recovered\tnone in this table"],
+             "table": [{"bx": "0", "adds_p95": "0.035000"}, {"bx": "0.3", "adds_p95": "0.2"}]}
+    assert calibration(bound) == {"margin": .035, "nullCell": "NOTHING", "smallestRecovered": None}
+    bound["table"][0]["adds_p95"] = "0.08"
+    with pytest.raises(ValueError, match="margin"):
+        calibration(bound)
+
+
+def test_spark_tag_binding_works_without_a_dataframe_library(tmp_path, monkeypatch):
+    import importlib
+    import sys
+
+    import w39_week42_topup_bindings as bindings
+
+    monkeypatch.setitem(sys.modules, "pandas", None)
+    importlib.reload(bindings)
+    parent = tmp_path / "jobs/Q37/real-world-worry-waves"
+    parent.mkdir(parents=True)
+    lane.write(parent / "done.json", {"rows": 4})
+    bound = bindings.measure(tmp_path, "TP180-bind", lambda: None)
+    assert bound["absent"] == ["compassion"] and bound["rows"] == 4
+
+
+def test_calibration_counts_scored_writers_when_a_plain_rating_is_missing(tmp_path):
+    from w39_week42_topup_shapes import correct_census
+
+    x = np.random.default_rng(14).normal(size=(20, 2))
+    score = x[:, :1].copy() + x[:, 1:] * .2
+    x[0, 1] = np.nan
+    rows, settings = coefficients(score, x, ["Openness"], .9)
+    assert (settings["PF_N"], rows["Openness"]["plainFitWriters"]) == (20, 19)
+    parent = tmp_path / "cards/TP160-stories/result.json"
+    parent.parent.mkdir(parents=True)
+    lane.write(parent, {"primary": "both", "scoreNames": ["Openness"], "counts": [20],
+                        "plainObserved": [20, 19], "panels": {"both": {"results": {"registered": {
+                            "scores": {"Openness": {"n": 20}}}}}}})
+    first = tmp_path / "cards/TP173-bind-stories/result.json"
+    first.parent.mkdir()
+    lane.write(first, {"source": "stories", "unit": "TP173-bind-stories", "parent": "TP160-stories",
+                       "sourceReceiptPin": lane.pin(parent), "scriptAcceptsWeights": True,
+                       "settings": {**settings, "PF_N": 19}, "coefficients": {
+                           "Openness": {"writers": 19, "length": .2, "pleasantness": .3}}})
+    repaired = correct_census(tmp_path, "stories")
+    assert repaired["settings"] == settings
+    assert repaired["coefficients"]["Openness"] == {
+        "writers": 20, "plainFitWriters": 19, "length": .2, "pleasantness": .3}
+    assert repaired["firstBindingPin"] == lane.pin(first)
+
+
+def test_event_calibration_decides_from_all_null_cells_and_the_planted_arm():
+    import csv
+    from io import StringIO
+    from zipfile import ZipFile
+
+    from w39_week42_topup import BUNDLE
+    from w39_week42_topup_cal import event_gate
+
+    with ZipFile(Path(__file__).resolve().parents[1] / "docs/exchange" / BUNDLE) as archive:
+        lines = archive.read("PREFLIGHT_2026-12-12/pf_events.txt").decode().splitlines()
+    rows = list(csv.DictReader(StringIO("\n".join(row for row in lines if row and not row.startswith("#"))),
+                               delimiter="\t"))
+    gate = event_gate(rows)
+    assert gate["passed"] and (gate["maxNullMet"], gate["smallestPlantedFound"]) == (1, .05)
+    rows[0]["met"] = "0.1000"
+    assert not event_gate(rows)["passed"]
+    rows[0]["met"] = "0"
+    for row in rows:
+        if row["world"] == "NEED":
+            row["met"] = "0.75"
+    assert event_gate(rows)["smallestPlantedFound"] is None and not event_gate(rows)["passed"]
+    with pytest.raises(ValueError, match="Incomplete"):
+        event_gate(rows[1:])
+
+
+def test_writer_calibration_reuses_completed_table_and_reconstructs_rater_agreement(tmp_path, monkeypatch):
+    from math import sqrt
+
+    import w39_week42_topup_writer_cal as cal
+
+    for variance in (0, .25, 1, 4):
+        observed_split = 1 / sqrt((1 + variance / 2) * (1 + variance / 3))
+        assert cal.rater_noise(observed_split) == pytest.approx(variance)
+    with pytest.raises(ValueError):
+        cal.rater_noise(0)
+
+    def simulate(cmd, check, env):
+        Path(env["PF_OUT"]).write_text("n\tN_REP\n" + "1200\t20\n" * 12, encoding="utf8")
+        assert env["PF_PROCS"] == "1" and env["PF_SHAPES"] == "1200"
+        return 0
+
+    settings = {"PF_SHAPES": 1200, "PF_REL": .93}
+    monkeypatch.setattr(cal, "guarded_child", simulate)
+    first = cal.source_table(tmp_path, tmp_path, "lead", settings, {"binding": "test"}, lambda: None)
+    monkeypatch.setattr(cal, "guarded_child", lambda *args, **kw: pytest.fail("completed table repeated"))
+    assert cal.source_table(tmp_path, tmp_path, "lead", settings, {"binding": "test"}, lambda: None) == first
+    with pytest.raises(ValueError, match="different source"):
+        cal.source_table(tmp_path, tmp_path, "lead", settings, {"binding": "changed"}, lambda: None)

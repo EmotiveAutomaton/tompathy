@@ -1,0 +1,180 @@
+{
+  "verifiedUTC": "2026-12-13T01:56:43.448029+00:00",
+  "previousCheckpoint": "docs/exchange/r42/block-33/checkpoint-1715.json",
+  "previousCheckpointPin": "606044eb8f644c6a48d7529409aa147d710ea344ae3c4ac3d774c3e8af791993",
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q81",
+      "progress": {
+        "at": "2026-12-13T01:35:32.005857+00:00",
+        "residentBytes": 21392869292,
+        "rows": 90641,
+        "total": 131408,
+        "valid": 89600
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 2991.22,
+      "estimatedFinishPacific": "2026-12-13T07:13-08:00",
+      "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
+      "verifiedUTC": "2026-12-13T01:35:42.232565+00:00"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T21:27:54.041580+00:00",
+        "rows": 23012,
+        "valid": 23012,
+        "total": 49395
+      },
+      "verifiedGPUOwner": false,
+      "state": "parked by owner; GPU released",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": null,
+      "estimatedFinishPacific": null,
+      "next": "On owner release resume G57. G62 and G63 have verified inputs and await eligible boundaries. G61 also needs the complete TP177 roster."
+    },
+    "workstation_cpu": {
+      "block": 34,
+      "job": "TP176-cal",
+      "state": "active at native verification",
+      "verifiedUTC": "2026-12-13T01:56:43.448029+00:00",
+      "verifiedNativeWorker": true,
+      "countedLeaseHeld": true,
+      "startedBlock": "2026-12-13T01:55:11.368236+00:00",
+      "previousBlockExited": "2026-12-13T01:54:06.731802+00:00",
+      "handoffSeconds": 64.64,
+      "queue": {
+        "TP174-pairs": "done",
+        "TP176-cal": "running",
+        "TP181-class": "pending"
+      },
+      "frozenManifestPin": "9fd45d64273aea83027e33d7cd010f39462f9952759d741ba13804ad22761029",
+      "frozenFiles": 759
+    },
+    "spark_cpu": {
+      "block": 33,
+      "job": "TP173-cal-stories",
+      "verifiedUTC": "2026-12-13T01:35:42.232565+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-13T00:39:01.679327+00:00",
+      "state": "active at native verification",
+      "queue": {
+        "TP173-bind-coso": "done",
+        "TP173-bind-forum": "done",
+        "TP173-bind-stories": "done",
+        "TP173-bind-support": "done",
+        "TP173-bind-talk": "done",
+        "TP173-bind-waves": "done",
+        "TP173-bind-waves-events": "done",
+        "TP173-cal-coso": "pending",
+        "TP173-cal-forum": "pending",
+        "TP173-cal-stories": "running",
+        "TP173-cal-support": "pending",
+        "TP173-cal-talk": "done",
+        "TP173-cal-waves": "pending",
+        "TP173-cal-waves-events": "pending",
+        "TP179-draw": "done",
+        "TP180-bind": "failed",
+        "TP182-qualify-spark": "done"
+      },
+      "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847"
+    }
+  },
+  "workstationArmPin": "f27eae2333925a9cd05cae2e458e31b624d33cc78b0c4ec19b4fd3cbb0bf7109",
+  "workstationQueuePin": "0d0f0c5c30db3b6c35fd093492bebcba0d2c6afdc60afc16909b74bc272d1479",
+  "workstationAdmission": {
+    "at": "2026-12-13T01:54:40.527517+00:00",
+    "free": {
+      "ramGiB": 47.806312561035156,
+      "commitGiB": 27.714141845703125
+    },
+    "reservedGiB": 11.968536376953125,
+    "requiredGiB": 25.968536376953125,
+    "leases": 5,
+    "capacity": 8
+  },
+  "priorWorkstationNativeExitAndCountedReleases": true,
+  "newReports": {
+    "TP175-cal": {
+      "sourceReceiptPin": "be155c4d2a4e3ef839f323b333ea907d19c5e800ef0ecdcedc6d9edd0e05aa47",
+      "aggregatePin": "27cc0906091334af4d6cace42a3c28b1a7226402522b392881b82e3ab6427ba7",
+      "aggregate": "docs/exchange/r42/block-33/results/TP175-cal.json",
+      "host": "workstation"
+    },
+    "TP174-pairs": {
+      "sourceReceiptPin": "ecac29f9c9d5ed34e5f2fff14ec4defffc114901d8b58375dc5ceaab95fd562b",
+      "aggregatePin": "88fc8ec273d93116d6fa3662b763ff97e3a9c033af76fc33aadb6dd31daec780",
+      "aggregate": "docs/exchange/r42/block-34/results/TP174-pairs.json",
+      "host": "workstation"
+    }
+  },
+  "topupReportCount": 21,
+  "TP175-cal": {
+    "passed": true,
+    "maxNullMet": 1,
+    "replicates": 20,
+    "worstCells": [
+      "NONE_0"
+    ],
+    "smallestPlantedFound": 0.05
+  },
+  "TP174-pairs": [
+    [
+      "anger-sadness",
+      "self_control",
+      0.3032325515008122,
+      0.1815909664199417,
+      0.41818965740780145,
+      0.092023,
+      "met"
+    ],
+    [
+      "anger-sadness",
+      "other_responsblt|self_control",
+      0.6810522187952303,
+      0.5024250467423548,
+      0.8697773566791533,
+      0.136205,
+      "met"
+    ],
+    [
+      "fear-anger",
+      "predict_conseq",
+      -0.17940163985228083,
+      -0.30328498464559306,
+      -0.06236891661046618,
+      0.092023,
+      "met"
+    ],
+    [
+      "fear-sadness",
+      "predict_conseq",
+      -0.10974975818190179,
+      -0.22573889333707464,
+      0.0034067813396296493,
+      0.092023,
+      "could not say"
+    ]
+  ],
+  "tp177": {
+    "verifiedParentOutcomeDefinitions": 57,
+    "totalParentOutcomes": 58,
+    "alsoRequired": "Recalled-story Openness item wording, TP163 outcome wording and the single blind roster.",
+    "privateFragmentPins": {
+      "waves": "3198cd43b202557f1a963c5b747203d361d68d733261879805812713e4b3c54d",
+      "support": "92fd5dc94677cfb3500eeaee26f0cb3d1bbe7f745a079223057008847804fe30",
+      "events-TIPI": "38437cf744392ab469795d0a2fa0ceb1ec86f2663fecb74ebd76f8b10224eef6",
+      "coso": "0313f9ae210b3aa36f1024275e38c92220fa870b280e735c7825641575ead759"
+    },
+    "recordedOutcomes": [
+      "forum",
+      "talk"
+    ],
+    "recordedDefinitionPin": "1a84cef95f9af5a831099ffad2e7fd87c22416f3379d424b0235399b380439ed"
+  },
+  "nextCheckPacific": "2026-12-12T23:15:00-08:00"
+}

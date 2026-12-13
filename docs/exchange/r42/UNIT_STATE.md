@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-December 12, afternoon. The [top-up inventory](TOPUP_UNIT_STATE.md) covers the new units. The [verified block record](block-33/startup.json) includes the six completed sensitivity comparisons.
+December 12, 17:56 Pacific. Workstation CPU active since 17:55. Spark CPU active since 16:39. The top-up has 21 filed units. Workstation TP176 is running after the four TP174 comparisons and the ISEAR calibration. [Every top-up unit and reader](TOPUP_UNIT_STATE.md) · [Latest handoff](block-34/workstation-handoff.json) · [Earlier source bindings](block-33/checkpoint-1715.json) · [Six parent-packet sensitivity comparisons](block-33/startup.json)
 
 ## Reader and encoder jobs
 
@@ -22,7 +22,7 @@ December 12, afternoon. The [top-up inventory](TOPUP_UNIT_STATE.md) covers the n
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
-| Q81 | Running | At 16:39 Pacific, 87,941 of 131,408 supplemental talk messages were saved, 86,904 valid. |
+| Q81 | Running | At 17:35 Pacific, 90,641 of 131,408 supplemental talk messages were saved, 89,600 valid. Reader B held the Spark GPU. |
 | Q82 | Runnable | Four registered second-reader sources, 49,812 texts. Queued behind Q81 in Spark block 14 under the same GPU guard. |
 | Q83 | Runnable | All 37,486 unique, ordered inputs are bound across the four registered groups, including the 3,000 selected recalled-story sentences. Ready for the Spark GPU after Q81 and Q82. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |

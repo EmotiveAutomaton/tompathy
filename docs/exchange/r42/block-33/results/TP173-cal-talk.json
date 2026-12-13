@@ -1,0 +1,55 @@
+{
+  "unit": "TP173-cal-talk",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "a816cae67ad3cb5029f093a42807eb17ebb8833809aca5c986c022b3af879bc1",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "binding": "0bf80d16938583304a204b8a854212cf79220691a85f161553c8e58bc6ddcb14",
+      "qualification": "5d7e98bb435118d89ca232313842c5767d86372b476acdbc38ceea697624e314",
+      "script": "9fc487d9da7c6159545ef47678c1a557f914539ba672050fa35eca8bacead2e8"
+    },
+    "reason": "The measured coefficient is negative. The supplied script rejects negative weights.",
+    "settings": {
+      "PF_BL": -0.03492042541047684,
+      "PF_BV": 0.010875405707898932,
+      "PF_N": 2944,
+      "PF_REL": 0.9142452128172752
+    },
+    "state": "blocked",
+    "unit": "TP173-cal-talk"
+  },
+  "sheet": {
+    "question": "Can this source supply an added-skill margin under the registered simulation?",
+    "prediction": "Supply the measured signed weights to the unchanged simulation under its stated input domain.",
+    "source": "Wikipedia talk-page messages and recorded administrator status.",
+    "size": "2,944 cases in this binding.",
+    "columns": [
+      "First binding N",
+      "Agreement",
+      "Pleasantness weight",
+      "Length weight",
+      "Simulations completed"
+    ],
+    "rows": [
+      [
+        2944,
+        0.9142452128172752,
+        0.010875405707898932,
+        -0.03492042541047684,
+        0
+      ]
+    ],
+    "verdict": "blocked before simulation",
+    "headline": "Blocked at the simulation input check. This attempt produced no margin.",
+    "limit": "The supplied operator rejects negative weights. A margin and detectable effect size are unavailable for this attempt. The original status outcome has 2,948 scored speakers and 2,944 complete control values.",
+    "prior": "The positive-weight reference grid reproduces on both hosts.",
+    "files": [
+      "scripts/w39_week42_topup_cal.py",
+      "docs/exchange/r48/R42-TP173-bind-talk.md"
+    ]
+  }
+}

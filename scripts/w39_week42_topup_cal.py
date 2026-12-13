@@ -10,6 +10,27 @@ from w39_cpu import guarded_child
 from w39_week42_topup import BUNDLE_PIN
 
 
+def event_gate(rows):
+    """Read the event simulation's registered rule at its actual source shape."""
+    cells = {(row["world"], float(row["size"])): row for row in rows}
+    empty = {("NONE", 0.0)} | {(name, size) for name in ("FEEL", "STYLE", "OTHER", "CHAN")
+                              for size in (.3, .5)}
+    need = {("NEED", size) for size in (.03, .05, .1, .2, .3, .5)}
+    if set(cells) != empty | need | {("BOTH", .3)} or len(cells) != len(rows):
+        raise ValueError("Incomplete event calibration cells")
+    counts = {}
+    for key, row in cells.items():
+        trials, rate = int(row["N_REP"]), float(row["met"])
+        if trials != 20 or not 0 <= rate <= 1 or abs(trials * rate - round(trials * rate)) > 1e-6:
+            raise ValueError("Invalid number of event calibration replicates")
+        counts[key] = round(trials * rate)
+    worst = max(counts[key] for key in empty)
+    found = [size for name, size in need if counts[name, size] >= 16]
+    return {"passed": worst <= 1 and bool(found), "maxNullMet": worst, "replicates": 20,
+            "worstCells": [f"{name}_{size:g}" for name, size in sorted(empty) if counts[name, size] == worst],
+            "smallestPlantedFound": min(found, default=None)}
+
+
 def calibrate(week, name, dest, check):
     host = "workstation" if os.name == "nt" else "spark"
     qual = week / "cards" / ("TP182-qualify-" + host) / "result.json"

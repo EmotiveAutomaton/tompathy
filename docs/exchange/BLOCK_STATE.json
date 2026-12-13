@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-12T17:15:00-08:00",
+    "nextCheckPacific": "2026-12-12T23:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5056,7 +5056,8 @@
       "block-30": "d56581d61144904f6c367391d1bc53761dcb6df92fc3a09e2efae1d4cb954021",
       "block-31": "e3210b54f598c28c10894cdc626946a1acfa787f4007b9ac91e347990e1a071f",
       "block-32": "5741d5dd81f91159e0e8ec6c8b2a88f37126453029691eb60e0011e17badaab7",
-      "block-33": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae"
+      "block-33": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+      "block-34": "f27eae2333925a9cd05cae2e458e31b624d33cc78b0c4ec19b4fd3cbb0bf7109"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
@@ -5065,19 +5066,19 @@
         "block": 14,
         "job": "Q81",
         "progress": {
-          "at": "2026-12-13T00:39:45.637847+00:00",
+          "at": "2026-12-13T01:35:32.005857+00:00",
           "residentBytes": 21392869292,
-          "rows": 87941,
+          "rows": 90641,
           "total": 131408,
-          "valid": 86904
+          "valid": 89600
         },
         "verifiedGPUOwner": true,
         "state": "running at native verification",
         "started": "2026-12-11T19:17:23.437325+00:00",
-        "rowsPerHour": 2993.96,
-        "estimatedFinishPacific": "2026-12-13T07:10-08:00",
+        "rowsPerHour": 2991.22,
+        "estimatedFinishPacific": "2026-12-13T07:13-08:00",
         "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
-        "verifiedUTC": "2026-12-13T00:39:50.385805+00:00"
+        "verifiedUTC": "2026-12-13T01:35:42.232565+00:00"
       },
       "workstation_gpu": {
         "block": 7,
@@ -5093,54 +5094,51 @@
         "started": "2026-12-12T09:23:31.639305+00:00",
         "rowsPerHour": null,
         "estimatedFinishPacific": null,
-        "next": "Resume G57 on owner release. G62 is ready for the next eligible boundary. Insert G61 on filed list and G63 on verified gate."
+        "next": "On owner release resume G57. G62 and G63 have verified inputs and await eligible boundaries. G61 also needs the complete TP177 roster."
       },
       "workstation_cpu": {
-        "block": 33,
-        "job": "TP182-qualify-workstation",
-        "verifiedUTC": "2026-12-13T00:39:50.385805+00:00",
+        "block": 34,
+        "job": "TP176-cal",
+        "state": "active at native verification",
+        "verifiedUTC": "2026-12-13T01:56:43.448029+00:00",
         "verifiedNativeWorker": true,
-        "startedBlock": "2026-12-13T00:39:05.580337+00:00",
-        "state": "running the full replay",
+        "countedLeaseHeld": true,
+        "startedBlock": "2026-12-13T01:55:11.368236+00:00",
+        "previousBlockExited": "2026-12-13T01:54:06.731802+00:00",
+        "handoffSeconds": 64.64,
         "queue": {
-          "TP173-bind-events": "pending",
-          "TP173-bind-negotiation": "pending",
-          "TP173-cal-events": "pending",
-          "TP173-cal-negotiation": "pending",
-          "TP174-bind": "pending",
-          "TP174-cal": "pending",
-          "TP175-bind": "pending",
-          "TP175-cal": "pending",
-          "TP176-bind": "pending",
-          "TP182-qualify-workstation": "running"
+          "TP174-pairs": "done",
+          "TP176-cal": "running",
+          "TP181-class": "pending"
         },
-        "frozenManifestPin": "2b9b0f9de6f865c42fb3581eecefab515f6c08c266c33a059854a54a8c68e261"
+        "frozenManifestPin": "9fd45d64273aea83027e33d7cd010f39462f9952759d741ba13804ad22761029",
+        "frozenFiles": 759
       },
       "spark_cpu": {
         "block": 33,
-        "job": "TP182-qualify-spark",
-        "verifiedUTC": "2026-12-13T00:39:50.385805+00:00",
+        "job": "TP173-cal-stories",
+        "verifiedUTC": "2026-12-13T01:35:42.232565+00:00",
         "verifiedNativeWorker": true,
         "startedBlock": "2026-12-13T00:39:01.679327+00:00",
-        "state": "running the full replay",
+        "state": "active at native verification",
         "queue": {
-          "TP173-bind-coso": "pending",
-          "TP173-bind-forum": "pending",
-          "TP173-bind-stories": "pending",
-          "TP173-bind-support": "pending",
-          "TP173-bind-talk": "pending",
-          "TP173-bind-waves": "pending",
-          "TP173-bind-waves-events": "pending",
+          "TP173-bind-coso": "done",
+          "TP173-bind-forum": "done",
+          "TP173-bind-stories": "done",
+          "TP173-bind-support": "done",
+          "TP173-bind-talk": "done",
+          "TP173-bind-waves": "done",
+          "TP173-bind-waves-events": "done",
           "TP173-cal-coso": "pending",
           "TP173-cal-forum": "pending",
-          "TP173-cal-stories": "pending",
+          "TP173-cal-stories": "running",
           "TP173-cal-support": "pending",
-          "TP173-cal-talk": "pending",
+          "TP173-cal-talk": "done",
           "TP173-cal-waves": "pending",
           "TP173-cal-waves-events": "pending",
-          "TP179-draw": "pending",
-          "TP180-bind": "pending",
-          "TP182-qualify-spark": "running"
+          "TP179-draw": "done",
+          "TP180-bind": "failed",
+          "TP182-qualify-spark": "done"
         },
         "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847"
       }
@@ -5160,8 +5158,8 @@
         2379
       ]
     },
-    "nextPriority": "Finish qualification on each host, file all source bindings and run source-shaped calibrations. The top-up inventory lists all dependencies.",
-    "workstationCPU": "Block 33 qualification and source bindings",
+    "nextPriority": "Collect terminal outputs and preserve the nine TP173 dispositions including corrected story and talk. TP175-cal passed. Bind the missing tenth ISEAR channel and rotation vectors before its empirical fit. Finish blind TP177 wording.",
+    "workstationCPU": "Running TP176-cal since 17:56 Pacific. TP174-pairs has landed. TP181-class is the block filler.",
     "gate": {
       "opened": [
         "finished"
@@ -5271,9 +5269,30 @@
       "TP172-negotiation-eight-fields",
       "TP172-negotiation-two-valences",
       "TP172-stories-eight-fields",
-      "TP172-stories-two-valences"
+      "TP172-stories-two-valences",
+      "TP173-bind-coso",
+      "TP173-bind-events",
+      "TP173-bind-forum",
+      "TP173-bind-negotiation",
+      "TP173-bind-stories",
+      "TP173-bind-support",
+      "TP173-bind-talk",
+      "TP173-bind-waves",
+      "TP173-bind-waves-events",
+      "TP173-cal-events",
+      "TP173-cal-negotiation",
+      "TP173-cal-talk",
+      "TP174-bind",
+      "TP174-cal",
+      "TP174-pairs",
+      "TP175-bind",
+      "TP175-cal",
+      "TP176-bind",
+      "TP179-draw",
+      "TP182-qualify-spark",
+      "TP182-qualify-workstation"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-33/startup.json",
+    "lastCheckpoint": "docs/exchange/r42/block-34/workstation-handoff.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5297,16 +5316,31 @@
       }
     },
     "latestCompletion": {
-      "block": 32,
+      "block": 34,
       "newUnits": [
-        "TP172-coso-eight-fields",
-        "TP172-coso-two-valences",
-        "TP172-forum-eight-fields",
-        "TP172-forum-two-valences",
-        "TP172-stories-eight-fields",
-        "TP172-stories-two-valences"
+        "TP173-bind-coso",
+        "TP173-bind-events",
+        "TP173-bind-forum",
+        "TP173-bind-negotiation",
+        "TP173-bind-stories",
+        "TP173-bind-support",
+        "TP173-bind-talk",
+        "TP173-bind-waves",
+        "TP173-bind-waves-events",
+        "TP173-cal-events",
+        "TP173-cal-negotiation",
+        "TP173-cal-talk",
+        "TP174-bind",
+        "TP174-cal",
+        "TP174-pairs",
+        "TP175-bind",
+        "TP175-cal",
+        "TP176-bind",
+        "TP179-draw",
+        "TP182-qualify-spark",
+        "TP182-qualify-workstation"
       ],
-      "verified": "docs/exchange/r42/block-33/startup.json"
+      "verified": "docs/exchange/r42/block-34/workstation-handoff.json"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",

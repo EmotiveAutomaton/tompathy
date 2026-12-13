@@ -1,0 +1,343 @@
+{
+  "unit": "TP173-bind-events",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "bdc89ad1844b91597b736fe5e51d6a8b957350afbc159eee34c74ad3210c5f6f",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "Agreeableness": {
+        "length": 0.01188170974695286,
+        "pleasantness": 0.04441328815459048,
+        "writers": 2379
+      },
+      "Conscientiousness": {
+        "length": 0.013829527428288772,
+        "pleasantness": 0.0299330114875356,
+        "writers": 2379
+      },
+      "Extraversion": {
+        "length": 0.011648246748957375,
+        "pleasantness": 0.009357209775944625,
+        "writers": 2379
+      },
+      "Neuroticism": {
+        "length": 0.022291458313446734,
+        "pleasantness": -0.02233815966423877,
+        "writers": 2379
+      },
+      "Openness": {
+        "length": 0.06651244559310493,
+        "pleasantness": 0.011957946697033997,
+        "writers": 2379
+      },
+      "accept_conseq": {
+        "length": 0.0074217115771319465,
+        "pleasantness": 0.16986571980002155,
+        "writers": 2379
+      },
+      "attention": {
+        "length": -0.019808005951935926,
+        "pleasantness": -0.015044070448335532,
+        "writers": 2379
+      },
+      "chance_control": {
+        "length": -0.04225952325487865,
+        "pleasantness": -0.10617943216206521,
+        "writers": 2379
+      },
+      "chance_responsblt": {
+        "length": -0.0150298186256186,
+        "pleasantness": -0.10924818230281023,
+        "writers": 2379
+      },
+      "effort": {
+        "length": -0.04987546555736727,
+        "pleasantness": -0.22698431624606105,
+        "writers": 2379
+      },
+      "familiarity": {
+        "length": -0.019704687339420636,
+        "pleasantness": 0.06622409948189237,
+        "writers": 2379
+      },
+      "goal_relevance": {
+        "length": -0.06893781503734181,
+        "pleasantness": 0.06355448974208973,
+        "writers": 2379
+      },
+      "goal_support": {
+        "length": -0.006948908935660622,
+        "pleasantness": 0.6111219970417262,
+        "writers": 2379
+      },
+      "intensity": {
+        "length": 0.06122193868860123,
+        "pleasantness": -0.06567077591229599,
+        "writers": 2379
+      },
+      "not_consider": {
+        "length": -0.08597658382064577,
+        "pleasantness": -0.5025737928215643,
+        "writers": 2379
+      },
+      "other_control": {
+        "length": 0.04362297845866405,
+        "pleasantness": -0.03348020818496197,
+        "writers": 2379
+      },
+      "other_responsblt": {
+        "length": 0.036663217992453416,
+        "pleasantness": -0.130564697144741,
+        "writers": 2379
+      },
+      "pleasantness": {
+        "length": 0.016484471234646844,
+        "pleasantness": 0.7856168245151032,
+        "writers": 2379
+      },
+      "predict_conseq": {
+        "length": -0.06587828903507606,
+        "pleasantness": 0.1145911832949966,
+        "writers": 2379
+      },
+      "predict_event": {
+        "length": -0.06839217033384391,
+        "pleasantness": 0.10400865199959566,
+        "writers": 2379
+      },
+      "self_control": {
+        "length": -0.02548659183804576,
+        "pleasantness": 0.2558754239464638,
+        "writers": 2379
+      },
+      "self_responsblt": {
+        "length": -0.026147329364664924,
+        "pleasantness": 0.37643331841115446,
+        "writers": 2379
+      },
+      "social_norms": {
+        "length": -0.02251164024347434,
+        "pleasantness": -0.4055234138796121,
+        "writers": 2379
+      },
+      "standards": {
+        "length": -0.006567225353904521,
+        "pleasantness": -0.549222186999844,
+        "writers": 2379
+      },
+      "suddenness": {
+        "length": 0.0004600192981926147,
+        "pleasantness": -0.3020627420981852,
+        "writers": 2379
+      },
+      "unpleasantness": {
+        "length": -0.020311994113559693,
+        "pleasantness": -0.7356889548216597,
+        "writers": 2379
+      },
+      "urgency": {
+        "length": -0.030688282491632485,
+        "pleasantness": -0.07709239973021319,
+        "writers": 2379
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP160-events",
+    "scriptAcceptsWeights": false,
+    "settings": {
+      "PF_BL": -0.0150298186256186,
+      "PF_BV": -0.015572502099382128,
+      "PF_N": 2379,
+      "PF_REL": 0.9332842155333261
+    },
+    "source": "events",
+    "sourceReceiptPin": "6bf72281532e98a395866704be4cf8b38978cba4644ffac1b0927069e60a1ab7",
+    "unit": "TP173-bind-events"
+  },
+  "sheet": {
+    "question": "Which measured settings does this source supply for the added-skill calibration?",
+    "prediction": "Fit the standardized score on log length and signed reader pleasantness. Use the median over scores and adjust the pleasantness weight for measured reader agreement.",
+    "source": "Crowd-enVENT recalled events.",
+    "size": "27 score(s). The first binding used 2,379 complete cases at the median score.",
+    "columns": [
+      "Outcome",
+      "Complete cases in fit",
+      "Length coefficient",
+      "Pleasantness coefficient"
+    ],
+    "rows": [
+      [
+        "Agreeableness",
+        2379,
+        0.01188170974695286,
+        0.04441328815459048
+      ],
+      [
+        "Conscientiousness",
+        2379,
+        0.013829527428288772,
+        0.0299330114875356
+      ],
+      [
+        "Extraversion",
+        2379,
+        0.011648246748957375,
+        0.009357209775944625
+      ],
+      [
+        "Neuroticism",
+        2379,
+        0.022291458313446734,
+        -0.02233815966423877
+      ],
+      [
+        "Openness",
+        2379,
+        0.06651244559310493,
+        0.011957946697033997
+      ],
+      [
+        "accept_conseq",
+        2379,
+        0.0074217115771319465,
+        0.16986571980002155
+      ],
+      [
+        "attention",
+        2379,
+        -0.019808005951935926,
+        -0.015044070448335532
+      ],
+      [
+        "chance_control",
+        2379,
+        -0.04225952325487865,
+        -0.10617943216206521
+      ],
+      [
+        "chance_responsblt",
+        2379,
+        -0.0150298186256186,
+        -0.10924818230281023
+      ],
+      [
+        "effort",
+        2379,
+        -0.04987546555736727,
+        -0.22698431624606105
+      ],
+      [
+        "familiarity",
+        2379,
+        -0.019704687339420636,
+        0.06622409948189237
+      ],
+      [
+        "goal_relevance",
+        2379,
+        -0.06893781503734181,
+        0.06355448974208973
+      ],
+      [
+        "goal_support",
+        2379,
+        -0.006948908935660622,
+        0.6111219970417262
+      ],
+      [
+        "intensity",
+        2379,
+        0.06122193868860123,
+        -0.06567077591229599
+      ],
+      [
+        "not_consider",
+        2379,
+        -0.08597658382064577,
+        -0.5025737928215643
+      ],
+      [
+        "other_control",
+        2379,
+        0.04362297845866405,
+        -0.03348020818496197
+      ],
+      [
+        "other_responsblt",
+        2379,
+        0.036663217992453416,
+        -0.130564697144741
+      ],
+      [
+        "pleasantness",
+        2379,
+        0.016484471234646844,
+        0.7856168245151032
+      ],
+      [
+        "predict_conseq",
+        2379,
+        -0.06587828903507606,
+        0.1145911832949966
+      ],
+      [
+        "predict_event",
+        2379,
+        -0.06839217033384391,
+        0.10400865199959566
+      ],
+      [
+        "self_control",
+        2379,
+        -0.02548659183804576,
+        0.2558754239464638
+      ],
+      [
+        "self_responsblt",
+        2379,
+        -0.026147329364664924,
+        0.37643331841115446
+      ],
+      [
+        "social_norms",
+        2379,
+        -0.02251164024347434,
+        -0.4055234138796121
+      ],
+      [
+        "standards",
+        2379,
+        -0.006567225353904521,
+        -0.549222186999844
+      ],
+      [
+        "suddenness",
+        2379,
+        0.0004600192981926147,
+        -0.3020627420981852
+      ],
+      [
+        "unpleasantness",
+        2379,
+        -0.020311994113559693,
+        -0.7356889548216597
+      ],
+      [
+        "urgency",
+        2379,
+        -0.030688282491632485,
+        -0.07709239973021319
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "The measured agreement was 0.933284. The signed pleasantness and length weights were -0.015573 and -0.015030. The supplied simulation rejects a negative weight.",
+    "limit": "These coefficients describe the calibration design. A source margin requires a completed simulation at the registered score count.",
+    "prior": "Original held-out comparison and separate agreement sample.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP160-events.md"
+    ]
+  }
+}

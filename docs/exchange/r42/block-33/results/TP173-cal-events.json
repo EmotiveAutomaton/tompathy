@@ -1,0 +1,55 @@
+{
+  "unit": "TP173-cal-events",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "11da1cf1851e3775f123c213a4ea6772679ed14e45766fd623640a6b9df8cd29",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "binding": "bdc89ad1844b91597b736fe5e51d6a8b957350afbc159eee34c74ad3210c5f6f",
+      "qualification": "260115749817faa7563f0b5e0a43c3d841702a97796e2a2680d01343160eac57",
+      "script": "9fc487d9da7c6159545ef47678c1a557f914539ba672050fa35eca8bacead2e8"
+    },
+    "reason": "The measured coefficient is negative. The supplied script rejects negative weights.",
+    "settings": {
+      "PF_BL": -0.0150298186256186,
+      "PF_BV": -0.015572502099382128,
+      "PF_N": 2379,
+      "PF_REL": 0.9332842155333261
+    },
+    "state": "blocked",
+    "unit": "TP173-cal-events"
+  },
+  "sheet": {
+    "question": "Can this source supply an added-skill margin under the registered simulation?",
+    "prediction": "Supply the measured signed weights to the unchanged simulation under its stated input domain.",
+    "source": "Crowd-enVENT recalled events.",
+    "size": "2,379 cases in this binding.",
+    "columns": [
+      "First binding N",
+      "Agreement",
+      "Pleasantness weight",
+      "Length weight",
+      "Simulations completed"
+    ],
+    "rows": [
+      [
+        2379,
+        0.9332842155333261,
+        -0.015572502099382128,
+        -0.0150298186256186,
+        0
+      ]
+    ],
+    "verdict": "blocked before simulation",
+    "headline": "Blocked at the simulation input check. This attempt produced no margin.",
+    "limit": "The supplied operator rejects negative weights. A margin and detectable effect size are unavailable for this attempt.",
+    "prior": "The positive-weight reference grid reproduces on both hosts.",
+    "files": [
+      "scripts/w39_week42_topup_cal.py",
+      "docs/exchange/r48/R42-TP173-bind-events.md"
+    ]
+  }
+}

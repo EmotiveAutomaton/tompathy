@@ -1,0 +1,95 @@
+{
+  "unit": "TP182-qualify-spark",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "5d7e98bb435118d89ca232313842c5767d86372b476acdbc38ceea697624e314",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "replay": {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.12.3, numpy 2.5.5, scipy 1.18.1",
+        "pf_lead: skipped (no table of its own in this bundle)",
+        "pf_adds.txt: identical (1457 s)",
+        "pf_diff.txt: identical (219 s)",
+        "pf_events.txt: identical (786 s)",
+        "replay of 3 made worlds: 3 tables identical, 0 within one run, 0 differ, 0 scripts failed"
+      ],
+      "mode": "--all",
+      "seconds": 2463.6405285450164
+    },
+    "selftests": {
+      "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.12.3, numpy 2.5.5, scipy 1.18.1",
+        "op_blocks.py: selftest ok",
+        "op_diff.py: selftest ok",
+        "op_lead.py: selftest ok"
+      ],
+      "mode": "--selftests",
+      "operators": {
+        "blocks": {
+          "passed": true,
+          "sha256": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+        },
+        "diff": {
+          "passed": true,
+          "sha256": "979737a534c8a76b4d8c84e3977dd33ec779d1b6f7397c846e464806e00b8318"
+        },
+        "lead": {
+          "passed": true,
+          "sha256": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+        }
+      },
+      "seconds": 21.288684381870553
+    },
+    "unit": "TP182-qualify-spark"
+  },
+  "sheet": {
+    "question": "Did the December 12 operators and the three supplied simulation tables reproduce on this host?",
+    "prediction": "Run the three supplied operator selftests and the full bundle replay on one CPU lane.",
+    "source": "December 12 preflight bundle, spark.",
+    "size": "python 3.12.3, numpy 2.5.5, scipy 1.18.1. Three operators and three reference tables.",
+    "columns": [
+      "Check",
+      "Outcome"
+    ],
+    "rows": [
+      [
+        "blocks",
+        "passed"
+      ],
+      [
+        "diff",
+        "passed"
+      ],
+      [
+        "lead",
+        "passed"
+      ],
+      [
+        "pf_adds.txt",
+        "identical (1457 s)"
+      ],
+      [
+        "pf_diff.txt",
+        "identical (219 s)"
+      ],
+      [
+        "pf_events.txt",
+        "identical (786 s)"
+      ]
+    ],
+    "verdict": "qualification passed",
+    "headline": "All three operator selftests passed and all three simulation tables matched exactly.",
+    "limit": "These are constructed checks. Each study still needs its own source and calibration.",
+    "prior": "The original bundle includes independent reference tables and skips pf_lead, which supplies functions here.",
+    "files": [
+      "scripts/w39_week42_topup.py"
+    ]
+  }
+}

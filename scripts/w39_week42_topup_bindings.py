@@ -5,7 +5,6 @@ import sqlite3
 from collections import Counter
 
 import numpy as np
-import pandas as pd
 import word_table_lane as lane
 from rapid_gpu import require_pin
 from w39_event import FEATURES, RATINGS
@@ -56,6 +55,8 @@ def isear(week, check):
 
 def event_readers(week, check):
     import csv
+
+    import pandas as pd
 
     corpus = week.parent / "readers/data/crowd-enVent2023/corpus"
     raw = corpus / "crowd-enVent_validation.tsv"

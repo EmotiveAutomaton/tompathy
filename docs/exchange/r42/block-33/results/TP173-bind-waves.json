@@ -1,0 +1,145 @@
+{
+  "unit": "TP173-bind-waves",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "80ce0142e6a13a6810a58b08357cc772cbcdcec247636be744ee4f239c5af7ce",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "anger": {
+        "length": 0.035459620481923824,
+        "pleasantness": -0.47645055077620596,
+        "writers": 1152
+      },
+      "anxiety": {
+        "length": -0.015512461563975769,
+        "pleasantness": -0.49335056886537176,
+        "writers": 1152
+      },
+      "desire": {
+        "length": 0.04060112618666016,
+        "pleasantness": 0.24013334280638374,
+        "writers": 1152
+      },
+      "disgust": {
+        "length": 0.002206970821565317,
+        "pleasantness": -0.4422752461676016,
+        "writers": 1152
+      },
+      "fear": {
+        "length": 0.005271133791289915,
+        "pleasantness": -0.46817568876354815,
+        "writers": 1152
+      },
+      "happiness": {
+        "length": -0.0014290152392922564,
+        "pleasantness": 0.38472898739234895,
+        "writers": 1152
+      },
+      "relaxation": {
+        "length": -0.04085288979850715,
+        "pleasantness": 0.49385719001596146,
+        "writers": 1152
+      },
+      "sadness": {
+        "length": 0.045841430575097826,
+        "pleasantness": -0.4782860147429746,
+        "writers": 1152
+      },
+      "worry": {
+        "length": 0.0030711285100707445,
+        "pleasantness": -0.48502768689562975,
+        "writers": 1152
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP163-TP94a",
+    "scriptAcceptsWeights": false,
+    "settings": {
+      "PF_BL": 0.0030711285100707445,
+      "PF_BV": -0.4898662696369475,
+      "PF_N": 1152,
+      "PF_REL": 0.9134034402011126
+    },
+    "source": "waves",
+    "sourceReceiptPin": "983d1276cb3704822d499b57c5b6384c1a098ed427557c00b079342ce45bc3bb",
+    "unit": "TP173-bind-waves"
+  },
+  "sheet": {
+    "question": "Which measured settings does this source supply for the added-skill calibration?",
+    "prediction": "Fit the standardized score on log length and signed reader pleasantness. Use the median over scores and adjust the pleasantness weight for measured reader agreement.",
+    "source": "Real World Worry Waves narrative ratings.",
+    "size": "9 score(s). The first binding used 1,152 complete cases at the median score.",
+    "columns": [
+      "Outcome",
+      "Complete cases in fit",
+      "Length coefficient",
+      "Pleasantness coefficient"
+    ],
+    "rows": [
+      [
+        "anger",
+        1152,
+        0.035459620481923824,
+        -0.47645055077620596
+      ],
+      [
+        "anxiety",
+        1152,
+        -0.015512461563975769,
+        -0.49335056886537176
+      ],
+      [
+        "desire",
+        1152,
+        0.04060112618666016,
+        0.24013334280638374
+      ],
+      [
+        "disgust",
+        1152,
+        0.002206970821565317,
+        -0.4422752461676016
+      ],
+      [
+        "fear",
+        1152,
+        0.005271133791289915,
+        -0.46817568876354815
+      ],
+      [
+        "happiness",
+        1152,
+        -0.0014290152392922564,
+        0.38472898739234895
+      ],
+      [
+        "relaxation",
+        1152,
+        -0.04085288979850715,
+        0.49385719001596146
+      ],
+      [
+        "sadness",
+        1152,
+        0.045841430575097826,
+        -0.4782860147429746
+      ],
+      [
+        "worry",
+        1152,
+        0.0030711285100707445,
+        -0.48502768689562975
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "The measured agreement was 0.913403. The signed pleasantness and length weights were -0.489866 and 0.003071. The supplied simulation rejects a negative weight.",
+    "limit": "These coefficients describe the calibration design. A source margin requires a completed simulation at the registered score count.",
+    "prior": "Original held-out comparison and separate agreement sample.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP163-TP94a.md"
+    ]
+  }
+}

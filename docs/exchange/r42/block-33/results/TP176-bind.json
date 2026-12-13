@@ -1,0 +1,254 @@
+{
+  "unit": "TP176-bind",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "049c2a930531e6f774d1bd73c0ac1b3955b3ef6dca3a4b1404d64d53dc5ff8c4",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "events": 1200,
+    "eventsPerWriter": {
+      "1": 1200
+    },
+    "humanAgreement": {
+      "accept_conseq": {
+        "pairedEvents": 1200,
+        "pearson": 0.19750963687133233
+      },
+      "attention": {
+        "pairedEvents": 1200,
+        "pearson": 0.44283298185250025
+      },
+      "chance_control": {
+        "pairedEvents": 1200,
+        "pearson": 0.5596525086903967
+      },
+      "chance_responsblt": {
+        "pairedEvents": 1200,
+        "pearson": 0.569501494677142
+      },
+      "effort": {
+        "pairedEvents": 1200,
+        "pearson": 0.5740502284799729
+      },
+      "familiarity": {
+        "pairedEvents": 1200,
+        "pearson": 0.621262915957896
+      },
+      "goal_relevance": {
+        "pairedEvents": 1200,
+        "pearson": 0.600028889443981
+      },
+      "goal_support": {
+        "pairedEvents": 1200,
+        "pearson": 0.7534735457723467
+      },
+      "intensity": {
+        "pairedEvents": 1200,
+        "pearson": 0.5951329346092097
+      },
+      "not_consider": {
+        "pairedEvents": 1200,
+        "pearson": 0.7109434105655187
+      },
+      "other_control": {
+        "pairedEvents": 1200,
+        "pearson": 0.6466415165003644
+      },
+      "other_responsblt": {
+        "pairedEvents": 1200,
+        "pearson": 0.7576752835558832
+      },
+      "pleasantness": {
+        "pairedEvents": 1200,
+        "pearson": 0.8830914100816346
+      },
+      "predict_conseq": {
+        "pairedEvents": 1200,
+        "pearson": 0.42540549380561227
+      },
+      "predict_event": {
+        "pairedEvents": 1200,
+        "pearson": 0.5752113916752111
+      },
+      "self_control": {
+        "pairedEvents": 1200,
+        "pearson": 0.6266982788803744
+      },
+      "self_responsblt": {
+        "pairedEvents": 1200,
+        "pearson": 0.7703974460513389
+      },
+      "social_norms": {
+        "pairedEvents": 1200,
+        "pearson": 0.7212545926388809
+      },
+      "standards": {
+        "pairedEvents": 1200,
+        "pearson": 0.6985481882600068
+      },
+      "suddenness": {
+        "pairedEvents": 1200,
+        "pearson": 0.6860475552825653
+      },
+      "unpleasantness": {
+        "pairedEvents": 1200,
+        "pearson": 0.8607007322915681
+      },
+      "urgency": {
+        "pairedEvents": 1200,
+        "pearson": 0.4559508135697598
+      }
+    },
+    "humanReaders": 1217,
+    "humanSplit": "First two versus remaining three by event-specific hash of the reader key.",
+    "modelAgreement": {
+      "pairedEvents": 1200,
+      "pearson": 0.9337570718932905
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "ratings": 6000,
+    "sourcePins": {
+      "crowd-enVent_generation.tsv": "3d2536b555ac7005080c2cd35aadb4d570992bca70d2017e4d8939525fa3a86b",
+      "crowd-enVent_validation.tsv": "ab64ebb18368a0342f2e890e9194cd70367387547936d9e343ba7881ec4314e3",
+      "events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c"
+    },
+    "unit": "TP176-bind",
+    "writers": 1200
+  },
+  "sheet": {
+    "question": "Who wrote the validation events, and how closely do the independent readings agree?",
+    "prediction": "First two versus remaining three by event-specific hash of the reader key. Correlate the two human groups per rating and the two model readings of signed pleasantness.",
+    "source": "Crowd-enVENT writer reports and its independent human validation sample.",
+    "size": "1,200 events from 1,200 writers. Five human ratings per event, 6,000 total, from 1,217 readers.",
+    "columns": [
+      "Rating",
+      "Paired events",
+      "Pearson correlation"
+    ],
+    "rows": [
+      [
+        "accept_conseq",
+        1200,
+        0.19750963687133233
+      ],
+      [
+        "attention",
+        1200,
+        0.44283298185250025
+      ],
+      [
+        "chance_control",
+        1200,
+        0.5596525086903967
+      ],
+      [
+        "chance_responsblt",
+        1200,
+        0.569501494677142
+      ],
+      [
+        "effort",
+        1200,
+        0.5740502284799729
+      ],
+      [
+        "familiarity",
+        1200,
+        0.621262915957896
+      ],
+      [
+        "goal_relevance",
+        1200,
+        0.600028889443981
+      ],
+      [
+        "goal_support",
+        1200,
+        0.7534735457723467
+      ],
+      [
+        "intensity",
+        1200,
+        0.5951329346092097
+      ],
+      [
+        "not_consider",
+        1200,
+        0.7109434105655187
+      ],
+      [
+        "other_control",
+        1200,
+        0.6466415165003644
+      ],
+      [
+        "other_responsblt",
+        1200,
+        0.7576752835558832
+      ],
+      [
+        "pleasantness",
+        1200,
+        0.8830914100816346
+      ],
+      [
+        "predict_conseq",
+        1200,
+        0.42540549380561227
+      ],
+      [
+        "predict_event",
+        1200,
+        0.5752113916752111
+      ],
+      [
+        "self_control",
+        1200,
+        0.6266982788803744
+      ],
+      [
+        "self_responsblt",
+        1200,
+        0.7703974460513389
+      ],
+      [
+        "social_norms",
+        1200,
+        0.7212545926388809
+      ],
+      [
+        "standards",
+        1200,
+        0.6985481882600068
+      ],
+      [
+        "suddenness",
+        1200,
+        0.6860475552825653
+      ],
+      [
+        "unpleasantness",
+        1200,
+        0.8607007322915681
+      ],
+      [
+        "urgency",
+        1200,
+        0.4559508135697598
+      ],
+      [
+        "Model B and W signed pleasantness",
+        1200,
+        0.9337570718932905
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "The two human groups agreed most on pleasantness (.8831) and least on accepting consequences (.1975). The model readers’ signed pleasantness correlated .9338.",
+    "limit": "Agreement measures reliability. Predicting the writer’s own answers versus the five human readers requires the two registered fits.",
+    "prior": "The primary appraisal comparison used one writer per event here. Neither fitted comparison enters this binding.",
+    "files": [
+      "scripts/w39_week42_topup_bindings.py"
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "unit": "TP175-bind",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "82f84c67c4eacfedbc82bd675a53a634047706b522d852f94b29ec2167dd3669",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "calibration": {
+      "PF_DROP": 0.0007820646506777607,
+      "PF_IND": 0.4111728487760925,
+      "PF_M": 5,
+      "PF_NF": 7,
+      "PF_NW": 1096,
+      "PF_STEPS": "3,3,4,2,2"
+    },
+    "causeCoding": "Codes 2 and 3 name a close person or another person; code 1 is the respondent.",
+    "causeDenominator": 6659,
+    "causeShares": {
+      "another": 0.45907793963057514,
+      "self": 0.36326775792160987
+    },
+    "codes": {
+      "CAUS": {
+        "0": 1007,
+        "1": 2419,
+        "2": 1902,
+        "3": 1155,
+        "4": 1183
+      },
+      "EXPC": {
+        "0": 449,
+        "1": 3936,
+        "2": 2297,
+        "3": 984
+      },
+      "INTS": {
+        "0": 178,
+        "1": 539,
+        "2": 2002,
+        "3": 2612,
+        "4": 2335
+      },
+      "PLEA": {
+        "0": 352,
+        "1": 1248,
+        "2": 475,
+        "3": 5591
+      }
+    },
+    "feelings": {
+      "1": 1094,
+      "2": 1095,
+      "3": 1096,
+      "4": 1096,
+      "5": 1096,
+      "6": 1096,
+      "7": 1093
+    },
+    "frozenBatchPins": {
+      "0000000.npz": "4bf39d3ad6670b709afdc2717709d3142b0db846afa4e6c3e255362afba3836f",
+      "0000128.npz": "f413981061954d850add22a0c7e2275c31c30a4521b317fe2ec68e8ff846d216",
+      "0000256.npz": "c97f5a40507f265be5dab86aeb1a08c1673e34eb4e6afe3594e2cfef44c30bcc",
+      "0000384.npz": "c330c610be3235423f39300acaf4c926e40b2ac743b50ccc5cf9a1a4d7f06fe1",
+      "0000512.npz": "3d1c91d31b8cf65e1dfd3cf831b7a0cdd0e0c8bfb70c5af171332e839d898f55",
+      "0000640.npz": "556e8cb8112d655e0086479bcc2d8863ae39c00b9a9a8611cd4553be065d3725",
+      "0000768.npz": "fef80fa7290395bbbd1d2bb4bb9e8cc5b8b4c1bf893276caaf05437929c08c33",
+      "0000896.npz": "f42f1ffdd1fbec23843ae5965f409d4ffaded25351b1d832cc719e4ce2b69a0b",
+      "0001024.npz": "78fc749750884a5502b645cc9312e321912ce081fdecb3159ca25c61d1374c8c",
+      "0001152.npz": "7ec467d6b312e913e3d235c828ee51fde34e975819855fafde707cca0333eb89",
+      "0001280.npz": "51bd547a22163b681650d6c57070bf47080018e5483cc3c4d71c7cea35e06be1",
+      "0001408.npz": "383403d6372a565ceca4e19f232bee2d84bd3471c486c1e4d1dc29cacfe79e3a",
+      "0001536.npz": "eff50a200ab96250870a8fbac650594fd9f0fee0c7ccaad5b9d522b78f92ea40",
+      "0001664.npz": "f596c304ab1bad90f84e99d0af945973f30f6925b1ca1e619f1ff2ea9011729e",
+      "0001792.npz": "0df862bd190ef42df5ad4a9d1229d892f3c2607c89cb2a50d465889d6d2fb2ea",
+      "0001920.npz": "2d21b5df880014ed6c61f61c4065370a3a067064e421c64c01d12ae00e9d27d8",
+      "0002048.npz": "239bf7f6b0220e3fbc0c5ba784df0ee7ac40dbe3f04780e5b843f79be84fdf55",
+      "0002176.npz": "88cc4a7bda8076d6d042c8122f62c33d819da7abc28eed1b09d8bb36e9ecef07",
+      "0002304.npz": "fa8c96f0cf9d0dd80b02cc54593e206a8fd3731b5e2133b693591e8f73254843",
+      "0002432.npz": "e14df8ff82ec09151eaa7a884372bc4f3d7a971bf97f80c8c3febbdf51e98f6f",
+      "0002560.npz": "713263d9e466c7757c96dc39d15ecb392d5b0cfc7156281efa7c1c7bbe67e19a",
+      "0002688.npz": "1c64d6e7910b2ab41e5736382a4e2bc4d402be557881dcba397f2b587696b7e5",
+      "0002816.npz": "4aa5e5f1a9718e44aee03ef960ae9c85bbe27acca71cb75dada3920badcbd303",
+      "0002944.npz": "9587737abcc63fdef3b70ced22e869728c97a7d3b7060c9dc18466efd40e0021",
+      "0003072.npz": "075adb0fd5884ccb9966aacc9de5981a6a00f4ca0d437252018eb7cbf2bcde74",
+      "0003200.npz": "e150655f6cde3cf688e8fc518a32699ca9e831b18f717b8ab0c975d490ce2e49",
+      "0003328.npz": "7f7fd77ff2e94feecd99846cacaf8c0a6257966a238eb57cf5250849c7321d9b",
+      "0003456.npz": "149b845b7e2f31d9e95c672184f3ca28899ebec8fea4e80671f75cd59d55a235",
+      "0003584.npz": "6b9ba229a8e7e5455f04be95fb46d8846775dee1c810c3345db4d80243b45d27",
+      "0003712.npz": "826377ad054e1d4009b3df9f76583951b003ede285d1f082bd71de4a4217a5df",
+      "0003840.npz": "794baa450d7af71876891e2dd635a455947da97fb09ed4f2a5de613ce79b4c32",
+      "0003968.npz": "43cb337b9d4279e9d14d04aa7c586865bb3152071cc66f6bb5a1c78d557a802d",
+      "0004096.npz": "4191bd79b729ddb2774018f9aede5a91c9ae5252d5374ef00be3087392581d84",
+      "0004224.npz": "35f71df819951c53b3205069ef37f279919c63c1aa017210b97c10cc0e707fac",
+      "0004352.npz": "c48553359ce36a339f7298219e98267383913bb82c1da9fa77060560f5753d7b",
+      "0004480.npz": "8e7745b0cd1d800de2e0bd8924b070f40839afb67d5762140df7e1fb39623a2f",
+      "0004608.npz": "defb46bce8de582f6757e6047c0137a0282f3cfa804d4ba13392350eb0b5f3d2",
+      "0004736.npz": "2055d7b42fff1ef4292f11328036a2e223972be5034613b93fa24d6715707f41",
+      "0004864.npz": "7015fba275bfd7498bb58e234ad896e1a8343eb0fdb65b54b49eb6e0ac05cda5",
+      "0004992.npz": "48b36853e02290f924b947a5742762b45be019f89a5f4ee0abae437a1124323b",
+      "0005120.npz": "1dc58752e42166946d889f4e9cb203f5d5d60b66d4d417dd018ea4d4056358a6",
+      "0005248.npz": "a805b9efda12d52f13c07132e8dd9155fef653cec38b7be7221c2dd18cfccbb4",
+      "0005376.npz": "5d0f4ab65508595481b90b82b2383d318254cad5eaa6c26e6899f2c6ff113436",
+      "0005504.npz": "5a5d26a0d232099861249bb4353dc415a6287b01f4bfc0b5496e2ba2b97e1f05",
+      "0005632.npz": "50cf3a6f7289763d8f8836f3dfc19d3e7d7213177d4dd6011499df16303b766b",
+      "0005760.npz": "c588c2c66f1ce74bf5c4c8b764c161c5cd48df34d881d59dce3c7e2fcaae58d2",
+      "0005888.npz": "2db648e0ccf84558939de9874fe0a1bf168503d2689516ba9cf8128be46b9695",
+      "0006016.npz": "b2f18de8f05d7ea46e3f6c1faf2c6736f9f5ae8f89cb2168ac89af0028cae03c",
+      "0006144.npz": "9eb1471ff645e9ca0ca1514c94a78f6840adac49d4f695dec59790b354b6220e",
+      "0006272.npz": "57a0c45ecd223cf294e8ddde2b6d027d7d1a2ae130fb40294275790f8fb62ea0",
+      "0006400.npz": "02f038e65df38266014cbdec42380a44bed5023e7725e996673446f473a210a5",
+      "0006528.npz": "138c83cae90b7c536bbf37d392d75332a4c284686dda9657e19a02afdcf55443",
+      "0006656.npz": "5fffb1af71853ec5a30e89ff23f44eb2ddcac974bf3cee1bed4b82142a0b29ed",
+      "0006784.npz": "979404f154f7505cb4c2732051758cb6171be727c8a66e2d97390fa2be2b3e4f",
+      "0006912.npz": "896ffa2aeefb69660b5dd919797e9a334c16fa9be97340ddf6c7a38d9089bcf7",
+      "0007040.npz": "2990d905ccedb37bea5c372e54d7cf487acc17124cdffdafaeeefddd4f31e57c",
+      "0007168.npz": "4d48a33c4a0d053641e2221345b3769a762d07cb40c03c0ff863281d82cde87e",
+      "0007296.npz": "439d4a11b3645c8c916cd3b1ee15e1fae049340a7d78922f86d3cd7b8057bee1",
+      "0007424.npz": "feeb4fa487099e451a503cd739b658e05f7d877bff0962b5760bce4e28ac4995",
+      "0007552.npz": "389c7ad248fb0e7cb9c1471078b685b19de7569f6f7bf4ad66ca6099f6014fd2"
+    },
+    "missingReports": 6,
+    "originalAdditionalAnswerFields": [
+      "WHEN",
+      "LONG",
+      "ERGO",
+      "TROPHO",
+      "TEMPER",
+      "EXPRES",
+      "MOVE",
+      "EXP1",
+      "EXP2",
+      "EXP10",
+      "PARAL",
+      "CON",
+      "PLAN",
+      "FAIR",
+      "COPING",
+      "MORL",
+      "SELF",
+      "RELA",
+      "VERBAL",
+      "NEUTRO"
+    ],
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "reports": 7666,
+    "reportsPerWriter": {
+      "5": 1,
+      "6": 4,
+      "7": 1091
+    },
+    "saved": "19 tags (17 need tags) and nine historical channels on every row. The ten-channel and rotation inputs require an independent binding.",
+    "sourcePin": "3fa1f9025cfa2157baeb7fdddb642e7e574c312e7c7f6915ac021954424c12a4",
+    "sourceSchemaPin": "c1b260b2343a0e4856a47265bf2d6296ac81e2e292fedc0db3a93edd85214ee0",
+    "unit": "TP175-bind",
+    "writers": 1096
+  },
+  "sheet": {
+    "question": "Which respondent answers and model readings are present for the ISEAR event test?",
+    "prediction": "Bind each respondent and assigned feeling once. Check the four retained responses and finite saved model columns in every batch.",
+    "source": "ISEAR, held for noncommercial research.",
+    "size": "7,666 reports from 1,096 respondents.",
+    "columns": [
+      "Reports per respondent",
+      "Respondents"
+    ],
+    "rows": [
+      [
+        "5",
+        1
+      ],
+      [
+        "6",
+        4
+      ],
+      [
+        "7",
+        1091
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "Of 1,096 respondents, 1,091 supplied all seven reports. Six reports are missing from the complete grid. The source has additional answers, including COPING, beyond the four in the frozen projection.",
+    "limit": "The frozen panel contains 17 need tags and nine historical channel scores per report. The experiment requires the tenth channel and its rotated controls.",
+    "prior": "The earlier writer-level comparison used Crowd-enVENT. This packet uses ISEAR at event level.",
+    "files": [
+      "scripts/w39_week42_topup_bindings.py",
+      "docs/exchange/r42/block-33/tables/TP175-bind-response-counts.csv",
+      "docs/exchange/r42/block-33/tables/TP175-bind-feeling-counts.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-33/tables/TP175-bind-response-counts.csv": "e953457873efa3476f1e513d83e922e0a5911644516c93d19a4fa37148859c47",
+    "docs/exchange/r42/block-33/tables/TP175-bind-feeling-counts.csv": "ae6e036b9ef3f9ae79a93596f9a3e79843c0849c84d37076f1a9034623d29a0e"
+  }
+}

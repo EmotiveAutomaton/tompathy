@@ -1,0 +1,360 @@
+{
+  "verifiedUTC": "2026-12-13T01:35:42.232565+00:00",
+  "firstObservationUTC": "2026-12-13T01:13:34.699889+00:00",
+  "verificationPin": "4a942f27021d6ad1dacd18093531aadc9eb3d82e47946adc2fa19f80fac254af",
+  "firstObservationPin": "943c86e8a66fcc1ebba3f8816b77b169ee66d63c4cf1219c21b4a72d3f466ce0",
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q81",
+      "progress": {
+        "at": "2026-12-13T01:35:32.005857+00:00",
+        "residentBytes": 21392869292,
+        "rows": 90641,
+        "total": 131408,
+        "valid": 89600
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-11T19:17:23.437325+00:00",
+      "rowsPerHour": 2991.22,
+      "estimatedFinishPacific": "2026-12-13T07:13-08:00",
+      "next": "Q89 at the first boundary following a filed TP177-list; otherwise Q82, then Q83 and Q90.",
+      "verifiedUTC": "2026-12-13T01:35:42.232565+00:00"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T21:27:54.041580+00:00",
+        "rows": 23012,
+        "valid": 23012,
+        "total": 49395
+      },
+      "verifiedGPUOwner": false,
+      "state": "parked by owner; GPU released",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": null,
+      "estimatedFinishPacific": null,
+      "next": "On owner release resume G57. G62 and G63 have verified inputs and await eligible boundaries. G61 also needs the complete TP177 roster."
+    },
+    "workstation_cpu": {
+      "block": 33,
+      "job": "TP175-cal",
+      "verifiedUTC": "2026-12-13T01:35:42.232565+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-13T00:39:05.580337+00:00",
+      "state": "active at native verification",
+      "queue": {
+        "TP173-bind-events": "done",
+        "TP173-bind-negotiation": "done",
+        "TP173-cal-events": "done",
+        "TP173-cal-negotiation": "done",
+        "TP174-bind": "done",
+        "TP174-cal": "done",
+        "TP175-bind": "done",
+        "TP175-cal": "running",
+        "TP176-bind": "done",
+        "TP182-qualify-workstation": "done"
+      },
+      "frozenManifestPin": "2b9b0f9de6f865c42fb3581eecefab515f6c08c266c33a059854a54a8c68e261"
+    },
+    "spark_cpu": {
+      "block": 33,
+      "job": "TP173-cal-stories",
+      "verifiedUTC": "2026-12-13T01:35:42.232565+00:00",
+      "verifiedNativeWorker": true,
+      "startedBlock": "2026-12-13T00:39:01.679327+00:00",
+      "state": "active at native verification",
+      "queue": {
+        "TP173-bind-coso": "done",
+        "TP173-bind-forum": "done",
+        "TP173-bind-stories": "done",
+        "TP173-bind-support": "done",
+        "TP173-bind-talk": "done",
+        "TP173-bind-waves": "done",
+        "TP173-bind-waves-events": "done",
+        "TP173-cal-coso": "pending",
+        "TP173-cal-forum": "pending",
+        "TP173-cal-stories": "running",
+        "TP173-cal-support": "pending",
+        "TP173-cal-talk": "done",
+        "TP173-cal-waves": "pending",
+        "TP173-cal-waves-events": "pending",
+        "TP179-draw": "done",
+        "TP180-bind": "failed",
+        "TP182-qualify-spark": "done"
+      },
+      "frozenManifestPin": "8ae5de7a19a30ecd83bf50ce3921b24fbd2543b1c7061d77461c41a6a3b8e847"
+    }
+  },
+  "registeredAggregates": {
+    "TP173-bind-events": {
+      "sourceReceiptPin": "bdc89ad1844b91597b736fe5e51d6a8b957350afbc159eee34c74ad3210c5f6f",
+      "aggregatePin": "f7c646638746794c1e5553e2f4844b15160ada4a733c38312878671077a5e05d",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-events.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:28:57.970995+00:00"
+    },
+    "TP173-bind-negotiation": {
+      "sourceReceiptPin": "364694f27b10f6d324f5842ced241a051b29e8a0fac42c4c7c5fd1f8ff0b5b61",
+      "aggregatePin": "ea6a89bce942bd0006918798e9a020627040f5b32de27b2d1cd5ac7d86f733fb",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-negotiation.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:29:42.003276+00:00"
+    },
+    "TP173-cal-events": {
+      "sourceReceiptPin": "11da1cf1851e3775f123c213a4ea6772679ed14e45766fd623640a6b9df8cd29",
+      "aggregatePin": "e10bae9f245fcc96ef6d8d6c60b2cc1796f02af4f71457986ab7f310d96b0659",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-cal-events.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:29:51.114921+00:00"
+    },
+    "TP173-cal-negotiation": {
+      "sourceReceiptPin": "20e8e208271c61ff5464b1e3b80a6b031122a8a7f101eb0c2e8da49960b097a0",
+      "aggregatePin": "5280e2bcb102b238ebe0eeda8749e4c32ab858e0d50a62eedf87b55b7f3aaf5e",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-cal-negotiation.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:29:52.136976+00:00"
+    },
+    "TP174-bind": {
+      "sourceReceiptPin": "debe13a59aca39104540f62f535ee10a85d63e3c129d0326d2d5c161bf8ce2a8",
+      "aggregatePin": "d9bcfd41c4b5803b27bd6282bf0fdec125ce9c1e30c55c5d416a7d07d6a7cd56",
+      "aggregate": "docs/exchange/r42/block-33/results/TP174-bind.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:29:44.029674+00:00"
+    },
+    "TP174-cal": {
+      "sourceReceiptPin": "c3e9dc1ad26478ca4cd69a7a5d31e283d5a5d562969fac71c89626ddacfd62d6",
+      "aggregatePin": "41ab3aa4ce76a13585cb76a2a7d39e40d5b38ad71e4f1d37ba61b302ecadddac",
+      "aggregate": "docs/exchange/r42/block-33/results/TP174-cal.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:35:26.276195+00:00"
+    },
+    "TP175-bind": {
+      "sourceReceiptPin": "82f84c67c4eacfedbc82bd675a53a634047706b522d852f94b29ec2167dd3669",
+      "aggregatePin": "a8f892792868c3a8be29acb5477039a18dad3a4a505cc031314163ed6a2bf8d6",
+      "aggregate": "docs/exchange/r42/block-33/results/TP175-bind.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:29:47.057717+00:00"
+    },
+    "TP176-bind": {
+      "sourceReceiptPin": "049c2a930531e6f774d1bd73c0ac1b3955b3ef6dca3a4b1404d64d53dc5ff8c4",
+      "aggregatePin": "1449e397a2db6efd80e601072d74c33f9060f5de4cb1c821872b1ad9b73efe74",
+      "aggregate": "docs/exchange/r42/block-33/results/TP176-bind.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:29:50.089389+00:00"
+    },
+    "TP182-qualify-workstation": {
+      "sourceReceiptPin": "260115749817faa7563f0b5e0a43c3d841702a97796e2a2680d01343160eac57",
+      "aggregatePin": "ef2126826561e8cd96a3bbafe704458290c45e9675f837d6b601d628586bcfdb",
+      "aggregate": "docs/exchange/r42/block-33/results/TP182-qualify-workstation.json",
+      "host": "workstation",
+      "ended": "2026-12-13T01:28:18.930586+00:00"
+    },
+    "TP173-bind-coso": {
+      "sourceReceiptPin": "b7bd1cff1fdd844da8480cd8ce773f93dd496be7f9a9685ab9d522fdf6419fb5",
+      "aggregatePin": "720d73121b9f6ec7c45f82b89f80300492f1f35e5ac74bdc77de0bb22f4b1c36",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-coso.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:31:26.765979+00:00"
+    },
+    "TP173-bind-forum": {
+      "sourceReceiptPin": "c5f1c517cfdb6b68d29af63c24d90045b54eb29a730ecb71921936b14acd6e52",
+      "aggregatePin": "a7eb2e8123ed66087be11c016241246c6e8b096401acb9944112b756d0fc9c43",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-forum.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:31:24.745545+00:00"
+    },
+    "TP173-bind-stories": {
+      "sourceReceiptPin": "8a4101232a8e97cb61d3ae1502f454ce144c53636b3cbab33f87d4f66a09e6b6",
+      "aggregatePin": "666f15347687c30de07a1216f7487e4929d735f5d9ac1b9bcd6123de99336de3",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-stories.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:30:08.705015+00:00"
+    },
+    "TP173-bind-support": {
+      "sourceReceiptPin": "6e6f41d1a4a93b6537f33182645bf458f79691457660a97250771e40eb8b8bf5",
+      "aggregatePin": "ab551bc6339bfd0d4bf5cd041d680d0467b53c5b8da817ffe00d7e06a381b75e",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-support.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:31:31.800446+00:00"
+    },
+    "TP173-bind-talk": {
+      "sourceReceiptPin": "0bf80d16938583304a204b8a854212cf79220691a85f161553c8e58bc6ddcb14",
+      "aggregatePin": "16c8bfed6f1ea67c7fdf98f1d5ed1655e1649629dea68f536d4b0a6155e706b1",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-talk.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:30:02.683310+00:00"
+    },
+    "TP173-bind-waves": {
+      "sourceReceiptPin": "80ce0142e6a13a6810a58b08357cc772cbcdcec247636be744ee4f239c5af7ce",
+      "aggregatePin": "1ed2706034f323f8d8b03d106910a4fe0191852eb55e93e05f2af050d38f1783",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-waves.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:31:28.780331+00:00"
+    },
+    "TP173-bind-waves-events": {
+      "sourceReceiptPin": "10b7383827313730346c6d50137229e88c2972b550d1c8383b7bb5bf1ce1cdf1",
+      "aggregatePin": "c2b2e39e020f8a52476d4a92dd7a470674b6d670f1afcd24c049045ab259b1ca",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-bind-waves-events.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:31:47.825551+00:00"
+    },
+    "TP173-cal-talk": {
+      "sourceReceiptPin": "a816cae67ad3cb5029f093a42807eb17ebb8833809aca5c986c022b3af879bc1",
+      "aggregatePin": "7382d87765bf01850e2718c84ff4411c18c13b848592e730c86006307b57040b",
+      "aggregate": "docs/exchange/r42/block-33/results/TP173-cal-talk.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:31:54.944664+00:00"
+    },
+    "TP179-draw": {
+      "sourceReceiptPin": "d05da647c28be81c98cee234234f9acf97c3bcc67122bf197b2d7a1e36b0b05d",
+      "aggregatePin": "46b928e63f4110f40050e4a4ca60f1ba4abbf0c0e71368a6d0aa07f4fb0d4c84",
+      "aggregate": "docs/exchange/r42/block-33/results/TP179-draw.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:31:52.904175+00:00"
+    },
+    "TP182-qualify-spark": {
+      "sourceReceiptPin": "5d7e98bb435118d89ca232313842c5767d86372b476acdbc38ceea697624e314",
+      "aggregatePin": "1d2d25ac8553d6679d12931785d97be6574517680bc9aaeb4bcda2c4489c029e",
+      "aggregate": "docs/exchange/r42/block-33/results/TP182-qualify-spark.json",
+      "host": "spark",
+      "ended": "2026-12-13T01:20:27.458991+00:00"
+    }
+  },
+  "nextScheduledPacific": "2026-12-12T23:15:00-08:00",
+  "tp173MeasuredInputs": {
+    "events": {
+      "PF_BL": -0.0150298186256186,
+      "PF_BV": -0.015572502099382128,
+      "PF_N": 2379,
+      "PF_REL": 0.9332842155333261,
+      "registeredScoreCount": 2379,
+      "acceptsSignedWeights": false
+    },
+    "negotiation": {
+      "PF_BL": -0.06766032861815399,
+      "PF_BV": 0.3409847804669083,
+      "PF_N": 2060,
+      "PF_REL": 0.7888914228548901,
+      "registeredScoreCount": 2060,
+      "acceptsSignedWeights": false
+    },
+    "coso": {
+      "PF_BL": -0.0017924769053188731,
+      "PF_BV": 0.055543479342650734,
+      "PF_N": 1260,
+      "PF_REL": 0.9643960940569348,
+      "registeredScoreCount": 1260,
+      "acceptsSignedWeights": false
+    },
+    "forum": {
+      "PF_BL": 0.3903708048230927,
+      "PF_BV": 0.05765567000261596,
+      "PF_N": 1854,
+      "PF_REL": 0.7313394183757506,
+      "registeredScoreCount": 1854,
+      "acceptsSignedWeights": true
+    },
+    "stories": {
+      "PF_BL": 0.01837262636331097,
+      "PF_BV": 0.03182773373758828,
+      "PF_N": 2574,
+      "PF_REL": 0.9728915167867428,
+      "originalShape": 2589,
+      "registeredScoreCount": 2589,
+      "acceptsSignedWeights": true
+    },
+    "support": {
+      "PF_BL": 0.053761801819412855,
+      "PF_BV": 0.5851758134617147,
+      "PF_N": 1104,
+      "PF_REL": 0.9515417639815927,
+      "registeredScoreCount": 1104,
+      "acceptsSignedWeights": true
+    },
+    "talk": {
+      "PF_BL": -0.03492042541047684,
+      "PF_BV": 0.010875405707898932,
+      "PF_N": 2944,
+      "PF_REL": 0.9142452128172752,
+      "originalShape": 2948,
+      "registeredScoreCount": 2948,
+      "acceptsSignedWeights": false
+    },
+    "waves": {
+      "PF_BL": 0.0030711285100707445,
+      "PF_BV": -0.4898662696369475,
+      "PF_N": 1152,
+      "PF_REL": 0.9134034402011126,
+      "registeredScoreCount": 1152,
+      "acceptsSignedWeights": false
+    },
+    "waves-events": {
+      "PF_BL": -0.012610592421109722,
+      "PF_BV": -0.11074493487872153,
+      "PF_N": 511,
+      "PF_REL": 0.9584241331281327,
+      "registeredScoreCount": 511,
+      "acceptsSignedWeights": false
+    }
+  },
+  "sourceCountCorrection": {
+    "stories": {
+      "score": 2589,
+      "completeFit": 2574
+    },
+    "talk": {
+      "score": 2948,
+      "completeFit": 2944
+    }
+  },
+  "tp180": {
+    "state": "engineering failure before input inspection",
+    "reason": "pandas was imported by a different binding at module import",
+    "exit": 1,
+    "nativeExitVerified": true,
+    "producedStudyMeasurement": false,
+    "next": "one repaired attempt at the next Spark CPU boundary"
+  },
+  "T6": {
+    "transfer": "T6",
+    "verifiedDestination": true,
+    "rows": 300,
+    "sha256": "dbfe14567cb1ee84681e939a34ec8a2519ebb95c058dd658f0fe6f23a45f17a2",
+    "orderPin": "a8ea2e679c918d55558f94a74998effd8eb72eb35bd3817b8cd5b2a4a16b6d1b"
+  },
+  "tp177": {
+    "verifiedParentOutcomeDefinitions": 55,
+    "totalParentOutcomes": 58,
+    "alsoRequired": "Original TP163 outcome wording and the combined blind roster.",
+    "privateFragmentPins": {
+      "waves": "3198cd43b202557f1a963c5b747203d361d68d733261879805812713e4b3c54d",
+      "support": "92fd5dc94677cfb3500eeaee26f0cb3d1bbe7f745a079223057008847804fe30",
+      "events-TIPI": "38437cf744392ab469795d0a2fa0ceb1ec86f2663fecb74ebd76f8b10224eef6",
+      "coso": "0313f9ae210b3aa36f1024275e38c92220fa870b280e735c7825641575ead759"
+    }
+  },
+  "tp181": {
+    "sourcePin": "cb2d05daf553db0cc94afbfde41ef24f588123403814a6770dabc0c0bcd363a3",
+    "reviewPin": "6d632ef97476558c211408419087160f417e7552fa6875aed2090cbcb59040c2",
+    "table": "docs/exchange/r42/block-33/tables/TP181-source-review.csv",
+    "tablePin": "bb0446b5a7b22c63465a8df230363a68b4c54f7085331873ee34fc7dca0f811a",
+    "eligible": 50,
+    "filedControls": 17,
+    "otherRows": 33,
+    "blogRows": 6,
+    "dispositions": {
+      "check original row-level control coverage": 23,
+      "original metric needs a matching audit procedure": 9,
+      "use filed controls": 17,
+      "await registered reread": 1
+    },
+    "newAuditVerdicts": 0
+  },
+  "prism": {
+    "archiveVisible": true,
+    "stagedMarkers": 0
+  }
+}

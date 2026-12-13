@@ -1,6 +1,53 @@
-**Workstation CPU active since 16:39 Pacific on December 12. Spark CPU active since 16:39 Pacific on December 12.**
+**Workstation CPU active since 17:55 Pacific on December 12. Spark CPU active since 16:39 Pacific on December 12.**
 
 # Round 42 · December 10–18
+
+## December 12 · 17:15 Pacific checkpoint
+
+The recalled-event comparison and the ISEAR calibration have landed, bringing the top-up to **21 filed units**. The previous workstation block released its CPU at 17:54:06. After a 65-second handoff, the next block started at 17:55:11. Its 759 frozen files matched the manifest. At 17:56 the workstation started calibrating the comparison between a writer’s rating and the mean of five independent readers’ ratings (TP176). Its two simulations use the observed 1,200 writers and model-reader agreement of .93376. The common simulated pleasantness and length weights are the bundle defaults of .3 and .2. TP181’s audit classification follows in the same queue. [Workstation handoff and source receipts](r42/block-34/workstation-handoff.json) · [Current state of every top-up unit and reader](r42/TOPUP_UNIT_STATE.md)
+
+In **TP174**, writers reported more personal control in remembered anger than in sadness. Other people’s responsibility distinguished anger from sadness even more strongly than personal control did. For fear, writers reported less ability to predict the consequences than for anger. The fear–sadness interval included zero. Each feeling contributed 550 recalled events. The difference in absolute separation for the constructed “who” versus “undo” ratings was .354 [.193, .519], a descriptive comparison. [Full report, including both constructed ratings and all individual appraisals](r48/R42-TP174-pairs.md)
+
+| Registered comparison | Estimate [95% writer interval] | Margin | Result |
+| --- | ---: | ---: | --- |
+| Personal control, anger minus sadness | .303 [.182, .418] | .092 | Met |
+| Separation by others’ responsibility minus separation by personal control, anger versus sadness | .681 [.502, .870] | .136 | Met |
+| Ability to predict consequences, fear minus anger | −.179 [−.303, −.062] | .092 | Met |
+| Ability to predict consequences, fear minus sadness | −.110 [−.226, .003] | .092 | Could not say |
+
+**TP175’s ISEAR calibration passed.** Across the nine conditions with no need signal, the largest false-positive count was 1 of 20. It detected a planted need signal of .05 in 19 of 20 simulations and .03 in 2 of 20. The empirical comparison still needs the tenth channel and the encoder vectors for its rotation controls. For TP177, the original definitions of the forum award share and administrator flag bring the verified TP160 outcome wordings to **57 of 58**. The story Openness wording and the TP163 outcomes are still due before the blind roster can be filed. [ISEAR calibration and all simulation cells](r48/R42-TP175-cal.md) · [Outcome wording and source checksums](r42/block-34/workstation-handoff.json)
+
+At 17:35, the workstation CPU was calibrating TP175 on simulated ISEAR reports. Spark’s CPU was running the first story calibration. Both machines reproduced all three supplied simulation tables exactly and passed all three operator selftests. Nineteen completed units have source-bound aggregate reports. Spark reader B had saved **90,641 of 131,408** talk messages, including **89,600 valid** answers. At its cumulative rate, Q81 would finish around **07:13 Sunday**. The workstation GPU remains reserved in Gear 1. G57 has 23,012 saved answers. The next six-hour check is **23:15 Pacific Saturday**. [Verified checkpoint](r42/block-33/checkpoint-1715.json) · [Workstation replay](r48/R42-TP182-qualify-workstation.md) · [Spark replay](r48/R42-TP182-qualify-spark.md)
+
+### What the source bindings changed
+
+TP173 requires a separate margin for the extra predictive skill on each source. The supplied simulation accepts only nonnegative weights for pleasantness and length. **Six of the nine measured fits have a negative weight.** The original simulations for events, negotiations and talk pages already returned a blocked disposition. The table distinguishes those completed checks from the inputs still in the queue.
+
+| Source | Writers or dialogue roles with the score¹ | Reader agreement | Pleasantness weight | Log-length weight | Calibration at 17:35 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Recalled events | 2,379 | .9333 | −.01557 | −.01503 | Blocked at input |
+| Negotiations | 2,060 roles | .7889 | .34098 | −.06766 | Blocked at input |
+| Talk pages | 2,948 | .9142 | .01088 | −.03492 | First attempt blocked, count correction due |
+| Recalled stories | 2,589 | .9729 | .03183 | .01837 | First attempt running at 2,574, count correction due |
+| CoSoWELL | 1,260 | .9644 | .05554 | −.00179 | Queued, negative weight |
+| Forum replies | 1,854 | .7313 | .05766 | .39037 | Queued, weights accepted |
+| Need support | 1,104 | .9515 | .58518 | .05376 | Queued, weights accepted |
+| Worry Waves, life-event subset | 511 | .9584 | −.11074 | −.01261 | Queued, negative weights |
+| Worry Waves, narratives | 1,152 | .9134 | −.48987 | .00307 | Queued, negative weight |
+
+¹ For outcomes with different counts the table gives the median. In stories, 2,589 writers had an Openness score and 2,574 had complete controls. On talk pages, 2,948 speakers had recorded status and 2,944 had complete controls. The first bindings used the smaller counts. The corrected bindings reuse the original fits and recover the score counts from the original aggregate. The display decision awaits the registered calibration dispositions. [Story binding](r48/R42-TP173-bind-stories.md) · [Talk-page binding](r48/R42-TP173-bind-talk.md) · [Original results and pins for all nine](r42/block-33/checkpoint-1715.json)
+
+The anger, fear and sadness groups each contained 550 recalled events. At that size, the simulation set a .092023 margin for one rating and .136205 for a difference between ratings. It detected a planted difference of .2 in 37 of 40 simulated datasets and .1 in 15 of 40. The observed contrasts follow this calibration. [Event counts](r48/R42-TP174-bind.md) · [Calibration and full table](r48/R42-TP174-cal.md)
+
+ISEAR has 7,666 reports from 1,096 respondents. Its frozen panel supplies all 17 need tags and nine historical channels. The tenth channel and rotation inputs still need verification before the event fit. For the separate writer-versus-reader study, 1,200 events each have one writer and five human ratings. Across the two human groups, agreement ranged from .198 for accepting consequences to .883 for pleasantness. These measurements establish how the targets were recorded. [ISEAR binding](r48/R42-TP175-bind.md) · [Human-reader agreement on all 22 ratings](r48/R42-TP176-bind.md)
+
+### Reader inputs and remaining work
+
+The second Arena draw contains 20,000 battles disjoint from the first draw. The approved T6 transfer delivered its first 300 battles, comprising 600 answer sides, to the workstation. Both machines verified the same SHA-256, `dbfe14567cb1ee84681e939a34ec8a2519ebb95c058dd658f0fe6f23a45f17a2`. G63 can use them at an eligible workstation reader boundary. The 616-event revision handoff for G62 is also ready there. For the blind outcome labels, 55 of 58 TP160 outcomes now have source-wording fragments. The combined list still needs the remaining definitions and the TP163 outcomes. [Draw report](r48/R42-TP179-draw.md) · [Unit and reader states](r42/TOPUP_UNIT_STATE.md)
+
+The December 12 results table contains **50 eligible ToMpathy rows**. Nine Round 42 rows and eight historical rereads have filed controls. Of the remaining 33, 23 have an identified audit procedure awaiting a check of the original rows and controls, nine need a procedure that matches the original quantity, and one has a reread registered behind G57. Six of those 33 include blog openings and need the saved pleasantness readings. The source's green label can mark one part of a mixed result. The original attention study, for example, missed its registered lower-bound criterion. The individual audit verdicts are pending. [Chronological source review with original reports and checksums](r42/block-33/tables/TP181-source-review.csv)
+
+The TP180 binding process exited before inspecting its inputs because it imported pandas from an unrelated workstation-only function. The repair moves the import into that function. The failed attempt is preserved and the next Spark CPU block can run the repaired binding. The approved PRISM staging directory still has no completion marker. [Current dependencies](r42/TOPUP_UNIT_STATE.md)
 
 ## December 12 afternoon · first top-up return
 

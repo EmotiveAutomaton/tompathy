@@ -1,0 +1,79 @@
+{
+  "unit": "TP173-bind-coso",
+  "pacificDate": "2026-12-12",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "0e296dd5441c79a8edc1198c7ce537fd44d005f841f37db4f25ec5d7ef5ad1ae",
+  "sourceReceiptPin": "b7bd1cff1fdd844da8480cd8ce773f93dd496be7f9a9685ab9d522fdf6419fb5",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coefficients": {
+      "contact": {
+        "length": 0.04480211175143511,
+        "pleasantness": 0.055819929416190496,
+        "writers": 1261
+      },
+      "loneliness": {
+        "length": -0.024931365636271217,
+        "pleasantness": -0.1543050970741285,
+        "writers": 1260
+      },
+      "network": {
+        "length": -0.0017924769053188731,
+        "pleasantness": 0.05454573555354731,
+        "writers": 1259
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parent": "TP160-coso",
+    "scriptAcceptsWeights": false,
+    "settings": {
+      "PF_BL": -0.0017924769053188731,
+      "PF_BV": 0.055543479342650734,
+      "PF_N": 1260,
+      "PF_REL": 0.9643960940569348
+    },
+    "source": "coso",
+    "sourceReceiptPin": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
+    "unit": "TP173-bind-coso"
+  },
+  "sheet": {
+    "question": "Which measured settings does this source supply for the added-skill calibration?",
+    "prediction": "Fit the standardized score on log length and signed reader pleasantness. Use the median over scores and adjust the pleasantness weight for measured reader agreement.",
+    "source": "CoSoWELL Release 2 narratives and surveys.",
+    "size": "3 score(s). The first binding used 1,260 complete cases at the median score.",
+    "columns": [
+      "Outcome",
+      "Complete cases in fit",
+      "Length coefficient",
+      "Pleasantness coefficient"
+    ],
+    "rows": [
+      [
+        "contact",
+        1261,
+        0.04480211175143511,
+        0.055819929416190496
+      ],
+      [
+        "loneliness",
+        1260,
+        -0.024931365636271217,
+        -0.1543050970741285
+      ],
+      [
+        "network",
+        1259,
+        -0.0017924769053188731,
+        0.05454573555354731
+      ]
+    ],
+    "verdict": "source bound",
+    "headline": "The measured agreement was 0.964396. The signed pleasantness and length weights were 0.055543 and -0.001792. The supplied simulation rejects a negative weight.",
+    "limit": "These coefficients describe the calibration design. A source margin requires a completed simulation at the registered score count.",
+    "prior": "Original held-out comparison and separate agreement sample.",
+    "files": [
+      "scripts/w39_week42_topup_shapes.py",
+      "docs/exchange/r48/R42-TP160-coso.md"
+    ]
+  }
+}
