@@ -4,6 +4,8 @@ Read the shared Agent Core instructions, then README.md and STATUS.md. The
 current user's directions override older design packets. Preserve authored
 essay text and image assets unless the owner explicitly requests edits.
 
+For study queues and completed results, apply the [project grind skill](.agents/skills/grind/SKILL.md), including its standing authority for result-driven follow-ups.
+
 ## Standing amendments, 25 October
 
 These are the engineering amendments requested by the October 25 engine packet.
