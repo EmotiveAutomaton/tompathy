@@ -6,18 +6,18 @@
 
 **3. Registered quantities.**
 
-| Forecast | Corrected lead | Lower 95% | Upper 95% | Added skill | Lower 95% | Upper 95% | Lead shuffle passes | Added shuffle passes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| both-16 | -0.9521167 | -0.9900367 | -0.9150587 | 0.003068991 | -0.01525346 | 0.02044402 | 0 | 2 |
-| both-8 | -0.9713101 | -1 | -0.9309183 | 0.0007551142 | -0.01002976 | 0.01211087 | 0 | 0 |
-| extra-16 | -0.9522477 | -0.9907937 | -0.9128745 | 0.008363825 | -0.01016669 | 0.02773455 | 0 | 0 |
-| extra-8 | -0.9522477 | -0.9907937 | -0.9128745 | 0.008363825 | -0.01016669 | 0.02773455 | 0 | 0 |
-| topics-16 | -0.9694365 | -1 | -0.9310361 | -0.0001240914 | -0.009856951 | 0.009976064 | 0 | 0 |
-| topics-8 | -0.9736536 | -1 | -0.9356387 | -0.002889625 | -0.007719615 | 0.001691508 | 0 | 3 |
+| Forecast | Ordinary lead | Lower 95% | Upper 95% | Corrected lead | Lower 95% | Upper 95% | Added skill | Lower 95% | Upper 95% | Ordinary lead shuffle passes | Added shuffle passes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| both-16 | 0.008509742 | -0.04166271 | 0.05583939 | unavailable | — | — | 0.003068991 | -0.01525346 | 0.02044402 | 0 | 2 |
+| both-8 | -0.01068363 | -0.05661955 | 0.03841671 | unavailable | — | — | 0.0007551142 | -0.01002976 | 0.01211087 | 0 | 0 |
+| extra-16 | 0.008378742 | -0.04002299 | 0.05608658 | unavailable | — | — | 0.008363825 | -0.01016669 | 0.02773455 | 0 | 0 |
+| extra-8 | 0.008378742 | -0.04002299 | 0.05608658 | unavailable | — | — | 0.008363825 | -0.01016669 | 0.02773455 | 0 | 0 |
+| topics-16 | -0.008810107 | -0.0556347 | 0.04092914 | unavailable | — | — | -0.0001240914 | -0.009856951 | 0.009976064 | 0 | 0 |
+| topics-8 | -0.0130272 | -0.06153444 | 0.03486829 | unavailable | — | — | -0.002889625 | -0.007719615 | 0.001691508 | 0 | 3 |
 
-**4. Verdict.** **sensitivity.** The primary corrected lead was -0.95212 (-0.99004 to -0.91506). Added skill was 0.00307 (-0.01525 to 0.02044).
+**4. Verdict.** **sensitivity.** Primary ordinary lead 0.00851 [-0.04166, 0.05584]. Added skill 0.00307 [-0.01525, 0.02044]. Corrected lead unavailable.
 
-**5. Limit.** Both readers can share measurement error. A predictive lead does not identify what in the text produced it. The registered primary test used length and signed pleasantness. The alternatives use the same source and folds.
+**5. Limit.** Both readers can share measurement error. A predictive lead does not identify what in the text produced it. A missing correction factor caused the operator to assign a perfect score to the comparison. The affected corrected estimates, intervals and shuffle counts in the original receipt are unusable. Ordinary lead and added skill are unaffected. The registered primary test used length and signed pleasantness. The alternatives use the same source and folds.
 
 **6. Withholding and release.** Individual records, texts, identities and fitted personal weights stay with the source. All available group statistics are reportable under DC.
 

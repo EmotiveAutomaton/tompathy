@@ -1,0 +1,338 @@
+{
+  "at": "2026-12-14T00:31:37.090850+00:00",
+  "laneSummary": "Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13.",
+  "previousCheckpoint": "docs/exchange/r42/block-39/checkpoint-1115-20261213.json",
+  "previousCheckpointPin": "3487b5c1ae732c3d2011d21dd526c59eee81e45ce86a81de80612b1aae340ac4",
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q82",
+      "progress": {
+        "at": "2026-12-13T23:52:36.223900+00:00",
+        "residentBytes": 21392869292,
+        "rows": 26481,
+        "total": 49812,
+        "valid": 26307
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-13T15:02:05.090761+00:00",
+      "rowsPerHour": 2994.9,
+      "estimatedFinishPacific": "2026-12-13T23:40-08:00",
+      "next": "Q89, Q83 and Q90 are prepared. Arm after the Q82 dispatcher exits.",
+      "verifiedUTC": "2026-12-13T23:52:36.223900+00:00"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T21:27:54.041580+00:00",
+        "rows": 23012,
+        "valid": 23012,
+        "total": 49395
+      },
+      "verifiedGPUOwner": false,
+      "state": "parked by owner; GPU released",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": null,
+      "estimatedFinishPacific": null,
+      "next": "G57 resumes on owner release. G61, G62 and G63 have verified inputs for the next boundary before G58."
+    },
+    "workstation_cpu": {
+      "block": 44,
+      "job": "TP176-count-halves",
+      "state": "active at native verification",
+      "verifiedUTC": "2026-12-14T00:31:17.483599+00:00",
+      "startedBlock": "2026-12-14T00:30:56.021192+00:00",
+      "workerStarted": "2026-12-14T00:30:56.044886+00:00",
+      "verifiedNativeWorker": true,
+      "countedLeaseHeld": true,
+      "queue": {
+        "TP176-count-halves": "running"
+      },
+      "frozenManifestPin": "e478ef4db7a9e1915d95fe02de8b8d688951379f084315ec77e00097a23a815e",
+      "frozenFiles": 786,
+      "progress": {
+        "rows": 6,
+        "total": 88
+      },
+      "progressAtUTC": "2026-12-14T00:31:37.090850+00:00"
+    },
+    "spark_cpu": {
+      "block": 41,
+      "job": "TP173-cal-stories-census",
+      "state": "active at native verification",
+      "verifiedUTC": "2026-12-14T00:31:18.262219+00:00",
+      "startedBlock": "2026-12-13T23:55:58.513045+00:00",
+      "workerStarted": "2026-12-13T23:56:15.551990+00:00",
+      "verifiedNativeWorker": true,
+      "countedLeaseHeld": true,
+      "queue": {
+        "TP173-cal-stories-census": "running",
+        "TP178-waves-sensitivity": "done"
+      },
+      "frozenManifestPin": "32b677233a765cc7cdf9a260267cab0b69a7197594934da39fac2a2053e41c7b",
+      "frozenFiles": 219,
+      "progress": {
+        "binding": "ce530f5b9130723792cf7769677f61246765e1692b55760ea82f1741904653f7",
+        "rows": 56,
+        "total": 1220
+      }
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-14T00:30:56.021192+00:00",
+      "drySince": null,
+      "idleWithWork": [
+        {
+          "from": "2026-12-13T21:32:32.834956+00:00",
+          "to": "2026-12-13T23:52:52.655622+00:00",
+          "seconds": 8419.821
+        },
+        {
+          "from": "2026-12-14T00:11:50.254643+00:00",
+          "to": "2026-12-14T00:12:54.838324+00:00",
+          "seconds": 64.584
+        },
+        {
+          "from": "2026-12-14T00:24:21.226603+00:00",
+          "to": "2026-12-14T00:25:27.353977+00:00",
+          "seconds": 66.127
+        },
+        {
+          "from": "2026-12-14T00:30:02.544082+00:00",
+          "to": "2026-12-14T00:30:56.021192+00:00",
+          "seconds": 53.477
+        }
+      ],
+      "idleHours": 2.39
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-13T23:55:58.513045+00:00",
+      "drySince": null,
+      "idleWithWork": [
+        {
+          "from": "2026-12-13T21:08:14.269404+00:00",
+          "to": "2026-12-13T23:55:58.513045+00:00",
+          "seconds": 10064.244
+        }
+      ],
+      "idleHours": 2.7956
+    }
+  },
+  "topupReportCount": 46,
+  "newReports": {
+    "TP160-talk-missing": {
+      "aggregate": "docs/exchange/r42/block-39/results/TP160-talk-missing.json",
+      "aggregatePin": "32713e208b4258279315bcae05d143b6b776630221884cd5607ac9c75002dd97",
+      "sourceReceiptPin": "2e25b7843df2e7d08f247e1df485c9d0ecfa53d6e34155f6fa1aaf3cc963a055",
+      "disposition": "positive in all five scenarios",
+      "elapsedSeconds": 733.2408170700073,
+      "exploratory": true
+    },
+    "TP171-stories": {
+      "aggregate": "docs/exchange/r42/block-39/results/TP171-stories.json",
+      "aggregatePin": "7a66bc90b6180fd9620c2a80853f0812c82963c22be9655f6f2ce85ed469ff52",
+      "sourceReceiptPin": "6fd3f4a79660204a3e00747b4562dc980d86f0dea304846ce90b46a33106fb0f",
+      "disposition": "second-reader check",
+      "elapsedSeconds": 1010.2228529453278,
+      "exploratory": false
+    },
+    "TP172-talk-eight-fields": {
+      "aggregate": "docs/exchange/r42/block-39/results/TP172-talk-eight-fields.json",
+      "aggregatePin": "de67521e4bd5ff95c4b50dae7f18667dce403a95b5edbc00f67c1a43a91c27fc",
+      "sourceReceiptPin": "7ac94c0410ca5e1716f5bb73f1c26653c23c72136368159b8f6b8e0ff2e11294",
+      "disposition": "correction unavailable",
+      "elapsedSeconds": 646.1989076137543,
+      "exploratory": false
+    },
+    "TP172-talk-two-valences": {
+      "aggregate": "docs/exchange/r42/block-39/results/TP172-talk-two-valences.json",
+      "aggregatePin": "8cbbefeed7afa6609eeffa5db4fe6930b835673057f47690d3ec98d7b83c0cc5",
+      "sourceReceiptPin": "8123929f16845fbbea1a2c27a5fb485570599c1c372b20f66401880c6a4ce8f0",
+      "disposition": "correction unavailable",
+      "elapsedSeconds": 652.172595500946,
+      "exploratory": false
+    },
+    "TP175-event": {
+      "aggregate": "docs/exchange/r42/block-40/results/TP175-event.json",
+      "aggregatePin": "6a7fc8651ccb928b1b9d6af365c64e4a3dd4cbc6b923de34fa58eb9b57f3969e",
+      "sourceReceiptPin": "7604c54587b02b020d634c40457534d050d060363e511735d76171f1a7e4317a",
+      "disposition": "met",
+      "elapsedSeconds": 129.04273414611816,
+      "exploratory": false
+    },
+    "TP175-halves": {
+      "aggregate": "docs/exchange/r42/block-40/results/TP175-halves.json",
+      "aggregatePin": "183a8bed95816166d0420d0370b36ac55df87814679268056422f97617c602bf",
+      "sourceReceiptPin": "d388f20f1615f598228d1ae7726aaa4baa3b07b472317aef41b2d557eccdb81a",
+      "disposition": "met",
+      "elapsedSeconds": 33.01084756851196,
+      "exploratory": false
+    },
+    "TP175-respondent": {
+      "aggregate": "docs/exchange/r42/block-40/results/TP175-respondent.json",
+      "aggregatePin": "9c4d3d421cd70d01a30b77bab462f79144d007290f62a737408809e047c448e7",
+      "sourceReceiptPin": "a3d8ddb1703c02c0c4487d5c2dab1ca5048c7f90307ee050401c7f77182e3dbc",
+      "disposition": "descriptive",
+      "elapsedSeconds": 25.008707761764526,
+      "exploratory": false
+    },
+    "TP176-readers": {
+      "aggregate": "docs/exchange/r42/block-40/results/TP176-readers.json",
+      "aggregatePin": "35374fdedec571bba94ce84a4335a63e19f9d5788b9e97071ee159f90aba0e9b",
+      "sourceReceiptPin": "438b2882be96903605184fd85442c72feb049d006afc06daad29ef9d42e22daa",
+      "disposition": "writer and reader comparison",
+      "elapsedSeconds": 247.08522033691406,
+      "exploratory": false
+    },
+    "TP176-writer": {
+      "aggregate": "docs/exchange/r42/block-40/results/TP176-writer.json",
+      "aggregatePin": "22633ef5bef7c64ab618c2509156d7d0fbbbc3fd692e9b6d3192d79ffb88b017",
+      "sourceReceiptPin": "341c715e7662ec99d2b63ff8d85aecf8ac2e14ac5004a140708c1b9a237dffae",
+      "disposition": "writer and reader comparison",
+      "elapsedSeconds": 345.11426758766174,
+      "exploratory": false
+    },
+    "TP181-E-TP10-features": {
+      "aggregate": "docs/exchange/r42/block-40/results/TP181-E-TP10-features.json",
+      "aggregatePin": "4ceea87512a66445d90e380dcf3d95933907af3b9a0a57132ef20f601b47db90",
+      "sourceReceiptPin": "94f04f16bc94554e9c1bc54394f8fbad07ae7772a4c160cdbb53d9a7d3f69c4e",
+      "disposition": "kept",
+      "elapsedSeconds": 358.1750400066376,
+      "exploratory": false
+    },
+    "TP178-waves-sensitivity": {
+      "aggregate": "docs/exchange/r42/block-41/results/TP178-waves-sensitivity.json",
+      "aggregatePin": "c57f1faf0bf1adeca295f73fb91cb1c9501c143aa1614819836d901564a14f65",
+      "sourceReceiptPin": "d6d227f0e5747ca088ac2ce021e2ba13083fe4aad93d9efbb7136e596433aca4",
+      "disposition": "exploratory",
+      "elapsedSeconds": 17.00555992126465,
+      "exploratory": true
+    },
+    "TP171-negotiation": {
+      "aggregate": "docs/exchange/r42/block-42/results/TP171-negotiation.json",
+      "aggregatePin": "4939782f86bf23219dbd82fd658cae729e362b4254d7fbb06f545146c2619dc9",
+      "sourceReceiptPin": "fb13cfc4c53cdbe21b13983745508f06735d2a1fb304f896f4ee8984fdc33bdb",
+      "disposition": "second-reader check",
+      "elapsedSeconds": 526.168182849884,
+      "exploratory": false
+    },
+    "TP175-three-ratings": {
+      "aggregate": "docs/exchange/r42/block-42/results/TP175-three-ratings.json",
+      "aggregatePin": "083a85dcf2244f2e719fe3554011bb91cf6d18ca4e0f87f46fbcb55560fd3438",
+      "sourceReceiptPin": "0a390a6222bff7e689abd7bbae5f2711778c9399f3dda9c5885f6c41f4088197",
+      "disposition": "exploratory",
+      "elapsedSeconds": 45.014057636260986,
+      "exploratory": true
+    },
+    "TP176-paired-leads": {
+      "aggregate": "docs/exchange/r42/block-42/results/TP176-paired-leads.json",
+      "aggregatePin": "8b20595f0a4f2be83e9a6a30742feb3e40d7372f2e1e10187f165c3af68512ae",
+      "sourceReceiptPin": "13c12c40eef645faa81a8e8a32722391aeda32ce8909b2af1674aeebba5cd136",
+      "disposition": "exploratory",
+      "elapsedSeconds": 104.03445363044739,
+      "exploratory": true
+    },
+    "TP181-E-TP16": {
+      "aggregate": "docs/exchange/r42/block-42/results/TP181-E-TP16.json",
+      "aggregatePin": "c0d3d0bd1ce0111c932f76b8c2e14848332a8a8e921b4e3811a0e6f93cad264d",
+      "sourceReceiptPin": "8e3505e9caa139a9d4d8b71d8093e0558d0040dc5cf3b56ba37f80f07850ab2e",
+      "disposition": "could not say",
+      "elapsedSeconds": 11.005034446716309,
+      "exploratory": false
+    },
+    "TP181-TP10-unseen": {
+      "aggregate": "docs/exchange/r42/block-43/results/TP181-TP10-unseen.json",
+      "aggregatePin": "fb004aaa35f2ed3e93d7de99a5bf8eb4ee07d59c00563c288be385def72f3bd0",
+      "sourceReceiptPin": "848bc9c34647046a62a00fb5ba00ee9f0eab2acf7c8e34844c6014f49b7a6a37",
+      "disposition": "exploratory",
+      "elapsedSeconds": 252.1368968486786,
+      "exploratory": true
+    },
+    "TP181-TP35-suddenness": {
+      "aggregate": "docs/exchange/r42/block-43/results/TP181-TP35-suddenness.json",
+      "aggregatePin": "28e6fa4c16cfcdb62502bf0bcee907d6c6e591756ba41bc28b3dfe12aba6cf03",
+      "sourceReceiptPin": "bee54809ffa85c4c2c3792f2f779ee0340e90113bd9528bd59c11052656581e6",
+      "disposition": "kept",
+      "elapsedSeconds": 23.010019540786743,
+      "exploratory": false
+    }
+  },
+  "newArms": {
+    "block-40": "ea0eb53d530f41cfd193175fb59d6a7a9cd7b4afcc7b80ce895bae3af04d4200",
+    "block-41": "f3ff25d94314b80a26212973e91354f2c83403eda7beb3f9f1f82db0f75fd7f9",
+    "block-42": "3a12972cee1453b3b7770aca0975d143a15992b5b8b1afd963a97ca5388b7e30",
+    "block-43": "00989da5c09d62a540ec9581dbd2fbebf1f7ba4358aed96a5677f06acb8df67a",
+    "block-44": "726ac16bf728b4d6a8c16f99ca86c450083d5f4d50a826b8a6b5428fb80954a1"
+  },
+  "prepared": {
+    "plan-post-q82-1115": {
+      "pin": "7f25a51e4b788b60079ca352d44fbafa71e5ca94c2315e7eb9cbaa00eeaa8bb9",
+      "units": [
+        "Q89",
+        "Q83",
+        "Q90"
+      ]
+    },
+    "plan-worry-factors": {
+      "pin": "952e1ee23899b56df72c7ae0edb016aa9653faa4c769e7963d8a897024c77349",
+      "units": [
+        "TP178-factor-validity"
+      ]
+    }
+  },
+  "nextCheckPacific": "2026-12-13T17:15:00-08:00",
+  "topupCounting": "Original units include input dispositions. Exploratory follow-ups count separately.",
+  "T1": {
+    "Q82": {
+      "rows": 23530,
+      "parts": {
+        "0-11921": "ed266e88affbc718bcccc9689b4b9641e87d012b337ae396ae3fb613a2c320d9",
+        "11921-23530": "851146c909e9102fb30ecb049e24a0449b43d6fe1f7bcc5b598889de894f7ccb"
+      },
+      "negotiationRowsInOrder": 11919,
+      "nextStart": 23530
+    }
+  },
+  "correction": {
+    "path": "docs/exchange/r42/block-42/factor-validity.json",
+    "pin": "5dfcc98233b13126931d260f40732160f423b8692a72844a2c9ec33c0196ef25",
+    "units": 9,
+    "panels": 30
+  },
+  "recovery": {
+    "unit": "TP173-cal-stories-census",
+    "host": "workstation",
+    "block": 35,
+    "exit": 75,
+    "attempts": 2,
+    "seconds": 50321.62228131294,
+    "ended": "2026-12-13T21:32:32.809800+00:00",
+    "exactExitAndReleasesVerified": true,
+    "recoveredWorlds": 0,
+    "reason": "The admission wait ended outside the block window. The precise gate reading was not retained.",
+    "nextHost": "spark",
+    "nextBlock": 41,
+    "bindingRebuiltLocally": "ca971d415a1190e6293f5a7fad8298ad27945184a3aa23fb6d0f7dca54002f34",
+    "singleAcrossBlockRetry": true,
+    "serialWorldManifestPin": "ce530f5b9130723792cf7769677f61246765e1692b55760ea82f1741904653f7",
+    "verifiedWorlds": 56,
+    "verifiedFirstWorld": true
+  },
+  "checks": {
+    "focusedTestsPassed": 63,
+    "ruffPassed": true,
+    "newSparkPanelsVerified": {
+      "TP160-talk-missing": 5,
+      "TP171-stories": 28,
+      "TP172-talk-eight-fields": 3,
+      "TP172-talk-two-valences": 3
+    },
+    "pairedWorrySensitivityTables": 3,
+    "writerIntervalsReproduced": 44
+  }
+}

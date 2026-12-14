@@ -1,0 +1,452 @@
+{
+  "unit": "TP181-TP10-unseen",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "00989da5c09d62a540ec9581dbd2fbebf1f7ba4358aed96a5677f06acb8df67a",
+  "sourceReceiptPin": "848bc9c34647046a62a00fb5ba00ee9f0eab2acf7c8e34844c6014f49b7a6a37",
+  "aggregate": {
+    "agreement": {
+      "pairedEvents": 1200,
+      "pearson": 0.9337570718932905
+    },
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "excludedDevelopment": 61,
+    "excludedTraining": 567,
+    "margin": null,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "inputs": {
+        "agreement": "049c2a930531e6f774d1bd73c0ac1b3955b3ef6dca3a4b1404d64d53dc5ff8c4",
+        "classification": "5f5d35f52c3e06e1b8fe49848d7f9baad143dafd75ecc13de71689cbe68f22da",
+        "eventSource": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+        "forecast": "a70b3b03612687af41204103fe87216b47026a9dff733743239cff1f0796265d",
+        "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "original": "ac5aa48a1e9a83d681969eadf9c7a8268831be97f8fbbc42b259ff72c226b759",
+        "sourceCalibration": "3737fa329f5a21faa5c32d9b463d49257541e6053fac7b734cc315a5a075c4c2",
+        "split": "91db5a4bc70af4275ecd21562f44196351053c0d3d59ea0e6d9cad6c9f29e756",
+        "wordCounts": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92"
+      },
+      "parent": "94f04f16bc94554e9c1bc54394f8fbad07ae7772a4c160cdbb53d9a7d3f69c4e",
+      "registration": "3f61f3445ca3c3dedc91f12c8d4d718f77b3ca15c975575f663c410ca262a24e"
+    },
+    "result": {
+      "counts": {
+        "B": 2000,
+        "m": 8,
+        "n": 572,
+        "n_folds": 5,
+        "n_shuffle": 200,
+        "ridge": 1.0
+      },
+      "mean": {
+        "adds": {
+          "est": 0.1518275000742092,
+          "hi": 0.17234295960170026,
+          "lo": 0.13113814118929262
+        },
+        "lead": {
+          "est": 0.1168700355136252,
+          "hi": 0.14675319781656987,
+          "lo": 0.08669967674269298
+        },
+        "lead_corrected": {
+          "est": 0.10173012047943787,
+          "hi": 0.13162819443178336,
+          "lo": 0.07096519947117316
+        }
+      },
+      "reason": "",
+      "rel_b": [
+        1.0,
+        0.9337570718932905
+      ],
+      "score_names": [
+        "pleasantness",
+        "unpleasantness",
+        "self_responsblt",
+        "goal_support",
+        "social_norms",
+        "other_responsblt",
+        "standards",
+        "suddenness"
+      ],
+      "scores": {
+        "goal_support": {
+          "adds": {
+            "est": 0.09584923257041023,
+            "hi": 0.13081132779783855,
+            "lo": 0.06357667430215559
+          },
+          "factor": 1.0348414694500772,
+          "lead": {
+            "est": 0.06486966145828033,
+            "hi": 0.12003087351716381,
+            "lo": 0.010784891524045334
+          },
+          "lead_corrected": {
+            "est": 0.045841007612173246,
+            "hi": 0.10235410100108436,
+            "lo": -0.009248834383446309
+          },
+          "n": 572,
+          "skill_a": 0.6110192397179567,
+          "skill_ab": 0.6419988108300866,
+          "skill_b": 0.5461495782596764
+        },
+        "other_responsblt": {
+          "adds": {
+            "est": 0.4080132187195403,
+            "hi": 0.4964125442421333,
+            "lo": 0.3110861854284682
+          },
+          "factor": 1.025641094607672,
+          "lead": {
+            "est": 0.4100244360501871,
+            "hi": 0.5042260835906559,
+            "lo": 0.3068136755216421
+          },
+          "lead_corrected": {
+            "est": 0.4082561185811471,
+            "hi": 0.5042260835906559,
+            "lo": 0.30329065627814533
+          },
+          "n": 572,
+          "skill_a": 0.47898863184980645,
+          "skill_ab": 0.47697741451915965,
+          "skill_b": 0.0689641957996193
+        },
+        "pleasantness": {
+          "adds": {
+            "est": 0.03035515683501666,
+            "hi": 0.05157309699728515,
+            "lo": 0.01163664792595881
+          },
+          "factor": 1.0348506042221939,
+          "lead": {
+            "est": -0.045809259754145626,
+            "hi": -0.003256842576574941,
+            "lo": -0.08582849405102529
+          },
+          "lead_corrected": {
+            "est": -0.07224018237303043,
+            "hi": -0.029020631495129214,
+            "lo": -0.11299435069759119
+          },
+          "n": 572,
+          "skill_a": 0.7125971784921346,
+          "skill_ab": 0.7887615950812968,
+          "skill_b": 0.7584064382462802
+        },
+        "self_responsblt": {
+          "adds": {
+            "est": 0.19538068359357424,
+            "hi": 0.2557672522416986,
+            "lo": 0.13464414239857536
+          },
+          "factor": 1.0348680455569408,
+          "lead": {
+            "est": 0.16604010917428041,
+            "hi": 0.251852149126129,
+            "lo": 0.07709789234426326
+          },
+          "lead_corrected": {
+            "est": 0.15420185283014975,
+            "hi": 0.24197343327263782,
+            "lo": 0.06309660505500808
+          },
+          "n": 572,
+          "skill_a": 0.5055560228149908,
+          "skill_ab": 0.5348965972342846,
+          "skill_b": 0.3395159136407104
+        },
+        "social_norms": {
+          "adds": {
+            "est": 0.11044345226537933,
+            "hi": 0.1628596349339496,
+            "lo": 0.05670612182515352
+          },
+          "factor": 1.0346722718025048,
+          "lead": {
+            "est": 0.09419705105683202,
+            "hi": 0.16243696355501103,
+            "lo": 0.021640051959282213
+          },
+          "lead_corrected": {
+            "est": 0.08200639102883717,
+            "hi": 0.1515374065239988,
+            "lo": 0.008175412559801585
+          },
+          "n": 572,
+          "skill_a": 0.44579385721460413,
+          "skill_ab": 0.46204025842315144,
+          "skill_b": 0.3515968061577721
+        },
+        "standards": {
+          "adds": {
+            "est": 0.07791968635739766,
+            "hi": 0.11078336288657573,
+            "lo": 0.047033383935164576
+          },
+          "factor": 1.0348684033840958,
+          "lead": {
+            "est": 0.016385035469270393,
+            "hi": 0.07544349503787902,
+            "lo": -0.04239317171875332
+          },
+          "lead_corrected": {
+            "est": -0.0013936835320853547,
+            "hi": 0.060005992483042246,
+            "lo": -0.06039136868866447
+          },
+          "n": 572,
+          "skill_a": 0.5262655368938053,
+          "skill_ab": 0.5878001877819325,
+          "skill_b": 0.5098805014245349
+        },
+        "suddenness": {
+          "adds": {
+            "est": 0.2477881792915844,
+            "hi": 0.3191110773849773,
+            "lo": 0.17883945554416728
+          },
+          "factor": 1.0348677591158697,
+          "lead": {
+            "est": 0.2536252656065199,
+            "hi": 0.335073009739783,
+            "lo": 0.173023146402802
+          },
+          "lead_corrected": {
+            "est": 0.2451641490234332,
+            "hi": 0.32735431992751307,
+            "lo": 0.16290982774137241
+          },
+          "n": 572,
+          "skill_a": 0.4962883101391325,
+          "skill_ab": 0.490451223824197,
+          "skill_b": 0.2426630445326126
+        },
+        "unpleasantness": {
+          "adds": {
+            "est": 0.04887039096077084,
+            "hi": 0.07341803131931918,
+            "lo": 0.026203636261898415
+          },
+          "factor": 1.0348535814258168,
+          "lead": {
+            "est": -0.024372014952222965,
+            "hi": 0.023818426605732024,
+            "lo": -0.07289264504441063
+          },
+          "lead_corrected": {
+            "est": -0.04799468933512163,
+            "hi": 0.0011423551339967454,
+            "lo": -0.09726573812762611
+          },
+          "n": 572,
+          "skill_a": 0.6533969091159586,
+          "skill_ab": 0.7266393150289524,
+          "skill_b": 0.6777689240681816
+        }
+      },
+      "shuffles": {
+        "adds": 34,
+        "leads": 0,
+        "leads_corrected": 0,
+        "n": 200
+      },
+      "shuffles_by_score": {
+        "goal_support": {
+          "adds": 35,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "other_responsblt": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "pleasantness": {
+          "adds": 4,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "self_responsblt": {
+          "adds": 10,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "social_norms": {
+          "adds": 9,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "standards": {
+          "adds": 42,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "suddenness": {
+          "adds": 26,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "unpleasantness": {
+          "adds": 13,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "rmse": 1.28659142848179,
+    "status": "exploratory",
+    "unit": "TP181-TP10-unseen",
+    "workerPin": "e60ddff8a5805b0899d2ea6991388018fa0b7e9ad63566be8e56f845a455968e",
+    "writers": 572
+  },
+  "sheet": {
+    "question": "Does the eight-rating lead survive excluding all training and development writers?",
+    "prediction": "Exploratory. Estimate the mean corrected lead against signed pleasantness and log length in five writer folds restricted to these events. Hold full-sample agreement fixed at .93375707189329. Report ordinary lead, added skill, RMSE, 2,000 paired draws and 200 shuffles. No inherited sample-size margin.",
+    "source": "crowd-enVent, original TP10 report-level holdout.",
+    "size": "Of 1,200 original writers, 567 had a training report and 61 had a development report. This check uses the remaining 572.",
+    "columns": [
+      "Appraisal",
+      "Lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Corrected lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Added skill",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "Mean",
+        0.1168700355136252,
+        0.08669967674269298,
+        0.14675319781656987,
+        0.10173012047943787,
+        0.07096519947117316,
+        0.13162819443178336,
+        0.1518275000742092,
+        0.13113814118929262,
+        0.17234295960170026
+      ],
+      [
+        "goal_support",
+        0.06486966145828033,
+        0.010784891524045334,
+        0.12003087351716381,
+        0.045841007612173246,
+        -0.009248834383446309,
+        0.10235410100108436,
+        0.09584923257041023,
+        0.06357667430215559,
+        0.13081132779783855
+      ],
+      [
+        "other_responsblt",
+        0.4100244360501871,
+        0.3068136755216421,
+        0.5042260835906559,
+        0.4082561185811471,
+        0.30329065627814533,
+        0.5042260835906559,
+        0.4080132187195403,
+        0.3110861854284682,
+        0.4964125442421333
+      ],
+      [
+        "pleasantness",
+        -0.045809259754145626,
+        -0.08582849405102529,
+        -0.003256842576574941,
+        -0.07224018237303043,
+        -0.11299435069759119,
+        -0.029020631495129214,
+        0.03035515683501666,
+        0.01163664792595881,
+        0.05157309699728515
+      ],
+      [
+        "self_responsblt",
+        0.16604010917428041,
+        0.07709789234426326,
+        0.251852149126129,
+        0.15420185283014975,
+        0.06309660505500808,
+        0.24197343327263782,
+        0.19538068359357424,
+        0.13464414239857536,
+        0.2557672522416986
+      ],
+      [
+        "social_norms",
+        0.09419705105683202,
+        0.021640051959282213,
+        0.16243696355501103,
+        0.08200639102883717,
+        0.008175412559801585,
+        0.1515374065239988,
+        0.11044345226537933,
+        0.05670612182515352,
+        0.1628596349339496
+      ],
+      [
+        "standards",
+        0.016385035469270393,
+        -0.04239317171875332,
+        0.07544349503787902,
+        -0.0013936835320853547,
+        -0.06039136868866447,
+        0.060005992483042246,
+        0.07791968635739766,
+        0.047033383935164576,
+        0.11078336288657573
+      ],
+      [
+        "suddenness",
+        0.2536252656065199,
+        0.173023146402802,
+        0.335073009739783,
+        0.2451641490234332,
+        0.16290982774137241,
+        0.32735431992751307,
+        0.2477881792915844,
+        0.17883945554416728,
+        0.3191110773849773
+      ],
+      [
+        "unpleasantness",
+        -0.024372014952222965,
+        -0.07289264504441063,
+        0.023818426605732024,
+        -0.04799468933512163,
+        -0.09726573812762611,
+        0.0011423551339967454,
+        0.04887039096077084,
+        0.026203636261898415,
+        0.07341803131931918
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "The mean corrected lead was 0.10173 (95% interval 0.07097 to 0.13163). The eight-feature RMSE was 1.28659.",
+    "limit": "An interval above zero supports an advantage in the unseen subset. This is not a paired comparison with the 628 excluded writers. The test reports were used in the original model comparison.",
+    "prior": "The full audit retained a corrected lead of .11253. Of 1,200 writers, 567 also had a training report and 61 had a development report.",
+    "files": [
+      "scripts/w39_week42_unseen_registration.json",
+      "scripts/w39_week42_unseen.py",
+      "docs/exchange/r48/R42-TP181-E-TP10-features.md"
+    ]
+  }
+}

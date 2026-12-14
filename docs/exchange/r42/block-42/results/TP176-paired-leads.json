@@ -1,0 +1,413 @@
+{
+  "unit": "TP176-paired-leads",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "3a12972cee1453b3b7770aca0975d143a15992b5b8b1afd963a97ca5388b7e30",
+  "sourceReceiptPin": "13c12c40eef645faa81a8e8a32722391aeda32ce8909b2af1674aeebba5cd136",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "draws": 2000,
+    "factorsAllDefined": true,
+    "mean": {
+      "est": 0.016080967557166405,
+      "hi": 0.03617114209459992,
+      "lo": -0.0072701284235607,
+      "observers": 0.014315517475259176,
+      "writer": 0.03039648503242558
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "parents": {
+        "TP176-readers": "438b2882be96903605184fd85442c72feb049d006afc06daad29ef9d42e22daa",
+        "TP176-writer": "341c715e7662ec99d2b63ff8d85aecf8ac2e14ac5004a140708c1b9a237dffae"
+      },
+      "registration": "d7bf75cf6c3dd42d2c8200e05b78922417428d5e8c171d6f5329896898fad3d8",
+      "sources": {
+        "binding": "049c2a930531e6f774d1bd73c0ac1b3955b3ef6dca3a4b1404d64d53dc5ff8c4",
+        "calibration": "9d3c6a63e1f9d021e298eb3dc0c16fb763acebb81d9725a4558cce17667797f6",
+        "eventArchive": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+        "eventOrder": "39e7ef741d23a2fb5406347ec0b50ed9c53adb4895f1e203a32b9017142a4631",
+        "leadOperator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "parent": "6bf72281532e98a395866704be4cf8b38978cba4644ffac1b0927069e60a1ab7",
+        "sharedFolds": "336f45ea692280fce1fcb44749bcc3cc02810cb6d2ae41a33aa4765944805258",
+        "tagOrder": "4b903951497062a97c61a8d4e2bce3e0d4202102413147e8dc4aa8afc913ff1c",
+        "tags": "9c60dccf71a0aea3dde05615c68a78490a2b322e14a8cf391f2dc06b3bf0b56d",
+        "texts": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+        "topics": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+        "validation": "ab64ebb18368a0342f2e890e9194cd70367387547936d9e343ba7881ec4314e3",
+        "vectorOrder": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+        "vectors": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f"
+      }
+    },
+    "pointwise": {
+      "accept_conseq": {
+        "est": 0.034079720020051246,
+        "hi": 0.12074917773370265,
+        "lo": -0.05431278871434627,
+        "observers": -0.0741880860245833,
+        "writer": -0.04010836600453205
+      },
+      "attention": {
+        "est": -0.0506241705927537,
+        "hi": 0.021832181205684278,
+        "lo": -0.14545732075986526,
+        "observers": 0.1792326083095008,
+        "writer": 0.1286084377167471
+      },
+      "chance_control": {
+        "est": -0.041767435887813634,
+        "hi": 0.045163949831681996,
+        "lo": -0.13367414639922717,
+        "observers": 0.16336145776627317,
+        "writer": 0.12159402187845954
+      },
+      "chance_responsblt": {
+        "est": -0.06945721866906229,
+        "hi": 0.010604055888469747,
+        "lo": -0.1490856797056567,
+        "observers": 0.22941362636446863,
+        "writer": 0.15995640769540634
+      },
+      "effort": {
+        "est": 0.012462331407479904,
+        "hi": 0.0927008590243227,
+        "lo": -0.06811879424133921,
+        "observers": -0.00817877604308942,
+        "writer": 0.0042835553643904845
+      },
+      "familiarity": {
+        "est": 0.05014938348625747,
+        "hi": 0.12536393278643693,
+        "lo": -0.026235171146951602,
+        "observers": 0.20962301358805213,
+        "writer": 0.2597723970743096
+      },
+      "goal_relevance": {
+        "est": -0.021436330828577932,
+        "hi": 0.042056492732153984,
+        "lo": -0.11139209466726528,
+        "observers": 0.36503167733868314,
+        "writer": 0.3435953465101052
+      },
+      "goal_support": {
+        "est": 0.07946861870713223,
+        "hi": 0.1381334550271052,
+        "lo": 0.02499393397408864,
+        "observers": -0.3067267645666387,
+        "writer": -0.2272581458595065
+      },
+      "intensity": {
+        "est": -0.07274120110357105,
+        "hi": 0.007854063405029968,
+        "lo": -0.15513022563830592,
+        "observers": 0.23997701587135428,
+        "writer": 0.16723581476778324
+      },
+      "not_consider": {
+        "est": 0.02479789738903415,
+        "hi": 0.08938349503344019,
+        "lo": -0.03860532792888631,
+        "observers": -0.30623693726998635,
+        "writer": -0.2814390398809522
+      },
+      "other_control": {
+        "est": -0.08308289640695943,
+        "hi": -0.014137154081837562,
+        "lo": -0.1674932080556559,
+        "observers": 0.2776947794973907,
+        "writer": 0.19461188309043126
+      },
+      "other_responsblt": {
+        "est": 0.02107920837684385,
+        "hi": 0.09540219421691218,
+        "lo": -0.05004566442745671,
+        "observers": 0.2908617918469823,
+        "writer": 0.31194100022382615
+      },
+      "pleasantness": {
+        "est": 0.09020540239581631,
+        "hi": 0.1381313475371813,
+        "lo": 0.043870939885280215,
+        "observers": -0.41542886013003105,
+        "writer": -0.32522345773421474
+      },
+      "predict_conseq": {
+        "est": 0.08158098144277637,
+        "hi": 0.15574500088385165,
+        "lo": 0.0018584434823682864,
+        "observers": -0.01822666685981683,
+        "writer": 0.06335431458295954
+      },
+      "predict_event": {
+        "est": 0.0682654620988595,
+        "hi": 0.13998802035757288,
+        "lo": -0.007532196635300981,
+        "observers": 0.030682845566067707,
+        "writer": 0.09894830766492721
+      },
+      "self_control": {
+        "est": -0.024504602474517134,
+        "hi": 0.04720180198093581,
+        "lo": -0.10261671895010309,
+        "observers": 0.04414166925138158,
+        "writer": 0.019637066776864442
+      },
+      "self_responsblt": {
+        "est": 0.04556161202476816,
+        "hi": 0.10358023133722498,
+        "lo": -0.011012808295227904,
+        "observers": 0.0048995723962577675,
+        "writer": 0.05046118442102593
+      },
+      "social_norms": {
+        "est": 0.09175360607326005,
+        "hi": 0.15787811904503138,
+        "lo": 0.02582348158846808,
+        "observers": -0.10822215711449801,
+        "writer": -0.016468551041237955
+      },
+      "standards": {
+        "est": 0.10615058625111368,
+        "hi": 0.16724282902705756,
+        "lo": 0.04641177694646698,
+        "observers": -0.31604951853579544,
+        "writer": -0.20989893228468176
+      },
+      "suddenness": {
+        "est": -0.019367345020779914,
+        "hi": 0.04777182268450152,
+        "lo": -0.08784934214352186,
+        "observers": 0.05423837733623671,
+        "writer": 0.034871032315456796
+      },
+      "unpleasantness": {
+        "est": 0.09762607042621801,
+        "hi": 0.14356473585744445,
+        "lo": 0.049944970585403675,
+        "observers": -0.39545081261483134,
+        "writer": -0.2978247421886133
+      },
+      "urgency": {
+        "est": -0.06641839285791525,
+        "hi": 0.017197818558251858,
+        "lo": -0.15270972674279215,
+        "observers": 0.17449152848232344,
+        "writer": 0.10807313562440819
+      }
+    },
+    "reproducedIntervals": 44,
+    "selectedAfterCount": "predict_event",
+    "status": "exploratory",
+    "unit": "TP176-paired-leads",
+    "writers": 1200
+  },
+  "sheet": {
+    "question": "Do writers have larger corrected leads on the same appraisals?",
+    "prediction": "Exploratory. Recover the original held-out predictions using the frozen folds and features. Reproduce the points and intervals. Estimate writer minus observer corrected lead, averaged equally across all 22 outcomes, on the same 2,000 writer draws. Also show each rating with a pointwise interval and identify predict_event as selected after observing the counts.",
+    "source": "The same 1,200 crowd-enVent events and writers. Compare each writer with the mean of the five independent observers.",
+    "size": "22 ratings for each of 1,200 matched events and writers.",
+    "columns": [
+      "Rating",
+      "Writer",
+      "Five observers",
+      "Writer minus observers",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "Mean",
+        0.03039648503242558,
+        0.014315517475259176,
+        0.016080967557166405,
+        -0.0072701284235607,
+        0.03617114209459992
+      ],
+      [
+        "accept_conseq",
+        -0.04010836600453205,
+        -0.0741880860245833,
+        0.034079720020051246,
+        -0.05431278871434627,
+        0.12074917773370265
+      ],
+      [
+        "attention",
+        0.1286084377167471,
+        0.1792326083095008,
+        -0.0506241705927537,
+        -0.14545732075986526,
+        0.021832181205684278
+      ],
+      [
+        "chance_control",
+        0.12159402187845954,
+        0.16336145776627317,
+        -0.041767435887813634,
+        -0.13367414639922717,
+        0.045163949831681996
+      ],
+      [
+        "chance_responsblt",
+        0.15995640769540634,
+        0.22941362636446863,
+        -0.06945721866906229,
+        -0.1490856797056567,
+        0.010604055888469747
+      ],
+      [
+        "effort",
+        0.0042835553643904845,
+        -0.00817877604308942,
+        0.012462331407479904,
+        -0.06811879424133921,
+        0.0927008590243227
+      ],
+      [
+        "familiarity",
+        0.2597723970743096,
+        0.20962301358805213,
+        0.05014938348625747,
+        -0.026235171146951602,
+        0.12536393278643693
+      ],
+      [
+        "goal_relevance",
+        0.3435953465101052,
+        0.36503167733868314,
+        -0.021436330828577932,
+        -0.11139209466726528,
+        0.042056492732153984
+      ],
+      [
+        "goal_support",
+        -0.2272581458595065,
+        -0.3067267645666387,
+        0.07946861870713223,
+        0.02499393397408864,
+        0.1381334550271052
+      ],
+      [
+        "intensity",
+        0.16723581476778324,
+        0.23997701587135428,
+        -0.07274120110357105,
+        -0.15513022563830592,
+        0.007854063405029968
+      ],
+      [
+        "not_consider",
+        -0.2814390398809522,
+        -0.30623693726998635,
+        0.02479789738903415,
+        -0.03860532792888631,
+        0.08938349503344019
+      ],
+      [
+        "other_control",
+        0.19461188309043126,
+        0.2776947794973907,
+        -0.08308289640695943,
+        -0.1674932080556559,
+        -0.014137154081837562
+      ],
+      [
+        "other_responsblt",
+        0.31194100022382615,
+        0.2908617918469823,
+        0.02107920837684385,
+        -0.05004566442745671,
+        0.09540219421691218
+      ],
+      [
+        "pleasantness",
+        -0.32522345773421474,
+        -0.41542886013003105,
+        0.09020540239581631,
+        0.043870939885280215,
+        0.1381313475371813
+      ],
+      [
+        "predict_conseq",
+        0.06335431458295954,
+        -0.01822666685981683,
+        0.08158098144277637,
+        0.0018584434823682864,
+        0.15574500088385165
+      ],
+      [
+        "predict_event",
+        0.09894830766492721,
+        0.030682845566067707,
+        0.0682654620988595,
+        -0.007532196635300981,
+        0.13998802035757288
+      ],
+      [
+        "self_control",
+        0.019637066776864442,
+        0.04414166925138158,
+        -0.024504602474517134,
+        -0.10261671895010309,
+        0.04720180198093581
+      ],
+      [
+        "self_responsblt",
+        0.05046118442102593,
+        0.0048995723962577675,
+        0.04556161202476816,
+        -0.011012808295227904,
+        0.10358023133722498
+      ],
+      [
+        "social_norms",
+        -0.016468551041237955,
+        -0.10822215711449801,
+        0.09175360607326005,
+        0.02582348158846808,
+        0.15787811904503138
+      ],
+      [
+        "standards",
+        -0.20989893228468176,
+        -0.31604951853579544,
+        0.10615058625111368,
+        0.04641177694646698,
+        0.16724282902705756
+      ],
+      [
+        "suddenness",
+        0.034871032315456796,
+        0.05423837733623671,
+        -0.019367345020779914,
+        -0.08784934214352186,
+        0.04777182268450152
+      ],
+      [
+        "unpleasantness",
+        -0.2978247421886133,
+        -0.39545081261483134,
+        0.09762607042621801,
+        0.049944970585403675,
+        0.14356473585744445
+      ],
+      [
+        "urgency",
+        0.10807313562440819,
+        0.17449152848232344,
+        -0.06641839285791525,
+        -0.15270972674279215,
+        0.017197818558251858
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Writer minus observer mean corrected lead was 0.01608 (95% interval -0.00727 to 0.03617). The difference for predict_event was 0.06827 (95% interval -0.00753 to 0.13999). Neither interval excludes zero.",
+    "limit": "Differences in the reliability of self-reports and observer means remain. Individual intervals are descriptive, pointwise and unadjusted. The original count test stands.",
+    "prior": "The registered count is 10 retained writer outcomes and 9 retained observer outcomes. Only predict_event differs in retained status. Different threshold decisions need not imply a difference in size.",
+    "files": [
+      "scripts/w39_week42_writer_pair_registration.json",
+      "scripts/w39_week42_writer_pair.py",
+      "docs/exchange/r48/R42-TP176-readers.md"
+    ]
+  }
+}

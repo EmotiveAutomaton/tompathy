@@ -5062,7 +5062,12 @@
       "block-36": "63bd70f56f473ea67601c3de41c28225cb223739e25a2143c1e7b44b4a1251c1",
       "block-37": "61804a15fe1fbba3cc7c02916a3a696eaa2cba6c543dcfee6d96b2300c8e838f",
       "block-38": "ae29a20365089d7aec6b65813469afcf2e2fd84ea29b512a9922c33ca5a5cdd1",
-      "block-39": "c89cd8fe301d90e46c08bea0dea21031182b713c7ebd9c8b3a815b3c8a5f55ef"
+      "block-39": "c89cd8fe301d90e46c08bea0dea21031182b713c7ebd9c8b3a815b3c8a5f55ef",
+      "block-40": "ea0eb53d530f41cfd193175fb59d6a7a9cd7b4afcc7b80ce895bae3af04d4200",
+      "block-41": "f3ff25d94314b80a26212973e91354f2c83403eda7beb3f9f1f82db0f75fd7f9",
+      "block-42": "3a12972cee1453b3b7770aca0975d143a15992b5b8b1afd963a97ca5388b7e30",
+      "block-43": "00989da5c09d62a540ec9581dbd2fbebf1f7ba4358aed96a5677f06acb8df67a",
+      "block-44": "726ac16bf728b4d6a8c16f99ca86c450083d5f4d50a826b8a6b5428fb80954a1"
     },
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
@@ -5071,19 +5076,19 @@
         "block": 14,
         "job": "Q82",
         "progress": {
-          "at": "2026-12-13T19:19:50.564344+00:00",
+          "at": "2026-12-13T23:52:36.223900+00:00",
           "residentBytes": 21392869292,
-          "rows": 11921,
+          "rows": 26481,
           "total": 49812,
-          "valid": 11839
+          "valid": 26307
         },
         "verifiedGPUOwner": true,
         "state": "running at native verification",
         "started": "2026-12-13T15:02:05.090761+00:00",
-        "rowsPerHour": 2774.93,
-        "estimatedFinishPacific": "2026-12-14T00:59-08:00",
+        "rowsPerHour": 2994.9,
+        "estimatedFinishPacific": "2026-12-13T23:40-08:00",
         "next": "Q89, Q83 and Q90 are prepared. Arm after the Q82 dispatcher exits.",
-        "verifiedUTC": "2026-12-13T19:20:10.816737+00:00"
+        "verifiedUTC": "2026-12-13T23:52:36.223900+00:00"
       },
       "workstation_gpu": {
         "block": 7,
@@ -5102,49 +5107,45 @@
         "next": "G57 resumes on owner release. G61, G62 and G63 have verified inputs for the next boundary before G58."
       },
       "workstation_cpu": {
-        "block": 35,
-        "job": "TP173-cal-stories-census",
+        "block": 44,
+        "job": "TP176-count-halves",
         "state": "active at native verification",
-        "verifiedUTC": "2026-12-13T19:20:10.816737+00:00",
+        "verifiedUTC": "2026-12-14T00:31:17.483599+00:00",
+        "startedBlock": "2026-12-14T00:30:56.021192+00:00",
+        "workerStarted": "2026-12-14T00:30:56.044886+00:00",
         "verifiedNativeWorker": true,
         "countedLeaseHeld": true,
-        "startedBlock": "2026-12-13T07:32:47.939588+00:00",
-        "previousBlockExited": "2026-12-13T04:38:29.972400+00:00",
-        "idleSeconds": 10457.97,
         "queue": {
-          "TP173-bind-stories-census": "done",
-          "TP173-bind-talk-census": "done",
-          "TP173-cal-stories-census": "running",
-          "TP173-cal-talk-census": "done"
+          "TP176-count-halves": "running"
         },
-        "frozenManifestPin": "91b8786fc2600e8f20e32b29a511c31e0400f4bade7a75330831b8b9313c1bb2",
-        "frozenFiles": 759,
-        "workerStarted": "2026-12-13T11:48:29.621599+00:00",
-        "previousAttemptEnded": "2026-12-13T11:47:29.536948+00:00",
-        "previousAttemptReleased": "2026-12-13T11:47:28.992085+00:00",
-        "previousAttemptExit": 75,
-        "workerGapSeconds": 60.085,
-        "previousAttemptExitAndReleaseVerified": true
+        "frozenManifestPin": "e478ef4db7a9e1915d95fe02de8b8d688951379f084315ec77e00097a23a815e",
+        "frozenFiles": 786,
+        "progress": {
+          "rows": 6,
+          "total": 88
+        },
+        "progressAtUTC": "2026-12-14T00:31:37.090850+00:00"
       },
       "spark_cpu": {
-        "block": 39,
-        "job": "TP160-talk-missing",
+        "block": 41,
+        "job": "TP173-cal-stories-census",
         "state": "active at native verification",
-        "verifiedUTC": "2026-12-13T20:19:11.089754+00:00",
-        "startedBlock": "2026-12-13T20:05:54.837843+00:00",
-        "workerStarted": "2026-12-13T20:17:32.214781+00:00",
+        "verifiedUTC": "2026-12-14T00:31:18.262219+00:00",
+        "startedBlock": "2026-12-13T23:55:58.513045+00:00",
+        "workerStarted": "2026-12-13T23:56:15.551990+00:00",
         "verifiedNativeWorker": true,
         "countedLeaseHeld": true,
         "queue": {
-          "TP160-talk-missing": "running",
-          "TP168-TP160-talk": "done",
-          "TP171-stories": "pending",
-          "TP172-talk-eight-fields": "pending",
-          "TP172-talk-two-valences": "pending",
-          "TP178-waves": "done"
+          "TP173-cal-stories-census": "running",
+          "TP178-waves-sensitivity": "done"
         },
-        "frozenManifestPin": "fdc48500ae3ff97b33735040930689c727e3a234980b7bbcd9192070efa04949",
-        "frozenFiles": 217
+        "frozenManifestPin": "32b677233a765cc7cdf9a260267cab0b69a7197594934da39fac2a2053e41c7b",
+        "frozenFiles": 219,
+        "progress": {
+          "binding": "ce530f5b9130723792cf7769677f61246765e1692b55760ea82f1741904653f7",
+          "rows": 56,
+          "total": 1220
+        }
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5162,8 +5163,8 @@
         2379
       ]
     },
-    "nextPriority": "File verified completions. After the corrected story calibration, run TP173-reread on the workstation before the ISEAR, writer and audit fits. Spark reader Q89 follows Q82. Complete the paired source and missing-answer checks and the separate worry sensitivity.",
-    "workstationCPU": "Active on corrected story calibration since 03:48 Pacific. The reread and ISEAR fits are next.",
+    "nextPriority": "File the completed native units. TP173-reread needs the corrected story margin. TP178-factor-validity is next on the Spark CPU. Q89 follows Q82. Continue eligible TP181 audit rows in order. Keep the workstation GPU reserved.",
+    "workstationCPU": "Workstation CPU active since 16:30:56. TP176-count-halves",
     "gate": {
       "opened": [
         "finished"
@@ -5207,6 +5208,7 @@
       "TP160-talk",
       "TP160-talk-coverage",
       "TP160-talk-early",
+      "TP160-talk-missing",
       "TP160-waves",
       "TP161-apart",
       "TP161-plain",
@@ -5266,6 +5268,8 @@
       "TP168-TP163-TP95",
       "TP168-TP163-TP97a",
       "TP169-TP168-TP95-adds",
+      "TP171-negotiation",
+      "TP171-stories",
       "TP172-TP161-no-feeling",
       "TP172-TP161-ridge-0.3",
       "TP172-TP161-ridge-3",
@@ -5278,6 +5282,8 @@
       "TP172-negotiation-two-valences",
       "TP172-stories-eight-fields",
       "TP172-stories-two-valences",
+      "TP172-talk-eight-fields",
+      "TP172-talk-two-valences",
       "TP173-bind-coso",
       "TP173-bind-events",
       "TP173-bind-forum",
@@ -5304,20 +5310,32 @@
       "TP174-pairs",
       "TP175-bind",
       "TP175-cal",
+      "TP175-event",
+      "TP175-halves",
+      "TP175-respondent",
+      "TP175-three-ratings",
       "TP176-bind",
       "TP176-cal",
+      "TP176-paired-leads",
+      "TP176-readers",
+      "TP176-writer",
       "TP177-list",
       "TP178-build",
       "TP178-cal",
       "TP178-waves",
+      "TP178-waves-sensitivity",
       "TP179-cal",
       "TP179-draw",
       "TP180-bind",
+      "TP181-E-TP10-features",
+      "TP181-E-TP16",
+      "TP181-TP10-unseen",
+      "TP181-TP35-suddenness",
       "TP181-class",
       "TP182-qualify-spark",
       "TP182-qualify-workstation"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-39/checkpoint-1115-20261213.json",
+    "lastCheckpoint": "docs/exchange/r42/block-44/checkpoint-owner-20261213.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5342,32 +5360,41 @@
     },
     "latestCompletion": {
       "blocks": [
-        14,
-        33,
-        36,
-        37,
-        38,
-        39
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
       ],
       "newUnits": [
-        "Q81",
-        "TP173-cal-coso",
-        "TP173-cal-forum",
-        "TP173-cal-support",
-        "TP173-cal-waves-events",
-        "TP173-cal-waves",
-        "TP177-list",
-        "TP180-bind",
-        "TP160-talk",
-        "TP160-talk-coverage",
-        "TP178-build",
-        "TP178-cal",
-        "TP179-cal",
-        "TP168-TP160-talk",
-        "TP178-waves"
+        "TP160-talk-missing",
+        "TP171-stories",
+        "TP172-talk-eight-fields",
+        "TP172-talk-two-valences",
+        "TP175-event",
+        "TP175-halves",
+        "TP175-respondent",
+        "TP176-readers",
+        "TP176-writer",
+        "TP181-E-TP10-features",
+        "TP178-waves-sensitivity",
+        "TP171-negotiation",
+        "TP175-three-ratings",
+        "TP176-paired-leads",
+        "TP181-E-TP16",
+        "TP181-TP10-unseen",
+        "TP181-TP35-suddenness"
       ],
-      "verified": "docs/exchange/r42/block-39/checkpoint-1115-20261213.json",
-      "topupReports": 38
+      "verified": "docs/exchange/r42/block-44/checkpoint-owner-20261213.json",
+      "topupReports": 46,
+      "exploratoryUnitsThisReturn": [
+        "TP160-talk-missing",
+        "TP175-three-ratings",
+        "TP176-paired-leads",
+        "TP178-waves-sensitivity",
+        "TP181-TP10-unseen"
+      ]
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5381,37 +5408,44 @@
     "cpuDry": {
       "workstation": {
         "dry": false,
-        "activeSince": "2026-12-13T11:48:29.621599+00:00",
-        "previousIdleSince": "2026-12-13T11:47:29.536948+00:00",
-        "previousIdleSeconds": 60.085,
-        "blockStarted": "2026-12-13T07:32:47.939588+00:00"
+        "activeSince": "2026-12-14T00:30:56.021192+00:00",
+        "drySince": null,
+        "idleWithWork": [
+          {
+            "from": "2026-12-13T21:32:32.834956+00:00",
+            "to": "2026-12-13T23:52:52.655622+00:00",
+            "seconds": 8419.821
+          },
+          {
+            "from": "2026-12-14T00:11:50.254643+00:00",
+            "to": "2026-12-14T00:12:54.838324+00:00",
+            "seconds": 64.584
+          },
+          {
+            "from": "2026-12-14T00:24:21.226603+00:00",
+            "to": "2026-12-14T00:25:27.353977+00:00",
+            "seconds": 66.127
+          },
+          {
+            "from": "2026-12-14T00:30:02.544082+00:00",
+            "to": "2026-12-14T00:30:56.021192+00:00",
+            "seconds": 53.477
+          }
+        ],
+        "idleHours": 2.39
       },
       "spark": {
         "dry": false,
-        "activeSince": "2026-12-13T20:05:54.837843+00:00",
+        "activeSince": "2026-12-13T23:55:58.513045+00:00",
+        "drySince": null,
         "idleWithWork": [
           {
-            "from": "2026-12-13T16:26:37.689546+00:00",
-            "to": "2026-12-13T19:24:19.946963+00:00",
-            "seconds": 10662.257
-          },
-          {
-            "from": "2026-12-13T19:24:21.989488+00:00",
-            "to": "2026-12-13T19:26:22.162552+00:00",
-            "seconds": 120.173
-          },
-          {
-            "from": "2026-12-13T19:40:04.524759+00:00",
-            "to": "2026-12-13T19:43:21.178814+00:00",
-            "seconds": 196.654
-          },
-          {
-            "from": "2026-12-13T20:00:32.533852+00:00",
-            "to": "2026-12-13T20:05:54.837843+00:00",
-            "seconds": 322.304
+            "from": "2026-12-13T21:08:14.269404+00:00",
+            "to": "2026-12-13T23:55:58.513045+00:00",
+            "seconds": 10064.244
           }
         ],
-        "idleHours": 3.1393
+        "idleHours": 2.7956
       }
     }
   }

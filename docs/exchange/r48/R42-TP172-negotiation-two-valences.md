@@ -6,15 +6,15 @@
 
 **3. Registered quantities.**
 
-| Forecast | Lead | Lower 95% | Upper 95% | Corrected lead | Lower 95% | Upper 95% | Added predictive skill | Lower 95% | Upper 95% |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| both-32 | -0.08614681 | -0.1300139 | -0.0412726 | -0.8208882 | -0.8595929 | -0.7835924 | 0.01623913 | 0.005352387 | 0.02698918 |
-| extra-32 | -0.1035338 | -0.1461408 | -0.05909272 | -0.8382752 | -0.8754987 | -0.799091 | 0.00979526 | 0.0004860902 | 0.01927181 |
-| topics-32 | -0.08641022 | -0.1310598 | -0.04167377 | -0.8211516 | -0.8595703 | -0.783951 | 0.01761507 | 0.006564345 | 0.02900632 |
+| Forecast | Ordinary lead | Lower 95% | Upper 95% | Corrected lead | Lower 95% | Upper 95% | Added skill | Lower 95% | Upper 95% | Ordinary lead shuffle passes | Added shuffle passes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| both-32 | -0.08614681 | -0.1300139 | -0.0412726 | unavailable | — | — | 0.01623913 | 0.005352387 | 0.02698918 | 0 | 1 |
+| extra-32 | -0.1035338 | -0.1461408 | -0.05909272 | unavailable | — | — | 0.00979526 | 0.0004860902 | 0.01927181 | 0 | 1 |
+| topics-32 | -0.08641022 | -0.1310598 | -0.04167377 | unavailable | — | — | 0.01761507 | 0.006564345 | 0.02900632 | 0 | 0 |
 
-**4. Verdict.** **descriptive sensitivity.** For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01624 (0.00535 to 0.02699).
+**4. Verdict.** **descriptive sensitivity.** Primary ordinary lead -0.08615 [-0.13001, -0.04127]. Added skill 0.01624 [0.00535, 0.02699]. Corrected lead unavailable.
 
-**5. Limit.** These are sensitivity estimates. Two roles can belong to the same dialogue, and global participant identity is unavailable. TP160-negotiation supplies the original folds, forecast and two-column comparator.
+**5. Limit.** These are sensitivity estimates. Two roles can belong to the same dialogue, and global participant identity is unavailable. A missing correction factor caused the operator to assign a perfect score to the comparison. The affected corrected estimates, intervals and shuffle counts in the original receipt are unusable. Ordinary lead and added skill are unaffected. TP160-negotiation supplies the original folds, forecast and two-column comparator.
 
 **6. Withholding and release.** Individual records, texts, identities and fitted personal weights stay with the source. All available group statistics are reportable under DC.
 

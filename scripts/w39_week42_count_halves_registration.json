@@ -1,0 +1,13 @@
+{
+  "unit": "TP176-count-halves",
+  "registeredPacificDate": "2026-12-13",
+  "parent": "TP176-readers",
+  "parentPin": "438b2882be96903605184fd85442c72feb049d006afc06daad29ef9d42e22daa",
+  "question": "Which side keeps more appraisal ratings in each writer half?",
+  "reason": "The registered writer count leads by just one rating, and the paired mean difference is uncertain. Apply TP168 to the count as a separate stability check.",
+  "population": "The original 1,200 matched writers. Sort the salted writer keys by SHA-256 of R42:half: and the key. Two groups of 600.",
+  "method": "Keep the five fold assignments and their original out-of-fold topic features, fixed tags, plain controls, full-source agreement and margins. Fit each target within each half only. Original topics were built without that fold’s writers and may use the other half’s unlabelled texts. Use all 22 outcomes, 2,000 person draws, 200 shuffles and seed zero. Save each arm before starting the next.",
+  "reading": "Report the retained count for each target and the signed count difference in each half. Opposite signs or ties limit the full-sample count. These smaller panels have lower power and no new margins. No vote over outcomes or change to the full result.",
+  "resources": "One workstation CPU study with 88 cells and an estimated 10–20 minutes inside the existing limits. No reader pass, transfer or extra allowance.",
+  "reopen": "Only independent new writers and observer ratings could establish generality."
+}

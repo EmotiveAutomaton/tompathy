@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-December 13, 11:15 Pacific wake. Workstation CPU active since 03:48. Spark CPU active since 12:05 after four idle gaps totaling 3.14 hours. The top-up has 38 filed results or input dispositions. The workstation is calibrating the corrected story cohort in Gear 1. Spark is comparing two readers’ results in Gear 2. [Top-up inventory](TOPUP_UNIT_STATE.md) · [Verified checkpoint](block-39/checkpoint-1115-20261213.json) · [Earlier source bindings](block-33/checkpoint-1715.json)
+Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13. 46 original top-up reports are filed, including input dispositions. Exploratory checks count separately. [Checkpoint](block-44/checkpoint-owner-20261213.json) · [Top-up](TOPUP_UNIT_STATE.md) · [Correction to nine expanded comparisons](block-42/FACTOR_CORRECTION.md)
 
 ## Reader and encoder jobs
 
@@ -23,7 +23,7 @@ December 13, 11:15 Pacific wake. Workstation CPU active since 03:48. Spark CPU a
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
 | Q81 | Landed | Finished at 07:02 Pacific December 13. Of 131,408 messages, 130,016 had usable ratings. The verified full T1 panel includes 188,192 usable answers across Q80 and Q81. [Report](../r48/R42-Q81.md) |
-| Q82 | Running | Started at 07:02. Reader B had saved 11,921 of 49,812 answers at 11:19, including 11,839 valid. The verified T1 prefix contains all 2,779 recalled stories and 8,832 CoSoWELL texts. At that pace the GPU reaches its next boundary near 01:00 on Monday. |
+| Q82 | Running | Reader B started at 07:02. At 15:52 Spark had saved 26,481 of 49,812 answers, including 26,307 valid. T1 covers the first 23,530 positions. The remaining forum segment precedes Q89. |
 | Q83 | Runnable | Follows Q89. All 37,486 inputs are bound across the four groups, including 3,000 selected recalled-story sentences. Q90 follows Q83. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
 | Q85 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
@@ -180,9 +180,9 @@ December 13, 11:15 Pacific wake. Workstation CPU active since 03:48. Spark CPU a
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP171-stories | Runnable | All 2,779 whole stories match W’s original order. Block 39 compares Openness and self-reported stress. Separate sentence comparisons require G57 and Q83. |
+| TP171-stories | Landed | Primary corrected leads were B 0.04369 (95% interval -0.01023 to 0.07979) (undecided), mean 0.04083 (95% interval -0.01383 to 0.07847) (undecided). FEAR and worry both trailed the plain comparison for reported stress. The sentence-level test remains open. [TP171-stories](../r48/R42-TP171-stories.md) |
 | TP171-coso | Blocked | All 8,832 second-reader narratives in the original forecast roster are present. The additional CoSoWELL answers await Spark Q83. |
-| TP171-negotiation | Blocked | The adapter is ready. Spark’s Q82 must reach 23,530 saved positions to cover all 11,919 dialogue turns. |
+| TP171-negotiation | Landed | Primary corrected leads were B -0.13376 (95% interval -0.17969 to -0.08737) (gone), mean -0.12509 (95% interval -0.16804 to -0.07956) (gone). [TP171-negotiation](../r48/R42-TP171-negotiation.md) |
 | TP171-forum | Blocked | First-reader comparison landed. Spark Q82 must finish its second-reader forum pass. |
 | TP171-talk | Blocked | The full first-reader comparison is filed. The paired comparison needs the workstation’s G58. |
 | TP171-waves | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q83. |
@@ -193,15 +193,15 @@ December 13, 11:15 Pacific wake. Workstation CPU active since 03:48. Spark CPU a
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
 | TP172-stories-two-valences | Landed | The primary corrected lead was 0.02420 (-0.05930 to 0.07286). Added skill was 0.01911 (-0.01302 to 0.04792). [Sheet](../r48/R42-TP172-stories-two-valences.md) |
-| TP172-stories-eight-fields | Landed | The primary corrected lead was -0.95212 (-0.99004 to -0.91506). Added skill was 0.00307 (-0.01525 to 0.02044). [Sheet](../r48/R42-TP172-stories-eight-fields.md) |
-| TP172-coso-two-valences | Landed | The primary corrected lead was -0.91527 (-0.94240 to 0.05130). Added skill was 0.04463 (0.02096 to 0.05958). [Sheet](../r48/R42-TP172-coso-two-valences.md) |
-| TP172-coso-eight-fields | Landed | The primary corrected lead was -0.91527 (-0.94614 to -0.87859). Added skill was 0.02400 (0.00837 to 0.03991). [Sheet](../r48/R42-TP172-coso-eight-fields.md) |
-| TP172-negotiation-two-valences | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01624 (0.00535 to 0.02699). [Sheet](../r48/R42-TP172-negotiation-two-valences.md) |
-| TP172-negotiation-eight-fields | Landed | For the primary 32-topic plus tag forecast, the corrected lead was -0.82089 (-0.85959 to -0.78359) and the added skill was 0.01240 (0.00335 to 0.02159). [Sheet](../r48/R42-TP172-negotiation-eight-fields.md) |
-| TP172-forum-two-valences | Landed | The primary corrected lead was -0.95791 (-1.00000 to -0.91341). Added skill was 0.00139 (-0.00305 to 0.00592). [Sheet](../r48/R42-TP172-forum-two-valences.md) |
-| TP172-forum-eight-fields | Landed | The primary corrected lead was -0.95791 (-1.00000 to -0.91341). Added skill was 0.00116 (-0.00316 to 0.00576). [Sheet](../r48/R42-TP172-forum-eight-fields.md) |
-| TP172-talk-two-valences | Runnable | Bound to the full Q80 and Q81 panel with agreement from the G53 sample. Queued in Spark block 39. |
-| TP172-talk-eight-fields | Runnable | Same full panel and field-specific agreement sample. Queued after the two-valence comparison. |
+| TP172-stories-eight-fields | Landed | Primary ordinary lead 0.00851 [-0.04166, 0.05584]. Added skill 0.00307 [-0.01525, 0.02044]. Corrected lead unavailable. [TP172-stories-eight-fields](../r48/R42-TP172-stories-eight-fields.md) |
+| TP172-coso-two-valences | Landed | Primary ordinary lead 0.03859 [-0.00794, 0.07372]. Added skill 0.04463 [0.02096, 0.05958]. Corrected lead unavailable. [TP172-coso-two-valences](../r48/R42-TP172-coso-two-valences.md) |
+| TP172-coso-eight-fields | Landed | Primary ordinary lead -0.00793 [-0.05202, 0.03817]. Added skill 0.02400 [0.00837, 0.03991]. Corrected lead unavailable. [TP172-coso-eight-fields](../r48/R42-TP172-coso-eight-fields.md) |
+| TP172-negotiation-two-valences | Landed | Primary ordinary lead -0.08615 [-0.13001, -0.04127]. Added skill 0.01624 [0.00535, 0.02699]. Corrected lead unavailable. [TP172-negotiation-two-valences](../r48/R42-TP172-negotiation-two-valences.md) |
+| TP172-negotiation-eight-fields | Landed | Primary ordinary lead -0.08358 [-0.12617, -0.04020]. Added skill 0.01240 [0.00335, 0.02159]. Corrected lead unavailable. [TP172-negotiation-eight-fields](../r48/R42-TP172-negotiation-eight-fields.md) |
+| TP172-forum-two-valences | Landed | Primary ordinary lead -0.34791 [-0.39951, -0.29463]. Added skill 0.00139 [-0.00305, 0.00592]. Corrected lead unavailable. [TP172-forum-two-valences](../r48/R42-TP172-forum-two-valences.md) |
+| TP172-forum-eight-fields | Landed | Primary ordinary lead -0.35353 [-0.40618, -0.30048]. Added skill 0.00116 [-0.00316, 0.00576]. Corrected lead unavailable. [TP172-forum-eight-fields](../r48/R42-TP172-forum-eight-fields.md) |
+| TP172-talk-two-valences | Landed | Primary ordinary lead 0.16214 [0.11534, 0.20678]. Added skill 0.16051 [0.11623, 0.20240]. Corrected lead unavailable. [TP172-talk-two-valences](../r48/R42-TP172-talk-two-valences.md) |
+| TP172-talk-eight-fields | Landed | Primary ordinary lead 0.11470 [0.06924, 0.16326]. Added skill 0.11455 [0.07572, 0.15583]. Corrected lead unavailable. [TP172-talk-eight-fields](../r48/R42-TP172-talk-eight-fields.md) |
 | TP172-TP161-ridge-0.3 | Landed | Descriptive need-after-all gain .02835; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ridge-0.3.md) |
 | TP172-TP161-ridge-3 | Landed | Descriptive need-after-all gain .02872; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ridge-3.md) |
 | TP172-TP161-ten-folds | Landed | Descriptive need-after-all gain .02827; interval above zero and rotation band, with 0/200 primary shuffle passes. [Sheet](../r48/R42-TP172-TP161-ten-folds.md) |

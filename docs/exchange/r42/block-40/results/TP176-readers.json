@@ -1,0 +1,3908 @@
+{
+  "unit": "TP176-readers",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ea0eb53d530f41cfd193175fb59d6a7a9cd7b4afcc7b80ce895bae3af04d4200",
+  "sourceReceiptPin": "438b2882be96903605184fd85442c72feb049d006afc06daad29ef9d42e22daa",
+  "aggregate": {
+    "agreement": 0.9337570718932905,
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "events": 1200,
+    "humanRatingsPerEvent": 5,
+    "kept": {
+      "readers": 9,
+      "writer": 10
+    },
+    "margins": {
+      "adds": 0.05474,
+      "corrected": 0.056436,
+      "lead": 0.064313
+    },
+    "minimumTrainingTopicSize": 7.0,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "paired": {
+      "accept_conseq": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.014435696221543892,
+              "hi": 0.05015707077179114,
+              "lo": -0.018447927755776947
+            },
+            "factor": 1.0325466848746716,
+            "lead": {
+              "est": -0.06526401744236018,
+              "hi": -0.004541615508464282,
+              "lo": -0.12086732624131827
+            },
+            "lead_corrected": {
+              "est": -0.0741880860245833,
+              "hi": -0.0120330939478275,
+              "lo": -0.13053029312377176
+            },
+            "n": 1200,
+            "skill_a": 0.20892884172554735,
+            "skill_ab": 0.2886285553894514,
+            "skill_b": 0.27419285916790753
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.011027258999754042,
+              "hi": 0.05929133372489782,
+              "lo": -0.03518280253294702
+            },
+            "factor": 1.0346275018161681,
+            "lead": {
+              "est": -0.03418138326040196,
+              "hi": 0.03450640857137405,
+              "lo": -0.1016857939021608
+            },
+            "lead_corrected": {
+              "est": -0.04010836600453205,
+              "hi": 0.029681354369254932,
+              "lo": -0.10917302255234644
+            },
+            "n": 1200,
+            "skill_a": 0.13698264629031476,
+            "skill_ab": 0.18219128855047076,
+            "skill_b": 0.17116402955071672
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+            "word": "gone"
+          }
+        }
+      },
+      "attention": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.18156578375686502,
+              "hi": 0.24869989991160385,
+              "lo": 0.1097451089837048
+            },
+            "factor": 1.0278850755957418,
+            "lead": {
+              "est": 0.1806373578476134,
+              "hi": 0.25150550410187045,
+              "lo": 0.10531120924665432
+            },
+            "lead_corrected": {
+              "est": 0.1792326083095008,
+              "hi": 0.25134014524218107,
+              "lo": 0.10301776720837305
+            },
+            "n": 1200,
+            "skill_a": 0.23101375124448545,
+            "skill_ab": 0.23194217715373708,
+            "skill_b": 0.05037639339687205
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 1,
+            "leads_corrected": 1,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.12386164820448971,
+              "hi": 0.17172196348898786,
+              "lo": 0.049732611021027225
+            },
+            "factor": 1.0106960643083445,
+            "lead": {
+              "est": 0.1286084377167471,
+              "hi": 0.17671265087602536,
+              "lo": 0.051894646896760446
+            },
+            "lead_corrected": {
+              "est": 0.1286084377167471,
+              "hi": 0.17670512634481775,
+              "lo": 0.05144149584734163
+            },
+            "n": 1200,
+            "skill_a": 0.1286084377167471,
+            "skill_ab": 0.12386164820448971,
+            "skill_b": -0.003257731550570381
+          },
+          "shuffles": {
+            "adds": 2,
+            "leads": 2,
+            "leads_corrected": 1,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "chance_control": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.2056273871144065,
+              "hi": 0.2578731870057521,
+              "lo": 0.15093370570825393
+            },
+            "factor": 1.034157050639399,
+            "lead": {
+              "est": 0.1708741675865801,
+              "hi": 0.23528353577919803,
+              "lo": 0.10431301605197008
+            },
+            "lead_corrected": {
+              "est": 0.16336145776627317,
+              "hi": 0.2291061455608583,
+              "lo": 0.09555852301783624
+            },
+            "n": 1200,
+            "skill_a": 0.3908202601113631,
+            "skill_ab": 0.4255734796391895,
+            "skill_b": 0.219946092524783
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.14673127567187366,
+              "hi": 0.20770377958755673,
+              "lo": 0.08603834989688819
+            },
+            "factor": 1.034755889690854,
+            "lead": {
+              "est": 0.12568624632078618,
+              "hi": 0.1978521154041226,
+              "lo": 0.052058205609972576
+            },
+            "lead_corrected": {
+              "est": 0.12159402187845954,
+              "hi": 0.19523926150387746,
+              "lo": 0.04645249642915192
+            },
+            "n": 1200,
+            "skill_a": 0.24342814499540127,
+            "skill_ab": 0.26447317434648876,
+            "skill_b": 0.11774189867461511
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "chance_responsblt": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.24912547466985585,
+              "hi": 0.3029857098038397,
+              "lo": 0.1943752814078659
+            },
+            "factor": 1.0342386944427824,
+            "lead": {
+              "est": 0.2361608201199334,
+              "hi": 0.29970886007432246,
+              "lo": 0.17162572893495384
+            },
+            "lead_corrected": {
+              "est": 0.22941362636446863,
+              "hi": 0.29433563745236396,
+              "lo": 0.16400287983555864
+            },
+            "n": 1200,
+            "skill_a": 0.4332242264580531,
+            "skill_ab": 0.44618888100797555,
+            "skill_b": 0.1970634063381197
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.16441105731811836,
+              "hi": 0.22528135033666524,
+              "lo": 0.10566970091006528
+            },
+            "factor": 1.0319681248804737,
+            "lead": {
+              "est": 0.1637672335398889,
+              "hi": 0.23294269893968722,
+              "lo": 0.09825726180118845
+            },
+            "lead_corrected": {
+              "est": 0.15995640769540634,
+              "hi": 0.22954953560106797,
+              "lo": 0.09394027416287155
+            },
+            "n": 1200,
+            "skill_a": 0.2829742830221756,
+            "skill_ab": 0.28361810680040506,
+            "skill_b": 0.11920704948228669
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "effort": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.11962023493318902,
+              "hi": 0.16082171771257023,
+              "lo": 0.0772318181268639
+            },
+            "factor": 1.0347246885859214,
+            "lead": {
+              "est": 0.0034485174955600773,
+              "hi": 0.06517150040398113,
+              "lo": -0.06011447910721562
+            },
+            "lead_corrected": {
+              "est": -0.00817877604308942,
+              "hi": 0.054498767360917834,
+              "lo": -0.07294299961541281
+            },
+            "n": 1200,
+            "skill_a": 0.33829078713548516,
+            "skill_ab": 0.4544625045731141,
+            "skill_b": 0.3348422696399251
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is ruled out",
+            "word": "undecided"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.0755603614285866,
+              "hi": 0.12323323500768828,
+              "lo": 0.031344695464132315
+            },
+            "factor": 1.034660687668737,
+            "lead": {
+              "est": 0.011957036973302276,
+              "hi": 0.07909320820662086,
+              "lo": -0.05741017547411019
+            },
+            "lead_corrected": {
+              "est": 0.0042835553643904845,
+              "hi": 0.07258249729642574,
+              "lo": -0.0661586259386605
+            },
+            "n": 1200,
+            "skill_a": 0.23334565113611572,
+            "skill_ab": 0.29694897559140004,
+            "skill_b": 0.22138861416281344
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        }
+      },
+      "familiarity": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.24093571565484984,
+              "hi": 0.2966608285937279,
+              "lo": 0.1834122890976703
+            },
+            "factor": 1.027209902190895,
+            "lead": {
+              "est": 0.21442612056766713,
+              "hi": 0.28066554501839164,
+              "lo": 0.14763725498295815
+            },
+            "lead_corrected": {
+              "est": 0.20962301358805213,
+              "hi": 0.27657334000908823,
+              "lo": 0.14151774927839025
+            },
+            "n": 1200,
+            "skill_a": 0.3909466734868995,
+            "skill_ab": 0.4174562685740822,
+            "skill_b": 0.17652055291923235
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.25950392604534733,
+              "hi": 0.3177173214675878,
+              "lo": 0.19514322879898344
+            },
+            "factor": 1.0313969081227807,
+            "lead": {
+              "est": 0.26055614595246523,
+              "hi": 0.3224469159954087,
+              "lo": 0.18975148922495183
+            },
+            "lead_corrected": {
+              "est": 0.2597723970743096,
+              "hi": 0.322064108671552,
+              "lo": 0.18879822940116173
+            },
+            "n": 1200,
+            "skill_a": 0.2855187593120592,
+            "skill_ab": 0.2844665394049413,
+            "skill_b": 0.024962613359593964
+          },
+          "shuffles": {
+            "adds": 2,
+            "leads": 1,
+            "leads_corrected": 1,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "goal_relevance": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.37021897540317117,
+              "hi": 0.43482315225747964,
+              "lo": 0.3061160243096845
+            },
+            "factor": 1.033773319371706,
+            "lead": {
+              "est": 0.36807410020532216,
+              "hi": 0.43733216449415346,
+              "lo": 0.2991856092289252
+            },
+            "lead_corrected": {
+              "est": 0.36503167733868314,
+              "hi": 0.4355046085485063,
+              "lo": 0.2948743345747604
+            },
+            "n": 1200,
+            "skill_a": 0.4581577201526074,
+            "skill_ab": 0.46030259535045637,
+            "skill_b": 0.09008361994728523
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.3450538073738943,
+              "hi": 0.38947511980125943,
+              "lo": 0.2711540214336259
+            },
+            "factor": 1.0154930109004587,
+            "lead": {
+              "est": 0.3435953465101052,
+              "hi": 0.388731952903485,
+              "lo": 0.27021886791865174
+            },
+            "lead_corrected": {
+              "est": 0.3435953465101052,
+              "hi": 0.388731952903485,
+              "lo": 0.2693416793252599
+            },
+            "n": 1200,
+            "skill_a": 0.3435953465101052,
+            "skill_ab": 0.3450538073738943,
+            "skill_b": -0.0008531987721947426
+          },
+          "shuffles": {
+            "adds": 5,
+            "leads": 2,
+            "leads_corrected": 2,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "goal_support": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.022552758838878417,
+              "hi": 0.03621991959517475,
+              "lo": 0.008843832500267197
+            },
+            "factor": 1.0345757061687397,
+            "lead": {
+              "est": -0.28036904088922165,
+              "hi": -0.23127549886063767,
+              "lo": -0.3277479355719929
+            },
+            "lead_corrected": {
+              "est": -0.3067267645666387,
+              "hi": -0.25751457459458454,
+              "lo": -0.3542386085613143
+            },
+            "n": 1200,
+            "skill_a": 0.48195013051926716,
+            "skill_ab": 0.7848719302473672,
+            "skill_b": 0.7623191714084888
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.024616927715162773,
+              "hi": 0.04744717623320221,
+              "lo": 0.0023301089372623623
+            },
+            "factor": 1.0347601931692356,
+            "lead": {
+              "est": -0.20744613695342645,
+              "hi": -0.15109040676985727,
+              "lo": -0.26150150010245565
+            },
+            "lead_corrected": {
+              "est": -0.2272581458595065,
+              "hi": -0.17038759123301392,
+              "lo": -0.2821628974954051
+            },
+            "n": 1200,
+            "skill_a": 0.36251642941155565,
+            "skill_ab": 0.5945794940801449,
+            "skill_b": 0.5699625663649821
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        }
+      },
+      "intensity": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.25593933279174513,
+              "hi": 0.32019455932606916,
+              "lo": 0.19513432792820395
+            },
+            "factor": 1.0166058487841316,
+            "lead": {
+              "est": 0.24217966147988573,
+              "hi": 0.3149205555351223,
+              "lo": 0.17233411843255975
+            },
+            "lead_corrected": {
+              "est": 0.23997701587135428,
+              "hi": 0.313206516059442,
+              "lo": 0.16963241949383373
+            },
+            "n": 1200,
+            "skill_a": 0.3748224210981882,
+            "skill_ab": 0.3885820924100476,
+            "skill_b": 0.13264275961830246
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.17670414393893785,
+              "hi": 0.2397589090114647,
+              "lo": 0.1096561505010227
+            },
+            "factor": 1.0275778617716271,
+            "lead": {
+              "est": 0.16901645661510284,
+              "hi": 0.2398696694360413,
+              "lo": 0.094452520358184
+            },
+            "lead_corrected": {
+              "est": 0.16723581476778324,
+              "hi": 0.23866982851538798,
+              "lo": 0.09196774177351931
+            },
+            "n": 1200,
+            "skill_a": 0.23358425603570815,
+            "skill_ab": 0.24127194335954316,
+            "skill_b": 0.06456779942060531
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "not_consider": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "met on 42 of 200 shuffles",
+            "verdict": "void"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.030940791626453357,
+              "hi": 0.04615343247617252,
+              "lo": 0.015229021338919835
+            },
+            "factor": 1.0348344237419298,
+            "lead": {
+              "est": -0.2811245164970636,
+              "hi": -0.23154679173754059,
+              "lo": -0.32969487469393666
+            },
+            "lead_corrected": {
+              "est": -0.30623693726998635,
+              "hi": -0.2561948441519959,
+              "lo": -0.35539789793445103
+            },
+            "n": 1200,
+            "skill_a": 0.43978365637720673,
+            "skill_ab": 0.7518489645007237,
+            "skill_b": 0.7209081728742703
+          },
+          "shuffles": {
+            "adds": 42,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": -0.01237777824269215,
+              "hi": 0.005463269575593747,
+              "lo": -0.03074651656689191
+            },
+            "factor": 1.0342236248449386,
+            "lead": {
+              "est": -0.2638644232151677,
+              "hi": -0.2096293381650291,
+              "lo": -0.32228101902585754
+            },
+            "lead_corrected": {
+              "est": -0.2814390398809522,
+              "hi": -0.2268284024214391,
+              "lo": -0.34039335582083724
+            },
+            "n": 1200,
+            "skill_a": 0.24965852315337514,
+            "skill_ab": 0.5011451681258506,
+            "skill_b": 0.5135229463685428
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        }
+      },
+      "other_control": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.2840386486926668,
+              "hi": 0.3448460311508632,
+              "lo": 0.22004791785682082
+            },
+            "factor": 1.0195474703477512,
+            "lead": {
+              "est": 0.27969051103951237,
+              "hi": 0.3477233066395994,
+              "lo": 0.20963023916714454
+            },
+            "lead_corrected": {
+              "est": 0.2776947794973907,
+              "hi": 0.3463522101407991,
+              "lo": 0.20664594547642712
+            },
+            "n": 1200,
+            "skill_a": 0.381787176573079,
+            "skill_ab": 0.38613531422623343,
+            "skill_b": 0.10209666553356661
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.18981551502836336,
+              "hi": 0.2429553416133257,
+              "lo": 0.11472970216785328
+            },
+            "factor": 1.0244591442150393,
+            "lead": {
+              "est": 0.194862536940763,
+              "hi": 0.25089531795995373,
+              "lo": 0.11598404309370564
+            },
+            "lead_corrected": {
+              "est": 0.19461188309043126,
+              "hi": 0.25083996331910735,
+              "lo": 0.114378847375863
+            },
+            "n": 1200,
+            "skill_a": 0.20511039549738505,
+            "skill_ab": 0.2000633735849854,
+            "skill_b": 0.010247858556622056
+          },
+          "shuffles": {
+            "adds": 3,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "other_responsblt": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.30297225996351124,
+              "hi": 0.36385723719597196,
+              "lo": 0.24192478848903556
+            },
+            "factor": 1.0218505089618048,
+            "lead": {
+              "est": 0.2941598487167586,
+              "hi": 0.3622938980543596,
+              "lo": 0.22744722139463724
+            },
+            "lead_corrected": {
+              "est": 0.2908617918469823,
+              "hi": 0.3594251529979428,
+              "lo": 0.22337316518121347
+            },
+            "n": 1200,
+            "skill_a": 0.4450971507055301,
+            "skill_ab": 0.4539095619522827,
+            "skill_b": 0.15093730198877148
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.3128741534575766,
+              "hi": 0.3755903655522953,
+              "lo": 0.2434418313648228
+            },
+            "factor": 1.0330195480556004,
+            "lead": {
+              "est": 0.31421905893729307,
+              "hi": 0.3808273061462758,
+              "lo": 0.24149087659289897
+            },
+            "lead_corrected": {
+              "est": 0.31194100022382615,
+              "hi": 0.3794983815850572,
+              "lo": 0.23773269557187665
+            },
+            "n": 1200,
+            "skill_a": 0.38321027316078804,
+            "skill_ab": 0.38186536768107154,
+            "skill_b": 0.06899121422349497
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "pleasantness": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.0004271934303049507,
+              "hi": 0.010446108060452824,
+              "lo": -0.009653329691703943
+            },
+            "factor": 1.0347514552247916,
+            "lead": {
+              "est": -0.3861088155030818,
+              "hi": -0.3398454565246784,
+              "lo": -0.4317125373816651
+            },
+            "lead_corrected": {
+              "est": -0.41542886013003105,
+              "hi": -0.3691562556386476,
+              "lo": -0.46115978358266585
+            },
+            "n": 1200,
+            "skill_a": 0.4575981440268419,
+            "skill_ab": 0.8441341529602286,
+            "skill_b": 0.8437069595299237
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.023165985076723183,
+              "hi": 0.03753896331328566,
+              "lo": 0.009172043208356354
+            },
+            "factor": 1.034889101300929,
+            "lead": {
+              "est": -0.3000090567116585,
+              "hi": -0.2501477685194423,
+              "lo": -0.35025579546747043
+            },
+            "lead_corrected": {
+              "est": -0.32522345773421474,
+              "hi": -0.2750770901918576,
+              "lo": -0.37590379918183464
+            },
+            "n": 1200,
+            "skill_a": 0.4226923050997125,
+            "skill_ab": 0.7458673468880942,
+            "skill_b": 0.722701361811371
+          },
+          "shuffles": {
+            "adds": 19,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        }
+      },
+      "predict_conseq": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.0723358733313012,
+              "hi": 0.11021278330989735,
+              "lo": 0.034718252392262956
+            },
+            "factor": 1.0313438984274084,
+            "lead": {
+              "est": -0.00766273128583117,
+              "hi": 0.05808383833413616,
+              "lo": -0.07225713514184502
+            },
+            "lead_corrected": {
+              "est": -0.01822666685981683,
+              "hi": 0.048606326170626775,
+              "lo": -0.08308193160576872
+            },
+            "n": 1200,
+            "skill_a": 0.32937050656910455,
+            "skill_ab": 0.4093691111862369,
+            "skill_b": 0.3370332378549357
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.07853538644403282,
+              "hi": 0.13269968590692977,
+              "lo": 0.021844195665799294
+            },
+            "factor": 1.0289098089749518,
+            "lead": {
+              "est": 0.0670301599946668,
+              "hi": 0.13066870740101502,
+              "lo": -8.932548458268468e-05
+            },
+            "lead_corrected": {
+              "est": 0.06335431458295954,
+              "hi": 0.12834196857908417,
+              "lo": -0.004172871075646275
+            },
+            "n": 1200,
+            "skill_a": 0.19417888708906278,
+            "skill_ab": 0.2056841135384288,
+            "skill_b": 0.12714872709439598
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        }
+      },
+      "predict_event": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.11229482714381528,
+              "hi": 0.15106169247707285,
+              "lo": 0.07128602161262183
+            },
+            "factor": 1.027618716037178,
+            "lead": {
+              "est": 0.04037620745706039,
+              "hi": 0.10140149315237017,
+              "lo": -0.023266134868280285
+            },
+            "lead_corrected": {
+              "est": 0.030682845566067707,
+              "hi": 0.09272105824352658,
+              "lo": -0.03348357158310693
+            },
+            "n": 1200,
+            "skill_a": 0.39134697227988247,
+            "skill_ab": 0.46326559196663736,
+            "skill_b": 0.3509707648228221
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.12338447370214664,
+              "hi": 0.18261458764114863,
+              "lo": 0.06720691510869509
+            },
+            "factor": 1.0295050540559987,
+            "lead": {
+              "est": 0.10301102997239017,
+              "hi": 0.176319539071316,
+              "lo": 0.03349530430504179
+            },
+            "lead_corrected": {
+              "est": 0.09894830766492721,
+              "hi": 0.17360058483571167,
+              "lo": 0.028269525506584705
+            },
+            "n": 1200,
+            "skill_a": 0.24070683963781792,
+            "skill_ab": 0.2610802833675744,
+            "skill_b": 0.13769580966542774
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      },
+      "self_control": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.15608407436784855,
+              "hi": 0.19686531957154796,
+              "lo": 0.11554129403140462
+            },
+            "factor": 1.0346412621381222,
+            "lead": {
+              "est": 0.056043751592340485,
+              "hi": 0.12046336394099366,
+              "lo": -0.006857590798429442
+            },
+            "lead_corrected": {
+              "est": 0.04414166925138158,
+              "hi": 0.11013351867224615,
+              "lo": -0.01979759944993429
+            },
+            "n": 1200,
+            "skill_a": 0.3996248339877425,
+            "skill_ab": 0.4996651567632506,
+            "skill_b": 0.343581082395402
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.101091951632192,
+              "hi": 0.14456557548693497,
+              "lo": 0.05439719832374862
+            },
+            "factor": 1.0348982541955516,
+            "lead": {
+              "est": 0.0281268601614921,
+              "hi": 0.0939653431568149,
+              "lo": -0.0369017572873901
+            },
+            "lead_corrected": {
+              "est": 0.019637066776864442,
+              "hi": 0.08674526266204773,
+              "lo": -0.046746918546215224
+            },
+            "n": 1200,
+            "skill_a": 0.271399584838644,
+            "skill_ab": 0.3443646763093439,
+            "skill_b": 0.2432727246771519
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        }
+      },
+      "self_responsblt": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.11682892910536075,
+              "hi": 0.14880049202739526,
+              "lo": 0.08334609789838582
+            },
+            "factor": 1.033516794549851,
+            "lead": {
+              "est": 0.01979756409152328,
+              "hi": 0.0726404253122088,
+              "lo": -0.034506210394037735
+            },
+            "lead_corrected": {
+              "est": 0.0048995723962577675,
+              "hi": 0.059251571747165596,
+              "lo": -0.04994106325812024
+            },
+            "n": 1200,
+            "skill_a": 0.4642908963255209,
+            "skill_ab": 0.5613222613393584,
+            "skill_b": 0.4444933322339976
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.1357244853931736,
+              "hi": 0.17624516493838316,
+              "lo": 0.09423304866715602
+            },
+            "factor": 1.0348363592804428,
+            "lead": {
+              "est": 0.061667771945481675,
+              "hi": 0.1252186287531093,
+              "lo": -0.0014845947552410291
+            },
+            "lead_corrected": {
+              "est": 0.05046118442102593,
+              "hi": 0.11517362744062662,
+              "lo": -0.014101886742662705
+            },
+            "n": 1200,
+            "skill_a": 0.3833600427777887,
+            "skill_ab": 0.4574167562254806,
+            "skill_b": 0.321692270832307
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        }
+      },
+      "social_norms": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.08279030532109843,
+              "hi": 0.11359216370011116,
+              "lo": 0.05059742681827154
+            },
+            "factor": 1.034692694968141,
+            "lead": {
+              "est": -0.09046020949432343,
+              "hi": -0.03691867541449353,
+              "lo": -0.14607263958542882
+            },
+            "lead_corrected": {
+              "est": -0.10822215711449801,
+              "hi": -0.05385873191049442,
+              "lo": -0.16450175599697875
+            },
+            "n": 1200,
+            "skill_a": 0.4215192615870016,
+            "skill_ab": 0.5947697764024235,
+            "skill_b": 0.511979471081325
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.08154002518275616,
+              "hi": 0.11796644263832305,
+              "lo": 0.04338406023306185
+            },
+            "factor": 1.0346691346077475,
+            "lead": {
+              "est": -0.0048958187111726725,
+              "hi": 0.05439672940084465,
+              "lo": -0.06550307238354511
+            },
+            "lead_corrected": {
+              "est": -0.016468551041237955,
+              "hi": 0.04371117562425825,
+              "lo": -0.07738730724014417
+            },
+            "n": 1200,
+            "skill_a": 0.3289092347175091,
+            "skill_ab": 0.41534507861143793,
+            "skill_b": 0.3338050534286818
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+            "word": "gone"
+          }
+        }
+      },
+      "standards": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.04481173599941779,
+              "hi": 0.06317849964487295,
+              "lo": 0.027260791469720585
+            },
+            "factor": 1.0344218125785611,
+            "lead": {
+              "est": -0.29148182211541973,
+              "hi": -0.24263423929677713,
+              "lo": -0.34168312917441374
+            },
+            "lead_corrected": {
+              "est": -0.31604951853579544,
+              "hi": -0.2668722155799593,
+              "lo": -0.36699441831901564
+            },
+            "n": 1200,
+            "skill_a": 0.4222428361751549,
+            "skill_ab": 0.7585363942899924,
+            "skill_b": 0.7137246582905746
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.05910301926021372,
+              "hi": 0.08561607356509973,
+              "lo": 0.03173156799954149
+            },
+            "factor": 1.03475669987658,
+            "lead": {
+              "est": -0.19304794068681086,
+              "hi": -0.1353217559660624,
+              "lo": -0.25195202739357225
+            },
+            "lead_corrected": {
+              "est": -0.20989893228468176,
+              "hi": -0.15120654518518362,
+              "lo": -0.26950028464170395
+            },
+            "n": 1200,
+            "skill_a": 0.29177920509251437,
+            "skill_ab": 0.543930165039539,
+            "skill_b": 0.48482714577932523
+          },
+          "shuffles": {
+            "adds": 5,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        }
+      },
+      "suddenness": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.13826810436599235,
+              "hi": 0.17906415281984903,
+              "lo": 0.10148628083390569
+            },
+            "factor": 1.0344215130136567,
+            "lead": {
+              "est": 0.06721381102302532,
+              "hi": 0.1290483314737967,
+              "lo": 0.01166686168551284
+            },
+            "lead_corrected": {
+              "est": 0.05423837733623671,
+              "hi": 0.11759889153026927,
+              "lo": -0.001968925447193217
+            },
+            "n": 1200,
+            "skill_a": 0.44417090996404546,
+            "skill_ab": 0.5152252033070125,
+            "skill_b": 0.37695709894102014
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "leads one reader's rating; not shown beyond a rating free of noise; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.10351209698092823,
+              "hi": 0.14907742414147712,
+              "lo": 0.05814168832887005
+            },
+            "factor": 1.034902078808596,
+            "lead": {
+              "est": 0.04377091540859401,
+              "hi": 0.10880596645540555,
+              "lo": -0.019925870334659628
+            },
+            "lead_corrected": {
+              "est": 0.034871032315456796,
+              "hi": 0.10041502769114805,
+              "lo": -0.029853077933892632
+            },
+            "n": 1200,
+            "skill_a": 0.2987667035375592,
+            "skill_ab": 0.3585078851098934,
+            "skill_b": 0.2549957881289652
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          }
+        }
+      },
+      "unpleasantness": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.012430860926900933,
+              "hi": 0.023164408875638885,
+              "lo": 0.0024445622868801255
+            },
+            "factor": 1.0347694376846293,
+            "lead": {
+              "est": -0.3662162683359616,
+              "hi": -0.31942033533183256,
+              "lo": -0.4128788926353176
+            },
+            "lead_corrected": {
+              "est": -0.39545081261483134,
+              "hi": -0.34818295213965805,
+              "lo": -0.4420147064172823
+            },
+            "n": 1200,
+            "skill_a": 0.4745952668990086,
+            "skill_ab": 0.8532423961618711,
+            "skill_b": 0.8408115352349702
+          },
+          "shuffles": {
+            "adds": 3,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "met on 21 of 200 shuffles",
+            "verdict": "void"
+          },
+          "correctedAtMargin": {
+            "reason": "the interval's high end is below m",
+            "verdict": "missed"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.027142201891405038,
+              "hi": 0.04396901886707219,
+              "lo": 0.011372110297603622
+            },
+            "factor": 1.0348803884113484,
+            "lead": {
+              "est": -0.2741939609686529,
+              "hi": -0.2219973251037401,
+              "lo": -0.3291837269706286
+            },
+            "lead_corrected": {
+              "est": -0.2978247421886133,
+              "hi": -0.2450456296641934,
+              "lo": -0.35319098545268957
+            },
+            "n": 1200,
+            "skill_a": 0.4032864885401042,
+            "skill_ab": 0.7046226514001621,
+            "skill_b": 0.6774804495087571
+          },
+          "shuffles": {
+            "adds": 21,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the lead's interval lies below 0: the plain features predict better",
+            "word": "gone"
+          }
+        }
+      },
+      "urgency": {
+        "readers": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.17867904471511145,
+              "hi": 0.23732967626385562,
+              "lo": 0.11831617423370784
+            },
+            "factor": 1.0348846572694093,
+            "lead": {
+              "est": 0.17950045311517174,
+              "hi": 0.24324062902607546,
+              "lo": 0.1145553731679624
+            },
+            "lead_corrected": {
+              "est": 0.17449152848232344,
+              "hi": 0.24019286368689802,
+              "lo": 0.10820649340247453
+            },
+            "n": 1200,
+            "skill_a": 0.323085771846128,
+            "skill_ab": 0.32226436344606774,
+            "skill_b": 0.14358531873095629
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        },
+        "writer": {
+          "addAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "correctedAtMargin": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1200,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "estimates": {
+            "adds": {
+              "est": 0.11849778641260005,
+              "hi": 0.18404963164335394,
+              "lo": 0.05317826090120747
+            },
+            "factor": 1.0347986065284558,
+            "lead": {
+              "est": 0.11056225465918419,
+              "hi": 0.18320149536276675,
+              "lo": 0.03688718114494423
+            },
+            "lead_corrected": {
+              "est": 0.10807313562440819,
+              "hi": 0.1825195402458772,
+              "lo": 0.03308551693524049
+            },
+            "n": 1200,
+            "skill_a": 0.1820915279000702,
+            "skill_ab": 0.19002705965348604,
+            "skill_b": 0.071529273240886
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "word": {
+            "reason": "the corrected lead's interval lies above 0",
+            "word": "kept"
+          }
+        }
+      }
+    },
+    "pins": {
+      "binding": "049c2a930531e6f774d1bd73c0ac1b3955b3ef6dca3a4b1404d64d53dc5ff8c4",
+      "calibration": "9d3c6a63e1f9d021e298eb3dc0c16fb763acebb81d9725a4558cce17667797f6",
+      "eventArchive": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "eventOrder": "39e7ef741d23a2fb5406347ec0b50ed9c53adb4895f1e203a32b9017142a4631",
+      "leadOperator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "6bf72281532e98a395866704be4cf8b38978cba4644ffac1b0927069e60a1ab7",
+      "sharedFolds": "336f45ea692280fce1fcb44749bcc3cc02810cb6d2ae41a33aa4765944805258",
+      "tagOrder": "4b903951497062a97c61a8d4e2bce3e0d4202102413147e8dc4aa8afc913ff1c",
+      "tags": "9c60dccf71a0aea3dde05615c68a78490a2b322e14a8cf391f2dc06b3bf0b56d",
+      "texts": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+      "topics": "bcc7e45880ba3bed4cd49435afffe0b480666adc1eed4d738be36ad878d1e4b4",
+      "validation": "ab64ebb18368a0342f2e890e9194cd70367387547936d9e343ba7881ec4314e3",
+      "vectorOrder": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+      "vectors": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f"
+    },
+    "readersKeptWriterGone": [],
+    "reason": "",
+    "scores": {
+      "accept_conseq": {
+        "addAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.014435696221543892,
+            "hi": 0.05015707077179114,
+            "lo": -0.018447927755776947
+          },
+          "factor": 1.0325466848746716,
+          "lead": {
+            "est": -0.06526401744236018,
+            "hi": -0.004541615508464282,
+            "lo": -0.12086732624131827
+          },
+          "lead_corrected": {
+            "est": -0.0741880860245833,
+            "hi": -0.0120330939478275,
+            "lo": -0.13053029312377176
+          },
+          "n": 1200,
+          "skill_a": 0.20892884172554735,
+          "skill_ab": 0.2886285553894514,
+          "skill_b": 0.27419285916790753
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "word": "gone"
+        }
+      },
+      "attention": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.18156578375686502,
+            "hi": 0.24869989991160385,
+            "lo": 0.1097451089837048
+          },
+          "factor": 1.0278850755957418,
+          "lead": {
+            "est": 0.1806373578476134,
+            "hi": 0.25150550410187045,
+            "lo": 0.10531120924665432
+          },
+          "lead_corrected": {
+            "est": 0.1792326083095008,
+            "hi": 0.25134014524218107,
+            "lo": 0.10301776720837305
+          },
+          "n": 1200,
+          "skill_a": 0.23101375124448545,
+          "skill_ab": 0.23194217715373708,
+          "skill_b": 0.05037639339687205
+        },
+        "shuffles": {
+          "adds": 1,
+          "leads": 1,
+          "leads_corrected": 1,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "chance_control": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.2056273871144065,
+            "hi": 0.2578731870057521,
+            "lo": 0.15093370570825393
+          },
+          "factor": 1.034157050639399,
+          "lead": {
+            "est": 0.1708741675865801,
+            "hi": 0.23528353577919803,
+            "lo": 0.10431301605197008
+          },
+          "lead_corrected": {
+            "est": 0.16336145776627317,
+            "hi": 0.2291061455608583,
+            "lo": 0.09555852301783624
+          },
+          "n": 1200,
+          "skill_a": 0.3908202601113631,
+          "skill_ab": 0.4255734796391895,
+          "skill_b": 0.219946092524783
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "chance_responsblt": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.24912547466985585,
+            "hi": 0.3029857098038397,
+            "lo": 0.1943752814078659
+          },
+          "factor": 1.0342386944427824,
+          "lead": {
+            "est": 0.2361608201199334,
+            "hi": 0.29970886007432246,
+            "lo": 0.17162572893495384
+          },
+          "lead_corrected": {
+            "est": 0.22941362636446863,
+            "hi": 0.29433563745236396,
+            "lo": 0.16400287983555864
+          },
+          "n": 1200,
+          "skill_a": 0.4332242264580531,
+          "skill_ab": 0.44618888100797555,
+          "skill_b": 0.1970634063381197
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "effort": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.11962023493318902,
+            "hi": 0.16082171771257023,
+            "lo": 0.0772318181268639
+          },
+          "factor": 1.0347246885859214,
+          "lead": {
+            "est": 0.0034485174955600773,
+            "hi": 0.06517150040398113,
+            "lo": -0.06011447910721562
+          },
+          "lead_corrected": {
+            "est": -0.00817877604308942,
+            "hi": 0.054498767360917834,
+            "lo": -0.07294299961541281
+          },
+          "n": 1200,
+          "skill_a": 0.33829078713548516,
+          "skill_ab": 0.4544625045731141,
+          "skill_b": 0.3348422696399251
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is ruled out",
+          "word": "undecided"
+        }
+      },
+      "familiarity": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.24093571565484984,
+            "hi": 0.2966608285937279,
+            "lo": 0.1834122890976703
+          },
+          "factor": 1.027209902190895,
+          "lead": {
+            "est": 0.21442612056766713,
+            "hi": 0.28066554501839164,
+            "lo": 0.14763725498295815
+          },
+          "lead_corrected": {
+            "est": 0.20962301358805213,
+            "hi": 0.27657334000908823,
+            "lo": 0.14151774927839025
+          },
+          "n": 1200,
+          "skill_a": 0.3909466734868995,
+          "skill_ab": 0.4174562685740822,
+          "skill_b": 0.17652055291923235
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "goal_relevance": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.37021897540317117,
+            "hi": 0.43482315225747964,
+            "lo": 0.3061160243096845
+          },
+          "factor": 1.033773319371706,
+          "lead": {
+            "est": 0.36807410020532216,
+            "hi": 0.43733216449415346,
+            "lo": 0.2991856092289252
+          },
+          "lead_corrected": {
+            "est": 0.36503167733868314,
+            "hi": 0.4355046085485063,
+            "lo": 0.2948743345747604
+          },
+          "n": 1200,
+          "skill_a": 0.4581577201526074,
+          "skill_ab": 0.46030259535045637,
+          "skill_b": 0.09008361994728523
+        },
+        "shuffles": {
+          "adds": 1,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "goal_support": {
+        "addAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.022552758838878417,
+            "hi": 0.03621991959517475,
+            "lo": 0.008843832500267197
+          },
+          "factor": 1.0345757061687397,
+          "lead": {
+            "est": -0.28036904088922165,
+            "hi": -0.23127549886063767,
+            "lo": -0.3277479355719929
+          },
+          "lead_corrected": {
+            "est": -0.3067267645666387,
+            "hi": -0.25751457459458454,
+            "lo": -0.3542386085613143
+          },
+          "n": 1200,
+          "skill_a": 0.48195013051926716,
+          "skill_ab": 0.7848719302473672,
+          "skill_b": 0.7623191714084888
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "word": "gone"
+        }
+      },
+      "intensity": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.25593933279174513,
+            "hi": 0.32019455932606916,
+            "lo": 0.19513432792820395
+          },
+          "factor": 1.0166058487841316,
+          "lead": {
+            "est": 0.24217966147988573,
+            "hi": 0.3149205555351223,
+            "lo": 0.17233411843255975
+          },
+          "lead_corrected": {
+            "est": 0.23997701587135428,
+            "hi": 0.313206516059442,
+            "lo": 0.16963241949383373
+          },
+          "n": 1200,
+          "skill_a": 0.3748224210981882,
+          "skill_ab": 0.3885820924100476,
+          "skill_b": 0.13264275961830246
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "not_consider": {
+        "addAtMargin": {
+          "reason": "met on 42 of 200 shuffles",
+          "verdict": "void"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.030940791626453357,
+            "hi": 0.04615343247617252,
+            "lo": 0.015229021338919835
+          },
+          "factor": 1.0348344237419298,
+          "lead": {
+            "est": -0.2811245164970636,
+            "hi": -0.23154679173754059,
+            "lo": -0.32969487469393666
+          },
+          "lead_corrected": {
+            "est": -0.30623693726998635,
+            "hi": -0.2561948441519959,
+            "lo": -0.35539789793445103
+          },
+          "n": 1200,
+          "skill_a": 0.43978365637720673,
+          "skill_ab": 0.7518489645007237,
+          "skill_b": 0.7209081728742703
+        },
+        "shuffles": {
+          "adds": 42,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "word": "gone"
+        }
+      },
+      "other_control": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.2840386486926668,
+            "hi": 0.3448460311508632,
+            "lo": 0.22004791785682082
+          },
+          "factor": 1.0195474703477512,
+          "lead": {
+            "est": 0.27969051103951237,
+            "hi": 0.3477233066395994,
+            "lo": 0.20963023916714454
+          },
+          "lead_corrected": {
+            "est": 0.2776947794973907,
+            "hi": 0.3463522101407991,
+            "lo": 0.20664594547642712
+          },
+          "n": 1200,
+          "skill_a": 0.381787176573079,
+          "skill_ab": 0.38613531422623343,
+          "skill_b": 0.10209666553356661
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "other_responsblt": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.30297225996351124,
+            "hi": 0.36385723719597196,
+            "lo": 0.24192478848903556
+          },
+          "factor": 1.0218505089618048,
+          "lead": {
+            "est": 0.2941598487167586,
+            "hi": 0.3622938980543596,
+            "lo": 0.22744722139463724
+          },
+          "lead_corrected": {
+            "est": 0.2908617918469823,
+            "hi": 0.3594251529979428,
+            "lo": 0.22337316518121347
+          },
+          "n": 1200,
+          "skill_a": 0.4450971507055301,
+          "skill_ab": 0.4539095619522827,
+          "skill_b": 0.15093730198877148
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      },
+      "pleasantness": {
+        "addAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.0004271934303049507,
+            "hi": 0.010446108060452824,
+            "lo": -0.009653329691703943
+          },
+          "factor": 1.0347514552247916,
+          "lead": {
+            "est": -0.3861088155030818,
+            "hi": -0.3398454565246784,
+            "lo": -0.4317125373816651
+          },
+          "lead_corrected": {
+            "est": -0.41542886013003105,
+            "hi": -0.3691562556386476,
+            "lo": -0.46115978358266585
+          },
+          "n": 1200,
+          "skill_a": 0.4575981440268419,
+          "skill_ab": 0.8441341529602286,
+          "skill_b": 0.8437069595299237
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "word": "gone"
+        }
+      },
+      "predict_conseq": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.0723358733313012,
+            "hi": 0.11021278330989735,
+            "lo": 0.034718252392262956
+          },
+          "factor": 1.0313438984274084,
+          "lead": {
+            "est": -0.00766273128583117,
+            "hi": 0.05808383833413616,
+            "lo": -0.07225713514184502
+          },
+          "lead_corrected": {
+            "est": -0.01822666685981683,
+            "hi": 0.048606326170626775,
+            "lo": -0.08308193160576872
+          },
+          "n": 1200,
+          "skill_a": 0.32937050656910455,
+          "skill_ab": 0.4093691111862369,
+          "skill_b": 0.3370332378549357
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+          "word": "gone"
+        }
+      },
+      "predict_event": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval not clear of 0 or of m",
+          "verdict": "undecided"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.11229482714381528,
+            "hi": 0.15106169247707285,
+            "lo": 0.07128602161262183
+          },
+          "factor": 1.027618716037178,
+          "lead": {
+            "est": 0.04037620745706039,
+            "hi": 0.10140149315237017,
+            "lo": -0.023266134868280285
+          },
+          "lead_corrected": {
+            "est": 0.030682845566067707,
+            "hi": 0.09272105824352658,
+            "lo": -0.03348357158310693
+          },
+          "n": 1200,
+          "skill_a": 0.39134697227988247,
+          "skill_ab": 0.46326559196663736,
+          "skill_b": 0.3509707648228221
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "word": "undecided"
+        }
+      },
+      "self_control": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval not clear of 0 or of m",
+          "verdict": "undecided"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.15608407436784855,
+            "hi": 0.19686531957154796,
+            "lo": 0.11554129403140462
+          },
+          "factor": 1.0346412621381222,
+          "lead": {
+            "est": 0.056043751592340485,
+            "hi": 0.12046336394099366,
+            "lo": -0.006857590798429442
+          },
+          "lead_corrected": {
+            "est": 0.04414166925138158,
+            "hi": 0.11013351867224615,
+            "lo": -0.01979759944993429
+          },
+          "n": 1200,
+          "skill_a": 0.3996248339877425,
+          "skill_ab": 0.4996651567632506,
+          "skill_b": 0.343581082395402
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "word": "undecided"
+        }
+      },
+      "self_responsblt": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval not clear of 0 or of m",
+          "verdict": "undecided"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.11682892910536075,
+            "hi": 0.14880049202739526,
+            "lo": 0.08334609789838582
+          },
+          "factor": 1.033516794549851,
+          "lead": {
+            "est": 0.01979756409152328,
+            "hi": 0.0726404253122088,
+            "lo": -0.034506210394037735
+          },
+          "lead_corrected": {
+            "est": 0.0048995723962577675,
+            "hi": 0.059251571747165596,
+            "lo": -0.04994106325812024
+          },
+          "n": 1200,
+          "skill_a": 0.4642908963255209,
+          "skill_ab": 0.5613222613393584,
+          "skill_b": 0.4444933322339976
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "word": "undecided"
+        }
+      },
+      "social_norms": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.08279030532109843,
+            "hi": 0.11359216370011116,
+            "lo": 0.05059742681827154
+          },
+          "factor": 1.034692694968141,
+          "lead": {
+            "est": -0.09046020949432343,
+            "hi": -0.03691867541449353,
+            "lo": -0.14607263958542882
+          },
+          "lead_corrected": {
+            "est": -0.10822215711449801,
+            "hi": -0.05385873191049442,
+            "lo": -0.16450175599697875
+          },
+          "n": 1200,
+          "skill_a": 0.4215192615870016,
+          "skill_ab": 0.5947697764024235,
+          "skill_b": 0.511979471081325
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "word": "gone"
+        }
+      },
+      "standards": {
+        "addAtMargin": {
+          "reason": "interval not clear of 0 or of m",
+          "verdict": "undecided"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.04481173599941779,
+            "hi": 0.06317849964487295,
+            "lo": 0.027260791469720585
+          },
+          "factor": 1.0344218125785611,
+          "lead": {
+            "est": -0.29148182211541973,
+            "hi": -0.24263423929677713,
+            "lo": -0.34168312917441374
+          },
+          "lead_corrected": {
+            "est": -0.31604951853579544,
+            "hi": -0.2668722155799593,
+            "lo": -0.36699441831901564
+          },
+          "n": 1200,
+          "skill_a": 0.4222428361751549,
+          "skill_ab": 0.7585363942899924,
+          "skill_b": 0.7137246582905746
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "word": "gone"
+        }
+      },
+      "suddenness": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval not clear of 0 or of m",
+          "verdict": "undecided"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.13826810436599235,
+            "hi": 0.17906415281984903,
+            "lo": 0.10148628083390569
+          },
+          "factor": 1.0344215130136567,
+          "lead": {
+            "est": 0.06721381102302532,
+            "hi": 0.1290483314737967,
+            "lo": 0.01166686168551284
+          },
+          "lead_corrected": {
+            "est": 0.05423837733623671,
+            "hi": 0.11759889153026927,
+            "lo": -0.001968925447193217
+          },
+          "n": 1200,
+          "skill_a": 0.44417090996404546,
+          "skill_ab": 0.5152252033070125,
+          "skill_b": 0.37695709894102014
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "leads one reader's rating; not shown beyond a rating free of noise; a corrected lead of m_corr is not ruled out",
+          "word": "undecided"
+        }
+      },
+      "unpleasantness": {
+        "addAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "correctedAtMargin": {
+          "reason": "the interval's high end is below m",
+          "verdict": "missed"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.012430860926900933,
+            "hi": 0.023164408875638885,
+            "lo": 0.0024445622868801255
+          },
+          "factor": 1.0347694376846293,
+          "lead": {
+            "est": -0.3662162683359616,
+            "hi": -0.31942033533183256,
+            "lo": -0.4128788926353176
+          },
+          "lead_corrected": {
+            "est": -0.39545081261483134,
+            "hi": -0.34818295213965805,
+            "lo": -0.4420147064172823
+          },
+          "n": 1200,
+          "skill_a": 0.4745952668990086,
+          "skill_ab": 0.8532423961618711,
+          "skill_b": 0.8408115352349702
+        },
+        "shuffles": {
+          "adds": 3,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the lead's interval lies below 0: the plain features predict better",
+          "word": "gone"
+        }
+      },
+      "urgency": {
+        "addAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "correctedAtMargin": {
+          "reason": "interval above 0 and estimate at least m",
+          "verdict": "met"
+        },
+        "counts": {
+          "B": 2000,
+          "m": 1,
+          "n": 1200,
+          "n_folds": 5,
+          "n_shuffle": 200,
+          "ridge": 1.0
+        },
+        "estimates": {
+          "adds": {
+            "est": 0.17867904471511145,
+            "hi": 0.23732967626385562,
+            "lo": 0.11831617423370784
+          },
+          "factor": 1.0348846572694093,
+          "lead": {
+            "est": 0.17950045311517174,
+            "hi": 0.24324062902607546,
+            "lo": 0.1145553731679624
+          },
+          "lead_corrected": {
+            "est": 0.17449152848232344,
+            "hi": 0.24019286368689802,
+            "lo": 0.10820649340247453
+          },
+          "n": 1200,
+          "skill_a": 0.323085771846128,
+          "skill_ab": 0.32226436344606774,
+          "skill_b": 0.14358531873095629
+        },
+        "shuffles": {
+          "adds": 0,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        },
+        "word": {
+          "reason": "the corrected lead's interval lies above 0",
+          "word": "kept"
+        }
+      }
+    },
+    "state": "complete",
+    "unit": "TP176-readers",
+    "writerReceiptPin": "341c715e7662ec99d2b63ff8d85aecf8ac2e14ac5004a140708c1b9a237dffae"
+  },
+  "sheet": {
+    "question": "Does the text predict writers’ own appraisals better than other people’s appraisals?",
+    "prediction": "Refit 16 topics and tags inside five writer folds. Compare each rating with log words and signed pleasantness. Report the operator word separately from the tests against the calibrated effect sizes. Use 2,000 whole-writer draws and 200 shuffles.",
+    "source": "crowd-enVent recalled events. The two targets are the writer’s rating and the average of five independent human ratings.",
+    "size": "1,200 events by 1,200 writers. Each of the 22 ratings has 1,200 observations per target.",
+    "columns": [
+      "Appraisal",
+      "Target",
+      "Corrected lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Corrected margin",
+      "Word",
+      "Corrected at margin",
+      "Added at margin"
+    ],
+    "rows": [
+      [
+        "accept_conseq",
+        "readers",
+        -0.0741880860245833,
+        -0.13053029312377176,
+        -0.0120330939478275,
+        0.056436,
+        "gone",
+        "missed",
+        "missed"
+      ],
+      [
+        "accept_conseq",
+        "writer",
+        -0.04010836600453205,
+        -0.10917302255234644,
+        0.029681354369254932,
+        0.056436,
+        "gone",
+        "missed",
+        "undecided"
+      ],
+      [
+        "attention",
+        "readers",
+        0.1792326083095008,
+        0.10301776720837305,
+        0.25134014524218107,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "attention",
+        "writer",
+        0.1286084377167471,
+        0.05144149584734163,
+        0.17670512634481775,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "chance_control",
+        "readers",
+        0.16336145776627317,
+        0.09555852301783624,
+        0.2291061455608583,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "chance_control",
+        "writer",
+        0.12159402187845954,
+        0.04645249642915192,
+        0.19523926150387746,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "chance_responsblt",
+        "readers",
+        0.22941362636446863,
+        0.16400287983555864,
+        0.29433563745236396,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "chance_responsblt",
+        "writer",
+        0.15995640769540634,
+        0.09394027416287155,
+        0.22954953560106797,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "effort",
+        "readers",
+        -0.00817877604308942,
+        -0.07294299961541281,
+        0.054498767360917834,
+        0.056436,
+        "undecided",
+        "missed",
+        "met"
+      ],
+      [
+        "effort",
+        "writer",
+        0.0042835553643904845,
+        -0.0661586259386605,
+        0.07258249729642574,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "familiarity",
+        "readers",
+        0.20962301358805213,
+        0.14151774927839025,
+        0.27657334000908823,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "familiarity",
+        "writer",
+        0.2597723970743096,
+        0.18879822940116173,
+        0.322064108671552,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "goal_relevance",
+        "readers",
+        0.36503167733868314,
+        0.2948743345747604,
+        0.4355046085485063,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "goal_relevance",
+        "writer",
+        0.3435953465101052,
+        0.2693416793252599,
+        0.388731952903485,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "goal_support",
+        "readers",
+        -0.3067267645666387,
+        -0.3542386085613143,
+        -0.25751457459458454,
+        0.056436,
+        "gone",
+        "missed",
+        "missed"
+      ],
+      [
+        "goal_support",
+        "writer",
+        -0.2272581458595065,
+        -0.2821628974954051,
+        -0.17038759123301392,
+        0.056436,
+        "gone",
+        "missed",
+        "missed"
+      ],
+      [
+        "intensity",
+        "readers",
+        0.23997701587135428,
+        0.16963241949383373,
+        0.313206516059442,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "intensity",
+        "writer",
+        0.16723581476778324,
+        0.09196774177351931,
+        0.23866982851538798,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "not_consider",
+        "readers",
+        -0.30623693726998635,
+        -0.35539789793445103,
+        -0.2561948441519959,
+        0.056436,
+        "gone",
+        "missed",
+        "void"
+      ],
+      [
+        "not_consider",
+        "writer",
+        -0.2814390398809522,
+        -0.34039335582083724,
+        -0.2268284024214391,
+        0.056436,
+        "gone",
+        "missed",
+        "missed"
+      ],
+      [
+        "other_control",
+        "readers",
+        0.2776947794973907,
+        0.20664594547642712,
+        0.3463522101407991,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "other_control",
+        "writer",
+        0.19461188309043126,
+        0.114378847375863,
+        0.25083996331910735,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "other_responsblt",
+        "readers",
+        0.2908617918469823,
+        0.22337316518121347,
+        0.3594251529979428,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "other_responsblt",
+        "writer",
+        0.31194100022382615,
+        0.23773269557187665,
+        0.3794983815850572,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "pleasantness",
+        "readers",
+        -0.41542886013003105,
+        -0.46115978358266585,
+        -0.3691562556386476,
+        0.056436,
+        "gone",
+        "missed",
+        "missed"
+      ],
+      [
+        "pleasantness",
+        "writer",
+        -0.32522345773421474,
+        -0.37590379918183464,
+        -0.2750770901918576,
+        0.056436,
+        "gone",
+        "missed",
+        "missed"
+      ],
+      [
+        "predict_conseq",
+        "readers",
+        -0.01822666685981683,
+        -0.08308193160576872,
+        0.048606326170626775,
+        0.056436,
+        "gone",
+        "missed",
+        "met"
+      ],
+      [
+        "predict_conseq",
+        "writer",
+        0.06335431458295954,
+        -0.004172871075646275,
+        0.12834196857908417,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "predict_event",
+        "readers",
+        0.030682845566067707,
+        -0.03348357158310693,
+        0.09272105824352658,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "predict_event",
+        "writer",
+        0.09894830766492721,
+        0.028269525506584705,
+        0.17360058483571167,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "self_control",
+        "readers",
+        0.04414166925138158,
+        -0.01979759944993429,
+        0.11013351867224615,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "self_control",
+        "writer",
+        0.019637066776864442,
+        -0.046746918546215224,
+        0.08674526266204773,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "self_responsblt",
+        "readers",
+        0.0048995723962577675,
+        -0.04994106325812024,
+        0.059251571747165596,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "self_responsblt",
+        "writer",
+        0.05046118442102593,
+        -0.014101886742662705,
+        0.11517362744062662,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "social_norms",
+        "readers",
+        -0.10822215711449801,
+        -0.16450175599697875,
+        -0.05385873191049442,
+        0.056436,
+        "gone",
+        "missed",
+        "met"
+      ],
+      [
+        "social_norms",
+        "writer",
+        -0.016468551041237955,
+        -0.07738730724014417,
+        0.04371117562425825,
+        0.056436,
+        "gone",
+        "missed",
+        "met"
+      ],
+      [
+        "standards",
+        "readers",
+        -0.31604951853579544,
+        -0.36699441831901564,
+        -0.2668722155799593,
+        0.056436,
+        "gone",
+        "missed",
+        "undecided"
+      ],
+      [
+        "standards",
+        "writer",
+        -0.20989893228468176,
+        -0.26950028464170395,
+        -0.15120654518518362,
+        0.056436,
+        "gone",
+        "missed",
+        "met"
+      ],
+      [
+        "suddenness",
+        "readers",
+        0.05423837733623671,
+        -0.001968925447193217,
+        0.11759889153026927,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "suddenness",
+        "writer",
+        0.034871032315456796,
+        -0.029853077933892632,
+        0.10041502769114805,
+        0.056436,
+        "undecided",
+        "undecided",
+        "met"
+      ],
+      [
+        "unpleasantness",
+        "readers",
+        -0.39545081261483134,
+        -0.4420147064172823,
+        -0.34818295213965805,
+        0.056436,
+        "gone",
+        "missed",
+        "missed"
+      ],
+      [
+        "unpleasantness",
+        "writer",
+        -0.2978247421886133,
+        -0.35319098545268957,
+        -0.2450456296641934,
+        0.056436,
+        "gone",
+        "missed",
+        "void"
+      ],
+      [
+        "urgency",
+        "readers",
+        0.17449152848232344,
+        0.10820649340247453,
+        0.24019286368689802,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ],
+      [
+        "urgency",
+        "writer",
+        0.10807313562440819,
+        0.03308551693524049,
+        0.1825195402458772,
+        0.056436,
+        "kept",
+        "met",
+        "met"
+      ]
+    ],
+    "verdict": "writer and reader comparison",
+    "headline": "The operator kept 9 of 22 corrected leads for the five-reader mean. 9 met the separate corrected size margin. The writer had 10 kept leads. The readers had a kept lead and the writer a gone lead on 0 ratings. The writer-count criterion was met.",
+    "limit": "Averaging five human judgments can raise reliability. Counts of retained leads do not measure privileged access to an individual or agreement with a specific emotion.",
+    "prior": "TP176-cal set the three margins. TP160-events supplied the combined panel. The linked table includes ordinary lead and added skill with intervals and all three margins.",
+    "files": [
+      "scripts/w39_week42_topup_writer.py",
+      "docs/exchange/r48/R42-TP176-cal.md",
+      "docs/exchange/r42/block-40/tables/TP176-readers-appraisals.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-40/tables/TP176-readers-appraisals.csv": "6e2075ff4ab1029efbbb892f44dcf81881e0e862cb696af1f03ae43d859870b9"
+  }
+}

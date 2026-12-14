@@ -1,0 +1,488 @@
+{
+  "unit": "TP160-talk-missing",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "c89cd8fe301d90e46c08bea0dea21031182b713c7ebd9c8b3a815b3c8a5f55ef",
+  "sourceReceiptPin": "2e25b7843df2e7d08f247e1df485c9d0ecfa53d6e34155f6fa1aaf3cc963a055",
+  "aggregate": {
+    "allPositive": true,
+    "limit": "These scenarios do not bound all missing answers. The imputed ratings have unknown reliability.",
+    "original": {
+      "adds": {
+        "est": 0.17230718479786425,
+        "hi": 0.2093693310101805,
+        "lo": 0.12482928625869809
+      },
+      "factor": 1.0001294967059136,
+      "lead": {
+        "est": 0.17514693741639925,
+        "hi": 0.21406423756228213,
+        "lo": 0.12546784890242427
+      },
+      "lead_corrected": {
+        "est": 0.17514564126010762,
+        "hi": 0.21378902794100535,
+        "lo": 0.12536664770625364
+      },
+      "n": 2948,
+      "skill_a": 0.18515612091255737,
+      "skill_ab": 0.18231636829402237,
+      "skill_b": 0.010009183496158114
+    },
+    "pins": {
+      "Q80": {
+        "0-8141": "52a997f21f868eea2eb4c08b545036d063a19decd87a5cdde29c503e25f682a3",
+        "8141-8541": "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+        "8541-58960": "3286ce08b0d27690bb0063b174d3018377d7c9ec1247ee0c6b182fd2f51d8431"
+      },
+      "Q81": {
+        "0-17921": "913f215152a0d0153219dd7ec3f73d8fff34a404d608c2fb71a39b15a3baf6a1",
+        "17921-36021": "ad3c832e34a9c80d05da4affd677925d15cd412092f96abb57f02915e93af191",
+        "36021-53801": "2045b13b3c654a26e09749ff52d46fa2b0cd2246ac2e5054b28f600fc4d4c40c",
+        "53801-71841": "545377cbf7a026f9369ce520c1ee5d9e7dacc704a070e05380973c02a16626bc",
+        "71841-131408": "f5e1b85a63f94013f34437f30e160b02beef631c4670b7a2ce790d36b9cf1a3a"
+      },
+      "baseline": "a17db39aed325a717d91394f1b2d44c6e76322615bb8664ba809275bc0937b74",
+      "coverage": "bf8e56ce7c176aa9fc1ca63664d5769bda3473d50f819ea6ed69ade2fbce324b",
+      "forecast": "24a2b5e9479630fa766e987d5a234127ecc6d3826ec920ff327f56fedb3a2368",
+      "intake": "204d941483c1963ec7b4d642be405f2aacd046385907df9db9ef30cd7bb4e743",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "6d2962a86f136eddb00a0aee044929d027c3a70acaaf9cbd5a25dbe960ebe704",
+      "registration": "d7479e1830890471301b91e1ded8d16b03392e6d03b5318167707afa47a9f45c",
+      "roster": "e9464364c45f297c2b3796bf270c5c6c908e176ba57902e081fd6a0089de76b2"
+    },
+    "scenarios": {
+      "coverage-feature": {
+        "ordinaryLead": {
+          "reason": "interval above 0",
+          "verdict": "met"
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 2948,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.16605154349698562,
+              "hi": 0.20511604003338677,
+              "lo": 0.11865408477236894
+            },
+            "lead": {
+              "est": 0.17170586245805977,
+              "hi": 0.2119051563174529,
+              "lo": 0.12158952570857054
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "Admin flag"
+          ],
+          "scores": {
+            "Admin flag": {
+              "adds": {
+                "est": 0.16605154349698562,
+                "hi": 0.20511604003338677,
+                "lo": 0.11865408477236894
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.17170586245805977,
+                "hi": 0.2119051563174529,
+                "lo": 0.12158952570857054
+              },
+              "lead_corrected": null,
+              "n": 2948,
+              "skill_a": 0.18515612091255737,
+              "skill_ab": 0.17950180195148321,
+              "skill_b": 0.013450258454497602
+            }
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Admin flag": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "high": {
+        "ordinaryLead": {
+          "reason": "interval above 0",
+          "verdict": "met"
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 2948,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.17220643969385788,
+              "hi": 0.2091350363831527,
+              "lo": 0.12520096411953455
+            },
+            "lead": {
+              "est": 0.17495174377740835,
+              "hi": 0.2135363060355591,
+              "lo": 0.12665096286973235
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "Admin flag"
+          ],
+          "scores": {
+            "Admin flag": {
+              "adds": {
+                "est": 0.17220643969385788,
+                "hi": 0.2091350363831527,
+                "lo": 0.12520096411953455
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.17495174377740835,
+                "hi": 0.2135363060355591,
+                "lo": 0.12665096286973235
+              },
+              "lead_corrected": null,
+              "n": 2948,
+              "skill_a": 0.18515612091255737,
+              "skill_ab": 0.1824108168290069,
+              "skill_b": 0.010204377135149009
+            }
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Admin flag": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "low": {
+        "ordinaryLead": {
+          "reason": "interval above 0",
+          "verdict": "met"
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 2948,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.1748683142363311,
+              "hi": 0.20972272692676597,
+              "lo": 0.12743328160959252
+            },
+            "lead": {
+              "est": 0.17867459019620785,
+              "hi": 0.2143608890545537,
+              "lo": 0.13019036543491794
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "Admin flag"
+          ],
+          "scores": {
+            "Admin flag": {
+              "adds": {
+                "est": 0.1748683142363311,
+                "hi": 0.20972272692676597,
+                "lo": 0.12743328160959252
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.17867459019620785,
+                "hi": 0.2143608890545537,
+                "lo": 0.13019036543491794
+              },
+              "lead_corrected": null,
+              "n": 2948,
+              "skill_a": 0.18515612091255737,
+              "skill_ab": 0.1813498449526806,
+              "skill_b": 0.006481530716349531
+            }
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Admin flag": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "neutral": {
+        "ordinaryLead": {
+          "reason": "interval above 0",
+          "verdict": "met"
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 2948,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.1744511665423081,
+              "hi": 0.21010958413932826,
+              "lo": 0.12771951108644167
+            },
+            "lead": {
+              "est": 0.17766556501628178,
+              "hi": 0.2142429183132317,
+              "lo": 0.12880938699862712
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "Admin flag"
+          ],
+          "scores": {
+            "Admin flag": {
+              "adds": {
+                "est": 0.1744511665423081,
+                "hi": 0.21010958413932826,
+                "lo": 0.12771951108644167
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.17766556501628178,
+                "hi": 0.2142429183132317,
+                "lo": 0.12880938699862712
+              },
+              "lead_corrected": null,
+              "n": 2948,
+              "skill_a": 0.18515612091255737,
+              "skill_ab": 0.1819417224385837,
+              "skill_b": 0.0074905558962755974
+            }
+          },
+          "shuffles": {
+            "adds": 1,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Admin flag": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "scored-speakers": {
+        "ordinaryLead": {
+          "reason": "interval above 0",
+          "verdict": "met"
+        },
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 2945,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.16994883533617597,
+              "hi": 0.2088285246090107,
+              "lo": 0.12337297019028963
+            },
+            "lead": {
+              "est": 0.1724919033306585,
+              "hi": 0.212805853609762,
+              "lo": 0.12414285606578297
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "Admin flag"
+          ],
+          "scores": {
+            "Admin flag": {
+              "adds": {
+                "est": 0.16994883533617597,
+                "hi": 0.2088285246090107,
+                "lo": 0.12337297019028963
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.1724919033306585,
+                "hi": 0.212805853609762,
+                "lo": 0.12414285606578297
+              },
+              "lead_corrected": null,
+              "n": 2945,
+              "skill_a": 0.1852482350996345,
+              "skill_ab": 0.18270516710515197,
+              "skill_b": 0.012756331768976007
+            }
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "Admin flag": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      }
+    },
+    "status": "exploratory",
+    "unit": "TP160-talk-missing"
+  },
+  "sheet": {
+    "question": "Does the predictive lead survive five treatments of missing Wikipedia ratings?",
+    "prediction": "Use the full fixed topic-and-tag forecast and refit the plain comparison in the original five speaker folds. Omit wholly unscored speakers, include their missing fraction as a predictor, or impute every missing message at −4, 0 or +4. Apply each rule without using the outcome. Report 2,000 paired speaker draws and 200 shuffles.",
+    "source": "Exploratory follow-up to TP160-talk-coverage on the ConvoKit Wiki corpus, CC BY-SA 4.0.",
+    "size": "2,948 speakers and 190,368 messages. Three speakers have no usable ratings. The complete-speaker arm excludes these three. All other arms use the full roster.",
+    "columns": [
+      "Scenario",
+      "Speakers",
+      "Topics and tags",
+      "Plain skill",
+      "Ordinary lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Shuffle passes / 200",
+      "Zero-margin lead"
+    ],
+    "rows": [
+      [
+        "coverage-feature",
+        2948,
+        0.18515612091255737,
+        0.013450258454497602,
+        0.17170586245805977,
+        0.12158952570857054,
+        0.2119051563174529,
+        0,
+        "met"
+      ],
+      [
+        "high",
+        2948,
+        0.18515612091255737,
+        0.010204377135149009,
+        0.17495174377740835,
+        0.12665096286973235,
+        0.2135363060355591,
+        0,
+        "met"
+      ],
+      [
+        "low",
+        2948,
+        0.18515612091255737,
+        0.006481530716349531,
+        0.17867459019620785,
+        0.13019036543491794,
+        0.2143608890545537,
+        0,
+        "met"
+      ],
+      [
+        "neutral",
+        2948,
+        0.18515612091255737,
+        0.0074905558962755974,
+        0.17766556501628178,
+        0.12880938699862712,
+        0.2142429183132317,
+        0,
+        "met"
+      ],
+      [
+        "scored-speakers",
+        2945,
+        0.1852482350996345,
+        0.012756331768976007,
+        0.1724919033306585,
+        0.12414285606578297,
+        0.212805853609762,
+        0,
+        "met"
+      ]
+    ],
+    "verdict": "positive in all five scenarios",
+    "headline": "Ordinary lead ranged from 0.17171 to 0.17867. It was positive in all five scenarios.",
+    "limit": "These scenarios do not bound all missing answers. The imputed ratings have unknown reliability. The original corrected-lead decision uses the original data and calibration.",
+    "prior": "Observed pleasantness differences between the two roles could reverse within the earlier coverage bounds. This check evaluates prediction of the role under role-blind scenarios.",
+    "files": [
+      "scripts/w39_week42_talk_sensitivity_registration.json",
+      "scripts/w39_week42_talk_sensitivity.py",
+      "docs/exchange/r48/R42-TP160-talk-coverage.md",
+      "docs/exchange/r48/R42-TP160-talk.md"
+    ]
+  }
+}

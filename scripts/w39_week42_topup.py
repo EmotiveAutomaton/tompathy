@@ -102,6 +102,10 @@ def measure(week, name, dest, check):
         from w39_week42_topup_bindings import measure as bind_other
 
         data = bind_other(week, name, check)
+    elif name == "TP176-paired-leads":
+        from w39_week42_writer_pair import measure as paired_leads
+
+        data = paired_leads(week, check)
     elif name == "TP176-cal":
         from w39_week42_topup_writer_cal import calibrate_writer
 
@@ -110,7 +114,7 @@ def measure(week, name, dest, check):
         from w39_week42_topup_writer import fit as writer_comparison
 
         data = writer_comparison(week, name, dest, check)
-    elif name in ("TP175-event", "TP175-halves", "TP175-respondent"):
+    elif name in ("TP175-event", "TP175-halves", "TP175-respondent", "TP175-three-ratings"):
         from w39_week42_topup_isear import measure as isear
 
         data = isear(week, name, check)
@@ -130,6 +134,10 @@ def measure(week, name, dest, check):
         from w39_week42_topup_lag import measured_waves
 
         data = measured_waves(week, dest, check)
+    elif name == "TP178-factor-validity":
+        from w39_week42_worry_factors import measure as factor_check
+
+        data = factor_check(week, check)
     elif name == "TP178-waves-sensitivity":
         from w39_week42_topup_lag import sensitivity
 
@@ -147,6 +155,14 @@ def measure(week, name, dest, check):
 
         check()
         data = classify(week)
+    elif name in ("TP176-count-halves", "TP181-TP10-unseen", "TP181-TP35-suddenness"):
+        from w39_week42_audit_worker import measure as audit_worker
+
+        data = audit_worker(week, name, dest, check)
+    elif name == "TP181-E-TP16":
+        from w39_week42_topup_audit_worry import measure as audit_worry
+
+        data = audit_worry(week, check)
     elif name == "TP181-E-TP10-features":
         from w39_week42_topup_audit_features import measure as audit_features
 

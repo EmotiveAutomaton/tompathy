@@ -1,5 +1,11 @@
 # ToMpathy status
 
+**Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13.**
+
+The workstation remains in Gear 1 with its GPU released. The CPU is checking the writer-versus-observer count in two groups. Spark is in Gear 2. Its CPU resumed the story calibration with per-world checkpoints, and its GPU is reading forum replies in Q82. The next single check is **17:15 Pacific**. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Queue and evidence](docs/exchange/r42/block-44/checkpoint-owner-20261213.json) · [Top-up](docs/exchange/r42/TOPUP_UNIT_STATE.md)
+
+The return adds **17 reports**. ISEAR repeated the five-score event result in both halves. The three-score version stayed inside the rotation band overall. Writers led observers by one retained appraisal, but the paired size difference was inconclusive. [Nine expanded control tables](docs/exchange/r42/block-42/FACTOR_CORRECTION.md) have unusable reliability corrections. Their ordinary leads and increments remain available.
+
 **December 13, 11:15 Pacific wake. Neither CPU lane is dry. Workstation active since 03:48. Spark active since 12:05 after 3.14 hours idle with work available.** The 60-question instrument is filed and verified on both hosts. Q89 follows Spark’s active Q82. The workstation GPU is reserved in Gear 1. Its CPU is calibrating the 2,589-writer story cohort. Spark’s CPU started the missing-answer check at 12:17. Next single check **17:15 Pacific Sunday**. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Current jobs](docs/exchange/r42/UNIT_STATE.md) · [Top-up units](docs/exchange/r42/TOPUP_UNIT_STATE.md) · [Checkpoint](docs/exchange/r42/block-39/checkpoint-1115-20261213.json)
 
 Eleven of the 15 new reports are from the top-up, which now has **38 filed units**, including input dispositions. On Wikipedia the full corrected lead in predicting administrator status was .17515 [.12537, .21379]. Both speaker halves retained it. In Worry Waves the reader’s advantage fell by .05587 at the next wave. The predicted increase lost. [Wikipedia](docs/exchange/r48/R42-TP160-talk.md) · [Worry](docs/exchange/r48/R42-TP178-waves.md)

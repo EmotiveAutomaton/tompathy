@@ -1,0 +1,13 @@
+{
+  "unit": "TP181-TP10-unseen",
+  "registeredPacificDate": "2026-12-13",
+  "parent": "TP181-E-TP10-features",
+  "parentPin": "94f04f16bc94554e9c1bc54394f8fbad07ae7772a4c160cdbb53d9a7d3f69c4e",
+  "question": "Does the eight-rating lead survive excluding all training and development writers?",
+  "reason": "The full audit retained a corrected lead of .11253. Of 1,200 writers, 567 also had a training report and 61 had a development report.",
+  "population": "The remaining 572 crowd-enVent writers. Use only the frozen TP10 seed 47 held-out predictions.",
+  "comparison": "Exploratory. Estimate the mean corrected lead against signed pleasantness and log length in five writer folds restricted to these events. Hold full-sample agreement fixed at .93375707189329. Report ordinary lead, added skill, RMSE, 2,000 paired draws and 200 shuffles. No inherited sample-size margin.",
+  "reading": "An interval above zero supports an advantage in the unseen subset. This is not a paired comparison with the 628 excluded writers. The test reports were used in the original model comparison.",
+  "resources": "One extra CPU audit on the workstation. Allow six minutes inside the current budget. No additional training or reader pass.",
+  "reopen": "Replication on a new set of writers never used for model selection."
+}

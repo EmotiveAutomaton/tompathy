@@ -17,7 +17,9 @@ from w39_week42_topup import BUNDLE_PIN
 from w39_week42_topup_cal import event_gate
 
 NAMES = ["PLEA", "EXPC", "INTS", "CAUS-self", "CAUS-another"]
-UNITS = ("TP175-event", "TP175-halves", "TP175-respondent")
+SENSITIVITY = "TP175-three-ratings"
+REGISTRATION = Path(__file__).with_name("w39_week42_isear_sensitivity_registration.json")
+UNITS = ("TP175-event", "TP175-halves", "TP175-respondent", SENSITIVITY)
 ISEAR_TEXT = "98e1db40cf3f2a08e649ab41a94c617ad66e780c8e74f9b6ff59050cbdc45055"
 BASE_INTAKE = "e1d74ca91f391fa702a0aa8c395761c260a3fccd928c2855e5cc20c35f8e22b1"
 PACK = "3195a406e777a664845b18e3d647b38f09f232430e0509330ffc2cd2ac49bccf"
@@ -160,6 +162,13 @@ def inputs(week, binding, check):
     return y, blocks, people, group, x, weights[mapped], bias[mapped], pins, max_gap
 
 
+def three_ratings(y, people, who, spec):
+    if spec["unit"] != SENSITIVITY or spec["targets"] != NAMES[:3] or y.shape[1] != 5:
+        raise ValueError("Unexpected ISEAR sensitivity targets")
+    half = writer_halves(people)[who]
+    return y[:, :3], {"all": slice(None), "0": half == 0, "1": half == 1}
+
+
 def fit(week, name, check):
     if name not in UNITS:
         raise ValueError("Unknown ISEAR unit")
@@ -202,6 +211,18 @@ def fit(week, name, check):
             "batchManifest": lane.string_pin("|".join(batches.values()))}
     if parent is not None and pins != parent["pins"]:
         raise ValueError("ISEAR follow-up has different parent inputs")
+    ratings = NAMES
+    role = "descriptive" if by_person else "registered"
+    if name == SENSITIVITY:
+        spec = lane.read(REGISTRATION)
+        prior = {}
+        for key in ("TP175-event", "TP175-halves"):
+            path = root / key / "result.json"
+            require_pin(path, spec["parents"][key])
+            prior.update(lane.read(path)["fits"])
+        pins.update(registration=lane.pin(REGISTRATION), **spec["parents"])
+        y, splits = three_ratings(y, people, who, spec)
+        ratings, role = spec["targets"], "exploratory"
     reports = {}
     for label, mask in splits.items():
         check()
@@ -214,12 +235,22 @@ def fit(week, name, check):
         else:
             result = op.run(y[mask], {k: v[mask] for k, v in blocks.items()}, group[mask], ["feeling"],
                             STEPS if by_person else STEPS[:1], rot={"need": rotations[:, mask]},
-                            n_folds=5, ridge=1., B=2000, n_shuffle=200, seed=0, score_names=NAMES)
+                            n_folds=5, ridge=1., B=2000, n_shuffle=200, seed=0, score_names=ratings)
             lane.write(dest, {"unit": name, "split": label, "pins": pins, "result": result})
+        if name == SENSITIVITY:
+            scores = result["steps"]["need_after_all"]["scores"]
+            original = prior[label]["result"]["steps"]["need_after_all"]["scores"]
+            for rating in ratings:
+                for field in ("n", "have_skill", "full_skill", "gain"):
+                    if not np.isclose(scores[rating][field], original[rating][field], rtol=0, atol=1e-10):
+                        raise ValueError("ISEAR sensitivity changed a saved individual score")
+            verdict = {"verdict": "exploratory", "reason": "No calibrated three-score margin."}
+        else:
+            verdict = op.verdict(result, "adds", m=.01, step="need_after_all", group="all")
         reports[label] = {"people": len(np.unique(group[mask])), "rows": len(group[mask]), "result": result,
-                          "verdict": op.verdict(result, "adds", m=.01, step="need_after_all", group="all")}
+                          "verdict": verdict}
     return {"unit": name, "fits": reports, "pins": pins, "maxOriginalTagDifference": gap,
-            "people": len(people), "reports": len(who), "role": "descriptive" if by_person else "registered",
+            "people": len(people), "reports": len(who), "role": role,
             "respondentsWithIncompleteFeelingGrid": int(np.sum(np.bincount(who) != 7))}
 
 

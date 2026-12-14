@@ -6,15 +6,15 @@
 
 **3. Registered quantities.**
 
-| Forecast | Corrected lead | Lower 95% | Upper 95% | Added skill | Lower 95% | Upper 95% | Lead shuffle passes | Added shuffle passes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| both-32 | -0.9579058 | -1 | -0.9134131 | 0.001386635 | -0.003047595 | 0.005923779 | 0 | 0 |
-| extra-32 | -0.9394557 | -0.9856626 | -0.8951322 | -0.001121872 | -0.002632346 | 0.0003621275 | 0 | 0 |
-| topics-32 | -1 | -1 | -0.95995 | 0.001983691 | -0.003490376 | 0.007764876 | 0 | 0 |
+| Forecast | Ordinary lead | Lower 95% | Upper 95% | Corrected lead | Lower 95% | Upper 95% | Added skill | Lower 95% | Upper 95% | Ordinary lead shuffle passes | Added shuffle passes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| both-32 | -0.347911 | -0.3995061 | -0.2946259 | unavailable | — | — | 0.001386635 | -0.003047595 | 0.005923779 | 0 | 0 |
+| extra-32 | -0.329461 | -0.3833259 | -0.2774045 | unavailable | — | — | -0.001121872 | -0.002632346 | 0.0003621275 | 0 | 0 |
+| topics-32 | -0.3900052 | -0.4244986 | -0.3356364 | unavailable | — | — | 0.001983691 | -0.003490376 | 0.007764876 | 0 | 0 |
 
-**4. Verdict.** **sensitivity.** The primary corrected lead was -0.95791 (-1.00000 to -0.91341). Added skill was 0.00139 (-0.00305 to 0.00592).
+**4. Verdict.** **sensitivity.** Primary ordinary lead -0.34791 [-0.39951, -0.29463]. Added skill 0.00139 [-0.00305, 0.00592]. Corrected lead unavailable.
 
-**5. Limit.** Both readers can share measurement error. A predictive lead does not identify what in the text produced it. The registered primary test used length and signed pleasantness. The alternatives use the same source and folds.
+**5. Limit.** Both readers can share measurement error. A predictive lead does not identify what in the text produced it. A missing correction factor caused the operator to assign a perfect score to the comparison. The affected corrected estimates, intervals and shuffle counts in the original receipt are unusable. Ordinary lead and added skill are unaffected. The registered primary test used length and signed pleasantness. The alternatives use the same source and folds.
 
 **6. Withholding and release.** Individual records, texts, identities and fitted personal weights stay with the source. All available group statistics are reportable under DC.
 

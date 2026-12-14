@@ -1,0 +1,137 @@
+{
+  "unit": "TP181-E-TP16",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "3a12972cee1453b3b7770aca0975d143a15992b5b8b1afd963a97ca5388b7e30",
+  "sourceReceiptPin": "8e3505e9caa139a9d4d8b71d8093e0558d0040dc5cf3b56ba37f80f07850ab2e",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "limit": "Only unique exact text matches with a signed reader W score enter the descriptive comparison. Matching text does not establish a cross-study identity. No full-cohort margin or verdict follows.",
+    "margin": null,
+    "original": 2500,
+    "originalR2": 0.30133495074640815,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "G54": {
+        "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+        "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+      },
+      "classification": "5f5d35f52c3e06e1b8fe49848d7f9baad143dafd75ecc13de71689cbe68f22da",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "9940c8d168bc17905f990db326bd02eb0c279d7335ba105e15c5fde03e6698ea",
+      "roster": "197f9b473857ae6dace8696820cc7a46e660361195db0b180a846b9e7965abd5",
+      "source": {
+        "../readers/data/worry/data_phase_1/files/meta/rwwd_full.csv": "ff47e3e7860f4c63be356fa7eec6be6587422fef1ec1e94f28b1be8d33c4d7dd",
+        "../readers/tp16-c/forecasts.npz": "f2eca55a799d37c0eb5bf5a664b53315f506919c971b5f0a1eea1d7f06007b84",
+        "../readers/tp16-c/receipt.json": "99da1d6376ce2cdd480afb2d9f62f7330f4399b4f614eddcda8dbe5aacf7d457"
+      }
+    },
+    "ratedMatches": 676,
+    "reproducedR2": 0.30133495074640815,
+    "result": {
+      "counts": {
+        "B": 2000,
+        "m": 1,
+        "n": 676,
+        "n_folds": 5,
+        "n_shuffle": 200,
+        "ridge": 1.0
+      },
+      "mean": {
+        "adds": {
+          "est": 0.14973823007305198,
+          "hi": 0.1995975741664396,
+          "lo": 0.10241436319090952
+        },
+        "lead": {
+          "est": 0.12572289548625126,
+          "hi": 0.191088007354376,
+          "lo": 0.06366565643549046
+        },
+        "lead_corrected": null
+      },
+      "reason": "",
+      "rel_b": null,
+      "score_names": [
+        "worry"
+      ],
+      "scores": {
+        "worry": {
+          "adds": {
+            "est": 0.14973823007305198,
+            "hi": 0.1995975741664396,
+            "lo": 0.10241436319090952
+          },
+          "factor": null,
+          "lead": {
+            "est": 0.12572289548625126,
+            "hi": 0.191088007354376,
+            "lo": 0.06366565643549046
+          },
+          "lead_corrected": null,
+          "n": 676,
+          "skill_a": 0.5916631132536538,
+          "skill_ab": 0.6156784478404546,
+          "skill_b": 0.4659402177674026
+        }
+      },
+      "shuffles": {
+        "adds": 4,
+        "leads": 0,
+        "leads_corrected": 0,
+        "n": 200
+      },
+      "shuffles_by_score": {
+        "worry": {
+          "adds": 4,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "status": "partial coverage",
+    "uniqueMatches": 677,
+    "unit": "TP181-E-TP16",
+    "word": "could not say"
+  },
+  "sheet": {
+    "question": "Does the original worry forecast beat pleasantness and length on matching reports?",
+    "prediction": "Compare the original fixed held-out predictions with log words and W’s signed pleasantness in the original writer folds, with 2,000 whole-writer draws and 200 shuffles. No factor or margin was borrowed from another cohort.",
+    "source": "The original UK worry study and text matches among the saved long Worry Waves reports.",
+    "size": "2,500 original reports. There were 677 unique literal matches. One lacked a rating, leaving 676 usable texts.",
+    "columns": [
+      "Matched reports",
+      "Original R²",
+      "Reproduced R²",
+      "Ordinary lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Added skill",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        676,
+        0.30133495074640815,
+        0.30133495074640815,
+        0.12572289548625126,
+        0.06366565643549046,
+        0.191088007354376,
+        0.14973823007305198,
+        0.10241436319090952,
+        0.1995975741664396
+      ]
+    ],
+    "verdict": "could not say",
+    "headline": "Ordinary lead 0.12572 (95% interval 0.06367 to 0.19109) and added skill 0.14974 (95% interval 0.10241 to 0.19960) on the overlap only. The full 2,500-report comparison is unavailable.",
+    "limit": "Only unique exact text matches with a signed reader W score enter the descriptive comparison. Matching text does not establish a cross-study identity. No full-cohort margin or verdict follows.",
+    "prior": "TP16 tested prediction of self-reported worry in one UK sample. Its original R² and decision remain unchanged.",
+    "files": [
+      "scripts/w39_week42_topup_audit_worry.py",
+      "engine/validation/readers-worry-2026-11.json"
+    ]
+  }
+}

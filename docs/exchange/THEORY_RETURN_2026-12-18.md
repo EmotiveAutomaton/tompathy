@@ -1,6 +1,69 @@
-**Neither CPU lane is dry. Workstation CPU active since 03:48 Pacific Sunday, December 13. Spark CPU active since 12:05, after four idle gaps totaling 3.14 hours.**
+**Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13.**
 
 # Round 42 · December 10–18
+
+## December 13 · afternoon owner check
+
+The five-outcome ISEAR result replicated in both respondent halves. Two outcomes came from the same responsibility question. Without them the mean gain was positive but inside the rotated band overall. Writers had a 10-to-9 advantage over observers in the count of appraisals retained. A separate paired size comparison was inconclusive. The count test and the paired test answer different questions.
+
+**Correction to the expanded TP172 comparisons.** Nine tables have 30 forecast panels where the operator printed a finite lead despite an undefined correction factor. Disregard the affected corrected estimates, intervals and shuffle counts in earlier returns. The source receipts are intact. The reports show the ordinary leads and increments and label these corrections unavailable. [Affected tables and explanation](r42/block-42/FACTOR_CORRECTION.md)
+
+### Work in progress
+
+- Workstation CPU, block 44. TP176-count-halves is fitting 22 outcomes for both targets in each 600-writer half. The GPU remains reserved in Gear 1. G57 has 23,012 valid saved answers. G61, G62 and G63 have their inputs and wait for the next eligible boundary.
+- Spark CPU, block 41. The 2,589-writer simulation started at 15:56. All 56 worlds saved by 16:31 matched their checksums. The target is 1,220. The corrected story margin is still missing. TP173-reread waits for that margin. TP178-factor-validity is prepared for the next Spark CPU slot.
+- Spark GPU, Gear 2. Q82 had 26,481 of 49,812 answers at 15:52, including 26,307 valid. Its average rate suggests 2026-12-13 at 23:40 Pacific. The remaining texts may take a different time. Next are Q89, Q83 and Q90. Both endpoints verified the T1 segment through position 23,530, including all 11,919 negotiation turns.
+- The one six-hour schedule is active. The next scheduled check is **17:15 Pacific Sunday**. [Checkpoint](r42/block-44/checkpoint-owner-20261213.json) · [Original inventory](r42/UNIT_STATE.md) · [Top-up inventory](r42/TOPUP_UNIT_STATE.md)
+
+### Time without an active CPU queue
+
+| Lane | Released at | Next block started | Minutes |
+| --- | --- | --- | ---: |
+| workstation | 13:32:32 | 15:52:52 | 140.33 |
+| workstation | 16:11:50 | 16:12:54 | 1.08 |
+| workstation | 16:24:21 | 16:25:27 | 1.10 |
+| workstation | 16:30:02 | 16:30:56 | 0.89 |
+| spark | 13:08:14 | 15:55:58 | 167.74 |
+
+The longer gaps were between checks. Workstation block 35 ended in an admission wait, code 75, after two attempts totaling 50,321.62 seconds. It retained neither the triggering resource reading nor any individual worlds. The block had expired by the second stop. Exact native exit and release of both leases were verified. Spark rebuilt the identical aggregate settings from its original results. The one cross-block retry uses the unchanged simulation, seeds, operator and table builder. It writes each world atomically and refuses altered inputs or checkpoints. The first world and its manifest passed verification.
+
+### New results
+
+The 17 new reports below include separately counted follow-ups. There are 46 filed original top-up units, including blocked input dispositions. One counted CPU worker ran on each host. No allowance, threshold, source permission or live display changed.
+
+| Unit | Worker seconds | Finding |
+| --- | ---: | --- |
+| [TP160-talk-missing](r48/R42-TP160-talk-missing.md) | 733.24 | Ordinary lead ranged from 0.17171 to 0.17867. It was positive in all five scenarios. |
+| [TP171-stories](r48/R42-TP171-stories.md) | 1010.22 | Primary corrected leads were B 0.04369 (95% interval -0.01023 to 0.07979) (undecided), mean 0.04083 (95% interval -0.01383 to 0.07847) (undecided). FEAR and worry both trailed the plain comparison for reported stress. The sentence-level test remains open. |
+| [TP172-talk-eight-fields](r48/R42-TP172-talk-eight-fields.md) | 646.20 | Primary ordinary lead 0.11470 [0.06924, 0.16326]. Added skill 0.11455 [0.07572, 0.15583]. Corrected lead unavailable. |
+| [TP172-talk-two-valences](r48/R42-TP172-talk-two-valences.md) | 652.17 | Primary ordinary lead 0.16214 [0.11534, 0.20678]. Added skill 0.16051 [0.11623, 0.20240]. Corrected lead unavailable. |
+| [TP175-event](r48/R42-TP175-event.md) | 129.04 | Whole sample mean gain 0.02428 (95% interval 0.01923 to 0.02934), above the rotation band [0.00595, 0.01851]. |
+| [TP175-halves](r48/R42-TP175-halves.md) | 33.01 | Half 0 mean gain 0.02663 (95% interval 0.01911 to 0.03453), above the rotation band [0.00479, 0.02119]. Half 1 mean gain 0.02260 (95% interval 0.01575 to 0.02924), above the rotation band [0.00141, 0.01702]. |
+| [TP175-respondent](r48/R42-TP175-respondent.md) | 25.01 | Whole sample mean gain 0.06056 (95% interval 0.03288 to 0.08728), within or below the rotation band [0.00857, 0.06655]. |
+| [TP176-readers](r48/R42-TP176-readers.md) | 247.09 | The operator kept 9 of 22 corrected leads for the five-reader mean. 9 met the separate corrected size margin. The writer had 10 kept leads. The readers had a kept lead and the writer a gone lead on 0 ratings. The writer-count criterion was met. |
+| [TP176-writer](r48/R42-TP176-writer.md) | 345.11 | The operator kept 10 of 22 corrected leads for the writer. 10 met the separate corrected size margin. |
+| [TP181-E-TP10-features](r48/R42-TP181-E-TP10-features.md) | 358.18 | Corrected mean lead 0.11253 (95% interval 0.09055 to 0.13477). The original eight-rating RMSE reproduced exactly at 1.309311. |
+| [TP178-waves-sensitivity](r48/R42-TP178-waves-sensitivity.md) | 17.01 | The lead fell by .07711 from wave 1 to 2. The .00296 decrease from 2 to 3 was inconclusive. Treating the current score as exact reduced the pooled conditional decrease from .77239 to .38822. |
+| [TP171-negotiation](r48/R42-TP171-negotiation.md) | 526.17 | Primary corrected leads were B -0.13376 (95% interval -0.17969 to -0.08737) (gone), mean -0.12509 (95% interval -0.16804 to -0.07956) (gone). |
+| [TP175-three-ratings](r48/R42-TP175-three-ratings.md) | 45.01 | Half 0 mean gain 0.02589 (95% interval 0.01581 to 0.03640), above the rotation band [0.00270, 0.02585]. Half 1 mean gain 0.01318 (95% interval 0.00441 to 0.02119), within or below the rotation band [-0.00232, 0.01787]. Whole sample mean gain 0.01980 (95% interval 0.01334 to 0.02623), within or below the rotation band [0.00350, 0.02006]. |
+| [TP176-paired-leads](r48/R42-TP176-paired-leads.md) | 104.03 | Writer minus observer mean corrected lead was 0.01608 (95% interval -0.00727 to 0.03617). The difference for predict_event was 0.06827 (95% interval -0.00753 to 0.13999). Neither interval excludes zero. |
+| [TP181-E-TP16](r48/R42-TP181-E-TP16.md) | 11.01 | Ordinary lead 0.12572 (95% interval 0.06367 to 0.19109) and added skill 0.14974 (95% interval 0.10241 to 0.19960) on the overlap only. The full 2,500-report comparison is unavailable. |
+| [TP181-TP10-unseen](r48/R42-TP181-TP10-unseen.md) | 252.14 | The mean corrected lead was 0.10173 (95% interval 0.07097 to 0.13163). The eight-feature RMSE was 1.28659. |
+| [TP181-TP35-suddenness](r48/R42-TP181-TP35-suddenness.md) | 23.01 | Adjusted standardized slope in anger 0.15341 (95% interval 0.06352 to 0.24042). Anger minus sadness 0.02958 (95% interval -0.09220 to 0.14872). |
+
+### Follow-up decisions
+
+- TP160-talk-coverage → TP160-talk-missing. All five scenarios kept the ordinary lead. G58's second reader can test whether the missing answers change the paired comparison.
+- TP178-waves → TP178-waves-sensitivity. Both transitions had the same estimated sign. Only the first interval excluded zero. The conditional sizes await the separate factor check. Independent repeat measurements would help estimate reliability.
+- TP175-event and TP175-halves → TP175-three-ratings. One half exceeded the band by only .00003. The other half and pooled estimates were inside. Independent cause questions would help distinguish the two indicators.
+- TP176-writer and TP176-readers → TP176-paired-leads and TP176-count-halves. The paired check reproduced 44 estimates and intervals. The half-count check runs separately. Repeated writer reports would help separate reliability from signal.
+- TP181-E-TP10-features → TP181-TP10-unseen. Excluding training and development writers addresses one overlap. Generalization still needs a new test outside the original model comparison.
+
+The audit of earlier positive findings has fewer than fifteen decisions. The partial TP16 comparison cannot settle the original cohort. Its source has no matched full-cohort margin. The original channel gates, restricted uses and research-only outputs remain unchanged.
+
+### Verification
+
+63 focused checks and Ruff passed. Native identities and lease releases were checked for completed work. Spark's previously unfiled tables matched 39 saved fit files and the worry follow-up matched three more. The nine-table correction is a reporting repair. To prepare the retry, the first Spark settings check used system Python, which lacked NumPy. It succeeded in the existing study environment. The local negotiation verification now distinguishes the whole-result file from the twelve individual fit files. Neither verification step repeated a study.
 
 ## December 13 · 11:15 Pacific wake
 

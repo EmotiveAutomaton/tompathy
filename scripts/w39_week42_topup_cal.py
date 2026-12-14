@@ -1,8 +1,10 @@
 """Run a registered made world in its own output folder after the host replay."""
 
 import csv
+import json
 import os
 import sys
+from pathlib import Path
 
 import word_table_lane as lane
 from rapid_gpu import require_pin
@@ -70,7 +72,13 @@ def calibrate(week, name, dest, check):
     env.update({k: str(v) for k, v in settings.items()})
     env.update(PF_PROCS="1", PF_OUT=str(partial), OPENBLAS_NUM_THREADS="1",
                OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
-    rc = guarded_child([sys.executable, "-B", str(week / "bundle43" / f"pf_{script}.py")], check, env=env)
+    command = [sys.executable, "-B", str(week / "bundle43" / f"pf_{script}.py")]
+    if name == "TP173-cal-stories-census":
+        wrapper = Path(__file__).with_name("w39_week42_worlds.py")
+        dependencies["serialMap"] = lane.pin(wrapper)
+        command = [sys.executable, "-B", str(wrapper), str(week / "bundle43"),
+                   json.dumps(dependencies, sort_keys=True)]
+    rc = guarded_child(command, check, env=env)
     if rc or not partial.is_file():
         raise RuntimeError("Calibration failed: " + name)
     text = partial.read_text(encoding="utf8").splitlines()

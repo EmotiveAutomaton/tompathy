@@ -1,0 +1,134 @@
+{
+  "unit": "TP178-waves-sensitivity",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "f3ff25d94314b80a26212973e91354f2c83403eda7beb3f9f1f82db0f75fd7f9",
+  "sourceReceiptPin": "d6d227f0e5747ca088ac2ce021e2ba13083fe4aad93d9efbb7136e596433aca4",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "fits": {
+      "current-score-exact": {
+        "current": 0.17564967564278783,
+        "difference": -0.3882174489205219,
+        "draws": 2000,
+        "hi": -0.33942637534700665,
+        "later": -0.21256777327773407,
+        "lo": -0.4371381548700955,
+        "zeroDraws": 0
+      },
+      "wave-1-to-2": {
+        "current": 0.24090171134527466,
+        "difference": -0.07710588827413256,
+        "draws": 2000,
+        "hi": -0.024737319713873496,
+        "later": 0.1637958230711421,
+        "lo": -0.1312246795377195,
+        "zeroDraws": 0
+      },
+      "wave-2-to-3": {
+        "current": 0.07309556517501475,
+        "difference": -0.0029609827034621505,
+        "draws": 2000,
+        "hi": 0.04523689065871534,
+        "later": 0.0701345824715526,
+        "lo": -0.0501804871607374,
+        "zeroDraws": 0
+      }
+    },
+    "limit": "Individual transitions use pointwise intervals. The two pooled analyses assume different reliabilities for the current self-report. An independent measure of that reliability is needed.",
+    "oppositeSigns": false,
+    "originalScoreReliability": 0.2574616725121931,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "calibration": "9c5fb0870a2012bd8074683f32859206dafb211fe175fa1983a2911249669e96",
+      "parent": "1d633aa8b00a89f745642d429d4387d91ac71d296b75bef97db3e6100a9cff68",
+      "registration": "aa9c2307590b4cdd94dbd0b00c102c6d892f4e0e35a00b0d943255320c7ae40c",
+      "seed": 0,
+      "source": {
+        "calibration": "1669e7b4bc9f69cc850fcfa47ae90f223f1d959f085b63bb5e6f3b63389c3a6b",
+        "frozen": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "parent": "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6",
+        "readerB": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "readerW": {
+          "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+          "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+        },
+        "roster": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+        "sample": "264b142fc8ea7877f147459a4c400aee204927a845186cd1772a3421590e4a8e"
+      }
+    },
+    "status": "exploratory",
+    "transitions": 2304,
+    "unit": "TP178-waves-sensitivity",
+    "writers": 1152
+  },
+  "sheet": {
+    "question": "Does the worry result persist across transitions and reliability assumptions?",
+    "prediction": "Report the primary comparison separately on waves 1 to 2 and 2 to 3. For pooled transitions retain the conditional comparison with the current self-report in the later baseline, changing only its assumed reliability to 1. Use 2,000 paired whole-writer draws and seed 0. Include the two existing pooled results by reference.",
+    "source": "Real World Worry Waves. Exploratory follow-up to the pooled result.",
+    "size": "1,152 writers and 2,304 adjacent transitions. Each separate transition has 1,152 writers.",
+    "columns": [
+      "Comparison",
+      "Current lead",
+      "Later lead",
+      "Later minus current",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "current-score",
+        0.17564967564278783,
+        -0.5967399057537319,
+        -0.7723895813965198,
+        -0.8181395757814358,
+        -0.7263283595805845
+      ],
+      [
+        "primary",
+        0.17564967564278783,
+        0.11978218911178073,
+        -0.05586748653100709,
+        -0.0889161865568809,
+        -0.02343625688566628
+      ],
+      [
+        "current-score-exact",
+        0.17564967564278783,
+        -0.21256777327773407,
+        -0.3882174489205219,
+        -0.4371381548700955,
+        -0.33942637534700665
+      ],
+      [
+        "wave-1-to-2",
+        0.24090171134527466,
+        0.1637958230711421,
+        -0.07710588827413256,
+        -0.1312246795377195,
+        -0.024737319713873496
+      ],
+      [
+        "wave-2-to-3",
+        0.07309556517501475,
+        0.0701345824715526,
+        -0.0029609827034621505,
+        -0.0501804871607374,
+        0.04523689065871534
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "The lead fell by .07711 from wave 1 to 2. The .00296 decrease from 2 to 3 was inconclusive. Treating the current score as exact reduced the pooled conditional decrease from .77239 to .38822.",
+    "limit": "Individual transitions use pointwise intervals. The two pooled analyses assume different reliabilities for the current self-report. An independent measure of that reliability is needed. The paired tables do not save the correction factors. A separate numerical check is queued before interpreting the conditional magnitudes.",
+    "prior": "The primary and current-score rows are from TP178-waves. No fitted reader or threshold changed.",
+    "files": [
+      "scripts/w39_week42_worry_sensitivity_registration.json",
+      "scripts/w39_week42_topup_lag.py",
+      "docs/exchange/r48/R42-TP178-waves.md"
+    ]
+  }
+}

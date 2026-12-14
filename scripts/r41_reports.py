@@ -37,6 +37,10 @@ def reports(store, report, *, root=ROOT, prefix="R41-"):
         if PurePosixPath(path).stem != unit or len(package["sourceReceiptPin"]) != 64:
             raise ValueError("Missing or mismatched Round 41 receipt")
         sheet = package["sheet"]
+        if prefix == "R42-" and unit.startswith("TP172-") and unit.endswith(("-eight-fields", "-two-valences")):
+            from w39_week42_factor_check import grid_sheet
+
+            sheet = grid_sheet(aggregate, sheet)
         files = [path, *sheet.get("files", [])]
         for target, pin in package.get("releasedFilePins", {}).items():
             if hashlib.sha256(store.read(target)).hexdigest() != pin:

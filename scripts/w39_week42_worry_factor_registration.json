@@ -1,0 +1,15 @@
+{
+  "unit": "TP178-factor-validity",
+  "registeredPacificDate": "2026-12-13",
+  "parents": {
+    "TP178-waves": "1d633aa8b00a89f745642d429d4387d91ac71d296b75bef97db3e6100a9cff68",
+    "TP178-waves-sensitivity": "d6d227f0e5747ca088ac2ce021e2ba13083fe4aad93d9efbb7136e596433aca4"
+  },
+  "question": "Did any worry comparison use an undefined correction factor?",
+  "reason": "The TP172 expanded controls expose a numerical failure. TP178 saves paired differences without individual correction factors. A finite lead is insufficient to establish validity.",
+  "population": "Original 1,152 complete Worry Waves writers. Each adjacent transition and both pooled. No new outcomes or reader pass.",
+  "method": "Evaluate only the frozen operator's correction factor on each original score and control panel and the same 2,000 whole-writer draws. Check both assumed reliabilities for the extra current-score covariate. No forecast refit or recalibration.",
+  "reading": "An invalid point factor makes that comparison unusable. Any invalid draw makes the original interval unreliable. Report counts for each arm. Do not select, replace or discard draws. This validates the arithmetic only.",
+  "resources": "One numerical check in the next Spark CPU block, budget 60 seconds within current limits. No transfer of records or allowance increase.",
+  "reopen": "If a factor is undefined, withhold the affected inference and return it to the curator for a separate correction model."
+}

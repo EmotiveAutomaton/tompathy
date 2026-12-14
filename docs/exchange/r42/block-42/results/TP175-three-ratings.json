@@ -1,0 +1,554 @@
+{
+  "unit": "TP175-three-ratings",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "3a12972cee1453b3b7770aca0975d143a15992b5b8b1afd963a97ca5388b7e30",
+  "sourceReceiptPin": "0a390a6222bff7e689abd7bbae5f2711778c9399f3dda9c5885f6c41f4088197",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "fits": {
+      "0": {
+        "people": 548,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 3,
+            "n_folds": 5,
+            "n_rows": 3833,
+            "n_shuffle": 200,
+            "n_used": {
+              "EXPC": 3587,
+              "INTS": 3734,
+              "PLEA": 3649
+            },
+            "n_writers": 548,
+            "ridge": 1.0
+          },
+          "groups": {
+            "all": [
+              "PLEA",
+              "EXPC",
+              "INTS"
+            ]
+          },
+          "reason": "",
+          "score_names": [
+            "PLEA",
+            "EXPC",
+            "INTS"
+          ],
+          "shuffles": {
+            "need_after_all": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          },
+          "skill": {
+            "feeling+channel": {
+              "EXPC": 0.24417661350427128,
+              "INTS": 0.2382117482236096,
+              "PLEA": 0.5203890094800259
+            },
+            "feeling+channel+need": {
+              "EXPC": 0.27996405354447834,
+              "INTS": 0.2722662922153681,
+              "PLEA": 0.5282041125526878
+            }
+          },
+          "steps": {
+            "need_after_all": {
+              "add": [
+                "need"
+              ],
+              "groups": {
+                "all": {
+                  "mean_gain": {
+                    "above_band": true,
+                    "band_hi": 0.02585461670407158,
+                    "band_lo": 0.002703772455643701,
+                    "est": 0.025885695701542505,
+                    "hi": 0.03640224719327606,
+                    "lo": 0.01581046413769683,
+                    "n_scores": 3
+                  },
+                  "n_above_band": 1,
+                  "shuffles": {
+                    "met": 0,
+                    "met_no_band": 0,
+                    "n": 200
+                  }
+                }
+              },
+              "have": [
+                "channel"
+              ],
+              "mean_gain": {
+                "above_band": true,
+                "band_hi": 0.02585461670407158,
+                "band_lo": 0.002703772455643701,
+                "est": 0.025885695701542505,
+                "hi": 0.03640224719327606,
+                "lo": 0.01581046413769683,
+                "n_scores": 3
+              },
+              "n_above_band": 1,
+              "scores": {
+                "EXPC": {
+                  "above_band": false,
+                  "band_hi": 0.047164337407132516,
+                  "band_lo": 0.0013495103874498163,
+                  "full_skill": 0.27996405354447834,
+                  "gain": 0.035787440040207064,
+                  "have_skill": 0.24417661350427128,
+                  "hi": 0.05621737717039729,
+                  "lo": 0.01599933406821936,
+                  "n": 3587
+                },
+                "INTS": {
+                  "above_band": true,
+                  "band_hi": 0.03025849185138646,
+                  "band_lo": -0.0037279014091468766,
+                  "full_skill": 0.2722662922153681,
+                  "gain": 0.034054543991758474,
+                  "have_skill": 0.2382117482236096,
+                  "hi": 0.052017989628116525,
+                  "lo": 0.016464778194931726,
+                  "n": 3734
+                },
+                "PLEA": {
+                  "above_band": false,
+                  "band_hi": 0.020044538393848847,
+                  "band_lo": -0.006621719361913372,
+                  "full_skill": 0.5282041125526878,
+                  "gain": 0.007815103072661977,
+                  "have_skill": 0.5203890094800259,
+                  "hi": 0.019517558860719698,
+                  "lo": -0.003949405276650711,
+                  "n": 3649
+                }
+              },
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            }
+          },
+          "steps_spec": [
+            [
+              "need_after_all",
+              [
+                "channel"
+              ],
+              [
+                "need"
+              ]
+            ]
+          ],
+          "void": false
+        },
+        "rows": 3833,
+        "verdict": {
+          "reason": "No calibrated three-score margin.",
+          "verdict": "exploratory"
+        }
+      },
+      "1": {
+        "people": 548,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 3,
+            "n_folds": 5,
+            "n_rows": 3833,
+            "n_shuffle": 200,
+            "n_used": {
+              "EXPC": 3630,
+              "INTS": 3754,
+              "PLEA": 3665
+            },
+            "n_writers": 548,
+            "ridge": 1.0
+          },
+          "groups": {
+            "all": [
+              "PLEA",
+              "EXPC",
+              "INTS"
+            ]
+          },
+          "reason": "",
+          "score_names": [
+            "PLEA",
+            "EXPC",
+            "INTS"
+          ],
+          "shuffles": {
+            "need_after_all": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          },
+          "skill": {
+            "feeling+channel": {
+              "EXPC": 0.2666605680891221,
+              "INTS": 0.2658547036814795,
+              "PLEA": 0.5463537879761069
+            },
+            "feeling+channel+need": {
+              "EXPC": 0.2987249822290853,
+              "INTS": 0.2797166510789485,
+              "PLEA": 0.5399731006302573
+            }
+          },
+          "steps": {
+            "need_after_all": {
+              "add": [
+                "need"
+              ],
+              "groups": {
+                "all": {
+                  "mean_gain": {
+                    "above_band": false,
+                    "band_hi": 0.017868825412695813,
+                    "band_lo": -0.0023186517355272655,
+                    "est": 0.013181891397194187,
+                    "hi": 0.021186254934462488,
+                    "lo": 0.004409783819401373,
+                    "n_scores": 3
+                  },
+                  "n_above_band": 0,
+                  "shuffles": {
+                    "met": 0,
+                    "met_no_band": 0,
+                    "n": 200
+                  }
+                }
+              },
+              "have": [
+                "channel"
+              ],
+              "mean_gain": {
+                "above_band": false,
+                "band_hi": 0.017868825412695813,
+                "band_lo": -0.0023186517355272655,
+                "est": 0.013181891397194187,
+                "hi": 0.021186254934462488,
+                "lo": 0.004409783819401373,
+                "n_scores": 3
+              },
+              "n_above_band": 0,
+              "scores": {
+                "EXPC": {
+                  "above_band": false,
+                  "band_hi": 0.04335737405408832,
+                  "band_lo": -0.005262991388244324,
+                  "full_skill": 0.2987249822290853,
+                  "gain": 0.03206441413996319,
+                  "have_skill": 0.2666605680891221,
+                  "hi": 0.050954489966855386,
+                  "lo": 0.013353215026642797,
+                  "n": 3630
+                },
+                "INTS": {
+                  "above_band": false,
+                  "band_hi": 0.021995105762774546,
+                  "band_lo": -0.007007562041720488,
+                  "full_skill": 0.2797166510789485,
+                  "gain": 0.013861947397468988,
+                  "have_skill": 0.2658547036814795,
+                  "hi": 0.027901348566642902,
+                  "lo": -0.0012374719218469943,
+                  "n": 3754
+                },
+                "PLEA": {
+                  "above_band": false,
+                  "band_hi": 0.0074082936200684235,
+                  "band_lo": -0.00823076790648894,
+                  "full_skill": 0.5399731006302573,
+                  "gain": -0.006380687345849623,
+                  "have_skill": 0.5463537879761069,
+                  "hi": -0.0006613145136584169,
+                  "lo": -0.012220046599928683,
+                  "n": 3665
+                }
+              },
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            }
+          },
+          "steps_spec": [
+            [
+              "need_after_all",
+              [
+                "channel"
+              ],
+              [
+                "need"
+              ]
+            ]
+          ],
+          "void": false
+        },
+        "rows": 3833,
+        "verdict": {
+          "reason": "No calibrated three-score margin.",
+          "verdict": "exploratory"
+        }
+      },
+      "all": {
+        "people": 1096,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 3,
+            "n_folds": 5,
+            "n_rows": 7666,
+            "n_shuffle": 200,
+            "n_used": {
+              "EXPC": 7217,
+              "INTS": 7488,
+              "PLEA": 7314
+            },
+            "n_writers": 1096,
+            "ridge": 1.0
+          },
+          "groups": {
+            "all": [
+              "PLEA",
+              "EXPC",
+              "INTS"
+            ]
+          },
+          "reason": "",
+          "score_names": [
+            "PLEA",
+            "EXPC",
+            "INTS"
+          ],
+          "shuffles": {
+            "need_after_all": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          },
+          "skill": {
+            "feeling+channel": {
+              "EXPC": 0.2647469901195076,
+              "INTS": 0.25318886398283813,
+              "PLEA": 0.5400243976306341
+            },
+            "feeling+channel+need": {
+              "EXPC": 0.2999806354124789,
+              "INTS": 0.27526540529660465,
+              "PLEA": 0.5421285123017123
+            }
+          },
+          "steps": {
+            "need_after_all": {
+              "add": [
+                "need"
+              ],
+              "groups": {
+                "all": {
+                  "mean_gain": {
+                    "above_band": false,
+                    "band_hi": 0.02006180758449095,
+                    "band_lo": 0.003497187349795144,
+                    "est": 0.01980476709260533,
+                    "hi": 0.02622658529283671,
+                    "lo": 0.013342268119514457,
+                    "n_scores": 3
+                  },
+                  "n_above_band": 0,
+                  "shuffles": {
+                    "met": 0,
+                    "met_no_band": 0,
+                    "n": 200
+                  }
+                }
+              },
+              "have": [
+                "channel"
+              ],
+              "mean_gain": {
+                "above_band": false,
+                "band_hi": 0.02006180758449095,
+                "band_lo": 0.003497187349795144,
+                "est": 0.01980476709260533,
+                "hi": 0.02622658529283671,
+                "lo": 0.013342268119514457,
+                "n_scores": 3
+              },
+              "n_above_band": 0,
+              "scores": {
+                "EXPC": {
+                  "above_band": false,
+                  "band_hi": 0.04241136951988445,
+                  "band_lo": 0.005363567493739151,
+                  "full_skill": 0.2999806354124789,
+                  "gain": 0.035233645292971294,
+                  "have_skill": 0.2647469901195076,
+                  "hi": 0.04844482475686448,
+                  "lo": 0.021551682079581483,
+                  "n": 7217
+                },
+                "INTS": {
+                  "above_band": false,
+                  "band_hi": 0.025038297186234768,
+                  "band_lo": 0.001249879141231279,
+                  "full_skill": 0.27526540529660465,
+                  "gain": 0.022076541313766518,
+                  "have_skill": 0.25318886398283813,
+                  "hi": 0.03345904678005097,
+                  "lo": 0.011288872198388136,
+                  "n": 7488
+                },
+                "PLEA": {
+                  "above_band": false,
+                  "band_hi": 0.009561567533559388,
+                  "band_lo": -0.0037971500165108222,
+                  "full_skill": 0.5421285123017123,
+                  "gain": 0.0021041146710781833,
+                  "have_skill": 0.5400243976306341,
+                  "hi": 0.007798951753406579,
+                  "lo": -0.0033574184331498142,
+                  "n": 7314
+                }
+              },
+              "shuffles": {
+                "met": 0,
+                "met_no_band": 0,
+                "n": 200
+              }
+            }
+          },
+          "steps_spec": [
+            [
+              "need_after_all",
+              [
+                "channel"
+              ],
+              [
+                "need"
+              ]
+            ]
+          ],
+          "void": false
+        },
+        "rows": 7666,
+        "verdict": {
+          "reason": "No calibrated three-score margin.",
+          "verdict": "exploratory"
+        }
+      }
+    },
+    "maxOriginalTagDifference": 0.0,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "people": 1096,
+    "pins": {
+      "PRIDE": "b28a4354eb385122d2733087318b814271d52af29db976b06a321114fca1973b",
+      "Q21": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "TP175-event": "7604c54587b02b020d634c40457534d050d060363e511735d76171f1a7e4317a",
+      "TP175-halves": "d388f20f1615f598228d1ae7726aaa4baa3b07b472317aef41b2d557eccdb81a",
+      "batchManifest": "bd937201ad41139953faa63126128801efd6bae47922ad28d123a9b54e9e5b13",
+      "binding": "82f84c67c4eacfedbc82bd675a53a634047706b522d852f94b29ec2167dd3669",
+      "calibration": "be155c4d2a4e3ef839f323b333ea907d19c5e800ef0ecdcedc6d9edd0e05aa47",
+      "encoder": "e1d74ca91f391fa702a0aa8c395761c260a3fccd928c2855e5cc20c35f8e22b1",
+      "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+      "registration": "cad7b91cbf1211dcd805b52607c9343f7e26f8071aad267a97b162cf86a1ea9d",
+      "reports": "98e1db40cf3f2a08e649ab41a94c617ad66e780c8e74f9b6ff59050cbdc45055",
+      "tagHead": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae"
+    },
+    "reports": 7666,
+    "respondentsWithIncompleteFeelingGrid": 5,
+    "role": "exploratory",
+    "unit": "TP175-three-ratings"
+  },
+  "sheet": {
+    "question": "Does the ISEAR event-level advantage persist without the two responsibility indicators?",
+    "prediction": "Exploratory. Estimate the joint mean for just these three ratings in the full sample and both halves. Use the original blocks, five person-disjoint folds, 200 rotated need heads, 2,000 whole-person draws, 200 shuffles and seed zero. Verify each rating against its saved parent.",
+    "source": "ISEAR. The ratings are the source variables PLEA, EXPC, INTS and, for the five-score analysis, two CAUS indicators.",
+    "size": "7,666 events and 1,096 people. Five have incomplete feeling sets. Counts for each outcome are in the linked table.",
+    "columns": [
+      "Panel",
+      "Step",
+      "People",
+      "Rows",
+      "Mean gain",
+      "Lower 95%",
+      "Upper 95%",
+      "Band low",
+      "Band high",
+      "Above band",
+      "Shuffle passes / 200",
+      "Word"
+    ],
+    "rows": [
+      [
+        "0",
+        "need_after_all",
+        548,
+        3833,
+        0.025885695701542505,
+        0.01581046413769683,
+        0.03640224719327606,
+        0.002703772455643701,
+        0.02585461670407158,
+        true,
+        0,
+        "exploratory"
+      ],
+      [
+        "1",
+        "need_after_all",
+        548,
+        3833,
+        0.013181891397194187,
+        0.004409783819401373,
+        0.021186254934462488,
+        -0.0023186517355272655,
+        0.017868825412695813,
+        false,
+        0,
+        "exploratory"
+      ],
+      [
+        "all",
+        "need_after_all",
+        1096,
+        7666,
+        0.01980476709260533,
+        0.013342268119514457,
+        0.02622658529283671,
+        0.003497187349795144,
+        0.02006180758449095,
+        false,
+        0,
+        "exploratory"
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Half 0 mean gain 0.02589 (95% interval 0.01581 to 0.03640), above the rotation band [0.00270, 0.02585]. Half 1 mean gain 0.01318 (95% interval 0.00441 to 0.02119), within or below the rotation band [-0.00232, 0.01787]. Whole sample mean gain 0.01980 (95% interval 0.01334 to 0.02623), within or below the rotation band [0.00350, 0.02006].",
+    "limit": "A positive interval and a mean above the rotated band in all three panels would support a broader reading. Otherwise qualify the scope of the five-score result. No threshold calibrated for three ratings. No new claim or change to the original five-score result.",
+    "prior": "The full five-score mean and both halves cleared their bands. Only the two indicators derived from the cause question cleared individual bands in the full sample.",
+    "files": [
+      "scripts/w39_week42_topup_isear.py",
+      "docs/exchange/r48/R42-TP175-cal.md",
+      "scripts/w39_week42_isear_sensitivity_registration.json",
+      "docs/exchange/r42/block-42/tables/TP175-three-ratings-scores.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-42/tables/TP175-three-ratings-scores.csv": "8dd37f5a2fc7433df7d4b13e0d89f6ea06104fc491cbd93ca75c5d8bace3e7b0"
+  }
+}

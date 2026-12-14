@@ -1,0 +1,20 @@
+{
+  "unit": "TP175-three-ratings",
+  "registeredPacificDate": "2026-12-13",
+  "parents": {
+    "TP175-event": "7604c54587b02b020d634c40457534d050d060363e511735d76171f1a7e4317a",
+    "TP175-halves": "d388f20f1615f598228d1ae7726aaa4baa3b07b472317aef41b2d557eccdb81a"
+  },
+  "question": "Does the ISEAR event-level advantage persist without the two responsibility indicators?",
+  "reason": "The full five-score mean and both halves cleared their bands. Only the two indicators derived from the cause question cleared individual bands in the full sample.",
+  "population": "The same 7,666 ISEAR events and 1,096 respondents, with the same per-rating missing values and locked respondent halves.",
+  "targets": [
+    "PLEA",
+    "EXPC",
+    "INTS"
+  ],
+  "method": "Exploratory. Estimate the joint mean for just these three ratings in the full sample and both halves. Use the original blocks, five person-disjoint folds, 200 rotated need heads, 2,000 whole-person draws, 200 shuffles and seed zero. Verify each rating against its saved parent.",
+  "reading": "A positive interval and a mean above the rotated band in all three panels would support a broader reading. Otherwise qualify the scope of the five-score result. No threshold calibrated for three ratings. No new claim or change to the original five-score result.",
+  "resources": "One additional exploratory unit in the next counted workstation CPU block. Allow three minutes with the existing cache and limits. No extra reader, transfer or change to the execution budget.",
+  "reopen": "Independent cause ratings or another source separating these outcomes would warrant replication."
+}

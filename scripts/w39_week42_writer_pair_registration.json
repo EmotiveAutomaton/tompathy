@@ -1,0 +1,15 @@
+{
+  "unit": "TP176-paired-leads",
+  "registeredPacificDate": "2026-12-13",
+  "parents": {
+    "TP176-writer": "341c715e7662ec99d2b63ff8d85aecf8ac2e14ac5004a140708c1b9a237dffae",
+    "TP176-readers": "438b2882be96903605184fd85442c72feb049d006afc06daad29ef9d42e22daa"
+  },
+  "question": "Do writers have larger corrected leads on the same appraisals?",
+  "reason": "The registered count is 10 retained writer outcomes and 9 retained observer outcomes. Only predict_event differs in retained status. Different threshold decisions need not imply a difference in size.",
+  "population": "The same 1,200 crowd-enVent events and writers. Compare each writer with the mean of the five independent observers.",
+  "method": "Exploratory. Recover the original held-out predictions using the frozen folds and features. Reproduce the points and intervals. Estimate writer minus observer corrected lead, averaged equally across all 22 outcomes, on the same 2,000 writer draws. Also show each rating with a pointwise interval and identify predict_event as selected after observing the counts.",
+  "reading": "An interval above zero for the mean would support a larger average advantage for the writer. A negative interval favors the observers. An interval across zero leaves the average difference unresolved. No corrected comparison if any contributing factor fails. Individual intervals are descriptive and unadjusted.",
+  "resources": "One additional exploratory workstation CPU unit, five minutes within existing limits. No new model inference, transfer or allowance change.",
+  "reopen": "Independent repeated writer ratings could separate reliability from signal. No new question on these same outcomes."
+}
