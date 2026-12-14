@@ -1,6 +1,6 @@
 # December 12 top-up inventory
 
-Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13. 46 original top-up reports are filed, including input dispositions. Exploratory checks count separately. [Checkpoint](block-44/checkpoint-owner-20261213.json) · [Workstation queue](block-44/armed.json) · [Spark queue](block-41/armed.json)
+Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time. 47 original top-up reports are filed, including input dispositions. Exploratory checks count separately. [Checkpoint](block-46/checkpoint-1715-20261213.json) · [Workstation](block-46/armed.json) · [Spark](block-41/armed.json) · [Correction](block-42/FACTOR_CORRECTION.md)
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -43,6 +43,8 @@ Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All time
 | TP181-E-TP10-features | Landed | Corrected mean lead 0.11253 (95% interval 0.09055 to 0.13477). The original eight-rating RMSE reproduced exactly at 1.309311. [TP181-E-TP10-features](../r48/R42-TP181-E-TP10-features.md) |
 | TP181-E-TP16 | Landed | Ordinary lead 0.12572 (95% interval 0.06367 to 0.19109) and added skill 0.14974 (95% interval 0.10241 to 0.19960) on the overlap only. The full 2,500-report comparison is unavailable. [TP181-E-TP16](../r48/R42-TP181-E-TP16.md) |
 | TP181-TP35-suddenness | Landed | Adjusted standardized slope in anger 0.15341 (95% interval 0.06352 to 0.24042). Anger minus sadness 0.02958 (95% interval -0.09220 to 0.14872). [TP181-TP35-suddenness](../r48/R42-TP181-TP35-suddenness.md) |
+| TP181-TP54 | Landed | The adjusted sadness result held. Fear exceeded its equivalence band. [Report](../r48/R42-TP181-TP54.md) |
+| TP181-TP83 | Runnable | Primary 4,624-event responsibility comparison. Built for the next workstation CPU slot after the memory wait. |
 | Remaining TP181 audit rows | Blocked | Engine must match each original outcome to its text controls. The original attention row needs a word-level match. TP26, TP23 and TP39 still need complete appraisal coverage. Six blog rows need G60 or Q85. The first fifteen eligible decisions have not been reached. |
 | G61 | Blocked | The blind list is ready. The owner has the workstation GPU reserved. G57 is parked with 23,012 answers. |
 | Q89 | Runnable | Next at the first Spark GPU boundary after the list was filed. Q82 began at 07:02, before filing. Q83 follows the questionnaire. |
@@ -63,5 +65,6 @@ The release file for G62 contains 616 old/new pairs. All new sentences have text
 | TP175-event → TP175-three-ratings | Landed | Half 0 mean gain 0.02589 (95% interval 0.01581 to 0.03640), above the rotation band [0.00270, 0.02585]. Half 1 mean gain 0.01318 (95% interval 0.00441 to 0.02119), within or below the rotation band [-0.00232, 0.01787]. Whole sample mean gain 0.01980 (95% interval 0.01334 to 0.02623), within or below the rotation band [0.00350, 0.02006]. [TP175-three-ratings](../r48/R42-TP175-three-ratings.md) |
 | TP176-readers → TP176-paired-leads | Landed | Writer minus observer mean corrected lead was 0.01608 (95% interval -0.00727 to 0.03617). The difference for predict_event was 0.06827 (95% interval -0.00753 to 0.13999). Neither interval excludes zero. [TP176-paired-leads](../r48/R42-TP176-paired-leads.md) |
 | TP181-E-TP10-features → TP181-TP10-unseen | Landed | The mean corrected lead was 0.10173 (95% interval 0.07097 to 0.13163). The eight-feature RMSE was 1.28659. [TP181-TP10-unseen](../r48/R42-TP181-TP10-unseen.md) |
-| TP176-readers → TP176-count-halves | Running | The two 600-writer groups share the original out-of-fold topic features. Each target is fit within its half. [Registration](../../../scripts/w39_week42_count_halves_registration.json) |
+| TP181-TP54 → TP181-TP54-paired | Blocked | The live workstation dispatcher is waiting for sufficient commit memory. [Registration](../../../scripts/w39_week42_control_pair.json) |
+| TP176-readers → TP176-count-halves | Landed | The two groups of 600 tied 8–8 and 9–9. [Report](../r48/R42-TP176-count-halves.md) |
 | TP178-waves-sensitivity → TP178-factor-validity | Runnable | Prepared for the next Spark CPU slot. Check the original point factors and 2,000 paired draws. [Registration](../../../scripts/w39_week42_worry_factor_registration.json) |

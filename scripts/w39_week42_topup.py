@@ -155,7 +155,8 @@ def measure(week, name, dest, check):
 
         check()
         data = classify(week)
-    elif name in ("TP176-count-halves", "TP181-TP10-unseen", "TP181-TP35-suddenness"):
+    elif name in ("TP176-count-halves", "TP181-TP10-unseen", "TP181-TP35-suddenness",
+                  "TP181-TP54", "TP181-TP54-paired", "TP181-TP83"):
         from w39_week42_audit_worker import measure as audit_worker
 
         data = audit_worker(week, name, dest, check)

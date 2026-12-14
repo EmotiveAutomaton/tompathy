@@ -1,0 +1,187 @@
+{
+  "at": "2026-12-14T01:31:29.504049+00:00",
+  "laneSummary": "Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time.",
+  "previousCheckpoint": "docs/exchange/r42/block-44/checkpoint-owner-20261213.json",
+  "previousCheckpointPin": "330756cfbc206b7f1eb00d2faaee83f4a9387a5ed1c57c76eecc6d11e9f79fea",
+  "lanes": {
+    "spark_gpu": {
+      "block": 14,
+      "job": "Q82",
+      "progress": {
+        "at": "2026-12-14T01:20:50.881054+00:00",
+        "residentBytes": 21392869292,
+        "rows": 30881,
+        "total": 49812,
+        "valid": 30570
+      },
+      "verifiedGPUOwner": true,
+      "state": "running at native verification",
+      "started": "2026-12-13T15:02:05.090761+00:00",
+      "rowsPerHour": 2994.4574680464434,
+      "estimatedFinishPacific": "2026-12-13T23:40-08:00",
+      "next": "Q89, Q83 and Q90 are prepared. Arm after the Q82 dispatcher exits.",
+      "verifiedUTC": "2026-12-14T01:21:12.729106+00:00"
+    },
+    "workstation_gpu": {
+      "block": 7,
+      "job": "G57",
+      "progress": {
+        "at": "2026-12-12T21:27:54.041580+00:00",
+        "rows": 23012,
+        "valid": 23012,
+        "total": 49395
+      },
+      "verifiedGPUOwner": false,
+      "state": "parked by owner; GPU released",
+      "started": "2026-12-12T09:23:31.639305+00:00",
+      "rowsPerHour": null,
+      "estimatedFinishPacific": null,
+      "next": "G57 resumes on owner release. G61, G62 and G63 have verified inputs for the next boundary before G58.",
+      "verifiedUTC": "2026-12-14T01:21:12.729106+00:00"
+    },
+    "workstation_cpu": {
+      "block": 46,
+      "job": "TP181-TP54-paired",
+      "queue": {
+        "TP181-TP54-paired": "retry_wait"
+      },
+      "verifiedUTC": "2026-12-14T01:29:48.129596+00:00",
+      "state": "waiting for counted admission",
+      "startedBlock": "2026-12-14T01:26:53.766329+00:00",
+      "workerStarted": null,
+      "verifiedNativeWorker": false,
+      "verifiedNativeDispatcher": true,
+      "countedLeaseHeld": false,
+      "frozenFiles": 791,
+      "frozenManifestPin": "4ac4632ee6d9dc5828e8b55bddc5a3a3a08137b7480e1ac2f689ed48f85b71fd",
+      "admission": {
+        "at": "2026-12-14T01:29:48.375051+00:00",
+        "headroom": {
+          "ramGiB": 44.5327033996582,
+          "commitGiB": 12.132514953613281
+        },
+        "counted": 0,
+        "capacity": 8,
+        "requiredGiB": 14.0,
+        "localFree": true,
+        "eligible": false
+      }
+    },
+    "spark_cpu": {
+      "block": 41,
+      "job": "TP173-cal-stories-census",
+      "state": "active at native verification",
+      "verifiedUTC": "2026-12-14T01:21:12.729106+00:00",
+      "startedBlock": "2026-12-13T23:55:58.513045+00:00",
+      "workerStarted": "2026-12-13T23:56:15.551990+00:00",
+      "verifiedNativeWorker": true,
+      "countedLeaseHeld": true,
+      "queue": {
+        "TP173-cal-stories-census": "running",
+        "TP178-waves-sensitivity": "done"
+      },
+      "frozenManifestPin": "32b677233a765cc7cdf9a260267cab0b69a7197594934da39fac2a2053e41c7b",
+      "frozenFiles": 219,
+      "progress": {
+        "binding": "ce530f5b9130723792cf7769677f61246765e1692b55760ea82f1741904653f7",
+        "rows": 145,
+        "total": 1220
+      }
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": null,
+      "waitingSince": "2026-12-14T01:26:53.766329+00:00",
+      "drySince": null,
+      "idleWithWork": [
+        {
+          "from": "2026-12-14T00:44:27.328720+00:00",
+          "to": "2026-12-14T01:24:02.847428+00:00",
+          "seconds": 2375.518708
+        },
+        {
+          "from": "2026-12-14T01:24:41.898737+00:00",
+          "to": "2026-12-14T01:26:53.766329+00:00",
+          "seconds": 131.867592
+        }
+      ]
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-13T23:55:58.513045+00:00",
+      "drySince": null,
+      "idleWithWork": [],
+      "idleHours": 2.7956
+    }
+  },
+  "newArms": {
+    "block-45": "5ea5fa20a25b4bf5ae5dda1d03fa7566c60d97764e0e13b59ac98cbd3c4cb60c",
+    "block-46": "b552dbf9ab61a9357a7cb17884f000eb9c632285cb349b33fc29bda1687a18d7"
+  },
+  "newReports": {
+    "TP176-count-halves": {
+      "aggregate": "docs/exchange/r42/block-44/results/TP176-count-halves.json",
+      "aggregatePin": "2e614ecbd9267cbbf13185fb06c53ad1d433668c387a9e547357132cdd0685b3",
+      "sourceReceiptPin": "a2fe2e9423002eedec6bdb55bd328450a6caee2f0247092910ea2259cc0c516e",
+      "seconds": 811.2649760246277,
+      "completedUTC": "2026-12-14T00:44:27.318780+00:00"
+    },
+    "TP181-TP54": {
+      "aggregate": "docs/exchange/r42/block-45/results/TP181-TP54.json",
+      "aggregatePin": "7b0429385426d5a162bd3efaae307c7ca0c02b7ce2b3950e86e7e4f6628c31ef",
+      "sourceReceiptPin": "cfce601f93f59057421846b92213c316c42f9983f2c784997c3ee9ef123d3c28",
+      "seconds": 39.01982808113098,
+      "completedUTC": "2026-12-14T01:24:41.893107+00:00"
+    }
+  },
+  "topupReportCount": 47,
+  "topupCounting": "Original units include input dispositions. Exploratory follow-ups count separately.",
+  "prepared": {
+    "plan-post-q82-1115": {
+      "pin": "7f25a51e4b788b60079ca352d44fbafa71e5ca94c2315e7eb9cbaa00eeaa8bb9",
+      "units": [
+        "Q89",
+        "Q83",
+        "Q90"
+      ]
+    },
+    "plan-worry-factors": {
+      "pin": "952e1ee23899b56df72c7ae0edb016aa9653faa4c769e7963d8a897024c77349",
+      "units": [
+        "TP178-factor-validity"
+      ]
+    },
+    "plan47": {
+      "pin": "12ce32fe0788d7286fe82d59795c1dc6d3f9330b673cbc86d9be3dd468f435f5",
+      "units": [
+        "TP181-TP83"
+      ]
+    }
+  },
+  "correction": {
+    "path": "docs/exchange/r42/block-42/factor-validity.json",
+    "pin": "5dfcc98233b13126931d260f40732160f423b8692a72844a2c9ec33c0196ef25",
+    "units": 9,
+    "panels": 30
+  },
+  "T1": {
+    "Q82": {
+      "rows": 23530,
+      "parts": {
+        "0-11921": "ed266e88affbc718bcccc9689b4b9641e87d012b337ae396ae3fb613a2c320d9",
+        "11921-23530": "851146c909e9102fb30ecb049e24a0449b43d6fe1f7bcc5b598889de894f7ccb"
+      },
+      "negotiationRowsInOrder": 11919,
+      "nextStart": 23530
+    }
+  },
+  "nextCheckPacific": "2026-12-13T23:15:00-08:00",
+  "prismMarkers": 0,
+  "checks": {
+    "focusedTestsPassed": 27,
+    "ruffPassed": true,
+    "writerCellsVerified": 88
+  }
+}

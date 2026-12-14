@@ -1,5 +1,11 @@
 # ToMpathy status
 
+**Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time.**
+
+The local GPU is reserved in Gear 1. Spark is in Gear 2 with 30,881 of 49,812 Q82 rows processed and 145 story simulations saved. The adjusted sadness finding held. Fear still exceeded the equivalence margin. Writers and observers tied in both groups. The next check is **23:15 Pacific**. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Units](docs/exchange/r42/TOPUP_UNIT_STATE.md) · [Checkpoint](docs/exchange/r42/block-46/checkpoint-1715-20261213.json)
+
+## Earlier checks
+
 **Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13.**
 
 The workstation remains in Gear 1 with its GPU released. The CPU is checking the writer-versus-observer count in two groups. Spark is in Gear 2. Its CPU resumed the story calibration with per-world checkpoints, and its GPU is reading forum replies in Q82. The next single check is **17:15 Pacific**. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Queue and evidence](docs/exchange/r42/block-44/checkpoint-owner-20261213.json) · [Top-up](docs/exchange/r42/TOPUP_UNIT_STATE.md)

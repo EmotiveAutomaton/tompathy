@@ -1,0 +1,339 @@
+{
+  "unit": "TP181-TP54",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "5ea5fa20a25b4bf5ae5dda1d03fa7566c60d97764e0e13b59ac98cbd3c4cb60c",
+  "sourceReceiptPin": "cfce601f93f59057421846b92213c316c42f9983f2c784997c3ee9ef123d3c28",
+  "aggregate": {
+    "adjustedBandContainsFear": false,
+    "adjustedHalfWidth": 0.185120487465333,
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "originalBandContainsFear": false,
+    "originalHalfWidth": 0.18665754035672077,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "calibration": "3737fa329f5a21faa5c32d9b463d49257541e6053fac7b734cc315a5a075c4c2",
+      "classification": "5f5d35f52c3e06e1b8fe49848d7f9baad143dafd75ecc13de71689cbe68f22da",
+      "events": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "d8011222d5cce1c7160f62dd815144a3ed177250da60bc8089676cee901e110d",
+      "tags": "9c60dccf71a0aea3dde05615c68a78490a2b322e14a8cf391f2dc06b3bf0b56d",
+      "text": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92"
+    },
+    "predictions": {
+      "fear": {
+        "agreement": 0.786473607365137,
+        "descriptiveWord": {
+          "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+          "word": "gone"
+        },
+        "fit": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1100,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.01854541972371556,
+              "hi": 0.04976544797869086,
+              "lo": -0.012750860414642221
+            },
+            "lead": {
+              "est": -0.031274794544250736,
+              "hi": 0.031512399681117326,
+              "lo": -0.08982187077197422
+            },
+            "lead_corrected": {
+              "est": -0.03541951523778064,
+              "hi": 0.030621350964673652,
+              "lo": -0.10162460585509994
+            }
+          },
+          "reason": "",
+          "rel_b": [
+            1.0,
+            0.786473607365137
+          ],
+          "score_names": [
+            "fear"
+          ],
+          "scores": {
+            "fear": {
+              "adds": {
+                "est": 0.01854541972371556,
+                "hi": 0.04976544797869086,
+                "lo": -0.012750860414642221
+              },
+              "factor": 1.1325259127654872,
+              "lead": {
+                "est": -0.031274794544250736,
+                "hi": 0.031512399681117326,
+                "lo": -0.08982187077197422
+              },
+              "lead_corrected": {
+                "est": -0.03541951523778064,
+                "hi": 0.030621350964673652,
+                "lo": -0.10162460585509994
+              },
+              "n": 1100,
+              "skill_a": -0.0037104594981258875,
+              "skill_ab": 0.0498202142679663,
+              "skill_b": 0.031274794544250736
+            }
+          },
+          "shuffles": {
+            "adds": 12,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "fear": {
+              "adds": 12,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "reports": 1100,
+        "writers": 818
+      },
+      "sadness": {
+        "agreement": 0.809098034542669,
+        "descriptiveWord": {
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "word": "undecided"
+        },
+        "fit": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 1100,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.11945920040760195,
+              "hi": 0.17434657092011743,
+              "lo": 0.059545392137254294
+            },
+            "lead": {
+              "est": 0.05954880810867415,
+              "hi": 0.14396963068418406,
+              "lo": -0.029774364641949366
+            },
+            "lead_corrected": {
+              "est": 0.05253573211952284,
+              "hi": 0.14047077680453723,
+              "lo": -0.04103706654003208
+            }
+          },
+          "reason": "",
+          "rel_b": [
+            1.0,
+            0.809098034542669
+          ],
+          "score_names": [
+            "sadness"
+          ],
+          "scores": {
+            "sadness": {
+              "adds": {
+                "est": 0.11945920040760195,
+                "hi": 0.17434657092011743,
+                "lo": 0.059545392137254294
+              },
+              "factor": 1.0909514423950875,
+              "lead": {
+                "est": 0.05954880810867415,
+                "hi": 0.14396963068418406,
+                "lo": -0.029774364641949366
+              },
+              "lead_corrected": {
+                "est": 0.05253573211952284,
+                "hi": 0.14047077680453723,
+                "lo": -0.04103706654003208
+              },
+              "n": 1100,
+              "skill_a": 0.13665672200724582,
+              "skill_ab": 0.19656711430617363,
+              "skill_b": 0.07710791389857168
+            }
+          },
+          "shuffles": {
+            "adds": 4,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "sadness": {
+              "adds": 4,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "reports": 1100,
+        "writers": 888
+      }
+    },
+    "slopes": {
+      "highestNeed": {
+        "fear": {
+          "est": -0.05893629749266038,
+          "estimableStrata": [
+            "Body",
+            "Compassion",
+            "Competence",
+            "Meaning",
+            "Respect",
+            "belongingTag",
+            "familyAndContact"
+          ],
+          "hi": 0.06699779573459366,
+          "lo": -0.1872338677709667,
+          "original": -0.05036486120213818,
+          "replay": -0.050364860670374066
+        },
+        "sadness": {
+          "est": -0.2618473671471137,
+          "estimableStrata": [
+            "Body",
+            "Compassion",
+            "Competence",
+            "Meaning",
+            "Respect",
+            "belongingTag",
+            "familyAndContact"
+          ],
+          "hi": -0.13511778373434383,
+          "lo": -0.40413122578762245,
+          "original": -0.22052935531660126,
+          "replay": -0.2205293547550109
+        }
+      },
+      "responsibility": {
+        "fear": {
+          "est": -0.17464813134842425,
+          "estimableStrata": [
+            "chance_responsblt",
+            "other_responsblt",
+            "other_responsblt+chance_responsblt",
+            "self_responsblt",
+            "self_responsblt+chance_responsblt",
+            "self_responsblt+other_responsblt",
+            "self_responsblt+other_responsblt+chance_responsblt"
+          ],
+          "hi": -0.029569221104555087,
+          "lo": -0.31953773935077,
+          "original": -0.1528127521626329,
+          "replay": -0.1528127521413352
+        },
+        "sadness": {
+          "est": -0.370240974930666,
+          "estimableStrata": [
+            "chance_responsblt",
+            "other_responsblt",
+            "other_responsblt+chance_responsblt",
+            "self_responsblt",
+            "self_responsblt+chance_responsblt",
+            "self_responsblt+other_responsblt",
+            "self_responsblt+other_responsblt+chance_responsblt"
+          ],
+          "hi": -0.21046304191195853,
+          "lo": -0.525184224666555,
+          "original": -0.37331508071344155,
+          "replay": -0.37331508066257907
+        }
+      }
+    },
+    "sourceMargins": [
+      0.063586,
+      0.054641
+    ],
+    "unit": "TP181-TP54",
+    "word": "kept",
+    "workerPin": "a5ad9e0d40a06e3cd9a7b408789874809c2691c94d41d1345e8ea1f6c4af2c56"
+  },
+  "sheet": {
+    "question": "Does control still distinguish sadness and fear from anger after text adjustment?",
+    "prediction": "Include log word count and B’s signed pleasantness in each TP54 logistic stratum. Pool by inverse slope variance and draw 2,000 whole-writer resamples in salted key order. Report log odds per standard deviation of self-reported control. The primary strata group events by the highest reported responsibility. Ties stay together.",
+    "source": "Crowd-enVENT recalled events (CC BY 4.0).",
+    "size": "1,650 events from 1,154 writers, 550 per assigned feeling. The two contrasts share the anger reports.",
+    "columns": [
+      "Strata",
+      "Compared with anger",
+      "Original slope",
+      "Replayed slope",
+      "Adjusted slope",
+      "Lower 95%",
+      "Upper 95%",
+      "Estimable strata"
+    ],
+    "rows": [
+      [
+        "highestNeed",
+        "fear",
+        -0.05036486120213818,
+        -0.050364860670374066,
+        -0.05893629749266038,
+        -0.1872338677709667,
+        0.06699779573459366,
+        7
+      ],
+      [
+        "highestNeed",
+        "sadness",
+        -0.22052935531660126,
+        -0.2205293547550109,
+        -0.2618473671471137,
+        -0.40413122578762245,
+        -0.13511778373434383,
+        7
+      ],
+      [
+        "responsibility",
+        "fear",
+        -0.1528127521626329,
+        -0.1528127521413352,
+        -0.17464813134842425,
+        -0.31953773935077,
+        -0.029569221104555087,
+        7
+      ],
+      [
+        "responsibility",
+        "sadness",
+        -0.37331508071344155,
+        -0.37331508066257907,
+        -0.370240974930666,
+        -0.525184224666555,
+        -0.21046304191195853,
+        7
+      ]
+    ],
+    "verdict": "kept",
+    "headline": "Sadness -0.37024 (95% interval -0.52518 to -0.21046). Fear -0.17465 (95% interval -0.31954 to -0.02957). Only the sadness prediction held.",
+    "limit": "The fear interval exceeds both the original ±0.18666 and the adjusted ±0.18512 band. The linked predictions compare reported control alone with length and pleasantness. Source margins are descriptive on these smaller panels. No causal or within-person change is established.",
+    "prior": "The fear equivalence miss stands. The audit word refers to the original positive sadness result. Both stratum definitions reproduce the original points within 1e-8.",
+    "files": [
+      "scripts/w39_week42_control.py",
+      "docs/exchange/r48/TP54.md",
+      "docs/exchange/r42/block-45/tables/TP181-TP54-prediction.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-45/tables/TP181-TP54-prediction.csv": "992194f7c334b805204f060bfe36952c3ba9f535e8e76d06578b7c28fbe442e6"
+  }
+}

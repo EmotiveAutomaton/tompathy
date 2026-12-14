@@ -10,6 +10,9 @@ from w39_cpu import guarded_child
 from w39_lock import check as check_lock
 
 SOURCES = {
+    "TP181-TP54": "w39_week42_control",
+    "TP181-TP54-paired": "w39_week42_control_pair",
+    "TP181-TP83": "w39_week42_responsibility",
     "TP176-count-halves": "w39_week42_writer_halves",
     "TP181-TP10-unseen": "w39_week42_unseen",
     "TP181-TP35-suddenness": "w39_week42_topup_audit_sudden",

@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13. 46 original top-up reports are filed, including input dispositions. Exploratory checks count separately. [Checkpoint](block-44/checkpoint-owner-20261213.json) · [Top-up](TOPUP_UNIT_STATE.md) · [Correction to nine expanded comparisons](block-42/FACTOR_CORRECTION.md)
+Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time. 47 original top-up reports are filed, including input dispositions. Exploratory checks count separately. [Checkpoint](block-46/checkpoint-1715-20261213.json) · [Workstation](block-46/armed.json) · [Spark](block-41/armed.json) · [Correction](block-42/FACTOR_CORRECTION.md)
 
 ## Reader and encoder jobs
 
@@ -23,7 +23,7 @@ Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All time
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
 | Q81 | Landed | Finished at 07:02 Pacific December 13. Of 131,408 messages, 130,016 had usable ratings. The verified full T1 panel includes 188,192 usable answers across Q80 and Q81. [Report](../r48/R42-Q81.md) |
-| Q82 | Running | Reader B started at 07:02. At 15:52 Spark had saved 26,481 of 49,812 answers, including 26,307 valid. T1 covers the first 23,530 positions. The remaining forum segment precedes Q89. |
+| Q82 | Running | Reader B started at 07:02. At 17:20 Spark had saved 30,881 of 49,812 answers, including 30,570 valid. T1 covers the first 23,530 positions. The remaining forum segment precedes Q89. |
 | Q83 | Runnable | Follows Q89. All 37,486 inputs are bound across the four groups, including 3,000 selected recalled-story sentences. Q90 follows Q83. |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
 | Q85 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |

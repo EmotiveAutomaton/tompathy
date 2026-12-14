@@ -1,6 +1,25 @@
-**Workstation CPU active since 16:30:56. Spark CPU active since 15:55:58. All times Pacific on December 13.**
+**Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time.**
 
 # Round 42 · December 10–18
+
+## December 13 · 17:15 Pacific wake
+
+On 1,650 events, greater perceived control was associated with lower odds of reporting sadness or fear relative to anger. This pattern survived adjustment for length and reader-rated pleasantness. The fear association still failed the original small-effect test. The writer-versus-observer count tied in both halves.
+
+| Report | Population | Estimate | Interpretation |
+| --- | --- | --- | --- |
+| [TP181-TP54](r48/R42-TP181-TP54.md) | 1,154 writers, 550 reports per feeling | Sadness −.37024 [−.52518, −.21046]. Fear −.17465 [−.31954, −.02957]. | Log odds per standard deviation of control, within responsibility strata. The fear interval exceeds both ±.18666 and ±.18512. All four original point estimates reproduced within 1e-8. |
+| [TP176-count-halves](r48/R42-TP176-count-halves.md) | Two groups of 600 writers and their observers | Retained appraisals tied 8–8 and 9–9. | The full 10–9 count advantage is sensitive to sample size or composition. The lead and corrected margins stayed .064313 and .056436. All 88 cells verified. |
+
+The TP54 audit took 39 seconds. Both contrasts share the same anger reports. [TP181-TP54-paired](../../scripts/w39_week42_control_pair.json) tests their difference with paired writer draws, overall and in two fixed halves. It is exploratory and cannot change the original fear result. A claim about changes within a person would need independent longitudinal evidence. TP176-readers → TP176-count-halves took 811 seconds. Close that comparison pending independent writers and observers. Neither follow-up increased an allowance.
+
+### Lanes at the check
+
+- **Workstation, Gear 1.** The GPU hold and all 23,012 saved G57 answers verified. The CPU dispatcher for the paired comparison is live. At 17:29, 12.13 GiB of commit was available against the required 14 GiB. The dispatcher waits and retries. TP181-TP83 is built and tested for the next slot. It retains the primary event comparison and the original 2,000 writer draws. The earlier chat audits await Q83 for paired reader coverage.
+- **Spark, Gear 2.** At 17:20 Q82 had processed 30,881 of 49,812 replies and turns, with 30,570 valid. Its measured average suggests a finish around 23:40. Q89, Q83 and Q90 follow. The CPU had saved 145 of 1,220 story simulations. Both workers held their exact leases. The visible archive still had no PRISM staging marker.
+- **Gaps with work available.** Workstation CPU, 16:44:27–17:24:02 (39.6 minutes) and 17:24:41–17:26:53 (2.2 minutes). Spark had no new gap. The single next check is scheduled for **23:15 Pacific Sunday**.
+
+[Checkpoint](r42/block-46/checkpoint-1715-20261213.json) · [Job inventory](r42/UNIT_STATE.md) · [Top-up inventory](r42/TOPUP_UNIT_STATE.md) · [Earlier correction to nine tables](r42/block-42/FACTOR_CORRECTION.md)
 
 ## December 13 · afternoon owner check
 
