@@ -1,0 +1,208 @@
+{
+  "unit": "TP181-TP83-unseen",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "72fe81e471f9699949d0a1ae374f26e636cc5d1014e91c92f5d78a0833b4f7e1",
+  "sourceReceiptPin": "758518542f968aa4143f248d70eef986f89c4739c53c51e4ce225e5b611ef359",
+  "aggregate": {
+    "agreement": 0.9302278824619451,
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "margins": [
+      0.063586,
+      0.054641
+    ],
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "calibration": "3737fa329f5a21faa5c32d9b463d49257541e6053fac7b734cc315a5a075c4c2",
+      "classification": "5f5d35f52c3e06e1b8fe49848d7f9baad143dafd75ecc13de71689cbe68f22da",
+      "events": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "order": "4b903951497062a97c61a8d4e2bce3e0d4202102413147e8dc4aa8afc913ff1c",
+      "original": "897803ce804808966b576fab7263f4537f9755a33e1a19e32fb970738589e0d1",
+      "parent": "cf1dcc1afa55d6827e8dd725fd012c27c5e150942e222d9fd3b8762990e6c0ec",
+      "registration": "b527da71c26ad82bedbaa3c3444c88770b71199444fd9e5de4febe8347d7a170",
+      "source": "31b89c691add4663ff36bc1214633ac0e05594268b22c16099f1349ef4a61697",
+      "text": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92"
+    },
+    "predictive": {
+      "counts": {
+        "B": 2000,
+        "m": 1,
+        "n": 2681,
+        "n_folds": 5,
+        "n_shuffle": 200,
+        "ridge": 1.0
+      },
+      "mean": {
+        "adds": {
+          "est": 0.06585673715048596,
+          "hi": 0.0822448490971053,
+          "lo": 0.05010650957769874
+        },
+        "lead": {
+          "est": -0.025897352846823818,
+          "hi": 0.005625062831865578,
+          "lo": -0.05824514187893205
+        },
+        "lead_corrected": {
+          "est": -0.04163985300933687,
+          "hi": -0.009672279101563016,
+          "lo": -0.07458824395434854
+        }
+      },
+      "reason": "",
+      "rel_b": [
+        1.0,
+        0.9302278824619451
+      ],
+      "score_names": [
+        "projectedPride"
+      ],
+      "scores": {
+        "projectedPride": {
+          "adds": {
+            "est": 0.06585673715048596,
+            "hi": 0.0822448490971053,
+            "lo": 0.05010650957769874
+          },
+          "factor": 1.036913454576395,
+          "lead": {
+            "est": -0.025897352846823818,
+            "hi": 0.005625062831865578,
+            "lo": -0.05824514187893205
+          },
+          "lead_corrected": {
+            "est": -0.04163985300933687,
+            "hi": -0.009672279101563016,
+            "lo": -0.07458824395434854
+          },
+          "n": 2681,
+          "skill_a": 0.40057316699934453,
+          "skill_ab": 0.4923272569966543,
+          "skill_b": 0.42647051984616835
+        }
+      },
+      "shuffles": {
+        "adds": 76,
+        "leads": 0,
+        "leads_corrected": 0,
+        "n": 200
+      },
+      "shuffles_by_score": {
+        "projectedPride": {
+          "adds": 76,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "reports": 2681,
+    "sharedWriters": 0,
+    "slopes": {
+      "interaction": {
+        "est": 0.031569454269839745,
+        "hi": 0.07363252086661437,
+        "lo": -0.00784932851793426,
+        "original": 0.022558147399197245,
+        "replay": 0.019610193091909367
+      },
+      "logWords": {
+        "est": -0.018477147865123857,
+        "hi": 0.01831801672581163,
+        "lo": -0.05579258044335455
+      },
+      "own": {
+        "est": 0.12661923438411113,
+        "hi": 0.17011872226961483,
+        "lo": 0.08372130241734632,
+        "original": 0.14926107766043623,
+        "replay": 0.14886093082057286
+      },
+      "pleasantness": {
+        "est": 0.2601164159684225,
+        "hi": 0.3316603033687629,
+        "lo": 0.18843785616678058
+      },
+      "standing": {
+        "est": 0.15365894542573544,
+        "hi": 0.20364550444120072,
+        "lo": 0.103496369399473,
+        "original": 0.20115687121758427,
+        "replay": 0.199786526132559
+      }
+    },
+    "sourceWord": {
+      "reason": "the lead's interval reaches 0 and its high end is below m_leads",
+      "word": "gone"
+    },
+    "unit": "TP181-TP83-unseen",
+    "word": "kept",
+    "workerPin": "868dd2a38f6148feb5035254aea7311e49f49a2240c50285c7cde2b76d4c8c89",
+    "writers": 1095
+  },
+  "sheet": {
+    "question": "Does the responsibility association persist among writers absent from the original fit?",
+    "prediction": "Exploratory. Retain only the remaining 1,095 writers. Recompute the same feeling-adjusted slopes, standardized within this subset, with the same standing projection, interaction, log words and signed pleasantness. Draw 2,000 whole writers from this subset with seed 23. Compare the raw reader quantity with plain features separately as in the parent.",
+    "source": "Crowd-enVENT, CC BY 4.0. Primary event roster and frozen PRIDE head.",
+    "size": "2,681 events from 1,095 writers. No writer contributed to the original fit.",
+    "columns": [
+      "Term",
+      "Unadjusted within subset",
+      "Adjusted slope",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "interaction",
+        0.019610193091909367,
+        0.031569454269839745,
+        -0.00784932851793426,
+        0.07363252086661437
+      ],
+      [
+        "logWords",
+        null,
+        -0.018477147865123857,
+        -0.05579258044335455,
+        0.01831801672581163
+      ],
+      [
+        "own",
+        0.14886093082057286,
+        0.12661923438411113,
+        0.08372130241734632,
+        0.17011872226961483
+      ],
+      [
+        "pleasantness",
+        null,
+        0.2601164159684225,
+        0.18843785616678058,
+        0.3316603033687629
+      ],
+      [
+        "standing",
+        0.199786526132559,
+        0.15365894542573544,
+        0.103496369399473,
+        0.20364550444120072
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Responsibility 0.12662 (95% interval 0.08372 to 0.17012). Standing 0.15366 (95% interval 0.10350 to 0.20365).",
+    "limit": "Apply the original positive-interval rule to own responsibility. Attenuation between samples is descriptive. A surviving result still concerns a fixed model score and a retrospective rating, without causal or clinical interpretation. New independent human outcomes would be needed to extend it.",
+    "prior": "607 of the 1,702 writers in the primary held-out reports also supplied material to the head fit. The reports are distinct but shared writers could account for the adjusted association.",
+    "files": [
+      "scripts/w39_week42_pride_unseen.json",
+      "docs/exchange/r48/R42-TP181-TP83.md",
+      "scripts/w39_week42_pride_unseen.py",
+      "docs/exchange/r42/block-48/tables/TP181-TP83-unseen-prediction.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-48/tables/TP181-TP83-unseen-prediction.csv": "d52662fa02ce39f2e604f5086af655ef3171a527c8d062602d681374be45766b"
+  }
+}

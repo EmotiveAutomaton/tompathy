@@ -1,0 +1,99 @@
+{
+  "unit": "Q83",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "38053e055ed220985d3bee3305f9d06731f4ce44489d746ccf755c0405346929",
+  "sourceReceiptPin": "b236a7fad45abf06763ffb0bb6d0ffa0aa4decd63c8ee4bfe8f5d2acb93e42fb",
+  "aggregate": {
+    "arms": {
+      "B-features": {
+        "activeSeconds": 41688.982550084125,
+        "protocolPin": "ca3a0cfa94379abb4278fdb30bcad8291453581ef1c99e562db7fd7368eece60",
+        "rows": 37486,
+        "rowsPin": "4bb976e2bb0b0566b4a707adb5385b82fa7273de09dd685df81c5b6b49a5264c",
+        "valid": 37472
+      }
+    },
+    "at": "2026-12-15T00:59:22.559533+00:00",
+    "rows": 37486,
+    "rowsPin": "0c77c07e9b41d642afe6f5162ee26c26202ad33ab357a2eba5020f8b36a31d91",
+    "sourceBinding": "f039ee4c2a23d7db7e62fd1af128e84f7e0151d8971339c45b09ff6ec736efa5",
+    "nativeExitVerified": true,
+    "finishedUTC": "2026-12-15T00:59:23.104417+00:00",
+    "orderPin": "17b14695eb05b3233c59312ccd61c9bb6a24b23c175e73ecfda8053d8f08aafd",
+    "T1manifests": {
+      "0-37486": "f4f64dc096975d5084b80415723eb83a81ddc22cc33ddaa67aba7be66799fe03"
+    },
+    "panelCounts": [
+      [
+        "G54",
+        6693,
+        6692,
+        1
+      ],
+      [
+        "G55",
+        24850,
+        24850,
+        0
+      ],
+      [
+        "G56",
+        2943,
+        2930,
+        13
+      ],
+      [
+        "G57-sample",
+        3000,
+        3000,
+        0
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "How many second-reader appraisal answers were usable across the four scheduled panels?",
+    "prediction": "Score eight appraisal fields per text in the original panel order. Count a complete response or a missing one.",
+    "source": "Worry Waves narratives, EmpatheticDialogues situations, CoSoWELL and the sampled recalled-story sentences.",
+    "size": "37,486 texts across four source intervals.",
+    "columns": [
+      "First-reader panel",
+      "Scheduled",
+      "Usable",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "G54",
+        6693,
+        6692,
+        1
+      ],
+      [
+        "G55",
+        24850,
+        24850,
+        0
+      ],
+      [
+        "G56",
+        2943,
+        2930,
+        13
+      ],
+      [
+        "G57-sample",
+        3000,
+        3000,
+        0
+      ]
+    ],
+    "verdict": "reader complete",
+    "headline": "Reader B returned 37,472 complete appraisals across 37,486 texts.",
+    "limit": "Coverage alone does not measure agreement with the first reader or accuracy against writers.",
+    "prior": "These panels enable matched comparisons under TP171.",
+    "files": [
+      "scripts/w39_week42_delivery.py"
+    ]
+  }
+}

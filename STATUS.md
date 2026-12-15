@@ -1,5 +1,11 @@
 # ToMpathy status
 
+**December 14, 17:27 Pacific. Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 Pacific. Neither ready list is dry.** Both GPUs are in Gear 2. G57 had saved 42,961 of 49,395 story sentences. Spark finished Q83 with 37,472 usable appraisals, then started the second Arena draw. The two fixed inventories have 138 of 166 study units filed and 18 of 29 reader or encoder jobs filed. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Verified workers and receipts](docs/exchange/r42/block-70/checkpoint-1715-dec14.json)
+
+**December 14, 11:39 Pacific. Workstation CPU active since 11:39:07 Pacific. Spark CPU active since 11:35:23 Pacific. Neither queue is dry.** Both GPUs are in Gear 2. At 11:35, G57 had 26,221 of 49,395 rows and Q83 had 19,941 of 37,486. Six new reports are filed, including the held-out embarrassment comparison. The fixed weekly count is 138 of 166 units. [Weekly assessment](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-69/checkpoint-gear2-dec14.json)
+
+**December 14, 10:40 Pacific. Workstation CPU dry since 10:38:46 Pacific after TP181-TP50. Spark CPU active since 10:36:38 Pacific on the writer-half replications.** Both GPUs are in Gear 2. The workstation resumed G57 from 23,012 verified rows and reached 23,401 of 49,395. Spark reached 16,881 of 37,486 Q83 rows. The two completed CPU checks on forum and need-support data favored length and pleasantness in both writer halves. The fixed weekly inventory has 138 of 166 study units filed. [Weekly assessment](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-65/checkpoint-gear2-dec14.json)
+
 **Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time.**
 
 The local GPU is reserved in Gear 1. Spark is in Gear 2 with 30,881 of 49,812 Q82 rows processed and 145 story simulations saved. The adjusted sadness finding held. Fear still exceeded the equivalence margin. Writers and observers tied in both groups. The next check is **23:15 Pacific**. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Units](docs/exchange/r42/TOPUP_UNIT_STATE.md) · [Checkpoint](docs/exchange/r42/block-46/checkpoint-1715-20261213.json)

@@ -33,7 +33,7 @@ def sources():
     return src, audit
 
 
-def word_levels(out, check):
+def word_level_inputs():
     src, audit = sources()
     frame, ident = ed_situations(".local/readers/data/empathetic-dialogues")
     old = Path(".local/nine-channel/tp28-a")
@@ -60,6 +60,14 @@ def word_levels(out, check):
             or not np.isfinite(channels).all()
         ):
             raise ValueError("Incomplete or misaligned tag and channel readings")
+    return frame, tags, channels, audit["sourceReceiptPin"]
+
+
+def word_levels(out, check):
+    return measure_word_levels(*word_level_inputs(), check)
+
+
+def measure_word_levels(frame, tags, channels, source_pin, check):
     words, word = np.unique(frame.label, return_inverse=True)
     people, w = np.unique(frame.writer, return_inverse=True)
     order = sorted(range(len(people)), key=lambda j: digest("TP50:writer:" + people[j]))
@@ -144,7 +152,7 @@ def word_levels(out, check):
             }
     return {
         "card": "TP50",
-        "source": audit["sourceReceiptPin"],
+        "source": source_pin,
         "writers": len(people),
         "words": words.tolist(),
         "chosen": leaders,

@@ -6,6 +6,8 @@
 
 **3. Registered quantities.**
 
+**December 14 correction.** The corrected interval for the comparison adjusted for a noisy current score is withdrawn. One of its 2,000 bootstrap draws had an undefined correction factor. The primary comparison and the control treating the current score as exact have finite draws. [Verification](R42-TP178-factor-validity.md)
+
 | Later baseline | Current corrected lead | Later corrected lead | Later minus current | Lower 95% | Upper 95% |
 | --- | --- | --- | --- | --- | --- |
 | primary | 0.1756497 | 0.1197822 | -0.05586749 | -0.08891619 | -0.02343626 |

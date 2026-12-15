@@ -1,0 +1,75 @@
+{
+  "unit": "TP181-TP44-within",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "a69c385452b5c0e3d7ec3786343d3f1bd98155eac7686e183306e8228e8ef17a",
+  "sourceReceiptPin": "811e099f4676962f1e28820e0e9f6c5ee34a76d897ab30e648904098989e528d",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "effects": {
+      "difference": {
+        "est": 0.2507811654362841,
+        "hi": 0.2806772707138971,
+        "lo": 0.22710482314734795
+      },
+      "pooled": {
+        "est": 0.2537253871485968,
+        "hi": 0.27850684887173,
+        "lo": 0.2300553548503273
+      },
+      "within": {
+        "est": 0.0029442217123127304,
+        "hi": 0.033998240969502776,
+        "lo": -0.030814842154350045
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "parent": "25f5bc6f976cfd27dcf5b10f238c8fbff03e6fd432e282dcb0333ac7c4f4db9d",
+      "registration": "5fe33278aaf6a7e2e5d76b33077525f975ba5d53bcad3949c42a280103d7fe29"
+    },
+    "reports": 7314,
+    "unit": "TP181-TP44-within",
+    "workerPin": "8c9ab2101c6d295a04a6ff8286eba6c511c0f88d4d21c545bab3907722f6421a",
+    "writers": 1096
+  },
+  "sheet": {
+    "question": "Does the positive pooled association hold within assigned feelings?",
+    "prediction": "Average seven partial rank correlations using the report counts within each original respondent bootstrap draw. Compare with the full pooled correlation.",
+    "source": "ISEAR retained research reports.",
+    "size": "7,314 complete reports from 1,096 people.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "difference",
+        0.2507811654362841,
+        0.22710482314734795,
+        0.2806772707138971
+      ],
+      [
+        "pooled",
+        0.2537253871485968,
+        0.2300553548503273,
+        0.27850684887173
+      ],
+      [
+        "within",
+        0.0029442217123127304,
+        -0.030814842154350045,
+        0.033998240969502776
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Within-feeling association 0.00294 (95% interval -0.03081 to 0.03400).",
+    "limit": "The pooled association depends on differences between feelings. These are text and self-report measures.",
+    "prior": "The pooled estimate and all seven parent estimates were checked in the same draws.",
+    "files": [
+      "scripts/w39_week42_pleasantness_within.json"
+    ]
+  }
+}

@@ -65,6 +65,14 @@ def reports(store, report, *, root=ROOT, prefix="R41-"):
         ):
             raise ValueError("Incomplete Round 41 sheet")
         quantities = table(sheet["columns"], sheet["rows"])
+        if prefix == "R42-" and unit in ("TP178-waves", "TP178-waves-sensitivity"):
+            quantities = (
+                "**December 14 correction.** The corrected interval for the comparison adjusted "
+                "for a noisy current score is withdrawn. One of its 2,000 bootstrap draws had an "
+                "undefined correction factor. The primary comparison and the control treating the "
+                "current score as exact have finite draws. [Verification](R42-TP178-factor-validity.md)\n\n"
+                + quantities
+            )
         if unit.startswith("TP139-events-"):
             pairs, assignments = [], []
             for route, results in aggregate["routes"].items():

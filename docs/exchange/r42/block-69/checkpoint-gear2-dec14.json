@@ -1,0 +1,172 @@
+{
+  "asOf": "2026-12-14T19:39:17.098629+00:00",
+  "previousCheckpoint": "docs/exchange/r42/block-68/checkpoint-1115-dec14.json",
+  "previousCheckpointPin": "e769931a5414b7db0b3232bbfa27c5fcd2f4089297aeb6bb72bc7d707cc7b8ea",
+  "laneSummary": "Workstation CPU active since 11:39:07 Pacific. Spark CPU active since 11:35:23 Pacific. Neither queue is dry.",
+  "lanes": {
+    "workstation_gpu": {
+      "block": 63,
+      "job": "G57",
+      "gear": 2,
+      "state": "running",
+      "progress": {
+        "at": "2026-12-14T19:35:36.073185+00:00",
+        "residentBytes": 5994383931,
+        "rows": 26221,
+        "total": 49395,
+        "valid": 26221
+      },
+      "verifiedUTC": "2026-12-14T19:35:39.978574+00:00",
+      "started": "2026-12-14T18:32:17.279063+00:00",
+      "verifiedGPUOwner": true,
+      "next": [
+        "G61",
+        "G62",
+        "G63",
+        "G58"
+      ]
+    },
+    "spark_gpu": {
+      "block": 53,
+      "job": "Q83",
+      "gear": 2,
+      "state": "running",
+      "progress": {
+        "at": "2026-12-14T19:35:18.829680+00:00",
+        "residentBytes": 21392869292,
+        "rows": 19941,
+        "total": 37486,
+        "valid": 19940
+      },
+      "verifiedUTC": "2026-12-14T19:35:39.978574+00:00",
+      "started": "2026-12-14T13:16:08.080837+00:00",
+      "verifiedGPUOwner": true,
+      "next": [
+        "Q90"
+      ]
+    },
+    "workstation_cpu": {
+      "block": 69,
+      "job": "TP181-TP68-meter",
+      "state": "running",
+      "workerStarted": "2026-12-14T19:39:07.277295+00:00",
+      "verifiedUTC": "2026-12-14T19:39:16.688517+00:00",
+      "countedLeaseHeld": true
+    },
+    "spark_cpu": {
+      "block": 68,
+      "job": "TP181-R40-TP117-waves",
+      "state": "running",
+      "verifiedUTC": "2026-12-14T19:39:17.098629+00:00",
+      "workerStarted": "2026-12-14T19:35:23.181715+00:00",
+      "countedLeaseHeld": true
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "drySince": null,
+      "activeSince": "2026-12-14T19:39:07.277295+00:00"
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-14T19:35:23.181715+00:00",
+      "drySince": null
+    }
+  },
+  "newArms": {
+    "block-66": "332c0846c08121cbeca1c9654c1f875f6f5ef46c566c483318cc9508e7651688",
+    "block-67": "1a76e9dffaa9d6969087c31d2213714e440e8a5f2fe42770405558653ec88350",
+    "block-68": "e0512b9904a035ad5bdcacd6b76685e59692ef618c04e810511bf7900391be53",
+    "block-69": "b3dc12747ba85699e756d83fe75ad3d31067671e35f86c9b41579e37b63a5ee1"
+  },
+  "newReports": {
+    "TP168-TP160-waves": {
+      "path": "docs/exchange/r42/block-64/results/TP168-TP160-waves.json",
+      "aggregatePin": "8059bf11e1216bdba621487ec459b7ea901070998e87ce8578cf7368103c6a80",
+      "sourceReceiptPin": "372d90b7f3cb575057b42285c6cdad31a171f58a841083f27ec44307bebc1f1a"
+    },
+    "TP181-TP55": {
+      "path": "docs/exchange/r42/block-66/results/TP181-TP55.json",
+      "aggregatePin": "e4f81212beec344ee25ae0e56f69f71f68ad1da5939b95a1a6ea2e24e705368d",
+      "sourceReceiptPin": "cf42a0aafd09440d0ab5499568238c31cc2445368bc7c1fb268e753eaca4d1e5"
+    },
+    "TP181-TP51-chat": {
+      "path": "docs/exchange/r42/block-66/results/TP181-TP51-chat.json",
+      "aggregatePin": "d272dde82e07179be46419d44368c3be1b6f70dfb3e0a0e21dfbe84ad1e899de",
+      "sourceReceiptPin": "2767033ebb53426eabd3cf5b99659c0cb4bc7536200407bce37e29c60322e2e0"
+    },
+    "TP181-TP51-chat-control-parts": {
+      "path": "docs/exchange/r42/block-67/results/TP181-TP51-chat-control-parts.json",
+      "aggregatePin": "a473b0f901b4fb82d2e923cb6461113af259a153aced7ff6e7a7f1ab3e11957c",
+      "sourceReceiptPin": "45ac26928300ca1c3f68fa56be6758171bc5f6d73fc9901f02e4915173239614"
+    },
+    "TP181-R40-TP118-support": {
+      "path": "docs/exchange/r42/block-67/results/TP181-R40-TP118-support.json",
+      "aggregatePin": "15ba1f7602e231fcba7300a545ce224ef50f02e532fb9db80d0289ccb6705bfd",
+      "sourceReceiptPin": "c052d3c6593d9f94b475ab6f96f7fe0b7f8808e504a2e6aef3a3eef2a95dc6b1"
+    },
+    "TP181-TP68-auc": {
+      "path": "docs/exchange/r42/block-68/results/TP181-TP68-auc.json",
+      "sourceReceiptPin": "c981305492b4e3f14d7621379d2f9d1f3d924a80a9ec29a7a624f19ba0c34a30",
+      "aggregatePin": "ccd55eda6f0ebd8b3f0b6f0be66efb372339ea7b1938a1223f8f4edaccb12fe2"
+    }
+  },
+  "fixedInventoryFiled": {
+    "UNIT_STATE.md": [
+      88,
+      111
+    ],
+    "TOPUP_UNIT_STATE.md": [
+      50,
+      55
+    ]
+  },
+  "readerJobsFiled": [
+    17,
+    29
+  ],
+  "nextCheckPacific": "2026-12-14T17:15:00-08:00",
+  "cpuGapsPacific": {
+    "workstation": [
+      [
+        "10:38:46",
+        "11:19:02"
+      ],
+      [
+        "11:21:29",
+        "11:27:31"
+      ],
+      [
+        "11:30:10",
+        "11:35:26"
+      ],
+      [
+        "11:35:44",
+        "11:39:07"
+      ]
+    ],
+    "spark": [
+      [
+        "11:18:46",
+        "11:27:25"
+      ],
+      [
+        "11:30:41",
+        "11:35:23"
+      ]
+    ]
+  },
+  "preparedNext": "Verify TP181-TP68-meter in workstation block 69 and TP181-R40-TP117-waves in Spark block 68. Land only new complete aggregates. Bind the TP117 overlap to its source calibration and preserve the source-wide replay. Keep TP68 ordinary until the proper reader agreement and source calibration qualify. Preserve G57/G61/G62/G63/G58 and Q83/Q90 order. Check PRISM staging. The Friday table is due at the first wake at or after 20:00 Pacific.",
+  "followupAllowance": {
+    "TP181-TP51-chat-control-parts": {
+      "extraExploratoryUnits": 1,
+      "cpuSeconds": 159.076,
+      "parent": "TP181-TP51-chat",
+      "disposition": "Close pending independent data."
+    }
+  },
+  "sourceStatus": {
+    "PRISM": "No staging marker at the 11:16 check."
+  }
+}

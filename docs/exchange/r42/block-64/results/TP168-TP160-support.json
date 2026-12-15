@@ -1,0 +1,505 @@
+{
+  "unit": "TP168-TP160-support",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "0503b7f33ab2ff7dc9fd181bee6302decb179be40591dc807cad1dfa62710ed3",
+  "sourceReceiptPin": "8c6ef8fb298e8decd68bfbfbe1f53c882695a3fe5c89a1cbcbe790d8940a5464",
+  "aggregate": {
+    "halves": {
+      "0": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 2,
+              "n": 552,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.29953416846743214,
+                "hi": 0.3676334395280888,
+                "lo": 0.2190387674040973
+              },
+              "lead": {
+                "est": 0.3172373772191859,
+                "hi": 0.3857839497576389,
+                "lo": 0.2363837338714171
+              },
+              "lead_corrected": {
+                "est": 0.3172373772191859,
+                "hi": 0.3857839497576389,
+                "lo": 0.2363837338714171
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "competence",
+              "relatedness"
+            ],
+            "scores": {
+              "competence": {
+                "adds": {
+                  "est": 0.265499308353477,
+                  "hi": 0.34014447394080244,
+                  "lo": 0.1736813442061443
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.2885632211561814,
+                  "hi": 0.36280872830642547,
+                  "lo": 0.1996646808978826
+                },
+                "lead_corrected": {
+                  "est": 0.2885632211561814,
+                  "hi": 0.36280872830642547,
+                  "lo": 0.1996646808978826
+                },
+                "n": 552,
+                "skill_a": 0.2885632211561814,
+                "skill_ab": 0.265499308353477,
+                "skill_b": -0.057512606736463794
+              },
+              "relatedness": {
+                "adds": {
+                  "est": 0.33356902858138726,
+                  "hi": 0.41312228357503866,
+                  "lo": 0.22901481652363603
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.3459115332821904,
+                  "hi": 0.4286552067742186,
+                  "lo": 0.23592610090181496
+                },
+                "lead_corrected": {
+                  "est": 0.3459115332821904,
+                  "hi": 0.4286552067742186,
+                  "lo": 0.23592610090181496
+                },
+                "n": 552,
+                "skill_a": 0.3758002157597191,
+                "skill_ab": 0.363457711058916,
+                "skill_b": 0.029888682477528718
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "competence": {
+                "adds": 0,
+                "leads": 6,
+                "leads_corrected": 6,
+                "n": 200
+              },
+              "relatedness": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 2,
+              "n": 552,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": -0.00021725732001856568,
+                "hi": 0.022761347677841482,
+                "lo": -0.025166592128697027
+              },
+              "lead": {
+                "est": -0.21788353238641783,
+                "hi": -0.14658554114621225,
+                "lo": -0.2913291688493951
+              },
+              "lead_corrected": {
+                "est": -0.2319061150192953,
+                "hi": -0.1597005476223821,
+                "lo": -0.30548693968965257
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9515417639815927
+            ],
+            "score_names": [
+              "competence",
+              "relatedness"
+            ],
+            "scores": {
+              "competence": {
+                "adds": {
+                  "est": -0.004253680632284873,
+                  "hi": 0.02119208061048693,
+                  "lo": -0.03129508331421686
+                },
+                "factor": 1.025701649074579,
+                "lead": {
+                  "est": -0.2086803012164289,
+                  "hi": -0.12812353219658473,
+                  "lo": -0.2899279570874619
+                },
+                "lead_corrected": {
+                  "est": -0.22146027973305726,
+                  "hi": -0.13911326458397233,
+                  "lo": -0.3028719335648813
+                },
+                "n": 552,
+                "skill_a": 0.2885632211561814,
+                "skill_ab": 0.4929898417403254,
+                "skill_b": 0.49724352237261027
+              },
+              "relatedness": {
+                "adds": {
+                  "est": 0.0038191659922477417,
+                  "hi": 0.03347396420578436,
+                  "lo": -0.027310956673813606
+                },
+                "factor": 1.0253201466822892,
+                "lead": {
+                  "est": -0.22708676355640678,
+                  "hi": -0.14123385563263655,
+                  "lo": -0.3165185884835
+                },
+                "lead_corrected": {
+                  "est": -0.24235195030553336,
+                  "hi": -0.1547549362840051,
+                  "lo": -0.33263173948795194
+                },
+                "n": 552,
+                "skill_a": 0.3758002157597191,
+                "skill_ab": 0.6067061453083736,
+                "skill_b": 0.6028869793161259
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "competence": {
+                "adds": 2,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              },
+              "relatedness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentVerdicts": {
+          "trails": {
+            "reason": "the lead's interval lies below 0",
+            "verdict": "met"
+          }
+        },
+        "texts": 552,
+        "writers": 552
+      },
+      "1": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 2,
+              "n": 552,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.33680170793724024,
+                "hi": 0.3947384332796954,
+                "lo": 0.2584616683171413
+              },
+              "lead": {
+                "est": 0.3386835688159091,
+                "hi": 0.39906412366416033,
+                "lo": 0.25986437468191986
+              },
+              "lead_corrected": {
+                "est": 0.3386835688159091,
+                "hi": 0.39906412366416033,
+                "lo": 0.25986437468191986
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "competence",
+              "relatedness"
+            ],
+            "scores": {
+              "competence": {
+                "adds": {
+                  "est": 0.32352804869854807,
+                  "hi": 0.3936456611237033,
+                  "lo": 0.22420704816901285
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.3146117525363097,
+                  "hi": 0.3861008761288533,
+                  "lo": 0.21161908342837185
+                },
+                "lead_corrected": {
+                  "est": 0.3146117525363097,
+                  "hi": 0.3861008761288533,
+                  "lo": 0.21161908342837185
+                },
+                "n": 552,
+                "skill_a": 0.3146117525363097,
+                "skill_ab": 0.32352804869854807,
+                "skill_b": -0.02174220232177772
+              },
+              "relatedness": {
+                "adds": {
+                  "est": 0.3500753671759324,
+                  "hi": 0.42171489954023134,
+                  "lo": 0.2729978268090386
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.36275538509550853,
+                  "hi": 0.43545054423462465,
+                  "lo": 0.28699386474128935
+                },
+                "lead_corrected": {
+                  "est": 0.36275538509550853,
+                  "hi": 0.43545054423462465,
+                  "lo": 0.28699386474128935
+                },
+                "n": 552,
+                "skill_a": 0.36275538509550853,
+                "skill_ab": 0.3500753671759324,
+                "skill_b": -0.0952464253403081
+              }
+            },
+            "shuffles": {
+              "adds": 5,
+              "leads": 6,
+              "leads_corrected": 6,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "competence": {
+                "adds": 4,
+                "leads": 4,
+                "leads_corrected": 4,
+                "n": 200
+              },
+              "relatedness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 2,
+              "n": 552,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.004735543522859265,
+                "hi": 0.028641148181072766,
+                "lo": -0.018994247839846726
+              },
+              "lead": {
+                "est": -0.16635022018990522,
+                "hi": -0.09675014917319491,
+                "lo": -0.2369766757656383
+              },
+              "lead_corrected": {
+                "est": -0.17927650801966194,
+                "hi": -0.10869488574426837,
+                "lo": -0.2509739895214487
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9515417639815927
+            ],
+            "score_names": [
+              "competence",
+              "relatedness"
+            ],
+            "scores": {
+              "competence": {
+                "adds": {
+                  "est": 5.34556056421831e-05,
+                  "hi": 0.027497111932714806,
+                  "lo": -0.02946091530350807
+                },
+                "factor": 1.0255706600620846,
+                "lead": {
+                  "est": -0.14433808123921749,
+                  "hi": -0.06069803117064992,
+                  "lo": -0.23074396967811406
+                },
+                "lead_corrected": {
+                  "est": -0.15607373142424175,
+                  "hi": -0.07169604671910358,
+                  "lo": -0.24306719425365003
+                },
+                "n": 552,
+                "skill_a": 0.3146117525363097,
+                "skill_ab": 0.45900328938116935,
+                "skill_b": 0.45894983377552717
+              },
+              "relatedness": {
+                "adds": {
+                  "est": 0.009417631440076346,
+                  "hi": 0.035809396111997016,
+                  "lo": -0.015078138282169033
+                },
+                "factor": 1.0256150806649431,
+                "lead": {
+                  "est": -0.18836235914059296,
+                  "hi": -0.10646025796430914,
+                  "lo": -0.2672298618322577
+                },
+                "lead_corrected": {
+                  "est": -0.20247928461508213,
+                  "hi": -0.1196356680271172,
+                  "lo": -0.2819367499976832
+                },
+                "n": 552,
+                "skill_a": 0.36275538509550853,
+                "skill_ab": 0.5605353756761778,
+                "skill_b": 0.5511177442361015
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "competence": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              },
+              "relatedness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentVerdicts": {
+          "trails": {
+            "reason": "the lead's interval lies below 0",
+            "verdict": "met"
+          }
+        },
+        "texts": 552,
+        "writers": 552
+      }
+    },
+    "method": "Split only the original eligible writers, retaining each writer's records and forecast fold. Each half keeps the original fold assignments and refits the plain comparison using its training writers. The workstation holds the source calibration.",
+    "oppositeCorrectedLeadSigns": false,
+    "parentPin": "fcf9b234b1bf4acc57ef762bba301fa40c8508b21895a4140c1a67da4a03e4fe",
+    "pins": {
+      "baseline": "89a318071585bc0070a912d2b197d06e68db13b4ee3f2fe8c50e1c5472f33179",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "d33a585619c36c14c51b2d05dab199455d655e1d97f4e668e3d620e26a40f5ac",
+      "readers": {
+        "G22": "b3afbb21ee01ac12c8b585632b6905e0a525165cd103c5d08dd683b404f39766",
+        "Q41": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f"
+      },
+      "simulation": "3edf230d5edcccdb1624bacc5a0d6db0fcc4e4b568c53f91e1a15b18502391e0"
+    },
+    "primary": "both-16",
+    "provisionalFor": null,
+    "unit": "TP168-TP160-support",
+    "writerCount": 1104
+  },
+  "sheet": {
+    "question": "Does the plain-feature advantage repeat in both halves of the need-support sample?",
+    "prediction": "Split only the original eligible writers, retaining each writer's records and forecast fold. Each half keeps the original fold assignments and refits the plain comparison using its training writers. The workstation holds the source calibration.",
+    "source": "Foundational Tests of the Need-Support Model, same roster as TP160-support.",
+    "size": "1,104 writers in two groups of 552.",
+    "columns": [
+      "Half",
+      "Writers",
+      "Corrected lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Shuffle passes of 200",
+      "Trails verdict"
+    ],
+    "rows": [
+      [
+        "0",
+        552,
+        -0.2319061150192953,
+        -0.30548693968965257,
+        -0.1597005476223821,
+        0,
+        "met"
+      ],
+      [
+        "1",
+        552,
+        -0.17927650801966194,
+        -0.2509739895214487,
+        -0.10869488574426837,
+        0,
+        "met"
+      ]
+    ],
+    "verdict": "both halves met the trails rule",
+    "headline": "The readings trailed length and pleasantness in both writer halves.",
+    "limit": "Both halves reuse the original held-out forecast and split the same source population.",
+    "prior": "The original registered source result and calibrated margin are in the parent report.",
+    "files": [
+      "docs/exchange/r42/block-08/results/TP160-support.json",
+      "scripts/w39_week42_event_forecast_halves.py"
+    ]
+  }
+}

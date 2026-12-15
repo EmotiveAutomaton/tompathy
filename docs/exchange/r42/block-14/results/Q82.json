@@ -1,0 +1,101 @@
+{
+  "unit": "Q82",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "da81b8e7d1d8bc77b4ebdfe722fd0c895b09b304532071b102a7c315e5ae5775",
+  "sourceReceiptPin": "1018e3c173f59697e3c6f85755d67565f28afc8b143377efdac06615bb0b823a",
+  "aggregate": {
+    "arms": {
+      "B-features": {
+        "activeSeconds": 59219.86844689306,
+        "protocolPin": "c94baee0274f05d185781e3023604a38fbd94fc36cbd989e5775b9b0d1a7b8c4",
+        "rows": 49812,
+        "rowsPin": "729dc25cc8dab4aa41f7d3999a062a66440e0d60085a16c7475a977afbb56671",
+        "valid": 48943
+      }
+    },
+    "at": "2026-12-14T07:39:57.458151+00:00",
+    "rows": 49812,
+    "rowsPin": "b0589ac1c970d0b159e7f177a4abdef79c040bc629d83cc726daab5dea78c175",
+    "sourceBinding": "fdb1f35c9644ebcd7bed5fc694760c19bbb0b37fdc7c8b08c113d0862c4bb5fd",
+    "nativeExitVerified": true,
+    "finishedUTC": "2026-12-14T07:39:58.334387+00:00",
+    "orderPin": "885bca7dfdbe25b9d79165b91de11396d28f6162047f730aa7af0700d4582b1a",
+    "T1manifests": {
+      "0-11921": "ed266e88affbc718bcccc9689b4b9641e87d012b337ae396ae3fb613a2c320d9",
+      "11921-23530": "851146c909e9102fb30ecb049e24a0449b43d6fe1f7bcc5b598889de894f7ccb",
+      "23530-49812": "00216c75c03527f5575284419e5de3114adde32f893125d2122d2f32174df7bf"
+    },
+    "panelCounts": [
+      [
+        "recalled stories",
+        2779,
+        2763,
+        16
+      ],
+      [
+        "CoSoWELL",
+        8832,
+        8766,
+        66
+      ],
+      [
+        "negotiations",
+        11919,
+        11919,
+        0
+      ],
+      [
+        "forum replies",
+        26282,
+        25495,
+        787
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "How many second-reader appraisal answers were usable in the four bound sources?",
+    "prediction": "Read the four first-reader rosters in their fixed order under the frozen eight-field protocol. Record all eight answers or a missing response.",
+    "source": "Hippocorpus recalled stories, CoSoWELL, CaSiNo and the registered public forum panel. All text remains private.",
+    "size": "49,812 texts in four non-overlapping source intervals.",
+    "columns": [
+      "Panel",
+      "Scheduled",
+      "Usable",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "recalled stories",
+        2779,
+        2763,
+        16
+      ],
+      [
+        "CoSoWELL",
+        8832,
+        8766,
+        66
+      ],
+      [
+        "negotiations",
+        11919,
+        11919,
+        0
+      ],
+      [
+        "forum replies",
+        26282,
+        25495,
+        787
+      ]
+    ],
+    "verdict": "complete",
+    "headline": "Reader B returned eight usable scores on 48,943 of 49,812 texts.",
+    "limit": "Coverage enables later paired comparisons. It is not an accuracy or efficacy test. The forum comparison still needs its fitted controls.",
+    "prior": "Each source retains its own outcome, unit of analysis and agreement check.",
+    "files": [
+      "scripts/w39_week42_delivery.py"
+    ]
+  }
+}

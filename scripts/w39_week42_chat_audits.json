@@ -1,0 +1,7 @@
+{
+  "parentClassification": "TP181-class",
+  "population": "Original ED reports with paired G55 answers, original IDs and writer folds. Use only the chat arm for TP51.",
+  "controls": "Fit log word count and G55 signed pleasantness on other writers using the established five-fold ridge. Hold these residuals fixed in the original 2,000 whole-writer draws.",
+  "TP181-TP55": "Reproduce both original contrasts and every group estimate first. Adjust the 19 tag scores and the per-report ahead fraction. Retain the original per-sentence weighting inside each word and the equal-word group means. Retain the two positive-direction interval rules. Adjusted group rates are residuals.",
+  "TP181-TP51-chat": "Reproduce every original chat row. Within the original panel, adjust the 19 tags and three competence components using other writers. Recalculate the original standardization, within-person and cross-half association estimates and all original per-line rules. Keep every supported and unsupported cell. No inference on the unobserved blog arm."
+}

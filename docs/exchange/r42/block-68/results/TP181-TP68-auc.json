@@ -1,0 +1,812 @@
+{
+  "unit": "TP181-TP68-auc",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "e0512b9904a035ad5bdcacd6b76685e59692ef618c04e810511bf7900391be53",
+  "sourceReceiptPin": "c981305492b4e3f14d7621379d2f9d1f3d924a80a9ec29a7a624f19ba0c34a30",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "limit": "This compares answer discrimination for the assigned feeling word. The common plain comparison cannot change the ordering of the 45 pairs. No new trajectory or calibrated rank-correlation verdict is estimated.",
+    "originalYardstick": {
+      "interval": [
+        -0.030366663567906394,
+        -0.00556517139906638
+      ],
+      "nearBar": true,
+      "pAboveBar": 0.9785107446276862,
+      "standardError": 0.0064346483208301145,
+      "validDraws": 2000,
+      "value": -0.015482202138634826
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pairedAUC": {
+      "afraid": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.13670358443725747,
+              0.17837177574404006
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.01089601461636345,
+            "validDraws": 2000,
+            "value": 0.15672280802312288
+          },
+          "originalAUC": 0.9065858379140878
+        },
+        "plain": {
+          "interval": [
+            0.7319538728474438,
+            0.7664769656418289
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.00882368377599479,
+          "validDraws": 2000,
+          "value": 0.7498630298909649
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.15438595338701627,
+              0.19468924791562356
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010632359838123056,
+            "validDraws": 2000,
+            "value": 0.17361320601029484
+          },
+          "originalAUC": 0.9234762359012597
+        }
+      },
+      "angry": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.06084590263273349,
+              0.09759196570610343
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009479775924627185,
+            "validDraws": 2000,
+            "value": 0.08033846645689358
+          },
+          "originalAUC": 0.8812991645097835
+        },
+        "plain": {
+          "interval": [
+            0.7864245343259305,
+            0.8162653203406219
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.007493124890902701,
+          "validDraws": 2000,
+          "value": 0.8009606980528899
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.08727875776838077,
+              0.12379534717898444
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009536793543581192,
+            "validDraws": 2000,
+            "value": 0.1064278202836888
+          },
+          "originalAUC": 0.9073885183365787
+        }
+      },
+      "anticipating": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.1462786610419552,
+              0.18066906896138418
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.008813995234842362,
+            "validDraws": 2000,
+            "value": 0.16311192013554976
+          },
+          "originalAUC": 0.8813684805429035
+        },
+        "plain": {
+          "interval": [
+            0.6955314058600741,
+            0.7398041539133704
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.01124220168664112,
+          "validDraws": 2000,
+          "value": 0.7182565604073538
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.18768810682743078,
+              0.2224823171509116
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.008924199134668923,
+            "validDraws": 2000,
+            "value": 0.2040381246895706
+          },
+          "originalAUC": 0.9222946850969244
+        }
+      },
+      "ashamed": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.1251605335637164,
+              0.18297750157561463
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.01471817682961937,
+            "validDraws": 2000,
+            "value": 0.15418137272690458
+          },
+          "originalAUC": 0.8549310596725512
+        },
+        "plain": {
+          "interval": [
+            0.6707747970294432,
+            0.7271661268246439
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.014653273518445965,
+          "validDraws": 2000,
+          "value": 0.7007496869456467
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.16263296842255967,
+              0.22721791845502035
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.016326688366103462,
+            "validDraws": 2000,
+            "value": 0.1941860639403984
+          },
+          "originalAUC": 0.894935750886045
+        }
+      },
+      "caring": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.23911891212082706,
+              0.28595911226226073
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.012143942737833452,
+            "validDraws": 2000,
+            "value": 0.2630886920871066
+          },
+          "originalAUC": 0.914325561985988
+        },
+        "plain": {
+          "interval": [
+            0.6279051201604982,
+            0.6751328564702415
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.012017717835374786,
+          "validDraws": 2000,
+          "value": 0.6512368698988814
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.2762419540995342,
+              0.32210290056763435
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.011801868957634212,
+            "validDraws": 2000,
+            "value": 0.30003524160004014
+          },
+          "originalAUC": 0.9512721114989215
+        }
+      },
+      "devastated": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.029961427015410665,
+              0.07307471999658595
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.011160825283914396,
+            "validDraws": 2000,
+            "value": 0.05190982259312327
+          },
+          "originalAUC": 0.8751741798795503
+        },
+        "plain": {
+          "interval": [
+            0.8102915729876383,
+            0.8360309146697719
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.006642934621995641,
+          "validDraws": 2000,
+          "value": 0.823264357286427
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.07871337402254865,
+              0.11357592340122853
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.008875383295117474,
+            "validDraws": 2000,
+            "value": 0.0967942348816403
+          },
+          "originalAUC": 0.9200585921680673
+        }
+      },
+      "disgusted": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.1471337254235347,
+              0.18674224492182048
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010197120648344892,
+            "validDraws": 2000,
+            "value": 0.16647440346261744
+          },
+          "originalAUC": 0.9467023533787129
+        },
+        "plain": {
+          "interval": [
+            0.7631325389271558,
+            0.7974337172475743
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.00874102978509576,
+          "validDraws": 2000,
+          "value": 0.7802279499160955
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.16257125278968257,
+              0.19946827957877097
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009468932241564922,
+            "validDraws": 2000,
+            "value": 0.1815185635377612
+          },
+          "originalAUC": 0.9617465134538566
+        }
+      },
+      "embarrassed": {
+        "blend": {
+          "minusPlain": {
+            "interval": [
+              0.06186843922911567,
+              0.10049252378861671
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009861741454368432,
+            "validDraws": 2000,
+            "value": 0.08052944275673435
+          },
+          "originalAUC": 0.8367661170087549
+        },
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.1386674284804569,
+              0.17400219446573412
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.008967092035047435,
+            "validDraws": 2000,
+            "value": 0.15547507482596656
+          },
+          "originalAUC": 0.9117117490779871
+        },
+        "plain": {
+          "interval": [
+            0.7401312245486901,
+            0.7725682150245928
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.008235405998913488,
+          "validDraws": 2000,
+          "value": 0.7562366742520206
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.1837074490994779,
+              0.21457422574895793
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.007955619372070196,
+            "validDraws": 2000,
+            "value": 0.19902462811214372
+          },
+          "originalAUC": 0.9552613023641643
+        }
+      },
+      "excited": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.024707087806403037,
+              0.062453676047261056
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009614210379934368,
+            "validDraws": 2000,
+            "value": 0.044160344325783085
+          },
+          "originalAUC": 0.8602568203169975
+        },
+        "plain": {
+          "interval": [
+            0.8047671446779098,
+            0.8291515030897604
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.0060655443304369035,
+          "validDraws": 2000,
+          "value": 0.8160964759912144
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.08514359190392004,
+              0.10991659593081733
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.0064244795343738935,
+            "validDraws": 2000,
+            "value": 0.09750689004673141
+          },
+          "originalAUC": 0.9136033660379458
+        }
+      },
+      "furious": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.039147064230653325,
+              0.07917638405709164
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010351183548938669,
+            "validDraws": 2000,
+            "value": 0.060309807964082585
+          },
+          "originalAUC": 0.893198762334449
+        },
+        "plain": {
+          "interval": [
+            0.8197383269305831,
+            0.8467759862599767
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.006918856700926216,
+          "validDraws": 2000,
+          "value": 0.8328889543703664
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.07640011733352801,
+              0.11332652027280816
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009570054306318208,
+            "validDraws": 2000,
+            "value": 0.09562206191291922
+          },
+          "originalAUC": 0.9285110162832856
+        }
+      },
+      "hopeful": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.2051914637574542,
+              0.2527326735228346
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.012203759368407471,
+            "validDraws": 2000,
+            "value": 0.22932803784510059
+          },
+          "originalAUC": 0.870306953083934
+        },
+        "plain": {
+          "interval": [
+            0.6220129467784665,
+            0.6578899638388845
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.009257803909989414,
+          "validDraws": 2000,
+          "value": 0.6409789152388334
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.2561928158672632,
+              0.30288244650948704
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.01206043280235743,
+            "validDraws": 2000,
+            "value": 0.27945983721895584
+          },
+          "originalAUC": 0.9204387524577893
+        }
+      },
+      "lonely": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.266779331338539,
+              0.30851304848691924
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010633917623045032,
+            "validDraws": 2000,
+            "value": 0.28731255594086347
+          },
+          "originalAUC": 0.9479667425561085
+        },
+        "plain": {
+          "interval": [
+            0.641129700505768,
+            0.6789981748585721
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.009653483852106055,
+          "validDraws": 2000,
+          "value": 0.660654186615245
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.30545711227709854,
+              0.34456897438575057
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.010116747874410734,
+            "validDraws": 2000,
+            "value": 0.32394618044268575
+          },
+          "originalAUC": 0.9846003670579307
+        }
+      },
+      "proud": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.08155209048659794,
+              0.11367943795715653
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.00832968296468548,
+            "validDraws": 2000,
+            "value": 0.09761253898558775
+          },
+          "originalAUC": 0.9130293223366936
+        },
+        "plain": {
+          "interval": [
+            0.8019028816883509,
+            0.8291463165147055
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.006844681429287783,
+          "validDraws": 2000,
+          "value": 0.8154167833511059
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.11012571351566973,
+              0.13732397956066636
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.0069827328463533105,
+            "validDraws": 2000,
+            "value": 0.12377866078822364
+          },
+          "originalAUC": 0.9391954441393295
+        }
+      },
+      "sad": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.08835053596296064,
+              0.12082234997556797
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.008650116422577302,
+            "validDraws": 2000,
+            "value": 0.10525089459921722
+          },
+          "originalAUC": 0.8857513672915394
+        },
+        "plain": {
+          "interval": [
+            0.7604786770760258,
+            0.7987514897607536
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.009809576150318758,
+          "validDraws": 2000,
+          "value": 0.7805004726923221
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.10899390222914605,
+              0.14455746892674848
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.009219552433153748,
+            "validDraws": 2000,
+            "value": 0.12692412572103262
+          },
+          "originalAUC": 0.9074245984133548
+        }
+      },
+      "sentimental": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.19570565427053996,
+              0.25051246127644594
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.013682256491195697,
+            "validDraws": 2000,
+            "value": 0.2225138888757069
+          },
+          "originalAUC": 0.8752519264334477
+        },
+        "plain": {
+          "interval": [
+            0.6232174112076553,
+            0.6817088527284654
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.014913380969150934,
+          "validDraws": 2000,
+          "value": 0.6527380375577408
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.2566774499817628,
+              0.3079734380271605
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.013075220999845977,
+            "validDraws": 2000,
+            "value": 0.28154564430051887
+          },
+          "originalAUC": 0.9342836818582597
+        }
+      },
+      "terrified": {
+        "outputs": {
+          "minusPlain": {
+            "interval": [
+              0.14691560617464522,
+              0.192348033745067
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.011558651560688438,
+            "validDraws": 2000,
+            "value": 0.16719061550670367
+          },
+          "originalAUC": 0.9395210745598468
+        },
+        "plain": {
+          "interval": [
+            0.74668815610101,
+            0.7945587513801542
+          ],
+          "nearBar": false,
+          "pAboveBar": 0.0004997501249375312,
+          "standardError": 0.012184244268742034,
+          "validDraws": 2000,
+          "value": 0.7723304590531431
+        },
+        "vector": {
+          "minusPlain": {
+            "interval": [
+              0.15254898110967316,
+              0.200713400227623
+            ],
+            "nearBar": false,
+            "pAboveBar": 0.0004997501249375312,
+            "standardError": 0.012174732098087266,
+            "validDraws": 2000,
+            "value": 0.1747995449381059
+          },
+          "originalAUC": 0.947130003991249
+        }
+      }
+    },
+    "parentPin": "14d0f5893ff71b6256f72833af48fab4f4063aa17ef8d144ce921c4740e1563b",
+    "readerPins": {
+      "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+      "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+      "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+    },
+    "reports": 24850,
+    "unfitted": {
+      "minusPlainAUC": {
+        "CARE + DISGUST": -0.2520451309874785,
+        "CARE + FEAR": -0.33095771632271004,
+        "CARE + PANIC/GRIEF": -0.4620933334827984,
+        "CARE + PRIDE": -0.5005868373558129,
+        "CARE + RAGE": -0.384675698095441,
+        "CARE + SHAME": -0.18658003295705483,
+        "DISGUST + PRIDE": -0.11011467709933087,
+        "DISGUST + SHAME": 0.07101045882049628,
+        "FEAR + DISGUST": 0.011345129866490167,
+        "FEAR + PRIDE": -0.19849249498357757,
+        "FEAR + SHAME": 0.03217662291075818,
+        "LUST + CARE": -0.5440584819576939,
+        "LUST + DISGUST": -0.2797200892306657,
+        "LUST + FEAR": -0.35111740110081047,
+        "LUST + PANIC/GRIEF": -0.5005614469716502,
+        "LUST + PRIDE": -0.5146478415370991,
+        "LUST + RAGE": -0.41825019337047536,
+        "LUST + SHAME": -0.21750613741074132,
+        "PANIC/GRIEF + DISGUST": -0.10523860235183347,
+        "PANIC/GRIEF + FEAR": -0.16590940172856394,
+        "PANIC/GRIEF + PRIDE": -0.3614026365643951,
+        "PANIC/GRIEF + RAGE": -0.2090269821874965,
+        "PANIC/GRIEF + SHAME": -0.07774277803311391,
+        "PLAY + CARE": -0.3412616162408779,
+        "PLAY + DISGUST": -0.017380530675843886,
+        "PLAY + FEAR": -0.05031241942896858,
+        "PLAY + LUST": -0.3581611308529599,
+        "PLAY + PANIC/GRIEF": -0.19530177004046767,
+        "PLAY + PRIDE": -0.23736124967771588,
+        "PLAY + RAGE": -0.09348980461174572,
+        "PLAY + SHAME": 0.06415275707063361,
+        "RAGE + DISGUST": -0.04408364814420396,
+        "RAGE + FEAR": -0.07589813579651827,
+        "RAGE + PRIDE": -0.2425285571760063,
+        "RAGE + SHAME": -0.004005963657560452,
+        "SEEKING + CARE": -0.5349089757530239,
+        "SEEKING + DISGUST": -0.227487753203224,
+        "SEEKING + FEAR": -0.2991414911385878,
+        "SEEKING + LUST": -0.5364297644803658,
+        "SEEKING + PANIC/GRIEF": -0.49005930027912603,
+        "SEEKING + PLAY": -0.313582622439943,
+        "SEEKING + PRIDE": -0.47329744302577154,
+        "SEEKING + RAGE": -0.3709651708946607,
+        "SEEKING + SHAME": -0.16448922169784885,
+        "SHAME + PRIDE": -0.08903555774771044
+      },
+      "pairRank": 2
+    },
+    "unit": "TP181-TP68-auc",
+    "workerPin": "cc8aba7cb95c80b19f67bf8ecea894b6f34d42694ca046bd36e9e878918a8f1d",
+    "writers": 810
+  },
+  "sheet": {
+    "question": "How well does the embarrassment classifier distinguish the assigned word beyond plain text features?",
+    "prediction": "Compare each original forecast with held-out logistic predictions from log(1 + word count) and G55 signed pleasantness in the same five writer folds. Reproduce all 33 original AUCs and intervals, and all 45 pair scores. Estimate differences in 2,000 paired writer resamples.",
+    "source": "EmpatheticDialogues, CC BY-NC 4.0.",
+    "size": "24,850 situations, 810 writers and 740 assigned embarrassed situations. Sixteen assigned words in the full table.",
+    "columns": [
+      "Word",
+      "Model",
+      "Plain AUC",
+      "Original AUC",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "embarrassed",
+        "blend",
+        0.7562366742520206,
+        0.8367661170087549,
+        0.08052944275673435,
+        0.06186843922911567,
+        0.10049252378861671
+      ],
+      [
+        "embarrassed",
+        "outputs",
+        0.7562366742520206,
+        0.9117117490779871,
+        0.15547507482596656,
+        0.1386674284804569,
+        0.17400219446573412
+      ],
+      [
+        "embarrassed",
+        "vector",
+        0.7562366742520206,
+        0.9552613023641643,
+        0.19902462811214372,
+        0.1837074490994779,
+        0.21457422574895793
+      ]
+    ],
+    "verdict": "plain AUC exceeded for embarrassment",
+    "headline": "The dedicated head scored .9553 AUC against .7562 for length and pleasantness, a difference of .1990 [.1837, .2146]. The SHAME–PLAY pair remained second of 45.",
+    "limit": "This compares answer discrimination for the assigned feeling word. The common plain comparison cannot change the ordering of the 45 pairs. No new trajectory or calibrated rank-correlation verdict is estimated.",
+    "prior": "The original comparison against the strongest other word and the timing result retain their original dispositions.",
+    "files": [
+      "docs/exchange/r48/TP68.md",
+      "docs/exchange/r42/block-68/QUESTIONS.md",
+      "scripts/w39_week42_blend_plain.py",
+      "docs/exchange/r42/block-68/tables/TP181-TP68-auc-aucs.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-68/tables/TP181-TP68-auc-aucs.csv": "530db5c22d77c4e56536e54c550be103cee8882dfd75d4f918a0a6dcceedd333"
+  }
+}

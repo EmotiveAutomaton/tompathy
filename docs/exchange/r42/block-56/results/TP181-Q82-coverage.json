@@ -1,0 +1,119 @@
+{
+  "unit": "TP181-Q82-coverage",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "7a299250f21583b852830098247f912f9cc34f2d71bb9785d4dacb41287c1b61",
+  "sourceReceiptPin": "3514de160d796a4d9da810fd422980d7f19f17988dead646761171c47d4378a3",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "panels": {
+      "G49": {
+        "both": 2763,
+        "equalVectors": 118,
+        "firstOnly": 0,
+        "neither": 16,
+        "secondOnly": 0
+      },
+      "G50": {
+        "both": 8766,
+        "equalVectors": 381,
+        "firstOnly": 0,
+        "neither": 66,
+        "secondOnly": 0
+      },
+      "G51": {
+        "both": 11919,
+        "equalVectors": 371,
+        "firstOnly": 0,
+        "neither": 0,
+        "secondOnly": 0
+      },
+      "G52": {
+        "both": 25495,
+        "equalVectors": 432,
+        "firstOnly": 0,
+        "neither": 787,
+        "secondOnly": 0
+      }
+    },
+    "pins": {
+      "G49": {
+        "0-481": "c3a7e4a839deaab4b0bc325f571f2f0e9e1417650f179a7f3e03802d4e198756",
+        "481-2779": "51e3c9610589832c15b8f71e17c942e40ca2583fa74052c440594d06eb4c1233"
+      },
+      "G50": {
+        "0-8832": "aba2a22f1fd949e6a5e48bbb8a0738283782de9eccff2f2111f460c6a50c1cf1"
+      },
+      "G51": {
+        "0-4961": "7823c68888819ed0d6fc68c9403792dc9f4dcb1cb625ab47007a63c5ef4b0187",
+        "4961-11919": "ec13334cd10fd7660361adff4ee21842a006eb93b86bc516e2283c0f571b595e"
+      },
+      "G52": {
+        "0-26282": "76b2b2695f0428d59e0b256e418d873e65c9971543068679d5ef2c71fac6264e"
+      },
+      "Q82": {
+        "0-11921": "ed266e88affbc718bcccc9689b4b9641e87d012b337ae396ae3fb613a2c320d9",
+        "11921-23530": "851146c909e9102fb30ecb049e24a0449b43d6fe1f7bcc5b598889de894f7ccb",
+        "23530-49812": "00216c75c03527f5575284419e5de3114adde32f893125d2122d2f32174df7bf"
+      }
+    },
+    "unit": "TP181-Q82-coverage",
+    "workerPin": "568e9943b1a6f46182c44adb2532a7f814784153f572a7d18a99e91b10e831c3"
+  },
+  "sheet": {
+    "question": "Did the two readers return usable answers on the same texts?",
+    "prediction": "Compare the two ordered answer ledgers by opaque ID within each source. Count all eight fields together.",
+    "source": "Four fixed Q82 panels with the corresponding workstation answers.",
+    "size": "49,812 scheduled texts.",
+    "columns": [
+      "W job",
+      "Both valid",
+      "W only",
+      "B only",
+      "Both missing",
+      "All eight equal"
+    ],
+    "rows": [
+      [
+        "G49",
+        2763,
+        0,
+        0,
+        16,
+        118
+      ],
+      [
+        "G50",
+        8766,
+        0,
+        0,
+        66,
+        381
+      ],
+      [
+        "G51",
+        11919,
+        0,
+        0,
+        0,
+        371
+      ],
+      [
+        "G52",
+        25495,
+        0,
+        0,
+        787,
+        432
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Both readers had usable answers on exactly the same 48,943 texts. All eight fields agreed on 1,302.",
+    "limit": "Exact agreement cannot establish the cause of missing answers or either reader’s accuracy.",
+    "prior": "Equal source totals prompted this paired check. All four order and protocol bindings verified.",
+    "files": [
+      "scripts/w39_week42_panel_overlap.json"
+    ]
+  }
+}

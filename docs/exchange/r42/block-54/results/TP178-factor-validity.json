@@ -1,0 +1,188 @@
+{
+  "unit": "TP178-factor-validity",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "120f4d73cf43edb2e038f30db1fb6a75f6a7c80ea350501e287c9b01f5699df0",
+  "sourceReceiptPin": "9b13d2a855ee3f2e13a46173a4a8ec801dd4ff05f0a5425044feffcbd45796f5",
+  "aggregate": {
+    "allDefined": false,
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "checks": {
+      "current-score": {
+        "draws": 2000,
+        "maxFinite": 1.7710736401820883,
+        "minFinite": 1.547993092822736,
+        "point": 1.6506619548606851,
+        "undefined": 1
+      },
+      "current-score-exact": {
+        "draws": 2000,
+        "maxFinite": 1.0007247647512356,
+        "minFinite": 1.0000000002005913,
+        "point": 1.0000243437388197,
+        "undefined": 0
+      },
+      "primary-current": {
+        "draws": 2000,
+        "maxFinite": 1.0548499248595595,
+        "minFinite": 1.0509678087506973,
+        "point": 1.054062854804113,
+        "undefined": 0
+      },
+      "primary-later": {
+        "draws": 2000,
+        "maxFinite": 1.0548408042924655,
+        "minFinite": 1.0448347862415328,
+        "point": 1.0537269982918984,
+        "undefined": 0
+      },
+      "wave-1-to-2-current": {
+        "draws": 2000,
+        "maxFinite": 1.05449028297597,
+        "minFinite": 1.0483729713050947,
+        "point": 1.0540390562223612,
+        "undefined": 0
+      },
+      "wave-1-to-2-later": {
+        "draws": 2000,
+        "maxFinite": 1.0545752860555992,
+        "minFinite": 1.0387037507230692,
+        "point": 1.053919958606391,
+        "undefined": 0
+      },
+      "wave-2-to-3-current": {
+        "draws": 2000,
+        "maxFinite": 1.0557004475165568,
+        "minFinite": 1.042629986833821,
+        "point": 1.054052333554805,
+        "undefined": 0
+      },
+      "wave-2-to-3-later": {
+        "draws": 2000,
+        "maxFinite": 1.0556665265758904,
+        "minFinite": 1.0293860837268143,
+        "point": 1.0533951105717472,
+        "undefined": 0
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "inputs": {
+        "calibration": "9c5fb0870a2012bd8074683f32859206dafb211fe175fa1983a2911249669e96",
+        "seed": 0,
+        "source": {
+          "calibration": "1669e7b4bc9f69cc850fcfa47ae90f223f1d959f085b63bb5e6f3b63389c3a6b",
+          "frozen": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+          "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+          "parent": "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6",
+          "readerB": {
+            "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+            "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+          },
+          "readerW": {
+            "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+            "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+          },
+          "roster": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+          "sample": "264b142fc8ea7877f147459a4c400aee204927a845186cd1772a3421590e4a8e"
+        }
+      },
+      "parents": {
+        "TP178-waves": "1d633aa8b00a89f745642d429d4387d91ac71d296b75bef97db3e6100a9cff68",
+        "TP178-waves-sensitivity": "d6d227f0e5747ca088ac2ce021e2ba13083fe4aad93d9efbb7136e596433aca4"
+      },
+      "registration": "0ae05a4030593936ea2002f902082c835c94f2938398d9d3cf13bddb4a4f6da2"
+    },
+    "status": "numerical check",
+    "transitions": 2304,
+    "unit": "TP178-factor-validity",
+    "writers": 1152
+  },
+  "sheet": {
+    "question": "Were correction factors defined in every original worry bootstrap draw?",
+    "prediction": "Recompute each reliability correction on the original 2,000 writer draws.",
+    "source": "Worry Waves, 1,152 writers with all three waves.",
+    "size": "2,304 transitions across two intervals.",
+    "columns": [
+      "Arm",
+      "Point factor",
+      "Draws",
+      "Undefined",
+      "Finite minimum",
+      "Finite maximum"
+    ],
+    "rows": [
+      [
+        "current-score",
+        1.6506619548606851,
+        2000,
+        1,
+        1.547993092822736,
+        1.7710736401820883
+      ],
+      [
+        "current-score-exact",
+        1.0000243437388197,
+        2000,
+        0,
+        1.0000000002005913,
+        1.0007247647512356
+      ],
+      [
+        "primary-current",
+        1.054062854804113,
+        2000,
+        0,
+        1.0509678087506973,
+        1.0548499248595595
+      ],
+      [
+        "primary-later",
+        1.0537269982918984,
+        2000,
+        0,
+        1.0448347862415328,
+        1.0548408042924655
+      ],
+      [
+        "wave-1-to-2-current",
+        1.0540390562223612,
+        2000,
+        0,
+        1.0483729713050947,
+        1.05449028297597
+      ],
+      [
+        "wave-1-to-2-later",
+        1.053919958606391,
+        2000,
+        0,
+        1.0387037507230692,
+        1.0545752860555992
+      ],
+      [
+        "wave-2-to-3-current",
+        1.054052333554805,
+        2000,
+        0,
+        1.042629986833821,
+        1.0557004475165568
+      ],
+      [
+        "wave-2-to-3-later",
+        1.0533951105717472,
+        2000,
+        0,
+        1.0293860837268143,
+        1.0556665265758904
+      ]
+    ],
+    "verdict": "numerical check",
+    "headline": "One of 2,000 draws had an undefined factor in the arm adjusted for a noisy current score.",
+    "limit": "Withhold that corrected interval. All primary current and later factors were finite. The original prediction of a larger later lead still misses.",
+    "prior": "The lag margin was .097484. A separately registered correction model would be needed for a replacement interval.",
+    "files": [
+      "scripts/w39_week42_worry_factor_registration.json"
+    ]
+  }
+}

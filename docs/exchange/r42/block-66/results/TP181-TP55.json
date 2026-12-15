@@ -1,0 +1,280 @@
+{
+  "unit": "TP181-TP55",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "332c0846c08121cbeca1c9654c1f875f6f5ef46c566c483318cc9508e7651688",
+  "sourceReceiptPin": "cf42a0aafd09440d0ab5499568238c31cc2445368bc7c1fb268e753eaca4d1e5",
+  "aggregate": {
+    "adjusted": {
+      "anxiousAhead": {
+        "interval": [
+          0.10876759725422983,
+          0.15500285696246383
+        ],
+        "validDraws": 2000,
+        "value": 0.13210559986310805
+      },
+      "fearAhead": {
+        "interval": [
+          0.004267785859806264,
+          0.04081407410694009
+        ],
+        "validDraws": 2000,
+        "value": 0.0217722947128949
+      },
+      "fearLikeness": {
+        "interval": [
+          0.23962114223070932,
+          0.4593660443011865
+        ],
+        "validDraws": 2000,
+        "value": 0.35290578390065674
+      },
+      "profileDifference": {
+        "interval": [
+          -0.872841231077772,
+          -0.5778442184004839
+        ],
+        "validDraws": 2000,
+        "value": -0.738999741281819
+      },
+      "sadAhead": {
+        "interval": [
+          -0.006385981323384172,
+          0.020483214461511752
+        ],
+        "validDraws": 2000,
+        "value": 0.006601940133646141
+      },
+      "sadLikeness": {
+        "interval": [
+          -0.46876911067870064,
+          -0.2788351109243427
+        ],
+        "validDraws": 2000,
+        "value": -0.38609395738116226
+      },
+      "timeGapDifference": {
+        "interval": [
+          -0.0016300856287744232,
+          0.03219936756679831
+        ],
+        "validDraws": 2000,
+        "value": 0.015170354579248757
+      }
+    },
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "limit": "The adjusted time comparison uses residual rates, weighted by sentence count as in the original contrast. Intervals condition on the control fits.",
+    "original": {
+      "anxiousAhead": {
+        "interval": [
+          0.19208745534272756,
+          0.2409541766651134
+        ],
+        "validDraws": 2000,
+        "value": 0.2161872305781415
+      },
+      "fearAhead": {
+        "interval": [
+          0.060432197034024894,
+          0.0980096117069002
+        ],
+        "validDraws": 2000,
+        "value": 0.0784612630053518
+      },
+      "fearLikeness": {
+        "interval": [
+          0.31046306405470153,
+          0.5385011111991724
+        ],
+        "validDraws": 2000,
+        "value": 0.43195619352012493
+      },
+      "profileDifference": {
+        "interval": [
+          -1.0919743995255218,
+          -0.8771991058059546
+        ],
+        "validDraws": 2000,
+        "value": -1.0114829465770514
+      },
+      "sadAhead": {
+        "interval": [
+          0.05775296903380865,
+          0.0847807250033114
+        ],
+        "validDraws": 2000,
+        "value": 0.07106234687422537
+      },
+      "sadLikeness": {
+        "interval": [
+          -0.6704392376078342,
+          -0.4407510058733984
+        ],
+        "validDraws": 2000,
+        "value": -0.5795267530569265
+      },
+      "timeGapDifference": {
+        "interval": [
+          -0.009621914719537652,
+          0.02462755122922935
+        ],
+        "validDraws": 2000,
+        "value": 0.007398916131126448
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "65c880310fd2aaf1e604166f0aa342cd23b0ffdd941f3b2d4b628620f63ee48c",
+    "readerPins": {
+      "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+      "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+      "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+    },
+    "reports": 24850,
+    "unit": "TP181-TP55",
+    "wordCounts": {
+      "afraid": {
+        "reports": 797,
+        "sentences": 1319,
+        "writers": 244
+      },
+      "anxious": {
+        "reports": 774,
+        "sentences": 1286,
+        "writers": 247
+      },
+      "apprehensive": {
+        "reports": 608,
+        "sentences": 1043,
+        "writers": 273
+      },
+      "disappointed": {
+        "reports": 770,
+        "sentences": 1300,
+        "writers": 259
+      },
+      "lonely": {
+        "reports": 814,
+        "sentences": 1333,
+        "writers": 251
+      },
+      "sad": {
+        "reports": 857,
+        "sentences": 1410,
+        "writers": 241
+      },
+      "terrified": {
+        "reports": 782,
+        "sentences": 1355,
+        "writers": 246
+      }
+    },
+    "workerPin": "07b823ce94629cd1d104caf907547a3f2b4d7a1f9fb9541462421169118c703e",
+    "writers": 810
+  },
+  "sheet": {
+    "question": "Do the anxiety profile and time contrasts survive adjustment for length and pleasantness?",
+    "prediction": "Reproduce the original 19-tag profiles and ahead rates. Fit nuisance effects on other writers in five folds using log(1 + word count) and G55 signed pleasantness. Repeat the fixed contrasts in 2,000 whole-writer draws.",
+    "source": "EmpatheticDialogues, noncommercial research.",
+    "size": "24,850 situations from 810 writers. Assigned words retain equal weight within groups.",
+    "columns": [
+      "Endpoint",
+      "Original",
+      "Lower 95%",
+      "Upper 95%",
+      "Usable draws",
+      "Adjusted",
+      "Lower 95%",
+      "Upper 95%",
+      "Usable draws"
+    ],
+    "rows": [
+      [
+        "anxiousAhead",
+        0.2161872305781415,
+        0.19208745534272756,
+        0.2409541766651134,
+        2000,
+        0.13210559986310805,
+        0.10876759725422983,
+        0.15500285696246383,
+        2000
+      ],
+      [
+        "fearAhead",
+        0.0784612630053518,
+        0.060432197034024894,
+        0.0980096117069002,
+        2000,
+        0.0217722947128949,
+        0.004267785859806264,
+        0.04081407410694009,
+        2000
+      ],
+      [
+        "fearLikeness",
+        0.43195619352012493,
+        0.31046306405470153,
+        0.5385011111991724,
+        2000,
+        0.35290578390065674,
+        0.23962114223070932,
+        0.4593660443011865,
+        2000
+      ],
+      [
+        "profileDifference",
+        -1.0114829465770514,
+        -1.0919743995255218,
+        -0.8771991058059546,
+        2000,
+        -0.738999741281819,
+        -0.872841231077772,
+        -0.5778442184004839,
+        2000
+      ],
+      [
+        "sadAhead",
+        0.07106234687422537,
+        0.05775296903380865,
+        0.0847807250033114,
+        2000,
+        0.006601940133646141,
+        -0.006385981323384172,
+        0.020483214461511752,
+        2000
+      ],
+      [
+        "sadLikeness",
+        -0.5795267530569265,
+        -0.6704392376078342,
+        -0.4407510058733984,
+        2000,
+        -0.38609395738116226,
+        -0.46876911067870064,
+        -0.2788351109243427,
+        2000
+      ],
+      [
+        "timeGapDifference",
+        0.007398916131126448,
+        -0.009621914719537652,
+        0.02462755122922935,
+        2000,
+        0.015170354579248757,
+        -0.0016300856287744232,
+        0.03219936756679831,
+        2000
+      ]
+    ],
+    "verdict": "profile missed; time inconclusive",
+    "headline": "The adjusted profile difference was −.739 [−.873, −.578], opposite the positive prediction. The time contrast was .015 [−.002, .032] and remained inconclusive.",
+    "limit": "The adjusted time comparison uses residual rates, weighted by sentence count as in the original contrast. Intervals condition on the control fits.",
+    "prior": "Both original contrasts reproduced, including their intervals.",
+    "files": [
+      "docs/exchange/result-sheets/TP55.md",
+      "scripts/w39_week42_anxiety_adjusted.py",
+      "scripts/w39_week42_chat_audits.json"
+    ]
+  }
+}

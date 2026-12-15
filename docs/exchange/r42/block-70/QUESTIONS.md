@@ -1,0 +1,7 @@
+# December 14 · paired-reader comparisons
+
+Q83 finished before these comparisons were armed. Each reader's answers stay in their original order, including missing responses.
+
+- On Spark, repeat TP163's named-loss comparison on the same anxious chat situations. Keep the original need strata, loss marks, writer folds and 2,000 writer draws. Change only the pleasantness covariate to reader B or the mean of B and W. Reuse the original and length-only comparisons.
+- Next on Spark, repeat the TP160 CoSoWELL forecasts on their original 8,832 narratives. Estimate reader agreement from the complete paired source, including the 2,943 picture descriptions. The picture descriptions do not enter the forecast. Retain the original folds, forecasts and source margins. This component leaves the separate TP163 comparisons open.
+- On the workstation, repeat the three TP68 embarrassment forecasts with reader B and the paired mean. The preceding audit lacked paired reliability. This exploratory check asks whether the observed lead survives a change of reader and correction for text-level agreement. Use the same 24,850 situations, original forecasts and held-out writers, 2,000 writer draws and 200 shuffles. Keep all missing and undefined corrections visible. No source margin qualified. This uses one existing TP181 filler slot, with about 15 minutes expected from the previous six comparisons. No inference or training is repeated to recreate the original forecasts.

@@ -1,0 +1,112 @@
+{
+  "unit": "TP181-TP51-chat-control-parts",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "1a76e9dffaa9d6969087c31d2213714e440e8a5f2fe42770405558653ec88350",
+  "sourceReceiptPin": "45ac26928300ca1c3f68fa56be6758171bc5f6d73fc9901f02e4915173239614",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "cells": {
+      "both": {
+        "interval": [
+          -0.14182555031437788,
+          1.4071243889065423
+        ],
+        "validDraws": 1920,
+        "value": 0.4635924491942003
+      },
+      "length": {
+        "interval": [
+          0.2053791996028461,
+          1.545804629021195
+        ],
+        "validDraws": 1945,
+        "value": 0.6703328697303894
+      },
+      "original": {
+        "interval": [
+          0.22998930476195048,
+          1.556211626219738
+        ],
+        "validDraws": 1982,
+        "value": 0.7033329100959681
+      },
+      "pleasantness": {
+        "interval": [
+          -0.1019516007316316,
+          1.364701807362725
+        ],
+        "validDraws": 1963,
+        "value": 0.48625341257998117
+      }
+    },
+    "limit": "Single controls can share explanatory information. A change in interval coverage does not identify a cause or test a difference between estimates.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "2767033ebb53426eabd3cf5b99659c0cb4bc7536200407bce37e29c60322e2e0",
+    "readerPins": {
+      "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+      "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+      "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+    },
+    "support": {
+      "eligibleAuthors": 336,
+      "eligibleRows": 23828,
+      "sourceAuthors": 336,
+      "sourceRows": 23828
+    },
+    "unit": "TP181-TP51-chat-control-parts",
+    "workerPin": "c63f19063094991234d3b024bdfc2e2571674d1bdd2f9f1e273274c993345c0a"
+  },
+  "sheet": {
+    "question": "Which single text adjustment changes the between-writer independence interval?",
+    "prediction": "Remove each control separately on training writers, and repeat the original between-writer estimate of independence and competence holding status fixed. Retain the original and joint estimates.",
+    "source": "EmpatheticDialogues, noncommercial research.",
+    "size": "23,828 situations from 336 writers. Up to 2,000 whole-writer draws per arm.",
+    "columns": [
+      "Controls",
+      "Estimate",
+      "Lower 95%",
+      "Upper 95%",
+      "Usable draws"
+    ],
+    "rows": [
+      [
+        "both",
+        0.4635924491942003,
+        -0.14182555031437788,
+        1.4071243889065423,
+        1920
+      ],
+      [
+        "length",
+        0.6703328697303894,
+        0.2053791996028461,
+        1.545804629021195,
+        1945
+      ],
+      [
+        "original",
+        0.7033329100959681,
+        0.22998930476195048,
+        1.556211626219738,
+        1982
+      ],
+      [
+        "pleasantness",
+        0.48625341257998117,
+        -0.1019516007316316,
+        1.364701807362725,
+        1963
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Single-control intervals containing zero: pleasantness.",
+    "limit": "Single controls can share explanatory information. A change in interval coverage does not identify a cause or test a difference between estimates.",
+    "prior": "TP181-TP51-chat supplied the original and joint results. A change in interval coverage motivated this exploratory check.",
+    "files": [
+      "docs/exchange/r42/block-67/QUESTIONS.md",
+      "scripts/w39_week42_chat_control_parts.py",
+      "docs/exchange/r48/R42-TP181-TP51-chat.md"
+    ]
+  }
+}

@@ -1,0 +1,700 @@
+{
+  "unit": "TP181-TP50",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "15b12b195dfc7eddd8f1a5252f2da429427a274ea2a18442be0121a44bdb30a5",
+  "sourceReceiptPin": "08602397cf33409d9f08e6f70bbdda5fcb9eb0e97c443827770c0e9f25c10812",
+  "aggregate": {
+    "adjusted": {
+      "channelDifference": {
+        "interval": [
+          -0.7289648544671335,
+          -0.5329614943599771
+        ],
+        "validDraws": 2000,
+        "value": -0.6259766601863285
+      },
+      "channelLessTagDifference": {
+        "interval": [
+          -0.8623661333957443,
+          -0.6134171772067458
+        ],
+        "validDraws": 2000,
+        "value": -0.7495829639111783
+      },
+      "standingTags": {
+        "interval": [
+          0.695260792048709,
+          0.8795393298324333
+        ],
+        "validDraws": 2000,
+        "value": 0.8105048017555354
+      }
+    },
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "byWord": {
+      "afraid": [
+        {
+          "interval": [
+            1.2185033313632276,
+            1.4791677630920834
+          ],
+          "validDraws": 2000,
+          "value": 1.3505446557551188
+        },
+        {
+          "interval": [
+            1.8387561885407187,
+            2.25399148133875
+          ],
+          "validDraws": 2000,
+          "value": 2.0458027894423565
+        }
+      ],
+      "angry": [
+        {
+          "interval": [
+            0.4060922370397679,
+            0.6686188551859308
+          ],
+          "validDraws": 2000,
+          "value": 0.51977933888395
+        },
+        {
+          "interval": [
+            1.0694853369396682,
+            1.406870659402668
+          ],
+          "validDraws": 2000,
+          "value": 1.233743910204665
+        }
+      ],
+      "annoyed": [
+        {
+          "interval": [
+            0.5068030338800508,
+            0.7757794983038104
+          ],
+          "validDraws": 2000,
+          "value": 0.6184171431562109
+        },
+        {
+          "interval": [
+            0.06660523914651996,
+            0.6295372281436604
+          ],
+          "validDraws": 2000,
+          "value": 0.5176995622488925
+        }
+      ],
+      "anticipating": [
+        {
+          "interval": [
+            0.2772380305934251,
+            0.5365762903987829
+          ],
+          "validDraws": 2000,
+          "value": 0.4274236643315025
+        },
+        {
+          "interval": [
+            1.3025172422169433,
+            1.6923346572626288
+          ],
+          "validDraws": 2000,
+          "value": 1.4885267383054943
+        }
+      ],
+      "anxious": [
+        {
+          "interval": [
+            0.19417381913358006,
+            0.502945990019939
+          ],
+          "validDraws": 2000,
+          "value": 0.3729693983426705
+        },
+        {
+          "interval": [
+            0.3014810212792214,
+            0.6926043340584753
+          ],
+          "validDraws": 2000,
+          "value": 0.5645759580877464
+        }
+      ],
+      "apprehensive": [
+        {
+          "interval": [
+            0.48473836768154377,
+            0.7048834929999891
+          ],
+          "validDraws": 2000,
+          "value": 0.6027728227876694
+        },
+        {
+          "interval": [
+            0.4857968852601573,
+            0.7671425118587348
+          ],
+          "validDraws": 2000,
+          "value": 0.6182228158952239
+        }
+      ],
+      "ashamed": [
+        {
+          "interval": [
+            0.16980172648469474,
+            0.723960653060452
+          ],
+          "validDraws": 2000,
+          "value": 0.5540447389149483
+        },
+        {
+          "interval": [
+            0.9553490366728089,
+            1.3730338666665622
+          ],
+          "validDraws": 2000,
+          "value": 1.1546166889821308
+        }
+      ],
+      "caring": [
+        {
+          "interval": [
+            0.565130797383415,
+            1.0015561396162775
+          ],
+          "validDraws": 2000,
+          "value": 0.6905159247577148
+        },
+        {
+          "interval": [
+            0.7678140013676906,
+            1.4099839738281321
+          ],
+          "validDraws": 2000,
+          "value": 1.1009447564231158
+        }
+      ],
+      "confident": [
+        {
+          "interval": [
+            1.095053963202343,
+            1.3642233291192731
+          ],
+          "validDraws": 2000,
+          "value": 1.2058550046437053
+        },
+        {
+          "interval": [
+            0.6300026476599817,
+            0.9193813219480247
+          ],
+          "validDraws": 2000,
+          "value": 0.760843166802286
+        }
+      ],
+      "content": [
+        {
+          "interval": [
+            0.5221407789289745,
+            0.8956118770075276
+          ],
+          "validDraws": 2000,
+          "value": 0.7241086948192824
+        },
+        {
+          "interval": [
+            0.1731223023392011,
+            0.4651525260841189
+          ],
+          "validDraws": 2000,
+          "value": 0.3122852385325549
+        }
+      ],
+      "devastated": [
+        {
+          "interval": [
+            0.20601492220443204,
+            0.6580843466790753
+          ],
+          "validDraws": 2000,
+          "value": 0.4918822657695511
+        },
+        {
+          "interval": [
+            1.1673402662723413,
+            1.7257481275583597
+          ],
+          "validDraws": 2000,
+          "value": 1.4507807324537765
+        }
+      ],
+      "disappointed": [
+        {
+          "interval": [
+            0.21445837712323637,
+            0.4554128953449944
+          ],
+          "validDraws": 2000,
+          "value": 0.34052091525839034
+        },
+        {
+          "interval": [
+            0.061113127813840616,
+            0.4430383169051912
+          ],
+          "validDraws": 2000,
+          "value": 0.31140700587390113
+        }
+      ],
+      "disgusted": [
+        {
+          "interval": [
+            0.9040029477077172,
+            1.2065935446599594
+          ],
+          "validDraws": 2000,
+          "value": 1.062518469670612
+        },
+        {
+          "interval": [
+            2.927798605074863,
+            3.4536935341124355
+          ],
+          "validDraws": 2000,
+          "value": 3.1739330988405126
+        }
+      ],
+      "embarrassed": [
+        {
+          "interval": [
+            0.4246587522335827,
+            0.5887367806595832
+          ],
+          "validDraws": 2000,
+          "value": 0.5057689069032439
+        },
+        {
+          "interval": [
+            0.42842807241947345,
+            0.9872478469035112
+          ],
+          "validDraws": 2000,
+          "value": 0.7928584312359457
+        }
+      ],
+      "excited": [
+        {
+          "interval": [
+            0.25731512734397455,
+            0.5298326160597596
+          ],
+          "validDraws": 2000,
+          "value": 0.3860480965974544
+        },
+        {
+          "interval": [
+            1.2860316721877083,
+            1.6646228380493897
+          ],
+          "validDraws": 2000,
+          "value": 1.4632715754837007
+        }
+      ],
+      "faithful": [
+        {
+          "interval": [
+            0.685490353527104,
+            1.2051659889327282
+          ],
+          "validDraws": 2000,
+          "value": 1.0211820617844822
+        },
+        {
+          "interval": [
+            0.07408822154240093,
+            0.4904702617758199
+          ],
+          "validDraws": 2000,
+          "value": 0.31326416263392576
+        }
+      ],
+      "furious": [
+        {
+          "interval": [
+            0.39380632014958616,
+            0.7239662484029189
+          ],
+          "validDraws": 2000,
+          "value": 0.518693279757047
+        },
+        {
+          "interval": [
+            1.1658389489645569,
+            1.5890963186986296
+          ],
+          "validDraws": 2000,
+          "value": 1.3724338786032315
+        }
+      ],
+      "grateful": [
+        {
+          "interval": [
+            0.33968825058040575,
+            0.6630419424464771
+          ],
+          "validDraws": 2000,
+          "value": 0.5613344086674227
+        },
+        {
+          "interval": [
+            -0.06173952598512251,
+            0.23368834773786454
+          ],
+          "validDraws": 2000,
+          "value": 0.03601568922348197
+        }
+      ],
+      "guilty": [
+        {
+          "interval": [
+            0.7180838378633023,
+            1.1103176244776967
+          ],
+          "validDraws": 2000,
+          "value": 0.9060965562742389
+        },
+        {
+          "interval": [
+            0.6356474153675346,
+            0.957034065530325
+          ],
+          "validDraws": 2000,
+          "value": 0.7895255119220081
+        }
+      ],
+      "hopeful": [
+        {
+          "interval": [
+            0.6044367497266624,
+            0.8333838360284992
+          ],
+          "validDraws": 2000,
+          "value": 0.7309889437848442
+        },
+        {
+          "interval": [
+            0.9547495988081361,
+            1.667874661312267
+          ],
+          "validDraws": 2000,
+          "value": 1.256769172140333
+        }
+      ],
+      "impressed": [
+        {
+          "interval": [
+            0.47352616601487973,
+            0.7858999881889726
+          ],
+          "validDraws": 2000,
+          "value": 0.6162670049903836
+        },
+        {
+          "interval": [
+            0.2468206147734926,
+            0.7333496129444699
+          ],
+          "validDraws": 2000,
+          "value": 0.5639814971791561
+        }
+      ],
+      "jealous": [
+        {
+          "interval": [
+            0.5206499407530963,
+            0.8245637770776629
+          ],
+          "validDraws": 2000,
+          "value": 0.7156480089591828
+        },
+        {
+          "interval": [
+            0.1008003546781023,
+            1.4884998987502998
+          ],
+          "validDraws": 2000,
+          "value": 0.6938598662678909
+        }
+      ],
+      "joyful": [
+        {
+          "interval": [
+            0.09323252703606136,
+            0.45359961903867324
+          ],
+          "validDraws": 2000,
+          "value": 0.33969307287231787
+        },
+        {
+          "interval": [
+            0.024962581294133968,
+            0.4266931970929045
+          ],
+          "validDraws": 2000,
+          "value": 0.14748659287596264
+        }
+      ],
+      "lonely": [
+        {
+          "interval": [
+            0.7955792879854474,
+            1.1124485313655488
+          ],
+          "validDraws": 2000,
+          "value": 1.0013309639145562
+        },
+        {
+          "interval": [
+            1.256864719333868,
+            1.535944485072818
+          ],
+          "validDraws": 2000,
+          "value": 1.3891738082765166
+        }
+      ],
+      "nostalgic": [
+        {
+          "interval": [
+            0.44779295827543086,
+            0.7055312992392355
+          ],
+          "validDraws": 2000,
+          "value": 0.608790542881352
+        },
+        {
+          "interval": [
+            0.29583826967002647,
+            0.5060847214031712
+          ],
+          "validDraws": 2000,
+          "value": 0.40119139269290227
+        }
+      ],
+      "prepared": [
+        {
+          "interval": [
+            0.5151208666020773,
+            0.8237240027465795
+          ],
+          "validDraws": 2000,
+          "value": 0.7402261736564717
+        },
+        {
+          "interval": [
+            -0.03600183216165876,
+            0.29013183217061506
+          ],
+          "validDraws": 2000,
+          "value": 0.1197930147855649
+        }
+      ],
+      "proud": [
+        {
+          "interval": [
+            0.6983022209005671,
+            1.0407704257186572
+          ],
+          "validDraws": 2000,
+          "value": 0.929764199782579
+        },
+        {
+          "interval": [
+            1.720543254114669,
+            2.1236580498766613
+          ],
+          "validDraws": 2000,
+          "value": 1.9135236522578127
+        }
+      ],
+      "sad": [
+        {
+          "interval": [
+            0.4990547641705538,
+            0.6505475396169706
+          ],
+          "validDraws": 2000,
+          "value": 0.5720335260807061
+        },
+        {
+          "interval": [
+            1.532629159164879,
+            1.8402693242508725
+          ],
+          "validDraws": 2000,
+          "value": 1.6773228055346052
+        }
+      ],
+      "sentimental": [
+        {
+          "interval": [
+            0.8122916925793432,
+            1.0231385044626806
+          ],
+          "validDraws": 2000,
+          "value": 0.9167593086216403
+        },
+        {
+          "interval": [
+            0.7705838124941429,
+            1.0237075131428681
+          ],
+          "validDraws": 2000,
+          "value": 0.8886843949117851
+        }
+      ],
+      "surprised": [
+        {
+          "interval": [
+            0.0941220999511062,
+            0.4038857242692777
+          ],
+          "validDraws": 2000,
+          "value": 0.30344055469591014
+        },
+        {
+          "interval": [
+            -0.046838065058853975,
+            0.10701747246358413
+          ],
+          "validDraws": 2000,
+          "value": 0.03519318482558963
+        }
+      ],
+      "terrified": [
+        {
+          "interval": [
+            1.374254166941297,
+            1.5805067993505448
+          ],
+          "validDraws": 2000,
+          "value": 1.481681407620107
+        },
+        {
+          "interval": [
+            2.2166394608262783,
+            2.545152713701561
+          ],
+          "validDraws": 2000,
+          "value": 2.3802923256344717
+        }
+      ],
+      "trusting": [
+        {
+          "interval": [
+            0.5552987281631636,
+            0.8893957091180145
+          ],
+          "validDraws": 2000,
+          "value": 0.7816834006709202
+        },
+        {
+          "interval": [
+            0.2222604456547818,
+            0.44868449634904645
+          ],
+          "validDraws": 2000,
+          "value": 0.3348022935946665
+        }
+      ]
+    },
+    "heldAllThree": true,
+    "limit": "Writer intervals repeat the original leader selection conditional on the fitted text controls. The contrast is channel minus tag on the original scale convention.",
+    "original": {
+      "channelDifference": {
+        "interval": [
+          -0.9787718045942568,
+          -0.7799515798625678
+        ],
+        "validDraws": 2000,
+        "value": -0.8649095050627973
+      },
+      "channelLessTagDifference": {
+        "interval": [
+          -1.1220832944037622,
+          -0.8878864376088568
+        ],
+        "validDraws": 2000,
+        "value": -0.9875307372017063
+      },
+      "standingTags": {
+        "interval": [
+          0.7901564301381722,
+          0.9522171509154954
+        ],
+        "validDraws": 2000,
+        "value": 0.8889894663290985
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "b2d82026e42d063dea2669bda29edcde4e33767ec218551d650910ae0a673823",
+    "readerPins": {
+      "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+      "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+      "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+    },
+    "texts": 24850,
+    "unit": "TP181-TP50",
+    "workerPin": "d0b3e310b998fd340aadd84340e84ce068e10788e5779f3394f9824d463fc511",
+    "writers": 810
+  },
+  "sheet": {
+    "question": "Do the five standing words retain their contrast after adjustment?",
+    "prediction": "Remove length and G55 signed pleasantness in writer-disjoint folds. Repeat the original leader selection in both directions and 2,000 writer resamples.",
+    "source": "EmpatheticDialogues situations grouped by assigned label.",
+    "size": "24,850 reports from 810 writers.",
+    "columns": [
+      "Quantity",
+      "Original",
+      "Adjusted",
+      "Lower 95%",
+      "Upper 95%",
+      "Finite draws"
+    ],
+    "rows": [
+      [
+        "channelDifference",
+        -0.8649095050627973,
+        -0.6259766601863285,
+        -0.7289648544671335,
+        -0.5329614943599771,
+        2000
+      ],
+      [
+        "channelLessTagDifference",
+        -0.9875307372017063,
+        -0.7495829639111783,
+        -0.8623661333957443,
+        -0.6134171772067458,
+        2000
+      ],
+      [
+        "standingTags",
+        0.8889894663290985,
+        0.8105048017555354,
+        0.695260792048709,
+        0.8795393298324333,
+        2000
+      ]
+    ],
+    "verdict": "three comparisons met",
+    "headline": "All three adjusted contrasts retained the registered direction and cleared zero.",
+    "limit": "Writer intervals repeat the original leader selection conditional on the fitted text controls. The contrast is channel minus tag on the original scale convention.",
+    "prior": "The original leaders, by-word values and intervals reproduced.",
+    "files": [
+      "scripts/w39_week42_standing_words.json"
+    ]
+  }
+}

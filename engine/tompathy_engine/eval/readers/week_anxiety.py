@@ -50,7 +50,7 @@ def estimate(tags, labels, writers, ahead, counts, check):
     return result
 
 
-def run(check):
+def load_inputs(check):
     root = Path('.local/person-teacher')
     tp28 = Path('.local/nine-channel/tp28-a')
     tp40 = Path('.local/word-table/tp40-a')
@@ -88,11 +88,16 @@ def run(check):
         (counts <= 0).any() or not np.allclose(ahead, np.rint(ahead), rtol=0, atol=1e-8)
         or not np.all((rates >= 0) & (rates <= 1))):
         raise ValueError('Incomplete tags, counts or ahead marks')
-    tables = estimate(tags, frame.label, frame.writer, np.rint(ahead), counts, check)
+    return frame, tags, np.rint(ahead), counts, dict(TP28=TP28, TP40=TP40, manifest=MANIFEST,
+                                                    support=SUPPORT, tags=sha256(archive), ahead=sha256(shares_path))
+
+
+def run(check):
+    frame, tags, ahead, counts, sources = load_inputs(check)
+    tables = estimate(tags, frame.label, frame.writer, ahead, counts, check)
     return dict(card='TP55', estimates=tables, reports=len(frame), writers=frame.writer.nunique(),
                 wordCounts={w:dict(reports=int((frame.label==w).sum()),
                                    sentences=int(counts[frame.label==w].sum()),
                                    writers=frame.loc[frame.label==w,'writer'].nunique())
                             for ws in GROUPS for w in ws},
-                sources=dict(TP28=TP28, TP40=TP40, manifest=MANIFEST, support=SUPPORT,
-                             tags=sha256(archive), ahead=sha256(shares_path)))
+                sources=sources)

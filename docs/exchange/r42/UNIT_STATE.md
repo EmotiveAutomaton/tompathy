@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time. 47 original top-up reports are filed, including input dispositions. Exploratory checks count separately. [Checkpoint](block-46/checkpoint-1715-20261213.json) · [Workstation](block-46/armed.json) · [Spark](block-41/armed.json) · [Correction](block-42/FACTOR_CORRECTION.md)
+Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 Pacific. Neither ready list is dry. Both GPUs are in Gear 2. [Checkpoint](block-70/checkpoint-1715-dec14.json).
 
 ## Reader and encoder jobs
 
@@ -15,16 +15,16 @@ Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU a
 | G54 | Landed | W returned complete ratings for 6,692 of 6,693 Worry Waves narratives from 1,152 writers. Finished at 13:05:34 Pacific. Both T1 segments were verified on Spark. [Sheet](../r48/R42-G54.md) |
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
-| G57 | Blocked | Owner reserved the workstation GPU in Gear 1. All 23,012 saved story sentences are valid. Resume from that row on release. |
-| G58 | Runnable | The full T3 roster of 190,368 messages matches the local corpus. G57 and the three boundary jobs G61–G63 precede it after the owner releases the GPU. |
-| G59 | Runnable | T7 delivered and verified the 20,000 blind battles. Reader W retains its registered first 5,000 arm and lane order. |
+| G57 | Running | 42,961 of 49,395 story sentences saved and usable at 17:19 Pacific. Workstation Gear 2. |
+| G58 | Runnable | Follows G57 and G61–G63 in block 63. |
+| G59 | Runnable | T7 is verified. The local reader has resumed its preceding passes. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
 | Q81 | Landed | Finished at 07:02 Pacific December 13. Of 131,408 messages, 130,016 had usable ratings. The verified full T1 panel includes 188,192 usable answers across Q80 and Q81. [Report](../r48/R42-Q81.md) |
-| Q82 | Running | Reader B started at 07:02. At 17:20 Spark had saved 30,881 of 49,812 answers, including 30,570 valid. T1 covers the first 23,530 positions. The remaining forum segment precedes Q89. |
-| Q83 | Runnable | Follows Q89. All 37,486 inputs are bound across the four groups, including 3,000 selected recalled-story sentences. Q90 follows Q83. |
+| Q82 | Landed | 48,943 of 49,812 usable. [Report](../r48/R42-Q82.md) |
+| Q83 | Landed | 37,472 of 37,486 complete. The registered T1 panels and native release were verified. [Report](../r48/R42-Q83.md) |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
 | Q85 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
@@ -145,8 +145,8 @@ Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU a
 | TP166-TP152-talk-W | Blocked | Last week’s G47 stopped after 143,233 of 391,294 responses. The registered full W arm lacks its input. No retry is assumed. |
 | TP166-TP156-negotiation-W | Landed | The sole retry preserved all original draws. 45/50 paired intervals are defined. [R41 sheet](../r48/R41-TP156-TP139-negotiation-W.md) |
 | TP166-TP154-forum | Landed | Both readers valid on 49,491/53,628 replies. [R41 sheet](../r48/R41-TP154-forum-need-agreement.md) |
-| TP166-TP137-forum | Blocked | G45 answer codes are delivered. Engine must bind the additional forum arm to the existing B forecasts and frozen outcomes. |
-| TP166-TP138-forum | Blocked | G45 answer codes are delivered. Engine must bind the additional forum arm to the existing B forecasts and frozen outcomes. |
+| TP166-TP137-forum | Landed | [Returned need counts](../r48/R41-TP154-TP137-needs.md) |
+| TP166-TP138-forum | Landed | [Returned adjusted comparison](../r48/R41-TP154-TP138-forum-marks.md) |
 | TP166-TP139-negotiation-B | Landed | Both overall comparisons missed. [R41 sheet](../r48/R41-TP139-negotiation-B.md) |
 | TP166-TP154-negotiation | Landed | 11,918 paired turns. Need κ .6374 and change κ .5471. [R41 sheet](../r48/R41-TP154-turns-need-agreement.md) |
 | TP166-TP147-blogs | Landed | Six money pairings on 304,344 blog openings from 5,426 writers. [R41 sheet](../r48/R41-TP147-paired.md) |
@@ -161,7 +161,7 @@ Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU a
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP168 | Runnable | Network size retained its lead in both CoSoWELL writer halves. Contact retained its lead in one half. Further eligible parent comparisons remain. [Sheet](../r48/R42-TP168-TP163-TP97a.md) |
+| TP168 | Runnable | Network size retained its lead in both CoSoWELL writer halves. Contact retained its lead in one half. Worry Waves added skill in both halves. [Worry Waves](../r48/R42-TP168-TP160-waves.md). [Sheet](../r48/R42-TP168-TP163-TP97a.md) |
 | TP168-TP160-talk | Landed | Both halves of 1,474 speakers kept their corrected lead. Estimates were .16761 [.10125, .21105] and .18228 [.10630, .24292]. [Report](../r48/R42-TP168-TP160-talk.md) |
 
 ## TP169
@@ -181,12 +181,12 @@ Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU a
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
 | TP171-stories | Landed | Primary corrected leads were B 0.04369 (95% interval -0.01023 to 0.07979) (undecided), mean 0.04083 (95% interval -0.01383 to 0.07847) (undecided). FEAR and worry both trailed the plain comparison for reported stress. The sentence-level test remains open. [TP171-stories](../r48/R42-TP171-stories.md) |
-| TP171-coso | Blocked | All 8,832 second-reader narratives in the original forecast roster are present. The additional CoSoWELL answers await Spark Q83. |
+| TP171-coso | Running | Forecast component active in block 70. The full reader pair is available. The other source comparisons remain open. |
 | TP171-negotiation | Landed | Primary corrected leads were B -0.13376 (95% interval -0.17969 to -0.08737) (gone), mean -0.12509 (95% interval -0.16804 to -0.07956) (gone). [TP171-negotiation](../r48/R42-TP171-negotiation.md) |
-| TP171-forum | Blocked | First-reader comparison landed. Spark Q82 must finish its second-reader forum pass. |
+| TP171-forum | Landed | Both reader panels favored the plain features. [Report](../r48/R42-TP171-forum.md) |
 | TP171-talk | Blocked | The full first-reader comparison is filed. The paired comparison needs the workstation’s G58. |
-| TP171-waves | Blocked | Engine CPU needs the first-reader comparison and the full second-reader pass from Q83. |
-| TP171-chat | Blocked | The W panel and first-reader named-loss analysis are filed. Engine needs reader B’s full chat arm from Q83. |
+| TP171-waves | Runnable | Q83 and G54 cover the narratives. Bind each forecast to its original writers and distinguish historical event ratings from the new narrative ratings. |
+| TP171-chat | Runnable | The named-loss component landed. Retain linkage to any chat-training arms of the outstanding story fits. [Report](../r48/R42-TP171-chat-named-loss.md) |
 
 ## TP172
 

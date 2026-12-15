@@ -1,0 +1,497 @@
+{
+  "unit": "TP181-TP68-meter",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "b3dc12747ba85699e756d83fe75ad3d31067671e35f86c9b41579e37b63a5ee1",
+  "sourceReceiptPin": "ccbb222dd5fed4fbb7892e2f9a167bdd06b4021f56ab8c9afc025b3d23fd21ad",
+  "aggregate": {
+    "assigned": 740,
+    "aucAuditPin": "c981305492b4e3f14d7621379d2f9d1f3d924a80a9ec29a7a624f19ba0c34a30",
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "forms": {
+      "blend": {
+        "length": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 24850,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.1669297258505168,
+              "hi": 0.18620760610185688,
+              "lo": 0.1464759510725749
+            },
+            "lead": {
+              "est": 0.1671424944013441,
+              "hi": 0.18725682660215254,
+              "lo": 0.14601978247631647
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "assigned embarrassed"
+          ],
+          "scores": {
+            "assigned embarrassed": {
+              "adds": {
+                "est": 0.1669297258505168,
+                "hi": 0.18620760610185688,
+                "lo": 0.1464759510725749
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.1671424944013441,
+                "hi": 0.18725682660215254,
+                "lo": 0.14601978247631647
+              },
+              "lead_corrected": null,
+              "n": 24850,
+              "skill_a": 0.19829286375850716,
+              "skill_ab": 0.19808009520767986,
+              "skill_b": 0.031150369357163053
+            }
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "assigned embarrassed": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "registered": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 24850,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.06782302562792095,
+              "hi": 0.07699680335535011,
+              "lo": 0.058694904312626694
+            },
+            "lead": {
+              "est": 0.04753892543565508,
+              "hi": 0.05885095555403318,
+              "lo": 0.03570665199099236
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "assigned embarrassed"
+          ],
+          "scores": {
+            "assigned embarrassed": {
+              "adds": {
+                "est": 0.06782302562792095,
+                "hi": 0.07699680335535011,
+                "lo": 0.058694904312626694
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.04753892543565508,
+                "hi": 0.05885095555403318,
+                "lo": 0.03570665199099236
+              },
+              "lead_corrected": null,
+              "n": 24850,
+              "skill_a": 0.19829286375850716,
+              "skill_ab": 0.21857696395077303,
+              "skill_b": 0.15075393832285208
+            }
+          },
+          "shuffles": {
+            "adds": 5,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "assigned embarrassed": {
+              "adds": 5,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "outputs": {
+        "length": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 24850,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.2111052227937316,
+              "hi": 0.23194537207058685,
+              "lo": 0.18977822671348407
+            },
+            "lead": {
+              "est": 0.21127158951697037,
+              "hi": 0.23222436969832752,
+              "lo": 0.1894414200028426
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "assigned embarrassed"
+          ],
+          "scores": {
+            "assigned embarrassed": {
+              "adds": {
+                "est": 0.2111052227937316,
+                "hi": 0.23194537207058685,
+                "lo": 0.18977822671348407
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.21127158951697037,
+                "hi": 0.23222436969832752,
+                "lo": 0.1894414200028426
+              },
+              "lead_corrected": null,
+              "n": 24850,
+              "skill_a": 0.24242195887413343,
+              "skill_ab": 0.24225559215089465,
+              "skill_b": 0.031150369357163053
+            }
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "assigned embarrassed": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "registered": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 24850,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.09780246756858507,
+              "hi": 0.10754436234482631,
+              "lo": 0.08806837632652906
+            },
+            "lead": {
+              "est": 0.09166802055128134,
+              "hi": 0.10204325048569986,
+              "lo": 0.0810035346453696
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "assigned embarrassed"
+          ],
+          "scores": {
+            "assigned embarrassed": {
+              "adds": {
+                "est": 0.09780246756858507,
+                "hi": 0.10754436234482631,
+                "lo": 0.08806837632652906
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.09166802055128134,
+                "hi": 0.10204325048569986,
+                "lo": 0.0810035346453696
+              },
+              "lead_corrected": null,
+              "n": 24850,
+              "skill_a": 0.24242195887413343,
+              "skill_ab": 0.24855640589143715,
+              "skill_b": 0.15075393832285208
+            }
+          },
+          "shuffles": {
+            "adds": 4,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "assigned embarrassed": {
+              "adds": 4,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "vector": {
+        "length": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 24850,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.23681137323965698,
+              "hi": 0.25714374207920754,
+              "lo": 0.21568524648319182
+            },
+            "lead": {
+              "est": 0.23691420972242075,
+              "hi": 0.2575474776513896,
+              "lo": 0.21581769190226296
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "assigned embarrassed"
+          ],
+          "scores": {
+            "assigned embarrassed": {
+              "adds": {
+                "est": 0.23681137323965698,
+                "hi": 0.25714374207920754,
+                "lo": 0.21568524648319182
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.23691420972242075,
+                "hi": 0.2575474776513896,
+                "lo": 0.21581769190226296
+              },
+              "lead_corrected": null,
+              "n": 24850,
+              "skill_a": 0.2680645790795838,
+              "skill_ab": 0.26796174259682004,
+              "skill_b": 0.031150369357163053
+            }
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "assigned embarrassed": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "registered": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 24850,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.11780554958045028,
+              "hi": 0.1275083153532624,
+              "lo": 0.10828855646326746
+            },
+            "lead": {
+              "est": 0.11731064075673173,
+              "hi": 0.12715722920998718,
+              "lo": 0.10755212664381861
+            },
+            "lead_corrected": null
+          },
+          "reason": "",
+          "rel_b": null,
+          "score_names": [
+            "assigned embarrassed"
+          ],
+          "scores": {
+            "assigned embarrassed": {
+              "adds": {
+                "est": 0.11780554958045028,
+                "hi": 0.1275083153532624,
+                "lo": 0.10828855646326746
+              },
+              "factor": null,
+              "lead": {
+                "est": 0.11731064075673173,
+                "hi": 0.12715722920998718,
+                "lo": 0.10755212664381861
+              },
+              "lead_corrected": null,
+              "n": 24850,
+              "skill_a": 0.2680645790795838,
+              "skill_ab": 0.26855948790330236,
+              "skill_b": 0.15075393832285208
+            }
+          },
+          "shuffles": {
+            "adds": 4,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "assigned embarrassed": {
+              "adds": 4,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      }
+    },
+    "limit": "Ordinary rank-skill and added skill for one assigned word. The paired Q83/G55 reliability and a qualified source margin are unavailable at registration. No corrected or calibrated word is claimed.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "14d0f5893ff71b6256f72833af48fab4f4063aa17ef8d144ce921c4740e1563b",
+    "readerPins": {
+      "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+      "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+      "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+    },
+    "reports": 24850,
+    "unit": "TP181-TP68-meter",
+    "workerPin": "cf32e554ee3d07a46f9dbb9e00eaf2c00743318b71230631aa0f2df36cc23c6b",
+    "writers": 810
+  },
+  "sheet": {
+    "question": "Do the original embarrassment forecasts add predictive skill beyond length and pleasantness?",
+    "prediction": "Reuse the three original held-out forecasts, writer folds and assigned labels. Compare with each plain-feature specification using 2,000 writer draws and 200 shuffles.",
+    "source": "EmpatheticDialogues, noncommercial research.",
+    "size": "24,850 situations from 810 writers, including 740 assigned embarrassment.",
+    "columns": [
+      "Forecast",
+      "Control",
+      "Ordinary lead",
+      "Lower",
+      "Upper",
+      "Added skill",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "blend",
+        "length",
+        0.1671424944013441,
+        0.14601978247631647,
+        0.18725682660215254,
+        0.1669297258505168,
+        0.1464759510725749,
+        0.18620760610185688
+      ],
+      [
+        "blend",
+        "registered",
+        0.04753892543565508,
+        0.03570665199099236,
+        0.05885095555403318,
+        0.06782302562792095,
+        0.058694904312626694,
+        0.07699680335535011
+      ],
+      [
+        "outputs",
+        "length",
+        0.21127158951697037,
+        0.1894414200028426,
+        0.23222436969832752,
+        0.2111052227937316,
+        0.18977822671348407,
+        0.23194537207058685
+      ],
+      [
+        "outputs",
+        "registered",
+        0.09166802055128134,
+        0.0810035346453696,
+        0.10204325048569986,
+        0.09780246756858507,
+        0.08806837632652906,
+        0.10754436234482631
+      ],
+      [
+        "vector",
+        "length",
+        0.23691420972242075,
+        0.21581769190226296,
+        0.2575474776513896,
+        0.23681137323965698,
+        0.21568524648319182,
+        0.25714374207920754
+      ],
+      [
+        "vector",
+        "registered",
+        0.11731064075673173,
+        0.10755212664381861,
+        0.12715722920998718,
+        0.11780554958045028,
+        0.10828855646326746,
+        0.1275083153532624
+      ]
+    ],
+    "verdict": "uncorrected",
+    "headline": "The dedicated vector classifier led length and pleasantness by 0.11731 (95% interval 0.10755 to 0.12716). The output and SHAME–PLAY forecasts also had positive ordinary leads.",
+    "limit": "Ordinary rank-skill and added skill for one assigned word. The paired Q83/G55 reliability and a qualified source margin are unavailable at registration. No corrected or calibrated word is claimed.",
+    "prior": "TP68 and its AUC audit used the same saved forecasts. These differences are in rank correlation.",
+    "files": [
+      "scripts/w39_week42_blend_meter.py",
+      "docs/exchange/r42/block-69/QUESTIONS.md",
+      "docs/exchange/r48/R42-TP181-TP68-auc.md"
+    ]
+  }
+}

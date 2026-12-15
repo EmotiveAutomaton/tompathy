@@ -1,0 +1,10 @@
+{
+  "unit": "TP173-display-ceiling",
+  "parent": "TP173-reread",
+  "parentPin": "7e1dc97b641d303d58657e06987c25f2a3e964c4eade59a65d468d584c1c61d1",
+  "question": "Could three primary sources qualify with any nonnegative missing margins and the same forecasts?",
+  "reason": "The filed display decision has five missing source margins. The rule also requires the original operator verdict to pass before a margin can matter.",
+  "comparison": "Take exactly the eight registered primary mean rows. Count known passes plus unavailable rows with a met operator verdict and a nonnegative point estimate. Count a void row as unknown for the conservative upper bound.",
+  "interpretation": "A bound below three rules out reaching three by supplying margins alone for these unchanged forecasts. This logical sensitivity supplies no margin, modifies no registered verdict and admits no display.",
+  "budget": "One workstation CPU slot under 60 seconds. Existing aggregate receipts only."
+}

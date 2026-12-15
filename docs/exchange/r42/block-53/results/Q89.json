@@ -1,0 +1,47 @@
+{
+  "unit": "Q89",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "38053e055ed220985d3bee3305f9d06731f4ce44489d746ccf755c0405346929",
+  "sourceReceiptPin": "13b72dcc7713cf6f6981fab217f674b2e3259e92d6068baa256b5f0bfac96665",
+  "aggregate": {
+    "arms": {
+      "r43_outcome": {
+        "activeSeconds": 13.008691838011146,
+        "protocolPin": "7ca1c966088b8fc618ebff3025318417c003eb5af1d559438d3fbf593c26ed7a",
+        "rows": 60,
+        "rowsPin": "a38c0a6a8033a670d64b98b8bfd5a6ee97de8cf8c962f3bfa97dd97b01b05fc2",
+        "valid": 60
+      }
+    },
+    "at": "2026-12-14T13:16:07.177981+00:00",
+    "orderPin": "59b87f31146f443a13f428c8a68dd2dcaa898ec3727614fbd2da848de4208e8d",
+    "rows": 60,
+    "sourcePin": "3ee1dc4de1190a896d4bbcbf8f90ad61094378e67c504c5bcca9ec470a7be2fa"
+  },
+  "sheet": {
+    "question": "How many blind questionnaire items did reader B classify?",
+    "prediction": "Apply the registered outcome-label question to each instrument item once, in its bound order.",
+    "source": "Blind questionnaire prepared by TP177-list.",
+    "size": "60 instrument questions.",
+    "columns": [
+      "Questions",
+      "Usable labels",
+      "Missing"
+    ],
+    "rows": [
+      [
+        60,
+        60,
+        0
+      ]
+    ],
+    "verdict": "reader complete",
+    "headline": "Reader B classified 60 of 60 questions.",
+    "limit": "Agreement awaits the workstation reader on the same list.",
+    "prior": "Prospective cutoff is the original list filing.",
+    "files": [
+      "scripts/w39_week42_topup_gpu.py"
+    ]
+  }
+}

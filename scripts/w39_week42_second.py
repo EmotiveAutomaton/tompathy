@@ -75,6 +75,12 @@ def roster(week, source, check):
 
         _, _, rows, owners, who, _, consistent = story_roster(week)
         return [r["id"] for r in rows], owners[who], consistent[who]
+    if source == "coso":
+        from w39_rosters import staged
+        from w39_source import COSO
+
+        rows = [row for row in staged(week, COSO) if row["kind"] != "cookie"]
+        return [row["id"] for row in rows], np.array([row["writer"] for row in rows]), np.ones(len(rows), bool)
     from w39_week42_rosters import all_turns, forum
 
     if source == "negotiation":
@@ -89,7 +95,7 @@ def roster(week, source, check):
 
 
 def fit(week, unit, check):
-    source = unit.removeprefix("TP171-")
+    source = unit.removeprefix("TP171-").removesuffix("-forecasts")
     dest = week / "cards" / unit
     primary_path = week / "cards" / ("TP160-" + source) / "result.json"
     require_pin(primary_path, PARENT_PINS[source])
@@ -103,6 +109,20 @@ def fit(week, unit, check):
     first = np.asarray(list(answers.values()), dtype=float)
     second, second_pins = second_answers(week, source, ids)
     scores, agreement, precision = paired_controls(first, second, people)
+    extra_pins = {}
+    if source == "coso":
+        from w39_rosters import staged
+        from w39_source import COSO
+        from w39_week42_q83_pairs import paired_source
+
+        extra_ids, first_extra, second_extra, extra_pins = paired_source(week, "G56")
+        extra = [row for row in staged(week, COSO) if row["kind"] == "cookie"]
+        if extra_ids != [row["id"] for row in extra] or set(ids).intersection(extra_ids):
+            raise ValueError("CoSoWELL picture-description roster differs from G56")
+        _, agreement, precision = paired_controls(
+            np.vstack((first, first_extra)), np.vstack((second, second_extra)),
+            np.concatenate((people, [row["writer"] for row in extra])),
+        )
     y, folds, plain, names, panels, main, source_pins = source_data(week, source, check)
     if (
         main != original["primary"]
@@ -113,6 +133,7 @@ def fit(week, unit, check):
     pins = {
         "primary": PARENT_PINS[source],
         "Q82": second_pins,
+        **extra_pins,
         "operator": lane.pin(Path(op.__file__)),
     }
     if source == "stories":
@@ -230,6 +251,7 @@ def fit(week, unit, check):
         "firstValid": int(np.isfinite(signed(first)).sum()),
         "secondValid": int(np.isfinite(signed(second)).sum()),
         "texts": len(ids),
+        **({"agreementRosterTexts": len(ids) + len(extra_ids)} if source == "coso" else {}),
         "primaryTexts": int(take.sum()),
         "primaryWriters": len(y),
         "primary": main,

@@ -42,7 +42,7 @@ def regression(x, y, label, writer, draws, check):
     return vals
 
 
-def measure(week, check):
+def measure(week, check, *, unseen=False):
     import pandas as pd
     from tompathy_engine.eval.readers.tp39 import saved
 
@@ -86,6 +86,8 @@ def measure(week, check):
             raise ValueError("Original order or writer coverage differs")
         plain, text = event_plain_rows(week, a["id"])
         keep = ~z["fitted"] & np.isfinite(z["rose"]) & np.isfinite(z["own"])
+        if unseen:
+            keep &= ~np.isin(z["writer"], np.unique(z["writer"][z["fitted"]]))
         plain = plain[ix[keep]]
         other = signed(a["W"])[ix[keep]]
         writer = z["writer"][keep]
@@ -102,7 +104,12 @@ def measure(week, check):
         x = np.column_stack([x, x.prod(axis=1)])
         draws = z["draws"]
         shared = len(set(writer) & set(z["writer"][z["fitted"]]))
-    if (len(y), len(set(writer)), draws.shape) != (4624, 1702, (2000, 2379)):
+    if unseen:
+        if shared or len(set(writer)) != 1095 or len(y) >= 4624:
+            raise ValueError("Writer exclusion differs from the bound comparison")
+        _, writer = np.unique(writer, return_inverse=True)
+        draws = np.random.default_rng(23).integers(0, 1095, (2000, 1095), dtype=np.uint16)
+    elif (len(y), len(set(writer)), draws.shape) != (4624, 1702, (2000, 2379)):
         raise ValueError("TP83 primary size differs")
     replay = regression(x, y, label, writer, draws[:0], check)[0]
     vals = regression(
@@ -156,6 +163,8 @@ def measure(week, check):
         "predictive": fit,
         "agreement": corr,
         "sharedWriters": shared,
+        "reports": len(y),
+        "writers": len(set(writer)),
         "word": "kept"
         if t["lo"] > 0
         else "gone"

@@ -150,7 +150,7 @@ def work(week, name, check):
         from w39_week41_setpoint_rotation import measure
 
         return measure(week, check, name.rsplit("-", 1)[1])
-    if name in ("TP137-needs", "TP138-forum-marks"):
+    if name in ("TP137-needs", "TP138-forum-marks", "TP154-TP137-needs", "TP154-TP138-forum-marks"):
         from w39_week41_forum_marks import measure
 
         return measure(week, name, check)

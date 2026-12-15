@@ -1,6 +1,52 @@
-**Workstation CPU waiting for memory since 17:26:53, with work queued. Spark CPU active since 15:55:58. Neither queue is dry. December 13, Pacific time.**
+**Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 Pacific. Neither ready list is dry. December 14, Pacific time.**
 
 # Round 42 · December 10–18
+
+## December 14 · 17:15 Pacific block
+
+Across both sheets, **138 of 166 fixed study units (83.1%)** and **18 of 29 reader or encoder jobs (62.1%)** have filed outcomes. Together that is **156 of 195 (80.0%)** by equal-weight count. Filed units include documented input limitations. The four reports filed at this check comprise one reader job and three component or audit reports. The Friday closing table is due at the first wake at or after December 18, 20:00 Pacific.
+
+Both GPUs held their Gear 2 leases at 17:19. The workstation had saved 42,961 of 49,395 story sentences in G57, all usable. G61, G62 and G63 follow before G58. Spark finished Q83 at 16:59:23 and started Q90 immediately. Q90 had processed 3,201 of its 40,000 answer sides, 2,887 usable. Missing responses stay in the denominator. The next regular check is 23:15 Pacific. The [checkpoint](r42/block-70/checkpoint-1715-dec14.json) records the CPU gaps and both T1 transfers.
+
+| Question | What the evidence supports |
+| --- | --- |
+| What did the second appraisal reader cover? | All four panels completed. Of 37,486 texts, 37,472 have all eight scores. Fourteen responses were missing, one in Worry Waves and thirteen in CoSoWELL. [Coverage](r48/R42-Q83.md) |
+| Does naming a loss still distinguish the SADNESS reading after changing the pleasantness reader? | Across the four adjusted comparisons the differences were .507 to .526 standard units. All four intervals cleared zero. The readers agreed on pleasantness at .952 across 24,850 texts and .941 across 810 writer means. These are associations among reader marks on the same narratives. [Chat study](r48/R42-TP171-chat-named-loss.md) |
+| Do topic forecasts improve prediction on Worry Waves? | The original 16-topic forecasts led length and event pleasantness by .056 after correction (95% interval .013 to .099). The registered rule retained the result. Only 511 of the original 1,152 writers had event ratings for this comparison. [Original forecasts and all outcomes](r48/R42-TP181-R40-TP117-waves.md) |
+| How much does the embarrassment classifier add? | Its uncorrected predictive lead over length and pleasantness was .117 (95% interval .108 to .127). The 24,850 texts include 740 assigned the embarrassment label. A separate workstation audit is now checking sensitivity to the reader. [Forecast comparison](r48/R42-TP181-TP68-meter.md) |
+
+The broad cross-source test still has no clear winner under its fixed rule. The next dependencies are the story sentences, questionnaire labels and second Arena draw. The data team’s PRISM staging marker was absent at this check. Spark is comparing the two readers on CoSoWELL’s original forecasts. The chat component finished in three seconds. The Worry Waves and embarrassment audits used 139 and 13 CPU minutes, respectively. The paired embarrassment follow-up uses an existing filler slot. An independent outcome would be needed to extend that branch after the sensitivity check. [Registered block](r42/block-70/QUESTIONS.md)
+
+## December 14 · 11:15 Pacific block
+
+By 11:35 both GPU leases verified. G57 had saved 26,221 of 49,395 story sentences, all valid. Spark Q83 had saved 19,941 of 37,486 answers, with 19,940 valid. The next workstation readers are G61, G62 and G63 before G58. Q90 follows Q83. The next regular check is 17:15 Pacific. [Queues and measured CPU gaps](r42/block-69/checkpoint-gear2-dec14.json)
+
+The two packets have **138 of 166 fixed study units filed (83.1%)** and **17 of 29 reader or encoder jobs filed (58.6%)**. The six reports below are breakdowns and controls beyond the fixed named count. The denominator includes terminal input dispositions and gives every unit equal weight. Remaining work depends chiefly on the two reader queues, the missing PRISM staging marker and Friday’s table, due at the first wake at or after 20:00 Pacific.
+
+| Study | Result |
+| --- | --- |
+| [Worry Waves writer halves](r48/R42-TP168-TP160-waves.md) | Adding the readings improved prediction by .066 [.032, .091] and .092 [.054, .120] in separate groups of 255 and 256 writers. Only one group’s corrected head-to-head lead clearly exceeded zero. The sample required an observed event rating. |
+| [Anxiety profiles](r48/R42-TP181-TP55.md) | After adjusting for length and pleasantness, the profile difference was −.739 [−.873, −.578], opposite the prediction. The time contrast was .015 [−.002, .032]. This 12-second audit reproduced the original estimates. |
+| [Chat competence](r48/R42-TP181-TP51-chat.md) | Across 336 writers, adjusted curiosity and competence moved together within writers (.084) and showed an uncertain between-writer association (−.028). Both registered curiosity predictions missed. The audit took 135 seconds. |
+| [Single-control follow-up](r48/R42-TP181-TP51-chat-control-parts.md) | For independence and competence holding status fixed, the interval still excluded zero after length adjustment alone [.205, 1.546]. It included zero after pleasantness adjustment alone [−.102, 1.365]. This exploratory unit took 159 seconds. These intervals do not identify a cause. |
+| [Need-support topic forecasts](r48/R42-TP181-R40-TP118-support.md) | Across 1,104 writers, length and pleasantness predicted competence and relatedness better than the original 16-topic forecasts. The corrected lead was −.230 [−.281, −.173]. The original matching-need comparisons and their adjusted margins are filed separately for both readers. This audit took 196 seconds. |
+| [Assigned embarrassment](r48/R42-TP181-TP68-auc.md) | The dedicated classifier distinguished the 740 assigned embarrassment reports with .955 AUC, compared with .756 for length and pleasantness. Its paired advantage was .199 [.184, .215] across 810 writers. The SHAME–PLAY pair ranked second of 45. |
+
+One additional exploratory workstation unit followed the change in the independence interval. That branch closes pending independent data. TP55 needs a new independently rated source before another test would add information. The next block uses existing audit slots. [Topic and AUC comparisons](r42/block-68/QUESTIONS.md) · [Workstation predictive comparison](r42/block-69/QUESTIONS.md)
+
+## December 14 · Gear 2 and the week ahead
+
+Both GPUs are working. G57 resumed at 10:32 Pacific. Its first 23,012 saved rows still match their checkpoint byte for byte. By 10:40 it had saved 23,401 of 49,395. G61, G62 and G63 take the next workstation boundary before G58. On Spark, Q83 had saved 16,881 of 37,486 rows at 10:40. Q90 follows. The previous readers completed 48,943 usable Q82 responses out of 49,812 and all 60 Q89 questions. [Q82](r48/R42-Q82.md) · [Q89](r48/R42-Q89.md) · [Queue and receipts](r42/block-65/checkpoint-gear2-dec14.json)
+
+The fixed inventory used for the morning progress check has **138 of 166 study units filed (83.1%)**. The December 9 sheet contributes 88 of 111 and the top-up 50 of 55. A filed input disposition counts. Reader jobs are tracked separately at **17 of 29 (58.6%)**. Additional writer splits and audits appear in the checkpoint. Completion time depends chiefly on the remaining reader passes, PRISM staging and the scheduled Friday table. That table is due at the first wake at or after December 18, 20:00 Pacific.
+
+| Question | Finding | Evidence |
+| --- | --- | --- |
+| Does the reading improve prediction across sources? | Wikipedia administrator status retained a corrected lead of .175 across 2,948 speakers. On the forum and need-support samples, length and pleasantness performed better in each of the two writer halves. | [Wikipedia](r48/R42-TP160-talk.md) · [Forum](r48/R42-TP168-TP160-forum.md) · [Need support](r48/R42-TP168-TP160-support.md) |
+| Is there enough evidence to show a general advantage? | None of eight primary comparisons cleared the calibrated rule. Three were inconclusive and five lacked a usable comparison. | [Cross-source results](r48/R42-TP173-reread.md) |
+| What survives the new word-level controls? | In 24,850 situations from 810 writers, the standing words retained all three registered contrasts. The adjusted channel-minus-tag contrast was −.750, with a 95% writer interval of −.862 to −.613. | [Standing words](r48/R42-TP181-TP50.md) · [Word lifts](r48/R42-TP181-TP34-word-lifts.md) |
+
+The corrected interval in TP178's noisy-current-score analysis is withdrawn because one bootstrap correction was undefined. The primary test still found a decrease. The story calibration envelope retains its December 13 start date. The verified completion was December 14 at 02:23:55 Pacific. Block 61 stopped before analysis on a transcribed checksum. Block 62 used the original registered checksum and completed the word-lift audit. [Worry correction](r48/R42-TP178-factor-validity.md) · [Story calibration](r48/R42-TP173-cal-stories-census.md)
 
 ## December 13 · 17:15 Pacific wake
 

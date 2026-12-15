@@ -331,7 +331,8 @@ def work(week, name, check):
 
         return measure(week, check)
     if name in ("TP168-TP160-events", "TP168-TP160-talk-early", "TP168-TP160-talk",
-                "TP168-TP160-negotiation", "TP168-TP160-forum", "TP168-TP160-coso"):
+                "TP168-TP160-negotiation", "TP168-TP160-forum", "TP168-TP160-coso",
+                "TP168-TP160-support", "TP168-TP160-waves"):
         from w39_week42_event_forecast_halves import measure
 
         return measure(week, name, check)
@@ -372,6 +373,10 @@ def work(week, name, check):
         from w39_week42_named_loss import measure
 
         return measure(week, name, check)
+    if name == "TP171-chat-named-loss":
+        from w39_week42_chat_second import measure
+
+        return measure(week, name, check)
     if name in ("TP164-TP102c-events", "TP164-TP102c-events-adj",
                 "TP164-TP102c-chat", "TP164-TP102c-chat-adj"):
         from w39_week42_loss_bands import measure
@@ -397,6 +402,7 @@ def work(week, name, check):
         "TP160-talk",
         "TP160-talk-missing",
         "TP171-stories",
+        "TP171-coso-forecasts",
         "TP171-negotiation",
         "TP171-forum",
     ):

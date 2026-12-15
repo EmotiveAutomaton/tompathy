@@ -1,0 +1,8 @@
+{
+  "unit": "TP181-TP48-W",
+  "parentPin": "4b1bfe051c7a51e29bcc8f95c6ac9201035416f0922b11ba095c10998b1b9a74",
+  "question": "Does PRIDE still distinguish proud from joyful and excited after adjustment for text?",
+  "method": "Use the original fixed TP48 scores and original 2,000 whole-writer draws. Verify raw AUCs and intervals. For each contrast, residualize PRIDE on log(1 + words) and W signed pleasantness in five fixed writer-disjoint ridge folds, then repeat the AUC. Compare independently held predictions with the same plain features using op_lead.",
+  "interpretation": "Report each adjusted AUC against TP48's .70 bar. Treat ordinary prediction separately. Leave corrected prediction and any calibrated word open until matched reader agreement and applicable margins exist.",
+  "scope": "First-reader arm only, existing chat data and forecasts, one workstation CPU slot."
+}

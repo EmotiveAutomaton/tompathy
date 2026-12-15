@@ -1,0 +1,109 @@
+{
+  "unit": "TP181-TP54-paired",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "b552dbf9ab61a9357a7cb17884f000eb9c632285cb349b33fc29bda1687a18d7",
+  "sourceReceiptPin": "13480ba468a89ed847bdbde7c88557e546d5070a48d0453f935c5b170e0c3e96",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "parent": "cfce601f93f59057421846b92213c316c42f9983f2c784997c3ee9ef123d3c28",
+      "registration": "fa4cb2ddf1a36fdf43e0eaf922a4d843a662a31696357a49262e7e3a9691ed2d"
+    },
+    "rows": {
+      "0": {
+        "difference": {
+          "est": -0.30184707845634456,
+          "hi": -0.07368028288494746,
+          "lo": -0.5956751085138682
+        },
+        "fear": -0.17949122747574092,
+        "reports": 843,
+        "sadness": -0.4813383059320855,
+        "writers": 577
+      },
+      "1": {
+        "difference": {
+          "est": -0.06172805738083853,
+          "hi": 0.21433579129185443,
+          "lo": -0.31423828017250616
+        },
+        "fear": -0.16358436753510605,
+        "reports": 807,
+        "sadness": -0.22531242491594458,
+        "writers": 577
+      },
+      "all": {
+        "difference": {
+          "est": -0.19559284358224138,
+          "hi": -0.021222954030876002,
+          "lo": -0.35858746066631264
+        },
+        "fear": -0.17464813134842405,
+        "reports": 1650,
+        "sadness": -0.37024097493066543,
+        "writers": 1154
+      }
+    },
+    "unit": "TP181-TP54-paired",
+    "workerPin": "e16431bc5a9f5258c5c205e171d099d115198922c42aec21dc22ff35fc6a7e6e"
+  },
+  "sheet": {
+    "question": "Does perceived control distinguish sadness from anger more strongly than fear from anger?",
+    "prediction": "Exploratory. In 1,650 crowd-enVent reports from 1,154 writers, subtract the adjusted fear slope from the adjusted sadness slope on the same 2,000 whole-writer draws. Use the same responsibility strata, length, signed pleasantness and full-sample control scale. Repeat in the two fixed Round 42 writer halves.",
+    "source": "Crowd-enVENT recalled events (CC BY 4.0).",
+    "size": "1,154 writers split by their salted writer keys, 577 per half. Ties in responsibility stay in their original strata.",
+    "columns": [
+      "Panel",
+      "Reports",
+      "Writers",
+      "Sadness slope",
+      "Fear slope",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "all",
+        1650,
+        1154,
+        -0.37024097493066543,
+        -0.17464813134842405,
+        -0.19559284358224138,
+        -0.35858746066631264,
+        -0.021222954030876002
+      ],
+      [
+        "0",
+        843,
+        577,
+        -0.4813383059320855,
+        -0.17949122747574092,
+        -0.30184707845634456,
+        -0.5956751085138682,
+        -0.07368028288494746
+      ],
+      [
+        "1",
+        807,
+        577,
+        -0.22531242491594458,
+        -0.16358436753510605,
+        -0.06172805738083853,
+        -0.31423828017250616,
+        0.21433579129185443
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Full difference -0.19559 (95% interval -0.35859 to -0.02122). First half -0.30185 (95% interval -0.59568 to -0.07368). Second half -0.06173 (95% interval -0.31424 to 0.21434).",
+    "limit": "An interval wholly below zero favors a stronger sadness association. Report each half separately. This test cannot establish equivalence or causation. The original fear rule remains unchanged.",
+    "prior": "Both adjusted log odds slopes were negative. Their separate intervals cannot resolve the difference because the two comparisons share the anger reports.",
+    "files": [
+      "scripts/w39_week42_control_pair.json",
+      "scripts/w39_week42_control_pair.py",
+      "docs/exchange/r48/R42-TP181-TP54.md"
+    ]
+  }
+}

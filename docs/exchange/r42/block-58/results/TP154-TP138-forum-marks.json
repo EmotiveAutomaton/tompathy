@@ -1,0 +1,100 @@
+{
+  "unit": "TP154-TP138-forum-marks",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "d3cd4775ed992f748b48fc81e1e3a84fc18f3cb1f00a55deadf73317df12e821",
+  "sourceReceiptPin": "4e3e628e07b509ab80ac0c2a02321c180370881f81b26f8166956fa6217d1e5c",
+  "aggregate": {
+    "binding": {
+      "authors": 17497,
+      "direct": 53628,
+      "eligible": 48669,
+      "eligibleAwards": 2984,
+      "sha256": "108b9b133eece3da5a251f9757e51281f2893ec9730ae6246197111e7b415e0d",
+      "sources": {
+        "G45": "ed313cba30de3f629322e46e37b3e881a89c335594417ec71c9b6bd709d7bfeb",
+        "Q74": "cea9a869219597cd518402db7d189fa8bf36f579cf77d6b738a9efd91beba0c2",
+        "codes": "abf8d03bd4ac493a50a8de6888ce6c470eee28065409be8941397da79fb3bbb8",
+        "intake": "5ff2a89e9f980bb676dee7c271572cabc6483f2560a99e0476a9c432852d65bb"
+      },
+      "threads": 3051,
+      "validDirect": 49491
+    },
+    "limit": "Each reply receives the proportion of valid answers from this reader in its thread marked competence gain. The predictor is constant within a thread. The centred value is mathematically zero.",
+    "missingEligible": 1742,
+    "operatorPin": "05eb49621375ecd31f9504097038f1350572e999a5f0dfc233a8c41c9eb76290",
+    "rowsUsed": 48669,
+    "rule": {
+      "reason": "[-0.0004, 0.0001] below m 0.0016",
+      "verdict": "missed"
+    },
+    "table": {
+      "B": 2000,
+      "counts": {
+        "n_awards": 2984,
+        "n_rows": 48669,
+        "n_threads": 3051
+      },
+      "kind": "relative",
+      "link": "linear",
+      "m": 0.0016,
+      "rank_minus_raw": -9.846447962469362e-05,
+      "relative_minus_raw": -0.00017071321318762323,
+      "rkr_hi": 0.00013310598564580386,
+      "rkr_lo": -0.0003307842943841122,
+      "rmr_hi": 9.471799015014488e-05,
+      "rmr_lo": -0.0004386940614822532,
+      "shuffles": {
+        "rank_beats_raw": {
+          "met": 0,
+          "n": 200
+        },
+        "relative_beats_raw": {
+          "met": 3,
+          "n": 200
+        }
+      },
+      "skill_centred": -7.224873356315165e-05,
+      "skill_rank01": -2.220446049250313e-16,
+      "skill_raw": 9.846447962447158e-05
+    },
+    "writersUsed": 17497
+  },
+  "sheet": {
+    "question": "Did relative thread competence gain predict awards better with reader W?",
+    "prediction": "Repeat the original forum table with the verified G45 need and direction codes, joined in the original Q74 order.",
+    "source": "Winning Arguments public forum, recorded awards and reader W need marks.",
+    "size": "48,669 eligible replies, 2,984 awarded, 17,497 authors and 3,051 threads.",
+    "columns": [
+      "Contrast",
+      "Estimate",
+      "Lower 95%",
+      "Upper 95%",
+      "Margin"
+    ],
+    "rows": [
+      [
+        "Centred minus raw",
+        -0.00017071321318762323,
+        -0.0004386940614822532,
+        9.471799015014488e-05,
+        0.0016
+      ],
+      [
+        "Rank minus raw",
+        -9.846447962469362e-05,
+        -0.0003307842943841122,
+        0.00013310598564580386,
+        0.0016
+      ]
+    ],
+    "verdict": "missed",
+    "headline": "The centred-minus-raw difference was −.000171. Its interval fell below the .0016 margin.",
+    "limit": "Each reply receives the proportion of valid answers from this reader in its thread marked competence gain. The predictor is constant within a thread. The centred value is mathematically zero.",
+    "prior": "Reader B has its own original table. Workstation codes retain their source and order pins.",
+    "files": [
+      "scripts/w39_week41_forum_marks.py"
+    ]
+  },
+  "carriedFrom": "R41"
+}

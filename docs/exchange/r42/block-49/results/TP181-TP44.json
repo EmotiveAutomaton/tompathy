@@ -1,0 +1,375 @@
+{
+  "unit": "TP181-TP44",
+  "pacificDate": "2026-12-13",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "28f57ed4a70644b6a9c1225e152dee83ca54147fdda78ff84bcb7649feece818",
+  "sourceReceiptPin": "25f5bc6f976cfd27dcf5b10f238c8fbff03e6fd432e282dcb0333ac7c4f4db9d",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "limit": "B's pleasantness is one part of B's signed pleasantness control. This tests incremental information within the same reader. No independent full-source agreement or calibrated ISEAR lead margin is available.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "classification": "5f5d35f52c3e06e1b8fe49848d7f9baad143dafd75ecc13de71689cbe68f22da",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "84e91a9d01d7602cf716844a333e299c7a5a5e3eab8167df324b0c6bbb66b7ef",
+      "rowInventory": "a3214fe9c7a6f2f490bd642fac8245574f0313c7af5fe291f5c3c8beeec38f13",
+      "source": "3fa1f9025cfa2157baeb7fdddb642e7e574c312e7c7f6915ac021954424c12a4",
+      "text": "98e1db40cf3f2a08e649ab41a94c617ad66e780c8e74f9b6ff59050cbdc45055"
+    },
+    "predictive": {
+      "counts": {
+        "B": 2000,
+        "m": 1,
+        "n": 7314,
+        "n_folds": 5,
+        "n_shuffle": 200,
+        "ridge": 1.0
+      },
+      "mean": {
+        "adds": {
+          "est": -0.031506913901166445,
+          "hi": -0.01813523749606318,
+          "lo": -0.04535912558375911
+        },
+        "lead": {
+          "est": -0.01128225012787798,
+          "hi": -0.0017079332998396802,
+          "lo": -0.02089272145008732
+        },
+        "lead_corrected": null
+      },
+      "reason": "",
+      "rel_b": null,
+      "score_names": [
+        "pleasantness"
+      ],
+      "scores": {
+        "pleasantness": {
+          "adds": {
+            "est": -0.031506913901166445,
+            "hi": -0.01813523749606318,
+            "lo": -0.04535912558375911
+          },
+          "factor": null,
+          "lead": {
+            "est": -0.01128225012787798,
+            "hi": -0.0017079332998396802,
+            "lo": -0.02089272145008732
+          },
+          "lead_corrected": null,
+          "n": 7314,
+          "skill_a": 0.5240550775535429,
+          "skill_ab": 0.5038304137802544,
+          "skill_b": 0.5353373276814208
+        }
+      },
+      "shuffles": {
+        "adds": 62,
+        "leads": 0,
+        "leads_corrected": 0,
+        "n": 200
+      },
+      "shuffles_by_score": {
+        "pleasantness": {
+          "adds": 62,
+          "leads": 0,
+          "leads_corrected": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "rows": {
+      "1": {
+        "adjusted": {
+          "est": -0.0721047986843384,
+          "hi": 0.023325429982648905,
+          "lo": -0.22900981920524469,
+          "valid": 2000
+        },
+        "original": -0.004115725250785837,
+        "originalInterval": [
+          -0.0572456154784707,
+          0.0619150392607446
+        ],
+        "people": 1080,
+        "replay": {
+          "est": -0.004115725250785837,
+          "hi": 0.0619150392607446,
+          "lo": -0.0572456154784707,
+          "valid": 2000
+        },
+        "reports": 1080
+      },
+      "2": {
+        "adjusted": {
+          "est": 0.04416272405402613,
+          "hi": 0.1163042133770124,
+          "lo": -0.03512412717862768,
+          "valid": 2000
+        },
+        "original": 0.20280128767791877,
+        "originalInterval": [
+          0.12255102260299841,
+          0.2771670663429175
+        ],
+        "people": 1046,
+        "replay": {
+          "est": 0.20280128767791877,
+          "hi": 0.2771670663429175,
+          "lo": 0.12255102260299841,
+          "valid": 2000
+        },
+        "reports": 1046
+      },
+      "3": {
+        "adjusted": {
+          "est": -0.010122678481047396,
+          "hi": 0.05129041918850655,
+          "lo": -0.07804923085535093,
+          "valid": 2000
+        },
+        "original": 0.024438941735166555,
+        "originalInterval": [
+          -0.03472743197690243,
+          0.09339296379363825
+        ],
+        "people": 1060,
+        "replay": {
+          "est": 0.024438941735166555,
+          "hi": 0.09339296379363825,
+          "lo": -0.03472743197690243,
+          "valid": 2000
+        },
+        "reports": 1060
+      },
+      "4": {
+        "adjusted": {
+          "est": -0.014468958122409474,
+          "hi": 0.06902981710247409,
+          "lo": -0.09943183914521016,
+          "valid": 2000
+        },
+        "original": 0.14768657804315857,
+        "originalInterval": [
+          0.07322960569299809,
+          0.2231995575718902
+        ],
+        "people": 1046,
+        "replay": {
+          "est": 0.14768657804315857,
+          "hi": 0.2231995575718902,
+          "lo": 0.07322960569299809,
+          "valid": 2000
+        },
+        "reports": 1046
+      },
+      "5": {
+        "adjusted": {
+          "est": 0.005632020152012623,
+          "hi": 0.07802123702188891,
+          "lo": -0.07368243496026824,
+          "valid": 2000
+        },
+        "original": 0.12964781481306475,
+        "originalInterval": [
+          0.058215457852159036,
+          0.19986463083845413
+        ],
+        "people": 1033,
+        "replay": {
+          "est": 0.12964781481306475,
+          "hi": 0.19986463083845413,
+          "lo": 0.058215457852159036,
+          "valid": 2000
+        },
+        "reports": 1033
+      },
+      "6": {
+        "adjusted": {
+          "est": 0.04893997945413221,
+          "hi": 0.11009318035844319,
+          "lo": -0.01767093117497743,
+          "valid": 2000
+        },
+        "original": 0.1487336316949205,
+        "originalInterval": [
+          0.08248143146980375,
+          0.22006599268149418
+        ],
+        "people": 1028,
+        "replay": {
+          "est": 0.1487336316949205,
+          "hi": 0.22006599268149418,
+          "lo": 0.08248143146980375,
+          "valid": 2000
+        },
+        "reports": 1028
+      },
+      "7": {
+        "adjusted": {
+          "est": 0.02247737954211856,
+          "hi": 0.0894321759319973,
+          "lo": -0.04781222198494575,
+          "valid": 2000
+        },
+        "original": 0.1505858364409589,
+        "originalInterval": [
+          0.08376265860409603,
+          0.2174167672153073
+        ],
+        "people": 1021,
+        "replay": {
+          "est": 0.1505858364409589,
+          "hi": 0.2174167672153073,
+          "lo": 0.08376265860409603,
+          "valid": 2000
+        },
+        "reports": 1021
+      },
+      "all": {
+        "adjusted": {
+          "est": 0.2537253871485968,
+          "hi": 0.27850684887173,
+          "lo": 0.2300553548503273,
+          "valid": 2000
+        },
+        "original": 0.635313061195156,
+        "originalInterval": [
+          0.618451547696368,
+          0.6515359723073298
+        ],
+        "people": 1096,
+        "replay": {
+          "est": 0.635313061195156,
+          "hi": 0.6515359723073298,
+          "lo": 0.618451547696368,
+          "valid": 2000
+        },
+        "reports": 7314
+      }
+    },
+    "unit": "TP181-TP44",
+    "word": "kept",
+    "workerPin": "e1c43aa4f8f75416671702e5227d72f5dc23f553fa29da3bc92049a59bf02647"
+  },
+  "sheet": {
+    "question": "Does reader pleasantness add information beyond text length and signed pleasantness?",
+    "prediction": "Use the original TP44 human and reader pleasantness ratings, all reports and each assigned feeling. Residualize their within-panel tied ranks on ranked log words and signed reader pleasantness. Recompute ranks and residuals in each of the 2,000 original whole-respondent resamples.",
+    "source": "ISEAR, research use under retained terms.",
+    "size": "7,314 of the 7,666 reports have valid paired ratings. All 1,096 respondents contribute.",
+    "columns": [
+      "Panel",
+      "People",
+      "Reports",
+      "Original rho",
+      "Replayed rho",
+      "Partial rho",
+      "Lower 95%",
+      "Upper 95%",
+      "Valid draws"
+    ],
+    "rows": [
+      [
+        "1",
+        1080,
+        1080,
+        -0.004115725250785837,
+        -0.004115725250785837,
+        -0.0721047986843384,
+        -0.22900981920524469,
+        0.023325429982648905,
+        2000
+      ],
+      [
+        "2",
+        1046,
+        1046,
+        0.20280128767791877,
+        0.20280128767791877,
+        0.04416272405402613,
+        -0.03512412717862768,
+        0.1163042133770124,
+        2000
+      ],
+      [
+        "3",
+        1060,
+        1060,
+        0.024438941735166555,
+        0.024438941735166555,
+        -0.010122678481047396,
+        -0.07804923085535093,
+        0.05129041918850655,
+        2000
+      ],
+      [
+        "4",
+        1046,
+        1046,
+        0.14768657804315857,
+        0.14768657804315857,
+        -0.014468958122409474,
+        -0.09943183914521016,
+        0.06902981710247409,
+        2000
+      ],
+      [
+        "5",
+        1033,
+        1033,
+        0.12964781481306475,
+        0.12964781481306475,
+        0.005632020152012623,
+        -0.07368243496026824,
+        0.07802123702188891,
+        2000
+      ],
+      [
+        "6",
+        1028,
+        1028,
+        0.1487336316949205,
+        0.1487336316949205,
+        0.04893997945413221,
+        -0.01767093117497743,
+        0.11009318035844319,
+        2000
+      ],
+      [
+        "7",
+        1021,
+        1021,
+        0.1505858364409589,
+        0.1505858364409589,
+        0.02247737954211856,
+        -0.04781222198494575,
+        0.0894321759319973,
+        2000
+      ],
+      [
+        "all",
+        1096,
+        7314,
+        0.635313061195156,
+        0.635313061195156,
+        0.2537253871485968,
+        0.2300553548503273,
+        0.27850684887173,
+        2000
+      ]
+    ],
+    "verdict": "kept",
+    "headline": "Pooled partial rank correlation 0.25373 (95% interval 0.23006 to 0.27851).",
+    "limit": "B's pleasantness is one part of B's signed pleasantness control. This tests incremental information within the same reader. No independent full-source agreement or calibrated ISEAR lead margin is available.",
+    "prior": "The original positive-interval rule applies to the pooled rank correlation. These data cannot distinguish independent contributions from two readers. The separate prediction table has no corrected or calibrated word.",
+    "files": [
+      "docs/exchange/r48/TP44.md",
+      "scripts/w39_week42_pleasantness.py",
+      "docs/exchange/r42/block-49/tables/TP181-TP44-prediction.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-49/tables/TP181-TP44-prediction.csv": "bf2a4a918b0cd4583f39946f9a6f8e17c665d2ebb168f6ccfda63e21afbb6d0d"
+  }
+}

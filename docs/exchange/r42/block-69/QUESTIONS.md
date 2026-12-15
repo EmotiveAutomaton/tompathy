@@ -1,0 +1,3 @@
+# TP181 · TP68 plain-feature comparison
+
+Use the top-up’s form A operator on TP68’s registered embarrassment indicator. Compare its three saved held-out forecasts, from the vector head, the 29 outputs and the fitted SHAME–PLAY pair, with length and G55 pleasantness. Retain original folds, a whole-writer bootstrap and the operator’s writer shuffles. Save each comparison after it finishes. The length-only replay and ordinary head-to-head can run on the original workstation roster. Report their estimates by forecast. Assign no reliability-corrected verdict or source margin from a different population. The original AUC evidence remains in the companion report. This is the predictive part of the same audit and uses its existing allowance.

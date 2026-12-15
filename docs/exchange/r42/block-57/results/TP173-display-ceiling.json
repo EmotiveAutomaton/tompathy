@@ -1,0 +1,222 @@
+{
+  "unit": "TP173-display-ceiling",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "4a2de21a43a5e8afc2e9bf9416bc1e295c97acd969a9e38566a3eafc01135ab3",
+  "sourceReceiptPin": "33178eb0e13516512cab4809654ab89bee273979ca4d52a48e9b57482501d179",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "ceiling": 5,
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "7e1dc97b641d303d58657e06987c25f2a3e964c4eade59a65d468d584c1c61d1",
+    "sources": {
+      "coso": {
+        "add": {
+          "est": 0.04301063679318326,
+          "hi": 0.05994406654196849,
+          "lo": 0.02001035087190588
+        },
+        "call": "unavailable",
+        "form": "registered",
+        "margin": null,
+        "operatorReason": "interval above 0",
+        "operatorVerdict": "met",
+        "panel": "both-k32-adjusted",
+        "possible": 1,
+        "score": "mean",
+        "source": "coso",
+        "unit": "TP160-coso"
+      },
+      "events": {
+        "add": {
+          "est": 0.08653071260898051,
+          "hi": 0.09460947854907018,
+          "lo": 0.07777480627213032
+        },
+        "call": "unavailable",
+        "form": "registered",
+        "margin": null,
+        "operatorReason": "interval above 0",
+        "operatorVerdict": "met",
+        "panel": "both-16",
+        "possible": 1,
+        "score": "mean",
+        "source": "events",
+        "unit": "TP160-events"
+      },
+      "forum": {
+        "add": {
+          "est": 0.0012234368039404364,
+          "hi": 0.00578125324031356,
+          "lo": -0.0031711327898976014
+        },
+        "call": "could not say",
+        "form": "registered",
+        "margin": 0.046496,
+        "operatorReason": "interval not clear of 0 or of m",
+        "operatorVerdict": "undecided",
+        "panel": "both-32",
+        "possible": 0,
+        "score": "mean",
+        "source": "forum",
+        "unit": "TP160-forum"
+      },
+      "negotiation": {
+        "add": {
+          "est": 0.01641567320870871,
+          "hi": 0.02724296018552877,
+          "lo": 0.005327082578583218
+        },
+        "call": "unavailable",
+        "form": "registered",
+        "margin": null,
+        "operatorReason": "interval above 0",
+        "operatorVerdict": "met",
+        "panel": "both-32",
+        "possible": 1,
+        "score": "mean",
+        "source": "negotiation",
+        "unit": "TP160-negotiation"
+      },
+      "stories": {
+        "add": {
+          "est": 0.02449522034520419,
+          "hi": 0.053164176204878816,
+          "lo": -0.01180730529901022
+        },
+        "call": "could not say",
+        "form": "registered",
+        "margin": 0.028813,
+        "operatorReason": "interval not clear of 0 or of m",
+        "operatorVerdict": "undecided",
+        "panel": "both-16",
+        "possible": 0,
+        "score": "mean",
+        "source": "stories",
+        "unit": "TP160-stories"
+      },
+      "support": {
+        "add": {
+          "est": -0.0019119541376413363,
+          "hi": 0.014241170701835315,
+          "lo": -0.018924344406242556
+        },
+        "call": "could not say",
+        "form": "registered",
+        "margin": 0.049114,
+        "operatorReason": "interval not clear of 0 or of m",
+        "operatorVerdict": "undecided",
+        "panel": "both-16",
+        "possible": 0,
+        "score": "mean",
+        "source": "support",
+        "unit": "TP160-support"
+      },
+      "talk": {
+        "add": {
+          "est": 0.17230718479786425,
+          "hi": 0.2093693310101805,
+          "lo": 0.12482928625869809
+        },
+        "call": "unavailable",
+        "form": "registered",
+        "margin": null,
+        "operatorReason": "interval above 0",
+        "operatorVerdict": "met",
+        "panel": "both-32",
+        "possible": 1,
+        "score": "mean",
+        "source": "talk",
+        "unit": "TP160-talk"
+      },
+      "waves-events": {
+        "add": {
+          "est": 0.07604183521375119,
+          "hi": 0.09864673623939796,
+          "lo": 0.04941612916132465
+        },
+        "call": "unavailable",
+        "form": "registered",
+        "margin": null,
+        "operatorReason": "interval above 0",
+        "operatorVerdict": "met",
+        "panel": "both-32",
+        "possible": 1,
+        "score": "mean",
+        "source": "waves-events",
+        "unit": "TP160-waves"
+      }
+    },
+    "unit": "TP173-display-ceiling",
+    "workerPin": "9e8a3c7010fe19bdd964baa86dd4a7a1f5257017411ef3f6d84e96d5e6ab4cb5"
+  },
+  "sheet": {
+    "question": "Could three sources still qualify if the missing margins were available?",
+    "prediction": "Apply the fixed necessary operator condition to the eight primary means. Bound unknown margins at zero and treat void outcomes conservatively.",
+    "source": "The eight original primary source comparisons.",
+    "size": "Eight source means, five missing margins.",
+    "columns": [
+      "Source",
+      "Original operator",
+      "Calibrated reading",
+      "Possible at some margin"
+    ],
+    "rows": [
+      [
+        "coso",
+        "met",
+        "unavailable",
+        1
+      ],
+      [
+        "events",
+        "met",
+        "unavailable",
+        1
+      ],
+      [
+        "forum",
+        "undecided",
+        "could not say",
+        0
+      ],
+      [
+        "negotiation",
+        "met",
+        "unavailable",
+        1
+      ],
+      [
+        "stories",
+        "undecided",
+        "could not say",
+        0
+      ],
+      [
+        "support",
+        "undecided",
+        "could not say",
+        0
+      ],
+      [
+        "talk",
+        "met",
+        "unavailable",
+        1
+      ],
+      [
+        "waves-events",
+        "met",
+        "unavailable",
+        1
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "The upper bound is five sources. The three-source display rule remains unresolved.",
+    "limit": "No missing margin was estimated. The bound assumes the original forecasts and operator outcomes.",
+    "prior": "Close this branch pending independently qualified margins.",
+    "files": [
+      "scripts/w39_week42_add_ceiling.json"
+    ]
+  }
+}

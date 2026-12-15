@@ -14,6 +14,8 @@ from w39_week42_forecasts import source_data
 from w39_week42_lead import claim_word
 
 PARENTS = {
+    "TP168-TP160-support": "fcf9b234b1bf4acc57ef762bba301fa40c8508b21895a4140c1a67da4a03e4fe",
+    "TP168-TP160-waves": "140e541f23576e68028d1bf47adbcb688baf82d2d1de3df93b4957ea5e031a60",
     "TP168-TP160-forum": "cb966dd7836ad0147e59e2ef1363653f06bc697520162e31f6550ae4a47aaf69",
     "TP168-TP160-coso": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
     "TP168-TP160-negotiation": "14fd39a976f3dd98acfbf737081a27a3379c13555407098651dec513f3866360",
@@ -38,7 +40,24 @@ def run(week, unit, check):
     require_pin(path, PARENTS[unit])
     parent = lane.read(path)
     op = qualified(week, "lead")
-    if source == "events":
+    historical = source in ("support", "waves")
+    if historical:
+        from w39_rosters import staged
+        from w39_source import SUPPORT, WAVES
+
+        records = staged(week, SUPPORT if source == "support" else WAVES)
+        keys, who = np.unique([r["writer"] for r in records], return_inverse=True)
+        y, folds, plain, names, panels, main, pins = source_data(week, source, check)
+        if len(keys) != len(y):
+            raise ValueError("Historical writer order differs from the forecast population")
+        eligible = np.isfinite(plain[:, 1]) if source == "waves" else np.ones(len(keys), dtype=bool)
+        if int(eligible.sum()) != parent["writers"] or np.isfinite(y[eligible]).sum(axis=0).tolist() != parent["counts"]:
+            raise ValueError("Historical overlap differs from the parent")
+        halves = np.full(len(keys), -1)
+        halves[eligible] = writer_halves(keys[eligible].tolist())
+        source_binding = {"writerCount": parent["writers"]}
+        method = "Split only the original eligible writers, retaining each writer's records and forecast fold."
+    elif source == "events":
         inputs = event_panel(week, check)
         y, folds, plain, names, panels, main, pins = source_data(week, source, check, event_inputs=inputs)
         source_pin = lane.read(week / "copies/events.json")["pin"]
@@ -86,17 +105,24 @@ def run(week, unit, check):
             method += " Pleasantness covers all usable responses on the full Q80 and Q81 roster."
     family = source.removesuffix("-early")
     calibration = week / "cards" / parent["calibrationUnit"] / "result.json"
-    pins.update(
-        calibration=lane.pin(calibration),
-        operator=lane.pin(week / "bundle42/ops/op_lead.py"),
-    )
-    entry = lane.read(calibration)["sources"][family]
-    checks = {"negotiation": ("trails", "adds"), "coso": ("adds",), "forum": ("trails",)}.get(source, ())
+    pins["operator"] = lane.pin(week / "bundle42/ops/op_lead.py")
+    checks = {"negotiation": ("trails", "adds"), "coso": ("adds",), "forum": ("trails",),
+              "support": ("trails",), "waves": ("adds",)}.get(source, ())
     primary = parent["panels"][main]
-    eligible = all(primary["verdicts"][k]["verdict"] == "met" for k in checks) if checks else primary["rule"]["forClaim"] == "kept"
-    if pins != parent["pins"] or parent["calibration"] != entry or main != parent["primary"] or not eligible:
+    if historical:
+        # Spark holds the measured parent. The numerical calibration was filed on the workstation.
+        entry = None
+        pins.update(readers=parent["readerAgreement"]["sourcePins"], simulation=lane.pin(week / "bundle42/pf_lead.py"))
+        admitted = all(op.verdict(primary["results"]["registered"], k)["verdict"] == "met" for k in checks)
+    else:
+        pins["calibration"] = lane.pin(calibration)
+        entry = lane.read(calibration)["sources"][family]
+        admitted = parent["calibration"] == entry and (
+            all(primary["verdicts"][k]["verdict"] == "met" for k in checks) if checks else primary["rule"]["forClaim"] == "kept"
+        )
+    if pins != parent["pins"] or main != parent["primary"] or not admitted:
         raise ValueError("The original eligible comparison and calibration are required")
-    if names != parent["scoreNames"] or len(y) != parent["writers"]:
+    if names != parent["scoreNames"] or int((halves >= 0).sum()) != parent["writers"]:
         raise ValueError("Original score names or writer count changed")
     forecast, earlier = panels[main]
     for j, name in enumerate(names):
@@ -149,7 +175,7 @@ def run(week, unit, check):
             "writers": int(keep.sum()),
             "texts": int(keep[who].sum()),
             "forms": cell,
-            "rule": claim_word(op, cell["registered"], cell["length"], entry),
+            **({"rule": claim_word(op, cell["registered"], cell["length"], entry)} if entry is not None else {}),
             **({"parentVerdicts": {k: op.verdict(cell["registered"], k) for k in checks}}
                if checks else {}),
         }
@@ -164,7 +190,7 @@ def run(week, unit, check):
         **source_binding,
         "halves": rows,
         "oppositeCorrectedLeadSigns": estimates[0] * estimates[1] < 0,
-        "method": method + " Each half keeps the original fold assignments and refits the plain comparison using its training writers. Both halves use the parent's calibration.",
+        "method": method + " Each half keeps the original fold assignments and refits the plain comparison using its training writers." + (" The workstation holds the source calibration." if historical else " Both halves use the parent's calibration."),
         "provisionalFor": parent.get("provisionalFor"),
     }
 

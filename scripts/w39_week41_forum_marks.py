@@ -14,7 +14,16 @@ from w39_leg40_gpu import hash_ids
 from w39_leg40_vectors import save_batch
 
 
-def bind(week, check):
+def mark_at_position(row, i, alternate):
+    if alternate is None:
+        return row["values"]["B-need"]
+    needs, directions = alternate
+    if needs[i] < 0:
+        return None
+    return {"need": tuple(NEEDS)[needs[i]], "change": tuple(CHANGE)[directions[i]]}
+
+
+def bind(week, check, workstation_marks=False):
     job = week / "jobs/Q74"
     intake = week / "cards/TP137-intake"
     done = lane.read(job / "done.json")
@@ -26,7 +35,18 @@ def bind(week, check):
         "Q74": lane.pin(job / "done.json"),
         "intake": lane.pin(intake / "result.json"),
     }
-    cache = week / "week41/inputs/forum-need-outcomes"
+    alternate = None
+    expected_valid = done["arms"]["B-need"]["valid"]
+    if workstation_marks:
+        from w39_week41_paired_needs import decode, delivered
+
+        blob, meta = delivered(week, "G45")
+        if meta["input"]["orderPin"] != binding["orderPin"] or meta["rows"] != done["rows"]:
+            raise ValueError("Workstation need codes differ from the Q74 roster")
+        alternate = decode(blob, meta)
+        expected_valid = meta["valid"]
+        pins.update(G45=meta["sourceReceiptPin"], codes=meta["codesPin"])
+    cache = week / ("week42/inputs/forum-need-outcomes-W" if workstation_marks else "week41/inputs/forum-need-outcomes")
     cache.mkdir(parents=True, exist_ok=True)
     data, manifest = cache / "joined.npz", cache / "binding.json"
     if manifest.exists():
@@ -54,7 +74,7 @@ def bind(week, check):
                 check()
             row = json.loads(line)
             key, thread = by_key[row["id"]]
-            value = row["values"]["B-need"]
+            value = mark_at_position(row, i, alternate)
             if key in marks or (value is not None and validate(value) is None):
                 raise ValueError("Duplicate or malformed Q74 answer")
             order.append(row["id"])
@@ -68,7 +88,7 @@ def bind(week, check):
     if (
         len(marks) != len(by_key)
         or len(marks) != done["rows"]
-        or nvalid != done["arms"]["B-need"]["valid"]
+        or nvalid != expected_valid
         or hash_ids(order) != binding["orderPin"]
     ):
         raise ValueError("Q74 order or response coverage differs")
@@ -126,7 +146,9 @@ def bind(week, check):
 def measure(week, name, check):
     import op_awards as op
 
-    file, rec = bind(week, check)
+    workstation_marks = name.startswith("TP154-")
+    file, rec = bind(week, check, workstation_marks)
+    name = name.removeprefix("TP154-")
     with np.load(file, allow_pickle=False) as data:
         award, need, change, share, thread, author = (
             data[k] for k in ("award", "need", "change", "share", "thread", "author")
@@ -174,5 +196,5 @@ def measure(week, name, check):
         rule=op.verdict(tab, "relative_beats_raw", m=0.0016),
         rowsUsed=int(keep.sum()),
         writersUsed=len(np.unique(author[keep])),
-        limit="Each reply receives the proportion of all valid Q74 answers in its thread marked competence gain. This predictor is constant within a thread. Its centred value is mathematically zero, so the computed contrast cannot test whether an individual stands out.",
+        limit="Each reply receives the proportion of valid answers from this reader in its thread marked competence gain. The predictor is constant within a thread. The centred value is mathematically zero.",
     )

@@ -1,0 +1,677 @@
+{
+  "unit": "TP168-TP160-coso",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "dcba39b5753a038dc3929998c2b4e42dbc5d74bd8b61c24a1a68db7d5d42a55e",
+  "sourceReceiptPin": "0371550f20c4dbd9833d35ca25b3945a6b726454a75fcf6ae8d50f27bbfb0922",
+  "aggregate": {
+    "halves": {
+      "0": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 3,
+              "n": 753,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.0377656496827058,
+                "hi": 0.06339920077352519,
+                "lo": 0.011976547752624512
+              },
+              "lead": {
+                "est": 0.06822341904300992,
+                "hi": 0.1176825127117328,
+                "lo": 0.03576904598451747
+              },
+              "lead_corrected": {
+                "est": 0.06822341904300992,
+                "hi": 0.1176825127117328,
+                "lo": 0.03576904598451747
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "contact",
+              "network",
+              "loneliness"
+            ],
+            "scores": {
+              "contact": {
+                "adds": {
+                  "est": 0.0,
+                  "hi": 0.010343895791578543,
+                  "lo": 0.0
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.050339612820820355,
+                  "hi": 0.1260388317872709,
+                  "lo": 0.0
+                },
+                "lead_corrected": {
+                  "est": 0.050339612820820355,
+                  "hi": 0.1260388317872709,
+                  "lo": 0.0
+                },
+                "n": 637,
+                "skill_a": 0.050339612820820355,
+                "skill_ab": -0.06604538516672091,
+                "skill_b": -0.11495540242680409
+              },
+              "loneliness": {
+                "adds": {
+                  "est": 0.0,
+                  "hi": 0.0,
+                  "lo": -0.008338755353231812
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.0014867749254402862,
+                  "hi": 0.08290740313744856,
+                  "lo": -0.014389874813372122
+                },
+                "lead_corrected": {
+                  "est": 0.0014867749254402862,
+                  "hi": 0.08290740313744856,
+                  "lo": -0.014389874813372122
+                },
+                "n": 634,
+                "skill_a": 0.0014867749254402862,
+                "skill_ab": -0.05940778839685941,
+                "skill_b": -0.05411548879188388
+              },
+              "network": {
+                "adds": {
+                  "est": 0.1132969490481174,
+                  "hi": 0.18825131409260826,
+                  "lo": 0.03724795037621736
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.15284386938276914,
+                  "hi": 0.22813282604979157,
+                  "lo": 0.07602671969634596
+                },
+                "lead_corrected": {
+                  "est": 0.15284386938276914,
+                  "hi": 0.22813282604979157,
+                  "lo": 0.07602671969634596
+                },
+                "n": 634,
+                "skill_a": 0.15284386938276914,
+                "skill_ab": 0.1132969490481174,
+                "skill_b": -0.09659202499367428
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 48,
+              "leads_corrected": 48,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "contact": {
+                "adds": 0,
+                "leads": 11,
+                "leads_corrected": 11,
+                "n": 200
+              },
+              "loneliness": {
+                "adds": 0,
+                "leads": 3,
+                "leads_corrected": 3,
+                "n": 200
+              },
+              "network": {
+                "adds": 2,
+                "leads": 5,
+                "leads_corrected": 5,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 3,
+              "n": 753,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.03744019787828959,
+                "hi": 0.058377672033480085,
+                "lo": 0.00800779285796822
+              },
+              "lead": {
+                "est": 0.044816269874303614,
+                "hi": 0.09688581529290402,
+                "lo": -0.0013338555905072632
+              },
+              "lead_corrected": {
+                "est": 0.04445066118727142,
+                "hi": 0.09676816502459981,
+                "lo": -0.0023370701239997338
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9643960940569348
+            ],
+            "score_names": [
+              "contact",
+              "network",
+              "loneliness"
+            ],
+            "scores": {
+              "contact": {
+                "adds": {
+                  "est": 0.0,
+                  "hi": 0.0,
+                  "lo": 0.0
+                },
+                "factor": 1.0127449711283885,
+                "lead": {
+                  "est": 0.050339612820820355,
+                  "hi": 0.1260388317872709,
+                  "lo": 0.0
+                },
+                "lead_corrected": {
+                  "est": 0.050339612820820355,
+                  "hi": 0.1260388317872709,
+                  "lo": 0.0
+                },
+                "n": 637,
+                "skill_a": 0.050339612820820355,
+                "skill_ab": -0.0805167923079727,
+                "skill_b": -0.11111180889743631
+              },
+              "loneliness": {
+                "adds": {
+                  "est": -0.0005134454963852675,
+                  "hi": 0.015962794022272533,
+                  "lo": -0.01758305908420167
+                },
+                "factor": 1.015619530785107,
+                "lead": {
+                  "est": -0.06873467258067865,
+                  "hi": 0.029430755267166913,
+                  "lo": -0.13500824320459784
+                },
+                "lead_corrected": {
+                  "est": -0.06983149864177525,
+                  "hi": 0.029238934276953267,
+                  "lo": -0.1372722237991072
+                },
+                "n": 634,
+                "skill_a": 0.0014867749254402862,
+                "skill_ab": 0.06970800200973368,
+                "skill_b": 0.07022144750611894
+              },
+              "network": {
+                "adds": {
+                  "est": 0.11283403913125403,
+                  "hi": 0.17514350362381698,
+                  "lo": 0.022913134159031828
+                },
+                "factor": 1.017706430946585,
+                "lead": {
+                  "est": 0.15284386938276914,
+                  "hi": 0.22343753629151203,
+                  "lo": 0.05050065988374702
+                },
+                "lead_corrected": {
+                  "est": 0.15284386938276914,
+                  "hi": 0.22329545028406295,
+                  "lo": 0.05046658249126797
+                },
+                "n": 634,
+                "skill_a": 0.15284386938276914,
+                "skill_ab": 0.11283403913125403,
+                "skill_b": -0.005106065197616037
+              }
+            },
+            "shuffles": {
+              "adds": 3,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "contact": {
+                "adds": 0,
+                "leads": 11,
+                "leads_corrected": 11,
+                "n": 200
+              },
+              "loneliness": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              },
+              "network": {
+                "adds": 4,
+                "leads": 2,
+                "leads_corrected": 2,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentVerdicts": {
+          "adds": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          }
+        },
+        "rule": {
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "met on 48 of 200 shuffles",
+            "verdict": "void"
+          },
+          "mCorrected": 0.055957,
+          "mLeads": 0.059753,
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          },
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "trails": false
+        },
+        "texts": 4323,
+        "writers": 753
+      },
+      "1": {
+        "forms": {
+          "length": {
+            "counts": {
+              "B": 2000,
+              "m": 3,
+              "n": 753,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.07148569609261,
+                "hi": 0.11017559781480732,
+                "lo": 0.03194968615854394
+              },
+              "lead": {
+                "est": 0.09557297062641786,
+                "hi": 0.14594269017658318,
+                "lo": 0.03986672216329921
+              },
+              "lead_corrected": {
+                "est": 0.09557297062641786,
+                "hi": 0.14594269017658318,
+                "lo": 0.03986672216329921
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0
+            ],
+            "score_names": [
+              "contact",
+              "network",
+              "loneliness"
+            ],
+            "scores": {
+              "contact": {
+                "adds": {
+                  "est": -0.015615339811633074,
+                  "hi": 0.0052580294741022895,
+                  "lo": -0.044809190078485335
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.01762167669545337,
+                  "hi": 0.10549375506908566,
+                  "lo": -0.07397270992607115
+                },
+                "lead_corrected": {
+                  "est": 0.01762167669545337,
+                  "hi": 0.10549375506908566,
+                  "lo": -0.07397270992607115
+                },
+                "n": 624,
+                "skill_a": 0.03323701650708644,
+                "skill_ab": -0.006847333210070428,
+                "skill_b": 0.015615339811633074
+              },
+              "loneliness": {
+                "adds": {
+                  "est": 0.07046112189068272,
+                  "hi": 0.1490104638912211,
+                  "lo": 0.0
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.0948313869851361,
+                  "hi": 0.17431236861227856,
+                  "lo": 0.0023585888271859612
+                },
+                "lead_corrected": {
+                  "est": 0.0948313869851361,
+                  "hi": 0.17431236861227856,
+                  "lo": 0.0023585888271859612
+                },
+                "n": 626,
+                "skill_a": 0.0948313869851361,
+                "skill_ab": 0.07046112189068272,
+                "skill_b": -0.030701100044739214
+              },
+              "network": {
+                "adds": {
+                  "est": 0.15961130619878033,
+                  "hi": 0.2323647405102015,
+                  "lo": 0.0822770679217415
+                },
+                "factor": 1.0,
+                "lead": {
+                  "est": 0.1742658481986641,
+                  "hi": 0.24784048896815822,
+                  "lo": 0.09676976634168662
+                },
+                "lead_corrected": {
+                  "est": 0.1742658481986641,
+                  "hi": 0.24784048896815822,
+                  "lo": 0.09676976634168662
+                },
+                "n": 625,
+                "skill_a": 0.1742658481986641,
+                "skill_ab": 0.15961130619878033,
+                "skill_b": -0.047682216637203
+              }
+            },
+            "shuffles": {
+              "adds": 5,
+              "leads": 9,
+              "leads_corrected": 9,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "contact": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              },
+              "loneliness": {
+                "adds": 1,
+                "leads": 4,
+                "leads_corrected": 4,
+                "n": 200
+              },
+              "network": {
+                "adds": 2,
+                "leads": 11,
+                "leads_corrected": 11,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "registered": {
+            "counts": {
+              "B": 2000,
+              "m": 3,
+              "n": 753,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.04267790748227396,
+                "hi": 0.06767396806637507,
+                "lo": 0.011433818410046946
+              },
+              "lead": {
+                "est": 0.034754288947191264,
+                "hi": 0.08815727863136558,
+                "lo": -0.02445647210910315
+              },
+              "lead_corrected": {
+                "est": 0.033605761677921064,
+                "hi": 0.08711230542136163,
+                "lo": -0.025879948279138233
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.9643960940569348
+            ],
+            "score_names": [
+              "contact",
+              "network",
+              "loneliness"
+            ],
+            "scores": {
+              "contact": {
+                "adds": {
+                  "est": -0.011133603677503632,
+                  "hi": 0.0025887671295985863,
+                  "lo": -0.024079495789223276
+                },
+                "factor": 1.0114392795824738,
+                "lead": {
+                  "est": 0.006077033676582563,
+                  "hi": 0.09741036104543725,
+                  "lo": -0.07968025451846153
+                },
+                "lead_corrected": {
+                  "est": 0.005766343039529241,
+                  "hi": 0.0970298304674451,
+                  "lo": -0.08066442282968168
+                },
+                "n": 624,
+                "skill_a": 0.03323701650708644,
+                "skill_ab": 0.016026379153000248,
+                "skill_b": 0.02715998283050388
+              },
+              "loneliness": {
+                "adds": {
+                  "est": -0.010132769940009834,
+                  "hi": 0.020577405619549582,
+                  "lo": -0.04326527413883618
+                },
+                "factor": 1.0183376590277806,
+                "lead": {
+                  "est": -0.06808869631002765,
+                  "hi": 0.03046283214779527,
+                  "lo": -0.1654866404763143
+                },
+                "lead_corrected": {
+                  "est": -0.07107626924627197,
+                  "hi": 0.029426683672798642,
+                  "lo": -0.16954132275198128
+                },
+                "n": 626,
+                "skill_a": 0.0948313869851361,
+                "skill_ab": 0.15278731335515391,
+                "skill_b": 0.16292008329516375
+              },
+              "network": {
+                "adds": {
+                  "est": 0.14930009606433534,
+                  "hi": 0.20636905786852267,
+                  "lo": 0.06172945231635623
+                },
+                "factor": 1.0184347839959227,
+                "lead": {
+                  "est": 0.1662745294750189,
+                  "hi": 0.23210441427095813,
+                  "lo": 0.06841976750473276
+                },
+                "lead_corrected": {
+                  "est": 0.16612721124050592,
+                  "hi": 0.23207923613737944,
+                  "lo": 0.06784350837363888
+                },
+                "n": 625,
+                "skill_a": 0.1742658481986641,
+                "skill_ab": 0.15729141478798053,
+                "skill_b": 0.007991318723645204
+              }
+            },
+            "shuffles": {
+              "adds": 1,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "contact": {
+                "adds": 1,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              },
+              "loneliness": {
+                "adds": 0,
+                "leads": 0,
+                "leads_corrected": 0,
+                "n": 200
+              },
+              "network": {
+                "adds": 1,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          }
+        },
+        "parentVerdicts": {
+          "adds": {
+            "reason": "interval above 0",
+            "verdict": "met"
+          }
+        },
+        "rule": {
+          "forClaim": "undecided",
+          "handoffLeads": {
+            "reason": "interval not clear of 0 or of m",
+            "verdict": "undecided"
+          },
+          "lengthReplayVerdict": {
+            "reason": "interval above 0 and estimate at least m",
+            "verdict": "met"
+          },
+          "mCorrected": 0.055957,
+          "mLeads": 0.059753,
+          "nullKeptCounts": {
+            "CLEANER": 0,
+            "LENGTH": 0,
+            "NOTHING": 0,
+            "SAME": 0
+          },
+          "operator": {
+            "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+            "word": "undecided"
+          },
+          "reason": "neither a lead nor its absence is shown; a corrected lead of m_corr is not ruled out",
+          "trails": false
+        },
+        "texts": 4509,
+        "writers": 753
+      }
+    },
+    "method": "Split all original writers by the registered hash, preserving their full text histories and original forecast folds. Each half keeps the original fold assignments and refits the plain comparison using its training writers. Both halves use the parent's calibration.",
+    "oppositeCorrectedLeadSigns": false,
+    "parentPin": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
+    "pins": {
+      "G50": {
+        "0-8832": "aba2a22f1fd949e6a5e48bbb8a0738283782de9eccff2f2111f460c6a50c1cf1"
+      },
+      "baseline": "07fb38169fd501868162ebf72a2f433e9333bb57eee0cfcca784772fe9f47bfd",
+      "calibration": "4f3e7c060056f8adae10e2ec22c16abbd9c9d5b170f1334a6e1b6323ed96430b",
+      "forecasts": {
+        "both-k16-adjusted": "0d810c0adfd5650964b0ec41ed2b9fb1bcb180dd5841834b7caecff0170f19f2",
+        "both-k32-adjusted": "3e91db0f48ca7cae230b78a3b517f303cac80dd3481f4f03c4e073a1f05763ac",
+        "both-k8-adjusted": "4d93ab6e4d8bd560eaeaf182baf5404733488c10017288bbcb9e026c2d2be4b1"
+      },
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+      "parent": "ab079eb3f0a449e630786b72372ed5396ad3de015e88355df7c0f581364ab69b"
+    },
+    "primary": "both-k32-adjusted",
+    "provisionalFor": null,
+    "unit": "TP168-TP160-coso",
+    "writerCount": 1506
+  },
+  "sheet": {
+    "question": "Does the original result hold in both writer halves?",
+    "prediction": "Split all original writers by the registered hash, preserving their full text histories and original forecast folds. Each half keeps the original fold assignments and refits the plain comparison using its training writers. Both halves use the parent's calibration.",
+    "source": "CoSoWELL narratives",
+    "size": "1506 writers",
+    "columns": [
+      "Half",
+      "Writers",
+      "Texts",
+      "adds",
+      "Lower 95%",
+      "Upper 95%",
+      "Shuffle passes of 200",
+      "Parent verdict"
+    ],
+    "rows": [
+      [
+        "0",
+        753,
+        4323,
+        0.03744019787828959,
+        0.00800779285796822,
+        0.058377672033480085,
+        3,
+        "met"
+      ],
+      [
+        "1",
+        753,
+        4509,
+        0.04267790748227396,
+        0.011433818410046946,
+        0.06767396806637507,
+        1,
+        "met"
+      ]
+    ],
+    "verdict": "both halves met",
+    "headline": "Adding the readings improved prediction in both halves.",
+    "limit": "Half-sample results concern the original held-out forecast and source.",
+    "prior": "The original calibrated comparison and the two length replays remain in the linked receipt.",
+    "files": [
+      "scripts/w39_week42_event_forecast_halves.py"
+    ]
+  }
+}

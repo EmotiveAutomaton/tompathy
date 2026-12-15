@@ -1,0 +1,244 @@
+{
+  "asOf": "2026-12-14T18:40:39.038106+00:00",
+  "previousCheckpoint": "docs/exchange/r42/block-46/checkpoint-1715-20261213.json",
+  "previousCheckpointPin": "12d9e5683a2ca530afb34ff308de3d9f9a6ca4cfbb29223b107769c4ddb38b12",
+  "laneSummary": "Workstation CPU dry since 10:38:46 Pacific after TP181-TP50. Spark CPU active since 10:36:38 Pacific on the writer-half replications.",
+  "lanes": {
+    "spark_gpu": {
+      "block": 53,
+      "job": "Q83",
+      "gear": 2,
+      "state": "running",
+      "progress": {
+        "at": "2026-12-14T18:40:08.838529+00:00",
+        "residentBytes": 21392869292,
+        "rows": 16881,
+        "total": 37486,
+        "valid": 16880
+      },
+      "verifiedUTC": "2026-12-14T18:40:08.838529+00:00",
+      "started": "2026-12-14T13:16:08.080837+00:00",
+      "verifiedGPUOwner": true,
+      "next": [
+        "Q90"
+      ]
+    },
+    "workstation_gpu": {
+      "block": 63,
+      "job": "G57",
+      "gear": 2,
+      "state": "running",
+      "progress": {
+        "at": "2026-12-14T18:40:18.138807+00:00",
+        "residentBytes": 5994383931,
+        "rows": 23401,
+        "total": 49395,
+        "valid": 23401
+      },
+      "verifiedUTC": "2026-12-14T18:40:18.138807+00:00",
+      "started": "2026-12-14T18:32:17.279063+00:00",
+      "verifiedGPUOwner": true,
+      "next": [
+        "G61",
+        "G62",
+        "G63",
+        "G58"
+      ]
+    },
+    "spark_cpu": {
+      "block": 64,
+      "job": "TP168-TP160-waves",
+      "state": "running",
+      "verifiedUTC": "2026-12-14T18:40:39.038106+00:00",
+      "workerStarted": "2026-12-14T18:39:32.012944+00:00",
+      "countedLeaseHeld": true
+    },
+    "workstation_cpu": {
+      "block": 65,
+      "job": "TP181-TP50",
+      "state": "done",
+      "verifiedUTC": "2026-12-14T18:39:19.813925+00:00",
+      "released": "2026-12-14T18:38:46.674789+00:00"
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": true,
+      "drySince": "2026-12-14T18:38:46.674789+00:00",
+      "activeSince": null
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-14T18:36:38.919670+00:00",
+      "drySince": null
+    }
+  },
+  "newArms": {
+    "block-47": "67743a7b309f714fc6528998cf09f342f9a1467de0f28b8abaaa774272b6ce02",
+    "block-48": "72fe81e471f9699949d0a1ae374f26e636cc5d1014e91c92f5d78a0833b4f7e1",
+    "block-49": "28f57ed4a70644b6a9c1225e152dee83ca54147fdda78ff84bcb7649feece818",
+    "block-50": "c7ff51fe0c9adb56352c6e168c456f3868a4c2b38514359a925b8ee8a97771b3",
+    "block-51": "a69c385452b5c0e3d7ec3786343d3f1bd98155eac7686e183306e8228e8ef17a",
+    "block-52": "6d15f82374a79628b4a2857d0c3dd6a5a1fc8254599a83f6900f2fda0d4db3ee",
+    "block-53": "38053e055ed220985d3bee3305f9d06731f4ce44489d746ccf755c0405346929",
+    "block-54": "120f4d73cf43edb2e038f30db1fb6a75f6a7c80ea350501e287c9b01f5699df0",
+    "block-55": "a785372dc4dbbdbaca3d78a3d5ec59d4c7fbfb76beddbb359e8365b514d525db",
+    "block-56": "7a299250f21583b852830098247f912f9cc34f2d71bb9785d4dacb41287c1b61",
+    "block-57": "4a2de21a43a5e8afc2e9bf9416bc1e295c97acd969a9e38566a3eafc01135ab3",
+    "block-58": "d3cd4775ed992f748b48fc81e1e3a84fc18f3cb1f00a55deadf73317df12e821",
+    "block-59": "dcba39b5753a038dc3929998c2b4e42dbc5d74bd8b61c24a1a68db7d5d42a55e",
+    "block-60": "58774a69e5e23449829427c581d7d6110db47c1ea0eba9c5315b266babc00952",
+    "block-61": "bfd17eaded42017ccfbc49b889a8fc82b4000e501ddb172bedd5711313c53ff7",
+    "block-62": "32aa16a9414adcc52958238621b1c1284ce264bd2a7fe7bce0700305b7775315",
+    "block-63": "f1e3492c03fea5a9a8eaad08e5acfe1c908b8798a56a3f8cf2aaee1037aaf9ad",
+    "block-64": "0503b7f33ab2ff7dc9fd181bee6302decb179be40591dc807cad1dfa62710ed3",
+    "block-65": "15b12b195dfc7eddd8f1a5252f2da429427a274ea2a18442be0121a44bdb30a5"
+  },
+  "newReports": {
+    "Q82": {
+      "path": "docs/exchange/r42/block-14/results/Q82.json",
+      "aggregatePin": "948502702323d57ac322d6c2f571d410970b2e2b826b99ecf1e9f059682c9055",
+      "sourceReceiptPin": "1018e3c173f59697e3c6f85755d67565f28afc8b143377efdac06615bb0b823a"
+    },
+    "TP173-cal-stories-census": {
+      "path": "docs/exchange/r42/block-41/results/TP173-cal-stories-census.json",
+      "aggregatePin": "59f27430c4865ee5ba67e10abe68cdd6bc348763968e35e122ecbf6189e771d4",
+      "sourceReceiptPin": "e7cbaf7645fbded484b8a7292c911b18610e79dce22a5f4070981a4d408980c3"
+    },
+    "TP181-TP54-paired": {
+      "path": "docs/exchange/r42/block-46/results/TP181-TP54-paired.json",
+      "aggregatePin": "e255b14414cf927d2672cc01467e96546622adb3a648e13ef36711e0fe1f90d2",
+      "sourceReceiptPin": "13480ba468a89ed847bdbde7c88557e546d5070a48d0453f935c5b170e0c3e96"
+    },
+    "TP181-TP83": {
+      "path": "docs/exchange/r42/block-47/results/TP181-TP83.json",
+      "aggregatePin": "ec845fa6ae45b148ae4c5c5cafc4f1a8b64bdc08260790839601d20dd0ce024a",
+      "sourceReceiptPin": "cf1dcc1afa55d6827e8dd725fd012c27c5e150942e222d9fd3b8762990e6c0ec"
+    },
+    "TP181-TP83-unseen": {
+      "path": "docs/exchange/r42/block-48/results/TP181-TP83-unseen.json",
+      "aggregatePin": "21c8e35a33ea5266446f104593bb1360c7e88fe0c88dd3ddf9173d1014ae6c2e",
+      "sourceReceiptPin": "758518542f968aa4143f248d70eef986f89c4739c53c51e4ce225e5b611ef359"
+    },
+    "TP181-TP44": {
+      "path": "docs/exchange/r42/block-49/results/TP181-TP44.json",
+      "aggregatePin": "d88d3260c9221205a5be2a1b7a4104667b1d5236fa1e75e145e52ea152cc7f4f",
+      "sourceReceiptPin": "25f5bc6f976cfd27dcf5b10f238c8fbff03e6fd432e282dcb0333ac7c4f4db9d"
+    },
+    "TP181-TP44-within": {
+      "path": "docs/exchange/r42/block-51/results/TP181-TP44-within.json",
+      "aggregatePin": "28452ce9577525388dbfa4c3827dcec18ba1bcfde8894f8ea28c08430e11e600",
+      "sourceReceiptPin": "811e099f4676962f1e28820e0e9f6c5ee34a76d897ab30e648904098989e528d"
+    },
+    "TP181-TP88-events": {
+      "path": "docs/exchange/r42/block-51/results/TP181-TP88-events.json",
+      "aggregatePin": "01fe008e5cf9f0833964c9ef10081c8b9f1ab013b441e90ff0f923f4aff9db27",
+      "sourceReceiptPin": "dd72337bfcbe1c4deae664e016340d55886ce365fbf0f00bf0c92602bb22e4d8"
+    },
+    "TP181-TP129-partner": {
+      "path": "docs/exchange/r42/block-52/results/TP181-TP129-partner.json",
+      "aggregatePin": "9c9a1cb34d81638d4d38ada1e4ea056a1c626d802aa2b5f373dc4f35dfacfde9",
+      "sourceReceiptPin": "15b274642b40ee146fc91e65dba2e724928c38284fbe825444a01606d7eb40f9"
+    },
+    "Q89": {
+      "path": "docs/exchange/r42/block-53/results/Q89.json",
+      "aggregatePin": "adb8004fcc2e677bc5f045b763331fcda682a9827674db55886e9a7ecf2343cc",
+      "sourceReceiptPin": "13b72dcc7713cf6f6981fab217f674b2e3259e92d6068baa256b5f0bfac96665"
+    },
+    "TP171-forum": {
+      "path": "docs/exchange/r42/block-54/results/TP171-forum.json",
+      "aggregatePin": "d439396dffb240855f80f65fbe237083999a6feeff89da0182f6553fccb0032b",
+      "sourceReceiptPin": "75db5a31424c9ab1fbad8e4fb49da656689339cea4e8bf3f5c6607662812485e"
+    },
+    "TP178-factor-validity": {
+      "path": "docs/exchange/r42/block-54/results/TP178-factor-validity.json",
+      "aggregatePin": "dde10e2ac9944cb92dd3b7c5a8a9cd5145a27f497d4668a965d7d611b7664643",
+      "sourceReceiptPin": "9b13d2a855ee3f2e13a46173a4a8ec801dd4ff05f0a5425044feffcbd45796f5"
+    },
+    "TP173-reread": {
+      "path": "docs/exchange/r42/block-55/results/TP173-reread.json",
+      "aggregatePin": "29ba9525fa76390ac445ed54270980133f48598f59bf4c4f23d8e85393745fdd",
+      "sourceReceiptPin": "7e1dc97b641d303d58657e06987c25f2a3e964c4eade59a65d468d584c1c61d1"
+    },
+    "TP181-Q82-coverage": {
+      "path": "docs/exchange/r42/block-56/results/TP181-Q82-coverage.json",
+      "aggregatePin": "7f96fa0d1c4806a7cd66accfeb428d9d3dcd4517c2b0638dcd3779795e06e706",
+      "sourceReceiptPin": "3514de160d796a4d9da810fd422980d7f19f17988dead646761171c47d4378a3"
+    },
+    "TP173-display-ceiling": {
+      "path": "docs/exchange/r42/block-57/results/TP173-display-ceiling.json",
+      "aggregatePin": "368363aa0fb9917cb6052a0063c85d11b5ddda7786a4f41eb9105ca2c44ab06c",
+      "sourceReceiptPin": "33178eb0e13516512cab4809654ab89bee273979ca4d52a48e9b57482501d179"
+    },
+    "TP154-TP137-needs": {
+      "path": "docs/exchange/r42/block-58/results/TP154-TP137-needs.json",
+      "aggregatePin": "34ae03f0e3685f7abd7d6467c2c0d976f9ae6afcef1ab3cbc2b90d5d4cbce8d3",
+      "sourceReceiptPin": "337cb5a3ce50b0b5d1350f8409fff80c7bea1e99bba49fb372b7a3978392a4b1"
+    },
+    "TP154-TP138-forum-marks": {
+      "path": "docs/exchange/r42/block-58/results/TP154-TP138-forum-marks.json",
+      "aggregatePin": "fa1eb14489a5228712ddf2a7d859e5e247512ee8bcb6a9af0747c650493806a2",
+      "sourceReceiptPin": "4e3e628e07b509ab80ac0c2a02321c180370881f81b26f8166956fa6217d1e5c"
+    },
+    "TP168-TP160-coso": {
+      "path": "docs/exchange/r42/block-59/results/TP168-TP160-coso.json",
+      "aggregatePin": "6234b204c4eb8074c7f0ee426fc026a65ded57d5f5b90c7d0ff9341678b1c7c1",
+      "sourceReceiptPin": "0371550f20c4dbd9833d35ca25b3945a6b726454a75fcf6ae8d50f27bbfb0922"
+    },
+    "TP168-TP160-forum": {
+      "path": "docs/exchange/r42/block-59/results/TP168-TP160-forum.json",
+      "aggregatePin": "bc44bf283dfbdaedc7d835286bed01bf848f23e29730a52a9fbdcba3a8c6b01b",
+      "sourceReceiptPin": "f0734c07c321ebfc42421da8dc20c78842cca27163d157c7376153eda74cf3de"
+    },
+    "TP181-TP48-W": {
+      "path": "docs/exchange/r42/block-60/results/TP181-TP48-W.json",
+      "aggregatePin": "4381fc54df019696332260647db3a7f41eb3533c28c071ce5f175db1f23a19a5",
+      "sourceReceiptPin": "538f5835f7eb6d8b6ec041109560527f9bc2548b231e131822c8e50c0028e46b"
+    },
+    "TP181-TP34-word-lifts": {
+      "path": "docs/exchange/r42/block-62/results/TP181-TP34-word-lifts.json",
+      "aggregatePin": "87d6393dbd35f2037aeaf30a098f85fa53454625a074673c844761bdf0c01063",
+      "sourceReceiptPin": "b0fa9c38013b6dd23587396e21b0b2c1d2d8f18d5c29d46e359ab7f5dc84a7a9"
+    },
+    "TP168-TP160-support": {
+      "path": "docs/exchange/r42/block-64/results/TP168-TP160-support.json",
+      "aggregatePin": "2062ea2401ce5f6c243a9ee7735c0ecaf1cf0b912ee4214d917291906519b2cd",
+      "sourceReceiptPin": "8c6ef8fb298e8decd68bfbfbe1f53c882695a3fe5c89a1cbcbe790d8940a5464"
+    },
+    "TP181-TP50": {
+      "path": "docs/exchange/r42/block-65/results/TP181-TP50.json",
+      "aggregatePin": "c9dc22dd3ccb5fad47164f72f86ed7ce66d0cdba648c9ff3daea31eb94cbb953",
+      "sourceReceiptPin": "08602397cf33409d9f08e6f70bbdda5fcb9eb0e97c443827770c0e9f25c10812"
+    }
+  },
+  "fixedInventoryFiled": {
+    "UNIT_STATE.md": [
+      88,
+      111
+    ],
+    "TOPUP_UNIT_STATE.md": [
+      50,
+      55
+    ]
+  },
+  "readerJobsFiled": [
+    17,
+    29
+  ],
+  "nextCheckPacific": "2026-12-14T11:15:00-08:00",
+  "previouslyIdle": {
+    "workstation": [
+      "05:38:33",
+      "10:38:32"
+    ],
+    "spark": [
+      "05:37:26",
+      "10:36:38"
+    ]
+  },
+  "corrections": [
+    "TP178 adjusted corrected interval withdrawn. Primary result unchanged.",
+    "The immutable story calibration envelope uses its December 13 start date. Completion was December 14 at 02:23:55 Pacific.",
+    "Block 61 stopped on a mistyped checksum. Block 62 used the original registered checksum and finished the audit."
+  ]
+}
