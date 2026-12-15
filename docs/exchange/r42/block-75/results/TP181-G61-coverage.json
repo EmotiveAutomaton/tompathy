@@ -1,0 +1,103 @@
+{
+  "unit": "TP181-G61-coverage",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "622c64a1c7a54177839f97286b6b930dedc87c168ac88d3db870e6d3e0b17c31",
+  "sourceReceiptPin": "206831182bbf51af43e2ba353d54fa84df5e33c45cc2a82c96821d8847e03f98",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "joint": 31,
+    "jointCoverage": {
+      "quartiles": [
+        {
+          "rows": 20,
+          "valid": 5
+        },
+        {
+          "rows": 12,
+          "valid": 7
+        },
+        {
+          "rows": 20,
+          "valid": 16
+        },
+        {
+          "rows": 8,
+          "valid": 3
+        }
+      ]
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "panels": {
+      "r43_outcome": {
+        "budget": 0,
+        "empty": 0,
+        "outsideSchema": 29,
+        "quartiles": [
+          {
+            "rows": 20,
+            "valid": 5
+          },
+          {
+            "rows": 12,
+            "valid": 7
+          },
+          {
+            "rows": 20,
+            "valid": 16
+          },
+          {
+            "rows": 8,
+            "valid": 3
+          }
+        ],
+        "valid": 31
+      }
+    },
+    "parent": "G61",
+    "parentPin": "66f8d07be0be58aa26d5c620c836be89c4c8a4e07468e94f2f347cc2fbd6a735",
+    "role": "exploratory",
+    "rows": 60,
+    "sourcePin": "3ee1dc4de1190a896d4bbcbf8f90ad61094378e67c504c5bcca9ec470a7be2fa",
+    "unit": "TP181-G61-coverage"
+  },
+  "sheet": {
+    "question": "Why were nearly half of the outcome labels missing?",
+    "prediction": "Verify the registered prompt, byte budget, saved reasons and presence of a response hash. Report usable counts by wording length with ties together.",
+    "source": "TP177 outcome questions as read by W.",
+    "size": "All 60 items in the blinded outcome list.",
+    "columns": [
+      "Field",
+      "Valid",
+      "Empty",
+      "Over budget",
+      "Outside schema",
+      "Shortest quarter",
+      "Second",
+      "Third",
+      "Longest quarter"
+    ],
+    "rows": [
+      [
+        "r43_outcome",
+        31,
+        0,
+        0,
+        29,
+        "5/20",
+        "7/12",
+        "16/20",
+        "3/8"
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "All 29 missing labels came from responses outside the two-word format. None was lost to the context budget.",
+    "limit": "Coverage cannot establish agreement. No rejected response was recoded.",
+    "prior": "G61 returned 31 complete labels. A format change would require a new panel.",
+    "files": [
+      "docs/exchange/r42/block-75/QUESTIONS.md",
+      "scripts/w39_week42_reader_coverage.py",
+      "docs/exchange/r48/R42-G61.md"
+    ]
+  }
+}

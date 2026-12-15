@@ -70,7 +70,58 @@ def plain_inputs(week, panels):
     return counts, {"G55": segments, "events": event_pin}
 
 
-def inputs(week, check, adjusted):
+STORY_PARENT = "2cbe969c3f430be7cdea362cd9a47dcab027fafc1a9b7cc5f25322c9cfbd9be0"
+
+
+def story_rows(week, check):
+    import json
+
+    from w39_rosters import marked
+
+    rows = marked(week, check)
+    with (week / "jobs/Q43/rows.jsonl").open(encoding="utf8") as f:
+        if len(rows) != 25910 or [json.loads(line)["id"] for line in f] != [r["id"] for r in rows]:
+            raise ValueError("Selected story sentences differ from the held panel")
+    return rows
+
+
+def story_plain(week, panels, rows):
+    missing, sources = {}, {}
+    for panel, name, job, n in zip(panels, ("ed", "stories"), ("G55", "G57"), (24850, 49395), strict=True):
+        answers, sources[job] = answer_panel(week, job, n)
+        if name == "ed":
+            records = roster(week, "ed")
+            ids = np.load(week / "copies/carry/ed-ids.npy", allow_pickle=False).tolist()
+            if list(answers) != [r["id"] for r in records] or set(ids) != set(answers):
+                raise ValueError("Chat appraisal membership differs")
+        else:
+            records = rows
+            ids = [r["id"] for r in rows]
+        words = {r["id"]: len(r["text"].split()) for r in records}
+        if len(ids) != len(panel["writer"]) or len(set(ids)) != len(ids) or min(words.values()) < 1:
+            raise ValueError("Invalid original channel test order or length")
+        scores = signed(np.asarray([answers[k] for k in ids], float))
+        plain = np.column_stack((np.log([words[k] for k in ids]), scores))
+        missing[name] = int((~np.isfinite(plain).all(1)).sum())
+        if missing[name]:
+            raise ValueError("Plain controls cannot silently reduce a complete comparison")
+        for entry in panel["keys"].values():
+            entry["plain"] = plain
+    return missing, sources
+
+
+def inputs(week, check, adjusted, *, story=False):
+    if story:
+        file = week / "cards/TP100-stories/result.json"
+        require_pin(file, STORY_PARENT)
+        panels, census = load_panels(week, True, False, False, check)
+        pins = {"parent": STORY_PARENT, "operator": OPERATOR,
+                "carry": lane.pin(week / "copies/carry/manifest.json"),
+                "timing": lane.pin(week / "copies/key-timing.json")}
+        missing = {}
+        if adjusted:
+            missing, pins["appraisals"] = story_plain(week, panels, story_rows(week, check))
+        return lane.read(file), panels, census, missing, pins
     require_pin(week / PARENT_FILE, FILE)
     source = lane.read(week / PARENT_FILE)
     if source["workerReceiptPin"] != PARENT:
@@ -85,15 +136,20 @@ def inputs(week, check, adjusted):
     return source["result"], panels, census, missing, pins
 
 
-def fit(week, name, check):
-    parent, (train, test), census, missing, pins = inputs(week, check, True)
+def fit(week, name, check, *, chat_reader=None, dest=None):
+    parent, (train, test), census, missing, pins = inputs(week, check, True, story=name.endswith("-stories"))
+    if chat_reader is not None:
+        from w39_week42_chat_transfer import change_chat
+
+        change_chat(week, train, chat_reader, pins)
+    folder = dest if dest is not None else week / "cards" / name
     op = operator(week, True)
     tables = {}
     controls = {}
     for key, old in parent["tables"].items():
         check()
         role, channel = key.split("/")
-        p = week / "cards" / name / (role + "-" + channel + ".json")
+        p = folder / (role + "-" + channel + ".json")
         if p.exists():
             cell = lane.read(p)
             if cell["pins"] != pins or cell["key"] != key:
@@ -116,13 +172,16 @@ def fit(week, name, check):
         role = key.split("/")[0]
         row["positiveControls"] = all(controls[role + "/" + c] for c in ("SADNESS", "PRIDE"))
     return {"unit": name, "pins": pins, "counts": census, "missingPlain": missing, "tables": tables,
-            "controls": controls, "method": "The original chat ridge design, folds, single-need selection, penalty and 2,000 event-writer resamples are retained. Log word count and signed pleasantness enter every rule. All rules use the same complete cases. W read chat and B read events.",
+            "controls": controls, "method": "The original chat ridge design, folds, single-need selection, penalty and 2,000 held-out writer resamples are retained. Log word count and signed pleasantness enter every rule. All rules use the same complete cases. " + ("W read both chat and stories." if name.endswith("-stories") else "W read chat and B read events."),
             "limit": parent["limit"], "missing": parent["missing"]}
 
 
 def rotated_bands(week, name, check, *, prepared=None, masks=None, adjusted_parent="TP163-TP100-events"):
     adjusted = name.endswith("-adj")
-    parent, (train, test), census, missing, pins = prepared or inputs(week, check, adjusted)
+    story = "-stories" in name
+    if story and prepared is None:
+        adjusted_parent = "TP163-TP100-stories"
+    parent, (train, test), census, missing, pins = prepared or inputs(week, check, adjusted, story=story)
     op = operator(week, adjusted)
     if adjusted:
         p = week / "cards" / adjusted_parent / "result.json"
@@ -171,7 +230,7 @@ def rotated_bands(week, name, check, *, prepared=None, masks=None, adjusted_pare
             out[key]["originalSEV_NONE"] = [z["band_lo"], z["band_hi"]]
     return {"unit": name, "pins": pins, "counts": census, "missingPlain": missing,
             "bands": out, "adjusted": adjusted, "rotations": 200,
-            "method": "Each draw jointly rotates the original channel directions. The ridge rules fit chat and score held-out events with the parent's selected single need held fixed for its direction comparison.",
+            "method": "Each draw jointly rotates the original channel directions. The ridge rules fit chat and score held-out " + ("story sentences" if story else "events") + " with the parent's selected single need held fixed for its direction comparison.",
             "limit": parent["limit"]}
 
 
@@ -182,7 +241,7 @@ def measure(week, name, check):
     if not out.exists() and guarded_child([sys.executable, "-B", str(Path(__file__).resolve()), str(week), name], check):
         raise RuntimeError("Channel transfer adjustment stopped before its aggregate")
     d = lane.read(out)
-    if d["unit"] != name or d["pins"]["parent"] != PARENT:
+    if d["unit"] != name or d["pins"]["parent"] != (STORY_PARENT if "-stories" in name else PARENT):
         raise ValueError("Channel transfer receipt does not match the registered parent")
     return d
 
@@ -193,6 +252,6 @@ if __name__ == "__main__":
 
     wk, unit = Path(sys.argv[1]), sys.argv[2]
     use_operators(wk)
-    task = fit if unit == "TP163-TP100-events" else rotated_bands
+    task = fit if unit in ("TP163-TP100-events", "TP163-TP100-stories") else rotated_bands
     data = task(wk, unit, lambda: check(wk, Path(os.environ["W39_BLOCK_DIR"])))
     lane.write(wk / "cards" / unit / "operator-result.json", data)

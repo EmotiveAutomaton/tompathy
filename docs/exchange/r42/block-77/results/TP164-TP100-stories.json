@@ -1,0 +1,791 @@
+{
+  "unit": "TP164-TP100-stories",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "f5437255d2149475d9b45d1e4c52612be2a73a81ae113c39ff493f2ec660fdc8",
+  "sourceReceiptPin": "8cf9e180bc81a63c478875f8b0a590711b0a54db4efc01b945f1977b3f7bf669",
+  "aggregate": {
+    "adjusted": false,
+    "bands": {
+      "B/CARE": {
+        "SEV_NONE": {
+          "bandLower": 0.011964835113413034,
+          "bandUpper": 0.2329910957588223,
+          "parent": 0.054005642951452715,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": 0.011515175822278718,
+          "bandUpper": 0.21870351755535636,
+          "parent": 0.04229462763904146,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.011964835113413034,
+          0.2329910957588223
+        ]
+      },
+      "B/DISGUST": {
+        "SEV_NONE": {
+          "bandLower": 0.007708846963384018,
+          "bandUpper": 0.20751949683114643,
+          "parent": 0.01820806930765917,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.0041216559645808,
+          "bandUpper": 0.19354582273668922,
+          "parent": 0.006070737113412661,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.007708846963384018,
+          0.20751949683114643
+        ]
+      },
+      "B/FEAR": {
+        "SEV_NONE": {
+          "bandLower": 0.0031578346155601766,
+          "bandUpper": 0.20858578313318596,
+          "parent": 0.0987676375696962,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.00822408416022105,
+          "bandUpper": 0.15464757796782377,
+          "parent": 0.01979983791755674,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.0031578346155601766,
+          0.20858578313318596
+        ]
+      },
+      "B/LUST": {
+        "SEV_NONE": {
+          "bandLower": 0.0066979603408192385,
+          "bandUpper": 0.22741363363648198,
+          "parent": 0.01159203390811614,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.0007989307191069789,
+          "bandUpper": 0.21947571712452615,
+          "parent": 0.010190467472671993,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.0066979603408192385,
+          0.22741363363648198
+        ]
+      },
+      "B/PLAY": {
+        "SEV_NONE": {
+          "bandLower": 0.0037995419415441244,
+          "bandUpper": 0.2180684764057437,
+          "parent": 0.015631186828112653,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": 0.00039621344959720075,
+          "bandUpper": 0.15912406854940828,
+          "parent": 0.0017517644047595482,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.0037995419415441244,
+          0.2180684764057437
+        ]
+      },
+      "B/PRIDE": {
+        "SEV_NONE": {
+          "bandLower": 0.006298709197309003,
+          "bandUpper": 0.2191835738454532,
+          "parent": 0.027286331375400097,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": 0.0021747302938567147,
+          "bandUpper": 0.15367866916573344,
+          "parent": 0.008332266650565578,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.006298709197309003,
+          0.2191835738454532
+        ]
+      },
+      "B/RAGE": {
+        "SEV_NONE": {
+          "bandLower": 0.009689755592771127,
+          "bandUpper": 0.22036791148406792,
+          "parent": 0.021229723526616395,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.005105127307120302,
+          "bandUpper": 0.1785410410774932,
+          "parent": 0.018140538546029594,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.009689755592771127,
+          0.22036791148406792
+        ]
+      },
+      "B/SADNESS": {
+        "SEV_NONE": {
+          "bandLower": 0.004386876078609477,
+          "bandUpper": 0.24399486815396895,
+          "parent": 0.05220154990561465,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.00566030667084432,
+          "bandUpper": 0.15907165145924868,
+          "parent": 0.014914545734896423,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.004386876078609477,
+          0.24399486815396895
+        ]
+      },
+      "B/SEEKING": {
+        "SEV_NONE": {
+          "bandLower": 0.0011266889388986659,
+          "bandUpper": 0.2182861397675314,
+          "parent": 0.030905002099512247,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.006272437847338112,
+          "bandUpper": 0.1788933253709179,
+          "parent": 0.016783653663683895,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.0011266889388986659,
+          0.2182861397675314
+        ]
+      },
+      "B/SHAME": {
+        "SEV_NONE": {
+          "bandLower": 0.008627669112927977,
+          "bandUpper": 0.22668259658739012,
+          "parent": 0.008336972237357299,
+          "position": "below"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.0034916023602552236,
+          "bandUpper": 0.18368838735087478,
+          "parent": 0.006484124556925902,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.008627669112927977,
+          0.22668259658739012
+        ]
+      },
+      "W/CARE": {
+        "SEV_NONE": {
+          "bandLower": 0.004138767734639098,
+          "bandUpper": 0.22601285667333365,
+          "parent": 0.017434834344731975,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.009803097182067764,
+          "bandUpper": 0.13046127923798306,
+          "parent": 0.023889267027076416,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.004138767734639098,
+          0.22601285667333365
+        ]
+      },
+      "W/DISGUST": {
+        "SEV_NONE": {
+          "bandLower": -0.004931964599291511,
+          "bandUpper": 0.20686066842421483,
+          "parent": 0.05081554078046402,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.006762808655180813,
+          "bandUpper": 0.17361335174630732,
+          "parent": 0.02337720999216858,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          -0.004931964599291511,
+          0.20686066842421483
+        ]
+      },
+      "W/FEAR": {
+        "SEV_NONE": {
+          "bandLower": -0.0029427654770889785,
+          "bandUpper": 0.2128614968722172,
+          "parent": 0.15598062464810103,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.010161857279128073,
+          "bandUpper": 0.16940887481322917,
+          "parent": -0.0007473821221342658,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          -0.0029427654770889785,
+          0.2128614968722172
+        ]
+      },
+      "W/LUST": {
+        "SEV_NONE": {
+          "bandLower": -0.0041448182875793325,
+          "bandUpper": 0.2299145251555622,
+          "parent": 0.005679935163681982,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.006247321841516469,
+          "bandUpper": 0.18969652947021362,
+          "parent": 0.01684360588391609,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          -0.0041448182875793325,
+          0.2299145251555622
+        ]
+      },
+      "W/PLAY": {
+        "SEV_NONE": {
+          "bandLower": -0.0017518921832619366,
+          "bandUpper": 0.20846596931865422,
+          "parent": 0.012788345487768166,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.010893885760148585,
+          "bandUpper": 0.1721784562343984,
+          "parent": 0.008522246267020445,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          -0.0017518921832619366,
+          0.20846596931865422
+        ]
+      },
+      "W/PRIDE": {
+        "SEV_NONE": {
+          "bandLower": -0.007829342858760203,
+          "bandUpper": 0.2129144083512871,
+          "parent": 0.027039333348675754,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.01097730344696651,
+          "bandUpper": 0.15084462822544603,
+          "parent": 0.015758736429072773,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          -0.007829342858760203,
+          0.2129144083512871
+        ]
+      },
+      "W/RAGE": {
+        "SEV_NONE": {
+          "bandLower": -0.008496924630008429,
+          "bandUpper": 0.22758899564370288,
+          "parent": 0.02234495530425662,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.006462508960040653,
+          "bandUpper": 0.18594080425982762,
+          "parent": 0.011360055394752822,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          -0.008496924630008429,
+          0.22758899564370288
+        ]
+      },
+      "W/SADNESS": {
+        "SEV_NONE": {
+          "bandLower": -0.010451593365434672,
+          "bandUpper": 0.24787007033440098,
+          "parent": 0.042942451164729334,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.013419765355124815,
+          "bandUpper": 0.1368453419683021,
+          "parent": -0.002816784746265677,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          -0.010451593365434672,
+          0.24787007033440098
+        ]
+      },
+      "W/SEEKING": {
+        "SEV_NONE": {
+          "bandLower": 0.0008485080190690049,
+          "bandUpper": 0.20312059224624332,
+          "parent": 0.024810768884223233,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.010926085270989051,
+          "bandUpper": 0.15705175300511964,
+          "parent": -0.0014433444906511994,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.0008485080190690049,
+          0.20312059224624332
+        ]
+      },
+      "W/SHAME": {
+        "SEV_NONE": {
+          "bandLower": 0.0014084494803236552,
+          "bandUpper": 0.20606190276018663,
+          "parent": 0.006869047641986259,
+          "position": "inside"
+        },
+        "SEV_ONE": {
+          "bandLower": -0.008614005479676508,
+          "bandUpper": 0.15919169466193794,
+          "parent": 0.0025421302715089578,
+          "position": "inside"
+        },
+        "originalSEV_NONE": [
+          0.0014084494803236552,
+          0.20606190276018663
+        ]
+      }
+    },
+    "counts": {
+      "ed": {
+        "jointValid": {
+          "B": 16739,
+          "W": 17092
+        },
+        "noSentenceRoster": 0,
+        "reports": 24850,
+        "usableB": 16752,
+        "usableW": 17092,
+        "writers": 810
+      },
+      "stories": {
+        "allSentences": 49395,
+        "sentences": 25910,
+        "valid": {
+          "B": 25889,
+          "W": 25906
+        },
+        "writers": 2654
+      }
+    },
+    "limit": "The rule is evaluated only on reports with unambiguous saved timing. Both the need and timing are reader judgments. This does not establish how a writer felt.",
+    "method": "Each draw jointly rotates the original channel directions. The ridge rules fit chat and score held-out story sentences with the parent's selected single need held fixed for its direction comparison.",
+    "missingPlain": {},
+    "pins": {
+      "carry": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+      "operator": "709ce22a75bd61fb90c86ace08570c64f2b536ebb4045e6e231f79b881bfca3f",
+      "parent": "2cbe969c3f430be7cdea362cd9a47dcab027fafc1a9b7cc5f25322c9cfbd9be0",
+      "timing": "6a3945ad489d5ceedf536e5c83868fa1e5b701a5d07dcad9bacae08fb72de2bc"
+    },
+    "rotations": 200,
+    "unit": "TP164-TP100-stories"
+  },
+  "sheet": {
+    "question": "Where do the story transfer gains fall among rotated directions?",
+    "prediction": "Each draw jointly rotates the original channel directions. The ridge rules fit chat and score held-out story sentences with the parent's selected single need held fixed for its direction comparison.",
+    "source": "EmpatheticDialogues (noncommercial research) for training and Hippocorpus recalled story sentences for evaluation. No imagined stories entered.",
+    "size": "24,850 training texts and 25,910 marked sentences from 2,654 writers. No missing plain controls. Each channel uses its original eligible cases.",
+    "columns": [
+      "Reader",
+      "Channel",
+      "Comparison",
+      "Gain",
+      "Lower 95%",
+      "Upper 95%",
+      "Position"
+    ],
+    "rows": [
+      [
+        "B",
+        "CARE",
+        "SEV_NONE",
+        0.054005642951452715,
+        0.011964835113413034,
+        0.2329910957588223,
+        "inside"
+      ],
+      [
+        "B",
+        "CARE",
+        "SEV_ONE",
+        0.04229462763904146,
+        0.011515175822278718,
+        0.21870351755535636,
+        "inside"
+      ],
+      [
+        "B",
+        "DISGUST",
+        "SEV_NONE",
+        0.01820806930765917,
+        0.007708846963384018,
+        0.20751949683114643,
+        "inside"
+      ],
+      [
+        "B",
+        "DISGUST",
+        "SEV_ONE",
+        0.006070737113412661,
+        -0.0041216559645808,
+        0.19354582273668922,
+        "inside"
+      ],
+      [
+        "B",
+        "FEAR",
+        "SEV_NONE",
+        0.0987676375696962,
+        0.0031578346155601766,
+        0.20858578313318596,
+        "inside"
+      ],
+      [
+        "B",
+        "FEAR",
+        "SEV_ONE",
+        0.01979983791755674,
+        -0.00822408416022105,
+        0.15464757796782377,
+        "inside"
+      ],
+      [
+        "B",
+        "LUST",
+        "SEV_NONE",
+        0.01159203390811614,
+        0.0066979603408192385,
+        0.22741363363648198,
+        "inside"
+      ],
+      [
+        "B",
+        "LUST",
+        "SEV_ONE",
+        0.010190467472671993,
+        -0.0007989307191069789,
+        0.21947571712452615,
+        "inside"
+      ],
+      [
+        "B",
+        "PLAY",
+        "SEV_NONE",
+        0.015631186828112653,
+        0.0037995419415441244,
+        0.2180684764057437,
+        "inside"
+      ],
+      [
+        "B",
+        "PLAY",
+        "SEV_ONE",
+        0.0017517644047595482,
+        0.00039621344959720075,
+        0.15912406854940828,
+        "inside"
+      ],
+      [
+        "B",
+        "PRIDE",
+        "SEV_NONE",
+        0.027286331375400097,
+        0.006298709197309003,
+        0.2191835738454532,
+        "inside"
+      ],
+      [
+        "B",
+        "PRIDE",
+        "SEV_ONE",
+        0.008332266650565578,
+        0.0021747302938567147,
+        0.15367866916573344,
+        "inside"
+      ],
+      [
+        "B",
+        "RAGE",
+        "SEV_NONE",
+        0.021229723526616395,
+        0.009689755592771127,
+        0.22036791148406792,
+        "inside"
+      ],
+      [
+        "B",
+        "RAGE",
+        "SEV_ONE",
+        0.018140538546029594,
+        -0.005105127307120302,
+        0.1785410410774932,
+        "inside"
+      ],
+      [
+        "B",
+        "SADNESS",
+        "SEV_NONE",
+        0.05220154990561465,
+        0.004386876078609477,
+        0.24399486815396895,
+        "inside"
+      ],
+      [
+        "B",
+        "SADNESS",
+        "SEV_ONE",
+        0.014914545734896423,
+        -0.00566030667084432,
+        0.15907165145924868,
+        "inside"
+      ],
+      [
+        "B",
+        "SEEKING",
+        "SEV_NONE",
+        0.030905002099512247,
+        0.0011266889388986659,
+        0.2182861397675314,
+        "inside"
+      ],
+      [
+        "B",
+        "SEEKING",
+        "SEV_ONE",
+        0.016783653663683895,
+        -0.006272437847338112,
+        0.1788933253709179,
+        "inside"
+      ],
+      [
+        "B",
+        "SHAME",
+        "SEV_NONE",
+        0.008336972237357299,
+        0.008627669112927977,
+        0.22668259658739012,
+        "below"
+      ],
+      [
+        "B",
+        "SHAME",
+        "SEV_ONE",
+        0.006484124556925902,
+        -0.0034916023602552236,
+        0.18368838735087478,
+        "inside"
+      ],
+      [
+        "W",
+        "CARE",
+        "SEV_NONE",
+        0.017434834344731975,
+        0.004138767734639098,
+        0.22601285667333365,
+        "inside"
+      ],
+      [
+        "W",
+        "CARE",
+        "SEV_ONE",
+        0.023889267027076416,
+        -0.009803097182067764,
+        0.13046127923798306,
+        "inside"
+      ],
+      [
+        "W",
+        "DISGUST",
+        "SEV_NONE",
+        0.05081554078046402,
+        -0.004931964599291511,
+        0.20686066842421483,
+        "inside"
+      ],
+      [
+        "W",
+        "DISGUST",
+        "SEV_ONE",
+        0.02337720999216858,
+        -0.006762808655180813,
+        0.17361335174630732,
+        "inside"
+      ],
+      [
+        "W",
+        "FEAR",
+        "SEV_NONE",
+        0.15598062464810103,
+        -0.0029427654770889785,
+        0.2128614968722172,
+        "inside"
+      ],
+      [
+        "W",
+        "FEAR",
+        "SEV_ONE",
+        -0.0007473821221342658,
+        -0.010161857279128073,
+        0.16940887481322917,
+        "inside"
+      ],
+      [
+        "W",
+        "LUST",
+        "SEV_NONE",
+        0.005679935163681982,
+        -0.0041448182875793325,
+        0.2299145251555622,
+        "inside"
+      ],
+      [
+        "W",
+        "LUST",
+        "SEV_ONE",
+        0.01684360588391609,
+        -0.006247321841516469,
+        0.18969652947021362,
+        "inside"
+      ],
+      [
+        "W",
+        "PLAY",
+        "SEV_NONE",
+        0.012788345487768166,
+        -0.0017518921832619366,
+        0.20846596931865422,
+        "inside"
+      ],
+      [
+        "W",
+        "PLAY",
+        "SEV_ONE",
+        0.008522246267020445,
+        -0.010893885760148585,
+        0.1721784562343984,
+        "inside"
+      ],
+      [
+        "W",
+        "PRIDE",
+        "SEV_NONE",
+        0.027039333348675754,
+        -0.007829342858760203,
+        0.2129144083512871,
+        "inside"
+      ],
+      [
+        "W",
+        "PRIDE",
+        "SEV_ONE",
+        0.015758736429072773,
+        -0.01097730344696651,
+        0.15084462822544603,
+        "inside"
+      ],
+      [
+        "W",
+        "RAGE",
+        "SEV_NONE",
+        0.02234495530425662,
+        -0.008496924630008429,
+        0.22758899564370288,
+        "inside"
+      ],
+      [
+        "W",
+        "RAGE",
+        "SEV_ONE",
+        0.011360055394752822,
+        -0.006462508960040653,
+        0.18594080425982762,
+        "inside"
+      ],
+      [
+        "W",
+        "SADNESS",
+        "SEV_NONE",
+        0.042942451164729334,
+        -0.010451593365434672,
+        0.24787007033440098,
+        "inside"
+      ],
+      [
+        "W",
+        "SADNESS",
+        "SEV_ONE",
+        -0.002816784746265677,
+        -0.013419765355124815,
+        0.1368453419683021,
+        "inside"
+      ],
+      [
+        "W",
+        "SEEKING",
+        "SEV_NONE",
+        0.024810768884223233,
+        0.0008485080190690049,
+        0.20312059224624332,
+        "inside"
+      ],
+      [
+        "W",
+        "SEEKING",
+        "SEV_ONE",
+        -0.0014433444906511994,
+        -0.010926085270989051,
+        0.15705175300511964,
+        "inside"
+      ],
+      [
+        "W",
+        "SHAME",
+        "SEV_NONE",
+        0.006869047641986259,
+        0.0014084494803236552,
+        0.20606190276018663,
+        "inside"
+      ],
+      [
+        "W",
+        "SHAME",
+        "SEV_ONE",
+        0.0025421302715089578,
+        -0.008614005479676508,
+        0.15919169466193794,
+        "inside"
+      ]
+    ],
+    "verdict": "direction control",
+    "headline": "Across 40 descriptive comparisons, 0 were above and 1 below the rotation band.",
+    "limit": "Direction controls do not estimate uncertainty over a population of writers.",
+    "prior": "The comparison preserves the observed selection of the single need.",
+    "files": [
+      "docs/exchange/r42/block-77/QUESTIONS.md",
+      "scripts/w39_week42_key_adjustment.py",
+      "docs/exchange/r48/R39-TP100-stories.md"
+    ]
+  }
+}

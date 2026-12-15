@@ -113,7 +113,7 @@ def protocol(kind):
     return gpu.marks.template(kind)
 
 
-def prefix(file, items, binding):
+def prefix(file, items, binding, *, archived=None):
     valid = 0
     durations = []
     if file.exists():
@@ -133,7 +133,7 @@ def prefix(file, items, binding):
                     index >= len(items)
                     or r["index"] != index
                     or r["id"] != items[index]["id"]
-                    or r["binding"] != binding
+                    or r["binding"] != (archived["protocolPin"] if archived and index < archived["rows"] else binding)
                 ):
                     raise ValueError("Durable reader prefix differs")
                 durations.append(r["seconds"])
@@ -179,7 +179,7 @@ def save_roster_prefix(out, items, count, binding, guard, handoff):
         raise Park("Registered roster segment completed")
 
 
-def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False):
+def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False, q85_hs=False):
     out.mkdir(exist_ok=True, parents=True)
     model, h = gpu.C if role == "C" else lane.MODELS[role]
     prompt, schema, parse = protocol(kind)
@@ -205,7 +205,12 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
     lane.write(protocol_path, binding)
     bound = lane.pin(protocol_path)
     dest = out / "rows.jsonl"
-    durations, valid = prefix(dest, items, bound)
+    archived = None
+    if q85_hs:
+        from w39_week42_rosters import q85_prefix
+
+        archived = q85_prefix(week, out, binding, initialize=True)
+    durations, valid = prefix(dest, items, bound, archived=archived)
     if roster_limit is not None and len(durations) >= roster_limit:
         save_roster_prefix(out, items, roster_limit, bound, guard, handoff)
     if (out / "done.json").exists():

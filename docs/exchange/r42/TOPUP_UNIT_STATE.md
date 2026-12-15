@@ -1,6 +1,6 @@
 # December 12 top-up inventory
 
-Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday. G58 active. Spark GPU idle after Q90. [Checkpoint](block-72/checkpoint-0505-dec15.json).
+Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry. Both GPU workers verified. [Checkpoint](block-80/checkpoint-dec15-gear2.json).
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacifi
 | TP178-waves | Landed | The next-wave lead decreased by .05587. The paired 95% interval for later minus current was −.08892 to −.02344. The prediction of an increase loses. [Report](../r48/R42-TP178-waves.md) |
 | TP179-draw | Landed | Spark froze the disjoint second draw of 20,000. T6 delivered its first 300 battles to the workstation with matching checksums. [Report](../r48/R42-TP179-draw.md) |
 | TP179-cal | Landed | At 20,000 battles the fitted log-odds margins are .413258 for the 5% cell and .187141 for the 10% cell. The larger of the applicable margin and .187 governs the fit. [All 17 cells](../r48/R42-TP179-cal.md) |
-| TP179-fit, TP179-back | Runnable | Q90 and G63 have finished. Bind the second draw and follow the registered gate and fallback rules. |
+| TP179-fit, TP179-back | Landed | The second draw cleared both margins under the first gate. The direct contrast and both prompt strata are descriptive. [Fit](../r48/R42-TP179-fit.md) · [Joint comparison](../r48/R42-TP179-back.md) |
 | TP180-bind | Landed | The repaired binding checked the 19 outputs on 7,299 saved texts. Acceptance is present and compassion is absent. [Source check](../r48/R42-TP180-bind.md) |
 | TP180-cotravel | Blocked | Closed at binding. The original tag reader lacks the compassion output. |
 | TP181-class | Landed | All 50 rows match their original results. Seventeen already have controls and 33 remain for review, six of them involving blog openings. [Classification](../r48/R42-TP181-class.md) |
@@ -45,7 +45,9 @@ Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacifi
 | TP181-TP35-suddenness | Landed | Adjusted standardized slope in anger 0.15341 (95% interval 0.06352 to 0.24042). Anger minus sadness 0.02958 (95% interval -0.09220 to 0.14872). [TP181-TP35-suddenness](../r48/R42-TP181-TP35-suddenness.md) |
 | TP181-TP54 | Landed | The adjusted sadness result held. Fear exceeded its equivalence band. [Report](../r48/R42-TP181-TP54.md) |
 | TP181-TP83 | Landed | [Responsibility and standing](../r48/R42-TP181-TP83.md) |
-| Remaining TP181 audit rows | Blocked | Engine must match each original outcome to its text controls. The original attention row needs a word-level match. TP26, TP23 and TP39 still need complete appraisal coverage. Six blog rows need G60 or Q85. The first fifteen eligible decisions have not been reached. |
+| TP181-TP62 | Running | [Identification audit](block-78/QUESTIONS.md) on the original 24,850 chat situations. |
+| TP181-G61-coverage, TP181-G63-coverage, TP181-Q90-missing | Landed | Three exploratory checks outside the fixed count. [G61](../r48/R42-TP181-G61-coverage.md) · [G63](../r48/R42-TP181-G63-coverage.md) · [Q90](../r48/R42-TP181-Q90-missing.md) |
+| Remaining TP181 audit rows | Blocked | Some rows require missing appraisals or a matched word-level outcome. Six blog rows need coverage from G60 or Q85. The first fifteen eligible decisions have not been reached. |
 | G61 | Landed | 31 of 60 complete questionnaire responses. [Report](../r48/R42-G61.md) |
 | Q89 | Landed | All 60 instrument questions answered. [Report](../r48/R42-Q89.md) |
 | Q90 | Landed | All three passes verified. [Report](../r48/R42-Q90.md) |

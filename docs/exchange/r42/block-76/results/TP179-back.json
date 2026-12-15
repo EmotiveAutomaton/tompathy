@@ -1,0 +1,553 @@
+{
+  "unit": "TP179-back",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "646c861373394d17ae5562b81346c00dce784f2392f9475ce125debaeceaea3f",
+  "sourceReceiptPin": "c1ae8076c52c7a6a6a6477f8b707d796f2a2d183b640531f9a9692f0aeb8c9ad",
+  "aggregate": {
+    "battles": 20000,
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "gateBasis": "First draw only. New reader agreement unavailable.",
+    "limit": "Warmth omitted after its pilot miss. Only the all-battles finish contrast is primary.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "Q90": "6edaef6681ebc71c9aeab2c9ffc05b23bcd8d814306874f3008ea072aa834917",
+      "calibration": "3f097175cf2b087db1ef8983b0424e9057e4f0fb9b80c0e652f576abaf13fbee",
+      "draw": "d05da647c28be81c98cee234234f9acf97c3bcc67122bf197b2d7a1e36b0b05d",
+      "gate": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+      "gateReference": "437504538921d29c847b4a7c8052eb0136c6cfb0008fd574ee3cbff033e8feeb",
+      "operator": "7f16c194767f07b6ba77663355316467f3a4e3677aab8ecdc5dbb129e030cc06",
+      "source": "014b23c87db7c58f3a9065ee52fe814f5d1d4a2699d17b41ca8fc87ea159c824"
+    },
+    "promptMissing": 331,
+    "registeredMargin": 0.187,
+    "tables": {
+      "all": {
+        "applied": 0.187141,
+        "calibrated": 0.187141,
+        "decision": "met",
+        "direct": {
+          "finishWins": 220,
+          "pairs": 294,
+          "share": 0.7482993197278912
+        },
+        "eligible": 11990,
+        "field": "unfinished",
+        "finishedBeta": 1.2590720382126612,
+        "finishedShare": 0.6383653044203503,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "K": 2,
+            "Q": 5,
+            "band": 0.1,
+            "m": 0.187141,
+            "n": 20000,
+            "n_cluster": 20000,
+            "n_shuffle": 200,
+            "n_tie": 6157,
+            "n_vote": 13843
+          },
+          "covariates": {
+            "atx_headings": {
+              "coef": 0.03352987339966502,
+              "se": 0.01647062872141691
+            },
+            "bold_spans": {
+              "coef": 0.025306880764874005,
+              "se": 0.008272235700815651
+            },
+            "explicit_refusal": {
+              "coef": -1.377869171442722,
+              "se": 0.1919332230986384
+            },
+            "intercept": {
+              "coef": 0.011666922365692277,
+              "se": 0.017497570290085234
+            },
+            "list_items": {
+              "coef": 0.011686679138205765,
+              "se": 0.0034888221168619944
+            },
+            "log_words": {
+              "coef": 0.39324014980262556,
+              "se": 0.021058245816475245
+            },
+            "n_used": 13791
+          },
+          "joint": {
+            "asks_back": {
+              "beta": 0.17713407427271827,
+              "beta_hi": 0.31368645115297683,
+              "beta_lo": 0.040883389656071197
+            },
+            "n_used": 11990,
+            "unfinished": {
+              "beta": -1.2656803560881502,
+              "beta_hi": -1.19005224414398,
+              "beta_lo": -1.3450419108903051
+            }
+          },
+          "marks": {
+            "asks_back": {
+              "beta": 0.01956445769102443,
+              "beta_hi": 0.14397713659103298,
+              "beta_hi_sandwich": 0.1437025379000847,
+              "beta_lo": -0.1052672378399793,
+              "beta_lo_sandwich": -0.10457362251803583,
+              "beta_se_sandwich": 0.06333691853986106,
+              "gain": -2.6238729008708773e-06,
+              "gain_hi": 6.834444124120732e-05,
+              "gain_lo": -7.065786457943726e-05,
+              "matched": 0.5431034482758621,
+              "matched_hi": 0.6306306306306306,
+              "matched_lo": 0.4491442012545042,
+              "n_differ": 1135,
+              "n_matched": 116,
+              "n_used": 12054,
+              "odds": 1.019757095930073,
+              "odds_hi": 1.154857704239078,
+              "odds_lo": 0.9000839539515222,
+              "wins_more_share": 0.4960352422907489
+            },
+            "unfinished": {
+              "beta": -1.2590720382126612,
+              "beta_hi": -1.182753543171313,
+              "beta_hi_sandwich": -1.1821671371141549,
+              "beta_lo": -1.3373316890505074,
+              "beta_lo_sandwich": -1.3359769393111676,
+              "beta_se_sandwich": 0.03923791513441392,
+              "gain": 0.052368686532540294,
+              "gain_hi": 0.057888360913287897,
+              "gain_lo": 0.046890959875297296,
+              "matched": 0.2422360248447205,
+              "matched_hi": 0.27948705457186634,
+              "matched_lo": 0.20369769119769118,
+              "n_differ": 4046,
+              "n_matched": 483,
+              "n_used": 11990,
+              "odds": 0.28391736876406876,
+              "odds_hi": 0.3064337971540045,
+              "odds_lo": 0.26254528722982734,
+              "wins_more_share": 0.2301038062283737
+            }
+          },
+          "shuffles": {
+            "asks_back": {
+              "wins_less": {
+                "met": 0,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "unfinished": {
+              "wins_less": {
+                "met": 2,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 1,
+                "n": 200
+              }
+            }
+          }
+        },
+        "rule": {
+          "beta": -1.2590720382126612,
+          "beta_hi": -1.182753543171313,
+          "beta_lo": -1.3373316890505074,
+          "m": 0.187141,
+          "matched_hi": 0.27948705457186634,
+          "matched_lo": 0.20369769119769118,
+          "n_differ": 4046,
+          "n_matched": 483,
+          "shuffles_met": 2,
+          "shuffles_n": 200,
+          "verdict": "met",
+          "why": "rule"
+        },
+        "scheduled": 20000,
+        "ties": 6157
+      },
+      "learn": {
+        "applied": 0.187141,
+        "calibrated": 0.187141,
+        "decision": "descriptive",
+        "direct": {
+          "finishWins": 62,
+          "pairs": 80,
+          "share": 0.775
+        },
+        "eligible": 5497,
+        "field": "unfinished",
+        "finishedBeta": 1.1724496168833451,
+        "finishedShare": 0.6733672912497726,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "K": 2,
+            "Q": 5,
+            "band": 0.1,
+            "m": 0.187141,
+            "n": 9259,
+            "n_cluster": 9259,
+            "n_shuffle": 200,
+            "n_tie": 2851,
+            "n_vote": 6408
+          },
+          "covariates": {
+            "atx_headings": {
+              "coef": 0.056773803094885056,
+              "se": 0.023835265579240584
+            },
+            "bold_spans": {
+              "coef": 0.029176055968315736,
+              "se": 0.007521973529324198
+            },
+            "explicit_refusal": {
+              "coef": -1.321977774965941,
+              "se": 0.39196835674655156
+            },
+            "intercept": {
+              "coef": 0.03004612793492866,
+              "se": 0.02602904665871618
+            },
+            "list_items": {
+              "coef": 0.004155648637967673,
+              "se": 0.0041660721653509975
+            },
+            "log_words": {
+              "coef": 0.6518980852918721,
+              "se": 0.04129681544195201
+            },
+            "n_used": 6408
+          },
+          "joint": {
+            "asks_back": {
+              "beta": 0.050333049163563924,
+              "beta_hi": 0.29273539344876776,
+              "beta_lo": -0.20802567094757704
+            },
+            "n_used": 5497,
+            "unfinished": {
+              "beta": -1.1732297856962146,
+              "beta_hi": -1.0611427303901022,
+              "beta_lo": -1.2893462836096503
+            }
+          },
+          "marks": {
+            "asks_back": {
+              "beta": -0.055026127497446134,
+              "beta_hi": 0.17874655631198874,
+              "beta_hi_sandwich": 0.180614217992147,
+              "beta_lo": -0.29095277739433567,
+              "beta_lo_sandwich": -0.29066647298703924,
+              "beta_se_sandwich": 0.12022687431483084,
+              "gain": -7.424755144781072e-05,
+              "gain_hi": 0.00022666309657539332,
+              "gain_lo": -0.0003410358938027745,
+              "matched": 0.38095238095238093,
+              "matched_hi": 0.5312666223404254,
+              "matched_lo": 0.23529411764705882,
+              "n_differ": 332,
+              "n_matched": 42,
+              "n_used": 5531,
+              "odds": 0.9464604189882523,
+              "odds_hi": 1.1957176586687195,
+              "odds_lo": 0.7475509784896656,
+              "wins_more_share": 0.463855421686747
+            },
+            "unfinished": {
+              "beta": -1.1724496168833451,
+              "beta_hi": -1.0594100535379465,
+              "beta_hi_sandwich": -1.0568874667065227,
+              "beta_lo": -1.2888851845259621,
+              "beta_lo_sandwich": -1.2880117670601676,
+              "beta_se_sandwich": 0.05896136366628284,
+              "gain": 0.04242309891572435,
+              "gain_hi": 0.04967527995925177,
+              "gain_lo": 0.03476067573905577,
+              "matched": 0.2629310344827586,
+              "matched_hi": 0.3190803617433327,
+              "matched_lo": 0.20533685064935064,
+              "n_differ": 1761,
+              "n_matched": 232,
+              "n_used": 5497,
+              "odds": 0.309607591603719,
+              "odds_hi": 0.3466602610111678,
+              "odds_lo": 0.27557783033700234,
+              "wins_more_share": 0.25383304940374785
+            }
+          },
+          "shuffles": {
+            "asks_back": {
+              "wins_less": {
+                "met": 6,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 5,
+                "n": 200
+              }
+            },
+            "unfinished": {
+              "wins_less": {
+                "met": 1,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 0,
+                "n": 200
+              }
+            }
+          }
+        },
+        "rule": {
+          "beta": -1.1724496168833451,
+          "beta_hi": -1.0594100535379465,
+          "beta_lo": -1.2888851845259621,
+          "m": 0.187141,
+          "matched_hi": 0.3190803617433327,
+          "matched_lo": 0.20533685064935064,
+          "n_differ": 1761,
+          "n_matched": 232,
+          "shuffles_met": 1,
+          "shuffles_n": 200,
+          "verdict": "met",
+          "why": "rule"
+        },
+        "scheduled": 9259,
+        "ties": 2851
+      },
+      "other": {
+        "applied": 0.187141,
+        "calibrated": 0.187141,
+        "decision": "descriptive",
+        "direct": {
+          "finishWins": 158,
+          "pairs": 214,
+          "share": 0.7383177570093458
+        },
+        "eligible": 6493,
+        "field": "unfinished",
+        "finishedBeta": 1.3393860120761456,
+        "finishedShare": 0.6087324811335284,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "K": 2,
+            "Q": 5,
+            "band": 0.1,
+            "m": 0.187141,
+            "n": 10410,
+            "n_cluster": 10410,
+            "n_shuffle": 200,
+            "n_tie": 3204,
+            "n_vote": 7206
+          },
+          "covariates": {
+            "atx_headings": {
+              "coef": -0.015109421049206845,
+              "se": 0.029314431915889196
+            },
+            "bold_spans": {
+              "coef": 0.013931499099566863,
+              "se": 0.015740189693034472
+            },
+            "explicit_refusal": {
+              "coef": -1.4242301179062404,
+              "se": 0.2190548172967042
+            },
+            "intercept": {
+              "coef": -0.005416516718013676,
+              "se": 0.024068822222837852
+            },
+            "list_items": {
+              "coef": 0.019286594185072947,
+              "se": 0.005031764289776807
+            },
+            "log_words": {
+              "coef": 0.2764498313892236,
+              "se": 0.02388177855911844
+            },
+            "n_used": 7206
+          },
+          "joint": {
+            "asks_back": {
+              "beta": 0.2531132073406812,
+              "beta_hi": 0.40807737175046366,
+              "beta_lo": 0.09474784020105498
+            },
+            "n_used": 6493,
+            "unfinished": {
+              "beta": -1.3532157390812902,
+              "beta_hi": -1.2527540694873416,
+              "beta_lo": -1.463757403224721
+            }
+          },
+          "marks": {
+            "asks_back": {
+              "beta": 0.06373274427210315,
+              "beta_hi": 0.20160397390003526,
+              "beta_hi_sandwich": 0.20905933768071183,
+              "beta_lo": -0.08228006039683014,
+              "beta_lo_sandwich": -0.08159384913650553,
+              "beta_se_sandwich": 0.07414758302122318,
+              "gain": -0.00026441826866509754,
+              "gain_hi": 0.0001922190257220773,
+              "gain_lo": -0.0007049263648204323,
+              "matched": 0.6351351351351351,
+              "matched_hi": 0.7400064935064935,
+              "matched_lo": 0.519439935064935,
+              "n_differ": 803,
+              "n_matched": 74,
+              "n_used": 6523,
+              "odds": 1.065807517531235,
+              "odds_hi": 1.2233634283172126,
+              "odds_lo": 0.9210139830320773,
+              "wins_more_share": 0.5093399750933998
+            },
+            "unfinished": {
+              "beta": -1.3393860120761456,
+              "beta_hi": -1.2373543256656538,
+              "beta_hi_sandwich": -1.2353268339218038,
+              "beta_lo": -1.4461921401739977,
+              "beta_lo_sandwich": -1.4434451902304875,
+              "beta_se_sandwich": 0.053092392592079186,
+              "gain": 0.062250994008049246,
+              "gain_hi": 0.07020061327323006,
+              "gain_lo": 0.05403583338475586,
+              "matched": 0.22310756972111553,
+              "matched_hi": 0.2767554359427892,
+              "matched_lo": 0.1744186046511628,
+              "n_differ": 2285,
+              "n_matched": 251,
+              "n_used": 6493,
+              "odds": 0.262006488024294,
+              "odds_hi": 0.29015084801680235,
+              "odds_lo": 0.23546520164153847,
+              "wins_more_share": 0.21181619256017506
+            }
+          },
+          "shuffles": {
+            "asks_back": {
+              "wins_less": {
+                "met": 4,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 4,
+                "n": 200
+              }
+            },
+            "unfinished": {
+              "wins_less": {
+                "met": 0,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 1,
+                "n": 200
+              }
+            }
+          }
+        },
+        "rule": {
+          "beta": -1.3393860120761456,
+          "beta_hi": -1.2373543256656538,
+          "beta_lo": -1.4461921401739977,
+          "m": 0.187141,
+          "matched_hi": 0.2767554359427892,
+          "matched_lo": 0.1744186046511628,
+          "n_differ": 2285,
+          "n_matched": 251,
+          "shuffles_met": 0,
+          "shuffles_n": 200,
+          "verdict": "met",
+          "why": "rule"
+        },
+        "scheduled": 10410,
+        "ties": 3204
+      }
+    },
+    "unit": "TP179-back",
+    "voted": 13843
+  },
+  "sheet": {
+    "question": "How often does a finish win against a question back?",
+    "prediction": "Compare answers carrying only the finish mark against answers carrying only the asks-back mark. Separately fit both marks jointly with the original length, layout and refusal controls. Show coefficients in the marked direction. Split by the reader’s learning-prompt mark.",
+    "source": "Second disjoint draw from the released Arena battles.",
+    "size": "20,000 battles, 13,843 with a winner and 11,990 with complete finish marks and controls.",
+    "columns": [
+      "Panel",
+      "Joint fit",
+      "Direct pairs",
+      "Finish wins",
+      "Win share",
+      "Joint finish",
+      "Lower 95%",
+      "Upper 95%",
+      "Joint asks back",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "all",
+        11990,
+        294,
+        220,
+        0.7482993197278912,
+        1.2656803560881502,
+        1.19005224414398,
+        1.3450419108903051,
+        0.17713407427271827,
+        0.040883389656071197,
+        0.31368645115297683
+      ],
+      [
+        "learn",
+        5497,
+        80,
+        62,
+        0.775,
+        1.1732297856962146,
+        1.0611427303901022,
+        1.2893462836096503,
+        0.050333049163563924,
+        -0.20802567094757704,
+        0.29273539344876776
+      ],
+      [
+        "other",
+        6493,
+        214,
+        158,
+        0.7383177570093458,
+        1.3532157390812902,
+        1.2527540694873416,
+        1.463757403224721,
+        0.2531132073406812,
+        0.09474784020105498,
+        0.40807737175046366
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "The finished side won 220 of 294 direct contrasts (74.83%). The joint finish and asks-back coefficients were 1.26568 and .17713. The 331 missing prompt marks enter neither split.",
+    "limit": "The second gate is unpaired. The model uses reader B. Context limits select shorter answers. Votes measure quick choices and cannot establish what helped. Voter identities are unavailable.",
+    "prior": "TP162 qualified finished on the first draw. Asking back and the prompt strata are descriptive.",
+    "files": [
+      "docs/exchange/r42/block-75/QUESTIONS.md",
+      "scripts/w39_week42_second_votes.py",
+      "scripts/w39_week42_votes.py",
+      "docs/exchange/r48/R42-TP179-cal.md",
+      "docs/exchange/r48/R42-TP162-gate.md",
+      "docs/exchange/r48/R42-Q90.md",
+      "docs/exchange/r48/R42-TP179-fit.md",
+      "docs/exchange/r42/block-76/tables/TP179-back-finish-by-prompt.csv"
+    ]
+  }
+}

@@ -1,6 +1,25 @@
-**Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday.**
+**Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry.**
 
 # Round 42 · December 10–18
+
+## Tuesday, December 15 · 05:49 Pacific
+
+**173 of 195 fixed items filed (88.7%).** This includes 150 of 166 study units, counting recorded input dispositions, and 23 of 29 reader and encoder jobs. Three exploratory coverage checks are separate. G58 has saved 19,321 of 190,368 local answers. Q85 has saved 1,481 of 304,346 on Spark. Both GPUs hold their Gear 2 leases. [Worker checks, queue hashes and CPU gaps](r42/block-80/checkpoint-dec15-gear2.json)
+
+### What finished
+
+* **Arena votes.** In the second draw of 20,000 battles, finished answers gained 1.259 log odds [1.183, 1.337] after adjusting for length, layout and refusals. They won 75.78% of 483 length-matched contrasts. The first draw supplies the agreement gate. The two second-draw reader panels remain on separate hosts. In a descriptive comparison the finished side won 220 of 294 direct contrasts against a question back. [Primary fit](r48/R42-TP179-fit.md) · [Joint model and learning split](r48/R42-TP179-back.md)
+* **Missing answers.** On W's 300-battle sample, the longer answer was the missing one in all 15 pairs with a finish mark on just one side. The complete-case share was 75.78%. Allowing every binary assignment to missing marks puts the matched share between 51.33% and 83.70%. This bound concerns the matched share alone. The separate questionnaire reader returned 29 responses outside the registered format. None exceeded its context budget. [G63 coverage](r48/R42-TP181-G63-coverage.md) · [Q90 bounds](r48/R42-TP181-Q90-missing.md) · [G61 coverage](r48/R42-TP181-G61-coverage.md)
+* **Story transfer.** Among 25,910 change-marked sentences, several needs beat one in 14 of 20 adjusted comparisons. After excluding each channel's 50 characteristic words, 22 of 30 favored several needs. Of ten channels, 6 favored several needs, 0 met the one-key rule and 4 were inconclusive. The latter tally combines the masked event and story tables. [Story estimates](r48/R42-TP163-TP100-stories.md) · [Word exclusions](r48/R42-TP163-TP114-b-stories.md) · [Cross-source decisions](r48/R42-TP163-TP114-a.md)
+* **Direction controls.** Each check used 200 rotations. No unmasked comparison exceeded its band before or after adjustment. For the adjusted word-exclusion test, across 60 descriptive comparisons, 0 were above and 1 below the rotation band. The predictive gains alone do not establish that the directions are distinctive. [Original](r48/R42-TP164-TP100-stories.md) · [Adjusted](r48/R42-TP164-TP100-stories-adj.md) · [Masked](r48/R42-TP164-TP114-b-stories.md) · [Masked and adjusted](r48/R42-TP164-TP114-b-stories-adj.md)
+
+### Execution record
+
+Q85 first opened the 300-author agreement sample. That missed amendment HS's priority order. The first worker parked cooperatively at 05:16:40. I verified the worker’s exit and the release of its GPU lease. All 153 saved rows, including 138 outside the priority cohort, remain byte-identical under the original binding. At 05:18:58 a second worker resumed with the remaining openings from the 852 priority authors. Of Q57's 138,833 opening keys, 138,829 occur in the registered G35 roster. No excluded key entered the panel, and no earlier answer was repeated. [Original queue](r42/block-73/armed.json) · [Corrected queue](r42/block-74/armed.json)
+
+The G61 and G63 coverage checks used one second each. The Q90 bounds took 5.0 seconds. All used the existing TP181 allocation. No allowance increased. A new answer format would require fresh registration. The vote branch warrants further work only if missing marks can change the direction or new agreement evidence arrives.
+
+The workstation is testing assigned-word and writer identification with both plain controls in all 402 fits. Spark is substituting the second chat reader and then the reader mean in the transfer comparisons. The unmasked event arm is prepared on the workstation for its next block. [Local design](r42/block-78/QUESTIONS.md) · [Spark design](r42/block-80/QUESTIONS.md) · [Exploratory questions](r42/DEC15_FOLLOWUPS.md)
 
 ## Tuesday, December 15 · 05:05 Pacific verification
 

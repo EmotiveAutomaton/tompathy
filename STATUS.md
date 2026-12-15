@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 15, 05:49 Pacific. Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry.** G58 has saved 19,321 of 190,368 local answers. Q85 has saved 1,481 of 304,346 on Spark. Both GPUs are in Gear 2. Twelve reports are filed, including three exploratory checks. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-80/checkpoint-dec15-gear2.json)
+
 **December 15, 05:05 Pacific. Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday.** G58 is running. Spark released its GPU after Q90. Seven more reports are filed, including the verified local G62 handoff. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md)
 
 **December 14, late block. Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific.** Both GPUs hold their Gear 2 leases. The workstation is scoring revisions and Spark is reading the second Arena draw. Eight new reports bring the fixed inventory to 141 of 166 study units and 20 of 29 reader or encoder jobs. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-72/checkpoint-2315-dec14.json)

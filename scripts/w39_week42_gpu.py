@@ -161,11 +161,17 @@ def run(week, out, job, guard):
         ),
         **refs,
     }
+    carry = job == "Q85" and (out / "B-features/rows.jsonl").exists()
+    if carry:
+        out = out / "hs"
+        out.mkdir(exist_ok=True)
     path = out / "input-binding.json"
     if path.exists() and lane.read(path) != proof:
         raise ValueError("Reader input binding differs")
     lane.write(path, proof)
-    result = arm(week, out / key, rows, role, name, guard)
+    result = arm(week, out / key, rows, role, name, guard, q85_hs=carry)
+    if carry:
+        refs.update(armRoot="hs", carry=lane.read(out / key / "carry.json"))
     return dict(
         aggregate(out, rows, {key: result}), sourceBinding=lane.pin(path), **refs
     )

@@ -183,7 +183,113 @@ def sentence_sample(rows, count=3000):
     return sorted(rows, key=lambda row: (digest("R42:agree:sentences:" + row["id"]), row["id"]))[:count]
 
 
+def blog_order(rows):
+    """Reconstruct the original agreement-first order, before the HS priority pass."""
+    first = sample(rows, "blogs")
+    if len({r["writer"] for r in first}) != 300:
+        raise ValueError("Blog agreement sample lacks 300 distinct authors")
+    selected = {r["id"] for r in first}
+    return first, first + [r for r in rows if r["id"] not in selected]
+
+
+def prioritize_blogs(rows, roster, saved):
+    """Keep the durable prefix, then stably partition the remaining IDs under HS."""
+    if [x["id"] for x in rows[:len(saved)]] != saved:
+        raise ValueError("Q85 prefix is not the original ordered sample")
+    rest = rows[len(saved):]
+    return rows[:len(saved)] + sorted(rest, key=lambda row: row["id"] not in roster)
+
+
+def hs_blogs(week, rows):
+    from w39_week41_atlas import Q57
+
+    q = week / "jobs/Q57"
+    require_pin(q / "done.json", Q57)
+    require_pin(q / "opening-keys.json", lane.read(q / "done.json")["orderPin"])
+    roster = {key for key, _ in lane.read(q / "opening-keys.json")}
+    priority = [r for r in rows if r["id"] in roster]
+    if len(roster) != 138833 or len({r["writer"] for r in priority}) != 852:
+        raise ValueError("Q57 second roster differs")
+    save_roster(week, "blogs-852", priority)
+    original = week / "jobs/Q85"
+    src = original / "B-features/rows.jsonl"
+    if not src.exists():
+        return prioritize_blogs(rows, roster, [])
+    require_pin(src, "5d992c77003167c4ae0f3c76b757a3e5f98121ba210e3498b9d0873d8178cf47")
+    require_pin(original / "input-binding.json", "fae8c309c76ef1218c8acdebc97f40fe6472e7aa21d7c785471e2a20c9d77ea3")
+    proof = lane.read(original / "input-binding.json")
+    if (proof["orderPin"] != hash_ids(r["id"] for r in rows)
+            or proof["textPin"] != hash_ids(digest(r["text"]) for r in rows)):
+        raise ValueError("Original Q85 source binding differs")
+    saved = [json.loads(line)["id"] for line in src.read_bytes().splitlines()]
+    return prioritize_blogs(rows, roster, saved)
+
+
+def q85_prefix(week, out, binding, *, initialize=False):
+    """Keep the first worker's bytes and binding, allowing only the remaining order to change."""
+    original = week / "jobs/Q85/B-features"
+    if out != original.parent / "hs/B-features":
+        raise ValueError("Unexpected Q85 continuation path")
+    protocol = original / "protocol.json"
+    src = original / "rows.jsonl"
+    require_pin(protocol, "fbb438dcac163f028d0ded85e5717c0e29ca84f80519a567514895b3ddae5e4e")
+    require_pin(src, "5d992c77003167c4ae0f3c76b757a3e5f98121ba210e3498b9d0873d8178cf47")
+    old = lane.read(protocol)
+    if old["inputPin"] != lane.read(original.parent / "input-binding.json")["orderPin"] or dict(
+        old, inputPin=binding["inputPin"]
+    ) != binding:
+        raise ValueError("Q85 instrument changed across handoff")
+    data = src.read_bytes()
+    proof = {"rows": len(data.splitlines()), "rowsPin": lane.pin(src), "protocolPin": lane.pin(protocol),
+             "block": 73, "newProtocolPin": lane.pin(out / "protocol.json")}
+    dest, path = out / "rows.jsonl", out / "carry.json"
+    if initialize and not dest.exists():
+        lane.write(path, proof)
+        tmp = dest.with_suffix(".partial")
+        tmp.write_bytes(data)
+        os.replace(tmp, dest)
+    with dest.open("rb") as stream:
+        if stream.read(len(data)) != data or lane.read(path) != proof:
+            raise ValueError("Q85 carried answers changed")
+    return proof
+
+
+def blog_panel(week, job, check):
+    from w39_leg40_gpu import Q45_PIN
+
+    folder = week / ("jobs/Q57" if job == "Q85" else "leg40/inputs")
+    meta = lane.read(folder / "filler-order.json")
+    path = folder / "filler-order.json.gz"
+    require_pin(path, meta["pin"])
+    with gzip.open(path, "rt", encoding="utf8") as stream:
+        ids = json.load(stream)
+    if (meta["source"] != Q45_PIN or len(ids) != 304346 or len(set(ids)) != len(ids)
+            or hash_ids(ids) != "e2f334d6730b07d74eb9f83167cdbcecb784daf6d7089a1865eaaa8452c88da9"):
+        raise ValueError("G35 opening order differs")
+    check()
+    if job == "G60":
+        from w39_local_blog_need import opening_texts
+
+        rows = opening_texts(week, ids, check)
+    else:
+        import rapid_q24b as old
+
+        old.check = check
+        authors, texts = old.load_inputs()
+        lookup = {key: (str(i), h) for i, author in enumerate(authors) for key, h in author}
+        rows = [{"id": key, "writer": lookup[key][0], "text": texts[lookup[key][1]]} for key in ids]
+    if hash_ids(digest(r["text"]) for r in rows) != "bf23c0664aad68ef717a5cf8c6b700d068de0c3516269663df5f666b628d7cf3":
+        raise ValueError("Blog openings differ from the G35 text binding")
+    if job == "Q85":
+        first, rows = blog_order(rows)
+        save_roster(week, "agree-blogs", first)
+        rows = hs_blogs(week, rows)
+    return rows, len(ids)
+
+
 def job_rows(week, job, check):
+    if job in ("Q85", "G60"):
+        return blog_panel(week, job, check)
     if job == "G49":
         return transferred(week, "stories"), 2779
     if job == "G57":

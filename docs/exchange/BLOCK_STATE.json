@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-15T05:15:00-08:00",
+    "nextCheckPacific": "2026-12-15T11:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5100,42 +5100,56 @@
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
-      "workstation_cpu": {
-        "state": "dry",
-        "block": 72,
-        "releaseVerified": true,
-        "dry": true,
-        "drySince": "2026-12-14T23:31:04-08:00"
-      },
-      "spark_cpu": {
-        "state": "dry",
-        "block": 72,
-        "releaseVerified": true,
-        "dry": true,
-        "drySince": "2026-12-14T23:50:43-08:00"
-      },
       "workstation_gpu": {
         "state": "running",
-        "block": 71,
-        "job": "G58",
         "gear": 2,
+        "job": "G58",
+        "block": 71,
         "progress": {
-          "at": "2026-12-15T13:05:33.554915+00:00",
+          "at": "2026-12-15T13:48:53.019702+00:00",
           "residentBytes": 5994383931,
-          "rows": 17101,
+          "rows": 19321,
           "total": 190368,
-          "valid": 16857
+          "valid": 19050
         },
         "verifiedGPUOwner": true,
         "started": "2026-12-15T07:46:51.352406+00:00"
       },
       "spark_gpu": {
-        "state": "idle",
-        "block": 53,
-        "lastJob": "Q90",
-        "ended": "2026-12-15T11:10:38.235701+00:00",
-        "releaseVerified": true,
-        "gear": 2
+        "state": "running",
+        "gear": 2,
+        "job": "Q85",
+        "block": 74,
+        "progress": {
+          "at": "2026-12-15T13:48:48.543828+00:00",
+          "residentBytes": 21392869292,
+          "rows": 1481,
+          "total": 304346,
+          "valid": 1481
+        },
+        "verifiedGPUOwner": true,
+        "started": "2026-12-15T13:18:58.917162+00:00"
+      },
+      "workstation_cpu": {
+        "state": "running",
+        "job": "TP181-TP62",
+        "block": 78,
+        "workerStarted": "2026-12-15T13:32:36.486037+00:00",
+        "verifiedUTC": "2026-12-15T13:48:38.445544+00:00",
+        "countedLeaseHeld": true,
+        "progress": {
+          "at": "2026-12-15T13:48:52.569520+00:00",
+          "completed": 208,
+          "total": 402
+        }
+      },
+      "spark_cpu": {
+        "state": "running",
+        "job": "TP171-chat-transfer",
+        "block": 80,
+        "workerStarted": "2026-12-15T13:47:56.961960+00:00",
+        "verifiedUTC": "2026-12-15T13:48:22.475237+00:00",
+        "countedLeaseHeld": true
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5153,8 +5167,8 @@
         2379
       ]
     },
-    "nextPriority": "G62 was delivered and verified. G63, Q90 and the four Worry Waves level/change reports are filed. Preserve G58. Check Spark filler Q85 admission and PRISM staging. Bind TP179 using the registered fallback if necessary. Respect the pending coded-answer transfer ruling. Continue the remaining story comparisons from verified/next-story-inputs-dec14.json. Close Friday at the registered wake.",
-    "workstationCPU": "Ready list dry after matched coverage audit.",
+    "nextPriority": "Preserve G58 and Q85. Q85 uses jobs/Q85/hs/B-features for live progress. The old 153-row ledger remains its byte-exact prefix. Verify CPU exits and receipts for blocks 78 and 80 before filing. Use prepared-local-chat15.json for the unmasked event arm after workstation release. Keep G59 and G60 in registered order. Do not pair G61 or G63 codes across hosts without specific approval. Check PRISM staging and Friday closing time.",
+    "workstationCPU": "Running TP181-TP62, then the unmasked TP171 chat-to-event comparison at the next available block.",
     "gate": {
       "opened": [
         "finished"
@@ -5218,11 +5232,14 @@
       "TP162-fit-5000",
       "TP162-gate",
       "TP163-TP100-events",
+      "TP163-TP100-stories",
       "TP163-TP102c-chat",
       "TP163-TP102c-events",
       "TP163-TP104a",
       "TP163-TP104b",
+      "TP163-TP114-a",
       "TP163-TP114-b-events",
+      "TP163-TP114-b-stories",
       "TP163-TP119-support",
       "TP163-TP119-waves",
       "TP163-TP92a",
@@ -5239,6 +5256,8 @@
       "TP163-cal-waves",
       "TP164-TP100-events",
       "TP164-TP100-events-adj",
+      "TP164-TP100-stories",
+      "TP164-TP100-stories-adj",
       "TP164-TP102c-chat",
       "TP164-TP102c-chat-adj",
       "TP164-TP102c-events",
@@ -5248,6 +5267,8 @@
       "TP164-TP104b-adj",
       "TP164-TP114-b-events",
       "TP164-TP114-b-events-adj",
+      "TP164-TP114-b-stories",
+      "TP164-TP114-b-stories-adj",
       "TP164-TP92b",
       "TP164-TP94a",
       "TP164-TP94b",
@@ -5343,13 +5364,18 @@
       "TP178-factor-validity",
       "TP178-waves",
       "TP178-waves-sensitivity",
+      "TP179-back",
       "TP179-cal",
       "TP179-draw",
+      "TP179-fit",
       "TP180-bind",
       "TP181-E-TP10-features",
       "TP181-E-TP16",
+      "TP181-G61-coverage",
+      "TP181-G63-coverage",
       "TP181-Q82-coverage",
       "TP181-Q83-coverage",
+      "TP181-Q90-missing",
       "TP181-R40-TP117-waves",
       "TP181-R40-TP118-support",
       "TP181-TP10-unseen",
@@ -5375,7 +5401,7 @@
       "TP182-qualify-spark",
       "TP182-qualify-workstation"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-72/checkpoint-0505-dec15.json",
+    "lastCheckpoint": "docs/exchange/r42/block-80/checkpoint-dec15-gear2.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5400,20 +5426,26 @@
     },
     "latestCompletion": {
       "blocks": [
-        53,
-        71,
-        72
+        75,
+        76,
+        77,
+        79
       ],
       "newUnits": [
-        "G62",
-        "G63",
-        "Q90",
-        "TP171-waves-changes-B",
-        "TP171-waves-changes-mean",
-        "TP171-waves-levels-B",
-        "TP171-waves-levels-mean"
+        "TP163-TP100-stories",
+        "TP163-TP114-a",
+        "TP163-TP114-b-stories",
+        "TP164-TP100-stories",
+        "TP164-TP100-stories-adj",
+        "TP164-TP114-b-stories",
+        "TP164-TP114-b-stories-adj",
+        "TP179-back",
+        "TP179-fit",
+        "TP181-G61-coverage",
+        "TP181-G63-coverage",
+        "TP181-Q90-missing"
       ],
-      "verified": "docs/exchange/r42/block-72/checkpoint-0505-dec15.json"
+      "verified": "docs/exchange/r42/block-80/checkpoint-dec15-gear2.json"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5426,12 +5458,14 @@
     },
     "cpuDry": {
       "workstation": {
-        "dry": true,
-        "drySince": "2026-12-14T23:31:04-08:00"
+        "dry": false,
+        "drySince": null,
+        "activeSince": "2026-12-15T05:32:36.486037-08:00"
       },
       "spark": {
-        "dry": true,
-        "drySince": "2026-12-14T23:50:43-08:00"
+        "dry": false,
+        "drySince": null,
+        "activeSince": "2026-12-15T05:47:56.961960-08:00"
       }
     }
   }

@@ -1,0 +1,204 @@
+{
+  "asOf": "2026-12-15T05:49:07.905745-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-72/checkpoint-0505-dec15.json",
+  "previousCheckpointPin": "d69d40730a5920060bbdb113d477e2c74b6f93d0de3bdf14aaccd07cdc3fe4fa",
+  "laneSummary": "Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry.",
+  "lanes": {
+    "workstation_gpu": {
+      "state": "running",
+      "gear": 2,
+      "job": "G58",
+      "block": 71,
+      "progress": {
+        "at": "2026-12-15T13:48:53.019702+00:00",
+        "residentBytes": 5994383931,
+        "rows": 19321,
+        "total": 190368,
+        "valid": 19050
+      },
+      "verifiedGPUOwner": true,
+      "started": "2026-12-15T07:46:51.352406+00:00"
+    },
+    "spark_gpu": {
+      "state": "running",
+      "gear": 2,
+      "job": "Q85",
+      "block": 74,
+      "progress": {
+        "at": "2026-12-15T13:48:48.543828+00:00",
+        "residentBytes": 21392869292,
+        "rows": 1481,
+        "total": 304346,
+        "valid": 1481
+      },
+      "verifiedGPUOwner": true,
+      "started": "2026-12-15T13:18:58.917162+00:00"
+    },
+    "workstation_cpu": {
+      "state": "running",
+      "job": "TP181-TP62",
+      "block": 78,
+      "workerStarted": "2026-12-15T13:32:36.486037+00:00",
+      "verifiedUTC": "2026-12-15T13:48:38.445544+00:00",
+      "countedLeaseHeld": true,
+      "progress": {
+        "at": "2026-12-15T13:48:52.569520+00:00",
+        "completed": 208,
+        "total": 402
+      }
+    },
+    "spark_cpu": {
+      "state": "running",
+      "job": "TP171-chat-transfer",
+      "block": 80,
+      "workerStarted": "2026-12-15T13:47:56.961960+00:00",
+      "verifiedUTC": "2026-12-15T13:48:22.475237+00:00",
+      "countedLeaseHeld": true
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "drySince": null,
+      "activeSince": "2026-12-15T05:32:36.486037-08:00"
+    },
+    "spark": {
+      "dry": false,
+      "drySince": null,
+      "activeSince": "2026-12-15T05:47:56.961960-08:00"
+    }
+  },
+  "cpuGapsPacific": {
+    "workstation": [
+      [
+        "Monday 23:31:04",
+        "05:22:34"
+      ],
+      [
+        "05:22:36",
+        "05:32:36"
+      ]
+    ],
+    "spark": [
+      [
+        "Monday 23:50:43",
+        "05:24:26"
+      ],
+      [
+        "05:25:01",
+        "05:29:01"
+      ],
+      [
+        "05:46:52",
+        "05:47:21"
+      ],
+      [
+        "05:47:28",
+        "05:47:56"
+      ]
+    ]
+  },
+  "newArms": {
+    "block-73": "b44a3492dee9c812a7493bbc0c211e2f7db94d10deafefe9ceaadfe04f829b29",
+    "block-74": "68f59996b81a383d110d7551f1eb06bce7f1b29253a72cb4e14f55fd1b4e4d08",
+    "block-75": "622c64a1c7a54177839f97286b6b930dedc87c168ac88d3db870e6d3e0b17c31",
+    "block-76": "646c861373394d17ae5562b81346c00dce784f2392f9475ce125debaeceaea3f",
+    "block-77": "f5437255d2149475d9b45d1e4c52612be2a73a81ae113c39ff493f2ec660fdc8",
+    "block-78": "72927edbf1e53cf9648f4bebf78758354373593339dc92682881a18c5408a345",
+    "block-79": "a32905d1a76215b2be9446bccfef064998ef472f7a4c4cd71c7af66905006dff",
+    "block-80": "8dc1930d04ac4090eceb5ae5d8b8514b42839a4f4649bb9d9ca4beafeb211017"
+  },
+  "newReports": {
+    "TP181-G61-coverage": {
+      "path": "docs/exchange/r42/block-75/results/TP181-G61-coverage.json",
+      "aggregatePin": "97d8a1690cdada013a6315d24f2c26ad7be4769db446e1ac88cb393a86889ac9",
+      "sourceReceiptPin": "206831182bbf51af43e2ba353d54fa84df5e33c45cc2a82c96821d8847e03f98"
+    },
+    "TP181-G63-coverage": {
+      "path": "docs/exchange/r42/block-75/results/TP181-G63-coverage.json",
+      "aggregatePin": "ad2315fa886eb42f636917cead0b4a4d7f52143fe55be526d494512d0e3732b9",
+      "sourceReceiptPin": "1d4ca256d45a56736f4831016310f534394d2d9ea8d9aa1216de75b837d9dcb9"
+    },
+    "TP179-back": {
+      "path": "docs/exchange/r42/block-76/results/TP179-back.json",
+      "aggregatePin": "def125d923d78732fb2b292a82506233bdb42aa8f14291e0ba15d8ac07191e2c",
+      "sourceReceiptPin": "c1ae8076c52c7a6a6a6477f8b707d796f2a2d183b640531f9a9692f0aeb8c9ad"
+    },
+    "TP179-fit": {
+      "path": "docs/exchange/r42/block-76/results/TP179-fit.json",
+      "aggregatePin": "83876a6eca1d3b0cb7ce029937f3f015c8f2326793368332de5d6879df771faa",
+      "sourceReceiptPin": "1c5e18679c0c4029085bce6b9fd044499b0824faf08f807be9feb6c743450df6"
+    },
+    "TP163-TP100-stories": {
+      "path": "docs/exchange/r42/block-77/results/TP163-TP100-stories.json",
+      "aggregatePin": "78f7d9cf547e2e5788a6ae925ea0660750c77f35ba59ee5e37ef92a0c18fcf8a",
+      "sourceReceiptPin": "5210123b8b270d28a8b9e511bb8387559e26cc1e95bc888290e1a9d8db23578a"
+    },
+    "TP163-TP114-b-stories": {
+      "path": "docs/exchange/r42/block-77/results/TP163-TP114-b-stories.json",
+      "aggregatePin": "35e55848a1a7e4e943698f06b65ffa7761515bcde81001ca39224f67dfdf81cd",
+      "sourceReceiptPin": "5a6460f9629836fba35976328121725012a70eddd1ace9193c92ba6d1c86ede6"
+    },
+    "TP164-TP100-stories-adj": {
+      "path": "docs/exchange/r42/block-77/results/TP164-TP100-stories-adj.json",
+      "aggregatePin": "2747196791daf3a3bc0bf4b761263dea40906d023f7294471f542d9a3d9bacec",
+      "sourceReceiptPin": "b0e7217175bbb669d4a572623f97ae1ff2912dc661abf70046e10a82acf3cc8d"
+    },
+    "TP164-TP100-stories": {
+      "path": "docs/exchange/r42/block-77/results/TP164-TP100-stories.json",
+      "aggregatePin": "f5c677ee8f78afebfa36afac8eef090b84759bb3221ac0dde84984620e4de847",
+      "sourceReceiptPin": "8cf9e180bc81a63c478875f8b0a590711b0a54db4efc01b945f1977b3f7bf669"
+    },
+    "TP164-TP114-b-stories-adj": {
+      "path": "docs/exchange/r42/block-77/results/TP164-TP114-b-stories-adj.json",
+      "aggregatePin": "ea1bfc489f86abb76f16ec4ae189abe3f9c8cebadbea64c5b3daed855e08b54a",
+      "sourceReceiptPin": "8ddb2475f4c1ad6c176990b8a8775ce811ad21f81f8167365c5fabf324e0187f"
+    },
+    "TP164-TP114-b-stories": {
+      "path": "docs/exchange/r42/block-77/results/TP164-TP114-b-stories.json",
+      "aggregatePin": "57830364794e4e9512de99f035c8f703ba05f4587c33ef6404d62fd52b676284",
+      "sourceReceiptPin": "7db8eebbfeb88cc9f21252a7d49aa4369df240a89c87c22b296344fa89666c2c"
+    },
+    "TP163-TP114-a": {
+      "path": "docs/exchange/r42/block-79/results/TP163-TP114-a.json",
+      "aggregatePin": "ed723f901710c45a6c51099004096080593d57a318dda6b15dd435ebb7b8924e",
+      "sourceReceiptPin": "0ca73ef2e349f3f24dcf85ee92f5b5828efc5cee21f667603382e8dadc57e817"
+    },
+    "TP181-Q90-missing": {
+      "path": "docs/exchange/r42/block-79/results/TP181-Q90-missing.json",
+      "aggregatePin": "6617dc86dbc2764509b77ec1638c6bb7ade95e049eb1cef691888933fc0e9641",
+      "sourceReceiptPin": "3ca8d376f167ce2fd03fd3efa569c546110dbb83bd0421e34aa5c075e645fb32"
+    }
+  },
+  "fixedInventoryFiled": {
+    "UNIT_STATE.md": [
+      98,
+      111
+    ],
+    "TOPUP_UNIT_STATE.md": [
+      52,
+      55
+    ]
+  },
+  "readerJobsFiled": [
+    23,
+    29
+  ],
+  "nextCheckPacific": "2026-12-15T11:15:00-08:00",
+  "preparedNext": "Preserve G58 and Q85. Q85 uses jobs/Q85/hs/B-features for live progress. The old 153-row ledger remains its byte-exact prefix. Verify CPU exits and receipts for blocks 78 and 80 before filing. Use prepared-local-chat15.json for the unmasked event arm after workstation release. Keep G59 and G60 in registered order. Do not pair G61 or G63 codes across hosts without specific approval. Check PRISM staging and Friday closing time.",
+  "Q85Handoff": {
+    "archivedRows": 153,
+    "earlyOutsidePriority": 138,
+    "alreadyInPriority": 15,
+    "priorityAuthors": 852,
+    "eligiblePriorityRows": 138829,
+    "oldWorkerExitVerified": true,
+    "archivedRowsPin": "5d992c77003167c4ae0f3c76b757a3e5f98121ba210e3498b9d0873d8178cf47",
+    "priorityOrderPin": "94789bf875895c3881986b7238dcc097a12542652de5856fea2bf8fa000ebdc3"
+  },
+  "exploratory": [
+    "TP181-G61-coverage",
+    "TP181-G63-coverage",
+    "TP181-Q90-missing"
+  ]
+}

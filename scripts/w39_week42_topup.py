@@ -146,10 +146,26 @@ def measure(week, name, dest, check):
         from w39_week42_topup_battles import second_draw
 
         data = second_draw(week, check)
+    elif name in ("TP179-fit", "TP179-back"):
+        from w39_week42_second_votes import measure as second_votes
+
+        data = second_votes(week, name, check)
     elif name == "TP179-cal":
         from w39_week42_topup_vote_cal import measure as vote_calibration
 
         data = vote_calibration(week, dest, check)
+    elif name == "TP181-Q90-missing":
+        from w39_week42_second_votes import missing_bounds
+
+        data = missing_bounds(week, check)
+    elif name == "TP181-TP62":
+        from w39_week42_content_audit import measure as content_audit
+
+        data = content_audit(week, dest, check)
+    elif name in ("TP181-G61-coverage", "TP181-G63-coverage"):
+        from w39_week42_reader_coverage import audit
+
+        data = audit(week, name, check)
     elif name == "TP181-Q83-coverage":
         from w39_week42_panel_overlap import q83
 

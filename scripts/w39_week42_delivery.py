@@ -33,6 +33,9 @@ def appraisal_slice(week, job, start, stop, check):
     if job not in allowed or not 0 <= start < stop:
         raise ValueError("Outside the registered T1 range")
     native = week / "jobs" / job
+    carry = job == "Q85" and (native / "hs").is_dir()
+    if carry:
+        native = native / "hs"
     arm = "B-features" if job.startswith("Q") else "W-features"
     folder = native / arm
     fields = list(lane.core.FEATURES)
@@ -40,6 +43,10 @@ def appraisal_slice(week, job, start, stop, check):
     if protocol["schema"]["required"] != fields or len(fields) != 8:
         raise ValueError("Appraisal field order differs")
     protocol_pin = lane.pin(folder / "protocol.json")
+    if carry:
+        from w39_week42_rosters import q85_prefix
+
+        archived = q85_prefix(week, folder, protocol)
     complete = folder / "done.json"
     checkpoint = lane.read(complete if complete.exists() else folder / "progress.json")
     if checkpoint["rows"] < stop:
@@ -60,7 +67,8 @@ def appraisal_slice(week, job, start, stop, check):
                 raise ValueError("Incomplete durable answer")
             prefix.update(line)
             row = json.loads(line)
-            if row["index"] != i or row["binding"] != protocol_pin:
+            expected = archived["protocolPin"] if carry and i < archived["rows"] else protocol_pin
+            if row["index"] != i or row["binding"] != expected:
                 raise ValueError("Appraisal prefix is out of order or mixed")
             if i < start:
                 continue
@@ -96,6 +104,8 @@ def appraisal_slice(week, job, start, stop, check):
         "protocolPin": protocol_pin,
         "codesPin": lane.pin(codes),
     }
+    if carry:
+        meta["carry"] = archived
     put(manifest, document(meta))
     return {p.relative_to(week).as_posix(): lane.pin(p) for p in (codes, manifest)}
 

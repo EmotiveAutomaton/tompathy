@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday. G58 active. Spark GPU idle after Q90. [Checkpoint](block-72/checkpoint-0505-dec15.json).
+Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry. Both GPU workers verified. [Checkpoint](block-80/checkpoint-dec15-gear2.json).
 
 ## Reader and encoder jobs
 
@@ -16,7 +16,7 @@ Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacifi
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
 | G57 | Landed | 49,395 of 49,395 valid. Full ordered appraisal transfer verified. [Report](../r48/R42-G57.md) |
-| G58 | Running | 17,101 of 190,368 saved at 05:05 Pacific on December 15. |
+| G58 | Running | 19,321 saved on the workstation. Same uninterrupted worker. |
 | G59 | Runnable | T7 is verified. The local reader has resumed its preceding passes. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
@@ -26,7 +26,7 @@ Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacifi
 | Q82 | Landed | 48,943 of 49,812 usable. [Report](../r48/R42-Q82.md) |
 | Q83 | Landed | 37,472 of 37,486 complete. The registered T1 panels and native release were verified. [Report](../r48/R42-Q83.md) |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
-| Q85 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
+| Q85 | Running | 1,481 saved. The original 153 answers are preserved. Remaining openings from the priority cohort go first. [Handoff](block-80/checkpoint-dec15-gear2.json) |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
 | Q87 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
 | Q88 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
@@ -91,10 +91,10 @@ Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacifi
 | TP163-TP102c-chat | Landed | The adjusted difference was .51135 (.32592 to .69505) for B and .53271 (.35478 to .70152) for W. Both intervals cleared zero. [Sheet](../r48/R42-TP163-TP102c-chat.md) |
 | TP163-TP104b | Landed | Original contrast .18237, adjusted .10552 [−.03611, .24515]. [Report](../r48/R42-TP163-TP104b.md) |
 | TP163-TP100-events | Landed | Across 18 reader–channel comparisons, 16 several-minus-none intervals and 12 several-minus-one intervals lay wholly above zero. All four original positive controls passed with both plain features present. Both sources had complete comparator values. [Sheet](../r48/R42-TP163-TP100-events.md) |
-| TP163-TP100-stories | Runnable | G55 and G57 are complete. Engine must finish binding the original story transfer fit and the plain-feature design. |
+| TP163-TP100-stories | Landed | Of 20 comparisons, 18 favored several needs over none and 14 over one. Both readers passed both positive controls. [Report](../r48/R42-TP163-TP100-stories.md) |
 | TP163-TP114-b-events | Landed | Across 27 reader–channel comparisons, the adjusted result favored several needs in 18, rated one as equivalent in 3, and was undecided in 6. [Sheet](../r48/R42-TP163-TP114-b-events.md) |
-| TP163-TP114-b-stories | Runnable | Both appraisal panels are present. Engine must bind the original masks and story transfer fit. |
-| TP163-TP114-a | Blocked | Engine needs both story and event masked tables for the registered comparison. The story table waits on G57. |
+| TP163-TP114-b-stories | Landed | With each channel’s 50 characteristic words excluded, 22 of 30 reader and channel comparisons favored several needs. The other 8 were inconclusive. [Report](../r48/R42-TP163-TP114-b-stories.md) |
+| TP163-TP114-a | Landed | Of ten channels, 6 favored several needs, 0 met the one-key rule and 4 were inconclusive. [Report](../r48/R42-TP163-TP114-a.md) |
 
 ## TP164
 
@@ -110,22 +110,22 @@ Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacifi
 | TP164-TP97b | Landed | All 200 joint rotations verified. SEEKING, SADNESS and LUST above their bands, FEAR and SHAME below, five others inside. [Sheet](../r48/R42-TP164-TP97b.md) |
 | TP164-TP97d | Landed | The primary seasonal FEAR difference .01737 was inside the band from 200 rotations. Distant-past SADNESS fell below its band. [Sheet](../r48/R42-TP164-TP97d.md) |
 | TP164-TP100-events | Landed | 0 of 36 observed gains lay above their direction band, 36 inside and 0 below. The largest absolute difference from the original several-minus-none band endpoints was 0. [Sheet](../r48/R42-TP164-TP100-events.md) |
-| TP164-TP100-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP100-stories | Landed | Across 40 descriptive comparisons, 0 were above and 1 below the rotation band. [Report](../r48/R42-TP164-TP100-stories.md) |
 | TP164-TP102c-chat | Landed | Both readers’ differences lay above their direction bands. The original 200-direction results were retained from the parent receipt. [Sheet](../r48/R42-TP164-TP102c-chat.md) |
 | TP164-TP102c-events | Landed | The pinned parent already held 200 rotations. The SADNESS difference was above the direction band for each reader, .80582 for B and .91258 for W. [Sheet](../r48/R42-TP164-TP102c-events.md) |
 | TP164-TP104a | Landed | The worry association of 0.22112 was above its 200-direction band (-0.19221 to 0.20992). [Sheet](../r48/R42-TP164-TP104a.md) |
 | TP164-TP104b | Landed | The original contrast fell inside the 200-rotation range. [Report](../r48/R42-TP164-TP104b.md) |
 | TP164-TP114-b-events | Landed | Of 54 available comparisons, 0 lay above their bands, 54 inside, and 0 below. [Sheet](../r48/R42-TP164-TP114-b-events.md) |
-| TP164-TP114-b-stories | Blocked | Engine must bind the parent statistic to its 200 rotated heads or restricted shuffles. Q86 supplied the CoSoWELL prerequisite. |
+| TP164-TP114-b-stories | Landed | Across 60 descriptive comparisons, 0 were above and 3 below the rotation band. [Report](../r48/R42-TP164-TP114-b-stories.md) |
 | TP164-TP97b-adj | Landed | All 200 adjusted rotations verified. SEEKING above its band, SADNESS and PRIDE inside. [Sheet](../r48/R42-TP164-TP97b-adj.md) |
 | TP164-TP97d-adj | Landed | The adjusted seasonal FEAR difference .01720 was inside its direction band [−.01544, .02324]. The distant-past SADNESS difference was below its band. [Sheet](../r48/R42-TP164-TP97d-adj.md) |
 | TP164-TP102c-chat-adj | Landed | Both readers’ differences lay above their direction bands. The length- and pleasantness-adjusted differences were .51135 for B and .53271 for W. [Sheet](../r48/R42-TP164-TP102c-chat-adj.md) |
 | TP164-TP102c-events-adj | Landed | Both adjusted SADNESS differences also cleared their original 200 rotated directions after refitting the adjustment on each draw. B .52807 exceeded .34869 and W .70741 exceeded .42302. [Sheet](../r48/R42-TP164-TP102c-events-adj.md) |
 | TP164-TP104b-adj | Landed | The adjusted contrast fell inside the 200-rotation range. [Report](../r48/R42-TP164-TP104b-adj.md) |
 | TP164-TP100-events-adj | Landed | 0 of 36 observed gains lay above their direction band, 36 inside and 0 below. Every rule included log word count and signed pleasantness. [Sheet](../r48/R42-TP164-TP100-events-adj.md) |
-| TP164-TP100-stories-adj | Blocked | Engine CPU needs the matching TP163-TP100-stories adjusted statistic. |
+| TP164-TP100-stories-adj | Landed | Across 40 descriptive comparisons, 0 were above and 1 below the rotation band. [Report](../r48/R42-TP164-TP100-stories-adj.md) |
 | TP164-TP114-b-events-adj | Landed | Of 54 available comparisons, 0 lay above their bands, 54 inside, and 0 below. [Sheet](../r48/R42-TP164-TP114-b-events-adj.md) |
-| TP164-TP114-b-stories-adj | Blocked | Engine CPU needs the matching TP163-TP114-b-stories adjusted statistic. |
+| TP164-TP114-b-stories-adj | Landed | Across 60 descriptive comparisons, 0 were above and 1 below the rotation band. [Report](../r48/R42-TP164-TP114-b-stories-adj.md) |
 
 ## TP165
 
@@ -186,7 +186,7 @@ Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacifi
 | TP171-forum | Landed | Both reader panels favored the plain features. [Report](../r48/R42-TP171-forum.md) |
 | TP171-talk | Blocked | The full first-reader comparison is filed. The paired comparison needs the workstation’s G58. |
 | TP171-waves | Runnable | Levels and changes filed for both reader choices. Complete the remaining source comparisons separately. [Results](../THEORY_RETURN_2026-12-18.md) |
-| TP171-chat | Runnable | The named-loss component landed. Retain linkage to any chat-training arms of the outstanding story fits. [Report](../r48/R42-TP171-chat-named-loss.md) |
+| TP171-chat | Running | Named loss filed. The original unmasked event arm is prepared locally. [Other chat transfers](block-80/QUESTIONS.md) |
 
 ## TP172
 

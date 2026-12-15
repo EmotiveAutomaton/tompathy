@@ -274,6 +274,14 @@ def calibration(week, check):
 
 
 def work(week, name, check):
+    if name in ("TP171-chat-transfer", "TP171-chat-event-keys"):
+        from w39_week42_chat_transfer import measure
+
+        return measure(week, name, check)
+    if name == "TP163-TP114-a":
+        from w39_week42_masked_keys import tally
+
+        return tally(week, check)
     if name == "TP160-talk-coverage":
         from w39_week42_talk_coverage import measure
 
@@ -282,7 +290,8 @@ def work(week, name, check):
         from w39_week42_worry_bands import measure
 
         return measure(week, name, check)
-    if name in ("TP163-TP114-b-events", "TP164-TP114-b-events", "TP164-TP114-b-events-adj"):
+    if name in ("TP163-TP114-b-events", "TP164-TP114-b-events", "TP164-TP114-b-events-adj",
+                "TP163-TP114-b-stories", "TP164-TP114-b-stories", "TP164-TP114-b-stories-adj"):
         from w39_week42_masked_keys import measure
 
         return measure(week, name, check)
@@ -302,7 +311,8 @@ def work(week, name, check):
         from w39_week42_support_pairs import measure
 
         return measure(week, name, check)
-    if name in ("TP163-TP100-events", "TP164-TP100-events", "TP164-TP100-events-adj"):
+    if name in ("TP163-TP100-events", "TP164-TP100-events", "TP164-TP100-events-adj",
+                "TP163-TP100-stories", "TP164-TP100-stories", "TP164-TP100-stories-adj"):
         from w39_week42_key_adjustment import measure
 
         return measure(week, name, check)

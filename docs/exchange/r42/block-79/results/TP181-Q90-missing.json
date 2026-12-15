@@ -1,0 +1,73 @@
+{
+  "unit": "TP181-Q90-missing",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "a32905d1a76215b2be9446bccfef064998ef472f7a4c4cd71c7af66905006dff",
+  "sourceReceiptPin": "3ca8d376f167ce2fd03fd3efa569c546110dbb83bd0421e34aa5c075e645fb32",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "limit": "Fixed matched battles only. No population interval.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "1c5e18679c0c4029085bce6b9fd044499b0824faf08f807be9feb6c743450df6",
+    "pins": {
+      "Q90": "6edaef6681ebc71c9aeab2c9ffc05b23bcd8d814306874f3008ea072aa834917",
+      "calibration": "3f097175cf2b087db1ef8983b0424e9057e4f0fb9b80c0e652f576abaf13fbee",
+      "draw": "d05da647c28be81c98cee234234f9acf97c3bcc67122bf197b2d7a1e36b0b05d",
+      "gate": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+      "gateReference": "437504538921d29c847b4a7c8052eb0136c6cfb0008fd574ee3cbff033e8feeb",
+      "operator": "7f16c194767f07b6ba77663355316467f3a4e3677aab8ecdc5dbb129e030cc06",
+      "source": "014b23c87db7c58f3a9065ee52fe814f5d1d4a2699d17b41ca8fc87ea159c824"
+    },
+    "result": {
+      "incomplete": 245,
+      "matchedBeforeMarks": 1832,
+      "maximum": 0.8370473537604457,
+      "minimum": 0.5133239831697055,
+      "observedContrasts": 483,
+      "observedShare": 0.7577639751552795,
+      "observedWins": 366,
+      "possibleAddedLosses": 230,
+      "possibleAddedWins": 235
+    },
+    "role": "exploratory",
+    "unit": "TP181-Q90-missing"
+  },
+  "sheet": {
+    "question": "Could missing finish marks reverse the matched Arena comparison?",
+    "prediction": "Reproduce the registered length-matched comparison. Hold all observed marks fixed. Bound the share by adding every possible loss or every possible win from incomplete pairs, allowing other incomplete pairs to tie.",
+    "source": "The second Arena draw and Q90 marks.",
+    "size": "20,000 battles before the winner, layout and length restrictions.",
+    "columns": [
+      "Matched before marks",
+      "Observed contrasts",
+      "Observed wins",
+      "Incomplete",
+      "Possible extra losses",
+      "Possible extra wins",
+      "Lower bound",
+      "Upper bound"
+    ],
+    "rows": [
+      [
+        1832,
+        483,
+        366,
+        245,
+        230,
+        235,
+        0.5133239831697055,
+        0.8370473537604457
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "The complete-case share was 75.78%. Allowing every binary assignment to missing marks puts the matched share between 51.33% and 83.70%.",
+    "limit": "Fixed matched battles only. No population interval.",
+    "prior": "The length exclusions seen in the G63 check motivated this exploratory bound. TP179 retains its original verdict.",
+    "files": [
+      "docs/exchange/r42/DEC15_FOLLOWUPS.md",
+      "scripts/w39_week42_second_votes.py",
+      "docs/exchange/r48/R42-TP179-fit.md",
+      "docs/exchange/r48/R42-TP181-G63-coverage.md"
+    ]
+  }
+}

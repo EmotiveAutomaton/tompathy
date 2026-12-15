@@ -1,0 +1,157 @@
+{
+  "unit": "TP181-G63-coverage",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "622c64a1c7a54177839f97286b6b930dedc87c168ac88d3db870e6d3e0b17c31",
+  "sourceReceiptPin": "1d4ca256d45a56736f4831016310f534394d2d9ea8d9aa1216de75b837d9dcb9",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "joint": 537,
+    "jointCoverage": {
+      "both": 261,
+      "longerMissing": 15,
+      "neither": 24,
+      "quartiles": [
+        {
+          "rows": 150,
+          "valid": 148
+        },
+        {
+          "rows": 152,
+          "valid": 152
+        },
+        {
+          "rows": 149,
+          "valid": 148
+        },
+        {
+          "rows": 149,
+          "valid": 89
+        }
+      ],
+      "shorterMissing": 0,
+      "tiedMissing": 0
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "panels": {
+      "r42_finished": {
+        "both": 261,
+        "budget": 61,
+        "empty": 2,
+        "longerMissing": 15,
+        "neither": 24,
+        "outsideSchema": 0,
+        "quartiles": [
+          {
+            "rows": 150,
+            "valid": 148
+          },
+          {
+            "rows": 152,
+            "valid": 152
+          },
+          {
+            "rows": 149,
+            "valid": 148
+          },
+          {
+            "rows": 149,
+            "valid": 89
+          }
+        ],
+        "shorterMissing": 0,
+        "tiedMissing": 0,
+        "valid": 537
+      },
+      "r43_asks_back": {
+        "both": 264,
+        "budget": 56,
+        "empty": 2,
+        "longerMissing": 14,
+        "neither": 22,
+        "outsideSchema": 0,
+        "quartiles": [
+          {
+            "rows": 150,
+            "valid": 148
+          },
+          {
+            "rows": 152,
+            "valid": 152
+          },
+          {
+            "rows": 149,
+            "valid": 149
+          },
+          {
+            "rows": 149,
+            "valid": 93
+          }
+        ],
+        "shorterMissing": 0,
+        "tiedMissing": 0,
+        "valid": 542
+      }
+    },
+    "parent": "G63",
+    "parentPin": "fac3577b5437b7017ade6d33162770cf324d12eaf6e2195b2604d9e9347770bf",
+    "role": "exploratory",
+    "rows": 600,
+    "sourcePin": "dbfe14567cb1ee84681e939a34ec8a2519ebb95c058dd658f0fe6f23a45f17a2",
+    "unit": "TP181-G63-coverage"
+  },
+  "sheet": {
+    "question": "Which answer sides are missing from the second Arena agreement sample?",
+    "prediction": "Check the blind roster, both response ledgers, the exact prompt and the byte budget. Split by answer word count at the sample quartiles with ties together. Count the missing side in each incomplete pair.",
+    "source": "The second Arena draw, reader W gate sample.",
+    "size": "300 blind battles and 600 answer sides, with two questions per side.",
+    "columns": [
+      "Field",
+      "Valid",
+      "Empty",
+      "Over budget",
+      "Outside schema",
+      "Shortest quarter",
+      "Second",
+      "Third",
+      "Longest quarter"
+    ],
+    "rows": [
+      [
+        "r42_finished",
+        537,
+        2,
+        61,
+        0,
+        "148/150",
+        "152/152",
+        "148/149",
+        "89/149"
+      ],
+      [
+        "r43_asks_back",
+        542,
+        2,
+        56,
+        0,
+        "148/150",
+        "152/152",
+        "149/149",
+        "93/149"
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "For finish, 61 sides exceeded the byte budget and two were empty. The longer side alone was missing in all 15 one-sided pairs. For asks-back the counts were 56, two and 14. Both questions had usable answers on 537 sides.",
+    "limit": "Coverage cannot establish agreement. No rejected response was recoded.",
+    "prior": "G63 returned 537 finish and 542 asks-back marks. The longest quarter has the least coverage. Any paired agreement describes selected answers.",
+    "files": [
+      "docs/exchange/r42/block-75/QUESTIONS.md",
+      "scripts/w39_week42_reader_coverage.py",
+      "docs/exchange/r48/R42-G63.md",
+      "docs/exchange/r42/block-75/tables/TP181-G63-coverage-pairs.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-75/tables/TP181-G63-coverage-pairs.csv": "b5446206826dbdea072356544df49b6b9b0d7fdf14e2fe7c182d0510717a85c3"
+  }
+}

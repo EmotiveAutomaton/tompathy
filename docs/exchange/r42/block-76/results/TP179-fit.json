@@ -1,0 +1,227 @@
+{
+  "unit": "TP179-fit",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "646c861373394d17ae5562b81346c00dce784f2392f9475ce125debaeceaea3f",
+  "sourceReceiptPin": "1c5e18679c0c4029085bce6b9fd044499b0824faf08f807be9feb6c743450df6",
+  "aggregate": {
+    "battles": 20000,
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "gateBasis": "First draw only. New reader agreement unavailable.",
+    "limit": "Warmth omitted after its pilot miss. Only the all-battles finish contrast is primary.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "Q90": "6edaef6681ebc71c9aeab2c9ffc05b23bcd8d814306874f3008ea072aa834917",
+      "calibration": "3f097175cf2b087db1ef8983b0424e9057e4f0fb9b80c0e652f576abaf13fbee",
+      "draw": "d05da647c28be81c98cee234234f9acf97c3bcc67122bf197b2d7a1e36b0b05d",
+      "gate": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+      "gateReference": "437504538921d29c847b4a7c8052eb0136c6cfb0008fd574ee3cbff033e8feeb",
+      "operator": "7f16c194767f07b6ba77663355316467f3a4e3677aab8ecdc5dbb129e030cc06",
+      "source": "014b23c87db7c58f3a9065ee52fe814f5d1d4a2699d17b41ca8fc87ea159c824"
+    },
+    "promptMissing": 331,
+    "registeredMargin": 0.187,
+    "tables": {
+      "all": {
+        "applied": 0.187141,
+        "calibrated": 0.187141,
+        "decision": "met",
+        "direct": {
+          "finishWins": 220,
+          "pairs": 294,
+          "share": 0.7482993197278912
+        },
+        "eligible": 11990,
+        "field": "unfinished",
+        "finishedBeta": 1.2590720382126612,
+        "finishedShare": 0.6383653044203503,
+        "result": {
+          "counts": {
+            "B": 2000,
+            "K": 2,
+            "Q": 5,
+            "band": 0.1,
+            "m": 0.187141,
+            "n": 20000,
+            "n_cluster": 20000,
+            "n_shuffle": 200,
+            "n_tie": 6157,
+            "n_vote": 13843
+          },
+          "covariates": {
+            "atx_headings": {
+              "coef": 0.03352987339966502,
+              "se": 0.01647062872141691
+            },
+            "bold_spans": {
+              "coef": 0.025306880764874005,
+              "se": 0.008272235700815651
+            },
+            "explicit_refusal": {
+              "coef": -1.377869171442722,
+              "se": 0.1919332230986384
+            },
+            "intercept": {
+              "coef": 0.011666922365692277,
+              "se": 0.017497570290085234
+            },
+            "list_items": {
+              "coef": 0.011686679138205765,
+              "se": 0.0034888221168619944
+            },
+            "log_words": {
+              "coef": 0.39324014980262556,
+              "se": 0.021058245816475245
+            },
+            "n_used": 13791
+          },
+          "joint": {
+            "asks_back": {
+              "beta": 0.17713407427271827,
+              "beta_hi": 0.31368645115297683,
+              "beta_lo": 0.040883389656071197
+            },
+            "n_used": 11990,
+            "unfinished": {
+              "beta": -1.2656803560881502,
+              "beta_hi": -1.19005224414398,
+              "beta_lo": -1.3450419108903051
+            }
+          },
+          "marks": {
+            "asks_back": {
+              "beta": 0.01956445769102443,
+              "beta_hi": 0.14397713659103298,
+              "beta_hi_sandwich": 0.1437025379000847,
+              "beta_lo": -0.1052672378399793,
+              "beta_lo_sandwich": -0.10457362251803583,
+              "beta_se_sandwich": 0.06333691853986106,
+              "gain": -2.6238729008708773e-06,
+              "gain_hi": 6.834444124120732e-05,
+              "gain_lo": -7.065786457943726e-05,
+              "matched": 0.5431034482758621,
+              "matched_hi": 0.6306306306306306,
+              "matched_lo": 0.4491442012545042,
+              "n_differ": 1135,
+              "n_matched": 116,
+              "n_used": 12054,
+              "odds": 1.019757095930073,
+              "odds_hi": 1.154857704239078,
+              "odds_lo": 0.9000839539515222,
+              "wins_more_share": 0.4960352422907489
+            },
+            "unfinished": {
+              "beta": -1.2590720382126612,
+              "beta_hi": -1.182753543171313,
+              "beta_hi_sandwich": -1.1821671371141549,
+              "beta_lo": -1.3373316890505074,
+              "beta_lo_sandwich": -1.3359769393111676,
+              "beta_se_sandwich": 0.03923791513441392,
+              "gain": 0.052368686532540294,
+              "gain_hi": 0.057888360913287897,
+              "gain_lo": 0.046890959875297296,
+              "matched": 0.2422360248447205,
+              "matched_hi": 0.27948705457186634,
+              "matched_lo": 0.20369769119769118,
+              "n_differ": 4046,
+              "n_matched": 483,
+              "n_used": 11990,
+              "odds": 0.28391736876406876,
+              "odds_hi": 0.3064337971540045,
+              "odds_lo": 0.26254528722982734,
+              "wins_more_share": 0.2301038062283737
+            }
+          },
+          "shuffles": {
+            "asks_back": {
+              "wins_less": {
+                "met": 0,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "unfinished": {
+              "wins_less": {
+                "met": 2,
+                "n": 200
+              },
+              "wins_more": {
+                "met": 1,
+                "n": 200
+              }
+            }
+          }
+        },
+        "rule": {
+          "beta": -1.2590720382126612,
+          "beta_hi": -1.182753543171313,
+          "beta_lo": -1.3373316890505074,
+          "m": 0.187141,
+          "matched_hi": 0.27948705457186634,
+          "matched_lo": 0.20369769119769118,
+          "n_differ": 4046,
+          "n_matched": 483,
+          "shuffles_met": 2,
+          "shuffles_n": 200,
+          "verdict": "met",
+          "why": "rule"
+        },
+        "scheduled": 20000,
+        "ties": 6157
+      }
+    },
+    "unit": "TP179-fit",
+    "voted": 13843
+  },
+  "sheet": {
+    "question": "Do finished answers win more votes in the separate second Arena draw?",
+    "prediction": "Use the first draw’s finish gate. Fit the minority mark unfinished with log length, layout and refusal controls. Reverse the sign and complement the matched win share for display. Use 2,000 battle resamples and 200 shuffles. Warmth missed its gate.",
+    "source": "Second disjoint draw from the released Arena battles.",
+    "size": "20,000 battles, 13,843 with a winner and 11,990 with complete finish marks and controls.",
+    "columns": [
+      "Panel",
+      "Eligible",
+      "Different marks",
+      "Finish log odds",
+      "Lower 95%",
+      "Upper 95%",
+      "Matched",
+      "Matched wins share",
+      "Lower 95%",
+      "Upper 95%",
+      "Shuffles met",
+      "Applied margin"
+    ],
+    "rows": [
+      [
+        "all",
+        11990,
+        4046,
+        1.2590720382126612,
+        1.182753543171313,
+        1.3373316890505074,
+        483,
+        0.7577639751552795,
+        0.7205129454281336,
+        0.7963023088023088,
+        2,
+        0.187141
+      ]
+    ],
+    "verdict": "met under first-draw gate",
+    "headline": "Finished answers gained 1.25907 log odds [1.18275, 1.33733], clearing .187 and the calibrated .187141. The finished side won 75.78% of the 483 length-matched contrasts. Two of 200 shuffles passed.",
+    "limit": "The second gate is unpaired. The model uses reader B. Context limits select shorter answers. Votes measure quick choices and cannot establish what helped. Voter identities are unavailable.",
+    "prior": "TP162 qualified finished on the first draw. Asking back and the prompt strata are descriptive.",
+    "files": [
+      "docs/exchange/r42/block-75/QUESTIONS.md",
+      "scripts/w39_week42_second_votes.py",
+      "scripts/w39_week42_votes.py",
+      "docs/exchange/r48/R42-TP179-cal.md",
+      "docs/exchange/r48/R42-TP162-gate.md",
+      "docs/exchange/r48/R42-Q90.md"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# December 15 · TP181 audit of TP62
+
+The original identification result put assigned feeling words above the rotated band and writer identity below the rotated median, on both the full chat set and the subset without the assigned stem. Does that pattern persist with a simple description of text length and tone in every model?
+
+Use the original 24,850 chat situations, 810 writers, five writer folds, disjoint profile words, eligible candidate sets, active heads, stem exclusions and trained classifier settings. Append log(1 + word count) and W's G55 signed pleasantness before training-only scaling. Keep those two columns unchanged in each of the original 200 rotations and 200 independent directions. Use the same logistic word accuracy and nearest-centre writer accuracy. Also report the two-column baseline on its own. No extra model inference or text transfer.
+
+This audit uses the original identification metrics because a correlation against a numerical score would impose an order on categorical labels. For each population, retain the original test of word accuracy above the rotated 97.5th percentile and writer accuracy below the rotated median. Report each position and its distance to that boundary. Both populations must retain the pattern to call it kept. Failure to retain the pattern on this panel cannot rule out a population effect. The variation here is across directions on a fixed sample. Allow one existing TP181 slot, about 25 minutes from the original block times, with a checkpoint after each orientation.
