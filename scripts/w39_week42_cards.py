@@ -345,7 +345,8 @@ def work(week, name, check):
         from w39_week42_parent_pairs import measure
 
         return measure(week, name, check)
-    if name in ("TP163-TP94a", "TP163-TP94b"):
+    if name in ("TP163-TP94a", "TP163-TP94b", "TP171-waves-levels-B", "TP171-waves-levels-mean",
+                "TP171-waves-changes-B", "TP171-waves-changes-mean"):
         from w39_week42_wave_pairs import measure
 
         return measure(week, name, check)
@@ -357,6 +358,14 @@ def work(week, name, check):
         from w39_week42_wave_residual import measure
 
         return measure(week, check)
+    if name == "TP163-TP104b":
+        from w39_week42_surprise import measure
+
+        return measure(week, check)
+    if name in ("TP164-TP104b", "TP164-TP104b-adj"):
+        from w39_week42_surprise import rotations
+
+        return rotations(week, name, check)
     if name == "TP163-TP97b":
         from w39_week42_contrasts import measure
 

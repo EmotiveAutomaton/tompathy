@@ -1,0 +1,131 @@
+{
+  "unit": "TP181-Q83-coverage",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ba4a7d143549ddcb22871f42473924cd4ba5309148de1d322e8b368ffe74d9c2",
+  "sourceReceiptPin": "533a6f045e428838f5c378214ec074eab058e87b2e14ad25f2d83ef73ff20961",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "limit": "These are text-level comparisons of two readers. A common missing answer or agreement cannot establish accuracy against the writer.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "panels": {
+      "G54": {
+        "both": 6692,
+        "equalVectors": 248,
+        "firstOnly": 0,
+        "neither": 1,
+        "secondOnly": 0,
+        "signedTextCorrelation": 0.8746328819914374
+      },
+      "G55": {
+        "both": 24850,
+        "equalVectors": 1174,
+        "firstOnly": 0,
+        "neither": 0,
+        "secondOnly": 0,
+        "signedTextCorrelation": 0.951642397070713
+      },
+      "G56": {
+        "both": 2930,
+        "equalVectors": 132,
+        "firstOnly": 0,
+        "neither": 13,
+        "secondOnly": 0,
+        "signedTextCorrelation": 0.8331182454568802
+      },
+      "G57": {
+        "both": 3000,
+        "equalVectors": 104,
+        "firstOnly": 0,
+        "neither": 0,
+        "secondOnly": 0,
+        "signedTextCorrelation": 0.8966263308011192
+      }
+    },
+    "pins": {
+      "G54": {
+        "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+        "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+      },
+      "G55": {
+        "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+        "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+        "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+      },
+      "G56": {
+        "0-2943": "fbe65b68b47dbaaf586e2ce0cba53c39661dca9fdbd74c00cda9092a46e99a92"
+      },
+      "G57": {
+        "0-6241": "6beb218306367a0a509734c6779241768c09dfbea60313637b856320eb77d3fe",
+        "18661-42961": "8da06d23c782e7dd86db768d36610f0b9763ce9a0049c3e70bd028db1f38d6ee",
+        "42961-49395": "9979c39dddf65b6c0b35823d2d9e97c529e3feb63c7141477c9e70b62a29fe54",
+        "6241-18661": "384829a55543e5c0f2d4596e607ea448ff963907dcf3ed842c5ba3e410329cc8"
+      },
+      "Q83": {
+        "0-37486": "f4f64dc096975d5084b80415723eb83a81ddc22cc33ddaa67aba7be66799fe03"
+      }
+    },
+    "unit": "TP181-Q83-coverage"
+  },
+  "sheet": {
+    "question": "Did both readers miss the same texts in the second appraisal panel?",
+    "prediction": "Bind original ordered reader codes and the registered 3,000-sentence sample. Count paired missingness, identical eight-field answers and signed pleasantness correlation across texts.",
+    "source": "Worry Waves, EmpatheticDialogues, CoSoWELL and the recalled-story sentence sample.",
+    "size": "37,486 texts in four sources.",
+    "columns": [
+      "First-reader job",
+      "Both complete",
+      "W only",
+      "B only",
+      "Both missing",
+      "Identical vectors",
+      "Signed pleasantness r"
+    ],
+    "rows": [
+      [
+        "G54",
+        6692,
+        0,
+        0,
+        1,
+        248,
+        0.8746328819914374
+      ],
+      [
+        "G55",
+        24850,
+        0,
+        0,
+        0,
+        1174,
+        0.951642397070713
+      ],
+      [
+        "G56",
+        2930,
+        0,
+        0,
+        13,
+        132,
+        0.8331182454568802
+      ],
+      [
+        "G57",
+        3000,
+        0,
+        0,
+        0,
+        104,
+        0.8966263308011192
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Both readers missed exactly the same 14 texts. Signed pleasantness correlated .897 on the 3,000 sampled story sentences.",
+    "limit": "These are text-level comparisons of two readers. A common missing answer or agreement cannot establish accuracy against the writer.",
+    "prior": "The two separate coverage totals could not show whether the missing texts coincided.",
+    "files": [
+      "scripts/w39_week42_panel_overlap.py",
+      "docs/exchange/r42/block-72/QUESTIONS.md"
+    ]
+  }
+}

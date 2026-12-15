@@ -1,6 +1,6 @@
 # December 12 top-up inventory
 
-Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 Pacific. Neither ready list is dry. Both GPUs are in Gear 2. [Checkpoint](block-70/checkpoint-1715-dec14.json).
+Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific. Both GPUs in Gear 2. [Checkpoint](block-72/checkpoint-2315-dec14.json).
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 P
 | TP176-cal | Landed | Simulation margins were .064313 for ordinary lead, .056436 for corrected lead and .054740 for added skill. Planted added skill of .072268 was recovered. [Report](../r48/R42-TP176-cal.md) |
 | TP176-writer, TP176-readers | Landed | 10 retained writer outcomes and 9 observer outcomes. Only event predictability accounted for the difference. [TP176-writer](../r48/R42-TP176-writer.md) · [TP176-readers](../r48/R42-TP176-readers.md) |
 | TP177-list | Landed | Filed at 11:26:08 Pacific December 13. Both hosts verified the same 60 blind questions and activation manifest. They cover all 58 TP160 outcomes and 38 forecast links from 11 TP163 units. [Report](../r48/R42-TP177-list.md) |
-| TP177-agree | Blocked | Q89 is filed. The matching G61 questionnaire is queued behind G57. |
+| TP177-agree | Blocked | Both readers finished. Owner approval for co-locating their coded answers is pending. G61 had 31 usable answers out of 60. |
 | TP177-sort | Blocked | Engine needs paired labels and qualifying agreement. The full talk comparison started after filing and is eligible for the prospective arm. Prior leads are descriptive. |
 | TP178-build | Landed | Identical targets gave zero in 200 of 200 paired writer draws. [Selftest](../r48/R42-TP178-build.md) |
 | TP178-cal | Landed | Zero positives in each 20-panel null. The smallest recovered planted coefficient was .20. The positive difference threshold is .097484. [All six cells](../r48/R42-TP178-cal.md) |
@@ -46,11 +46,11 @@ Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 P
 | TP181-TP54 | Landed | The adjusted sadness result held. Fear exceeded its equivalence band. [Report](../r48/R42-TP181-TP54.md) |
 | TP181-TP83 | Landed | [Responsibility and standing](../r48/R42-TP181-TP83.md) |
 | Remaining TP181 audit rows | Blocked | Engine must match each original outcome to its text controls. The original attention row needs a word-level match. TP26, TP23 and TP39 still need complete appraisal coverage. Six blog rows need G60 or Q85. The first fifteen eligible decisions have not been reached. |
-| G61 | Runnable | Inputs verified. The registered workstation block schedules G61, G62 and G63 after G57. |
+| G61 | Landed | 31 of 60 complete questionnaire responses. [Report](../r48/R42-G61.md) |
 | Q89 | Landed | All 60 instrument questions answered. [Report](../r48/R42-Q89.md) |
-| Q90 | Running | Second-draw Arena reader started at 16:59 Pacific. 3,201 of 40,000 sides processed by 17:19. |
-| G62 | Runnable | Inputs verified. The registered workstation block schedules G61, G62 and G63 after G57. |
-| G63 | Runnable | Inputs verified. The registered workstation block schedules G61, G62 and G63 after G57. |
+| Q90 | Running | At 23:33, 40,000 finished-answer marks and 22,241 of 40,000 asks-back answers were saved. The final question covers 20,000 prompts. |
+| G62 | Running | At 23:33 the workstation had saved 721 of 1,232 sides of 616 events. Local handoff follows verified completion. |
+| G63 | Runnable | Second-draw gate input is verified. Queued immediately after G62. |
 | G59, carried from December 9 | Runnable | T7 delivered all 20,000 blind battles. G59 keeps its registered first 5,000 analysis roster and place in the workstation queue. |
 
 The release file for G62 contains 616 old/new pairs. All new sentences have text. In 261 pairs the old sentence is empty. All 1,232 positions stay in the return, and an empty side receives eight missing values. The private return to T92-meter consists of event ID, side and the eight appraisal scores, with a schema and checksum.
@@ -80,4 +80,5 @@ The release file for G62 contains 616 old/new pairs. All new sentences have text
 | TP181-TP68-auc | Landed | [AUC comparison](../r48/R42-TP181-TP68-auc.md) |
 | TP181-TP68-meter | Landed | [Predictive comparison](../r48/R42-TP181-TP68-meter.md) |
 | TP181-R40-TP117-waves | Landed | [Topic forecasts](../r48/R42-TP181-R40-TP117-waves.md) |
-| TP181-TP68-paired | Running | [Second-reader comparison](block-70/QUESTIONS.md) |
+| TP181-TP68-paired | Landed | Corrected vector leads .12555 and .11936. [Report](../r48/R42-TP181-TP68-paired.md) |
+| TP181-Q83-coverage | Landed | Verified joint coverage on four panels. [Report](../r48/R42-TP181-Q83-coverage.md) |

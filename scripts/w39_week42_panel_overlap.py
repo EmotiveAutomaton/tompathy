@@ -30,3 +30,35 @@ def measure(week, check):
         panels[job] = overlap(first, {key: combined[key] for key in keys})
         start += count
     return {"panels": panels, "pins": sources}
+
+
+def q83(week, check):
+    import numpy as np
+    from w39_week42_parent_pairs import signed
+    from w39_week42_rosters import sentence_sample
+
+    combined, pins = answer_panel(week, "Q83", 37486)
+    ordered = list(combined)
+    offset = 0
+    panels = {}
+    sources = {"Q83": pins}
+    for job, count in (("G54", 6693), ("G55", 24850), ("G56", 2943), ("G57", 49395)):
+        check()
+        first, sources[job] = answer_panel(week, job, count)
+        if job == "G57":
+            rows = sentence_sample([{"id": key} for key in first])
+            first = {row["id"]: first[row["id"]] for row in rows}
+        keys = ordered[offset:offset + len(first)]
+        second = {key: combined[key] for key in keys}
+        stats = overlap(first, second)
+        a, b = [signed(np.asarray(list(panel.values()), dtype=float)) for panel in (first, second)]
+        valid = np.isfinite(a) & np.isfinite(b)
+        if valid.sum() != stats["both"]:
+            raise ValueError("Complete-answer and signed-pleasantness counts differ")
+        stats["signedTextCorrelation"] = float(np.corrcoef(a[valid], b[valid])[0, 1])
+        panels[job] = stats
+        offset += len(keys)
+    if offset != len(ordered):
+        raise ValueError("Incomplete paired second-reader panel")
+    return {"unit": "TP181-Q83-coverage", "panels": panels, "pins": sources,
+            "limit": "These are text-level comparisons of two readers. A common missing answer or agreement cannot establish accuracy against the writer."}

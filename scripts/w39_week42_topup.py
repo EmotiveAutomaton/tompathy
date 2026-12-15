@@ -150,6 +150,10 @@ def measure(week, name, dest, check):
         from w39_week42_topup_vote_cal import measure as vote_calibration
 
         data = vote_calibration(week, dest, check)
+    elif name == "TP181-Q83-coverage":
+        from w39_week42_panel_overlap import q83
+
+        data = q83(week, check)
     elif name == "TP181-class":
         from w39_week42_topup_audit import classify
 

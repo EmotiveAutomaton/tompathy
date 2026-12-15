@@ -83,7 +83,14 @@ def original_pair(parent, reading, score, change):
     raise ValueError(f"Parent pair unavailable: {reading}/{score}")
 
 
-def prepare(week, name, check):
+SECOND = {
+    f"TP171-waves-{kind}-{role}": (original, role)
+    for kind, original in (("levels", "TP163-TP94a"), ("changes", "TP163-TP94b"))
+    for role in ("B", "mean")
+}
+
+
+def prepare(week, name, check, role=None):
     unit, parent_pin = PARENTS[name]
     parent_path = week / "cards" / unit / "result.json"
     require_pin(parent_path, parent_pin)
@@ -136,6 +143,17 @@ def prepare(week, name, check):
     plain = [means(np.log(lengths), index), means(w_val, index)]
     ix = tuple(axis[pick] for axis in index)
     both = np.isfinite(b_val) & np.isfinite(w_val[pick])
+    full_reader_pins = None
+    if role is not None:
+        combined, full_reader_pins = answer_panel(week, "Q83", 37486)
+        if list(combined)[:len(keys)] != keys:
+            raise ValueError("Second reader's full narrative panel differs")
+        b_val = signed(np.asarray([combined[k] for k in keys], float))
+        both = np.isfinite(w_val) & np.isfinite(b_val)
+        pick = np.arange(len(keys))
+        ix = index
+        val = b_val if role == "B" else (w_val + b_val) / 2
+        plain[1] = means(val, index)
     ix_pair = tuple(axis[both] for axis in ix)
     ab = [means(values[both], ix_pair) for values in (w_val[pick], b_val)]
     change = name == "TP163-TP94b"
@@ -163,15 +181,19 @@ def prepare(week, name, check):
         or pins["roster"] != parent["sourcePins"]["roster"]
     ):
         raise ValueError("Earlier reading or source binding differs")
+    if role is not None:
+        pins["fullReaderB"] = full_reader_pins
+        pins["firstPassAggregate"] = lane.pin(week / "cards" / name / "result.json")
     return parent, c, readings, targets, plain, people, agreement, pins
 
 
 def fit(week, name, check):
     op = qualified(week, "lead")
+    original_name, role = SECOND.get(name, (name, None))
     parent, cal, readings, targets, plain, people, agreement, pins = prepare(
-        week, name, check
+        week, original_name, check, role
     )
-    change = name == "TP163-TP94b"
+    change = original_name == "TP163-TP94b"
     groups = np.repeat(people, 3)
     waves = np.tile(np.arange(3), len(people))
     _, who = np.unique(groups, return_inverse=True)
@@ -181,6 +203,10 @@ def fit(week, name, check):
     )
     folds = group_folds[who]
     eligible = agreement["writers"] >= 100 and 0 < agreement["pearson"] <= 1
+    reliability_value = agreement["pearson"]
+    if role == "mean" and eligible:
+        reliability_value = 2 * reliability_value / (1 + reliability_value)
+    first_pass = lane.read(week / "cards" / original_name / "result.json") if role else None
     rules = cal if eligible else {"state": "correction unavailable"}
     pairs = {}
     for label, field in PRIMARY + (() if change else MISSED):
@@ -215,13 +241,15 @@ def fit(week, name, check):
             (
                 "signed",
                 np.column_stack([length, valence]),
-                [1.0, agreement["pearson"]] if eligible else None,
+                [1.0, reliability_value] if eligible else None,
             ),
         ]:
             check()
             binding = {"pins": pins, "unit": name, "pair": key, "form": form}
             path = week / "cards" / name / (key + "-" + form + ".json")
-            if path.exists():
+            if first_pass is not None and form == "length":
+                value = first_pass["pairs"][key]["forms"]["length"]
+            elif path.exists():
                 saved = lane.read(path)
                 if saved["binding"] != binding:
                     raise ValueError("Wave form was saved against another source")
@@ -263,6 +291,7 @@ def fit(week, name, check):
         "personWaves": len(groups),
         "writers": len(people),
         "agreement": agreement,
+        **({"reader": role, "reliability": reliability_value} if role else {}),
         "pairs": pairs,
         "change": change,
         "margins": margins(rules)[:2],
@@ -278,7 +307,8 @@ def measure(week, name, check):
     if not path.exists() and guarded_child(cmd, check):
         raise RuntimeError("Wave comparison stopped before its final aggregate")
     result = lane.read(path)
-    if result["unit"] != name or result["pins"]["parent"] != PARENTS[name][1]:
+    original_name = SECOND.get(name, (name, None))[0]
+    if result["unit"] != name or result["pins"]["parent"] != PARENTS[original_name][1]:
         raise ValueError("Wave result has different input bindings")
     return result
 

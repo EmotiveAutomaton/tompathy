@@ -1,0 +1,47 @@
+{
+  "unit": "G61",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "f1e3492c03fea5a9a8eaad08e5acfe1c908b8798a56a3f8cf2aaee1037aaf9ad",
+  "sourceReceiptPin": "66f8d07be0be58aa26d5c620c836be89c4c8a4e07468e94f2f347cc2fbd6a735",
+  "aggregate": {
+    "arms": {
+      "r43_outcome": {
+        "activeSeconds": 10.356133799767122,
+        "protocolPin": "7fa2954b3cfb36ea8c2c31e24f021be1e492a9345d8edd46a9759d40c26a5bf6",
+        "rows": 60,
+        "rowsPin": "27c2f99d287cc4d93ccf41904629e0c1095e433bcc6f3d698fe9da5169dbd076",
+        "valid": 31
+      }
+    },
+    "at": "2026-12-15T03:25:46.038204+00:00",
+    "orderPin": "59b87f31146f443a13f428c8a68dd2dcaa898ec3727614fbd2da848de4208e8d",
+    "rows": 60,
+    "sourcePin": "3ee1dc4de1190a896d4bbcbf8f90ad61094378e67c504c5bcca9ec470a7be2fa"
+  },
+  "sheet": {
+    "question": "How many complete reader answers did this panel yield?",
+    "prediction": "Apply the frozen reader and schema once per scheduled item. Count missing or invalid answers in the denominator.",
+    "source": "The 60 distinct outcome questions fixed by TP177-list.",
+    "size": "60 scheduled items.",
+    "columns": [
+      "Scheduled",
+      "Complete",
+      "Missing"
+    ],
+    "rows": [
+      [
+        60,
+        31,
+        29
+      ]
+    ],
+    "verdict": "reader complete",
+    "headline": "Reader W returned 31 complete answers out of 60.",
+    "limit": "Response coverage alone cannot establish agreement or predictive accuracy.",
+    "prior": "The matched panels are used in the separate outcome comparisons.",
+    "files": [
+      "scripts/w39_week42_topup_gpu.py"
+    ]
+  }
+}

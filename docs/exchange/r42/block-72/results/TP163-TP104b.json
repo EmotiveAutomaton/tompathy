@@ -1,0 +1,177 @@
+{
+  "unit": "TP163-TP104b",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ba4a7d143549ddcb22871f42473924cd4ba5309148de1d322e8b368ffe74d9c2",
+  "sourceReceiptPin": "88e9afdd6b365af6375abcbcd98a791598d45436e58787e86b8616048b76393b",
+  "aggregate": {
+    "counts": {
+      "excluded": 1188,
+      "included": 1591,
+      "sentences": 28138,
+      "stories": 2779,
+      "tiedBest": 307,
+      "writers": 1553
+    },
+    "fits": {
+      "adjusted": {
+        "B": 2000,
+        "band_hi": null,
+        "band_lo": null,
+        "n_a": 1591,
+        "n_a_all": 1591,
+        "n_b": 26547,
+        "n_b_all": 26547,
+        "n_clusters": 1553,
+        "n_rot": 0,
+        "n_strata_used": 3,
+        "n_texts": 28138,
+        "pct": null,
+        "raw": 0.09292132792113161,
+        "raw_hi": 0.23282148819348406,
+        "raw_lo": -0.04973425981931033,
+        "reason": "",
+        "strat": 0.10552303649950674,
+        "strat_hi": 0.24515405517644404,
+        "strat_lo": -0.036107386178466726,
+        "void": false
+      },
+      "length": {
+        "B": 2000,
+        "band_hi": null,
+        "band_lo": null,
+        "n_a": 1591,
+        "n_a_all": 1591,
+        "n_b": 26547,
+        "n_b_all": 26547,
+        "n_clusters": 1553,
+        "n_rot": 0,
+        "n_strata_used": 3,
+        "n_texts": 28138,
+        "pct": null,
+        "raw": 0.3413279648266694,
+        "raw_hi": 0.3621358213605666,
+        "raw_lo": 0.3201654900400795,
+        "reason": "",
+        "strat": 0.33959728668798156,
+        "strat_hi": 0.36014574975596053,
+        "strat_lo": 0.3189061070801043,
+        "void": false
+      },
+      "original": {
+        "B": 2000,
+        "band_hi": null,
+        "band_lo": null,
+        "n_a": 1591,
+        "n_a_all": 1591,
+        "n_b": 26547,
+        "n_b_all": 26547,
+        "n_clusters": 1553,
+        "n_rot": 0,
+        "n_strata_used": 3,
+        "n_texts": 28138,
+        "pct": null,
+        "raw": 0.17263131275499194,
+        "raw_hi": 0.3205258015394148,
+        "raw_lo": 0.028404458531833637,
+        "reason": "",
+        "strat": 0.18236643630275812,
+        "strat_hi": 0.3292890298602601,
+        "strat_lo": 0.03756149623119966,
+        "void": false
+      },
+      "pleasantness": {
+        "B": 2000,
+        "band_hi": null,
+        "band_lo": null,
+        "n_a": 1591,
+        "n_a_all": 1591,
+        "n_b": 26547,
+        "n_b_all": 26547,
+        "n_clusters": 1553,
+        "n_rot": 0,
+        "n_strata_used": 3,
+        "n_texts": 28138,
+        "pct": null,
+        "raw": -0.1744637909255119,
+        "raw_hi": -0.033477081979494214,
+        "raw_lo": -0.32223271314137614,
+        "reason": "",
+        "strat": -0.16148462271333772,
+        "strat_hi": -0.020137793264102068,
+        "strat_lo": -0.3092571333470214,
+        "void": false
+      }
+    },
+    "foldWriters": [
+      389,
+      388,
+      388,
+      388
+    ],
+    "limit": "Descriptive contrast in recalled stories with a matched named moment. The reader supplies pleasantness. The earliest sentence wins a tied text match.",
+    "parentContrast": 0.18236643630275812,
+    "pins": {
+      "operator": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+      "parent": "1ce537192d6c993803004734021723663a8a1477f7ed5a736624e44fbc9315e0",
+      "reader": {
+        "0-6241": "6beb218306367a0a509734c6779241768c09dfbea60313637b856320eb77d3fe",
+        "18661-42961": "8da06d23c782e7dd86db768d36610f0b9763ce9a0049c3e70bd028db1f38d6ee",
+        "42961-49395": "9979c39dddf65b6c0b35823d2d9e97c529e3feb63c7141477c9e70b62a29fe54",
+        "6241-18661": "384829a55543e5c0f2d4596e607ea448ff963907dcf3ed842c5ba3e410329cc8"
+      }
+    },
+    "plainGroupCorrelations": [
+      0.1405713820473448,
+      -0.012218782462463823
+    ],
+    "replayMatches": true,
+    "unit": "TP163-TP104b"
+  },
+  "sheet": {
+    "question": "Does the matched surprising sentence retain its higher channel sum after adjustment?",
+    "prediction": "Use the original sentence match and narrative thirds, remove only the length and signed pleasantness contributions estimated on other writers, and repeat the contrast with 2,000 writer draws.",
+    "source": "Recalled HIPPocorpus narratives.",
+    "size": "1,591 matched stories by 1,553 writers, 28,138 sentences. 1,188 stories were unmatched.",
+    "columns": [
+      "Measure",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "original",
+        0.18236643630275812,
+        0.03756149623119966,
+        0.3292890298602601
+      ],
+      [
+        "length",
+        0.33959728668798156,
+        0.3189061070801043,
+        0.36014574975596053
+      ],
+      [
+        "pleasantness",
+        -0.16148462271333772,
+        -0.3092571333470214,
+        -0.020137793264102068
+      ],
+      [
+        "adjusted",
+        0.10552303649950674,
+        -0.036107386178466726,
+        0.24515405517644404
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "The original difference was .18237 [.03756, .32929]. At equal length and pleasantness the difference was .10552 [−.03611, .24515]. The adjusted interval includes zero.",
+    "limit": "Descriptive contrast in recalled stories with a matched named moment. The reader supplies pleasantness. The earliest sentence wins a tied text match. Length and signed pleasantness correlated 0.1406 and -0.0122 with the group indicator.",
+    "prior": "The original contrast reproduced on the original roster.",
+    "files": [
+      "scripts/w39_week42_surprise.py",
+      "docs/exchange/r48/R39-TP104b.md"
+    ]
+  }
+}

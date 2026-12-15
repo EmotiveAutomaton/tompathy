@@ -179,8 +179,7 @@ def events(week, name, check):
     }
 
 
-def surprise(week, check):
-    import op_cell_contrast as contrast
+def surprise_rows(week, check):
     from day_archive_jobs import AREA, STORIES
 
     full, parts, q30, receipt = stories(week)
@@ -254,6 +253,20 @@ def surprise(week, check):
     writers = np.array(writer)[good]
     if int(mark.sum()) != included:
         raise ValueError("Named-moment match count differs")
+    counts = {
+        "stories": len(full), "included": included, "excluded": len(full) - included,
+        "sentences": int(good.sum()), "writers": len(set(writers)), "tiedBest": ties,
+    }
+    return parts, good, mark, strata, writers, totals, scores, change, counts
+
+
+def surprise(week, check):
+    import op_cell_contrast as contrast
+
+    prepared = surprise_rows(week, check)
+    if isinstance(prepared, dict):
+        return prepared
+    _, good, mark, strata, writers, totals, scores, change, counts = prepared
     results = {}
     for label, vals in [
         ("channelSum", totals),
@@ -266,14 +279,7 @@ def surprise(week, check):
     return {
         "card": "TP104",
         "part": "b",
-        "counts": {
-            "stories": len(full),
-            "included": included,
-            "excluded": len(full) - included,
-            "sentences": int(good.sum()),
-            "writers": len(set(writers)),
-            "tiedBest": ties,
-        },
+        "counts": counts,
         "control": {"oneMarkedSentencePerIncludedStory": True},
         "tables": results,
         "limit": "Matching uses the fraction of unique words in the named moment present in a sentence. Ties take the first sentence.",

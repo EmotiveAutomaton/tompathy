@@ -1,0 +1,63 @@
+{
+  "unit": "TP164-TP104b-adj",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ba4a7d143549ddcb22871f42473924cd4ba5309148de1d322e8b368ffe74d9c2",
+  "sourceReceiptPin": "62cb6bd4a737731477640e34cd187520d0ea93d503589142acaa0ed05998ccf5",
+  "aggregate": {
+    "band": {
+      "bandLower": -0.3801603434401438,
+      "bandUpper": 0.2874261748145103,
+      "parent": 0.10552303649950674,
+      "position": "inside"
+    },
+    "counts": {
+      "excluded": 1188,
+      "included": 1591,
+      "sentences": 28138,
+      "stories": 2779,
+      "tiedBest": 307,
+      "writers": 1553
+    },
+    "limit": "The rotation tests the orientation of the frozen channel heads on these vectors. It cannot establish a reader's experience of surprise.",
+    "pins": {
+      "adjustedParent": "88e9afdd6b365af6375abcbcd98a791598d45436e58787e86b8616048b76393b",
+      "operator": "0720619a70bf716ee8ce4c237cc1754fe03600c0e7f2b535c13517a9b98e77aa",
+      "parent": "1ce537192d6c993803004734021723663a8a1477f7ed5a736624e44fbc9315e0"
+    },
+    "rotations": 200,
+    "unit": "TP164-TP104b-adj"
+  },
+  "sheet": {
+    "question": "Does the named-moment contrast exceed the range of rotated channel heads?",
+    "prediction": "Rotate all ten frozen channel heads together 200 times. On each draw standardize on all sentences, sum the ten readings and repeat the original narrative-third contrast at equal length and pleasantness.",
+    "source": "Recalled HIPPocorpus narratives.",
+    "size": "1,591 matched stories, 28,138 sentences, 1,553 writers.",
+    "columns": [
+      "Comparison",
+      "Original heads",
+      "Rotation lower",
+      "Rotation upper",
+      "Position",
+      "Draws"
+    ],
+    "rows": [
+      [
+        "at equal length and pleasantness",
+        0.10552303649950674,
+        -0.3801603434401438,
+        0.2874261748145103,
+        "inside",
+        200
+      ]
+    ],
+    "verdict": "inside rotation band",
+    "headline": "The contrast at equal length and pleasantness was 0.10552, inside the rotation range [-0.38016, 0.28743].",
+    "limit": "The rotation tests the orientation of the frozen channel heads on these vectors. It cannot establish a reader's experience of surprise.",
+    "prior": "The registered source contrast is reported in TP163-TP104b.",
+    "files": [
+      "scripts/w39_week42_surprise.py",
+      "docs/exchange/r42/block-72/QUESTIONS.md"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "unit": "G57",
+  "pacificDate": "2026-12-14",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "f1e3492c03fea5a9a8eaad08e5acfe1c908b8798a56a3f8cf2aaee1037aaf9ad",
+  "sourceReceiptPin": "c575a417c3de9b3a0a1dfe2f18844dc56f395b2849407c358fabdd7efc27f036",
+  "aggregate": {
+    "arms": {
+      "W-features": {
+        "activeSeconds": 74999.78326858953,
+        "protocolPin": "5a106f9a7d511a38df2b2cdae847f49a046267d5bb957564fe7f3f39c2ce9a35",
+        "rows": 49395,
+        "rowsPin": "9fc0a728801439d05925ae3a2f24841db97becd8b578a65a00c0554f5b7bf357",
+        "valid": 49395
+      }
+    },
+    "at": "2026-12-15T03:25:24.699458+00:00",
+    "rows": 49395,
+    "rowsPin": "2ea36a6f3f2e27879b952ed168e58bb115fdada51650f39196076949c8d115eb",
+    "sourceBinding": "2f33db19b90b52c541d4807751a5a3d2152d36d77ddfdd010d53eb4294a30a3b",
+    "T1manifestPins": {
+      "0-6241": "6beb218306367a0a509734c6779241768c09dfbea60313637b856320eb77d3fe",
+      "6241-18661": "384829a55543e5c0f2d4596e607ea448ff963907dcf3ed842c5ba3e410329cc8",
+      "18661-42961": "8da06d23c782e7dd86db768d36610f0b9763ce9a0049c3e70bd028db1f38d6ee",
+      "42961-49395": "9979c39dddf65b6c0b35823d2d9e97c529e3feb63c7141477c9e70b62a29fe54"
+    }
+  },
+  "sheet": {
+    "question": "How many complete reader answers did this panel yield?",
+    "prediction": "Apply the frozen reader and schema once per scheduled item. Count missing or invalid answers in the denominator.",
+    "source": "Sentences in recalled HIPPocorpus stories. Research use in place.",
+    "size": "49,395 scheduled items.",
+    "columns": [
+      "Scheduled",
+      "Complete",
+      "Missing"
+    ],
+    "rows": [
+      [
+        49395,
+        49395,
+        0
+      ]
+    ],
+    "verdict": "reader complete",
+    "headline": "Reader W returned 49,395 complete answers out of 49,395.",
+    "limit": "Response coverage alone cannot establish agreement or predictive accuracy.",
+    "prior": "The matched panels are used in the separate outcome comparisons.",
+    "files": [
+      "scripts/w39_week42_delivery.py"
+    ]
+  }
+}

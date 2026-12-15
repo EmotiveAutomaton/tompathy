@@ -1,0 +1,192 @@
+{
+  "asOf": "2026-12-14T23:37:22.569235-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-70/checkpoint-1715-dec14.json",
+  "previousCheckpointPin": "d719c0269f70efddf32553bf30a67862ccfe680e567dec1907dccf682a72b29b",
+  "laneSummary": "Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific.",
+  "lanes": {
+    "workstation_gpu": {
+      "block": 71,
+      "job": "G62",
+      "gear": 2,
+      "state": "running",
+      "progress": {
+        "at": "2026-12-15T07:33:00.893785+00:00",
+        "residentBytes": 5994383931,
+        "rows": 721,
+        "total": 1232,
+        "valid": 563
+      },
+      "verifiedUTC": "2026-12-15T07:33:13.133721+00:00",
+      "started": "2026-12-15T07:21:59.753659+00:00",
+      "verifiedGPUOwner": true,
+      "next": [
+        "G63",
+        "G58"
+      ]
+    },
+    "spark_gpu": {
+      "block": 53,
+      "job": "Q90",
+      "gear": 2,
+      "state": "running",
+      "progress": {
+        "at": "2026-12-15T07:33:04.394327+00:00",
+        "residentBytes": 21392869292,
+        "rows": 22241,
+        "total": 40000,
+        "valid": 20060
+      },
+      "verifiedUTC": "2026-12-15T07:33:13.133721+00:00",
+      "started": "2026-12-15T00:59:23.226560+00:00",
+      "verifiedGPUOwner": true,
+      "next": [],
+      "arms": {
+        "B-r42_finished": {
+          "rows": 40000,
+          "valid": 36077,
+          "total": null,
+          "complete": true
+        },
+        "B-r43_asks_back": {
+          "rows": 22241,
+          "valid": 20060,
+          "total": 40000,
+          "complete": false
+        }
+      }
+    },
+    "spark_cpu": {
+      "block": 72,
+      "job": "TP171-waves-levels-B",
+      "state": "running",
+      "verifiedUTC": "2026-12-15T07:33:53.486907+00:00",
+      "countedLeaseHeld": true,
+      "workerStarted": "2026-12-15T07:32:21.425645+00:00",
+      "next": [
+        "TP171-waves-levels-mean",
+        "TP171-waves-changes-B",
+        "TP171-waves-changes-mean"
+      ]
+    },
+    "workstation_cpu": {
+      "block": 72,
+      "state": "dry",
+      "lastJob": "TP181-Q83-coverage",
+      "drySince": "2026-12-14T23:31:04.616824-08:00",
+      "releaseVerified": true
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": true,
+      "drySince": "2026-12-14T23:31:04.616824-08:00"
+    },
+    "spark": {
+      "dry": false,
+      "drySince": null,
+      "activeSince": "2026-12-14T23:30:58.340473-08:00"
+    }
+  },
+  "cpuGapsPacific": {
+    "workstation": [
+      [
+        "17:43:15",
+        "23:31:01"
+      ],
+      [
+        "23:31:04",
+        null
+      ]
+    ],
+    "spark": [
+      [
+        "17:50:30",
+        "23:30:58"
+      ]
+    ]
+  },
+  "newArms": {
+    "block-71": "ae11b26d981478c62af296f6c13776a193290aaa00d323cfcae6b611eeebbb8e",
+    "block-72": "ba4a7d143549ddcb22871f42473924cd4ba5309148de1d322e8b368ffe74d9c2"
+  },
+  "newReports": {
+    "G57": {
+      "path": "docs/exchange/r42/block-63/results/G57.json",
+      "sourceReceiptPin": "c575a417c3de9b3a0a1dfe2f18844dc56f395b2849407c358fabdd7efc27f036",
+      "aggregatePin": "87269ea20a0b9f8872108edc8fde9962ae908e4673437a38a0f34c4d406a3baf"
+    },
+    "G61": {
+      "path": "docs/exchange/r42/block-63/results/G61.json",
+      "sourceReceiptPin": "66f8d07be0be58aa26d5c620c836be89c4c8a4e07468e94f2f347cc2fbd6a735",
+      "aggregatePin": "51bfc3305230f07fff1454017bc8c7000b11a066679c7271ae5412a05485bdac"
+    },
+    "TP171-coso-forecasts": {
+      "path": "docs/exchange/r42/block-70/results/TP171-coso-forecasts.json",
+      "sourceReceiptPin": "f3808370c3f22c69510d71717a36a0abd6f506eee4bde99d356e596c30491368",
+      "aggregatePin": "61bfdc3f99d005242ca066255c577663150917cc20c12e4541323ddbc621c71c"
+    },
+    "TP181-TP68-paired": {
+      "path": "docs/exchange/r42/block-70/results/TP181-TP68-paired.json",
+      "sourceReceiptPin": "4608a111f460421f0292b9e7d6468882992be4a860644f3e955b94ebc854ba58",
+      "aggregatePin": "c7b1f9fd45ec24bda3959cd20c8687406864f52e34333040daa69a330c3788c0"
+    },
+    "TP181-Q83-coverage": {
+      "path": "docs/exchange/r42/block-72/results/TP181-Q83-coverage.json",
+      "sourceReceiptPin": "533a6f045e428838f5c378214ec074eab058e87b2e14ad25f2d83ef73ff20961",
+      "aggregatePin": "0a4d90991bdc7d96d56290e1664c67502ea8aa8a90aa9b812a04c77d4fcf7d71"
+    },
+    "TP163-TP104b": {
+      "path": "docs/exchange/r42/block-72/results/TP163-TP104b.json",
+      "sourceReceiptPin": "88e9afdd6b365af6375abcbcd98a791598d45436e58787e86b8616048b76393b",
+      "aggregatePin": "0d7290547f8684174e61ba89a0418d8e853ce32d82bf2519a43c85f44b98d859"
+    },
+    "TP164-TP104b": {
+      "path": "docs/exchange/r42/block-72/results/TP164-TP104b.json",
+      "sourceReceiptPin": "b36ab192d53e402d66f7b158df7f60987966ec90ac3e70d180b245732854eb77",
+      "aggregatePin": "ee5338ee6acbb2eed1b30243d4970b2de2977db36dc6c3c5023ff1b3ebdd34f3"
+    },
+    "TP164-TP104b-adj": {
+      "path": "docs/exchange/r42/block-72/results/TP164-TP104b-adj.json",
+      "sourceReceiptPin": "62cb6bd4a737731477640e34cd187520d0ea93d503589142acaa0ed05998ccf5",
+      "aggregatePin": "d67613d8ecf79071c75570ba859e38d2d2640cb677c86942dbcbd3fec38c84b8"
+    }
+  },
+  "fixedInventoryFiled": {
+    "UNIT_STATE.md": [
+      91,
+      111
+    ],
+    "TOPUP_UNIT_STATE.md": [
+      50,
+      55
+    ]
+  },
+  "readerJobsFiled": [
+    20,
+    29
+  ],
+  "nextCheckPacific": "2026-12-15T05:15:00-08:00",
+  "preparedNext": "Verify exact job exits, releases and finished sides at the next block. On G62 completion run return_revisions(week,71) and hash-check the private workstation handoff for T92-meter. G63 and G58 follow in block 71. Verify Q90 across all three arms before fitting TP179. G61 and G63 outcome-code transfer is pending specific authorization. File the four Worry Waves comparisons and build the story TP100/TP114 comparisons from the frozen chat/stories inputs. Check PRISM staging. Friday close is due from December 18, 20:00 Pacific.",
+  "sourceStatus": {
+    "PRISM": "Staging absent at the 23:20 checkpoint."
+  },
+  "transfers": {
+    "G57": {
+      "interval": [
+        42961,
+        49395
+      ],
+      "manifestPin": "9979c39dddf65b6c0b35823d2d9e97c529e3feb63c7141477c9e70b62a29fe54"
+    }
+  },
+  "followupAllowance": {
+    "unit": "TP181-Q83-coverage",
+    "parents": [
+      "Q83",
+      "G57"
+    ],
+    "slotsAdded": 0,
+    "seconds": 3.0014138221740723,
+    "stopCondition": "Paired missingness established. No further run on coverage alone."
+  }
+}

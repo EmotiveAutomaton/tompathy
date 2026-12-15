@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 14, late block. Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific.** Both GPUs hold their Gear 2 leases. The workstation is scoring revisions and Spark is reading the second Arena draw. Eight new reports bring the fixed inventory to 141 of 166 study units and 20 of 29 reader or encoder jobs. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-72/checkpoint-2315-dec14.json)
+
 **December 14, 17:27 Pacific. Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 Pacific. Neither ready list is dry.** Both GPUs are in Gear 2. G57 had saved 42,961 of 49,395 story sentences. Spark finished Q83 with 37,472 usable appraisals, then started the second Arena draw. The two fixed inventories have 138 of 166 study units filed and 18 of 29 reader or encoder jobs filed. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Verified workers and receipts](docs/exchange/r42/block-70/checkpoint-1715-dec14.json)
 
 **December 14, 11:39 Pacific. Workstation CPU active since 11:39:07 Pacific. Spark CPU active since 11:35:23 Pacific. Neither queue is dry.** Both GPUs are in Gear 2. At 11:35, G57 had 26,221 of 49,395 rows and Q83 had 19,941 of 37,486. Six new reports are filed, including the held-out embarrassment comparison. The fixed weekly count is 138 of 166 units. [Weekly assessment](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-69/checkpoint-gear2-dec14.json)

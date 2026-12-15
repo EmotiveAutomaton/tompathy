@@ -1,6 +1,21 @@
-**Workstation CPU active since 17:26:53 Pacific. Spark CPU active since 17:26:46 Pacific. Neither ready list is dry. December 14, Pacific time.**
+**Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific. December 14, Pacific time.**
 
 # Round 42 · December 10–18
+
+## Monday, December 14 · 23:15 Pacific block
+
+**161 of 195 registered items are filed (82.6%).** The December 9 study inventory has 91 of 111 filed. The top-up has 50 of 55. Together they account for 141 of 166 study units (84.9%). Reader and encoder jobs account for another 20 of 29 (69.0%). Each item counts once, including filed input dispositions. Component reports and exploratory audits are counted separately. Three fixed studies and two reader jobs closed in this block.
+
+At 23:33 both GPUs held their Gear 2 leases. The workstation had saved 721 of 1,232 revision sides for Sounding Line, with 563 usable. The blind intake contains 261 empty old sides. G63 and G58 follow. Spark completed the first 40,000 Arena answer sides, with 36,077 usable. It had processed 22,241 of 40,000 in the second question, with 20,060 usable. A final question covers 20,000 prompts. These are intermediate counts. The previous workstation block completed G61 after its arming window elapsed. A fresh block took over its pending successors at 23:22. [Registrations and verified workers](r42/block-72/checkpoint-2315-dec14.json)
+
+| Question | What the evidence supports |
+| --- | --- |
+| Does a writer’s surprising sentence stand out? | The original summed channel difference reproduced at .182 [.038, .329]. After adjustment for sentence length and reader-rated pleasantness, the difference fell to .106 [−.036, .245] across 1,591 stories. Both differences were inside their respective 200-rotation ranges. [Matched sentences](r48/R42-TP163-TP104b.md) · [Original rotations](r48/R42-TP164-TP104b.md) · [Adjusted rotations](r48/R42-TP164-TP104b-adj.md) |
+| Does changing readers resolve the CoSoWELL forecast? | Across 1,506 writers, the primary corrected leads were .025 with reader B and .028 with the paired mean. Both remained undecided. [Forecasts and intervals](r48/R42-TP171-coso-forecasts.md) |
+| Does the embarrassment forecast depend on the comparator reader? | On 24,850 situations, the vector forecast led after correction with B (.126) and the reader mean (.119). Both intervals cleared zero. No source-specific margin qualified. This branch closes pending an independent outcome. [Held-out forecasts](r48/R42-TP181-TP68-paired.md) |
+| How much of the new reader output is usable? | G57 returned all 49,395 sentence appraisals. W classified 31 of 60 questionnaire items, compared with B’s 60. Across Q83’s four panels the readers missed the same 14 texts. Signed pleasantness correlated .897 on the 3,000 sampled story sentences. [G57](r48/R42-G57.md) · [G61](r48/R42-G61.md) · [Matched coverage](r48/R42-TP181-Q83-coverage.md) |
+
+Spark CPU has moved on to Worry Waves. Four comparisons cover levels and within-writer changes with B and the paired mean. The workstation CPU finished its paired coverage audit in three seconds. Its next questionnaire comparison needs the paired codes on one authorized host. The other dependencies are the reader passes, the remaining story comparisons, and PRISM staging by the data team. The broad cross-source test still has no clear winner. The Friday closing table is due at the first wake at or after December 18, 20:00 Pacific. The next regular check is Tuesday at 05:15 Pacific.
 
 ## December 14 · 17:15 Pacific block
 
