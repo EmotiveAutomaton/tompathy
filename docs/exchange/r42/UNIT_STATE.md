@@ -1,6 +1,6 @@
 # Round 42 unit and job inventory
 
-Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific. Both GPUs in Gear 2. [Checkpoint](block-72/checkpoint-2315-dec14.json).
+Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday. G58 active. Spark GPU idle after Q90. [Checkpoint](block-72/checkpoint-0505-dec15.json).
 
 ## Reader and encoder jobs
 
@@ -16,7 +16,7 @@ Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Paci
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
 | G57 | Landed | 49,395 of 49,395 valid. Full ordered appraisal transfer verified. [Report](../r48/R42-G57.md) |
-| G58 | Runnable | Queued after G62 and G63 in workstation block 71. |
+| G58 | Running | 17,101 of 190,368 saved at 05:05 Pacific on December 15. |
 | G59 | Runnable | T7 is verified. The local reader has resumed its preceding passes. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
@@ -185,7 +185,7 @@ Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Paci
 | TP171-negotiation | Landed | Primary corrected leads were B -0.13376 (95% interval -0.17969 to -0.08737) (gone), mean -0.12509 (95% interval -0.16804 to -0.07956) (gone). [TP171-negotiation](../r48/R42-TP171-negotiation.md) |
 | TP171-forum | Landed | Both reader panels favored the plain features. [Report](../r48/R42-TP171-forum.md) |
 | TP171-talk | Blocked | The full first-reader comparison is filed. The paired comparison needs the workstation’s G58. |
-| TP171-waves | Running | Four level and change comparisons in Spark block 72. Original event-only ratings remain a separate cohort. |
+| TP171-waves | Runnable | Levels and changes filed for both reader choices. Complete the remaining source comparisons separately. [Results](../THEORY_RETURN_2026-12-18.md) |
 | TP171-chat | Runnable | The named-loss component landed. Retain linkage to any chat-training arms of the outstanding story fits. [Report](../r48/R42-TP171-chat-named-loss.md) |
 
 ## TP172

@@ -1,0 +1,53 @@
+{
+  "unit": "G62",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ae11b26d981478c62af296f6c13776a193290aaa00d323cfcae6b611eeebbb8e",
+  "sourceReceiptPin": "141a5519319ac50816467498cecaf431f88c007d40f0bbe79aeed0af0ad9a6f4",
+  "aggregate": {
+    "arm": {
+      "activeSeconds": 1112.981088702567,
+      "protocolPin": "4a449c5f1a905249c44737304c232c320cb23d02590975d3e74b05fb53fc3e34",
+      "rows": 1232,
+      "rowsPin": "03f2d843d2842fb0e37b8f6cbe3f6073df6572c717ff0bb340033100ff63a5d1",
+      "valid": 971
+    },
+    "at": "2026-12-15T07:40:46.694427+00:00",
+    "rows": 1232,
+    "sourcePin": "18951a2ec8c4b63b11d6a30d8e03658a3569a9729d6ae8bc90d1ddb57876201c",
+    "delivery": {
+      "at": "2026-12-15T13:05:20.004235+00:00",
+      "delivery": "cde1b1bf5d95c06e0cf161450b51702e224bf08d11f220f460cf9f37fe41c690",
+      "manifest": "3ac9f73b1cd87673ecf14c64170c51d21e844638f16264344d19763fddec382f",
+      "events": 616,
+      "valid": 971
+    }
+  },
+  "sheet": {
+    "question": "How many scheduled reader responses were usable?",
+    "prediction": "Verify the blind roster and original saved answers in order. Count missing responses separately for each question.",
+    "source": "Sounding Line revision events.",
+    "size": "616 events with two sentence slots each.",
+    "columns": [
+      "Question",
+      "Scheduled",
+      "Valid",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "revision sides",
+        1232,
+        971,
+        261
+      ]
+    ],
+    "verdict": "reader complete",
+    "headline": "All 971 populated revision sides returned scores. The 261 empty slots remain missing. The local handoff and manifest were verified.",
+    "limit": "Delivery does not establish the downstream result.",
+    "prior": "Registered reader pass for T92-meter.",
+    "files": [
+      "scripts/w39_week42_topup_gpu.py"
+    ]
+  }
+}

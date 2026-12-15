@@ -1,6 +1,6 @@
 # December 12 top-up inventory
 
-Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific. Both GPUs in Gear 2. [Checkpoint](block-72/checkpoint-2315-dec14.json).
+Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday. G58 active. Spark GPU idle after Q90. [Checkpoint](block-72/checkpoint-0505-dec15.json).
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Paci
 | TP178-waves | Landed | The next-wave lead decreased by .05587. The paired 95% interval for later minus current was −.08892 to −.02344. The prediction of an increase loses. [Report](../r48/R42-TP178-waves.md) |
 | TP179-draw | Landed | Spark froze the disjoint second draw of 20,000. T6 delivered its first 300 battles to the workstation with matching checksums. [Report](../r48/R42-TP179-draw.md) |
 | TP179-cal | Landed | At 20,000 battles the fitted log-odds margins are .413258 for the 5% cell and .187141 for the 10% cell. The larger of the applicable margin and .187 governs the fit. [All 17 cells](../r48/R42-TP179-cal.md) |
-| TP179-fit, TP179-back | Blocked | Engine needs Q90's second-draw marks. The fit also requires TP179-cal. G63 supplies the new gate when available. The turn-back comparison is descriptive. |
+| TP179-fit, TP179-back | Runnable | Q90 and G63 have finished. Bind the second draw and follow the registered gate and fallback rules. |
 | TP180-bind | Landed | The repaired binding checked the 19 outputs on 7,299 saved texts. Acceptance is present and compassion is absent. [Source check](../r48/R42-TP180-bind.md) |
 | TP180-cotravel | Blocked | Closed at binding. The original tag reader lacks the compassion output. |
 | TP181-class | Landed | All 50 rows match their original results. Seventeen already have controls and 33 remain for review, six of them involving blog openings. [Classification](../r48/R42-TP181-class.md) |
@@ -48,9 +48,9 @@ Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Paci
 | Remaining TP181 audit rows | Blocked | Engine must match each original outcome to its text controls. The original attention row needs a word-level match. TP26, TP23 and TP39 still need complete appraisal coverage. Six blog rows need G60 or Q85. The first fifteen eligible decisions have not been reached. |
 | G61 | Landed | 31 of 60 complete questionnaire responses. [Report](../r48/R42-G61.md) |
 | Q89 | Landed | All 60 instrument questions answered. [Report](../r48/R42-Q89.md) |
-| Q90 | Running | At 23:33, 40,000 finished-answer marks and 22,241 of 40,000 asks-back answers were saved. The final question covers 20,000 prompts. |
-| G62 | Running | At 23:33 the workstation had saved 721 of 1,232 sides of 616 events. Local handoff follows verified completion. |
-| G63 | Runnable | Second-draw gate input is verified. Queued immediately after G62. |
+| Q90 | Landed | All three passes verified. [Report](../r48/R42-Q90.md) |
+| G62 | Landed | 971 scored sides and 261 empty slots delivered through the local exchange. [Report](../r48/R42-G62.md) |
+| G63 | Landed | 537 and 542 usable marks on 600 sides. [Report](../r48/R42-G63.md) |
 | G59, carried from December 9 | Runnable | T7 delivered all 20,000 blind battles. G59 keeps its registered first 5,000 analysis roster and place in the workstation queue. |
 
 The release file for G62 contains 616 old/new pairs. All new sentences have text. In 261 pairs the old sentence is empty. All 1,232 positions stay in the return, and an empty side receives eight missing values. The private return to T92-meter consists of event ID, side and the eight appraisal scores, with a schema and checksum.

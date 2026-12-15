@@ -5100,76 +5100,42 @@
     "unitInventory": "docs/exchange/r42/UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
-      "workstation_gpu": {
-        "block": 71,
-        "job": "G62",
-        "gear": 2,
-        "state": "running",
-        "progress": {
-          "at": "2026-12-15T07:33:00.893785+00:00",
-          "residentBytes": 5994383931,
-          "rows": 721,
-          "total": 1232,
-          "valid": 563
-        },
-        "verifiedUTC": "2026-12-15T07:33:13.133721+00:00",
-        "started": "2026-12-15T07:21:59.753659+00:00",
-        "verifiedGPUOwner": true,
-        "next": [
-          "G63",
-          "G58"
-        ]
-      },
-      "spark_gpu": {
-        "block": 53,
-        "job": "Q90",
-        "gear": 2,
-        "state": "running",
-        "progress": {
-          "at": "2026-12-15T07:33:04.394327+00:00",
-          "residentBytes": 21392869292,
-          "rows": 22241,
-          "total": 40000,
-          "valid": 20060
-        },
-        "verifiedUTC": "2026-12-15T07:33:13.133721+00:00",
-        "started": "2026-12-15T00:59:23.226560+00:00",
-        "verifiedGPUOwner": true,
-        "next": [],
-        "arms": {
-          "B-r42_finished": {
-            "rows": 40000,
-            "valid": 36077,
-            "total": null,
-            "complete": true
-          },
-          "B-r43_asks_back": {
-            "rows": 22241,
-            "valid": 20060,
-            "total": 40000,
-            "complete": false
-          }
-        }
+      "workstation_cpu": {
+        "state": "dry",
+        "block": 72,
+        "releaseVerified": true,
+        "dry": true,
+        "drySince": "2026-12-14T23:31:04-08:00"
       },
       "spark_cpu": {
-        "block": 72,
-        "job": "TP171-waves-levels-B",
-        "state": "running",
-        "verifiedUTC": "2026-12-15T07:33:53.486907+00:00",
-        "countedLeaseHeld": true,
-        "workerStarted": "2026-12-15T07:32:21.425645+00:00",
-        "next": [
-          "TP171-waves-levels-mean",
-          "TP171-waves-changes-B",
-          "TP171-waves-changes-mean"
-        ]
-      },
-      "workstation_cpu": {
-        "block": 72,
         "state": "dry",
-        "lastJob": "TP181-Q83-coverage",
-        "drySince": "2026-12-14T23:31:04.616824-08:00",
-        "releaseVerified": true
+        "block": 72,
+        "releaseVerified": true,
+        "dry": true,
+        "drySince": "2026-12-14T23:50:43-08:00"
+      },
+      "workstation_gpu": {
+        "state": "running",
+        "block": 71,
+        "job": "G58",
+        "gear": 2,
+        "progress": {
+          "at": "2026-12-15T13:05:33.554915+00:00",
+          "residentBytes": 5994383931,
+          "rows": 17101,
+          "total": 190368,
+          "valid": 16857
+        },
+        "verifiedGPUOwner": true,
+        "started": "2026-12-15T07:46:51.352406+00:00"
+      },
+      "spark_gpu": {
+        "state": "idle",
+        "block": 53,
+        "lastJob": "Q90",
+        "ended": "2026-12-15T11:10:38.235701+00:00",
+        "releaseVerified": true,
+        "gear": 2
       }
     },
     "sourceBinding": "docs/exchange/r42/CROWD_ENVENT_READER_BINDING.md",
@@ -5187,7 +5153,7 @@
         2379
       ]
     },
-    "nextPriority": "Verify exact job exits, releases and finished sides at the next block. On G62 completion run return_revisions(week,71) and hash-check the private workstation handoff for T92-meter. G63 and G58 follow in block 71. Verify Q90 across all three arms before fitting TP179. G61 and G63 outcome-code transfer is pending specific authorization. File the four Worry Waves comparisons and build the story TP100/TP114 comparisons from the frozen chat/stories inputs. Check PRISM staging. Friday close is due from December 18, 20:00 Pacific.",
+    "nextPriority": "G62 was delivered and verified. G63, Q90 and the four Worry Waves level/change reports are filed. Preserve G58. Check Spark filler Q85 admission and PRISM staging. Bind TP179 using the registered fallback if necessary. Respect the pending coded-answer transfer ruling. Continue the remaining story comparisons from verified/next-story-inputs-dec14.json. Close Friday at the registered wake.",
     "workstationCPU": "Ready list dry after matched coverage audit.",
     "gate": {
       "opened": [
@@ -5208,6 +5174,8 @@
       "G56",
       "G57",
       "G61",
+      "G62",
+      "G63",
       "Q78",
       "Q79",
       "Q80",
@@ -5217,6 +5185,7 @@
       "Q84",
       "Q86",
       "Q89",
+      "Q90",
       "TP139-negotiation-B",
       "TP147-paired",
       "TP154-TP137-needs",
@@ -5311,6 +5280,10 @@
       "TP171-forum",
       "TP171-negotiation",
       "TP171-stories",
+      "TP171-waves-changes-B",
+      "TP171-waves-changes-mean",
+      "TP171-waves-levels-B",
+      "TP171-waves-levels-mean",
       "TP172-TP161-no-feeling",
       "TP172-TP161-ridge-0.3",
       "TP172-TP161-ridge-3",
@@ -5402,7 +5375,7 @@
       "TP182-qualify-spark",
       "TP182-qualify-workstation"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-72/checkpoint-2315-dec14.json",
+    "lastCheckpoint": "docs/exchange/r42/block-72/checkpoint-0505-dec15.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5427,21 +5400,20 @@
     },
     "latestCompletion": {
       "blocks": [
-        63,
-        70,
+        53,
+        71,
         72
       ],
       "newUnits": [
-        "G57",
-        "G61",
-        "TP163-TP104b",
-        "TP164-TP104b",
-        "TP164-TP104b-adj",
-        "TP171-coso-forecasts",
-        "TP181-Q83-coverage",
-        "TP181-TP68-paired"
+        "G62",
+        "G63",
+        "Q90",
+        "TP171-waves-changes-B",
+        "TP171-waves-changes-mean",
+        "TP171-waves-levels-B",
+        "TP171-waves-levels-mean"
       ],
-      "verified": "docs/exchange/r42/block-72/checkpoint-2315-dec14.json"
+      "verified": "docs/exchange/r42/block-72/checkpoint-0505-dec15.json"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5455,12 +5427,11 @@
     "cpuDry": {
       "workstation": {
         "dry": true,
-        "drySince": "2026-12-14T23:31:04.616824-08:00"
+        "drySince": "2026-12-14T23:31:04-08:00"
       },
       "spark": {
-        "dry": false,
-        "drySince": null,
-        "activeSince": "2026-12-14T23:30:58.340473-08:00"
+        "dry": true,
+        "drySince": "2026-12-14T23:50:43-08:00"
       }
     }
   }

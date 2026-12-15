@@ -1,0 +1,62 @@
+{
+  "unit": "G63",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "ae11b26d981478c62af296f6c13776a193290aaa00d323cfcae6b611eeebbb8e",
+  "sourceReceiptPin": "fac3577b5437b7017ade6d33162770cf324d12eaf6e2195b2604d9e9347770bf",
+  "aggregate": {
+    "arms": {
+      "r42_finished": {
+        "activeSeconds": 169.69844390125945,
+        "protocolPin": "dc6bea0b615b54d2e563087d8a775520de60f6510293d8ee901a7d7f8f27ab10",
+        "rows": 600,
+        "rowsPin": "5f18a92045b05f730c580017f238f3d7ebde83fe67989b44c4b8411763fc4c5e",
+        "valid": 537
+      },
+      "r43_asks_back": {
+        "activeSeconds": 171.5068723987788,
+        "protocolPin": "47742483ea5d90635228f64bf8806f81ede7002819c288b60e7180a913ac09e3",
+        "rows": 600,
+        "rowsPin": "c49212d3a274b51f8d4c6463b135a0f1652a5ff98bf24b9c70b6ebac13b4b1fc",
+        "valid": 542
+      }
+    },
+    "at": "2026-12-15T07:46:50.266088+00:00",
+    "orderPin": "a8ea2e679c918d55558f94a74998effd8eb72eb35bd3817b8cd5b2a4a16b6d1b",
+    "rows": 1200,
+    "sourcePin": "dbfe14567cb1ee84681e939a34ec8a2519ebb95c058dd658f0fe6f23a45f17a2"
+  },
+  "sheet": {
+    "question": "How many scheduled reader responses were usable?",
+    "prediction": "Verify the blind roster and original saved answers in order. Count missing responses separately for each question.",
+    "source": "Second Arena draw, reader W gate sample.",
+    "size": "300 battles with two answer sides each.",
+    "columns": [
+      "Question",
+      "Scheduled",
+      "Valid",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "r42_finished",
+        600,
+        537,
+        63
+      ],
+      [
+        "r43_asks_back",
+        600,
+        542,
+        58
+      ]
+    ],
+    "verdict": "reader complete",
+    "headline": "Complete responses by question were r42_finished 537/600, r43_asks_back 542/600.",
+    "limit": "Coverage alone cannot establish reader agreement or voter preference.",
+    "prior": "Registered reader pass for TP179.",
+    "files": [
+      "scripts/w39_week42_topup_gpu.py"
+    ]
+  }
+}

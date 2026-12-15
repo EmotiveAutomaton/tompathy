@@ -1,0 +1,109 @@
+{
+  "asOf": "2026-12-15T05:07:51.819343-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-72/checkpoint-2315-dec14.json",
+  "previousCheckpointPin": "afb71ccb7924b79393b76019b57e1a56662d900c8c2255eed39d400293222489",
+  "laneSummary": "Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday.",
+  "lanes": {
+    "workstation_cpu": {
+      "state": "dry",
+      "block": 72,
+      "releaseVerified": true,
+      "dry": true,
+      "drySince": "2026-12-14T23:31:04-08:00"
+    },
+    "spark_cpu": {
+      "state": "dry",
+      "block": 72,
+      "releaseVerified": true,
+      "dry": true,
+      "drySince": "2026-12-14T23:50:43-08:00"
+    },
+    "workstation_gpu": {
+      "state": "running",
+      "block": 71,
+      "job": "G58",
+      "gear": 2,
+      "progress": {
+        "at": "2026-12-15T13:05:33.554915+00:00",
+        "residentBytes": 5994383931,
+        "rows": 17101,
+        "total": 190368,
+        "valid": 16857
+      },
+      "verifiedGPUOwner": true,
+      "started": "2026-12-15T07:46:51.352406+00:00"
+    },
+    "spark_gpu": {
+      "state": "idle",
+      "block": 53,
+      "lastJob": "Q90",
+      "ended": "2026-12-15T11:10:38.235701+00:00",
+      "releaseVerified": true,
+      "gear": 2
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": true,
+      "drySince": "2026-12-14T23:31:04-08:00"
+    },
+    "spark": {
+      "dry": true,
+      "drySince": "2026-12-14T23:50:43-08:00"
+    }
+  },
+  "newArms": {},
+  "newReports": {
+    "G62": {
+      "path": "docs/exchange/r42/block-71/results/G62.json",
+      "sourceReceiptPin": "141a5519319ac50816467498cecaf431f88c007d40f0bbe79aeed0af0ad9a6f4",
+      "aggregatePin": "41d59782a1c195239815e3e6772f8422ad01caeeb7ba9ef13b2bd0b473b14b0a"
+    },
+    "G63": {
+      "path": "docs/exchange/r42/block-71/results/G63.json",
+      "sourceReceiptPin": "fac3577b5437b7017ade6d33162770cf324d12eaf6e2195b2604d9e9347770bf",
+      "aggregatePin": "055a3e93ab74ee88868519e39909f3bcf85924a415cb52fcf7c9a192073fb4e9"
+    },
+    "Q90": {
+      "path": "docs/exchange/r42/block-53/results/Q90.json",
+      "sourceReceiptPin": "6edaef6681ebc71c9aeab2c9ffc05b23bcd8d814306874f3008ea072aa834917",
+      "aggregatePin": "7d7a744faab693d4b0d769683baa746e4d7f0403227aa6c14212e424c13c2c4a"
+    },
+    "TP171-waves-changes-B": {
+      "path": "docs/exchange/r42/block-72/results/TP171-waves-changes-B.json",
+      "sourceReceiptPin": "9ee27aa5b343f5e440d2e711d3bb4b53625d119b994429b816dc37371350ba9c",
+      "aggregatePin": "d92e3025f040531781618a717256ce31667b7050002d2cb069f4c780919ebbe9"
+    },
+    "TP171-waves-changes-mean": {
+      "path": "docs/exchange/r42/block-72/results/TP171-waves-changes-mean.json",
+      "sourceReceiptPin": "29e76a994cdcb8c7ab0275989c00821739697cb27d1cbc0cc70244d1851c88cb",
+      "aggregatePin": "09bff9f5fda457880c39fcea39f162cf3efc807e9b58daec2adbd6a15d61ef2a"
+    },
+    "TP171-waves-levels-B": {
+      "path": "docs/exchange/r42/block-72/results/TP171-waves-levels-B.json",
+      "sourceReceiptPin": "924b1e017785b140bbe39b7000daf3a294f3db37131f6cfa9eb63135996a7d3c",
+      "aggregatePin": "dcf2761cea3122a41907e5050f028643ff41e926a2376eb426ce4e8a5ac429db"
+    },
+    "TP171-waves-levels-mean": {
+      "path": "docs/exchange/r42/block-72/results/TP171-waves-levels-mean.json",
+      "sourceReceiptPin": "1f68318be70de827b40fdb5c1acf47de30ac7740a6120609aabbb98d4d5900aa",
+      "aggregatePin": "923a7f7c4cf3415a40672c5c33d23c91ff39c66608d6361424c3d5c12c3db83f"
+    }
+  },
+  "fixedInventoryFiled": {
+    "UNIT_STATE.md": [
+      91,
+      111
+    ],
+    "TOPUP_UNIT_STATE.md": [
+      50,
+      55
+    ]
+  },
+  "readerJobsFiled": [
+    23,
+    29
+  ],
+  "nextCheckPacific": "2026-12-15T05:15:00-08:00",
+  "preparedNext": "G62 was delivered and verified. G63, Q90 and the four Worry Waves level/change reports are filed. Preserve G58. Check Spark filler Q85 admission and PRISM staging. Bind TP179 using the registered fallback if necessary. Respect the pending coded-answer transfer ruling. Continue the remaining story comparisons from verified/next-story-inputs-dec14.json. Close Friday at the registered wake."
+}

@@ -1,6 +1,16 @@
-**Workstation CPU dry since 23:31:04 Pacific. Spark CPU active since 23:30:58 Pacific. December 14, Pacific time.**
+**Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday.**
 
 # Round 42 · December 10–18
+
+## Tuesday, December 15 · 05:05 Pacific verification
+
+**164 of 195 fixed items filed (84.1%).** The 141 of 166 study units include input dispositions. The four new Worry Waves reports are components of the broader source comparison. Reader and encoder jobs now stand at 23 of 29. The workstation’s G58 had saved 17,101 of 190,368 answers, 16,857 valid. Spark finished Q90 at 03:10 Pacific and released the GPU. Its next queue awaits the scheduled block check. [Checkpoint](r42/block-72/checkpoint-0505-dec15.json)
+
+Across 1,152 Worry Waves writers the worry score retained its lead under both choices of pleasantness reader. The corrected leads for levels were .0896 with B and .0667 with the reader mean. For changes within writers they were .1466 and .1213. Fear, anger and sadness lost their leads in all four comparisons. The two readers can share errors. [Levels B](r48/R42-TP171-waves-levels-B.md) · [Levels mean](r48/R42-TP171-waves-levels-mean.md) · [Changes B](r48/R42-TP171-waves-changes-B.md) · [Changes mean](r48/R42-TP171-waves-changes-mean.md)
+
+The local handoff to Sounding Line contains 616 revision events. All 971 populated sentence slots have scores and the 261 empty slots remain missing. The delivered file and manifest match their hashes. The downstream analysis is separate. [G62 delivery](r48/R42-G62.md)
+
+The Arena second draw has 36,077 valid finished-answer marks and 36,204 valid asks-back marks out of 40,000 sides, plus 19,669 valid prompt marks out of 20,000. On the 600-side workstation sample the corresponding counts were 537 and 542. Agreement and preference analyses remain open. [Q90](r48/R42-Q90.md) · [G63](r48/R42-G63.md)
 
 ## Monday, December 14 · 23:15 Pacific block
 
