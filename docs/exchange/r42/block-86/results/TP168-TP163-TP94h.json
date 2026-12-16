@@ -1,0 +1,238 @@
+{
+  "unit": "TP168-TP163-TP94h",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "4e7d00f709c4585fc993998be8a09d881ebeea55f455353a1c8815e967f0b9bc",
+  "sourceReceiptPin": "8a47f160e09de4e7b3b5b095c9b8f11118a56bbbf6df7e36df9d889879ce6724",
+  "aggregate": {
+    "limit": "Each half is below 300 writers. Compare signs descriptively.",
+    "panels": {
+      "0": {
+        "localCalibrationPin": "806ea8da8754a0d19c27658dc791951289069d473f7fe249e9e2ed9f90701df5",
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 305,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.6673794018542483,
+              "hi": 0.7381850580324265,
+              "lo": 0.5548443801735515
+            },
+            "lead": {
+              "est": 0.6564471897334896,
+              "hi": 0.7339923092448895,
+              "lo": 0.5340537125956464
+            },
+            "lead_corrected": {
+              "est": 0.6564471897334896,
+              "hi": 0.7339923092448895,
+              "lo": 0.5340537125956464
+            }
+          },
+          "reason": "",
+          "rel_b": [
+            1.0
+          ],
+          "score_names": [
+            "B-pleasantness"
+          ],
+          "scores": {
+            "B-pleasantness": {
+              "adds": {
+                "est": 0.6673794018542483,
+                "hi": 0.7381850580324265,
+                "lo": 0.5548443801735515
+              },
+              "factor": 1.0,
+              "lead": {
+                "est": 0.6564471897334896,
+                "hi": 0.7339923092448895,
+                "lo": 0.5340537125956464
+              },
+              "lead_corrected": {
+                "est": 0.6564471897334896,
+                "hi": 0.7339923092448895,
+                "lo": 0.5340537125956464
+              },
+              "n": 305,
+              "skill_a": 0.7065865663560598,
+              "skill_ab": 0.7175187784768184,
+              "skill_b": 0.05013937662257021
+            }
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "B-pleasantness": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "texts": 305,
+        "writers": 254
+      },
+      "1": {
+        "localCalibrationPin": "806ea8da8754a0d19c27658dc791951289069d473f7fe249e9e2ed9f90701df5",
+        "result": {
+          "counts": {
+            "B": 2000,
+            "m": 1,
+            "n": 298,
+            "n_folds": 5,
+            "n_shuffle": 200,
+            "ridge": 1.0
+          },
+          "mean": {
+            "adds": {
+              "est": 0.7045444872139875,
+              "hi": 0.7683472100812915,
+              "lo": 0.6214137417515214
+            },
+            "lead": {
+              "est": 0.7093758396107446,
+              "hi": 0.7741998502485765,
+              "lo": 0.6283502838656609
+            },
+            "lead_corrected": {
+              "est": 0.7093758396107446,
+              "hi": 0.7741998502485765,
+              "lo": 0.6283502838656609
+            }
+          },
+          "reason": "",
+          "rel_b": [
+            1.0
+          ],
+          "score_names": [
+            "B-pleasantness"
+          ],
+          "scores": {
+            "B-pleasantness": {
+              "adds": {
+                "est": 0.7045444872139875,
+                "hi": 0.7683472100812915,
+                "lo": 0.6214137417515214
+              },
+              "factor": 1.0,
+              "lead": {
+                "est": 0.7093758396107446,
+                "hi": 0.7741998502485765,
+                "lo": 0.6283502838656609
+              },
+              "lead_corrected": {
+                "est": 0.7093758396107446,
+                "hi": 0.7741998502485765,
+                "lo": 0.6283502838656609
+              },
+              "n": 298,
+              "skill_a": 0.7093758396107446,
+              "skill_ab": 0.7045444872139875,
+              "skill_b": -0.0789075162143498
+            }
+          },
+          "shuffles": {
+            "adds": 0,
+            "leads": 0,
+            "leads_corrected": 0,
+            "n": 200
+          },
+          "shuffles_by_score": {
+            "B-pleasantness": {
+              "adds": 0,
+              "leads": 0,
+              "leads_corrected": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "texts": 298,
+        "writers": 255
+      }
+    },
+    "parentPin": "7ba05ce38dffc4246e2f5e565f5363304487cba81cef964fc985c5172591cfef",
+    "unit": "TP168-TP163-TP94h"
+  },
+  "sheet": {
+    "question": "Does the event tone advantage point the same way in both writer halves?",
+    "prediction": "Split writers by the registered R42 hash. Repeat the original B comparison with length only on each half, with five folds, 2,000 writer draws and 200 shuffles. Report signs only below 300 writers.",
+    "source": "Worry Waves event reports with an impact rating.",
+    "size": "603 reports from 509 writers.",
+    "columns": [
+      "Half",
+      "Writers",
+      "Events",
+      "Lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Corrected lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Adds",
+      "Lower 95%",
+      "Upper 95%",
+      "Lead / 200",
+      "Corrected / 200",
+      "Adds / 200"
+    ],
+    "rows": [
+      [
+        "0",
+        254,
+        305,
+        0.6564471897334896,
+        0.5340537125956464,
+        0.7339923092448895,
+        0.6564471897334896,
+        0.5340537125956464,
+        0.7339923092448895,
+        0.6673794018542483,
+        0.5548443801735515,
+        0.7381850580324265,
+        0,
+        0,
+        0
+      ],
+      [
+        "1",
+        255,
+        298,
+        0.7093758396107446,
+        0.6283502838656609,
+        0.7741998502485765,
+        0.7093758396107446,
+        0.6283502838656609,
+        0.7741998502485765,
+        0.7045444872139875,
+        0.6214137417515214,
+        0.7683472100812915,
+        0,
+        0,
+        0
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "Both leads were positive, +.65645 and +.70938. Neither half reached 300 writers.",
+    "limit": "These are descriptive checks of sign. Neither half supports an independent verdict.",
+    "prior": "TP163-TP94h found that reader B’s tone score predicted impact better than length.",
+    "files": [
+      "scripts/w39_week42_wave_extension.py",
+      "docs/exchange/r48/R42-TP163-TP94h.md",
+      "docs/exchange/r42/block-86/armed.json"
+    ]
+  }
+}

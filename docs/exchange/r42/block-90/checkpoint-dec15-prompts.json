@@ -1,0 +1,104 @@
+{
+  "fixedInventoryFiled": {
+    "UNIT_STATE.md": [
+      101,
+      111
+    ],
+    "TOPUP_UNIT_STATE.md": [
+      52,
+      55
+    ]
+  },
+  "readerJobsFiled": [
+    23,
+    29
+  ],
+  "nextCheckPacific": "2026-12-15T17:15:00-08:00",
+  "Q85Handoff": {
+    "archivedRows": 153,
+    "earlyOutsidePriority": 138,
+    "alreadyInPriority": 15,
+    "priorityAuthors": 852,
+    "eligiblePriorityRows": 138829,
+    "oldWorkerExitVerified": true,
+    "archivedRowsPin": "5d992c77003167c4ae0f3c76b757a3e5f98121ba210e3498b9d0873d8178cf47",
+    "priorityOrderPin": "94789bf875895c3881986b7238dcc097a12542652de5856fea2bf8fa000ebdc3"
+  },
+  "asOf": "2026-12-15T11:58:14.957727-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-90/checkpoint-dec15-noon.json",
+  "previousCheckpointPin": "19463494192485018f80e8fb9e3eaf062a65d031b362e3018adbbe1d588b7a88",
+  "laneSummary": "Workstation CPU active since 11:49:35 Pacific. Spark CPU dry since 11:57:49 Pacific.",
+  "lanes": {
+    "workstation_gpu": {
+      "state": "running",
+      "gear": 2,
+      "job": "G58",
+      "block": 71,
+      "progress": {
+        "at": "2026-12-15T19:50:52.660625+00:00",
+        "residentBytes": 5994383931,
+        "rows": 38781,
+        "total": 190368,
+        "valid": 38260
+      },
+      "verifiedGPUOwner": true,
+      "started": "2026-12-15T07:46:51.352406+00:00"
+    },
+    "spark_gpu": {
+      "state": "running",
+      "gear": 2,
+      "job": "Q85",
+      "block": 74,
+      "progress": {
+        "rows": 17841,
+        "valid": 17841,
+        "at": "2026-12-15T19:50:49.959184+00:00",
+        "total": 304346
+      },
+      "verifiedGPUOwner": true,
+      "started": "2026-12-15T13:18:58.917162+00:00"
+    },
+    "workstation_cpu": {
+      "state": "running",
+      "job": "TP181-TP39-disjoint",
+      "block": 90,
+      "workerStarted": "2026-12-15T19:49:35.641307+00:00",
+      "verifiedUTC": "2026-12-15T19:51:06.274910+00:00",
+      "countedLeaseHeld": true,
+      "frozenFiles": 839,
+      "snapshotPin": "c03fce5127c31602f9fd55869839724cb9d6553a937b9c3fd5c63147e4eeaac5"
+    },
+    "spark_cpu": {
+      "state": "dry",
+      "previousJob": "TP168-coso-prompts",
+      "block": 90,
+      "finished": "2026-12-15T11:57:49.111514-08:00",
+      "nativeExitVerified": true,
+      "releaseVerified": true,
+      "savedComparisons": 36
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "drySince": null,
+      "activeSince": "2026-12-15T11:49:35.641307-08:00"
+    },
+    "spark": {
+      "dry": true,
+      "drySince": "2026-12-15T11:57:49.111514-08:00",
+      "activeSince": null
+    }
+  },
+  "newReports": {
+    "TP168-coso-prompts": {
+      "path": "docs/exchange/r42/block-90/results/TP168-coso-prompts.json",
+      "aggregatePin": "7bcf08685be7d514fd4de940d12c1cb19fe5dcc4c22be0cd7426a02d4195e095",
+      "sourceReceiptPin": "a3fc773ab6d8cc80ac41565c3787eccaf694fcae3f7152428c58759a9db3e7bd"
+    }
+  },
+  "preparedNext": "Verify the workstation block 90 disjoint-words exit and all three side receipts. File this sensitivity with file_pending90.workstation. Spark CPU finished its 36 prompt comparisons. Recheck PRISM staging, Q85 hs priority cohort and G58 progress. Preserve the two GPU leases. Keep G59 then G60 in order. Respect questionnaire and second-draw code transfer boundaries. Friday closing remains timed.",
+  "seconds": 497.1563067436218,
+  "verifiedComparisons": 36,
+  "armPin": "f1d38b8183ebabf28120d444c5df61dcf9ba605b63d7b5ba5ab9144feed48d66"
+}

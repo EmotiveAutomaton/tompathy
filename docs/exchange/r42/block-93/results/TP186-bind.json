@@ -1,0 +1,305 @@
+{
+  "unit": "TP186-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "d211d9c590aa62be0d07cd710813ff60b1b4b0f259ee8092b89e16b77ddc742c",
+  "sourceReceiptPin": "b971000bc5fe9682277ef39aee5b3cc58a8c36265f17a04d2d892a34cc700cb8",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "feelings": {
+      "anger": 550,
+      "boredom": 550,
+      "disgust": 550,
+      "fear": 550,
+      "guilt": 275,
+      "joy": 550,
+      "no-emotion": 550,
+      "pride": 550,
+      "relief": 550,
+      "sadness": 550,
+      "shame": 275,
+      "surprise": 550,
+      "trust": 550
+    },
+    "identified": 22,
+    "matched": true,
+    "matches": 1200,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panelWriters": 1200,
+    "pins": {
+      "TP176": "049c2a930531e6f774d1bd73c0ac1b3955b3ef6dca3a4b1404d64d53dc5ff8c4",
+      "envent-ids.npy": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+      "envent-mark.npz": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f",
+      "events": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "needHead": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+      "source": "ab64ebb18368a0342f2e890e9194cd70367387547936d9e343ba7881ec4314e3"
+    },
+    "ratings": {
+      "accept_conseq": {
+        "onlooker": 0.09164265202554416,
+        "selfMean": 0.15084739057166932,
+        "selfN": 1200,
+        "split": 0.19750963687133233,
+        "splitN": 1200,
+        "writer": 0.0678640894912185
+      },
+      "attention": {
+        "onlooker": 0.24667239553997156,
+        "selfMean": 0.4063969242465306,
+        "selfN": 1200,
+        "split": 0.44283298185250025,
+        "splitN": 1200,
+        "writer": 0.2660359228627093
+      },
+      "chance_control": {
+        "onlooker": 0.34420187543180936,
+        "selfMean": 0.45496675935999836,
+        "selfN": 1200,
+        "split": 0.5596525086903967,
+        "splitN": 1200,
+        "writer": 0.2858710046514482
+      },
+      "chance_responsblt": {
+        "onlooker": 0.35334730432978423,
+        "selfMean": 0.48369867794259236,
+        "selfN": 1200,
+        "split": 0.569501494677142,
+        "splitN": 1200,
+        "writer": 0.31959897807602833
+      },
+      "effort": {
+        "onlooker": 0.3576250318022829,
+        "selfMean": 0.4911728343250547,
+        "selfN": 1200,
+        "split": 0.5740502284799729,
+        "splitN": 1200,
+        "writer": 0.3279188726446921
+      },
+      "familiarity": {
+        "onlooker": 0.4041488462665146,
+        "selfMean": 0.5125339400532314,
+        "selfN": 1200,
+        "split": 0.621262915957896,
+        "splitN": 1200,
+        "writer": 0.3401500058921015
+      },
+      "goal_relevance": {
+        "onlooker": 0.38273227421171896,
+        "selfMean": 0.5260368640459085,
+        "selfN": 1200,
+        "split": 0.600028889443981,
+        "splitN": 1200,
+        "writer": 0.3659714852019654
+      },
+      "goal_support": {
+        "onlooker": 0.5589228223388039,
+        "selfMean": 0.6422520349262758,
+        "selfN": 1200,
+        "split": 0.7534735457723467,
+        "splitN": 1200,
+        "writer": 0.477591083435072
+      },
+      "intensity": {
+        "onlooker": 0.3779105338035754,
+        "selfMean": 0.47186973108284563,
+        "selfN": 1200,
+        "split": 0.5951329346092097,
+        "splitN": 1200,
+        "writer": 0.2959668004607874
+      },
+      "not_consider": {
+        "onlooker": 0.5046685305199176,
+        "selfMean": 0.522079153130003,
+        "selfN": 1200,
+        "split": 0.7109434105655187,
+        "splitN": 1200,
+        "writer": 0.32607139910277677
+      },
+      "other_control": {
+        "onlooker": 0.4308720972627938,
+        "selfMean": 0.5185586594910794,
+        "selfN": 1200,
+        "split": 0.6466415165003644,
+        "splitN": 1200,
+        "writer": 0.33994052058159574
+      },
+      "other_responsblt": {
+        "onlooker": 0.5645449278055541,
+        "selfMean": 0.6252211922916354,
+        "selfN": 1200,
+        "split": 0.7576752835558832,
+        "splitN": 1200,
+        "writer": 0.45120499775024375
+      },
+      "pleasantness": {
+        "onlooker": 0.7584538757162624,
+        "selfMean": 0.820467740385844,
+        "selfN": 1200,
+        "split": 0.8830914100816346,
+        "splitN": 1200,
+        "writer": 0.7160442658936672
+      },
+      "predict_conseq": {
+        "onlooker": 0.23366234878830272,
+        "selfMean": 0.34516599837975553,
+        "selfN": 1200,
+        "split": 0.42540549380561227,
+        "splitN": 1200,
+        "writer": 0.19728748884223407
+      },
+      "predict_event": {
+        "onlooker": 0.3587225478490931,
+        "selfMean": 0.5024706801661547,
+        "selfN": 1200,
+        "split": 0.5752113916752111,
+        "splitN": 1200,
+        "writer": 0.3427458071101408
+      },
+      "self_control": {
+        "onlooker": 0.4097664819808594,
+        "selfMean": 0.5091651343477336,
+        "selfN": 1200,
+        "split": 0.6266982788803744,
+        "splitN": 1200,
+        "writer": 0.3339343682621145
+      },
+      "self_responsblt": {
+        "onlooker": 0.5818728759372329,
+        "selfMean": 0.7092558281165458,
+        "selfN": 1200,
+        "split": 0.7703974460513389,
+        "splitN": 1200,
+        "writer": 0.5753401262093404
+      },
+      "social_norms": {
+        "onlooker": 0.5173947112174228,
+        "selfMean": 0.6429076487148329,
+        "selfN": 1200,
+        "split": 0.7212545926388809,
+        "splitN": 1200,
+        "writer": 0.4904378602262775
+      },
+      "standards": {
+        "onlooker": 0.48971309865838636,
+        "selfMean": 0.6112882442860752,
+        "selfN": 1200,
+        "split": 0.6985481882600068,
+        "splitN": 1200,
+        "writer": 0.45154773014133975
+      },
+      "suddenness": {
+        "onlooker": 0.4749968809887761,
+        "selfMean": 0.580171254322132,
+        "selfN": 1200,
+        "split": 0.6860475552825653,
+        "splitN": 1200,
+        "writer": 0.41100563992703104
+      },
+      "unpleasantness": {
+        "onlooker": 0.7196762653050192,
+        "selfMean": 0.7786111845362629,
+        "selfN": 1200,
+        "split": 0.8607007322915681,
+        "splitN": 1200,
+        "writer": 0.6534627685246867
+      },
+      "urgency": {
+        "onlooker": 0.25670744565422776,
+        "selfMean": 0.3806745234930627,
+        "selfN": 1200,
+        "split": 0.4559508135697598,
+        "splitN": 1200,
+        "writer": 0.22883182971491312
+      }
+    },
+    "rotationsRebuildable": true,
+    "settings": {
+      "PF_NE": 6600,
+      "PF_NE2": 1200,
+      "PF_NW": 2379,
+      "PF_NW2": 1200,
+      "PF_OREL": 0.406957664123687,
+      "PF_RREL": 0.3400452632368486
+    },
+    "unit": "TP186-bind",
+    "writers": 2379
+  },
+  "sheet": {
+    "question": "Can the onlookers provide a second reading of the same events?",
+    "prediction": "Join release IDs to the fixed roster. Use the TP176 two-versus-three split. Solve for individual reliability assuming independent errors. Divide squared positive writer agreement by reliability of the five-person mean, bounded at one. Take medians across 22 scales.",
+    "source": "crowd-enVENT, event-generation and validation tables.",
+    "size": "6,600 events from 2,379 writers. 1,200 matched events from 1,200 writers with five onlookers each.",
+    "columns": [
+      "Feeling",
+      "Events"
+    ],
+    "rows": [
+      [
+        "anger",
+        550
+      ],
+      [
+        "boredom",
+        550
+      ],
+      [
+        "disgust",
+        550
+      ],
+      [
+        "fear",
+        550
+      ],
+      [
+        "guilt",
+        275
+      ],
+      [
+        "joy",
+        550
+      ],
+      [
+        "no-emotion",
+        550
+      ],
+      [
+        "pride",
+        550
+      ],
+      [
+        "relief",
+        550
+      ],
+      [
+        "sadness",
+        550
+      ],
+      [
+        "shame",
+        275
+      ],
+      [
+        "surprise",
+        550
+      ],
+      [
+        "trust",
+        550
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All 1,200 validation events match. The median shared fractions used for simulation are .406958 for one onlooker and .340045 for the writer.",
+    "limit": "The two reliability estimates rely on a common signal and independent errors. Neither is an accuracy score.",
+    "prior": "The original need head and vector inputs for rebuilding rotations are present. The full-sample arm remains descriptive.",
+    "files": [
+      "scripts/w39_week42_r44_inputs.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "docs/exchange/r42/block-93/tables/TP186-bind-agreement.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-93/tables/TP186-bind-agreement.csv": "e49284470fa071f544f3208f72f242ed2db8a6c078743753d5454f7f779210fc"
+  }
+}

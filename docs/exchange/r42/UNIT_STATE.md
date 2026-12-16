@@ -1,6 +1,8 @@
 # Round 42 unit and job inventory
 
-Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry. Both GPU workers verified. [Checkpoint](block-80/checkpoint-dec15-gear2.json).
+[December 15 queue and current dependencies](ROUND44_UNIT_STATE.md)
+
+**Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** [Current checkpoint](block-95/checkpoint-dec15-2319.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
 
 ## Reader and encoder jobs
 
@@ -16,8 +18,8 @@ Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 P
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
 | G57 | Landed | 49,395 of 49,395 valid. Full ordered appraisal transfer verified. [Report](../r48/R42-G57.md) |
-| G58 | Running | 19,321 saved on the workstation. Same uninterrupted worker. |
-| G59 | Runnable | T7 is verified. The local reader has resumed its preceding passes. |
+| G58 | Running | At 23:20 Pacific, the same workstation worker had saved 74,581 answers, 73,638 usable. |
+| G59 | Blocked | T7 is verified. G58, G64 and G65 precede this pass. |
 | G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
@@ -26,7 +28,7 @@ Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 P
 | Q82 | Landed | 48,943 of 49,812 usable. [Report](../r48/R42-Q82.md) |
 | Q83 | Landed | 37,472 of 37,486 complete. The registered T1 panels and native release were verified. [Report](../r48/R42-Q83.md) |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
-| Q85 | Running | 1,481 saved. The original 153 answers are preserved. Remaining openings from the priority cohort go first. [Handoff](block-80/checkpoint-dec15-gear2.json) |
+| Q85 | Running | Resumed after Q92 with 32,778 verified prior answers. At 23:20 Pacific, 45,761 saved. [Priority order](block-74/armed.json) |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
 | Q87 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
 | Q88 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
@@ -161,7 +163,11 @@ Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 P
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP168 | Runnable | Network size retained its lead in both CoSoWELL writer halves. Contact retained its lead in one half. Worry Waves added skill in both halves. [Worry Waves](../r48/R42-TP168-TP160-waves.md). [Sheet](../r48/R42-TP168-TP163-TP97a.md) |
+| TP168 | Runnable | Network size held in both halves, contact in one. The event tone leads kept the same sign. The separate [prompt check](../r48/R42-TP168-coso-prompts.md) is filed. Future qualifying outcomes enter as they land. [Worry Waves](../r48/R42-TP168-TP160-waves.md) · [First social halves](../r48/R42-TP168-TP163-TP97a.md) |
+| TP168-TP163-TP94h | Landed | Positive tone leads in both halves, each under 300 writers. [B](../r48/R42-TP168-TP163-TP94h.md) |
+| TP168-TP171-waves | Landed | Both halves also positive for W and the mean. [Report](../r48/R42-TP168-TP171-waves.md) |
+| TP168-TP171-coso | Landed | Both controls preserved the contact and network split. [Report](../r48/R42-TP168-TP171-coso.md) |
+| TP168-coso-prompts | Landed | Across the 18 prompt omissions, 0 ordinary leads reversed sign and 18 had intervals entirely above zero. The omission estimates ranged from 0.07131 to 0.16363. [Report](../r48/R42-TP168-coso-prompts.md) |
 | TP168-TP160-talk | Landed | Both halves of 1,474 speakers kept their corrected lead. Estimates were .16761 [.10125, .21105] and .18228 [.10630, .24292]. [Report](../r48/R42-TP168-TP160-talk.md) |
 
 ## TP169
@@ -169,6 +175,7 @@ Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 P
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
 | TP169 | Landed | The two eligible event-half responsibility increments passed 25/400 shuffles for B and 27/400 for W. Each includes the original 200. Future eligible parent rows enter separately. [Sheet](../r48/R42-TP169-TP168-TP95-adds.md) |
+| TP169-TP171-waves-adds | Landed | 31/400 passes for the paired-mean impact increment. [Report](../r48/R42-TP169-TP171-waves-adds.md) |
 
 ## TP170
 
@@ -181,12 +188,12 @@ Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 P
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
 | TP171-stories | Landed | Primary corrected leads were B 0.04369 (95% interval -0.01023 to 0.07979) (undecided), mean 0.04083 (95% interval -0.01383 to 0.07847) (undecided). FEAR and worry both trailed the plain comparison for reported stress. The sentence-level test remains open. [TP171-stories](../r48/R42-TP171-stories.md) |
-| TP171-coso | Runnable | The paired forecast component is filed, with both primary rules undecided. Remaining source contrasts are open. [Report](../r48/R42-TP171-coso-forecasts.md) |
+| TP171-coso | Landed | Both alternatives kept contact and network size. Length and tone led on loneliness. [Social and prompt comparisons](../r48/R42-TP171-coso-comparisons.md) · [Forecasts](../r48/R42-TP171-coso-forecasts.md) |
 | TP171-negotiation | Landed | Primary corrected leads were B -0.13376 (95% interval -0.17969 to -0.08737) (gone), mean -0.12509 (95% interval -0.16804 to -0.07956) (gone). [TP171-negotiation](../r48/R42-TP171-negotiation.md) |
 | TP171-forum | Landed | Both reader panels favored the plain features. [Report](../r48/R42-TP171-forum.md) |
 | TP171-talk | Blocked | The full first-reader comparison is filed. The paired comparison needs the workstation’s G58. |
-| TP171-waves | Runnable | Levels and changes filed for both reader choices. Complete the remaining source comparisons separately. [Results](../THEORY_RETURN_2026-12-18.md) |
-| TP171-chat | Running | Named loss filed. The original unmasked event arm is prepared locally. [Other chat transfers](block-80/QUESTIONS.md) |
+| TP171-waves | Landed | Levels, changes, event impact, concerns and the topic residual are filed. [Additional source comparisons](../r48/R42-TP171-waves-comparisons.md) |
+| TP171-chat | Landed | Named loss and masked and unmasked transfers filed. [Cross-source results](../r48/R42-TP171-chat-transfer.md) · [Event arm](../r48/R42-TP171-chat-event-keys.md) |
 
 ## TP172
 

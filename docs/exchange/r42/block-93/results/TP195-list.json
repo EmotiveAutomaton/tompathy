@@ -1,0 +1,58 @@
+{
+  "unit": "TP195-list",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "d211d9c590aa62be0d07cd710813ff60b1b4b0f259ee8092b89e16b77ddc742c",
+  "sourceReceiptPin": "ecb92bb6f95c3e5327e67c2b3535b2a9c485adfd63fdd4ca4c010a1dc1992b5b",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "askingWins": 74,
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "contrasts": 294,
+    "host": "spark",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "privatePin": "141ce55f8b00ec03e8040405e3706e33d452ed68bc08b9d3e53f9c08e1dddb16",
+    "sourcePins": {
+      "Q90": "6edaef6681ebc71c9aeab2c9ffc05b23bcd8d814306874f3008ea072aa834917",
+      "calibration": "3f097175cf2b087db1ef8983b0424e9057e4f0fb9b80c0e652f576abaf13fbee",
+      "draw": "d05da647c28be81c98cee234234f9acf97c3bcc67122bf197b2d7a1e36b0b05d",
+      "gate": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+      "gateReference": "437504538921d29c847b4a7c8052eb0136c6cfb0008fd574ee3cbff033e8feeb",
+      "operator": "7f16c194767f07b6ba77663355316467f3a4e3677aab8ecdc5dbb129e030cc06",
+      "source": "014b23c87db7c58f3a9065ee52fe814f5d1d4a2699d17b41ca8fc87ea159c824"
+    },
+    "unit": "TP195-list"
+  },
+  "sheet": {
+    "question": "How many voted battles directly contrast asking back with finishing?",
+    "prediction": "Require one side to ask back without finishing and the other to finish without asking back. Keep the original winner and covariate requirements.",
+    "source": "Second 20,000-battle draw on Spark, TP179-back with Q90 marks.",
+    "size": "294 eligible winners.",
+    "columns": [
+      "Side",
+      "Wins",
+      "Share"
+    ],
+    "rows": [
+      [
+        "Asks back only",
+        74,
+        0.25170068027210885
+      ],
+      [
+        "Finishes only",
+        220,
+        0.7482993197278912
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The same 294 contrasts reproduce, including 74 wins for asking back and 220 for finishing.",
+    "limit": "Clarity labels were not used. No gated result follows from these counts.",
+    "prior": "Only the request-clarity gate can open the conditional fit.",
+    "files": [
+      "scripts/w39_week42_r44_inputs.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

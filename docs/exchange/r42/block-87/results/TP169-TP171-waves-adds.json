@@ -1,0 +1,67 @@
+{
+  "unit": "TP169-TP171-waves-adds",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "1aefb7a7a1f839347eb8f1b0f4be871ffdbe8e88bc5f92df186cba5414760a4e",
+  "sourceReceiptPin": "de5fdda30291030f0818628f175310e79f75464eaafb91c1586c5e92f62a0a7a",
+  "aggregate": {
+    "panels": {
+      "mean": {
+        "combined": 31,
+        "first": 15,
+        "increment": {
+          "est": 0.022149766825039996,
+          "hi": 0.04230977016193515,
+          "lo": 0.0036508893601425096
+        },
+        "second": 16,
+        "secondCheckpoint": "f8176fa7232c6f7acda997cdb84eace882a2f0d34fe0e0b5aeeec5442d642532",
+        "texts": 603,
+        "total": 400,
+        "writers": 509
+      }
+    },
+    "parents": {
+      "TP163-TP94h": "7ba05ce38dffc4246e2f5e565f5363304487cba81cef964fc985c5172591cfef",
+      "TP171-waves-comparisons": "d221813e6244867d6a2a2b8dd837ed755ccf008d5f5b38e8c55a1dcc1aaee30c",
+      "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+    },
+    "unit": "TP169-TP171-waves-adds"
+  },
+  "sheet": {
+    "question": "How often does shuffled PLAY minus SADNESS add skill for event impact?",
+    "prediction": "Continue the fixed writer-permutation stream after 200 draws. Keep length, mean tone, grouped folds and forecasts fixed as specified by the increment test. Report the combined pass count against the operator’s 10% ceiling.",
+    "source": "UK Worry Waves, impact ratings on event texts.",
+    "size": "603 reports from 509 writers. The original interval uses 2,000 writer draws.",
+    "columns": [
+      "First / 200",
+      "Second / 200",
+      "Combined / 400",
+      "Fraction",
+      "Increment",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        15,
+        16,
+        31,
+        0.0775,
+        0.022149766825039996,
+        0.0036508893601425096,
+        0.04230977016193515
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "The second batch had 16 passes, giving 31 of 400 (7.75%) together. The measured increment was .02215 [.00365, .04231].",
+    "limit": "The combined count is below the void threshold. A calibrated increment claim still requires a source-specific margin. The negative head-to-head lead is unchanged.",
+    "prior": "The paired mean gave 15 passes in its first 200 shuffles. The original B control is a separate comparison.",
+    "files": [
+      "docs/exchange/r42/block-87/QUESTIONS.md",
+      "scripts/w39_week42_panel_checks.py",
+      "scripts/w39_week42_event_repeat.py",
+      "docs/exchange/r48/R42-TP171-waves-comparisons.md"
+    ]
+  }
+}

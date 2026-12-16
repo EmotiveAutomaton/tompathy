@@ -1,0 +1,54 @@
+{
+  "unit": "TP187-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "bd04685c9377e45b4d80c52e23f33b34aa18d9acbb71543e25da90952ae6ee7e",
+  "aggregate": {
+    "events": 1200,
+    "choices": 6000,
+    "sourcePin": "ab64ebb18368a0342f2e890e9194cd70367387547936d9e343ba7881ec4314e3",
+    "ratingsPin": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "fields": [
+      "original_emotion",
+      "emotion"
+    ],
+    "unit": "TP187-bind",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "inventoryOnly": true
+  },
+  "sheet": {
+    "question": "Did independent readers choose a feeling for each validation event?",
+    "prediction": "Check the release dictionary against the two distinct columns, then match original labels to the writer roster by the frozen event key.",
+    "source": "crowd-enVENT validation release.",
+    "size": "1,200 events with five choices each.",
+    "columns": [
+      "Column",
+      "Role",
+      "Valid rows"
+    ],
+    "rows": [
+      [
+        "original_emotion",
+        "Writer prompt",
+        6000
+      ],
+      [
+        "emotion",
+        "Onlooker choice",
+        6000
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All 6,000 choices are present and all 1,200 writer prompts match. The descriptive nearest-feeling comparison can proceed.",
+    "limit": "A choice made while reading an account measures interpretation. The gradient requires its own simulation.",
+    "prior": "The prior onlooker comparison used appraisal scales only.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "docs/exchange/r48/R42-TP176-bind.md"
+    ]
+  }
+}

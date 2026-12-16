@@ -1,0 +1,182 @@
+{
+  "asOf": "2026-12-15T18:04:55.038604-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-92/checkpoint-dec15-r44.json",
+  "previousCheckpointPin": "cf78a74cc388f9304920be35232ed77b31409ce81de094e5f095c7a47f434330",
+  "laneSummary": "Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.",
+  "lanes": {
+    "workstation_cpu": {
+      "block": 95,
+      "job": "TP184-cal-support",
+      "state": "running",
+      "since": "2026-12-16T01:51:48.517031+00:00",
+      "verifiedAt": "2026-12-16T01:52:05.632185+00:00",
+      "queueStart": "2026-12-15T17:51:39.450284-08:00",
+      "queued": [
+        "TP184-cal-negotiation",
+        "TP184-cal-talk",
+        "TP184-cal-waves",
+        "TP185-cal-cause",
+        "TP185-cal-coping",
+        "TP185-cal-expect",
+        "TP186-b-cal",
+        "TP186-cal-full",
+        "TP186-cal-on"
+      ]
+    },
+    "workstation_gpu": {
+      "block": 71,
+      "job": "G58",
+      "state": "running",
+      "at": "2026-12-16T02:03:43.212597+00:00",
+      "rows": 58301,
+      "total": 190368,
+      "valid": 57518
+    },
+    "spark_cpu": {
+      "block": 94,
+      "job": "TP184-cal-waves-events",
+      "state": "running",
+      "since": "2026-12-16T01:49:45.263124+00:00",
+      "verifiedAt": "2026-12-16T01:51:03.768310+00:00",
+      "queueStart": "2026-12-15T17:49:29.184536-08:00",
+      "queued": [
+        "TP184-cal-coso",
+        "TP184-cal-events",
+        "TP189-cal"
+      ]
+    },
+    "spark_gpu": {
+      "block": 92,
+      "job": "Q92",
+      "state": "running",
+      "at": "2026-12-16T02:03:44.539215+00:00",
+      "rows": 10941,
+      "total": 20300,
+      "valid": 10725
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:51:39.450284-08:00",
+      "drySince": null
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:49:29.184536-08:00",
+      "drySince": null
+    }
+  },
+  "newReports": {
+    "TP183-qualify-spark": {
+      "path": "docs/exchange/r42/block-91/results/TP183-qualify-spark.json",
+      "aggregatePin": "3d2243eefccae3035d7e354d6afbc3fc040b2366bdf3946ddda10398898d6ce7",
+      "sourceReceiptPin": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6"
+    },
+    "TP183-qualify-workstation": {
+      "path": "docs/exchange/r42/block-91/results/TP183-qualify-workstation.json",
+      "aggregatePin": "1d1073b9200aa902daece5f4b22d5d2e3fff88d377dffdcbf2f10fb2fc071e6f",
+      "sourceReceiptPin": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25"
+    },
+    "TP196-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP196-bind.json",
+      "aggregatePin": "395d5eb4b9939217182c6731c196df1b1c6c7167856b21bc9c08849254e324d8",
+      "sourceReceiptPin": "d355fa5fbd297772789254c6eab708992749fb7e6967999b2110a054b8b23854"
+    },
+    "TP177-agree": {
+      "path": "docs/exchange/r42/block-93/results/TP177-agree.json",
+      "aggregatePin": "a5022a8fd0061e938e7369e9dba95a910682e30960b7fa85f79461f600393fac",
+      "sourceReceiptPin": "3df553dacbeb06e632e1978874fb1f1f789a1daa4874c37126c269dee387d786"
+    },
+    "TP186-bind": {
+      "path": "docs/exchange/r42/block-93/results/TP186-bind.json",
+      "aggregatePin": "ad8824b1b21c504255f1e4b8a1a8303c302593bfec4bd6bb4476e640388b1276",
+      "sourceReceiptPin": "b971000bc5fe9682277ef39aee5b3cc58a8c36265f17a04d2d892a34cc700cb8"
+    },
+    "TP190-bind": {
+      "path": "docs/exchange/r42/block-93/results/TP190-bind.json",
+      "aggregatePin": "5cb24106f25211bd4eca791891367ebfbf5a73827bc1b5ee0e37c7c00adcc7dc",
+      "sourceReceiptPin": "69571ac435755736bd774c571db4eb1f2246c2896cc050d82aefc0234593677c"
+    },
+    "TP193-blogfields": {
+      "path": "docs/exchange/r42/block-93/results/TP193-blogfields.json",
+      "aggregatePin": "8f0f72e1d291d9e0b4f72aea455ff77fcbde571c8a11d8f24810b275d63cb924",
+      "sourceReceiptPin": "0d908a8a160fa0594198ad1f07817919c61d32ed2071f3e3b0479e9126bb563f"
+    },
+    "TP195-list": {
+      "path": "docs/exchange/r42/block-93/results/TP195-list.json",
+      "aggregatePin": "b986b21467e36c3762fc7b4e0b6ce9834150fd5e772e617c0b9991955ff8c386",
+      "sourceReceiptPin": "ecb92bb6f95c3e5327e67c2b3535b2a9c485adfd63fdd4ca4c010a1dc1992b5b"
+    },
+    "TP190-build": {
+      "path": "docs/exchange/r42/block-94/results/TP190-build.json",
+      "aggregatePin": "379d55bc22bf485cba35b873b8ba90b8c6513d8a05106df1d8d6f7e07f32e8b8",
+      "sourceReceiptPin": "c5cda97a717006ebe99222499c8926e76650b79bc3185f9e54851fa115423462"
+    },
+    "TP193-dated": {
+      "path": "docs/exchange/r42/block-94/results/TP193-dated.json",
+      "aggregatePin": "e1c797b0ef9e88599f2387ff1062ed32eb0c623af5f7cb0a4000ded9fc06c9d8",
+      "sourceReceiptPin": "fab2411fc333051efb3f644a2336f8479e1d7f67a1a87dbf53b665d54fe04d30"
+    },
+    "TP193-traits": {
+      "path": "docs/exchange/r42/block-94/results/TP193-traits.json",
+      "aggregatePin": "0b8f65d32046c6f3fff54226de1a3dd29b558cd31cda50f99f8d9070719c2d19",
+      "sourceReceiptPin": "084a8187b3765feb273430057fae167f354a14703a3e94848b425984de21ae2e"
+    },
+    "TP195-length": {
+      "path": "docs/exchange/r42/block-94/results/TP195-length.json",
+      "aggregatePin": "496d3c0d94f50152395fc7100ef5500f6c520db335985c6be3fd8efc99883f0b",
+      "sourceReceiptPin": "e14a9abb0fd9d2ce72be91ab5780b66944fd91c4452d07027d10f07baa04812e"
+    },
+    "TP187-build": {
+      "path": "docs/exchange/r42/block-95/results/TP187-build.json",
+      "aggregatePin": "8a0a8a77ac7280f91c3178d361f2ba9dddce29ea10f17c0681aae86536899400",
+      "sourceReceiptPin": "b2919b5643c35f80ba82a3bb6cde3200aa6d5224500e6830750c58c95538f279"
+    },
+    "TP188-build": {
+      "path": "docs/exchange/r42/block-95/results/TP188-build.json",
+      "aggregatePin": "a69cc630cbea70da5c0ed23e86ac44c3e30806675ea89e11df6553a823e8c5a6",
+      "sourceReceiptPin": "6b7b34678c2fcbda8ac32384843d551c69888643832de7fa0b60bd68934c8e04"
+    },
+    "TP191-build": {
+      "path": "docs/exchange/r42/block-95/results/TP191-build.json",
+      "aggregatePin": "9659337d2bf8ec86e0c1500b1a8c4c6a978cdf2008626ca0d5783d46f8679547",
+      "sourceReceiptPin": "d88f754a256ff0f82737bcd3858c6a272a165341a173e82c43595d2f112484ca"
+    }
+  },
+  "preparedNext": "Confirm native identities and releases for the new terminal units of 94 (Spark) and 95 (workstation) with check_spark_units_dec13.py and local_1550_check.py. Use verify44_readers.py for G58 and Q92 then Q85 in block 92. File Q92 only once with collect44_readers.py Q92 TAG after verified exit. Preserve the verified Q85 checkpoint and running G58. Verify the rater stage. Review the frozen plans before dispatch of new work. Arm after-G58-44-complete.json only after G58 exact exit and releases. T8 and T9 codes only once G64 and G65 respectively end. No change to TP192 or frontier arm. Finish TP184 when all seven tables land. Keep remaining order and Friday closing.",
+  "nextCheckPacific": "2026-12-15T23:15:00-08:00",
+  "december15": {
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "inventory": "docs/exchange/r42/ROUND44_UNIT_STATE.md",
+    "arms": [
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "Q85Checkpoint": {
+      "rows": 32778,
+      "pin": "f763e083d66ec62792561f6d915c56a2088ea06de0a733103a287ccbbf1c0522",
+      "released": true
+    },
+    "coLocatedTP177Codes": 60,
+    "qualification": "Both hosts passed all four selftests, four exact tables and example calls.",
+    "repaired": [
+      "TP193-dated",
+      "TP195-length"
+    ],
+    "nextCheckPacific": "2026-12-15T23:15:00-08:00",
+    "releaseNotes": "Two bounded engineering repairs in block 94. No scientific retry. TP187, TP188, TP190 and TP191 fixtures are not calibration passes.",
+    "builds": {
+      "TP187-build": 0.009268,
+      "TP188-build": 0.0250315,
+      "TP190-build": 0.000283,
+      "TP191-build": 0.0002186
+    }
+  }
+}

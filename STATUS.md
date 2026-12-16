@@ -1,5 +1,15 @@
 # ToMpathy status
 
+**December 15, 23:20 Pacific. Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** Three new calibration margins are filed. Four remain before the display decision. Q92 finished with 19,895 valid answers out of 20,300. Q85 resumed from all 32,778 prior rows. G58 continues locally. [Measurements and limits](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Queue](docs/exchange/r42/ROUND44_UNIT_STATE.md)
+
+**December 15, 18:04 Pacific. Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** Both four-table replays matched exactly. Both CPUs are running TP184. Spark continues Q92 and the workstation continues G58. [Unit inventory](docs/exchange/r42/ROUND44_UNIT_STATE.md) · [Return](docs/exchange/THEORY_RETURN_2026-12-18.md)
+
+**December 15, 17:35 Pacific. Workstation CPU active since 17:04:23 Pacific. Spark CPU active since 17:04:17 Pacific. Neither lane is dry.** Both GPUs are active. Q91 finished, Q92 follows on Spark and G58 continues locally. The coping check passed. [Current queue and timings](docs/exchange/r42/ROUND44_UNIT_STATE.md) · [Return](docs/exchange/THEORY_RETURN_2026-12-18.md)
+
+**December 15, 11:58 Pacific. Workstation CPU active since 11:49:35 Pacific. Spark CPU dry since 11:57:49 Pacific.** Spark completed all 36 exploratory comparisons. Both GPUs retain their original Gear 2 workers. [Prompt results](docs/exchange/r48/R42-TP168-coso-prompts.md) · [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md)
+
+**December 15, 11:51 Pacific. Workstation CPU active since 11:49:35 Pacific. Spark CPU active since 11:49:31 Pacific. Neither queue is dry.** Both GPU workers remain in Gear 2. Q85 saved 17,841 of 304,346 ratings on Spark. G58 saved 38,781 of 190,368 on the workstation, including 38,260 usable answers. Twelve additional reports are filed. The CPUs are checking repeatability across different writing prompts. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-90/checkpoint-dec15-noon.json)
+
 **December 15, 05:49 Pacific. Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry.** G58 has saved 19,321 of 190,368 local answers. Q85 has saved 1,481 of 304,346 on Spark. Both GPUs are in Gear 2. Twelve reports are filed, including three exploratory checks. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Checkpoint](docs/exchange/r42/block-80/checkpoint-dec15-gear2.json)
 
 **December 15, 05:05 Pacific. Workstation CPU dry since 23:31 Pacific Monday. Spark CPU dry since 23:50 Pacific Monday.** G58 is running. Spark released its GPU after Q90. Seven more reports are filed, including the verified local G62 handoff. [Weekly return](docs/exchange/THEORY_RETURN_2026-12-18.md)

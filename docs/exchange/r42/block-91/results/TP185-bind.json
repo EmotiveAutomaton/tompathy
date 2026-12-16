@@ -1,0 +1,316 @@
+{
+  "unit": "TP185-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "alignmentPin": "216883ee1e2bb84d2eef827775dffa411b7fa93519918528e797e395641130c3",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "code": {
+      "w39_week42_r44.py": "fd87e29a490c3c4d7989a7976967efcc35345c65e334d7f8ae726f9409bd4973",
+      "w39_week42_r44_bind.py": "b89848ecc36edf94aeef36a6559ef4ef92079be0af901e065fe8719b7017be43",
+      "w39_week42_r44_intake.py": "ea01c4d102ba6178d671c63ad345c218d2dc809bfa3eec5128e182782ddf103f"
+    },
+    "copingOverall": {
+      "0": 269,
+      "1": 1964,
+      "2": 813,
+      "3": 954,
+      "4": 1767,
+      "5": 1899
+    },
+    "ended": "2026-12-16T01:11:29.175075+00:00",
+    "forms": {
+      "anger": "anger|angered|angry|angrier|angriest|angrily",
+      "disgust": "disgust|disgusts|disgusted|disgusting|disgustingly",
+      "fear": "fear|fears|feared|fearing|fearful|afraid",
+      "guilt": "guilt|guilty|guiltier|guiltiest|guiltily",
+      "joy": "joy|joyful|joyfully|joyous|happy|happier|happiest|happily|happiness",
+      "sadness": "sad|sadly|sadder|saddest|sadness|saddened|saddening",
+      "shame": "shame|shamed|shameful|ashamed"
+    },
+    "groups": {
+      "1": {
+        "coping": {
+          "0": 40,
+          "1": 117,
+          "2": 10,
+          "3": 57,
+          "4": 651,
+          "5": 219
+        },
+        "feeling": "joy",
+        "hits": {
+          "anger": 1,
+          "disgust": 0,
+          "fear": 7,
+          "guilt": 0,
+          "joy": 199,
+          "sadness": 2,
+          "shame": 1
+        },
+        "n": 1094,
+        "pleasant": 1039
+      },
+      "2": {
+        "coping": {
+          "0": 30,
+          "1": 342,
+          "2": 195,
+          "3": 141,
+          "4": 137,
+          "5": 250
+        },
+        "feeling": "fear",
+        "hits": {
+          "anger": 7,
+          "disgust": 3,
+          "fear": 255,
+          "guilt": 2,
+          "joy": 1,
+          "sadness": 2,
+          "shame": 0
+        },
+        "n": 1095,
+        "pleasant": 31
+      },
+      "3": {
+        "coping": {
+          "0": 31,
+          "1": 328,
+          "2": 71,
+          "3": 144,
+          "4": 136,
+          "5": 386
+        },
+        "feeling": "anger",
+        "hits": {
+          "anger": 239,
+          "disgust": 5,
+          "fear": 3,
+          "guilt": 3,
+          "joy": 2,
+          "sadness": 6,
+          "shame": 0
+        },
+        "n": 1096,
+        "pleasant": 18
+      },
+      "4": {
+        "coping": {
+          "0": 16,
+          "1": 506,
+          "2": 58,
+          "3": 106,
+          "4": 202,
+          "5": 208
+        },
+        "feeling": "sadness",
+        "hits": {
+          "anger": 5,
+          "disgust": 3,
+          "fear": 4,
+          "guilt": 3,
+          "joy": 9,
+          "sadness": 203,
+          "shame": 2
+        },
+        "n": 1096,
+        "pleasant": 29
+      },
+      "5": {
+        "coping": {
+          "0": 44,
+          "1": 249,
+          "2": 127,
+          "3": 163,
+          "4": 299,
+          "5": 214
+        },
+        "feeling": "disgust",
+        "hits": {
+          "anger": 11,
+          "disgust": 244,
+          "fear": 1,
+          "guilt": 0,
+          "joy": 2,
+          "sadness": 3,
+          "shame": 4
+        },
+        "n": 1096,
+        "pleasant": 13
+      },
+      "6": {
+        "coping": {
+          "0": 60,
+          "1": 222,
+          "2": 167,
+          "3": 180,
+          "4": 191,
+          "5": 276
+        },
+        "feeling": "shame",
+        "hits": {
+          "anger": 16,
+          "disgust": 0,
+          "fear": 8,
+          "guilt": 13,
+          "joy": 0,
+          "sadness": 3,
+          "shame": 248
+        },
+        "n": 1096,
+        "pleasant": 49
+      },
+      "7": {
+        "coping": {
+          "0": 48,
+          "1": 200,
+          "2": 185,
+          "3": 163,
+          "4": 151,
+          "5": 346
+        },
+        "feeling": "guilt",
+        "hits": {
+          "anger": 30,
+          "disgust": 0,
+          "fear": 12,
+          "guilt": 230,
+          "joy": 3,
+          "sadness": 9,
+          "shame": 7
+        },
+        "n": 1093,
+        "pleasant": 69
+      }
+    },
+    "host": "workstation",
+    "intakeOnly": true,
+    "missing": {
+      "cause": 1007,
+      "coping": 269,
+      "expect": 449
+    },
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "projectionPin": "be3af21ed38c64510e469139d739ae365e1d4c219baf108d37c792dee268f9e7",
+    "providerEndpointsHeld": false,
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "respondents": 1096,
+    "rows": 7666,
+    "seconds": 1.591204000171274,
+    "started": "2026-12-16T01:11:27.583867+00:00",
+    "unit": "TP185-bind",
+    "valid": {
+      "cause": {
+        "1": 2419,
+        "2": 1902,
+        "3": 1155,
+        "4": 1183
+      },
+      "coping": {
+        "1": 1964,
+        "2": 813,
+        "3": 954,
+        "4": 1767,
+        "5": 1899
+      },
+      "expect": {
+        "1": 3936,
+        "2": 2297,
+        "3": 984
+      }
+    }
+  },
+  "sheet": {
+    "question": "Can the held reports identify the seven feeling codes?",
+    "prediction": "Count reports containing each English word family. Require a unique column maximum, at least twice the runner-up within the code and joy alone with a pleasant majority. Match the six projected responses and study number within anonymous respondents. The analyst’s recalled totals are checks only.",
+    "source": "ISEAR. Only the already projected responses, situation, study number and coping answer enter this intake.",
+    "size": "7,666 reports from 1,096 respondents. 1007 cause and 449 expectation answers missing.",
+    "columns": [
+      "Code",
+      "Feeling",
+      "Reports",
+      "Leading word count",
+      "Next highest",
+      "Pleasant"
+    ],
+    "rows": [
+      [
+        "1",
+        "joy",
+        1094,
+        199,
+        7,
+        1039
+      ],
+      [
+        "2",
+        "fear",
+        1095,
+        255,
+        7,
+        31
+      ],
+      [
+        "3",
+        "anger",
+        1096,
+        239,
+        6,
+        18
+      ],
+      [
+        "4",
+        "sadness",
+        1096,
+        203,
+        9,
+        29
+      ],
+      [
+        "5",
+        "disgust",
+        1096,
+        244,
+        11,
+        13
+      ],
+      [
+        "6",
+        "shame",
+        1096,
+        248,
+        16,
+        49
+      ],
+      [
+        "7",
+        "guilt",
+        1093,
+        230,
+        30,
+        69
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All seven codes met the naming rule. Only code 1 had a pleasant majority. The provider’s intensity anchors and exact coping wording were unavailable.",
+    "limit": "Intensity retains its stored codes with no direction. Amendment IE separately governs coping. The word counts provide an empirical match to this release.",
+    "prior": "The matching codes reproduced all seven remembered totals. The exposed question fields provide no verified intensity direction.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44_bind.py",
+      "scripts/w39_week42_r44_intake.py",
+      "scripts/w39_week42_r44_coping.ps1",
+      "docs/exchange/r42/block-91/tables/TP185-bind-word-shares.csv",
+      "docs/exchange/r42/block-91/tables/TP185-bind-valid-shares.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-91/tables/TP185-bind-word-shares.csv": "5b99617fcfecd12852b9cb347751626edfac5d6128188755986036a6b3004ab3",
+    "docs/exchange/r42/block-91/tables/TP185-bind-valid-shares.csv": "115bb5c9e24d858c2e76768c85cc221660c08b1dd6d947eed6d570a7555e8799"
+  }
+}

@@ -274,6 +274,14 @@ def calibration(week, check):
 
 
 def work(week, name, check):
+    if name in ("TP169-TP171-waves-adds", "TP168-TP171-waves", "TP168-TP171-coso", "TP168-coso-prompts"):
+        from w39_week42_paired_extension import measure
+
+        return measure(week, name, check)
+    if name in ("TP171-coso-comparisons", "TP171-waves-comparisons", "TP168-TP163-TP94h"):
+        from w39_week42_paired_extension import measure
+
+        return measure(week, name, check)
     if name in ("TP171-chat-transfer", "TP171-chat-event-keys"):
         from w39_week42_chat_transfer import measure
 

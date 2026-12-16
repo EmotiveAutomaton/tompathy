@@ -1,0 +1,89 @@
+{
+  "unit": "TP191-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "e20e8adb6c32d1c0429a73a48a45ba8e0894a7265973b98f9528f5f557d3b203",
+  "aggregate": {
+    "groups": [
+      [
+        "anxious",
+        "apprehensive"
+      ],
+      [
+        "sad",
+        "disappointed",
+        "lonely"
+      ],
+      [
+        "afraid",
+        "terrified"
+      ]
+    ],
+    "counts": [
+      1382,
+      2441,
+      1579
+    ],
+    "parent": "cf42a0aafd09440d0ab5499568238c31cc2445368bc7c1fb268e753eaca4d1e5",
+    "original": {
+      "interval": [
+        -1.0919743995255218,
+        -0.8771991058059546
+      ],
+      "validDraws": 2000,
+      "value": -1.0114829465770514
+    },
+    "adjusted": {
+      "interval": [
+        -0.872841231077772,
+        -0.5778442184004839
+      ],
+      "validDraws": 2000,
+      "value": -0.738999741281819
+    },
+    "unit": "TP191-bind",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "inventoryOnly": true
+  },
+  "sheet": {
+    "question": "Which profile contrast will the matching study reuse?",
+    "prediction": "Take the anxious profile’s likeness to sadness minus its likeness to fear. A negative value therefore means greater likeness to fear. Weight the assigned words equally within each group.",
+    "source": "EmpatheticDialogues, noncommercial research.",
+    "size": "5,402 relevant situations from seven assigned words.",
+    "columns": [
+      "Group",
+      "Words",
+      "Situations"
+    ],
+    "rows": [
+      [
+        "anxious",
+        "anxious, apprehensive",
+        1382
+      ],
+      [
+        "sad",
+        "sad, disappointed, lonely",
+        2441
+      ],
+      [
+        "afraid",
+        "afraid, terrified",
+        1579
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Original difference -1.011483. The earlier regression adjustment gave -0.739000.",
+    "limit": "The new negative direction was chosen after the same data gave a negative estimate. Any later matched result remains provisional.",
+    "prior": "The original positive prediction missed. No matching result is implied.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "docs/exchange/r48/R42-TP181-TP55.md",
+      "engine/tompathy_engine/eval/readers/week_anxiety.py"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "unit": "TP192-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "d71236bae1e39a4659956a13c5283197f147187cb12ce4eb6f614bc53c21db08",
+  "aggregate": {
+    "ollamaInventory": [
+      [
+        "Spark",
+        "qwen3.5",
+        "9b, 35b, 122b"
+      ],
+      [
+        "Workstation",
+        "qwen3.5",
+        "9b"
+      ],
+      [
+        "Workstation",
+        "llama",
+        "3.1 8b and 3.2 3b"
+      ],
+      [
+        "Workstation",
+        "deepseek-r1",
+        "7b and latest"
+      ]
+    ],
+    "installedByUnit": 0,
+    "eligibleSecondFamily": false,
+    "unit": "TP192-bind",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "inventoryOnly": true
+  },
+  "sheet": {
+    "question": "Which local reader families are installed?",
+    "prediction": "List model tags in the local runtime on both hosts. A family name or a second size does not qualify a reader.",
+    "source": "Local Ollama inventories on December 15, 2026.",
+    "size": "Three Spark tags and five workstation tags.",
+    "columns": [
+      "Machine",
+      "Family or tag",
+      "Local variants"
+    ],
+    "rows": [
+      [
+        "Spark",
+        "qwen3.5",
+        "9b, 35b, 122b"
+      ],
+      [
+        "Workstation",
+        "qwen3.5",
+        "9b"
+      ],
+      [
+        "Workstation",
+        "llama",
+        "3.1 8b and 3.2 3b"
+      ],
+      [
+        "Workstation",
+        "deepseek-r1",
+        "7b and latest"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Both hosts have Qwen 3.5. The workstation also lists Llama and DeepSeek tags.",
+    "limit": "The curator stopped this card at binding. No second reader selected, installed or run. No T10 transfer.",
+    "prior": "The research workers continue with their existing frozen model identities.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

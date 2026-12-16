@@ -1,0 +1,106 @@
+{
+  "unit": "TP177-agree",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "d211d9c590aa62be0d07cd710813ff60b1b4b0f259ee8092b89e16b77ddc742c",
+  "sourceReceiptPin": "3df553dacbeb06e632e1978874fb1f1f789a1daa4874c37126c269dee387d786",
+  "aggregate": {
+    "B": "fce7bfe6a7e8beaa2d36ef17a8a033c3a2586cfc876e7b7722af5e2c7627016c",
+    "W": "27c2f99d287cc4d93ccf41904629e0c1095e433bcc6f3d698fe9da5169dbd076",
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "coveragePin": "740162a0f94429e723ae1d44b615a47ac1d5de9203be84cafcc943f31de82585",
+    "fields": {
+      "kind": {
+        "equal": 26,
+        "kappa": 0.6868686868686869,
+        "left": {
+          "NET": 7,
+          "OTHERS": 6,
+          "SINGLE": 18
+        },
+        "paired": 31,
+        "right": {
+          "NET": 4,
+          "OTHERS": 4,
+          "SINGLE": 23
+        },
+        "splitOutcomes": [
+          [
+            "events",
+            "familiarity"
+          ],
+          [
+            "events",
+            "intensity"
+          ],
+          [
+            "events",
+            "social_norms"
+          ],
+          [
+            "events",
+            "other_responsblt"
+          ],
+          [
+            "events",
+            "self_responsblt"
+          ]
+        ]
+      },
+      "time": {
+        "equal": 31,
+        "kappa": null,
+        "left": {
+          "NOT": 31
+        },
+        "paired": 31,
+        "right": {
+          "NOT": 31
+        },
+        "splitOutcomes": []
+      }
+    },
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "questions": 60,
+    "unit": "TP177-agree"
+  },
+  "sheet": {
+    "question": "Do the readers agree about the subject and timing of each question?",
+    "prediction": "Compute Cohen’s kappa for each field on complete pairs. Keep invalid replies missing. The split list contains only published outcome names.",
+    "source": "TP177, G61 and Q89. Only keyed answer codes were brought together.",
+    "size": "60 questions, 31 usable pairs.",
+    "columns": [
+      "Field",
+      "Paired",
+      "Equal",
+      "Kappa"
+    ],
+    "rows": [
+      [
+        "kind",
+        31,
+        26,
+        0.6868686868686869
+      ],
+      [
+        "time",
+        31,
+        31,
+        "Undefined"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The readers agreed on subject in 26 of 31 pairs, kappa .687. They chose the same time label on every usable pair.",
+    "limit": "Neither reader varied the time label on paired items, so chance-corrected agreement on timing is undefined. W lacked 29 usable replies.",
+    "prior": "The analysis requires six agreed outcomes per label. Agreement alone does not measure forecast skill.",
+    "files": [
+      "scripts/w39_week42_r44_inventory.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "docs/exchange/r42/block-93/tables/TP177-agree-differences.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-93/tables/TP177-agree-differences.csv": "76c4fc2897fdde4ded2e13563dac6a6be8c8740fd679251d8466923d556e5b78"
+  }
+}

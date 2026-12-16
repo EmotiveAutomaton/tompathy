@@ -1,6 +1,69 @@
-**Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry.**
+**Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.**
 
 # Round 42 · December 10–18
+
+## Tuesday, December 15 · 23:20 Pacific
+
+[Checkpoint](r42/block-95/checkpoint-dec15-2319.json) · [Unit and job inventory](r42/ROUND44_UNIT_STATE.md) · [Spark CPU queue](r42/block-94/spark_cpu.json) · [Workstation CPU queue](r42/block-95/workstation_cpu.json)
+
+Three of the seven new TP184 calibrations finished. Each simulated 1,220 panels, with 100 per null condition and 20 per planted condition. The margin is the largest 95th percentile among the eleven null conditions. The final column gives the smallest planted gain recovered in at least 16 of 20 trials. All three first reached that criterion at coefficient .4, with 20 of 20 recoveries.
+
+| Source | Writers per panel | Calibration minutes | Worker minutes | Margin | Smallest recovered gain |
+|---|---:|---:|---:|---:|---:|
+| [Need support](r48/R42-TP184-cal-support.md) | 1,104 | 113.3174 | 113.3382 | .049282 | .088354 |
+| [Worry narratives](r48/R42-TP184-cal-waves.md) | 1,152 | 125.2615 | 125.2753 | .061062 | .103457 |
+| [Worry life events](r48/R42-TP184-cal-waves-events.md) | 511 | 195.2274 | 195.2319 | .067615 | .186565 |
+
+Each margin belongs to its own source. A simulation models one score and may be conservative for a mean over several. The 511-writer life-event panel enters the headline count. The 1,152-writer narrative panel supplies separate TP163 comparisons. Negotiation and CoSoWELL are running. Talk and recalled events are next on their respective lanes. The original forum and story tables stand. Four margins remain before the eight-source comparison and display decision.
+
+[Q92](r48/R42-Q92.md) finished at 18:36:29 Pacific. Of 20,300 requests, 19,895 produced a usable clarity mark. The other 405 comprise 77 empty requests, 236 over budget and 92 outside the vocabulary. The longest quarter accounts for 314 of the 405 omissions. The study can now calculate the largest win share distinguishable from half at the observed sample size. Reading votes by clarity and the finish comparison still require G65 and agreement on the 600 gate requests. Missing long requests may limit both comparisons.
+
+Spark resumed Q85 at 18:36:29. All 32,778 earlier readings matched the original checkpoint byte for byte. At 23:20 it had saved 45,761 of 304,346. G58 had saved 74,581 of 190,368 with 73,638 usable, on the same workstation worker. The next workstation jobs remain G64, G65, G59 and G60. The PRISM staging marker remains absent.
+
+The next block has code for TP184’s frozen comparison and TP195’s count calibration. Both await their eligible slots. The current dispatchers retain their original plans. The next regular check is scheduled for December 16 at 05:15 Pacific.
+
+## Tuesday, December 15 · 18:04 Pacific
+
+[First return with every unit, job and measured time](r42/ROUND44_UNIT_STATE.md) · [Checkpoint](r42/block-95/checkpoint-dec15-first-return.json) · [Spark CPU queue](r42/block-94/spark_cpu.json) · [Workstation CPU queue](r42/block-95/workstation_cpu.json)
+
+Both hosts matched four preflight tables exactly, passed all four operator selftests and executed every example call. TP184 is calibrating the 511-writer worry panel on Spark and the 1,104-writer need-support panel locally. The initial TP187, TP188, TP190 and TP191 constructions ran. No new study margin has landed.
+
+* **Coping is open under IE.** Joy counts at codes 1–5 were 117, 10, 57, 651 and 219. Codes 4–5 account for 870 of 1,054 usable reports. Powerless is code 1. The names of the five codes come from two papers read second hand, and the data confirm only that the joy reports fall on codes 4 and 5. [Decision](r48/R42-TP185-coping-table.md)
+* [TP186](r48/R42-TP186-bind.md) matched all 1,200 onlooker events. [TP177](r48/R42-TP177-agree.md) has subject agreement on 26 of 31 complete pairs, kappa .687. A constant time label makes the other kappa undefined.
+* [TP195](r48/R42-TP195-length.md) reproduced 437 and 483 length contrasts. Shortest minus longest was +.002 and −.026, with both intervals crossing zero. In a separate [294-battle roster](r48/R42-TP195-list.md), the asking side won 74. Request clarity remains gated.
+* At 18:03 Pacific, Spark's Q92 had saved 10,941 of 20,300, with 10,725 valid. The workstation's G58 had saved 58,301 of 190,368, with 57,518 valid. Q85 resumes from 32,778 after Q92. G64 then G65 follow G58, before G59 and G60. Q91's 1,555 valid triples are still awaiting the writer gate.
+
+## Tuesday, December 15 · 17:35 Pacific
+
+[Every unit, reader job and measured time](r42/ROUND44_UNIT_STATE.md) · [Checkpoint and report hashes](r42/block-92/checkpoint-dec15-r44.json)
+
+The four operator selftests passed on each host. Both replays continue. The [coping decision](r48/R42-TP185-coping-table.md) opens TP185-cal-coping and TP185-coping with powerless coded 1. Joy counts for codes 1–5 were 117, 10, 57, 651 and 219, with 40 missing. The names of the five codes come from two papers read second hand, and the data confirm only that the joy reports fall on codes 4 and 5.
+
+[Q91](r48/R42-Q91.md) returned 1,555 valid triples from the 1,650 matched inputs. Writer agreement is pending. Q92 now holds Spark's GPU. Q85 saved 32,778 rows and released the lane before Q91. The workstation continues G58, then G64 and G65 ahead of the previous queue. Both sets of TP177 codes are on the workstation. The [disjoint-word result](r48/R42-TP181-TP39-disjoint.md) closes the preceding CPU block.
+
+## Tuesday, December 15 · 11:58 Pacific
+
+Across the 18 prompt omissions, 0 ordinary leads reversed sign and 18 had intervals entirely above zero. The omission estimates ranged from 0.07131 to 0.16363. Spark finished all 36 comparisons in 497 seconds. The worker exited and the CPU lease was released. All 36 checkpoints match the aggregate. This exploratory result leaves the fixed count at 176 of 195. The workstation is still testing disjoint words. Spark has no further ready CPU inputs in this block. [Prompt results](r48/R42-TP168-coso-prompts.md) · [Checkpoint](r42/block-90/checkpoint-dec15-prompts.json)
+
+## Tuesday, December 15 · 11:51 Pacific
+
+**176 of 195 fixed items filed (90.3%).** The count covers 153 of 166 study units, including recorded input dispositions, and 23 of 29 reader or encoder jobs. The two GPU workers kept their original identities and Gear 2 leases. Q85 saved 17,841 of 304,346 ratings on Spark. G58 saved 38,781 of 190,368 on the workstation, including 38,260 usable answers. Twelve new reports are filed. Audits and replications of one parent do not inflate the fixed count. [Receipts, costs and CPU gaps](r42/block-90/checkpoint-dec15-noon.json)
+
+### What changed
+
+* **Writing profiles.** Across 336 writers, the mean correlation of 19 tag scores between two sets of situations was .30181. It remained .28915 [.25068, .33077] after adjusting for length and tone, with estimates of .28950 and .28923 using the other reader and the paired mean. [TP181-TP39](r48/R42-TP181-TP39.md) took 1,047 seconds.
+* **Identification.** The trained directions predicted assigned words above the rotated range, yet identified writers less often than the rotated median. [TP181-TP62](r48/R42-TP181-TP62.md) took 1,917 seconds. Giving each writer one vote left accuracy below the median on both sets, 1.95% versus 2.50% for all situations and 2.20% versus 2.54% after excluding the assigned stem. [TP181-TP62-writer-weight](r48/R42-TP181-TP62-writer-weight.md) took 33 seconds. The weighting question closes here.
+* **Chat and story comparisons.** After the word exclusions, several needs beat one on six channels with W, four with B and five with their mean. CARE, FEAR, LUST and PRIDE held across all three. [TP171-chat-transfer](r48/R42-TP171-chat-transfer.md) took 599 seconds and the [unmasked events](r48/R42-TP171-chat-event-keys.md) took 61. Both alternative tone controls kept the adjusted proud-versus-joyful and proud-versus-excited AUC intervals above .70. [TP181-TP48-paired](r48/R42-TP181-TP48-paired.md) took 67 seconds.
+* **Social outcomes.** In [TP171-coso-comparisons](r48/R42-TP171-coso-comparisons.md), the social score led for contact and network size. Length and tone predicted loneliness better. Both replacements retained the network result in both writer halves. Contact was undecided in half 1 with both controls. [TP168-TP171-coso](r48/R42-TP168-TP171-coso.md) took 106 seconds after the paired comparison took 294.
+* **Worry Waves.** Tone predicted event impact better than length. PLAY minus SADNESS trailed length and tone. Plain features also led on body and money concerns. [TP171-waves-comparisons](r48/R42-TP171-waves-comparisons.md) took 185 seconds. Tone's advantage had the same sign in both halves with [B](r48/R42-TP168-TP163-TP94h.md) and with [W and the mean](r48/R42-TP168-TP171-waves.md), in 24 and 41 seconds. Both halves had fewer than 300 writers. The [second shuffle batch](r48/R42-TP169-TP171-waves-adds.md) took 20 seconds and brought the paired increment to 31 passes in 400. The increment lacks a calibrated margin.
+
+### Block 90
+
+The [two exploratory checks](r42/block-90/QUESTIONS.md) use the existing CPU allowance. TP181-TP39-disjoint asks whether the same writer pattern persists across disjoint assigned words. A change with the reader would warrant checking which control matters. TP168-coso-prompts tests whether dropping a writing prompt reverses either social lead. Spark saved 7 of 36 comparisons by this observation. A reversal would limit the pooled interpretation. Each lane has one verified worker. Neither study has a verdict yet.
+
+Blocks 82 and 87 each encountered a separate three-second preparation failure. Both stopped before the affected comparison. [Session key types](r42/block-83/REPAIR.md) and [personal narrative selection](r42/block-88/REPAIR.md) were repaired and tested. The retries used the original input hashes. Both Worry Waves units from block 87 were retained. All 43 targeted tests passed.
+
+PRISM still requires staging. The paired talk comparison needs G58. Six blog audits require sufficient reader coverage. The two questionnaire code sets remain separate pending transfer authority. The next regular check is 17:15 Pacific.
 
 ## Tuesday, December 15 · 05:49 Pacific
 

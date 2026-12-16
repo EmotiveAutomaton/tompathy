@@ -1,0 +1,120 @@
+{
+  "unit": "Q92",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "b0f30e9fa1d9caef341723c07383bf45bf4e46bc39964b7e6c8be3bbf328f4bf",
+  "sourceReceiptPin": "a88802c64c0ede6c414af7b80af044b79b58fe3745d2a4de97fa9691d9c1e2e5",
+  "aggregate": {
+    "arm": {
+      "activeSeconds": 3997.07880293997,
+      "protocolPin": "2d03bc48cd2040b3500e44e1f3e24fac6d10c8d8d29d93ec9273b2b5fac5217c",
+      "rows": 20300,
+      "rowsPin": "89224b035905812fdad363abb59530f88092700d89b5c14fd4db403c124a937d",
+      "valid": 19895
+    },
+    "at": "2026-12-16T02:36:28.799480+00:00",
+    "coverage": {
+      "characterCuts": [
+        43,
+        79,
+        192
+      ],
+      "quarters": [
+        {
+          "eligible": 5116,
+          "empty": 77,
+          "invalid": 2,
+          "rows": 5193,
+          "valid": 5114
+        },
+        {
+          "eligible": 5017,
+          "invalid": 1,
+          "rows": 5017,
+          "valid": 5016
+        },
+        {
+          "eligible": 5027,
+          "invalid": 11,
+          "rows": 5027,
+          "valid": 5016
+        },
+        {
+          "budget": 236,
+          "eligible": 4827,
+          "invalid": 78,
+          "rows": 5063,
+          "valid": 4749
+        }
+      ]
+    },
+    "orderPin": "1e1c806ba20da0876fe30b33169b62c0b1e7226f8a472351523c7be90caf62d6",
+    "owner": {
+      "at": "2026-12-16T01:25:25.340553+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q92",
+      "pid": 2775360,
+      "script": "a2ff39cbf0c1ef0807e01e55bac889252ce567351bbe0e0aae5b2128e22e151d",
+      "startTicks": "234450483"
+    },
+    "rows": 20300,
+    "sourcePin": "0f94860c1e67b59bafa50ea88c2941fdbf75fb73f9048387f36d7b7a22050aa8"
+  },
+  "sheet": {
+    "question": "How many first requests received a usable clarity mark?",
+    "prediction": "Read each blind item once at temperature zero. Require the exact closed vocabulary. Keep empty and over-budget inputs missing without truncation. Character cut points were 43, 79, 192. Ties stay together.",
+    "source": "Two Arena draws. The reader received only the first request of each battle.",
+    "size": "20,300 blind items. 66.62 active minutes and 71.07 elapsed minutes.",
+    "columns": [
+      "Length quarter",
+      "Items",
+      "Empty",
+      "Over budget",
+      "Outside vocabulary",
+      "Valid"
+    ],
+    "rows": [
+      [
+        1,
+        5193,
+        77,
+        0,
+        2,
+        5114
+      ],
+      [
+        2,
+        5017,
+        0,
+        0,
+        1,
+        5016
+      ],
+      [
+        3,
+        5027,
+        0,
+        0,
+        11,
+        5016
+      ],
+      [
+        4,
+        5063,
+        0,
+        236,
+        78,
+        4749
+      ]
+    ],
+    "verdict": "description",
+    "headline": "19,895 of 20,300 answers were valid (98.00%).",
+    "limit": "The clarity comparison requires both readers on the 600 gate requests before interpreting the mark.",
+    "prior": "All original saved IDs, marks and protocol bindings were checked in place. Only aggregates leave the host.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_gpu.py",
+      "scripts/w39_rate.py"
+    ]
+  }
+}

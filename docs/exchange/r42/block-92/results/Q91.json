@@ -1,0 +1,118 @@
+{
+  "unit": "Q91",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "b0f30e9fa1d9caef341723c07383bf45bf4e46bc39964b7e6c8be3bbf328f4bf",
+  "sourceReceiptPin": "88144cf565e25d7fb8b847776a26367177f9932fad39c1f8a1d56d8a37f42679",
+  "aggregate": {
+    "arm": {
+      "activeSeconds": 401.30357395717874,
+      "protocolPin": "4ed589fbcf54b440cba93b8bbfe5d56b314cdcae7b17335ebb547f932a63497c",
+      "rows": 1650,
+      "rowsPin": "2b61b6e61907066b1b0dcff66f5afe2e96010401d78fd347fe7ee2af276209df",
+      "valid": 1555
+    },
+    "at": "2026-12-16T01:25:24.357739+00:00",
+    "coverage": {
+      "characterCuts": [
+        37,
+        62,
+        117
+      ],
+      "quarters": [
+        {
+          "eligible": 416,
+          "invalid": 1,
+          "rows": 416,
+          "valid": 415
+        },
+        {
+          "eligible": 409,
+          "invalid": 5,
+          "rows": 409,
+          "valid": 404
+        },
+        {
+          "eligible": 413,
+          "invalid": 19,
+          "rows": 413,
+          "valid": 394
+        },
+        {
+          "eligible": 412,
+          "invalid": 70,
+          "rows": 412,
+          "valid": 342
+        }
+      ]
+    },
+    "orderPin": "884550e12bb714fac937263a976657efb220f5bd43467dd807d240e326c93a00",
+    "owner": {
+      "at": "2026-12-16T01:18:15.975732+00:00",
+      "bootId": "17b89c07-ca2a-4328-be23-1079536e9232",
+      "job": "Q91",
+      "pid": 2773046,
+      "script": "a2ff39cbf0c1ef0807e01e55bac889252ce567351bbe0e0aae5b2128e22e151d",
+      "startTicks": "234407569"
+    },
+    "rows": 1650,
+    "sourcePin": "77ae9817469ce5e03494bc910a32a0488cd6a643e6fa75a0d1f0697590c9d689"
+  },
+  "sheet": {
+    "question": "How many complete event marks did Spark return?",
+    "prediction": "Read each blind item once at temperature zero. Require the exact closed vocabulary. Keep empty and over-budget inputs missing without truncation. Character cut points were 37, 62, 117. Ties stay together.",
+    "source": "crowd-enVENT. Only the account was supplied.",
+    "size": "1,650 blind items. 6.69 active minutes and 7.15 elapsed minutes.",
+    "columns": [
+      "Length quarter",
+      "Items",
+      "Empty",
+      "Over budget",
+      "Outside vocabulary",
+      "Valid"
+    ],
+    "rows": [
+      [
+        1,
+        416,
+        0,
+        0,
+        1,
+        415
+      ],
+      [
+        2,
+        409,
+        0,
+        0,
+        5,
+        404
+      ],
+      [
+        3,
+        413,
+        0,
+        0,
+        19,
+        394
+      ],
+      [
+        4,
+        412,
+        0,
+        0,
+        70,
+        342
+      ]
+    ],
+    "verdict": "description",
+    "headline": "1,555 of 1,650 answers were valid (94.24%).",
+    "limit": "Coverage alone cannot qualify these marks. The writer comparison gates each reader separately.",
+    "prior": "All original saved IDs, marks and protocol bindings were checked in place. Only aggregates leave the host.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_gpu.py",
+      "scripts/w39_rate.py"
+    ]
+  }
+}

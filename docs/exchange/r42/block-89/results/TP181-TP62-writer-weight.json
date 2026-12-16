@@ -1,0 +1,92 @@
+{
+  "unit": "TP181-TP62-writer-weight",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "75649505927f32571c5d23fb85a73c2549a2116074cba3fd09bc5d7b6f91778e",
+  "sourceReceiptPin": "57fea8c25ee62cc0535248b3882e4c0a7182ee710a1acadcb50530145995ea90",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "parentPin": "b6c174293adc17b770de5cfb4b740f5577fbd93de2597a29d32eee23afc14650",
+    "sets": 202,
+    "tables": {
+      "all": {
+        "gap": -0.00547962671623714,
+        "high": 0.03068015542402232,
+        "low": 0.02097398666411952,
+        "median": 0.025023808339732036,
+        "plain": 0.004978926889317443,
+        "textWeighted": 0.02458168017940314,
+        "texts": 11594,
+        "trained": 0.019544181623494895,
+        "writers": 336
+      },
+      "withoutAssignedStem": {
+        "gap": -0.0033364498891750374,
+        "high": 0.03135260589507189,
+        "low": 0.020293626667710146,
+        "median": 0.02538100436836891,
+        "plain": 0.004235885009082134,
+        "textWeighted": 0.0254633963677214,
+        "texts": 10682,
+        "trained": 0.022044554479193873,
+        "writers": 334
+      }
+    },
+    "unit": "TP181-TP62-writer-weight",
+    "workerPin": "23ff01c37ba02666a4dbd0cbd37ca20d907a449065cbcbe1d0e001e710e80900"
+  },
+  "sheet": {
+    "question": "Does weighting each writer equally reverse the identification result?",
+    "prediction": "Compute a correct identification fraction per eligible writer and average those fractions. Check the original counts on both samples across 202 orientations. Use the original disjoint word groups, candidate lists, cosine rule, plain controls and 200 rotations. The last column is trained minus the rotated median.",
+    "source": "EmpatheticDialogues, noncommercial research.",
+    "size": "11,594 test situations from 336 writers. Excluding assigned stems leaves 10,682 test situations from 334 writers.",
+    "columns": [
+      "Population",
+      "Writers",
+      "Test situations",
+      "Original text weighted",
+      "Plain",
+      "Trained",
+      "Rotation low",
+      "Median",
+      "Rotation high",
+      "Gap"
+    ],
+    "rows": [
+      [
+        "all",
+        336,
+        11594,
+        0.02458168017940314,
+        0.004978926889317443,
+        0.019544181623494895,
+        0.02097398666411952,
+        0.025023808339732036,
+        0.03068015542402232,
+        -0.00547962671623714
+      ],
+      [
+        "withoutAssignedStem",
+        334,
+        10682,
+        0.0254633963677214,
+        0.004235885009082134,
+        0.022044554479193873,
+        0.020293626667710146,
+        0.02538100436836891,
+        0.03135260589507189,
+        -0.0033364498891750374
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Writer-weighted accuracy was 1.95% against a median of 2.50%. Excluding the assigned stem gave 2.20% against 2.54%. Both gaps stayed negative.",
+    "limit": "This is a weighting check on fixed profiles. Rotation ranges describe directions and give no sampling interval for new writers.",
+    "prior": "The original text-weighted comparison was also below the rotated median in both samples.",
+    "files": [
+      "docs/exchange/r42/DEC15_WRITER_WEIGHTING.md",
+      "docs/exchange/r48/R42-TP181-TP62.md",
+      "scripts/w39_week42_writer_weight.py"
+    ]
+  }
+}

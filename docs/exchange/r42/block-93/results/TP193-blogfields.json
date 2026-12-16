@@ -1,0 +1,67 @@
+{
+  "unit": "TP193-blogfields",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "d211d9c590aa62be0d07cd710813ff60b1b4b0f259ee8092b89e16b77ddc742c",
+  "sourceReceiptPin": "0d908a8a160fa0594198ad1f07817919c61d32ed2071f3e3b0479e9126bb563f",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "dateTags": 681288,
+    "datedPostsWithRatingForThoseWriters": 0,
+    "documents": 19320,
+    "fieldCounts": {
+      "blog": 19320,
+      "date": 681288,
+      "post": 681288
+    },
+    "limit": "Element names outside the post body only. No inference from filenames or prose.",
+    "moodOrRating": false,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "postTags": 681288,
+    "sourcePin": "1dfa6996663515a4baf8c1b71713ce8fe9a314b13778701447e4663bbc64c983",
+    "unit": "TP193-blogfields",
+    "writersWithTwenty": 0
+  },
+  "sheet": {
+    "question": "Does the blog archive include writer-supplied mood ratings?",
+    "prediction": "Count XML element names outside the post bodies. Treat archive entries as documents and never derive writer traits from names.",
+    "source": "Held Blog Authorship Corpus, XML structural fields.",
+    "size": "19,320 XML documents and 681,288 post elements.",
+    "columns": [
+      "Field",
+      "Count"
+    ],
+    "rows": [
+      [
+        "blog",
+        19320
+      ],
+      [
+        "date",
+        681288
+      ],
+      [
+        "post",
+        681288
+      ],
+      [
+        "Writers with 20 dated posts carrying a mood rating",
+        0
+      ],
+      [
+        "Rated posts from those writers",
+        0
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The held structure has blog, date and post fields. No structured writer rating was found.",
+    "limit": "A writer may discuss mood in the post. No post content was scored for this inventory.",
+    "prior": "TP193-drift uses reader pleasantness and cannot answer the writer-rating question.",
+    "files": [
+      "scripts/w39_week42_r44_inventory.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

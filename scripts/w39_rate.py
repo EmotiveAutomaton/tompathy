@@ -14,6 +14,10 @@ from w39_source import SCALES
 
 
 def protocol(kind):
+    if kind in ("r44_event", "r44_clarity"):
+        from w39_week42_r44_gpu import protocol as current_protocol
+
+        return current_protocol(kind)
     if kind in ("r43_outcome", "r43_asks_back"):
         from w39_week42_topup_gpu import protocol as topup_protocol
 
@@ -245,7 +249,9 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
             values = None
             response_hash = None
             reason = "empty or full context uncertified"
-            text = prompt.replace("[wording]", item["text"], 1) if kind == "r43_outcome" else prompt + item["text"]
+            token = {"r43_outcome": "[wording]", "r44_event": "[text]",
+                     "r44_clarity": "[request]"}.get(kind)
+            text = prompt.replace(token, item["text"], 1) if token else prompt + item["text"]
             if (
                 item["text"].strip()
                 and len(text.encode()) + 320 <= 4096
@@ -265,7 +271,7 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
                 reply = raw.get("response", "")
                 response_hash = gpu.marks.digest(reply)
                 try:
-                    values = parse(reply.strip() if kind == "r43_outcome" else json.loads(reply))
+                    values = parse(reply.strip() if token else json.loads(reply))
                 except (ValueError, TypeError):
                     pass
                 reason = None if values is not None else "outside registered answers"

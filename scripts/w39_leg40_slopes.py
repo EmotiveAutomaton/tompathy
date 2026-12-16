@@ -203,7 +203,7 @@ def agreement_filter(codes, b_marks, timing, both):
     return paired & np.isfinite(timing) & (same_time if both else True)
 
 
-def heldout_rotation_point(op, y, design, writers, halves, topics):
+def heldout_rotation_point(op, y, design, writers, halves, topics, *, writer_gains=False):
     """The registered own-minus-stranger skill, independent of repeat reliability."""
     y = np.asarray(y, dtype=float)
     if not (np.isfinite(y).all() and np.isfinite(design).all()):
@@ -241,6 +241,9 @@ def heldout_rotation_point(op, y, design, writers, halves, topics):
     usable = (totals > 1e-12 * np.maximum(1., np.abs(totals).max())).all(axis=0)
     if usable.sum() < 3:
         return None
+    if writer_gains:
+        gain = (np.asarray(stranger_errors) - np.asarray(own_errors))[:, usable]
+        return ids[repeat[usable]], (gain / totals[:, usable]).mean(axis=0)
     def skill(errors):
         return (1 - np.asarray(errors)[:, usable] / totals[:, usable]).mean(axis=0).mean()
     return float(skill(own_errors) - skill(stranger_errors))

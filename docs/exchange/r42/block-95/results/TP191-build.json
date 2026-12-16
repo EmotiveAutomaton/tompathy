@@ -1,0 +1,114 @@
+{
+  "unit": "TP191-build",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "137699ae74ebd62f42e8ec315fdae82c716c729974ac38d90815e1b1f1a3d9ec",
+  "sourceReceiptPin": "d88f754a256ff0f82737bcd3858c6a272a165341a173e82c43595d2f112484ca",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibrated": false,
+    "controls": "cf42a0aafd09440d0ab5499568238c31cc2445368bc7c1fb268e753eaca4d1e5",
+    "counts": [
+      1382,
+      2441,
+      1579
+    ],
+    "fixtures": [
+      {
+        "effect": 0.0,
+        "fractionRetained": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "keptCells": 100
+      },
+      {
+        "effect": 0.1,
+        "fractionRetained": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "keptCells": 100
+      },
+      {
+        "effect": 0.2,
+        "fractionRetained": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "keptCells": 100
+      },
+      {
+        "effect": 0.3,
+        "fractionRetained": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "keptCells": 100
+      }
+    ],
+    "limit": "Constructed balance checks only. The prior direction was chosen after seeing these data.",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "rule": "Each retained cell gives each group the smallest of its three counts as total weight. Recompute in every writer draw.",
+    "seconds": 0.013115100096911192,
+    "stage": "constructed fixture",
+    "unit": "TP191-build"
+  },
+  "sheet": {
+    "question": "Does matching equalize group mass in every retained cell?",
+    "prediction": "Cross tenths of length and pleasantness. Weight each group in a kept cell to its smallest count. Test two nuisance features with a common anxious and fear direction at three sizes and zero.",
+    "source": "Constructed observations at the three TP55 group counts.",
+    "size": "1,382 anxious, 2,441 sadness and 1,579 fear positions.",
+    "columns": [
+      "Planted coefficient",
+      "Cells",
+      "Anxious kept",
+      "Sadness kept",
+      "Fear kept"
+    ],
+    "rows": [
+      [
+        0.0,
+        100,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.1,
+        100,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.2,
+        100,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.3,
+        100,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All four fixtures balanced the three groups inside each retained cell.",
+    "limit": "Constructed balance checks only. The prior direction was chosen after seeing these data.",
+    "prior": "A full calibration needs the weighted original contrast and writer-level rematching. No new contrast was read.",
+    "files": [
+      "scripts/w39_week42_r44_builds.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "asOf": "2026-12-15T11:51:06.274910-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-80/checkpoint-dec15-gear2.json",
+  "previousCheckpointPin": "f716411eec785e159ad6b00e326b108d323341d020c6b30afbc8f1636a5e1c6e",
+  "laneSummary": "Workstation CPU active since 11:49:35 Pacific. Spark CPU active since 11:49:31 Pacific. Neither queue is dry.",
+  "lanes": {
+    "workstation_gpu": {
+      "state": "running",
+      "gear": 2,
+      "job": "G58",
+      "block": 71,
+      "progress": {
+        "at": "2026-12-15T19:50:52.660625+00:00",
+        "residentBytes": 5994383931,
+        "rows": 38781,
+        "total": 190368,
+        "valid": 38260
+      },
+      "verifiedGPUOwner": true,
+      "started": "2026-12-15T07:46:51.352406+00:00"
+    },
+    "spark_gpu": {
+      "state": "running",
+      "gear": 2,
+      "job": "Q85",
+      "block": 74,
+      "progress": {
+        "rows": 17841,
+        "valid": 17841,
+        "at": "2026-12-15T19:50:49.959184+00:00",
+        "total": 304346
+      },
+      "verifiedGPUOwner": true,
+      "started": "2026-12-15T13:18:58.917162+00:00"
+    },
+    "workstation_cpu": {
+      "state": "running",
+      "job": "TP181-TP39-disjoint",
+      "block": 90,
+      "workerStarted": "2026-12-15T19:49:35.641307+00:00",
+      "verifiedUTC": "2026-12-15T19:51:06.274910+00:00",
+      "countedLeaseHeld": true,
+      "frozenFiles": 839,
+      "snapshotPin": "c03fce5127c31602f9fd55869839724cb9d6553a937b9c3fd5c63147e4eeaac5"
+    },
+    "spark_cpu": {
+      "state": "running",
+      "job": "TP168-coso-prompts",
+      "block": 90,
+      "workerStarted": "2026-12-15T19:49:31.922641+00:00",
+      "verifiedUTC": "2026-12-15T19:51:06.274910+00:00",
+      "countedLeaseHeld": true,
+      "frozenFiles": 275,
+      "snapshotPin": "df7459c06bdb80d78c8e7b6baf0364752eba04b546a290bff8afa36fd353a081",
+      "savedComparisons": 7
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "drySince": null,
+      "activeSince": "2026-12-15T11:49:35.641307-08:00"
+    },
+    "spark": {
+      "dry": false,
+      "drySince": null,
+      "activeSince": "2026-12-15T11:49:31.922641-08:00"
+    }
+  },
+  "cpuGapsPacific": {
+    "workstation": [
+      [
+        "06:04:33",
+        "11:16:08"
+      ],
+      [
+        "11:17:09",
+        "11:26:10"
+      ],
+      [
+        "11:44:45",
+        "11:45:06"
+      ],
+      [
+        "11:45:39",
+        "11:49:35"
+      ]
+    ],
+    "spark": [
+      [
+        "05:57:56",
+        "11:20:08"
+      ],
+      [
+        "11:20:11",
+        "11:21:38"
+      ],
+      [
+        "11:26:32",
+        "11:29:22"
+      ],
+      [
+        "11:32:27",
+        "11:32:56"
+      ],
+      [
+        "11:33:20",
+        "11:40:51"
+      ],
+      [
+        "11:41:56",
+        "11:43:48"
+      ],
+      [
+        "11:45:35",
+        "11:49:31"
+      ]
+    ]
+  },
+  "closedBlocks": {
+    "78": {
+      "host": "workstation",
+      "releasedPacific": "06:04:33",
+      "frozenFiles": 831,
+      "snapshotPin": "9572e5a0bedd5b37d1e2ca40817fc3fe67b60ba1fc7048a18229a40bf4e00d15",
+      "sourceReceipts": 1
+    },
+    "80": {
+      "host": "spark",
+      "releasedPacific": "05:57:56",
+      "frozenFiles": 269,
+      "snapshotPin": "4f33e990cba7e06b0611201243973e644160660ceebf0089c767bae563b18b38",
+      "sourceReceipts": 1
+    },
+    "81": {
+      "host": "workstation",
+      "releasedPacific": "11:17:09",
+      "frozenFiles": 833,
+      "snapshotPin": "c43924eef5aceceb37d7126dce6042351f8840944ee8fa62922bd50cbc5829b5",
+      "sourceReceipts": 1
+    },
+    "82": {
+      "host": "spark",
+      "releasedPacific": "11:20:11",
+      "frozenFiles": 270,
+      "snapshotPin": "9263dfd8220122e379326b09e70de27084156cdb3ef207eb047d7a41f5997fdd",
+      "sourceReceipts": 0
+    },
+    "83": {
+      "host": "spark",
+      "releasedPacific": "11:26:32",
+      "frozenFiles": 270,
+      "snapshotPin": "5127a4b55212a9280eff4bfcf601359c550b94a52448547cd4b98d023a32a50e",
+      "sourceReceipts": 1
+    },
+    "84": {
+      "host": "workstation",
+      "releasedPacific": "11:44:45",
+      "frozenFiles": 835,
+      "snapshotPin": "c50c37fae5c630da493156264ba13370f99f80d91eb5100d986f3563310aabcb",
+      "sourceReceipts": 2
+    },
+    "85": {
+      "host": "spark",
+      "releasedPacific": "11:32:27",
+      "frozenFiles": 272,
+      "snapshotPin": "0bf4bf8f2582aa043039e9f6c4e467e38eeb7f791a465df789b19fba9334347f",
+      "sourceReceipts": 1
+    },
+    "86": {
+      "host": "spark",
+      "releasedPacific": "11:33:20",
+      "frozenFiles": 272,
+      "snapshotPin": "eadd65b20e38f4461a0d1444ca66d38e8fefb9294dd727ce5b98bef8d77fae39",
+      "sourceReceipts": 1
+    },
+    "87": {
+      "host": "spark",
+      "releasedPacific": "11:41:56",
+      "frozenFiles": 273,
+      "snapshotPin": "94dd985ab25ba1ada9f8fc2199be99953d0bd570763c2d7c35d1056240cf2afc",
+      "sourceReceipts": 2
+    },
+    "88": {
+      "host": "spark",
+      "releasedPacific": "11:45:35",
+      "frozenFiles": 274,
+      "snapshotPin": "98d41e2a7ede54bd41fa83d9f6144be589f65a4b64d11d24f512c6356e9f87b0",
+      "sourceReceipts": 1
+    },
+    "89": {
+      "host": "workstation",
+      "releasedPacific": "11:45:39",
+      "frozenFiles": 838,
+      "snapshotPin": "8f9ab54cd955ac27f53f6469eb20e2bca96447cfca13f36b346be5cc4edcc691",
+      "sourceReceipts": 1
+    }
+  },
+  "exitChecks": {
+    "78/TP181-TP62": {
+      "seconds": 1916.943,
+      "exit": 0
+    },
+    "80/TP171-chat-transfer": {
+      "seconds": 599.212,
+      "exit": 0
+    },
+    "81/TP171-chat-event-keys": {
+      "seconds": 61.019,
+      "exit": 0
+    },
+    "82/TP171-coso-comparisons": {
+      "seconds": 3.001,
+      "exit": 1
+    },
+    "83/TP171-coso-comparisons": {
+      "seconds": 294.07,
+      "exit": 0
+    },
+    "84/TP181-TP39": {
+      "seconds": 1047.481,
+      "exit": 0
+    },
+    "84/TP181-TP48-paired": {
+      "seconds": 67.026,
+      "exit": 0
+    },
+    "85/TP171-waves-comparisons": {
+      "seconds": 185.043,
+      "exit": 0
+    },
+    "86/TP168-TP163-TP94h": {
+      "seconds": 24.006,
+      "exit": 0
+    },
+    "87/TP168-TP171-coso": {
+      "seconds": 3.001,
+      "exit": 1
+    },
+    "87/TP168-TP171-waves": {
+      "seconds": 41.01,
+      "exit": 0
+    },
+    "87/TP169-TP171-waves-adds": {
+      "seconds": 20.006,
+      "exit": 0
+    },
+    "88/TP168-TP171-coso": {
+      "seconds": 106.024,
+      "exit": 0
+    },
+    "89/TP181-TP62-writer-weight": {
+      "seconds": 33.017,
+      "exit": 0
+    }
+  },
+  "newArms": {
+    "block-81": "4c5737182e9fd47ddca9e2908094b77343fe861df559e974b72944e31e4211fa",
+    "block-82": "049ea7e0add9574ca4dc9740a6bde6c2222bd6c7ba076af55b0f23ce0eb170f3",
+    "block-83": "abe496c48d8fe5f8842805af609c998ce9c4e65be437dad8e8aad70973e44aa3",
+    "block-84": "d287a9b5c93ed75123897d79983274e2e3c84957a98eabd762234bfe0f5d2c30",
+    "block-85": "1edf0b0629839ebc26aa5d50934ba973beb9fefb8dd18621966d0c77883bbb5c",
+    "block-86": "4e7d00f709c4585fc993998be8a09d881ebeea55f455353a1c8815e967f0b9bc",
+    "block-87": "1aefb7a7a1f839347eb8f1b0f4be871ffdbe8e88bc5f92df186cba5414760a4e",
+    "block-88": "12fcae1799d8a662036a7a6e4c1b3d32c4eaa6f786ecea1aee37c56474cf8174",
+    "block-89": "75649505927f32571c5d23fb85a73c2549a2116074cba3fd09bc5d7b6f91778e",
+    "block-90": "f1d38b8183ebabf28120d444c5df61dcf9ba605b63d7b5ba5ab9144feed48d66"
+  },
+  "newReports": {
+    "TP181-TP62": {
+      "path": "docs/exchange/r42/block-78/results/TP181-TP62.json",
+      "aggregatePin": "a0070d1136819367fd7305fec84716c0ae0b1d80f4d607909d34c234c859d1f3",
+      "sourceReceiptPin": "b6c174293adc17b770de5cfb4b740f5577fbd93de2597a29d32eee23afc14650"
+    },
+    "TP171-chat-transfer": {
+      "path": "docs/exchange/r42/block-80/results/TP171-chat-transfer.json",
+      "aggregatePin": "47eab99c0046e79fcaa26697049809527aedd5b280836895384951e48d50b043",
+      "sourceReceiptPin": "e775e1a4f3bef382400d3de59f1286d3275194e0bcccee89e901cf6cbc82fbbc"
+    },
+    "TP171-chat-event-keys": {
+      "path": "docs/exchange/r42/block-81/results/TP171-chat-event-keys.json",
+      "aggregatePin": "e6355a1ace16a545a7b2efcf20e74138a9a022be11b8a2fb94d724882406adb3",
+      "sourceReceiptPin": "c8fefeeaba5b0e9dc61ee3506a6da78631eec885c37cb483f3cad8a9374a1755"
+    },
+    "TP171-coso-comparisons": {
+      "path": "docs/exchange/r42/block-83/results/TP171-coso-comparisons.json",
+      "aggregatePin": "306d7721e9064242280c1a540ea675b404888785cb585e15097d6a0e01dc4bb2",
+      "sourceReceiptPin": "91be0539ee9f7476c31d1755a08a2326e65514bb9f897f9f7db98b1c467af0c8"
+    },
+    "TP181-TP39": {
+      "path": "docs/exchange/r42/block-84/results/TP181-TP39.json",
+      "aggregatePin": "7217b70f8110f840d0258d1ad11ae41bf8b25b3a651fb9d5b60104e0c9dcb0ad",
+      "sourceReceiptPin": "ea51449433be48ddd87423c63d11eff8d113b64a9be48cf78cc4d137dac3ca5b"
+    },
+    "TP181-TP48-paired": {
+      "path": "docs/exchange/r42/block-84/results/TP181-TP48-paired.json",
+      "aggregatePin": "05306e9ab88901a42faf8dce538ef8182e70e71fa1ef29b252332860a508a577",
+      "sourceReceiptPin": "2385386c20bfbd2d6b79dc60af6e83160936ed8e7358209675f1f9c6d6dc3e47"
+    },
+    "TP171-waves-comparisons": {
+      "path": "docs/exchange/r42/block-85/results/TP171-waves-comparisons.json",
+      "aggregatePin": "06094206e8d3e867f48403b46d1e8b371caf56f82883872cd70760d73b42b9e3",
+      "sourceReceiptPin": "d221813e6244867d6a2a2b8dd837ed755ccf008d5f5b38e8c55a1dcc1aaee30c"
+    },
+    "TP168-TP163-TP94h": {
+      "path": "docs/exchange/r42/block-86/results/TP168-TP163-TP94h.json",
+      "aggregatePin": "61283abdb9a1b8810a7a750568ac4ebc63de2df21d5fba00cbaee3ff4e58f3b9",
+      "sourceReceiptPin": "8a47f160e09de4e7b3b5b095c9b8f11118a56bbbf6df7e36df9d889879ce6724"
+    },
+    "TP168-TP171-waves": {
+      "path": "docs/exchange/r42/block-87/results/TP168-TP171-waves.json",
+      "aggregatePin": "2c2c363466ba7e8b3308a9968ae27cb0040c502601c71094cdb617d6f33fcae4",
+      "sourceReceiptPin": "8f7ad37548b58f427a96e3d2653560c35387ed76b8c92dd75eba4c1d32ffd0b4"
+    },
+    "TP169-TP171-waves-adds": {
+      "path": "docs/exchange/r42/block-87/results/TP169-TP171-waves-adds.json",
+      "aggregatePin": "0909b1c82cd5e86765e327e24f6307aba0f20c4a895307caff47219e5fd8d8d5",
+      "sourceReceiptPin": "de5fdda30291030f0818628f175310e79f75464eaafb91c1586c5e92f62a0a7a"
+    },
+    "TP168-TP171-coso": {
+      "path": "docs/exchange/r42/block-88/results/TP168-TP171-coso.json",
+      "aggregatePin": "ed601d4536a05fd61cb0590b421b4be0a3f46885aa5b55d578b72cf3d10ec117",
+      "sourceReceiptPin": "0bc3aa37c3f2ce726f72336f0406ecdc61c843170dab4d75673fa99926fb5e87"
+    },
+    "TP181-TP62-writer-weight": {
+      "path": "docs/exchange/r42/block-89/results/TP181-TP62-writer-weight.json",
+      "aggregatePin": "5429f9e09744b79d418738d3ec33f0bda81a17213e0c65605487e6d82702da17",
+      "sourceReceiptPin": "57fea8c25ee62cc0535248b3882e4c0a7182ee710a1acadcb50530145995ea90"
+    }
+  },
+  "fixedInventoryFiled": {
+    "UNIT_STATE.md": [
+      101,
+      111
+    ],
+    "TOPUP_UNIT_STATE.md": [
+      52,
+      55
+    ]
+  },
+  "readerJobsFiled": [
+    23,
+    29
+  ],
+  "nextCheckPacific": "2026-12-15T17:15:00-08:00",
+  "preparedNext": "Check both block 90 workers and verify native exits, exact releases, input bindings and side checkpoints before reporting. File the disjoint-word repeatability and CoSoWELL prompt sensitivities separately. Inspect Q85 under hs/B-features and G58 in block 71. Preserve both readers and keep G59 then G60 in order. Check staged PRISM and complete blog coverage before releasing dependent work. Keep G61 and G63 labels on their original hosts. The Friday closing time still applies.",
+  "Q85Handoff": {
+    "archivedRows": 153,
+    "earlyOutsidePriority": 138,
+    "alreadyInPriority": 15,
+    "priorityAuthors": 852,
+    "eligiblePriorityRows": 138829,
+    "oldWorkerExitVerified": true,
+    "archivedRowsPin": "5d992c77003167c4ae0f3c76b757a3e5f98121ba210e3498b9d0873d8178cf47",
+    "priorityOrderPin": "94789bf875895c3881986b7238dcc097a12542652de5856fea2bf8fa000ebdc3"
+  },
+  "exploratory": [
+    "TP181-TP62-writer-weight",
+    "TP181-TP39-disjoint",
+    "TP168-coso-prompts"
+  ],
+  "allowanceIncrease": 0
+}

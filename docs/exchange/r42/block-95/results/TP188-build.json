@@ -1,0 +1,268 @@
+{
+  "unit": "TP188-build",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "137699ae74ebd62f42e8ec315fdae82c716c729974ac38d90815e1b1f1a3d9ec",
+  "sourceReceiptPin": "6b7b34678c2fcbda8ac32384843d551c69888643832de7fa0b60bd68934c8e04",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "batchManifest": "bd937201ad41139953faa63126128801efd6bae47922ad28d123a9b54e9e5b13",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibrated": false,
+    "channelHead": "0280d3b4739466b020e91ab0f21ce2c7ad17435ff8cbfe000c8f497d32b0c9a1",
+    "limit": "Intensity codes on the second source have no established direction. No actual channel-intensity link is measured by this inventory.",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "prideHead": "b28a4354eb385122d2733087318b814271d52af29db976b06a321114fca1973b",
+    "rotationInputs": true,
+    "seconds": 1.5018919000867754,
+    "shapes": {
+      "first": {
+        "anger": {
+          "events": 550,
+          "link": 0.046526656703709646,
+          "people": 476,
+          "stepCounts": [
+            1,
+            24,
+            90,
+            202,
+            233
+          ]
+        },
+        "disgust": {
+          "events": 550,
+          "link": 0.10017751795129363,
+          "people": 476,
+          "stepCounts": [
+            4,
+            24,
+            104,
+            225,
+            193
+          ]
+        },
+        "fear": {
+          "events": 550,
+          "link": 0.12850115586490943,
+          "people": 476,
+          "stepCounts": [
+            2,
+            6,
+            36,
+            165,
+            341
+          ]
+        },
+        "pride": {
+          "events": 550,
+          "link": 0.04303857417152404,
+          "people": 493,
+          "stepCounts": [
+            3,
+            23,
+            87,
+            209,
+            228
+          ]
+        },
+        "sadness": {
+          "events": 550,
+          "link": -0.07436068574572026,
+          "people": 493,
+          "stepCounts": [
+            1,
+            11,
+            58,
+            123,
+            357
+          ]
+        },
+        "shame": {
+          "events": 275,
+          "link": 0.05881067148861072,
+          "people": 252,
+          "stepCounts": [
+            1,
+            12,
+            54,
+            97,
+            111
+          ]
+        }
+      },
+      "second": {
+        "anger": {
+          "events": 1085,
+          "link": 0.11943092628817835,
+          "people": 1085,
+          "stepCounts": [
+            52,
+            231,
+            433,
+            369
+          ]
+        },
+        "disgust": {
+          "events": 1057,
+          "link": 0.07237637385842882,
+          "people": 1057,
+          "stepCounts": [
+            129,
+            317,
+            354,
+            257
+          ]
+        },
+        "fear": {
+          "events": 1076,
+          "link": 0.15803426518512628,
+          "people": 1076,
+          "stepCounts": [
+            50,
+            246,
+            362,
+            418
+          ]
+        },
+        "sadness": {
+          "events": 1083,
+          "link": 0.04306757658126875,
+          "people": 1083,
+          "stepCounts": [
+            30,
+            202,
+            385,
+            466
+          ]
+        },
+        "shame": {
+          "events": 1046,
+          "link": 0.04363214987263182,
+          "people": 1046,
+          "stepCounts": [
+            123,
+            368,
+            334,
+            221
+          ]
+        }
+      }
+    },
+    "stage": "constructed fixture",
+    "tenAvailable": true,
+    "unit": "TP188-build"
+  },
+  "sheet": {
+    "question": "Are the channel and intensity inputs available inside each feeling?",
+    "prediction": "Verify saved heads, score and vector inventories. Count observed rating steps and the log-length correlation. Exercise seven synthetic constructions and the 50-column control shape.",
+    "source": "crowd-enVENT and ISEAR, source structure only.",
+    "size": "Six first-source kinds and five second-source kinds. Missing intensity codes excluded.",
+    "columns": [
+      "Source",
+      "Kind",
+      "Events",
+      "People",
+      "Ordered counts",
+      "Length correlation"
+    ],
+    "rows": [
+      [
+        "first",
+        "anger",
+        550,
+        476,
+        "1, 24, 90, 202, 233",
+        0.046526656703709646
+      ],
+      [
+        "first",
+        "disgust",
+        550,
+        476,
+        "4, 24, 104, 225, 193",
+        0.10017751795129363
+      ],
+      [
+        "first",
+        "fear",
+        550,
+        476,
+        "2, 6, 36, 165, 341",
+        0.12850115586490943
+      ],
+      [
+        "first",
+        "pride",
+        550,
+        493,
+        "3, 23, 87, 209, 228",
+        0.04303857417152404
+      ],
+      [
+        "first",
+        "sadness",
+        550,
+        493,
+        "1, 11, 58, 123, 357",
+        -0.07436068574572026
+      ],
+      [
+        "first",
+        "shame",
+        275,
+        252,
+        "1, 12, 54, 97, 111",
+        0.05881067148861072
+      ],
+      [
+        "second",
+        "anger",
+        1085,
+        1085,
+        "52, 231, 433, 369",
+        0.11943092628817835
+      ],
+      [
+        "second",
+        "disgust",
+        1057,
+        1057,
+        "129, 317, 354, 257",
+        0.07237637385842882
+      ],
+      [
+        "second",
+        "fear",
+        1076,
+        1076,
+        "50, 246, 362, 418",
+        0.15803426518512628
+      ],
+      [
+        "second",
+        "sadness",
+        1083,
+        1083,
+        "30, 202, 385, 466",
+        0.04306757658126875
+      ],
+      [
+        "second",
+        "shame",
+        1046,
+        1046,
+        "123, 368, 334, 221",
+        0.04363214987263182
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Both sources have ten channel readings and inputs for rebuilding rotations. The second source has no pride events.",
+    "limit": "Intensity codes on the second source have no established direction. No actual channel-intensity link is measured by this inventory.",
+    "prior": "Two source calibrations still need 20 repetitions at the smallest and largest shapes. Presence of vectors alone does not qualify the band.",
+    "files": [
+      "scripts/w39_week42_r44_builds.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

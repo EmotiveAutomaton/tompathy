@@ -1,0 +1,67 @@
+{
+  "unit": "TP189-list-W",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "8b768fb20fa8a29446ce41090f06e4d23b0d0d5c23b2a3ff9145073f48ada4cf",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "blindPin": "3fba1767370e0b0e28cba544e4eaa0aae7e90301703fd6b4a8a3c27bdb88d225",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "code": {
+      "w39_week42_r44.py": "fd87e29a490c3c4d7989a7976967efcc35345c65e334d7f8ae726f9409bd4973",
+      "w39_week42_r44_bind.py": "b89848ecc36edf94aeef36a6559ef4ef92079be0af901e065fe8719b7017be43",
+      "w39_week42_r44_intake.py": "ea01c4d102ba6178d671c63ad345c218d2dc809bfa3eec5128e182782ddf103f"
+    },
+    "ended": "2026-12-16T01:11:29.242526+00:00",
+    "eventPin": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "host": "workstation",
+    "intakeOnly": true,
+    "orderedIds": "884550e12bb714fac937263a976657efb220f5bd43467dd807d240e326c93a00",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "perFeeling": {
+      "anger": 550,
+      "fear": 550,
+      "sadness": 550
+    },
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "rows": 1650,
+    "seconds": 0.04728520009666681,
+    "sourcePin": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+    "started": "2026-12-16T01:11:29.195244+00:00",
+    "textField": "hidden_emo_text",
+    "unit": "TP189-list-W"
+  },
+  "sheet": {
+    "question": "Did both machines select the same events in the same order?",
+    "prediction": "Independently join the frozen TP174 event IDs to the locally held Q28 blind text. Sort by SHA-256 of each UTF-8 opaque ID. Hash the newline-joined list with no final newline. Compare the two hashes and the complete blind files.",
+    "source": "crowd-enVENT. The reader gets only the account with the feeling name hidden.",
+    "size": "1,650 distinct events from 6,600. Both panels have exactly 550 per feeling.",
+    "columns": [
+      "Host",
+      "Anger",
+      "Sadness",
+      "Fear",
+      "Ordered ID SHA-256"
+    ],
+    "rows": [
+      [
+        "workstation",
+        550,
+        550,
+        550,
+        "884550e12bb714fac937263a976657efb220f5bd43467dd807d240e326c93a00"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Reader W has the same 1,650 accounts in the same order as its counterpart.",
+    "limit": "Roster agreement permits the two passes. It gives no evidence that their marks agree with the writers.",
+    "prior": "Registered list before Q91 or G64. Neither host transferred any account.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44_bind.py",
+      "scripts/w39_week42_r44_intake.py"
+    ]
+  }
+}

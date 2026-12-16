@@ -1,0 +1,173 @@
+{
+  "unit": "TP193-dated",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "487ed94274a6895ebe45b6d8180a68ef96ea3e0ee131af8f6f6fde34ba75f4c3",
+  "sourceReceiptPin": "fab2411fc333051efb3f644a2336f8479e1d7f67a1a87dbf53b665d54fe04d30",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "distribution": {
+      "1": 35,
+      "2": 23,
+      "3": 20,
+      "4": 15,
+      "5": 29,
+      "6": 66,
+      "7": 70,
+      "8": 79
+    },
+    "eligible": 0,
+    "files": {
+      "baseline deidentified.csv": {
+        "distinct": 337,
+        "rows": 337
+      },
+      "followup1 deidentified.csv": {
+        "distinct": 235,
+        "rows": 235
+      },
+      "followup2 deidentified.csv": {
+        "distinct": 232,
+        "rows": 232
+      },
+      "followup3 deidentified.csv": {
+        "distinct": 218,
+        "rows": 218
+      },
+      "followup4 deidentified.csv": {
+        "distinct": 226,
+        "rows": 226
+      },
+      "followup5 deidentified.csv": {
+        "distinct": 207,
+        "rows": 207
+      },
+      "followup6 deidentified.csv": {
+        "distinct": 211,
+        "rows": 211
+      },
+      "followup7 deidentified.csv": {
+        "distinct": 198,
+        "rows": 198
+      }
+    },
+    "limit": "The released diary files have seven follow-ups, no narrative field and no twenty-occasion roster. Numeric presence is not a scale interpretation. Reconcile the respondent key and occasion coding before linking releases.",
+    "marker": "55d782fa22d9d90df03e7528e34a2641c46caf4918c3acbd1ea44ee3c392acf4",
+    "maxFiles": 8,
+    "narrativeFields": 0,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "people": 337,
+    "ratingsObserved": {},
+    "unit": "TP193-dated",
+    "presenceAudit": {
+      "marker": "55d782fa22d9d90df03e7528e34a2641c46caf4918c3acbd1ea44ee3c392acf4",
+      "people": 337,
+      "ratings": {
+        "emotions.daily_10": {
+          "nonempty": 1402,
+          "people": 287,
+          "byCount": {
+            "1": 25,
+            "0": 50,
+            "6": 66,
+            "5": 65,
+            "7": 62,
+            "4": 34,
+            "2": 19,
+            "3": 16
+          }
+        },
+        "str.satis_1": {
+          "nonempty": 1407,
+          "people": 286,
+          "byCount": {
+            "1": 24,
+            "0": 51,
+            "6": 68,
+            "5": 62,
+            "7": 64,
+            "4": 33,
+            "2": 20,
+            "3": 15
+          }
+        },
+        "str.satis_2": {
+          "nonempty": 1407,
+          "people": 286,
+          "byCount": {
+            "1": 24,
+            "0": 51,
+            "6": 68,
+            "5": 62,
+            "7": 64,
+            "4": 33,
+            "2": 20,
+            "3": 15
+          }
+        },
+        "str.satis_3": {
+          "nonempty": 1407,
+          "people": 286,
+          "byCount": {
+            "1": 24,
+            "0": 51,
+            "6": 68,
+            "5": 62,
+            "7": 64,
+            "4": 33,
+            "2": 20,
+            "3": 15
+          }
+        }
+      }
+    },
+    "presenceAuditPin": "9a6d0939e07def68f114eeb777b35634f18330aad2d023f0b215c06f4c9d7192"
+  },
+  "sheet": {
+    "question": "Does an available diary link twenty dated texts per writer to self-ratings?",
+    "prediction": "Reconcile the respondent key across baseline and seven released follow-ups. Count only presence for four dictionary fields. The responses are categorical strings. The original numeric-only tally found no numeric values, so a separate presence audit supplies the counts.",
+    "source": "Emotion Need Diary Study, OSF bwr2a, CC BY 4.0. The other candidate sources have three waves or no personal dated rating.",
+    "size": "Eight files, 337 distinct nonempty ID values.",
+    "columns": [
+      "Follow-up field",
+      "Nonempty ratings",
+      "IDs with ratings"
+    ],
+    "rows": [
+      [
+        "emotions.daily_10",
+        1402,
+        287
+      ],
+      [
+        "str.satis_1",
+        1407,
+        286
+      ],
+      [
+        "str.satis_2",
+        1407,
+        286
+      ],
+      [
+        "str.satis_3",
+        1407,
+        286
+      ]
+    ],
+    "verdict": "description",
+    "headline": "No twenty-text cohort binds. The diary has seven follow-ups with ratings and no repeated narrative field.",
+    "limit": "Baseline goals do not supply dated daily narratives. The 177-person study roster and 337 file keys still need reconciliation. No response order was inferred.",
+    "prior": "The supplementary table reports the number of IDs with zero through seven responses per item.",
+    "files": [
+      "scripts/w39_week42_r44_inventory.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "docs/exchange/r42/block-94/tables/TP193-dated-frequencies.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-94/tables/TP193-dated-frequencies.csv": "266ec9b7adca1f9d36b6b0901dc075e38b2dd84332f8a453577d842cd4534371"
+  }
+}

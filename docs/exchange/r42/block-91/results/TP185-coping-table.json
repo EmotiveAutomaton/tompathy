@@ -1,0 +1,205 @@
+{
+  "unit": "TP185-coping-table",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "ca0b099d6400e0a2cfccd44d5712e2a43f0111243eb5c9508bf09a7ad005c266",
+  "aggregate": {
+    "able": 5,
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "code": {
+      "w39_week42_r44.py": "fd87e29a490c3c4d7989a7976967efcc35345c65e334d7f8ae726f9409bd4973",
+      "w39_week42_r44_bind.py": "b89848ecc36edf94aeef36a6559ef4ef92079be0af901e065fe8719b7017be43",
+      "w39_week42_r44_intake.py": "ea01c4d102ba6178d671c63ad345c218d2dc809bfa3eec5128e182782ddf103f"
+    },
+    "copingByCode": {
+      "1": {
+        "0": 40,
+        "1": 117,
+        "2": 10,
+        "3": 57,
+        "4": 651,
+        "5": 219
+      },
+      "2": {
+        "0": 30,
+        "1": 342,
+        "2": 195,
+        "3": 141,
+        "4": 137,
+        "5": 250
+      },
+      "3": {
+        "0": 31,
+        "1": 328,
+        "2": 71,
+        "3": 144,
+        "4": 136,
+        "5": 386
+      },
+      "4": {
+        "0": 16,
+        "1": 506,
+        "2": 58,
+        "3": 106,
+        "4": 202,
+        "5": 208
+      },
+      "5": {
+        "0": 44,
+        "1": 249,
+        "2": 127,
+        "3": 163,
+        "4": 299,
+        "5": 214
+      },
+      "6": {
+        "0": 60,
+        "1": 222,
+        "2": 167,
+        "3": 180,
+        "4": 191,
+        "5": 276
+      },
+      "7": {
+        "0": 48,
+        "1": 200,
+        "2": 185,
+        "3": 163,
+        "4": 151,
+        "5": 346
+      }
+    },
+    "counts": [
+      117,
+      10,
+      57,
+      651,
+      219
+    ],
+    "ended": "2026-12-16T01:11:29.188542+00:00",
+    "fourFive": 870,
+    "host": "workstation",
+    "intakeOnly": true,
+    "joyCode": "1",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "passed": true,
+    "powerless": 1,
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "seconds": 0.0007042000070214272,
+    "sourcePin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "started": "2026-12-16T01:11:29.187834+00:00",
+    "unit": "TP185-coping-table",
+    "valid": 1054
+  },
+  "sheet": {
+    "question": "Do joy reports support the reordered coping list?",
+    "prediction": "Count only coping answers 1 through 5. Require at least two thirds on 4 or 5 in joy. Joy enters no registered coping contrast.",
+    "source": "ISEAR, seven recalled feelings.",
+    "size": "7,666 reports. Joy has 1,054 valid coping answers and 40 missing.",
+    "columns": [
+      "Code",
+      "Feeling",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "1",
+        "joy",
+        117,
+        10,
+        57,
+        651,
+        219,
+        40
+      ],
+      [
+        "2",
+        "fear",
+        342,
+        195,
+        141,
+        137,
+        250,
+        30
+      ],
+      [
+        "3",
+        "anger",
+        328,
+        71,
+        144,
+        136,
+        386,
+        31
+      ],
+      [
+        "4",
+        "sadness",
+        506,
+        58,
+        106,
+        202,
+        208,
+        16
+      ],
+      [
+        "5",
+        "disgust",
+        249,
+        127,
+        163,
+        299,
+        214,
+        44
+      ],
+      [
+        "6",
+        "shame",
+        222,
+        167,
+        180,
+        191,
+        276,
+        60
+      ],
+      [
+        "7",
+        "guilt",
+        200,
+        185,
+        163,
+        151,
+        346,
+        48
+      ],
+      [
+        "All",
+        "All",
+        1964,
+        813,
+        954,
+        1767,
+        1899,
+        269
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Codes 4 and 5 accounted for 870 of 1,054 joy answers (82.54%). Amendment IE opens the calibration and contrasts using code 1 for powerless.",
+    "limit": "The names of the five codes come from two papers read second hand, and the data confirm only that the joy reports fall on codes 4 and 5.",
+    "prior": "The comparison distinguishes the two proposed orderings. No contrast has been measured by this table.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44_bind.py",
+      "scripts/w39_week42_r44_intake.py",
+      "docs/exchange/r48/R42-TP185-bind.md"
+    ]
+  }
+}

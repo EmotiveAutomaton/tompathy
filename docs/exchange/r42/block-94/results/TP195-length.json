@@ -1,0 +1,326 @@
+{
+  "unit": "TP195-length",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "487ed94274a6895ebe45b6d8180a68ef96ea3e0ee131af8f6f6fde34ba75f4c3",
+  "sourceReceiptPin": "e14a9abb0fd9d2ce72be91ab5780b66944fd91c4452d07027d10f07baa04812e",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "first": {
+      "contrasts": 437,
+      "cuts": [
+        43.0,
+        78.0,
+        190.0
+      ],
+      "emptyRequests": 3,
+      "interval": [
+        -0.12530120481927712,
+        0.12790039468217676
+      ],
+      "quarters": [
+        {
+          "finishWins": 61,
+          "interval": [
+            0.6385542168674698,
+            0.8313253012048193
+          ],
+          "pairs": 83,
+          "share": 0.7349397590361446
+        },
+        {
+          "finishWins": 81,
+          "interval": [
+            0.6428571428571429,
+            0.8125
+          ],
+          "pairs": 112,
+          "share": 0.7232142857142857
+        },
+        {
+          "finishWins": 105,
+          "interval": [
+            0.7619047619047619,
+            0.8968253968253969
+          ],
+          "pairs": 126,
+          "share": 0.8333333333333334
+        },
+        {
+          "finishWins": 85,
+          "interval": [
+            0.6549568965517242,
+            0.8103448275862069
+          ],
+          "pairs": 116,
+          "share": 0.7327586206896551
+        }
+      ],
+      "shortLessLong": 0.002181138346489475,
+      "voted": 13759
+    },
+    "firstPins": {
+      "gate": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+      "prefix": "437504538921d29c847b4a7c8052eb0136c6cfb0008fd574ee3cbff033e8feeb",
+      "source": "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188"
+    },
+    "host": "spark",
+    "method": "First request characters among winners in each draw. Ties at cuts go to the lower quarter. Empty serializations count as zero. Fixed quarters, 2000 within-quarter battle resamples. Exact pooled binomial intervals.",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "pooled": [
+      {
+        "finishWins": 122,
+        "interval": [
+          0.6699975045145624,
+          0.8087729285609203
+        ],
+        "pairs": 164,
+        "share": 0.7439024390243902
+      },
+      {
+        "finishWins": 168,
+        "interval": [
+          0.6495458041351231,
+          0.7687726583427518
+        ],
+        "pairs": 236,
+        "share": 0.711864406779661
+      },
+      {
+        "finishWins": 221,
+        "interval": [
+          0.7578389404856142,
+          0.8543482592269976
+        ],
+        "pairs": 273,
+        "share": 0.8095238095238095
+      },
+      {
+        "finishWins": 187,
+        "interval": [
+          0.6986729153539939,
+          0.8092137257576113
+        ],
+        "pairs": 247,
+        "share": 0.757085020242915
+      }
+    ],
+    "pooledDifference": -0.01318258121852478,
+    "second": {
+      "contrasts": 483,
+      "cuts": [
+        42.0,
+        77.0,
+        185.0
+      ],
+      "emptyRequests": 2,
+      "interval": [
+        -0.14900810479690882,
+        0.0896404674394495
+      ],
+      "quarters": [
+        {
+          "finishWins": 61,
+          "interval": [
+            0.654320987654321,
+            0.8395061728395061
+          ],
+          "pairs": 81,
+          "share": 0.7530864197530864
+        },
+        {
+          "finishWins": 87,
+          "interval": [
+            0.6209677419354839,
+            0.782258064516129
+          ],
+          "pairs": 124,
+          "share": 0.7016129032258065
+        },
+        {
+          "finishWins": 116,
+          "interval": [
+            0.7277210884353742,
+            0.8503401360544217
+          ],
+          "pairs": 147,
+          "share": 0.7891156462585034
+        },
+        {
+          "finishWins": 102,
+          "interval": [
+            0.7099236641221374,
+            0.8473282442748091
+          ],
+          "pairs": 131,
+          "share": 0.7786259541984732
+        }
+      ],
+      "shortLessLong": -0.025539534445386813,
+      "voted": 13843
+    },
+    "secondPins": {
+      "Q90": "6edaef6681ebc71c9aeab2c9ffc05b23bcd8d814306874f3008ea072aa834917",
+      "calibration": "3f097175cf2b087db1ef8983b0424e9057e4f0fb9b80c0e652f576abaf13fbee",
+      "draw": "d05da647c28be81c98cee234234f9acf97c3bcc67122bf197b2d7a1e36b0b05d",
+      "gate": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+      "gateReference": "437504538921d29c847b4a7c8052eb0136c6cfb0008fd574ee3cbff033e8feeb",
+      "operator": "7f16c194767f07b6ba77663355316467f3a4e3677aab8ecdc5dbb129e030cc06",
+      "source": "014b23c87db7c58f3a9065ee52fe814f5d1d4a2699d17b41ca8fc87ea159c824"
+    },
+    "unit": "TP195-length"
+  },
+  "sheet": {
+    "question": "Does the finished answer win more often on shorter requests?",
+    "prediction": "Use the original first turn from the source array. Cut quarters by character count over all voted battles in each draw. Ties at a boundary go to the lower quarter. Hold cuts fixed for 2,000 battle resamples per quarter. Add the counts for exact pooled binomial intervals.",
+    "source": "Both original Arena draws on Spark. TP162 and TP179 length-matched pairs with opposite finish marks.",
+    "size": "437 and 483 contrasts, 920 pooled. Cut points at 43, 78 and 190 characters in draw one and 42, 77, 185 in draw two.",
+    "columns": [
+      "Draw",
+      "Quarter",
+      "Pairs",
+      "Finished wins",
+      "Share or difference",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "first",
+        1,
+        83,
+        61,
+        0.7349397590361446,
+        0.6385542168674698,
+        0.8313253012048193
+      ],
+      [
+        "first",
+        2,
+        112,
+        81,
+        0.7232142857142857,
+        0.6428571428571429,
+        0.8125
+      ],
+      [
+        "first",
+        3,
+        126,
+        105,
+        0.8333333333333334,
+        0.7619047619047619,
+        0.8968253968253969
+      ],
+      [
+        "first",
+        4,
+        116,
+        85,
+        0.7327586206896551,
+        0.6549568965517242,
+        0.8103448275862069
+      ],
+      [
+        "first",
+        "Short minus long",
+        437,
+        "—",
+        0.002181138346489475,
+        -0.12530120481927712,
+        0.12790039468217676
+      ],
+      [
+        "second",
+        1,
+        81,
+        61,
+        0.7530864197530864,
+        0.654320987654321,
+        0.8395061728395061
+      ],
+      [
+        "second",
+        2,
+        124,
+        87,
+        0.7016129032258065,
+        0.6209677419354839,
+        0.782258064516129
+      ],
+      [
+        "second",
+        3,
+        147,
+        116,
+        0.7891156462585034,
+        0.7277210884353742,
+        0.8503401360544217
+      ],
+      [
+        "second",
+        4,
+        131,
+        102,
+        0.7786259541984732,
+        0.7099236641221374,
+        0.8473282442748091
+      ],
+      [
+        "second",
+        "Short minus long",
+        483,
+        "—",
+        -0.025539534445386813,
+        -0.14900810479690882,
+        0.0896404674394495
+      ],
+      [
+        "pooled",
+        1,
+        164,
+        122,
+        0.7439024390243902,
+        0.6699975045145624,
+        0.8087729285609203
+      ],
+      [
+        "pooled",
+        2,
+        236,
+        168,
+        0.711864406779661,
+        0.6495458041351231,
+        0.7687726583427518
+      ],
+      [
+        "pooled",
+        3,
+        273,
+        221,
+        0.8095238095238095,
+        0.7578389404856142,
+        0.8543482592269976
+      ],
+      [
+        "pooled",
+        4,
+        247,
+        187,
+        0.757085020242915,
+        0.6986729153539939,
+        0.8092137257576113
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Shortest minus longest was +.002 in the first draw and −.026 in the second. Both intervals include zero.",
+    "limit": "Length is a crude proxy for clarity. Three and two unparseable requests entered the respective winner cut calculations as zero length. Clarity marks remain gated.",
+    "prior": "The pooled finished side won 698 of 920 contrasts. This description carries no verdict.",
+    "files": [
+      "scripts/w39_week42_r44_inputs.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

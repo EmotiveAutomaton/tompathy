@@ -1,0 +1,160 @@
+{
+  "asOf": "2026-12-15T23:20:20-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-95/checkpoint-dec15-first-return.json",
+  "previousCheckpointPin": "e78bd820c10b21f5bea7f4fc6b374d196e2a340b593a89d16c4e6c22d4a80a1d",
+  "laneSummary": "Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.",
+  "lanes": {
+    "workstation_cpu": {
+      "block": 95,
+      "job": "TP184-cal-negotiation",
+      "state": "running",
+      "since": "2026-12-16T05:50:25.426256+00:00",
+      "verifiedAt": "2026-12-16T07:20:18.368909+00:00",
+      "queueStart": "2026-12-15T17:51:39.450284-08:00",
+      "queued": [
+        "TP184-cal-talk",
+        "TP185-cal-cause",
+        "TP185-cal-expect",
+        "TP185-cal-coping",
+        "TP186-cal-full",
+        "TP186-cal-on",
+        "TP186-b-cal"
+      ]
+    },
+    "workstation_gpu": {
+      "block": 71,
+      "job": "G58",
+      "state": "running",
+      "at": "2026-12-16T07:20:06.477327+00:00",
+      "rows": 74581,
+      "total": 190368,
+      "valid": 73638
+    },
+    "spark_cpu": {
+      "block": 94,
+      "job": "TP184-cal-coso",
+      "state": "running",
+      "since": "2026-12-16T05:04:59.186471+00:00",
+      "verifiedAt": "2026-12-16T07:20:18.384450+00:00",
+      "queueStart": "2026-12-15T17:49:29.184536-08:00",
+      "queued": [
+        "TP184-cal-events",
+        "TP189-cal"
+      ]
+    },
+    "spark_gpu": {
+      "block": 92,
+      "job": "Q85",
+      "state": "running",
+      "at": "2026-12-16T07:20:12.673279+00:00",
+      "rows": 45761,
+      "total": 304346,
+      "valid": 45761
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:51:39.450284-08:00",
+      "drySince": null
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:49:29.184536-08:00",
+      "drySince": null
+    }
+  },
+  "newReports": {
+    "Q92": {
+      "path": "docs/exchange/r42/block-92/results/Q92.json",
+      "aggregatePin": "e6ff1faaba0e81b76940d7cb01250a91ee485fd280df83b96e70603913e01c7f",
+      "sourceReceiptPin": "a88802c64c0ede6c414af7b80af044b79b58fe3745d2a4de97fa9691d9c1e2e5"
+    },
+    "TP184-cal-support": {
+      "path": "docs/exchange/r42/block-95/results/TP184-cal-support.json",
+      "aggregatePin": "8b9580508785dcebbc09935bea417f08cd4abf27ff7110284f0fe188b6583ea1",
+      "sourceReceiptPin": "c1ae20f0b6c332f52732753ccd0545e5017257ce8c1da7773a8ee50580b68142"
+    },
+    "TP184-cal-waves": {
+      "path": "docs/exchange/r42/block-95/results/TP184-cal-waves.json",
+      "aggregatePin": "f8a458da4d7b460c1758870b795b786e707f2f87cb6fac0513bd1d8df5d9a497",
+      "sourceReceiptPin": "f1f959940232206c8d2ea59f30f11e8471e66215fbedad0fe941cfb2dc7cf497"
+    },
+    "TP184-cal-waves-events": {
+      "path": "docs/exchange/r42/block-94/results/TP184-cal-waves-events.json",
+      "aggregatePin": "17cdf49586670e1b5f92a5e3f50d933fc37e2b9bf1d6cc6b8ae66e9d7eb39771",
+      "sourceReceiptPin": "02d77455d9ee7103cc3788833ed43b4e4893522f5e9197d645fa014d0fd65ab1"
+    }
+  },
+  "preparedNext": "Check for new terminal work on blocks 94 and 95, then verify the Spark Q85 and workstation G58 readers under their original leases. Keep the existing queues intact. File each new aggregate only after verifying exit, lease release, source binding and elapsed time. Check PRISM staging. After all seven fresh margins land, prepare TP184-reread locally and apply the eight-source rule. Preserve the TP185 order and coping decision. At the next eligible Spark boundary use the prepared TP189 gate, TP193 chronology and TP195 count calibration, after checking for higher-priority work. G64, G65, G59 and G60 follow verified G58 exit. T8 and T9 wait for their own completions. No TP192 installation or frontier fit. Friday closing unchanged.",
+  "nextCheckPacific": "2026-12-16T05:15:00-08:00",
+  "december15": {
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "inventory": "docs/exchange/r42/ROUND44_UNIT_STATE.md",
+    "arms": [
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "Q85Checkpoint": {
+      "rows": 32778,
+      "pin": "f763e083d66ec62792561f6d915c56a2088ea06de0a733103a287ccbbf1c0522",
+      "released": true
+    },
+    "coLocatedTP177Codes": 60,
+    "qualification": "Both hosts passed all four selftests, four exact tables and example calls.",
+    "repaired": [
+      "TP193-dated",
+      "TP195-length"
+    ],
+    "nextCheckPacific": "2026-12-16T05:15:00-08:00",
+    "releaseNotes": "Two bounded engineering repairs in block 94. No scientific retry. TP187, TP188, TP190 and TP191 fixtures are not calibration passes.",
+    "builds": {
+      "TP187-build": 0.009268,
+      "TP188-build": 0.0250315,
+      "TP190-build": 0.000283,
+      "TP191-build": 0.0002186
+    },
+    "calibrations": {
+      "TP184-cal-support": {
+        "calibrationMinutes": 113.317446,
+        "wallMinutes": 113.338242,
+        "margin": 0.049282,
+        "smallestRecovered": 0.088354,
+        "worlds": 1220
+      },
+      "TP184-cal-waves": {
+        "calibrationMinutes": 125.261522,
+        "wallMinutes": 125.275306,
+        "margin": 0.061062,
+        "smallestRecovered": 0.103457,
+        "worlds": 1220
+      },
+      "TP184-cal-waves-events": {
+        "calibrationMinutes": 195.227398,
+        "wallMinutes": 195.231864,
+        "margin": 0.067615,
+        "smallestRecovered": 0.186565,
+        "worlds": 1220
+      }
+    },
+    "Q85Resumed": {
+      "originalRows": 32778,
+      "prefixVerified": true,
+      "at": "2026-12-16T02:36:29.614965+00:00"
+    },
+    "Q92Finished": "2026-12-16T02:36:29.206468+00:00",
+    "prismStaged": false,
+    "remainingMargins": [
+      "coso",
+      "events",
+      "negotiation",
+      "talk"
+    ]
+  }
+}

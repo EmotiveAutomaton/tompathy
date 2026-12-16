@@ -1,0 +1,356 @@
+{
+  "unit": "TP181-TP62",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "72927edbf1e53cf9648f4bebf78758354373593339dc92682881a18c5408a345",
+  "sourceReceiptPin": "b6c174293adc17b770de5cfb4b740f5577fbd93de2597a29d32eee23afc14650",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "kept": true,
+    "limit": "Direction bands condition on the fixed texts. They do not estimate writer sampling uncertainty.",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "pins": {
+      "G55": {
+        "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+        "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+        "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+      },
+      "parent": "46a53c5cc6b421febcb5888063e3325e2bcd662ae10fd390b4d7c9f058f57a75",
+      "source": "dbc8e8faec17897f67b3cef9f26a031786bcc8c78f709475e5f8103f47a3e8ec"
+    },
+    "sets": 402,
+    "tables": {
+      "all": {
+        "kept": true,
+        "original": {
+          "wordAccuracy": 0.3521478708725736,
+          "wordFoldAccuracy": [
+            0.35061826884722774,
+            0.3771701388888889,
+            0.34371088861076343,
+            0.35880527540729246,
+            0.33043478260869563
+          ],
+          "wordFoldRows": [
+            5014,
+            4608,
+            6392,
+            5156,
+            3680
+          ],
+          "writerAccuracy": 0.017595307917888565,
+          "writerCandidates": 336,
+          "writerHits": 204,
+          "writerTexts": 11594
+        },
+        "plain": {
+          "wordAccuracy": 0.08830313371659948,
+          "wordFoldAccuracy": [
+            0.09134423613881133,
+            0.08159722222222222,
+            0.08557571964956195,
+            0.09794414274631497,
+            0.08505434782608695
+          ],
+          "wordFoldRows": [
+            5014,
+            4608,
+            6392,
+            5156,
+            3680
+          ],
+          "writerAccuracy": 0.003967569432465068,
+          "writerCandidates": 336,
+          "writerHits": 46,
+          "writerTexts": 11594
+        },
+        "trained": {
+          "wordAccuracy": 0.38284931769125086,
+          "wordFoldAccuracy": [
+            0.3769445552453131,
+            0.4095052083333333,
+            0.3746871088861076,
+            0.39468580294802175,
+            0.35842391304347826
+          ],
+          "wordFoldRows": [
+            5014,
+            4608,
+            6392,
+            5156,
+            3680
+          ],
+          "writerAccuracy": 0.02458168017940314,
+          "writerCandidates": 336,
+          "writerHits": 285,
+          "writerTexts": 11594
+        },
+        "wordAboveBandBy": 0.04170282079496357,
+        "wordAccuracy": {
+          "iso": {
+            "high": 0.3384800025569082,
+            "low": 0.3138549778640649,
+            "median": 0.324874918127925,
+            "orientationP": 0.004975124378109453,
+            "position": "above",
+            "sets": 200,
+            "tailCountIncludingTies": 0,
+            "tied": 0,
+            "trainedPercentile": 100.0
+          },
+          "rot": {
+            "high": 0.3411464968962873,
+            "low": 0.31164425592231326,
+            "median": 0.32509915056775207,
+            "orientationP": 0.004975124378109453,
+            "position": "above",
+            "sets": 200,
+            "tailCountIncludingTies": 0,
+            "tied": 0,
+            "trainedPercentile": 100.0
+          }
+        },
+        "writerAccuracy": {
+          "iso": {
+            "high": 0.03874633431085044,
+            "low": 0.02777298602725548,
+            "median": 0.03243056753493186,
+            "orientationP": 0.004975124378109453,
+            "position": "below",
+            "sets": 200,
+            "tailCountIncludingTies": 0,
+            "tied": 0,
+            "trainedPercentile": 0.0
+          },
+          "rot": {
+            "high": 0.03838839054683457,
+            "low": 0.025012937726410212,
+            "median": 0.03165430395031913,
+            "orientationP": 0.009950248756218905,
+            "position": "below",
+            "sets": 200,
+            "tailCountIncludingTies": 1,
+            "tied": 0,
+            "trainedPercentile": 0.5
+          }
+        },
+        "writerBelowMedianBy": 0.007072623770915991
+      },
+      "withoutAssignedStem": {
+        "kept": true,
+        "original": {
+          "wordAccuracy": 0.33091852928704635,
+          "wordFoldAccuracy": [
+            0.34311465101655836,
+            0.340080971659919,
+            0.3110031239153072,
+            0.3462007314099959,
+            0.31419316843345113
+          ],
+          "wordFoldRows": [
+            4771,
+            3952,
+            5762,
+            4922,
+            3396
+          ],
+          "writerAccuracy": 0.019472008987081072,
+          "writerCandidates": 334,
+          "writerHits": 208,
+          "writerTexts": 10682
+        },
+        "plain": {
+          "wordAccuracy": 0.08657947242133512,
+          "wordFoldAccuracy": [
+            0.08782225948438482,
+            0.0812246963562753,
+            0.08868448455397432,
+            0.09183258837870784,
+            0.08333333333333333
+          ],
+          "wordFoldRows": [
+            4771,
+            3952,
+            5762,
+            4922,
+            3396
+          ],
+          "writerAccuracy": 0.004399925107657742,
+          "writerCandidates": 334,
+          "writerHits": 47,
+          "writerTexts": 10682
+        },
+        "trained": {
+          "wordAccuracy": 0.3624078769615739,
+          "wordFoldAccuracy": [
+            0.36763781177950117,
+            0.3742408906882591,
+            0.34519264144394307,
+            0.38073953677366923,
+            0.34422850412249706
+          ],
+          "wordFoldRows": [
+            4771,
+            3952,
+            5762,
+            4922,
+            3396
+          ],
+          "writerAccuracy": 0.0254633963677214,
+          "writerCandidates": 334,
+          "writerHits": 272,
+          "writerTexts": 10682
+        },
+        "wordAboveBandBy": 0.03786081241656519,
+        "wordAccuracy": {
+          "iso": {
+            "high": 0.32269696127227104,
+            "low": 0.2975030545819131,
+            "median": 0.3087347720095341,
+            "orientationP": 0.004975124378109453,
+            "position": "above",
+            "sets": 200,
+            "tailCountIncludingTies": 0,
+            "tied": 0,
+            "trainedPercentile": 100.0
+          },
+          "rot": {
+            "high": 0.3245470645450087,
+            "low": 0.29713541775995606,
+            "median": 0.30883749222372076,
+            "orientationP": 0.004975124378109453,
+            "position": "above",
+            "sets": 200,
+            "tailCountIncludingTies": 0,
+            "tied": 0,
+            "trainedPercentile": 100.0
+          }
+        },
+        "writerAccuracy": {
+          "iso": {
+            "high": 0.03988485302377832,
+            "low": 0.028363134244523497,
+            "median": 0.03309305373525557,
+            "orientationP": 0.004975124378109453,
+            "position": "below",
+            "sets": 200,
+            "tailCountIncludingTies": 0,
+            "tied": 0,
+            "trainedPercentile": 0.0
+          },
+          "rot": {
+            "high": 0.03811084066654185,
+            "low": 0.026944860513012543,
+            "median": 0.03229732259876428,
+            "orientationP": 0.01990049751243781,
+            "position": "below",
+            "sets": 200,
+            "tailCountIncludingTies": 3,
+            "tied": 0,
+            "trainedPercentile": 1.5
+          }
+        },
+        "writerBelowMedianBy": 0.006833926231042876
+      }
+    },
+    "unit": "TP181-TP62",
+    "writers": 810
+  },
+  "sheet": {
+    "question": "Do the readings identify assigned feelings better than writers after controlling for tone?",
+    "prediction": "Retain the original five writer folds, disjoint profile words and writer candidates. Add log word count and W signed pleasantness to each trained or random set. The registered pattern requires word accuracy above the rotated 97.5th percentile and writer accuracy below its median, on both populations. Distance is positive toward each prediction.",
+    "source": "EmpatheticDialogues, noncommercial research.",
+    "size": "24,850 situations from 810 writers. Excluding the assigned stem leaves 22,803. Writer matching requires activity on both sides.",
+    "columns": [
+      "Population",
+      "Target",
+      "Texts",
+      "Choices",
+      "Original",
+      "Plain only",
+      "Adjusted",
+      "Rotation low",
+      "Rotation median",
+      "Rotation high",
+      "Distance",
+      "Tail / 200",
+      "Independent low",
+      "Independent high"
+    ],
+    "rows": [
+      [
+        "all",
+        "assigned word",
+        24850,
+        32,
+        0.3521478708725736,
+        0.08830313371659948,
+        0.38284931769125086,
+        0.31164425592231326,
+        0.32509915056775207,
+        0.3411464968962873,
+        0.04170282079496357,
+        0,
+        0.3138549778640649,
+        0.3384800025569082
+      ],
+      [
+        "all",
+        "writer",
+        11594,
+        336,
+        0.017595307917888565,
+        0.003967569432465068,
+        0.02458168017940314,
+        0.025012937726410212,
+        0.03165430395031913,
+        0.03838839054683457,
+        0.007072623770915991,
+        1,
+        0.02777298602725548,
+        0.03874633431085044
+      ],
+      [
+        "withoutAssignedStem",
+        "assigned word",
+        22803,
+        32,
+        0.33091852928704635,
+        0.08657947242133512,
+        0.3624078769615739,
+        0.29713541775995606,
+        0.30883749222372076,
+        0.3245470645450087,
+        0.03786081241656519,
+        0,
+        0.2975030545819131,
+        0.32269696127227104
+      ],
+      [
+        "withoutAssignedStem",
+        "writer",
+        10682,
+        334,
+        0.019472008987081072,
+        0.004399925107657742,
+        0.0254633963677214,
+        0.026944860513012543,
+        0.03229732259876428,
+        0.03811084066654185,
+        0.006833926231042876,
+        3,
+        0.028363134244523497,
+        0.03988485302377832
+      ]
+    ],
+    "verdict": "kept",
+    "headline": "Adjusted word accuracy was 38.28% against an upper band of 34.11%. Writer accuracy was 2.46% against a median of 3.17%. The pattern also survived removal of the assigned word stem, at 36.24% and 2.55%.",
+    "limit": "The comparison is with random directions for each task, not between the raw accuracies of two tasks with different candidate counts. Direction bands condition on these texts and cannot measure writer sampling uncertainty.",
+    "prior": "TP62 found the same pattern before adjusting for length and tone.",
+    "files": [
+      "docs/exchange/r42/block-78/QUESTIONS.md",
+      "scripts/w39_week42_content_audit.py",
+      "docs/exchange/r48/TP62.md"
+    ]
+  }
+}

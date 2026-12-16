@@ -1,0 +1,76 @@
+{
+  "unit": "TP193-traits",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "487ed94274a6895ebe45b6d8180a68ef96ea3e0ee131af8f6f6fde34ba75f4c3",
+  "sourceReceiptPin": "084a8187b3765feb273430057fae167f354a14703a3e94848b425984de21ae2e",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "events": {
+      "ownAppraisals": 22,
+      "relevantFields": [
+        "goal_support",
+        "other_control",
+        "self_control"
+      ],
+      "traits": 5,
+      "writers": 2379
+    },
+    "limit": "A condition or a free narrative does not by itself identify praise versus task feedback. Control and goal support do not measure competence after feedback. Field inventory only.",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "sources": {
+      "Studies 1a, 1b, and 1c": {
+        "fields": [
+          "competence",
+          "regfoc",
+          "write"
+        ],
+        "table": "70560250d263b36afb872c98da03805706555a2eb5635ed0cdd44616e453a44c"
+      },
+      "Studies 2a and 2b": {
+        "fields": [
+          "competence",
+          "nscond",
+          "write"
+        ],
+        "table": "2c2bf944fca89a44b171ff75bf1ac89ce05254a0ff70e160d59d28631548cb62"
+      }
+    },
+    "supportMarker": "3590752f9b830ae3d8af8ce3fba1e2ee7b7b4089217490a131c0b71d99ce6966",
+    "unit": "TP193-traits"
+  },
+  "sheet": {
+    "question": "Can held events separate task feedback from praise beside traits and subsequent competence?",
+    "prediction": "Check the two pooled episode dictionaries once each and compare the recorded appraisal names against the proposed measures. Use field names only.",
+    "source": "Foundational Tests of the Need-Support Model, pooled studies 1 and 2, and crowd-enVENT.",
+    "size": "Two pooled files and 22 appraisal fields for 2,379 recalled-event writers.",
+    "columns": [
+      "Source",
+      "Relevant fields"
+    ],
+    "rows": [
+      [
+        "Studies 1a, 1b, and 1c",
+        "competence, regfoc, write"
+      ],
+      [
+        "Studies 2a and 2b",
+        "competence, nscond, write"
+      ],
+      [
+        "Recalled events",
+        "goal_support, other_control, self_control"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "No source binds the complete feedback split, trait and subsequent self-rated competence together.",
+    "limit": "A condition or a free narrative does not by itself identify praise versus task feedback. Control and goal support do not measure competence after feedback. Field inventory only.",
+    "prior": "This is a source inventory. A later contrast requires a separately registered design.",
+    "files": [
+      "scripts/w39_week42_r44_shares.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

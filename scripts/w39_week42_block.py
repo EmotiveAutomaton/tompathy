@@ -6,6 +6,7 @@ from pathlib import Path
 
 import w39_register as reg
 import w39_week42_topup as topup
+import w39_week42_r44 as current
 from w39_leg40 import shafile
 from w39_leg40_block import dump, launch, remote
 from w39_lock import END, check
@@ -24,9 +25,9 @@ def unit(plan, name, refs, pins):
     host, device = plan["lane"].split("_")
     gpu = device == "gpu"
     if gpu:
-        if name not in (JOBS.keys() | topup.READER_JOBS) or (host == "spark") != name.startswith("Q"):
+        if name not in (JOBS.keys() | topup.READER_JOBS | current.READER_JOBS) or (host == "spark") != name.startswith("Q"):
             raise ValueError("Invalid Round 42 GPU lane: " + name)
-    elif not name.startswith("TP") or (int(name[2:].split("-")[0]) not in CARDS and not topup.is_unit(name)):
+    elif not name.startswith("TP") or (int(name[2:].split("-")[0]) not in CARDS and not topup.is_unit(name) and not current.is_unit(name)):
         raise ValueError("Invalid Round 42 card: " + name)
     wk = plan["week"]
     actual = CARRIED.get(name, name)
@@ -48,8 +49,8 @@ def unit(plan, name, refs, pins):
         "expected": [wk + "/" + target],
         "needs_files": [wk + "/" + path for path in refs],
         "inputPins": pins,
-        "packetPin": topup.PACKET_PIN if topup.is_unit(name) else PACKET_PIN,
-        "bundlePin": topup.BUNDLE_PIN if topup.is_unit(name) else BUNDLE_PIN,
+        "packetPin": current.PACKET_PIN if current.is_unit(name) else topup.PACKET_PIN if topup.is_unit(name) else PACKET_PIN,
+        "bundlePin": current.BUNDLE_PIN if current.is_unit(name) else topup.BUNDLE_PIN if topup.is_unit(name) else BUNDLE_PIN,
         "filler": name in FILLERS or name.split("-")[0] == "TP181",
         "report": "docs/exchange/r48/"
         + ("R41-" if name in CARRIED else "R42-")
@@ -64,6 +65,9 @@ def start(number, lanes):
     has_topup = any(topup.is_unit(name) for entries in lanes.values() for name in entries)
     if has_topup:
         revision = topup.registration(reg.ROOT)
+    has44 = any(current.is_unit(name) for entries in lanes.values() for name in entries)
+    if has44:
+        revision = current.registration(reg.ROOT)
     if (
         not lanes
         or not all(lanes.values())
@@ -93,6 +97,11 @@ def start(number, lanes):
             plan["topupBundlePin"] = topup.BUNDLE_PIN
             if label.endswith("_cpu"):
                 plan["fillerFamily"] = "TP181"
+        if has44:
+            plan.update(packet44Pin=current.PACKET_PIN, addendum44Pin=current.ADDENDUM_PIN,
+                        bundle44Pin=current.BUNDLE_PIN)
+            if label.endswith("_cpu"):
+                plan["fillerFamily"] = "ID/IE"
         code = json.loads((public / (host + "-code.json")).read_bytes())
         plan["code"].update(
             {k: v for k, v in code.items() if k.startswith("scripts/w39_week42")}

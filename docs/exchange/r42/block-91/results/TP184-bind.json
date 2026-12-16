@@ -1,0 +1,344 @@
+{
+  "unit": "TP184-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "d360c54946ccbd56f2aea517a866ddc9cd2aaac6dabead17db178192e3092465",
+  "aggregate": {
+    "sources": {
+      "stories": {
+        "old": {
+          "PF_BL": 0.01837262636331097,
+          "PF_BV": 0.03182773373758828,
+          "PF_N": 2589,
+          "PF_REL": 0.9728915167867428
+        },
+        "scores": 1,
+        "scale": 1.0,
+        "reuse": true,
+        "settings": {
+          "PF_BL": 0.01837262636331097,
+          "PF_BV": 0.03182773373758828,
+          "PF_N": 2589,
+          "PF_REL": 0.9728915167867428
+        },
+        "sameThreeDecimals": true,
+        "tablePin": "e20c768eea3ea897cbb8421881e5647c77e3bab15bc562aab9314017b295d88f",
+        "sourcePin": "ca971d415a1190e6293f5a7fad8298ad27945184a3aa23fb6d0f7dca54002f34",
+        "priorPin": "e7cbaf7645fbded484b8a7292c911b18610e79dce22a5f4070981a4d408980c3"
+      },
+      "coso": {
+        "old": {
+          "PF_BL": -0.0017924769053188731,
+          "PF_BV": 0.055543479342650734,
+          "PF_N": 1260,
+          "PF_REL": 0.9643960940569348
+        },
+        "scores": 3,
+        "scale": 1.0,
+        "reuse": false,
+        "settings": {
+          "PF_BL": 0.029619898623130737,
+          "PF_BV": 0.10166131062183312,
+          "PF_N": 1260,
+          "PF_REL": 0.9643960940569348
+        },
+        "sameThreeDecimals": false,
+        "tablePin": null,
+        "sourcePin": "b7bd1cff1fdd844da8480cd8ce773f93dd496be7f9a9685ab9d522fdf6419fb5",
+        "priorPin": "d98eae53149a357a1fd9727cd2558ecc11a26d3315fd521f65c55416c010108b"
+      },
+      "negotiation": {
+        "old": {
+          "PF_BL": -0.06766032861815399,
+          "PF_BV": 0.3409847804669083,
+          "PF_N": 2060,
+          "PF_REL": 0.7888914228548901
+        },
+        "scores": 2,
+        "scale": 1.0,
+        "reuse": false,
+        "settings": {
+          "PF_BL": 0.07508193553259487,
+          "PF_BV": 0.3429724136294257,
+          "PF_N": 2060,
+          "PF_REL": 0.7888914228548901
+        },
+        "sameThreeDecimals": false,
+        "tablePin": null,
+        "sourcePin": "364694f27b10f6d324f5842ced241a051b29e8a0fac42c4c7c5fd1f8ff0b5b61",
+        "priorPin": "20e8e208271c61ff5464b1e3b80a6b031122a8a7f101eb0c2e8da49960b097a0"
+      },
+      "forum": {
+        "old": {
+          "PF_BL": 0.3903708048230927,
+          "PF_BV": 0.05765567000261596,
+          "PF_N": 1854,
+          "PF_REL": 0.7313394183757506
+        },
+        "scores": 1,
+        "scale": 1.0,
+        "reuse": true,
+        "settings": {
+          "PF_BL": 0.3903708048230927,
+          "PF_BV": 0.05765567000261596,
+          "PF_N": 1854,
+          "PF_REL": 0.7313394183757506
+        },
+        "sameThreeDecimals": true,
+        "tablePin": "a2b0003f95e12bf00028b28a17261411af682adac074c2f6b758f545a7a98b7d",
+        "sourcePin": "c5f1c517cfdb6b68d29af63c24d90045b54eb29a730ecb71921936b14acd6e52",
+        "priorPin": "b9d4216d9e650740eb483b82166c8bd04d7075b9a5a1a28a2c155872e4b3da96"
+      },
+      "talk": {
+        "old": {
+          "PF_BL": -0.03492042541047684,
+          "PF_BV": 0.010875405707898932,
+          "PF_N": 2948,
+          "PF_REL": 0.9142452128172752
+        },
+        "scores": 1,
+        "scale": 1.0,
+        "reuse": false,
+        "settings": {
+          "PF_BL": 0.03492042541047684,
+          "PF_BV": 0.010875405707898932,
+          "PF_N": 2948,
+          "PF_REL": 0.9142452128172752
+        },
+        "sameThreeDecimals": true,
+        "tablePin": null,
+        "sourcePin": "a99d14016e52fe061150a405e8b820716d451f9a48f011940c1b5798c5a4ee25",
+        "priorPin": "2a13f971f684450f30b1ad374a2c690407982d28ef7607014f09410d576c293c"
+      },
+      "waves-events": {
+        "old": {
+          "PF_BL": -0.012610592421109722,
+          "PF_BV": -0.11074493487872153,
+          "PF_N": 511,
+          "PF_REL": 0.9584241331281327
+        },
+        "scores": 21,
+        "scale": 1.0,
+        "reuse": false,
+        "settings": {
+          "PF_BL": 0.03763324396718679,
+          "PF_BV": 0.1268016117524554,
+          "PF_N": 511,
+          "PF_REL": 0.9584241331281327
+        },
+        "sameThreeDecimals": false,
+        "tablePin": null,
+        "sourcePin": "10b7383827313730346c6d50137229e88c2972b550d1c8383b7bb5bf1ce1cdf1",
+        "priorPin": "b96ee297d88d43d8e6ec2266dc7329a2de2d266748b72bb1838c5309c811a6f4"
+      },
+      "events": {
+        "old": {
+          "PF_BL": -0.0150298186256186,
+          "PF_BV": -0.015572502099382128,
+          "PF_N": 2379,
+          "PF_REL": 0.9332842155333261
+        },
+        "scores": 27,
+        "scale": 1.0,
+        "reuse": false,
+        "settings": {
+          "PF_BL": 0.03964603403861259,
+          "PF_BV": 0.3283764501735196,
+          "PF_N": 2379,
+          "PF_REL": 0.9332842155333261
+        },
+        "sameThreeDecimals": false,
+        "tablePin": null,
+        "sourcePin": "bdc89ad1844b91597b736fe5e51d6a8b957350afbc159eee34c74ad3210c5f6f",
+        "priorPin": "11da1cf1851e3775f123c213a4ea6772679ed14e45766fd623640a6b9df8cd29"
+      },
+      "support": {
+        "old": {
+          "PF_BL": 0.053761801819412855,
+          "PF_BV": 0.5851758134617147,
+          "PF_N": 1104,
+          "PF_REL": 0.9515417639815927
+        },
+        "scores": 2,
+        "scale": 1.0,
+        "reuse": false,
+        "settings": {
+          "PF_BL": 0.05697518438260816,
+          "PF_BV": 0.5873595351905447,
+          "PF_N": 1104,
+          "PF_REL": 0.9515417639815927
+        },
+        "sameThreeDecimals": false,
+        "tablePin": null,
+        "sourcePin": "6e6f41d1a4a93b6537f33182645bf458f79691457660a97250771e40eb8b8bf5",
+        "priorPin": "279ad994db487f0fbe90ea2710fdcac5aeb7ddd174858e8f4007671942da2969"
+      },
+      "waves": {
+        "old": {
+          "PF_BL": 0.0030711285100707445,
+          "PF_BV": -0.4898662696369475,
+          "PF_N": 1152,
+          "PF_REL": 0.9134034402011126
+        },
+        "scores": 9,
+        "scale": 1.0,
+        "reuse": false,
+        "settings": {
+          "PF_BL": 0.027810864073663132,
+          "PF_BV": 0.4677744619732305,
+          "PF_N": 1152,
+          "PF_REL": 0.9134034402011126
+        },
+        "sameThreeDecimals": false,
+        "tablePin": null,
+        "sourcePin": "80ce0142e6a13a6810a58b08357cc772cbcdcec247636be744ee4f239c5af7ce",
+        "priorPin": "782e16ac3bcf688f729eb79bc492d38616c197cc80489d300b0abe3b39cbbe7e"
+      }
+    },
+    "unit": "TP184-bind",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "inventoryOnly": true
+  },
+  "sheet": {
+    "question": "Which sources need a new noise margin?",
+    "prediction": "Use the RMS of each standardized coefficient across outcomes. Divide the pleasantness coefficient by the square root of agreement. Cap their squared sum at .5. Reuse only a completed table at the same single-score or three-decimal magnitudes. Keep the corrected census for talk and stories.",
+    "source": "Nine aggregate bindings from TP173. No text read.",
+    "size": "Eight headline sources plus 1,152 writers in the worry panel.",
+    "columns": [
+      "Source",
+      "Scores",
+      "Writers",
+      "Agreement",
+      "Old BV",
+      "New BV",
+      "Old BL",
+      "New BL",
+      "Scale",
+      "Action"
+    ],
+    "rows": [
+      [
+        "stories",
+        1,
+        2589,
+        0.9728915167867428,
+        0.03182773373758828,
+        0.03182773373758828,
+        0.01837262636331097,
+        0.01837262636331097,
+        1.0,
+        "retain"
+      ],
+      [
+        "coso",
+        3,
+        1260,
+        0.9643960940569348,
+        0.055543479342650734,
+        0.10166131062183312,
+        -0.0017924769053188731,
+        0.029619898623130737,
+        1.0,
+        "calibrate"
+      ],
+      [
+        "negotiation",
+        2,
+        2060,
+        0.7888914228548901,
+        0.3409847804669083,
+        0.3429724136294257,
+        -0.06766032861815399,
+        0.07508193553259487,
+        1.0,
+        "calibrate"
+      ],
+      [
+        "forum",
+        1,
+        1854,
+        0.7313394183757506,
+        0.05765567000261596,
+        0.05765567000261596,
+        0.3903708048230927,
+        0.3903708048230927,
+        1.0,
+        "retain"
+      ],
+      [
+        "talk",
+        1,
+        2948,
+        0.9142452128172752,
+        0.010875405707898932,
+        0.010875405707898932,
+        -0.03492042541047684,
+        0.03492042541047684,
+        1.0,
+        "calibrate"
+      ],
+      [
+        "waves-events",
+        21,
+        511,
+        0.9584241331281327,
+        -0.11074493487872153,
+        0.1268016117524554,
+        -0.012610592421109722,
+        0.03763324396718679,
+        1.0,
+        "calibrate"
+      ],
+      [
+        "events",
+        27,
+        2379,
+        0.9332842155333261,
+        -0.015572502099382128,
+        0.3283764501735196,
+        -0.0150298186256186,
+        0.03964603403861259,
+        1.0,
+        "calibrate"
+      ],
+      [
+        "support",
+        2,
+        1104,
+        0.9515417639815927,
+        0.5851758134617147,
+        0.5873595351905447,
+        0.053761801819412855,
+        0.05697518438260816,
+        1.0,
+        "calibrate"
+      ],
+      [
+        "waves",
+        9,
+        1152,
+        0.9134034402011126,
+        -0.4898662696369475,
+        0.4677744619732305,
+        0.0030711285100707445,
+        0.027810864073663132,
+        1.0,
+        "calibrate"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "7 calibrations required. Retain the completed tables for stories, forum.",
+    "limit": "No new margin or display decision follows from a list of input settings. A single-score source that never produced a table still needs its first calibration.",
+    "prior": "TP173 left five headline sources without a margin. The earlier support fit had multiple scores.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44_settings.json",
+      "scripts/w39_week42_r44_cal.py",
+      "docs/exchange/r48/R42-TP173-reread.md"
+    ]
+  }
+}

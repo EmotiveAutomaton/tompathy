@@ -118,6 +118,9 @@ def measure(week, name, dest, check):
         from w39_week42_topup_isear import measure as isear
 
         data = isear(week, name, check)
+    elif name == "TP177-agree":
+        from w39_week42_r44_inventory import agree
+        data = agree(week, check)
     elif name == "TP177-list":
         from w39_week42_topup_labels import measure as outcome_list
 
@@ -175,8 +178,8 @@ def measure(week, name, dest, check):
 
         check()
         data = classify(week)
-    elif name in ("TP181-TP68-meter", "TP181-TP68-auc", "TP181-R40-TP117-waves", "TP181-R40-TP118-support", "TP181-TP51-chat-control-parts", "TP181-TP55", "TP181-TP51-chat", "TP181-TP50", "TP181-TP34-word-lifts", "TP181-TP48-W", "TP173-display-ceiling", "TP181-Q82-coverage",
-                  "TP181-TP68-paired", "TP176-count-halves", "TP181-TP10-unseen", "TP181-TP35-suddenness",
+    elif name in ("TP181-TP62-writer-weight", "TP181-TP39", "TP181-TP48-paired", "TP181-TP68-meter", "TP181-TP68-auc", "TP181-R40-TP117-waves", "TP181-R40-TP118-support", "TP181-TP51-chat-control-parts", "TP181-TP55", "TP181-TP51-chat", "TP181-TP50", "TP181-TP34-word-lifts", "TP181-TP48-W", "TP173-display-ceiling", "TP181-Q82-coverage",
+                  "TP181-TP39-disjoint", "TP181-TP68-paired", "TP176-count-halves", "TP181-TP10-unseen", "TP181-TP35-suddenness",
                   "TP181-TP54", "TP181-TP54-paired", "TP181-TP83", "TP181-TP83-unseen",
                   "TP181-TP44", "TP181-TP44-within", "TP181-TP88-events", "TP181-TP129-partner"):
         from w39_week42_audit_worker import measure as audit_worker

@@ -1,0 +1,112 @@
+{
+  "unit": "TP186-b-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "471d73ddddcce1a2fd81a34a77e2ae8d4069fb36b2fa3893ecddbaa4f113345e",
+  "aggregate": {
+    "rows": [
+      [
+        "fear",
+        "tranquility",
+        7
+      ],
+      [
+        "fear",
+        "health",
+        12
+      ],
+      [
+        "disgust",
+        "food",
+        11
+      ],
+      [
+        "anger",
+        "power",
+        13
+      ],
+      [
+        "anger",
+        "order",
+        2
+      ],
+      [
+        "sadness",
+        "family",
+        4
+      ],
+      [
+        "shame",
+        "approval",
+        5
+      ]
+    ],
+    "batches": 60,
+    "batchManifest": "bd937201ad41139953faa63126128801efd6bae47922ad28d123a9b54e9e5b13",
+    "tagHead": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+    "unit": "TP186-b-bind",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "inventoryOnly": true
+  },
+  "sheet": {
+    "question": "Are the seven ISEAR tag columns and their rotation inputs retained?",
+    "prediction": "Match the 60 vector batch hashes to the previous manifest. Verify the original tag head and look up each registered column in the 19-tag order. Columns are numbered from one.",
+    "source": "ISEAR, retained TP175 event panel.",
+    "size": "7,666 reports, 1,096 respondents and seven registered tag columns.",
+    "columns": [
+      "Feeling",
+      "Tag",
+      "Original column"
+    ],
+    "rows": [
+      [
+        "fear",
+        "tranquility",
+        7
+      ],
+      [
+        "fear",
+        "health",
+        12
+      ],
+      [
+        "disgust",
+        "food",
+        11
+      ],
+      [
+        "anger",
+        "power",
+        13
+      ],
+      [
+        "anger",
+        "order",
+        2
+      ],
+      [
+        "sadness",
+        "family",
+        4
+      ],
+      [
+        "shame",
+        "approval",
+        5
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The seven columns are held. The original vectors and head are sufficient to rebuild each set of 200 rotations.",
+    "limit": "Rotated columns must still be generated with the TP161 rotation seeds. The binding gives no comparison result.",
+    "prior": "The original TP175 simulation used the 17 mapped tags. The descriptive table retains all 19.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_topup_isear.py",
+      "docs/exchange/r48/R42-TP175-event.md"
+    ]
+  }
+}

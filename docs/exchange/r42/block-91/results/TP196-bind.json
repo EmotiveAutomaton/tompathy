@@ -1,0 +1,89 @@
+{
+  "unit": "TP196-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "d355fa5fbd297772789254c6eab708992749fb7e6967999b2110a054b8b23854",
+  "aggregate": {
+    "ledgerPin": "03ff518602d81253360533a4508e64acfcce57358fe56ca2b9b7a194442cb682",
+    "intakePin": "1146b5a0bab9ee44a0b2346c3b1dd8a293e67699090b9e59e8c7f5eb5a600e7d",
+    "sessionsCompiled": 1436,
+    "sessionsWithDecisions": 1399,
+    "writers": 61,
+    "prompts": 20,
+    "decisions": 16855,
+    "actions": {
+      "dismiss": 4038,
+      "accept": 9553,
+      "edit": 3128,
+      "ignore": 136
+    },
+    "indexStatus": {
+      "no matched insertion": 4174,
+      "one match and logged choice": 10171,
+      "one match, no trusted logged choice": 2510
+    },
+    "matchedStage14TargetRoster": false,
+    "limit": "TP19 retains insertion matches. This is not a certified crosswalk to the original Stage 14 target keys or a verified corrected history panel.",
+    "publicSourcePins": {
+      "docs/design/stage-14/GEAR3_ROUND2_MAKER_HISTORY_SPEC_2026-10-13.md": "d16ed702e7bd39defd8943ff447f5e1120f792d87e36616a74989f6f46a6e615",
+      "results/gear3/G3-S14-MAKER-1/MODAL_MAIN_REPORT.md": "92fd1770d615fb1a8ac15b3ca0cbe9eae11bdb85c0b9b97258252fc4c89e8308",
+      "docs/exchange/r48/W11-TAUD-SL-D38.md": "64788bd9cbb7c748a50966a3979fadff9f8cb89208bbb9ec152e6b2530545cd3"
+    },
+    "unit": "TP196-bind",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "inventoryOnly": true
+  },
+  "sheet": {
+    "question": "Are corrected selection histories bound to the original simulated-writer targets?",
+    "prediction": "Check the Stage 14 design and aggregate report against retained TP19 insertion matches. The four arms require no history, earlier decisions in this session, earlier sessions by the same writer and another writer’s history. Use only prior evidence, held-out prompts, matched controls and a shared target roster.",
+    "source": "CoAuthor, local TP19 decision ledger and Sounding Line G3-S14-MAKER-1 documentation.",
+    "size": "16855 retained decisions across 1399 sessions with decisions. Original Stage 14 reader panel of 234 targets, 31 writers, 20 prompts.",
+    "columns": [
+      "Available evidence",
+      "Count"
+    ],
+    "rows": [
+      [
+        "dismiss",
+        4038
+      ],
+      [
+        "accept",
+        9553
+      ],
+      [
+        "edit",
+        3128
+      ],
+      [
+        "ignore",
+        136
+      ],
+      [
+        "no matched insertion",
+        4174
+      ],
+      [
+        "one match and logged choice",
+        10171
+      ],
+      [
+        "one match, no trusted logged choice",
+        2510
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Insertion matches are held. No verified corrected crosswalk to the Stage 14 targets was established.",
+    "limit": "One insertion can match several options. A matched insertion is not a corrected handling outcome. No reader, frontier model or source-text transfer ran.",
+    "prior": "Sounding Line reports corrected-choice gradients for D38. That separate summary cannot reconstruct the Stage 14 histories. Exact source paths and pins are in the aggregate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44_history.py",
+      "engine/tompathy_engine/adapters/coauthor.py"
+    ]
+  }
+}

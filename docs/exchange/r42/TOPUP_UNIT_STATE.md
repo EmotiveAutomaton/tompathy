@@ -1,6 +1,8 @@
 # December 12 top-up inventory
 
-Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 Pacific. Neither queue is dry. Both GPU workers verified. [Checkpoint](block-80/checkpoint-dec15-gear2.json).
+[December 15 queue and current dependencies](ROUND44_UNIT_STATE.md)
+
+**Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** [Current checkpoint](block-95/checkpoint-dec15-2319.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -29,8 +31,8 @@ Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 P
 | TP176-cal | Landed | Simulation margins were .064313 for ordinary lead, .056436 for corrected lead and .054740 for added skill. Planted added skill of .072268 was recovered. [Report](../r48/R42-TP176-cal.md) |
 | TP176-writer, TP176-readers | Landed | 10 retained writer outcomes and 9 observer outcomes. Only event predictability accounted for the difference. [TP176-writer](../r48/R42-TP176-writer.md) · [TP176-readers](../r48/R42-TP176-readers.md) |
 | TP177-list | Landed | Filed at 11:26:08 Pacific December 13. Both hosts verified the same 60 blind questions and activation manifest. They cover all 58 TP160 outcomes and 38 forecast links from 11 TP163 units. [Report](../r48/R42-TP177-list.md) |
-| TP177-agree | Blocked | Both readers finished. Owner approval for co-locating their coded answers is pending. G61 had 31 usable answers out of 60. |
-| TP177-sort | Blocked | Engine needs paired labels and qualifying agreement. The full talk comparison started after filing and is eligible for the prospective arm. Prior leads are descriptive. |
+| TP177-agree | Landed | [Subject kappa .687 over 31 pairs. Time kappa undefined.](../r48/R42-TP177-agree.md) |
+| TP177-sort | Runnable | Apply the six-outcome minimum and keep the constant time labels explicit. The full talk comparison started after filing and is eligible for the prospective arm. Prior leads are descriptive. |
 | TP178-build | Landed | Identical targets gave zero in 200 of 200 paired writer draws. [Selftest](../r48/R42-TP178-build.md) |
 | TP178-cal | Landed | Zero positives in each 20-panel null. The smallest recovered planted coefficient was .20. The positive difference threshold is .097484. [All six cells](../r48/R42-TP178-cal.md) |
 | TP178-waves | Landed | The next-wave lead decreased by .05587. The paired 95% interval for later minus current was −.08892 to −.02344. The prediction of an increase loses. [Report](../r48/R42-TP178-waves.md) |
@@ -45,15 +47,19 @@ Workstation CPU active since 05:32:36 Pacific. Spark CPU active since 05:47:56 P
 | TP181-TP35-suddenness | Landed | Adjusted standardized slope in anger 0.15341 (95% interval 0.06352 to 0.24042). Anger minus sadness 0.02958 (95% interval -0.09220 to 0.14872). [TP181-TP35-suddenness](../r48/R42-TP181-TP35-suddenness.md) |
 | TP181-TP54 | Landed | The adjusted sadness result held. Fear exceeded its equivalence band. [Report](../r48/R42-TP181-TP54.md) |
 | TP181-TP83 | Landed | [Responsibility and standing](../r48/R42-TP181-TP83.md) |
-| TP181-TP62 | Running | [Identification audit](block-78/QUESTIONS.md) on the original 24,850 chat situations. |
+| TP181-TP62 | Landed | Word accuracy above the rotated range, writer accuracy below the median on both populations. [Report](../r48/R42-TP181-TP62.md) |
 | TP181-G61-coverage, TP181-G63-coverage, TP181-Q90-missing | Landed | Three exploratory checks outside the fixed count. [G61](../r48/R42-TP181-G61-coverage.md) · [G63](../r48/R42-TP181-G63-coverage.md) · [Q90](../r48/R42-TP181-Q90-missing.md) |
-| Remaining TP181 audit rows | Blocked | Some rows require missing appraisals or a matched word-level outcome. Six blog rows need coverage from G60 or Q85. The first fifteen eligible decisions have not been reached. |
+| TP181-TP39 | Landed | Adjusted tag repeatability .28915 with W. [Report](../r48/R42-TP181-TP39.md) |
+| TP181-TP48-paired | Landed | All four adjusted AUC lower bounds exceeded .70. [Report](../r48/R42-TP181-TP48-paired.md) |
+| TP181-TP62-writer-weight | Landed | Equal writer weighting kept both gaps negative. [Exploratory check](../r48/R42-TP181-TP62-writer-weight.md) |
+| TP181-TP39-disjoint | Landed | [Disjoint feeling words](../r48/R42-TP181-TP39-disjoint.md) on the workstation. |
+| Remaining TP181 audit rows | Blocked | Remaining comparisons require missing appraisals, a matched outcome or blog coverage from G60 or Q85. Partial or mixed reports and repeated controls cannot be counted as independent binary decisions. |
 | G61 | Landed | 31 of 60 complete questionnaire responses. [Report](../r48/R42-G61.md) |
 | Q89 | Landed | All 60 instrument questions answered. [Report](../r48/R42-Q89.md) |
 | Q90 | Landed | All three passes verified. [Report](../r48/R42-Q90.md) |
 | G62 | Landed | 971 scored sides and 261 empty slots delivered through the local exchange. [Report](../r48/R42-G62.md) |
 | G63 | Landed | 537 and 542 usable marks on 600 sides. [Report](../r48/R42-G63.md) |
-| G59, carried from December 9 | Runnable | T7 delivered all 20,000 blind battles. G59 keeps its registered first 5,000 analysis roster and place in the workstation queue. |
+| G59, carried from December 9 | Blocked behind G58, G64 and G65 | T7 delivered all 20,000 blind battles. G59 keeps its registered first 5,000 analysis roster and place in the workstation queue. |
 
 The release file for G62 contains 616 old/new pairs. All new sentences have text. In 261 pairs the old sentence is empty. All 1,232 positions stay in the return, and an empty side receives eight missing values. The private return to T92-meter consists of event ID, side and the eight appraisal scores, with a schema and checksum.
 

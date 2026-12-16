@@ -1,0 +1,89 @@
+{
+  "unit": "TP187-build",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "137699ae74ebd62f42e8ec315fdae82c716c729974ac38d90815e1b1f1a3d9ec",
+  "sourceReceiptPin": "b2919b5643c35f80ba82a3bb6cde3200aa6d5224500e6830750c58c95538f279",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibrated": false,
+    "events": 6600,
+    "fixtureLinks": {
+      "0.1": [
+        0.09999005460566214,
+        -0.017288942136881015
+      ],
+      "0.2": [
+        0.19999823668384908,
+        0.00725293682498056
+      ],
+      "0.3": [
+        0.30000514005878454,
+        0.0022663482818714993
+      ],
+      "matter": [
+        0.008632639650954739,
+        -0.0005418690135234113
+      ],
+      "radius": [
+        -0.02347403937244722,
+        -0.5365833352546572
+      ]
+    },
+    "limit": "One constructed check per condition. Training-only scaling and fixed fold corners. Calibrate with independent outcomes before interpreting any gradient.",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "seconds": 0.5560781999956816,
+    "source": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "stage": "constructed fixture",
+    "unit": "TP187-build",
+    "writers": 2379
+  },
+  "sheet": {
+    "question": "Do synthetic corner coordinates recover the requested partial links?",
+    "prediction": "Fit scaling and corners on other writers in five folds. Rank within feeling and partial out the other coordinate and importance. A single constructed check tunes each positive coefficient to its design target.",
+    "source": "Synthetic ratings using the original feeling and writer layout.",
+    "size": "6,600 event positions, 2,379 writers, 13 feelings. Five construction checks.",
+    "columns": [
+      "Condition",
+      "Own",
+      "Other"
+    ],
+    "rows": [
+      [
+        "0.1",
+        0.09999005460566214,
+        -0.017288942136881015
+      ],
+      [
+        "0.2",
+        0.19999823668384908,
+        0.00725293682498056
+      ],
+      [
+        "0.3",
+        0.30000514005878454,
+        0.0022663482818714993
+      ],
+      [
+        "matter",
+        0.008632639650954739,
+        -0.0005418690135234113
+      ],
+      [
+        "radius",
+        -0.02347403937244722,
+        -0.5365833352546572
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The construction reached .10, .20 and .30. Both null designs produced finite estimates.",
+    "limit": "One constructed check per condition. Training-only scaling and fixed fold corners. Calibrate with independent outcomes before interpreting any gradient.",
+    "prior": "The target was set on the fixture. These values cannot measure statistical power.",
+    "files": [
+      "scripts/w39_week42_r44_builds.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

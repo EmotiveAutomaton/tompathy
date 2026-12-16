@@ -1,0 +1,59 @@
+{
+  "unit": "TP190-build",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "487ed94274a6895ebe45b6d8180a68ef96ea3e0ee131af8f6f6fde34ba75f4c3",
+  "sourceReceiptPin": "c5cda97a717006ebe99222499c8926e76650b79bc3185f9e54851fa115423462",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bind": "69571ac435755736bd774c571db4eb1f2246c2896cc050d82aefc0234593677c",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "distinct": 6,
+    "eligible": 12,
+    "identityLink": 1.0,
+    "limit": "Fixture only. Before calibration reconcile score routes, printed interval widths and repeated outcomes within each source. No lead tested.",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "seconds": 0.01698280218988657,
+    "syntheticDeletion": 1.0,
+    "targets": [
+      0.0,
+      0.2,
+      0.4,
+      0.6
+    ],
+    "unit": "TP190-build"
+  },
+  "sheet": {
+    "question": "Does the share calculation identify a single planted predictor?",
+    "prediction": "Five writer folds, unit ridge on training-standardized predictors, nonnegative deletion losses normalized to sum to one. Check a synthetic single-predictor design and a tied rank identity with 2,000 within-source draws.",
+    "source": "Constructed inputs with the candidate question map.",
+    "size": "300 artificial writers and 12 mapped outcome positions with six distinct source-tag combinations.",
+    "columns": [
+      "Check",
+      "Measured"
+    ],
+    "rows": [
+      [
+        "Planted tag share",
+        1.0
+      ],
+      [
+        "Identity rank correlation",
+        1.0
+      ],
+      [
+        "Fixture minutes",
+        0.00028304670316477615
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The planted tag received the full share and the identity check gave 1.0.",
+    "limit": "Fixture only. Before calibration reconcile score routes, printed interval widths and repeated outcomes within each source. No lead tested.",
+    "prior": "Target links for the subsequent calibration are 0, .2, .4 and .6.",
+    "files": [
+      "scripts/w39_week42_r44_shares.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md"
+    ]
+  }
+}

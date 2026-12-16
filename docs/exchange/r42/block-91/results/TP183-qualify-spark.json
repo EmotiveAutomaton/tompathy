@@ -1,0 +1,139 @@
+{
+  "unit": "TP183-qualify-spark",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calls": {
+      "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+      "exit": 0,
+      "lines": [
+        "TP185-cause, anger         met",
+        "TP185-cause, anger-fear    met",
+        "TP185-expect               met",
+        "TP185-coping, anger        missed",
+        "TP185-coping, fear         missed",
+        "TP186 full call            missed",
+        "TP186 ON call              undecided",
+        "TP186-b fear vs anger      met",
+        "TP186-b fear vs sadness    met",
+        "TP186-b band               rotated band (95th percentile of d) 0.130",
+        "TP188 call                 undecided",
+        "TP189-test, his            met",
+        "TP189-test, the pair       missed",
+        "TP184-reread line          met",
+        "calls ok"
+      ],
+      "mode": "--calls",
+      "seconds": 14.178993253037333
+    },
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "replay": {
+      "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.12.3, numpy 2.5.5, scipy 1.18.1",
+        "pf_lead: skipped (no table of its own in this bundle)",
+        "pf_adds.txt: identical (1467 s)",
+        "pf_diff.txt: identical (218 s)",
+        "pf_kinds.txt: identical (368 s)",
+        "pf_labels.txt: identical (122 s)",
+        "replay of 4 made worlds: 4 tables identical, 0 within one run, 0 differ, 0 scripts failed"
+      ],
+      "mode": "--all",
+      "seconds": 2178.112024793867
+    },
+    "selftests": {
+      "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+      "exit": 0,
+      "lines": [
+        "replay on python 3.12.3, numpy 2.5.5, scipy 1.18.1",
+        "op_blocks.py: selftest ok",
+        "op_diff.py: selftest ok",
+        "op_lead.py: selftest ok",
+        "op_pairs.py: selftest ok"
+      ],
+      "mode": "--selftests",
+      "operators": {
+        "blocks": {
+          "passed": true,
+          "sha256": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61"
+        },
+        "diff": {
+          "passed": true,
+          "sha256": "979737a534c8a76b4d8c84e3977dd33ec779d1b6f7397c846e464806e00b8318"
+        },
+        "lead": {
+          "passed": true,
+          "sha256": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538"
+        },
+        "pairs": {
+          "passed": true,
+          "sha256": "dc7750ce313349b89eddaf29e0a1d989efc4a3e7ec8cd885a5c5ddfe22e5d79c"
+        }
+      },
+      "seconds": 21.74188916105777
+    },
+    "unit": "TP183-qualify-spark"
+  },
+  "sheet": {
+    "question": "Does this host reproduce the December 15 preflight?",
+    "prediction": "Check four operators, reproduce the four supplied tables and exercise the registered calls on constructed inputs.",
+    "source": "December 15 preflight on spark",
+    "size": "Four operator selftests, four reference tables and example calls.",
+    "columns": [
+      "Step",
+      "Finding",
+      "Wall minutes"
+    ],
+    "rows": [
+      [
+        "Operator selftests",
+        "4 passed",
+        0.3624
+      ],
+      [
+        "adds",
+        "Identical",
+        24.45
+      ],
+      [
+        "diff",
+        "Identical",
+        3.6333
+      ],
+      [
+        "kinds",
+        "Identical",
+        6.1333
+      ],
+      [
+        "labels",
+        "Identical",
+        2.0333
+      ],
+      [
+        "Example calls",
+        "Passed",
+        0.2363
+      ],
+      [
+        "Whole job",
+        "Exit and release verified",
+        36.9104
+      ]
+    ],
+    "verdict": "qualification passed",
+    "headline": "All four selftests and four exact comparisons passed on spark. The example calls also passed.",
+    "limit": "The lead script has no separate reference table. These are supplied examples. Each study still needs its own calibration.",
+    "prior": "The December 12 add wrapper rejected signed inputs. This replay used the repaired bundle.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44.py"
+    ]
+  }
+}

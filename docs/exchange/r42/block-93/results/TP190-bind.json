@@ -1,0 +1,361 @@
+{
+  "unit": "TP190-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "d211d9c590aa62be0d07cd710813ff60b1b4b0f259ee8092b89e16b77ddc742c",
+  "sourceReceiptPin": "69571ac435755736bd774c571db4eb1f2246c2896cc050d82aefc0234593677c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "labelsPin": "a38c0a6a8033a670d64b98b8bfd5a6ee97de8cf8c962f3bfa97dd97b01b05fc2",
+    "limit": "One reader selected the outcomes. Unmapped means the wording does not pick one of the seventeen tags unambiguously. The presence of a primary score does not certify that its reader panel or uncertainty is available.",
+    "mapped": 12,
+    "mapping": [
+      {
+        "listedInPrimary": true,
+        "need": "contact",
+        "outcome": "contact",
+        "source": "coso"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "contact",
+        "outcome": "loneliness",
+        "source": "coso"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "contact",
+        "outcome": "network",
+        "source": "coso"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "Conscientiousness",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "Extraversion",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "Neuroticism",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "accept_conseq",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "attention",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "effort",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "goal_relevance",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "goal_support",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "not_consider",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "predict_conseq",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "predict_event",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "self_control",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "standards",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "suddenness",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "urgency",
+        "source": "events"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "Openness",
+        "source": "stories"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "stressful",
+        "source": "stories"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "competence",
+        "source": "support"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "contact",
+        "outcome": "relatedness",
+        "source": "support"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "anger",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "anxiety",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "desire",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "disgust",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "domviolence",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "fear",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "savings",
+        "outcome": "financial",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "gettingbasics",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": false,
+        "need": null,
+        "outcome": "life_event_impact",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "losingjob",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "health",
+        "outcome": "mental_lovedones",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "health",
+        "outcome": "mental_own",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "health",
+        "outcome": "physical_lovedones",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "health",
+        "outcome": "physical_own",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "relaxation",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "sadness",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "tranquility",
+        "outcome": "safety_lovedones",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "tranquility",
+        "outcome": "safety_own",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": "family",
+        "outcome": "separatedfamily",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "socialunrest",
+        "source": "waves"
+      },
+      {
+        "listedInPrimary": true,
+        "need": null,
+        "outcome": "worry",
+        "source": "waves"
+      }
+    ],
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "single": 43,
+    "sources": {
+      "coso": {
+        "available": true,
+        "receipt": "9ebb62c232662d5e322b55155d10ab6c9cb13f99d57e1d88b8d4efc676e89344",
+        "writers": 1506
+      },
+      "events": {
+        "available": false,
+        "receipt": null,
+        "writers": null
+      },
+      "stories": {
+        "available": true,
+        "receipt": "7ca6086034c2762ff8944531b6929e94c140fbec1e2978c2acbc35367b72f83f",
+        "writers": 2589
+      },
+      "support": {
+        "available": true,
+        "receipt": "fcf9b234b1bf4acc57ef762bba301fa40c8508b21895a4140c1a67da4a03e4fe",
+        "writers": 1104
+      },
+      "waves": {
+        "available": true,
+        "receipt": "140e541f23576e68028d1bf47adbcb688baf82d2d1de3df93b4957ea5e031a60",
+        "writers": 511
+      }
+    },
+    "unit": "TP190-bind"
+  },
+  "sheet": {
+    "question": "Which questions marked SINGLE identify one need before inspecting leads?",
+    "prediction": "Freeze the wording-only map on Spark. Leave affect names, traits, ambiguous stressors and appraisals without a unique tag unassigned. Check available TP160 score names without reading lead values.",
+    "source": "Q89 labels on the blind instrument. Only reader B selects questions under TP190.",
+    "size": "43 of 60 marked SINGLE. 12 mapped primary scores in three sources.",
+    "columns": [
+      "Source",
+      "Single",
+      "Mapped",
+      "Primary writers"
+    ],
+    "rows": [
+      [
+        "coso",
+        3,
+        3,
+        1506
+      ],
+      [
+        "events",
+        15,
+        0,
+        "Absent on Spark"
+      ],
+      [
+        "stories",
+        2,
+        0,
+        2589
+      ],
+      [
+        "support",
+        2,
+        1,
+        1104
+      ],
+      [
+        "waves",
+        21,
+        8,
+        511
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Twelve outcomes have a direct tag assignment. The events primary score table is absent from Spark.",
+    "limit": "These are candidate outcome bindings. The full TP163 and TP171 route audit, usable interval widths and source-specific shares are still needed before calibration.",
+    "prior": "The reader marked items about a thing in life as well as items about a need. A SINGLE mark alone does not identify a tag.",
+    "files": [
+      "scripts/w39_week42_r44_inventory.py",
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "docs/exchange/r42/block-93/tables/TP190-bind-map.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-93/tables/TP190-bind-map.csv": "ec97bd9a7348a3bb9cc701b433690a450c97933b84268927b3eb665060f0af69"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "unit": "TP189-bind",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "a9c9eb5bbcfc07bbfc2b0f65ffe7d23faba49198b7ccfa71dc6712a67012e4f6",
+  "sourceReceiptPin": "719065a3185b1405e716308b3a26e83150418b4866ba24d3f3f06b0a9e5d42e9",
+  "aggregate": {
+    "levels": {
+      "other_responsblt": [
+        457,
+        112,
+        124,
+        292,
+        665
+      ],
+      "self_responsblt": [
+        932,
+        229,
+        165,
+        177,
+        147
+      ],
+      "predict_event": [
+        594,
+        263,
+        284,
+        310,
+        199
+      ]
+    },
+    "pdfPin": "51df6525820fc973d2e45019d316ed56d35198f5804491c31ee05d93b372a068",
+    "eventPin": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "orderedIds": "884550e12bb714fac937263a976657efb220f5bd43467dd807d240e326c93a00",
+    "unit": "TP189-bind",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "inventoryOnly": true
+  },
+  "sheet": {
+    "question": "Which end of each rating supports a positive mark?",
+    "prediction": "The source questionnaire, generation/round-2/strategy1_free/anger.pdf, pp. 5 and 7, uses 1 “Not at all” through 5 “Extremely”. In row order the prompts are “The event was caused by somebody else’s behavior.”, “The event was caused by my own behavior.” and “I could have predicted the occurrence of the event.”",
+    "source": "crowd-enVENT generation questionnaire, items 18, 17 and 11.",
+    "size": "550 anger, 550 sadness and 550 fear events. All 1,650 have each answer.",
+    "columns": [
+      "Rating",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "rows": [
+      [
+        "other_responsblt",
+        457,
+        112,
+        124,
+        292,
+        665
+      ],
+      [
+        "self_responsblt",
+        932,
+        229,
+        165,
+        177,
+        147
+      ],
+      [
+        "predict_event",
+        594,
+        263,
+        284,
+        310,
+        199
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Use ratings 4 and 5 for the other-person gate. Record sensitivity at 3–5 and 5 alone.",
+    "limit": "Only the other-person comparison gates each reader. Responsibility is an accompaniment of anger. These ratings cannot establish what triggered anger.",
+    "prior": "The wording supplies the direction without using the observed anger difference.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "docs/exchange/r48/R42-TP189-list-W.md",
+      "docs/exchange/r42/block-91/tables/TP189-bind-shares.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-91/tables/TP189-bind-shares.csv": "e193a4e73112bafa507c84cd49a98957d35ff0e593b69f36dd9909c9f86a4657"
+  }
+}

@@ -21,6 +21,10 @@ SOURCES = {
     "TP181-TP50": "w39_week42_standing_words",
     "TP181-TP34-word-lifts": "w39_week42_word_lifts",
     "TP181-TP48-W": "w39_week42_pride_pairs",
+    "TP181-TP48-paired": "w39_week42_pride_pairs",
+    "TP181-TP39": "w39_week42_repeat_audit",
+    "TP181-TP39-disjoint": "w39_week42_repeat_audit",
+    "TP181-TP62-writer-weight": "w39_week42_writer_weight",
     "TP173-display-ceiling": "w39_week42_add_ceiling",
     "TP181-Q82-coverage": "w39_week42_panel_overlap",
     "TP181-TP129-partner": "w39_week42_liking",
@@ -56,6 +60,8 @@ def measure(week, name, dest, check):
 if __name__ == "__main__":
     week, unit = Path(sys.argv[1]), sys.argv[2]
     module = importlib.import_module(SOURCES[unit])
-    options = {"paired": True} if unit == "TP181-TP68-paired" else {}
+    options = {"paired": True} if unit in ("TP181-TP68-paired", "TP181-TP48-paired") else {}
+    if unit == "TP181-TP39-disjoint":
+        options = {"disjoint": True}
     value = module.measure(week, lambda: check_lock(week, Path(os.environ["W39_BLOCK_DIR"])), **options)
     lane.write(week / "cards" / unit / "operator-result.json", {**value, **identity(unit)})

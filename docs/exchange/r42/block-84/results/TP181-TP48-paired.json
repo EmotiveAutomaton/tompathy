@@ -1,0 +1,510 @@
+{
+  "unit": "TP181-TP48-paired",
+  "pacificDate": "2026-12-15",
+  "packetCommit": "0f443f5d0e7e9ee1bc9e6d5bbae019d96dc022b6",
+  "armPin": "d287a9b5c93ed75123897d79983274e2e3c84957a98eabd762234bfe0f5d2c30",
+  "sourceReceiptPin": "2385386c20bfbd2d6b79dc60af6e83160936ed8e7358209675f1f9c6d6dc3e47",
+  "aggregate": {
+    "agreement": {
+      "textPearson": 0.951642397070713,
+      "texts": 24850,
+      "writerMeans": [
+        0.36566202866494696,
+        0.23269413898713392
+      ],
+      "writerPearson": 0.9414945703814593,
+      "writerSD": [
+        2.307056422275106,
+        2.296289111577205
+      ],
+      "writers": 810
+    },
+    "answerPins": {
+      "G55": {
+        "0-10221": "cc5c39d8d4d71a15508e167c0c6e8e6cd882128d28ea048236fd5806514b2989",
+        "10221-21061": "5f04e8b72dba6719ae3bf1a31f3af3ad5520aa39f6e2b904ed46b34e8aa073e2",
+        "21061-24850": "e4c614f4a41f3207c03042e566298fa41a5e87bc0644275d4c581715e2b970a7"
+      },
+      "Q83": "f4f64dc096975d5084b80415723eb83a81ddc22cc33ddaa67aba7be66799fe03"
+    },
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "firstPin": "538f5835f7eb6d8b6ec041109560527f9bc2548b231e131822c8e50c0028e46b",
+    "operatorPin": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "panels": {
+      "B": {
+        "excited": {
+          "adjusted": {
+            "interval": [
+              0.8500833260968154,
+              0.8936341484542814
+            ],
+            "validDraws": 2000,
+            "value": 0.8726633761494063
+          },
+          "predictive": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 1805,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.6425027598882156,
+                "hi": 0.6796704029575537,
+                "lo": 0.5953672548069913
+              },
+              "lead": {
+                "est": 0.6398830054363492,
+                "hi": 0.6776969908772342,
+                "lo": 0.5939859074094904
+              },
+              "lead_corrected": {
+                "est": 0.6398830054363492,
+                "hi": 0.6776542801529016,
+                "lo": 0.5939769374531074
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.951642397070713
+            ],
+            "score_names": [
+              "proud"
+            ],
+            "scores": {
+              "proud": {
+                "adds": {
+                  "est": 0.6425027598882156,
+                  "hi": 0.6796704029575537,
+                  "lo": 0.5953672548069913
+                },
+                "factor": 1.0099318310919674,
+                "lead": {
+                  "est": 0.6398830054363492,
+                  "hi": 0.6776969908772342,
+                  "lo": 0.5939859074094904
+                },
+                "lead_corrected": {
+                  "est": 0.6398830054363492,
+                  "hi": 0.6776542801529016,
+                  "lo": 0.5939769374531074
+                },
+                "n": 1805,
+                "skill_a": 0.6398830054363492,
+                "skill_ab": 0.6425027598882156,
+                "skill_b": -0.029256040200190403
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 1,
+              "leads_corrected": 1,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "proud": {
+                "adds": 0,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "rows": 1805,
+          "writers": 324
+        },
+        "joyful": {
+          "adjusted": {
+            "interval": [
+              0.7908839827070677,
+              0.8427406598645161
+            ],
+            "validDraws": 2000,
+            "value": 0.8167483035995147
+          },
+          "predictive": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 1637,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.541384905070189,
+                "hi": 0.5843951815506931,
+                "lo": 0.4964626593770299
+              },
+              "lead": {
+                "est": 0.5386758438569788,
+                "hi": 0.5841377774517191,
+                "lo": 0.49194386131184775
+              },
+              "lead_corrected": {
+                "est": 0.5386758438569788,
+                "hi": 0.5841377774517191,
+                "lo": 0.49194386131184775
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.951642397070713
+            ],
+            "score_names": [
+              "proud"
+            ],
+            "scores": {
+              "proud": {
+                "adds": {
+                  "est": 0.541384905070189,
+                  "hi": 0.5843951815506931,
+                  "lo": 0.4964626593770299
+                },
+                "factor": 1.0024758416090593,
+                "lead": {
+                  "est": 0.5386758438569788,
+                  "hi": 0.5841377774517191,
+                  "lo": 0.49194386131184775
+                },
+                "lead_corrected": {
+                  "est": 0.5386758438569788,
+                  "hi": 0.5841377774517191,
+                  "lo": 0.49194386131184775
+                },
+                "n": 1637,
+                "skill_a": 0.5386758438569788,
+                "skill_ab": 0.541384905070189,
+                "skill_b": -0.07334517459779152
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 2,
+              "leads_corrected": 2,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "proud": {
+                "adds": 0,
+                "leads": 2,
+                "leads_corrected": 2,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "rows": 1637,
+          "writers": 321
+        }
+      },
+      "mean": {
+        "excited": {
+          "adjusted": {
+            "interval": [
+              0.8495531200183362,
+              0.8935911912947884
+            ],
+            "validDraws": 2000,
+            "value": 0.8726818207528841
+          },
+          "predictive": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 1805,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.6427113187316623,
+                "hi": 0.6801880573090087,
+                "lo": 0.5962754330374361
+              },
+              "lead": {
+                "est": 0.6398830054363492,
+                "hi": 0.6776542801529016,
+                "lo": 0.5942410296206896
+              },
+              "lead_corrected": {
+                "est": 0.6398830054363492,
+                "hi": 0.6776542801529016,
+                "lo": 0.5942409611818418
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.975222098576118
+            ],
+            "score_names": [
+              "proud"
+            ],
+            "scores": {
+              "proud": {
+                "adds": {
+                  "est": 0.6427113187316623,
+                  "hi": 0.6801880573090087,
+                  "lo": 0.5962754330374361
+                },
+                "factor": 1.004291090975563,
+                "lead": {
+                  "est": 0.6398830054363492,
+                  "hi": 0.6776542801529016,
+                  "lo": 0.5942410296206896
+                },
+                "lead_corrected": {
+                  "est": 0.6398830054363492,
+                  "hi": 0.6776542801529016,
+                  "lo": 0.5942409611818418
+                },
+                "n": 1805,
+                "skill_a": 0.6398830054363492,
+                "skill_ab": 0.6427113187316623,
+                "skill_b": -0.029924268275620527
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 1,
+              "leads_corrected": 1,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "proud": {
+                "adds": 0,
+                "leads": 1,
+                "leads_corrected": 1,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "rows": 1805,
+          "writers": 324
+        },
+        "joyful": {
+          "adjusted": {
+            "interval": [
+              0.7894332484699482,
+              0.8418790986621972
+            ],
+            "validDraws": 2000,
+            "value": 0.8158031126889258
+          },
+          "predictive": {
+            "counts": {
+              "B": 2000,
+              "m": 1,
+              "n": 1637,
+              "n_folds": 5,
+              "n_shuffle": 200,
+              "ridge": 1.0
+            },
+            "mean": {
+              "adds": {
+                "est": 0.5387587214466754,
+                "hi": 0.5831647879822219,
+                "lo": 0.49051485924163485
+              },
+              "lead": {
+                "est": 0.5386758438569788,
+                "hi": 0.5841377774517191,
+                "lo": 0.49194386131184775
+              },
+              "lead_corrected": {
+                "est": 0.5386758438569788,
+                "hi": 0.5841377774517191,
+                "lo": 0.49194386131184775
+              }
+            },
+            "reason": "",
+            "rel_b": [
+              1.0,
+              0.975222098576118
+            ],
+            "score_names": [
+              "proud"
+            ],
+            "scores": {
+              "proud": {
+                "adds": {
+                  "est": 0.5387587214466754,
+                  "hi": 0.5831647879822219,
+                  "lo": 0.49051485924163485
+                },
+                "factor": 1.000000010083431,
+                "lead": {
+                  "est": 0.5386758438569788,
+                  "hi": 0.5841377774517191,
+                  "lo": 0.49194386131184775
+                },
+                "lead_corrected": {
+                  "est": 0.5386758438569788,
+                  "hi": 0.5841377774517191,
+                  "lo": 0.49194386131184775
+                },
+                "n": 1637,
+                "skill_a": 0.5386758438569788,
+                "skill_ab": 0.5387587214466754,
+                "skill_b": -0.0745054700691197
+              }
+            },
+            "shuffles": {
+              "adds": 0,
+              "leads": 2,
+              "leads_corrected": 2,
+              "n": 200
+            },
+            "shuffles_by_score": {
+              "proud": {
+                "adds": 0,
+                "leads": 2,
+                "leads_corrected": 2,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "rows": 1637,
+          "writers": 321
+        }
+      }
+    },
+    "parentPin": "4b1bfe051c7a51e29bcc8f95c6ac9201035416f0922b11ba095c10998b1b9a74",
+    "unit": "TP181-TP48-paired",
+    "workerPin": "7a7d0e0b4d71ed899774e64d55daeeece12ae51fc13a01b113caa8d4b2a1a104"
+  },
+  "sheet": {
+    "question": "Does changing the tone reader affect discrimination of proud from joyful or excited?",
+    "prediction": "Adjust the original PRIDE score in five writer-disjoint folds for log word count and B tone or the paired mean. Compare each area under the ROC curve with .70. Separately report ordinary and reliability-corrected prediction versus the plain controls. Both use 2,000 whole-writer draws.",
+    "source": "EmpatheticDialogues, noncommercial research.",
+    "size": "Reader agreement uses 24,850 situations from 810 writers. Each pair is limited to its two assigned labels.",
+    "columns": [
+      "Control",
+      "Other word",
+      "Rows",
+      "Writers",
+      "Adjusted AUC",
+      "Lower 95%",
+      "Upper 95%",
+      "Lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Corrected lead",
+      "Lower 95%",
+      "Upper 95%",
+      "Adds",
+      "Lower 95%",
+      "Upper 95%",
+      "Lead / 200",
+      "Corrected / 200",
+      "Adds / 200"
+    ],
+    "rows": [
+      [
+        "B",
+        "excited",
+        1805,
+        324,
+        0.8726633761494063,
+        0.8500833260968154,
+        0.8936341484542814,
+        0.6398830054363492,
+        0.5939859074094904,
+        0.6776969908772342,
+        0.6398830054363492,
+        0.5939769374531074,
+        0.6776542801529016,
+        0.6425027598882156,
+        0.5953672548069913,
+        0.6796704029575537,
+        1,
+        1,
+        0
+      ],
+      [
+        "B",
+        "joyful",
+        1637,
+        321,
+        0.8167483035995147,
+        0.7908839827070677,
+        0.8427406598645161,
+        0.5386758438569788,
+        0.49194386131184775,
+        0.5841377774517191,
+        0.5386758438569788,
+        0.49194386131184775,
+        0.5841377774517191,
+        0.541384905070189,
+        0.4964626593770299,
+        0.5843951815506931,
+        2,
+        2,
+        0
+      ],
+      [
+        "mean",
+        "excited",
+        1805,
+        324,
+        0.8726818207528841,
+        0.8495531200183362,
+        0.8935911912947884,
+        0.6398830054363492,
+        0.5942410296206896,
+        0.6776542801529016,
+        0.6398830054363492,
+        0.5942409611818418,
+        0.6776542801529016,
+        0.6427113187316623,
+        0.5962754330374361,
+        0.6801880573090087,
+        1,
+        1,
+        0
+      ],
+      [
+        "mean",
+        "joyful",
+        1637,
+        321,
+        0.8158031126889258,
+        0.7894332484699482,
+        0.8418790986621972,
+        0.5386758438569788,
+        0.49194386131184775,
+        0.5841377774517191,
+        0.5386758438569788,
+        0.49194386131184775,
+        0.5841377774517191,
+        0.5387587214466754,
+        0.49051485924163485,
+        0.5831647879822219,
+        2,
+        2,
+        0
+      ]
+    ],
+    "verdict": "kept",
+    "headline": "Adjusted AUCs against joyful were .81675 with B and .81580 with the mean. Against excited both were .8727. All four lower bounds cleared .70.",
+    "limit": "These comparisons discriminate assigned feeling words. They cannot identify an individual’s private experience. Predictive increments are descriptive.",
+    "prior": "The W analysis gave .8132 against joyful and .8712 against excited. The two replacements preserve that ordering.",
+    "files": [
+      "docs/exchange/r42/block-84/QUESTIONS.md",
+      "scripts/w39_week42_pride_pairs.py",
+      "docs/exchange/r48/R42-TP181-TP48-W.md"
+    ]
+  }
+}

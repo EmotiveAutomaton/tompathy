@@ -1,0 +1,150 @@
+{
+  "asOf": "2026-12-15T17:35:21.064340-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-90/checkpoint-dec15-prompts.json",
+  "previousCheckpointPin": "99ee3202e4f92bfd274415a767a556b7798f350c6d3cfc7901901c67668812dd",
+  "laneSummary": "Workstation CPU active since 17:04:23 Pacific. Spark CPU active since 17:04:17 Pacific. Neither lane is dry.",
+  "lanes": {
+    "workstation_cpu": {
+      "block": 91,
+      "job": "TP183-qualify-workstation",
+      "state": "running",
+      "since": "2026-12-15T17:04:23-08:00",
+      "selftests": [
+        "blocks",
+        "diff",
+        "lead",
+        "pairs"
+      ],
+      "replay": "in progress"
+    },
+    "workstation_gpu": {
+      "block": 71,
+      "job": "G58",
+      "state": "running",
+      "at": "2026-12-16T01:27:45.744202+00:00",
+      "rows": 56521,
+      "total": 190368,
+      "valid": 55752
+    },
+    "spark_cpu": {
+      "block": 91,
+      "job": "TP183-qualify-spark",
+      "state": "running",
+      "since": "2026-12-15T17:04:17-08:00",
+      "selftests": [
+        "blocks",
+        "diff",
+        "lead",
+        "pairs"
+      ],
+      "replay": "in progress"
+    },
+    "spark_gpu": {
+      "block": 92,
+      "job": "Q92",
+      "state": "running",
+      "at": "2026-12-16T01:27:44.417371+00:00",
+      "rows": 661,
+      "total": 20300,
+      "valid": 649
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:04:23-08:00",
+      "drySince": null
+    },
+    "spark": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:04:17-08:00",
+      "drySince": null
+    }
+  },
+  "newReports": {
+    "TP181-TP39-disjoint": {
+      "path": "docs/exchange/r42/block-90/results/TP181-TP39-disjoint.json",
+      "aggregatePin": "868fbb9fccca741baf5feda512ba4e13ad09dd841d34ab3a7c118b6c03ea2bf7",
+      "sourceReceiptPin": "d371174d2bfd1e8d4be3e8db7fe38fe143f9aa28129924a6c7cce6a460aff0c9"
+    },
+    "TP181-status": {
+      "path": "docs/exchange/r42/block-91/results/TP181-status.json",
+      "aggregatePin": "e4afa22a3c9a43c567fb0b571030259f6e9148799247375e8a62d3091adef86f",
+      "sourceReceiptPin": "63e752e7ac20e58fc4f716f38fcf85e17d7524098cf6871659ca0430df743e73"
+    },
+    "TP184-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP184-bind.json",
+      "aggregatePin": "8278ee08e9cea99f0bdcbe56e3f79833eb50086c92ce2bb03ba1e3b460dbeeb5",
+      "sourceReceiptPin": "d360c54946ccbd56f2aea517a866ddc9cd2aaac6dabead17db178192e3092465"
+    },
+    "TP185-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP185-bind.json",
+      "aggregatePin": "a2784ddfeb4dcedb6f3a578723365c87e4ae58dbb6392c9fab7f205c1c271ee5",
+      "sourceReceiptPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58"
+    },
+    "TP185-coping-table": {
+      "path": "docs/exchange/r42/block-91/results/TP185-coping-table.json",
+      "aggregatePin": "ce714a930589074c202590c5be50773757ed5ffe39a100ecf1c35a79dacdff1f",
+      "sourceReceiptPin": "ca0b099d6400e0a2cfccd44d5712e2a43f0111243eb5c9508bf09a7ad005c266"
+    },
+    "TP186-b-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP186-b-bind.json",
+      "aggregatePin": "ee1ddb48f33b7ce9847e644a7640efb39d24a33028b1e4d4084900f32339fffa",
+      "sourceReceiptPin": "471d73ddddcce1a2fd81a34a77e2ae8d4069fb36b2fa3893ecddbaa4f113345e"
+    },
+    "TP187-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP187-bind.json",
+      "aggregatePin": "9b54935d095c729b5adc6afe73b73b33d5cc3c3dd92e5ee21fba3359b9ad9268",
+      "sourceReceiptPin": "bd04685c9377e45b4d80c52e23f33b34aa18d9acbb71543e25da90952ae6ee7e"
+    },
+    "TP189-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP189-bind.json",
+      "aggregatePin": "6d4fdfc25a5747152e190520b9a816c861e85a629a97c2d4a6e80dad7b713219",
+      "sourceReceiptPin": "719065a3185b1405e716308b3a26e83150418b4866ba24d3f3f06b0a9e5d42e9"
+    },
+    "TP189-list-B": {
+      "path": "docs/exchange/r42/block-91/results/TP189-list-B.json",
+      "aggregatePin": "8f78340c3c0dc4a8df0e0ca34517a43b6115ca9a437df4342e0f4f5e8eb1880a",
+      "sourceReceiptPin": "3260c89c01009a3e653eb4e69ea6c2e2bda73427646e1af97a500ab082a98992"
+    },
+    "TP189-list-W": {
+      "path": "docs/exchange/r42/block-91/results/TP189-list-W.json",
+      "aggregatePin": "3784893556f1b9f06b7a0a6f063b31324cae031c68ff7c975db2e2987addcb74",
+      "sourceReceiptPin": "8b768fb20fa8a29446ce41090f06e4d23b0d0d5c23b2a3ff9145073f48ada4cf"
+    },
+    "TP191-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP191-bind.json",
+      "aggregatePin": "35fea97efd02fc654a87064a8fae4eff7d3597699d2d0a56eeb3fc4d1d3e7470",
+      "sourceReceiptPin": "e20e8adb6c32d1c0429a73a48a45ba8e0894a7265973b98f9528f5f557d3b203"
+    },
+    "TP192-bind": {
+      "path": "docs/exchange/r42/block-91/results/TP192-bind.json",
+      "aggregatePin": "82e3ba28cf4ea6ad1c27cb5b5dd0ca7108dda70f290878f5ddfe449505c609c3",
+      "sourceReceiptPin": "d71236bae1e39a4659956a13c5283197f147187cb12ce4eb6f614bc53c21db08"
+    },
+    "Q91": {
+      "path": "docs/exchange/r42/block-92/results/Q91.json",
+      "aggregatePin": "c60f8fdf9ee9e32bbf9b604f019643c0b416b11ca44b4395df72bfe7dfddb148",
+      "sourceReceiptPin": "88144cf565e25d7fb8b847776a26367177f9932fad39c1f8a1d56d8a37f42679"
+    }
+  },
+  "preparedNext": "Verify block 91 per host including exits, releases, table bytes and operator pins. File each completed qualification, then use the separate CPU plans after validating the inputs at dispatch. Verify block 92 Q92 and resumed Q85 with verify44_readers.py. Preserve G58, then G64, G65, G59, G60. T8 and T9 only after their jobs end. Check TP165 staging before unstarted work. TP192 stops at binding and TP196 frontier remains closed.",
+  "nextCheckPacific": "2026-12-15T23:15:00-08:00",
+  "december15": {
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "inventory": "docs/exchange/r42/ROUND44_UNIT_STATE.md",
+    "arms": [
+      91,
+      92
+    ],
+    "Q85Checkpoint": {
+      "rows": 32778,
+      "pin": "f763e083d66ec62792561f6d915c56a2088ea06de0a733103a287ccbbf1c0522",
+      "released": true
+    },
+    "coLocatedTP177Codes": 60
+  }
+}

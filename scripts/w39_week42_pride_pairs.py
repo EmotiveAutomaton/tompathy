@@ -32,7 +32,7 @@ def auc_interval(labels, scores, owners, weights, check):
     return summary(draws[0], np.array(draws[1:]))
 
 
-def measure(week, check):
+def measure(week, check, *, paired=False):
     repo = week.parents[1]
     parent = repo / "engine/validation/readers-tp48-2026-11.json"
     require_pin(parent, PARENT)
@@ -63,6 +63,36 @@ def measure(week, check):
     if not np.isfinite(controls).all():
         raise ValueError("Incomplete text controls in G55")
     op = operator(week)
+    if paired:
+        from w39_week42_repeat_audit import panels
+
+        previous = week / "cards/TP181-TP48-W/result.json"
+        require_pin(previous, "538f5835f7eb6d8b6ec041109560527f9bc2548b231e131822c8e50c0028e46b")
+        old = lane.read(previous)
+        if (old["answerPins"] != pins or old["operatorPin"] != lane.pin(Path(op.__file__))
+                or old["scorePin"] != audit["files"]["ed-ten.npz"]):
+            raise ValueError("TP48 input mismatch")
+        arms, agreement, precision, refs = panels(week, frame, controls)
+        out = {}
+        for reader in ("B", "mean"):
+            out[reader] = {}
+            for other in ("joyful", "excited"):
+                check()
+                use = frame.label.isin(["proud", other]).to_numpy()
+                y = frame.label.to_numpy()[use] == "proud"
+                previous_panel = old["panels"][other]
+                if use.sum() != previous_panel["rows"] or len(set(people[use])) != previous_panel["writers"]:
+                    raise ValueError("Different contrast population")
+                cols = arms[reader][use]
+                residual = clear(pride[use, None], cols, people[use]).ravel()
+                auc = auc_interval(y, residual, ix[use], weights, check)
+                fit = op.run(y.astype(float), pride[use, None], cols, group=people[use], n_folds=5,
+                             B=2000, n_shuffle=200, seed=0, score_names=["proud"],
+                             rel_b=[1., precision["textPearson"][reader]])
+                out[reader][other] = {"adjusted": auc, "predictive": fit, "rows": int(use.sum()),
+                                     "writers": len(set(people[use]))}
+        return {"panels": out, "answerPins": refs, "agreement": agreement,
+                "firstPin": lane.pin(previous), "parentPin": PARENT, "operatorPin": old["operatorPin"]}
     result = {}
     for other in ("joyful", "excited"):
         use = frame.label.isin(["proud", other]).to_numpy()

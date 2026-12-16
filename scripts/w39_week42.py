@@ -47,6 +47,10 @@ JOBS = {
     "G62": "revision-appraisals",
     "G63": "second-battle-gate",
     "Q90": "second-battle-draw",
+    "Q91": "event-marks",
+    "G64": "event-marks",
+    "Q92": "request-clarity",
+    "G65": "request-clarity",
 }
 FILLERS = {"Q85", "G60"}
 CARDS = dict(
@@ -118,11 +122,12 @@ def registration(root):
     return commit
 
 
-def suite(week, dest, mode, check, *, topup=False):
+def suite(week, dest, mode, check, *, topup=False, round44=False):
     import signal
     import time
 
-    bundle = week / ("bundle43" if topup else "bundle42")
+    version = 44 if round44 else (43 if topup else 42)
+    bundle = week / f"bundle{version}"
     env = {
         **os.environ,
         "PF_PROCS": "1",
@@ -132,10 +137,12 @@ def suite(week, dest, mode, check, *, topup=False):
         "PYTHONUTF8": "1",
         "PYTHONUNBUFFERED": "1",
     }
-    if not topup and mode == "--all" and os.name == "nt":
+    if version == 42 and mode == "--all" and os.name == "nt":
         raise ValueError("Long replay is registered on the Spark CPU lane")
-    replay = bundle / ("tools43" if topup else "tools42") / "replay.py"
+    replay = bundle / f"tools{version}" / "replay.py"
     cmd = [sys.executable, "-B", str(replay), mode]
+    if round44 and mode == "--calls":
+        cmd = [sys.executable, "-B", str(replay.with_name("calls_en.py"))]
     before = time.monotonic()
     check()
     with (dest / "replay.log").open("w", encoding="utf8") as log, subprocess.Popen(
@@ -170,7 +177,8 @@ def suite(week, dest, mode, check, *, topup=False):
         "exit": child.returncode,
         "lines": lines,
         "seconds": time.monotonic() - before,
-        "bundlePin": lane.pin(week / "week42/intake/PREFLIGHT_2026-12-12.zip") if topup else BUNDLE_PIN,
+        "bundlePin": (lane.pin(week / "week42/intake/PREFLIGHT_2026-12-15.zip") if round44 else
+                      lane.pin(week / "week42/intake/PREFLIGHT_2026-12-12.zip") if topup else BUNDLE_PIN),
     }
     if mode == "--selftests":
         result["operators"] = {
@@ -181,7 +189,8 @@ def suite(week, dest, mode, check, *, topup=False):
                 ),
                 "sha256": lane.pin(bundle / "ops" / ("op_" + name + ".py")),
             }
-            for name in (("blocks", "diff", "lead") if topup else OPERATORS)
+            for name in (("blocks", "diff", "lead", "pairs") if round44 else
+                         ("blocks", "diff", "lead") if topup else OPERATORS)
         }
     return result
 
@@ -190,7 +199,10 @@ def card(week, name, check):
     use_operators(week)
     dest = week / "cards" / name
     dest.mkdir(exist_ok=True, parents=True)
-    if name.startswith("TP") and 173 <= int(name[2:].split("-")[0]) <= 182:
+    import w39_week42_r44 as current
+    if current.is_unit(name):
+        result = current.measure(week, name, dest, check)
+    elif name.startswith("TP") and 173 <= int(name[2:].split("-")[0]) <= 182:
         from w39_week42_topup import measure
 
         result = measure(week, name, dest, check)
