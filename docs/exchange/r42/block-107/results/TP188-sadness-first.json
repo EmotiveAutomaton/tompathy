@@ -1,0 +1,158 @@
+{
+  "unit": "TP188-sadness-first",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "2fbbadd29d986fd1eac84bd5cf853bd776eecaa1228ed123869ef813ee0a5ec5",
+  "sourceReceiptPin": "6160ec3b3aaf79f3e7d26d2642456f23d15b650cb3e84dcc266696d1fb7ff97a",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "1b55b401468f72c888a017ae880504392ba921f389a1376b74b3b51f4b7d9249",
+    "inputs": {
+      "../rapid-20261127/inputs/envent.jsonl.gz": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+      "../week-20261122/jobs/Q21/envent-ten.npz": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df",
+      "../week-20261122/jobs/Q21/receipt.json": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "copies/carry/envent-ids.npy": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+      "copies/carry/envent-mark.npz": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f",
+      "copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+      "copies/events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c"
+    },
+    "limit": "SHAME has a constant held score and no rotated head. Lattice cells are descriptions. A decision needs calibration and both writer halves.",
+    "margin": 0.08969662636709046,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "cells": [
+          {
+            "channel": "SADNESS",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 493,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.1470 [0.0556, 0.2362], band [-0.0352, 0.1271]; interval above zero; above the band; at least m 0.0897",
+              "verdict": "met"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.05422248301905308,
+              "hi": 0.11267353771235906,
+              "lo": -0.0014466277779347566,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": true,
+              "band_hi": 0.1271235819410282,
+              "band_lo": -0.03522009742491468,
+              "est": 0.14704886141294038,
+              "hi": 0.23621168441051751,
+              "lo": 0.055644313645605036,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 550,
+        "feeling": "sadness",
+        "half": null,
+        "permitsWord": true,
+        "writers": 493
+      }
+    ],
+    "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "seconds": 4.553497038781643,
+    "seed": 0,
+    "unit": "TP188-sadness-first"
+  },
+  "sheet": {
+    "question": "Does SADNESS rank intensity within sadness reports beyond length?",
+    "prediction": "Hold out whole writers in five folds. Compare the channel score against log word count alone, then add the remaining nine scores. Use 2,000 writer draws and 200 shuffles. Compare each fitted direction with 200 fixed rotations on the same vectors.",
+    "source": "Recalled events with the writer’s five-step intensity rating. The original event-specific Q21 panel reproduced all nine varying columns in their keyed order.",
+    "size": "550 reports from 493 writers. The calibrated margin is .089697. Spark took 0.07589 minutes for this unit.",
+    "columns": [
+      "Feeling",
+      "Writers split",
+      "Reading",
+      "Reports",
+      "Writers",
+      "Gain",
+      "95% interval",
+      "Rotation band",
+      "Other nine gain",
+      "Other nine interval",
+      "Operator",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "sadness",
+        "All",
+        "SADNESS",
+        550,
+        493,
+        "0.14705",
+        "[0.05564, 0.23621]",
+        "[-0.03522, 0.12712]",
+        "0.05422",
+        "[-0.00145, 0.11267]",
+        "Met",
+        "mean gain 0.1470 [0.0556, 0.2362], band [-0.0352, 0.1271]; interval above zero; above the band; at least m 0.0897"
+      ],
+      [
+        "sadness",
+        "Half 1",
+        "SADNESS",
+        254,
+        229,
+        "0.13129",
+        "[0.00272, 0.26219]",
+        "[-0.06618, 0.13121]",
+        "-0.00182",
+        "[-0.10184, 0.09144]",
+        "Met",
+        "mean gain 0.1313 [0.0027, 0.2622], band [-0.0662, 0.1312]; interval above zero; above the band; at least m 0.0897"
+      ],
+      [
+        "sadness",
+        "Half 2",
+        "SADNESS",
+        296,
+        264,
+        "0.14889",
+        "[0.02098, 0.26906]",
+        "[-0.05359, 0.14318]",
+        "-0.01361",
+        "[-0.09339, 0.06323]",
+        "Met",
+        "mean gain 0.1489 [0.0210, 0.2691], band [-0.0536, 0.1432]; interval above zero; above the band; at least m 0.0897"
+      ]
+    ],
+    "verdict": "met",
+    "headline": "The full-panel gain is 0.14705. The operator returned met on the full panel and met and met in the two halves. The combined reading is met.",
+    "limit": "SHAME is constant in this frozen source and carries no rotated band or decision. Additional scores are descriptive. All links concern rated reports, not a writer’s general emotional strength.",
+    "prior": "A positive decision requires a full-panel pass and both half gains above their bands. A miss requires two operator misses in the halves. The final decision uses the paired half receipt from the same block.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_ranking.py",
+      "docs/exchange/r48/R42-TP188-cal-first.md",
+      "docs/exchange/r42/block-107/results/TP188-halves-first.json"
+    ]
+  }
+}

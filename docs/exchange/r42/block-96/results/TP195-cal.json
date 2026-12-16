@@ -1,0 +1,64 @@
+{
+  "unit": "TP195-cal",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "ae6c563b3aefbbc8268d8b22bc48297499755add787f16d037441f5cb89653c1",
+  "sourceReceiptPin": "48c0dadb2b6bcab46384df0758fa11e6ed92dc1afc702f4b56d2b9a9469a7080",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "clear": 182,
+    "interval": "Two-sided exact binomial 95%, strict upper endpoint below one half.",
+    "limit": "Count calibration only. No votes grouped by clarity. Fit and finish await TP195-gate.",
+    "listed": 294,
+    "maxShare": 0.4017857142857143,
+    "maxWins": 45,
+    "missing": 0,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "sourcePins": {
+      "Q92": "a88802c64c0ede6c414af7b80af044b79b58fe3745d2a4de97fa9691d9c1e2e5",
+      "list": "ecb92bb6f95c3e5327e67c2b3535b2a9c485adfd63fdd4ca4c010a1dc1992b5b"
+    },
+    "unclear": 112,
+    "unit": "TP195-cal"
+  },
+  "sheet": {
+    "question": "How few asking-side wins would put the upper confidence limit below half?",
+    "prediction": "Count only the second-draw contrasts marked unclear by B. Invert a two-sided exact binomial interval at 95%. Its upper endpoint must be strictly below one half.",
+    "source": "Second blind battle draw and reader B’s Q92 clarity marks.",
+    "size": "294 listed contrasts. Clear 182, unclear 112, missing 0. The two rows below are hypothetical counts.",
+    "columns": [
+      "Hypothetical wins",
+      "Unclear",
+      "Share",
+      "Upper 95%",
+      "Upper below half"
+    ],
+    "rows": [
+      [
+        45,
+        112,
+        0.4017857142857143,
+        0.4986416433591031,
+        true
+      ],
+      [
+        46,
+        112,
+        0.4107142857142857,
+        0.5076362213741331,
+        false
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "The largest qualifying count is 45 of 112, or 40.18%.",
+    "limit": "No votes were split by clarity. Both the fit and finish descriptions require the independent 600-request reader gate.",
+    "prior": "TP195-list fixes the contrasts. This count only sets the boundary for the later comparison.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44_clarity.py",
+      "docs/exchange/r48/R42-TP195-list.md"
+    ]
+  }
+}

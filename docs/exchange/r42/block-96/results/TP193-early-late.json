@@ -1,0 +1,723 @@
+{
+  "unit": "TP193-early-late",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "ae6c563b3aefbbc8268d8b22bc48297499755add787f16d037441f5cb89653c1",
+  "sourceReceiptPin": "f8140d946398749fd6419048760ada194a7eb7cf007f4f7668945a5e5e965e31",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "census": {
+      "authors": 5426,
+      "openings": 304365,
+      "signedRoster": 388,
+      "validRoster": 852
+    },
+    "limit": "Descriptive. Split before filtering invalid readings, odd opening to later half. Paired intervals condition on fitted forecasts. PRIDE depends on the other scores and tags. Neither arm uses a writer self-rating.",
+    "operator": "c235d8d09746c66fc0ca8a32a5f8ca37ed77cbc30398bcdfe12acd778242b9a6",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "parent": "79dc0653d9132732d10961abbd73438c23ee950649323a272199ef2ae24eb8b8",
+    "rosters": {
+      "signed": {
+        "cells": {
+          "CARE-plain": {
+            "alternating": 0.0019826279361360934,
+            "dated": 0.0016327338058293203,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.0003498941303067731,
+            "interval": [
+              -0.0023134116358272325,
+              0.0015889980245862114
+            ],
+            "original": "e34b8869bda80544e34b66751a6d278a6988d6e2a1ff1bf2c70406b2cd91c694",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "CARE-topics": {
+            "alternating": 0.0012802108648488646,
+            "dated": 0.001033141992950666,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.00024706887189819863,
+            "interval": [
+              -0.0019200723697529146,
+              0.0014574135586625644
+            ],
+            "original": "9c70b122cf093b90ff749fdd3046916948cf00a38f48eec1e0c96e49d9b5d1ed",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "DISGUST-plain": {
+            "alternating": 0.0026367660245671543,
+            "dated": 0.0021257118124786254,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.000511054212088529,
+            "interval": [
+              -0.0030821404720877705,
+              0.0018645553933243732
+            ],
+            "original": "d2a4aab84e36d8ac4e4c938be63d89ec743beed660973843b1e9c0c748f31009",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "DISGUST-topics": {
+            "alternating": 0.0022131961204417076,
+            "dated": 0.0014420555569213897,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.0007711405635203179,
+            "interval": [
+              -0.0030104384144548735,
+              0.001313992097475871
+            ],
+            "original": "6ff5ea97e2711ab55f72b2569930a9877af58a1a45dc15a065b3a0f13c20b639",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "FEAR-plain": {
+            "alternating": 0.008611377305836722,
+            "dated": 0.0047792168433025235,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.0038321604625341987,
+            "interval": [
+              -0.006793473024275577,
+              -0.0009573152505613275
+            ],
+            "original": "8f068dae2f5a04d5f7599841174d594726efa1343bbf25db7dab173fb7c16e77",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "FEAR-topics": {
+            "alternating": 0.006178546993660699,
+            "dated": 0.0033630430950695378,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.002815503898591161,
+            "interval": [
+              -0.005665926241019837,
+              -0.0001305634002451824
+            ],
+            "original": "120eb75597e380a9068250cfa8db99395c8a7556cbfe5432d6727e0d90b600e7",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "LUST-plain": {
+            "alternating": 0.002373256449376453,
+            "dated": 0.0033394412788379205,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": 0.0009661848294614675,
+            "interval": [
+              -0.0016558471306131499,
+              0.0035182976558766057
+            ],
+            "original": "2cd6f0e6cca985e130abf9c717c3567f80bc0d42bf17dbc00104807be8fb99ba",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "LUST-topics": {
+            "alternating": 0.0005425119181087049,
+            "dated": 0.0012161449865715891,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": 0.0006736330684628842,
+            "interval": [
+              -0.0014284336494307672,
+              0.0027164602904332165
+            ],
+            "original": "3f18c6fad5b6f90faff0b45ac48b8ed4fe428caf4468eea9244db46f6dff7717",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "PLAY-plain": {
+            "alternating": 0.0024838617998371735,
+            "dated": 0.002215508807659081,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.00026835299217809264,
+            "interval": [
+              -0.003237119271239482,
+              0.002744297228354056
+            ],
+            "original": "59cb3bb9ebf9d0b180b1fd8f54e32a2f9163a3f523b04f35df51d32c103f72dd",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "PLAY-topics": {
+            "alternating": 0.0012033328612883567,
+            "dated": 0.0004711276685929015,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.0007322051926954552,
+            "interval": [
+              -0.0031692351068928464,
+              0.0017285931528309524
+            ],
+            "original": "f37fd8bb9262faf09350621aaeb70aae89dc5e76834f1ec7919bcb56e37e4beb",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "PRIDE-plain": {
+            "alternating": 0.0020174987313082687,
+            "dated": 0.0019083860404457628,
+            "datedWriters": 206,
+            "derivedPride": true,
+            "difference": -0.00010911269086250584,
+            "interval": [
+              -0.003954156806518953,
+              0.0037020422218493713
+            ],
+            "original": "61eb4de6e6a49cfc1fb00eae5e5602701f26eb5d1b298f30774901e079badf6f",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "PRIDE-topics": {
+            "alternating": 0.001362039950882235,
+            "dated": 0.000218552525966139,
+            "datedWriters": 206,
+            "derivedPride": true,
+            "difference": -0.001143487424916096,
+            "interval": [
+              -0.004341691680802023,
+              0.0020901823134599784
+            ],
+            "original": "dc041d24085ff09fc93f794882a3d59ba484b05f91e98182816b9b0bb02026be",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "RAGE-plain": {
+            "alternating": 0.0032769249802866787,
+            "dated": 0.0012999979872403498,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.0019769269930463287,
+            "interval": [
+              -0.005121863544156095,
+              0.0011962643744850665
+            ],
+            "original": "d5711265e9980b51af7b6cf37cf87799e22af4a791eb56d1e5632560835295e0",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "RAGE-topics": {
+            "alternating": 0.0015327046725844087,
+            "dated": 0.0007196134522073972,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.0008130912203770115,
+            "interval": [
+              -0.002856023328028794,
+              0.0012268638206308238
+            ],
+            "original": "3d4eace1d8270163e41ee0f5cab21c501e0138aa9f6a215f04af733dc05134b7",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "SADNESS-plain": {
+            "alternating": 0.0031598077405534807,
+            "dated": 0.00037601264117661707,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.0027837950993768634,
+            "interval": [
+              -0.005328547934592718,
+              -0.00029645009096665237
+            ],
+            "original": "9596ed98baf022ef90ed870cb748dde44e20edf3aa0ad41d44d05ff900350d1d",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "SADNESS-topics": {
+            "alternating": 0.002041866168953542,
+            "dated": -0.0003165611286906242,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -0.002358427297644166,
+            "interval": [
+              -0.004279662359730987,
+              -0.0004570503826497084
+            ],
+            "original": "d5ab8b8eea0e1d2f0352423b26d397e882eecb1853ce5645b951b037579b8834",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "SEEKING-plain": {
+            "alternating": 0.003735797847810089,
+            "dated": 0.004886744782574352,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": 0.0011509469347642629,
+            "interval": [
+              -0.001689696002560523,
+              0.0039510454236791
+            ],
+            "original": "c1285df9ed0aaa185bc352eb613e62c614f6057dc614edd536d6d6933d73350d",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "SEEKING-topics": {
+            "alternating": 0.0017412417541852272,
+            "dated": 0.0018225953210532823,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": 8.135356686805504e-05,
+            "interval": [
+              -0.0021676985350571228,
+              0.0023311086615652944
+            ],
+            "original": "96026d70e6a7f260fb5bbf61b8b59515a096d4ccdfcc18101b653ff1586dad28",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "SHAME-plain": {
+            "alternating": 0.0018048941945703267,
+            "dated": 0.002309922444670139,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": 0.0005050282500998124,
+            "interval": [
+              -0.0016326184587594288,
+              0.002788856247409913
+            ],
+            "original": "5732d2e1561693b57116f57bdbee947020325269df94ae2b3dd5d0bb5dd7ad5d",
+            "shared": 168,
+            "turnWriters": 225
+          },
+          "SHAME-topics": {
+            "alternating": 0.0013424701390737865,
+            "dated": 0.0012447481325056219,
+            "datedWriters": 206,
+            "derivedPride": false,
+            "difference": -9.772200656816459e-05,
+            "interval": [
+              -0.0020406983077613035,
+              0.0018954376634393608
+            ],
+            "original": "6e3a6fee13301c26045041d0ec90ecf3a9f1f895cb72da9df0f5539eaf169def",
+            "shared": 168,
+            "turnWriters": 225
+          }
+        },
+        "dayGapQuartiles": [
+          59.875,
+          109.0,
+          177.0
+        ],
+        "openings": {
+          "alternating": [
+            37159,
+            37100
+          ],
+          "dated": [
+            37100,
+            37159
+          ]
+        },
+        "topicsPin": "6fbb971da4f34927eadd5c8327e87a5af8d052eaddcdea9be4b71b07ff6b3c20",
+        "writers": 388
+      },
+      "valid": {
+        "cells": {
+          "CARE-plain": {
+            "alternating": 0.0023713010507168996,
+            "dated": 0.0023176702978499057,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -5.363075286699383e-05,
+            "interval": [
+              -0.0018550297730769076,
+              0.0016707165156569254
+            ],
+            "original": "ab85c826997feb21e33123e94f52e4be71866adfba334961791b2cd26655124d",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "CARE-topics": {
+            "alternating": 0.001717340173954684,
+            "dated": 0.001656755240172527,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -6.058493378215688e-05,
+            "interval": [
+              -0.0016246233182328142,
+              0.0014858467880786061
+            ],
+            "original": "3667a589a671f9e4a9e6eaaecde4e541f6a03cf2aa694e0db9034cdb42c276e9",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "DISGUST-plain": {
+            "alternating": 0.0015702286149370595,
+            "dated": 0.0014493575547330783,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.00012087106020398117,
+            "interval": [
+              -0.0024325748678148424,
+              0.002068827955995839
+            ],
+            "original": "ffb6fee4059895bbc387efdfcdb66fde2f0e22ce1436528d1c0492e204d770e7",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "DISGUST-topics": {
+            "alternating": 0.0008852574754315919,
+            "dated": 0.00024185989242705112,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0006433975830045407,
+            "interval": [
+              -0.00292609621136926,
+              0.001564338194175047
+            ],
+            "original": "84d34a4fbb9a86192fcdbc2a8a65dcfeee80ec7a446645b7475008c5c26a07e9",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "FEAR-plain": {
+            "alternating": 0.005711259459015493,
+            "dated": 0.004140904708651593,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0015703547503638999,
+            "interval": [
+              -0.004024316473157919,
+              0.0006828183826278282
+            ],
+            "original": "2ac5bf2a2dbb547ac33257094466169cafa9e2984cef1887c00e690ec85a78cf",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "FEAR-topics": {
+            "alternating": 0.004347736844893517,
+            "dated": 0.002626804254460472,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0017209325904330446,
+            "interval": [
+              -0.0037977700294256843,
+              0.00018824360162624423
+            ],
+            "original": "0f436e22bedad513300f422829e31bf207ce9478532d915f4c7442c9ce1b8f0b",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "LUST-plain": {
+            "alternating": 0.002994022668073224,
+            "dated": 0.0032207497510168505,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": 0.00022672708294362628,
+            "interval": [
+              -0.0019008796183445297,
+              0.0024064119957628717
+            ],
+            "original": "03fd48cbd39fdf4b074bd03479746f75d4e737dbaff81dda9761b16c24a5ae56",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "LUST-topics": {
+            "alternating": 0.002487009761982591,
+            "dated": 0.002593517507714418,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": 0.00010650774573182703,
+            "interval": [
+              -0.0018646796664306153,
+              0.00206225195483846
+            ],
+            "original": "fefe34dd45bfcf569bf1fbd7d2454ddf53435f978bb7b715b23f2f830230fa57",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "PLAY-plain": {
+            "alternating": 0.0026139798489374227,
+            "dated": 0.0022934153952320685,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0003205644537053543,
+            "interval": [
+              -0.0026411805596912997,
+              0.00205228430942811
+            ],
+            "original": "3886cfcdb22a1f9c3d7e5095800b04a06c36777030f9a2ef819c1b009ae42151",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "PLAY-topics": {
+            "alternating": 0.0014723493405032675,
+            "dated": 0.00043050920466003526,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.001041840135843232,
+            "interval": [
+              -0.0028917941636948767,
+              0.0008600184881415751
+            ],
+            "original": "01e74c694ec9fe102ba051780e74d933ecae5465d7b3e69f95fa4a89f7312ea4",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "PRIDE-plain": {
+            "alternating": 0.001331860453044633,
+            "dated": 0.0025174007806112635,
+            "datedWriters": 296,
+            "derivedPride": true,
+            "difference": 0.0011855403275666304,
+            "interval": [
+              -0.0016563291108666986,
+              0.004007654874653337
+            ],
+            "original": "549459d94f39af6c4a456d53f7e768e76a6d3fe20b9e826d8bdf9c4dc196779b",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "PRIDE-topics": {
+            "alternating": 0.00038533270219204025,
+            "dated": 0.0006685587403706109,
+            "datedWriters": 296,
+            "derivedPride": true,
+            "difference": 0.0002832260381785707,
+            "interval": [
+              -0.0020639378764550384,
+              0.0025648860365541813
+            ],
+            "original": "9d1b84ef4555ce7bccf7c4a3013d4774ec74995196d8140aaf9b716714409495",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "RAGE-plain": {
+            "alternating": 0.0034889505697987826,
+            "dated": 0.002355287438856914,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0011336631309418685,
+            "interval": [
+              -0.0037554152262887987,
+              0.0013758126760462853
+            ],
+            "original": "af034ca80fd8fb19b80179bf964c09c78b47166f8e6dcae6d74c0beb7c3a591f",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "RAGE-topics": {
+            "alternating": 0.004185920770642583,
+            "dated": 0.001946803909479265,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.002239116861163318,
+            "interval": [
+              -0.004799122844148501,
+              0.0002855570062506586
+            ],
+            "original": "952905dcf0ad2c9408e01922b3b45725fc2f42407bbec457e1933ff9f6d616db",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "SADNESS-plain": {
+            "alternating": 0.003136838971287931,
+            "dated": 0.0011564849843491466,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0019803539869387844,
+            "interval": [
+              -0.0040130905727436056,
+              0.00010762590150573013
+            ],
+            "original": "dae101b23661085bba9b16fdc256f667fd1b3ae49363e86587169ef5c930990f",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "SADNESS-topics": {
+            "alternating": 0.0019388028910491105,
+            "dated": 0.0005316060129925393,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0014071968780565711,
+            "interval": [
+              -0.0031799543725200634,
+              0.00040106221044591405
+            ],
+            "original": "90593e66b2af85c3b33936ac7dd8ba47e1b2cdb8175fbfcbd22ea9662775e4c4",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "SEEKING-plain": {
+            "alternating": 0.004576499068540637,
+            "dated": 0.004576484361045777,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -1.4707494860009829e-08,
+            "interval": [
+              -0.0024013580715375486,
+              0.002479599337486731
+            ],
+            "original": "a0e68db544b811bc761cce848b97f64af7f528ec0494fe98c069b80a1ad31599",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "SEEKING-topics": {
+            "alternating": 0.0023751582576851202,
+            "dated": 0.002482628218423302,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": 0.00010746996073818195,
+            "interval": [
+              -0.0018530392742516168,
+              0.0021513285811371784
+            ],
+            "original": "47584d34112d6e8d0b902717b9918ae184cd7a66509f57b4b33055466bd736e6",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "SHAME-plain": {
+            "alternating": 0.004968501544122959,
+            "dated": 0.00277168002880816,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0021968215153147985,
+            "interval": [
+              -0.004711066569140765,
+              0.00019658666361099025
+            ],
+            "original": "fc9c357b1ed7e992ea7a1a826314c1cd12453d64829d44b5a38d33f5c5e4fcb2",
+            "shared": 225,
+            "turnWriters": 325
+          },
+          "SHAME-topics": {
+            "alternating": 0.004129103223816254,
+            "dated": 0.0020401398906405945,
+            "datedWriters": 296,
+            "derivedPride": false,
+            "difference": -0.0020889633331756595,
+            "interval": [
+              -0.004418981797967379,
+              0.00016364671470347493
+            ],
+            "original": "3188f83981a1408fd35610e5820db366f67f8195d6fbe798b8061f5858763b35",
+            "shared": 225,
+            "turnWriters": 325
+          }
+        },
+        "dayGapQuartiles": [
+          50.375,
+          104.25,
+          182.625
+        ],
+        "openings": {
+          "alternating": [
+            69547,
+            69282
+          ],
+          "dated": [
+            69281,
+            69548
+          ]
+        },
+        "topicsPin": "07161ff7378272ccb39cc91a3f2c824103f8b2efdf5de12902af561e3958447c",
+        "writers": 852
+      }
+    },
+    "unit": "TP193-early-late"
+  },
+  "sheet": {
+    "question": "Do personal need weights predict channel readings as well across time as across alternating posts?",
+    "prediction": "Reproduce all 40 alternating estimates, then change only the split. Use capped chronological order before filtering invalid readings, assigning an odd extra opening to the later half. Subtract alternating from dated own-minus-other skill. Resample whole writers jointly 2,000 times across the fixed predictions.",
+    "source": "Blog Authorship Corpus. Q45 supplied reader marks and Q57 supplied the saved scores. The signed and broader rosters overlap.",
+    "size": "388 signed and 852 broader-roster writers. Relative posting dates joined both rosters. Day gaps compare the median dates of the two halves. The linked table gives all 40 estimates, paired intervals and usable writer counts.",
+    "columns": [
+      "Roster",
+      "Fit",
+      "Writers",
+      "Odd",
+      "Even",
+      "Earlier",
+      "Later",
+      "Days Q1",
+      "Median",
+      "Q3",
+      "Lower / 10",
+      "Interval below 0",
+      "Above 0"
+    ],
+    "rows": [
+      [
+        "signed",
+        "plain",
+        388,
+        37159,
+        37100,
+        37100,
+        37159,
+        59.875,
+        109.0,
+        177.0,
+        7,
+        2,
+        0
+      ],
+      [
+        "signed",
+        "topics",
+        388,
+        37159,
+        37100,
+        37100,
+        37159,
+        59.875,
+        109.0,
+        177.0,
+        8,
+        2,
+        0
+      ],
+      [
+        "valid",
+        "plain",
+        852,
+        69547,
+        69282,
+        69281,
+        69548,
+        50.375,
+        104.25,
+        182.625,
+        8,
+        0,
+        0
+      ],
+      [
+        "valid",
+        "topics",
+        852,
+        69547,
+        69282,
+        69281,
+        69548,
+        50.375,
+        104.25,
+        182.625,
+        7,
+        0,
+        0
+      ]
+    ],
+    "verdict": "description",
+    "headline": "On the signed roster, FEAR and SADNESS lost skill in both fits. Their topic-adjusted changes were −.002816 and −.002358. All twenty intervals on the broader roster included zero.",
+    "limit": "These are individual intervals across many comparisons with fitted forecasts held fixed. PRIDE is derived from nine scores and tags. Writing style can contribute to a relationship. The readings do not measure the writer’s own reported feelings.",
+    "prior": "The earlier study split by turns. The time split checks transfer across a longer gap without replacing the original results.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md",
+      "scripts/w39_week42_r44_chronology.py",
+      "docs/exchange/r48/R40-TP120-first.md",
+      "docs/exchange/r42/block-96/tables/TP193-early-late-paired.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-96/tables/TP193-early-late-paired.csv": "065a5cc569b3d1e1b3602b99283ec1d201ce092c883cc3bdf4245ade66a41a67"
+  }
+}

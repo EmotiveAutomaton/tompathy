@@ -1,0 +1,307 @@
+{
+  "unit": "TP190-cal",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "11818cfd7ac7ba970bff011705ecc96723dd4c77c6af3509a3bd1b401cb21e26",
+  "sourceReceiptPin": "dfe9fbfeeb406470b6b2f3abcb86b89620499b02e7520cf962e01434fb9d811e",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "build": "c5cda97a717006ebe99222499c8926e76650b79bc3185f9e54851fa115423462",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "cells": [
+      {
+        "achieved": [
+          -0.5738167281449995,
+          -0.2065381024622064,
+          0.5549589013984504
+        ],
+        "hits": 1,
+        "panels": 20,
+        "target": 0.0
+      },
+      {
+        "achieved": [
+          -0.3917040012783236,
+          0.18857826746549283,
+          0.4446855145186289
+        ],
+        "hits": 1,
+        "panels": 20,
+        "target": 0.2
+      },
+      {
+        "achieved": [
+          -0.010775900998028151,
+          0.42026013892309827,
+          0.5991400954903658
+        ],
+        "hits": 3,
+        "panels": 20,
+        "target": 0.4
+      },
+      {
+        "achieved": [
+          0.06537379938803752,
+          0.4813235779119245,
+          0.9021225118849242
+        ],
+        "hits": 10,
+        "panels": 20,
+        "target": 0.6
+      }
+    ],
+    "limit": "One primary width per mapped question. Alternative TP163 and TP171 forecasts do not multiply observations. The simulated links are targets, not guaranteed sample correlations. No association of real leads tested.",
+    "margin": 0.2,
+    "outcomes": [
+      {
+        "need": "contact",
+        "observations": 1261,
+        "outcome": "contact",
+        "share": 0.1327331243989175,
+        "source": "coso",
+        "width": 0.11591020840217502
+      },
+      {
+        "need": "contact",
+        "observations": 1260,
+        "outcome": "loneliness",
+        "share": 0.1327331243989175,
+        "source": "coso",
+        "width": 0.13415693366925402
+      },
+      {
+        "need": "contact",
+        "observations": 1259,
+        "outcome": "network",
+        "share": 0.1327331243989175,
+        "source": "coso",
+        "width": 0.13012114096934535
+      },
+      {
+        "need": "contact",
+        "observations": 1104,
+        "outcome": "relatedness",
+        "share": 0.020122505233789896,
+        "source": "support",
+        "width": 0.11973504640374477
+      },
+      {
+        "need": "savings",
+        "observations": 511,
+        "outcome": "financial",
+        "share": 0.0,
+        "source": "waves",
+        "width": 0.22855932359100242
+      },
+      {
+        "need": "health",
+        "observations": 511,
+        "outcome": "mental_lovedones",
+        "share": 0.14817401974703592,
+        "source": "waves",
+        "width": 0.21195656648091565
+      },
+      {
+        "need": "health",
+        "observations": 511,
+        "outcome": "mental_own",
+        "share": 0.14817401974703592,
+        "source": "waves",
+        "width": 0.2327742827500567
+      },
+      {
+        "need": "health",
+        "observations": 511,
+        "outcome": "physical_lovedones",
+        "share": 0.14817401974703592,
+        "source": "waves",
+        "width": 0.21280992835030313
+      },
+      {
+        "need": "health",
+        "observations": 511,
+        "outcome": "physical_own",
+        "share": 0.14817401974703592,
+        "source": "waves",
+        "width": 0.1907439504903636
+      },
+      {
+        "need": "tranquility",
+        "observations": 511,
+        "outcome": "safety_lovedones",
+        "share": 0.012166049379558447,
+        "source": "waves",
+        "width": 0.2076824082818906
+      },
+      {
+        "need": "tranquility",
+        "observations": 511,
+        "outcome": "safety_own",
+        "share": 0.012166049379558447,
+        "source": "waves",
+        "width": 0.20578782456348244
+      },
+      {
+        "need": "family",
+        "observations": 511,
+        "outcome": "separatedfamily",
+        "share": 0.009941445197126975,
+        "source": "waves",
+        "width": 0.20778030878280676
+      }
+    ],
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "qualified": false,
+    "roster": {
+      "coso": {
+        "eligible": 8832,
+        "marks": {
+          "0-11921": "ed266e88affbc718bcccc9689b4b9641e87d012b337ae396ae3fb613a2c320d9"
+        },
+        "shares": {
+          "approval": 0.0,
+          "belonging": 0.0,
+          "competition": 0.0072566158792889916,
+          "contact": 0.1327331243989175,
+          "curiosity": 0.1372720422662014,
+          "family": 0.027194711263239437,
+          "food": 0.09154783211107387,
+          "health": 0.024909008288696424,
+          "honor": 0.0,
+          "idealism": 0.0,
+          "order": 0.0,
+          "power": 0.15043663806955368,
+          "rest": 0.014855764712308275,
+          "savings": 0.0,
+          "serenity": 0.04031756039126813,
+          "status": 0.058375910745602236,
+          "tranquility": 0.31510079187385004
+        },
+        "tags": "19838c604b73166d94629c92414aa8791061b4eeaa55ebdab1351a3b78599b84",
+        "used": 8766,
+        "writers": 1506
+      },
+      "support": {
+        "eligible": 1104,
+        "marks": "969cc1925562b7420fc93e75e533bd654985fa93ff26914cbb219cf47f74a96f",
+        "shares": {
+          "approval": 0.010049203720381747,
+          "belonging": 0.0,
+          "competition": 0.05640360674087902,
+          "contact": 0.020122505233789896,
+          "curiosity": 0.3867780783596736,
+          "family": 0.003575608579904825,
+          "food": 0.011859129288290929,
+          "health": 0.0,
+          "honor": 0.0,
+          "idealism": 0.20413390766336884,
+          "order": 0.141124129957762,
+          "power": 0.0,
+          "rest": 0.0,
+          "savings": 0.026580940387588823,
+          "serenity": 0.0,
+          "status": 0.06724699716111444,
+          "tranquility": 0.0721258929072459
+        },
+        "tags": "5abbd1eceae4727d2bf0518da6ade65511d05a2c67c0f7ae45ac900d7aa02036",
+        "used": 1104,
+        "writers": 1104
+      },
+      "waves": {
+        "eligible": 606,
+        "marks": "d500cc86a117670a280ba2c32c2a37f3250e8ef1bdca49ca7c78d34b5438f296",
+        "shares": {
+          "approval": 0.0,
+          "belonging": 0.0,
+          "competition": 0.04752711297125516,
+          "contact": 0.0,
+          "curiosity": 0.07871200466619663,
+          "family": 0.009941445197126975,
+          "food": 0.0,
+          "health": 0.14817401974703592,
+          "honor": 0.0,
+          "idealism": 0.0,
+          "order": 0.17443459117397203,
+          "power": 0.0,
+          "rest": 0.0034472717296990933,
+          "savings": 0.0,
+          "serenity": 0.0,
+          "status": 0.5255975051351558,
+          "tranquility": 0.012166049379558447
+        },
+        "tags": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "used": 606,
+        "writers": 511
+      }
+    },
+    "single": 43,
+    "smallest": null,
+    "unit": "TP190-cal"
+  },
+  "sheet": {
+    "question": "Can twelve distinct questions recover a planted association with need shares?",
+    "prediction": "Use B’s signed pleasantness and the same texts for seventeen mapped tag means. Fit five writer folds with unit ridge. Normalize positive increases in held-out squared error on deleting a tag. Count each mapped instrument question once, using its primary TP160 lead interval width. Each simulation must beat the 95th percentile of 2,000 within-source deals and reach .20, the smallest positive target, selected before simulation because the packet supplies no numerical margin. Resample outcomes within source 2,000 times. Require fewer than two noise hits and at least 16 recoveries out of 20.",
+    "source": "CoSoWELL, Foundational Tests of the Need-Support Model and Real World Worry Waves. B alone selects 43 of 60 questions. Twelve had an unambiguous mapping and a primary interval. Alternative TP163 and TP171 fits of the same outcome do not increase the question count.",
+    "size": "The matched panels contain 8,766 of 8,832 texts from 1,506 writers, 1,104 of 1,104 from 1,104, and 606 of 606 from 511. Six distinct source and tag combinations. Spark elapsed 0.0500 minutes. The attached inventory names six unavailable score records.",
+    "columns": [
+      "Target rank link",
+      "Panels",
+      "Recovered",
+      "Achieved 5%",
+      "Median",
+      "95%"
+    ],
+    "rows": [
+      [
+        0.0,
+        20,
+        1,
+        -0.5738167281449995,
+        -0.2065381024622064,
+        0.5549589013984504
+      ],
+      [
+        0.2,
+        20,
+        1,
+        -0.3917040012783236,
+        0.18857826746549283,
+        0.4446855145186289
+      ],
+      [
+        0.4,
+        20,
+        3,
+        -0.010775900998028151,
+        0.42026013892309827,
+        0.5991400954903658
+      ],
+      [
+        0.6,
+        20,
+        10,
+        0.06537379938803752,
+        0.4813235779119245,
+        0.9021225118849242
+      ]
+    ],
+    "verdict": "insufficient sensitivity",
+    "headline": "Noise passed once in 20. Even the .60 target passed only 10 times in 20. TP190 closes without a real lead comparison.",
+    "limit": "Targets refer to the simulated generating process. Tied shares and unequal interval widths leave substantial variation in realized correlations. This calibration cannot decide whether the theory holds.",
+    "prior": "The question map predates the share comparison. The underlying score direction for the proposed test was plain minus reading. No observed association was computed.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_shares.py",
+      "docs/exchange/r48/R42-TP190-bind.md",
+      "docs/exchange/r48/R42-TP190-build.md",
+      "docs/exchange/r42/block-101/tables/TP190-cal-shares.csv",
+      "docs/exchange/r42/block-101/tables/TP190-cal-questions.csv",
+      "docs/exchange/r42/block-101/tables/TP190-cal-coverage.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-101/tables/TP190-cal-shares.csv": "d1e87b94f6cbdbea4fe434387bf8fcc8f87d295ffb419dd10c21239259dab286",
+    "docs/exchange/r42/block-101/tables/TP190-cal-questions.csv": "11536dbbcde369d6c4f475d2f3c41d6f4e2493401bcf3733cabc292974dae9aa",
+    "docs/exchange/r42/block-101/tables/TP190-cal-coverage.csv": "4865e69edfea9e3bbc268dbd7c0273143ecaffd9203adae6a980d2d0557bbcbc"
+  }
+}

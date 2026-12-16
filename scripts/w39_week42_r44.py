@@ -70,9 +70,33 @@ def measure(week, name, dest, check):
     elif name == "TP184-reread":
         from w39_week42_r44_reread import measure as reread
         data = reread(week, check)
+    elif name.startswith(("TP185-first-", "TP185-table-")):
+        from w39_week42_r44_pairs import description
+        data = description(week, name, check)
+    elif name == "TP187-cal":
+        from w39_week42_r44_gradient import calibrate as gradient_controls
+        data = gradient_controls(week, dest, check)
+    elif name in ("TP187-gradient", "TP187-gradient-halves"):
+        from w39_week42_r44_corners import measure as observed_gradient
+        data = observed_gradient(week, name, check)
+    elif name in ("TP188-cal-first", "TP188-cal-second"):
+        from w39_week42_r44_strength import calibrate as strength
+        data = strength(week, name, dest, check)
+    elif name.startswith("TP188-lattice-") or (name.startswith("TP188-") and name.endswith("-first")):
+        from w39_week42_r44_ranking import measure as rank_intensity
+        data = rank_intensity(week, name, dest, check)
+    elif name == "TP191-cal":
+        from w39_week42_r44_match import calibrate as match_controls
+        data = match_controls(dest, check)
     elif name == "TP195-cal":
         from w39_week42_r44_clarity import calibrate as clarity_cutoff
         data = clarity_cutoff(week, check)
+    elif name in ("TP194-arm", "TP194-raw"):
+        from w39_week42_r44_forecast import measure as forecast
+        data = forecast(week, name, dest, check)
+    elif name in ("TP190-cal", "TP190-share"):
+        from w39_week42_r44_shares import measure as need_shares
+        data = need_shares(week, name, check)
     elif name == "TP186-bind":
         from w39_week42_r44_inputs import onlookers
         data = onlookers(week, check)
@@ -93,6 +117,9 @@ def measure(week, name, dest, check):
     elif name == "TP193-early-late":
         from w39_week42_r44_chronology import measure as chronology
         data = chronology(week, dest, check)
+    elif name == "TP193-early-late-rot":
+        from w39_week42_r44_chronology import rotations
+        data = rotations(week, dest, check)
     elif name in ("TP189-gate-B", "TP189-gate-W"):
         from w39_week42_r44_gate import measure as gate
         data = gate(week, name, check)

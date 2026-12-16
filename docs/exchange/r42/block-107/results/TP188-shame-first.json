@@ -1,0 +1,154 @@
+{
+  "unit": "TP188-shame-first",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "2fbbadd29d986fd1eac84bd5cf853bd776eecaa1228ed123869ef813ee0a5ec5",
+  "sourceReceiptPin": "e9c759d92669b18e464caa076f35be5bdbd9e3948621a6ce5e890d51e88a9a52",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "1b55b401468f72c888a017ae880504392ba921f389a1376b74b3b51f4b7d9249",
+    "inputs": {
+      "../rapid-20261127/inputs/envent.jsonl.gz": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+      "../week-20261122/jobs/Q21/envent-ten.npz": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df",
+      "../week-20261122/jobs/Q21/receipt.json": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "copies/carry/envent-ids.npy": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+      "copies/carry/envent-mark.npz": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f",
+      "copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+      "copies/events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c"
+    },
+    "limit": "SHAME has a constant held score and no rotated head. Lattice cells are descriptions. A decision needs calibration and both writer halves.",
+    "margin": 0.08969662636709046,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "cells": [
+          {
+            "channel": "SHAME",
+            "counts": {
+              "B": 2000,
+              "R": 0,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 275,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 275
+              },
+              "n_writers": 252,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.05575756583535403,
+              "hi": 0.19229481744284502,
+              "lo": -0.0835308953688504,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.0,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 275,
+        "feeling": "shame",
+        "half": null,
+        "permitsWord": false,
+        "writers": 252
+      }
+    ],
+    "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "seconds": 0.8351652347482741,
+    "seed": 0,
+    "unit": "TP188-shame-first"
+  },
+  "sheet": {
+    "question": "Does SHAME rank intensity within shame reports beyond length?",
+    "prediction": "Hold out whole writers in five folds. Compare the channel score against log word count alone, then add the remaining nine scores. Use 2,000 writer draws and 200 shuffles. Compare each fitted direction with 200 fixed rotations on the same vectors.",
+    "source": "Recalled events with the writer’s five-step intensity rating. The original event-specific Q21 panel reproduced all nine varying columns in their keyed order.",
+    "size": "275 reports from 252 writers. The calibrated margin is .089697. Spark took 0.01392 minutes for this unit.",
+    "columns": [
+      "Feeling",
+      "Writers split",
+      "Reading",
+      "Reports",
+      "Writers",
+      "Gain",
+      "95% interval",
+      "Rotation band",
+      "Other nine gain",
+      "Other nine interval",
+      "Operator",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "shame",
+        "All",
+        "SHAME",
+        275,
+        252,
+        "0.00000",
+        "[0.00000, 0.00000]",
+        "Unavailable",
+        "0.05576",
+        "[-0.08353, 0.19229]",
+        "Description",
+        "Constant score without a fitted head"
+      ],
+      [
+        "shame",
+        "Half 1",
+        "SHAME",
+        139,
+        127,
+        "0.00000",
+        "[0.00000, 0.00000]",
+        "Unavailable",
+        "0.12883",
+        "[-0.03413, 0.27657]",
+        "Description",
+        "Constant score without a fitted head"
+      ],
+      [
+        "shame",
+        "Half 2",
+        "SHAME",
+        136,
+        125,
+        "0.00000",
+        "[0.00000, 0.00000]",
+        "Unavailable",
+        "0.04960",
+        "[-0.15018, 0.24044]",
+        "Description",
+        "Constant score without a fitted head"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The original SHAME column is constant. A different fitted head cannot supply its missing rotation band.",
+    "limit": "SHAME is constant in this frozen source and carries no rotated band or decision. Additional scores are descriptive. All links concern rated reports, not a writer’s general emotional strength.",
+    "prior": "A positive decision requires a full-panel pass and both half gains above their bands. A miss requires two operator misses in the halves. The final decision uses the paired half receipt from the same block.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_ranking.py",
+      "docs/exchange/r48/R42-TP188-cal-first.md",
+      "docs/exchange/r42/block-107/results/TP188-halves-first.json"
+    ]
+  }
+}

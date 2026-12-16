@@ -1,15 +1,15 @@
-**Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.**
+**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.**
 
-# December 15 · Friday packet inventory at 23:20 Pacific
+# December 16 · Friday packet inventory at 06:21 Pacific
 
-The [packet](../../../TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md) and [addendum B](../../../TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md) are registered together at `5938f02d99aa73cddcb409f3b12ce36d556a8d92`. The December 9 and 12 lists still govern their unfinished work. [CPU registration](block-91/armed.json) · [Spark reader registration](block-92/armed.json) · [First checkpoint](block-92/checkpoint-dec15-r44.json) · [Aggregate reports](../r48/) · [First return](block-95/checkpoint-dec15-first-return.json) · [Current checkpoint](block-95/checkpoint-dec15-2319.json) · [Spark CPU](block-94/spark_cpu.json) · [Workstation CPU](block-95/workstation_cpu.json)
+The [packet](../../../TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md) and [addendum B](../../../TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md) are registered together at `5938f02d99aa73cddcb409f3b12ce36d556a8d92`. The December 9 and 12 lists still govern their unfinished work. [CPU registration](block-91/armed.json) · [Spark reader registration](block-92/armed.json) · [First checkpoint](block-92/checkpoint-dec15-r44.json) · [Aggregate reports](../r48/) · [First return](block-95/checkpoint-dec15-first-return.json) · [Tuesday night](block-95/checkpoint-dec15-2319.json) · [Current checkpoint](block-108/checkpoint-dec16-0518.json) · [Latest Spark CPU](block-108/spark_cpu.json) · [Workstation CPU](block-95/workstation_cpu.json)
 
-Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:56 on the workstation and 11:57:49 on Spark. Blocks 91, 93 and the current blocks began locally at 17:04:23, 17:44:48 and 17:51:39, and on Spark at 17:04:17, 17:44:41 and 17:49:29. Turnaround gaps with ready work were 17:40:42–17:44:48 and 17:45:07–17:51:39 locally, and 17:41:12–17:44:41 and 17:44:54–17:49:29 on Spark. They cover verification, binding, construction and repair. No second scoring process was started on either lane. “Runnable” means eligible or queued for a subsequent dispatch. “Blocked” names the dependency and who can clear it. A dash means no complete timed run. Times are wall minutes. A supplied example never supplies a new study margin.
+Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:56 on the workstation and 11:57:49 on Spark. Blocks 91, 93 and blocks 94 and 95 began locally at 17:04:23, 17:44:48 and 17:51:39, and on Spark at 17:04:17, 17:44:41 and 17:49:29. Turnaround gaps with ready work were 17:40:42–17:44:48 and 17:45:07–17:51:39 locally, and 17:41:12–17:44:41 and 17:44:54–17:49:29 on Spark. They cover verification, binding, construction and repair. No second scoring process was started on either lane. “Runnable” means eligible or queued for a subsequent dispatch. “Blocked” names the dependency and who can clear it. A dash means no complete timed run. Times are wall minutes. A supplied example never supplies a new study margin.
 
 ## Decisions and checks
 
 * **Coping opens under IE.** Of 1,094 joy reports, 40 had no usable coping code. Counts on 1 through 5 were **117, 10, 57, 651, 219**. The last two account for 870 of 1,054 (82.54%), above two thirds. Use 1 for powerless and 5 for able. The names of the five codes come from two papers read second hand, and the data confirm only that the joy reports fall on codes 4 and 5. Intensity stays in stored order with direction unknown. [Decision](../r48/R42-TP185-coping-table.md)
-* **The reader lists match.** Both machines independently recovered the same 1,650 ordered IDs and the same masked input. [Q91](../r48/R42-Q91.md) took 7.15 minutes. It returned 1,555 valid triples (94.24%). The four length quarters lost 1, 5, 19 and 70. The prompt was kept whole. The writer agreement gate has no result yet.
+* **The reader lists match.** Both machines independently recovered the same 1,650 ordered IDs and the same masked input. [Q91](../r48/R42-Q91.md) took 7.15 minutes. It returned 1,555 valid triples (94.24%). The four length quarters lost 1, 5, 19 and 70. The prompt was kept whole. B missed the writer agreement gate. W closed with an incomplete panel.
 * **Previous block.** The [336-writer disjoint-word check](../r48/R42-TP181-TP39-disjoint.md) gave .25645 on W and .25711 on B. This exploratory check of repeatability across different feeling words closes the sensitivity branch. A new source with independently measured outcomes would change the question. [TP181-status](../r48/R42-TP181-status.md) accounts for 17 prior controls, 18 rows with subsequent reports and 15 pending rows out of 50. A partial report keeps its own coverage limit. Six blog rows await reader coverage.
 
 ## CPU work
@@ -23,17 +23,21 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP184-cal-waves-events | Landed | 195.2274 | [511 writers](../r48/R42-TP184-cal-waves-events.md). Margin .067615, smallest recovered gain .186565. |
 | TP184-cal-support | Landed | 113.3174 | [1,104 writers](../r48/R42-TP184-cal-support.md). Margin .049282, smallest recovered gain .088354. |
 | TP184-cal-waves | Landed | 125.2615 | [1,152 writers](../r48/R42-TP184-cal-waves.md). Margin .061062, smallest recovered gain .103457. Separate from the life-event panel. |
-| TP184-cal-coso | Running | — | Spark since 21:04:59 Pacific |
-| TP184-cal-events | Runnable | — | Queued on Spark after CoSoWELL |
-| TP184-cal-negotiation | Running | — | Workstation since 21:50:25 Pacific |
-| TP184-cal-talk | Runnable | — | Queued on the workstation after negotiation |
-| TP184-reread | Blocked | — | Engine, four margins pending. The comparison code requires the complete tables, retained original panels and qualified lead operator. |
+| TP184-cal-coso | Landed | 234.371350 | [TP184-cal-coso](../r48/R42-TP184-cal-coso.md). Margin 0.056779, smallest recovered gain 0.147779. |
+| TP184-cal-events | Landed | 198.205581 | [TP184-cal-events](../r48/R42-TP184-cal-events.md). Margin 0.032114, smallest recovered gain 0.085935. |
+| TP184-cal-negotiation | Landed | 168.731215 | [TP184-cal-negotiation](../r48/R42-TP184-cal-negotiation.md). Margin 0.067730, smallest recovered gain 0.100804. |
+| TP184-cal-talk | Running | — | Workstation block 95, since 00:39:09 Pacific. Last remaining margin. |
+| TP184-reread | Blocked | — | Engine, requires the talk margin. Preserve the two qualifying older tables. |
 | TP185-bind, TP185-coping-table | Landed | — | [Aligned reports](../r48/R42-TP185-bind.md) and IE decision above |
 | TP185-cal-cause, TP185-cal-expect, TP185-cal-coping | Runnable | — each | Engine, three separate source shapes |
 | TP185-cause, TP185-expect, TP185-coping, TP185-halves, TP185-replay | Blocked | — | Engine needs the respective source margins and the primary coefficient table for the independent replay. |
-| TP185-table-other, TP185-table-self, TP185-table-expect, TP185-table-intensity, TP185-table-pleasantness, TP185-first-other_responsblt, TP185-first-self_control, TP185-first-predict_conseq | Runnable | — | Engine descriptions. Blame accompanies anger. No onset claim. |
+| TP185-table-other, TP185-table-self, TP185-table-expect, TP185-table-intensity, TP185-table-pleasantness | Runnable | — | Workstation projection prepared. Keep the active dispatch order. |
+| TP185-first-other_responsblt | Landed | 0.015549 | [TP185-first-other_responsblt](../r48/R42-TP185-first-other_responsblt.md). Within-writer descriptions. |
+| TP185-first-predict_conseq | Landed | 0.015897 | [TP185-first-predict_conseq](../r48/R42-TP185-first-predict_conseq.md). Within-writer descriptions. |
+| TP185-first-self_control | Landed | 0.015797 | [TP185-first-self_control](../r48/R42-TP185-first-self_control.md). Within-writer descriptions. |
 | TP186-bind | Landed | — | [All 1,200 events match](../r48/R42-TP186-bind.md). Each has five onlookers. Median single-onlooker and writer shared fractions are .406958 and .340045. |
-| TP186-cal-full, TP186-cal-on | Runnable | — each | Both designs are in the same registered simulation behind TP185. ON checks the joint result and receives no second run time. |
+| TP186-cal-full | Runnable | — | Queued in block 95. |
+| TP186-cal-on | Blocked | — | Engine, requeue after full calibration. The previous queue reached its admission cutoff without attempting this unit. |
 | TP186-full, TP186-full-halves, TP186-on, TP186-second | Blocked | — | Engine needs the corresponding design and sensitivity. The full panel alone cannot decide the branch. |
 | TP186-b-bind | Landed | — | [Seven tag heads](../r48/R42-TP186-b-bind.md) |
 | TP186-b-cal | Runnable | — | Engine, second source |
@@ -41,36 +45,54 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP187-bind | Landed | — | [Chosen feeling present](../r48/R42-TP187-bind.md) for all 6,000 onlooker rows |
 | TP187-build | Landed | 0.009268 | [Five constructed checks](../r48/R42-TP187-build.md). A calibration must use independent outcomes. |
 | TP187-nearest | Runnable | — | Engine, use the 6,000 onlooker choices. No gradient inference. |
-| TP187-cal | Blocked | — | Engine, finish the independent planted worlds and whole-writer interval implementation. |
-| TP187-gradient, TP187-gradient-halves | Blocked | — | Engine, both require calibration. |
+| TP187-cal | Landed | 2.083095 | [TP187-cal](../r48/R42-TP187-cal.md). Null hits 1 and 0. First detected target .10. |
+| TP187-gradient | Landed | 0.016837 | [TP187-gradient](../r48/R42-TP187-gradient.md). Missed. Matching link −.00674, interval includes zero. |
+| TP187-gradient-halves | Landed | 0.017449 | [TP187-gradient-halves](../r48/R42-TP187-gradient-halves.md). Both matching intervals include zero. |
 | TP188-build | Landed | 0.025032 | [Eleven input shapes and constructed designs](../r48/R42-TP188-build.md). Both sources have ten readings and retained rotation inputs. |
-| TP188-cal-first, TP188-cal-second | Blocked | — each | Engine, finish and check the 20-repetition driver at the two size extremes of each source. |
-| TP188-anger-first, TP188-fear-first, TP188-sadness-first, TP188-shame-first, TP188-pride-first, TP188-disgust-first, TP188-halves-first | Blocked | — | Engine, first-source rotation inventory and sensitivity |
+| TP188-cal-first | Landed | 3.099084 | [TP188-cal-first](../r48/R42-TP188-cal-first.md). Margin .089697. Both counts recovered .30 in 20 of 20. |
+| TP188-cal-second | Runnable | — | Workstation, use the registered ISEAR counts. |
+| TP188-anger-first | Landed | 0.076817 | [TP188-anger-first](../r48/R42-TP188-anger-first.md). Could not say. |
+| TP188-fear-first | Landed | 0.076912 | [TP188-fear-first](../r48/R42-TP188-fear-first.md). Could not say. |
+| TP188-sadness-first | Landed | 0.075892 | [TP188-sadness-first](../r48/R42-TP188-sadness-first.md). Met in the full sample and both halves. |
+| TP188-shame-first | Landed | 0.013919 | [TP188-shame-first](../r48/R42-TP188-shame-first.md). Constant column. No band or decision. |
+| TP188-pride-first | Landed | 0.081053 | [TP188-pride-first](../r48/R42-TP188-pride-first.md). Missed in both halves. |
+| TP188-disgust-first | Landed | 0.078608 | [TP188-disgust-first](../r48/R42-TP188-disgust-first.md). Could not say. |
+| TP188-halves-first | Landed | 0.398126 | [TP188-halves-first](../r48/R42-TP188-halves-first.md). Twelve comparisons. See the separate reports for the combined decisions. |
 | TP188-anger-second, TP188-fear-second, TP188-sadness-second, TP188-shame-second, TP188-disgust-second, TP188-halves-second | Blocked | — | Engine, second-source calibration. With intensity direction unbound, report descriptions only. |
-| TP188-lattice-boredom, TP188-lattice-guilt, TP188-lattice-joy, TP188-lattice-no-emotion, TP188-lattice-relief, TP188-lattice-surprise, TP188-lattice-trust | Runnable | — | Engine, descriptive rotation bands only. |
+| TP188-lattice-boredom | Landed | 0.230075 | [TP188-lattice-boredom](../r48/R42-TP188-lattice-boredom.md). Ten scores, descriptive only. |
+| TP188-lattice-guilt | Landed | 0.173995 | [TP188-lattice-guilt](../r48/R42-TP188-lattice-guilt.md). Ten scores, descriptive only. |
+| TP188-lattice-joy | Landed | 0.204808 | [TP188-lattice-joy](../r48/R42-TP188-lattice-joy.md). Ten scores, descriptive only. |
+| TP188-lattice-no-emotion | Landed | 0.242956 | [TP188-lattice-no-emotion](../r48/R42-TP188-lattice-no-emotion.md). Ten scores, descriptive only. |
+| TP188-lattice-relief | Landed | 0.248032 | [TP188-lattice-relief](../r48/R42-TP188-lattice-relief.md). Ten scores, descriptive only. |
+| TP188-lattice-surprise | Landed | 0.252710 | [TP188-lattice-surprise](../r48/R42-TP188-lattice-surprise.md). Ten scores, descriptive only. |
+| TP188-lattice-trust | Landed | 0.257917 | [TP188-lattice-trust](../r48/R42-TP188-lattice-trust.md). Ten scores, descriptive only. |
 | TP189-bind, TP189-list-B, TP189-list-W | Landed | — | [Scale and cut](../r48/R42-TP189-bind.md), [B](../r48/R42-TP189-list-B.md), [W](../r48/R42-TP189-list-W.md) |
-| TP189-cal, TP189-gate-B | Runnable | — each | Calibration is in Spark block 94. B gate code is prepared for the next CPU boundary. No writer comparison yet. |
-| TP189-gate-W, TP189-agree | Blocked | — | Engine needs G64. T8 approved once G64 ends. |
-| TP189-test-B, TP189-adds-B, TP189-test-W, TP189-adds-W, TP189-rule7 | Blocked | — | Engine, each reader needs its own passing gate. If both fail, close without reading the marks. |
+| TP189-cal | Landed | 5.675513 | [TP189-cal](../r48/R42-TP189-cal.md). Direct margin .092023. Paired margin .136205. |
+| TP189-gate-B | Landed | — | [TP189-gate-B](../r48/R42-TP189-gate-B.md). Missed at .561491 against .60. |
+| TP189-gate-W, TP189-agree | Blocked | — | Incomplete W panel. No T8. |
+| TP189-test-B, TP189-adds-B, TP189-test-W, TP189-adds-W, TP189-rule7 | Blocked | — | B missed. W cannot be assessed. No qualifying reader. |
 | TP190-bind | Landed | — | [43 SINGLE labels, 12 direct candidate assignments](../r48/R42-TP190-bind.md). The TP160 events outcome table is absent on Spark. |
 | TP190-build | Landed | 0.000283 | [Synthetic deletion and rank checks](../r48/R42-TP190-build.md), 12 positions and six distinct source-tag combinations. The build receipt covers these checks only. |
-| TP190-cal, TP190-share | Blocked | — each | Engine, complete the TP163 and TP171 score audit, source shares and interval width binding. Close with a table below 12 eligible outcomes or if no size can be recovered. |
+| TP190-cal | Landed | 0.0500 wall | [TP190-cal](../r48/R42-TP190-cal.md). Insufficient sensitivity. Strongest target 10/20. |
+| TP190-share | Blocked | — | Closed at calibration. No observed comparison. |
 | TP191-bind | Landed | — | [Original sign and counts](../r48/R42-TP191-bind.md) |
 | TP191-build | Landed | 0.000219 | [Synthetic balancing check](../r48/R42-TP191-build.md). All four conditions balanced retained cells. |
-| TP191-cal, TP191-match | Blocked | — each | Engine, finish the weighted contrast and writer rematching before testing recovery. The same-source direction remains provisional. |
+| TP191-cal | Landed | 2.128499 | [TP191-cal](../r48/R42-TP191-cal.md). Matched margin .267565. First recovered plant .20. |
+| TP191-match | Runnable | — | Workstation, bind TP55 and the original W ratings. Same-source direction is provisional. |
 | TP192-bind | Landed | — | [Installed families](../r48/R42-TP192-bind.md). Stop here by instruction. |
 | TP192 second family, gate and refit | Blocked | — | Curator must name a reader. No installation or T10. |
 | TP193-dated | Landed | — | [337 file keys](../r48/R42-TP193-dated.md) in eight files. No series of twenty rated narratives. IDs and published cohort still need reconciliation by data collection. |
 | TP193-blogfields | Landed | — | [681,288 posts](../r48/R42-TP193-blogfields.md), no structured mood field. Zero writers and zero posts meet the added criterion. |
 | TP193-traits | Landed | — | [No complete feedback, trait and subsequent competence binding](../r48/R42-TP193-traits.md). A future source belongs to data collection. |
-| TP193-early-late | Runnable | — | Engine, CPU draft prepared for Spark. Its 40 cells must reproduce the alternating controls before reporting the dated differences. Not dispatched during the active calibration. |
-| TP193-early-late-rot | Blocked | — | Engine, last dry-lane item after the early/late check, subject to the addendum cap |
-| TP193-drift | Blocked | — | Engine, Q85 coverage of the 852 priority writers |
-| TP194-arm, TP194-raw | Runnable | — | Engine, omit and count undefined draws. Withhold corrected interval if at least 1% are undefined. |
+| TP193-early-late | Landed | — | [TP193-early-late](../r48/R42-TP193-early-late.md). Two rosters, 40 cells. |
+| TP193-early-late-rot | Landed | 6.526428 | [TP193-early-late-rot](../r48/R42-TP193-early-late-rot.md). Only plain FEAR was outside the paired rotation band. |
+| TP193-drift | Blocked | — | Engine, waiting for signed Q85 roster coverage of 852 writers. |
+| TP194-arm | Landed | — | [TP194-arm](../r48/R42-TP194-arm.md). One corrected draw undefined. No clear added forecasting skill. |
+| TP194-raw | Landed | — | [TP194-raw](../r48/R42-TP194-raw.md). One corrected draw undefined. No clear added forecasting skill. |
 | TP195-list | Landed | — | [74 asking-side wins in 294](../r48/R42-TP195-list.md) |
 | TP195-length | Landed | — | [437 and 483 contrasts](../r48/R42-TP195-length.md). Short minus long was +.00218 and −.02554. Neither interval excludes zero. |
-| TP195-cal | Runnable | — | Prepared for Spark. Use only the eligible count and a two-sided exact binomial interval. The fit and finish still require the gate. |
-| TP195-gate, TP195-fit, TP195-finish | Blocked | — | Engine needs T9 after G65. Both downstream units require a passing gate. Finish is descriptive. |
+| TP195-cal | Landed | 0.0167 wall | [TP195-cal](../r48/R42-TP195-cal.md). At most 45 wins among 112 unclear contrasts. No votes read. |
+| TP195-gate, TP195-fit, TP195-finish | Blocked | — | Only one G65 answer. T9 unavailable. No gate or outcome comparison. |
 | TP196-bind | Landed | — | [16,855 decisions examined](../r48/R42-TP196-bind.md). Unique insertion matches survive for 2,510 decisions without a trusted logged choice. Engine still needs a verified match to the original 234 targets. |
 | TP196 local arms, frontier arm | Blocked | — | Local arms follow the listed readers and require corrected labels. Curator closed the frontier arm. |
 
@@ -80,10 +102,12 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 |---|---|---|
 | Q91 | Landed | Exact release and every saved answer verified. Reader coverage only. |
 | Q92 | Landed | [19,895 of 20,300 valid](../r48/R42-Q92.md). Finished at 18:36:29 Pacific after 71.07 elapsed minutes. The original 600-item gate still requires G65. |
-| Q85 | Running | Resumed at 18:36:29 after Q92. All 32,778 prior readings matched. 45,761 of 304,346 saved and valid at 23:20. |
-| G58 | Running | Original worker. At 23:20, 74,581 of 190,368 saved and 73,638 valid. |
-| G64, G65 | Blocked | Engine, in that order at G58 exit. No early handoff. |
-| G59, G60 | Blocked | Engine, retained behind G65 |
+| Q85 | Running | Spark, 64,921 valid of 304,346 at 06:14:12 Pacific. All 32,778 earlier rows retained. |
+| G58 | Closed incomplete | 80,114 saved, 79,117 usable. No paired talk result. |
+| G64 | Closed incomplete | 57 saved, 47 usable. Retries exhausted. |
+| G65 | Closed incomplete | One saved and usable. Retries exhausted. |
+| G59 | Waiting | Block 104, admission before local model loading. T7 verified. |
+| G60 | Queued | Behind G59. No saved answers on the first load attempt. |
 | TP177-agree | Landed | [26 of 31 complete subject labels agree](../r48/R42-TP177-agree.md), kappa .687. Time is constant, so its kappa is undefined. |
 | TP177-sort | Runnable | Engine, require six agreed outcomes per label, 2,000 within-source permutations and separate prospectively eligible comparisons. |
 | TP165, Q87, Q88 | Blocked | Data collection thread, pending rater source. Takes priority over unstarted work once staged. |
@@ -103,3 +127,7 @@ The three new margins use 3,660 simulated panels in all. The [late return](../TH
 The [TP184 comparison](../../../scripts/w39_week42_r44_reread.py) binds the original TP173 roster and verifies every original estimate and operator decision before applying the source margins. The [TP195 calibration](../../../scripts/w39_week42_r44_clarity.py) removes the first-draw gate rows before matching the second draw. For the unspecified interval convention it uses the two-sided 95% exact binomial interval, requiring a strict upper endpoint below half. With zero eligible battles or insufficient precision even at zero wins, no qualifying share is reported. No clarity-conditioned votes were read. Twelve targeted checks passed, including comparison with the exact interval for every possible count from zero through 294.
 
 The confirmed [Q92 coverage](../r48/R42-Q92.md) makes missingness by length relevant. The existing TP195-length and gated TP195-finish comparisons already address selection by length and clarity. A further panel would need independent coverage of long requests. No extra reader run, allowance change or new outcome test was added. The three TP184 calibrations feed the registered reread. The next check is scheduled for 05:15 Pacific on December 16.
+
+### December 16 · 05:18 check
+
+[Return and turnaround hours](../THEORY_RETURN_2026-12-18.md) · [Reader recovery and checks](block-100/REPAIR.md). The dispatcher confirms exact release of blocks 94, 96–103 and 105–108. Block 95 and Q85 continue. Block 104 waits before loading. All 32 targeted tests passed, including the nested request paths, repeated-row bootstrap, rotation inputs and rematching with ties. The registered writer halves already test stability. An independent panel with a fitted shame direction or a second, direction-bound intensity instrument could change the reading. No extra follow-up or allowance increase was opened.

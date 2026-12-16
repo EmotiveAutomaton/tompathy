@@ -1,0 +1,422 @@
+{
+  "asOf": "2026-12-16T06:21:57-08:00",
+  "previousCheckpoint": "docs/exchange/r42/block-95/checkpoint-dec15-2319.json",
+  "previousCheckpointPin": "2a0acee0ca9e9c5980596918c1e87d01d8cd1946e7911cdcfdfc44b1260b7e2e",
+  "laneSummary": "Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.",
+  "lanes": {
+    "workstation_cpu": {
+      "block": 95,
+      "job": "TP184-cal-talk",
+      "state": "running",
+      "since": "2026-12-16T08:39:09.806311+00:00",
+      "verifiedAt": "2026-12-16T14:14:18.856094+00:00",
+      "queueStart": "2026-12-15T17:51:39.450284-08:00",
+      "queued": [
+        "TP185-cal-cause",
+        "TP185-cal-expect",
+        "TP185-cal-coping",
+        "TP186-cal-full",
+        "TP186-b-cal"
+      ]
+    },
+    "spark_cpu": {
+      "block": 108,
+      "job": "TP191-cal",
+      "state": "released",
+      "ended": "2026-12-16T14:19:43.334807+00:00",
+      "queued": []
+    },
+    "spark_gpu": {
+      "block": 92,
+      "job": "Q85",
+      "state": "running",
+      "at": "2026-12-16T14:14:12.746813+00:00",
+      "rows": 64921,
+      "total": 304346,
+      "valid": 64921
+    },
+    "workstation_gpu": {
+      "block": 104,
+      "job": "G59",
+      "state": "waiting for cold-start headroom",
+      "queued": [
+        "G60"
+      ],
+      "observed": "2026-12-16T14:20:58.521359+00:00",
+      "freeMiB": 6114,
+      "requiredMiB": 7787,
+      "noModelAttempt": true
+    }
+  },
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:51:39.450284-08:00",
+      "drySince": null
+    },
+    "spark": {
+      "dry": true,
+      "activeSince": null,
+      "drySince": "2026-12-16T06:19:43-08:00"
+    }
+  },
+  "newReports": {
+    "TP190-cal": {
+      "path": "docs/exchange/r42/block-101/results/TP190-cal.json",
+      "aggregatePin": "2cd0d89823218b813e3d8eeb76daeb7906f35e2ef4bf8b261da9d333215ac76d",
+      "sourceReceiptPin": "dfe9fbfeeb406470b6b2f3abcb86b89620499b02e7520cf962e01434fb9d811e"
+    },
+    "TP185-first-other_responsblt": {
+      "path": "docs/exchange/r42/block-102/results/TP185-first-other_responsblt.json",
+      "aggregatePin": "410c612831cbb88e0b5619e43a722c3f5ab5fdf41f7dff67b2ddc2384c7ce358",
+      "sourceReceiptPin": "91ce94b984ccb2fef1fed346e76e79eb9b2233f90d15ec906ec957c2190f6344"
+    },
+    "TP185-first-predict_conseq": {
+      "path": "docs/exchange/r42/block-102/results/TP185-first-predict_conseq.json",
+      "aggregatePin": "ccac874efed3e2b02ee097c327dbf058f397d99e51f6b35c5558b8145ffb3feb",
+      "sourceReceiptPin": "9460bda40c3efbc29a923e18bc35935c54aa14b7a9b0b944375894726361048e"
+    },
+    "TP185-first-self_control": {
+      "path": "docs/exchange/r42/block-102/results/TP185-first-self_control.json",
+      "aggregatePin": "507ee72b2892582969c75943c5217cf199079e78db32e059d57cb918c293f4cc",
+      "sourceReceiptPin": "a0e740ca1068911f2de46ccb704b7b9ff443d8c5b522b50e38f5705032e15661"
+    },
+    "TP187-cal": {
+      "path": "docs/exchange/r42/block-103/results/TP187-cal.json",
+      "aggregatePin": "23cc39da8819bcd58740f171c0cc75b64f6c712958cc99bf21263ce5d33d296b",
+      "sourceReceiptPin": "a9d6dcc5e0e15f372344a3f8f8552c9a3d303287497c4134d4cea21205db0936"
+    },
+    "TP187-gradient-halves": {
+      "path": "docs/exchange/r42/block-105/results/TP187-gradient-halves.json",
+      "aggregatePin": "20d11cfae8ed8900f15b9f7fb275393f3d4c335f719956d4124699d81eb007c7",
+      "sourceReceiptPin": "79cab863d6f2facfad18729566051e0c371f9412269c7975e94d002a6333b97d"
+    },
+    "TP187-gradient": {
+      "path": "docs/exchange/r42/block-105/results/TP187-gradient.json",
+      "aggregatePin": "df757360bdaee77f706c5bcb4827b06980a0b68ecd8b5456288f15f015460a96",
+      "sourceReceiptPin": "628de8f93d18aa248607bb1d204011e7835df0c49e3f47a8c7ea46246ceb1b4f"
+    },
+    "TP188-cal-first": {
+      "path": "docs/exchange/r42/block-106/results/TP188-cal-first.json",
+      "aggregatePin": "dca8350c471fd8da0ad9cb72172fedd0b480225db5ac5a4a7c7aa0b956160012",
+      "sourceReceiptPin": "1b55b401468f72c888a017ae880504392ba921f389a1376b74b3b51f4b7d9249"
+    },
+    "TP188-anger-first": {
+      "path": "docs/exchange/r42/block-107/results/TP188-anger-first.json",
+      "aggregatePin": "fb074a2e25ace7d7ae5155decd93c32c8853ce63155dc57c32f9305c6faf72ab",
+      "sourceReceiptPin": "e21ccbef0a6e4815473fec5d0e876971152db402c57b4ea3ec64af64c79f2d34"
+    },
+    "TP188-disgust-first": {
+      "path": "docs/exchange/r42/block-107/results/TP188-disgust-first.json",
+      "aggregatePin": "d404d1b9a8f8c386c6f0aa1afdf4a59aac55259f86a71f5290075252dd98fa12",
+      "sourceReceiptPin": "49f5cc468d691282416804f941aaadeeeeb9a041c004a5ec13e09d2d97dee024"
+    },
+    "TP188-fear-first": {
+      "path": "docs/exchange/r42/block-107/results/TP188-fear-first.json",
+      "aggregatePin": "32d0eb9260041cc92ce36eb7501a02ceb2a63cce400a98de9043ea5e84452eb1",
+      "sourceReceiptPin": "71e9ec086c46327ab60fdb6d3d12f383c0fe26c9c65c8419e64b7523951adcf4"
+    },
+    "TP188-halves-first": {
+      "path": "docs/exchange/r42/block-107/results/TP188-halves-first.json",
+      "aggregatePin": "c4b0450528816aa35bf86f486ec7860da751371a7e48729b7c61ba06f89724a7",
+      "sourceReceiptPin": "672953d24af475cf1709c90be2c0011113e387cdd2c1f92e8045316a283ef8e4"
+    },
+    "TP188-lattice-boredom": {
+      "path": "docs/exchange/r42/block-107/results/TP188-lattice-boredom.json",
+      "aggregatePin": "168ff9b64ee36c51893da6cc349aa2e5425cd27437dd2488aa74fc4dd3083060",
+      "sourceReceiptPin": "4d237d91ccdcb767b8e1789a437fc46295c72d89513a8033c3add1e01d3c5dfc"
+    },
+    "TP188-lattice-guilt": {
+      "path": "docs/exchange/r42/block-107/results/TP188-lattice-guilt.json",
+      "aggregatePin": "e4d9fc49a9e31842c3a68a6490efe87ef5a586dbb1700a8cb469f2180529990e",
+      "sourceReceiptPin": "5a9cb32d02232c3233b4840b65336294d9f55f8780ba725fb37465d7062c7c70"
+    },
+    "TP188-lattice-joy": {
+      "path": "docs/exchange/r42/block-107/results/TP188-lattice-joy.json",
+      "aggregatePin": "d6622f17fcbfdad42f8fc1994c6fc019b5dfc9bd0701be108e85edd60b6cb5a5",
+      "sourceReceiptPin": "32f4d5161339eb5a8674c100cebe777b3f1c4e577fb836e4596afc3c0272310e"
+    },
+    "TP188-lattice-no-emotion": {
+      "path": "docs/exchange/r42/block-107/results/TP188-lattice-no-emotion.json",
+      "aggregatePin": "22aafc9e45d58b2fe91b052bb2bcd5a6c1b4e8f70adff12d14bb145292d615ae",
+      "sourceReceiptPin": "c97e23465299a9d65980e6520d53c7c41dc01d9fe05e7adc9b7e83e0d540fc92"
+    },
+    "TP188-lattice-relief": {
+      "path": "docs/exchange/r42/block-107/results/TP188-lattice-relief.json",
+      "aggregatePin": "c16d875ed1422d15dbe1dc0a35badce20ce9bd1420b45f89baba01d88fe87700",
+      "sourceReceiptPin": "343dee298f3a43f59708206a7c055d062231d34c83620c0ab779c3e74aea6e8a"
+    },
+    "TP188-lattice-surprise": {
+      "path": "docs/exchange/r42/block-107/results/TP188-lattice-surprise.json",
+      "aggregatePin": "8585af8936c8a82f7898e0d36c5d4b15b69f4780188ffa509ee4962fb951c047",
+      "sourceReceiptPin": "3061f732f854a6d4fe1ddac61ec71cd324f620ffe558779fb248bfe7c7d8566a"
+    },
+    "TP188-lattice-trust": {
+      "path": "docs/exchange/r42/block-107/results/TP188-lattice-trust.json",
+      "aggregatePin": "b71f338884823290c81d9e7cbb08171df88dfba22ca379b952ceeb6b324dc4f9",
+      "sourceReceiptPin": "cd382efd525279f572f105ac7f23b673ee9f33f5f70288a29b42fdb59d9d0836"
+    },
+    "TP188-pride-first": {
+      "path": "docs/exchange/r42/block-107/results/TP188-pride-first.json",
+      "aggregatePin": "9c56f7c6a2aaf9ab2edc6761ecb0ad3b6ba0b87e586f973a6253f9848c6d9a5d",
+      "sourceReceiptPin": "3fc03c621382740df87468442345a772d7163220e44b34030b910499a63af7b5"
+    },
+    "TP188-sadness-first": {
+      "path": "docs/exchange/r42/block-107/results/TP188-sadness-first.json",
+      "aggregatePin": "470cf2611fd644b5a2c3554b817c6420a8ea8e893bf1d52545114aa51efa3410",
+      "sourceReceiptPin": "6160ec3b3aaf79f3e7d26d2642456f23d15b650cb3e84dcc266696d1fb7ff97a"
+    },
+    "TP188-shame-first": {
+      "path": "docs/exchange/r42/block-107/results/TP188-shame-first.json",
+      "aggregatePin": "d5ff32518e2136a3003350c484c72eeba7119bd5fe791fee47c374efbe3e09af",
+      "sourceReceiptPin": "e9c759d92669b18e464caa076f35be5bdbd9e3948621a6ce5e890d51e88a9a52"
+    },
+    "TP191-cal": {
+      "path": "docs/exchange/r42/block-108/results/TP191-cal.json",
+      "aggregatePin": "27852926dff0b02b34f226348556379e31fc51d44bb10581d89182aeb0890caa",
+      "sourceReceiptPin": "24f60540ec047fb186375807ca534c9652a2f1cfd8405a8acad08415c8056fa0"
+    },
+    "TP184-cal-coso": {
+      "path": "docs/exchange/r42/block-94/results/TP184-cal-coso.json",
+      "aggregatePin": "bee63c6a7eb7235afcc1b7e6b820461552d897cb66d8eddf2ee3ed6b482a09d4",
+      "sourceReceiptPin": "161abb9e78e31f3fcc7f514fd9f2dd1c54e989dd91141ab8bd2ae13f2e2c4b9a"
+    },
+    "TP184-cal-events": {
+      "path": "docs/exchange/r42/block-94/results/TP184-cal-events.json",
+      "aggregatePin": "5735a6c0290f95a1d6bae3d7df327d291b9793fd68c743f4a64ea5e45bf5d771",
+      "sourceReceiptPin": "2e6e29e91da258c2f02925e805d9ebb6128cadc1888e41bd4ff06c4eed8c7629"
+    },
+    "TP189-cal": {
+      "path": "docs/exchange/r42/block-94/results/TP189-cal.json",
+      "aggregatePin": "2ef4008c3a9c8db6f3d5af4001e93b89d38fa0c1d065dcb3fc5b00458cec5490",
+      "sourceReceiptPin": "4c393af38b7769ce378ee8667dd3afe1d148f19e202e72228fc16f7ab5412cf1"
+    },
+    "TP184-cal-negotiation": {
+      "path": "docs/exchange/r42/block-95/results/TP184-cal-negotiation.json",
+      "aggregatePin": "a5ad25725cb6ce9a6814d89fd7a453e649f71793a4ee3aad71071f898335dbfa",
+      "sourceReceiptPin": "ad2b3644b307672df773ba9c123102ff0b5c1722815a41bebfa24b4878a2f547"
+    },
+    "TP189-gate-B": {
+      "path": "docs/exchange/r42/block-96/results/TP189-gate-B.json",
+      "aggregatePin": "6e497c86c17b2615b21d76ce95081b26ee42ae9db22c19c96e5f4271b7b398de",
+      "sourceReceiptPin": "63bd529508c3a128857bcc0ba7ed96a92c2a709d7fa99eba5b10f1ba4a0779ca"
+    },
+    "TP193-early-late": {
+      "path": "docs/exchange/r42/block-96/results/TP193-early-late.json",
+      "aggregatePin": "97c0e27b14d5fb58f98ac3a28259532433a052eff2364aaa01076093d32c305f",
+      "sourceReceiptPin": "f8140d946398749fd6419048760ada194a7eb7cf007f4f7668945a5e5e965e31"
+    },
+    "TP195-cal": {
+      "path": "docs/exchange/r42/block-96/results/TP195-cal.json",
+      "aggregatePin": "814b48b41bfd2e181f590e0465e7c8b9cdb37dfab79ff1ab8d77a6d74d6d0184",
+      "sourceReceiptPin": "48c0dadb2b6bcab46384df0758fa11e6ed92dc1afc702f4b56d2b9a9469a7080"
+    },
+    "TP193-early-late-rot": {
+      "path": "docs/exchange/r42/block-98/results/TP193-early-late-rot.json",
+      "aggregatePin": "019aa11fa300328536ddbdbf21cd6e525bbc2f985280a75f28e33eb4e214172d",
+      "sourceReceiptPin": "56f10feecac3c5274d5322997221852b68ccf52e33c8f46579828164688c9329"
+    },
+    "TP194-arm": {
+      "path": "docs/exchange/r42/block-99/results/TP194-arm.json",
+      "aggregatePin": "855107d2862d7ca40a32f07693b1cbc71757bdbd418251b0301c7fbe0d2d4384",
+      "sourceReceiptPin": "9338c548c1aa3ede76aa34d5ea7f335f91478372d814a027327b1c31246875a7"
+    },
+    "TP194-raw": {
+      "path": "docs/exchange/r42/block-99/results/TP194-raw.json",
+      "aggregatePin": "c6ff0ff1185fba6dd8ddb67044912173043d1f0bd44b507c3a02403c356c10dc",
+      "sourceReceiptPin": "7f2d814babdc8d2f39c2188aef0746a67460148ec2c6cb920f12178e8266a014"
+    }
+  },
+  "preparedNext": "Keep Q85 under its current lease. Check admission of G59 then G60 in block 104. Exit 74 before loading is a wait. Each has one remaining model attempt after block 100. No retries of G58, G64 or G65 and no partial T8/T9. Verify block 95 talk, file its margin and prepare TP184-reread via w39_week42_r44_reread.prepare(week,repo) once all nine tables are filed. Do not disturb queued TP185 and TP186 calibrations. TP186-cal-on had zero attempts and needs its parent. At workstation release continue in order, including TP185 tables, TP187-nearest, TP188-cal-second, TP191-match, and pending TP177-sort. Respect ID and IE. TP190 closed. Check the 852 roster and PRISM staging. TP192 stays at binding, TP196 frontier closed. Friday closing unchanged.",
+  "nextCheckPacific": "2026-12-16T11:15:00-08:00",
+  "december15": {
+    "registration": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "inventory": "docs/exchange/r42/ROUND44_UNIT_STATE.md",
+    "arms": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "Q85Checkpoint": {
+      "rows": 32778,
+      "pin": "f763e083d66ec62792561f6d915c56a2088ea06de0a733103a287ccbbf1c0522",
+      "released": true
+    },
+    "coLocatedTP177Codes": 60,
+    "qualification": "Both hosts passed all four selftests, four exact tables and example calls.",
+    "repaired": [
+      "TP193-dated",
+      "TP195-length"
+    ],
+    "nextCheckPacific": "2026-12-16T11:15:00-08:00",
+    "releaseNotes": "Two bounded engineering repairs in block 94. No scientific retry. TP187, TP188, TP190 and TP191 fixtures are not calibration passes.",
+    "builds": {
+      "TP187-build": 0.009268,
+      "TP188-build": 0.0250315,
+      "TP190-build": 0.000283,
+      "TP191-build": 0.0002186
+    },
+    "calibrations": {
+      "TP184-cal-support": {
+        "calibrationMinutes": 113.317446,
+        "wallMinutes": 113.338242,
+        "margin": 0.049282,
+        "smallestRecovered": 0.088354,
+        "worlds": 1220
+      },
+      "TP184-cal-waves": {
+        "calibrationMinutes": 125.261522,
+        "wallMinutes": 125.275306,
+        "margin": 0.061062,
+        "smallestRecovered": 0.103457,
+        "worlds": 1220
+      },
+      "TP184-cal-waves-events": {
+        "calibrationMinutes": 195.227398,
+        "wallMinutes": 195.231864,
+        "margin": 0.067615,
+        "smallestRecovered": 0.186565,
+        "worlds": 1220
+      },
+      "TP184-cal-coso": {
+        "calibrationMinutes": 234.37135,
+        "wallMinutes": 234.38063,
+        "margin": 0.056779,
+        "smallestRecovered": 0.147779,
+        "worlds": 1220
+      },
+      "TP184-cal-events": {
+        "calibrationMinutes": 198.205581,
+        "wallMinutes": 198.216209,
+        "margin": 0.032114,
+        "smallestRecovered": 0.085935,
+        "worlds": 1220
+      },
+      "TP184-cal-negotiation": {
+        "calibrationMinutes": 168.731215,
+        "wallMinutes": 168.738996,
+        "margin": 0.06773,
+        "smallestRecovered": 0.100804,
+        "worlds": 1220
+      }
+    },
+    "Q85Resumed": {
+      "originalRows": 32778,
+      "prefixVerified": true,
+      "at": "2026-12-16T02:36:29.614965+00:00"
+    },
+    "Q92Finished": "2026-12-16T02:36:29.206468+00:00",
+    "prismStaged": false,
+    "remainingMargins": [
+      "talk"
+    ],
+    "closedWorkstationReaders": {
+      "G58": {
+        "rows": 80114,
+        "valid": 79117,
+        "reason": "Engineering attempts exhausted"
+      },
+      "G64": {
+        "rows": 57,
+        "valid": 47,
+        "reason": "Engineering attempts exhausted"
+      },
+      "G65": {
+        "rows": 1,
+        "valid": 1,
+        "reason": "Engineering attempts exhausted"
+      }
+    },
+    "transportRepair": "docs/exchange/r42/block-100/REPAIR.md"
+  },
+  "sparkTurnaroundFaults": [
+    {
+      "after": 94,
+      "before": 96,
+      "start": "2026-12-16T04:23:16.133237-08:00",
+      "end": "2026-12-16T05:20:33.174357-08:00",
+      "seconds": 3437.041
+    },
+    {
+      "after": 96,
+      "before": 98,
+      "start": "2026-12-16T05:20:59.279533-08:00",
+      "end": "2026-12-16T05:29:22.963172-08:00",
+      "seconds": 503.684
+    },
+    {
+      "after": 98,
+      "before": 99,
+      "start": "2026-12-16T05:35:59.131287-08:00",
+      "end": "2026-12-16T05:39:42.078230-08:00",
+      "seconds": 222.947
+    },
+    {
+      "after": 99,
+      "before": 101,
+      "start": "2026-12-16T05:39:51.151553-08:00",
+      "end": "2026-12-16T05:46:32.253704-08:00",
+      "seconds": 401.102
+    },
+    {
+      "after": 101,
+      "before": 102,
+      "start": "2026-12-16T05:46:35.296627-08:00",
+      "end": "2026-12-16T05:49:10.479019-08:00",
+      "seconds": 155.182
+    },
+    {
+      "after": 102,
+      "before": 103,
+      "start": "2026-12-16T05:49:16.561353-08:00",
+      "end": "2026-12-16T05:58:14.144088-08:00",
+      "seconds": 537.583
+    },
+    {
+      "after": 103,
+      "before": 105,
+      "start": "2026-12-16T06:00:20.217115-08:00",
+      "end": "2026-12-16T06:04:59.348346-08:00",
+      "seconds": 279.131
+    },
+    {
+      "after": 105,
+      "before": 106,
+      "start": "2026-12-16T06:05:03.422984-08:00",
+      "end": "2026-12-16T06:07:11.516869-08:00",
+      "seconds": 128.094
+    },
+    {
+      "after": 106,
+      "before": 107,
+      "start": "2026-12-16T06:10:18.634387-08:00",
+      "end": "2026-12-16T06:11:38.025804-08:00",
+      "seconds": 79.391
+    },
+    {
+      "after": 107,
+      "before": 108,
+      "start": "2026-12-16T06:14:22.596311-08:00",
+      "end": "2026-12-16T06:17:35.244387-08:00",
+      "seconds": 192.648
+    }
+  ]
+}

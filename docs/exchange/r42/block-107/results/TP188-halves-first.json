@@ -1,0 +1,858 @@
+{
+  "unit": "TP188-halves-first",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "2fbbadd29d986fd1eac84bd5cf853bd776eecaa1228ed123869ef813ee0a5ec5",
+  "sourceReceiptPin": "672953d24af475cf1709c90be2c0011113e387cdd2c1f92e8045316a283ef8e4",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "1b55b401468f72c888a017ae880504392ba921f389a1376b74b3b51f4b7d9249",
+    "inputs": {
+      "../rapid-20261127/inputs/envent.jsonl.gz": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+      "../week-20261122/jobs/Q21/envent-ten.npz": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df",
+      "../week-20261122/jobs/Q21/receipt.json": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "copies/carry/envent-ids.npy": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+      "copies/carry/envent-mark.npz": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f",
+      "copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+      "copies/events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c"
+    },
+    "limit": "SHAME has a constant held score and no rotated head. Lattice cells are descriptions. A decision needs calibration and both writer halves.",
+    "margin": 0.08969662636709046,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "cells": [
+          {
+            "channel": "RAGE",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 305,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 305
+              },
+              "n_writers": 260,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.0455 [-0.0307, 0.1253], band [-0.0593, 0.1455]",
+              "verdict": "undecided"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.13647094107504243,
+              "hi": 0.25182726106157066,
+              "lo": 0.019441617076463278,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.14545928977801506,
+              "band_lo": -0.05932945690445476,
+              "est": 0.0454695934080662,
+              "hi": 0.12528687904360378,
+              "lo": -0.03071754018657103,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 305,
+        "feeling": "anger",
+        "half": 0,
+        "permitsWord": true,
+        "writers": 260
+      },
+      {
+        "cells": [
+          {
+            "channel": "RAGE",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 245,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 245
+              },
+              "n_writers": 216,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.2206 [0.0915, 0.3433], band [-0.0414, 0.2953]; gain is inside the band",
+              "verdict": "missed"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.11390735126311569,
+              "hi": 0.252187014072206,
+              "lo": -0.019012739689762248,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.29526242819516596,
+              "band_lo": -0.04136730553300566,
+              "est": 0.2206173582996626,
+              "hi": 0.34328622809224807,
+              "lo": 0.09154259728109868,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 2,
+              "met_no_band": 2,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 245,
+        "feeling": "anger",
+        "half": 1,
+        "permitsWord": true,
+        "writers": 216
+      },
+      {
+        "cells": [
+          {
+            "channel": "FEAR",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 304,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 304
+              },
+              "n_writers": 258,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain -0.0144 [-0.0377, 0.0054], band [-0.0460, 0.0625]; interval high end below m 0.0897",
+              "verdict": "missed"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": -0.01724496992082726,
+              "hi": 0.06963547804091824,
+              "lo": -0.10153959844771139,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.0625341337434876,
+              "band_lo": -0.04602879669676752,
+              "est": -0.014406727199146346,
+              "hi": 0.005425348416988361,
+              "lo": -0.03767737998967661,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 1,
+              "met_no_band": 1,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 304,
+        "feeling": "fear",
+        "half": 0,
+        "permitsWord": true,
+        "writers": 258
+      },
+      {
+        "cells": [
+          {
+            "channel": "FEAR",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 246,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 246
+              },
+              "n_writers": 218,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.0533 [-0.0130, 0.1276], band [-0.0764, 0.0907]",
+              "verdict": "undecided"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.012489919359514073,
+              "hi": 0.13357202236128105,
+              "lo": -0.11656175576792129,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.09073886365970511,
+              "band_lo": -0.07639513091334037,
+              "est": 0.05334070605671424,
+              "hi": 0.12762452673263802,
+              "lo": -0.012986555490848794,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 3,
+              "met_no_band": 3,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 246,
+        "feeling": "fear",
+        "half": 1,
+        "permitsWord": true,
+        "writers": 218
+      },
+      {
+        "cells": [
+          {
+            "channel": "SADNESS",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 254,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 254
+              },
+              "n_writers": 229,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.1313 [0.0027, 0.2622], band [-0.0662, 0.1312]; interval above zero; above the band; at least m 0.0897",
+              "verdict": "met"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": -0.0018234261747419322,
+              "hi": 0.09143865666102213,
+              "lo": -0.10183640219688214,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": true,
+              "band_hi": 0.13120850043816482,
+              "band_lo": -0.0661819404682078,
+              "est": 0.13129123394009232,
+              "hi": 0.26219466103940803,
+              "lo": 0.002721873364451837,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 254,
+        "feeling": "sadness",
+        "half": 0,
+        "permitsWord": true,
+        "writers": 229
+      },
+      {
+        "cells": [
+          {
+            "channel": "SADNESS",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 296,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 296
+              },
+              "n_writers": 264,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.1489 [0.0210, 0.2691], band [-0.0536, 0.1432]; interval above zero; above the band; at least m 0.0897",
+              "verdict": "met"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": -0.01361342843237126,
+              "hi": 0.06322681850479908,
+              "lo": -0.09338681667263923,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": true,
+              "band_hi": 0.14317600826894353,
+              "band_lo": -0.05358787412289029,
+              "est": 0.14888800777466704,
+              "hi": 0.2690568828872266,
+              "lo": 0.020975937060171555,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 296,
+        "feeling": "sadness",
+        "half": 1,
+        "permitsWord": true,
+        "writers": 264
+      },
+      {
+        "cells": [
+          {
+            "channel": "SHAME",
+            "counts": {
+              "B": 2000,
+              "R": 0,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 139,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 139
+              },
+              "n_writers": 127,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.12882809535937004,
+              "hi": 0.276568994662296,
+              "lo": -0.03413026019769801,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.0,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 139,
+        "feeling": "shame",
+        "half": 0,
+        "permitsWord": false,
+        "writers": 127
+      },
+      {
+        "cells": [
+          {
+            "channel": "SHAME",
+            "counts": {
+              "B": 2000,
+              "R": 0,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 136,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 136
+              },
+              "n_writers": 125,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.049604144679262746,
+              "hi": 0.24044228289259043,
+              "lo": -0.15017661560551435,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.0,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 136,
+        "feeling": "shame",
+        "half": 1,
+        "permitsWord": false,
+        "writers": 125
+      },
+      {
+        "cells": [
+          {
+            "channel": "PRIDE",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 274,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 274
+              },
+              "n_writers": 243,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.1175 [0.0143, 0.2177], band [-0.0284, 0.1490]; gain is inside the band",
+              "verdict": "missed"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.10273622144330743,
+              "hi": 0.22025470451747448,
+              "lo": -0.020374810546224417,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.14899586935783932,
+              "band_lo": -0.028363435856036987,
+              "est": 0.11749585767937876,
+              "hi": 0.2176718095893104,
+              "lo": 0.01430206507828678,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 13,
+              "met_no_band": 13,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 274,
+        "feeling": "pride",
+        "half": 0,
+        "permitsWord": true,
+        "writers": 243
+      },
+      {
+        "cells": [
+          {
+            "channel": "PRIDE",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 276,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 276
+              },
+              "n_writers": 250,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain -0.0194 [-0.0571, 0.0170], band [-0.0350, 0.1455]; interval high end below m 0.0897",
+              "verdict": "missed"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.16732887959393536,
+              "hi": 0.3027353906835563,
+              "lo": 0.03508597808279853,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.14549102591967464,
+              "band_lo": -0.035042484613503344,
+              "est": -0.0194309321642733,
+              "hi": 0.01702989658194393,
+              "lo": -0.05708348726055271,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 18,
+              "met_no_band": 18,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 276,
+        "feeling": "pride",
+        "half": 1,
+        "permitsWord": true,
+        "writers": 250
+      },
+      {
+        "cells": [
+          {
+            "channel": "DISGUST",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 286,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 286
+              },
+              "n_writers": 244,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain 0.0368 [-0.0294, 0.0971], band [-0.0751, 0.1326]",
+              "verdict": "undecided"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": -0.05207781444439317,
+              "hi": 0.043380114352396,
+              "lo": -0.1454447711069517,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.1326209312416197,
+              "band_lo": -0.07514401318423952,
+              "est": 0.036833718919927004,
+              "hi": 0.09707167602750223,
+              "lo": -0.029381686426831533,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 3,
+              "met_no_band": 3,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 286,
+        "feeling": "disgust",
+        "half": 0,
+        "permitsWord": true,
+        "writers": 244
+      },
+      {
+        "cells": [
+          {
+            "channel": "DISGUST",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 264,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 264
+              },
+              "n_writers": 232,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain -0.0114 [-0.0325, 0.0054], band [-0.0503, 0.0542]; interval high end below m 0.0897",
+              "verdict": "missed"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": -0.024680443672268966,
+              "hi": 0.07217090033879073,
+              "lo": -0.12348219404757445,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.054197085509193575,
+              "band_lo": -0.05029025463366524,
+              "est": -0.011426998537791902,
+              "hi": 0.0054205089975109715,
+              "lo": -0.03247590969312873,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 1,
+              "met_no_band": 1,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 264,
+        "feeling": "disgust",
+        "half": 1,
+        "permitsWord": true,
+        "writers": 232
+      }
+    ],
+    "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "seconds": 23.88755146274343,
+    "seed": 0,
+    "unit": "TP188-halves-first"
+  },
+  "sheet": {
+    "question": "Which channel gains hold in both halves of writers?",
+    "prediction": "Hold out whole writers in five folds. Compare the channel score against log word count alone, then add the remaining nine scores. Use 2,000 writer draws and 200 shuffles. Compare each fitted direction with 200 fixed rotations on the same vectors.",
+    "source": "Recalled events with the writer’s five-step intensity rating. The original event-specific Q21 panel reproduced all nine varying columns in their keyed order.",
+    "size": "Six named feelings, twelve half-sample comparisons, split by the registered hash of the original writer key. The calibrated margin is .089697. Spark took 0.39813 minutes for this unit.",
+    "columns": [
+      "Feeling",
+      "Writers split",
+      "Reading",
+      "Reports",
+      "Writers",
+      "Gain",
+      "95% interval",
+      "Rotation band",
+      "Other nine gain",
+      "Other nine interval",
+      "Operator",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "anger",
+        "Half 1",
+        "RAGE",
+        305,
+        260,
+        "0.04547",
+        "[-0.03072, 0.12529]",
+        "[-0.05933, 0.14546]",
+        "0.13647",
+        "[0.01944, 0.25183]",
+        "Could not say",
+        "mean gain 0.0455 [-0.0307, 0.1253], band [-0.0593, 0.1455]"
+      ],
+      [
+        "anger",
+        "Half 2",
+        "RAGE",
+        245,
+        216,
+        "0.22062",
+        "[0.09154, 0.34329]",
+        "[-0.04137, 0.29526]",
+        "0.11391",
+        "[-0.01901, 0.25219]",
+        "Missed",
+        "mean gain 0.2206 [0.0915, 0.3433], band [-0.0414, 0.2953]; gain is inside the band"
+      ],
+      [
+        "fear",
+        "Half 1",
+        "FEAR",
+        304,
+        258,
+        "-0.01441",
+        "[-0.03768, 0.00543]",
+        "[-0.04603, 0.06253]",
+        "-0.01724",
+        "[-0.10154, 0.06964]",
+        "Missed",
+        "mean gain -0.0144 [-0.0377, 0.0054], band [-0.0460, 0.0625]; interval high end below m 0.0897"
+      ],
+      [
+        "fear",
+        "Half 2",
+        "FEAR",
+        246,
+        218,
+        "0.05334",
+        "[-0.01299, 0.12762]",
+        "[-0.07640, 0.09074]",
+        "0.01249",
+        "[-0.11656, 0.13357]",
+        "Could not say",
+        "mean gain 0.0533 [-0.0130, 0.1276], band [-0.0764, 0.0907]"
+      ],
+      [
+        "sadness",
+        "Half 1",
+        "SADNESS",
+        254,
+        229,
+        "0.13129",
+        "[0.00272, 0.26219]",
+        "[-0.06618, 0.13121]",
+        "-0.00182",
+        "[-0.10184, 0.09144]",
+        "Met",
+        "mean gain 0.1313 [0.0027, 0.2622], band [-0.0662, 0.1312]; interval above zero; above the band; at least m 0.0897"
+      ],
+      [
+        "sadness",
+        "Half 2",
+        "SADNESS",
+        296,
+        264,
+        "0.14889",
+        "[0.02098, 0.26906]",
+        "[-0.05359, 0.14318]",
+        "-0.01361",
+        "[-0.09339, 0.06323]",
+        "Met",
+        "mean gain 0.1489 [0.0210, 0.2691], band [-0.0536, 0.1432]; interval above zero; above the band; at least m 0.0897"
+      ],
+      [
+        "shame",
+        "Half 1",
+        "SHAME",
+        139,
+        127,
+        "0.00000",
+        "[0.00000, 0.00000]",
+        "Unavailable",
+        "0.12883",
+        "[-0.03413, 0.27657]",
+        "Description",
+        "Constant score without a fitted head"
+      ],
+      [
+        "shame",
+        "Half 2",
+        "SHAME",
+        136,
+        125,
+        "0.00000",
+        "[0.00000, 0.00000]",
+        "Unavailable",
+        "0.04960",
+        "[-0.15018, 0.24044]",
+        "Description",
+        "Constant score without a fitted head"
+      ],
+      [
+        "pride",
+        "Half 1",
+        "PRIDE",
+        274,
+        243,
+        "0.11750",
+        "[0.01430, 0.21767]",
+        "[-0.02836, 0.14900]",
+        "0.10274",
+        "[-0.02037, 0.22025]",
+        "Missed",
+        "mean gain 0.1175 [0.0143, 0.2177], band [-0.0284, 0.1490]; gain is inside the band"
+      ],
+      [
+        "pride",
+        "Half 2",
+        "PRIDE",
+        276,
+        250,
+        "-0.01943",
+        "[-0.05708, 0.01703]",
+        "[-0.03504, 0.14549]",
+        "0.16733",
+        "[0.03509, 0.30274]",
+        "Missed",
+        "mean gain -0.0194 [-0.0571, 0.0170], band [-0.0350, 0.1455]; interval high end below m 0.0897"
+      ],
+      [
+        "disgust",
+        "Half 1",
+        "DISGUST",
+        286,
+        244,
+        "0.03683",
+        "[-0.02938, 0.09707]",
+        "[-0.07514, 0.13262]",
+        "-0.05208",
+        "[-0.14544, 0.04338]",
+        "Could not say",
+        "mean gain 0.0368 [-0.0294, 0.0971], band [-0.0751, 0.1326]"
+      ],
+      [
+        "disgust",
+        "Half 2",
+        "DISGUST",
+        264,
+        232,
+        "-0.01143",
+        "[-0.03248, 0.00542]",
+        "[-0.05029, 0.05420]",
+        "-0.02468",
+        "[-0.12348, 0.07217]",
+        "Missed",
+        "mean gain -0.0114 [-0.0325, 0.0054], band [-0.0503, 0.0542]; interval high end below m 0.0897"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The two half-sample decisions give anger (could not say), fear (could not say), sadness (met), shame (description), pride (missed), disgust (could not say).",
+    "limit": "SHAME is constant in this frozen source and carries no rotated band or decision. Additional scores are descriptive. All links concern rated reports, not a writer’s general emotional strength.",
+    "prior": "The registered half rule requires two operator misses for a miss. A full-panel pass needs gains above both half bands.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_ranking.py",
+      "docs/exchange/r48/R42-TP188-cal-first.md"
+    ]
+  }
+}

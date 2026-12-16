@@ -1,0 +1,158 @@
+{
+  "unit": "TP188-disgust-first",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "2fbbadd29d986fd1eac84bd5cf853bd776eecaa1228ed123869ef813ee0a5ec5",
+  "sourceReceiptPin": "49f5cc468d691282416804f941aaadeeeeb9a041c004a5ec13e09d2d97dee024",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "1b55b401468f72c888a017ae880504392ba921f389a1376b74b3b51f4b7d9249",
+    "inputs": {
+      "../rapid-20261127/inputs/envent.jsonl.gz": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+      "../week-20261122/jobs/Q21/envent-ten.npz": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df",
+      "../week-20261122/jobs/Q21/receipt.json": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "copies/carry/envent-ids.npy": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+      "copies/carry/envent-mark.npz": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f",
+      "copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+      "copies/events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c"
+    },
+    "limit": "SHAME has a constant held score and no rotated head. Lattice cells are descriptions. A decision needs calibration and both writer halves.",
+    "margin": 0.08969662636709046,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "cells": [
+          {
+            "channel": "DISGUST",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 476,
+              "ridge": 1.0
+            },
+            "operatorReading": {
+              "reason": "mean gain -0.0164 [-0.0407, 0.0040], band [-0.0338, 0.0596]; interval high end below m 0.0897",
+              "verdict": "missed"
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": -0.04385476488443652,
+              "hi": 0.022016238701772297,
+              "lo": -0.10761478899094151,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.059623147639852894,
+              "band_lo": -0.03375294786420984,
+              "est": -0.01642833372011822,
+              "hi": 0.004039657903428926,
+              "lo": -0.040704716563884004,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 550,
+        "feeling": "disgust",
+        "half": null,
+        "permitsWord": true,
+        "writers": 476
+      }
+    ],
+    "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "seconds": 4.71650124900043,
+    "seed": 0,
+    "unit": "TP188-disgust-first"
+  },
+  "sheet": {
+    "question": "Does DISGUST rank intensity within disgust reports beyond length?",
+    "prediction": "Hold out whole writers in five folds. Compare the channel score against log word count alone, then add the remaining nine scores. Use 2,000 writer draws and 200 shuffles. Compare each fitted direction with 200 fixed rotations on the same vectors.",
+    "source": "Recalled events with the writer’s five-step intensity rating. The original event-specific Q21 panel reproduced all nine varying columns in their keyed order.",
+    "size": "550 reports from 476 writers. The calibrated margin is .089697. Spark took 0.07861 minutes for this unit.",
+    "columns": [
+      "Feeling",
+      "Writers split",
+      "Reading",
+      "Reports",
+      "Writers",
+      "Gain",
+      "95% interval",
+      "Rotation band",
+      "Other nine gain",
+      "Other nine interval",
+      "Operator",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "disgust",
+        "All",
+        "DISGUST",
+        550,
+        476,
+        "-0.01643",
+        "[-0.04070, 0.00404]",
+        "[-0.03375, 0.05962]",
+        "-0.04385",
+        "[-0.10761, 0.02202]",
+        "Missed",
+        "mean gain -0.0164 [-0.0407, 0.0040], band [-0.0338, 0.0596]; interval high end below m 0.0897"
+      ],
+      [
+        "disgust",
+        "Half 1",
+        "DISGUST",
+        286,
+        244,
+        "0.03683",
+        "[-0.02938, 0.09707]",
+        "[-0.07514, 0.13262]",
+        "-0.05208",
+        "[-0.14544, 0.04338]",
+        "Could not say",
+        "mean gain 0.0368 [-0.0294, 0.0971], band [-0.0751, 0.1326]"
+      ],
+      [
+        "disgust",
+        "Half 2",
+        "DISGUST",
+        264,
+        232,
+        "-0.01143",
+        "[-0.03248, 0.00542]",
+        "[-0.05029, 0.05420]",
+        "-0.02468",
+        "[-0.12348, 0.07217]",
+        "Missed",
+        "mean gain -0.0114 [-0.0325, 0.0054], band [-0.0503, 0.0542]; interval high end below m 0.0897"
+      ]
+    ],
+    "verdict": "could not say",
+    "headline": "The full-panel gain is -0.01643. The operator returned missed on the full panel and could not say and missed in the two halves. The combined reading is could not say.",
+    "limit": "SHAME is constant in this frozen source and carries no rotated band or decision. Additional scores are descriptive. All links concern rated reports, not a writer’s general emotional strength.",
+    "prior": "A positive decision requires a full-panel pass and both half gains above their bands. A miss requires two operator misses in the halves. The final decision uses the paired half receipt from the same block.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_ranking.py",
+      "docs/exchange/r48/R42-TP188-cal-first.md",
+      "docs/exchange/r42/block-107/results/TP188-halves-first.json"
+    ]
+  }
+}

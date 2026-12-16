@@ -1,0 +1,161 @@
+{
+  "unit": "TP194-raw",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "66a7a2068174ce7c36ae7dda97165b4915da8b7d90465c454a3aa218f6ded6e0",
+  "sourceReceiptPin": "7f2d814babdc8d2f39c2188aef0746a67460148ec2c6cb920f12178e8266a014",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "agreement": 0.900091377144317,
+    "armPin": "9338c548c1aa3ede76aa34d5ea7f335f91478372d814a027327b1c31246875a7",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "draws": 2000,
+    "estimates": {
+      "adds": {
+        "draws": 2000,
+        "estimate": 0.00045067487961558683,
+        "interval": [
+          -0.004304156291176012,
+          0.005459031167911233
+        ],
+        "omitted": 0
+      },
+      "joint": {
+        "draws": 2000,
+        "estimate": 0.5909055239523382,
+        "interval": [
+          0.5628498611545023,
+          0.6176479339989267
+        ],
+        "omitted": 0
+      },
+      "lead": {
+        "draws": 2000,
+        "estimate": -0.2125533993991034,
+        "interval": [
+          -0.24175651185965744,
+          -0.18092065680915506
+        ],
+        "omitted": 0
+      },
+      "plain": {
+        "draws": 2000,
+        "estimate": 0.5904548490727226,
+        "interval": [
+          0.5614589347995159,
+          0.6168292006172241
+        ],
+        "omitted": 0
+      },
+      "reading": {
+        "draws": 2000,
+        "estimate": 0.3779014496736192,
+        "interval": [
+          0.34485971933603277,
+          0.40939522259750766
+        ],
+        "omitted": 0
+      }
+    },
+    "folds": 5,
+    "inputs": {
+      "calibration": "9c5fb0870a2012bd8074683f32859206dafb211fe175fa1983a2911249669e96",
+      "seed": 0,
+      "source": {
+        "calibration": "1669e7b4bc9f69cc850fcfa47ae90f223f1d959f085b63bb5e6f3b63389c3a6b",
+        "frozen": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+        "operator": "d574c4abd120179586408e9fdc08faad92ee2beba0f38c707eb1079537bce538",
+        "parent": "099c8029e6721fb25f572b6e6524499fdd4c6b2a208d7af0b9d00dbcdbcc3ac6",
+        "readerB": {
+          "0-481": "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+          "481-8536": "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+        },
+        "readerW": {
+          "0-3261": "d2655ed043c5573b04bb42a772e79aa9e13dc900ea159fe60395a7dcff43a504",
+          "3261-6693": "77cc083abe4b88a8377ce2d4ea7d44779d84d35c5a5994e914b3945fc8874135"
+        },
+        "roster": "2dca32637fb2c2b48d5b70d80ddd37e64c958fa1769c1df34be9f12f50292e00",
+        "sample": "264b142fc8ea7877f147459a4c400aee204927a845186cd1772a3421590e4a8e"
+      }
+    },
+    "limit": "Signed held-out Spearman skills. Lead is reading minus plain and adds is joint minus plain, flooring skills at zero for differences. The plain features include current worry. No reliability correction.",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "parents": {
+      "TP178-factor-validity": "9b13d2a855ee3f2e13a46173a4a8ec801dd4ff05f0a5425044feffcbd45796f5",
+      "TP178-waves": "1d633aa8b00a89f745642d429d4387d91ac71d296b75bef97db3e6100a9cff68"
+    },
+    "scoreRepeat": 0.2574616725121931,
+    "seed": 0,
+    "transitions": 2304,
+    "unit": "TP194-raw",
+    "writers": 1152
+  },
+  "sheet": {
+    "question": "Does the reading improve next-wave prediction when the current worry score is known?",
+    "prediction": "Use the same held-out forecasts without a correction for reader disagreement. Show Spearman correlations and take paired differences after flooring each skill at zero. Lead compares the reading alone with the baseline. Added skill compares their combination with the baseline.",
+    "source": "Real World Worry Waves. Forecast the next report from the earlier text, keeping the current worry score in the comparison.",
+    "size": "1,152 writers with three waves each, giving 2,304 adjacent transitions in five writer folds. Each of 2,000 draws resamples whole writers.",
+    "columns": [
+      "Quantity",
+      "Estimate",
+      "Lower 95%",
+      "Upper 95%",
+      "Used draws",
+      "Omitted"
+    ],
+    "rows": [
+      [
+        "Reading",
+        0.3779014496736192,
+        0.34485971933603277,
+        0.40939522259750766,
+        2000,
+        0
+      ],
+      [
+        "Baseline with current worry",
+        0.5904548490727226,
+        0.5614589347995159,
+        0.6168292006172241,
+        2000,
+        0
+      ],
+      [
+        "Combined",
+        0.5909055239523382,
+        0.5628498611545023,
+        0.6176479339989267,
+        2000,
+        0
+      ],
+      [
+        "Reading minus baseline",
+        -0.2125533993991034,
+        -0.24175651185965744,
+        -0.18092065680915506,
+        2000,
+        0
+      ],
+      [
+        "Combined minus baseline",
+        0.00045067487961558683,
+        -0.004304156291176012,
+        0.005459031167911233,
+        2000,
+        0
+      ]
+    ],
+    "verdict": "description",
+    "headline": "With current worry known, the reading showed no clear added skill for the next wave. The gain was .000451 with interval [−.004304, .005459].",
+    "limit": "All 2,000 draws were valid. The interval concerns these fitted forecasts in one survey and cannot establish that the population effect is exactly zero.",
+    "prior": "The corrected companion omits one undefined factor. This uncorrected comparison uses every draw.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_forecast.py",
+      "scripts/w39_week42_topup_lag.py",
+      "docs/exchange/r48/R42-TP178-waves.md",
+      "docs/exchange/r48/R42-TP178-factor-validity.md",
+      "docs/exchange/r48/R42-TP194-arm.md"
+    ]
+  }
+}

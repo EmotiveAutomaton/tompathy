@@ -1,0 +1,611 @@
+{
+  "unit": "TP188-lattice-surprise",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "2fbbadd29d986fd1eac84bd5cf853bd776eecaa1228ed123869ef813ee0a5ec5",
+  "sourceReceiptPin": "3061f732f854a6d4fe1ddac61ec71cd324f620ffe558779fb248bfe7c7d8566a",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "1b55b401468f72c888a017ae880504392ba921f389a1376b74b3b51f4b7d9249",
+    "inputs": {
+      "../rapid-20261127/inputs/envent.jsonl.gz": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92",
+      "../week-20261122/jobs/Q21/envent-ten.npz": "31c666aa93f76ee6ca7ec82f1e186a32638478864f77b33d37c776e816f197df",
+      "../week-20261122/jobs/Q21/receipt.json": "574e724abfdeafbe0ce067a495f21142cc0a557f9a560a1cf796ae816f1e8695",
+      "copies/carry/envent-ids.npy": "bc5a3b4b5486596eb3237a149c5336bbd206356fffec863f395b6c16de4cfa1c",
+      "copies/carry/envent-mark.npz": "4188e6c97a0f85cc125260bba49ebb9c941f5bbe600b6953d9804e123894034f",
+      "copies/carry/manifest.json": "26d8a62c71e72e1fbfc4ea77e30073befeb8b8d3d11d33bad3f675380e5b9fd9",
+      "copies/events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c"
+    },
+    "limit": "SHAME has a constant held score and no rotated head. Lattice cells are descriptions. A decision needs calibration and both writer halves.",
+    "margin": 0.08969662636709046,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "cells": [
+          {
+            "channel": "SEEKING",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.028260767089003547,
+              "hi": 0.10306881005000787,
+              "lo": -0.043528063815543215,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.16072301064329395,
+              "band_lo": -0.06310795306910195,
+              "est": 0.14718258776120802,
+              "hi": 0.23381787487540046,
+              "lo": 0.05579312544595025,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "PLAY",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.11337132319739729,
+              "hi": 0.20911138313012204,
+              "lo": 0.008865043196386284,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.11562455284871741,
+              "band_lo": -0.05278532088222625,
+              "est": 0.061232261718011965,
+              "hi": 0.13868785799639766,
+              "lo": -0.013618067391255068,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "LUST",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.09794015684716902,
+              "hi": 0.1850673812244762,
+              "lo": 0.008021523399434495,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.16151142928818613,
+              "band_lo": -0.05531682594564844,
+              "est": 0.07683151268095688,
+              "hi": 0.14987026229451383,
+              "lo": 0.00796067213951614,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 1,
+              "met_no_band": 1,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "CARE",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.13198161309804293,
+              "hi": 0.2230828176538818,
+              "lo": 0.03498201799807481,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.16588156006400648,
+              "band_lo": -0.04398043992158917,
+              "est": 0.04230466648789736,
+              "hi": 0.10595424533813218,
+              "lo": -0.021427197440015613,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "SADNESS",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.13440037948954034,
+              "hi": 0.22467219743593198,
+              "lo": 0.03603316896817485,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.16938559501273912,
+              "band_lo": -0.04939653434880715,
+              "est": 0.04071898506603368,
+              "hi": 0.10039398477491636,
+              "lo": -0.016301146369058835,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "RAGE",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.1736441601571792,
+              "hi": 0.2680043394946845,
+              "lo": 0.07261470278102317,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.1793451202539059,
+              "band_lo": -0.037016670404651494,
+              "est": 0.001293634597320778,
+              "hi": 0.03598201842605605,
+              "lo": -0.03753245200582409,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "FEAR",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.17817095731785354,
+              "hi": 0.2731298922838587,
+              "lo": 0.0762645376460465,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.15863750897512208,
+              "band_lo": -0.04248846038865575,
+              "est": -0.0036090958057380523,
+              "hi": 0.020818832949119757,
+              "lo": -0.027158221743828214,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "DISGUST",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.21774656582550006,
+              "hi": 0.3117395233862141,
+              "lo": 0.11824375976074288,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.1810500927661398,
+              "band_lo": -0.04944631044577531,
+              "est": -0.04356955084266059,
+              "hi": 0.029404587917663483,
+              "lo": -0.11620711402518355,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "SHAME",
+            "counts": {
+              "B": 2000,
+              "R": 0,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.17450127421285738,
+              "hi": 0.27129733673565026,
+              "lo": 0.06724968000635898,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.0,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          },
+          {
+            "channel": "PRIDE",
+            "counts": {
+              "B": 2000,
+              "R": 200,
+              "m": 1,
+              "n_folds": 5,
+              "n_rows": 550,
+              "n_shuffle": 200,
+              "n_used": {
+                "0": 550
+              },
+              "n_writers": 483,
+              "ridge": 1.0
+            },
+            "others": {
+              "above_band": null,
+              "band_hi": null,
+              "band_lo": null,
+              "est": 0.1622785667903308,
+              "hi": 0.2603213221116268,
+              "lo": 0.05889176809874528,
+              "n_scores": 1
+            },
+            "own": {
+              "above_band": false,
+              "band_hi": 0.13032992407833427,
+              "band_lo": -0.04070535638553012,
+              "est": 0.012384337586114902,
+              "hi": 0.05810323074678828,
+              "lo": -0.038240072370300186,
+              "n_scores": 1
+            },
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            },
+            "void": false
+          }
+        ],
+        "events": 550,
+        "feeling": "surprise",
+        "half": null,
+        "permitsWord": false,
+        "writers": 483
+      }
+    ],
+    "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "seconds": 15.162595664151013,
+    "seed": 0,
+    "unit": "TP188-lattice-surprise"
+  },
+  "sheet": {
+    "question": "How do ten readings rank intensity within surprise reports?",
+    "prediction": "Hold out whole writers in five folds. Compare the channel score against log word count alone, then add the remaining nine scores. Use 2,000 writer draws and 200 shuffles. Compare each fitted direction with 200 fixed rotations on the same vectors.",
+    "source": "Recalled events with the writer’s five-step intensity rating. The original event-specific Q21 panel reproduced all nine varying columns in their keyed order.",
+    "size": "550 reports from 483 writers. The calibrated margin is .089697. Spark took 0.25271 minutes for this unit.",
+    "columns": [
+      "Feeling",
+      "Writers split",
+      "Reading",
+      "Reports",
+      "Writers",
+      "Gain",
+      "95% interval",
+      "Rotation band",
+      "Other nine gain",
+      "Other nine interval",
+      "Operator",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "surprise",
+        "All",
+        "SEEKING",
+        550,
+        483,
+        "0.14718",
+        "[0.05579, 0.23382]",
+        "[-0.06311, 0.16072]",
+        "0.02826",
+        "[-0.04353, 0.10307]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "PLAY",
+        550,
+        483,
+        "0.06123",
+        "[-0.01362, 0.13869]",
+        "[-0.05279, 0.11562]",
+        "0.11337",
+        "[0.00887, 0.20911]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "LUST",
+        550,
+        483,
+        "0.07683",
+        "[0.00796, 0.14987]",
+        "[-0.05532, 0.16151]",
+        "0.09794",
+        "[0.00802, 0.18507]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "CARE",
+        550,
+        483,
+        "0.04230",
+        "[-0.02143, 0.10595]",
+        "[-0.04398, 0.16588]",
+        "0.13198",
+        "[0.03498, 0.22308]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "SADNESS",
+        550,
+        483,
+        "0.04072",
+        "[-0.01630, 0.10039]",
+        "[-0.04940, 0.16939]",
+        "0.13440",
+        "[0.03603, 0.22467]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "RAGE",
+        550,
+        483,
+        "0.00129",
+        "[-0.03753, 0.03598]",
+        "[-0.03702, 0.17935]",
+        "0.17364",
+        "[0.07261, 0.26800]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "FEAR",
+        550,
+        483,
+        "-0.00361",
+        "[-0.02716, 0.02082]",
+        "[-0.04249, 0.15864]",
+        "0.17817",
+        "[0.07626, 0.27313]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "DISGUST",
+        550,
+        483,
+        "-0.04357",
+        "[-0.11621, 0.02940]",
+        "[-0.04945, 0.18105]",
+        "0.21775",
+        "[0.11824, 0.31174]",
+        "Description",
+        "No decision for this feeling"
+      ],
+      [
+        "surprise",
+        "All",
+        "SHAME",
+        550,
+        483,
+        "0.00000",
+        "[0.00000, 0.00000]",
+        "Unavailable",
+        "0.17450",
+        "[0.06725, 0.27130]",
+        "Description",
+        "Constant score without a fitted head"
+      ],
+      [
+        "surprise",
+        "All",
+        "PRIDE",
+        550,
+        483,
+        "0.01238",
+        "[-0.03824, 0.05810]",
+        "[-0.04071, 0.13033]",
+        "0.16228",
+        "[0.05889, 0.26032]",
+        "Description",
+        "No decision for this feeling"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "This table describes all ten readings. No matching channel was specified for this feeling.",
+    "limit": "SHAME is constant in this frozen source and carries no rotated band or decision. Additional scores are descriptive. All links concern rated reports, not a writer’s general emotional strength.",
+    "prior": "These seven descriptive tables cannot substitute for the six registered tests.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_ranking.py",
+      "docs/exchange/r48/R42-TP188-cal-first.md"
+    ]
+  }
+}

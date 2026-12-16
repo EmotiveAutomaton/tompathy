@@ -1,0 +1,228 @@
+{
+  "unit": "TP189-cal",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "487ed94274a6895ebe45b6d8180a68ef96ea3e0ee131af8f6f6fde34ba75f4c3",
+  "sourceReceiptPin": "4c393af38b7769ce378ee8667dd3afe1d148f19e202e72228fc16f7ab5412cf1",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "notes": [
+      "# pf_diff.py (round 43): made recalled events for op_diff. N_REP 40, B 1000, n_shuffle 100. Column meanings are in the docstring of pf_diff.py.",
+      "# m_d\t0.092023",
+      "# read higher at m_d\tNOTHING\t0.0000\tD_0.1\t0.3750\tD_0.2\t0.9250\tD_0.3\t1.0000\tPAIR\t1.0000\tEQUAL\t1.0000",
+      "# smallest planted difference found\tD_0.2",
+      "# m_built\t0.094017",
+      "# built column read higher at m_d\tNOTHING\t0.0000\tD_0.1\t0.1750\tD_0.2\t0.6250\tD_0.3\t0.8500\tPAIR\t1.0000\tEQUAL\t0.9000",
+      "# m_pair\t0.136205\tset by cell\tEQUAL",
+      "# separates better at m_pair\tNOTHING\t0.0000\tD_0.1\t0.0000\tD_0.2\t0.4000\tD_0.3\t0.9250\tPAIR\t1.0000\tEQUAL\t0.0500"
+    ],
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "pins": {
+      "operator": "979737a534c8a76b4d8c84e3977dd33ec779d1b6f7397c846e464806e00b8318",
+      "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+      "script": "5be708a72035eb93d458fcc41b4d19ed879fe92ec835bdd34fa9cce33cace44f"
+    },
+    "seconds": 340.5307547338307,
+    "settings": {
+      "PF_EVENTS": "550,550"
+    },
+    "state": "complete",
+    "table": [
+      {
+        "N_REP": "40",
+        "built_med": "0.015513",
+        "cell": "NOTHING",
+        "d0": "0",
+        "d1": "0",
+        "d_med": "-0.002381",
+        "d_p05": "-0.079185",
+        "d_p95": "0.058508",
+        "events_a_med": "704",
+        "events_b_med": "701",
+        "higher_met": "0.0000",
+        "lower_met": "0.0250",
+        "pair_med": "-0.004591",
+        "pair_met": "0.0000",
+        "shuffles_mean": "43.15",
+        "void": "0.0250"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.068570",
+        "cell": "D_0.1",
+        "d0": "0.1",
+        "d1": "0",
+        "d_med": "0.110691",
+        "d_p05": "0.028936",
+        "d_p95": "0.160290",
+        "events_a_med": "699",
+        "events_b_med": "696",
+        "higher_met": "0.3750",
+        "lower_met": "0.0000",
+        "pair_med": "0.063243",
+        "pair_met": "0.0000",
+        "shuffles_mean": "18.25",
+        "void": "0.1500"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.118168",
+        "cell": "D_0.2",
+        "d0": "0.2",
+        "d1": "0",
+        "d_med": "0.184604",
+        "d_p05": "0.127295",
+        "d_p95": "0.287088",
+        "events_a_med": "687",
+        "events_b_med": "706",
+        "higher_met": "0.9250",
+        "lower_met": "0.0000",
+        "pair_med": "0.144060",
+        "pair_met": "0.4250",
+        "shuffles_mean": "2.17",
+        "void": "0.0500"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.189213",
+        "cell": "D_0.3",
+        "d0": "0.3",
+        "d1": "0",
+        "d_med": "0.281395",
+        "d_p05": "0.212362",
+        "d_p95": "0.380269",
+        "events_a_med": "707",
+        "events_b_med": "699",
+        "higher_met": "1.0000",
+        "lower_met": "0.0000",
+        "pair_med": "0.246083",
+        "pair_met": "0.9250",
+        "shuffles_mean": "0.03",
+        "void": "0.0000"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.224265",
+        "cell": "PAIR",
+        "d0": "0.4",
+        "d1": "0.1",
+        "d_med": "0.366160",
+        "d_p05": "0.279122",
+        "d_p95": "0.459733",
+        "events_a_med": "691",
+        "events_b_med": "693",
+        "higher_met": "1.0000",
+        "lower_met": "0.0000",
+        "pair_med": "0.284287",
+        "pair_met": "1.0000",
+        "shuffles_mean": "0.00",
+        "void": "0.0000"
+      },
+      {
+        "N_REP": "40",
+        "built_med": "0.202494",
+        "cell": "EQUAL",
+        "d0": "0.3",
+        "d1": "0.3",
+        "d_med": "0.304225",
+        "d_p05": "0.196879",
+        "d_p95": "0.372540",
+        "events_a_med": "696",
+        "events_b_med": "702",
+        "higher_met": "1.0000",
+        "lower_met": "0.0000",
+        "pair_med": "0.008795",
+        "pair_met": "0.1000",
+        "shuffles_mean": "0.00",
+        "void": "0.0000"
+      }
+    ],
+    "tablePin": "7acf5cb43eada872646dea55ceb1f3a8f8c7e0a5c97c8937aaf4a8abe2eb6142",
+    "unit": "TP189-cal"
+  },
+  "sheet": {
+    "question": "How large must a difference be to survive the simulated noise?",
+    "prediction": "Use the supplied difference operator. The direct margin is the 95th percentile of absolute differences under noise. The paired margin uses the larger upper percentile under noise or equal differences. Report recovery with each margin applied.",
+    "source": "Simulated recalled events. No reader answers enter this calibration.",
+    "size": "Six conditions with 40 simulated panels each, 1,000 writer draws and 100 shuffles. The generator treats 550 events per feeling as a minimum. Spark took 5.6755 minutes.",
+    "columns": [
+      "Condition",
+      "Median events A",
+      "Median events B",
+      "Median difference",
+      "Higher",
+      "Built at direct margin",
+      "Separates better"
+    ],
+    "rows": [
+      [
+        "NOTHING",
+        704,
+        701,
+        -0.002381,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "D_0.1",
+        699,
+        696,
+        0.110691,
+        0.375,
+        0.175,
+        0.0
+      ],
+      [
+        "D_0.2",
+        687,
+        706,
+        0.184604,
+        0.925,
+        0.625,
+        0.4
+      ],
+      [
+        "D_0.3",
+        707,
+        699,
+        0.281395,
+        1.0,
+        0.85,
+        0.925
+      ],
+      [
+        "PAIR",
+        691,
+        693,
+        0.36616,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        "EQUAL",
+        696,
+        702,
+        0.304225,
+        1.0,
+        0.9,
+        0.05
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "The direct margin was .092023 and the paired margin .136205. The first recovered shift was .20, found in 37 of 40 panels. The separate built-column margin was .094017.",
+    "limit": "Whole writers can take simulated event counts above 550. The table uses the calibrated rates in the simulation footer. The attached file also retains the initial rates before those margins were set.",
+    "prior": "This calibration sets no reader eligibility. Each reader must clear its own responsibility check.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_cal.py",
+      "docs/exchange/r48/R42-TP189-bind.md",
+      "docs/exchange/r42/block-94/tables/TP189-cal-worlds.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-94/tables/TP189-cal-worlds.csv": "87d984eee37db7e2871c5bd788ac04ed0c8017a3e57fdccfb1b2971249c114fe"
+  }
+}

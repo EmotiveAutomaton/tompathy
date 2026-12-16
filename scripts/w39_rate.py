@@ -13,6 +13,16 @@ import word_table_lane as lane
 from w39_source import SCALES
 
 
+def request_for(out, role, payload, guard):
+    """Allow a slow local response without retrying a request or changing the answer budget."""
+    single = out.parent.name in {"G64", "G65", "G60"}
+    battles = (out.parent.parent.name == "G59" and out.parent.name == "to-5000"
+               and out.name in {"W-r42_finished", "W-r42_learn"})
+    if role == "W" and (single or battles):
+        return lane.core.guarded_request("generate", payload, guard, 600)
+    return lane.core.guarded_generate(payload, guard)
+
+
 def protocol(kind):
     if kind in ("r44_event", "r44_clarity"):
         from w39_week42_r44_gpu import protocol as current_protocol
@@ -231,7 +241,8 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
         if len(durations) < len(items):
             guard.check()
             owned = True
-            lane.core.guarded_generate(
+            request_for(
+                out, role,
                 {
                     "model": model,
                     "prompt": "",
@@ -256,7 +267,8 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
                 item["text"].strip()
                 and len(text.encode()) + 320 <= 4096
             ):
-                raw = lane.core.guarded_generate(
+                raw = request_for(
+                    out, role,
                     {
                         "model": model,
                         "prompt": text,

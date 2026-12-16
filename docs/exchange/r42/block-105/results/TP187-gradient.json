@@ -1,0 +1,85 @@
+{
+  "unit": "TP187-gradient",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "19ccc850f5d72d414577d32c5304aaeb98b9c8650c63d81098f95ceb92690715",
+  "sourceReceiptPin": "628de8f93d18aa248607bb1d204011e7835df0c49e3f47a8c7ea46246ceb1b4f",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "a9d6dcc5e0e15f372344a3f8f8552c9a3d303287497c4134d4cea21205db0936",
+    "draws": 2000,
+    "limit": "After-event ratings. Full-sample calibration does not assign words to halves.",
+    "margin": 0.020330824746641548,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "events": 6600,
+        "half": null,
+        "links": {
+          "other": {
+            "est": -0.15437856927325377,
+            "hi": -0.13130714368905985,
+            "lo": -0.17848226561714794
+          },
+          "own": {
+            "est": -0.0067401797754043065,
+            "hi": 0.01869864545693928,
+            "lo": -0.032123544645572315
+          }
+        },
+        "reading": "missed",
+        "writers": 2379
+      }
+    ],
+    "seconds": 1.0102139888331294,
+    "smallest": 0.1,
+    "source": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "unit": "TP187-gradient"
+  },
+  "sheet": {
+    "question": "Are more intense events closer to their feeling’s average profile?",
+    "prediction": "Estimate each feeling’s average profile on four writer folds and score the fifth. Use twenty standardized features, excluding intensity and importance. Within each feeling hold importance and the other distance measure fixed. Average partial rank correlations by event count. Use 2,000 whole-writer draws with the training profiles held fixed.",
+    "source": "Recalled events with complete ratings across 13 feelings. Nearness is negative Euclidean distance.",
+    "size": "6,600 reports by 2,379 writers. The full-sample margin is .020331 and the smallest recovered link is .10.",
+    "columns": [
+      "Panel",
+      "Nearness to",
+      "Writers",
+      "Events",
+      "Link",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "Full",
+        "Matching feeling",
+        2379,
+        6600,
+        -0.0067401797754043065,
+        -0.032123544645572315,
+        0.01869864545693928
+      ],
+      [
+        "Full",
+        "Other feelings",
+        2379,
+        6600,
+        -0.15437856927325377,
+        -0.17848226561714794,
+        -0.13130714368905985
+      ]
+    ],
+    "verdict": "missed",
+    "headline": "Missed. The matching link was −.00674 with interval [−.03212, .01870], below the smallest recovered link of .10 and including zero. Nearness to the other feelings had a link of −.15438.",
+    "limit": "These profiles average retrospective ratings. This result addresses one definition of a typical event. It cannot settle the separate question of whether channel readings rank intensity.",
+    "prior": "The construction recovered the .10 target in 17 of 20 simulations and the .30 target in 14. Recovery did not rise consistently with the target.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_corners.py",
+      "scripts/w39_week42_r44_gradient.py",
+      "docs/exchange/r48/R42-TP187-cal.md"
+    ]
+  }
+}

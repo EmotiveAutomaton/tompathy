@@ -1,4 +1,6 @@
 """TP193, paired early/late versus alternating prediction skill. No external scores."""
+import hashlib
+import time
 from importlib.util import module_from_spec, spec_from_file_location
 
 import numpy as np
@@ -119,3 +121,105 @@ def measure(week, dest, check):
                              [distances[i] for i in writers], [.25, .5, .75]).tolist())
     return dict(rosters=out, census=counts, operator=SLOPES, parent=lane.pin(prior/"result.json"),
                 limit="Descriptive. Split before filtering invalid readings, odd opening to later half. Paired intervals condition on fitted forecasts. PRIDE depends on the other scores and tags. Neither arm uses a writer self-rating.")
+
+
+def rotation_budget(seconds):
+    """Project the ten completed directions, including setup, before starting direction 11."""
+    if not np.isfinite(seconds) or seconds <= 0:
+        raise ValueError("Missing ten-rotation clock")
+    hours = seconds * 20 / 3600
+    return dict(firstTenSeconds=seconds, projectedHours=hours, stop=hours > 12)
+
+
+def rotation_summary(original, later, observed):
+    """Subtract within direction before summarizing. A short pilot has no control band."""
+    if len(later) not in (10, 200) or len(original) != 200:
+        raise ValueError("Unexpected rotation count")
+    earlier = np.asarray(original[:len(later)], dtype=float)
+    dated = np.asarray(later, dtype=float)
+    if not np.isfinite(earlier).all() or np.isinf(dated).any():
+        raise ValueError("Nonfinite control")
+    good = np.isfinite(dated)
+    delta = dated[good] - earlier[good]
+    def band(values):
+        return np.quantile(values, [.025, .5, .975]).tolist() if good.sum() == 200 else None
+    return dict(finite=int(good.sum()), alternating=band(earlier), dated=band(dated),
+                difference=band(delta), observedDifference=observed["difference"],
+                derivedPride=observed["derivedPride"])
+
+
+def rotations(week, dest, check):
+    """IE. Use TP120's exact signed rotations. Only the chronological fit is new."""
+    from rapid_nulls import heads
+    from w39_leg40 import write
+
+    start = time.monotonic()
+    old = week/"cards/TP120-rotated"
+    prior = week/"cards/TP193-early-late/result.json"
+    require_pin(old/"result.json", "885bdcef43d4a052809e6130ed3ec0a8fc739e6672d6180579f15e792b78c732")
+    require_pin(prior, "f8140d946398749fd6419048760ada194a7eb7cf007f4f7668945a5e5e965e31")
+    controls = lane.read(old/"result.json")
+    parent = lane.read(prior)["rosters"]["signed"]
+    op = operator(week)
+    x, basis, labels, rows, counts, _ = panel(week, check)
+    idx, person, turn, event, signed, valid = rows
+    if counts != controls["counts"] or parent["writers"] != 388 or len(labels) != 10:
+        raise ValueError("Changed signed roster")
+    dated = halves(person, turn)
+    use = signed & valid
+    codes = event[use]
+    design = np.zeros((use.sum(), 8))
+    marked = np.flatnonzero(codes >= 0)
+    design[marked, codes[marked]] = np.where(codes[marked] < 4, 1, -1)
+    path = week/"cards/TP120-first/signed/topics.npy"
+    require_pin(path, parent["topicsPin"])
+    topic = np.load(path, allow_pickle=False)[valid[signed]]
+    cells = {ch+"-"+k: (j, groups) for j, ch in enumerate(labels)
+             for k, groups in (("plain", None), ("topics", topic))}
+    if set(cells) != set(parent["cells"]):
+        raise ValueError("Different channel keys")
+    original = {}
+    for key in cells:
+        check()
+        values = [lane.read(old/"signed"/f"rotation-{i:03}"/(key+".json")) for i in range(200)]
+        ref = controls["tables"]["signed/"+key.replace("-", "/")]
+        if ref["finite"] != 200 or not np.allclose(
+                np.quantile(values, [.025, .975]), ref["band"], atol=1e-12, rtol=0):
+            raise ValueError("Alternating band differs for " + key)
+        original[key] = values
+    control_pin = hashlib.sha256(np.asarray(list(original.values()), dtype="<f8").tobytes()).hexdigest()
+    results = {k: [] for k in cells}
+    duration = 0.
+    for i in range(200):
+        check()
+        path = dest/f"rotation-{i:03}.json"
+        if not path.exists():
+            scores = (x @ heads(basis, "TP120", "rot", i).T)[idx[use]]
+            result = {}
+            for key, (j, groups) in cells.items():
+                check()
+                if i == 0:
+                    reproduced = heldout_rotation_point(op, scores[:, j], design, person[use], turn[use], groups)
+                    if reproduced is None or not np.isclose(reproduced, original[key][i], atol=1e-10, rtol=0):
+                        raise ValueError("First direction differs for " + key)
+                result[key] = heldout_rotation_point(op, scores[:, j], design, person[use], dated[use], groups)
+            write(path, dict(index=i, controlPin=control_pin, result=result, seconds=time.monotonic()-start))
+        saved = lane.read(path)
+        if saved["index"] != i or saved["controlPin"] != control_pin or set(saved["result"]) != set(cells):
+            raise ValueError("Changed rotation checkpoint")
+        for key in cells:
+            results[key].append(saved["result"][key])
+        duration += saved["seconds"]
+        start = time.monotonic()
+        if i == 9:
+            clock = rotation_budget(duration)
+            write(dest/"pilot.json", clock)
+            print("TP193 rotation timing", clock, flush=True)
+            if clock["stop"]:
+                break
+    tables = {k: rotation_summary(original[k], results[k], parent["cells"][k]) for k in cells}
+    return dict(writers=388, rotations=i+1, timing=clock, seconds=duration, tables=tables,
+                controlPin=control_pin, rotatedParent=lane.pin(old/"result.json"),
+                observedParent=lane.pin(prior), operator=SLOPES, reproducedFirstDirection=20,
+                limit="Signed roster only. Bands are paired rotation quantiles, not writer intervals. "
+                      "Dated minus alternating. PRIDE is derived. No decision or writer self-rating.")

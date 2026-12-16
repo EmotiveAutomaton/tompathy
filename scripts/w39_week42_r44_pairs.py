@@ -1,0 +1,123 @@
+"""TP185. Within-person comparisons on the two retained event instruments."""
+import importlib.util
+import itertools
+import time
+
+import numpy as np
+import word_table_lane as lane
+from rapid_gpu import require_pin
+from w39_week42_r44 import BUNDLE_PIN
+from w39_week42_r44_bind import EVENTS
+
+FEELINGS = ("joy", "fear", "anger", "disgust", "shame", "guilt")
+FIRST = ("other_responsblt", "self_control", "predict_conseq")
+PAIRS = "dc7750ce313349b89eddaf29e0a1d989efc4a3e7ec8cd885a5c5ddfe22e5d79c"
+
+
+def operator(week, host):
+    path = week / "cards" / ("TP183-qualify-"+host) / "result.json"
+    proof = lane.read(path)
+    entry = proof["selftests"]["operators"]["pairs"]
+    if proof["bundlePin"] != BUNDLE_PIN or not entry["passed"] or entry["sha256"] != PAIRS:
+        raise ValueError("Unqualified pairs operator")
+    source = week/"bundle44/ops/op_pairs.py"
+    require_pin(source, PAIRS)
+    spec = importlib.util.spec_from_file_location("registered_pairs", source)
+    op = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(op)
+    return op, lane.pin(path)
+
+
+def fit(op, y, feeling, writer, names):
+    labels = np.asarray(feeling)
+    if set(labels) != {*names, "sadness"} or len(set(names)) != len(names):
+        raise ValueError("Expected sadness as the sole reference")
+    x = np.column_stack([labels == label for label in names]).astype(float)
+    contrasts = {a+"_minus_"+b: {a: 1, b: -1} for a, b in itertools.combinations(names, 2)}
+    if "fear_minus_anger" in contrasts:
+        del contrasts["fear_minus_anger"]
+        contrasts["anger_minus_fear"] = {"anger": 1, "fear": -1}
+    return op.run(y, x, writer, x_names=list(names), contrasts=contrasts, n_shuffle=200,
+                  seed=0, linear=False)
+
+
+def inventory(y, writer, feeling):
+    valid = np.isfinite(y)
+    people, group = np.unique(np.asarray(writer)[valid], return_inverse=True)
+    smallest = np.full(len(people), np.inf)
+    largest = np.full(len(people), -np.inf)
+    np.minimum.at(smallest, group, y[valid])
+    np.maximum.at(largest, group, y[valid])
+    return dict(reports=len(y), valid=int(valid.sum()), writers=len(np.unique(writer)),
+                validWriters=len(people), differing=int((largest > smallest).sum()),
+                byFeeling={str(f): int((valid & (feeling == f)).sum()) for f in np.unique(feeling)})
+
+
+def projection(week):
+    from w39_week42_topup_bindings import isear_rows
+
+    parent = week/"cards/TP185-bind/result.json"
+    bind = lane.read(parent)
+    meta = week.parent/"person-teacher/cb/isear-meta.json"
+    require_pin(meta, "3fa1f9025cfa2157baeb7fdddb642e7e574c312e7c7f6915ac021954424c12a4")
+    projection = parent.parent/"coping.jsonl"
+    require_pin(projection, bind["alignmentPin"])
+    import json
+    coping = list(map(json.loads, projection.read_bytes().splitlines()))
+    ids, people, code, pleasant, expect, intensity, cause = zip(*isear_rows(meta), strict=True)
+    if (len(ids) != bind["rows"] or len(set(people)) != bind["respondents"]
+            or [k for k, _ in coping] != list(ids)):
+        raise ValueError("ISEAR report or respondent alignment changed")
+    labels = np.array([bind["groups"][f]["feeling"] for f in code])
+    def values(codes, valid, yes=None):
+        return np.array([np.nan if z not in valid else int(z) if yes is None else int(z in yes)
+                         for z in codes], dtype=float)
+    answers = dict(other=values(cause, set("1234"), {"2", "3"}),
+                   self=values(cause, set("1234"), {"1"}),
+                   expect=values(expect, set("123")), intensity=values(intensity, set("1234")),
+                   pleasantness=values(pleasant, set("123")), coping=values([r[1] for r in coping], set("12345")))
+    for label, field in (("other", "cause"), ("expect", "expect"), ("coping", "coping")):
+        if int(np.isnan(answers[label]).sum()) != bind["missing"][field]:
+            raise ValueError("Projection missingness changed")
+    return answers, labels, np.asarray(people), lane.pin(parent)
+
+
+def description(week, name, check):
+    start = time.monotonic()
+    field = name.split("-", 2)[2]
+    first = name.startswith("TP185-first-")
+    op, qualification = operator(week, "spark" if first else "workstation")
+    check()
+    if first:
+        from w39_event import RATINGS
+
+        if field not in FIRST:
+            raise ValueError(field)
+        path = week/"copies/events.npz"
+        require_pin(path, EVENTS)
+        names = ("anger", "fear")
+        with np.load(path, allow_pickle=False) as source:
+            feelings = source["emotion"]
+            ok = np.isin(feelings, [*names, "sadness"])
+            labels = feelings[ok]
+            people = source["writer"][ok]
+            y = source["Y"][ok, RATINGS.index(field)].astype(float)
+        if len(labels) != 1650 or not np.all(np.isin(y[np.isfinite(y)], np.arange(1, 6))):
+            raise ValueError("Unexpected three-feeling panel or rating")
+        pin = EVENTS
+    else:
+        if field not in ("other", "self", "expect", "intensity", "pleasantness"):
+            raise ValueError(field)
+        names = FEELINGS
+        answers, labels, people, pin = projection(week)
+        y = answers[field]
+    check()
+    counts = inventory(y, people, labels)
+    result = fit(op, y, labels, people, names)
+    if not result["void"] and result["counts"]["strata_in_pairs"] != counts["differing"]:
+        raise ValueError("Writer count differs from independently enumerated pairs")
+    return dict(field=field, sample=counts, reference="sadness", result=result, sourcePin=pin,
+                qualification=qualification, operator=PAIRS, seconds=time.monotonic()-start,
+                limit="Within-person association only. No calibrated decision. "
+                      "The coefficients use the stored order and the reference is sadness.")
+

@@ -1,0 +1,121 @@
+{
+  "unit": "TP187-gradient-halves",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "19ccc850f5d72d414577d32c5304aaeb98b9c8650c63d81098f95ceb92690715",
+  "sourceReceiptPin": "79cab863d6f2facfad18729566051e0c371f9412269c7975e94d002a6333b97d",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "a9d6dcc5e0e15f372344a3f8f8552c9a3d303287497c4134d4cea21205db0936",
+    "draws": 2000,
+    "limit": "After-event ratings. Full-sample calibration does not assign words to halves.",
+    "margin": 0.020330824746641548,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "events": 3365,
+        "half": 0,
+        "links": {
+          "other": {
+            "est": -0.16154554018158232,
+            "hi": -0.1293440519043718,
+            "lo": -0.19227189188182045
+          },
+          "own": {
+            "est": -0.0003239102979535863,
+            "hi": 0.03566595884501912,
+            "lo": -0.03519829806173959
+          }
+        },
+        "reading": "description",
+        "writers": 1189
+      },
+      {
+        "events": 3235,
+        "half": 1,
+        "links": {
+          "other": {
+            "est": -0.14663023715430723,
+            "hi": -0.10892504896516668,
+            "lo": -0.18261769473802897
+          },
+          "own": {
+            "est": -0.013726718540109885,
+            "hi": 0.022454497053498654,
+            "lo": -0.05244358668166682
+          }
+        },
+        "reading": "description",
+        "writers": 1190
+      }
+    ],
+    "seconds": 1.046964855864644,
+    "smallest": 0.1,
+    "source": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "unit": "TP187-gradient-halves"
+  },
+  "sheet": {
+    "question": "Does the relationship persist in each half of writers?",
+    "prediction": "Estimate each feeling’s average profile on four writer folds and score the fifth. Use twenty standardized features, excluding intensity and importance. Within each feeling hold importance and the other distance measure fixed. Average partial rank correlations by event count. Use 2,000 whole-writer draws with the training profiles held fixed.",
+    "source": "Recalled events with complete ratings across 13 feelings. Nearness is negative Euclidean distance.",
+    "size": "Split 2,379 writers by the registered key hash. Refit all five folds within each half.",
+    "columns": [
+      "Panel",
+      "Nearness to",
+      "Writers",
+      "Events",
+      "Link",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        1,
+        "Matching feeling",
+        1189,
+        3365,
+        -0.0003239102979535863,
+        -0.03519829806173959,
+        0.03566595884501912
+      ],
+      [
+        1,
+        "Other feelings",
+        1189,
+        3365,
+        -0.16154554018158232,
+        -0.19227189188182045,
+        -0.1293440519043718
+      ],
+      [
+        2,
+        "Matching feeling",
+        1190,
+        3235,
+        -0.013726718540109885,
+        -0.05244358668166682,
+        0.022454497053498654
+      ],
+      [
+        2,
+        "Other feelings",
+        1190,
+        3235,
+        -0.14663023715430723,
+        -0.18261769473802897,
+        -0.10892504896516668
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Both matching links are close to zero and both intervals include zero. Greater distance from the other feelings accompanies higher intensity in both halves.",
+    "limit": "The full-sample calibration gives the halves no separate decision. The split checks stability within this panel.",
+    "prior": "The construction recovered the .10 target in 17 of 20 simulations and the .30 target in 14. Recovery did not rise consistently with the target.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_corners.py",
+      "scripts/w39_week42_r44_gradient.py",
+      "docs/exchange/r48/R42-TP187-cal.md"
+    ]
+  }
+}

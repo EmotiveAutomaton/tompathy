@@ -1,6 +1,40 @@
-**Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.**
+**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.**
 
 # Round 42 · December 10–18
+
+## Wednesday, December 16 · 06:21 Pacific
+
+[All 33 new reports and their hashes](r42/block-108/checkpoint-dec16-0518.json) · [Unit status and measured minutes](r42/ROUND44_UNIT_STATE.md) · [Workstation recovery](r42/block-100/REPAIR.md)
+
+### What the ratings can tell us
+
+**A typical report need not describe a more intense feeling.** Across [6,600 recalled events](r48/R42-TP187-gradient.md) from 2,379 writers, closeness to the average profile for the named feeling had a partial rank correlation of −.00674 with intensity, interval [−.03212, .01870]. This missed the registered prediction. The two [writer halves](r48/R42-TP187-gradient-halves.md) agreed. Closeness to the *other* profiles had a link of −.15438. The [simulation](r48/R42-TP187-cal.md) recovered the .10 target in 17 of 20 worlds, but only 14 at .30. Recovery was uneven.
+
+**Sadness was the exception in a different test.** Among 550 sadness reports from 493 writers, the [SADNESS reading](r48/R42-TP188-sadness-first.md) added .14705 in ranking skill above length, interval [.05564, .23621]. The gain exceeded the upper rotation limit of .12712 and cleared both [writer halves](r48/R42-TP188-halves-first.md). PRIDE missed in both halves. Anger, fear and disgust were inconclusive under the half rule. The original Q21 panel reproduces nine varying columns and one constant SHAME column. That column gave zero gain and has no fitted direction to rotate. No replacement head was used. Seven additional tables describe all ten readings without a decision. The second instrument is pending. No display change follows.
+
+**Within the same writer**, [responsibility assigned to others](r48/R42-TP185-first-other_responsblt.md) was higher in anger than fear by 2.158 log odds [1.622, 2.694]. [Control](r48/R42-TP185-first-self_control.md) was higher in both than in sadness. [Predictability](r48/R42-TP185-first-predict_conseq.md) was lower in fear than sadness. These are descriptions. The second questionnaire retains its own language and calibration.
+
+### Controls and limits
+
+| Study | Result | Consequence |
+|---|---|---|
+| [TP184](r48/R42-TP184-cal-events.md) | CoSoWELL, recalled events and negotiation yielded margins .056779, .032114 and .067730. | Six of seven new margins are filed. Talk remains in progress. Keep both prior calibrations and wait for the eight-source comparison. |
+| [TP189](r48/R42-TP189-gate-B.md) | B’s agreement with writer responsibility was .561491 against .60. Of 1,650 reports, 687 were marked OTHER, 834 otherwise and 129 missing. | B failed. W is incomplete. No paired agreement or two-failure conclusion. |
+| [TP190](r48/R42-TP190-cal.md) | The strongest .60 target passed 10 of 20 trials against 16 required. Noise passed once. | Closed at calibration. No observed lead comparison was run. |
+| [TP191](r48/R42-TP191-cal.md) | The 19-tag matching simulation gave 0, 14, 20 and 20 hits at 0, .10, .20 and .30. The margin was .267565. | The real check awaits W. The prior estimate shrank from −1.011 to −.739 with adjustment and retained its sign. Any new same-source interpretation remains provisional. |
+| [TP193](r48/R42-TP193-early-late.md) | Among 388 writers the median gap was 109 days. FEAR and SADNESS declined. [Only plain FEAR](r48/R42-TP193-early-late-rot.md) fell outside its rotation band. | The topic-adjusted comparisons stayed inside their bands. The broader 852-writer reader check needs more Q85 coverage. |
+| [TP194](r48/R42-TP194-arm.md) | Corrected lead −.596740 [−.627060, −.564971]. One of 2,000 draws was undefined. [Additional skill](r48/R42-TP194-raw.md) was .000451 [−.004304, .005459]. | With current worry known, the text reading showed no clear improvement in next-wave prediction. |
+| [TP195](r48/R42-TP195-cal.md) | Of 294 gate contrasts, 182 were clear and 112 unclear. At most 45 wins in 112 would put the upper bound below half. | This is a hypothetical cutoff. The gate, vote comparison and finish comparison remain closed. |
+
+### Capacity and recovery
+
+Q91 and Q92 finished ahead of Q85. All 32,778 previous Q85 rows were retained. At 06:14:12 Pacific the same Spark GPU worker had saved 64,921 valid ratings of 304,346. The workstation talk calibration retained its counted lease. Its remaining five queued fits keep their order. TP186-cal-on never started and needs its completed parent before it can be queued again.
+
+The workstation model server timed out during loading. [G58, G64 and G65](r42/block-100/REPAIR.md) closed with 80,114, 57 and 1 saved answers respectively, of which 79,117, 47 and 1 were usable. The retries left the prefixes intact. No T8 or T9 transfer occurred. [Block 104](r42/block-104/workstation_gpu.json) is armed. G59 waits for cold-start headroom with the GPU lease released, then G60 follows. At 06:20:58 Pacific, free device memory was 6,114 MiB against the 7,787 MiB startup check. No inference took place during the admission wait.
+
+Spark’s unarmed turnaround intervals with work available totaled 1.6491 hours. Recorded as faults under ID, all times Pacific. 04:23:16–05:20:33, 05:20:59–05:29:22, 05:35:59–05:39:42, 05:39:51–05:46:32, 05:46:35–05:49:10, 05:49:16–05:58:14, 06:00:20–06:04:59, 06:05:03–06:07:11, 06:10:18–06:11:38, 06:14:22–06:17:35. The final dry interval started at 06:19:43. Spark exhausted the available ID and IE descriptions. The remaining real comparisons require workstation-only source bindings, more reader coverage or unavailable data. PRISM had no staging marker. TP192 stops at binding and the frontier arm stays closed.
+
+The December 16 check arrived at 05:18 Pacific. The next check is scheduled for 11:15 Pacific. The Friday closing table remains due at the first wake at or after 20:00 Pacific.
 
 ## Tuesday, December 15 · 23:20 Pacific
 

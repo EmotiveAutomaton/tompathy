@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.** December 16, 06:21 Pacific. Thirty-three new reports are source-bound. The matching profile gradient missed. Sadness cleared the first-source intensity test in both halves. Q85 continues on Spark. G58, G64 and G65 closed incomplete after local reader timeouts. G59 waits for GPU headroom with G60 queued. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Unit inventory](docs/exchange/r42/ROUND44_UNIT_STATE.md) · [Recovery](docs/exchange/r42/block-100/REPAIR.md)
+
 **December 15, 23:20 Pacific. Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** Three new calibration margins are filed. Four remain before the display decision. Q92 finished with 19,895 valid answers out of 20,300. Q85 resumed from all 32,778 prior rows. G58 continues locally. [Measurements and limits](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Queue](docs/exchange/r42/ROUND44_UNIT_STATE.md)
 
 **December 15, 18:04 Pacific. Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** Both four-table replays matched exactly. Both CPUs are running TP184. Spark continues Q92 and the workstation continues G58. [Unit inventory](docs/exchange/r42/ROUND44_UNIT_STATE.md) · [Return](docs/exchange/THEORY_RETURN_2026-12-18.md)

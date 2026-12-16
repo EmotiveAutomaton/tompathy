@@ -1,0 +1,343 @@
+{
+  "unit": "TP188-cal-first",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "eaab7fb28c2e7629b6bc0b589e4773e7bf8b517bbcb0acabf19ad5af9252e069",
+  "sourceReceiptPin": "1b55b401468f72c888a017ae880504392ba921f389a1376b74b3b51f4b7d9249",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "draws": 2000,
+    "foundAtPointThree": {
+      "sadness": true,
+      "shame": true
+    },
+    "limit": "Simulated intensity and log length only. Use the largest null 95th percentile across both sizes. Break count ties by writers then absolute length link.",
+    "margin": 0.08969662636709046,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "pins": {
+      "events": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "texts": "ccb314d8d700e08aaed526e287868204df0a2d5a82d6c7c3c07b8701967e4f92"
+    },
+    "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "rotations": 50,
+    "seconds": 185.94503879267722,
+    "shapes": {
+      "sadness": {
+        "events": 550,
+        "link": -0.07436068574572038,
+        "people": 493,
+        "stepCounts": [
+          1,
+          11,
+          58,
+          123,
+          357
+        ]
+      },
+      "shame": {
+        "events": 275,
+        "link": 0.05881067148861096,
+        "people": 252,
+        "stepCounts": [
+          1,
+          12,
+          54,
+          97,
+          111
+        ]
+      }
+    },
+    "shuffles": 200,
+    "smallest": {
+      "sadness": 0.3,
+      "shame": 0.2
+    },
+    "table": [
+      {
+        "cell": "noise",
+        "group": "shame",
+        "hits": 0,
+        "median": -0.0029112600331506894,
+        "n": 20,
+        "p95": 0.08048684350645621,
+        "void": 0
+      },
+      {
+        "cell": "length",
+        "group": "shame",
+        "hits": 1,
+        "median": -0.018631235099555422,
+        "n": 20,
+        "p95": 0.08969662636709046,
+        "void": 0
+      },
+      {
+        "cell": "typical",
+        "group": "shame",
+        "hits": 0,
+        "median": 0.002951947966739893,
+        "n": 20,
+        "p95": 0.05841489855716273,
+        "void": 0
+      },
+      {
+        "cell": "0.1",
+        "group": "shame",
+        "hits": 7,
+        "median": 0.08667036534428568,
+        "n": 20,
+        "p95": 0.21058635761857,
+        "void": 0
+      },
+      {
+        "cell": "0.15",
+        "group": "shame",
+        "hits": 7,
+        "median": 0.10212993763571948,
+        "n": 20,
+        "p95": 0.25953986834614523,
+        "void": 0
+      },
+      {
+        "cell": "0.2",
+        "group": "shame",
+        "hits": 16,
+        "median": 0.18571554345645522,
+        "n": 20,
+        "p95": 0.28560334564235146,
+        "void": 0
+      },
+      {
+        "cell": "0.3",
+        "group": "shame",
+        "hits": 20,
+        "median": 0.31298002983363354,
+        "n": 20,
+        "p95": 0.4483194895727373,
+        "void": 0
+      },
+      {
+        "cell": "noise",
+        "group": "sadness",
+        "hits": 0,
+        "median": -0.004501303240113759,
+        "n": 20,
+        "p95": 0.013897298202465139,
+        "void": 0
+      },
+      {
+        "cell": "length",
+        "group": "sadness",
+        "hits": 0,
+        "median": -0.010718069423134814,
+        "n": 20,
+        "p95": 0.0034743597568882957,
+        "void": 0
+      },
+      {
+        "cell": "typical",
+        "group": "sadness",
+        "hits": 0,
+        "median": -0.01276408725436669,
+        "n": 20,
+        "p95": 0.03348034532060471,
+        "void": 0
+      },
+      {
+        "cell": "0.1",
+        "group": "sadness",
+        "hits": 2,
+        "median": 0.04136207798392594,
+        "n": 20,
+        "p95": 0.09802957062614112,
+        "void": 0
+      },
+      {
+        "cell": "0.15",
+        "group": "sadness",
+        "hits": 9,
+        "median": 0.08901353241971935,
+        "n": 20,
+        "p95": 0.15102861453453356,
+        "void": 0
+      },
+      {
+        "cell": "0.2",
+        "group": "sadness",
+        "hits": 15,
+        "median": 0.13682416187919605,
+        "n": 20,
+        "p95": 0.21128213482726246,
+        "void": 0
+      },
+      {
+        "cell": "0.3",
+        "group": "sadness",
+        "hits": 20,
+        "median": 0.25349881412500475,
+        "n": 20,
+        "p95": 0.33080640406542366,
+        "void": 0
+      }
+    ],
+    "unit": "TP188-cal-first"
+  },
+  "sheet": {
+    "question": "Which planted intensity links clear the first panel’s ranking test?",
+    "prediction": "Preserve writer group sizes and exact intensity step counts. Generate log length with the observed correlation. Use five writer folds, 50 rotations, 2,000 writer draws and 200 shuffles. Take the largest 95th percentile over six null cells. Require at least 16 hits per 20 panels.",
+    "source": "Synthetic panels match shame with 275 events and 252 writers, and sadness with 550 events and 493 writers. Among ties choose more writers, then the larger absolute length link.",
+    "size": "Fourteen cells and 280 panels. Spark took 3.099084 minutes.",
+    "columns": [
+      "Shape",
+      "Condition",
+      "Panels",
+      "Hits",
+      "Median gain",
+      "95th percentile",
+      "Void"
+    ],
+    "rows": [
+      [
+        "shame",
+        "noise",
+        20,
+        0,
+        -0.0029112600331506894,
+        0.08048684350645621,
+        0
+      ],
+      [
+        "shame",
+        "length",
+        20,
+        1,
+        -0.018631235099555422,
+        0.08969662636709046,
+        0
+      ],
+      [
+        "shame",
+        "typical",
+        20,
+        0,
+        0.002951947966739893,
+        0.05841489855716273,
+        0
+      ],
+      [
+        "shame",
+        "0.1",
+        20,
+        7,
+        0.08667036534428568,
+        0.21058635761857,
+        0
+      ],
+      [
+        "shame",
+        "0.15",
+        20,
+        7,
+        0.10212993763571948,
+        0.25953986834614523,
+        0
+      ],
+      [
+        "shame",
+        "0.2",
+        20,
+        16,
+        0.18571554345645522,
+        0.28560334564235146,
+        0
+      ],
+      [
+        "shame",
+        "0.3",
+        20,
+        20,
+        0.31298002983363354,
+        0.4483194895727373,
+        0
+      ],
+      [
+        "sadness",
+        "noise",
+        20,
+        0,
+        -0.004501303240113759,
+        0.013897298202465139,
+        0
+      ],
+      [
+        "sadness",
+        "length",
+        20,
+        0,
+        -0.010718069423134814,
+        0.0034743597568882957,
+        0
+      ],
+      [
+        "sadness",
+        "typical",
+        20,
+        0,
+        -0.01276408725436669,
+        0.03348034532060471,
+        0
+      ],
+      [
+        "sadness",
+        "0.1",
+        20,
+        2,
+        0.04136207798392594,
+        0.09802957062614112,
+        0
+      ],
+      [
+        "sadness",
+        "0.15",
+        20,
+        9,
+        0.08901353241971935,
+        0.15102861453453356,
+        0
+      ],
+      [
+        "sadness",
+        "0.2",
+        20,
+        15,
+        0.13682416187919605,
+        0.21128213482726246,
+        0
+      ],
+      [
+        "sadness",
+        "0.3",
+        20,
+        20,
+        0.25349881412500475,
+        0.33080640406542366,
+        0
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "The margin is .089697. The smallest recovered targets were .20 at 275 events and .30 at 550. Both recovered .30 in all 20 panels.",
+    "limit": "The simulation checks the sample sizes. A fitted head and its rotated band are still needed for a decision on actual reports.",
+    "prior": "Of the six null conditions, length at the smaller size passed once. All other null counts were zero.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_strength.py",
+      "docs/exchange/r48/R42-TP188-build.md",
+      "docs/exchange/r42/block-106/tables/TP188-cal-first-worlds.csv"
+    ]
+  },
+  "releasedFilePins": {
+    "docs/exchange/r42/block-106/tables/TP188-cal-first-worlds.csv": "9733c3e55b72d765a7aec390e49f19af485e3f9970fe797b05e9c15a4b2c2fbf"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "unit": "TP185-first-self_control",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "bd314b072c0b544985d50201d445a7d0a5a891e26a70f2798a2b9406ad079cd5",
+  "sourceReceiptPin": "a0e740ca1068911f2de46ccb704b7b9ff443d8c5b522b50e38f5705032e15661",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "field": "self_control",
+    "limit": "Within-person association only. No calibrated decision. The coefficients use the stored order and the reference is sadness.",
+    "operator": "dc7750ce313349b89eddaf29e0a1d989efc4a3e7ec8cd885a5c5ddfe22e5d79c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "qualification": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "reference": "sadness",
+    "result": {
+      "coef": {
+        "anger": {
+          "est": 0.7595541548720122,
+          "hi": 1.2332833167795751,
+          "lo": 0.2858249929644491,
+          "se": 0.24170299334287687
+        },
+        "fear": {
+          "est": 0.8980315611378046,
+          "hi": 1.3275142482124185,
+          "lo": 0.46854887406319073,
+          "se": 0.21912784646162814
+        }
+      },
+      "contrast": {
+        "anger_minus_fear": {
+          "est": -0.1384774062657924,
+          "hi": 0.2615572543864528,
+          "lo": -0.5385120669180377,
+          "se": 0.20410306710106285
+        }
+      },
+      "counts": {
+        "clusters_in_pairs": 234,
+        "converged": true,
+        "moderated": 0,
+        "pairs": 570,
+        "q": 2,
+        "rows": 1650,
+        "strata": 1154,
+        "strata_in_pairs": 234
+      },
+      "deal": {},
+      "linear": null,
+      "n_shuffle": 200,
+      "names": [
+        "anger",
+        "fear"
+      ],
+      "ratio": {},
+      "ratio_contrast": {},
+      "reason": "",
+      "shuffle": {
+        "anger": 0,
+        "fear": 0
+      },
+      "void": false
+    },
+    "sample": {
+      "byFeeling": {
+        "anger": 550,
+        "fear": 550,
+        "sadness": 550
+      },
+      "differing": 234,
+      "reports": 1650,
+      "valid": 1650,
+      "validWriters": 1154,
+      "writers": 1154
+    },
+    "seconds": 0.947821079287678,
+    "sourcePin": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "unit": "TP185-first-self_control"
+  },
+  "sheet": {
+    "question": "Did writers report different levels of personal control across the three feelings?",
+    "prediction": "Fit the registered within-writer ordinal comparison to the stored five-step rating. Sadness is the reference. Intervals use writer clusters. Shuffle counts cover the two reference coefficients only, over 200 shuffles.",
+    "source": "The recalled event panel contains 550 reports each of anger, fear and sadness. Each writer supplies their own rating.",
+    "size": "All 1,650 reports from 1,154 writers had ratings. 234 writers supplied 570 informative pairs. Spark took 0.01580 minutes.",
+    "columns": [
+      "Comparison",
+      "Log odds",
+      "Standard error",
+      "Lower 95%",
+      "Upper 95%",
+      "Shuffle count"
+    ],
+    "rows": [
+      [
+        "Anger versus sadness",
+        0.759554,
+        0.241703,
+        0.285825,
+        1.233283,
+        0
+      ],
+      [
+        "Fear versus sadness",
+        0.898032,
+        0.219128,
+        0.468549,
+        1.327514,
+        0
+      ],
+      [
+        "Anger versus fear",
+        -0.138477,
+        0.204103,
+        -0.538512,
+        0.261557,
+        "Not tested"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Control scores were higher in anger and fear than in sadness. The anger versus fear interval includes zero.",
+    "limit": "Only writers with different ratings contribute pairs. This describes within-writer differences in the recorded answers. It cannot establish a cause or a channel decision.",
+    "prior": "This first-source description remains separate from the second questionnaire and its calibrated comparisons.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_pairs.py",
+      "docs/exchange/r48/R42-TP183-qualify-spark.md"
+    ]
+  }
+}

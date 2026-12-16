@@ -2,7 +2,7 @@
 
 [December 15 queue and current dependencies](ROUND44_UNIT_STATE.md)
 
-**Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** [Current checkpoint](block-95/checkpoint-dec15-2319.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
+**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.** [Current checkpoint](block-108/checkpoint-dec16-0518.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
 
 ## Reader and encoder jobs
 
@@ -18,9 +18,9 @@
 | G55 | Landed | All 24,850 chat situations from 810 writers yielded eight ratings. The native worker exited at 01:23:31 Pacific. Spark received the last 3,789 answer rows. [Sheet](../r48/R42-G55.md) |
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
 | G57 | Landed | 49,395 of 49,395 valid. Full ordered appraisal transfer verified. [Report](../r48/R42-G57.md) |
-| G58 | Running | At 23:20 Pacific, the same workstation worker had saved 74,581 answers, 73,638 usable. |
-| G59 | Blocked | T7 is verified. G58, G64 and G65 precede this pass. |
-| G60 | Blocked | Fillers follow all eligible scientific passes on their own lane, subject to the December 21 lock. |
+| G58 | Closed incomplete | 80,114 saved, 79,117 usable. No paired talk result. |
+| G59 | Waiting | Block 104, admission before local model loading. T7 verified. |
+| G60 | Queued | Behind G59. No saved answers on the first load attempt. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
@@ -28,7 +28,7 @@
 | Q82 | Landed | 48,943 of 49,812 usable. [Report](../r48/R42-Q82.md) |
 | Q83 | Landed | 37,472 of 37,486 complete. The registered T1 panels and native release were verified. [Report](../r48/R42-Q83.md) |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
-| Q85 | Running | Resumed after Q92 with 32,778 verified prior answers. At 23:20 Pacific, 45,761 saved. [Priority order](block-74/armed.json) |
+| Q85 | Running | Spark, 64,921 valid of 304,346 at 06:14:12 Pacific. All 32,778 earlier rows retained. |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
 | Q87 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
 | Q88 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
@@ -191,7 +191,7 @@
 | TP171-coso | Landed | Both alternatives kept contact and network size. Length and tone led on loneliness. [Social and prompt comparisons](../r48/R42-TP171-coso-comparisons.md) · [Forecasts](../r48/R42-TP171-coso-forecasts.md) |
 | TP171-negotiation | Landed | Primary corrected leads were B -0.13376 (95% interval -0.17969 to -0.08737) (gone), mean -0.12509 (95% interval -0.16804 to -0.07956) (gone). [TP171-negotiation](../r48/R42-TP171-negotiation.md) |
 | TP171-forum | Landed | Both reader panels favored the plain features. [Report](../r48/R42-TP171-forum.md) |
-| TP171-talk | Blocked | The full first-reader comparison is filed. The paired comparison needs the workstation’s G58. |
+| TP171-talk | Blocked | First-reader result filed. The paired arm closed with G58 incomplete. |
 | TP171-waves | Landed | Levels, changes, event impact, concerns and the topic residual are filed. [Additional source comparisons](../r48/R42-TP171-waves-comparisons.md) |
 | TP171-chat | Landed | Named loss and masked and unmasked transfers filed. [Cross-source results](../r48/R42-TP171-chat-transfer.md) · [Event arm](../r48/R42-TP171-chat-event-keys.md) |
 

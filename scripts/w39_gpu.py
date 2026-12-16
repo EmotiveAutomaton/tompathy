@@ -3,6 +3,7 @@
 import contextlib
 import json
 import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -132,6 +133,24 @@ def embeds(out, guard):
     return {f.name: lane.pin(f) for f in path.glob("*.json")}
 
 
+def cold_start_ready(block, job):
+    """Protect the last G59/G60 load attempts after the block 100 server stalls."""
+    if job not in ("G59", "G60") or block.name != "workstation_gpu":
+        return True
+    # 7,116 MiB free without the reader and 353 MiB during the failed load.
+    # Keep one GiB free over that observed difference during cold start.
+    required = (7116 - 353) + 1024
+    sample = subprocess.check_output(
+        ["nvidia-smi", "--id=0", "--query-gpu=memory.free", "--format=csv,noheader,nounits"],
+        text=True, timeout=15,
+    )
+    free = int(sample.strip())
+    lane.write(block / (job + "-cold-start.json"), dict(
+        at=lane.now(), job=job, freeMiB=free, requiredMiB=required, admitted=free >= required
+    ))
+    return free >= required
+
+
 def run(week, job, name):
     if os.name == "nt" and (week / "workstation-gpu-hold.json").exists():
         raise Park("Workstation GPU reserved for the owner")
@@ -149,6 +168,8 @@ def run(week, job, name):
     with lane.lease(gpu.lock_path(old)):
         gpu.check_stop(old)
         if lane.core.api("ps")["models"]:
+            return 74
+        if not cold_start_ready(block, job):
             return 74
         lane.write(
             out / "owner.json",

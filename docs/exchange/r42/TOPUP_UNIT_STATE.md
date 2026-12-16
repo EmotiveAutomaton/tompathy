@@ -2,7 +2,7 @@
 
 [December 15 queue and current dependencies](ROUND44_UNIT_STATE.md)
 
-**Workstation CPU active since 17:51:39 Pacific. Spark CPU active since 17:49:29 Pacific. Neither lane is dry.** [Current checkpoint](block-95/checkpoint-dec15-2319.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
+**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.** [Current checkpoint](block-108/checkpoint-dec16-0518.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -59,7 +59,7 @@
 | Q90 | Landed | All three passes verified. [Report](../r48/R42-Q90.md) |
 | G62 | Landed | 971 scored sides and 261 empty slots delivered through the local exchange. [Report](../r48/R42-G62.md) |
 | G63 | Landed | 537 and 542 usable marks on 600 sides. [Report](../r48/R42-G63.md) |
-| G59, carried from December 9 | Blocked behind G58, G64 and G65 | T7 delivered all 20,000 blind battles. G59 keeps its registered first 5,000 analysis roster and place in the workstation queue. |
+| G59, carried from December 9 | Waiting for admission | T7 verified. The registered first 5,000 battles await local reader headroom. |
 
 The release file for G62 contains 616 old/new pairs. All new sentences have text. In 261 pairs the old sentence is empty. All 1,232 positions stay in the return, and an empty side receives eight missing values. The private return to T92-meter consists of event ID, side and the eight appraisal scores, with a schema and checksum.
 

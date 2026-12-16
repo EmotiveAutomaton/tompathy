@@ -1,0 +1,305 @@
+{
+  "unit": "TP189-gate-B",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "ae6c563b3aefbbc8268d8b22bc48297499755add787f16d037441f5cb89653c1",
+  "sourceReceiptPin": "63bd529508c3a128857bcc0ba7ed96a92c2a709d7fa99eba5b10f1ba4a0779ca",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "answers": "2b61b6e61907066b1b0dcff66f5afe2e96010401d78fd347fe7ee2af276209df",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "method": "Valid pairs only, keeping UNCLEAR and invalid replies missing. Fixed-cut shuffles permute marks among complete pairs. No downstream outcome evaluated.",
+    "minEach": 30,
+    "minKappa": 0.6,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "passed": false,
+    "ratings": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "receipt": "88144cf565e25d7fb8b847776a26367177f9932fad39c1f8a1d56d8a37f42679",
+    "registeredCut": 4,
+    "role": "B",
+    "roster": "884550e12bb714fac937263a976657efb220f5bd43467dd807d240e326c93a00",
+    "tables": {
+      "OTHER": {
+        "3": {
+          "kappa": 0.49713424744656526,
+          "marked": 687,
+          "missing": 129,
+          "n": 1521,
+          "nShuffles": 200,
+          "negative": 834,
+          "otherSide": 978,
+          "shuffled": [
+            -0.04539776039734397,
+            0.0006662780044973765,
+            0.04417120316179198
+          ]
+        },
+        "4": {
+          "kappa": 0.5614905115764908,
+          "marked": 687,
+          "missing": 129,
+          "n": 1521,
+          "nShuffles": 200,
+          "negative": 834,
+          "otherSide": 867,
+          "shuffled": [
+            -0.0456764723945219,
+            -0.0015660504820978935,
+            0.05045830006755515
+          ]
+        },
+        "5": {
+          "kappa": 0.5247630143515332,
+          "marked": 687,
+          "missing": 129,
+          "n": 1521,
+          "nShuffles": 200,
+          "negative": 834,
+          "otherSide": 599,
+          "shuffled": [
+            -0.041963803421066564,
+            -0.0014881109993115501,
+            0.04952602870306625
+          ]
+        }
+      },
+      "SELF": {
+        "3": {
+          "kappa": 0.4874074842188492,
+          "marked": 385,
+          "missing": 129,
+          "n": 1521,
+          "nShuffles": 200,
+          "negative": 1136,
+          "otherSide": 453,
+          "shuffled": [
+            -0.05475767670352176,
+            -0.0021840853413524477,
+            0.05047165225732027
+          ]
+        },
+        "4": {
+          "kappa": 0.45928945088096534,
+          "marked": 385,
+          "missing": 129,
+          "n": 1521,
+          "nShuffles": 200,
+          "negative": 1136,
+          "otherSide": 299,
+          "shuffled": [
+            -0.047626688918129594,
+            -0.004444943675984467,
+            0.05000160467280722
+          ]
+        },
+        "5": {
+          "kappa": 0.2930431448192519,
+          "marked": 385,
+          "missing": 129,
+          "n": 1521,
+          "nShuffles": 200,
+          "negative": 1136,
+          "otherSide": 137,
+          "shuffled": [
+            -0.042761361391603435,
+            -0.0029950382876863546,
+            0.045608245505990075
+          ]
+        }
+      },
+      "YES": {
+        "3": {
+          "kappa": 0.10394048225154688,
+          "marked": 68,
+          "missing": 643,
+          "n": 1007,
+          "nShuffles": 200,
+          "negative": 939,
+          "otherSide": 422,
+          "shuffled": [
+            -0.034625422554914936,
+            1.605364670051717e-05,
+            0.030038666354767245
+          ]
+        },
+        "4": {
+          "kappa": 0.1422399195410556,
+          "marked": 68,
+          "missing": 643,
+          "n": 1007,
+          "nShuffles": 200,
+          "negative": 939,
+          "otherSide": 257,
+          "shuffled": [
+            -0.043780338871727505,
+            -0.0024425036688868135,
+            0.045784970734427326
+          ]
+        },
+        "5": {
+          "kappa": 0.17708857697613148,
+          "marked": 68,
+          "missing": 643,
+          "n": 1007,
+          "nShuffles": 200,
+          "negative": 939,
+          "otherSide": 97,
+          "shuffled": [
+            -0.04674333008636075,
+            -0.0006602903970241167,
+            0.04542274929231252
+          ]
+        }
+      }
+    },
+    "unit": "TP189-gate-B"
+  },
+  "sheet": {
+    "question": "Does reader B agree with writers about responsibility for a recalled event?",
+    "prediction": "Require at least 30 events on each side and kappa of at least .60 for OTHER against writer ratings 4 or 5. Compare with 200 permutations of the reader marks. Cuts 3 and 5, self responsibility and prediction are descriptive.",
+    "source": "crowd-enVENT recalled events and reader B, Q91. YES denotes foreseeing the event.",
+    "size": "1,650 events across anger, sadness and fear. The registered comparison uses 1,521 paired judgments. Invalid or unclear replies stay missing.",
+    "columns": [
+      "Mark",
+      "Minimum rating",
+      "Paired",
+      "Missing",
+      "Marked",
+      "Negative",
+      "Writer yes",
+      "Kappa",
+      "Shuffle 2.5%",
+      "Median",
+      "97.5%"
+    ],
+    "rows": [
+      [
+        "OTHER",
+        "3",
+        1521,
+        129,
+        687,
+        834,
+        978,
+        0.49713424744656526,
+        -0.04539776039734397,
+        0.0006662780044973765,
+        0.04417120316179198
+      ],
+      [
+        "OTHER",
+        "4",
+        1521,
+        129,
+        687,
+        834,
+        867,
+        0.5614905115764908,
+        -0.0456764723945219,
+        -0.0015660504820978935,
+        0.05045830006755515
+      ],
+      [
+        "OTHER",
+        "5",
+        1521,
+        129,
+        687,
+        834,
+        599,
+        0.5247630143515332,
+        -0.041963803421066564,
+        -0.0014881109993115501,
+        0.04952602870306625
+      ],
+      [
+        "SELF",
+        "3",
+        1521,
+        129,
+        385,
+        1136,
+        453,
+        0.4874074842188492,
+        -0.05475767670352176,
+        -0.0021840853413524477,
+        0.05047165225732027
+      ],
+      [
+        "SELF",
+        "4",
+        1521,
+        129,
+        385,
+        1136,
+        299,
+        0.45928945088096534,
+        -0.047626688918129594,
+        -0.004444943675984467,
+        0.05000160467280722
+      ],
+      [
+        "SELF",
+        "5",
+        1521,
+        129,
+        385,
+        1136,
+        137,
+        0.2930431448192519,
+        -0.042761361391603435,
+        -0.0029950382876863546,
+        0.045608245505990075
+      ],
+      [
+        "YES",
+        "3",
+        1007,
+        643,
+        68,
+        939,
+        422,
+        0.10394048225154688,
+        -0.034625422554914936,
+        1.605364670051717e-05,
+        0.030038666354767245
+      ],
+      [
+        "YES",
+        "4",
+        1007,
+        643,
+        68,
+        939,
+        257,
+        0.1422399195410556,
+        -0.043780338871727505,
+        -0.0024425036688868135,
+        0.045784970734427326
+      ],
+      [
+        "YES",
+        "5",
+        1007,
+        643,
+        68,
+        939,
+        97,
+        0.17708857697613148,
+        -0.04674333008636075,
+        -0.0006602903970241167,
+        0.04542274929231252
+      ]
+    ],
+    "verdict": "gate failed",
+    "headline": "B marked 687 OTHER and 834 otherwise. Kappa was .561491, below .60. Neither adjacent cut reached .60.",
+    "limit": "The count requirement passed. The agreement requirement failed. B cannot support the repairability tests. The separate W check is still required.",
+    "prior": "The questionnaire fixed the direction before the comparison. Agreement here concerns attribution of responsibility only.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_gate.py",
+      "docs/exchange/r48/R42-TP189-bind.md",
+      "docs/exchange/r48/R42-Q91.md"
+    ]
+  }
+}
