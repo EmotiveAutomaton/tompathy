@@ -1,0 +1,1404 @@
+{
+  "unit": "TP198-cal",
+  "pacificDate": "2026-12-16",
+  "armPin": "8df4bd156e07491e199dc76f622354a453b38027510251461df30c1b15fd04a7",
+  "sourceReceiptPin": "6fafa3a9df073063e62be98a8bd527267b059d3a2cc4c390dd236d7479fd6fcb",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "474a42ae1a00aa7c08dbde38a96b1778d929d6a27db7207a7be5f4303e571964",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "annotated": 4615,
+    "bindingPin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "constant": [],
+    "counts": {
+      "elicit-pref": 377,
+      "no-need": 196,
+      "non-strategic": 1455,
+      "other-need": 409,
+      "promote-coordination": 579,
+      "self-need": 964,
+      "showing-empathy": 254,
+      "small-talk": 1054,
+      "uv-part": 131,
+      "vouch-fair": 439
+    },
+    "dialogues": 396,
+    "eligible": [
+      "elicit-pref",
+      "non-strategic",
+      "other-need",
+      "promote-coordination",
+      "self-need",
+      "showing-empathy",
+      "small-talk",
+      "vouch-fair"
+    ],
+    "halves": [
+      1864,
+      1960
+    ],
+    "labels": {
+      "elicit-pref": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 1,
+            "n": 20,
+            "recovered": 1,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 15,
+            "n": 20,
+            "recovered": 15,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 5,
+            "n": 20,
+            "recovered": 5,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": false,
+        "progressPin": "8b79cd7e54e7c4626b874f3448b7e7b8da33a595d34d308594ed0d38ebda4e73",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.07505230125523013,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": null,
+        "trialSeconds": 12.72330869990401
+      },
+      "non-strategic": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 5,
+            "n": 20,
+            "recovered": 5,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 20,
+            "n": 20,
+            "recovered": 20,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 12,
+            "n": 20,
+            "recovered": 12,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": true,
+        "progressPin": "141886f38d71e4dd0f588f602db415f8354551ab7b7e7fe69aa84c52487902be",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.33577405857740583,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": 0.4,
+        "trialSeconds": 17.6900832017418
+      },
+      "other-need": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 1,
+            "n": 20,
+            "recovered": 1,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 19,
+            "n": 20,
+            "recovered": 19,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 5,
+            "n": 20,
+            "recovered": 5,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": true,
+        "progressPin": "140b50280b7b526780597382bf88104b8ada799ee6804c8628d1546caddb586a",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.0899581589958159,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": 0.4,
+        "trialSeconds": 12.470339498016983
+      },
+      "promote-coordination": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 1,
+            "n": 20,
+            "recovered": 1,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 17,
+            "n": 20,
+            "recovered": 17,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 5,
+            "n": 20,
+            "recovered": 5,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": true,
+        "progressPin": "290a57314ee851763e7205f7c60dc03a29f51f046b71aef3b4b4b5d72d697f73",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.13284518828451883,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": 0.4,
+        "trialSeconds": 14.846919202478603
+      },
+      "self-need": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 4,
+            "n": 20,
+            "recovered": 4,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 20,
+            "n": 20,
+            "recovered": 20,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 5,
+            "n": 20,
+            "recovered": 5,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": true,
+        "progressPin": "a3f380b5e9ee3468bb76d8c8c14daee266a8ca367fbbd97540be819ec0ea7bd3",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.20920502092050208,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": 0.4,
+        "trialSeconds": 13.441381398355588
+      },
+      "showing-empathy": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 1,
+            "n": 20,
+            "recovered": 1,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 13,
+            "n": 20,
+            "recovered": 13,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 6,
+            "n": 20,
+            "recovered": 6,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": false,
+        "progressPin": "a481bcd3f79f857d6099a3f5c361a666eeb5c62779d1790c83e66f439418a98d",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.0625,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": null,
+        "trialSeconds": 11.717668601311743
+      },
+      "small-talk": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 1,
+            "n": 20,
+            "recovered": 1,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 19,
+            "n": 20,
+            "recovered": 19,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 6,
+            "n": 20,
+            "recovered": 6,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": true,
+        "progressPin": "d1356d566988943ec4856f4c9549604ba36d58c93125a220b79bbba26a014395",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.1752092050209205,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": 0.4,
+        "trialSeconds": 17.648669698042795
+      },
+      "vouch-fair": {
+        "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+        "cells": [
+          {
+            "beta": 0.0,
+            "cell": "NOTHING",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": -0.3,
+            "cell": "ONE-",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "ONE+",
+            "confirmed": 0,
+            "n": 100,
+            "recovered": 0,
+            "typed": 0.0,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.1",
+            "confirmed": 0,
+            "n": 20,
+            "recovered": 0,
+            "typed": 0.1,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.2",
+            "confirmed": 1,
+            "n": 20,
+            "recovered": 1,
+            "typed": 0.2,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.0,
+            "cell": "TWO.4",
+            "confirmed": 17,
+            "n": 20,
+            "recovered": 17,
+            "typed": 0.4,
+            "voidFits": 0
+          },
+          {
+            "beta": 0.3,
+            "cell": "TWO.4+",
+            "confirmed": 5,
+            "n": 20,
+            "recovered": 5,
+            "typed": 0.4,
+            "voidFits": 0
+          }
+        ],
+        "passed": true,
+        "progressPin": "34dbafa97f970a103ba55b771e0925297f3b07271cfb50b1c63505d5329fe99c",
+        "settings": {
+          "clusters": 396,
+          "eligible": [
+            "SADNESS",
+            "RAGE",
+            "FEAR",
+            "DISGUST",
+            "SHAME"
+          ],
+          "groups": 792,
+          "pin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+          "rate": 0.10669456066945607,
+          "rows": 3824,
+          "seed": 0,
+          "shape": "turn"
+        },
+        "smallest": 0.4,
+        "trialSeconds": 15.670629499247298
+      }
+    },
+    "omitted": 0,
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "q62Pin": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+    "qualificationPin": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "rows": 3824,
+    "seconds": 127.34897050005384,
+    "speakers": 792,
+    "turnNumber": "original dialogue, one-based",
+    "unit": "TP198-cal"
+  },
+  "sheet": {
+    "question": "Can the split comparison recover a planted opposing pair for each eligible strategy?",
+    "prediction": "Use the observed successor positions and prevalence for each label. Cluster on dialogue and hold turn number. Require fewer than two confirmations in every 100 null panels and 16 recoveries in 20 at some zero-common-effect dose.",
+    "source": "CaSiNo ordinary turns and saved Q62 readings. The eligibility denominator is the set of turns carrying a known annotation. Missing annotations do not count as negative labels.",
+    "size": "4,615 annotated turns, 0 ambiguous or unaligned. 3,824 usable links for 792 speakers in 396 dialogues. The halves hold 1864 and 1960 links. Measured time 2.122 minutes.",
+    "columns": [
+      "Label",
+      "Turns",
+      "Control",
+      "Panels",
+      "Any pair",
+      "Planted",
+      "Void",
+      "Passed",
+      "Smallest"
+    ],
+    "rows": [
+      [
+        "elicit-pref",
+        377,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "elicit-pref",
+        377,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "elicit-pref",
+        377,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "elicit-pref",
+        377,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "elicit-pref",
+        377,
+        "TWO.2",
+        20,
+        1,
+        1,
+        0,
+        false,
+        null
+      ],
+      [
+        "elicit-pref",
+        377,
+        "TWO.4",
+        20,
+        15,
+        15,
+        0,
+        false,
+        null
+      ],
+      [
+        "elicit-pref",
+        377,
+        "TWO.4+",
+        20,
+        5,
+        5,
+        0,
+        false,
+        null
+      ],
+      [
+        "non-strategic",
+        1455,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "non-strategic",
+        1455,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "non-strategic",
+        1455,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "non-strategic",
+        1455,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "non-strategic",
+        1455,
+        "TWO.2",
+        20,
+        5,
+        5,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "non-strategic",
+        1455,
+        "TWO.4",
+        20,
+        20,
+        20,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "non-strategic",
+        1455,
+        "TWO.4+",
+        20,
+        12,
+        12,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "other-need",
+        409,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "other-need",
+        409,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "other-need",
+        409,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "other-need",
+        409,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "other-need",
+        409,
+        "TWO.2",
+        20,
+        1,
+        1,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "other-need",
+        409,
+        "TWO.4",
+        20,
+        19,
+        19,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "other-need",
+        409,
+        "TWO.4+",
+        20,
+        5,
+        5,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "promote-coordination",
+        579,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "promote-coordination",
+        579,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "promote-coordination",
+        579,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "promote-coordination",
+        579,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "promote-coordination",
+        579,
+        "TWO.2",
+        20,
+        1,
+        1,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "promote-coordination",
+        579,
+        "TWO.4",
+        20,
+        17,
+        17,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "promote-coordination",
+        579,
+        "TWO.4+",
+        20,
+        5,
+        5,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "self-need",
+        964,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "self-need",
+        964,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "self-need",
+        964,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "self-need",
+        964,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "self-need",
+        964,
+        "TWO.2",
+        20,
+        4,
+        4,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "self-need",
+        964,
+        "TWO.4",
+        20,
+        20,
+        20,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "self-need",
+        964,
+        "TWO.4+",
+        20,
+        5,
+        5,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "showing-empathy",
+        254,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "showing-empathy",
+        254,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "showing-empathy",
+        254,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "showing-empathy",
+        254,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        false,
+        null
+      ],
+      [
+        "showing-empathy",
+        254,
+        "TWO.2",
+        20,
+        1,
+        1,
+        0,
+        false,
+        null
+      ],
+      [
+        "showing-empathy",
+        254,
+        "TWO.4",
+        20,
+        13,
+        13,
+        0,
+        false,
+        null
+      ],
+      [
+        "showing-empathy",
+        254,
+        "TWO.4+",
+        20,
+        6,
+        6,
+        0,
+        false,
+        null
+      ],
+      [
+        "small-talk",
+        1054,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "small-talk",
+        1054,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "small-talk",
+        1054,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "small-talk",
+        1054,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "small-talk",
+        1054,
+        "TWO.2",
+        20,
+        1,
+        1,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "small-talk",
+        1054,
+        "TWO.4",
+        20,
+        19,
+        19,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "small-talk",
+        1054,
+        "TWO.4+",
+        20,
+        6,
+        6,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "vouch-fair",
+        439,
+        "NOTHING",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "vouch-fair",
+        439,
+        "ONE-",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "vouch-fair",
+        439,
+        "ONE+",
+        100,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "vouch-fair",
+        439,
+        "TWO.1",
+        20,
+        0,
+        0,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "vouch-fair",
+        439,
+        "TWO.2",
+        20,
+        1,
+        1,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "vouch-fair",
+        439,
+        "TWO.4",
+        20,
+        17,
+        17,
+        0,
+        true,
+        0.4
+      ],
+      [
+        "vouch-fair",
+        439,
+        "TWO.4+",
+        20,
+        5,
+        5,
+        0,
+        true,
+        0.4
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "6 of 8 label calibrations passed.",
+    "limit": "Speakers share the dialogue and respond to one another. A speaker’s scores can reflect the other speaker’s actions. These model scores carry no human feeling label. The calibration is per strategy and supplies no family-wide guarantee.",
+    "prior": "The walk-away analysis closed at 25 of the 50 required dialogues. The next-turn analysis uses a separate binding. No novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_negotiation16.py",
+      "scripts/w39_week42_crossing.py",
+      "docs/exchange/r48/R42-TP198-bind.md"
+    ]
+  }
+}
