@@ -1,0 +1,551 @@
+{
+  "unit": "TP198-bind",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "interruptPin": "b1446f609faba8216549be37b42ed3a30473c608b75ab5e9bd5e033de5a6a0f6",
+  "armPin": "23509284343169b269db91e7900da4f9adebc9719b99dc6b6bf6f6520f7e5d84",
+  "sourceReceiptPin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+  "aggregate": {
+    "sourcePin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "labels": [
+      "elicit-pref",
+      "no-need",
+      "non-strategic",
+      "other-need",
+      "promote-coordination",
+      "self-need",
+      "showing-empathy",
+      "small-talk",
+      "uv-part",
+      "vouch-fair"
+    ],
+    "labelledDialogues": 396,
+    "labelledTurns": 4615,
+    "unmatchedAnnotations": 0,
+    "emptyAnnotations": 0,
+    "deals": 1005,
+    "walkAway": 25,
+    "unclassified": 0,
+    "levels": {
+      "opponent_likeness": [
+        {
+          "count": 83,
+          "level": "Extremely dislike",
+          "share": 0.04029126213592233
+        },
+        {
+          "count": 991,
+          "level": "Extremely like",
+          "share": 0.4810679611650485
+        },
+        {
+          "count": 169,
+          "level": "Slightly dislike",
+          "share": 0.08203883495145631
+        },
+        {
+          "count": 643,
+          "level": "Slightly like",
+          "share": 0.31213592233009707
+        },
+        {
+          "count": 174,
+          "level": "Undecided",
+          "share": 0.08446601941747572
+        }
+      ],
+      "points_scored": [
+        {
+          "count": 53,
+          "level": 5,
+          "share": 0.025728155339805825
+        },
+        {
+          "count": 1,
+          "level": 6,
+          "share": 0.0004854368932038835
+        },
+        {
+          "count": 3,
+          "level": 7,
+          "share": 0.0014563106796116505
+        },
+        {
+          "count": 3,
+          "level": 9,
+          "share": 0.0014563106796116505
+        },
+        {
+          "count": 4,
+          "level": 10,
+          "share": 0.001941747572815534
+        },
+        {
+          "count": 8,
+          "level": 11,
+          "share": 0.003883495145631068
+        },
+        {
+          "count": 12,
+          "level": 12,
+          "share": 0.005825242718446602
+        },
+        {
+          "count": 28,
+          "level": 13,
+          "share": 0.013592233009708738
+        },
+        {
+          "count": 44,
+          "level": 14,
+          "share": 0.021359223300970873
+        },
+        {
+          "count": 50,
+          "level": 15,
+          "share": 0.024271844660194174
+        },
+        {
+          "count": 102,
+          "level": 16,
+          "share": 0.04951456310679612
+        },
+        {
+          "count": 330,
+          "level": 17,
+          "share": 0.16019417475728157
+        },
+        {
+          "count": 281,
+          "level": 18,
+          "share": 0.13640776699029125
+        },
+        {
+          "count": 377,
+          "level": 19,
+          "share": 0.18300970873786407
+        },
+        {
+          "count": 211,
+          "level": 20,
+          "share": 0.10242718446601942
+        },
+        {
+          "count": 171,
+          "level": 21,
+          "share": 0.08300970873786408
+        },
+        {
+          "count": 149,
+          "level": 22,
+          "share": 0.07233009708737864
+        },
+        {
+          "count": 174,
+          "level": 23,
+          "share": 0.08446601941747572
+        },
+        {
+          "count": 15,
+          "level": 24,
+          "share": 0.007281553398058253
+        },
+        {
+          "count": 19,
+          "level": 25,
+          "share": 0.009223300970873786
+        },
+        {
+          "count": 12,
+          "level": 26,
+          "share": 0.005825242718446602
+        },
+        {
+          "count": 6,
+          "level": 27,
+          "share": 0.002912621359223301
+        },
+        {
+          "count": 1,
+          "level": 28,
+          "share": 0.0004854368932038835
+        },
+        {
+          "count": 3,
+          "level": 29,
+          "share": 0.0014563106796116505
+        },
+        {
+          "count": 2,
+          "level": 31,
+          "share": 0.000970873786407767
+        },
+        {
+          "count": 1,
+          "level": 32,
+          "share": 0.0004854368932038835
+        }
+      ],
+      "satisfaction": [
+        {
+          "count": 51,
+          "level": "Extremely dissatisfied",
+          "share": 0.02475728155339806
+        },
+        {
+          "count": 951,
+          "level": "Extremely satisfied",
+          "share": 0.4616504854368932
+        },
+        {
+          "count": 182,
+          "level": "Slightly dissatisfied",
+          "share": 0.0883495145631068
+        },
+        {
+          "count": 787,
+          "level": "Slightly satisfied",
+          "share": 0.3820388349514563
+        },
+        {
+          "count": 89,
+          "level": "Undecided",
+          "share": 0.04320388349514563
+        }
+      ]
+    },
+    "turnQuartiles": [
+      12.0,
+      13.0,
+      14.0
+    ],
+    "ordinaryQuartiles": [
+      10.0,
+      11.0,
+      12.0
+    ],
+    "holdings": {
+      "A": [
+        "G46",
+        "G51",
+        "Q62",
+        "Q75"
+      ],
+      "B": [
+        "G51",
+        "Q62",
+        "Q75"
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Which negotiation labels and outcomes are available?",
+    "prediction": "Count only the registered source fields, eligible rows and saved table coverage.",
+    "source": "CaSiNo negotiation dialogues.",
+    "size": "1,030 dialogues and 2,060 participant perspectives.",
+    "columns": [
+      "Item",
+      "Scope",
+      "Count or value",
+      "Share"
+    ],
+    "rows": [
+      [
+        "Turn field",
+        "annotations",
+        "elicit-pref, no-need, non-strategic, other-need, promote-coordination, self-need, showing-empathy, small-talk, uv-part, vouch-fair",
+        "—"
+      ],
+      [
+        "labelledDialogues",
+        "All dialogues",
+        396,
+        "—"
+      ],
+      [
+        "labelledTurns",
+        "All dialogues",
+        4615,
+        "—"
+      ],
+      [
+        "unmatchedAnnotations",
+        "All dialogues",
+        0,
+        "—"
+      ],
+      [
+        "emptyAnnotations",
+        "All dialogues",
+        0,
+        "—"
+      ],
+      [
+        "deals",
+        "All dialogues",
+        1005,
+        "—"
+      ],
+      [
+        "walkAway",
+        "All dialogues",
+        25,
+        "—"
+      ],
+      [
+        "unclassified",
+        "All dialogues",
+        0,
+        "—"
+      ],
+      [
+        "turnQuartiles",
+        "25th, 50th and 75th",
+        "12.0, 13.0, 14.0",
+        "—"
+      ],
+      [
+        "ordinaryQuartiles",
+        "25th, 50th and 75th",
+        "10.0, 11.0, 12.0",
+        "—"
+      ],
+      [
+        "opponent_likeness",
+        "Extremely dislike",
+        83,
+        "4.0291%"
+      ],
+      [
+        "opponent_likeness",
+        "Extremely like",
+        991,
+        "48.1068%"
+      ],
+      [
+        "opponent_likeness",
+        "Slightly dislike",
+        169,
+        "8.2039%"
+      ],
+      [
+        "opponent_likeness",
+        "Slightly like",
+        643,
+        "31.2136%"
+      ],
+      [
+        "opponent_likeness",
+        "Undecided",
+        174,
+        "8.4466%"
+      ],
+      [
+        "points_scored",
+        "5",
+        53,
+        "2.5728%"
+      ],
+      [
+        "points_scored",
+        "6",
+        1,
+        "0.0485%"
+      ],
+      [
+        "points_scored",
+        "7",
+        3,
+        "0.1456%"
+      ],
+      [
+        "points_scored",
+        "9",
+        3,
+        "0.1456%"
+      ],
+      [
+        "points_scored",
+        "10",
+        4,
+        "0.1942%"
+      ],
+      [
+        "points_scored",
+        "11",
+        8,
+        "0.3883%"
+      ],
+      [
+        "points_scored",
+        "12",
+        12,
+        "0.5825%"
+      ],
+      [
+        "points_scored",
+        "13",
+        28,
+        "1.3592%"
+      ],
+      [
+        "points_scored",
+        "14",
+        44,
+        "2.1359%"
+      ],
+      [
+        "points_scored",
+        "15",
+        50,
+        "2.4272%"
+      ],
+      [
+        "points_scored",
+        "16",
+        102,
+        "4.9515%"
+      ],
+      [
+        "points_scored",
+        "17",
+        330,
+        "16.0194%"
+      ],
+      [
+        "points_scored",
+        "18",
+        281,
+        "13.6408%"
+      ],
+      [
+        "points_scored",
+        "19",
+        377,
+        "18.3010%"
+      ],
+      [
+        "points_scored",
+        "20",
+        211,
+        "10.2427%"
+      ],
+      [
+        "points_scored",
+        "21",
+        171,
+        "8.3010%"
+      ],
+      [
+        "points_scored",
+        "22",
+        149,
+        "7.2330%"
+      ],
+      [
+        "points_scored",
+        "23",
+        174,
+        "8.4466%"
+      ],
+      [
+        "points_scored",
+        "24",
+        15,
+        "0.7282%"
+      ],
+      [
+        "points_scored",
+        "25",
+        19,
+        "0.9223%"
+      ],
+      [
+        "points_scored",
+        "26",
+        12,
+        "0.5825%"
+      ],
+      [
+        "points_scored",
+        "27",
+        6,
+        "0.2913%"
+      ],
+      [
+        "points_scored",
+        "28",
+        1,
+        "0.0485%"
+      ],
+      [
+        "points_scored",
+        "29",
+        3,
+        "0.1456%"
+      ],
+      [
+        "points_scored",
+        "31",
+        2,
+        "0.0971%"
+      ],
+      [
+        "points_scored",
+        "32",
+        1,
+        "0.0485%"
+      ],
+      [
+        "satisfaction",
+        "Extremely dissatisfied",
+        51,
+        "2.4757%"
+      ],
+      [
+        "satisfaction",
+        "Extremely satisfied",
+        951,
+        "46.1650%"
+      ],
+      [
+        "satisfaction",
+        "Slightly dissatisfied",
+        182,
+        "8.8350%"
+      ],
+      [
+        "satisfaction",
+        "Slightly satisfied",
+        787,
+        "38.2039%"
+      ],
+      [
+        "satisfaction",
+        "Undecided",
+        89,
+        "4.3204%"
+      ],
+      [
+        "Saved tables",
+        "A",
+        "G46, G51, Q62, Q75",
+        "—"
+      ],
+      [
+        "Saved tables",
+        "B",
+        "G51, Q62, Q75",
+        "—"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All four saved tables are together on A.",
+    "limit": "A deal requires an explicit acceptance and a walk-away requires an explicit exit. Ordinary turns exclude task actions. Repeated wording is matched by multiplicity inside each dialogue.",
+    "prior": "TP129 checked the three outcome fields. This count adds the turn annotation inventory.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md",
+      "docs/exchange/r48/R42-TP197-bind.md"
+    ]
+  }
+}
