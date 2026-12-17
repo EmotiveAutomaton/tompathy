@@ -88,6 +88,12 @@ def measure(week, name, dest, check):
     elif name in ("TP197-bind", "TP198-bind"):
         from w39_week42_interrupt import measure as binding
         data = binding(week, name, check)
+    elif name in ("TP185-halves", "TP185-replay"):
+        from w39_week42_r44_pairs import crosscheck
+        data = crosscheck(week, name, check)
+    elif name.startswith("TP186-b-") and name not in ("TP186-b-cal", "TP186-b-bind"):
+        from w39_week42_r44_isear import measure as isear_contrasts
+        data = isear_contrasts(week, name, dest, check)
     elif name == "TP185-coping":
         from w39_week42_r44_pairs import coping
         data = coping(week, dest, check)

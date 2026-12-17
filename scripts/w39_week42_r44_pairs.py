@@ -191,3 +191,55 @@ def description(week, name, check):
                 limit="Within-person association only. No calibrated decision. "
                       "The coefficients use the stored order and the reference is sadness.")
 
+def crosscheck(week, name, check):
+    import hashlib
+    from sklearn.linear_model import LogisticRegression
+    start = time.monotonic()
+    op, qualification = operator(week, "workstation")
+    data, labels, people, source = projection(week)
+    x = np.column_stack([labels == label for label in FEELINGS]).astype(float)
+    parent = week/"cards/TP185-cause/result.json"
+    cause = lane.read(parent)
+    if cause["sourcePin"] != source:
+        raise ValueError("Source mismatch")
+    rows = []
+    if name == "TP185-replay":
+        y = data["other"]
+        features, weights = [], []
+        for person in np.unique(people):
+            ids = np.flatnonzero((people == person) & np.isfinite(y))
+            for i, j in itertools.combinations(ids, 2):
+                if y[i] == y[j]:
+                    continue
+                delta = np.sign(y[i]-y[j])*(x[i]-x[j])
+                features.extend([delta, -delta])
+                weights.extend([abs(y[i]-y[j])/(len(ids)-1)]*2)
+        check()
+        if len(weights) != 2*cause["result"]["counts"]["pairs"]:
+            raise ValueError("Pair count mismatch")
+        fit2 = LogisticRegression(penalty=None, fit_intercept=False, tol=1e-10, max_iter=1000)
+        fit2.fit(features, [1, 0]*(len(weights)//2), sample_weight=weights)
+        if fit2.n_iter_[0] >= 1000:
+            raise ValueError("Replay did not converge")
+        for k, value in zip(FEELINGS, fit2.coef_[0], strict=True):
+            a = cause["result"]["coef"][k]["est"]
+            rows.append([k, a, float(value), round(a,3) == round(float(value),3)])
+    else:
+        order = sorted(set(people), key=lambda k: hashlib.sha256(("R42:half:"+str(k)).encode()).digest())
+        first = np.isin(people, order[:len(order)//2])
+        for half, mask in enumerate((first, ~first), 1):
+            for field, tests in [("other", ["anger","anger_minus_fear"]),
+                                 ("expect", ["anger_minus_fear"]), ("coping", ["anger","fear"])]:
+                check()
+                y = data[field][mask]
+                if field == "coping":
+                    y = np.where(np.isfinite(y), (y == 1).astype(float), np.nan)
+                r = op.run(y, x[mask], people[mask], x_names=list(FEELINGS),
+                           contrasts={"anger_minus_fear":{"anger":1,"fear":-1}},
+                           n_shuffle=200, seed=0, linear=False)
+                for k in tests:
+                    z = r["contrast" if k.endswith("fear") and k != "fear" else "coef"].get(k,{})
+                    rows.append([half, field, k, len(set(people[mask])), r["counts"].get("pairs"),
+                                 z.get("est"), z.get("lo"), z.get("hi"), r["reason"]])
+    return dict(rows=rows, sourcePin=source, causePin=lane.pin(parent), qualification=qualification,
+                seconds=time.monotonic()-start)
