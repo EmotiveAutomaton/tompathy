@@ -1,0 +1,267 @@
+{
+  "unit": "TP185-halves",
+  "pacificDate": "2026-12-16",
+  "armPin": "2e85fc64b83b7e4ae99ddde943ac6eb9f279e4d2f4b746be9fd803365ff1c1e3",
+  "sourceReceiptPin": "b03f7421839b88b56de44a31e3f44448c2f966bcc0ca58b2741999b5daaf5380",
+  "codePin": "9c9c252499853277383adc7987bf6dde688a71a661fb46b1ef453dbdece8fc73",
+  "queuePin": "9c9a458bad2b01303d95df1a47c2a5b062108b6e6ff79158cab6f63abbad0dc3",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "causePin": "3be3cb3f99c03c4f77921acffd906941470322eb9a580603a74f0deb2981c05f",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "rows": [
+      [
+        1,
+        "other",
+        "anger",
+        548,
+        4252,
+        2.186540105852025,
+        1.8716479657622647,
+        2.501432245941785,
+        ""
+      ],
+      [
+        1,
+        "other",
+        "anger_minus_fear",
+        548,
+        4252,
+        2.4030374293049848,
+        2.0727530730747525,
+        2.733321785535217,
+        ""
+      ],
+      [
+        1,
+        "expect",
+        "anger_minus_fear",
+        548,
+        5703,
+        -0.2894531091583044,
+        -0.5499573389978638,
+        -0.028948879318745013,
+        ""
+      ],
+      [
+        1,
+        "coping",
+        "anger",
+        548,
+        4096,
+        -0.7390981543113355,
+        -0.9960737430368334,
+        -0.48212256558583766,
+        ""
+      ],
+      [
+        1,
+        "coping",
+        "fear",
+        548,
+        4096,
+        -0.7011485518877563,
+        -0.9602626566002512,
+        -0.44203444717526125,
+        ""
+      ],
+      [
+        2,
+        "other",
+        "anger",
+        548,
+        4452,
+        2.1725526105588284,
+        1.8487615458259552,
+        2.4963436752917016,
+        ""
+      ],
+      [
+        2,
+        "other",
+        "anger_minus_fear",
+        548,
+        4452,
+        2.1596894328268865,
+        1.8228057300044118,
+        2.4965731356493612,
+        ""
+      ],
+      [
+        2,
+        "expect",
+        "anger_minus_fear",
+        548,
+        5774,
+        -0.3141707500726093,
+        -0.5942552484893138,
+        -0.0340862516559049,
+        ""
+      ],
+      [
+        2,
+        "coping",
+        "anger",
+        548,
+        4073,
+        -0.7305822432581865,
+        -0.9914709551194598,
+        -0.4696935313969133,
+        ""
+      ],
+      [
+        2,
+        "coping",
+        "fear",
+        548,
+        4073,
+        -0.5996767476807291,
+        -0.8613418610679107,
+        -0.3380116342935475,
+        ""
+      ]
+    ],
+    "seconds": 3.9070222000591457,
+    "sourcePin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "unit": "TP185-halves"
+  },
+  "sheet": {
+    "question": "Did the registered contrasts keep their signs in both halves?",
+    "prediction": "Split by respondent hash. Compare each coefficient with sadness unless the comparison names fear. Coping denotes code 1.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "Workstation time 0.065117 minutes.",
+    "columns": [
+      "Half",
+      "Answer",
+      "Contrast",
+      "People",
+      "Pairs",
+      "Log odds",
+      "Lower 95%",
+      "Upper 95%",
+      "Reason"
+    ],
+    "rows": [
+      [
+        1,
+        "other",
+        "anger",
+        548,
+        4252,
+        2.186540105852025,
+        1.8716479657622647,
+        2.501432245941785,
+        ""
+      ],
+      [
+        1,
+        "other",
+        "anger_minus_fear",
+        548,
+        4252,
+        2.4030374293049848,
+        2.0727530730747525,
+        2.733321785535217,
+        ""
+      ],
+      [
+        1,
+        "expect",
+        "anger_minus_fear",
+        548,
+        5703,
+        -0.2894531091583044,
+        -0.5499573389978638,
+        -0.028948879318745013,
+        ""
+      ],
+      [
+        1,
+        "coping",
+        "anger",
+        548,
+        4096,
+        -0.7390981543113355,
+        -0.9960737430368334,
+        -0.48212256558583766,
+        ""
+      ],
+      [
+        1,
+        "coping",
+        "fear",
+        548,
+        4096,
+        -0.7011485518877563,
+        -0.9602626566002512,
+        -0.44203444717526125,
+        ""
+      ],
+      [
+        2,
+        "other",
+        "anger",
+        548,
+        4452,
+        2.1725526105588284,
+        1.8487615458259552,
+        2.4963436752917016,
+        ""
+      ],
+      [
+        2,
+        "other",
+        "anger_minus_fear",
+        548,
+        4452,
+        2.1596894328268865,
+        1.8228057300044118,
+        2.4965731356493612,
+        ""
+      ],
+      [
+        2,
+        "expect",
+        "anger_minus_fear",
+        548,
+        5774,
+        -0.3141707500726093,
+        -0.5942552484893138,
+        -0.0340862516559049,
+        ""
+      ],
+      [
+        2,
+        "coping",
+        "anger",
+        548,
+        4073,
+        -0.7305822432581865,
+        -0.9914709551194598,
+        -0.4696935313969133,
+        ""
+      ],
+      [
+        2,
+        "coping",
+        "fear",
+        548,
+        4073,
+        -0.5996767476807291,
+        -0.8613418610679107,
+        -0.3380116342935475,
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All five signs repeated in both halves of 548 people. Expectation ran opposite to the prediction in both.",
+    "limit": "This uses the same respondents as the primary comparison. It supplies no independent replication.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_pairs.py"
+    ]
+  }
+}
