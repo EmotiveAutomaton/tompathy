@@ -1,0 +1,112 @@
+{
+  "unit": "TP186-on",
+  "pacificDate": "2026-12-17",
+  "armPin": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
+  "sourceReceiptPin": "78504e9c188d49bb44651f52e45a656b02250434627c4f5795534717292dacc7",
+  "codePin": "9fec6469919f8269db7f22ed427401767de1574a2c74ee69fffca0edb7532511",
+  "queuePin": "0968c94d3c89a8d551f7b32a7f66c016c30106b0e22677a838cda2d0178c63b0",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "ae91bec0f3ffe68a4fdadfd0abed467618f7e2d574254eea53dc7d384b6a3cfc",
+    "labels": [
+      "anger",
+      "boredom",
+      "disgust",
+      "fear",
+      "guilt",
+      "joy",
+      "no-emotion",
+      "pride",
+      "relief",
+      "sadness",
+      "shame",
+      "surprise",
+      "trust"
+    ],
+    "limit": "Only the matched onlooker design can return a decision.",
+    "onCalibration": "8d79a308ada1eddd3706c7ee93ec9c8bb3a7070a7689d179202425af4d661aad",
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "decision": {
+          "reason": "mean gain 0.0051 [0.0013, 0.0090], band [-0.0043, 0.0039]; interval above zero; above the band; at least m -0.0005",
+          "verdict": "met"
+        },
+        "events": 1200,
+        "half": null,
+        "reason": "",
+        "steps": {
+          "need_after_all": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.0038663975086647077,
+              "band_lo": -0.0042987720619273645,
+              "est": 0.005103842330262676,
+              "hi": 0.008991576063014277,
+              "lo": 0.0012713599579741068,
+              "n_scores": 13
+            },
+            "margin": -0.000547,
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          }
+        },
+        "void": false,
+        "writers": 1200
+      }
+    ],
+    "plain": "Log words and saved reader B pleasantness.",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "seconds": 9.300462400075048,
+    "unit": "TP186-on"
+  },
+  "sheet": {
+    "question": "Did need tags improve prediction of the feeling after the recorded ratings?",
+    "prediction": "Hold the writer’s ratings, log word count and reader B pleasantness. The stricter step also holds all ten channel scores. Only the matched panel includes the five onlookers’ means.",
+    "source": "Recalled events with verified writer groups and held readings.",
+    "size": "1,200 events from 1,200 writers. 0.155008 minutes. Five grouped folds, 2,000 resamples, 200 shuffles, seed zero.",
+    "columns": [
+      "Feeling",
+      "Half",
+      "Events",
+      "Step",
+      "Gain",
+      "Lower",
+      "Upper",
+      "Band low",
+      "Band high",
+      "Margin",
+      "Shuffles",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "All",
+        "All",
+        1200,
+        "need_after_all",
+        0.005103842330262676,
+        0.0012713599579741068,
+        0.008991576063014277,
+        -0.0042987720619273645,
+        0.0038663975086647077,
+        -0.000547,
+        "0/200",
+        ""
+      ]
+    ],
+    "verdict": "met",
+    "headline": "On the 1,200 matched events, adding need tags improved the mean held-out score by 0.005104. mean gain 0.0051 [0.0013, 0.0090], band [-0.0043, 0.0039]. interval above zero. above the band. at least m -0.0005",
+    "limit": "The onlooker comparison has limited sensitivity to weaker effects. The descriptive designs cannot establish that needs select a feeling.",
+    "prior": "Retain the original calibration and source restrictions.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_panels.py"
+    ]
+  }
+}
