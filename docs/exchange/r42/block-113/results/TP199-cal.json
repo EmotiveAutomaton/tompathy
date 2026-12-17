@@ -1,0 +1,190 @@
+{
+  "unit": "TP199-cal",
+  "pacificDate": "2026-12-16",
+  "sourceReceiptPin": "1e13e62a3b54748378db15399f4f2297e21d91f708700c9632bb81b1e261cd6f",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "registrationPin": "8229856f2ec7a3750b28fbca5dd0fb97ee3b26531f2ad75693a72bd7bea1c080",
+  "planPin": "de0349c3d0f6599939e2943e19afe964f66889b94f269ef7ad9fc5f2fd7c7308",
+  "codePin": "a284960eb948070f2c07281eb7f4ae19e90bc602a6d2c99111ce1c996e22822f",
+  "seconds": 364.3463363647461,
+  "aggregate": {
+    "calibrationRule": "Under 2/100 in every null cell, recovery at least 16/20 at zero beta. Void null fits cannot qualify.",
+    "cells": [
+      {
+        "beta": 0.0,
+        "cell": "NOTHING",
+        "confirmed": 0,
+        "n": 100,
+        "recovered": 0,
+        "typed": 0.0,
+        "voidFits": 0
+      },
+      {
+        "beta": -0.3,
+        "cell": "ONE-",
+        "confirmed": 0,
+        "n": 100,
+        "recovered": 0,
+        "typed": 0.0,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.3,
+        "cell": "ONE+",
+        "confirmed": 0,
+        "n": 100,
+        "recovered": 0,
+        "typed": 0.0,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.0,
+        "cell": "TWO.1",
+        "confirmed": 20,
+        "n": 20,
+        "recovered": 20,
+        "typed": 0.1,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.0,
+        "cell": "TWO.2",
+        "confirmed": 20,
+        "n": 20,
+        "recovered": 20,
+        "typed": 0.2,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.0,
+        "cell": "TWO.4",
+        "confirmed": 20,
+        "n": 20,
+        "recovered": 20,
+        "typed": 0.4,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.3,
+        "cell": "TWO.4+",
+        "confirmed": 20,
+        "n": 20,
+        "recovered": 20,
+        "typed": 0.4,
+        "voidFits": 0
+      }
+    ],
+    "countPin": "3a5d50f664363a3e4f7c37d749ec5aca68dd88f32528da79cd5776e7027d92b3",
+    "passed": true,
+    "progressPin": "625cb329486648661b5a011727a81dc7c9563226048f9a678a62013f2a51da28",
+    "qualificationPin": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "settings": {
+      "clusters": null,
+      "eligible": [
+        "SADNESS",
+        "RAGE",
+        "FEAR",
+        "DISGUST",
+        "SHAME"
+      ],
+      "groups": 18460,
+      "pin": "3a5d50f664363a3e4f7c37d749ec5aca68dd88f32528da79cd5776e7027d92b3",
+      "rate": 0.2822822822822823,
+      "rows": 75258,
+      "seed": 0,
+      "shape": "message"
+    },
+    "smallest": 0.1,
+    "trialSeconds": 358.32521925261244
+  },
+  "sheet": {
+    "question": "Can the split comparison detect opposing effects without inventing them?",
+    "prediction": "Require fewer than two confirmations in each 100 null panels and at least 16 of 20 planted recoveries at a common effect of zero.",
+    "source": "Constructed panels matching the capped message counts and reply share, with fixed halves, length and sender rank.",
+    "size": "380 panels, 18,460 addressees per panel. Simulation time 5.972 minutes.",
+    "columns": [
+      "Cell",
+      "Common effect",
+      "Typed effect",
+      "Panels",
+      "Any confirmed",
+      "Planted recovered",
+      "Void fits"
+    ],
+    "rows": [
+      [
+        "NOTHING",
+        0.0,
+        0.0,
+        100,
+        0,
+        0,
+        0
+      ],
+      [
+        "ONE-",
+        -0.3,
+        0.0,
+        100,
+        0,
+        0,
+        0
+      ],
+      [
+        "ONE+",
+        0.3,
+        0.0,
+        100,
+        0,
+        0,
+        0
+      ],
+      [
+        "TWO.1",
+        0.0,
+        0.1,
+        20,
+        20,
+        20,
+        0
+      ],
+      [
+        "TWO.2",
+        0.0,
+        0.2,
+        20,
+        20,
+        20,
+        0
+      ],
+      [
+        "TWO.4",
+        0.0,
+        0.4,
+        20,
+        20,
+        20,
+        0
+      ],
+      [
+        "TWO.4+",
+        0.3,
+        0.4,
+        20,
+        20,
+        20,
+        0
+      ]
+    ],
+    "verdict": "passed",
+    "headline": "No null panel confirmed a crossing. At the smallest planted size tested, 0.1, all 20 recovered the two intended directions.",
+    "limit": "These are simulated controls. Their independent noise and planted effects do not describe the unknown measurement error or effects in the real conversations.",
+    "prior": "TP79 asked about rank. This comparison uses types of incoming message. No literature search or novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_answer_count.py",
+      "scripts/w39_week42_crossing.py",
+      "scripts/w39_week42_cpu16.py"
+    ]
+  }
+}
