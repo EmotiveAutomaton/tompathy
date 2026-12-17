@@ -1,0 +1,434 @@
+{
+  "unit": "TP197-bind",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "interruptPin": "b1446f609faba8216549be37b42ed3a30473c608b75ab5e9bd5e033de5a6a0f6",
+  "armPin": "23509284343169b269db91e7900da4f9adebc9719b99dc6b6bf6f6520f7e5d84",
+  "sourceReceiptPin": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+  "aggregate": {
+    "first": {
+      "distinctFeelingPairs": 335,
+      "eventPairs": 592,
+      "events": 6600,
+      "levels": {
+        "accept_conseq": [
+          1289,
+          1005,
+          1468,
+          1317,
+          1521
+        ],
+        "attention": [
+          629,
+          697,
+          1149,
+          1732,
+          2393
+        ],
+        "effort": [
+          1149,
+          1075,
+          1166,
+          1323,
+          1887
+        ],
+        "not_consider": [
+          2764,
+          828,
+          811,
+          1019,
+          1178
+        ],
+        "urgency": [
+          1287,
+          907,
+          1182,
+          1422,
+          1802
+        ]
+      },
+      "readerSources": [
+        "7c5f8d44e34a0cb34def2fd86987044df80f163d1d97d89cb4de61e428ec08c1",
+        "fbb692c9601c14df2de3226fabf0efa9d3569c81e8522219a31b327114c51678"
+      ],
+      "shares": {
+        "accept_conseq": [
+          0.1953030303030303,
+          0.15227272727272728,
+          0.2224242424242424,
+          0.19954545454545455,
+          0.23045454545454547
+        ],
+        "attention": [
+          0.0953030303030303,
+          0.1056060606060606,
+          0.1740909090909091,
+          0.26242424242424245,
+          0.36257575757575755
+        ],
+        "effort": [
+          0.1740909090909091,
+          0.16287878787878787,
+          0.17666666666666667,
+          0.20045454545454544,
+          0.2859090909090909
+        ],
+        "not_consider": [
+          0.41878787878787876,
+          0.12545454545454546,
+          0.12287878787878788,
+          0.1543939393939394,
+          0.1784848484848485
+        ],
+        "urgency": [
+          0.195,
+          0.13742424242424242,
+          0.17909090909090908,
+          0.21545454545454545,
+          0.273030303030303
+        ]
+      },
+      "sourcePin": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "writers": 247
+    },
+    "second": {
+      "byPair": {
+        "anger-fear": {
+          "pairs": 1040,
+          "tiedINTS": 385
+        },
+        "anger-sadness": {
+          "pairs": 1051,
+          "tiedINTS": 430
+        },
+        "sadness-fear": {
+          "pairs": 1048,
+          "tiedINTS": 432
+        }
+      },
+      "projectionPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+      "respondents": 1079,
+      "taggedRows": 7666,
+      "tagsPin": "82f84c67c4eacfedbc82bd675a53a634047706b522d852f94b29ec2167dd3669"
+    },
+    "tables": {
+      "G46": "9e5b6a373df398b9c8f1f6909e849915bb3f903863cf28b0320eae79a7adfa6c",
+      "G51": "540ea68841d4822d055871117dff6d7641b1e7d20bcaabfb95c6b09dde1447e7",
+      "G53": "ca4337173fddee1023e287744740955928ed6d082c1d8d78d22e42bfdcb3f9d1",
+      "Q62": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+      "Q75": "f86cadfb5b595a9ee2663d30587d9d7758ef2b3dbd0411e46c87313f1269abdf",
+      "Q79": [
+        "79fb167fde49019e6b338d976f56377320cc13c29de44edd2ca5043be7c51036",
+        "74bdad2fc8066f625ebed50107a77355cda204443eb16e99a088410eb6b29b47"
+      ],
+      "Q80": [
+        "52a997f21f868eea2eb4c08b545036d063a19decd87a5cdde29c503e25f682a3",
+        "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+        "3286ce08b0d27690bb0063b174d3018377d7c9ec1247ee0c6b182fd2f51d8431"
+      ],
+      "Q81": [
+        "913f215152a0d0153219dd7ec3f73d8fff34a404d608c2fb71a39b15a3baf6a1",
+        "ad3c832e34a9c80d05da4affd677925d15cd412092f96abb57f02915e93af191",
+        "2045b13b3c654a26e09749ff52d46fa2b0cd2246ac2e5054b28f600fc4d4c40c",
+        "545377cbf7a026f9369ce520c1ee5d9e7dacc704a070e05380973c02a16626bc",
+        "f5e1b85a63f94013f34437f30e160b02beef631c4670b7a2ce790d36b9cf1a3a"
+      ],
+      "Q82": [
+        "ed266e88affbc718bcccc9689b4b9641e87d012b337ae396ae3fb613a2c320d9",
+        "851146c909e9102fb30ecb049e24a0449b43d6fe1f7bcc5b598889de894f7ccb",
+        "00216c75c03527f5575284419e5de3114adde32f893125d2122d2f32174df7bf"
+      ],
+      "Q83": [
+        "f4f64dc096975d5084b80415723eb83a81ddc22cc33ddaa67aba7be66799fe03"
+      ]
+    },
+    "files": {
+      "TP185-projection-keyed.tsv": "be3af21ed38c64510e469139d739ae365e1d4c219baf108d37c792dee268f9e7",
+      "casino.json": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+      "events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "isear.csv": "48079a9576fce230f3175a9473c00d1f5fb48619fb0dfb986aee6d0d666ff9f1",
+      "wiki-corpus.zip": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41"
+    },
+    "partBPin": "62f24832a9c8d34204c7b09b69488c14b88e92186e15d21a212c35dc0b5aed01"
+  },
+  "sheet": {
+    "question": "Which recalled events have enough saved fields for within-writer pairs?",
+    "prediction": "Count only the registered source fields, eligible rows and saved table coverage.",
+    "source": "The two recalled-event sources, the negotiation release and the talk archive.",
+    "size": "6,600 first-source events and 7,666 second-source reports.",
+    "columns": [
+      "Item",
+      "Scope",
+      "Count or value",
+      "Share"
+    ],
+    "rows": [
+      [
+        "events.npz",
+        "A · Q28, G14r",
+        "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+        "—"
+      ],
+      [
+        "isear.csv",
+        "A · TP175, TP185",
+        "48079a9576fce230f3175a9473c00d1f5fb48619fb0dfb986aee6d0d666ff9f1",
+        "—"
+      ],
+      [
+        "casino.json",
+        "A · Q62, Q75, G46, G51, Q79",
+        "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+        "—"
+      ],
+      [
+        "wiki-corpus.zip",
+        "A · G53, Q80, Q81",
+        "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41",
+        "—"
+      ],
+      [
+        "events.npz",
+        "B · Q28, G14r",
+        "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+        "—"
+      ],
+      [
+        "isear.csv",
+        "B · No completed table verified",
+        "Source absent",
+        "—"
+      ],
+      [
+        "casino.json",
+        "B · Q62, Q75, G51, Q79",
+        "Source absent",
+        "—"
+      ],
+      [
+        "wiki-corpus.zip",
+        "B · Q33, Q61, Q77, G53, Q80, Q81",
+        "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41",
+        "—"
+      ],
+      [
+        "At least two eligible feelings",
+        "Second source",
+        1079,
+        "—"
+      ],
+      [
+        "anger-fear",
+        "Eligible respondents",
+        1040,
+        "—"
+      ],
+      [
+        "anger-fear",
+        "Tied INTS",
+        385,
+        "—"
+      ],
+      [
+        "anger-sadness",
+        "Eligible respondents",
+        1051,
+        "—"
+      ],
+      [
+        "anger-sadness",
+        "Tied INTS",
+        430,
+        "—"
+      ],
+      [
+        "sadness-fear",
+        "Eligible respondents",
+        1048,
+        "—"
+      ],
+      [
+        "sadness-fear",
+        "Tied INTS",
+        432,
+        "—"
+      ],
+      [
+        "At least two feelings",
+        "First source",
+        247,
+        "—"
+      ],
+      [
+        "Distinct feeling pairs",
+        "One per writer and feeling pair",
+        335,
+        "—"
+      ],
+      [
+        "Event pairs",
+        "Distinct feelings, repeated events retained",
+        592,
+        "—"
+      ],
+      [
+        "accept_conseq",
+        "Level 1",
+        1289,
+        "19.5303%"
+      ],
+      [
+        "accept_conseq",
+        "Level 2",
+        1005,
+        "15.2273%"
+      ],
+      [
+        "accept_conseq",
+        "Level 3",
+        1468,
+        "22.2424%"
+      ],
+      [
+        "accept_conseq",
+        "Level 4",
+        1317,
+        "19.9545%"
+      ],
+      [
+        "accept_conseq",
+        "Level 5",
+        1521,
+        "23.0455%"
+      ],
+      [
+        "attention",
+        "Level 1",
+        629,
+        "9.5303%"
+      ],
+      [
+        "attention",
+        "Level 2",
+        697,
+        "10.5606%"
+      ],
+      [
+        "attention",
+        "Level 3",
+        1149,
+        "17.4091%"
+      ],
+      [
+        "attention",
+        "Level 4",
+        1732,
+        "26.2424%"
+      ],
+      [
+        "attention",
+        "Level 5",
+        2393,
+        "36.2576%"
+      ],
+      [
+        "effort",
+        "Level 1",
+        1149,
+        "17.4091%"
+      ],
+      [
+        "effort",
+        "Level 2",
+        1075,
+        "16.2879%"
+      ],
+      [
+        "effort",
+        "Level 3",
+        1166,
+        "17.6667%"
+      ],
+      [
+        "effort",
+        "Level 4",
+        1323,
+        "20.0455%"
+      ],
+      [
+        "effort",
+        "Level 5",
+        1887,
+        "28.5909%"
+      ],
+      [
+        "not_consider",
+        "Level 1",
+        2764,
+        "41.8788%"
+      ],
+      [
+        "not_consider",
+        "Level 2",
+        828,
+        "12.5455%"
+      ],
+      [
+        "not_consider",
+        "Level 3",
+        811,
+        "12.2879%"
+      ],
+      [
+        "not_consider",
+        "Level 4",
+        1019,
+        "15.4394%"
+      ],
+      [
+        "not_consider",
+        "Level 5",
+        1178,
+        "17.8485%"
+      ],
+      [
+        "urgency",
+        "Level 1",
+        1287,
+        "19.5000%"
+      ],
+      [
+        "urgency",
+        "Level 2",
+        907,
+        "13.7424%"
+      ],
+      [
+        "urgency",
+        "Level 3",
+        1182,
+        "17.9091%"
+      ],
+      [
+        "urgency",
+        "Level 4",
+        1422,
+        "21.5455%"
+      ],
+      [
+        "urgency",
+        "Level 5",
+        1802,
+        "27.3030%"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "1079 respondents have at least two eligible reports. The first source has 247 writers with two or more of these feelings.",
+    "limit": "Ties use the stored intensity code. Each pair requires two different feelings. A table receipt identifies a holding, with no implication of full coverage.",
+    "prior": "TP175 bound saved need tags. TP185 aligned the coping answers.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md",
+      "docs/exchange/r42/block-109/TP197-part-b.json"
+    ]
+  }
+}
