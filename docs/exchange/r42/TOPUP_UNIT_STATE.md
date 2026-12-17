@@ -1,3 +1,7 @@
+**CPU W active since 23:24 Pacific. CPU B dry since 12:33 Pacific.** December 16. W released block 117 at 17:18 and block 118 at 23:20. Block 119 finished the two descriptive tables and started the fear comparison. B has no prepared local unit after TP199. G60 remains parked at 16,120 valid readings.
+
+The 18 pending reports and four new checks are filed. In both 548-person halves, anger went with more attribution to another person than fear or sadness. Expectation ran opposite to prediction in both halves. All six cause coefficients reproduced to three decimals. Events, talk and Worry Waves events cleared the TP184 display rule. The TP191 reversal remains provisional because it was chosen on the same sample. [TP185-halves](../r48/R42-TP185-halves.md) · [TP185-replay](../r48/R42-TP185-replay.md) · [TP184-reread](../r48/R42-TP184-reread.md) · [TP191-match](../r48/R42-TP191-match.md)
+
 # December 12 top-up inventory
 
 [December 16 queue](DEC16_UNIT_STATE.md) · [December 15 and carried dependencies](ROUND44_UNIT_STATE.md)
@@ -34,7 +38,7 @@
 | TP176-writer, TP176-readers | Landed | 10 retained writer outcomes and 9 observer outcomes. Only event predictability accounted for the difference. [TP176-writer](../r48/R42-TP176-writer.md) · [TP176-readers](../r48/R42-TP176-readers.md) |
 | TP177-list | Landed | Filed at 11:26:08 Pacific December 13. Both hosts verified the same 60 blind questions and activation manifest. They cover all 58 TP160 outcomes and 38 forecast links from 11 TP163 units. [Report](../r48/R42-TP177-list.md) |
 | TP177-agree | Landed | [Subject kappa .687 over 31 pairs. Time kappa undefined.](../r48/R42-TP177-agree.md) |
-| TP177-sort | Runnable | Workstation draft. Apply the six-outcome minimum and keep the constant time labels explicit. The full talk comparison started after filing and is eligible for the prospective arm. Prior leads are descriptive. |
+| TP177-sort | Landed | [TP177-sort](../r48/R42-TP177-sort.md) Kind had kappa 0.687. Time had undefined kappa. Only one prospective outcome was available. |
 | TP178-build | Landed | Identical targets gave zero in 200 of 200 paired writer draws. [Selftest](../r48/R42-TP178-build.md) |
 | TP178-cal | Landed | Zero positives in each 20-panel null. The smallest recovered planted coefficient was .20. The positive difference threshold is .097484. [All six cells](../r48/R42-TP178-cal.md) |
 | TP178-waves | Landed | The next-wave lead decreased by .05587. The paired 95% interval for later minus current was −.08892 to −.02344. The prediction of an increase loses. [Report](../r48/R42-TP178-waves.md) |

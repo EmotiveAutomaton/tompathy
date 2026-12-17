@@ -1,3 +1,7 @@
+**CPU W active since 23:24 Pacific. CPU B dry since 12:33 Pacific.** December 16. W released block 117 at 17:18 and block 118 at 23:20. Block 119 finished the two descriptive tables and started the fear comparison. B has no prepared local unit after TP199. G60 remains parked at 16,120 valid readings.
+
+The 18 pending reports and four new checks are filed. In both 548-person halves, anger went with more attribution to another person than fear or sadness. Expectation ran opposite to prediction in both halves. All six cause coefficients reproduced to three decimals. Events, talk and Worry Waves events cleared the TP184 display rule. The TP191 reversal remains provisional because it was chosen on the same sample. [TP185-halves](../r48/R42-TP185-halves.md) · [TP185-replay](../r48/R42-TP185-replay.md) · [TP184-reread](../r48/R42-TP184-reread.md) · [TP191-match](../r48/R42-TP191-match.md)
+
 # Round 42 unit and job inventory
 
 [December 16 queue](DEC16_UNIT_STATE.md) · [December 15 and carried dependencies](ROUND44_UNIT_STATE.md)

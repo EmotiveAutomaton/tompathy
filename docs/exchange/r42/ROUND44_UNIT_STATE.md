@@ -1,3 +1,7 @@
+**CPU W active since 23:24 Pacific. CPU B dry since 12:33 Pacific.** December 16. W released block 117 at 17:18 and block 118 at 23:20. Block 119 finished the two descriptive tables and started the fear comparison. B has no prepared local unit after TP199. G60 remains parked at 16,120 valid readings.
+
+The 18 pending reports and four new checks are filed. In both 548-person halves, anger went with more attribution to another person than fear or sadness. Expectation ran opposite to prediction in both halves. All six cause coefficients reproduced to three decimals. Events, talk and Worry Waves events cleared the TP184 display rule. The TP191 reversal remains provisional because it was chosen on the same sample. [TP185-halves](../r48/R42-TP185-halves.md) · [TP185-replay](../r48/R42-TP185-replay.md) · [TP184-reread](../r48/R42-TP184-reread.md) · [TP191-match](../r48/R42-TP191-match.md)
+
 **CPU W active since 15:15 Pacific. CPU B dry since 12:33 Pacific. The remaining negotiation work is on W.** December 16, 15:16. [TP197](../r48/R42-TP197-cal-line.md) and TP200 are filed. None of 300 main simulated tables reached the observed deviance. All 50 shuffled gains also cleared zero in the name comparison. Neither of two writer patterns repeated. These are descriptions. TP198-cal started. G60 parked with 16,120 valid readings. The local GPU is reserved.
 
 **CPU W active since 12:18:47 Pacific. CPU B dry since 12:33:25 Pacific. B finished TP199 and its sensitivity check. The remaining negotiation work needs W’s labels.** [Checkpoint](block-115/checkpoint-dec16-ip.json)
@@ -61,32 +65,42 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP184-cal-events | Landed | 198.205581 | [TP184-cal-events](../r48/R42-TP184-cal-events.md). Margin 0.032114, smallest recovered gain 0.085935. |
 | TP184-cal-negotiation | Landed | 168.731215 | [TP184-cal-negotiation](../r48/R42-TP184-cal-negotiation.md). Margin 0.067730, smallest recovered gain 0.100804. |
 | TP184-cal-talk | Landed | 687.992591 | [1,220 panels](../r48/R42-TP184-cal-talk.md). Margin 0.032451, smallest recovered gain 0.068711. |
-| TP184-reread | Runnable | — | The manifest binds all nine sources, including the two qualifying older tables. |
+| TP184-reread | Landed | — | [TP184-reread](../r48/R42-TP184-reread.md) Three of eight cleared the display rule. They were events, talk and Worry Waves events. The other five were inconclusive. |
 | TP185-bind, TP185-coping-table | Landed | — | [Aligned reports](../r48/R42-TP185-bind.md) and IE decision above |
 | TP185-cal-coping | Landed | 2.192515 | [Binary margin 0.185027, smallest recovered difference 0.5](../r48/R42-TP185-cal-coping.md). |
 | TP185-coping | Landed | 0.1501 elapsed | [Sadness above anger and above fear on code 1](../r48/R42-TP185-coping.md). Both met. |
-| TP185-cal-cause, TP185-cal-expect | Runnable | — | Resume after the December 16 priority units. |
-| TP185-cause, TP185-expect, TP185-halves, TP185-replay | Blocked | — | Cause and expectation still need their margins. The split and replay need the primary coefficient tables. |
-| TP185-table-other, TP185-table-self, TP185-table-expect, TP185-table-intensity, TP185-table-pleasantness | Runnable | — | Workstation projection prepared. Keep the active dispatch order. |
+| TP185-cal-cause | Landed | 2.021815 | [TP185-cal-cause](../r48/R42-TP185-cal-cause.md) Cause uses margins 0.205614 and 0.219989. Both recovered at 0.5 log odds. |
+| TP185-cal-expect | Landed | 2.073599 | [TP185-cal-expect](../r48/R42-TP185-cal-expect.md) Expectation uses the contrast margin 0.160475. Recovery began at 0.3 log odds. |
+| TP185-cause | Landed | 0.034037 | [TP185-cause](../r48/R42-TP185-cause.md) Respondents more often attributed the cause to another person in anger than in sadness or fear. |
+| TP185-expect | Landed | 0.034874 | [TP185-expect](../r48/R42-TP185-expect.md) Respondents reported lower expectation in anger than in fear, opposite to the prediction. |
+| TP185-halves | Landed | 0.065117 | [TP185-halves](../r48/R42-TP185-halves.md) All five signs repeated in both halves of 548 people. Expectation ran opposite to the prediction in both. |
+| TP185-replay | Landed | 0.003971 | [TP185-replay](../r48/R42-TP185-replay.md) All six coefficients agree to three decimals. |
+| TP185-table-other | Landed | 0.032654 | [TP185-table-other](../r48/R42-TP185-table-other.md) These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| TP185-table-self | Landed | 0.033531 | [TP185-table-self](../r48/R42-TP185-table-self.md) These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| TP185-table-expect | Landed | 0.035297 | [TP185-table-expect](../r48/R42-TP185-table-expect.md) These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| TP185-table-intensity | Landed | 0.035671 | [TP185-table-intensity](../r48/R42-TP185-table-intensity.md) These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| TP185-table-pleasantness | Landed | 0.032426 | [TP185-table-pleasantness](../r48/R42-TP185-table-pleasantness.md) These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
 | TP185-first-other_responsblt | Landed | 0.015549 | [TP185-first-other_responsblt](../r48/R42-TP185-first-other_responsblt.md). Within-writer descriptions. |
 | TP185-first-predict_conseq | Landed | 0.015897 | [TP185-first-predict_conseq](../r48/R42-TP185-first-predict_conseq.md). Within-writer descriptions. |
 | TP185-first-self_control | Landed | 0.015797 | [TP185-first-self_control](../r48/R42-TP185-first-self_control.md). Within-writer descriptions. |
 | TP186-bind | Landed | — | [All 1,200 events match](../r48/R42-TP186-bind.md). Each has five onlookers. Median single-onlooker and writer shared fractions are .406958 and .340045. |
-| TP186-cal-full | Runnable | — | Carried into the prepared block 110. |
-| TP186-cal-on | Blocked | — | Queued in block 110 behind full calibration. The previous queue reached its admission cutoff without attempting this unit. |
-| TP186-full, TP186-full-halves, TP186-on, TP186-second | Blocked | — | Engine needs the corresponding design and sensitivity. The full panel alone cannot decide the branch. |
+| TP186-cal-full | Landed | 7.762516 | [TP186-cal-full](../r48/R42-TP186-cal-full.md) The plain and adjusted margins were 0.027716 and 0.018916. Both required a plant of 0.8. Cleaner readings alone can yield an apparent gain. |
+| TP186-cal-on | Landed | 0.000119 | [TP186-cal-on](../r48/R42-TP186-cal-on.md) The onlooker margin was -0.000547. Recovery began at 0.8. This unit reuses the joint simulation. Its time covers extraction only. |
+| TP186-full, TP186-full-halves, TP186-on, TP186-second | Blocked | — | Engine implementation of the observed comparisons. Joint calibration filed. |
 | TP186-b-bind | Landed | — | [Seven tag heads](../r48/R42-TP186-b-bind.md) |
-| TP186-b-cal | Runnable | — | Engine, second source |
-| TP186-b-fear, TP186-b-disgust, TP186-b-anger, TP186-b-sadness, TP186-b-shame, TP186-b-table, TP186-b-halves | Blocked | — | Engine, second-source calibration and contrasts |
+| TP186-b-cal | Landed | 10.041486 | [TP186-b-cal](../r48/R42-TP186-b-cal.md) The margin was 0.061059. The first recovered difference was 0.2 standard units. |
+| TP186-b-table, TP186-b-halves | Landed | — | [TP186-b-table](../r48/R42-TP186-b-table.md) and [TP186-b-halves](../r48/R42-TP186-b-halves.md) |
+| TP186-b-fear | Running | — | Block 119 on W |
+| TP186-b-disgust, TP186-b-anger, TP186-b-sadness, TP186-b-shame | Queued | — | Block 119 on W |
 | TP187-bind | Landed | — | [Chosen feeling present](../r48/R42-TP187-bind.md) for all 6,000 onlooker rows |
 | TP187-build | Landed | 0.009268 | [Five constructed checks](../r48/R42-TP187-build.md). A calibration must use independent outcomes. |
-| TP187-nearest | Runnable | — | Engine, use the 6,000 onlooker choices. No gradient inference. |
+| TP187-nearest | Landed | 0.011934 | [TP187-nearest](../r48/R42-TP187-nearest.md) Five readers agreed correctly on 210 events, split on 938 and agreed on another feeling on 52. |
 | TP187-cal | Landed | 2.083095 | [TP187-cal](../r48/R42-TP187-cal.md). Null hits 1 and 0. First detected target .10. |
 | TP187-gradient | Landed | 0.016837 | [TP187-gradient](../r48/R42-TP187-gradient.md). Missed. Matching link −.00674, interval includes zero. |
 | TP187-gradient-halves | Landed | 0.017449 | [TP187-gradient-halves](../r48/R42-TP187-gradient-halves.md). Both matching intervals include zero. |
 | TP188-build | Landed | 0.025032 | [Eleven input shapes and constructed designs](../r48/R42-TP188-build.md). Both sources have ten readings and retained rotation inputs. |
 | TP188-cal-first | Landed | 3.099084 | [TP188-cal-first](../r48/R42-TP188-cal-first.md). Margin .089697. Both counts recovered .30 in 20 of 20. |
-| TP188-cal-second | Runnable | — | Workstation, use the registered ISEAR counts. |
+| TP188-cal-second | Landed | 5.444475 | [TP188-cal-second](../r48/R42-TP188-cal-second.md) The margin was 0.067242. Anger and shame recovered at 0.20 and 0.15 respectively. The intensity code direction remains unbound. |
 | TP188-anger-first | Landed | 0.076817 | [TP188-anger-first](../r48/R42-TP188-anger-first.md). Could not say. |
 | TP188-fear-first | Landed | 0.076912 | [TP188-fear-first](../r48/R42-TP188-fear-first.md). Could not say. |
 | TP188-sadness-first | Landed | 0.075892 | [TP188-sadness-first](../r48/R42-TP188-sadness-first.md). Met in the full sample and both halves. |
@@ -94,7 +108,7 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP188-pride-first | Landed | 0.081053 | [TP188-pride-first](../r48/R42-TP188-pride-first.md). Missed in both halves. |
 | TP188-disgust-first | Landed | 0.078608 | [TP188-disgust-first](../r48/R42-TP188-disgust-first.md). Could not say. |
 | TP188-halves-first | Landed | 0.398126 | [TP188-halves-first](../r48/R42-TP188-halves-first.md). Twelve comparisons. See the separate reports for the combined decisions. |
-| TP188-anger-second, TP188-fear-second, TP188-sadness-second, TP188-shame-second, TP188-disgust-second, TP188-halves-second | Blocked | — | Engine, second-source calibration. With intensity direction unbound, report descriptions only. |
+| TP188-anger-second, TP188-fear-second, TP188-sadness-second, TP188-shame-second, TP188-disgust-second, TP188-halves-second | Blocked | — | Engine implementation. Calibration filed. Stored code direction remains unbound, descriptions only. |
 | TP188-lattice-boredom | Landed | 0.230075 | [TP188-lattice-boredom](../r48/R42-TP188-lattice-boredom.md). Ten scores, descriptive only. |
 | TP188-lattice-guilt | Landed | 0.173995 | [TP188-lattice-guilt](../r48/R42-TP188-lattice-guilt.md). Ten scores, descriptive only. |
 | TP188-lattice-joy | Landed | 0.204808 | [TP188-lattice-joy](../r48/R42-TP188-lattice-joy.md). Ten scores, descriptive only. |
@@ -114,7 +128,7 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP191-bind | Landed | — | [Original sign and counts](../r48/R42-TP191-bind.md) |
 | TP191-build | Landed | 0.000219 | [Synthetic balancing check](../r48/R42-TP191-build.md). All four conditions balanced retained cells. |
 | TP191-cal | Landed | 2.128499 | [TP191-cal](../r48/R42-TP191-cal.md). Matched margin .267565. First recovered plant .20. |
-| TP191-match | Runnable | — | Workstation, bind TP55 and the original W ratings. Same-source direction is provisional. |
+| TP191-match | Landed | 0.051552 | [TP191-match](../r48/R42-TP191-match.md) The matched difference was -1.1753. This direction was selected after seeing the original sample. |
 | TP192-bind | Landed | — | [Installed families](../r48/R42-TP192-bind.md). Stop here by instruction. |
 | TP192 second family, gate and refit | Blocked | — | Curator must name a reader. No installation or T10. |
 | TP193-dated | Landed | — | [337 file keys](../r48/R42-TP193-dated.md) in eight files. No series of twenty rated narratives. IDs and published cohort still need reconciliation by data collection. |
@@ -145,7 +159,7 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | G59 | Landed | 9,037 of 10,000 answer sides and 4,914 of 5,000 requests. [Report](../r48/R42-G59.md) |
 | G60 | Running | Workstation, 5,801 valid of 304,346 at 11:16 Pacific. |
 | TP177-agree | Landed | [26 of 31 complete subject labels agree](../r48/R42-TP177-agree.md), kappa .687. Time is constant, so its kappa is undefined. |
-| TP177-sort | Runnable | Workstation draft, require six agreed outcomes per label, 2,000 within-source permutations and separate prospectively eligible comparisons. |
+| TP177-sort | Landed | [TP177-sort](../r48/R42-TP177-sort.md) Kind had kappa 0.687. Time had undefined kappa. Only one prospective outcome was available. |
 | TP165, Q87, Q88 | Blocked | Data collection thread, pending rater source. Takes priority over unstarted work once staged. |
 | TP170 | Blocked | Engine, Friday's scheduled closing table includes this leg. |
 

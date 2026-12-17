@@ -1,3 +1,34 @@
+**CPU W active since 23:24 Pacific. CPU B dry since 12:33 Pacific.** December 16. W released block 117 at 17:18 and block 118 at 23:20. Block 119 finished the two descriptive tables and started the fear comparison. B has no prepared local unit after TP199. G60 remains parked at 16,120 valid readings.
+
+The 18 pending reports and four new checks are filed. In both 548-person halves, anger went with more attribution to another person than fear or sadness. Expectation ran opposite to prediction in both halves. All six cause coefficients reproduced to three decimals. Events, talk and Worry Waves events cleared the TP184 display rule. The TP191 reversal remains provisional because it was chosen on the same sample. [TP185-halves](r48/R42-TP185-halves.md) · [TP185-replay](r48/R42-TP185-replay.md) · [TP184-reread](r48/R42-TP184-reread.md) · [TP191-match](r48/R42-TP191-match.md)
+
+| Unit | Minutes | Result |
+| --- | ---: | --- |
+| [TP162-format-W](r48/R42-TP162-format-W.md) | 0.003004 | Of 600 sides, 465 had both answers, 64 only the expanded answer and 71 neither. Agreement was 67.74%. |
+| [TP177-sort](r48/R42-TP177-sort.md) | 0.000754 | Kind had kappa 0.687. Time had undefined kappa. Only one prospective outcome was available. |
+| [TP184-reread](r48/R42-TP184-reread.md) | — | Three of eight cleared the display rule. They were events, talk and Worry Waves events. The other five were inconclusive. |
+| [TP185-cal-cause](r48/R42-TP185-cal-cause.md) | 2.021815 | Cause uses margins 0.205614 and 0.219989. Both recovered at 0.5 log odds. |
+| [TP185-cal-expect](r48/R42-TP185-cal-expect.md) | 2.073599 | Expectation uses the contrast margin 0.160475. Recovery began at 0.3 log odds. |
+| [TP185-cause](r48/R42-TP185-cause.md) | 0.034037 | Respondents more often attributed the cause to another person in anger than in sadness or fear. |
+| [TP185-expect](r48/R42-TP185-expect.md) | 0.034874 | Respondents reported lower expectation in anger than in fear, opposite to the prediction. |
+| [TP185-halves](r48/R42-TP185-halves.md) | 0.065117 | All five signs repeated in both halves of 548 people. Expectation ran opposite to the prediction in both. |
+| [TP185-replay](r48/R42-TP185-replay.md) | 0.003971 | All six coefficients agree to three decimals. |
+| [TP185-table-expect](r48/R42-TP185-table-expect.md) | 0.035297 | These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| [TP185-table-intensity](r48/R42-TP185-table-intensity.md) | 0.035671 | These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| [TP185-table-other](r48/R42-TP185-table-other.md) | 0.032654 | These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| [TP185-table-pleasantness](r48/R42-TP185-table-pleasantness.md) | 0.032426 | These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| [TP185-table-self](r48/R42-TP185-table-self.md) | 0.033531 | These comparisons describe the stored codes. No direction is assigned to the intensity scale. |
+| [TP186-b-cal](r48/R42-TP186-b-cal.md) | 10.041486 | The margin was 0.061059. The first recovered difference was 0.2 standard units. |
+| [TP186-b-halves](r48/R42-TP186-b-halves.md) | 0.003771 | Seven registered tags in each respondent half. |
+| [TP186-b-table](r48/R42-TP186-b-table.md) | 0.010192 | All nineteen tags across seven feelings. |
+| [TP186-cal-full](r48/R42-TP186-cal-full.md) | 7.762516 | The plain and adjusted margins were 0.027716 and 0.018916. Both required a plant of 0.8. Cleaner readings alone can yield an apparent gain. |
+| [TP186-cal-on](r48/R42-TP186-cal-on.md) | 0.000119 | The onlooker margin was -0.000547. Recovery began at 0.8. This unit reuses the joint simulation. Its time covers extraction only. |
+| [TP187-nearest](r48/R42-TP187-nearest.md) | 0.011934 | Five readers agreed correctly on 210 events, split on 938 and agreed on another feeling on 52. |
+| [TP188-cal-second](r48/R42-TP188-cal-second.md) | 5.444475 | The margin was 0.067242. Anger and shame recovered at 0.20 and 0.15 respectively. The intensity code direction remains unbound. |
+| [TP191-match](r48/R42-TP191-match.md) | 0.051552 | The matched difference was -1.1753. This direction was selected after seeing the original sample. |
+
+TP186-cal-on reuses the joint simulation. Its separate duration covers extraction. No second simulation is counted. The five remaining TP186-b comparisons use cause and expectation indicators with a separate missing level. Each tag must clear six comparisons and their rotated bands.
+
 **CPU W dry since 17:18 Pacific. CPU B dry since 12:33 Pacific.** December 16. [TP198](r48/R42-TP198-next.md) found one repeated pair across eight strategies. Higher SHAME and lower SADNESS readings predicted more small talk on the same speaker’s next turn in both halves. Six labels passed calibration individually. The result does not establish a family-wide error rate or measure the speakers’ feelings. Block 117 released all 13 units. Their reports and five earlier calibrations await filing. G60 remains parked at 16,120 valid readings.
 
 **CPU W active since 15:15 Pacific. CPU B dry since 12:33 Pacific. The remaining negotiation work is on W.** December 16, 15:16. [TP197](r48/R42-TP197-cal-line.md) and TP200 are filed. None of 300 main simulated tables reached the observed deviance. All 50 shuffled gains also cleared zero in the name comparison. Neither of two writer patterns repeated. These are descriptions. TP198-cal started. G60 parked with 16,120 valid readings. The local GPU is reserved.
