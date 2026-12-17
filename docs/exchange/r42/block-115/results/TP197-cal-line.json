@@ -1,0 +1,263 @@
+{
+  "unit": "TP197-cal-line",
+  "pacificDate": "2026-12-16",
+  "armPin": "c865de541d6b8ec2e8d59b035022466953b01729dee3e7b85ece941c585d158a",
+  "sourceReceiptPin": "6eb0e8400ac8b9467a1b950784d14b1d6b67de3314d8954781ab47580b9be3c4",
+  "codePin": "ba30e7f479f057454d64e78ff188f42636e25f04ce27b03bf018cc1da03897c8",
+  "queuePin": "3618777fba1e077fe6d7f95e24bedf01bee1be0e7bb69b451df931e861634d04",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bindingPin": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "cells": {
+      "HEAVY": {
+        "atLeastSource": 0,
+        "bound": 46,
+        "highest": 28.17351816953805,
+        "mean": 9.667774644358367,
+        "n": 50,
+        "p95": 20.69003558658019
+      },
+      "LEVEL": {
+        "atLeastSource": 0,
+        "bound": 91,
+        "highest": 18.31539386753891,
+        "mean": 7.323785420430957,
+        "n": 100,
+        "p95": 14.297073219389528
+      },
+      "PLAIN": {
+        "atLeastSource": 0,
+        "bound": 92,
+        "highest": 25.241342532560424,
+        "mean": 6.968882092751008,
+        "n": 100,
+        "p95": 12.876724285024558,
+        "stoppedShort": 0
+      },
+      "SKEW": {
+        "atLeastSource": 0,
+        "bound": 43,
+        "highest": 13.775384177199172,
+        "mean": 7.043850229918105,
+        "n": 50,
+        "p95": 12.785377787732338
+      },
+      "STYLE": {
+        "atLeastSource": 0,
+        "bound": 88,
+        "highest": 26.891979409116683,
+        "mean": 6.871402447093365,
+        "n": 100,
+        "p95": 12.73547594419304
+      },
+      "TYPED0.6": {
+        "atLeastSource": 0,
+        "bound": 16,
+        "highest": 57.060707309620724,
+        "mean": 37.84065025345555,
+        "n": 20,
+        "p95": 56.35660499177446
+      },
+      "TYPED1.5": {
+        "atLeastSource": 17,
+        "bound": 20,
+        "highest": 126.53626490823855,
+        "mean": 98.50777178831447,
+        "n": 20,
+        "p95": 126.49254126210947
+      },
+      "TYPED3": {
+        "atLeastSource": 16,
+        "bound": 20,
+        "highest": 111.37746589129254,
+        "mean": 93.76846852311033,
+        "n": 20,
+        "p95": 108.38551961990854
+      }
+    },
+    "counts": {
+      "anger": 1065,
+      "disgust": 1052,
+      "fear": 1065,
+      "guilt": 1045,
+      "sadness": 1080,
+      "shame": 1036
+    },
+    "descriptionOnly": true,
+    "largest": [
+      "fear",
+      "anger"
+    ],
+    "mainAbove": 0,
+    "mainN": 300,
+    "modulePin": "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043",
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "projection": {
+      "halved": false,
+      "planned": 460,
+      "projectedSeconds": 2154.777861982584,
+      "seconds": 4.684299699962139
+    },
+    "projectionPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "respondents": 1096,
+    "seconds": 2789.061956099933,
+    "sourceDeviance": 80.6920589466832,
+    "sourcePin": "72372b0c45dfddec83104d46045d2142e45bf445dfb2d8f8d8e6bf0e285bc2cc",
+    "table": [
+      [
+        342,
+        195,
+        141,
+        137,
+        250
+      ],
+      [
+        328,
+        71,
+        144,
+        136,
+        386
+      ],
+      [
+        506,
+        58,
+        106,
+        202,
+        208
+      ],
+      [
+        249,
+        127,
+        163,
+        299,
+        214
+      ],
+      [
+        222,
+        167,
+        180,
+        191,
+        276
+      ],
+      [
+        200,
+        185,
+        163,
+        151,
+        346
+      ]
+    ],
+    "unit": "TP197-cal-line"
+  },
+  "sheet": {
+    "question": "How large were the fitted deviations on tables made from the fitted line?",
+    "prediction": "Preserve each respondent’s observed cells. Refit every panel with six starts and seed zero. The pilot counts in PLAIN. Stopped short counts fits above the generating line’s deviance on that table.",
+    "source": "Constructed coping tables from the default line. LEVEL shares respondent levels. STYLE adds code preferences. HEAVY and SKEW vary shape. TYPED shifts the log odds of code 3 for shame.",
+    "size": "First fit 4.684 seconds. Projection 35.91 minutes for 460. Ran 460 tables in 46.48 minutes.",
+    "columns": [
+      "Cell",
+      "Tables",
+      "Mean",
+      "95th percentile",
+      "Highest",
+      "At or above source",
+      "At boundary",
+      "Stopped short"
+    ],
+    "rows": [
+      [
+        "HEAVY",
+        50,
+        9.66777,
+        20.69004,
+        28.17352,
+        0,
+        46,
+        ""
+      ],
+      [
+        "LEVEL",
+        100,
+        7.32379,
+        14.29707,
+        18.31539,
+        0,
+        91,
+        ""
+      ],
+      [
+        "PLAIN",
+        100,
+        6.96888,
+        12.87672,
+        25.24134,
+        0,
+        92,
+        0
+      ],
+      [
+        "SKEW",
+        50,
+        7.04385,
+        12.78538,
+        13.77538,
+        0,
+        43,
+        ""
+      ],
+      [
+        "STYLE",
+        100,
+        6.8714,
+        12.73548,
+        26.89198,
+        0,
+        88,
+        ""
+      ],
+      [
+        "TYPED0.6",
+        20,
+        37.84065,
+        56.3566,
+        57.06071,
+        0,
+        16,
+        ""
+      ],
+      [
+        "TYPED1.5",
+        20,
+        98.50777,
+        126.49254,
+        126.53626,
+        17,
+        20,
+        ""
+      ],
+      [
+        "TYPED3",
+        20,
+        93.76847,
+        108.38552,
+        111.37747,
+        16,
+        20,
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "0 of 300 PLAIN, LEVEL and STYLE tables reached the observed deviance of 80.6921, with fear and anger contributing most to the observed value.",
+    "limit": "The best search inside each box gives an upper bound on distance from this particular normal line with linear log odds. Boundary values can move with the box. The table had already been fitted. A line with flexible shapes or curved odds remains possible. The codes describe remembered options, and prompts affect which events are recalled. Differences are also compatible with distinct needs and a single overall rating. HEAVY and SKEW probe only two alternative shapes.",
+    "prior": "Appraisal accounts describe differences in coping by feeling. The analyst had already fitted the six rows. This is a description with no novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/tp197_line.py",
+      "scripts/w39_week42_line16.py",
+      "docs/exchange/r48/R42-TP197-bind.md"
+    ]
+  }
+}
