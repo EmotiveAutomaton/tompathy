@@ -1,3 +1,37 @@
+**CPU W dry since 05:25 Pacific December 17. CPU B dry since 12:33 Pacific December 16.** All prepared CPU units finished. All TP184 calibrations and the TP193 rotation control are filed. No remaining TP181 row has a verified roster. Q85 held the Spark GPU at 05:19 with 127,681 valid readings. TP193-drift needs all 138,829 priority rows. G60 remains parked at 16,120 valid readings.
+
+The matched comparison met its registered rule. On the same 1,200 events the gain was 0.00510 with onlooker means and 0.00881 without. The 0.00370 difference is descriptive. On ISEAR the sadness reading improved ranking of the stored intensity codes by 0.17189. Both halves had positive gains. The scale direction remains unknown, so this does not establish that higher scores mean stronger feelings. [TP186-on-without](r48/R42-TP186-on-without.md) · [TP188-sadness-second](r48/R42-TP188-sadness-second.md)
+
+With 1,200 matched events, adding the need tags after writer ratings, onlooker means, length, reader B pleasantness and channels improved the mean held-out score by 0.00510 (95% interval 0.00127 to 0.00899). The point estimate cleared the rotation band and the registered margin. On all 6,600 events, gains of 0.02334 and 0.01328 fell below their margins of 0.027716 and 0.018916. These comparisons do not establish that needs cause feelings. [TP186-on](r48/R42-TP186-on.md) · [TP186-full](r48/R42-TP186-full.md)
+
+
+The single extra CPU unit used 10.48 seconds under the same resource limits. TP186-on-without was registered after the parent result. A distinct matched source could test whether the attenuation repeats. No additional same-panel search is planned. Block 120 released at 05:23:40, block 121 at 05:25:36.
+
+On ISEAR, tranquility for fear and power for anger cleared all six alternatives and their rotation bands. Approval for shame missed. Health, order, food and family were inconclusive. Each decision stands separately. [TP186-b-fear](r48/R42-TP186-b-fear.md) · [TP186-b-anger](r48/R42-TP186-b-anger.md)
+
+| New report | Minutes | Result |
+| --- | ---: | --- |
+| [TP186-on-without](r48/R42-TP186-on-without.md) | 0.17470 | Without the onlooker means, the gain was 0.003702 larger. |
+| [TP186-second](r48/R42-TP186-second.md) | 3.83736 | Four recorded answers leave substantial room for cleaner measurement. No calibrated decision. |
+| [TP188-anger-second](r48/R42-TP188-anger-second.md) | 0.05415 | Stored intensity direction remains unknown. These are descriptive gains only. |
+| [TP188-disgust-second](r48/R42-TP188-disgust-second.md) | 0.06313 | Stored intensity direction remains unknown. These are descriptive gains only. |
+| [TP188-fear-second](r48/R42-TP188-fear-second.md) | 0.05663 | Stored intensity direction remains unknown. These are descriptive gains only. |
+| [TP188-halves-second](r48/R42-TP188-halves-second.md) | 0.31189 | Stored intensity direction remains unknown. These are descriptive gains only. |
+| [TP188-sadness-second](r48/R42-TP188-sadness-second.md) | 0.05634 | Stored intensity direction remains unknown. These are descriptive gains only. |
+| [TP188-shame-second](r48/R42-TP188-shame-second.md) | 0.06541 | Stored intensity direction remains unknown. These are descriptive gains only. |
+| [TP186-b-anger](r48/R42-TP186-b-anger.md) | 14.99069 | Power met. Order could not say. |
+| [TP186-b-disgust](r48/R42-TP186-b-disgust.md) | 7.21050 | Food could not say. |
+| [TP186-b-fear](r48/R42-TP186-b-fear.md) | 15.86123 | Tranquility met. Health could not say. |
+| [TP186-b-sadness](r48/R42-TP186-b-sadness.md) | 8.20231 | Family could not say. |
+| [TP186-b-shame](r48/R42-TP186-b-shame.md) | 9.40852 | Approval missed. |
+| [TP186-full](r48/R42-TP186-full.md) | 0.90312 | Both gains exceeded the rotation bands and fell below their calibrated margins. Neither shows an improvement beyond cleaner measurement of the writer’s ratings. |
+| [TP186-full-halves](r48/R42-TP186-full-halves.md) | 0.66899 | Both halves stayed below both full-design margins. These descriptive comparisons have no separate half-size calibration. |
+| [TP186-on](r48/R42-TP186-on.md) | 0.15501 | On the 1,200 matched events, adding need tags improved the mean held-out score by 0.005104. mean gain 0.0051 [0.0013, 0.0090], band [-0.0043, 0.0039]. interval above zero. above the band. at least m -0.0005 |
+
+The matched design adds five onlookers’ mean ratings, holds channel scores before adding tags and omits writer halves at its smaller size. The two plain features are log words and B’s pleasantness. The second instrument encodes the cause item with two indicators as in TP175. Unknown intensity direction bars decisions on that source.
+
+TP193-drift has four constructed checks and no study result. Require the original 852 writers and at least 40 valid openings per included writer. Compare early versus late and alternating positions on the same writers per tag. Constant links stay undefined. No demographic fields or additional inference.
+
 **CPU W active since 23:24 Pacific. CPU B dry since 12:33 Pacific.** December 16. W released block 117 at 17:18 and block 118 at 23:20. Block 119 finished the two descriptive tables and started the fear comparison. B has no prepared local unit after TP199. G60 remains parked at 16,120 valid readings.
 
 The 18 pending reports and four new checks are filed. In both 548-person halves, anger went with more attribution to another person than fear or sadness. Expectation ran opposite to prediction in both halves. All six cause coefficients reproduced to three decimals. Events, talk and Worry Waves events cleared the TP184 display rule. The TP191 reversal remains provisional because it was chosen on the same sample. [TP185-halves](r48/R42-TP185-halves.md) · [TP185-replay](r48/R42-TP185-replay.md) · [TP184-reread](r48/R42-TP184-reread.md) · [TP191-match](r48/R42-TP191-match.md)

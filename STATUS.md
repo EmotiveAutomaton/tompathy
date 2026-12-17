@@ -1,5 +1,13 @@
 # ToMpathy status
 
+**CPU W dry since 05:25 Pacific December 17. CPU B dry since 12:33 Pacific December 16.** All prepared CPU units finished. All TP184 calibrations and the TP193 rotation control are filed. No remaining TP181 row has a verified roster. Q85 held the Spark GPU at 05:19 with 127,681 valid readings. TP193-drift needs all 138,829 priority rows. G60 remains parked at 16,120 valid readings.
+
+The matched comparison met its registered rule. On the same 1,200 events the gain was 0.00510 with onlooker means and 0.00881 without. The 0.00370 difference is descriptive. On ISEAR the sadness reading improved ranking of the stored intensity codes by 0.17189. Both halves had positive gains. The scale direction remains unknown, so this does not establish that higher scores mean stronger feelings. [TP186-on-without](docs/exchange/r48/R42-TP186-on-without.md) · [TP188-sadness-second](docs/exchange/r48/R42-TP188-sadness-second.md)
+
+With 1,200 matched events, adding the need tags after writer ratings, onlooker means, length, reader B pleasantness and channels improved the mean held-out score by 0.00510 (95% interval 0.00127 to 0.00899). The point estimate cleared the rotation band and the registered margin. On all 6,600 events, gains of 0.02334 and 0.01328 fell below their margins of 0.027716 and 0.018916. These comparisons do not establish that needs cause feelings. [TP186-on](docs/exchange/r48/R42-TP186-on.md) · [TP186-full](docs/exchange/r48/R42-TP186-full.md)
+
+On ISEAR, tranquility for fear and power for anger cleared all six alternatives and their rotation bands. Approval for shame missed. Health, order, food and family were inconclusive. Each decision stands separately. [TP186-b-fear](docs/exchange/r48/R42-TP186-b-fear.md) · [TP186-b-anger](docs/exchange/r48/R42-TP186-b-anger.md)
+
 **CPU W active since 23:24 Pacific. CPU B dry since 12:33 Pacific.** December 16. W released block 117 at 17:18 and block 118 at 23:20. Block 119 finished the two descriptive tables and started the fear comparison. B has no prepared local unit after TP199. G60 remains parked at 16,120 valid readings.
 
 The 18 pending reports and four new checks are filed. In both 548-person halves, anger went with more attribution to another person than fear or sadness. Expectation ran opposite to prediction in both halves. All six cause coefficients reproduced to three decimals. Events, talk and Worry Waves events cleared the TP184 display rule. The TP191 reversal remains provisional because it was chosen on the same sample. [TP185-halves](docs/exchange/r48/R42-TP185-halves.md) · [TP185-replay](docs/exchange/r48/R42-TP185-replay.md) · [TP184-reread](docs/exchange/r48/R42-TP184-reread.md) · [TP191-match](docs/exchange/r48/R42-TP191-match.md)

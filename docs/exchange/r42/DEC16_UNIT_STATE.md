@@ -1,3 +1,11 @@
+**CPU W dry since 05:25 Pacific December 17. CPU B dry since 12:33 Pacific December 16.** All prepared CPU units finished. All TP184 calibrations and the TP193 rotation control are filed. No remaining TP181 row has a verified roster. Q85 held the Spark GPU at 05:19 with 127,681 valid readings. TP193-drift needs all 138,829 priority rows. G60 remains parked at 16,120 valid readings.
+
+The matched comparison met its registered rule. On the same 1,200 events the gain was 0.00510 with onlooker means and 0.00881 without. The 0.00370 difference is descriptive. On ISEAR the sadness reading improved ranking of the stored intensity codes by 0.17189. Both halves had positive gains. The scale direction remains unknown, so this does not establish that higher scores mean stronger feelings. [TP186-on-without](../r48/R42-TP186-on-without.md) · [TP188-sadness-second](../r48/R42-TP188-sadness-second.md)
+
+With 1,200 matched events, adding the need tags after writer ratings, onlooker means, length, reader B pleasantness and channels improved the mean held-out score by 0.00510 (95% interval 0.00127 to 0.00899). The point estimate cleared the rotation band and the registered margin. On all 6,600 events, gains of 0.02334 and 0.01328 fell below their margins of 0.027716 and 0.018916. These comparisons do not establish that needs cause feelings. [TP186-on](../r48/R42-TP186-on.md) · [TP186-full](../r48/R42-TP186-full.md)
+
+On ISEAR, tranquility for fear and power for anger cleared all six alternatives and their rotation bands. Approval for shame missed. Health, order, food and family were inconclusive. Each decision stands separately. [TP186-b-fear](../r48/R42-TP186-b-fear.md) · [TP186-b-anger](../r48/R42-TP186-b-anger.md)
+
 **CPU W active since 23:24 Pacific. CPU B dry since 12:33 Pacific.** December 16. W released block 117 at 17:18 and block 118 at 23:20. Block 119 finished the two descriptive tables and started the fear comparison. B has no prepared local unit after TP199. G60 remains parked at 16,120 valid readings.
 
 The 18 pending reports and four new checks are filed. In both 548-person halves, anger went with more attribution to another person than fear or sadness. Expectation ran opposite to prediction in both halves. All six cause coefficients reproduced to three decimals. Events, talk and Worry Waves events cleared the TP184 display rule. The TP191 reversal remains provisional because it was chosen on the same sample. [TP185-halves](../r48/R42-TP185-halves.md) · [TP185-replay](../r48/R42-TP185-replay.md) · [TP184-reread](../r48/R42-TP184-reread.md) · [TP191-match](../r48/R42-TP191-match.md)
@@ -25,12 +33,12 @@ The [current packet](../../../TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md) runs alo
 | TP198-cal | W | Landed | Six of eight labels passed calibration. |
 | TP198-next | W | Landed | Small talk confirmed across 3,824 links in 396 dialogues. |
 | [TP197-line](../r48/R42-TP197-line.md) | W | Landed | Both 60-start fits took 189.32 seconds together. Deviance 80.6921 in the default box and 80.3718 in the wide box. |
-| TP197-cal-line | W | Running | Started 12:21:59. The first PLAIN table took 4.6843 seconds, projecting 35.91 minutes for 460. All 460 retained. At 12:39, 175 tables were saved. |
-| TP197-signs | W | Waiting on calibration | Remake the same 100 PLAIN tables as reports. Check exact counts before scoring the two patterns. |
-| TP197-table | W | Waiting on signs | Reuse the first three pair fits and add seven for the complete table. |
-| TP197-name | W | Runnable | The 17 need columns align with 7,666 saved reports. Use complete cases in the six unpleasant feelings. |
-| TP200-find | W | Runnable | 6,600 reports with 22 writer ratings. Split on writer before fitting the six requested ratings. |
-| TP200-confirm | W | Waiting on discovery | Print the full differences. Name a pattern only if all four intervals repeat on their original sides of zero. |
+| TP197-cal-line | W | Landed | [TP197-cal-line](../r48/R42-TP197-cal-line.md) |
+| TP197-signs | W | Landed | [TP197-signs](../r48/R42-TP197-signs.md) |
+| TP197-table | W | Landed | [TP197-table](../r48/R42-TP197-table.md) |
+| TP197-name | W | Landed | [TP197-name](../r48/R42-TP197-name.md) |
+| TP200-find | W | Landed | [TP200-find](../r48/R42-TP200-find.md) |
+| TP200-confirm | W | Landed | [TP200-confirm](../r48/R42-TP200-confirm.md) |
 
 The default line leaves most of its deviance in fear (47.42) and anger (26.62). Two parameters approached each boundary. This was a previously seen table, and both rounded fits agree with the packet. The search measures distance to a particular normal model with linear log odds. More flexible one-dimensional models remain possible. TP197 and TP200 are descriptive throughout. The need scores are fallible proxies, so any gain from knowing a feeling’s name is an upper bound.
 
