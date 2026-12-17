@@ -1,0 +1,416 @@
+{
+  "unit": "TP185-table-pleasantness",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "7a3ba09644b2c2bacf0848250b96686f856458040977048dd6cb055abe1eb740",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "field": "pleasantness",
+    "limit": "Within-person association only. No calibrated decision. The coefficients use the stored order and the reference is sadness.",
+    "operator": "dc7750ce313349b89eddaf29e0a1d989efc4a3e7ec8cd885a5c5ddfe22e5d79c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "reference": "sadness",
+    "result": {
+      "coef": {
+        "anger": {
+          "est": 0.3555968197115661,
+          "hi": 0.69850652224115,
+          "lo": 0.012687117181982233,
+          "se": 0.17495714474062374
+        },
+        "disgust": {
+          "est": 0.18994219025128886,
+          "hi": 0.5216831261580895,
+          "lo": -0.14179874565551184,
+          "se": 0.16925868971242886
+        },
+        "fear": {
+          "est": 0.026785741197585373,
+          "hi": 0.36861721722197927,
+          "lo": -0.31504573482680853,
+          "se": 0.17440701906806297
+        },
+        "guilt": {
+          "est": -0.8841976890675602,
+          "hi": -0.5844473272655792,
+          "lo": -1.1839480508695412,
+          "se": 0.15293666830940444
+        },
+        "joy": {
+          "est": -6.189463196841819,
+          "hi": -5.56530722516844,
+          "lo": -6.813619168515198,
+          "se": 0.31845277596764104
+        },
+        "shame": {
+          "est": -0.5884689818673173,
+          "hi": -0.2805227775831274,
+          "lo": -0.8964151861515073,
+          "se": 0.15711829743466224
+        }
+      },
+      "contrast": {
+        "anger_minus_disgust": {
+          "est": 0.16565462946027723,
+          "hi": 0.5162709422041376,
+          "lo": -0.18496168328358312,
+          "se": 0.17888916097922059
+        },
+        "anger_minus_fear": {
+          "est": 0.3288110785139807,
+          "hi": 0.6924603176537747,
+          "lo": -0.034838160625813186,
+          "se": 0.18553873540953442
+        },
+        "anger_minus_guilt": {
+          "est": 1.2397945087791262,
+          "hi": 1.5569874881482428,
+          "lo": 0.9226015294100096,
+          "se": 0.16183612651614743
+        },
+        "anger_minus_shame": {
+          "est": 0.9440658015788834,
+          "hi": 1.279649017342544,
+          "lo": 0.6084825858152227,
+          "se": 0.17121907260066938
+        },
+        "disgust_minus_guilt": {
+          "est": 1.074139879318849,
+          "hi": 1.3782143832568128,
+          "lo": 0.7700653753808854,
+          "se": 0.15514290381683774
+        },
+        "disgust_minus_shame": {
+          "est": 0.7784111721186062,
+          "hi": 1.0856122435337228,
+          "lo": 0.4712101007034898,
+          "se": 0.15673812061766404
+        },
+        "fear_minus_disgust": {
+          "est": -0.1631564490537035,
+          "hi": 0.1733149326142022,
+          "lo": -0.4996278307216092,
+          "se": 0.1716722267969968
+        },
+        "fear_minus_guilt": {
+          "est": 0.9109834302651456,
+          "hi": 1.2057429578792294,
+          "lo": 0.6162239026510619,
+          "se": 0.1503902775454597
+        },
+        "fear_minus_shame": {
+          "est": 0.6152547230649027,
+          "hi": 0.9198533470904817,
+          "lo": 0.3106560990393237,
+          "se": 0.15541031693858362
+        },
+        "joy_minus_anger": {
+          "est": -6.545060016553386,
+          "hi": -5.89732946541635,
+          "lo": -7.192790567690421,
+          "se": 0.3304808436513384
+        },
+        "joy_minus_disgust": {
+          "est": -6.379405387093108,
+          "hi": -5.770226856692856,
+          "lo": -6.98858391749336,
+          "se": 0.31081108387979306
+        },
+        "joy_minus_fear": {
+          "est": -6.216248938039405,
+          "hi": -5.607235106513395,
+          "lo": -6.8252627695654144,
+          "se": 0.3107270522978145
+        },
+        "joy_minus_guilt": {
+          "est": -5.3052655077742585,
+          "hi": -4.7139235065270535,
+          "lo": -5.896607509021464,
+          "se": 0.30171064668107944
+        },
+        "joy_minus_shame": {
+          "est": -5.600994214974502,
+          "hi": -4.995528382346295,
+          "lo": -6.206460047602709,
+          "se": 0.30891681551500155
+        },
+        "shame_minus_guilt": {
+          "est": 0.2957287072002429,
+          "hi": 0.5568215999531313,
+          "lo": 0.03463581444735453,
+          "se": 0.1332131073899091
+        }
+      },
+      "counts": {
+        "clusters_in_pairs": 1079,
+        "converged": true,
+        "moderated": 0,
+        "pairs": 8511,
+        "q": 6,
+        "rows": 7314,
+        "strata": 1096,
+        "strata_in_pairs": 1079
+      },
+      "deal": {},
+      "linear": null,
+      "n_shuffle": 200,
+      "names": [
+        "joy",
+        "fear",
+        "anger",
+        "disgust",
+        "shame",
+        "guilt"
+      ],
+      "ratio": {},
+      "ratio_contrast": {},
+      "reason": "",
+      "shuffle": {
+        "anger": 0,
+        "disgust": 22,
+        "fear": 153,
+        "guilt": 0,
+        "joy": 0,
+        "shame": 0
+      },
+      "void": false
+    },
+    "sample": {
+      "byFeeling": {
+        "anger": 1060,
+        "disgust": 1033,
+        "fear": 1046,
+        "guilt": 1021,
+        "joy": 1080,
+        "sadness": 1046,
+        "shame": 1028
+      },
+      "differing": 1079,
+      "reports": 7666,
+      "valid": 7314,
+      "validWriters": 1096,
+      "writers": 1096
+    },
+    "seconds": 1.9455640001688153,
+    "sourcePin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "unit": "TP185-table-pleasantness"
+  },
+  "sheet": {
+    "question": "How did the recorded pleasantness answer vary by feeling within respondents?",
+    "prediction": "Compare ordered answers within respondents. The reference is sadness. Other contrasts subtract the second feeling from the first. Intervals cluster by respondent.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "Workstation time 0.032426 minutes. 7314 valid reports, 1079 contributing respondents and 8511 pairs.",
+    "columns": [
+      "Comparison",
+      "Log odds",
+      "Lower 95%",
+      "Upper 95%",
+      "Margin",
+      "Smallest recovered",
+      "Decision"
+    ],
+    "rows": [
+      [
+        "anger",
+        0.3555968197115661,
+        0.012687117181982233,
+        0.69850652224115,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "disgust",
+        0.18994219025128886,
+        -0.14179874565551184,
+        0.5216831261580895,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "fear",
+        0.026785741197585373,
+        -0.31504573482680853,
+        0.36861721722197927,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "guilt",
+        -0.8841976890675602,
+        -1.1839480508695412,
+        -0.5844473272655792,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy",
+        -6.189463196841819,
+        -6.813619168515198,
+        -5.56530722516844,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "shame",
+        -0.5884689818673173,
+        -0.8964151861515073,
+        -0.2805227775831274,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "anger_minus_disgust",
+        0.16565462946027723,
+        -0.18496168328358312,
+        0.5162709422041376,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "anger_minus_fear",
+        0.3288110785139807,
+        -0.034838160625813186,
+        0.6924603176537747,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "anger_minus_guilt",
+        1.2397945087791262,
+        0.9226015294100096,
+        1.5569874881482428,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "anger_minus_shame",
+        0.9440658015788834,
+        0.6084825858152227,
+        1.279649017342544,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "disgust_minus_guilt",
+        1.074139879318849,
+        0.7700653753808854,
+        1.3782143832568128,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "disgust_minus_shame",
+        0.7784111721186062,
+        0.4712101007034898,
+        1.0856122435337228,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "fear_minus_disgust",
+        -0.1631564490537035,
+        -0.4996278307216092,
+        0.1733149326142022,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "fear_minus_guilt",
+        0.9109834302651456,
+        0.6162239026510619,
+        1.2057429578792294,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "fear_minus_shame",
+        0.6152547230649027,
+        0.3106560990393237,
+        0.9198533470904817,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy_minus_anger",
+        -6.545060016553386,
+        -7.192790567690421,
+        -5.89732946541635,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy_minus_disgust",
+        -6.379405387093108,
+        -6.98858391749336,
+        -5.770226856692856,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy_minus_fear",
+        -6.216248938039405,
+        -6.8252627695654144,
+        -5.607235106513395,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy_minus_guilt",
+        -5.3052655077742585,
+        -5.896607509021464,
+        -4.7139235065270535,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy_minus_shame",
+        -5.600994214974502,
+        -6.206460047602709,
+        -4.995528382346295,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "shame_minus_guilt",
+        0.2957287072002429,
+        0.03463581444735453,
+        0.5568215999531313,
+        null,
+        null,
+        "description"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "These comparisons describe the stored codes. No direction is assigned to the intensity scale.",
+    "limit": "Within-person association only. No calibrated decision. The coefficients use the stored order and the reference is sadness.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_pairs.py"
+    ]
+  }
+}
