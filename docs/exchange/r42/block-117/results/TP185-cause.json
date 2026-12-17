@@ -1,0 +1,218 @@
+{
+  "unit": "TP185-cause",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "3be3cb3f99c03c4f77921acffd906941470322eb9a580603a74f0deb2981c05f",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "1c92efd0de491466bac0685eecbd0794c974b6181e57df0c849791331cc5da0f",
+    "decisions": {
+      "anger": "met",
+      "anger_minus_fear": "met"
+    },
+    "limit": "Reported responsibility and expectation are associations within respondents.",
+    "margins": {
+      "anger": {
+        "m": 0.205614,
+        "s_min": 0.5
+      },
+      "anger_minus_fear": {
+        "m": 0.219989,
+        "s_min": 0.5
+      }
+    },
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "reference": "sadness",
+    "result": {
+      "coef": {
+        "anger": {
+          "est": 2.1760237685500137,
+          "hi": 2.4026585016642006,
+          "lo": 1.9493890354358265,
+          "se": 0.11563209064138577
+        },
+        "disgust": {
+          "est": 1.712661383718468,
+          "hi": 1.9383337758228183,
+          "lo": 1.486988991614118,
+          "se": 0.11514109130801649
+        },
+        "fear": {
+          "est": -0.09961769619650751,
+          "hi": 0.1048550316075515,
+          "lo": -0.3040904240005665,
+          "se": 0.10432473729972275
+        },
+        "guilt": {
+          "est": -0.8109792001395312,
+          "hi": -0.5882355508467072,
+          "lo": -1.0337228494323552,
+          "se": 0.1136468073137045
+        },
+        "joy": {
+          "est": 0.09123253427889794,
+          "hi": 0.2912959573115117,
+          "lo": -0.10883088875371583,
+          "se": 0.10207505066964931
+        },
+        "shame": {
+          "est": -0.41495626122556895,
+          "hi": -0.20865632988047791,
+          "lo": -0.62125619257066,
+          "se": 0.10525700113489767
+        }
+      },
+      "contrast": {
+        "anger_minus_fear": {
+          "est": 2.275641464746521,
+          "hi": 2.512972838593334,
+          "lo": 2.0383100908997083,
+          "se": 0.12108966068705974
+        }
+      },
+      "counts": {
+        "clusters_in_pairs": 1030,
+        "converged": true,
+        "moderated": 0,
+        "pairs": 8704,
+        "q": 6,
+        "rows": 6659,
+        "strata": 1095,
+        "strata_in_pairs": 1030
+      },
+      "deal": {},
+      "linear": null,
+      "n_shuffle": 200,
+      "names": [
+        "joy",
+        "fear",
+        "anger",
+        "disgust",
+        "shame",
+        "guilt"
+      ],
+      "ratio": {},
+      "ratio_contrast": {},
+      "reason": "",
+      "shuffle": {
+        "anger": 0,
+        "disgust": 0,
+        "fear": 63,
+        "guilt": 0,
+        "joy": 64,
+        "shame": 0
+      },
+      "void": false
+    },
+    "sample": {
+      "byFeeling": {
+        "anger": 1004,
+        "disgust": 919,
+        "fear": 925,
+        "guilt": 985,
+        "joy": 957,
+        "sadness": 898,
+        "shame": 971
+      },
+      "differing": 1030,
+      "reports": 7666,
+      "valid": 6659,
+      "validWriters": 1095,
+      "writers": 1096
+    },
+    "seconds": 2.042215700028464,
+    "sourcePin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "unit": "TP185-cause"
+  },
+  "sheet": {
+    "question": "How did the recorded cause answer vary by feeling within respondents?",
+    "prediction": "Compare ordered answers within respondents. The reference is sadness. Other contrasts subtract the second feeling from the first. Intervals cluster by respondent. Predict anger above sadness and fear for cause, and above fear for expectation.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "Workstation time 0.034037 minutes. 6659 valid reports, 1030 contributing respondents and 8704 pairs.",
+    "columns": [
+      "Comparison",
+      "Log odds",
+      "Lower 95%",
+      "Upper 95%",
+      "Margin",
+      "Smallest recovered",
+      "Decision"
+    ],
+    "rows": [
+      [
+        "anger",
+        2.1760237685500137,
+        1.9493890354358265,
+        2.4026585016642006,
+        0.205614,
+        0.5,
+        "met"
+      ],
+      [
+        "disgust",
+        1.712661383718468,
+        1.486988991614118,
+        1.9383337758228183,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "fear",
+        -0.09961769619650751,
+        -0.3040904240005665,
+        0.1048550316075515,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "guilt",
+        -0.8109792001395312,
+        -1.0337228494323552,
+        -0.5882355508467072,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy",
+        0.09123253427889794,
+        -0.10883088875371583,
+        0.2912959573115117,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "shame",
+        -0.41495626122556895,
+        -0.62125619257066,
+        -0.20865632988047791,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "anger_minus_fear",
+        2.275641464746521,
+        2.0383100908997083,
+        2.512972838593334,
+        0.219989,
+        0.5,
+        "met"
+      ]
+    ],
+    "verdict": "met",
+    "headline": "Respondents more often attributed the cause to another person in anger than in sadness or fear.",
+    "limit": "Reported responsibility and expectation are associations within respondents.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_next.py"
+    ]
+  }
+}
