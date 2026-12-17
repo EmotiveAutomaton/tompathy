@@ -1,0 +1,377 @@
+{
+  "unit": "TP198-next",
+  "pacificDate": "2026-12-16",
+  "armPin": "8df4bd156e07491e199dc76f622354a453b38027510251461df30c1b15fd04a7",
+  "sourceReceiptPin": "63e42ed10fc62be7dba8e464ef678882b42691ca82013bc7a78791c843339389",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "474a42ae1a00aa7c08dbde38a96b1778d929d6a27db7207a7be5f4303e571964",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "annotated": 4615,
+    "bindingPin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibrationPin": "6fafa3a9df073063e62be98a8bd527267b059d3a2cc4c390dd236d7479fd6fcb",
+    "constant": [],
+    "counts": {
+      "elicit-pref": 377,
+      "no-need": 196,
+      "non-strategic": 1455,
+      "other-need": 409,
+      "promote-coordination": 579,
+      "self-need": 964,
+      "showing-empathy": 254,
+      "small-talk": 1054,
+      "uv-part": 131,
+      "vouch-fair": 439
+    },
+    "dialogues": 396,
+    "eligible": [
+      "elicit-pref",
+      "non-strategic",
+      "other-need",
+      "promote-coordination",
+      "self-need",
+      "showing-empathy",
+      "small-talk",
+      "vouch-fair"
+    ],
+    "halves": [
+      1864,
+      1960
+    ],
+    "labels": {
+      "elicit-pref": {
+        "confirmed": [],
+        "confirmedFits": {},
+        "found": 0,
+        "passedCalibration": false,
+        "privatePin": "fe95e03d30fbc642e8418c6878fe1007efa6368cb04c9d3c611720e1ae2994b0",
+        "voidFits": 0,
+        "word": "could not say"
+      },
+      "non-strategic": {
+        "confirmed": [],
+        "confirmedFits": {},
+        "found": 0,
+        "passedCalibration": true,
+        "privatePin": "74d821c7c7021d0537f7a388e96af6283bff7eb0e772bba3c710b817f31881b8",
+        "voidFits": 0,
+        "word": "could not say"
+      },
+      "other-need": {
+        "confirmed": [],
+        "confirmedFits": {},
+        "found": 0,
+        "passedCalibration": true,
+        "privatePin": "71b2c6e722a9e90ab9f0e075c2f8d49415508ffff777446c16ace6433895fb5f",
+        "voidFits": 0,
+        "word": "could not say"
+      },
+      "promote-coordination": {
+        "confirmed": [],
+        "confirmedFits": {},
+        "found": 0,
+        "passedCalibration": true,
+        "privatePin": "1bc71d74c23754a330b1a5c8eb80a0a19584390638cb01efec271b8e970cb138",
+        "voidFits": 0,
+        "word": "could not say"
+      },
+      "self-need": {
+        "confirmed": [],
+        "confirmedFits": {},
+        "found": 0,
+        "passedCalibration": true,
+        "privatePin": "bc2cfb08db586703ba74ac78becf9abf5fa8105dd3270e880642f45fd40d02e2",
+        "voidFits": 0,
+        "word": "could not say"
+      },
+      "showing-empathy": {
+        "confirmed": [],
+        "confirmedFits": {},
+        "found": 0,
+        "passedCalibration": false,
+        "privatePin": "1214d0cad826a620492014cedcf01f58304815e445d29e8d7f1f9c32ec799e64",
+        "voidFits": 0,
+        "word": "could not say"
+      },
+      "small-talk": {
+        "confirmed": [
+          [
+            "SHAME",
+            "SADNESS"
+          ]
+        ],
+        "confirmedFits": {
+          "SADNESS": [
+            {
+              "counts": {
+                "clusters_in_pairs": 129,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 897,
+                "q": 2,
+                "rows": 1864,
+                "strata": 398,
+                "strata_in_pairs": 205
+              },
+              "interval": {
+                "est": -17.871344720664258,
+                "hi": -6.8260811911295445,
+                "lo": -28.91660825019897,
+                "se": 5.635442088047711
+              },
+              "reason": ""
+            },
+            {
+              "counts": {
+                "clusters_in_pairs": 122,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 1001,
+                "q": 2,
+                "rows": 1960,
+                "strata": 394,
+                "strata_in_pairs": 207
+              },
+              "interval": {
+                "est": -14.060370592921508,
+                "hi": -3.2803335556692765,
+                "lo": -24.84040763017374,
+                "se": 5.500119962552266
+              },
+              "reason": ""
+            }
+          ],
+          "SHAME": [
+            {
+              "counts": {
+                "clusters_in_pairs": 129,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 897,
+                "q": 2,
+                "rows": 1864,
+                "strata": 398,
+                "strata_in_pairs": 205
+              },
+              "interval": {
+                "est": 70.79248481291822,
+                "hi": 130.362606240939,
+                "lo": 11.222363384897434,
+                "se": 30.393477583211887
+              },
+              "reason": ""
+            },
+            {
+              "counts": {
+                "clusters_in_pairs": 122,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 1001,
+                "q": 2,
+                "rows": 1960,
+                "strata": 394,
+                "strata_in_pairs": 207
+              },
+              "interval": {
+                "est": 88.50342756934334,
+                "hi": 176.07086066830905,
+                "lo": 0.9359944703776364,
+                "se": 44.67808275544166
+              },
+              "reason": ""
+            }
+          ]
+        },
+        "found": 1,
+        "passedCalibration": true,
+        "privatePin": "ea9a658b7d2ac848453f09424a2ec19fa0df72632db08aaf559df38503b113c9",
+        "voidFits": 0,
+        "word": "more than one number, confirmed"
+      },
+      "vouch-fair": {
+        "confirmed": [],
+        "confirmedFits": {},
+        "found": 0,
+        "passedCalibration": true,
+        "privatePin": "d32013b956668d869d9356a0d276f82673234856bddfa86541980c07b1fdb436",
+        "voidFits": 0,
+        "word": "could not say"
+      }
+    },
+    "omitted": 0,
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "q62Pin": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+    "qualificationPin": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "rows": 3824,
+    "seconds": 0.5406102000270039,
+    "speakers": 792,
+    "turnNumber": "original dialogue, one-based",
+    "unit": "TP198-next",
+    "word": "more than one number, confirmed"
+  },
+  "sheet": {
+    "question": "Which readings predicted opposite changes in the same speaker’s next strategy?",
+    "prediction": "Take the next ordinary turn of the same speaker without skipping missing labels. Fit one reading at a time, controlling original dialogue turn number, clustering on dialogue and comparing within speaker. Require both interval signs to repeat for a label with a passing calibration.",
+    "source": "CaSiNo ordinary turns and saved Q62 readings. The eligibility denominator is the set of turns carrying a known annotation. Missing annotations do not count as negative labels.",
+    "size": "4,615 annotated turns, 0 ambiguous or unaligned. 3,824 usable links for 792 speakers in 396 dialogues. The halves hold 1864 and 1960 links.",
+    "columns": [
+      "Label",
+      "Found",
+      "Confirmed",
+      "Calibration",
+      "Confirmed pair",
+      "Reading",
+      "Half",
+      "Slope",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "elicit-pref",
+        0,
+        0,
+        false,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "non-strategic",
+        0,
+        0,
+        true,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "other-need",
+        0,
+        0,
+        true,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "promote-coordination",
+        0,
+        0,
+        true,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "self-need",
+        0,
+        0,
+        true,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "showing-empathy",
+        0,
+        0,
+        false,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "small-talk",
+        1,
+        1,
+        true,
+        "SHAME up / SADNESS down",
+        "SHAME",
+        1,
+        70.792485,
+        11.222363,
+        130.362606
+      ],
+      [
+        "small-talk",
+        1,
+        1,
+        true,
+        "SHAME up / SADNESS down",
+        "SHAME",
+        2,
+        88.503428,
+        0.935994,
+        176.070861
+      ],
+      [
+        "small-talk",
+        1,
+        1,
+        true,
+        "SHAME up / SADNESS down",
+        "SADNESS",
+        1,
+        -17.871345,
+        -28.916608,
+        -6.826081
+      ],
+      [
+        "small-talk",
+        1,
+        1,
+        true,
+        "SHAME up / SADNESS down",
+        "SADNESS",
+        2,
+        -14.060371,
+        -24.840408,
+        -3.280334
+      ],
+      [
+        "vouch-fair",
+        0,
+        0,
+        true,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "verdict": "more than one number, confirmed",
+    "headline": "1 strategies met both calibration and confirmation.",
+    "limit": "Speakers share the dialogue and respond to one another. A speaker’s scores can reflect the other speaker’s actions. These model scores carry no human feeling label. The calibration is per strategy and supplies no family-wide guarantee.",
+    "prior": "The walk-away analysis closed at 25 of the 50 required dialogues. The next-turn analysis uses a separate binding. No novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_negotiation16.py",
+      "scripts/w39_week42_crossing.py",
+      "docs/exchange/r48/R42-TP198-bind.md"
+    ]
+  }
+}
