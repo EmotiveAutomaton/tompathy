@@ -1,0 +1,336 @@
+{
+  "unit": "TP188-cal-second",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "81d868872ff0b1b4ab55127e38c1dc5f0da098bc58de52200f65203889c7fe47",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "draws": 2000,
+    "foundAtPointThree": {
+      "anger": true,
+      "shame": true
+    },
+    "limit": "Simulated intensity and log length only. Use the largest null 95th percentile across both sizes. Break count ties by writers then absolute length link.",
+    "margin": 0.06724173809929411,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "pins": {
+      "build": "6b7b34678c2fcbda8ac32384843d551c69888643832de7fa0b60bd68934c8e04"
+    },
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "rotations": 50,
+    "seconds": 326.668478500098,
+    "shapes": {
+      "anger": {
+        "events": 1085,
+        "link": 0.11943092628817835,
+        "people": 1085,
+        "stepCounts": [
+          52,
+          231,
+          433,
+          369
+        ]
+      },
+      "shame": {
+        "events": 1046,
+        "link": 0.04363214987263182,
+        "people": 1046,
+        "stepCounts": [
+          123,
+          368,
+          334,
+          221
+        ]
+      }
+    },
+    "shuffles": 200,
+    "smallest": {
+      "anger": 0.2,
+      "shame": 0.15
+    },
+    "table": [
+      {
+        "cell": "noise",
+        "group": "shame",
+        "hits": 0,
+        "median": -0.014759769779658562,
+        "n": 20,
+        "p95": 0.011813554174125109,
+        "void": 0
+      },
+      {
+        "cell": "length",
+        "group": "shame",
+        "hits": 1,
+        "median": 0.005827233783137924,
+        "n": 20,
+        "p95": 0.06724173809929411,
+        "void": 0
+      },
+      {
+        "cell": "typical",
+        "group": "shame",
+        "hits": 0,
+        "median": 0.002609392408084046,
+        "n": 20,
+        "p95": 0.022576851945256417,
+        "void": 0
+      },
+      {
+        "cell": "0.1",
+        "group": "shame",
+        "hits": 13,
+        "median": 0.08004486016794102,
+        "n": 20,
+        "p95": 0.14414470038609387,
+        "void": 0
+      },
+      {
+        "cell": "0.15",
+        "group": "shame",
+        "hits": 19,
+        "median": 0.1337062722647117,
+        "n": 20,
+        "p95": 0.17233377013878415,
+        "void": 0
+      },
+      {
+        "cell": "0.2",
+        "group": "shame",
+        "hits": 20,
+        "median": 0.1782551043631288,
+        "n": 20,
+        "p95": 0.2133267126236017,
+        "void": 0
+      },
+      {
+        "cell": "0.3",
+        "group": "shame",
+        "hits": 20,
+        "median": 0.27453967998286166,
+        "n": 20,
+        "p95": 0.3084546354435305,
+        "void": 0
+      },
+      {
+        "cell": "noise",
+        "group": "anger",
+        "hits": 0,
+        "median": -0.00535339599752465,
+        "n": 20,
+        "p95": 0.0020278578945035334,
+        "void": 0
+      },
+      {
+        "cell": "length",
+        "group": "anger",
+        "hits": 0,
+        "median": -0.007725646552212036,
+        "n": 20,
+        "p95": 0.008752955648347448,
+        "void": 0
+      },
+      {
+        "cell": "typical",
+        "group": "anger",
+        "hits": 0,
+        "median": -0.0021140251257821194,
+        "n": 20,
+        "p95": 0.009690973824532125,
+        "void": 0
+      },
+      {
+        "cell": "0.1",
+        "group": "anger",
+        "hits": 3,
+        "median": 0.04064288229958359,
+        "n": 20,
+        "p95": 0.07091331126539308,
+        "void": 0
+      },
+      {
+        "cell": "0.15",
+        "group": "anger",
+        "hits": 10,
+        "median": 0.06616376532899851,
+        "n": 20,
+        "p95": 0.09989898937103231,
+        "void": 0
+      },
+      {
+        "cell": "0.2",
+        "group": "anger",
+        "hits": 20,
+        "median": 0.10994655315189716,
+        "n": 20,
+        "p95": 0.15267408573611943,
+        "void": 0
+      },
+      {
+        "cell": "0.3",
+        "group": "anger",
+        "hits": 20,
+        "median": 0.20303907053488116,
+        "n": 20,
+        "p95": 0.23620044394506076,
+        "void": 0
+      }
+    ],
+    "unit": "TP188-cal-second"
+  },
+  "sheet": {
+    "question": "Which planted differences did the comparison recover?",
+    "prediction": "Read the margin from the null cells and require recovery in four out of five simulations.",
+    "source": "Simulated panels using the registered sample settings.",
+    "size": "Workstation time 5.444475 minutes. 14 simulation cells.",
+    "columns": [
+      "cell",
+      "group",
+      "hits",
+      "median",
+      "n",
+      "p95",
+      "void"
+    ],
+    "rows": [
+      [
+        "noise",
+        "shame",
+        0,
+        -0.014759769779658562,
+        20,
+        0.011813554174125109,
+        0
+      ],
+      [
+        "length",
+        "shame",
+        1,
+        0.005827233783137924,
+        20,
+        0.06724173809929411,
+        0
+      ],
+      [
+        "typical",
+        "shame",
+        0,
+        0.002609392408084046,
+        20,
+        0.022576851945256417,
+        0
+      ],
+      [
+        "0.1",
+        "shame",
+        13,
+        0.08004486016794102,
+        20,
+        0.14414470038609387,
+        0
+      ],
+      [
+        "0.15",
+        "shame",
+        19,
+        0.1337062722647117,
+        20,
+        0.17233377013878415,
+        0
+      ],
+      [
+        "0.2",
+        "shame",
+        20,
+        0.1782551043631288,
+        20,
+        0.2133267126236017,
+        0
+      ],
+      [
+        "0.3",
+        "shame",
+        20,
+        0.27453967998286166,
+        20,
+        0.3084546354435305,
+        0
+      ],
+      [
+        "noise",
+        "anger",
+        0,
+        -0.00535339599752465,
+        20,
+        0.0020278578945035334,
+        0
+      ],
+      [
+        "length",
+        "anger",
+        0,
+        -0.007725646552212036,
+        20,
+        0.008752955648347448,
+        0
+      ],
+      [
+        "typical",
+        "anger",
+        0,
+        -0.0021140251257821194,
+        20,
+        0.009690973824532125,
+        0
+      ],
+      [
+        "0.1",
+        "anger",
+        3,
+        0.04064288229958359,
+        20,
+        0.07091331126539308,
+        0
+      ],
+      [
+        "0.15",
+        "anger",
+        10,
+        0.06616376532899851,
+        20,
+        0.09989898937103231,
+        0
+      ],
+      [
+        "0.2",
+        "anger",
+        20,
+        0.10994655315189716,
+        20,
+        0.15267408573611943,
+        0
+      ],
+      [
+        "0.3",
+        "anger",
+        20,
+        0.20303907053488116,
+        20,
+        0.23620044394506076,
+        0
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "The margin was 0.067242. Anger and shame recovered at 0.20 and 0.15 respectively. The intensity code direction remains unbound.",
+    "limit": "Simulated intensity and log length only. Use the largest null 95th percentile across both sizes. Break count ties by writers then absolute length link.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_strength.py"
+    ]
+  }
+}
