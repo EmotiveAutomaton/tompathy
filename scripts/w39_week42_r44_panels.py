@@ -182,7 +182,8 @@ def measure(week, name, dest, check):
     info = dict(operator=BLOCKS,qualification=qualification)
     if name.startswith("TP188-"):
         return dict(intensity(week,name,op,check),**info,seconds=time.monotonic()-start)
-    on = name == "TP186-on"
+    ablate = name == "TP186-on-without"
+    on = name == "TP186-on" or ablate
     other = name == "TP186-second"
     cal = week/"cards/TP186-cal-full/result.json"
     proof = lane.read(cal)
@@ -199,6 +200,14 @@ def measure(week, name, dest, check):
         raise ValueError("Feeling roster differs")
     y = np.eye(len(labels))[idx]
     base = ["ratings","readers","plain"] if on else ["ratings","plain"]
+    if ablate:
+        parent = week/"cards/TP186-on/result.json"
+        require_pin(parent,"78504e9c188d49bb44651f52e45a656b02250434627c4f5795534717292dacc7")
+        info["parentPin"] = lane.pin(parent)
+        base.remove("readers")
+        blocks.pop("readers")
+        if len(who)!=1200 or len(set(who))!=1200 or base!=["ratings","plain"]:
+            raise ValueError("Different matched cohort or nuisance controls")
     steps = [("need_after_all",["channel"],["need"])]
     if not on:
         steps.insert(0,("need_after_plain",[],["need"]))
@@ -222,8 +231,8 @@ def measure(week, name, dest, check):
                      void=result["void"],reason=result["reason"])
         if not result["void"]:
             panel["steps"] = {k:dict(gain=z["mean_gain"],shuffles=z["shuffles"],
-                                     margin=None if other else margins[k]) for k,z in result["steps"].items()}
-        if on:
+                                     margin=None if other or ablate else margins[k]) for k,z in result["steps"].items()}
+        if on and not ablate:
             panel["decision"] = op.verdict(result,"adds",m=margins["need_after_all"],
                                             step="need_after_all",group="all")
         lane.write(dest/("panel-"+str(h)+".json"),panel)

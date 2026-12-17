@@ -133,7 +133,7 @@ def measure(week, name, dest, check):
     elif name in ("TP190-cal", "TP190-share"):
         from w39_week42_r44_shares import measure as need_shares
         data = need_shares(week, name, check)
-    elif name in ("TP186-full", "TP186-full-halves", "TP186-on", "TP186-second") or (
+    elif name in ("TP186-full", "TP186-full-halves", "TP186-on", "TP186-on-without", "TP186-second") or (
             name.startswith("TP188-") and name.endswith("-second")):
         from w39_week42_r44_panels import measure as panels
         data = panels(week, name, dest, check)
