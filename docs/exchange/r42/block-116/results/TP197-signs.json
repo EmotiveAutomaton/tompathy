@@ -1,0 +1,358 @@
+{
+  "unit": "TP197-signs",
+  "pacificDate": "2026-12-16",
+  "armPin": "8df4bd156e07491e199dc76f622354a453b38027510251461df30c1b15fd04a7",
+  "sourceReceiptPin": "ce723f54562930e22432ca202162de68ff7a2066b859c739464b04de769aa756",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "474a42ae1a00aa7c08dbde38a96b1778d929d6a27db7207a7be5f4303e571964",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bindingPin": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibrationPin": "6eb0e8400ac8b9467a1b950784d14b1d6b67de3314d8954781ab47580b9be3c4",
+    "counts": {
+      "anger": 1065,
+      "disgust": 1052,
+      "fear": 1065,
+      "guilt": 1045,
+      "sadness": 1080,
+      "shame": 1036
+    },
+    "descriptionOnly": true,
+    "fits": {
+      "15": {
+        "counts": {
+          "clusters_in_pairs": 684,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 2254,
+          "q": 5,
+          "rows": 3527,
+          "strata": 1071,
+          "strata_in_pairs": 684
+        },
+        "slopes": {
+          "anger": {
+            "est": -1.1008072051421027,
+            "hi": -0.8412758530849198,
+            "lo": -1.3603385571992856,
+            "se": 0.13241638831342467
+          },
+          "disgust": {
+            "est": -0.7548596647941846,
+            "hi": -0.4562169667268871,
+            "lo": -1.0535023628614821,
+            "se": 0.15237152336622156
+          },
+          "fear": {
+            "est": -0.5144277082364495,
+            "hi": -0.24399717760071404,
+            "lo": -0.7848582388721849,
+            "se": 0.1379772958936271
+          },
+          "fear_less_anger": {
+            "est": 0.5863794969056533,
+            "hi": 0.841805738511338,
+            "lo": 0.33095325529996855,
+            "se": 0.13032190571890828
+          },
+          "guilt": {
+            "est": -1.4687545072515689,
+            "hi": -1.1847119838795808,
+            "lo": -1.752797030623557,
+            "se": 0.1449223177632239
+          },
+          "sadness_less_anger": {
+            "est": 1.1008072051421027,
+            "hi": 1.3603385571992856,
+            "lo": 0.8412758530849198,
+            "se": 0.13241638831342467
+          },
+          "shame": {
+            "est": -1.0808759740217506,
+            "hi": -0.7918174042698678,
+            "lo": -1.3699345437736334,
+            "se": 0.14748157212680432
+          }
+        },
+        "void": null
+      },
+      "21": {
+        "counts": {
+          "clusters_in_pairs": 447,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 1121,
+          "q": 5,
+          "rows": 2650,
+          "strata": 1018,
+          "strata_in_pairs": 447
+        },
+        "slopes": {
+          "anger": {
+            "est": 0.4757912296411888,
+            "hi": 0.950480870444204,
+            "lo": 0.0011015888381736283,
+            "se": 0.24219304260042865
+          },
+          "disgust": {
+            "est": 1.3514927729279431,
+            "hi": 1.7618288065456222,
+            "lo": 0.941156739310264,
+            "se": 0.2093589662128271
+          },
+          "fear": {
+            "est": 1.5720029242824505,
+            "hi": 1.9828515784519343,
+            "lo": 1.1611542701129667,
+            "se": 0.209620512116654
+          },
+          "fear_less_anger": {
+            "est": 1.0962116946412617,
+            "hi": 1.5103578186625404,
+            "lo": 0.682065570619983,
+            "se": 0.21130292560884306
+          },
+          "guilt": {
+            "est": 1.8680052026552387,
+            "hi": 2.2995075862627377,
+            "lo": 1.4365028190477398,
+            "se": 0.22015832281161013
+          },
+          "sadness_less_anger": {
+            "est": -0.4757912296411888,
+            "hi": -0.0011015888381736283,
+            "lo": -0.950480870444204,
+            "se": 0.24219304260042865
+          },
+          "shame": {
+            "est": 1.884689395313934,
+            "hi": 2.3247483940244216,
+            "lo": 1.4446303966034468,
+            "se": 0.22452402298287955
+          }
+        },
+        "void": null
+      },
+      "35": {
+        "counts": {
+          "clusters_in_pairs": 431,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 957,
+          "q": 5,
+          "rows": 2577,
+          "strata": 1017,
+          "strata_in_pairs": 431
+        },
+        "slopes": {
+          "anger": {
+            "est": -0.284131126099954,
+            "hi": 0.11674847358207352,
+            "lo": -0.6850107257819815,
+            "se": 0.20453416636433866
+          },
+          "disgust": {
+            "est": 0.7214025534674618,
+            "hi": 1.1429349141318996,
+            "lo": 0.29987019280302407,
+            "se": 0.21507148294021283
+          },
+          "fear": {
+            "est": 0.2634672016030576,
+            "hi": 0.6824374190146157,
+            "lo": -0.15550301580850057,
+            "se": 0.21376424297402494
+          },
+          "fear_less_anger": {
+            "est": 0.5475983277030116,
+            "hi": 0.921127032034693,
+            "lo": 0.17406962337133025,
+            "se": 0.19057937149765414
+          },
+          "guilt": {
+            "est": 0.012651294318801992,
+            "hi": 0.4178126850984113,
+            "lo": -0.39251009646080737,
+            "se": 0.2067187938020651
+          },
+          "sadness_less_anger": {
+            "est": 0.284131126099954,
+            "hi": 0.6850107257819815,
+            "lo": -0.11674847358207352,
+            "se": 0.20453416636433866
+          },
+          "shame": {
+            "est": 0.4203148072963033,
+            "hi": 0.8303417767593411,
+            "lo": 0.010287837833265645,
+            "se": 0.20920127752207598
+          }
+        },
+        "void": null
+      }
+    },
+    "made": {
+      "fear": 1,
+      "shame": 13,
+      "void": 0
+    },
+    "madeSets": 100,
+    "modulePin": "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043",
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "patterns": {
+      "fear": true,
+      "shame": false
+    },
+    "projectionPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "qualificationPin": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "respondents": 1096,
+    "seconds": 4.516974099911749,
+    "table": [
+      [
+        342,
+        195,
+        141,
+        137,
+        250
+      ],
+      [
+        328,
+        71,
+        144,
+        136,
+        386
+      ],
+      [
+        506,
+        58,
+        106,
+        202,
+        208
+      ],
+      [
+        249,
+        127,
+        163,
+        299,
+        214
+      ],
+      [
+        222,
+        167,
+        180,
+        191,
+        276
+      ],
+      [
+        200,
+        185,
+        163,
+        151,
+        346
+      ]
+    ],
+    "unit": "TP197-signs"
+  },
+  "sheet": {
+    "question": "Did each four-part sign pattern appear, and how often did the fitted line produce it?",
+    "prediction": "Require each of four intervals to clear zero in its specified direction. Remake PLAIN with the identical seeds and check every simulated table against the saved counts.",
+    "source": "ISEAR. Each person could contribute one report per feeling.",
+    "size": "6,343 coping reports in the six unpleasant feelings. Within-person fits include only the two codes shown.",
+    "columns": [
+      "Pattern",
+      "Code pair",
+      "Contrast",
+      "Expected",
+      "Log odds",
+      "Lower 95%",
+      "Upper 95%"
+    ],
+    "rows": [
+      [
+        "fear",
+        "1 vs 5",
+        "fear_less_anger",
+        "positive",
+        0.586379,
+        0.330953,
+        0.841806
+      ],
+      [
+        "fear",
+        "1 vs 5",
+        "sadness_less_anger",
+        "positive",
+        1.100807,
+        0.841276,
+        1.360339
+      ],
+      [
+        "fear",
+        "2 vs 1",
+        "fear_less_anger",
+        "positive",
+        1.096212,
+        0.682066,
+        1.510358
+      ],
+      [
+        "fear",
+        "2 vs 1",
+        "sadness_less_anger",
+        "negative",
+        -0.475791,
+        -0.950481,
+        -0.001102
+      ],
+      [
+        "shame",
+        "1 vs 5",
+        "anger",
+        "negative",
+        -1.100807,
+        -1.360339,
+        -0.841276
+      ],
+      [
+        "shame",
+        "1 vs 5",
+        "shame",
+        "negative",
+        -1.080876,
+        -1.369935,
+        -0.791817
+      ],
+      [
+        "shame",
+        "3 vs 5",
+        "anger",
+        "negative",
+        -0.284131,
+        -0.685011,
+        0.116748
+      ],
+      [
+        "shame",
+        "3 vs 5",
+        "shame",
+        "positive",
+        0.420315,
+        0.010288,
+        0.830342
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Fear pattern present in the source and present in 1 of 100 PLAIN panels. Shame pattern absent in the source and present in 13 of 100 PLAIN panels. Void simulated fits totalled 0.",
+    "limit": "The best search inside each box gives an upper bound on distance from this particular normal line with linear log odds. Boundary values can move with the box. The table had already been fitted. A line with flexible shapes or curved odds remains possible. The codes describe remembered options, and prompts affect which events are recalled. Differences are also compatible with distinct needs and a single overall rating. Different spreads on one line can generate both patterns.",
+    "prior": "Appraisal accounts describe differences in coping by feeling. The analyst had already fitted the six rows. This is a description with no novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_descriptions16.py",
+      "docs/exchange/r48/R42-TP197-line.md",
+      "scripts/tp197_line.py"
+    ]
+  }
+}
