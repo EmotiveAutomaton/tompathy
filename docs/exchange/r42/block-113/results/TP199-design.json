@@ -1,0 +1,81 @@
+{
+  "unit": "TP199-design",
+  "pacificDate": "2026-12-16",
+  "sourceReceiptPin": "b3df3aeabd4ab6ba3d543569cbc5440b8c6b706c1c67a18f1af3b7b7f9366c10",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "registrationPin": "c826a7bf2f5a126090691318701036a945230e61390a6b935facf3a7694aaf43",
+  "planPin": "3ceb894b23412bbe289a288cfd159e74a5015dabacb01fb8b6cc66c6eafede6e",
+  "codePin": "3caeb2a9c6dd24ed727d80f212131f7f3ab31c1cc44410512ce9eaa451fe4ea2",
+  "seconds": 111.22122597694397,
+  "aggregate": {
+    "cells": [
+      {
+        "any": 0,
+        "n": 100,
+        "seconds": 91.13031224440783,
+        "target": 0,
+        "typed": 0.0,
+        "void": 0
+      },
+      {
+        "any": 20,
+        "n": 20,
+        "seconds": 18.183498185127974,
+        "target": 20,
+        "typed": 0.1,
+        "void": 0
+      }
+    ],
+    "exploratory": true,
+    "panelPin": "b9397c99f4b53697cd33e0c2e727e2604d8a08ed9cd2c0875f3ac2912f6b6b52",
+    "parents": {
+      "cal": "1e13e62a3b54748378db15399f4f2297e21d91f708700c9632bb81b1e261cd6f",
+      "confirm": "f4ce88e261c73936149140ab6df4ac7d15c8be1785417878f8f3033ef590a0cd",
+      "count": "3a5d50f664363a3e4f7c37d749ec5aca68dd88f32528da79cd5776e7027d92b3"
+    },
+    "progressPin": "6ebe836bf2244ba64faf07147ce8e954d5d45f9c2cfe89ce8267e3057410ccfd",
+    "qualificationPin": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "rows": 75258
+  },
+  "sheet": {
+    "question": "Could the actual combination of incoming message scores hide the opposing effects in the simulation?",
+    "prediction": "Exploratory. Hold five standardized readings, addressees, fixed halves, length and sender status in place. Simulate a reply with a recipient intercept, then add opposite effects of 0.1 per observed standard deviation on SADNESS and RAGE. Require both signs to repeat.",
+    "source": "Wikipedia Talk, ConvoKit, CC BY-SA 4.0. New simulated replies only. No change to the registered comparison.",
+    "size": "75,258 capped edges and 18,460 addressees per panel. Measured time 1.854 minutes.",
+    "columns": [
+      "Planted effect",
+      "Panels",
+      "Any crossing",
+      "Planted direction",
+      "Void fits",
+      "Simulation seconds"
+    ],
+    "rows": [
+      [
+        0.0,
+        100,
+        0,
+        0,
+        0,
+        91.13
+      ],
+      [
+        0.1,
+        20,
+        20,
+        20,
+        0,
+        18.183
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "The procedure recovered the intended pair in 20 of 20 panels, with no crossing in 100 null panels. This leaves the registered result at could not say.",
+    "limit": "This checks a specific additive model. Effects per observed standard deviation differ from the parent’s effects on separate noise terms. Weaker or differently shaped effects could remain undetected. The message scores cannot establish how the recipient felt.",
+    "prior": "TP199-cal recovered all 20 planted pairs at 0.1. The real first half yielded no candidate. This check isolates sensitivity to the observed predictor distribution.",
+    "files": [
+      "docs/exchange/r42/block-113/EMPIRICAL_CHECK.md",
+      "scripts/w39_week42_design16.py",
+      "docs/exchange/r48/R42-TP199-confirm.md"
+    ]
+  }
+}
