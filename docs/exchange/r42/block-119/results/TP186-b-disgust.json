@@ -1,0 +1,227 @@
+{
+  "unit": "TP186-b-disgust",
+  "pacificDate": "2026-12-16",
+  "armPin": "4497293678aad7551800123ef45a039b2d27440964fd818b370ea1e5941d0c85",
+  "sourceReceiptPin": "09cb204d6664ebf588ee2b95552e71f04a20323cfdc75f284a5c3c14454ae238",
+  "codePin": "0cdd06fbdab71e732de63c79f65873c2d8e19efd8baf7953b39713da6abb9d6d",
+  "queuePin": "c64395efd6c3e2444d2edc41332d1e36ac4dd700f9a33254608eca349a4ae77d",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "batchManifest": "bd937201ad41139953faa63126128801efd6bae47922ad28d123a9b54e9e5b13",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "110499a6b2dc19773d0ede4ba0789b3e417f7e081ffa54ffa8945e2c292ad594",
+    "decisions": {
+      "food": "could not say"
+    },
+    "margin": 0.061059,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "rows": [
+      {
+        "band": 0.30948280211156654,
+        "call": "met",
+        "d": {
+          "est": 0.2179159036285217,
+          "hi": 0.3023017034286276,
+          "lo": 0.13778819164779696
+        },
+        "d_multi": 0.2179159036285217,
+        "feeling": "disgust",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "anger",
+        "shuffles": 0,
+        "tag": "food"
+      },
+      {
+        "band": 0.36923095552420776,
+        "call": "met",
+        "d": {
+          "est": 0.4100111361603728,
+          "hi": 0.480470590633872,
+          "lo": 0.33650959994382673
+        },
+        "d_multi": 0.4100111361603728,
+        "feeling": "disgust",
+        "n_a": 1096,
+        "n_b": 1095,
+        "other": "fear",
+        "shuffles": 0,
+        "tag": "food"
+      },
+      {
+        "band": 0.2972554681215171,
+        "call": "undecided",
+        "d": {
+          "est": 0.06154571049975249,
+          "hi": 0.14235519766630605,
+          "lo": -0.021297165968759416
+        },
+        "d_multi": 0.06154571049975249,
+        "feeling": "disgust",
+        "n_a": 1096,
+        "n_b": 1093,
+        "other": "guilt",
+        "shuffles": 31,
+        "tag": "food"
+      },
+      {
+        "band": 0.4300294603114069,
+        "call": "met",
+        "d": {
+          "est": 0.4939865628756326,
+          "hi": 0.5658039789708825,
+          "lo": 0.41537311744818534
+        },
+        "d_multi": 0.4939865628756326,
+        "feeling": "disgust",
+        "n_a": 1096,
+        "n_b": 1094,
+        "other": "joy",
+        "shuffles": 0,
+        "tag": "food"
+      },
+      {
+        "band": 0.3787918088228559,
+        "call": "met",
+        "d": {
+          "est": 0.47046385885215614,
+          "hi": 0.5391192730653528,
+          "lo": 0.40108350079519195
+        },
+        "d_multi": 0.47046385885215614,
+        "feeling": "disgust",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "sadness",
+        "shuffles": 0,
+        "tag": "food"
+      },
+      {
+        "band": 0.23977758446799957,
+        "call": "met",
+        "d": {
+          "est": 0.2551901750865491,
+          "hi": 0.3385400331637983,
+          "lo": 0.17633588601440323
+        },
+        "d_multi": 0.2551901750865491,
+        "feeling": "disgust",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "shame",
+        "shuffles": 0,
+        "tag": "food"
+      }
+    ],
+    "seconds": 432.62979770009406,
+    "unit": "TP186-b-disgust"
+  },
+  "sheet": {
+    "question": "Did the registered tags score higher for disgust than for every other feeling?",
+    "prediction": "Adjust each score for cause and expectation, including missing levels. Compare signed standardized differences with margin 0.061059 and the 95th percentile of 200 rotated heads. A tag must meet all six comparisons and exceed every band. One operator miss suffices for a miss. Otherwise the result is inconclusive.",
+    "source": "ISEAR and saved TP175 readings. Each interval uses 2,000 respondent resamples. The shuffle column counts exceedances in 200 within-person shuffles.",
+    "size": "7,666 reports from 1,096 people. 7.2105 minutes.",
+    "columns": [
+      "Tag",
+      "Against",
+      "Target n",
+      "Other n",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%",
+      "Rotation band",
+      "Above band",
+      "Shuffles",
+      "Operator"
+    ],
+    "rows": [
+      [
+        "food",
+        "anger",
+        1096,
+        1096,
+        0.2179159036285217,
+        0.13778819164779696,
+        0.3023017034286276,
+        0.30948280211156654,
+        false,
+        0,
+        "met"
+      ],
+      [
+        "food",
+        "fear",
+        1096,
+        1095,
+        0.4100111361603728,
+        0.33650959994382673,
+        0.480470590633872,
+        0.36923095552420776,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "food",
+        "guilt",
+        1096,
+        1093,
+        0.06154571049975249,
+        -0.021297165968759416,
+        0.14235519766630605,
+        0.2972554681215171,
+        false,
+        31,
+        "undecided"
+      ],
+      [
+        "food",
+        "joy",
+        1096,
+        1094,
+        0.4939865628756326,
+        0.41537311744818534,
+        0.5658039789708825,
+        0.4300294603114069,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "food",
+        "sadness",
+        1096,
+        1096,
+        0.47046385885215614,
+        0.40108350079519195,
+        0.5391192730653528,
+        0.3787918088228559,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "food",
+        "shame",
+        1096,
+        1096,
+        0.2551901750865491,
+        0.17633588601440323,
+        0.3385400331637983,
+        0.23977758446799957,
+        true,
+        0,
+        "met"
+      ]
+    ],
+    "verdict": "could not say",
+    "headline": "Food could not say.",
+    "limit": "These comparisons concern model readings on recalled events. They do not measure an individual’s needs. Tranquility is the registered proxy for safety.",
+    "prior": "Each tag has its own decision. No pooled decision is defined.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_isear.py",
+      "docs/exchange/r48/R42-TP186-b-cal.md"
+    ]
+  }
+}
