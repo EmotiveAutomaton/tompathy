@@ -1,0 +1,305 @@
+{
+  "unit": "TP199-rage",
+  "pacificDate": "2026-12-16",
+  "sourceReceiptPin": "0bda6741b7160832f740cab85eb8866b40757b1b62982036ea2fd3568b78f7ac",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "registrationPin": "8229856f2ec7a3750b28fbca5dd0fb97ee3b26531f2ad75693a72bd7bea1c080",
+  "planPin": "de0349c3d0f6599939e2943e19afe964f66889b94f269ef7ad9fc5f2fd7c7308",
+  "codePin": "a284960eb948070f2c07281eb7f4ae19e90bc602a6d2c99111ce1c996e22822f",
+  "seconds": 0.3921699523925781,
+  "aggregate": {
+    "addressees": 6740,
+    "calPin": "1e13e62a3b54748378db15399f4f2297e21d91f708700c9632bb81b1e261cd6f",
+    "confirmPin": "f4ce88e261c73936149140ab6df4ac7d15c8be1785417878f8f3033ef590a0cd",
+    "countPin": "3a5d50f664363a3e4f7c37d749ec5aca68dd88f32528da79cd5776e7027d92b3",
+    "fits": {
+      "CARE": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": -0.9555255981610227,
+          "hi": 0.7305216884806869,
+          "lo": -2.6415728848027324,
+          "se": 0.8602440146558995
+        },
+        "reason": ""
+      },
+      "DISGUST": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": 1.9186161877630339,
+          "hi": 2.998298842404572,
+          "lo": 0.8389335331214955,
+          "se": 0.5508686196062466
+        },
+        "reason": ""
+      },
+      "FEAR": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": -0.691710125668406,
+          "hi": 2.5600344720010004,
+          "lo": -3.9434547233378123,
+          "se": 1.6590838522129758
+        },
+        "reason": ""
+      },
+      "LUST": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": -6.819657207430997,
+          "hi": -0.015699088638832848,
+          "lo": -13.623615326223161,
+          "se": 3.4714709925595155
+        },
+        "reason": ""
+      },
+      "PLAY": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": -0.07348380640589756,
+          "hi": 1.3466511189193469,
+          "lo": -1.493618731731142,
+          "se": 0.7245719495496282
+        },
+        "reason": ""
+      },
+      "PRIDE": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": -1.2176936990888938,
+          "hi": 1.0019561026486616,
+          "lo": -3.437343500826449,
+          "se": 1.132495198506641
+        },
+        "reason": ""
+      },
+      "RAGE": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": 3.5896349190995966,
+          "hi": 4.237195846074457,
+          "lo": 2.9420739921247354,
+          "se": 0.3303942991211773
+        },
+        "reason": ""
+      },
+      "SADNESS": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": 0.8743813675558207,
+          "hi": 2.106819365258468,
+          "lo": -0.35805663014682665,
+          "se": 0.6288064512531665
+        },
+        "reason": ""
+      },
+      "SEEKING": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": -2.708519426730096,
+          "hi": -1.598979354446403,
+          "lo": -3.8180594990137893,
+          "se": 0.5661022758762935
+        },
+        "reason": ""
+      },
+      "SHAME": {
+        "counts": {
+          "clusters_in_pairs": 1175,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 11236,
+          "q": 3,
+          "rows": 21244,
+          "strata": 6740,
+          "strata_in_pairs": 1175
+        },
+        "interval": {
+          "est": 9.470044700503443,
+          "hi": 14.063416126519634,
+          "lo": 4.876673274487253,
+          "se": 2.343599914206648
+        },
+        "reason": ""
+      }
+    },
+    "qualificationPin": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "rows": 21244
+  },
+  "sheet": {
+    "question": "Among answered messages, which incoming readings were associated with a high-RAGE reply?",
+    "prediction": "Use the prior high-RAGE outcome and the same ten simple models, each holding message length and administrator status.",
+    "source": "Wikipedia Talk, ConvoKit, CC BY-SA 4.0. The TP79 edges were capped at 30 per addressee by a seed 0 shuffle. The ten readings use the saved encoder and heads.",
+    "size": "21,244 answered messages to 6,740 addressees. The intervals use 1,175 with variation in this reply outcome.",
+    "columns": [
+      "Incoming reading",
+      "Log odds slope",
+      "95% lower",
+      "95% upper",
+      "Informative recipients"
+    ],
+    "rows": [
+      [
+        "CARE",
+        -0.955526,
+        -2.641573,
+        0.730522,
+        1175
+      ],
+      [
+        "DISGUST",
+        1.918616,
+        0.838934,
+        2.998299,
+        1175
+      ],
+      [
+        "FEAR",
+        -0.69171,
+        -3.943455,
+        2.560034,
+        1175
+      ],
+      [
+        "LUST",
+        -6.819657,
+        -13.623615,
+        -0.015699,
+        1175
+      ],
+      [
+        "PLAY",
+        -0.073484,
+        -1.493619,
+        1.346651,
+        1175
+      ],
+      [
+        "PRIDE",
+        -1.217694,
+        -3.437344,
+        1.001956,
+        1175
+      ],
+      [
+        "RAGE",
+        3.589635,
+        2.942074,
+        4.237196,
+        1175
+      ],
+      [
+        "SADNESS",
+        0.874381,
+        -0.358057,
+        2.106819,
+        1175
+      ],
+      [
+        "SEEKING",
+        -2.708519,
+        -3.818059,
+        -1.598979,
+        1175
+      ],
+      [
+        "SHAME",
+        9.470045,
+        4.876673,
+        14.063416,
+        1175
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The estimates condition on receiving a reply. They do not enter the crossing decision.",
+    "limit": "The scores describe the sender’s words. We cannot observe how the recipient felt. A question or the type of exchange could affect the reply. A single factor with opposite loadings or two general states can also produce a crossing. The five names were screened against unpleasantness before either half was opened. A high score comes from the saved model and threshold. It cannot establish actual anger.",
+    "prior": "TP79 asked about rank. This comparison uses types of incoming message. No literature search or novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_answer_count.py",
+      "scripts/w39_week42_crossing.py",
+      "scripts/w39_week42_cpu16.py"
+    ]
+  }
+}
