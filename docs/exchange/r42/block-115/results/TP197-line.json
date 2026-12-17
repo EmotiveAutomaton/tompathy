@@ -1,0 +1,824 @@
+{
+  "unit": "TP197-line",
+  "pacificDate": "2026-12-16",
+  "armPin": "c865de541d6b8ec2e8d59b035022466953b01729dee3e7b85ece941c585d158a",
+  "sourceReceiptPin": "72372b0c45dfddec83104d46045d2142e45bf445dfb2d8f8d8e6bf0e285bc2cc",
+  "codePin": "ba30e7f479f057454d64e78ff188f42636e25f04ce27b03bf018cc1da03897c8",
+  "queuePin": "3618777fba1e077fe6d7f95e24bedf01bee1be0e7bb69b451df931e861634d04",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bindingPin": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+    "boxes": {
+      "default": {
+        "binding": {
+          "bindingPin": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+          "box": [
+            30.0,
+            10.0,
+            1.6
+          ],
+          "counts": {
+            "anger": 1065,
+            "disgust": 1052,
+            "fear": 1065,
+            "guilt": 1045,
+            "sadness": 1080,
+            "shame": 1036
+          },
+          "descriptionOnly": true,
+          "modulePin": "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043",
+          "projectionPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+          "respondents": 1096,
+          "starts": 60,
+          "table": [
+            [
+              342,
+              195,
+              141,
+              137,
+              250
+            ],
+            [
+              328,
+              71,
+              144,
+              136,
+              386
+            ],
+            [
+              506,
+              58,
+              106,
+              202,
+              208
+            ],
+            [
+              249,
+              127,
+              163,
+              299,
+              214
+            ],
+            [
+              222,
+              167,
+              180,
+              191,
+              276
+            ],
+            [
+              200,
+              185,
+              163,
+              151,
+              346
+            ]
+          ]
+        },
+        "seconds": 84.64779439987615,
+        "value": {
+          "deviance": 80.6920589466832,
+          "near": 7,
+          "nll": 9633.594891554776,
+          "onBound": 2,
+          "parts": {
+            "anger": 26.622435804509394,
+            "disgust": 1.842383483483438,
+            "fear": 47.41979432882343,
+            "guilt": 2.128522971468467,
+            "sadness": 2.580615081037955,
+            "shame": 0.09830727736050715
+          },
+          "seed": 0,
+          "starts": 60,
+          "theta": [
+            13.101461771947916,
+            0.69795214248779,
+            0.4192842137701118,
+            13.417636478254462,
+            30.0,
+            0.7315926767051186,
+            0.40334987583672816,
+            29.48639562168274,
+            -0.2294917164975901,
+            1.0231589691779301,
+            -0.7660375012964428,
+            -0.46788259229039075,
+            -0.4142325266071074,
+            0.11558840392175805,
+            1.2703747776198564,
+            0.7535797727109401,
+            -0.1693271376164193,
+            -1.6
+          ]
+        }
+      },
+      "wide": {
+        "binding": {
+          "bindingPin": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+          "box": [
+            60.0,
+            10.0,
+            2.3
+          ],
+          "counts": {
+            "anger": 1065,
+            "disgust": 1052,
+            "fear": 1065,
+            "guilt": 1045,
+            "sadness": 1080,
+            "shame": 1036
+          },
+          "descriptionOnly": true,
+          "modulePin": "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043",
+          "projectionPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+          "respondents": 1096,
+          "starts": 60,
+          "table": [
+            [
+              342,
+              195,
+              141,
+              137,
+              250
+            ],
+            [
+              328,
+              71,
+              144,
+              136,
+              386
+            ],
+            [
+              506,
+              58,
+              106,
+              202,
+              208
+            ],
+            [
+              249,
+              127,
+              163,
+              299,
+              214
+            ],
+            [
+              222,
+              167,
+              180,
+              191,
+              276
+            ],
+            [
+              200,
+              185,
+              163,
+              151,
+              346
+            ]
+          ]
+        },
+        "seconds": 104.22863699984737,
+        "value": {
+          "deviance": 80.37183452686969,
+          "near": 5,
+          "nll": 9633.43477934487,
+          "onBound": 2,
+          "parts": {
+            "anger": 26.003999514592028,
+            "disgust": 2.003720825484539,
+            "fear": 47.65904617695341,
+            "guilt": 2.1993709493449245,
+            "sadness": 2.3624701241233286,
+            "shame": 0.14322693637145711
+          },
+          "seed": 0,
+          "starts": 60,
+          "theta": [
+            25.939761642154924,
+            0.6179365788484104,
+            0.3717490973530239,
+            26.229919079793525,
+            59.99978115841411,
+            0.6669663924528312,
+            0.368356069427226,
+            59.535440955448145,
+            -0.23573095453353848,
+            1.112384692003635,
+            -0.7812319595998075,
+            -0.46763181750990895,
+            -0.42110136437585555,
+            0.10827328605659736,
+            1.3284313875932408,
+            0.7946727944697637,
+            -0.20162263430417826,
+            -2.3
+          ]
+        }
+      }
+    },
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "counts": {
+      "anger": 1065,
+      "disgust": 1052,
+      "fear": 1065,
+      "guilt": 1045,
+      "sadness": 1080,
+      "shame": 1036
+    },
+    "descriptionOnly": true,
+    "modulePin": "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043",
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "projectionPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "respondents": 1096,
+    "seconds": 189.31622849986888,
+    "table": [
+      [
+        342,
+        195,
+        141,
+        137,
+        250
+      ],
+      [
+        328,
+        71,
+        144,
+        136,
+        386
+      ],
+      [
+        506,
+        58,
+        106,
+        202,
+        208
+      ],
+      [
+        249,
+        127,
+        163,
+        299,
+        214
+      ],
+      [
+        222,
+        167,
+        180,
+        191,
+        276
+      ],
+      [
+        200,
+        185,
+        163,
+        151,
+        346
+      ]
+    ],
+    "unit": "TP197-line"
+  },
+  "sheet": {
+    "question": "How closely can one normal line reproduce the observed distribution of coping codes?",
+    "prediction": "Fit a place and spread per feeling, fixing anger at zero and one, and a linear log odds function per code with code 4 as reference. Search 60 starts per box. Near means within 0.05 of the best log likelihood. The boundary tolerance is 0.01.",
+    "source": "ISEAR, six unpleasant feelings with each respondent’s own coping response.",
+    "size": "6,343 coded reports from 1,096 respondents. Two searches in 189.32 seconds. The count rows precede the model parameters and contributions.",
+    "columns": [
+      "Feeling or box",
+      "Code 1 or field",
+      "Code 2 or value",
+      "Code 3",
+      "Code 4",
+      "Code 5",
+      "Reports"
+    ],
+    "rows": [
+      [
+        "fear",
+        342,
+        195,
+        141,
+        137,
+        250,
+        1065
+      ],
+      [
+        "anger",
+        328,
+        71,
+        144,
+        136,
+        386,
+        1065
+      ],
+      [
+        "sadness",
+        506,
+        58,
+        106,
+        202,
+        208,
+        1080
+      ],
+      [
+        "disgust",
+        249,
+        127,
+        163,
+        299,
+        214,
+        1052
+      ],
+      [
+        "shame",
+        222,
+        167,
+        180,
+        191,
+        276,
+        1036
+      ],
+      [
+        "guilt",
+        200,
+        185,
+        163,
+        151,
+        346,
+        1045
+      ],
+      [
+        "Both searches",
+        "Seconds",
+        189.316,
+        "Starts per box",
+        60,
+        "Seed",
+        0
+      ],
+      [
+        "default",
+        "Deviance",
+        80.692059,
+        "Near",
+        7,
+        "On boundary",
+        2
+      ],
+      [
+        "default",
+        "a1",
+        13.1014618,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "a2",
+        0.6979521,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "a3",
+        0.4192842,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "a5",
+        13.4176365,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "s1",
+        30.0,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "s2",
+        0.7315927,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "s3",
+        0.4033499,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "s5",
+        29.4863956,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "place fear",
+        -0.2294917,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "place sadness",
+        1.023159,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "place disgust",
+        -0.7660375,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "place shame",
+        -0.4678826,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "place guilt",
+        -0.4142325,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "log spread fear",
+        0.1155884,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "log spread sadness",
+        1.2703748,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "log spread disgust",
+        0.7535798,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "log spread shame",
+        -0.1693271,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "log spread guilt",
+        -1.6,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "Deviance",
+        "anger",
+        26.622436,
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "Deviance",
+        "disgust",
+        1.842383,
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "Deviance",
+        "fear",
+        47.419794,
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "Deviance",
+        "guilt",
+        2.128523,
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "Deviance",
+        "sadness",
+        2.580615,
+        "",
+        "",
+        ""
+      ],
+      [
+        "default",
+        "Deviance",
+        "shame",
+        0.098307,
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "Deviance",
+        80.371835,
+        "Near",
+        5,
+        "On boundary",
+        2
+      ],
+      [
+        "wide",
+        "a1",
+        25.9397616,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "a2",
+        0.6179366,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "a3",
+        0.3717491,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "a5",
+        26.2299191,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "s1",
+        59.9997812,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "s2",
+        0.6669664,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "s3",
+        0.3683561,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "s5",
+        59.535441,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "place fear",
+        -0.235731,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "place sadness",
+        1.1123847,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "place disgust",
+        -0.781232,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "place shame",
+        -0.4676318,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "place guilt",
+        -0.4211014,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "log spread fear",
+        0.1082733,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "log spread sadness",
+        1.3284314,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "log spread disgust",
+        0.7946728,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "log spread shame",
+        -0.2016226,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "log spread guilt",
+        -2.3,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "Deviance",
+        "anger",
+        26.004,
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "Deviance",
+        "disgust",
+        2.003721,
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "Deviance",
+        "fear",
+        47.659046,
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "Deviance",
+        "guilt",
+        2.199371,
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "Deviance",
+        "sadness",
+        2.36247,
+        "",
+        "",
+        ""
+      ],
+      [
+        "wide",
+        "Deviance",
+        "shame",
+        0.143227,
+        "",
+        "",
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The default deviance was 80.6921 and the wide deviance was 80.3718. Both reproduce the analyst’s rounded figures. Two values reached each boundary. Fear and anger contributed 47.42 and 26.62 in the default box.",
+    "limit": "The best search inside each box gives an upper bound on distance from this particular normal line with linear log odds. Boundary values can move with the box. The table had already been fitted. A line with flexible shapes or curved odds remains possible. The codes describe remembered options, and prompts affect which events are recalled. Differences are also compatible with distinct needs and a single overall rating.",
+    "prior": "Appraisal accounts describe differences in coping by feeling. The analyst had already fitted the six rows. This is a description with no novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/tp197_line.py",
+      "scripts/w39_week42_line16.py",
+      "docs/exchange/r48/R42-TP197-bind.md"
+    ]
+  }
+}
