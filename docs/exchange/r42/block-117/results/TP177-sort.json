@@ -1,0 +1,300 @@
+{
+  "unit": "TP177-sort",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "5dabd4c1a26d60bd559e656f2311cdc6f68c3f2cf7467949d060931ea92617d2",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "bundlePin": "dcdda0013092c2e82196469e8f7ad953c36d99dbcbe10f8082a3d66f7944d3e1",
+    "counts": {
+      "TP160": 58,
+      "TP163": 18,
+      "historical": 60,
+      "prospective": 1
+    },
+    "coveragePin": "740162a0f94429e723ae1d44b615a47ac1d5de9203be84cafcc943f31de82585",
+    "draws": 2000,
+    "fields": {
+      "kind": {
+        "agreeing": 26,
+        "kappa": 0.6868686868686869,
+        "panels": {
+          "TP160": {
+            "NET": {
+              "mixedSources": 2,
+              "outcomes": 4,
+              "reason": "fewer than six outcomes",
+              "sources": 3,
+              "word": "could not say"
+            },
+            "OTHERS": {
+              "mixedSources": 1,
+              "outcomes": 4,
+              "reason": "fewer than six outcomes",
+              "sources": 3,
+              "word": "could not say"
+            },
+            "SINGLE": {
+              "atOrAbove": 414,
+              "atOrBelow": 1588,
+              "band": [
+                -0.16597682591666843,
+                0.15190145346037226
+              ],
+              "difference": 0.0766301560811758,
+              "draws": 2000,
+              "meanLead": 0.02602210488164469,
+              "mixedSources": 2,
+              "outcomes": 17,
+              "sources": 4,
+              "word": "description"
+            }
+          },
+          "TP163": {
+            "NET": {
+              "mixedSources": 1,
+              "outcomes": 2,
+              "reason": "fewer than six outcomes",
+              "sources": 2,
+              "word": "could not say"
+            },
+            "OTHERS": {
+              "mixedSources": 0,
+              "outcomes": 0,
+              "reason": "fewer than six outcomes",
+              "sources": 0,
+              "word": "could not say"
+            },
+            "SINGLE": {
+              "atOrAbove": 814,
+              "atOrBelow": 1599,
+              "band": [
+                -0.12947142051099406,
+                0.18760658058505789
+              ],
+              "difference": 0.12230838541839226,
+              "draws": 2000,
+              "meanLead": -0.15483413222928602,
+              "mixedSources": 1,
+              "outcomes": 7,
+              "sources": 3,
+              "word": "description"
+            }
+          },
+          "historical": {
+            "NET": {
+              "mixedSources": 2,
+              "outcomes": 4,
+              "reason": "fewer than six outcomes",
+              "sources": 3,
+              "word": "could not say"
+            },
+            "OTHERS": {
+              "mixedSources": 1,
+              "outcomes": 4,
+              "reason": "fewer than six outcomes",
+              "sources": 3,
+              "word": "could not say"
+            },
+            "SINGLE": {
+              "atOrAbove": 923,
+              "atOrBelow": 1079,
+              "band": [
+                -0.19629680234233293,
+                0.16901163322087112
+              ],
+              "difference": 0.01886947731459873,
+              "draws": 2000,
+              "meanLead": -0.03763453772659109,
+              "mixedSources": 2,
+              "outcomes": 18,
+              "sources": 4,
+              "word": "description"
+            }
+          },
+          "prospective": {
+            "NET": {
+              "mixedSources": 0,
+              "outcomes": 0,
+              "reason": "fewer than six outcomes",
+              "sources": 0,
+              "word": "could not say"
+            },
+            "OTHERS": {
+              "mixedSources": 0,
+              "outcomes": 1,
+              "reason": "fewer than six outcomes",
+              "sources": 1,
+              "word": "could not say"
+            },
+            "SINGLE": {
+              "mixedSources": 0,
+              "outcomes": 0,
+              "reason": "fewer than six outcomes",
+              "sources": 0,
+              "word": "could not say"
+            }
+          }
+        }
+      },
+      "time": {
+        "kappa": null,
+        "reason": "undefined or below .6",
+        "word": "could not say"
+      }
+    },
+    "limit": "Historical summaries are descriptive. A repeated question counts once. The full talk panel supplies only one prospective outcome. No timing inference from a constant label.",
+    "manifestPin": "c05e2600608ac845038a666ff367fa4908cf5214707a45fb3fd68ae42ecbe299",
+    "packetPin": "61c437f71fe3a912afe55c5d58f0d67ce2402b3a1ea6ff528f9569d59b8a32ec",
+    "seconds": 0.045239000115543604,
+    "seed": 177,
+    "unit": "TP177-sort"
+  },
+  "sheet": {
+    "question": "Did reader agreement support sorting outcomes by kind or time?",
+    "prediction": "Require kappa at least 0.6 and check the number of outcomes before comparing groups.",
+    "source": "Paired questionnaire codes and saved outcome comparisons.",
+    "size": "Workstation time 0.000754 minutes.",
+    "columns": [
+      "Panel",
+      "Kind",
+      "Outcomes",
+      "Sources",
+      "Difference",
+      "Band",
+      "Call",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "TP160",
+        "NET",
+        4,
+        3,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "TP160",
+        "OTHERS",
+        4,
+        3,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "TP160",
+        "SINGLE",
+        17,
+        4,
+        0.0766301560811758,
+        "[-0.16597682591666843, 0.15190145346037226]",
+        "description",
+        ""
+      ],
+      [
+        "TP163",
+        "NET",
+        2,
+        2,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "TP163",
+        "OTHERS",
+        0,
+        0,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "TP163",
+        "SINGLE",
+        7,
+        3,
+        0.12230838541839226,
+        "[-0.12947142051099406, 0.18760658058505789]",
+        "description",
+        ""
+      ],
+      [
+        "historical",
+        "NET",
+        4,
+        3,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "historical",
+        "OTHERS",
+        4,
+        3,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "historical",
+        "SINGLE",
+        18,
+        4,
+        0.01886947731459873,
+        "[-0.19629680234233293, 0.16901163322087112]",
+        "description",
+        ""
+      ],
+      [
+        "prospective",
+        "NET",
+        0,
+        0,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "prospective",
+        "OTHERS",
+        1,
+        1,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ],
+      [
+        "prospective",
+        "SINGLE",
+        0,
+        0,
+        null,
+        "",
+        "could not say",
+        "fewer than six outcomes"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Kind had kappa 0.687. Time had undefined kappa. Only one prospective outcome was available.",
+    "limit": "Historical summaries are descriptive. A repeated question counts once. The full talk panel supplies only one prospective outcome. No timing inference from a constant label.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_outcome_sort.py"
+    ]
+  }
+}
