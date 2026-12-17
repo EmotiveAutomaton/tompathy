@@ -1,0 +1,108 @@
+{
+  "unit": "TP191-match",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "c6756161acf3395e1e7a746f4b1c2cbd7ffbcba99f293169884cf92c533c05f6",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "27852926dff0b02b34f226348556379e31fc51d44bb10581d89182aeb0890caa",
+    "control": {
+      "hits": {
+        "0.0": 0,
+        "0.1": 14,
+        "0.2": 20,
+        "0.3": 20
+      },
+      "margin": 0.26756521771596825,
+      "passed": true,
+      "smallest": 0.2
+    },
+    "draws": 2000,
+    "limit": "The direction was chosen after seeing this sample. The planted scale is not a correlation difference. Intervals spanning zero remain inconclusive.",
+    "matched": {
+      "estimate": [
+        -0.5263952465606987,
+        0.6489433228924664,
+        -1.175338569453165
+      ],
+      "hi": [
+        -0.3440936369044286,
+        0.7389155569250836,
+        -1.0455095624082753
+      ],
+      "lo": [
+        -0.6478176083630237,
+        0.5490957476570874,
+        -1.26120068220089
+      ],
+      "retained": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "prior": "cf42a0aafd09440d0ab5499568238c31cc2445368bc7c1fb268e753eaca4d1e5",
+    "provisional": true,
+    "regression": {
+      "interval": [
+        -0.872841231077772,
+        -0.5778442184004839
+      ],
+      "validDraws": 2000,
+      "value": -0.738999741281819
+    },
+    "seconds": 3.0931251000147313,
+    "unit": "TP191-match",
+    "verdict": "met"
+  },
+  "sheet": {
+    "question": "Did anxious texts resemble fear more than sadness after matching?",
+    "prediction": "Subtract fear likeness from sadness likeness. Check the negative direction under matching.",
+    "source": "Original TP55 texts and saved workstation readings.",
+    "size": "Workstation time 0.051552 minutes.",
+    "columns": [
+      "Measure",
+      "Estimate",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "Sadness",
+        -0.5263952465606987,
+        -0.6478176083630237,
+        -0.3440936369044286
+      ],
+      [
+        "Fear",
+        0.6489433228924664,
+        0.5490957476570874,
+        0.7389155569250836
+      ],
+      [
+        "Difference",
+        -1.175338569453165,
+        -1.26120068220089,
+        -1.0455095624082753
+      ],
+      [
+        "Regression",
+        -0.738999741281819,
+        -0.872841231077772,
+        -0.5778442184004839
+      ]
+    ],
+    "verdict": "met",
+    "headline": "The matched difference was -1.1753. This direction was selected after seeing the original sample.",
+    "limit": "The direction was chosen after seeing this sample. The planted scale is not a correlation difference. Intervals spanning zero remain inconclusive.",
+    "prior": "Provisional same-source reversal of the original prediction. The original decision stands.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_next.py"
+    ]
+  }
+}
