@@ -1,0 +1,125 @@
+{
+  "unit": "TP188-fear-second",
+  "pacificDate": "2026-12-17",
+  "armPin": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
+  "sourceReceiptPin": "96b361c48e4a1f88145ab04150ef9a936b66f6abb6be05a43ef076a1f023a3d5",
+  "codePin": "9fec6469919f8269db7f22ed427401767de1574a2c74ee69fffca0edb7532511",
+  "queuePin": "0968c94d3c89a8d551f7b32a7f66c016c30106b0e22677a838cda2d0178c63b0",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "81d868872ff0b1b4ab55127e38c1dc5f0da098bc58de52200f65203889c7fe47",
+    "limit": "Stored intensity direction unknown. No decision.",
+    "margin": 0.06724173809929411,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "events": 1076,
+        "feeling": "fear",
+        "half": null,
+        "result": {
+          "channel": "FEAR",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 1076,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 1076
+            },
+            "n_writers": 1076,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.047609725066957986,
+            "hi": 0.09125088348868429,
+            "lo": 0.005241415421449196,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.014360023159767997,
+            "band_lo": -0.01132184644559352,
+            "est": -0.005739499172996931,
+            "hi": 0.01595259448220239,
+            "lo": -0.028366055019428463,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          },
+          "void": false
+        }
+      }
+    ],
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "seconds": 3.3979109001811594,
+    "unit": "TP188-fear-second"
+  },
+  "sheet": {
+    "question": "Did the channel readings rank the stored intensity codes within each feeling?",
+    "prediction": "Hold log word count first, then add the designated channel and the remaining nine. Use 200 rotated heads for the designated channel.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "0.056632 minutes. Five grouped folds, 2,000 resamples, 200 shuffles, seed zero.",
+    "columns": [
+      "Feeling",
+      "Half",
+      "Events",
+      "Step",
+      "Gain",
+      "Lower",
+      "Upper",
+      "Band low",
+      "Band high",
+      "Margin",
+      "Shuffles",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "fear",
+        "All",
+        1076,
+        "own",
+        -0.005739499172996931,
+        -0.028366055019428463,
+        0.01595259448220239,
+        -0.01132184644559352,
+        0.014360023159767997,
+        0.06724173809929411,
+        "0/200",
+        ""
+      ],
+      [
+        "fear",
+        "All",
+        1076,
+        "others_after_own",
+        0.047609725066957986,
+        0.005241415421449196,
+        0.09125088348868429,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Stored intensity direction remains unknown. These are descriptive gains only.",
+    "limit": "Stored code order does not identify stronger feelings. No channel decision.",
+    "prior": "Retain the original calibration and source restrictions.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_panels.py"
+    ]
+  }
+}
