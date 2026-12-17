@@ -1,0 +1,227 @@
+{
+  "unit": "TP186-b-shame",
+  "pacificDate": "2026-12-17",
+  "armPin": "4497293678aad7551800123ef45a039b2d27440964fd818b370ea1e5941d0c85",
+  "sourceReceiptPin": "02f6423c092652f9aa6aa6409033c0be2a443cfc3d208ddfe4ec135b63d46e3a",
+  "codePin": "0cdd06fbdab71e732de63c79f65873c2d8e19efd8baf7953b39713da6abb9d6d",
+  "queuePin": "c64395efd6c3e2444d2edc41332d1e36ac4dd700f9a33254608eca349a4ae77d",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "batchManifest": "bd937201ad41139953faa63126128801efd6bae47922ad28d123a9b54e9e5b13",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "110499a6b2dc19773d0ede4ba0789b3e417f7e081ffa54ffa8945e2c292ad594",
+    "decisions": {
+      "approval": "missed"
+    },
+    "margin": 0.061059,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "rows": [
+      {
+        "band": 0.28463397920935773,
+        "call": "missed",
+        "d": {
+          "est": -0.06261538357071635,
+          "hi": 0.017788388847966057,
+          "lo": -0.13846495663864095
+        },
+        "d_multi": -0.06261538357071635,
+        "feeling": "shame",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "anger",
+        "shuffles": 26,
+        "tag": "approval"
+      },
+      {
+        "band": 0.2552283016428842,
+        "call": "met",
+        "d": {
+          "est": 0.32420673776999437,
+          "hi": 0.40357043580965785,
+          "lo": 0.2455362677197412
+        },
+        "d_multi": 0.32420673776999437,
+        "feeling": "shame",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "disgust",
+        "shuffles": 0,
+        "tag": "approval"
+      },
+      {
+        "band": 0.4521706467327906,
+        "call": "met",
+        "d": {
+          "est": 0.36184094509518605,
+          "hi": 0.44632044666570436,
+          "lo": 0.2829521263217883
+        },
+        "d_multi": 0.36184094509518605,
+        "feeling": "shame",
+        "n_a": 1096,
+        "n_b": 1095,
+        "other": "fear",
+        "shuffles": 0,
+        "tag": "approval"
+      },
+      {
+        "band": 0.2308062359899925,
+        "call": "met",
+        "d": {
+          "est": 0.25391517403828107,
+          "hi": 0.33504435489624584,
+          "lo": 0.17271364749148282
+        },
+        "d_multi": 0.25391517403828107,
+        "feeling": "shame",
+        "n_a": 1096,
+        "n_b": 1093,
+        "other": "guilt",
+        "shuffles": 0,
+        "tag": "approval"
+      },
+      {
+        "band": 0.5402530583600041,
+        "call": "missed",
+        "d": {
+          "est": -0.15964878908100563,
+          "hi": -0.07866454717947054,
+          "lo": -0.23383096583495594
+        },
+        "d_multi": -0.15964878908100563,
+        "feeling": "shame",
+        "n_a": 1096,
+        "n_b": 1094,
+        "other": "joy",
+        "shuffles": 0,
+        "tag": "approval"
+      },
+      {
+        "band": 0.5009356445281044,
+        "call": "met",
+        "d": {
+          "est": 0.41924972341045813,
+          "hi": 0.5005943134904326,
+          "lo": 0.3338153349310609
+        },
+        "d_multi": 0.41924972341045813,
+        "feeling": "shame",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "sadness",
+        "shuffles": 0,
+        "tag": "approval"
+      }
+    ],
+    "seconds": 564.5111386000644,
+    "unit": "TP186-b-shame"
+  },
+  "sheet": {
+    "question": "Did the registered tags score higher for shame than for every other feeling?",
+    "prediction": "Adjust each score for cause and expectation, including missing levels. Compare signed standardized differences with margin 0.061059 and the 95th percentile of 200 rotated heads. A tag must meet all six comparisons and exceed every band. One operator miss suffices for a miss. Otherwise the result is inconclusive.",
+    "source": "ISEAR and saved TP175 readings. Each interval uses 2,000 respondent resamples. The shuffle column counts exceedances in 200 within-person shuffles.",
+    "size": "7,666 reports from 1,096 people. 9.4085 minutes.",
+    "columns": [
+      "Tag",
+      "Against",
+      "Target n",
+      "Other n",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%",
+      "Rotation band",
+      "Above band",
+      "Shuffles",
+      "Operator"
+    ],
+    "rows": [
+      [
+        "approval",
+        "anger",
+        1096,
+        1096,
+        -0.06261538357071635,
+        -0.13846495663864095,
+        0.017788388847966057,
+        0.28463397920935773,
+        false,
+        26,
+        "missed"
+      ],
+      [
+        "approval",
+        "disgust",
+        1096,
+        1096,
+        0.32420673776999437,
+        0.2455362677197412,
+        0.40357043580965785,
+        0.2552283016428842,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "approval",
+        "fear",
+        1096,
+        1095,
+        0.36184094509518605,
+        0.2829521263217883,
+        0.44632044666570436,
+        0.4521706467327906,
+        false,
+        0,
+        "met"
+      ],
+      [
+        "approval",
+        "guilt",
+        1096,
+        1093,
+        0.25391517403828107,
+        0.17271364749148282,
+        0.33504435489624584,
+        0.2308062359899925,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "approval",
+        "joy",
+        1096,
+        1094,
+        -0.15964878908100563,
+        -0.23383096583495594,
+        -0.07866454717947054,
+        0.5402530583600041,
+        false,
+        0,
+        "missed"
+      ],
+      [
+        "approval",
+        "sadness",
+        1096,
+        1096,
+        0.41924972341045813,
+        0.3338153349310609,
+        0.5005943134904326,
+        0.5009356445281044,
+        false,
+        0,
+        "met"
+      ]
+    ],
+    "verdict": "missed",
+    "headline": "Approval missed.",
+    "limit": "These comparisons concern model readings on recalled events. They do not measure an individual’s needs. Tranquility is the registered proxy for safety.",
+    "prior": "Each tag has its own decision. No pooled decision is defined.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_isear.py",
+      "docs/exchange/r48/R42-TP186-b-cal.md"
+    ]
+  }
+}
