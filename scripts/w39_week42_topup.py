@@ -121,6 +121,10 @@ def measure(week, name, dest, check):
     elif name == "TP177-agree":
         from w39_week42_r44_inventory import agree
         data = agree(week, check)
+    elif name == "TP177-sort":
+        from w39_week42_outcome_sort import measure as outcome_sort
+
+        data = outcome_sort(week, check)
     elif name == "TP177-list":
         from w39_week42_topup_labels import measure as outcome_list
 

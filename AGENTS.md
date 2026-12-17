@@ -53,4 +53,4 @@ can be built and the preceding dispatcher has exited. Keep one runner per
 lane and one wake. Record replay differences. A failed operator selftest
 holds only cards that use it. Keep the Round 39 closing table at its own time.
 
-The current packet is `TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md` with `TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md` (HX to IE). `TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-09.md` and `TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md` (HB to HI and HN to HS) remain in force for running, queued and unfiled work.
+The current packet is `TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md` (IN to IP), read alongside `TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md` (II), `TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md` and `TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md` (HX to IE). `TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-09.md` and `TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md` (HB to HI and HN to HS) remain in force for running, queued and unfiled work.

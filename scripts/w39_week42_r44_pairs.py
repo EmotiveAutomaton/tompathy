@@ -14,6 +14,76 @@ FIRST = ("other_responsblt", "self_control", "predict_conseq")
 PAIRS = "dc7750ce313349b89eddaf29e0a1d989efc4a3e7ec8cd885a5c5ddfe22e5d79c"
 
 
+def binary_label_bounds(notes):
+    fields = [line.split("\t") for line in notes if line.startswith("# two\t")]
+    margin, = [float(r[2]) for r in fields if r[1] == "m_label"]
+    size, = [r[4] for r in fields if r[1].startswith("smallest planted difference ")
+             and r[3] == "in log odds"]
+    size = None if size == "none" else float(size)
+    if not np.isfinite(margin) or (size is not None and size not in (.1, .2, .3, .5)):
+        raise ValueError("Unbound binary calibration")
+    return margin, size
+
+
+def coping(week, dest, check):
+    """Apply the unchanged six-indicator TP185 call separately to each option."""
+    from w39_week42_r44_cal import configuration
+    from w39_week42_r44_bind import decide_coping
+
+    start = time.monotonic()
+    folder = week / "cards"
+    parent = folder / "TP185-cal-coping/result.json"
+    control = lane.read(parent)
+    decision = lane.read(folder / "TP185-coping-table/result.json")
+    expected = decide_coping(lane.read(folder / "TP185-bind/result.json"))
+    if not expected["passed"] or any(decision[k] != v for k, v in expected.items()):
+        raise ValueError("Coping options are closed")
+    op, qualification = operator(week, "workstation")
+    _, _, settings, inputs = configuration(week, "TP185-cal-coping")
+    pins = dict(inputs, operator=PAIRS, qualification=qualification,
+                script=lane.pin(week / "bundle44/pf_labels.py"))
+    if control["state"] != "complete" or control["settings"] != settings or control["pins"] != pins:
+        raise ValueError("Need this roster's completed coping calibration")
+    tsv = parent.with_name("pf_labels.tsv")
+    require_pin(tsv, control["tablePin"])
+    notes = [s for s in tsv.read_text().splitlines() if s.startswith("#")]
+    if notes != control["notes"]:
+        raise ValueError("Calibration footer differs")
+    margin, size = binary_label_bounds(notes)
+    answers, labels, people, source = projection(week)
+    if set(labels) != {*FEELINGS, "sadness"}:
+        raise ValueError("All seven feelings must bind")
+    x = np.column_stack([labels == name for name in FEELINGS]).astype(float)
+    options = {}
+    for code in range(1, 6):
+        check()
+        key = str(code)
+        output = dest / ("option-" + key + ".json")
+        binding = dict(calibration=lane.pin(parent), source=source, option=code, operator=PAIRS)
+        if not output.exists():
+            c = answers["coping"]
+            y = np.where(np.isfinite(c), (c == code).astype(float), np.nan)
+            result = op.run(y, x, people, x_names=list(FEELINGS),
+                            contrasts={"anger_minus_fear": {"anger": 1, "fear": -1}},
+                            n_shuffle=200, seed=0, linear=False)
+            counts = inventory(y, people, labels)
+            if not result["void"] and result["counts"]["strata_in_pairs"] != counts["differing"]:
+                raise ValueError("Different set of informative respondents")
+            lane.write(output, dict(binding=binding, sample=counts, result=result))
+        saved = lane.read(output)
+        if saved["binding"] != binding:
+            raise ValueError("A preserved option has a different binding")
+        options[key] = saved
+    decisions = {name: op.verdict(options["1"]["result"], name, "below", m=margin, s_min=size)
+                 for name in ("anger", "fear")}
+    return dict(reference="sadness", decisions=decisions, options=options, m_label=margin,
+                s_label=size, pins=pins, calibration=lane.pin(parent), seconds=time.monotonic()-start,
+                description="Reverse anger_minus_fear for fear versus anger on each option. "
+                            "Code 5 also describes anger versus sadness and fear.",
+                limit="The names of the five codes come from two papers read second hand, "
+                      "and the data confirm only that the joy reports fall on codes 4 and 5.")
+
+
 def operator(week, host):
     path = week / "cards" / ("TP183-qualify-"+host) / "result.json"
     proof = lane.read(path)

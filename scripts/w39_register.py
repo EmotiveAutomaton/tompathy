@@ -82,7 +82,7 @@ def freeze(block=1, destination=PUBLIC, hosts=("workstation", "spark"), draft=Fa
         for p in (ROOT / "scripts").glob("w39_*")
         if p.suffix in (".py", ".json")
     )
-    all_names = sorted({p for p in tracked if p.endswith(".py")} | set(new))
+    all_names = sorted({p for p in tracked if p.endswith(".py")} | set(new) | {"scripts/tp197_line.py"})
     remote_codes = set(new) | {"scripts/" + n + ".py" for n in (*SCRIPTS, *extra_scripts)}
     remote_codes.update(
         "engine/tompathy_engine/" + n

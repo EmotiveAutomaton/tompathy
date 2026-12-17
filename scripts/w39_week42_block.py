@@ -59,8 +59,13 @@ def unit(plan, name, refs, pins):
     }
 
 
-def start(number, lanes):
+def start(number, lanes, *, prepare_only=False):
     check(reg.WEEK)
+    interrupt = {"TP197-bind", "TP198-bind"}
+    if any(interrupt.intersection(entries) for entries in lanes.values()):
+        from w39_week42_interrupt import SHEET, SHEET_PIN
+        if set(lanes) != {"workstation_cpu"} or shafile(reg.ROOT / SHEET) != SHEET_PIN:
+            raise ValueError("Amendment II requires the pinned local sheet and a CPU-only queue")
     revision = registration(reg.ROOT)
     has_topup = any(topup.is_unit(name) for entries in lanes.values() for name in entries)
     if has_topup:
@@ -102,7 +107,15 @@ def start(number, lanes):
                         bundle44Pin=current.BUNDLE_PIN)
             if label.endswith("_cpu"):
                 plan["fillerFamily"] = "ID/IE"
+        if interrupt.intersection(entries):
+            plan["interruptPin"] = SHEET_PIN
         code = json.loads((public / (host + "-code.json")).read_bytes())
+        if current.LOCAL16.intersection(entries):
+            if (label != "workstation_cpu" or shafile(reg.ROOT / current.SHEET16) != current.PIN16
+                    or code.get("scripts/tp197_line.py") != current.LINE_PIN):
+                raise ValueError("Unbound December 16 CPU unit or altered analyst module")
+            plan["packet16Pin"] = current.PIN16
+            plan["code"]["scripts/tp197_line.py"] = current.LINE_PIN
         plan["code"].update(
             {k: v for k, v in code.items() if k.startswith("scripts/w39_week42")}
         )
@@ -142,6 +155,8 @@ def start(number, lanes):
         queues[label] = plan
         dump(folder / (label + ".json"), plan)
         dump(public / (label + ".json"), plan)
+    if prepare_only:
+        return queues
     launch(number, lanes, folder, public, queues, revision, "week42")
 
 

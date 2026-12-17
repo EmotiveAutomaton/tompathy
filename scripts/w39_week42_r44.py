@@ -14,10 +14,17 @@ PACKET_PIN = "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545"
 ADDENDUM_PIN = "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d"
 BUNDLE_PIN = "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c"
 READER_JOBS = {"Q91", "Q92", "G64", "G65"}
+SHEET16 = "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md"
+PIN16 = "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c"
+LINE_PIN = "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043"
+LOCAL16 = {"TP197-line", "TP197-cal-line", "TP197-signs", "TP197-table", "TP197-name",
+           "TP200-find", "TP200-confirm", "TP198-cal", "TP198-next"}
 
 
 def is_unit(name):
     stem = name.partition("-")[0]
+    if name in LOCAL16 or name in ("TP197-bind", "TP198-bind"):
+        return True
     return name in READER_JOBS or name == "TP181-status" or (
         stem.startswith("TP") and stem[2:].isdigit() and 183 <= int(stem[2:]) <= 196
     )
@@ -67,9 +74,32 @@ def measure(week, name, dest, check):
     sys.path.insert(0, str(week / "bundle44/ops"))
     if name in ("TP183-qualify-spark", "TP183-qualify-workstation"):
         data = qualify(week, dest, check)
+    elif name in ("TP198-cal", "TP198-next"):
+        from w39_week42_negotiation16 import measure as negotiation16
+        require_pin(week.parents[1] / SHEET16, PIN16)
+        data = dict(negotiation16(week, name, dest, check), packet16Pin=PIN16)
+    elif name in LOCAL16:
+        from w39_week42_line16 import measure as local16
+        require_pin(week.parents[1] / SHEET16, PIN16)
+        data = dict(local16(week, name, dest, check), packet16Pin=PIN16)
     elif name == "TP184-reread":
         from w39_week42_r44_reread import measure as reread
         data = reread(week, check)
+    elif name in ("TP197-bind", "TP198-bind"):
+        from w39_week42_interrupt import measure as binding
+        data = binding(week, name, check)
+    elif name == "TP185-coping":
+        from w39_week42_r44_pairs import coping
+        data = coping(week, dest, check)
+    elif name in ("TP185-cause", "TP185-expect"):
+        from w39_week42_r44_next import answers
+        data = answers(week, name, check)
+    elif name == "TP187-nearest":
+        from w39_week42_r44_next import nearest
+        data = nearest(week, check)
+    elif name == "TP191-match":
+        from w39_week42_r44_next import matched
+        data = matched(week, check)
     elif name.startswith(("TP185-first-", "TP185-table-")):
         from w39_week42_r44_pairs import description
         data = description(week, name, check)

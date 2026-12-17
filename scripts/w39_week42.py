@@ -200,7 +200,13 @@ def card(week, name, check):
     dest = week / "cards" / name
     dest.mkdir(exist_ok=True, parents=True)
     import w39_week42_r44 as current
-    if current.is_unit(name):
+    if name == "TP162-format-W":
+        from w39_week42_format import REG, measure
+        from rapid_gpu import require_pin
+
+        require_pin(week.parents[1] / "docs/exchange/r42/block-111/FORMAT_CHECK.md", REG)
+        result = dict(measure(week, "W", check), unit=name, packetPin=PACKET_PIN, bundlePin=BUNDLE_PIN)
+    elif current.is_unit(name):
         result = current.measure(week, name, dest, check)
     elif name.startswith("TP") and 173 <= int(name[2:].split("-")[0]) <= 182:
         from w39_week42_topup import measure
