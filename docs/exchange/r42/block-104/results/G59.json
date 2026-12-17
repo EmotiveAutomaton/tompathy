@@ -1,0 +1,209 @@
+{
+  "unit": "G59",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "32bcae1520e25fb5cfdf22b0e7ce91eb2766935c",
+  "armPin": "4b5ca4b387e6303394c036baf2c43a977e5dfb507ab9330717c64f31b4f2ac63",
+  "sourceReceiptPin": "ef46c6612fdfa15f8447c056b10739b1c25d36f903f7a64f8ba70902b1ad1267",
+  "aggregate": {
+    "answerFields": [
+      "finished"
+    ],
+    "at": "2026-12-16T16:44:39.031074+00:00",
+    "battles": 5000,
+    "chunks": {
+      "5000": {
+        "end": 5000,
+        "panels": {
+          "r42_finished": {
+            "activeSeconds": 3190.291343703866,
+            "protocolPin": "e24c5d53c3b895d6270fc6459cd68841db45afbe006fbac2f21e38eac12d0bc2",
+            "rows": 10000,
+            "rowsPin": "97df9e9a75c9bd49ebd02195236d711e6439c35daeb293d2fcf01aaa985191be",
+            "valid": 9037
+          },
+          "r42_learn": {
+            "activeSeconds": 1372.6379914944991,
+            "protocolPin": "4b97b74ef2bac40dc3a4417bc10a38475206ac7088a60a788ca7ce2caa5ca32b",
+            "rows": 5000,
+            "rowsPin": "a51db3ada63cd03b294893e8f3a11b39dce08387016995d694974b77405a212d",
+            "valid": 4914
+          }
+        },
+        "start": 0
+      }
+    },
+    "gatePin": "84d8130aa37d217353914760494e6630e86bc6ef99d734eb046d539de4ea6f0e",
+    "orderPin": "09c0d5954698ffda71a8d9ca9b3f010920315e942e5d7e06c030215bd82f0e83",
+    "pilotReceipts": {
+      "B": "0b606fc1386a2b35dbc454f257230bd1d89c219fb92c90550739449823491d42",
+      "W": "e5e526452a60773c73f49c048ecd91cb61d6c4b10e562a4436c58b3a98ce0fbb"
+    },
+    "promptFields": [
+      "wants_to_learn"
+    ],
+    "rows": 15000,
+    "sourcePin": "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188",
+    "warmCovariate": false,
+    "coverageByLength": {
+      "finished": {
+        "characterCuts": [
+          545,
+          1276,
+          2144
+        ],
+        "quarters": [
+          {
+            "valid": 2470,
+            "empty": 30
+          },
+          {
+            "valid": 2503,
+            "overBudget": 1
+          },
+          {
+            "valid": 2495,
+            "overBudget": 1
+          },
+          {
+            "overBudget": 931,
+            "valid": 1569
+          }
+        ]
+      },
+      "learn": {
+        "characterCuts": [
+          48,
+          91,
+          236
+        ],
+        "quarters": [
+          {
+            "valid": 1251,
+            "empty": 15
+          },
+          {
+            "valid": 1253
+          },
+          {
+            "valid": 1233
+          },
+          {
+            "valid": 1177,
+            "overBudget": 71
+          }
+        ]
+      }
+    },
+    "release": {
+      "workerExited": true,
+      "exitCode": 0,
+      "leasePassedTo": "G60",
+      "wallSeconds": 4732.621686458588
+    }
+  },
+  "sheet": {
+    "question": "How many Arena answers and requests could the second reader mark?",
+    "prediction": "Preserve the first 5,000 battles in order. Record missing responses by character-length quarter, keeping ties together.",
+    "source": "Open Arena human-preference corpus. Two blinded answer sides and one request per battle.",
+    "size": "5,000 battles, 10,000 answer sides and 5,000 requests. Each field has its own length distribution.",
+    "columns": [
+      "Question",
+      "Quarter",
+      "Scheduled",
+      "Usable",
+      "Over budget",
+      "Empty"
+    ],
+    "rows": [
+      [
+        "finished",
+        1,
+        2500,
+        2470,
+        0,
+        30
+      ],
+      [
+        "finished",
+        2,
+        2504,
+        2503,
+        1,
+        0
+      ],
+      [
+        "finished",
+        3,
+        2496,
+        2495,
+        1,
+        0
+      ],
+      [
+        "finished",
+        4,
+        2500,
+        1569,
+        931,
+        0
+      ],
+      [
+        "finished",
+        "All",
+        10000,
+        9037,
+        933,
+        30
+      ],
+      [
+        "learn",
+        1,
+        1266,
+        1251,
+        0,
+        15
+      ],
+      [
+        "learn",
+        2,
+        1253,
+        1253,
+        0,
+        0
+      ],
+      [
+        "learn",
+        3,
+        1233,
+        1233,
+        0,
+        0
+      ],
+      [
+        "learn",
+        4,
+        1248,
+        1177,
+        71,
+        0
+      ],
+      [
+        "learn",
+        "All",
+        5000,
+        4914,
+        71,
+        15
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "W supplied 9,037 finished marks and 4,914 learning-request marks. Of 1,049 missing items, 1,004 exceeded the context budget and 45 were empty. No item was truncated.",
+    "limit": "Coverage counts alone cannot show whether the two readers assigned the same marks. The registered vote fits use B only.",
+    "prior": "Q84 returned the same counts in its first 5,000 battles. The original pilot admitted finished alone and excluded warmth.",
+    "files": [
+      "scripts/w39_week42_battles.py",
+      "docs/exchange/r48/R42-Q84.md",
+      "docs/exchange/r48/R42-TP162-gate.md"
+    ]
+  }
+}
