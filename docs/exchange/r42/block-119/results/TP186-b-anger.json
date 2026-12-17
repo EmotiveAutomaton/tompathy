@@ -1,0 +1,402 @@
+{
+  "unit": "TP186-b-anger",
+  "pacificDate": "2026-12-17",
+  "armPin": "4497293678aad7551800123ef45a039b2d27440964fd818b370ea1e5941d0c85",
+  "sourceReceiptPin": "e1fb792bc0e0bb829576faba823889498dcacf436b8e5577386418553985421e",
+  "codePin": "0cdd06fbdab71e732de63c79f65873c2d8e19efd8baf7953b39713da6abb9d6d",
+  "queuePin": "c64395efd6c3e2444d2edc41332d1e36ac4dd700f9a33254608eca349a4ae77d",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "batchManifest": "bd937201ad41139953faa63126128801efd6bae47922ad28d123a9b54e9e5b13",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "110499a6b2dc19773d0ede4ba0789b3e417f7e081ffa54ffa8945e2c292ad594",
+    "decisions": {
+      "order": "could not say",
+      "power": "met"
+    },
+    "margin": 0.061059,
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "rows": [
+      {
+        "band": 0.28420673643456656,
+        "call": "met",
+        "d": {
+          "est": 0.47662495210752437,
+          "hi": 0.5656467441514462,
+          "lo": 0.3868735429010694
+        },
+        "d_multi": 0.47662495210752437,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "disgust",
+        "shuffles": 0,
+        "tag": "power"
+      },
+      {
+        "band": 0.5272786413103152,
+        "call": "met",
+        "d": {
+          "est": 0.5783660874974615,
+          "hi": 0.6689564094448015,
+          "lo": 0.4905444940696074
+        },
+        "d_multi": 0.5783660874974615,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1095,
+        "other": "fear",
+        "shuffles": 0,
+        "tag": "power"
+      },
+      {
+        "band": 0.24472230879432447,
+        "call": "met",
+        "d": {
+          "est": 0.354914239406537,
+          "hi": 0.4364575931207919,
+          "lo": 0.27309171811523236
+        },
+        "d_multi": 0.354914239406537,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1093,
+        "other": "guilt",
+        "shuffles": 0,
+        "tag": "power"
+      },
+      {
+        "band": 0.456173409323221,
+        "call": "met",
+        "d": {
+          "est": 0.757351252451355,
+          "hi": 0.8551142102022249,
+          "lo": 0.6656069754524507
+        },
+        "d_multi": 0.757351252451355,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1094,
+        "other": "joy",
+        "shuffles": 0,
+        "tag": "power"
+      },
+      {
+        "band": 0.42564508789888267,
+        "call": "met",
+        "d": {
+          "est": 0.7472985938169863,
+          "hi": 0.8399550101674225,
+          "lo": 0.6563270581975383
+        },
+        "d_multi": 0.7472985938169863,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "sadness",
+        "shuffles": 0,
+        "tag": "power"
+      },
+      {
+        "band": 0.22355944055788737,
+        "call": "met",
+        "d": {
+          "est": 0.4309676385946301,
+          "hi": 0.5185312848353663,
+          "lo": 0.34219413527253817
+        },
+        "d_multi": 0.4309676385946301,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "shame",
+        "shuffles": 0,
+        "tag": "power"
+      },
+      {
+        "band": 0.3462579596186684,
+        "call": "met",
+        "d": {
+          "est": 0.3688211550866806,
+          "hi": 0.4468875671571302,
+          "lo": 0.2868880573165204
+        },
+        "d_multi": 0.3688211550866806,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "disgust",
+        "shuffles": 0,
+        "tag": "order"
+      },
+      {
+        "band": 0.4150273907674076,
+        "call": "met",
+        "d": {
+          "est": 0.4197173163497813,
+          "hi": 0.502688820618898,
+          "lo": 0.3377900184087498
+        },
+        "d_multi": 0.4197173163497813,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1095,
+        "other": "fear",
+        "shuffles": 0,
+        "tag": "order"
+      },
+      {
+        "band": 0.18774082934811778,
+        "call": "met",
+        "d": {
+          "est": 0.1466807807029748,
+          "hi": 0.22159161804225186,
+          "lo": 0.06852424086690825
+        },
+        "d_multi": 0.1466807807029748,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1093,
+        "other": "guilt",
+        "shuffles": 0,
+        "tag": "order"
+      },
+      {
+        "band": 0.4909995940190073,
+        "call": "met",
+        "d": {
+          "est": 0.8465860961493795,
+          "hi": 0.9349708258037648,
+          "lo": 0.7572373873139087
+        },
+        "d_multi": 0.8465860961493795,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1094,
+        "other": "joy",
+        "shuffles": 0,
+        "tag": "order"
+      },
+      {
+        "band": 0.43609776099008185,
+        "call": "met",
+        "d": {
+          "est": 0.8506518630699232,
+          "hi": 0.9345330171680237,
+          "lo": 0.7684086614454001
+        },
+        "d_multi": 0.8506518630699232,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "sadness",
+        "shuffles": 0,
+        "tag": "order"
+      },
+      {
+        "band": 0.27251079600721084,
+        "call": "met",
+        "d": {
+          "est": 0.494948171443473,
+          "hi": 0.5773157447147592,
+          "lo": 0.4103322503405836
+        },
+        "d_multi": 0.494948171443473,
+        "feeling": "anger",
+        "n_a": 1096,
+        "n_b": 1096,
+        "other": "shame",
+        "shuffles": 0,
+        "tag": "order"
+      }
+    ],
+    "seconds": 899.441330099944,
+    "unit": "TP186-b-anger"
+  },
+  "sheet": {
+    "question": "Did the registered tags score higher for anger than for every other feeling?",
+    "prediction": "Adjust each score for cause and expectation, including missing levels. Compare signed standardized differences with margin 0.061059 and the 95th percentile of 200 rotated heads. A tag must meet all six comparisons and exceed every band. One operator miss suffices for a miss. Otherwise the result is inconclusive.",
+    "source": "ISEAR and saved TP175 readings. Each interval uses 2,000 respondent resamples. The shuffle column counts exceedances in 200 within-person shuffles.",
+    "size": "7,666 reports from 1,096 people. 14.9907 minutes.",
+    "columns": [
+      "Tag",
+      "Against",
+      "Target n",
+      "Other n",
+      "Difference",
+      "Lower 95%",
+      "Upper 95%",
+      "Rotation band",
+      "Above band",
+      "Shuffles",
+      "Operator"
+    ],
+    "rows": [
+      [
+        "power",
+        "disgust",
+        1096,
+        1096,
+        0.47662495210752437,
+        0.3868735429010694,
+        0.5656467441514462,
+        0.28420673643456656,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "power",
+        "fear",
+        1096,
+        1095,
+        0.5783660874974615,
+        0.4905444940696074,
+        0.6689564094448015,
+        0.5272786413103152,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "power",
+        "guilt",
+        1096,
+        1093,
+        0.354914239406537,
+        0.27309171811523236,
+        0.4364575931207919,
+        0.24472230879432447,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "power",
+        "joy",
+        1096,
+        1094,
+        0.757351252451355,
+        0.6656069754524507,
+        0.8551142102022249,
+        0.456173409323221,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "power",
+        "sadness",
+        1096,
+        1096,
+        0.7472985938169863,
+        0.6563270581975383,
+        0.8399550101674225,
+        0.42564508789888267,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "power",
+        "shame",
+        1096,
+        1096,
+        0.4309676385946301,
+        0.34219413527253817,
+        0.5185312848353663,
+        0.22355944055788737,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "order",
+        "disgust",
+        1096,
+        1096,
+        0.3688211550866806,
+        0.2868880573165204,
+        0.4468875671571302,
+        0.3462579596186684,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "order",
+        "fear",
+        1096,
+        1095,
+        0.4197173163497813,
+        0.3377900184087498,
+        0.502688820618898,
+        0.4150273907674076,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "order",
+        "guilt",
+        1096,
+        1093,
+        0.1466807807029748,
+        0.06852424086690825,
+        0.22159161804225186,
+        0.18774082934811778,
+        false,
+        0,
+        "met"
+      ],
+      [
+        "order",
+        "joy",
+        1096,
+        1094,
+        0.8465860961493795,
+        0.7572373873139087,
+        0.9349708258037648,
+        0.4909995940190073,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "order",
+        "sadness",
+        1096,
+        1096,
+        0.8506518630699232,
+        0.7684086614454001,
+        0.9345330171680237,
+        0.43609776099008185,
+        true,
+        0,
+        "met"
+      ],
+      [
+        "order",
+        "shame",
+        1096,
+        1096,
+        0.494948171443473,
+        0.4103322503405836,
+        0.5773157447147592,
+        0.27251079600721084,
+        true,
+        0,
+        "met"
+      ]
+    ],
+    "verdict": "separate tag decisions",
+    "headline": "Power met. Order could not say.",
+    "limit": "These comparisons concern model readings on recalled events. They do not measure an individual’s needs. Tranquility is the registered proxy for safety.",
+    "prior": "Each tag has its own decision. No pooled decision is defined.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_isear.py",
+      "docs/exchange/r48/R42-TP186-b-cal.md"
+    ]
+  }
+}
