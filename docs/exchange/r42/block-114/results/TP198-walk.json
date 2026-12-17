@@ -1,0 +1,48 @@
+{
+  "unit": "TP198-walk",
+  "pacificDate": "2026-12-16",
+  "armPin": "23509284343169b269db91e7900da4f9adebc9719b99dc6b6bf6f6520f7e5d84",
+  "sourceReceiptPin": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+  "codePin": "74e542ce5fea5c22dc38b0bde8a306c5ff4eb5161ce6ec8ad2969630183df5a3",
+  "queuePin": "b451296615b9c42a8b31a24d8b537aa517344dbcf7ca147e5234fc27ed9620dd",
+  "aggregate": {
+    "walkAway": 25,
+    "required": 50,
+    "deals": 1005,
+    "unclassified": 0,
+    "ran": false,
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c"
+  },
+  "sheet": {
+    "question": "Can the dialogue outcomes support the planned walk-away comparison?",
+    "prediction": "Require at least 50 distinct walk-away dialogues before any fit.",
+    "source": "CaSiNo, retained terminal actions in the negotiation binding.",
+    "size": "1,030 dialogues. The count is by conversation.",
+    "columns": [
+      "Outcome",
+      "Dialogues"
+    ],
+    "rows": [
+      [
+        "Deal",
+        1005
+      ],
+      [
+        "Walk-away",
+        25
+      ],
+      [
+        "Unclassified",
+        0
+      ]
+    ],
+    "verdict": "closed by support",
+    "headline": "There were 25 walkaways. The comparison was not run.",
+    "limit": "Walking away is rare. Speakers share an outcome and react to each other. Model readings cannot separate those influences.",
+    "prior": "The earlier binding supplies the counts. The next-turn strategy analysis has a separate eligibility rule.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "docs/exchange/r48/R42-TP198-bind.md"
+    ]
+  }
+}
