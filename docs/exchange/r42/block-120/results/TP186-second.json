@@ -1,0 +1,132 @@
+{
+  "unit": "TP186-second",
+  "pacificDate": "2026-12-17",
+  "armPin": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
+  "sourceReceiptPin": "42326d5d5133bc8d38b8ca1d03b30b482d5d030bc1fbf72f89c36d74478bd85d",
+  "codePin": "9fec6469919f8269db7f22ed427401767de1574a2c74ee69fffca0edb7532511",
+  "queuePin": "0968c94d3c89a8d551f7b32a7f66c016c30106b0e22677a838cda2d0178c63b0",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "ae91bec0f3ffe68a4fdadfd0abed467618f7e2d574254eea53dc7d384b6a3cfc",
+    "labels": [
+      "anger",
+      "disgust",
+      "fear",
+      "guilt",
+      "joy",
+      "sadness",
+      "shame"
+    ],
+    "limit": "Only the matched onlooker design can return a decision.",
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "events": 7666,
+        "half": null,
+        "reason": "",
+        "steps": {
+          "need_after_all": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.011233973431040507,
+              "band_lo": 0.004426738813011501,
+              "est": 0.012376950686441703,
+              "hi": 0.014867834752719042,
+              "lo": 0.009923361750710395,
+              "n_scores": 7
+            },
+            "margin": null,
+            "shuffles": {
+              "met": 200,
+              "met_no_band": 200,
+              "n": 200
+            }
+          },
+          "need_after_plain": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.06839640177494216,
+              "band_lo": 0.03927009392180573,
+              "est": 0.0845639706949642,
+              "hi": 0.09036923593445852,
+              "lo": 0.07874861240218278,
+              "n_scores": 7
+            },
+            "margin": null,
+            "shuffles": {
+              "met": 200,
+              "met_no_band": 200,
+              "n": 200
+            }
+          }
+        },
+        "void": false,
+        "writers": 1096
+      }
+    ],
+    "plain": "Log words and saved reader B pleasantness.",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "seconds": 230.24177239998244,
+    "unit": "TP186-second"
+  },
+  "sheet": {
+    "question": "Did need tags improve prediction of the feeling after the recorded ratings?",
+    "prediction": "Hold the writer’s ratings, log word count and reader B pleasantness. The stricter step also holds all ten channel scores. Only the matched panel includes the five onlookers’ means.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "3.837363 minutes. Five grouped folds, 2,000 resamples, 200 shuffles, seed zero.",
+    "columns": [
+      "Feeling",
+      "Half",
+      "Events",
+      "Step",
+      "Gain",
+      "Lower",
+      "Upper",
+      "Band low",
+      "Band high",
+      "Margin",
+      "Shuffles",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "All",
+        "All",
+        7666,
+        "need_after_all",
+        0.012376950686441703,
+        0.009923361750710395,
+        0.014867834752719042,
+        0.004426738813011501,
+        0.011233973431040507,
+        null,
+        "200/200",
+        ""
+      ],
+      [
+        "All",
+        "All",
+        7666,
+        "need_after_plain",
+        0.0845639706949642,
+        0.07874861240218278,
+        0.09036923593445852,
+        0.03927009392180573,
+        0.06839640177494216,
+        null,
+        "200/200",
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Four recorded answers leave substantial room for cleaner measurement. No calibrated decision.",
+    "limit": "The onlooker comparison has limited sensitivity to weaker effects. The descriptive designs cannot establish that needs select a feeling.",
+    "prior": "Retain the original calibration and source restrictions.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_panels.py"
+    ]
+  }
+}
