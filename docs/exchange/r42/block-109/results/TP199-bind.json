@@ -1,0 +1,108 @@
+{
+  "unit": "TP199-bind",
+  "pacificDate": "2026-12-16",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "interruptPin": "b1446f609faba8216549be37b42ed3a30473c608b75ab5e9bd5e033de5a6a0f6",
+  "queryPin": "3f3f2cb87c80e49fbec6c244eb8b56a550cdce350b99a391ca209dba0279afc6",
+  "sourceReceiptPin": "efc5a67ddb79343262d98592c4a391cbad85767c0b9aa7f9bdd82bdfc0c0f191",
+  "aggregate": {
+    "answerShare": 0.29839942797425884,
+    "answers": 27126,
+    "appraisals": 46689,
+    "edges": 90905,
+    "messages": 391294,
+    "pins": {
+      "Q33": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+      "Q61": "d1faf9b4bb691d2a66ac7f228a951e7a0a7db422de5e09227d10516cfc7d6f88",
+      "Q80": {
+        "0-8141": "52a997f21f868eea2eb4c08b545036d063a19decd87a5cdde29c503e25f682a3",
+        "8141-8541": "f9ac9889693d37273a05f194bb1b3318f4aedc3f46ff3cfd2c464520648988fa",
+        "8541-58960": "3286ce08b0d27690bb0063b174d3018377d7c9ec1247ee0c6b182fd2f51d8431"
+      },
+      "Q81": {
+        "0-17921": "913f215152a0d0153219dd7ec3f73d8fff34a404d608c2fb71a39b15a3baf6a1",
+        "17921-36021": "ad3c832e34a9c80d05da4affd677925d15cd412092f96abb57f02915e93af191",
+        "36021-53801": "2045b13b3c654a26e09749ff52d46fa2b0cd2246ac2e5054b28f600fc4d4c40c",
+        "53801-71841": "545377cbf7a026f9369ce520c1ee5d9e7dacc704a070e05380973c02a16626bc",
+        "71841-131408": "f5e1b85a63f94013f34437f30e160b02beef631c4670b7a2ce790d36b9cf1a3a"
+      },
+      "archive": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41",
+      "roster": "e9464364c45f297c2b3796bf270c5c6c908e176ba57902e081fd6a0089de76b2"
+    },
+    "senderByAddressee": [
+      [
+        46696,
+        15424
+      ],
+      [
+        21318,
+        7467
+      ]
+    ],
+    "tags": 90905,
+    "timeField": "timestamp",
+    "withTimestamp": 391294
+  },
+  "sheet": {
+    "question": "Which eligible replies have saved readings and a usable message order?",
+    "prediction": "Bind the existing TP79 evaluation half. Count coverage, role combinations and the overall answer rate separately.",
+    "source": "Wikipedia talk-page corpus, CC BY-SA 4.0. The incoming message is the reply directed at the author of its parent.",
+    "size": "391,294 messages and 90,905 eligible directed edges in the evaluation half.",
+    "columns": [
+      "Count",
+      "Definition",
+      "Rows"
+    ],
+    "rows": [
+      [
+        "Incoming messages with eight valid fields",
+        "Q80 or Q81",
+        46689
+      ],
+      [
+        "Incoming messages with saved need tags",
+        "Q61 verified against Q33",
+        90905
+      ],
+      [
+        "Sender and addressee",
+        "Other to other",
+        46696
+      ],
+      [
+        "Sender and addressee",
+        "Other to administrator",
+        15424
+      ],
+      [
+        "Sender and addressee",
+        "Administrator to other",
+        21318
+      ],
+      [
+        "Sender and addressee",
+        "Administrator to administrator",
+        7467
+      ],
+      [
+        "Direct answer by the addressee",
+        "All eligible edges",
+        27126
+      ],
+      [
+        "Order within conversation",
+        "timestamp on source messages",
+        391294
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All eligible edges have saved need tags. Complete appraisal fields cover 46,689. The addressee answered 27,126 of 90,905 incoming messages (29.84%).",
+    "limit": "An answer is a direct eligible child from the original addressee. A recorded timestamp does not guarantee a unique order for simultaneous messages. Coverage alone says nothing about what predicts an answer.",
+    "prior": "TP79 fixed the directed edge definition, the conversation split and the rules excluding empty endpoints and self-replies.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md",
+      "docs/exchange/r42/block-109/binding-receipts.json",
+      "docs/exchange/r48/TP79.md"
+    ]
+  }
+}
