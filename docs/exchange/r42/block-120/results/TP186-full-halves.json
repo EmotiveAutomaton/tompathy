@@ -1,0 +1,209 @@
+{
+  "unit": "TP186-full-halves",
+  "pacificDate": "2026-12-17",
+  "armPin": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
+  "sourceReceiptPin": "67b949dbe8667f60cd8b0411e4c658f254c488c1c287304a06d4c8856db7a26c",
+  "codePin": "9fec6469919f8269db7f22ed427401767de1574a2c74ee69fffca0edb7532511",
+  "queuePin": "0968c94d3c89a8d551f7b32a7f66c016c30106b0e22677a838cda2d0178c63b0",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "ae91bec0f3ffe68a4fdadfd0abed467618f7e2d574254eea53dc7d384b6a3cfc",
+    "labels": [
+      "anger",
+      "boredom",
+      "disgust",
+      "fear",
+      "guilt",
+      "joy",
+      "no-emotion",
+      "pride",
+      "relief",
+      "sadness",
+      "shame",
+      "surprise",
+      "trust"
+    ],
+    "limit": "Only the matched onlooker design can return a decision.",
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "events": 3365,
+        "half": 0,
+        "reason": "",
+        "steps": {
+          "need_after_all": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.006384673050920634,
+              "band_lo": 0.0017482442958003227,
+              "est": 0.01122635655913334,
+              "hi": 0.013816191553093085,
+              "lo": 0.008649283885383377,
+              "n_scores": 13
+            },
+            "margin": 0.018916,
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          },
+          "need_after_plain": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.01340374383163199,
+              "band_lo": 0.00642870817704093,
+              "est": 0.02191568278449687,
+              "hi": 0.025362369997301144,
+              "lo": 0.01863620215746759,
+              "n_scores": 13
+            },
+            "margin": 0.027716,
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          }
+        },
+        "void": false,
+        "writers": 1189
+      },
+      {
+        "events": 3235,
+        "half": 1,
+        "reason": "",
+        "steps": {
+          "need_after_all": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.008361317369265497,
+              "band_lo": 0.002599808259063683,
+              "est": 0.013884492061924781,
+              "hi": 0.016841301305626392,
+              "lo": 0.010818955085822906,
+              "n_scores": 13
+            },
+            "margin": 0.018916,
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          },
+          "need_after_plain": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.015088250944768395,
+              "band_lo": 0.006857202254163714,
+              "est": 0.023963497407095167,
+              "hi": 0.027716720022909935,
+              "lo": 0.020003206235589155,
+              "n_scores": 13
+            },
+            "margin": 0.027716,
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          }
+        },
+        "void": false,
+        "writers": 1190
+      }
+    ],
+    "plain": "Log words and saved reader B pleasantness.",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "seconds": 40.13916340004653,
+    "unit": "TP186-full-halves"
+  },
+  "sheet": {
+    "question": "Did need tags improve prediction of the feeling after the recorded ratings?",
+    "prediction": "Hold the writer’s ratings, log word count and reader B pleasantness. The stricter step also holds all ten channel scores. Only the matched panel includes the five onlookers’ means.",
+    "source": "Recalled events with verified writer groups and held readings.",
+    "size": "6,600 events from 2,379 writers. 0.668986 minutes. Five grouped folds, 2,000 resamples, 200 shuffles, seed zero.",
+    "columns": [
+      "Feeling",
+      "Half",
+      "Events",
+      "Step",
+      "Gain",
+      "Lower",
+      "Upper",
+      "Band low",
+      "Band high",
+      "Margin",
+      "Shuffles",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "All",
+        1,
+        3365,
+        "need_after_all",
+        0.01122635655913334,
+        0.008649283885383377,
+        0.013816191553093085,
+        0.0017482442958003227,
+        0.006384673050920634,
+        0.018916,
+        "0/200",
+        ""
+      ],
+      [
+        "All",
+        1,
+        3365,
+        "need_after_plain",
+        0.02191568278449687,
+        0.01863620215746759,
+        0.025362369997301144,
+        0.00642870817704093,
+        0.01340374383163199,
+        0.027716,
+        "0/200",
+        ""
+      ],
+      [
+        "All",
+        2,
+        3235,
+        "need_after_all",
+        0.013884492061924781,
+        0.010818955085822906,
+        0.016841301305626392,
+        0.002599808259063683,
+        0.008361317369265497,
+        0.018916,
+        "0/200",
+        ""
+      ],
+      [
+        "All",
+        2,
+        3235,
+        "need_after_plain",
+        0.023963497407095167,
+        0.020003206235589155,
+        0.027716720022909935,
+        0.006857202254163714,
+        0.015088250944768395,
+        0.027716,
+        "0/200",
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Both halves stayed below both full-design margins. These descriptive comparisons have no separate half-size calibration.",
+    "limit": "The onlooker comparison has limited sensitivity to weaker effects. The descriptive designs cannot establish that needs select a feeling.",
+    "prior": "Retain the original calibration and source restrictions.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_panels.py"
+    ]
+  }
+}
