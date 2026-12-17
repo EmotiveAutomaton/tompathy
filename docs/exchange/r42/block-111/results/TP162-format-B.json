@@ -1,0 +1,152 @@
+{
+  "unit": "TP162-format-B",
+  "pacificDate": "2026-12-16",
+  "registrationPin": "a63f5eca267813f43e652c61c569aba58784e36b1ca42029251733b594860cb1",
+  "codePin": "cd4bbbfabfbeb46ee21c9d0678e0179dc12959000741fa88845503a61e29e33e",
+  "sourceReceiptPin": "bff30243ae3c8a7eb5ab458a8296be2233bed8e2541871187f61c0461621cef5",
+  "aggregate": {
+    "battles": 300,
+    "coverage": {
+      "both": 465,
+      "expansionOnly": 64,
+      "neither": 71,
+      "pilotOnly": 0
+    },
+    "draws": 2000,
+    "estimates": {
+      "agreement": {
+        "interval": [
+          0.7926545832665265,
+          0.86609449587982
+        ],
+        "point": 0.8301075268817204,
+        "undefined": 0
+      },
+      "kappa": {
+        "interval": [
+          0.5414407572610203,
+          0.6963543159076745
+        ],
+        "point": 0.6207060329784927,
+        "undefined": 0
+      },
+      "yesChange": {
+        "interval": [
+          -0.17136973462357905,
+          -0.09210526315789473
+        ],
+        "point": -0.13118279569892474,
+        "undefined": 0
+      }
+    },
+    "exploratory": true,
+    "fixturesPassed": 4,
+    "paired": [
+      [
+        112,
+        9
+      ],
+      [
+        70,
+        274
+      ]
+    ],
+    "pins": {
+      "Q78": "0b606fc1386a2b35dbc454f257230bd1d89c219fb92c90550739449823491d42",
+      "Q84": "21005d6ba1de332d328337d247507ea002f139581627e10fcbeca3021262e692"
+    },
+    "registrationPin": "a63f5eca267813f43e652c61c569aba58784e36b1ca42029251733b594860cb1",
+    "seconds": 0.146676077041775,
+    "seed": 42162
+  },
+  "sheet": {
+    "question": "Did B retain its finished-work marks when asked the question alone?",
+    "prediction": "Exploratory sensitivity check. Match both saved formats on the same sides. Record coverage separately, then compare only valid pairs.",
+    "source": "Open Arena human-preference corpus. The question, model digest, options and original side order matched.",
+    "size": "300 battles, 600 answer sides, 465 valid pairs. Intervals use 2,000 whole-battle resamples.",
+    "columns": [
+      "Pilot to single question",
+      "Count or estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "both",
+        465,
+        "—",
+        "—"
+      ],
+      [
+        "expansionOnly",
+        64,
+        "—",
+        "—"
+      ],
+      [
+        "neither",
+        71,
+        "—",
+        "—"
+      ],
+      [
+        "pilotOnly",
+        0,
+        "—",
+        "—"
+      ],
+      [
+        "No to no",
+        112,
+        "—",
+        "—"
+      ],
+      [
+        "No to yes",
+        9,
+        "—",
+        "—"
+      ],
+      [
+        "Yes to no",
+        70,
+        "—",
+        "—"
+      ],
+      [
+        "Yes to yes",
+        274,
+        "—",
+        "—"
+      ],
+      [
+        "agreement",
+        0.830108,
+        0.792655,
+        0.866094
+      ],
+      [
+        "kappa",
+        0.620706,
+        0.541441,
+        0.696354
+      ],
+      [
+        "yesChange",
+        -0.131183,
+        -0.17137,
+        -0.092105
+      ]
+    ],
+    "verdict": "descriptive",
+    "headline": "B agreed with its earlier answer on 386 of 465 sides. It marked 344 finished in the pilot and 283 in the single-question pass. The drop was 13.12 percentage points (95% interval 9.21 to 17.14). The shorter prompt also yielded 64 extra usable answers.",
+    "limit": "This measures within-reader sensitivity. The two runs cannot isolate a causal prompt effect or establish which label was right. The original gate and vote fits stand.",
+    "prior": "The original gate compared two readers answering six questions. The independent W check needs its own CPU slot.",
+    "files": [
+      "docs/exchange/r42/block-111/FORMAT_CHECK.md",
+      "scripts/w39_week42_format.py",
+      "docs/exchange/r48/R42-TP162-gate.md",
+      "docs/exchange/r48/R42-Q84.md"
+    ]
+  }
+}
