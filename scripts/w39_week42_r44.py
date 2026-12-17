@@ -133,6 +133,10 @@ def measure(week, name, dest, check):
     elif name in ("TP190-cal", "TP190-share"):
         from w39_week42_r44_shares import measure as need_shares
         data = need_shares(week, name, check)
+    elif name in ("TP186-full", "TP186-full-halves", "TP186-on", "TP186-second") or (
+            name.startswith("TP188-") and name.endswith("-second")):
+        from w39_week42_r44_panels import measure as panels
+        data = panels(week, name, dest, check)
     elif name == "TP186-bind":
         from w39_week42_r44_inputs import onlookers
         data = onlookers(week, check)
@@ -150,6 +154,9 @@ def measure(week, name, dest, check):
     elif name in ("TP195-list", "TP195-length"):
         from w39_week42_r44_inputs import length, list_pairs
         data = list_pairs(week, dest, check) if name.endswith("-list") else length(week, check)
+    elif name == "TP193-drift":
+        from w39_week42_r44_drift import measure as drift
+        data = drift(week, check)
     elif name == "TP193-early-late":
         from w39_week42_r44_chronology import measure as chronology
         data = chronology(week, dest, check)
