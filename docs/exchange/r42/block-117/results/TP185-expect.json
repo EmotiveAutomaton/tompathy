@@ -1,0 +1,213 @@
+{
+  "unit": "TP185-expect",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "24c242f85a2b3105944d957f726654d1d22f8dcb1ff899259f86cece181e3d70",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "69a3001e1cfecd03d47b0f95b1292de1724018ea58223467015c2c1501d199a3",
+    "decisions": {
+      "anger_minus_fear": "missed"
+    },
+    "limit": "Reported responsibility and expectation are associations within respondents.",
+    "margins": {
+      "anger_minus_fear": {
+        "m": 0.160475,
+        "s_min": 0.3
+      }
+    },
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "reference": "sadness",
+    "result": {
+      "coef": {
+        "anger": {
+          "est": -0.713034303309015,
+          "hi": -0.5366411346782012,
+          "lo": -0.8894274719398287,
+          "se": 0.08999816834502095
+        },
+        "disgust": {
+          "est": -0.544403839274545,
+          "hi": -0.3604249135186639,
+          "lo": -0.7283827650304262,
+          "se": 0.09386852371119238
+        },
+        "fear": {
+          "est": -0.4120903970489297,
+          "hi": -0.23096890135551565,
+          "lo": -0.5932118927423438,
+          "se": 0.0924106244411006
+        },
+        "guilt": {
+          "est": -0.0735402862894243,
+          "hi": 0.10037557594197416,
+          "lo": -0.24745614852082276,
+          "se": 0.08873421328311366
+        },
+        "joy": {
+          "est": 1.0178296268272071,
+          "hi": 1.1904742426980208,
+          "lo": 0.8451850109563933,
+          "se": 0.08808560628287689
+        },
+        "shame": {
+          "est": -0.4212007408134904,
+          "hi": -0.24189088279325088,
+          "lo": -0.6005105988337299,
+          "se": 0.09148630252117529
+        }
+      },
+      "contrast": {
+        "anger_minus_fear": {
+          "est": -0.30094390626008527,
+          "hi": -0.10990105767012034,
+          "lo": -0.49198675485005017,
+          "se": 0.09747263219981926
+        }
+      },
+      "counts": {
+        "clusters_in_pairs": 1061,
+        "converged": true,
+        "moderated": 0,
+        "pairs": 11477,
+        "q": 6,
+        "rows": 7217,
+        "strata": 1096,
+        "strata_in_pairs": 1061
+      },
+      "deal": {},
+      "linear": null,
+      "n_shuffle": 200,
+      "names": [
+        "joy",
+        "fear",
+        "anger",
+        "disgust",
+        "shame",
+        "guilt"
+      ],
+      "ratio": {},
+      "ratio_contrast": {},
+      "reason": "",
+      "shuffle": {
+        "anger": 0,
+        "disgust": 0,
+        "fear": 0,
+        "guilt": 83,
+        "joy": 0,
+        "shame": 0
+      },
+      "void": false
+    },
+    "sample": {
+      "byFeeling": {
+        "anger": 1053,
+        "disgust": 1012,
+        "fear": 1039,
+        "guilt": 1009,
+        "joy": 1053,
+        "sadness": 1045,
+        "shame": 1006
+      },
+      "differing": 1061,
+      "reports": 7666,
+      "valid": 7217,
+      "validWriters": 1096,
+      "writers": 1096
+    },
+    "seconds": 2.092434799997136,
+    "sourcePin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "unit": "TP185-expect"
+  },
+  "sheet": {
+    "question": "How did the recorded expect answer vary by feeling within respondents?",
+    "prediction": "Compare ordered answers within respondents. The reference is sadness. Other contrasts subtract the second feeling from the first. Intervals cluster by respondent. Predict anger above sadness and fear for cause, and above fear for expectation.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "Workstation time 0.034874 minutes. 7217 valid reports, 1061 contributing respondents and 11477 pairs.",
+    "columns": [
+      "Comparison",
+      "Log odds",
+      "Lower 95%",
+      "Upper 95%",
+      "Margin",
+      "Smallest recovered",
+      "Decision"
+    ],
+    "rows": [
+      [
+        "anger",
+        -0.713034303309015,
+        -0.8894274719398287,
+        -0.5366411346782012,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "disgust",
+        -0.544403839274545,
+        -0.7283827650304262,
+        -0.3604249135186639,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "fear",
+        -0.4120903970489297,
+        -0.5932118927423438,
+        -0.23096890135551565,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "guilt",
+        -0.0735402862894243,
+        -0.24745614852082276,
+        0.10037557594197416,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "joy",
+        1.0178296268272071,
+        0.8451850109563933,
+        1.1904742426980208,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "shame",
+        -0.4212007408134904,
+        -0.6005105988337299,
+        -0.24189088279325088,
+        null,
+        null,
+        "description"
+      ],
+      [
+        "anger_minus_fear",
+        -0.30094390626008527,
+        -0.49198675485005017,
+        -0.10990105767012034,
+        0.160475,
+        0.3,
+        "missed"
+      ]
+    ],
+    "verdict": "missed",
+    "headline": "Respondents reported lower expectation in anger than in fear, opposite to the prediction.",
+    "limit": "Reported responsibility and expectation are associations within respondents.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_next.py"
+    ]
+  }
+}
