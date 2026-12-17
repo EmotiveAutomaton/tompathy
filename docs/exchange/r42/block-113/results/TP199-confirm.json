@@ -1,0 +1,182 @@
+{
+  "unit": "TP199-confirm",
+  "pacificDate": "2026-12-16",
+  "sourceReceiptPin": "f4ce88e261c73936149140ab6df4ac7d15c8be1785417878f8f3033ef590a0cd",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "registrationPin": "8229856f2ec7a3750b28fbca5dd0fb97ee3b26531f2ad75693a72bd7bea1c080",
+  "planPin": "de0349c3d0f6599939e2943e19afe964f66889b94f269ef7ad9fc5f2fd7c7308",
+  "codePin": "a284960eb948070f2c07281eb7f4ae19e90bc602a6d2c99111ce1c996e22822f",
+  "seconds": 1.097827672958374,
+  "aggregate": {
+    "addressees": 9230,
+    "calPin": "1e13e62a3b54748378db15399f4f2297e21d91f708700c9632bb81b1e261cd6f",
+    "confirmed": [],
+    "confirmedFits": {},
+    "countPin": "3a5d50f664363a3e4f7c37d749ec5aca68dd88f32528da79cd5776e7027d92b3",
+    "findPin": "3e2431002c6657958335dee73e2874d88e2381a6ebea4302f70d10b2116b8ca6",
+    "found": 0,
+    "other": {
+      "CARE": {
+        "counts": {
+          "clusters_in_pairs": 2818,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 91626,
+          "q": 3,
+          "rows": 37850,
+          "strata": 9230,
+          "strata_in_pairs": 2818
+        },
+        "interval": {
+          "est": -2.0604507616426044,
+          "hi": -1.3550347509126877,
+          "lo": -2.7658667723725214,
+          "se": 0.35991274140450963
+        },
+        "reason": ""
+      },
+      "LUST": {
+        "counts": {
+          "clusters_in_pairs": 2818,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 91626,
+          "q": 3,
+          "rows": 37850,
+          "strata": 9230,
+          "strata_in_pairs": 2818
+        },
+        "interval": {
+          "est": -0.2941427779854301,
+          "hi": 1.1566495599230477,
+          "lo": -1.7449351158939082,
+          "se": 0.7402137740040852
+        },
+        "reason": ""
+      },
+      "PLAY": {
+        "counts": {
+          "clusters_in_pairs": 2818,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 91626,
+          "q": 3,
+          "rows": 37850,
+          "strata": 9230,
+          "strata_in_pairs": 2818
+        },
+        "interval": {
+          "est": -0.14938876529501835,
+          "hi": 0.5580597825913872,
+          "lo": -0.8568373131814239,
+          "se": 0.36094976921344957
+        },
+        "reason": ""
+      },
+      "PRIDE": {
+        "counts": {
+          "clusters_in_pairs": 2818,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 91626,
+          "q": 3,
+          "rows": 37850,
+          "strata": 9230,
+          "strata_in_pairs": 2818
+        },
+        "interval": {
+          "est": 0.6543394502008762,
+          "hi": 1.5589594463549574,
+          "lo": -0.2502805459532049,
+          "se": 0.4615492954409409
+        },
+        "reason": ""
+      },
+      "SEEKING": {
+        "counts": {
+          "clusters_in_pairs": 2818,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 91626,
+          "q": 3,
+          "rows": 37850,
+          "strata": 9230,
+          "strata_in_pairs": 2818
+        },
+        "interval": {
+          "est": 0.9946510539721383,
+          "hi": 1.4066404291048278,
+          "lo": 0.5826616788394487,
+          "se": 0.21020252330267758
+        },
+        "reason": ""
+      }
+    },
+    "passedCalibration": true,
+    "privatePin": "ac235aaada6bbcdb7585045d8f2ec417ee486101a25067368806d96edac1ac91",
+    "qualificationPin": "4ffea96417068f6f64c1585d4503a5f434b4d971d10fa091b00eff8dcb1342a6",
+    "rows": 37850,
+    "voidFits": 0,
+    "word": "could not say"
+  },
+  "sheet": {
+    "question": "Did two unpleasant readings predict replies in opposite directions in the second half?",
+    "prediction": "Fit each incoming reading separately within addressee, holding log word count and sender administrator status. Require both intervals to exclude zero with opposite signs, then require both signs to repeat.",
+    "source": "Wikipedia Talk, ConvoKit, CC BY-SA 4.0. The TP79 edges were capped at 30 per addressee by a seed 0 shuffle. The ten readings use the saved encoder and heads.",
+    "size": "37,850 messages to 9,230 addressees in the second half. All ten fits converged. The table shows the five readings outside the pair search.",
+    "columns": [
+      "Incoming reading",
+      "Log odds slope",
+      "95% lower",
+      "95% upper",
+      "Informative recipients"
+    ],
+    "rows": [
+      [
+        "CARE",
+        -2.060451,
+        -2.765867,
+        -1.355035,
+        2818
+      ],
+      [
+        "LUST",
+        -0.294143,
+        -1.744935,
+        1.15665,
+        2818
+      ],
+      [
+        "PLAY",
+        -0.149389,
+        -0.856837,
+        0.55806,
+        2818
+      ],
+      [
+        "PRIDE",
+        0.654339,
+        -0.250281,
+        1.558959,
+        2818
+      ],
+      [
+        "SEEKING",
+        0.994651,
+        0.582662,
+        1.40664,
+        2818
+      ]
+    ],
+    "verdict": "could not say",
+    "headline": "No pair qualified in the first half, so zero pairs could be confirmed. The calibration passed.",
+    "limit": "The scores describe the sender’s words. We cannot observe how the recipient felt. A question or the type of exchange could affect the reply. A single factor with opposite loadings or two general states can also produce a crossing. The five names were screened against unpleasantness before either half was opened.",
+    "prior": "TP79 asked about rank. This comparison uses types of incoming message. No literature search or novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_answer_count.py",
+      "scripts/w39_week42_crossing.py",
+      "scripts/w39_week42_cpu16.py"
+    ]
+  }
+}
