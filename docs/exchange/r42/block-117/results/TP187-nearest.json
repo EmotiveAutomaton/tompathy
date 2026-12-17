@@ -1,0 +1,1850 @@
+{
+  "unit": "TP187-nearest",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "914b8390ff3d25526a8773b519f18189e7f1234e9151377a5b6d147dc6c7b4d6",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "allCorrect": 210,
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "inputs": {
+      "operator": "979737a534c8a76b4d8c84e3977dd33ec779d1b6f7397c846e464806e00b8318",
+      "parent": "9b54935d095c729b5adc6afe73b73b33d5cc3c3dd92e5ee21fba3359b9ad9268",
+      "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25"
+    },
+    "limit": "All five correct minus split opinions. Unanimous other choices count as misses only. These descriptions make no calibrated claim.",
+    "misses": {
+      "anger": {
+        "boredom": 4,
+        "disgust": 45,
+        "fear": 25,
+        "guilt": 11,
+        "joy": 1,
+        "no-emotion": 18,
+        "relief": 6,
+        "sadness": 82,
+        "shame": 28,
+        "surprise": 16,
+        "trust": 1
+      },
+      "boredom": {
+        "anger": 40,
+        "disgust": 8,
+        "fear": 26,
+        "guilt": 6,
+        "joy": 17,
+        "no-emotion": 24,
+        "pride": 5,
+        "relief": 12,
+        "sadness": 33,
+        "shame": 7,
+        "surprise": 9,
+        "trust": 6
+      },
+      "disgust": {
+        "anger": 122,
+        "boredom": 2,
+        "fear": 25,
+        "guilt": 8,
+        "joy": 2,
+        "no-emotion": 10,
+        "pride": 2,
+        "relief": 6,
+        "sadness": 46,
+        "shame": 16,
+        "surprise": 19,
+        "trust": 3
+      },
+      "fear": {
+        "anger": 19,
+        "boredom": 5,
+        "disgust": 6,
+        "guilt": 11,
+        "joy": 9,
+        "no-emotion": 6,
+        "pride": 5,
+        "relief": 8,
+        "sadness": 29,
+        "shame": 20,
+        "surprise": 34,
+        "trust": 2
+      },
+      "guilt": {
+        "anger": 16,
+        "boredom": 1,
+        "disgust": 4,
+        "fear": 3,
+        "joy": 7,
+        "no-emotion": 8,
+        "pride": 2,
+        "relief": 3,
+        "sadness": 28,
+        "shame": 50,
+        "surprise": 3,
+        "trust": 2
+      },
+      "joy": {
+        "boredom": 1,
+        "fear": 12,
+        "no-emotion": 12,
+        "pride": 106,
+        "relief": 55,
+        "sadness": 6,
+        "surprise": 21,
+        "trust": 3
+      },
+      "no-emotion": {
+        "anger": 31,
+        "boredom": 86,
+        "disgust": 8,
+        "fear": 34,
+        "guilt": 12,
+        "joy": 48,
+        "pride": 28,
+        "relief": 36,
+        "sadness": 72,
+        "shame": 13,
+        "surprise": 27,
+        "trust": 1
+      },
+      "pride": {
+        "anger": 4,
+        "boredom": 2,
+        "fear": 3,
+        "guilt": 3,
+        "joy": 102,
+        "no-emotion": 12,
+        "relief": 51,
+        "sadness": 9,
+        "shame": 2,
+        "surprise": 23,
+        "trust": 5
+      },
+      "relief": {
+        "anger": 10,
+        "boredom": 3,
+        "disgust": 1,
+        "fear": 20,
+        "guilt": 2,
+        "joy": 71,
+        "no-emotion": 6,
+        "pride": 37,
+        "sadness": 14,
+        "shame": 1,
+        "surprise": 22,
+        "trust": 2
+      },
+      "sadness": {
+        "anger": 45,
+        "boredom": 3,
+        "disgust": 7,
+        "fear": 18,
+        "guilt": 23,
+        "joy": 6,
+        "no-emotion": 3,
+        "pride": 5,
+        "relief": 16,
+        "shame": 22,
+        "surprise": 11,
+        "trust": 2
+      },
+      "shame": {
+        "anger": 11,
+        "boredom": 2,
+        "disgust": 4,
+        "fear": 16,
+        "guilt": 69,
+        "joy": 3,
+        "no-emotion": 3,
+        "pride": 1,
+        "relief": 6,
+        "sadness": 26,
+        "surprise": 7
+      },
+      "surprise": {
+        "anger": 29,
+        "boredom": 1,
+        "disgust": 3,
+        "fear": 15,
+        "guilt": 8,
+        "joy": 143,
+        "no-emotion": 13,
+        "pride": 58,
+        "relief": 35,
+        "sadness": 28,
+        "shame": 9,
+        "trust": 3
+      },
+      "trust": {
+        "anger": 8,
+        "boredom": 5,
+        "disgust": 2,
+        "fear": 35,
+        "guilt": 8,
+        "joy": 57,
+        "no-emotion": 11,
+        "pride": 74,
+        "relief": 87,
+        "sadness": 10,
+        "shame": 9,
+        "surprise": 28
+      }
+    },
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "ratings": {
+      "columns": {
+        "accept_conseq": {
+          "d": {
+            "est": 0.032078537554830075,
+            "hi": 0.17279210715160198,
+            "lo": -0.11046574180132053
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "attention": {
+          "d": {
+            "est": -0.06190833766725181,
+            "hi": 0.09458967789842929,
+            "lo": -0.21781632353152836
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "chance_control": {
+          "d": {
+            "est": 0.27058910855705515,
+            "hi": 0.44081236624274117,
+            "lo": 0.11355356707741195
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "chance_responsblt": {
+          "d": {
+            "est": 0.2678541207330029,
+            "hi": 0.42817776702942345,
+            "lo": 0.1164681641887389
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "effort": {
+          "d": {
+            "est": 0.03946071633006035,
+            "hi": 0.18652164553797462,
+            "lo": -0.10143485018042764
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "familiarity": {
+          "d": {
+            "est": -0.012704547152976888,
+            "hi": 0.1385262296458641,
+            "lo": -0.15532390108228805
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "goal_relevance": {
+          "d": {
+            "est": -0.16080777083137165,
+            "hi": -0.016842589597134264,
+            "lo": -0.3035687845445443
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "goal_support": {
+          "d": {
+            "est": -0.17127202490872148,
+            "hi": -0.0270446460794772,
+            "lo": -0.3197881959517463
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "intensity": {
+          "d": {
+            "est": 0.23886044646881968,
+            "hi": 0.36342470851237213,
+            "lo": 0.10857877334608475
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "not_consider": {
+          "d": {
+            "est": 0.05539207996387192,
+            "hi": 0.2002072282453721,
+            "lo": -0.09476802152507983
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "other_control": {
+          "d": {
+            "est": -0.1669085581519741,
+            "hi": -0.010857869448306705,
+            "lo": -0.3244757790325481
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "other_responsblt": {
+          "d": {
+            "est": -0.20063801762505903,
+            "hi": -0.04765588407838663,
+            "lo": -0.35351814757170547
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "pleasantness": {
+          "d": {
+            "est": -0.24894070200950746,
+            "hi": -0.10846086587642065,
+            "lo": -0.39479079449296756
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "predict_conseq": {
+          "d": {
+            "est": -0.10721310361675498,
+            "hi": 0.03626346433860507,
+            "lo": -0.2526040738975094
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "predict_event": {
+          "d": {
+            "est": -0.04512517338222666,
+            "hi": 0.11178996708856993,
+            "lo": -0.18654222393364236
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "self_control": {
+          "d": {
+            "est": -0.19682317261722457,
+            "hi": -0.05653330329983866,
+            "lo": -0.33966357641761363
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "self_responsblt": {
+          "d": {
+            "est": -0.22570923341206287,
+            "hi": -0.08021613932956083,
+            "lo": -0.36806839699387583
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "social_norms": {
+          "d": {
+            "est": -0.15408499572573606,
+            "hi": -0.006642285518665732,
+            "lo": -0.29608328226234304
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "standards": {
+          "d": {
+            "est": -0.10204723460276975,
+            "hi": 0.05024051870622191,
+            "lo": -0.2504680538797346
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "suddenness": {
+          "d": {
+            "est": -0.007490284110597603,
+            "hi": 0.15043142661291106,
+            "lo": -0.16308507534128538
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "unpleasantness": {
+          "d": {
+            "est": 0.30561921184981256,
+            "hi": 0.4567326262186495,
+            "lo": 0.1627681366228471
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        },
+        "urgency": {
+          "d": {
+            "est": 0.005260781700793824,
+            "hi": 0.16235521212414145,
+            "lo": -0.1403388684323724
+          },
+          "d_multi": null,
+          "n_a": 210,
+          "n_b": 938,
+          "shuffles": 0
+        }
+      },
+      "counts": {
+        "B": 2000,
+        "events_a": 210,
+        "events_b": 938,
+        "n_shuffle": 200,
+        "writers": 1148,
+        "writers_multi": 0
+      },
+      "pairs": {},
+      "reason": "",
+      "void": false
+    },
+    "seconds": 0.7160539000760764,
+    "split": 938,
+    "unanimousOther": 52,
+    "unit": "TP187-nearest"
+  },
+  "sheet": {
+    "question": "How did unanimous correct choices differ from split choices?",
+    "prediction": "Subtract split opinions from unanimous correct choices. Count incorrect choices by the original feeling.",
+    "source": "1,200 recalled events with five independent choices per event.",
+    "size": "Workstation time 0.011934 minutes.",
+    "columns": [
+      "Rating or missed feeling",
+      "Other choice",
+      "Count",
+      "Difference",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "accept_conseq",
+        "",
+        "",
+        0.032078537554830075,
+        -0.11046574180132053,
+        0.17279210715160198
+      ],
+      [
+        "attention",
+        "",
+        "",
+        -0.06190833766725181,
+        -0.21781632353152836,
+        0.09458967789842929
+      ],
+      [
+        "chance_control",
+        "",
+        "",
+        0.27058910855705515,
+        0.11355356707741195,
+        0.44081236624274117
+      ],
+      [
+        "chance_responsblt",
+        "",
+        "",
+        0.2678541207330029,
+        0.1164681641887389,
+        0.42817776702942345
+      ],
+      [
+        "effort",
+        "",
+        "",
+        0.03946071633006035,
+        -0.10143485018042764,
+        0.18652164553797462
+      ],
+      [
+        "familiarity",
+        "",
+        "",
+        -0.012704547152976888,
+        -0.15532390108228805,
+        0.1385262296458641
+      ],
+      [
+        "goal_relevance",
+        "",
+        "",
+        -0.16080777083137165,
+        -0.3035687845445443,
+        -0.016842589597134264
+      ],
+      [
+        "goal_support",
+        "",
+        "",
+        -0.17127202490872148,
+        -0.3197881959517463,
+        -0.0270446460794772
+      ],
+      [
+        "intensity",
+        "",
+        "",
+        0.23886044646881968,
+        0.10857877334608475,
+        0.36342470851237213
+      ],
+      [
+        "not_consider",
+        "",
+        "",
+        0.05539207996387192,
+        -0.09476802152507983,
+        0.2002072282453721
+      ],
+      [
+        "other_control",
+        "",
+        "",
+        -0.1669085581519741,
+        -0.3244757790325481,
+        -0.010857869448306705
+      ],
+      [
+        "other_responsblt",
+        "",
+        "",
+        -0.20063801762505903,
+        -0.35351814757170547,
+        -0.04765588407838663
+      ],
+      [
+        "pleasantness",
+        "",
+        "",
+        -0.24894070200950746,
+        -0.39479079449296756,
+        -0.10846086587642065
+      ],
+      [
+        "predict_conseq",
+        "",
+        "",
+        -0.10721310361675498,
+        -0.2526040738975094,
+        0.03626346433860507
+      ],
+      [
+        "predict_event",
+        "",
+        "",
+        -0.04512517338222666,
+        -0.18654222393364236,
+        0.11178996708856993
+      ],
+      [
+        "self_control",
+        "",
+        "",
+        -0.19682317261722457,
+        -0.33966357641761363,
+        -0.05653330329983866
+      ],
+      [
+        "self_responsblt",
+        "",
+        "",
+        -0.22570923341206287,
+        -0.36806839699387583,
+        -0.08021613932956083
+      ],
+      [
+        "social_norms",
+        "",
+        "",
+        -0.15408499572573606,
+        -0.29608328226234304,
+        -0.006642285518665732
+      ],
+      [
+        "standards",
+        "",
+        "",
+        -0.10204723460276975,
+        -0.2504680538797346,
+        0.05024051870622191
+      ],
+      [
+        "suddenness",
+        "",
+        "",
+        -0.007490284110597603,
+        -0.16308507534128538,
+        0.15043142661291106
+      ],
+      [
+        "unpleasantness",
+        "",
+        "",
+        0.30561921184981256,
+        0.1627681366228471,
+        0.4567326262186495
+      ],
+      [
+        "urgency",
+        "",
+        "",
+        0.005260781700793824,
+        -0.1403388684323724,
+        0.16235521212414145
+      ],
+      [
+        "anger",
+        "boredom",
+        4,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "disgust",
+        45,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "fear",
+        25,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "guilt",
+        11,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "joy",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "no-emotion",
+        18,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "relief",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "sadness",
+        82,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "shame",
+        28,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "surprise",
+        16,
+        "",
+        "",
+        ""
+      ],
+      [
+        "anger",
+        "trust",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "anger",
+        40,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "disgust",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "fear",
+        26,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "guilt",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "joy",
+        17,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "no-emotion",
+        24,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "pride",
+        5,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "relief",
+        12,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "sadness",
+        33,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "shame",
+        7,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "surprise",
+        9,
+        "",
+        "",
+        ""
+      ],
+      [
+        "boredom",
+        "trust",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "anger",
+        122,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "boredom",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "fear",
+        25,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "guilt",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "joy",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "no-emotion",
+        10,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "pride",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "relief",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "sadness",
+        46,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "shame",
+        16,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "surprise",
+        19,
+        "",
+        "",
+        ""
+      ],
+      [
+        "disgust",
+        "trust",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "anger",
+        19,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "boredom",
+        5,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "disgust",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "guilt",
+        11,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "joy",
+        9,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "no-emotion",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "pride",
+        5,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "relief",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "sadness",
+        29,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "shame",
+        20,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "surprise",
+        34,
+        "",
+        "",
+        ""
+      ],
+      [
+        "fear",
+        "trust",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "anger",
+        16,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "boredom",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "disgust",
+        4,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "fear",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "joy",
+        7,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "no-emotion",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "pride",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "relief",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "sadness",
+        28,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "shame",
+        50,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "surprise",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "guilt",
+        "trust",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "boredom",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "fear",
+        12,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "no-emotion",
+        12,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "pride",
+        106,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "relief",
+        55,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "sadness",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "surprise",
+        21,
+        "",
+        "",
+        ""
+      ],
+      [
+        "joy",
+        "trust",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "anger",
+        31,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "boredom",
+        86,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "disgust",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "fear",
+        34,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "guilt",
+        12,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "joy",
+        48,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "pride",
+        28,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "relief",
+        36,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "sadness",
+        72,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "shame",
+        13,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "surprise",
+        27,
+        "",
+        "",
+        ""
+      ],
+      [
+        "no-emotion",
+        "trust",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "anger",
+        4,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "boredom",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "fear",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "guilt",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "joy",
+        102,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "no-emotion",
+        12,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "relief",
+        51,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "sadness",
+        9,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "shame",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "surprise",
+        23,
+        "",
+        "",
+        ""
+      ],
+      [
+        "pride",
+        "trust",
+        5,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "anger",
+        10,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "boredom",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "disgust",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "fear",
+        20,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "guilt",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "joy",
+        71,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "no-emotion",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "pride",
+        37,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "sadness",
+        14,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "shame",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "surprise",
+        22,
+        "",
+        "",
+        ""
+      ],
+      [
+        "relief",
+        "trust",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "anger",
+        45,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "boredom",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "disgust",
+        7,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "fear",
+        18,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "guilt",
+        23,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "joy",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "no-emotion",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "pride",
+        5,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "relief",
+        16,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "shame",
+        22,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "surprise",
+        11,
+        "",
+        "",
+        ""
+      ],
+      [
+        "sadness",
+        "trust",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "anger",
+        11,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "boredom",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "disgust",
+        4,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "fear",
+        16,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "guilt",
+        69,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "joy",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "no-emotion",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "pride",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "relief",
+        6,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "sadness",
+        26,
+        "",
+        "",
+        ""
+      ],
+      [
+        "shame",
+        "surprise",
+        7,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "anger",
+        29,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "boredom",
+        1,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "disgust",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "fear",
+        15,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "guilt",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "joy",
+        143,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "no-emotion",
+        13,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "pride",
+        58,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "relief",
+        35,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "sadness",
+        28,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "shame",
+        9,
+        "",
+        "",
+        ""
+      ],
+      [
+        "surprise",
+        "trust",
+        3,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "anger",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "boredom",
+        5,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "disgust",
+        2,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "fear",
+        35,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "guilt",
+        8,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "joy",
+        57,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "no-emotion",
+        11,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "pride",
+        74,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "relief",
+        87,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "sadness",
+        10,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "shame",
+        9,
+        "",
+        "",
+        ""
+      ],
+      [
+        "trust",
+        "surprise",
+        28,
+        "",
+        "",
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Five readers agreed correctly on 210 events, split on 938 and agreed on another feeling on 52.",
+    "limit": "All five correct minus split opinions. Unanimous other choices count as misses only. These descriptions make no calibrated claim.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_next.py"
+    ]
+  }
+}
