@@ -1,0 +1,729 @@
+{
+  "unit": "TP200-confirm",
+  "pacificDate": "2026-12-16",
+  "armPin": "8df4bd156e07491e199dc76f622354a453b38027510251461df30c1b15fd04a7",
+  "sourceReceiptPin": "ee311928f7956c112129f500cb78f52a743e09734b3a05725d6a64692b8b1448",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "474a42ae1a00aa7c08dbde38a96b1778d929d6a27db7207a7be5f4303e571964",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bindingPin": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "confirmed": [],
+    "descriptionOnly": true,
+    "eventsPin": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+    "findPin": "c55e1e69459732e00dcb22b4ba35d00389ee1d91f8ddb11de32b725ff71fe365",
+    "found": 2,
+    "half": 1,
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "qualificationPin": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "reports": 3235,
+    "seconds": 2.855138799874112,
+    "table": {
+      "anger": {
+        "columns": {
+          "accept_conseq": {
+            "d": {
+              "est": 0.296209441825686,
+              "hi": 0.46850568348162275,
+              "lo": 0.12684589686438486
+            },
+            "d_multi": 0.28390927640004676,
+            "n_a": 245,
+            "n_b": 296,
+            "shuffles": 1
+          },
+          "attention": {
+            "d": {
+              "est": 0.09079175642935602,
+              "hi": 0.25547128387851115,
+              "lo": -0.0812468550055385
+            },
+            "d_multi": 0.07219785423485897,
+            "n_a": 245,
+            "n_b": 296,
+            "shuffles": 83
+          },
+          "effort": {
+            "d": {
+              "est": -0.03366787232489891,
+              "hi": 0.13864774770651156,
+              "lo": -0.20794339383381374
+            },
+            "d_multi": -0.06768425668465701,
+            "n_a": 245,
+            "n_b": 296,
+            "shuffles": 150
+          },
+          "not_consider": {
+            "d": {
+              "est": -0.22984360960609246,
+              "hi": -0.059380444814193065,
+              "lo": -0.40625891010619697
+            },
+            "d_multi": -0.24493399493171353,
+            "n_a": 245,
+            "n_b": 296,
+            "shuffles": 92
+          },
+          "unpleasantness": {
+            "d": {
+              "est": -0.028855586313853068,
+              "hi": 0.1405441776965891,
+              "lo": -0.2032803702872867
+            },
+            "d_multi": -0.10066638709325818,
+            "n_a": 245,
+            "n_b": 296,
+            "shuffles": 200
+          },
+          "urgency": {
+            "d": {
+              "est": 0.1846717007099181,
+              "hi": 0.3543958999872046,
+              "lo": 0.008716471892298109
+            },
+            "d_multi": 0.1970409000255522,
+            "n_a": 245,
+            "n_b": 296,
+            "shuffles": 13
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "events_a": 245,
+          "events_b": 296,
+          "n_shuffle": 200,
+          "writers": 1190,
+          "writers_multi": 582
+        },
+        "pairs": {},
+        "reason": "",
+        "void": false
+      },
+      "disgust": {
+        "columns": {
+          "accept_conseq": {
+            "d": {
+              "est": 0.4143231507531211,
+              "hi": 0.5977853279850889,
+              "lo": 0.2299673374464752
+            },
+            "d_multi": 0.4641368339398394,
+            "n_a": 264,
+            "n_b": 296,
+            "shuffles": 0
+          },
+          "attention": {
+            "d": {
+              "est": -0.2694379840982558,
+              "hi": -0.10945591213294727,
+              "lo": -0.45418722524564237
+            },
+            "d_multi": -0.26207794831413456,
+            "n_a": 264,
+            "n_b": 296,
+            "shuffles": 0
+          },
+          "effort": {
+            "d": {
+              "est": -0.6519384241923385,
+              "hi": -0.4736372767812882,
+              "lo": -0.8392249838390657
+            },
+            "d_multi": -0.7044062977288003,
+            "n_a": 264,
+            "n_b": 296,
+            "shuffles": 0
+          },
+          "not_consider": {
+            "d": {
+              "est": 0.034322535609795174,
+              "hi": 0.2164225896584046,
+              "lo": -0.1455653021138387
+            },
+            "d_multi": 0.004562773274205658,
+            "n_a": 264,
+            "n_b": 296,
+            "shuffles": 200
+          },
+          "unpleasantness": {
+            "d": {
+              "est": 0.028249112424816897,
+              "hi": 0.18572668338035747,
+              "lo": -0.14013327082360147
+            },
+            "d_multi": -0.03872387103435958,
+            "n_a": 264,
+            "n_b": 296,
+            "shuffles": 200
+          },
+          "urgency": {
+            "d": {
+              "est": 0.08160343388812163,
+              "hi": 0.2403005614980913,
+              "lo": -0.08738647270516611
+            },
+            "d_multi": 0.14503737378143924,
+            "n_a": 264,
+            "n_b": 296,
+            "shuffles": 40
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "events_a": 264,
+          "events_b": 296,
+          "n_shuffle": 200,
+          "writers": 1190,
+          "writers_multi": 582
+        },
+        "pairs": {},
+        "reason": "",
+        "void": false
+      },
+      "fear": {
+        "columns": {
+          "accept_conseq": {
+            "d": {
+              "est": 0.03405139809362987,
+              "hi": 0.20375429846020537,
+              "lo": -0.14621734550376145
+            },
+            "d_multi": 0.06865342661383207,
+            "n_a": 246,
+            "n_b": 296,
+            "shuffles": 79
+          },
+          "attention": {
+            "d": {
+              "est": 0.4115794494851472,
+              "hi": 0.5861065877296681,
+              "lo": 0.24292468503857095
+            },
+            "d_multi": 0.4093508686642136,
+            "n_a": 246,
+            "n_b": 296,
+            "shuffles": 0
+          },
+          "effort": {
+            "d": {
+              "est": 0.07118368902739698,
+              "hi": 0.2393840690919016,
+              "lo": -0.1076847430049743
+            },
+            "d_multi": 0.01856084160449937,
+            "n_a": 246,
+            "n_b": 296,
+            "shuffles": 173
+          },
+          "not_consider": {
+            "d": {
+              "est": -0.25632314996452815,
+              "hi": -0.07716691058973722,
+              "lo": -0.4481289363104081
+            },
+            "d_multi": -0.24398673550365213,
+            "n_a": 246,
+            "n_b": 296,
+            "shuffles": 8
+          },
+          "unpleasantness": {
+            "d": {
+              "est": -0.053272686576641734,
+              "hi": 0.11553785881005635,
+              "lo": -0.21664690251437405
+            },
+            "d_multi": -0.06572707574633405,
+            "n_a": 246,
+            "n_b": 296,
+            "shuffles": 200
+          },
+          "urgency": {
+            "d": {
+              "est": 0.2964232052312433,
+              "hi": 0.4680157271843546,
+              "lo": 0.1199351010736869
+            },
+            "d_multi": 0.26141565754388785,
+            "n_a": 246,
+            "n_b": 296,
+            "shuffles": 2
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "events_a": 246,
+          "events_b": 296,
+          "n_shuffle": 200,
+          "writers": 1190,
+          "writers_multi": 582
+        },
+        "pairs": {},
+        "reason": "",
+        "void": false
+      },
+      "guilt": {
+        "columns": {
+          "accept_conseq": {
+            "d": {
+              "est": 0.10245340257709318,
+              "hi": 0.3258186988502609,
+              "lo": -0.11413032823724187
+            },
+            "d_multi": 0.16811690844519242,
+            "n_a": 119,
+            "n_b": 296,
+            "shuffles": 25
+          },
+          "attention": {
+            "d": {
+              "est": -0.17762173588340427,
+              "hi": 0.03821378303555089,
+              "lo": -0.3948022528730741
+            },
+            "d_multi": -0.14854182189100865,
+            "n_a": 119,
+            "n_b": 296,
+            "shuffles": 30
+          },
+          "effort": {
+            "d": {
+              "est": -0.47610527566631694,
+              "hi": -0.2531475151466531,
+              "lo": -0.7293095271263598
+            },
+            "d_multi": -0.5952649366283613,
+            "n_a": 119,
+            "n_b": 296,
+            "shuffles": 0
+          },
+          "not_consider": {
+            "d": {
+              "est": -0.09836074026673254,
+              "hi": 0.11713775196951118,
+              "lo": -0.32330828495050834
+            },
+            "d_multi": -0.17335614312803058,
+            "n_a": 119,
+            "n_b": 296,
+            "shuffles": 108
+          },
+          "unpleasantness": {
+            "d": {
+              "est": -0.4360384457665978,
+              "hi": -0.20696874277966626,
+              "lo": -0.6714255570494346
+            },
+            "d_multi": -0.4393013028182252,
+            "n_a": 119,
+            "n_b": 296,
+            "shuffles": 18
+          },
+          "urgency": {
+            "d": {
+              "est": -0.15118012913291043,
+              "hi": 0.06877751953260706,
+              "lo": -0.37113260994834785
+            },
+            "d_multi": -0.15019287939809928,
+            "n_a": 119,
+            "n_b": 296,
+            "shuffles": 30
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "events_a": 119,
+          "events_b": 296,
+          "n_shuffle": 200,
+          "writers": 1190,
+          "writers_multi": 582
+        },
+        "pairs": {},
+        "reason": "",
+        "void": false
+      },
+      "shame": {
+        "columns": {
+          "accept_conseq": {
+            "d": {
+              "est": 0.16042329778861095,
+              "hi": 0.36221543622500385,
+              "lo": -0.04321198113223555
+            },
+            "d_multi": 0.17607958235865473,
+            "n_a": 136,
+            "n_b": 296,
+            "shuffles": 9
+          },
+          "attention": {
+            "d": {
+              "est": -0.12399055747435321,
+              "hi": 0.07480422719186099,
+              "lo": -0.32847610481184875
+            },
+            "d_multi": -0.08738318973670299,
+            "n_a": 136,
+            "n_b": 296,
+            "shuffles": 68
+          },
+          "effort": {
+            "d": {
+              "est": -0.42228785079894565,
+              "hi": -0.21360050794445282,
+              "lo": -0.6442714631845895
+            },
+            "d_multi": -0.41326869944226347,
+            "n_a": 136,
+            "n_b": 296,
+            "shuffles": 0
+          },
+          "not_consider": {
+            "d": {
+              "est": 0.1702554402003202,
+              "hi": 0.36537623507528805,
+              "lo": -0.018750049415837137
+            },
+            "d_multi": 0.20243484029389786,
+            "n_a": 136,
+            "n_b": 296,
+            "shuffles": 48
+          },
+          "unpleasantness": {
+            "d": {
+              "est": -0.12455203427930031,
+              "hi": 0.05816287718299096,
+              "lo": -0.3247034267253558
+            },
+            "d_multi": -0.17170606233469363,
+            "n_a": 136,
+            "n_b": 296,
+            "shuffles": 56
+          },
+          "urgency": {
+            "d": {
+              "est": 0.03185047111170869,
+              "hi": 0.23180845948376402,
+              "lo": -0.16797229722882917
+            },
+            "d_multi": 0.06682940095780793,
+            "n_a": 136,
+            "n_b": 296,
+            "shuffles": 89
+          }
+        },
+        "counts": {
+          "B": 2000,
+          "events_a": 136,
+          "events_b": 296,
+          "n_shuffle": 200,
+          "writers": 1190,
+          "writers_multi": 582
+        },
+        "pairs": {},
+        "reason": "",
+        "void": false
+      }
+    },
+    "unit": "TP200-confirm",
+    "writers": 1190
+  },
+  "sheet": {
+    "question": "Which pairs of feelings share one direction against sadness and differ in another rating?",
+    "prediction": "Split all writers by the registered hash order. Require all four intervals to exclude zero and all four signs to repeat. Use 2,000 whole-writer resamples.",
+    "source": "The first recalled-event source, writers’ own ratings.",
+    "size": "Half 2, 3,235 reports and 1,190 writers before selecting feeling pairs.",
+    "columns": [
+      "Feeling",
+      "Rating",
+      "Standardized difference",
+      "Lower 95%",
+      "Upper 95%",
+      "Feeling reports",
+      "Sadness reports"
+    ],
+    "rows": [
+      [
+        "anger",
+        "unpleasantness",
+        -0.028856,
+        -0.20328,
+        0.140544,
+        245,
+        296
+      ],
+      [
+        "anger",
+        "urgency",
+        0.184672,
+        0.008716,
+        0.354396,
+        245,
+        296
+      ],
+      [
+        "anger",
+        "effort",
+        -0.033668,
+        -0.207943,
+        0.138648,
+        245,
+        296
+      ],
+      [
+        "anger",
+        "attention",
+        0.090792,
+        -0.081247,
+        0.255471,
+        245,
+        296
+      ],
+      [
+        "anger",
+        "not_consider",
+        -0.229844,
+        -0.406259,
+        -0.05938,
+        245,
+        296
+      ],
+      [
+        "anger",
+        "accept_conseq",
+        0.296209,
+        0.126846,
+        0.468506,
+        245,
+        296
+      ],
+      [
+        "disgust",
+        "unpleasantness",
+        0.028249,
+        -0.140133,
+        0.185727,
+        264,
+        296
+      ],
+      [
+        "disgust",
+        "urgency",
+        0.081603,
+        -0.087386,
+        0.240301,
+        264,
+        296
+      ],
+      [
+        "disgust",
+        "effort",
+        -0.651938,
+        -0.839225,
+        -0.473637,
+        264,
+        296
+      ],
+      [
+        "disgust",
+        "attention",
+        -0.269438,
+        -0.454187,
+        -0.109456,
+        264,
+        296
+      ],
+      [
+        "disgust",
+        "not_consider",
+        0.034323,
+        -0.145565,
+        0.216423,
+        264,
+        296
+      ],
+      [
+        "disgust",
+        "accept_conseq",
+        0.414323,
+        0.229967,
+        0.597785,
+        264,
+        296
+      ],
+      [
+        "fear",
+        "unpleasantness",
+        -0.053273,
+        -0.216647,
+        0.115538,
+        246,
+        296
+      ],
+      [
+        "fear",
+        "urgency",
+        0.296423,
+        0.119935,
+        0.468016,
+        246,
+        296
+      ],
+      [
+        "fear",
+        "effort",
+        0.071184,
+        -0.107685,
+        0.239384,
+        246,
+        296
+      ],
+      [
+        "fear",
+        "attention",
+        0.411579,
+        0.242925,
+        0.586107,
+        246,
+        296
+      ],
+      [
+        "fear",
+        "not_consider",
+        -0.256323,
+        -0.448129,
+        -0.077167,
+        246,
+        296
+      ],
+      [
+        "fear",
+        "accept_conseq",
+        0.034051,
+        -0.146217,
+        0.203754,
+        246,
+        296
+      ],
+      [
+        "guilt",
+        "unpleasantness",
+        -0.436038,
+        -0.671426,
+        -0.206969,
+        119,
+        296
+      ],
+      [
+        "guilt",
+        "urgency",
+        -0.15118,
+        -0.371133,
+        0.068778,
+        119,
+        296
+      ],
+      [
+        "guilt",
+        "effort",
+        -0.476105,
+        -0.72931,
+        -0.253148,
+        119,
+        296
+      ],
+      [
+        "guilt",
+        "attention",
+        -0.177622,
+        -0.394802,
+        0.038214,
+        119,
+        296
+      ],
+      [
+        "guilt",
+        "not_consider",
+        -0.098361,
+        -0.323308,
+        0.117138,
+        119,
+        296
+      ],
+      [
+        "guilt",
+        "accept_conseq",
+        0.102453,
+        -0.11413,
+        0.325819,
+        119,
+        296
+      ],
+      [
+        "shame",
+        "unpleasantness",
+        -0.124552,
+        -0.324703,
+        0.058163,
+        136,
+        296
+      ],
+      [
+        "shame",
+        "urgency",
+        0.03185,
+        -0.167972,
+        0.231808,
+        136,
+        296
+      ],
+      [
+        "shame",
+        "effort",
+        -0.422288,
+        -0.644271,
+        -0.213601,
+        136,
+        296
+      ],
+      [
+        "shame",
+        "attention",
+        -0.123991,
+        -0.328476,
+        0.074804,
+        136,
+        296
+      ],
+      [
+        "shame",
+        "not_consider",
+        0.170255,
+        -0.01875,
+        0.365376,
+        136,
+        296
+      ],
+      [
+        "shame",
+        "accept_conseq",
+        0.160423,
+        -0.043212,
+        0.362215,
+        136,
+        296
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The first half supplied 2 candidates. 0 repeated with the same four directions.",
+    "limit": "The writer rated the event afterwards. Differences in spread on one line can produce these patterns. There was no calibration for this search.",
+    "prior": "TP174-pairs had already detected differences. This table describes the split comparison.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_descriptions16.py"
+    ]
+  }
+}
