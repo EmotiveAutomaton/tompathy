@@ -1,0 +1,112 @@
+{
+  "unit": "TP186-on-without",
+  "pacificDate": "2026-12-17",
+  "armPin": "40edf7984da9bb14d242292d7fe89e5596117a7a35f4624b28f26bff7402a807",
+  "sourceReceiptPin": "d474a2ae739f9ba9b22140002b537fee2b30984d964a91288ee234827f906594",
+  "codePin": "c4b2e595d40af69dffd69fc8a6fddf7992a54bd5e6c88383a7541d2bbd3e0e54",
+  "queuePin": "6f82ec3c70766bcb1e3c6fa459ad08f07253eb73e78dd07205f90dfd3ed210b8",
+  "registrationPin": "fd1bd1a8947385bbc5cf8f4872a95be5632a6c6e1d83bc505ac2410b43ca86c8",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "ae91bec0f3ffe68a4fdadfd0abed467618f7e2d574254eea53dc7d384b6a3cfc",
+    "labels": [
+      "anger",
+      "boredom",
+      "disgust",
+      "fear",
+      "guilt",
+      "joy",
+      "no-emotion",
+      "pride",
+      "relief",
+      "sadness",
+      "shame",
+      "surprise",
+      "trust"
+    ],
+    "limit": "Only the matched onlooker design can return a decision.",
+    "onCalibration": "8d79a308ada1eddd3706c7ee93ec9c8bb3a7070a7689d179202425af4d661aad",
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "events": 1200,
+        "half": null,
+        "reason": "",
+        "steps": {
+          "need_after_all": {
+            "gain": {
+              "above_band": true,
+              "band_hi": 0.005961236581024002,
+              "band_lo": -0.004773743811621089,
+              "est": 0.008805582360093307,
+              "hi": 0.01366327834995642,
+              "lo": 0.003964592572969819,
+              "n_scores": 13
+            },
+            "margin": null,
+            "shuffles": {
+              "met": 0,
+              "met_no_band": 0,
+              "n": 200
+            }
+          }
+        },
+        "void": false,
+        "writers": 1200
+      }
+    ],
+    "parentPin": "78504e9c188d49bb44651f52e45a656b02250434627c4f5795534717292dacc7",
+    "plain": "Log words and saved reader B pleasantness.",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "seconds": 10.482071100035682,
+    "unit": "TP186-on-without",
+    "difference": 0.0037017400298306313
+  },
+  "sheet": {
+    "question": "How much did including the onlookers change the matched gain?",
+    "prediction": "Remove only the 22 onlooker means. Hold the original writer folds, ratings, length, B pleasantness, channel readings, 200 rotations, 2,000 draws, 200 shuffles and seed zero fixed.",
+    "source": "The same 1,200 recalled events from 1,200 writers as TP186-on.",
+    "size": "One additional workstation CPU fit in 10.482 seconds. No new reader calls.",
+    "columns": [
+      "Controls",
+      "Gain",
+      "Lower 95%",
+      "Upper 95%",
+      "Band low",
+      "Band high",
+      "Shuffle hits"
+    ],
+    "rows": [
+      [
+        "With onlookers",
+        0.005103842330262676,
+        0.0012713599579741068,
+        0.008991576063014277,
+        -0.0042987720619273645,
+        0.0038663975086647077,
+        0
+      ],
+      [
+        "Without onlookers",
+        0.008805582360093307,
+        0.003964592572969819,
+        0.01366327834995642,
+        -0.004773743811621089,
+        0.005961236581024002,
+        0
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Without the onlooker means, the gain was 0.003702 larger.",
+    "limit": "The intervals describe each gain separately. They do not test the difference. This comparison has no transferred margin or decision.",
+    "prior": "Exploratory follow-up after seeing the matched and full results. The registered parent stands.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "docs/exchange/r42/TP186_ON_SENSITIVITY.md",
+      "docs/exchange/r48/R42-TP186-on.md",
+      "scripts/w39_week42_r44_panels.py"
+    ]
+  }
+}
