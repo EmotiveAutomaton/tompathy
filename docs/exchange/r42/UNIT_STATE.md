@@ -1,8 +1,10 @@
 # Round 42 unit and job inventory
 
-[December 15 queue and current dependencies](ROUND44_UNIT_STATE.md)
+[December 16 queue](DEC16_UNIT_STATE.md) · [December 15 and carried dependencies](ROUND44_UNIT_STATE.md)
 
-**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.** [Current checkpoint](block-108/checkpoint-dec16-0518.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
+**CPU W active since 15:15 Pacific. CPU B dry since 12:33 Pacific. The remaining negotiation work is on W.** December 16, 15:16. [TP197](../r48/R42-TP197-cal-line.md) and TP200 are filed. None of 300 main simulated tables reached the observed deviance. All 50 shuffled gains also cleared zero in the name comparison. Neither of two writer patterns repeated. These are descriptions. TP198-cal started. G60 parked with 16,120 valid readings. The local GPU is reserved.
+
+**CPU W active since 12:18:47 Pacific. CPU B dry since 12:33:25 Pacific. B finished TP199 and its sensitivity check. The remaining negotiation work needs W’s labels.** [Current checkpoint](block-115/checkpoint-dec16-ip.json)
 
 ## Reader and encoder jobs
 
@@ -19,8 +21,8 @@
 | G56 | Landed | Finished 09:05:55 Pacific. Of 2,943 additional CoSoWELL narratives, 2,930 were usable and 13 missing; the T1 answer-code return was verified. [Sheet](../r48/R42-G56.md) |
 | G57 | Landed | 49,395 of 49,395 valid. Full ordered appraisal transfer verified. [Report](../r48/R42-G57.md) |
 | G58 | Closed incomplete | 80,114 saved, 79,117 usable. No paired talk result. |
-| G59 | Waiting | Block 104, admission before local model loading. T7 verified. |
-| G60 | Queued | Behind G59. No saved answers on the first load attempt. |
+| G59 | Landed | 9,037 of 10,000 answer sides and 4,914 of 5,000 requests. [Report](../r48/R42-G59.md) |
+| G60 | Running | Workstation, 5,801 valid of 304,346 at 11:16 Pacific. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
@@ -28,7 +30,7 @@
 | Q82 | Landed | 48,943 of 49,812 usable. [Report](../r48/R42-Q82.md) |
 | Q83 | Landed | 37,472 of 37,486 complete. The registered T1 panels and native release were verified. [Report](../r48/R42-Q83.md) |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
-| Q85 | Running | Spark, 64,921 valid of 304,346 at 06:14:12 Pacific. All 32,778 earlier rows retained. |
+| Q85 | Running | Spark, 78,701 valid of 304,346 at 11:16 Pacific including the earlier 32,778. |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
 | Q87 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
 | Q88 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
@@ -68,7 +70,7 @@
 | --- | --- | --- |
 | TP162-gate | Landed | Only finished qualified. Compliment and says_right are closed. Warmth missed the covariate threshold. [Sheet](../r48/R42-TP162-gate.md) |
 | TP162-fit-5000 | Landed | Met. Finished answers won 80/108 length-matched contests (74.1%, 65.3–82.4%). Adjusted log odds 1.218, margin .374, 0/200 shuffles. This prefix is included in the larger panel. [Sheet](../r48/R42-TP162-fit-5000.md) |
-| TP162-fit-20000 | Landed | Met. Finished answers won 332/437 length-matched contests (76.0%, 72.1–80.1%). Adjusted log odds 1.257, margin .187, 0/200 shuffles. G59 remains an independent second-reader check. [Sheet](../r48/R42-TP162-fit-20000.md) |
+| TP162-fit-20000 | Landed | Met. Finished answers won 332/437 length-matched contests (76.0%, 72.1–80.1%). Adjusted log odds 1.257, margin .187, 0/200 shuffles. G59 coverage is filed. The [reader B format check](../r48/R42-TP162-format-B.md) is exploratory. Reader W’s comparison remains pending. [Sheet](../r48/R42-TP162-fit-20000.md) |
 
 ## TP163
 

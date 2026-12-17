@@ -1,0 +1,102 @@
+{
+  "recordedPacific": "2026-12-16T09:36:02-08:00",
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:51:39.450284-08:00",
+      "drySince": null
+    },
+    "spark": {
+      "dry": true,
+      "activeSince": null,
+      "drySince": "2026-12-16T09:23:04-08:00"
+    }
+  },
+  "nextCheckPacific": "2026-12-16T11:15:00-08:00",
+  "reports": 304,
+  "workstationCPU": {
+    "unit": "TP184-cal-talk",
+    "checked": "2026-12-16T17:16:50.222533+00:00",
+    "startedPacific": "2026-12-16T00:39:09-08:00",
+    "running": true,
+    "releaseVerified": false,
+    "successor": 110,
+    "successorState": "prepared, unarmed",
+    "queuePin": "f69a66c97fec2ac8cea68f8ffdabe03d7abdace2ff84dc061f985d88641cea7d",
+    "order": [
+      "TP197-bind",
+      "TP198-bind",
+      "TP185-cal-coping",
+      "TP185-coping",
+      "TP185-cal-cause",
+      "TP185-cal-expect",
+      "TP186-cal-full",
+      "TP186-cal-on",
+      "TP186-b-cal"
+    ]
+  },
+  "readerCheck": "2026-12-16T17:17:32.710519+00:00",
+  "readers": {
+    "G59": {
+      "ended": "2026-12-16T16:44:39.203211+00:00",
+      "exitVerified": true,
+      "sourceReceiptPin": "ef46c6612fdfa15f8447c056b10739b1c25d36f903f7a64f8ba70902b1ad1267",
+      "usableSides": 9037,
+      "usableRequests": 4914,
+      "battles": 5000
+    },
+    "G60": {
+      "at": "2026-12-16T17:17:05.909345+00:00",
+      "rows": 1081,
+      "valid": 1081,
+      "total": 304346
+    },
+    "Q85": {
+      "at": "2026-12-16T17:17:10.918206+00:00",
+      "rows": 73281,
+      "valid": 73281,
+      "total": 304346
+    }
+  },
+  "exploratory": {
+    "unit": "TP162-format-B",
+    "parents": [
+      "TP162-gate",
+      "TP162-fit-5000",
+      "Q84",
+      "G59"
+    ],
+    "pairedRuns": [
+      "Q78",
+      "Q84"
+    ],
+    "registrationPin": "a63f5eca267813f43e652c61c569aba58784e36b1ca42029251733b594860cb1",
+    "sourceReceiptPin": "bff30243ae3c8a7eb5ab458a8296be2233bed8e2541871187f61c0461621cef5",
+    "codePin": "cd4bbbfabfbeb46ee21c9d0678e0179dc12959000741fa88845503a61e29e33e",
+    "actualSeconds": 0.146676077041775,
+    "releasePacific": "2026-12-16T09:23:04-08:00",
+    "allowanceIncrease": 0,
+    "companion": "TP162-format-W drafted for G48 and G59 after higher priority local work."
+  },
+  "draft112": {
+    "armed": false,
+    "order": [
+      "TP184-reread",
+      "TP162-format-W",
+      "TP185-cause",
+      "TP185-expect",
+      "TP185-table-other",
+      "TP185-table-self",
+      "TP185-table-expect",
+      "TP185-table-intensity",
+      "TP185-table-pleasantness",
+      "TP187-nearest",
+      "TP188-cal-second",
+      "TP191-match"
+    ],
+    "planPin": "78bf0ab4f6836b7ae53e06ac370c2e4d9603b289ae2267b528a08137574ad05c",
+    "inputsPinned": 18,
+    "pending": "Reread manifest and two calibration receipts with their two label tables.",
+    "targetedChecksPassed": 9
+  }
+}

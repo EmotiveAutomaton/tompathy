@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-16T11:15:00-08:00",
+    "nextCheckPacific": "2026-12-16T17:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5113,9 +5113,12 @@
       "block-105": "19ccc850f5d72d414577d32c5304aaeb98b9c8650c63d81098f95ceb92690715",
       "block-106": "eaab7fb28c2e7629b6bc0b589e4773e7bf8b517bbcb0acabf19ad5af9252e069",
       "block-107": "2fbbadd29d986fd1eac84bd5cf853bd776eecaa1228ed123869ef813ee0a5ec5",
-      "block-108": "312dc7560a0f3afba34c8da93ffea947a4b11a152551f9f12ff57400f0611887"
+      "block-108": "312dc7560a0f3afba34c8da93ffea947a4b11a152551f9f12ff57400f0611887",
+      "block-114": "23509284343169b269db91e7900da4f9adebc9719b99dc6b6bf6f6520f7e5d84",
+      "block-115": "c865de541d6b8ec2e8d59b035022466953b01729dee3e7b85ece941c585d158a",
+      "block-116": "8df4bd156e07491e199dc76f622354a453b38027510251461df30c1b15fd04a7"
     },
-    "unitInventory": "docs/exchange/r42/ROUND44_UNIT_STATE.md",
+    "unitInventory": "docs/exchange/r42/DEC16_UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
       "workstation_cpu": {
@@ -5177,8 +5180,8 @@
         2379
       ]
     },
-    "nextPriority": "Keep Q85 under its current lease. Check admission of G59 then G60 in block 104. Exit 74 before loading is a wait. Each has one remaining model attempt after block 100. No retries of G58, G64 or G65 and no partial T8/T9. Verify block 95 talk, file its margin and prepare TP184-reread via w39_week42_r44_reread.prepare(week,repo) once all nine tables are filed. Do not disturb queued TP185 and TP186 calibrations. TP186-cal-on had zero attempts and needs its parent. At workstation release continue in order, including TP185 tables, TP187-nearest, TP188-cal-second, TP191-match, and pending TP177-sort. Respect ID and IE. TP190 closed. Check the 852 roster and PRISM staging. TP192 stays at binding, TP196 frontier closed. Friday closing unchanged.",
-    "workstationCPU": "Block 95 running talk calibration. Five queued. TP186-cal-on needs requeue after its parent.",
+    "nextPriority": "Block 116 active. TP197 and TP200 complete and filed. Verify TP198 and carried calibrations next. Preserve workstation GPU reservation until owner release. Spark remains Gear 2. After the carried cause, expectation and TP186 calibrations use the validated 13-unit draft including TP184-reread and TP177-sort, preserving dependencies. Keep the eligibility checks and dry order ID and IE. Do not rerun failed gates, G58, G64 or G65. No partial T8 or T9. TP192 binding only, TP196 frontier closed. Keep Friday closing.",
+    "workstationCPU": "Block 116 active since 15:15 Pacific. TP197 and TP200 filed. TP198-cal active at the checkpoint.",
     "gate": {
       "opened": [
         "finished"
@@ -5197,6 +5200,7 @@
       "G55",
       "G56",
       "G57",
+      "G59",
       "G61",
       "G62",
       "G63",
@@ -5242,6 +5246,7 @@
       "TP161-writer",
       "TP162-fit-20000",
       "TP162-fit-5000",
+      "TP162-format-B",
       "TP162-gate",
       "TP163-TP100-events",
       "TP163-TP100-stories",
@@ -5435,9 +5440,12 @@
       "TP184-cal-events",
       "TP184-cal-negotiation",
       "TP184-cal-support",
+      "TP184-cal-talk",
       "TP184-cal-waves",
       "TP184-cal-waves-events",
       "TP185-bind",
+      "TP185-cal-coping",
+      "TP185-coping",
       "TP185-coping-table",
       "TP185-first-other_responsblt",
       "TP185-first-predict_conseq",
@@ -5487,9 +5495,26 @@
       "TP195-cal",
       "TP195-length",
       "TP195-list",
-      "TP196-bind"
+      "TP196-bind",
+      "TP197-bind",
+      "TP197-cal-line",
+      "TP197-line",
+      "TP197-name",
+      "TP197-signs",
+      "TP197-table",
+      "TP198-bind",
+      "TP198-walk",
+      "TP199-bind",
+      "TP199-cal",
+      "TP199-confirm",
+      "TP199-count",
+      "TP199-design",
+      "TP199-find",
+      "TP199-rage",
+      "TP200-confirm",
+      "TP200-find"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-108/checkpoint-dec16-0518.json",
+    "lastCheckpoint": "docs/exchange/r42/DEC16_UNIT_STATE.md",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5514,55 +5539,18 @@
     },
     "latestCompletion": {
       "blocks": [
-        94,
-        95,
-        96,
-        98,
-        99,
-        101,
-        102,
-        103,
-        105,
-        106,
-        107,
-        108
+        115,
+        116
       ],
       "newUnits": [
-        "TP184-cal-coso",
-        "TP184-cal-events",
-        "TP184-cal-negotiation",
-        "TP185-first-other_responsblt",
-        "TP185-first-predict_conseq",
-        "TP185-first-self_control",
-        "TP187-cal",
-        "TP187-gradient",
-        "TP187-gradient-halves",
-        "TP188-anger-first",
-        "TP188-cal-first",
-        "TP188-disgust-first",
-        "TP188-fear-first",
-        "TP188-halves-first",
-        "TP188-lattice-boredom",
-        "TP188-lattice-guilt",
-        "TP188-lattice-joy",
-        "TP188-lattice-no-emotion",
-        "TP188-lattice-relief",
-        "TP188-lattice-surprise",
-        "TP188-lattice-trust",
-        "TP188-pride-first",
-        "TP188-sadness-first",
-        "TP188-shame-first",
-        "TP189-cal",
-        "TP189-gate-B",
-        "TP190-cal",
-        "TP191-cal",
-        "TP193-early-late",
-        "TP193-early-late-rot",
-        "TP194-arm",
-        "TP194-raw",
-        "TP195-cal"
+        "TP197-cal-line",
+        "TP197-name",
+        "TP197-signs",
+        "TP197-table",
+        "TP200-confirm",
+        "TP200-find"
       ],
-      "verified": "docs/exchange/r42/block-108/checkpoint-dec16-0518.json"
+      "verified": "docs/exchange/r42/DEC16_UNIT_STATE.md"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5576,13 +5564,13 @@
     "cpuDry": {
       "workstation": {
         "dry": false,
-        "activeSince": "2026-12-15T17:51:39.450284-08:00",
+        "activeSince": "2026-12-16T15:15:43-08:00",
         "drySince": null
       },
       "spark": {
         "dry": true,
         "activeSince": null,
-        "drySince": "2026-12-16T06:19:43-08:00"
+        "drySince": "2026-12-16T12:33:25.434818-08:00"
       }
     },
     "december15": {
@@ -5609,7 +5597,9 @@
         105,
         106,
         107,
-        108
+        108,
+        114,
+        115
       ],
       "Q85Checkpoint": {
         "rows": 32778,
@@ -5622,7 +5612,7 @@
         "TP193-dated",
         "TP195-length"
       ],
-      "nextCheckPacific": "2026-12-16T11:15:00-08:00",
+      "nextCheckPacific": "2026-12-16T17:15:00-08:00",
       "releaseNotes": "Two bounded engineering repairs in block 94. No scientific retry. TP187, TP188, TP190 and TP191 fixtures are not calibration passes.",
       "builds": {
         "TP187-build": 0.009268,
@@ -5672,6 +5662,20 @@
           "margin": 0.06773,
           "smallestRecovered": 0.100804,
           "worlds": 1220
+        },
+        "TP184-cal-talk": {
+          "calibrationMinutes": 687.992591,
+          "wallMinutes": 688.003282,
+          "margin": 0.032451,
+          "smallestRecovered": 0.068711,
+          "worlds": 1220
+        },
+        "TP185-cal-coping": {
+          "calibrationMinutes": 2.192515,
+          "wallMinutes": 2.200691,
+          "margin": 0.185027,
+          "smallestRecovered": 0.5,
+          "worlds": 320
         }
       },
       "Q85Resumed": {
@@ -5681,9 +5685,7 @@
       },
       "Q92Finished": "2026-12-16T02:36:29.206468+00:00",
       "prismStaged": false,
-      "remainingMargins": [
-        "talk"
-      ],
+      "remainingMargins": [],
       "closedWorkstationReaders": {
         "G58": {
           "rows": 80114,
@@ -5701,8 +5703,62 @@
           "reason": "Engineering attempts exhausted"
         }
       },
-      "transportRepair": "docs/exchange/r42/block-100/REPAIR.md"
+      "transportRepair": "docs/exchange/r42/block-100/REPAIR.md",
+      "interrupt": {
+        "sheet": "TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md",
+        "pin": "b1446f609faba8216549be37b42ed3a30473c608b75ab5e9bd5e033de5a6a0f6",
+        "receipt": "docs/exchange/r42/block-109/binding-receipts.json",
+        "inventory": "docs/exchange/r42/block-109/TP197-part-b.json",
+        "landed": [
+          "TP197-bind",
+          "TP198-bind",
+          "TP199-bind"
+        ],
+        "successor": 114,
+        "state": "Complete, followed by both eligible coping units. Superseded draft 110 was never armed.",
+        "queuePin": "b451296615b9c42a8b31a24d8b537aa517344dbcf7ca147e5234fc27ed9620dd",
+        "order": [
+          "TP197-bind",
+          "TP198-bind",
+          "TP185-cal-coping",
+          "TP185-coping"
+        ]
+      }
     },
-    "sparkCPU": "Released block 108 at 06:19:43 Pacific after the TP191 simulation. No ready local-source unit."
+    "sparkCPU": "TP199 and TP199-design complete. Dry since 12:33:25 Pacific. TP198 needs the labelled file on W. All TP184 calibrations now filed. No other newly eligible B source.",
+    "december16": {
+      "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+      "module": "scripts/tp197_line.py",
+      "modulePin": "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043",
+      "inventory": "docs/exchange/r42/DEC16_UNIT_STATE.md",
+      "amendments": [
+        "IN",
+        "IO",
+        "IP"
+      ],
+      "TP198": "Owner approved W after TP197 and TP200. No transfer. Walk closed at 25 of 50. Eight labels eligible among the annotated turns.",
+      "binding": "docs/exchange/r42/block-109/binding-receipts.json",
+      "BPlans": {
+        "countA": "7e5e5fa962b6f01204a25d171bafab9c84c51c782fb1fb0bd16710fd70ead71a",
+        "crossA": "9dcf0def6c41d6d5935b5488db57ca9d9b7b0a63cc8ce46bf6a789b18460deb4",
+        "crossB": "8229856f2ec7a3750b28fbca5dd0fb97ee3b26531f2ad75693a72bd7bea1c080",
+        "designA": "c826a7bf2f5a126090691318701036a945230e61390a6b935facf3a7694aaf43"
+      },
+      "WBlocks": [
+        114,
+        115,
+        116
+      ],
+      "unarmedSuccessor": [],
+      "snapshotPin": "ba30e7f479f057454d64e78ff188f42636e25f04ce27b03bf018cc1da03897c8",
+      "progress": {
+        "completed": 460,
+        "planned": 460
+      },
+      "progressAt": "2026-12-16T13:08:30-08:00",
+      "readerIntervention": false,
+      "interHostDataTransfers": 0
+    }
   }
 }

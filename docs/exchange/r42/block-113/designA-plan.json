@@ -1,0 +1,16 @@
+{
+  "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "units": [
+    "TP199-design"
+  ],
+  "codePin": "3caeb2a9c6dd24ed727d80f212131f7f3ab31c1cc44410512ce9eaa451fe4ea2",
+  "files": {
+    "scripts/w39_week42_answer_count.py": "87b3fbcd299fd694cad6664d38bfe0e880777635d036e72929eb1bdd39918e35",
+    "scripts/w39_week42_cpu16.py": "95dcdc3d81afeb340d91f9696c6851e38e1c7f9371fa378fde39554813090280",
+    "scripts/w39_week42_crossing.py": "f54b600973d50103c2d5a1d5502d888c11c540aada52c21a4d1b64f27962feb1",
+    "scripts/w39_week42_design16.py": "d48b158082326dfebb27aa450957116f196990da71c0da557b3472e64313b29b"
+  },
+  "attempt": "designA",
+  "preflight": "4b0337bce2e202e60422914b877649330f848512662e730394b985b799f0f260",
+  "entry": "def answer_unit(w,root,check,name):return empirical16(w,root,check,name,cross_half,opposite,NEG16)"
+}

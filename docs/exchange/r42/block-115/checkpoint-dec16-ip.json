@@ -1,0 +1,102 @@
+{
+  "checkedPacific": "2026-12-16T12:39:06.916487-08:00",
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-16T12:18:47.326207-08:00",
+      "drySince": null
+    },
+    "spark": {
+      "dry": true,
+      "activeSince": null,
+      "drySince": "2026-12-16T12:33:25.434818-08:00"
+    }
+  },
+  "newReports": {
+    "TP184-cal-talk": "716393f810f7099c967989995665722b8d5a585b461dcb880495e5f2ad0c2b2f",
+    "TP185-cal-coping": "294c1e496fec05b51de78f6a505c50011c628fa8fe1e47deece4b22febdb86b0",
+    "TP185-coping": "01dbfb6c6616944231b78634c5dfd8311334b9a1afefd1d39df76cdeb2f98a86",
+    "TP197-bind": "5c97e3d1fb45c93c7ddf1056c78a8a761bdb603bd1e80a932c735975baa76315",
+    "TP198-bind": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e",
+    "TP197-line": "72372b0c45dfddec83104d46045d2142e45bf445dfb2d8f8d8e6bf0e285bc2cc",
+    "TP199-count": "3a5d50f664363a3e4f7c37d749ec5aca68dd88f32528da79cd5776e7027d92b3",
+    "TP199-cal": "1e13e62a3b54748378db15399f4f2297e21d91f708700c9632bb81b1e261cd6f",
+    "TP199-find": "3e2431002c6657958335dee73e2874d88e2381a6ebea4302f70d10b2116b8ca6",
+    "TP199-confirm": "f4ce88e261c73936149140ab6df4ac7d15c8be1785417878f8f3033ef590a0cd",
+    "TP199-rage": "0bda6741b7160832f740cab85eb8866b40757b1b62982036ea2fd3568b78f7ac",
+    "TP199-design": "b3df3aeabd4ab6ba3d543569cbc5440b8c6b706c1c67a18f1af3b7b7f9366c10",
+    "TP198-walk": "ced613edc6bbabc1c6d3616aa55ef31e23285639d931ab82a10dccdd73e3942e"
+  },
+  "reportCount": 317,
+  "partTwo": {
+    "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+    "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "module": "scripts/tp197_line.py",
+    "modulePin": "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043",
+    "inventory": "docs/exchange/r42/DEC16_UNIT_STATE.md",
+    "amendments": [
+      "IN",
+      "IO",
+      "IP"
+    ],
+    "TP198": "Owner approved W after TP197 and TP200. No transfer. Walk closed at 25 of 50. Eight labels eligible among the annotated turns.",
+    "binding": "docs/exchange/r42/block-109/binding-receipts.json",
+    "BPlans": {
+      "countA": "7e5e5fa962b6f01204a25d171bafab9c84c51c782fb1fb0bd16710fd70ead71a",
+      "crossA": "9dcf0def6c41d6d5935b5488db57ca9d9b7b0a63cc8ce46bf6a789b18460deb4",
+      "crossB": "8229856f2ec7a3750b28fbca5dd0fb97ee3b26531f2ad75693a72bd7bea1c080",
+      "designA": "c826a7bf2f5a126090691318701036a945230e61390a6b935facf3a7694aaf43"
+    },
+    "WBlocks": [
+      114,
+      115
+    ],
+    "unarmedSuccessor": [
+      "TP197-signs",
+      "TP197-table",
+      "TP197-name",
+      "TP200-find",
+      "TP200-confirm",
+      "TP198-cal",
+      "TP198-next",
+      "TP185-cal-cause",
+      "TP185-cal-expect",
+      "TP186-cal-full",
+      "TP186-cal-on",
+      "TP186-b-cal"
+    ],
+    "snapshotPin": "ba30e7f479f057454d64e78ff188f42636e25f04ce27b03bf018cc1da03897c8",
+    "progress": {
+      "cell": "LEVEL",
+      "completed": 175,
+      "halved": false,
+      "planned": 460,
+      "projectedSeconds": 2154.777861982584,
+      "seconds": 4.684299699962139
+    },
+    "progressAt": "2026-12-16T12:39:06.916487-08:00",
+    "readerIntervention": false,
+    "interHostDataTransfers": 0
+  },
+  "verifiedReleased": [
+    "95",
+    "113-countA",
+    "113-crossB",
+    "113-designA",
+    "114",
+    "115-TP197-line"
+  ],
+  "active": "TP197-cal-line",
+  "block": 115,
+  "armPin": "c865de541d6b8ec2e8d59b035022466953b01729dee3e7b85ece941c585d158a",
+  "queuePin": "3618777fba1e077fe6d7f95e24bedf01bee1be0e7bb69b451df931e861634d04",
+  "snapshotFiles": 878,
+  "remainingCalibrations": [
+    "TP185-cal-cause",
+    "TP185-cal-expect",
+    "TP186-cal-full",
+    "TP186-cal-on",
+    "TP186-b-cal"
+  ],
+  "nextCheckPacific": "2026-12-16T17:15:00-08:00"
+}

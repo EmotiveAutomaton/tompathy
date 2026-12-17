@@ -1,0 +1,9 @@
+# TP199-design · exploratory sensitivity check
+
+Registered on December 16 before simulating this comparison. [TP199-cal](../../r48/R42-TP199-cal.md) recovered all 20 planted pairs at 0.1 under its generated predictors. [TP199-confirm](../../r48/R42-TP199-confirm.md) had no pair to confirm. How often can the same split detect an opposing effect when the scores vary and covary as they do in these messages?
+
+Keep the 75,258 capped edges, addressees, halves, five incoming scores, log word counts and administrator flags from TP199-count. Standardize each score across those edges, using the population standard deviation. Generate new binary outcomes only. Keep the original overall reply log odds and draw a normal intercept of unit spread per recipient. In 100 null panels add nothing. In 20 planted panels add 0.1 times standardized SADNESS minus 0.1 times standardized RAGE. Use independent seeds [199, cell index, replicate], numbered from zero.
+
+Run the five simple within-addressee fits per half with the same two controls. Count any replicated opposite signs under the null and the planted orientation under the alternative. Count void fits separately. Use the parent's two descriptive reference points, fewer than two null crossings and at least 16 planted recoveries. The planted coefficient here is per observed standard deviation. The parent used independent noise terms, so raw coefficients are on different scales. A loss of sensitivity would limit the inference from an empty search. Strong recovery would apply only to this generator. No new decision, common-factor claim or adjustment to the parent.
+
+This uses one free CPU lane after all five TP199 units. At the measured 358 seconds per 380 panels the estimate is two minutes. No allowance increase or further study is needed unless a defect invalidates the calculation.

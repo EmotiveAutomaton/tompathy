@@ -1,6 +1,52 @@
-**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.**
+**CPU W dry since 17:18 Pacific. CPU B dry since 12:33 Pacific.** December 16. [TP198](r48/R42-TP198-next.md) found one repeated pair across eight strategies. Higher SHAME and lower SADNESS readings predicted more small talk on the same speaker’s next turn in both halves. Six labels passed calibration individually. The result does not establish a family-wide error rate or measure the speakers’ feelings. Block 117 released all 13 units. Their reports and five earlier calibrations await filing. G60 remains parked at 16,120 valid readings.
+
+**CPU W active since 15:15 Pacific. CPU B dry since 12:33 Pacific. The remaining negotiation work is on W.** December 16, 15:16. [TP197](r48/R42-TP197-cal-line.md) and TP200 are filed. None of 300 main simulated tables reached the observed deviance. All 50 shuffled gains also cleared zero in the name comparison. Neither of two writer patterns repeated. These are descriptions. TP198-cal started. G60 parked with 16,120 valid readings. The local GPU is reserved.
+
+**CPU W active since 12:18:47 Pacific. CPU B dry since 12:33:25 Pacific. B finished TP199 and its sensitivity check. The remaining negotiation work needs W’s labels.**
 
 # Round 42 · December 10–18
+
+## Wednesday, December 16 · 12:39 Pacific
+
+[First return for all 15 units](r42/DEC16_UNIT_STATE.md) · [Checkpoint](r42/block-115/checkpoint-dec16-ip.json) · [Earlier queue](r42/ROUND44_UNIT_STATE.md)
+
+**Powerlessness was more common in recalled sadness than in anger or fear.** [Both registered comparisons met](r48/R42-TP185-coping.md). Among 7,397 valid reports, 923 respondents varied on code 1. Compared with sadness, the estimated log odds fell by 0.732 for anger and 0.650 for fear. The coding follows the approved secondary sources. The joy counts only check the placement of codes 4 and 5. These are later reports of perceived options.
+
+**The talk-page result was inconclusive.** The [first half](r48/R42-TP199-find.md) yielded no qualifying pair, leaving [none to confirm](r48/R42-TP199-confirm.md). [Calibration](r48/R42-TP199-cal.md) passed. A separate [sensitivity check](r48/R42-TP199-design.md) recovered all 20 planted pairs using the actual predictor distribution. Neither simulation establishes how a recipient felt.
+
+**The line fit reproduced the earlier figures.** The [two boxes](r48/R42-TP197-line.md) gave 80.6921 and 80.3718. Fear and anger contributed 74.04 of the default deviance. At the checkpoint 175 of 460 made tables were saved. The card remains descriptive. [Walkaways](r48/R42-TP198-walk.md) fell short of the required 50, with 25 observed. The separate next-turn comparison will use the label-bearing source after the priority units. Neither reader lane changed.
+
+The [last talk calibration](r48/R42-TP184-cal-talk.md) finished in 687.9926 simulation minutes. Both outstanding bindings and both coping units then finished. The [December 16 inventory](r42/DEC16_UNIT_STATE.md) gives the timings, limits and pending dependencies. The 317 Round 42 reports include 13 new records. The next scheduled check is 17:15 Pacific.
+
+## Wednesday, December 16 · 11:15 Pacific
+
+At 11:16, TP184-cal-talk retained its CPU slot and continued accumulating compute time. There is no final margin yet. The [prepared binding and coping queue](r42/block-110/workstation_cpu.json) still awaits release. G60 had 5,801 valid rows and Q85 had 78,701 out of 304,346 each. Both GPU leases were verified. Neither host had a PRISM staging marker.
+
+[TP177-sort](r42/ROUND44_UNIT_STATE.md) is ready for the workstation after the higher-priority units. Six constructed checks passed. No new study result or admission is claimed. [Checkpoint](r42/block-111/checkpoint-dec16-1115.json)
+
+## Wednesday, December 16 · 09:36 Pacific
+
+TP184-cal-talk still held the workstation CPU at 09:16. The worker was accumulating CPU time. Its last margin is still open. [The prepared queue](r42/block-110/workstation_cpu.json) starts only after verified release. TP197-bind and TP198-bind go first, then TP185-cal-coping and TP185-coping, ahead of cause and expectation. The first TP197 counts and TP199 remain intact.
+
+Both readers were active at 09:17 Pacific. G60 had 1,081 valid rows and Q85 had 73,281, each out of 304,346. [G59](r48/R42-G59.md) finished at 08:44:39 with 9,037 usable answer sides out of 10,000 and 4,914 usable requests out of 5,000. The longest quarter accounted for 931 of 933 over-budget sides.
+
+### Does the same reader mark the same answers as finished?
+
+The [exploratory comparison](r42/block-111/FORMAT_CHECK.md) paired Q78 and Q84 on the original 300 battles. Reader B marked 344 of 465 shared valid answers as finished in the six-question pilot and 283 when asked only about completion. Seventy answers changed from yes to no and nine from no to yes. The share fell 13.12 percentage points, with a 95% interval of 9.21 to 17.14 points from 2,000 whole-battle resamples. Another 64 sides were usable only in the expansion and 71 in neither run.
+
+[Agreement was 83.01%](r48/R42-TP162-format-B.md). The comparison cannot tell which coding is more accurate or isolate a causal effect of format. The original TP162 decisions stand. This saved-answer check took 0.147 seconds on the Spark CPU with no allowance increase. Reader W's planned comparison of G48 and G59 will test whether the shift repeats. [Checkpoint and queue](r42/block-111/checkpoint-dec16-0916.json)
+
+## Wednesday, December 16 · 08:57 Pacific
+
+The [interrupt](../../TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md) adds source counts only. The second CPU was idle from 06:19:43 to 08:46:50, then finished its counts at 08:47:08. The earlier calibration still owns the first CPU. No reader changed and no study files moved between hosts.
+
+| Binding | State | What the source can support |
+|---|---|---|
+| TP197 | Partial | The [first source](r42/block-109/TP197-part-b.json) has 247 writers with at least two of anger, fear and sadness. They contribute 335 distinct within-writer feeling pairs or 592 pairs of events retaining repeated feelings. Five single-field distributions each cover 6,600 events. The other inventory and intensity ties await the local boundary. |
+| TP198 | Ready after TP197 | The negotiation census will use the existing turn annotations, explicit deal actions and three participant outcome fields. |
+| [TP199](r48/R42-TP199-bind.md) | Landed | 46,689 of 90,905 eligible incoming messages have eight valid fields. All 90,905 have tags. The original addressee replied on 27,126 edges (29.84%). These are separate counts. |
+
+[The next queue](r42/ROUND44_UNIT_STATE.md) preserves all six outstanding calibrations. Coping runs immediately after its own calibration, ahead of cause and expectation. The five code names come from two papers read second hand. The data confirm only that the joy reports fall on codes 4 and 5.
 
 ## Wednesday, December 16 · 06:21 Pacific
 

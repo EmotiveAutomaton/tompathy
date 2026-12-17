@@ -1,6 +1,40 @@
-**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.**
+**CPU W active since 15:15 Pacific. CPU B dry since 12:33 Pacific. The remaining negotiation work is on W.** December 16, 15:16. [TP197](../r48/R42-TP197-cal-line.md) and TP200 are filed. None of 300 main simulated tables reached the observed deviance. All 50 shuffled gains also cleared zero in the name comparison. Neither of two writer patterns repeated. These are descriptions. TP198-cal started. G60 parked with 16,120 valid readings. The local GPU is reserved.
 
-# December 16 · Friday packet inventory at 06:21 Pacific
+**CPU W active since 12:18:47 Pacific. CPU B dry since 12:33:25 Pacific. B finished TP199 and its sensitivity check. The remaining negotiation work needs W’s labels.** [Checkpoint](block-115/checkpoint-dec16-ip.json)
+
+# December 16 · Friday packet inventory at 12:39 Pacific
+
+## December 16 · 12:39 Pacific
+
+[The current 15-unit inventory](DEC16_UNIT_STATE.md) records the completed talk-page comparison, the 460-table line calibration now in progress and the approved lane change for the two eligible negotiation units. All interrupt bindings are filed. The two coping decisions met. The 13-unit draft now has the talk reread manifest and awaits the cause and expectation results. All prior reader positions below are dated observations.
+
+## December 16 · 11:15 Pacific
+
+The workstation calibration and both readers retain their original leases. The Spark CPU has no eligible work on the dry list. PRISM is still absent and Q85 does not yet cover the 852-writer roster. The pending interrupt still precedes every other local CPU unit.
+
+The successor draft now has 13 units. [TP177-sort](../../../scripts/w39_week42_outcome_sort.py) adds six constructed checks and binds 22 reports to the 60 blind questions. The workstation holds the paired labels. A repeated question counts once, using its mean corrected lead. Separate TP160 and TP163 summaries retain the distinction between the two families. Sources carry equal weight and each of 2,000 permutations stays inside its source. The historical panel keeps the earlier talk estimate. The full talk panel has just one prospective outcome, below the minimum of six. A constant time label precludes a timing comparison. No labels were joined to leads at this check.
+
+## December 16 · 09:36 Pacific
+
+[Current checkpoint](block-111/checkpoint-dec16-0916.json) covers 304 reports. Both GPUs were active at 09:17. The Spark CPU was dry from 08:47:08 until the short saved-answer comparison at 09:23:04. Its next coverage check needs the 852-writer roster. The workstation CPU still held TP184-cal-talk. The release check precedes the prepared interrupt queue.
+
+[TP162-format-B](../r48/R42-TP162-format-B.md) compared the saved pilot and expansion. The two runs disagreed on 79 of 465 common valid answer sides. [The registration](block-111/FORMAT_CHECK.md) also covers reader W, whose two saved runs can test whether the shift repeats. No gate changed.
+
+The 12-unit draft after block 110 includes the display reread, the W comparison, cause, expectation, five descriptive tables, the onlooker comparison, the second calibration for TP188 and the matched anxiety analysis. Eighteen existing inputs are pinned. The reread manifest and the two calibration receipts and label tables are outstanding. Nine targeted checks passed. The draft has no worker.
+
+TP187 counts unanimous incorrect answers as misses and excludes them from split opinions. TP191 keeps the planted noise scale separate from the observed correlation difference. It requires at least half retained and the interval wholly below the negative margin for a positive call. A wholly nonnegative interval misses. Intermediate cases remain unresolved.
+
+## [Amendment II](../../../TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md)
+
+The [aggregate receipts](block-109/binding-receipts.json) cover only the source inventory and counts. The local dispatcher will retire when TP184-cal-talk finishes. Its worker and counted lease were verified at 08:56 Pacific. [Block 110](block-110/workstation_cpu.json) is prepared and unarmed. Its six carried calibrations retain their original arguments, dependencies and input pins.
+
+| Unit | State | Dependency or output |
+|---|---|---|
+| TP197-bind | Landed | [Both inventories and aligned reports](../r48/R42-TP197-bind.md) |
+| TP198-bind | Landed | [1,030 dialogues and 4,615 annotated turns](../r48/R42-TP198-bind.md) |
+| TP199-bind | Landed | [Eligible reply counts](../r48/R42-TP199-bind.md). No new readings. |
+
+## Original registration and preceding blocks
 
 The [packet](../../../TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md) and [addendum B](../../../TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md) are registered together at `5938f02d99aa73cddcb409f3b12ce36d556a8d92`. The December 9 and 12 lists still govern their unfinished work. [CPU registration](block-91/armed.json) · [Spark reader registration](block-92/armed.json) · [First checkpoint](block-92/checkpoint-dec15-r44.json) · [Aggregate reports](../r48/) · [First return](block-95/checkpoint-dec15-first-return.json) · [Tuesday night](block-95/checkpoint-dec15-2319.json) · [Current checkpoint](block-108/checkpoint-dec16-0518.json) · [Latest Spark CPU](block-108/spark_cpu.json) · [Workstation CPU](block-95/workstation_cpu.json)
 
@@ -26,18 +60,20 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP184-cal-coso | Landed | 234.371350 | [TP184-cal-coso](../r48/R42-TP184-cal-coso.md). Margin 0.056779, smallest recovered gain 0.147779. |
 | TP184-cal-events | Landed | 198.205581 | [TP184-cal-events](../r48/R42-TP184-cal-events.md). Margin 0.032114, smallest recovered gain 0.085935. |
 | TP184-cal-negotiation | Landed | 168.731215 | [TP184-cal-negotiation](../r48/R42-TP184-cal-negotiation.md). Margin 0.067730, smallest recovered gain 0.100804. |
-| TP184-cal-talk | Running | — | Workstation block 95, since 00:39:09 Pacific. Last remaining margin. |
-| TP184-reread | Blocked | — | Engine, requires the talk margin. Preserve the two qualifying older tables. |
+| TP184-cal-talk | Landed | 687.992591 | [1,220 panels](../r48/R42-TP184-cal-talk.md). Margin 0.032451, smallest recovered gain 0.068711. |
+| TP184-reread | Runnable | — | The manifest binds all nine sources, including the two qualifying older tables. |
 | TP185-bind, TP185-coping-table | Landed | — | [Aligned reports](../r48/R42-TP185-bind.md) and IE decision above |
-| TP185-cal-cause, TP185-cal-expect, TP185-cal-coping | Runnable | — each | Engine, three separate source shapes |
-| TP185-cause, TP185-expect, TP185-coping, TP185-halves, TP185-replay | Blocked | — | Engine needs the respective source margins and the primary coefficient table for the independent replay. |
+| TP185-cal-coping | Landed | 2.192515 | [Binary margin 0.185027, smallest recovered difference 0.5](../r48/R42-TP185-cal-coping.md). |
+| TP185-coping | Landed | 0.1501 elapsed | [Sadness above anger and above fear on code 1](../r48/R42-TP185-coping.md). Both met. |
+| TP185-cal-cause, TP185-cal-expect | Runnable | — | Resume after the December 16 priority units. |
+| TP185-cause, TP185-expect, TP185-halves, TP185-replay | Blocked | — | Cause and expectation still need their margins. The split and replay need the primary coefficient tables. |
 | TP185-table-other, TP185-table-self, TP185-table-expect, TP185-table-intensity, TP185-table-pleasantness | Runnable | — | Workstation projection prepared. Keep the active dispatch order. |
 | TP185-first-other_responsblt | Landed | 0.015549 | [TP185-first-other_responsblt](../r48/R42-TP185-first-other_responsblt.md). Within-writer descriptions. |
 | TP185-first-predict_conseq | Landed | 0.015897 | [TP185-first-predict_conseq](../r48/R42-TP185-first-predict_conseq.md). Within-writer descriptions. |
 | TP185-first-self_control | Landed | 0.015797 | [TP185-first-self_control](../r48/R42-TP185-first-self_control.md). Within-writer descriptions. |
 | TP186-bind | Landed | — | [All 1,200 events match](../r48/R42-TP186-bind.md). Each has five onlookers. Median single-onlooker and writer shared fractions are .406958 and .340045. |
-| TP186-cal-full | Runnable | — | Queued in block 95. |
-| TP186-cal-on | Blocked | — | Engine, requeue after full calibration. The previous queue reached its admission cutoff without attempting this unit. |
+| TP186-cal-full | Runnable | — | Carried into the prepared block 110. |
+| TP186-cal-on | Blocked | — | Queued in block 110 behind full calibration. The previous queue reached its admission cutoff without attempting this unit. |
 | TP186-full, TP186-full-halves, TP186-on, TP186-second | Blocked | — | Engine needs the corresponding design and sensitivity. The full panel alone cannot decide the branch. |
 | TP186-b-bind | Landed | — | [Seven tag heads](../r48/R42-TP186-b-bind.md) |
 | TP186-b-cal | Runnable | — | Engine, second source |
@@ -102,14 +138,14 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 |---|---|---|
 | Q91 | Landed | Exact release and every saved answer verified. Reader coverage only. |
 | Q92 | Landed | [19,895 of 20,300 valid](../r48/R42-Q92.md). Finished at 18:36:29 Pacific after 71.07 elapsed minutes. The original 600-item gate still requires G65. |
-| Q85 | Running | Spark, 64,921 valid of 304,346 at 06:14:12 Pacific. All 32,778 earlier rows retained. |
+| Q85 | Running | Spark, 78,701 valid of 304,346 at 11:16 Pacific including the earlier 32,778. |
 | G58 | Closed incomplete | 80,114 saved, 79,117 usable. No paired talk result. |
 | G64 | Closed incomplete | 57 saved, 47 usable. Retries exhausted. |
 | G65 | Closed incomplete | One saved and usable. Retries exhausted. |
-| G59 | Waiting | Block 104, admission before local model loading. T7 verified. |
-| G60 | Queued | Behind G59. No saved answers on the first load attempt. |
+| G59 | Landed | 9,037 of 10,000 answer sides and 4,914 of 5,000 requests. [Report](../r48/R42-G59.md) |
+| G60 | Running | Workstation, 5,801 valid of 304,346 at 11:16 Pacific. |
 | TP177-agree | Landed | [26 of 31 complete subject labels agree](../r48/R42-TP177-agree.md), kappa .687. Time is constant, so its kappa is undefined. |
-| TP177-sort | Runnable | Engine, require six agreed outcomes per label, 2,000 within-source permutations and separate prospectively eligible comparisons. |
+| TP177-sort | Runnable | Workstation draft, require six agreed outcomes per label, 2,000 within-source permutations and separate prospectively eligible comparisons. |
 | TP165, Q87, Q88 | Blocked | Data collection thread, pending rater source. Takes priority over unstarted work once staged. |
 | TP170 | Blocked | Engine, Friday's scheduled closing table includes this leg. |
 

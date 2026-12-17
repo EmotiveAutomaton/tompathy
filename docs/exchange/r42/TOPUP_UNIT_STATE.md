@@ -1,8 +1,10 @@
 # December 12 top-up inventory
 
-[December 15 queue and current dependencies](ROUND44_UNIT_STATE.md)
+[December 16 queue](DEC16_UNIT_STATE.md) · [December 15 and carried dependencies](ROUND44_UNIT_STATE.md)
 
-**Workstation CPU active since December 15 at 17:51:39 Pacific. Spark CPU dry since December 16 at 06:19:43 Pacific. Its remaining checks need workstation inputs, more Q85 coverage or a new source.** [Current checkpoint](block-108/checkpoint-dec16-0518.json) · [Earlier midday checkpoint](block-90/checkpoint-dec15-prompts.json)
+**CPU W active since 15:15 Pacific. CPU B dry since 12:33 Pacific. The remaining negotiation work is on W.** December 16, 15:16. [TP197](../r48/R42-TP197-cal-line.md) and TP200 are filed. None of 300 main simulated tables reached the observed deviance. All 50 shuffled gains also cleared zero in the name comparison. Neither of two writer patterns repeated. These are descriptions. TP198-cal started. G60 parked with 16,120 valid readings. The local GPU is reserved.
+
+**CPU W active since 12:18:47 Pacific. CPU B dry since 12:33:25 Pacific. B finished TP199 and its sensitivity check. The remaining negotiation work needs W’s labels.** [Current checkpoint](block-115/checkpoint-dec16-ip.json)
 
 | Unit or job | State | Evidence or next dependency |
 | --- | --- | --- |
@@ -32,7 +34,7 @@
 | TP176-writer, TP176-readers | Landed | 10 retained writer outcomes and 9 observer outcomes. Only event predictability accounted for the difference. [TP176-writer](../r48/R42-TP176-writer.md) · [TP176-readers](../r48/R42-TP176-readers.md) |
 | TP177-list | Landed | Filed at 11:26:08 Pacific December 13. Both hosts verified the same 60 blind questions and activation manifest. They cover all 58 TP160 outcomes and 38 forecast links from 11 TP163 units. [Report](../r48/R42-TP177-list.md) |
 | TP177-agree | Landed | [Subject kappa .687 over 31 pairs. Time kappa undefined.](../r48/R42-TP177-agree.md) |
-| TP177-sort | Runnable | Apply the six-outcome minimum and keep the constant time labels explicit. The full talk comparison started after filing and is eligible for the prospective arm. Prior leads are descriptive. |
+| TP177-sort | Runnable | Workstation draft. Apply the six-outcome minimum and keep the constant time labels explicit. The full talk comparison started after filing and is eligible for the prospective arm. Prior leads are descriptive. |
 | TP178-build | Landed | Identical targets gave zero in 200 of 200 paired writer draws. [Selftest](../r48/R42-TP178-build.md) |
 | TP178-cal | Landed | Zero positives in each 20-panel null. The smallest recovered planted coefficient was .20. The positive difference threshold is .097484. [All six cells](../r48/R42-TP178-cal.md) |
 | TP178-waves | Landed | The next-wave lead decreased by .05587. The paired 95% interval for later minus current was −.08892 to −.02344. The prediction of an increase loses. [Report](../r48/R42-TP178-waves.md) |
@@ -59,7 +61,7 @@
 | Q90 | Landed | All three passes verified. [Report](../r48/R42-Q90.md) |
 | G62 | Landed | 971 scored sides and 261 empty slots delivered through the local exchange. [Report](../r48/R42-G62.md) |
 | G63 | Landed | 537 and 542 usable marks on 600 sides. [Report](../r48/R42-G63.md) |
-| G59, carried from December 9 | Waiting for admission | T7 verified. The registered first 5,000 battles await local reader headroom. |
+| G59, carried from December 9 | Landed | 9,037 of 10,000 answer sides and 4,914 of 5,000 requests. [Report](../r48/R42-G59.md) |
 
 The release file for G62 contains 616 old/new pairs. All new sentences have text. In 261 pairs the old sentence is empty. All 1,232 positions stay in the return, and an empty side receives eight missing values. The private return to T92-meter consists of event ID, side and the eight appraisal scores, with a schema and checksum.
 

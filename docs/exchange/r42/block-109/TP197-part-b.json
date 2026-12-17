@@ -1,0 +1,117 @@
+{
+  "unit": "TP197-bind-B",
+  "sourceReceiptPin": "62f24832a9c8d34204c7b09b69488c14b88e92186e15d21a212c35dc0b5aed01",
+  "aggregate": {
+    "events": {
+      "distinctFeelingPairs": 335,
+      "eventPairs": 592,
+      "events": 6600,
+      "levels": {
+        "accept_conseq": [
+          1289,
+          1005,
+          1468,
+          1317,
+          1521
+        ],
+        "attention": [
+          629,
+          697,
+          1149,
+          1732,
+          2393
+        ],
+        "effort": [
+          1149,
+          1075,
+          1166,
+          1323,
+          1887
+        ],
+        "not_consider": [
+          2764,
+          828,
+          811,
+          1019,
+          1178
+        ],
+        "urgency": [
+          1287,
+          907,
+          1182,
+          1422,
+          1802
+        ]
+      },
+      "readerSources": [
+        "7c5f8d44e34a0cb34def2fd86987044df80f163d1d97d89cb4de61e428ec08c1",
+        "fbb692c9601c14df2de3226fabf0efa9d3569c81e8522219a31b327114c51678"
+      ],
+      "shares": {
+        "accept_conseq": [
+          0.1953030303030303,
+          0.15227272727272728,
+          0.2224242424242424,
+          0.19954545454545455,
+          0.23045454545454547
+        ],
+        "attention": [
+          0.0953030303030303,
+          0.1056060606060606,
+          0.1740909090909091,
+          0.26242424242424245,
+          0.36257575757575755
+        ],
+        "effort": [
+          0.1740909090909091,
+          0.16287878787878787,
+          0.17666666666666667,
+          0.20045454545454544,
+          0.2859090909090909
+        ],
+        "not_consider": [
+          0.41878787878787876,
+          0.12545454545454546,
+          0.12287878787878788,
+          0.1543939393939394,
+          0.1784848484848485
+        ],
+        "urgency": [
+          0.195,
+          0.13742424242424242,
+          0.17909090909090908,
+          0.21545454545454545,
+          0.273030303030303
+        ]
+      },
+      "sourcePin": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "writers": 247
+    },
+    "files": {
+      "casino.json": null,
+      "events.npz": "bebf23d257d5f8f2efe6304c2adf21979ba0a02e7a43cc5affcc031b5066049c",
+      "isear.csv": null,
+      "wiki-corpus.zip": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41"
+    },
+    "tables": {
+      "G51": [
+        "7823c68888819ed0d6fc68c9403792dc9f4dcb1cb625ab47007a63c5ef4b0187",
+        "ec13334cd10fd7660361adff4ee21842a006eb93b86bc516e2283c0f571b595e"
+      ],
+      "G53": [
+        "1986785f2dd9dacb9af2c7c6a5495af5c2fdad2f3ae3f1cdfbbe2d1f7fddcb15"
+      ],
+      "Q33": "3f969483be34421e9ce2a0a03f9daf48dfb5e855a958bcce47c03fa936b026c4",
+      "Q61": "d1faf9b4bb691d2a66ac7f228a951e7a0a7db422de5e09227d10516cfc7d6f88",
+      "Q62": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+      "Q75": "f86cadfb5b595a9ee2663d30587d9d7758ef2b3dbd0411e46c87313f1269abdf",
+      "Q77": "2547286f44073be96118ebea4e74f475b142ca1419e3f5ea817f4d82ea4940ed",
+      "Q79": "d34f902e26ef56f1ac87cec366fc3fea53fddca9d508f8df85e6b91577a61d40",
+      "Q80": "f7840dddadf8e5572d3b961a6b914830cd26133996c2c88bb8ca29e9a432cfe8",
+      "Q81": "65201ea5d50106c012a7308c19cf66b9d4ecd56b79a5f9486a49d6d7b40c7de5",
+      "Q82": "1018e3c173f59697e3c6f85755d67565f28afc8b143377efdac06615bb0b823a",
+      "Q83": "b236a7fad45abf06763ffb0bb6d0ffa0aa4decd63c8ee4bfe8f5d2acb93e42fb"
+    }
+  },
+  "status": "Partial inventory. Part a and the other inventory are pending."
+}

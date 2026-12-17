@@ -1,0 +1,76 @@
+{
+  "verifiedAt": "2026-12-16T19:16:48.975222+00:00",
+  "cpuDry": {
+    "workstation": {
+      "dry": false,
+      "activeSince": "2026-12-15T17:51:39.450284-08:00",
+      "drySince": null
+    },
+    "spark": {
+      "dry": true,
+      "activeSince": null,
+      "drySince": "2026-12-16T09:23:04-08:00"
+    }
+  },
+  "workstationCPU": {
+    "checked": "2026-12-16T19:16:18.887371+00:00",
+    "unit": "TP184-cal-talk",
+    "nativeAndCounted": true,
+    "successor": 110,
+    "armed": false,
+    "queuePin": "f69a66c97fec2ac8cea68f8ffdabe03d7abdace2ff84dc061f985d88641cea7d"
+  },
+  "sparkCPU": {
+    "available": true,
+    "prismStaged": false,
+    "rosterEligible": false
+  },
+  "readers": {
+    "G60": {
+      "at": "2026-12-16T19:16:45.252783+00:00",
+      "rows": 5801,
+      "total": 304346,
+      "valid": 5801
+    },
+    "Q85": {
+      "at": "2026-12-16T19:16:38.099202+00:00",
+      "rows": 78701,
+      "total": 304346,
+      "valid": 78701
+    }
+  },
+  "reports": 304,
+  "registeredFollowups": {
+    "spark": "TP162-format-B filed",
+    "workstation": "TP162-format-W in draft"
+  },
+  "draft112": {
+    "planPin": "5f52c314a2bcf6f8e957b333571820198599dd18a96651df533eeba7ea3b9f85",
+    "armed": false,
+    "order": [
+      "TP184-reread",
+      "TP162-format-W",
+      "TP185-cause",
+      "TP185-expect",
+      "TP185-table-other",
+      "TP185-table-self",
+      "TP185-table-expect",
+      "TP185-table-intensity",
+      "TP185-table-pleasantness",
+      "TP187-nearest",
+      "TP188-cal-second",
+      "TP191-match",
+      "TP177-sort"
+    ],
+    "inputPins": 24,
+    "pending": 5,
+    "TP177": {
+      "registeredQuestions": 60,
+      "parentReports": 22,
+      "manifestPin": "c05e2600608ac845038a666ff367fa4908cf5214707a45fb3fd68ae42ecbe299",
+      "constructedTests": 6,
+      "measured": false
+    }
+  },
+  "nextCheckPacific": "2026-12-16T17:15:00-08:00"
+}
