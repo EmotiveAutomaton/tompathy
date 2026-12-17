@@ -1,0 +1,91 @@
+{
+  "unit": "TP199-count",
+  "pacificDate": "2026-12-16",
+  "sourceReceiptPin": "3a5d50f664363a3e4f7c37d749ec5aca68dd88f32528da79cd5776e7027d92b3",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "registrationPin": "7e5e5fa962b6f01204a25d171bafab9c84c51c782fb1fb0bd16710fd70ead71a",
+  "planPin": "99d8f6aa6fd4a05d6ef002e391bff526edf9ebb05a707c7998e3cc99b248ee48",
+  "codePin": "afcf4e09030843babcc8c4d387b69d1448b10e77fba1c52d1b2352f92f260434",
+  "seconds": 24.516162872314453,
+  "aggregate": {
+    "addressees": 18460,
+    "bindingPin": "efc5a67ddb79343262d98592c4a391cbad85767c0b9aa7f9bdd82bdfc0c0f191",
+    "cappedEdges": 75258,
+    "channelSource": "Q61 reuses Q33. Rebuilt all ten on the original base and verified the saved scores.",
+    "constant": [],
+    "eligible": [
+      "SADNESS",
+      "RAGE",
+      "FEAR",
+      "DISGUST",
+      "SHAME"
+    ],
+    "headPins": [
+      "0280d3b4739466b020e91ab0f21ce2c7ad17435ff8cbfe000c8f497d32b0c9a1",
+      "b28a4354eb385122d2733087318b814271d52af29db976b06a321114fca1973b"
+    ],
+    "maxError": 0.0,
+    "mixedAddressees": 5532,
+    "mixedEdges": 53888,
+    "opened": true,
+    "pairedUnpleasantness": 38329,
+    "panelPin": "b9397c99f4b53697cd33e0c2e727e2604d8a08ed9cd2c0875f3ac2912f6b6b52",
+    "rank": {
+      "DISGUST": 0.3147769800350616,
+      "FEAR": 0.13625487262070826,
+      "RAGE": 0.3923384834504776,
+      "SADNESS": 0.1505731175265794,
+      "SHAME": 0.26573445800356915
+    },
+    "rawEdges": 90905,
+    "thresholdPin": "3c99a2f92e51ac48824d83239b87ee0bf4113d9ba5e7de2ee0a0947af907c0e3"
+  },
+  "sheet": {
+    "question": "Are there enough addressees who sometimes answered, and which readings track unpleasantness?",
+    "prediction": "Require 2,000 addressees with differing replies. Retain only varying unpleasant channels with a positive rank correlation.",
+    "source": "Wikipedia Talk, ConvoKit, CC BY-SA 4.0. The TP79 edges were capped at 30 per addressee by a seed 0 shuffle. The ten readings use the saved encoder and heads.",
+    "size": "90,905 original edges, 75,258 after the cap, 18,460 addressees. The rank check covers 38,329 incoming messages with a matched score.",
+    "columns": [
+      "Reading",
+      "Spearman correlation",
+      "Retained"
+    ],
+    "rows": [
+      [
+        "SADNESS",
+        0.150573,
+        "yes"
+      ],
+      [
+        "RAGE",
+        0.392338,
+        "yes"
+      ],
+      [
+        "FEAR",
+        0.136255,
+        "yes"
+      ],
+      [
+        "DISGUST",
+        0.314777,
+        "yes"
+      ],
+      [
+        "SHAME",
+        0.265734,
+        "yes"
+      ]
+    ],
+    "verdict": "binding",
+    "headline": "5,532 addressees answered some messages and left others unanswered across 53,888 edges. No column was constant. All five qualified. Q61 uses the Q33 base. Rebuilding the ten readings from the saved base and heads reproduced every saved score exactly.",
+    "limit": "The scores describe the sender’s words. We cannot observe how the recipient felt. A question or the type of exchange could affect the reply. A single factor with opposite loadings or two general states can also produce a crossing. The five names were screened against unpleasantness before either half was opened.",
+    "prior": "TP79 asked about rank. This comparison uses types of incoming message. No literature search or novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_answer_count.py",
+      "scripts/w39_week42_crossing.py",
+      "scripts/w39_week42_cpu16.py"
+    ]
+  }
+}
