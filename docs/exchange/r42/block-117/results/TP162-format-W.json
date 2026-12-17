@@ -1,0 +1,106 @@
+{
+  "unit": "TP162-format-W",
+  "pacificDate": "2026-12-16",
+  "armPin": "380132a806ba0febe39e182dfa5420a0ccbf2f66976073649f91f5b2b51dd4f7",
+  "sourceReceiptPin": "73ade77d6d499c822d7844b99f7681a1a585adcfe5f95f38bf2f998dc927c3a2",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "5c3bf368993c743c4c9c08c896e881b1de368cfc1a1a244e19520811fb4d2661",
+  "aggregate": {
+    "battles": 300,
+    "bundlePin": "088a16e302888dee28766887301b6f11e34aee213ae6b59c14b1b4ef2b8aafec",
+    "coverage": {
+      "both": 465,
+      "expansionOnly": 64,
+      "neither": 71,
+      "pilotOnly": 0
+    },
+    "draws": 2000,
+    "estimates": {
+      "agreement": {
+        "interval": [
+          0.6337719298245614,
+          0.7225707911795817
+        ],
+        "point": 0.6774193548387096,
+        "undefined": 0
+      },
+      "kappa": {
+        "interval": [
+          0.3025940502841637,
+          0.43790028912296053
+        ],
+        "point": 0.3673469387755102,
+        "undefined": 0
+      },
+      "yesChange": {
+        "interval": [
+          -0.36622807017543857,
+          -0.2774292088204182
+        ],
+        "point": -0.3225806451612903,
+        "undefined": 0
+      }
+    },
+    "exploratory": true,
+    "fixturesPassed": 4,
+    "packetPin": "754d1b7d9183d31ecd6063bfb439643f4c588752eec7233bb3b461f89033eb2b",
+    "paired": [
+      [
+        90,
+        0
+      ],
+      [
+        150,
+        225
+      ]
+    ],
+    "pins": {
+      "G48": "e5e526452a60773c73f49c048ecd91cb61d6c4b10e562a4436c58b3a98ce0fbb",
+      "G59": "ef46c6612fdfa15f8447c056b10739b1c25d36f903f7a64f8ba70902b1ad1267"
+    },
+    "registrationPin": "a63f5eca267813f43e652c61c569aba58784e36b1ca42029251733b594860cb1",
+    "seconds": 0.18023980013094842,
+    "seed": 42162,
+    "unit": "TP162-format-W"
+  },
+  "sheet": {
+    "question": "Did the workstation reader give the same answers in both formats?",
+    "prediction": "Use paired valid sides and resample whole battles 2,000 times.",
+    "source": "Paired workstation reader outputs on the same 300 blind battles.",
+    "size": "Workstation time 0.003004 minutes.",
+    "columns": [
+      "Measure",
+      "Estimate",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "agreement",
+        0.6774193548387096,
+        0.6337719298245614,
+        0.7225707911795817
+      ],
+      [
+        "kappa",
+        0.3673469387755102,
+        0.3025940502841637,
+        0.43790028912296053
+      ],
+      [
+        "yesChange",
+        -0.3225806451612903,
+        -0.36622807017543857,
+        -0.2774292088204182
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Of 600 sides, 465 had both answers, 64 only the expanded answer and 71 neither. Agreement was 67.74%.",
+    "limit": "Exploratory comparison on jointly valid answers. Missing responses may change the estimate. This does not reopen the gate.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_format.py"
+    ]
+  }
+}
