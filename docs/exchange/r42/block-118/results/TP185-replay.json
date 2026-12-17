@@ -1,0 +1,114 @@
+{
+  "unit": "TP185-replay",
+  "pacificDate": "2026-12-16",
+  "armPin": "2e85fc64b83b7e4ae99ddde943ac6eb9f279e4d2f4b746be9fd803365ff1c1e3",
+  "sourceReceiptPin": "7570266e29961d70e33971e4a27dee85007b15514f51b45b8134aa4600c333b4",
+  "codePin": "9c9c252499853277383adc7987bf6dde688a71a661fb46b1ef453dbdece8fc73",
+  "queuePin": "9c9a458bad2b01303d95df1a47c2a5b062108b6e6ff79158cab6f63abbad0dc3",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "causePin": "3be3cb3f99c03c4f77921acffd906941470322eb9a580603a74f0deb2981c05f",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "rows": [
+      [
+        "joy",
+        0.09123253427889794,
+        0.09123254069829548,
+        true
+      ],
+      [
+        "fear",
+        -0.09961769619650751,
+        -0.0996176794430708,
+        true
+      ],
+      [
+        "anger",
+        2.1760237685500137,
+        2.176023750528617,
+        true
+      ],
+      [
+        "disgust",
+        1.712661383718468,
+        1.7126613765208942,
+        true
+      ],
+      [
+        "shame",
+        -0.41495626122556895,
+        -0.4149562569892541,
+        true
+      ],
+      [
+        "guilt",
+        -0.8109792001395312,
+        -0.8109792423336581,
+        true
+      ]
+    ],
+    "seconds": 0.23823469993658364,
+    "sourcePin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "unit": "TP185-replay"
+  },
+  "sheet": {
+    "question": "Does independent logistic regression reproduce the six cause coefficients?",
+    "prediction": "Fit weighted pairs in both directions without penalty or intercept. Compare to three decimals.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "Workstation time 0.003971 minutes.",
+    "columns": [
+      "Feeling",
+      "Original",
+      "Replay",
+      "Matches"
+    ],
+    "rows": [
+      [
+        "joy",
+        0.09123253427889794,
+        0.09123254069829548,
+        true
+      ],
+      [
+        "fear",
+        -0.09961769619650751,
+        -0.0996176794430708,
+        true
+      ],
+      [
+        "anger",
+        2.1760237685500137,
+        2.176023750528617,
+        true
+      ],
+      [
+        "disgust",
+        1.712661383718468,
+        1.7126613765208942,
+        true
+      ],
+      [
+        "shame",
+        -0.41495626122556895,
+        -0.4149562569892541,
+        true
+      ],
+      [
+        "guilt",
+        -0.8109792001395312,
+        -0.8109792423336581,
+        true
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All six coefficients agree to three decimals.",
+    "limit": "This uses the same respondents as the primary comparison. It supplies no independent replication.",
+    "prior": "Use the registered comparison only. Related rows share sources and cannot count as independent replications.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_pairs.py"
+    ]
+  }
+}
