@@ -1,0 +1,72 @@
+{
+  "unit": "TP197-name",
+  "pacificDate": "2026-12-16",
+  "armPin": "8df4bd156e07491e199dc76f622354a453b38027510251461df30c1b15fd04a7",
+  "sourceReceiptPin": "c70d8944cd2f37228b6d48a29c62e6105f7ce000a10039d8af7e9a4d6f79c17e",
+  "codePin": "07ac8061e3a92a282136f7b692e56264e38e1679bf666a15444d77add1f62f2c",
+  "queuePin": "474a42ae1a00aa7c08dbde38a96b1778d929d6a27db7207a7be5f4303e571964",
+  "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "descriptionOnly": true,
+    "dropped": 187,
+    "mean_gain": {
+      "above_band": null,
+      "band_hi": null,
+      "band_lo": null,
+      "est": 0.03306413676119882,
+      "hi": 0.040120079571904256,
+      "lo": 0.026257306073031,
+      "n_scores": 5
+    },
+    "packet16Pin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "projectionPin": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "qualificationPin": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "reason": "",
+    "respondents": 1096,
+    "rows": 6156,
+    "seconds": 17.622275199973956,
+    "shuffles": {
+      "met": 50,
+      "met_no_band": 50,
+      "n": 50
+    },
+    "tagsPin": "82f84c67c4eacfedbc82bd675a53a634047706b522d852f94b29ec2167dd3669",
+    "unit": "TP197-name",
+    "void": false
+  },
+  "sheet": {
+    "question": "How much did the feeling name add beyond need scores, intensity and pleasantness?",
+    "prediction": "Compare the five coping indicators in five respondent-disjoint folds with 500 resamples. Hold 17 need scores, three intensity indicators and the pleasant flag. Add five feelings relative to sadness. Count shuffled gains whose interval cleared zero.",
+    "source": "ISEAR. Each person could contribute one report per feeling.",
+    "size": "6,156 complete reports from 1,096 respondents. Excluded 187 coded reports with a missing control.",
+    "columns": [
+      "Mean gain",
+      "Lower 95%",
+      "Upper 95%",
+      "Shuffles clearing zero",
+      "Shuffles"
+    ],
+    "rows": [
+      [
+        0.033064,
+        0.026257,
+        0.04012,
+        50,
+        50
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The mean gain was 0.033064. 50 of 50 shuffled additions cleared zero.",
+    "limit": "The best search inside each box gives an upper bound on distance from this particular normal line with linear log odds. Boundary values can move with the box. The table had already been fitted. A line with flexible shapes or curved odds remains possible. The codes describe remembered options, and prompts affect which events are recalled. Differences are also compatible with distinct needs and a single overall rating. The need readings are model estimates. The gain is an upper bound on what the feeling could add beyond perfectly measured needs. The feeling prompt may also distinguish the event selected.",
+    "prior": "Appraisal accounts describe differences in coping by feeling. The analyst had already fitted the six rows. This is a description with no novelty claim.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
+      "scripts/w39_week42_descriptions16.py",
+      "docs/exchange/r48/R42-TP197-line.md",
+      "scripts/tp197_line.py"
+    ]
+  }
+}
