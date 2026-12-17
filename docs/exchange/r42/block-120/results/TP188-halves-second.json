@@ -1,0 +1,782 @@
+{
+  "unit": "TP188-halves-second",
+  "pacificDate": "2026-12-17",
+  "armPin": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
+  "sourceReceiptPin": "fcd60ae24491890afe65d8b7853d84402d070d5e364bfdc0493f7a1ab6cb4ae1",
+  "codePin": "9fec6469919f8269db7f22ed427401767de1574a2c74ee69fffca0edb7532511",
+  "queuePin": "0968c94d3c89a8d551f7b32a7f66c016c30106b0e22677a838cda2d0178c63b0",
+  "aggregate": {
+    "addendumPin": "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d",
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "calibration": "81d868872ff0b1b4ab55127e38c1dc5f0da098bc58de52200f65203889c7fe47",
+    "limit": "Stored intensity direction unknown. No decision.",
+    "margin": 0.06724173809929411,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545",
+    "panels": [
+      {
+        "events": 543,
+        "feeling": "anger",
+        "half": 0,
+        "result": {
+          "channel": "RAGE",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 543,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 543
+            },
+            "n_writers": 543,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.049537553095286596,
+            "hi": 0.11482782163639169,
+            "lo": -0.015098138432008135,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.0398013473155916,
+            "band_lo": -0.036453039544632124,
+            "est": -0.001404846673262565,
+            "hi": 0.03765615687345549,
+            "lo": -0.04038628917068964,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 542,
+        "feeling": "anger",
+        "half": 1,
+        "result": {
+          "channel": "RAGE",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 542,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 542
+            },
+            "n_writers": 542,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.02334237895053859,
+            "hi": 0.08668451716782492,
+            "lo": -0.04126679942936441,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.02260855662058575,
+            "band_lo": -0.02806278837626173,
+            "est": -0.0036696940297230446,
+            "hi": 0.01928345522693057,
+            "lo": -0.025899216262276505,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 535,
+        "feeling": "fear",
+        "half": 0,
+        "result": {
+          "channel": "FEAR",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 535,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 535
+            },
+            "n_writers": 535,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": -0.0011910428034481516,
+            "hi": 0.0711575038620666,
+            "lo": -0.07568061253584527,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.03274209409636267,
+            "band_lo": -0.03869194311599791,
+            "est": -0.022486443967215053,
+            "hi": 0.01244804667659986,
+            "lo": -0.05966170983675978,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 1,
+            "met_no_band": 1,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 541,
+        "feeling": "fear",
+        "half": 1,
+        "result": {
+          "channel": "FEAR",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 541,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 541
+            },
+            "n_writers": 541,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.03184543670463286,
+            "hi": 0.09391073721240743,
+            "lo": -0.0267678175726392,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.017098312297140813,
+            "band_lo": -0.01720854844229783,
+            "est": -0.003932690148802265,
+            "hi": 0.025960985538564137,
+            "lo": -0.033139540574749146,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 540,
+        "feeling": "sadness",
+        "half": 0,
+        "result": {
+          "channel": "SADNESS",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 540,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 540
+            },
+            "n_writers": 540,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.015802106116677553,
+            "hi": 0.07258250821968612,
+            "lo": -0.0419024670193728,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": true,
+            "band_hi": 0.19282765365298776,
+            "band_lo": -0.023449284024393256,
+            "est": 0.21888877043327246,
+            "hi": 0.3265886966255272,
+            "lo": 0.10947224382248331,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 1,
+            "met_no_band": 1,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 543,
+        "feeling": "sadness",
+        "half": 1,
+        "result": {
+          "channel": "SADNESS",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 543,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 543
+            },
+            "n_writers": 543,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": -0.026361396459311515,
+            "hi": 0.01895035075146784,
+            "lo": -0.0696353094273149,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": true,
+            "band_hi": 0.10061068602651216,
+            "band_lo": -0.03707739765681699,
+            "est": 0.17370916717132606,
+            "hi": 0.2679389975803548,
+            "lo": 0.07788374630906093,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 523,
+        "feeling": "shame",
+        "half": 0,
+        "result": {
+          "channel": "SHAME",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 523,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 523
+            },
+            "n_writers": 523,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.06906472694202698,
+            "hi": 0.15083383865166977,
+            "lo": -0.018216603120728234,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.1119183041128485,
+            "band_lo": -0.030956630738037474,
+            "est": 0.03610447630983074,
+            "hi": 0.09350852171735523,
+            "lo": -0.023113574674773697,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 9,
+            "met_no_band": 9,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 523,
+        "feeling": "shame",
+        "half": 1,
+        "result": {
+          "channel": "SHAME",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 523,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 523
+            },
+            "n_writers": 523,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": -0.058166582154633245,
+            "hi": 0.026697103988729848,
+            "lo": -0.14028380675031438,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.05538806132963196,
+            "band_lo": -0.03958193803270094,
+            "est": 0.006145510779736508,
+            "hi": 0.05682596609616425,
+            "lo": -0.04697431443217281,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 2,
+            "met_no_band": 2,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 523,
+        "feeling": "disgust",
+        "half": 0,
+        "result": {
+          "channel": "DISGUST",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 523,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 523
+            },
+            "n_writers": 523,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": -0.1422192847071539,
+            "hi": -0.08044738740944583,
+            "lo": -0.204751695069455,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.03320593441213693,
+            "band_lo": -0.04024157246086099,
+            "est": 0.011127715162952606,
+            "hi": 0.06676200533879013,
+            "lo": -0.041771529436053355,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 1,
+            "met_no_band": 1,
+            "n": 200
+          },
+          "void": false
+        }
+      },
+      {
+        "events": 534,
+        "feeling": "disgust",
+        "half": 1,
+        "result": {
+          "channel": "DISGUST",
+          "counts": {
+            "B": 2000,
+            "R": 200,
+            "m": 1,
+            "n_folds": 5,
+            "n_rows": 534,
+            "n_shuffle": 200,
+            "n_used": {
+              "0": 534
+            },
+            "n_writers": 534,
+            "ridge": 1.0
+          },
+          "others": {
+            "above_band": null,
+            "band_hi": null,
+            "band_lo": null,
+            "est": 0.0075241875657088095,
+            "hi": 0.07574056582545767,
+            "lo": -0.06592883612392134,
+            "n_scores": 1
+          },
+          "own": {
+            "above_band": false,
+            "band_hi": 0.04833189470158149,
+            "band_lo": -0.06948743311699636,
+            "est": -0.029878950629622772,
+            "hi": 0.02422724761843871,
+            "lo": -0.08301336702106932,
+            "n_scores": 1
+          },
+          "shuffles": {
+            "met": 0,
+            "met_no_band": 0,
+            "n": 200
+          },
+          "void": false
+        }
+      }
+    ],
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "seconds": 18.71335449977778,
+    "unit": "TP188-halves-second"
+  },
+  "sheet": {
+    "question": "Did the channel readings rank the stored intensity codes within each feeling?",
+    "prediction": "Hold log word count first, then add the designated channel and the remaining nine. Use 200 rotated heads for the designated channel.",
+    "source": "ISEAR, 7,666 reports from 1,096 respondents.",
+    "size": "0.311889 minutes. Five grouped folds, 2,000 resamples, 200 shuffles, seed zero.",
+    "columns": [
+      "Feeling",
+      "Half",
+      "Events",
+      "Step",
+      "Gain",
+      "Lower",
+      "Upper",
+      "Band low",
+      "Band high",
+      "Margin",
+      "Shuffles",
+      "Reason"
+    ],
+    "rows": [
+      [
+        "anger",
+        1,
+        543,
+        "own",
+        -0.001404846673262565,
+        -0.04038628917068964,
+        0.03765615687345549,
+        -0.036453039544632124,
+        0.0398013473155916,
+        0.06724173809929411,
+        "0/200",
+        ""
+      ],
+      [
+        "anger",
+        1,
+        543,
+        "others_after_own",
+        0.049537553095286596,
+        -0.015098138432008135,
+        0.11482782163639169,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "anger",
+        2,
+        542,
+        "own",
+        -0.0036696940297230446,
+        -0.025899216262276505,
+        0.01928345522693057,
+        -0.02806278837626173,
+        0.02260855662058575,
+        0.06724173809929411,
+        "0/200",
+        ""
+      ],
+      [
+        "anger",
+        2,
+        542,
+        "others_after_own",
+        0.02334237895053859,
+        -0.04126679942936441,
+        0.08668451716782492,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "fear",
+        1,
+        535,
+        "own",
+        -0.022486443967215053,
+        -0.05966170983675978,
+        0.01244804667659986,
+        -0.03869194311599791,
+        0.03274209409636267,
+        0.06724173809929411,
+        "1/200",
+        ""
+      ],
+      [
+        "fear",
+        1,
+        535,
+        "others_after_own",
+        -0.0011910428034481516,
+        -0.07568061253584527,
+        0.0711575038620666,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "fear",
+        2,
+        541,
+        "own",
+        -0.003932690148802265,
+        -0.033139540574749146,
+        0.025960985538564137,
+        -0.01720854844229783,
+        0.017098312297140813,
+        0.06724173809929411,
+        "0/200",
+        ""
+      ],
+      [
+        "fear",
+        2,
+        541,
+        "others_after_own",
+        0.03184543670463286,
+        -0.0267678175726392,
+        0.09391073721240743,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "sadness",
+        1,
+        540,
+        "own",
+        0.21888877043327246,
+        0.10947224382248331,
+        0.3265886966255272,
+        -0.023449284024393256,
+        0.19282765365298776,
+        0.06724173809929411,
+        "1/200",
+        ""
+      ],
+      [
+        "sadness",
+        1,
+        540,
+        "others_after_own",
+        0.015802106116677553,
+        -0.0419024670193728,
+        0.07258250821968612,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "sadness",
+        2,
+        543,
+        "own",
+        0.17370916717132606,
+        0.07788374630906093,
+        0.2679389975803548,
+        -0.03707739765681699,
+        0.10061068602651216,
+        0.06724173809929411,
+        "0/200",
+        ""
+      ],
+      [
+        "sadness",
+        2,
+        543,
+        "others_after_own",
+        -0.026361396459311515,
+        -0.0696353094273149,
+        0.01895035075146784,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "shame",
+        1,
+        523,
+        "own",
+        0.03610447630983074,
+        -0.023113574674773697,
+        0.09350852171735523,
+        -0.030956630738037474,
+        0.1119183041128485,
+        0.06724173809929411,
+        "9/200",
+        ""
+      ],
+      [
+        "shame",
+        1,
+        523,
+        "others_after_own",
+        0.06906472694202698,
+        -0.018216603120728234,
+        0.15083383865166977,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "shame",
+        2,
+        523,
+        "own",
+        0.006145510779736508,
+        -0.04697431443217281,
+        0.05682596609616425,
+        -0.03958193803270094,
+        0.05538806132963196,
+        0.06724173809929411,
+        "2/200",
+        ""
+      ],
+      [
+        "shame",
+        2,
+        523,
+        "others_after_own",
+        -0.058166582154633245,
+        -0.14028380675031438,
+        0.026697103988729848,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "disgust",
+        1,
+        523,
+        "own",
+        0.011127715162952606,
+        -0.041771529436053355,
+        0.06676200533879013,
+        -0.04024157246086099,
+        0.03320593441213693,
+        0.06724173809929411,
+        "1/200",
+        ""
+      ],
+      [
+        "disgust",
+        1,
+        523,
+        "others_after_own",
+        -0.1422192847071539,
+        -0.204751695069455,
+        -0.08044738740944583,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ],
+      [
+        "disgust",
+        2,
+        534,
+        "own",
+        -0.029878950629622772,
+        -0.08301336702106932,
+        0.02422724761843871,
+        -0.06948743311699636,
+        0.04833189470158149,
+        0.06724173809929411,
+        "0/200",
+        ""
+      ],
+      [
+        "disgust",
+        2,
+        534,
+        "others_after_own",
+        0.0075241875657088095,
+        -0.06592883612392134,
+        0.07574056582545767,
+        null,
+        null,
+        null,
+        "None",
+        ""
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Stored intensity direction remains unknown. These are descriptive gains only.",
+    "limit": "Stored code order does not identify stronger feelings. No channel decision.",
+    "prior": "Retain the original calibration and source restrictions.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md",
+      "scripts/w39_week42_r44_panels.py"
+    ]
+  }
+}
