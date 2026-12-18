@@ -136,6 +136,9 @@ def ints(w,check):
 
 
 def study(w,name,dest,check):
+    from w39_week42_r45_followup import PARENTS, followup
+    if name in PARENTS:
+        return followup(w, name, check)
     start=time.monotonic()
     if name=='TP212-fields':
         header,data,rows,lines=rowdata(w,check)
