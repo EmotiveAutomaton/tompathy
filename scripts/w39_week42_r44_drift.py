@@ -54,6 +54,10 @@ def prefix(week, check):
     require_pin(original,"fbb438dcac163f028d0ded85e5717c0e29ca84f80519a567514895b3ddae5e4e")
     if protocol != dict(lane.read(original), inputPin=lane.read(folder.parent/"input-binding.json")["orderPin"]):
         raise ValueError("Changed reader protocol")
+    carry = lane.read(folder/"carry.json")
+    old_pin, new_pin = lane.pin(original), lane.pin(folder/"protocol.json")
+    if (carry["rows"], carry["protocolPin"], carry["newProtocolPin"]) != (153, old_pin, new_pin):
+        raise ValueError("Unbound protocol handoff")
     digest = hashlib.sha256()
     seen, scores = set(), {}
     with (folder/"rows.jsonl").open("rb") as f:
@@ -65,12 +69,17 @@ def prefix(week, check):
                 raise ValueError("Incomplete priority prefix")
             digest.update(line)
             row = json.loads(line)
+            if row["index"] != i or row["binding"] != (old_pin if i < 153 else new_pin):
+                raise ValueError("Q85 index or protocol changed")
             k = row["id"]
             if k in seen:
                 raise ValueError("Repeated answer")
             seen.add(k)
             if k in wanted:
-                a = row["values"]["B-features"]
+                a = row["values"]
+                if a is not None and (not isinstance(a, list) or len(a) != 8 or
+                                      any(type(value) is not int for value in a)):
+                    raise ValueError("Invalid Q85 answer vector")
                 if a is not None and len(a) == 8 and np.isfinite(float(a[0])):
                     scores[k] = float(a[0])
     if not wanted <= seen:
