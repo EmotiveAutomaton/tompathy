@@ -199,6 +199,9 @@ def suite(week, dest, mode, check, *, topup=False, round44=False):
 
 
 def card(week, name, check):
+    if name.partition("-")[0] in {f"TP{i}" for i in range(213, 224)}:
+        from w39_dec18b import execute
+        return execute(week, name, check)
     use_operators(week)
     dest = week / "cards" / name
     dest.mkdir(exist_ok=True, parents=True)

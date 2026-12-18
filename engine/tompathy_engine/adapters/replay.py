@@ -28,7 +28,7 @@ def terminal_spans(document, owners, owner):
     return spans
 
 
-def replay(lines, *, retention=False):
+def replay(lines, *, retention=False, observe_change=None):
     document, provenance, decisions = [], [], []
     active = None
     pending = False
@@ -110,7 +110,9 @@ def replay(lines, *, retention=False):
         delta = event.get('textDelta')
         if delta not in ('', None):
             n_deltas += 1
-            before, previous_provenance = text_of(document), provenance
+            before_units = document
+            before = text_of(document) if pending or observe_change is None else None
+            previous_provenance = provenance
             watched = (active['ordinal'] if active is not None and active['decision'] == 'accept'
                        and event.get('eventSource') == 'user' else None)
             try:
@@ -137,6 +139,8 @@ def replay(lines, *, retention=False):
                 pending = False
             elif edited:
                 active['decision'] = 'edit'
+            if observe_change is not None and before_units != document:
+                observe_change(ordinal, provenance)
     finish(n_events)
     reconstructed = initialized and n_deltas > 0 and not failures
     for row in decisions:
