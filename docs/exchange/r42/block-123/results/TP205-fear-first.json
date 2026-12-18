@@ -1,0 +1,167 @@
+{
+  "unit": "TP205-fear-first",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "40fd121c61b9cb92b65a5e08f059c288232d54a255149596ae9a528e152695de",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "registrationPin": "f4c60a4f95a461b5aeaf48d03fc88fddf648ca6c5bb1fba0385d546406d202bf",
+  "planPin": "aa4be764c53c77b98579aa0f73bac8434b103f23715986fb705a7eeac40a7474",
+  "codePin": "9745176113808875a1e0d77d83f9a597e71487467554c2f8ad0e63eded61a47d",
+  "aggregate": {
+    "above": true,
+    "calibration": "7f1bc50c451bef012f64fb3d6bd431ca4e11e868ebc5e3a9fa9cbff579154295",
+    "inside": true,
+    "named": false,
+    "positive": true,
+    "rows": [
+      [
+        "all",
+        0.8509601803155522,
+        0.0036257107980417064,
+        0.025011288774659857
+      ],
+      [
+        "corner",
+        0.8270939143501127,
+        0.026607117484101828,
+        0.08399065654211155
+      ],
+      [
+        "strong",
+        0.8290692712246431,
+        0.000457874299371025,
+        0.04018598732815875
+      ],
+      [
+        "random min",
+        0.8242226897069872,
+        -0.014660689250570194,
+        0.0016076967626495009
+      ],
+      [
+        "random q05",
+        0.8283456498873027,
+        -0.005944920119060158,
+        0.009399060181658866
+      ],
+      [
+        "random median",
+        0.8331764087152517,
+        0.0023407879699247347,
+        0.029196409264503
+      ],
+      [
+        "random q95",
+        0.8386495266716755,
+        0.015247277766879326,
+        0.05183794461470078
+      ],
+      [
+        "random max",
+        0.8405697971450038,
+        0.02783870087571011,
+        0.060019104898678885
+      ],
+      [
+        "corner minus all",
+        -0.023866265965439504,
+        0.02298140668606012,
+        0.05897936776745169
+      ],
+      [
+        "corner minus strong",
+        -0.0019753568745304317,
+        0.026149243184730803,
+        0.0438046692139528
+      ]
+    ],
+    "seconds": 4.421345719136298
+  },
+  "sheet": {
+    "question": "Does corner training improve fear strength without sacrificing naming?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "enVENT, 6,600 events from 2,379 writers. TP205-build.",
+    "size": "Five writer folds. 4.421 seconds.",
+    "columns": [
+      "Training set or statistic",
+      "Naming AUC",
+      "Strength gain",
+      "Partial rank link"
+    ],
+    "rows": [
+      [
+        "all",
+        0.8509601803155522,
+        0.0036257107980417064,
+        0.025011288774659857
+      ],
+      [
+        "corner",
+        0.8270939143501127,
+        0.026607117484101828,
+        0.08399065654211155
+      ],
+      [
+        "strong",
+        0.8290692712246431,
+        0.000457874299371025,
+        0.04018598732815875
+      ],
+      [
+        "random min",
+        0.8242226897069872,
+        -0.014660689250570194,
+        0.0016076967626495009
+      ],
+      [
+        "random q05",
+        0.8283456498873027,
+        -0.005944920119060158,
+        0.009399060181658866
+      ],
+      [
+        "random median",
+        0.8331764087152517,
+        0.0023407879699247347,
+        0.029196409264503
+      ],
+      [
+        "random q95",
+        0.8386495266716755,
+        0.015247277766879326,
+        0.05183794461470078
+      ],
+      [
+        "random max",
+        0.8405697971450038,
+        0.02783870087571011,
+        0.060019104898678885
+      ],
+      [
+        "corner minus all",
+        -0.023866265965439504,
+        0.02298140668606012,
+        0.05897936776745169
+      ],
+      [
+        "corner minus strong",
+        -0.0019753568745304317,
+        0.026149243184730803,
+        0.0438046692139528
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The corner gain exceeded the random-third 95th percentile. Naming AUC 0.82709 was below the random-third fifth percentile 0.82835. The first-panel conjunction failed.",
+    "limit": "A first-panel comparison alone cannot decide the two-source claim. Corner selection and high intensity can overlap.",
+    "prior": "Use out-of-fold logistic probabilities from five writer folds. All other feelings remain negatives. Reuse the penalty of 1 and match 100 random thirds in size. Measure AUC against all other feelings and five-fold strength gain beyond log words inside this feeling. Direction uses the length-adjusted rank link. Random rows show marginal quantiles. Keep the original all-head and strong-third comparisons.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-123/trials45B-plan.json",
+      "scripts/w39_week42_cpu16.py",
+      "scripts/w39_week42_r45_b.py",
+      "scripts/w39_week42_r45_heads.py",
+      "scripts/w39_week42_r45_first.py",
+      "scripts/w39_week42_r45_trials.py",
+      "docs/exchange/r48/R42-TP205-build.md"
+    ]
+  }
+}
