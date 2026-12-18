@@ -4,9 +4,15 @@ from scipy.stats import rankdata
 
 
 def lattice45(op,f,who,y,l,ten,check):
+    from w39_cards import CHANNELS
+    from w39_week42_r44_ranking import KIND
+    if 'standard' in globals():
+        scale=globals()['standard']
+    else:
+        from w39_week42_r45_calls import standard as scale
     active=np.ptp(ten,axis=0)>0
     z=np.zeros_like(ten,dtype=float)
-    z[:,active]=standard(ten[:,active].astype(float))
+    z[:,active]=scale(ten[:,active].astype(float))
     data=[]
     for k in np.unique(f):
         mask=(f==k)&np.isfinite(y)

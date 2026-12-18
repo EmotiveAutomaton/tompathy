@@ -196,6 +196,19 @@ def study(w,name,dest,check):
         cells=cal['cells'];curve=[r['recovered'] for r in cells if r['typed'] and r['beta']==0]
         result=dict(turns=len(rows),unlabelled=sum(r[0] not in marked for r in rows),dims=dict(dims),
                     cells=cells,rises=bool(curve==sorted(curve) and curve[-1]>curve[0]))
+    elif name.startswith('TP205-'):
+        from w39_week42_r45_transfer import study205
+        result=study205(w,name,dest,check)
+    elif name=='TP207-confirm':
+        from w39_week42_r45_reader import confirm45
+        result=confirm45(w,check)
+    elif name=='TP202-lattice-second':
+        from w39_week42_r45_panel import lattice45
+        f,who,y,l,_,ten=second(w,check,False)
+        result=dict(rows=lattice45(operator(w,'workstation')[0],f,who,y,l,ten,check))
+    elif name.startswith('TP204-'):
+        from w39_week42_r45_option import study204
+        result=study204(w,name,dest,check)
     elif name.startswith('TP203-'):
         from w39_week42_r45_corner import study203
         result=study203(w,name,dest,check)
