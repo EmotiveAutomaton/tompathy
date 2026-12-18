@@ -15,8 +15,8 @@ MODELS = ("0","b1","b2","c","c3")
 def fit45(y, key, start=None):
     n,m=y.shape
     tot=y.sum(axis=1,keepdims=True)
-    free=key in ("b1","b2")
-    k={"b1":1,"b2":2,"c":2,"c3":3,"0":0}[key]
+    free=key in ("b1","b2","b3")
+    k={"b1":1,"b2":2,"b3":3,"c":2,"c3":3,"0":0}[key]
     x=NORM[:n,:k]
     if not free:
         x=np.linalg.qr(x-x.mean(0))[0]*np.sqrt(n)

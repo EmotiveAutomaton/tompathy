@@ -151,13 +151,13 @@ def rank_effects(a):
     return np.stack([base, adjusted, adjusted - base, links(other, [length])], axis=1)
 
 
-def style(w, parent, check):
+def style_panel(w, check):
     from w39_week42_r44_panels import CHANNELS, second
     from w39_week42_r45_contrast import standard
 
     assert lane.read(w / "cards/TP212-ints/result.json")["direction"] == 1
     f, who, y, length, _, ten = second(w, check, False)
-    assert np.sum((f == "sadness") & np.isfinite(y)) == parent["rows"][0]["n"]
+    observed = np.sum((f == "sadness") & np.isfinite(y))
     split = half_mask(who, 1)
     z = standard(ten)
     j = CHANNELS.index("SADNESS")
@@ -176,7 +176,12 @@ def style(w, parent, check):
         (i,) = [ii for ii in indices if f[ii] == "sadness"]
         other = np.mean([y[ii] for ii in indices if ii != i])
         selected.append([y[i], other, length[i], contrast[i], z[i, j], split[i]])
-    a = np.asarray(selected)
+    return np.asarray(selected), len(people), observed
+
+
+def style(w, parent, check):
+    a, total, observed = style_panel(w, check)
+    assert observed == parent["rows"][0]["n"]
     rng = np.random.default_rng(202)
     rows = []
     for title, part in [
@@ -213,9 +218,9 @@ def style(w, parent, check):
                     ]
                 )
     return {
-        "people": len(people),
+        "people": total,
         "complete": len(a),
-        "excluded": len(people) - len(a),
+        "excluded": total - len(a),
         "rows": rows,
         "draws": 2000,
     }
@@ -247,15 +252,13 @@ def held_losses(counts, split, check):
     return names, losses
 
 
-def held(w, parent, check):
+def coping_counts(w, check):
     from w39_week42_r45 import rowdata
     from w39_week42_r45_b import COUNTS
 
-    assert "b2" in parent["fits"]
     _, fields, roster, _ = rowdata(w, check)
     who = np.array([row[1] for row in roster])
     keys, ix = np.unique(who, return_inverse=True)
-    split = half_mask(keys, 1).astype(int)
     counts = np.zeros((len(keys), 6, 5), dtype=int)
     for i, (feeling, coping) in enumerate(
         zip(fields["EMOT"], fields["COPING"], strict=True)
@@ -264,6 +267,13 @@ def held(w, parent, check):
             counts[ix[i], int(feeling) - 2, int(coping) - 1] += 1
     if not np.array_equal(counts.sum(axis=0), COUNTS[:6]):
         raise ValueError("Coping margins disagree with TP206")
+    return keys, counts
+
+
+def held(w, parent, check):
+    assert "b2" in parent["fits"]
+    keys, counts = coping_counts(w, check)
+    split = half_mask(keys, 1).astype(int)
     sizes = counts.sum(axis=(1, 2))
     ok = sizes > 0
     groups = split[ok]

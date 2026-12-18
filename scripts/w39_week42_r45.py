@@ -136,6 +136,9 @@ def ints(w,check):
 
 
 def study(w,name,dest,check):
+    from w39_week42_r45_sensitivity import CHECKS, sensitivity
+    if name in CHECKS:
+        return sensitivity(w, name, check)
     from w39_week42_r45_followup import PARENTS, followup
     if name in PARENTS:
         return followup(w, name, check)
