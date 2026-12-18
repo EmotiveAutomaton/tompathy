@@ -1,0 +1,44 @@
+# December 18 · reports since the December 16 public branch
+
+All 40 new reports from 0e7b8d0 through a459a1b. Each verdict below links to its original table. No fit repeated.
+
+- [R42-TP162-format-W](../r48/R42-TP162-format-W.md) **description.** Of 600 sides, 465 had both answers, 64 only the expanded answer and 71 neither. Agreement was 67.74%.
+- [R42-TP177-sort](../r48/R42-TP177-sort.md) **description.** Kind had kappa 0.687. Time had undefined kappa. Only one prospective outcome was available.
+- [R42-TP184-reread](../r48/R42-TP184-reread.md) **description.** Three of eight cleared the display rule. They were events, talk and Worry Waves events. The other five were inconclusive.
+- [R42-TP185-cal-cause](../r48/R42-TP185-cal-cause.md) **calibration.** Cause uses margins 0.205614 and 0.219989. Both recovered at 0.5 log odds.
+- [R42-TP185-cal-expect](../r48/R42-TP185-cal-expect.md) **calibration.** Expectation uses the contrast margin 0.160475. Recovery began at 0.3 log odds.
+- [R42-TP185-cause](../r48/R42-TP185-cause.md) **met.** Respondents more often attributed the cause to another person in anger than in sadness or fear.
+- [R42-TP185-expect](../r48/R42-TP185-expect.md) **missed.** Respondents reported lower expectation in anger than in fear, opposite to the prediction.
+- [R42-TP185-halves](../r48/R42-TP185-halves.md) **description.** All five signs repeated in both halves of 548 people. Expectation ran opposite to the prediction in both.
+- [R42-TP185-replay](../r48/R42-TP185-replay.md) **description.** All six coefficients agree to three decimals.
+- [R42-TP185-table-expect](../r48/R42-TP185-table-expect.md) **description.** These comparisons describe the stored codes. No direction is assigned to the intensity scale.
+- [R42-TP185-table-intensity](../r48/R42-TP185-table-intensity.md) **description.** These comparisons describe the stored codes. No direction is assigned to the intensity scale.
+- [R42-TP185-table-other](../r48/R42-TP185-table-other.md) **description.** These comparisons describe the stored codes. No direction is assigned to the intensity scale.
+- [R42-TP185-table-pleasantness](../r48/R42-TP185-table-pleasantness.md) **description.** These comparisons describe the stored codes. No direction is assigned to the intensity scale.
+- [R42-TP185-table-self](../r48/R42-TP185-table-self.md) **description.** These comparisons describe the stored codes. No direction is assigned to the intensity scale.
+- [R42-TP186-b-anger](../r48/R42-TP186-b-anger.md) **separate tag decisions.** Power met. Order could not say.
+- [R42-TP186-b-cal](../r48/R42-TP186-b-cal.md) **calibration.** The margin was 0.061059. The first recovered difference was 0.2 standard units.
+- [R42-TP186-b-disgust](../r48/R42-TP186-b-disgust.md) **could not say.** Food could not say.
+- [R42-TP186-b-fear](../r48/R42-TP186-b-fear.md) **separate tag decisions.** Tranquility met. Health could not say.
+- [R42-TP186-b-halves](../r48/R42-TP186-b-halves.md) **description.** Seven registered tags in each respondent half.
+- [R42-TP186-b-sadness](../r48/R42-TP186-b-sadness.md) **could not say.** Family could not say.
+- [R42-TP186-b-shame](../r48/R42-TP186-b-shame.md) **missed.** Approval missed.
+- [R42-TP186-b-table](../r48/R42-TP186-b-table.md) **description.** All nineteen tags across seven feelings.
+- [R42-TP186-cal-full](../r48/R42-TP186-cal-full.md) **calibration.** The plain and adjusted margins were 0.027716 and 0.018916. Both required a plant of 0.8. Cleaner readings alone can yield an apparent gain.
+- [R42-TP186-cal-on](../r48/R42-TP186-cal-on.md) **calibration.** The onlooker margin was -0.000547. Recovery began at 0.8. This unit reuses the joint simulation. Its time covers extraction only.
+- [R42-TP186-full-halves](../r48/R42-TP186-full-halves.md) **description.** Both halves stayed below both full-design margins. These descriptive comparisons have no separate half-size calibration.
+- [R42-TP186-full](../r48/R42-TP186-full.md) **description.** Both gains exceeded the rotation bands and fell below their calibrated margins. Neither shows an improvement beyond cleaner measurement of the writer’s ratings.
+- [R42-TP186-on-without](../r48/R42-TP186-on-without.md) **description.** Without the onlooker means, the gain was 0.003702 larger.
+- [R42-TP186-on](../r48/R42-TP186-on.md) **met.** On the 1,200 matched events, adding need tags improved the mean held-out score by 0.005104. mean gain 0.0051 [0.0013, 0.0090], band [-0.0043, 0.0039]. interval above zero. above the band. at least m -0.0005
+- [R42-TP186-second](../r48/R42-TP186-second.md) **description.** Four recorded answers leave substantial room for cleaner measurement. No calibrated decision.
+- [R42-TP187-nearest](../r48/R42-TP187-nearest.md) **description.** Five readers agreed correctly on 210 events, split on 938 and agreed on another feeling on 52.
+- [R42-TP188-anger-second](../r48/R42-TP188-anger-second.md) **description.** Stored intensity direction remains unknown. These are descriptive gains only.
+- [R42-TP188-cal-second](../r48/R42-TP188-cal-second.md) **calibration.** The margin was 0.067242. Anger and shame recovered at 0.20 and 0.15 respectively. The intensity code direction remains unbound.
+- [R42-TP188-disgust-second](../r48/R42-TP188-disgust-second.md) **description.** Stored intensity direction remains unknown. These are descriptive gains only.
+- [R42-TP188-fear-second](../r48/R42-TP188-fear-second.md) **description.** Stored intensity direction remains unknown. These are descriptive gains only.
+- [R42-TP188-halves-second](../r48/R42-TP188-halves-second.md) **description.** Stored intensity direction remains unknown. These are descriptive gains only.
+- [R42-TP188-sadness-second](../r48/R42-TP188-sadness-second.md) **description.** Stored intensity direction remains unknown. These are descriptive gains only.
+- [R42-TP188-shame-second](../r48/R42-TP188-shame-second.md) **description.** Stored intensity direction remains unknown. These are descriptive gains only.
+- [R42-TP191-match](../r48/R42-TP191-match.md) **met.** The matched difference was -1.1753. This direction was selected after seeing the original sample.
+- [R42-TP193-drift-paired](../r48/R42-TP193-drift-paired.md) **description.** Median gap -0.04647, paired 95% interval [-0.07078, -0.02038]. Only family stayed below zero in the simultaneous band. All 2,000 draws had at least ten negative gaps.
+- [R42-TP193-drift](../r48/R42-TP193-drift.md) **description.** Chronological repeatability was lower for 18 of 19 tags. Family fell from 0.250 to 0.141. Acceptance was the exception.
