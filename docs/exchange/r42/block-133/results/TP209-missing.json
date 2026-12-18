@@ -1,0 +1,75 @@
+{
+  "unit": "TP209-missing",
+  "pacificDate": "2026-12-18",
+  "armPin": "defb758c78ff398299bed8dd3fadfb0ab6b9ae9213af018330d5c68e6aae18aa",
+  "sourceReceiptPin": "ca687536e0eb9c570b27f977a0cfdb494c46950b3a47f823607ced75549204a0",
+  "codePin": "c5427771af4e455f11d5847813ceec1f1b012893545ded7f274ed357bf3c29e1",
+  "queuePin": "a40722c2d97732e36607538065324d6b9afca566ceb8b666d572f1c419d2b2d1",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "compared": 581,
+    "completions": 1540,
+    "exploratory": true,
+    "high": 0.44519621109607577,
+    "kappa": 0.3826037373972993,
+    "low": 0.32599202582115056,
+    "missing": 19,
+    "negative": 0.8646864686468647,
+    "observed": [
+      65,
+      42,
+      81,
+      393
+    ],
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "parent": "TP209-cal",
+    "parentPin": "2af3dd8247055f3434eff4aafcc02044887d225892c72a4d059b661c8749b915",
+    "positive": 0.5138339920948617,
+    "registrationPin": "2c71d940d89f92e8dc1740810b5d5af5c87604d6afa02480f871dc085cd833b8",
+    "seconds": 0.002925700042396784,
+    "unit": "TP209-missing"
+  },
+  "sheet": {
+    "question": "Could any completion of the missing clarity marks reach .60?",
+    "prediction": "The missing requests may be too few to account for the failed gate.",
+    "source": "Arena, TP209-cal agreement margins only.",
+    "size": "581 comparable requests and 19 missing pairs out of 600. 0.003 seconds.",
+    "columns": [
+      "Both unclear",
+      "W only unclear",
+      "B only unclear",
+      "Both clear",
+      "Positive agreement",
+      "Negative agreement",
+      "Observed kappa",
+      "Allocations",
+      "Lowest kappa",
+      "Highest kappa"
+    ],
+    "rows": [
+      [
+        65,
+        42,
+        81,
+        393,
+        0.5138339920948617,
+        0.8646864686468647,
+        0.3826037373972993,
+        1540,
+        0.32599202582115056,
+        0.44519621109607577
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "All 1,540 allocations give kappa between .325992 and .445196. Even this generous upper bound falls short of .60. Agreement was lower for unclear than for clear requests.",
+    "limit": "The bounds allow both answers to vary on every missing pair. They are logical limits rather than sampling intervals. No vote or contrast outcome entered.",
+    "prior": "Reconstruct the unique integer table from both marginal counts and unrounded kappa. Allocate the 19 exclusions across all four cells. Class agreement is twice the concordant count divided by the sum of that class’s two marginal counts.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-133/EXPLORATORY.md",
+      "scripts/w39_week42_r45_followup.py",
+      "scripts/test_w39_week42_r45_followup.py",
+      "docs/exchange/r48/R42-TP209-cal.md"
+    ]
+  }
+}
