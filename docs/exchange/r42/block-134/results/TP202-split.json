@@ -1,0 +1,86 @@
+{
+  "unit": "TP202-split",
+  "pacificDate": "2026-12-18",
+  "armPin": "416732afa307e1209a7de7c3f15d78989a4f4413f9f9dc3c27c14a309a06e764",
+  "sourceReceiptPin": "ea1bbd5c08e57ddaf3c7abaa15fe4adf4c09160ecfd87adfb7851270e77952ca",
+  "codePin": "bb440977fab5281ae6ddde3be2559b569d685e3e6938f869bfbd41f8471e4165",
+  "queuePin": "9a47c24d49532e1e25f2e5153c05d6d0b1258fd0686c3c74aab3846cf3350012",
+  "aggregate": {
+    "asLarge": 40,
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "difference": 0.005984586892534255,
+    "draws": 2000,
+    "exploratory": true,
+    "fraction": 0.02048975512243878,
+    "interval": [
+      -0.0038754291806588417,
+      0.015888758362097254
+    ],
+    "links": [
+      0.1722906254032149,
+      0.16630603851068065,
+      0.09602877620595711,
+      0.08965407926902491,
+      0.240909287506088,
+      0.2359947639098175
+    ],
+    "median": 0.04397489254996759,
+    "observed": 0.1448805113001309,
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "parent": "TP202-style",
+    "parentPin": "9feb2c2b535cce8af14a905238318a512bfd0d2aff60936782a1c6488d35b541",
+    "people": 994,
+    "q95": 0.12476143630284305,
+    "registrationPin": "40ae55526368eae3df0d22c2f8f1797aa95a2b01f7b5a44bd47ce9a570c59b45",
+    "seconds": 3.601192800095305,
+    "unit": "TP202-split"
+  },
+  "sheet": {
+    "question": "How unusual was the gap between the original sadness halves?",
+    "prediction": "The original gap may be unusual for groups of these sizes. The two signals may move together.",
+    "source": "ISEAR intensity codes and existing TP212 readings, complete respondents from TP202-style.",
+    "size": "994 respondents, split 494 and 500. 3.601 seconds.",
+    "columns": [
+      "Group",
+      "People",
+      "Contrast",
+      "Own sadness",
+      "Difference"
+    ],
+    "rows": [
+      [
+        "Pooled",
+        994,
+        0.1722906254032149,
+        0.16630603851068065,
+        0.005984586892534255
+      ],
+      [
+        "Half 1",
+        494,
+        0.09602877620595711,
+        0.08965407926902491,
+        0.006374696936932198
+      ],
+      [
+        "Half 2",
+        500,
+        0.240909287506088,
+        0.2359947639098175,
+        0.004914523596270509
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "40 of 2,000 reallocations matched or exceeded the .14488 absolute contrast gap. The add-one fraction was .02049, median gap .04397 and 95th percentile .12476. Pooled contrast minus own was .00598 [−.00388, .01589].",
+    "limit": "The split discrepancy prompted this comparison. A rare gap here is a reason to check replication. It supplies neither a confirmatory probability nor a cause. The paired interval leaves a contrast advantage uncertain.",
+    "prior": "Rerank each group and adjust for length and mean intensity on the other six reports. Seed 2022, 2,000 random reallocations at fixed sizes, then 2,000 paired whole-person bootstrap draws for the pooled 95% percentile interval. Keep both original halves.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-134/EXPLORATORY.md",
+      "scripts/w39_week42_r45_sensitivity.py",
+      "scripts/test_w39_week42_r45_sensitivity.py",
+      "scripts/w39_week42_r45_followup.py",
+      "docs/exchange/r48/R42-TP202-style.md"
+    ]
+  }
+}
