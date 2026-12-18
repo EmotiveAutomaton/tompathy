@@ -1,0 +1,152 @@
+{
+  "unit": "TP205-tally",
+  "pacificDate": "2026-12-18",
+  "armPin": "5f6b8c0cd4cb1d79e6fd65fa4c44f967ee353beea41b3f4c36958d154f0a93d1",
+  "sourceReceiptPin": "380bdcc472390b5062eac27a9917a832b8abb579902077e6fee136484c2b3594",
+  "codePin": "7ed76d0000afcb3e35431555e2583dae0f89c213abedc0fb1a3b8a17dff58477",
+  "queuePin": "ed2aac6e2066f57ea1ea52b6e8e2e853466b9fa98619f84fe5e4d7e432126a51",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      [
+        "anger",
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      [
+        "fear",
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      [
+        "sadness",
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      [
+        "disgust",
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      [
+        "shame",
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    ],
+    "seconds": 0.018220999976620078,
+    "unit": "TP205-tally",
+    "word": "could not say"
+  },
+  "sheet": {
+    "question": "Do corner heads keep naming performance and improve intensity on both sources?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR. The TP205 heads train on enVENT alone.",
+    "size": "7,666 reports, 7,488 with intensity, 1,096 respondents. 0.018 seconds.",
+    "columns": [
+      "Kind",
+      "First above q95",
+      "First positive",
+      "Naming at least q05",
+      "Second above q95",
+      "Second positive",
+      "All conditions",
+      "Inside both ranges"
+    ],
+    "rows": [
+      [
+        "anger",
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      [
+        "fear",
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      [
+        "sadness",
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      [
+        "disgust",
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      [
+        "shame",
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    ],
+    "verdict": "could not say",
+    "headline": "0 of five met all conditions. 3 of five had corner strength gains inside the observed random range on both sources. Every first-panel naming AUC fell below the fifth percentile.",
+    "limit": "Intensity is retrospective and its ordering rests on indirect checks. A score for naming a feeling is different from a score for its strength.",
+    "prior": "Require three joint successes. The registered null requires at least four feelings inside both full random ranges. Use the 95th percentile and positive link for each strength comparison, and the fifth percentile for first-source naming.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_transfer.py",
+      "scripts/w39_week42_r45_heads.py",
+      "scripts/w39_week42_r45_trials.py",
+      "docs/exchange/r48/R42-TP205-cal.md",
+      "docs/exchange/r42/block-130/results/TP205-second.json",
+      "docs/exchange/r48/R42-TP205-anger-first.md",
+      "docs/exchange/r48/R42-TP205-fear-first.md",
+      "docs/exchange/r48/R42-TP205-sadness-first.md",
+      "docs/exchange/r48/R42-TP205-disgust-first.md",
+      "docs/exchange/r48/R42-TP205-shame-first.md"
+    ]
+  }
+}
