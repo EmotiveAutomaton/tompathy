@@ -1,0 +1,128 @@
+{
+  "unit": "TP205-cal",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "7f1bc50c451bef012f64fb3d6bd431ca4e11e868ebc5e3a9fa9cbff579154295",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "registrationPin": "f4c60a4f95a461b5aeaf48d03fc88fddf648ca6c5bb1fba0385d546406d202bf",
+  "planPin": "aa4be764c53c77b98579aa0f73bac8434b103f23715986fb705a7eeac40a7474",
+  "codePin": "9745176113808875a1e0d77d83f9a597e71487467554c2f8ad0e63eded61a47d",
+  "aggregate": {
+    "buildPin": "75d658ff6b4a4ad3a18e306676afc1ad433cfd2160feee8ea51ff0ae6557a489",
+    "opened": true,
+    "rows": [
+      [
+        "anger",
+        20,
+        8,
+        15,
+        15
+      ],
+      [
+        "fear",
+        20,
+        10,
+        14,
+        15
+      ],
+      [
+        "sadness",
+        20,
+        6,
+        11,
+        16
+      ],
+      [
+        "disgust",
+        20,
+        10,
+        14,
+        16
+      ],
+      [
+        "shame",
+        20,
+        5,
+        9,
+        14
+      ],
+      [
+        "pooled",
+        100,
+        39,
+        63,
+        76
+      ]
+    ],
+    "seconds": 486.99899406032637
+  },
+  "sheet": {
+    "question": "Can a corner head recover increasing links to a hidden direction?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "enVENT, 6,600 events from 2,379 writers. TP205-build.",
+    "size": "Five writer folds. 486.999 seconds.",
+    "columns": [
+      "Kind",
+      "Trials per link",
+      ".10",
+      ".20",
+      ".30"
+    ],
+    "rows": [
+      [
+        "anger",
+        20,
+        8,
+        15,
+        15
+      ],
+      [
+        "fear",
+        20,
+        10,
+        14,
+        15
+      ],
+      [
+        "sadness",
+        20,
+        6,
+        11,
+        16
+      ],
+      [
+        "disgust",
+        20,
+        10,
+        14,
+        16
+      ],
+      [
+        "shame",
+        20,
+        5,
+        9,
+        14
+      ],
+      [
+        "pooled",
+        100,
+        39,
+        63,
+        76
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "Recovery rose from 39 to 63 to 76 per 100 pooled trials. Each feeling had nondecreasing recovery. This tests condition 1 alone.",
+    "limit": "A first-panel comparison alone cannot decide the two-source claim. Corner selection and high intensity can overlap.",
+    "prior": "Per kind, train on the upper third along each of 20 seeded unit directions. Generate standardised targets correlated .10, .20 and .30 with the projection using matched orthogonal noise. Require point gain above the 95th percentile of 100 fixed random thirds at each link. Use op_blocks point gains without interval decisions.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-123/trials45B-plan.json",
+      "scripts/w39_week42_cpu16.py",
+      "scripts/w39_week42_r45_b.py",
+      "scripts/w39_week42_r45_heads.py",
+      "scripts/w39_week42_r45_first.py",
+      "scripts/w39_week42_r45_trials.py"
+    ]
+  }
+}
