@@ -1,0 +1,204 @@
+{
+  "unit": "TP203-cal-deep",
+  "pacificDate": "2026-12-18",
+  "armPin": "472d423598c02728f1240e8b9abb9e718718d955d3bcae17f3d87ce0225b11f7",
+  "sourceReceiptPin": "1913c6297057c005829a566f846e7c91468f765ff624f41cd5167037f32bd67b",
+  "codePin": "7ed76d0000afcb3e35431555e2583dae0f89c213abedc0fb1a3b8a17dff58477",
+  "queuePin": "7200b7eeff567ccfab091adb9a2846bf06689ab34acc415757d13e4d535d9386",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "margin": 0.13709547082305046,
+    "method": "plain",
+    "opened": true,
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rises": true,
+    "rows": [
+      [
+        "plain",
+        "independent",
+        100,
+        -0.030094821380449065,
+        -0.0013829476973357137,
+        0.01778456478848456,
+        0.022639789839015025,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "near",
+        100,
+        -0.04079132507482359,
+        -0.01345072300562069,
+        0.00021398342251668811,
+        0.008689589874755193,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "radial",
+        100,
+        0.0936784482463061,
+        0.11987856653804521,
+        0.13709547082305046,
+        0.14661263214881048,
+        0.13709547082305046,
+        5
+      ],
+      [
+        "plain",
+        "0.05",
+        100,
+        0.025263943850660095,
+        0.04038189447673585,
+        0.052116056369657444,
+        0.05340830320193864,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "0.1",
+        100,
+        0.06829266972562714,
+        0.08269912005873442,
+        0.09448755850328086,
+        0.09571895943916583,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "0.2",
+        100,
+        0.15319639888872558,
+        0.16638057996526703,
+        0.17641831737644656,
+        0.17876029158099435,
+        0.13709547082305046,
+        100
+      ],
+      [
+        "plain",
+        "0.3",
+        100,
+        0.23795897431148735,
+        0.24992490228726272,
+        0.25973714956781674,
+        0.2614979541568783,
+        0.13709547082305046,
+        100
+      ]
+    ],
+    "seconds": 12.654103700071573,
+    "smallest": 0.2,
+    "unit": "TP203-cal-deep"
+  },
+  "sheet": {
+    "question": "Can the partial rank link recover planted distance effects?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "Simulations matching the seven ISEAR feeling counts and missing intensity pattern.",
+    "size": "7 cells of 100 trials. 560 additional trials in 12.654 seconds.",
+    "columns": [
+      "Form",
+      "Cell",
+      "Trials",
+      "2.5%",
+      "Median",
+      "95%",
+      "97.5%",
+      "Margin",
+      "Above margin"
+    ],
+    "rows": [
+      [
+        "plain",
+        "independent",
+        100,
+        -0.030094821380449065,
+        -0.0013829476973357137,
+        0.01778456478848456,
+        0.022639789839015025,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "near",
+        100,
+        -0.04079132507482359,
+        -0.01345072300562069,
+        0.00021398342251668811,
+        0.008689589874755193,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "radial",
+        100,
+        0.0936784482463061,
+        0.11987856653804521,
+        0.13709547082305046,
+        0.14661263214881048,
+        0.13709547082305046,
+        5
+      ],
+      [
+        "plain",
+        "0.05",
+        100,
+        0.025263943850660095,
+        0.04038189447673585,
+        0.052116056369657444,
+        0.05340830320193864,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "0.1",
+        100,
+        0.06829266972562714,
+        0.08269912005873442,
+        0.09448755850328086,
+        0.09571895943916583,
+        0.13709547082305046,
+        0
+      ],
+      [
+        "plain",
+        "0.2",
+        100,
+        0.15319639888872558,
+        0.16638057996526703,
+        0.17641831737644656,
+        0.17876029158099435,
+        0.13709547082305046,
+        100
+      ],
+      [
+        "plain",
+        "0.3",
+        100,
+        0.23795897431148735,
+        0.24992490228726272,
+        0.25973714956781674,
+        0.2614979541568783,
+        0.13709547082305046,
+        100
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "Recovery rose from zero of 100 at .05 and .10 to 100 of 100 at .20 and .30. The radial control set the margin at .137095, up from .127514. The observed link of .09246 remains below it.",
+    "limit": "ISEAR has no clear measure of how much the event mattered. The line remains open. Retrospective reports cannot establish what caused the feeling.",
+    "prior": "IW retains all 20 saved trials per cell and adds 80. Use the larger of the original and enlarged control margins. The recovery criterion scales from 16 of 20 to 80 of 100. Sample answers independently within feeling at observed frequencies. Reuse each design across conditions. Order observed intensity levels by noise, noise plus half the standardised own or radial score, or the indicated mixture of residual distance and orthogonal noise. Compare point links to the largest control 95th percentile. Planted sizes refer to the continuous signal before discretisation.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_corner.py",
+      "docs/exchange/r48/R42-TP203-cal.md",
+      "docs/exchange/r42/block-131/DEEP.md"
+    ]
+  }
+}
