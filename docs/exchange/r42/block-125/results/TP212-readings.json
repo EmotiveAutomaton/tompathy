@@ -1,0 +1,157 @@
+{
+  "unit": "TP212-readings",
+  "pacificDate": "2026-12-18",
+  "armPin": "6928bcbdf0fbdf92bace5e03033ee3a3fce4659a99bff9f3812a0142448e23d0",
+  "sourceReceiptPin": "178a7f3e4b90619f5101317905f1de8bd82304f2954879834d80f4444ab77171",
+  "codePin": "1746a4f47627a8b81c4deee93d9c4607263fdca6f54592fc9bf5c453fa0dab94",
+  "queuePin": "febfbbd122c3efb66e82393284fb2c449bf4852aba6db159b6ebb208d7b5c4d5",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "channels": [
+      "SEEKING",
+      "PLAY",
+      "LUST",
+      "CARE",
+      "SADNESS",
+      "RAGE",
+      "FEAR",
+      "DISGUST",
+      "SHAME",
+      "PRIDE"
+    ],
+    "dimensions": [
+      [
+        6600,
+        384
+      ],
+      [
+        7666,
+        384
+      ]
+    ],
+    "encoder": "e1d74ca91f391fa702a0aa8c395761c260a3fccd928c2855e5cc20c35f8e22b1",
+    "first": [
+      0.5936271623701744,
+      0.7732229780326443,
+      0.4863422553457956,
+      0.7952383510338952,
+      0.9146490291787294,
+      0.5341206579362144,
+      0.9089762695314502,
+      0.5916192418717466,
+      0.0,
+      0.9748474162595034
+    ],
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "second": [
+      0.4509049267725109,
+      0.5273351051330221,
+      0.09350151278109159,
+      0.8704191224588517,
+      0.9830550171708368,
+      0.9592166929675491,
+      0.9920359621134871,
+      0.9651186574342216,
+      0.9748749128214727,
+      0.9593344300132154
+    ],
+    "seconds": 0.4411971000954509,
+    "unit": "TP212-readings"
+  },
+  "sheet": {
+    "question": "Which channel scores vary and permit rotations on the two panels?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR, retrospective reports.",
+    "size": "7,666 reports from 1,096 people. 0.441 seconds.",
+    "columns": [
+      "Channel",
+      "First range",
+      "Second range",
+      "First rotatable",
+      "Second rotatable"
+    ],
+    "rows": [
+      [
+        "SEEKING",
+        0.5936271623701744,
+        0.4509049267725109,
+        true,
+        true
+      ],
+      [
+        "PLAY",
+        0.7732229780326443,
+        0.5273351051330221,
+        true,
+        true
+      ],
+      [
+        "LUST",
+        0.4863422553457956,
+        0.09350151278109159,
+        true,
+        true
+      ],
+      [
+        "CARE",
+        0.7952383510338952,
+        0.8704191224588517,
+        true,
+        true
+      ],
+      [
+        "SADNESS",
+        0.9146490291787294,
+        0.9830550171708368,
+        true,
+        true
+      ],
+      [
+        "RAGE",
+        0.5341206579362144,
+        0.9592166929675491,
+        true,
+        true
+      ],
+      [
+        "FEAR",
+        0.9089762695314502,
+        0.9920359621134871,
+        true,
+        true
+      ],
+      [
+        "DISGUST",
+        0.5916192418717466,
+        0.9651186574342216,
+        true,
+        true
+      ],
+      [
+        "SHAME",
+        0.0,
+        0.9748749128214727,
+        false,
+        true
+      ],
+      [
+        "PRIDE",
+        0.9748474162595034,
+        0.9593344300132154,
+        true,
+        true
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The first panel has constant SHAME. Omit it from contrasts. All ten second-archive readings vary. The stored nine were checked against the weights and PRIDE was reconstructed from the held head.",
+    "limit": "Indirect evidence. The original item wording is unavailable. No inference about what fired a channel.",
+    "prior": "Both sources have 384-column vectors with the MiniLM binding verified in TP175-event. Saved heads permit 200 rotations for every varying kind. No new encoder run.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45.py",
+      "docs/exchange/r42/block-125/armed.json",
+      "scripts/w39_week42_topup_isear.py",
+      "scripts/w39_week42_r44_panels.py"
+    ]
+  }
+}
