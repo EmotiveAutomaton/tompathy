@@ -1,0 +1,145 @@
+{
+  "unit": "TP202-anger-second",
+  "pacificDate": "2026-12-18",
+  "armPin": "7ec365f42d84de009018ad61bf902780506124c1f00fcab6e7dbcaa99d99ce3e",
+  "sourceReceiptPin": "759d30826af00a39ba248899df8e94ff7313bf62381f5fcd1d4252f6909945d2",
+  "codePin": "0b8fd7b465532bdcf22caebe6b82fccee41734019fbc6014923fddaa4b1b4240",
+  "queuePin": "b207aff307d5c8990f75a98a6a7c7f50184c457e97270e259e8287a8cc03dc0f",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "margin": 0.025688168246171036,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "qualification": "8ed742b0bee2fdb87b362d4fc4d792310e2aaf403b5f17a510908f740569fa25",
+    "rows": [
+      {
+        "decision": {
+          "reason": "mean gain -0.0029 [-0.0235, 0.0187], band [-0.0180, 0.0213]; interval high end below m 0.0257",
+          "verdict": "missed"
+        },
+        "gain": {
+          "above_band": false,
+          "band_hi": 0.021329245261743277,
+          "band_lo": -0.0179676376441801,
+          "est": -0.0028565391199452117,
+          "hi": 0.018734931928493726,
+          "lo": -0.023504486914872412,
+          "n_scores": 1
+        },
+        "half": null,
+        "kind": "anger",
+        "links": [
+          [
+            0.022048703740217425,
+            -0.03471356301664842,
+            0.08369507907073147
+          ],
+          [
+            0.021763245702038445,
+            -0.033653914504472304,
+            0.08414138160225744
+          ],
+          [
+            0.02422190141707554,
+            -0.03359490374237162,
+            0.08015490921874506
+          ]
+        ],
+        "n": 1085,
+        "own": {
+          "above_band": null,
+          "band_hi": null,
+          "band_lo": null,
+          "est": -0.002143012629433727,
+          "hi": 0.018072618693269364,
+          "lo": -0.021404394107579227,
+          "n_scores": 1
+        },
+        "rest": {
+          "above_band": null,
+          "band_hi": null,
+          "band_lo": null,
+          "est": -0.010048613238529402,
+          "hi": 0.007341183387447681,
+          "lo": -0.025660014576305193,
+          "n_scores": 1
+        }
+      }
+    ],
+    "seconds": 7.475639899959788,
+    "unit": "TP202-anger-second"
+  },
+  "sheet": {
+    "question": "Does the anger contrast rank reported intensity beyond length?",
+    "prediction": "The contrast should carry information about reported intensity beyond length.",
+    "source": "ISEAR. Ascending stored codes bound indirectly by TP212-ints.",
+    "size": "1085 valid reports of anger. 7.476 seconds.",
+    "columns": [
+      "Feeling",
+      "Half",
+      "N",
+      "Step",
+      "Gain",
+      "2.5%",
+      "97.5%",
+      "Band low",
+      "Band high",
+      "Rank link",
+      "Link low",
+      "Link high"
+    ],
+    "rows": [
+      [
+        "anger",
+        "whole",
+        1085,
+        "contrast",
+        -0.0028565391199452117,
+        -0.023504486914872412,
+        0.018734931928493726,
+        -0.0179676376441801,
+        0.021329245261743277,
+        0.022048703740217425,
+        -0.03471356301664842,
+        0.08369507907073147
+      ],
+      [
+        "anger",
+        "whole",
+        1085,
+        "own",
+        -0.002143012629433727,
+        -0.021404394107579227,
+        0.018072618693269364,
+        null,
+        null,
+        0.021763245702038445,
+        -0.033653914504472304,
+        0.08414138160225744
+      ],
+      [
+        "anger",
+        "whole",
+        1085,
+        "rest after own",
+        -0.010048613238529402,
+        -0.025660014576305193,
+        0.007341183387447681,
+        null,
+        null,
+        0.02422190141707554,
+        -0.03359490374237162,
+        0.08015490921874506
+      ]
+    ],
+    "verdict": "missed",
+    "headline": "Whole sample only. mean gain -0.0029 [-0.0235, 0.0187], band [-0.0180, 0.0213], interval high end below m 0.0257. The combined rule is in TP202-tally.",
+    "limit": "Intensity is one retrospective answer. A contrast can perform well on the strength of the own channel alone.",
+    "prior": "Five respondent folds, 2,000 respondent draws and 200 shuffles. Hold log words. Standardise all ten readings without using the outcome. Rotate the own head 200 times. The rest gain also holds the own reading. Direction is a partial rank link holding length, resampled by whole respondent.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_contrast.py",
+      "docs/exchange/r48/R42-TP212-ints.md"
+    ]
+  }
+}
