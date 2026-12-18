@@ -143,8 +143,6 @@ def coverage(items, kind, output=None):
 
 
 def run(week, out, job, guard):
-    if job == "Q93":
-        raise ValueError("Q93 requires the disjoint edge manifest")
     from w39_rate import arm
 
     guard.check()

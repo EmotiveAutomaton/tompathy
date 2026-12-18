@@ -98,6 +98,9 @@ def inventory(week, check):
 
 
 def appraisal_inputs(week, job, check):
+    if job=="Q93":
+        from w39_week42_r45_q93 import q93
+        return q93(week,check)
     if job in ("G50", "G56", "G54"):
         source = WAVES if job == "G54" else COSO
         data = (copied if os.name == "nt" else staged)(week, source)
@@ -126,7 +129,7 @@ def run(week, out, job, guard):
     from w39_week42_topup import READER_JOBS
     from w39_week42_r44 import READER_JOBS as current
 
-    if job in current:
+    if job in current and job != "Q93":
         from w39_week42_r44_gpu import run as current_reader
 
         return current_reader(week, out, job, guard)
