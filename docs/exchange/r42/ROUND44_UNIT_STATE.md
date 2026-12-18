@@ -1,3 +1,9 @@
+**CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17.** At 17:20 Pacific Q85 held the Spark GPU with 160,901 valid answers of 304,346. The workstation GPU remains reserved. G60 is parked at 16,120.
+
+Block 122 closed. Both TP193 reports filed.
+
+### Earlier checkpoint
+
 **CPU W dry since 05:25 Pacific December 17. CPU B dry since 12:33 Pacific December 16.** All prepared CPU units finished. All TP184 calibrations and the TP193 rotation control are filed. No remaining TP181 row has a verified roster. Q85 held the Spark GPU at 05:19 with 127,681 valid readings. TP193-drift needs all 138,829 priority rows. G60 remains parked at 16,120 valid readings.
 
 The matched comparison met its registered rule. On the same 1,200 events the gain was 0.00510 with onlooker means and 0.00881 without. The 0.00370 difference is descriptive. On ISEAR the sadness reading improved ranking of the stored intensity codes by 0.17189. Both halves had positive gains. The scale direction remains unknown, so this does not establish that higher scores mean stronger feelings. [TP186-on-without](../r48/R42-TP186-on-without.md) · [TP188-sadness-second](../r48/R42-TP188-sadness-second.md)
@@ -156,7 +162,8 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP193-traits | Landed | — | [No complete feedback, trait and subsequent competence binding](../r48/R42-TP193-traits.md). A future source belongs to data collection. |
 | TP193-early-late | Landed | — | [TP193-early-late](../r48/R42-TP193-early-late.md). Two rosters, 40 cells. |
 | TP193-early-late-rot | Landed | 6.526428 | [TP193-early-late-rot](../r48/R42-TP193-early-late-rot.md). Only plain FEAR was outside the paired rotation band. |
-| TP193-drift | Blocked | — | Engine, waiting for signed Q85 roster coverage of 852 writers. |
+| TP193-drift | Landed | 0.0904 | [852 writers](../r48/R42-TP193-drift.md) |
+| TP193-drift-paired | Landed | 0.0928 | [Exploratory writer resampling](../r48/R42-TP193-drift-paired.md) |
 | TP194-arm | Landed | — | [TP194-arm](../r48/R42-TP194-arm.md). One corrected draw undefined. No clear added forecasting skill. |
 | TP194-raw | Landed | — | [TP194-raw](../r48/R42-TP194-raw.md). One corrected draw undefined. No clear added forecasting skill. |
 | TP195-list | Landed | — | [74 asking-side wins in 294](../r48/R42-TP195-list.md) |
@@ -172,12 +179,12 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 |---|---|---|
 | Q91 | Landed | Exact release and every saved answer verified. Reader coverage only. |
 | Q92 | Landed | [19,895 of 20,300 valid](../r48/R42-Q92.md). Finished at 18:36:29 Pacific after 71.07 elapsed minutes. The original 600-item gate still requires G65. |
-| Q85 | Running | Spark, 78,701 valid of 304,346 at 11:16 Pacific including the earlier 32,778. |
+| Q85 | Running | Spark, 160,901 of 304,346 valid at 17:20 Pacific December 17. |
 | G58 | Closed incomplete | 80,114 saved, 79,117 usable. No paired talk result. |
 | G64 | Closed incomplete | 57 saved, 47 usable. Retries exhausted. |
 | G65 | Closed incomplete | One saved and usable. Retries exhausted. |
 | G59 | Landed | 9,037 of 10,000 answer sides and 4,914 of 5,000 requests. [Report](../r48/R42-G59.md) |
-| G60 | Running | Workstation, 5,801 valid of 304,346 at 11:16 Pacific. |
+| G60 | Blocked | Owner reservation, 16,120 saved. |
 | TP177-agree | Landed | [26 of 31 complete subject labels agree](../r48/R42-TP177-agree.md), kappa .687. Time is constant, so its kappa is undefined. |
 | TP177-sort | Landed | [TP177-sort](../r48/R42-TP177-sort.md) Kind had kappa 0.687. Time had undefined kappa. Only one prospective outcome was available. |
 | TP165, Q87, Q88 | Blocked | Data collection thread, pending rater source. Takes priority over unstarted work once staged. |

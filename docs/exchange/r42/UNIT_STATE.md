@@ -1,3 +1,9 @@
+**CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17.** At 17:20 Pacific Q85 held the Spark GPU with 160,901 valid answers of 304,346. The workstation GPU remains reserved. G60 is parked at 16,120.
+
+Block 122 closed. Both TP193 reports filed.
+
+### Earlier checkpoint
+
 **CPU W dry since 05:25 Pacific December 17. CPU B dry since 12:33 Pacific December 16.** All prepared CPU units finished. All TP184 calibrations and the TP193 rotation control are filed. No remaining TP181 row has a verified roster. Q85 held the Spark GPU at 05:19 with 127,681 valid readings. TP193-drift needs all 138,829 priority rows. G60 remains parked at 16,120 valid readings.
 
 The matched comparison met its registered rule. On the same 1,200 events the gain was 0.00510 with onlooker means and 0.00881 without. The 0.00370 difference is descriptive. On ISEAR the sadness reading improved ranking of the stored intensity codes by 0.17189. Both halves had positive gains. The scale direction remains unknown, so this does not establish that higher scores mean stronger feelings. [TP186-on-without](../r48/R42-TP186-on-without.md) · [TP188-sadness-second](../r48/R42-TP188-sadness-second.md)
@@ -34,7 +40,7 @@ The 18 pending reports and four new checks are filed. In both 548-person halves,
 | G57 | Landed | 49,395 of 49,395 valid. Full ordered appraisal transfer verified. [Report](../r48/R42-G57.md) |
 | G58 | Closed incomplete | 80,114 saved, 79,117 usable. No paired talk result. |
 | G59 | Landed | 9,037 of 10,000 answer sides and 4,914 of 5,000 requests. [Report](../r48/R42-G59.md) |
-| G60 | Running | Workstation, 5,801 valid of 304,346 at 11:16 Pacific. |
+| G60 | Blocked | Owner reservation, 16,120 saved. |
 | Q78 | Landed | Reader B completed the six-field pilot. 465/600 valid. [Sheet](../r48/R42-Q78.md) |
 | Q79 | Landed | 8,439 of 8,536 complete eight-field answers across five source samples. All answers were exported under T1. [Sheet](../r48/R42-Q79.md) |
 | Q80 | Landed | Finished 10:30:02 Pacific. 58,176/58,960 selected talk messages had all eight answers; 784 missing. The original 8,145-row prefix and full T1 delivery are verified. [Sheet](../r48/R42-Q80.md) |
@@ -42,7 +48,7 @@ The 18 pending reports and four new checks are filed. In both 548-person halves,
 | Q82 | Landed | 48,943 of 49,812 usable. [Report](../r48/R42-Q82.md) |
 | Q83 | Landed | 37,472 of 37,486 complete. The registered T1 panels and native release were verified. [Report](../r48/R42-Q83.md) |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
-| Q85 | Running | Spark, 78,701 valid of 304,346 at 11:16 Pacific including the earlier 32,778. |
+| Q85 | Running | Spark, 160,901 of 304,346 valid at 17:20 Pacific December 17. |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
 | Q87 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
 | Q88 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
@@ -177,7 +183,7 @@ The 18 pending reports and four new checks are filed. In both 548-person halves,
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP168 | Runnable | Network size held in both halves, contact in one. The event tone leads kept the same sign. The separate [prompt check](../r48/R42-TP168-coso-prompts.md) is filed. Future qualifying outcomes enter as they land. [Worry Waves](../r48/R42-TP168-TP160-waves.md) · [First social halves](../r48/R42-TP168-TP163-TP97a.md) |
+| TP168 | Landed | 17 checks filed. Network size held in both halves, contact in one. The event tone leads kept the same sign. The separate [prompt check](../r48/R42-TP168-coso-prompts.md) is filed. New qualifying outcomes would need a separate check. [Worry Waves](../r48/R42-TP168-TP160-waves.md) · [First social halves](../r48/R42-TP168-TP163-TP97a.md) |
 | TP168-TP163-TP94h | Landed | Positive tone leads in both halves, each under 300 writers. [B](../r48/R42-TP168-TP163-TP94h.md) |
 | TP168-TP171-waves | Landed | Both halves also positive for W and the mean. [Report](../r48/R42-TP168-TP171-waves.md) |
 | TP168-TP171-coso | Landed | Both controls preserved the contact and network split. [Report](../r48/R42-TP168-TP171-coso.md) |

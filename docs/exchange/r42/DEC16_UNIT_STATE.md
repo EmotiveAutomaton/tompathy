@@ -1,3 +1,9 @@
+**CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17.** At 17:20 Pacific Q85 held the Spark GPU with 160,901 valid answers of 304,346. The workstation GPU remains reserved. G60 is parked at 16,120.
+
+Block 122 closed. Both TP193 reports filed.
+
+### Earlier checkpoint
+
 **CPU W dry since 05:25 Pacific December 17. CPU B dry since 12:33 Pacific December 16.** All prepared CPU units finished. All TP184 calibrations and the TP193 rotation control are filed. No remaining TP181 row has a verified roster. Q85 held the Spark GPU at 05:19 with 127,681 valid readings. TP193-drift needs all 138,829 priority rows. G60 remains parked at 16,120 valid readings.
 
 The matched comparison met its registered rule. On the same 1,200 events the gain was 0.00510 with onlooker means and 0.00881 without. The 0.00370 difference is descriptive. On ISEAR the sadness reading improved ranking of the stored intensity codes by 0.17189. Both halves had positive gains. The scale direction remains unknown, so this does not establish that higher scores mean stronger feelings. [TP186-on-without](../r48/R42-TP186-on-without.md) · [TP188-sadness-second](../r48/R42-TP188-sadness-second.md)
