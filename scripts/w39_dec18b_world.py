@@ -27,8 +27,57 @@ def run(w, name, dest, check):
     }[name](check)
 
 
+class RidgeChoice:
+    """Binary or multinomial penalized logits. The intercept is unpenalized."""
+
+    def fit(self, x, y):
+        from scipy.optimize import minimize
+        from scipy.special import log_softmax
+
+        k = int(y.max()) + 1
+        self.binary = k == 2
+        design = np.column_stack([x, np.ones(len(x))])
+        target = np.eye(k)[y]
+
+        def objective(b):
+            w = b.reshape(design.shape[1], -1)
+            logits = design @ w
+            if self.binary:
+                logits = np.column_stack([np.zeros(len(x)), logits])
+            lp = log_softmax(logits, axis=1)
+            grad = design.T @ (np.exp(lp) - target)
+            if self.binary:
+                grad = grad[:, 1:]
+            grad[:-1] += w[:-1]
+            return -(target * lp).sum() + 0.5 * (w[:-1] ** 2).sum(), grad.flatten()
+
+        init = np.zeros(design.shape[1] * (1 if self.binary else k))
+        fit = minimize(
+            objective,
+            init,
+            jac=True,
+            method="L-BFGS-B",
+            options={"maxiter": 300, "ftol": 1e-11},
+        )
+        if not fit.success:
+            raise RuntimeError(fit.message)
+        self.w = fit.x.reshape(design.shape[1], -1)
+        return self
+
+    def decision_function(self, x):
+        a = np.column_stack([x, np.ones(len(x))]) @ self.w
+        return a[:, 0] if self.binary else a
+
+    def predict_log_proba(self, x):
+        from scipy.special import log_softmax
+
+        z = self.decision_function(x)
+        if self.binary:
+            z = np.column_stack([np.zeros(len(x)), z])
+        return log_softmax(z, axis=1)
+
+
 def made(check):
-    from sklearn.linear_model import LogisticRegression
 
     out = []
     for mode in [0, 1, 4, 13, 24, "overlap", "continuous", "scalar", "alias"]:
@@ -67,7 +116,7 @@ def made(check):
             y = (r.random(n) < prob).astype(int)
 
             def fit(v, train=train, y=y, test=test):
-                fit = LogisticRegression(max_iter=300).fit(v[train], y[train])
+                fit = RidgeChoice().fit(v[train], y[train])
                 z = fit.decision_function(v[test])
                 return float(np.mean(np.logaddexp(0, z) - y[test] * z))
 
@@ -112,7 +161,6 @@ def made(check):
 
 
 def practice(check):
-    from sklearn.linear_model import LogisticRegression
 
     out = []
     for name in [
@@ -190,7 +238,7 @@ def practice(check):
                 [*range(11)],
             ]:
                 a = x[:, indices]
-                f = LogisticRegression(max_iter=300).fit(a[train], y[train])
+                f = RidgeChoice().fit(a[train], y[train])
                 ll = -f.predict_log_proba(a[~train])[
                     np.arange((~train).sum()), y[~train]
                 ]
