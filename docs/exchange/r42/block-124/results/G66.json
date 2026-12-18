@@ -1,0 +1,113 @@
+{
+  "unit": "G66",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "ba15be46072f28a8cd5527eb8cdbdde4659cee47dbce276abb3c1c654a310f80",
+  "armPin": "370542d56b2185b07512029d36a53d5184f3f6ae35a4c040030d8802c03121ae",
+  "codePin": "db36678fc521daa47b7ffaa9b8a78c87ba26389141b47a44a080f89d1d7fd737",
+  "queuePin": "ea81dde7638af44e3f08f9facf17767ca3d7ce35455ce5298a8806cb7c2f97ec",
+  "aggregate": {
+    "coverage": {
+      "characterCuts": [
+        38,
+        68,
+        157
+      ],
+      "quarters": [
+        {
+          "eligible": 233,
+          "empty": 2,
+          "invalid": 1,
+          "rows": 235,
+          "valid": 232
+        },
+        {
+          "eligible": 218,
+          "rows": 218,
+          "valid": 218
+        },
+        {
+          "eligible": 222,
+          "invalid": 1,
+          "rows": 222,
+          "valid": 221
+        },
+        {
+          "budget": 7,
+          "eligible": 212,
+          "invalid": 8,
+          "rows": 219,
+          "valid": 204
+        }
+      ]
+    },
+    "arm": {
+      "activeSeconds": 119.85200090054423,
+      "protocolPin": "39c8a7bbd62317b46a65c541aa5fcb55d9f5b042dc5eea2df62c0094a92ad6c7",
+      "rows": 894,
+      "rowsPin": "6fbc508941410fda9caa92e63d22488f6c10c905ac5da297414d1b2eed821349",
+      "valid": 875
+    },
+    "orderPin": "faf082bf6c8c3de44f3e9d079d45e74c2b3399e22c125f38ac75a9b24dbcc714",
+    "sourcePin": "ca0e80223f3c4fb833e264189a41d4d9f79a4fd9c8443fe269d2de5e0ba42c96",
+    "rows": 894,
+    "ended": "2026-12-18T20:08:36.007148+00:00"
+  },
+  "sheet": {
+    "question": "How many scheduled marks passed the output grammar?",
+    "prediction": "Retain the fixed pass and count every scheduled row once.",
+    "source": "Arena requests, 600 gate and 294 contrast requests.",
+    "size": "894 rows. 119.85 active seconds.",
+    "columns": [
+      "Length group",
+      "Rows",
+      "Valid",
+      "Empty",
+      "Over budget",
+      "Invalid"
+    ],
+    "rows": [
+      [
+        1,
+        235,
+        232,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        218,
+        218,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        222,
+        221,
+        0,
+        0,
+        1
+      ],
+      [
+        4,
+        219,
+        204,
+        0,
+        7,
+        8
+      ]
+    ],
+    "verdict": "reader complete",
+    "headline": "Reader W returned 875 usable marks out of 894.",
+    "limit": "Coverage alone cannot establish agreement. The separate agreement gate governs any downstream comparison.",
+    "prior": "Verify ordered identifiers, source, text binding, protocol and saved rows. Preserve all missing values. Character cut points were 38, 68, 157.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_reader.py",
+      "scripts/w39_week42_r44_gpu.py",
+      "docs/exchange/r42/block-124/armed.json"
+    ]
+  }
+}
