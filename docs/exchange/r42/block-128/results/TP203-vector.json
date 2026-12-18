@@ -1,0 +1,75 @@
+{
+  "unit": "TP203-vector",
+  "pacificDate": "2026-12-18",
+  "armPin": "e5f9ad48ab7ef6eff946d085381c2bd9e50ca87b15790f59d0c605d6667775ed",
+  "sourceReceiptPin": "991666ebb0f0f4c97940e4b66e686883cab37916a15660dfc0790d315d09ad23",
+  "codePin": "fb103f280b2f47c9d28469900a8f02a27018b4e97dd9deed72d2e27e18bd2c72",
+  "queuePin": "621dcfb4dcb5096a5d0c3c4ee19a0068077b9699bc5c3bb76e48a0b04ce8ace5",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "matter": false,
+    "method": "plain",
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      [
+        "ISEAR",
+        7488,
+        1096,
+        -0.02564471080294954,
+        -0.047796532737762104,
+        -0.0003858056087950047
+      ],
+      [
+        "enVENT",
+        6600,
+        2379,
+        0.0026292610986349426,
+        -0.023563484186159698,
+        0.028107562089231604
+      ]
+    ],
+    "seconds": 30.693820900050923,
+    "unit": "TP203-vector"
+  },
+  "sheet": {
+    "question": "Does the same direction appear using only the text vectors?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR and enVENT, saved vectors on the encoder verified by TP212-readings.",
+    "size": "Run time 30.694 seconds.",
+    "columns": [
+      "Panel",
+      "Reports",
+      "People",
+      "Partial rank link",
+      "2.5%",
+      "97.5%"
+    ],
+    "rows": [
+      [
+        "ISEAR",
+        7488,
+        1096,
+        -0.02564471080294954,
+        -0.047796532737762104,
+        -0.0003858056087950047
+      ],
+      [
+        "enVENT",
+        6600,
+        2379,
+        0.0026292610986349426,
+        -0.023563484186159698,
+        0.028107562089231604
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The link was slightly negative in ISEAR and near zero in enVENT. Neither source repeated the positive questionnaire pattern.",
+    "limit": "ISEAR has no clear measure of how much the event mattered. The line remains open. Retrospective reports cannot establish what caused the feeling.",
+    "prior": "Five respondent folds. Cosine distance to training centres. Hold log words and nearness to the own centre. Average partial rank links by reports. Draw whole respondents 2,000 times, reranking within feeling.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_corner.py",
+      "docs/exchange/r48/R42-TP212-fields.md"
+    ]
+  }
+}
