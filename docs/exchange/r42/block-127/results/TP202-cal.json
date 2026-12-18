@@ -1,0 +1,377 @@
+{
+  "unit": "TP202-cal",
+  "pacificDate": "2026-12-18",
+  "armPin": "7ec365f42d84de009018ad61bf902780506124c1f00fcab6e7dbcaa99d99ce3e",
+  "sourceReceiptPin": "659c88a283756663400895d1d4c75302c8bdf1abce02b3cfffef410cbbb558c1",
+  "codePin": "0b8fd7b465532bdcf22caebe6b82fccee41734019fbc6014923fddaa4b1b4240",
+  "queuePin": "b207aff307d5c8990f75a98a6a7c7f50184c457e97270e259e8287a8cc03dc0f",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "margin": 0.025688168246171036,
+    "opened": true,
+    "operator": "6f4fe77cb7a8b20e89843fe3592d62a218b66319d10f45fac068bb7b25103f61",
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rises": {
+      "anger": true,
+      "shame": true
+    },
+    "rows": [
+      [
+        "shame",
+        "noise",
+        20,
+        0,
+        0,
+        -0.015146394395828402,
+        0.0135445270916167
+      ],
+      [
+        "shame",
+        "common",
+        20,
+        0,
+        0,
+        -0.011065235145416134,
+        0.007428264821893568
+      ],
+      [
+        "shame",
+        "typical",
+        20,
+        1,
+        0,
+        -0.004581135149562332,
+        0.01757383102461954
+      ],
+      [
+        "shame",
+        "length",
+        20,
+        1,
+        0,
+        -0.009628902582501417,
+        0.025688168246171036
+      ],
+      [
+        "shame",
+        "0.1",
+        20,
+        12,
+        0,
+        0.07236992694232317,
+        0.09286147113254684
+      ],
+      [
+        "shame",
+        "0.15",
+        20,
+        20,
+        0,
+        0.13346044918049865,
+        0.14673869897989178
+      ],
+      [
+        "shame",
+        "0.2",
+        20,
+        20,
+        0,
+        0.1718146942987795,
+        0.20602211604333173
+      ],
+      [
+        "shame",
+        "0.3",
+        20,
+        20,
+        0,
+        0.2832177695935666,
+        0.31145334042469813
+      ],
+      [
+        "shame",
+        "own",
+        20,
+        20,
+        0,
+        0.15801088732773183,
+        0.20791423961887795
+      ],
+      [
+        "anger",
+        "noise",
+        20,
+        0,
+        0,
+        -0.005445568250991947,
+        0.017895685458437786
+      ],
+      [
+        "anger",
+        "common",
+        20,
+        0,
+        0,
+        -0.004039980656126908,
+        0.0036180201339663784
+      ],
+      [
+        "anger",
+        "typical",
+        20,
+        0,
+        0,
+        -0.004695728380993407,
+        0.0005489296900363305
+      ],
+      [
+        "anger",
+        "length",
+        20,
+        0,
+        0,
+        -0.0033006677765289733,
+        0.0010977072847589689
+      ],
+      [
+        "anger",
+        "0.1",
+        20,
+        0,
+        0,
+        0.02982845419638567,
+        0.036601549989857395
+      ],
+      [
+        "anger",
+        "0.15",
+        20,
+        20,
+        0,
+        0.06426690987088618,
+        0.09274693962603617
+      ],
+      [
+        "anger",
+        "0.2",
+        20,
+        20,
+        0,
+        0.10902088611253116,
+        0.11896898579165148
+      ],
+      [
+        "anger",
+        "0.3",
+        20,
+        20,
+        0,
+        0.19762588861224384,
+        0.21750313091031967
+      ],
+      [
+        "anger",
+        "own",
+        20,
+        19,
+        0,
+        0.10497461968122665,
+        0.14304965859806215
+      ]
+    ],
+    "seconds": 1079.848092700122,
+    "smallest": {
+      "anger": 0.15,
+      "shame": 0.15
+    },
+    "unit": "TP202-cal"
+  },
+  "sheet": {
+    "question": "How large a planted link can the contrast recover?",
+    "prediction": "The contrast should carry information about reported intensity beyond length.",
+    "source": "Constructed worlds following the two TP188 sample layouts.",
+    "size": "360 simulations. 1079.848 seconds.",
+    "columns": [
+      "Layout",
+      "Signal",
+      "Trials",
+      "Met",
+      "Void",
+      "Median gain",
+      "95th percentile"
+    ],
+    "rows": [
+      [
+        "shame",
+        "noise",
+        20,
+        0,
+        0,
+        -0.015146394395828402,
+        0.0135445270916167
+      ],
+      [
+        "shame",
+        "common",
+        20,
+        0,
+        0,
+        -0.011065235145416134,
+        0.007428264821893568
+      ],
+      [
+        "shame",
+        "typical",
+        20,
+        1,
+        0,
+        -0.004581135149562332,
+        0.01757383102461954
+      ],
+      [
+        "shame",
+        "length",
+        20,
+        1,
+        0,
+        -0.009628902582501417,
+        0.025688168246171036
+      ],
+      [
+        "shame",
+        "0.1",
+        20,
+        12,
+        0,
+        0.07236992694232317,
+        0.09286147113254684
+      ],
+      [
+        "shame",
+        "0.15",
+        20,
+        20,
+        0,
+        0.13346044918049865,
+        0.14673869897989178
+      ],
+      [
+        "shame",
+        "0.2",
+        20,
+        20,
+        0,
+        0.1718146942987795,
+        0.20602211604333173
+      ],
+      [
+        "shame",
+        "0.3",
+        20,
+        20,
+        0,
+        0.2832177695935666,
+        0.31145334042469813
+      ],
+      [
+        "shame",
+        "own",
+        20,
+        20,
+        0,
+        0.15801088732773183,
+        0.20791423961887795
+      ],
+      [
+        "anger",
+        "noise",
+        20,
+        0,
+        0,
+        -0.005445568250991947,
+        0.017895685458437786
+      ],
+      [
+        "anger",
+        "common",
+        20,
+        0,
+        0,
+        -0.004039980656126908,
+        0.0036180201339663784
+      ],
+      [
+        "anger",
+        "typical",
+        20,
+        0,
+        0,
+        -0.004695728380993407,
+        0.0005489296900363305
+      ],
+      [
+        "anger",
+        "length",
+        20,
+        0,
+        0,
+        -0.0033006677765289733,
+        0.0010977072847589689
+      ],
+      [
+        "anger",
+        "0.1",
+        20,
+        0,
+        0,
+        0.02982845419638567,
+        0.036601549989857395
+      ],
+      [
+        "anger",
+        "0.15",
+        20,
+        20,
+        0,
+        0.06426690987088618,
+        0.09274693962603617
+      ],
+      [
+        "anger",
+        "0.2",
+        20,
+        20,
+        0,
+        0.10902088611253116,
+        0.11896898579165148
+      ],
+      [
+        "anger",
+        "0.3",
+        20,
+        20,
+        0,
+        0.19762588861224384,
+        0.21750313091031967
+      ],
+      [
+        "anger",
+        "own",
+        20,
+        19,
+        0,
+        0.10497461968122665,
+        0.14304965859806215
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "Both layouts recovered .15. The largest null margin was 0.025688. Planting a link in only the own reading gave 20 of 20 hits on the smaller layout and 19 of 20 on the larger.",
+    "limit": "Intensity is one retrospective answer. A contrast can perform well on the strength of the own channel alone.",
+    "prior": "20 trials per cell. Compare 50 rotations against the contrast and require the registered gain and uncertainty checks. Pool the largest null 95th percentile across both layouts. Require rising sensitivity and 16 recoveries per layout.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_contrast.py",
+      "docs/exchange/r48/R42-TP212-ints.md"
+    ]
+  }
+}
