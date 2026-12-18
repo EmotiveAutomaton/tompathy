@@ -1,0 +1,171 @@
+{
+  "unit": "TP206-joy",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "8e927e3c7a76566dc2b5f9a01fed50a17517ff5f19e56886a01f172e43252f3d",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "registrationPin": "53f012bf7b68f9af782b03ce45bc23224e74556f95bca4587ee817b7d21170f6",
+  "planPin": "29b40876f60f490f1537aad03c36657124f8a2a2d52fe2186fd44b2f2b5c84d5",
+  "codePin": "2b966dcb2cef38e7ec01b9b2740cade05078d3d90849adc7e247e1ce157327d5",
+  "aggregate": {
+    "fits": {
+      "0": {
+        "band": [
+          12.415483246220228,
+          36.53185304718288
+        ],
+        "below": 300,
+        "dev": 1489.2564680466198,
+        "df": 24
+      },
+      "b1": {
+        "band": [
+          5.481324337789118,
+          27.80549736157428
+        ],
+        "below": 300,
+        "dev": 428.6918731146895,
+        "df": 15
+      },
+      "b2": {
+        "band": [
+          2.4383573448893445,
+          15.610483975520632
+        ],
+        "below": 300,
+        "dev": 135.19322978951618,
+        "df": 8,
+        "distance": 0.36954776481346374,
+        "scores": [
+          [
+            0.9511877679994225,
+            0.3632242525688916
+          ],
+          [
+            0.25990066123424777,
+            0.5453549044963278
+          ],
+          [
+            -0.2986684916092456,
+            2.0244434895180112
+          ],
+          [
+            -0.007054939294399123,
+            -0.5622433148000446
+          ],
+          [
+            0.5841357253707751,
+            -0.8285788974858264
+          ],
+          [
+            0.7643642163842241,
+            -1.0153124361528365
+          ],
+          [
+            -2.242647654329983,
+            -0.610195986915781
+          ]
+        ]
+      },
+      "c": {
+        "band": [
+          7.0341263417138125,
+          30.400505354686786
+        ],
+        "below": 300,
+        "dev": 398.09130476757366,
+        "df": 16,
+        "fearAnger": 0.41717579231743207
+      },
+      "c3": {
+        "band": [
+          4.430508836178848,
+          25.33133801308459
+        ],
+        "below": 300,
+        "dev": 310.9998616451665,
+        "df": 12,
+        "fearAnger": 0.3176517346998831
+      }
+    },
+    "seconds": 1.9040126507170498
+  },
+  "sheet": {
+    "question": "How closely do the fitted models reproduce the coping counts?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR coping table, TP185-coping-table. Warriner, Kuperman and Brysbaert (2013) norms. Goodman (1979).",
+    "size": "Seven rows with joy, five codes. 1.904 seconds.",
+    "columns": [
+      "Model",
+      "df",
+      "Deviance",
+      "Reference below of 300",
+      "2.5%",
+      "97.5%",
+      "Fear + anger residual share",
+      "Distance ratio"
+    ],
+    "rows": [
+      [
+        "0",
+        24,
+        1489.2564680466198,
+        300,
+        12.415483246220228,
+        36.53185304718288,
+        null,
+        null
+      ],
+      [
+        "b1",
+        15,
+        428.6918731146895,
+        300,
+        5.481324337789118,
+        27.80549736157428,
+        null,
+        null
+      ],
+      [
+        "b2",
+        8,
+        135.19322978951618,
+        300,
+        2.4383573448893445,
+        15.610483975520632,
+        null,
+        0.36954776481346374
+      ],
+      [
+        "c",
+        16,
+        398.09130476757366,
+        300,
+        7.0341263417138125,
+        30.400505354686786,
+        0.41717579231743207,
+        null
+      ],
+      [
+        "c3",
+        12,
+        310.9998616451665,
+        300,
+        4.430508836178848,
+        25.33133801308459,
+        0.3176517346998831,
+        null
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The two free dimensions had the lowest deviance, 135.193. Every observed deviance exceeded all 300 draws from its own model. Row scores for b2 in fear, anger, sadness, disgust, shame, guilt, joy order are (+0.951, +0.363), (+0.260, +0.545), (-0.299, +2.024), (-0.007, -0.562), (+0.584, -0.829), (+0.764, -1.015), (-2.243, -0.610).",
+    "limit": "The table was already seen. Independent row draws omit shared respondents. Single words stand in for feelings. Answers followed the event.",
+    "prior": "Conditional multinomial likelihood profiles row totals. Models 0, b1, b2, c and c3 use independence, one or two free axes, and two or three fixed norms. Weighted orthonormal b2 row axes. References use 300 refitted multinomial tables per model when shown.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-123/counts45C-plan.json",
+      "scripts/w39_week42_cpu16.py",
+      "scripts/w39_week42_r45_b.py",
+      "docs/exchange/r48/R42-TP197-line.md"
+    ]
+  }
+}
