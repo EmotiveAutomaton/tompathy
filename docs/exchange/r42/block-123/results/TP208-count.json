@@ -1,0 +1,246 @@
+{
+  "unit": "TP208-count",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "ea6df4869faff12f032093a639b0a48019a9a888c9984be60eff15eb4a33c0c9",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "registrationPin": "f64a28b84f56ea057a90b5848d2a395e4dc15645742681e22d0f698de956a603",
+  "planPin": "72bd915bf59fcaaa8a6c11826e636700e3029745402e73cf098912fad0f3e879",
+  "codePin": "8f1eedb7d49b2cded361ccb966ed8f5b09a64d5ef1a1c608326b88b445d64f4c",
+  "aggregate": {
+    "binding": "efc5a67ddb79343262d98592c4a391cbad85767c0b9aa7f9bdd82bdfc0c0f191",
+    "edges": 90905,
+    "forward": {
+      "cells": [
+        [
+          "same-pleasant",
+          537,
+          403,
+          13.866666666666667
+        ],
+        [
+          "other-pleasant",
+          169,
+          143,
+          11.716666666666667
+        ],
+        [
+          "same-rest",
+          1550,
+          937,
+          2.575
+        ],
+        [
+          "other-rest",
+          444,
+          333,
+          7.683333333333334
+        ],
+        [
+          "same-unread",
+          1761,
+          987,
+          3.533333333333333
+        ],
+        [
+          "other-unread",
+          840,
+          557,
+          11.75
+        ],
+        [
+          "none",
+          5993,
+          2349,
+          9.233333333333333
+        ]
+      ],
+      "censored": 8930,
+      "cut": 4.0,
+      "eligible": true,
+      "ties": 1465,
+      "total": 21689,
+      "valuesPin": "381f4b5026eefef8c50a8c9375aed7b90e9bac9379ddaaa1c5cec047f86587e4"
+    },
+    "orderPin": "91b13cc829a7d357fcbf0e5732023c083c44248c39d97827dde4effad1a30d2e",
+    "previousMissing": 26,
+    "reverse": {
+      "cells": [
+        [
+          "same-pleasant",
+          609,
+          499,
+          4.0
+        ],
+        [
+          "other-pleasant",
+          192,
+          151,
+          26.78333333333333
+        ],
+        [
+          "same-rest",
+          2124,
+          1395,
+          1.7583333333333333
+        ],
+        [
+          "other-rest",
+          342,
+          259,
+          19.733333333333334
+        ],
+        [
+          "same-unread",
+          2509,
+          1567,
+          2.1166666666666667
+        ],
+        [
+          "other-unread",
+          1292,
+          763,
+          27.15833333333333
+        ],
+        [
+          "none",
+          5294,
+          1982,
+          12.541666666666668
+        ]
+      ],
+      "censored": 7912,
+      "cut": 4.0,
+      "eligible": true,
+      "ties": 1415,
+      "total": 21689,
+      "valuesPin": "107022c3d028661fd8b26bc2908e7c072fa0e8fcc6e5a0947621828158003b65"
+    },
+    "rosterPin": "691b06755f749a84758e6bce4d3cb496061ce6e75cfbd39014ce24abc249878e",
+    "seconds": 16.721770734060556,
+    "unread": 44216
+  },
+  "sheet": {
+    "question": "How many high-RAGE replies have a later same-person or other-person response?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "Wikipedia talk pages, CC BY-SA 4.0. Q33 RAGE and Q80/Q81 pleasantness.",
+    "size": "391,294 messages, 90,905 evaluation edges. 16.722 seconds.",
+    "columns": [
+      "Order",
+      "Response",
+      "Triples",
+      "Writers",
+      "Median hours"
+    ],
+    "rows": [
+      [
+        "forward",
+        "same-pleasant",
+        537,
+        403,
+        13.866666666666667
+      ],
+      [
+        "forward",
+        "other-pleasant",
+        169,
+        143,
+        11.716666666666667
+      ],
+      [
+        "forward",
+        "same-rest",
+        1550,
+        937,
+        2.575
+      ],
+      [
+        "forward",
+        "other-rest",
+        444,
+        333,
+        7.683333333333334
+      ],
+      [
+        "forward",
+        "same-unread",
+        1761,
+        987,
+        3.533333333333333
+      ],
+      [
+        "forward",
+        "other-unread",
+        840,
+        557,
+        11.75
+      ],
+      [
+        "forward",
+        "none",
+        5993,
+        2349,
+        9.233333333333333
+      ],
+      [
+        "reverse",
+        "same-pleasant",
+        609,
+        499,
+        4.0
+      ],
+      [
+        "reverse",
+        "other-pleasant",
+        192,
+        151,
+        26.78333333333333
+      ],
+      [
+        "reverse",
+        "same-rest",
+        2124,
+        1395,
+        1.7583333333333333
+      ],
+      [
+        "reverse",
+        "other-rest",
+        342,
+        259,
+        19.733333333333334
+      ],
+      [
+        "reverse",
+        "same-unread",
+        2509,
+        1567,
+        2.1166666666666667
+      ],
+      [
+        "reverse",
+        "other-unread",
+        1292,
+        763,
+        27.15833333333333
+      ],
+      [
+        "reverse",
+        "none",
+        5294,
+        1982,
+        12.541666666666668
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Both orders clear 150 triples and 80 people in both pleasant cells. Of 90,905 eligible edges, 44,216 lack complete readings, including 26 with an earlier missing response. Seed 0 fixes Q93 order.",
+    "limit": "A reader score cannot establish anger or what ended it. People choose whom to answer. The analyst owns registration of any new test.",
+    "prior": "Each order has 21,689 indexes. No next message in seven days removes 8,930 forward and 7,912 reverse. Ties remove 1,465 and 1,415. Keep the first direct reply before the next message. Use each writer’s inclusive 80th percentile and the inclusive upper third of valid edge pleasantness (4 or higher). Unread is separate from lower scores.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-123/talk45B-plan.json",
+      "scripts/w39_week42_cpu16.py",
+      "scripts/w39_week42_r45_b.py",
+      "scripts/w39_week42_r45_talk.py"
+    ]
+  }
+}
