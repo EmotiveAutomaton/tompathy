@@ -1,0 +1,130 @@
+{
+  "unit": "TP205-cal-deep",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "6c1da64cc87532e010b1174f6e06323ea38b2fb9e04f29dc56e9efd52cb3ebdc",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "registrationPin": "dddc3b66036ef2f146f2299375beab3868f093a7189adb1cbff3e2036e140523",
+  "planPin": "86df7a490ceabd13e378605376a8adbc757f952b47d0771d60d10e435c4aec2b",
+  "codePin": "9745176113808875a1e0d77d83f9a597e71487467554c2f8ad0e63eded61a47d",
+  "aggregate": {
+    "buildPin": "75d658ff6b4a4ad3a18e306676afc1ad433cfd2160feee8ea51ff0ae6557a489",
+    "opened": true,
+    "rows": [
+      [
+        "anger",
+        100,
+        38,
+        73,
+        81
+      ],
+      [
+        "fear",
+        100,
+        38,
+        70,
+        76
+      ],
+      [
+        "sadness",
+        100,
+        38,
+        64,
+        73
+      ],
+      [
+        "disgust",
+        100,
+        46,
+        65,
+        75
+      ],
+      [
+        "shame",
+        100,
+        17,
+        44,
+        67
+      ],
+      [
+        "pooled",
+        500,
+        177,
+        316,
+        372
+      ]
+    ],
+    "seconds": 1098.7712498987094
+  },
+  "sheet": {
+    "question": "Can a corner head recover increasing links to a hidden direction?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "enVENT, 6,600 events from 2,379 writers. TP205-build.",
+    "size": "Five writer folds. Five feelings and 100 directions at three links each. Reused 300 combinations and added 1,200 in 1098.771 seconds.",
+    "columns": [
+      "Kind",
+      "Trials per link",
+      ".10",
+      ".20",
+      ".30"
+    ],
+    "rows": [
+      [
+        "anger",
+        100,
+        38,
+        73,
+        81
+      ],
+      [
+        "fear",
+        100,
+        38,
+        70,
+        76
+      ],
+      [
+        "sadness",
+        100,
+        38,
+        64,
+        73
+      ],
+      [
+        "disgust",
+        100,
+        46,
+        65,
+        75
+      ],
+      [
+        "shame",
+        100,
+        17,
+        44,
+        67
+      ],
+      [
+        "pooled",
+        500,
+        177,
+        316,
+        372
+      ]
+    ],
+    "verdict": "calibration",
+    "headline": "Recovery increased for every feeling. Across 500 trials per link it rose from 177 (35.4%) to 316 (63.2%) to 372 (74.4%). Only the first condition was tested. The two-source verdict remains inconclusive.",
+    "limit": "A first-panel comparison alone cannot decide the two-source claim. Corner selection and high intensity can overlap.",
+    "prior": "Train on the upper third along each hidden direction. Reuse the original 20 seeded directions per feeling and add 80. Compare each new gain with its own 95th percentile from the same 100 random thirds. Keep all original thresholds. This operator has no single fitted margin to replace. Generate standardised targets correlated .10, .20 and .30 with the projection using matched orthogonal noise. Require point gain above the 95th percentile of 100 fixed random thirds at each link. Use op_blocks point gains without interval decisions.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-123/deep45A-plan.json",
+      "scripts/w39_week42_cpu16.py",
+      "scripts/w39_week42_r45_b.py",
+      "scripts/w39_week42_r45_heads.py",
+      "scripts/w39_week42_r45_first.py",
+      "scripts/w39_week42_r45_trials.py",
+      "docs/exchange/r48/R42-TP205-cal.md",
+      "docs/exchange/r48/R42-TP205-tally.md"
+    ]
+  }
+}
