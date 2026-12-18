@@ -1,0 +1,71 @@
+{
+  "unit": "TP207-confirm",
+  "pacificDate": "2026-12-18",
+  "armPin": "cadcb3811afaf840bc0730ad4a9c10f00b1af94b986766130ae30b25d9cb63f6",
+  "sourceReceiptPin": "1c197643a4abcaaeea8b8a4d5447b413575d8b9035d17f5bc9728409e8eb0140",
+  "codePin": "7ed76d0000afcb3e35431555e2583dae0f89c213abedc0fb1a3b8a17dff58477",
+  "queuePin": "a92f1ebeabc6bc8ee2aae80cb11ad579325866d85f96d7e5ae71e87bdcae105b",
+  "aggregate": {
+    "annotated": 4615,
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "closed": "Agreement below .60 or undefined",
+    "gate": {
+      "kappa": 0.5992226399241719,
+      "marked": 857,
+      "missing": 7304,
+      "n": 4615,
+      "nShuffles": 200,
+      "negative": 3758,
+      "otherSide": 1054,
+      "shuffled": [
+        -0.0312942544742695,
+        0.00035991797178522593,
+        0.026683554101560467
+      ]
+    },
+    "gateMissing": 0,
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "readerPin": "a88501d04baad23bd539c967c3be99f37a85170b2abd33e0bb2ace36dae29552",
+    "seconds": 0.3600870999507606,
+    "unit": "TP207-confirm"
+  },
+  "sheet": {
+    "question": "Can reader W reproduce the small-talk annotations?",
+    "prediction": "Agreement must reach .60 before testing the proposed association.",
+    "source": "CaSiNo annotations and G67.",
+    "size": "4,615 labelled turns across 396 dialogues. 0.360 seconds.",
+    "columns": [
+      "Compared",
+      "Missing in gate",
+      "W positives",
+      "Reference positives",
+      "Kappa",
+      "Shuffle low",
+      "Shuffle median",
+      "Shuffle high"
+    ],
+    "rows": [
+      [
+        4615,
+        0,
+        857,
+        1054,
+        0.5992226399241719,
+        -0.0312942544742695,
+        0.00035991797178522593,
+        0.026683554101560467
+      ]
+    ],
+    "verdict": "gate failed",
+    "headline": "Agreement was 0.599222640, below .60. The unlabelled confirmation was withheld.",
+    "limit": "The 7,304 rows without a comparable annotation include three turns in annotated dialogues. They are outside the gate. The original TP198 association has no new confirmation.",
+    "prior": "Require unrounded Cohen kappa of at least .60. Compare complete pairs only. Show the 2.5th, 50th and 97.5th percentiles after 200 permutations. The shuffle interval describes chance agreement.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_reader.py",
+      "docs/exchange/r48/R42-G67.md",
+      "docs/exchange/r48/R42-TP207-bind.md",
+      "scripts/w39_week42_r44_gate.py"
+    ]
+  }
+}
