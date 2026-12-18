@@ -1,0 +1,75 @@
+{
+  "unit": "TP203-halves-second",
+  "pacificDate": "2026-12-18",
+  "armPin": "e5f9ad48ab7ef6eff946d085381c2bd9e50ca87b15790f59d0c605d6667775ed",
+  "sourceReceiptPin": "634519e76622c088be8b8c5dd268aa0796cbb1a0df8530955aca9bc185fccb54",
+  "codePin": "fb103f280b2f47c9d28469900a8f02a27018b4e97dd9deed72d2e27e18bd2c72",
+  "queuePin": "621dcfb4dcb5096a5d0c3c4ee19a0068077b9699bc5c3bb76e48a0b04ce8ace5",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "matter": false,
+    "method": "plain",
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      [
+        "0",
+        3734,
+        548,
+        0.10181571989740945,
+        0.06848458190357329,
+        0.13410908474965075
+      ],
+      [
+        "1",
+        3754,
+        548,
+        0.08362862325299202,
+        0.050051035956107444,
+        0.11548372884703306
+      ]
+    ],
+    "seconds": 13.661588999908417,
+    "unit": "TP203-halves-second"
+  },
+  "sheet": {
+    "question": "Does the descriptive direction repeat in both respondent halves?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR, 7,666 reports. TP212-fields and TP212-ints.",
+    "size": "Run time 13.662 seconds.",
+    "columns": [
+      "Panel",
+      "Reports",
+      "People",
+      "Partial rank link",
+      "2.5%",
+      "97.5%"
+    ],
+    "rows": [
+      [
+        "0",
+        3734,
+        548,
+        0.10181571989740945,
+        0.06848458190357329,
+        0.13410908474965075
+      ],
+      [
+        "1",
+        3754,
+        548,
+        0.08362862325299202,
+        0.050051035956107444,
+        0.11548372884703306
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Both halves were positive at +.10182 and +.08363. Neither reached the control margin or .20.",
+    "limit": "ISEAR has no clear measure of how much the event mattered. The line remains open. Retrospective reports cannot establish what caused the feeling.",
+    "prior": "Use 23 closed fields apart from intensity and the feeling label. Centre and scale each code indicator across reports. Negative codes and unmarked questionnaire answers take their mean. Keep zero as a response on physical and expression counts and flags. Five respondent folds fit corners. Average within-feeling partial ranks by report count holding own nearness. Draw whole respondents 2,000 times, repeating ranks and partialling on fixed distances.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_corner.py",
+      "docs/exchange/r48/R42-TP212-fields.md"
+    ]
+  }
+}
