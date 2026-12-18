@@ -1,0 +1,110 @@
+{
+  "unit": "TP202-fitted",
+  "pacificDate": "2026-12-18",
+  "armPin": "7ec365f42d84de009018ad61bf902780506124c1f00fcab6e7dbcaa99d99ce3e",
+  "sourceReceiptPin": "a0383daaf4cadf3a617305a4d61a9211b0a6a290c59796433b0badc29e33ff85",
+  "codePin": "0b8fd7b465532bdcf22caebe6b82fccee41734019fbc6014923fddaa4b1b4240",
+  "queuePin": "b207aff307d5c8990f75a98a6a7c7f50184c457e97270e259e8287a8cc03dc0f",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      [
+        "anger",
+        1085,
+        0.008739716243078163,
+        -0.013438032882148156,
+        0.032155397702006004
+      ],
+      [
+        "fear",
+        1076,
+        -0.0049969954079017165,
+        -0.01180151798410421,
+        0.0020529458497863377
+      ],
+      [
+        "sadness",
+        1083,
+        0.1254298535420673,
+        0.06673950471750065,
+        0.1851928351718811
+      ],
+      [
+        "disgust",
+        1057,
+        -0.015030112719914664,
+        -0.03512216585846449,
+        0.005750631038367309
+      ],
+      [
+        "shame",
+        1046,
+        0.022400601775072443,
+        -0.010139377284363609,
+        0.0550929796059409
+      ]
+    ],
+    "seconds": 6.311883999966085,
+    "unit": "TP202-fitted"
+  },
+  "sheet": {
+    "question": "What transfers when the contrast weights are fitted to the first panel?",
+    "prediction": "The contrast should carry information about reported intensity beyond length.",
+    "source": "enVENT training and ISEAR evaluation. TP212-readings.",
+    "size": "7,488 valid intensities among 7,666 event reports. 6.312 seconds.",
+    "columns": [
+      "Kind",
+      "N",
+      "Gain",
+      "2.5%",
+      "97.5%"
+    ],
+    "rows": [
+      [
+        "anger",
+        1085,
+        0.008739716243078163,
+        -0.013438032882148156,
+        0.032155397702006004
+      ],
+      [
+        "fear",
+        1076,
+        -0.0049969954079017165,
+        -0.01180151798410421,
+        0.0020529458497863377
+      ],
+      [
+        "sadness",
+        1083,
+        0.1254298535420673,
+        0.06673950471750065,
+        0.1851928351718811
+      ],
+      [
+        "disgust",
+        1057,
+        -0.015030112719914664,
+        -0.03512216585846449,
+        0.005750631038367309
+      ],
+      [
+        "shame",
+        1046,
+        0.022400601775072443,
+        -0.010139377284363609,
+        0.0550929796059409
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Only sadness had a positive gain with an interval above zero. Its fitted gain was 0.12543.",
+    "limit": "Intensity is one retrospective answer. A contrast can perform well on the strength of the own channel alone.",
+    "prior": "Fit a ridge model with penalty 1 within each kind on the first panel, adjusting for length. Apply the reading coefficients to standardised ISEAR data without refitting those weights. Omit the constant first-panel SHAME predictor. Five respondent folds, 2,000 draws.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_contrast.py",
+      "docs/exchange/r48/R42-TP212-ints.md"
+    ]
+  }
+}
