@@ -1,0 +1,167 @@
+{
+  "unit": "TP207-bind",
+  "pacificDate": "2026-12-18",
+  "armPin": "6928bcbdf0fbdf92bace5e03033ee3a3fce4659a99bff9f3812a0142448e23d0",
+  "sourceReceiptPin": "5badf58d66e19a9fc87c32f7e5276b34af5a71f920cd3ec9f7a0d22b5d3a5727",
+  "codePin": "1746a4f47627a8b81c4deee93d9c4607263fdca6f54592fc9bf5c453fa0dab94",
+  "queuePin": "febfbbd122c3efb66e82393284fb2c449bf4852aba6db159b6ebb208d7b5c4d5",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "cells": [
+      {
+        "beta": 0.0,
+        "cell": "NOTHING",
+        "confirmed": 0,
+        "n": 100,
+        "recovered": 0,
+        "typed": 0.0,
+        "voidFits": 0
+      },
+      {
+        "beta": -0.3,
+        "cell": "ONE-",
+        "confirmed": 0,
+        "n": 100,
+        "recovered": 0,
+        "typed": 0.0,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.3,
+        "cell": "ONE+",
+        "confirmed": 0,
+        "n": 100,
+        "recovered": 0,
+        "typed": 0.0,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.0,
+        "cell": "TWO.1",
+        "confirmed": 0,
+        "n": 20,
+        "recovered": 0,
+        "typed": 0.1,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.0,
+        "cell": "TWO.2",
+        "confirmed": 1,
+        "n": 20,
+        "recovered": 1,
+        "typed": 0.2,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.0,
+        "cell": "TWO.4",
+        "confirmed": 19,
+        "n": 20,
+        "recovered": 19,
+        "typed": 0.4,
+        "voidFits": 0
+      },
+      {
+        "beta": 0.3,
+        "cell": "TWO.4+",
+        "confirmed": 6,
+        "n": 20,
+        "recovered": 6,
+        "typed": 0.4,
+        "voidFits": 0
+      }
+    ],
+    "dims": {
+      "384": 11919
+    },
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rises": true,
+    "seconds": 1.6337103999685496,
+    "turns": 11919,
+    "unit": "TP207-bind",
+    "unlabelled": 7301
+  },
+  "sheet": {
+    "question": "Are negotiation vectors held and does small-talk recovery rise with the planted pair?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "CaSiNo ordinary turns, Q62 and TP198-cal.",
+    "size": "11,919 turns in 1,030 dialogues. 396 labelled dialogues. 1.634 seconds.",
+    "columns": [
+      "Cell",
+      "Common beta",
+      "Typed size",
+      "Panels",
+      "Recovered",
+      "Confirmed"
+    ],
+    "rows": [
+      [
+        "NOTHING",
+        0.0,
+        0.0,
+        100,
+        0,
+        0
+      ],
+      [
+        "ONE-",
+        -0.3,
+        0.0,
+        100,
+        0,
+        0
+      ],
+      [
+        "ONE+",
+        0.3,
+        0.0,
+        100,
+        0,
+        0
+      ],
+      [
+        "TWO.1",
+        0.0,
+        0.1,
+        20,
+        0,
+        0
+      ],
+      [
+        "TWO.2",
+        0.0,
+        0.2,
+        20,
+        1,
+        1
+      ],
+      [
+        "TWO.4",
+        0.0,
+        0.4,
+        20,
+        19,
+        19
+      ],
+      [
+        "TWO.4+",
+        0.3,
+        0.4,
+        20,
+        6,
+        6
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All 11,919 turns have saved 384-dimensional vectors. The 634 unlabelled dialogues contain 7,301 turns. Recovery rose from 0 to 1 to 19 of 20 at zero common effect.",
+    "limit": "Constructed recovery does not qualify reader W. Confirmation requires kappa of at least 0.60 against the existing annotations.",
+    "prior": "The common-effect 0.4 cell is a separate stress check. No new encoding. Preserve the original small-talk fit.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45.py",
+      "docs/exchange/r42/block-125/armed.json",
+      "docs/exchange/r48/R42-TP198-cal.md"
+    ]
+  }
+}
