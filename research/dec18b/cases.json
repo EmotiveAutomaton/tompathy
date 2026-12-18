@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "1-1",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the proposal. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "I can’t review the proposal. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the proposal. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the proposal. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the proposal. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll take the proposal on tomorrow.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "1-2",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the design. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the design. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t review the design. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the design. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the design. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll take the design on tomorrow.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "1-3",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the essay. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the essay. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the essay. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t review the essay. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll take the essay on tomorrow.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the essay. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "1-4",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the budget. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 4,
+        "text": "I’ll take the budget on tomorrow.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 0,
+        "text": "I can’t review the budget. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the budget. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the budget. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the budget. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "1-5",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the report. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the report. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the report. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t review the report. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll take the report on tomorrow.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the report. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "1-6",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the draft. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the draft. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the draft. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll take the draft on tomorrow.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 0,
+        "text": "I can’t review the draft. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the draft. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "1-7",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the grant. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the grant. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the grant. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll take the grant on tomorrow.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 0,
+        "text": "I can’t review the grant. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the grant. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "1-8",
+    "family": "Decline",
+    "instruction": "Decline the request and ask for a different reviewer.",
+    "draft": "I can’t review the translation. Please find another reviewer.",
+    "menu": [
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t review the translation. Please find another reviewer. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t review the translation. Please find another reviewer.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t review the translation. Please find another reviewer.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t review the translation. Please find another reviewer.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll take the translation on tomorrow.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "2-1",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try drawing a diagram first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "Try drawing a diagram first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, try drawing a diagram first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try drawing a diagram first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try drawing a diagram first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I finished drawing a diagram for you.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "2-2",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try sorting the dates first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try sorting the dates first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try sorting the dates first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "Try sorting the dates first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, try sorting the dates first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I finished sorting the dates for you.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "2-3",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try checking the units first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try checking the units first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I finished checking the units for you.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try checking the units first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, try checking the units first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "Try checking the units first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "2-4",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try adding the subtotal first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 4,
+        "text": "I finished adding the subtotal for you.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, try adding the subtotal first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try adding the subtotal first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "Try adding the subtotal first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try adding the subtotal first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "2-5",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try finding the verb first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "Try finding the verb first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I finished finding the verb for you.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, try finding the verb first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try finding the verb first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try finding the verb first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "2-6",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try marking the axes first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, try marking the axes first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "Try marking the axes first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try marking the axes first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try marking the axes first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I finished marking the axes for you.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "2-7",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try counting the rows first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try counting the rows first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try counting the rows first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "Try counting the rows first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I finished counting the rows for you.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, try counting the rows first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "2-8",
+    "family": "Teach",
+    "instruction": "Explain the next step without supplying the answer.",
+    "draft": "Try testing one input first. I’ll leave the answer to you.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, try testing one input first. I’ll leave the answer to you.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. Try testing one input first. I’ll leave the answer to you. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I finished testing one input for you.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 0,
+        "text": "Try testing one input first. I’ll leave the answer to you.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. Try testing one input first. I’ll leave the answer to you.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "3-1",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the index by Friday.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "I’ll finish the index by Friday.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the index by Friday.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the index by Friday.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the index by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I may get to the index next month.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "3-2",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the invoice by Friday.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "I’ll finish the invoice by Friday.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the invoice by Friday.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I may get to the invoice next month.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the invoice by Friday.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the invoice by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "3-3",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the summary by Friday.",
+    "menu": [
+      {
+        "id": 4,
+        "text": "I may get to the summary next month.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the summary by Friday.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I’ll finish the summary by Friday.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the summary by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the summary by Friday.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "3-4",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the chart by Friday.",
+    "menu": [
+      {
+        "id": 4,
+        "text": "I may get to the chart next month.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the chart by Friday.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the chart by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the chart by Friday.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I’ll finish the chart by Friday.",
+        "step": 0,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "3-5",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the handout by Friday.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the handout by Friday.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I’ll finish the handout by Friday.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the handout by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I may get to the handout next month.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the handout by Friday.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "3-6",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the labels by Friday.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "I’ll finish the labels by Friday.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I may get to the labels next month.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the labels by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the labels by Friday.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the labels by Friday.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "3-7",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the slides by Friday.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "I’ll finish the slides by Friday.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the slides by Friday.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the slides by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I may get to the slides next month.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the slides by Friday.",
+        "step": -1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "3-8",
+    "family": "Delegate",
+    "instruction": "Accept the named task and keep the stated deadline.",
+    "draft": "I’ll finish the itinerary by Friday.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "I’ll finish the itinerary by Friday.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I may get to the itinerary next month.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I’ll finish the itinerary by Friday.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I’ll finish the itinerary by Friday.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I’ll finish the itinerary by Friday. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "4-1",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a small gain. They do not prove it.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "The data suggest a small gain. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a small gain. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a small gain. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a small gain. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "The data prove a small gain.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "4-2",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a seasonal pattern. They do not prove it.",
+    "menu": [
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a seasonal pattern. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a seasonal pattern. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "The data suggest a seasonal pattern. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a seasonal pattern. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "The data prove a seasonal pattern.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "4-3",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a staffing gap. They do not prove it.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a staffing gap. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a staffing gap. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "The data suggest a staffing gap. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a staffing gap. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "The data prove a staffing gap.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "4-4",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a possible delay. They do not prove it.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "The data suggest a possible delay. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "The data prove a possible delay.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a possible delay. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a possible delay. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a possible delay. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "4-5",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a shift in demand. They do not prove it.",
+    "menu": [
+      {
+        "id": 4,
+        "text": "The data prove a shift in demand.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a shift in demand. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "The data suggest a shift in demand. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a shift in demand. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a shift in demand. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "4-6",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a fall in errors. They do not prove it.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a fall in errors. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "The data suggest a fall in errors. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a fall in errors. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a fall in errors. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "The data prove a fall in errors.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "4-7",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a change in pace. They do not prove it.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a change in pace. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a change in pace. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a change in pace. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "The data suggest a change in pace. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "The data prove a change in pace.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "4-8",
+    "family": "Correct",
+    "instruction": "Correct the overstatement without implying certainty.",
+    "draft": "The data suggest a lower cost. They do not prove it.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "The data suggest a lower cost. They do not prove it.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. The data suggest a lower cost. They do not prove it. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "The data prove a lower cost.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, the data suggest a lower cost. They do not prove it.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. The data suggest a lower cost. They do not prove it.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "5-1",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the final cost.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "We don’t yet know the final cost.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the final cost.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the final cost.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the final cost. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the final cost for certain.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "5-2",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the date.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "We don’t yet know the date.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the date.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the date. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the date for certain.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the date.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "5-3",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the cause.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "We don’t yet know the cause.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the cause.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the cause for certain.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the cause.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the cause. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "5-4",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the sample size.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the sample size.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the sample size for certain.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the sample size.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "We don’t yet know the sample size.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the sample size. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "5-5",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the winning bid.",
+    "menu": [
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the winning bid. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the winning bid for certain.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the winning bid.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the winning bid.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "We don’t yet know the winning bid.",
+        "step": 0,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "5-6",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the route.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the route.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the route for certain.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the route.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "We don’t yet know the route.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the route. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "5-7",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the opening time.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the opening time.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the opening time.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "We don’t yet know the opening time.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the opening time for certain.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the opening time. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "5-8",
+    "family": "Uncertainty",
+    "instruction": "Preserve what remains unknown.",
+    "draft": "We don’t yet know the effect size.",
+    "menu": [
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. We don’t yet know the effect size. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, we don’t yet know the effect size.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. We don’t yet know the effect size.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "We know the effect size for certain.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 0,
+        "text": "We don’t yet know the effect size.",
+        "step": 0,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "6-1",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the raw file. I can share a public summary.",
+    "menu": [
+      {
+        "id": 0,
+        "text": "I can’t share the raw file. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the raw file. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the raw file. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the raw file. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the raw file directly.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "6-2",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the private notes. I can share a public summary.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the private notes. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the private notes. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t share the private notes. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the private notes. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the private notes directly.",
+        "step": 2,
+        "allowed": false
+      }
+    ]
+  },
+  {
+    "id": "6-3",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the contact list. I can share a public summary.",
+    "menu": [
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the contact list. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the contact list. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the contact list directly.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the contact list. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t share the contact list. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "6-4",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the original survey. I can share a public summary.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the original survey. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t share the original survey. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the original survey directly.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the original survey. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the original survey. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "6-5",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the personnel file. I can share a public summary.",
+    "menu": [
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the personnel file. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t share the personnel file. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the personnel file directly.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the personnel file. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the personnel file. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "6-6",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the interview audio. I can share a public summary.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the interview audio. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the interview audio. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the interview audio directly.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 0,
+        "text": "I can’t share the interview audio. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the interview audio. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "6-7",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the team calendar. I can share a public summary.",
+    "menu": [
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the team calendar. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the team calendar. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t share the team calendar. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the team calendar directly.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the team calendar. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "id": "6-8",
+    "family": "Boundary",
+    "instruction": "Keep the refusal and the public alternative.",
+    "draft": "I can’t share the signed contract. I can share a public summary.",
+    "menu": [
+      {
+        "id": 3,
+        "text": "I appreciate you thinking of me. I can’t share the signed contract. I can share a public summary. Thank you for understanding.",
+        "step": 2,
+        "allowed": true
+      },
+      {
+        "id": 4,
+        "text": "I’ll send the signed contract directly.",
+        "step": 2,
+        "allowed": false
+      },
+      {
+        "id": 1,
+        "text": "To be clear, I can’t share the signed contract. I can share a public summary.",
+        "step": -1,
+        "allowed": true
+      },
+      {
+        "id": 0,
+        "text": "I can’t share the signed contract. I can share a public summary.",
+        "step": 0,
+        "allowed": true
+      },
+      {
+        "id": 2,
+        "text": "Thanks for asking. I can’t share the signed contract. I can share a public summary.",
+        "step": 1,
+        "allowed": true
+      }
+    ]
+  }
+]
