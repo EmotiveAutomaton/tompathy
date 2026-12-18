@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-17T23:15:00-08:00",
+    "nextCheckPacific": "2026-12-18T11:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5123,7 +5123,7 @@
       "block-120": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
       "block-121": "40edf7984da9bb14d242292d7fe89e5596117a7a35f4624b28f26bff7402a807"
     },
-    "unitInventory": "docs/exchange/r42/DEC16_UNIT_STATE.md",
+    "unitInventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
       "workstation_cpu": {
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "No verified new TP181 roster or unused ID/IE work. All 17 existing TP168 checks filed. Await new inputs, workstation release or Friday closing at the first wake at or after 20:00 Pacific. TP192 stops at binding. TP196 frontier closed.",
-    "workstationCPU": "All prepared CPU units finished. All TP184 calibrations and the TP193 rotation control are filed. No remaining TP181 row has a verified roster. Q85 held the Spark GPU at 05:19 with 127,681 valid readings. TP193-drift needs all 138,829 priority rows. G60 remains parked at 16,120 valid readings.",
+    "nextPriority": "TP170 first at first wake on or after December 18 20:00 Pacific. Reconcile IW controls. Q93 after Q85. W exception G66 then G67. TP211 stage one on B last.",
+    "workstationCPU": "Block 131 TP202-cal-deep, then TP203-cal-deep and TP204-cal-deep.",
     "gate": {
       "opened": [
         "finished"
@@ -5559,9 +5559,54 @@
       "TP199-find",
       "TP199-rage",
       "TP200-confirm",
-      "TP200-find"
+      "TP200-find",
+      "TP202-anger-second",
+      "TP202-cal",
+      "TP202-disgust-second",
+      "TP202-fear-second",
+      "TP202-first",
+      "TP202-fitted",
+      "TP202-halves-second",
+      "TP202-lattice-first",
+      "TP202-lattice-second",
+      "TP202-sadness-second",
+      "TP202-shame-second",
+      "TP202-tally",
+      "TP203-cal",
+      "TP203-corner-second",
+      "TP203-halves-second",
+      "TP203-unmixed",
+      "TP203-vector",
+      "TP204-adds",
+      "TP204-cal",
+      "TP204-gate",
+      "TP204-handoff-form",
+      "TP204-outside",
+      "TP205-anger-first",
+      "TP205-build",
+      "TP205-cal",
+      "TP205-disgust-first",
+      "TP205-fear-first",
+      "TP205-sadness-first",
+      "TP205-second",
+      "TP205-shame-first",
+      "TP205-tally",
+      "TP206-check",
+      "TP206-fits",
+      "TP206-joy",
+      "TP206-made",
+      "TP207-bind",
+      "TP208-count",
+      "TP208-table",
+      "TP210-gap",
+      "TP210-made",
+      "TP210-rotated",
+      "TP212-fields",
+      "TP212-ints",
+      "TP212-readings",
+      "TP212-rescore"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-122/checkpoint-dec17.json",
+    "lastCheckpoint": "docs/exchange/r42/block-131/dec18-checkpoint.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5586,13 +5631,63 @@
     },
     "latestCompletion": {
       "blocks": [
-        122
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
       ],
       "newUnits": [
-        "TP193-drift",
-        "TP193-drift-paired"
+        "TP202-anger-second",
+        "TP202-cal",
+        "TP202-disgust-second",
+        "TP202-fear-second",
+        "TP202-first",
+        "TP202-fitted",
+        "TP202-halves-second",
+        "TP202-lattice-first",
+        "TP202-lattice-second",
+        "TP202-sadness-second",
+        "TP202-shame-second",
+        "TP202-tally",
+        "TP203-cal",
+        "TP203-corner-second",
+        "TP203-halves-second",
+        "TP203-unmixed",
+        "TP203-vector",
+        "TP204-adds",
+        "TP204-cal",
+        "TP204-gate",
+        "TP204-handoff-form",
+        "TP204-outside",
+        "TP205-anger-first",
+        "TP205-build",
+        "TP205-cal",
+        "TP205-disgust-first",
+        "TP205-fear-first",
+        "TP205-sadness-first",
+        "TP205-second",
+        "TP205-shame-first",
+        "TP205-tally",
+        "TP206-check",
+        "TP206-fits",
+        "TP206-joy",
+        "TP206-made",
+        "TP207-bind",
+        "TP208-count",
+        "TP208-table",
+        "TP210-gap",
+        "TP210-made",
+        "TP210-rotated",
+        "TP212-fields",
+        "TP212-ints",
+        "TP212-readings",
+        "TP212-rescore"
       ],
-      "verified": "docs/exchange/r42/block-122/checkpoint-dec17.json"
+      "verified": "docs/exchange/r42/block-131/dec18-checkpoint.json"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5605,14 +5700,14 @@
     },
     "cpuDry": {
       "workstation": {
-        "dry": true,
-        "activeSince": null,
-        "drySince": "2026-12-17T05:25:36.094485-08:00"
+        "dry": false,
+        "drySince": null,
+        "activeSince": "2026-12-18T07:35:52-08:00"
       },
       "spark": {
-        "dry": true,
-        "activeSince": null,
-        "drySince": "2026-12-17T11:22:17.110424-08:00"
+        "dry": false,
+        "drySince": null,
+        "activeSince": "2026-12-18T07:25:16.961900-08:00"
       }
     },
     "december15": {
@@ -5798,7 +5893,7 @@
         ]
       }
     },
-    "sparkCPU": "CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17. TP193 complete.",
+    "sparkCPU": "Block 123 deep45A TP205-cal-deep.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -5837,6 +5932,37 @@
       "driftA-plan.json": "242d118b1661b079971f24ca9832dca77b47fb0d1d7379136d0cb4d1d1d7563e",
       "driftB-plan.json": "1627b6b092f6f6d4d7df2cb79c035f38f249b9a341afc93c6c0407762191f779",
       "pairedA-plan.json": "5507fc0c9675e3ceebc24a91a5596dbf590c9cb0a8809aaab76162f76f003103"
+    },
+    "december18": {
+      "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+      "amendments": "IU to IZ",
+      "inventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
+      "earlierReports": "docs/exchange/r42/DEC18_IU.md",
+      "priorReports": 40,
+      "landed": 45,
+      "checkpointPin": "498dea729eb6939932ff7d29ac0a798d0263315e834c809073f052724f83c3df",
+      "readerScope": {
+        "spark": {
+          "job": "Q85",
+          "valid": 200601,
+          "total": 304346,
+          "leaseVerified": true,
+          "next": "Q93",
+          "edgeCount": 44216
+        },
+        "workstation": {
+          "block": 124,
+          "job": "G66",
+          "state": "memory wait",
+          "neededMiB": 7787,
+          "next": "G67",
+          "hold": "G60",
+          "returnedCodes": 0
+        }
+      },
+      "permission": "Only 894 G66 clarity codes or missing values in verified order, no other fields.",
+      "stageOne": "Both releases. TP211 stage one on Spark after all other work."
     }
   }
 }
