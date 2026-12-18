@@ -1,0 +1,182 @@
+{
+  "unit": "TP206-third",
+  "pacificDate": "2026-12-18",
+  "armPin": "416732afa307e1209a7de7c3f15d78989a4f4413f9f9dc3c27c14a309a06e764",
+  "sourceReceiptPin": "a7e9a8eacd5e64c29e08a6ba8756587f486452a342baf5c1ef1cd97d955822d9",
+  "codePin": "bb440977fab5281ae6ddde3be2559b569d685e3e6938f869bfbd41f8471e4165",
+  "queuePin": "9a47c24d49532e1e25f2e5153c05d6d0b1258fd0686c3c74aab3846cf3350012",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "draws": 2000,
+    "exploratory": true,
+    "intervals": [
+      [
+        0.0026741353251337916,
+        0.0077987404449861445
+      ],
+      [
+        -0.0005271980509246654,
+        0.0003031171491244988
+      ]
+    ],
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "parent": "TP206-held",
+    "parentPin": "68e5795d9871ad8f1cd3175ee1a811275543db2f3ab0a3399109baea97895b46",
+    "registrationPin": "40ae55526368eae3df0d22c2f8f1797aa95a2b01f7b5a44bd47ce9a570c59b45",
+    "rows": [
+      [
+        "Pooled",
+        1096,
+        6343,
+        1.521926682345731,
+        1.516688590537308,
+        1.5168052164313406,
+        0.00523809180842294,
+        -0.00011662589403260704
+      ],
+      [
+        "Fold 1",
+        220,
+        1288,
+        1.5194076916853567,
+        1.5195232678911301,
+        1.5191307900009916,
+        -0.00011557620577340444,
+        0.00039247789013852064
+      ],
+      [
+        "Fold 2",
+        219,
+        1255,
+        1.5292634990316005,
+        1.525916954958883,
+        1.5257579223854305,
+        0.0033465440727176166,
+        0.00015903257345240007
+      ],
+      [
+        "Fold 3",
+        219,
+        1270,
+        1.5285620302315606,
+        1.524700803935623,
+        1.5254002937006816,
+        0.0038612262959376586,
+        -0.0006994897650587362
+      ],
+      [
+        "Fold 4",
+        219,
+        1256,
+        1.5142173409000512,
+        1.5065586956965669,
+        1.5067921255068706,
+        0.00765864520348436,
+        -0.00023342981030372023
+      ],
+      [
+        "Fold 5",
+        219,
+        1274,
+        1.5182318597951552,
+        1.5067317421254651,
+        1.5069384262735517,
+        0.011500117669690058,
+        -0.00020668414808655555
+      ]
+    ],
+    "seconds": 0.31994899990968406,
+    "unit": "TP206-third"
+  },
+  "sheet": {
+    "question": "Does a third dimension improve predictions of coping codes for held-out people?",
+    "prediction": "A third dimension might recover some of the direct table advantage seen in TP206-held.",
+    "source": "ISEAR coping codes and the six non-joy feelings used in TP206-held.",
+    "size": "6,343 answers from 1,096 people. Five person-disjoint folds. 0.320 seconds.",
+    "columns": [
+      "Test set",
+      "People",
+      "Answers",
+      "Rank 2 loss",
+      "Rank 3 loss",
+      "Table loss",
+      "2 minus 3",
+      "3 minus table"
+    ],
+    "rows": [
+      [
+        "Pooled",
+        1096,
+        6343,
+        1.521926682345731,
+        1.516688590537308,
+        1.5168052164313406,
+        0.00523809180842294,
+        -0.00011662589403260704
+      ],
+      [
+        "Fold 1",
+        220,
+        1288,
+        1.5194076916853567,
+        1.5195232678911301,
+        1.5191307900009916,
+        -0.00011557620577340444,
+        0.00039247789013852064
+      ],
+      [
+        "Fold 2",
+        219,
+        1255,
+        1.5292634990316005,
+        1.525916954958883,
+        1.5257579223854305,
+        0.0033465440727176166,
+        0.00015903257345240007
+      ],
+      [
+        "Fold 3",
+        219,
+        1270,
+        1.5285620302315606,
+        1.524700803935623,
+        1.5254002937006816,
+        0.0038612262959376586,
+        -0.0006994897650587362
+      ],
+      [
+        "Fold 4",
+        219,
+        1256,
+        1.5142173409000512,
+        1.5065586956965669,
+        1.5067921255068706,
+        0.00765864520348436,
+        -0.00023342981030372023
+      ],
+      [
+        "Fold 5",
+        219,
+        1274,
+        1.5182318597951552,
+        1.5067317421254651,
+        1.5069384262735517,
+        0.011500117669690058,
+        -0.00020668414808655555
+      ]
+    ],
+    "verdict": "exploratory",
+    "headline": "Rank three saved .005238 nats per answer over rank two [.002674, .007799], improving in four folds. Rank three minus table was −.000117 [−.000527, .000303]. The comparison with the table was unresolved.",
+    "limit": "Intervals condition on the forecasts from one population. The table comparison cannot establish equivalence. Predictive dimension does not count psychological mechanisms.",
+    "prior": "Order people by the registered SHA-256 rule and assign round-robin. Fit on the other four folds. Add .5 to each direct table cell. Loss is mean negative log probability per answer. Positive differences favour the next model. Draw 2,000 paired person samples within folds with seed 2063 for pooled 95% percentile intervals.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-134/EXPLORATORY.md",
+      "scripts/w39_week42_r45_sensitivity.py",
+      "scripts/test_w39_week42_r45_sensitivity.py",
+      "scripts/w39_week42_r45_followup.py",
+      "docs/exchange/r48/R42-TP206-held.md",
+      "scripts/w39_week42_r45_b.py"
+    ]
+  }
+}
