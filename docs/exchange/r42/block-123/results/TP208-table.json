@@ -1,0 +1,74 @@
+{
+  "unit": "TP208-table",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "dc6b2749ef460cc9734bf5ccf642313a3a44e1f5548fc627fc88098b9fd6b8fe",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "registrationPin": "1e2f11694febc7c6fcb949694b97f912161a2e539ff74377aa14fc2ccef533ee",
+  "planPin": "300d9f0faf5abc45423b16f2a33c2b38b0c2563d79785e02de8dfa8854ec2fcc",
+  "codePin": "8f1eedb7d49b2cded361ccb966ed8f5b09a64d5ef1a1c608326b88b445d64f4c",
+  "aggregate": {
+    "opened": true,
+    "rows": [
+      [
+        "forward",
+        706,
+        0.02064121190856526,
+        0.001647058936894141,
+        0.20402826171408903,
+        -0.0015110766511342594
+      ],
+      [
+        "reverse",
+        801,
+        0.02039509491564428,
+        0.009200319554474189,
+        0.15746379927325874,
+        -0.0028078523569987656
+      ]
+    ],
+    "seconds": 0.002422468736767769
+  },
+  "sheet": {
+    "question": "Does the next RAGE score differ by who sent a pleasant reply?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "Wikipedia talk pages, CC BY-SA 4.0. Q33 RAGE and Q80/Q81 pleasantness.",
+    "size": "391,294 messages, 90,905 evaluation edges. 0.002 seconds.",
+    "columns": [
+      "Order",
+      "Triples",
+      "Intercept",
+      "Same minus other",
+      "Index RAGE coefficient",
+      "Log hours coefficient"
+    ],
+    "rows": [
+      [
+        "forward",
+        706,
+        0.02064121190856526,
+        0.001647058936894141,
+        0.20402826171408903,
+        -0.0015110766511342594
+      ],
+      [
+        "reverse",
+        801,
+        0.02039509491564428,
+        0.009200319554474189,
+        0.15746379927325874,
+        -0.0028078523569987656
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The adjusted same-person difference was +0.00165 forward and +0.00920 in reverse. Neither is a confirmatory result.",
+    "limit": "A reader score cannot establish anger or what ended it. People choose whom to answer. The analyst owns registration of any new test.",
+    "prior": "OLS on eligible triples, one coefficient per term. Reverse time before constructing the same sequence again. No person-level causal interpretation.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-123/table45A-plan.json",
+      "scripts/w39_week42_cpu16.py",
+      "scripts/w39_week42_r45_b.py",
+      "scripts/w39_week42_r45_talk.py"
+    ]
+  }
+}
