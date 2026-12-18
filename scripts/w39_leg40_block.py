@@ -496,7 +496,10 @@ def launch(number, lanes, block, public, queues, revision, series):
     w = reg.WEEK
     check(w)
     if "workstation_gpu" in queues and (w / "workstation-gpu-hold.json").exists():
-        raise ValueError("Owner workstation GPU reservation active")
+        from w39_week42_r45_permit import released
+        jobs = [u["id"] for u in queues["workstation_gpu"]["units"]]
+        if jobs != ["G66","G67"] or not released(w, block/"workstation_gpu", jobs[0]):
+            raise ValueError("Owner workstation GPU reservation active")
     # Every lane must finish its previous dispatcher before taking another queue.
     for p in (p for root in ("leg40/blocks", "week41/blocks", "week42/blocks") for p in (w / root).glob("*/workstation_*/owner.json")):
         if p.parent.name in lanes and not (p.parent / "runner-exit.json").exists():

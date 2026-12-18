@@ -28,6 +28,11 @@ def clarity(reply):
 
 
 def protocol(kind):
+    if kind == "r45_talk":
+        prompt = ("Here is one turn from a negotiation: [turn]. Does the speaker make small talk, "
+                  "such as a greeting or casual social conversation unrelated to dividing resources? "
+                  "A polite bargain by itself is not small talk. Reply with one word only: YES or NO.")
+        return prompt, None, lambda x: {"talk":x} if x in ("YES","NO") else None
     return {"r44_event": (EVENT, None, event), "r44_clarity": (CLARITY, None, clarity)}[kind]
 
 
@@ -53,6 +58,24 @@ def roster(week, job, check):
     if job not in READER_JOBS:
         raise ValueError("Unexpected reader")
     role = "B" if job.startswith("Q") else "W"
+    if job == "G66":
+        path=week/"week42/intake/TP209-t9.json"
+        require_pin(path,"4ff2d3da077d57bb8b9bf793dfd6fa41423d83e660181e6adf4e9eca72c0f49c")
+        texts=lane.read(path)
+        if len(texts)!=894 or not all(isinstance(x,str) for x in texts):
+            raise ValueError("T9 roster")
+        return [{"id":lane.string_pin(f"G66:{i}"),"text":s} for i,s in enumerate(texts)], "r44_clarity", {"T9":lane.pin(path)}
+    if job == "G67":
+        import gzip
+        p=week/"leg40/inputs/q62-turns.jsonl.gz"
+        manifest=p.with_name("q62-turns.json")
+        require_pin(manifest,lane.read(week/"leg40/inputs/Q62-source/done.json")["inputPin"])
+        require_pin(p,lane.read(manifest)["sha256"])
+        with gzip.open(p,"rt",encoding="utf8") as src:
+            items=[{"id":lane.string_pin(f"G67:{i}"),"text":json.loads(s)[2]} for i,s in enumerate(src)]
+        if len(items)!=11919:
+            raise ValueError("Turn roster")
+        return items,"r45_talk",{"turns":lane.pin(p)}
     if job in ("G64", "Q91"):
         folder = week / ("cards/TP189-list-" + role)
         d = lane.read(folder / "result.json")
@@ -97,7 +120,7 @@ def coverage(items, kind, output=None):
     import bisect
 
     prompt = protocol(kind)[0]
-    token = "[text]" if kind == "r44_event" else "[request]"
+    token = {"r44_event":"[text]", "r45_talk":"[turn]", "r44_clarity":"[request]"}[kind]
     lengths = sorted(len(i["text"]) for i in items)
     cuts = [lengths[(len(items)*i-1)//4] for i in (1, 2, 3)]
     groups = [Counter() for _ in range(4)]
@@ -120,6 +143,8 @@ def coverage(items, kind, output=None):
 
 
 def run(week, out, job, guard):
+    if job == "Q93":
+        raise ValueError("Q93 requires the disjoint edge manifest")
     from w39_rate import arm
 
     guard.check()

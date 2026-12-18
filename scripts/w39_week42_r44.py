@@ -13,7 +13,23 @@ BUNDLE = "PREFLIGHT_2026-12-15.zip"
 PACKET_PIN = "e532684343c7dabb678a03d825c6ae11859a0e7bfb5fab8e4058a65159d23545"
 ADDENDUM_PIN = "696d21d42afded9337381932eb33c8df2894a841b8f985be4b6340d20426c54d"
 BUNDLE_PIN = "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c"
-READER_JOBS = {"Q91", "Q92", "G64", "G65"}
+PACKET45 = "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md"
+PIN45 = "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27"
+JOBS45 = {"G66", "G67", "Q93"}
+READER_JOBS = {"Q91", "Q92", "G64", "G65"} | JOBS45
+
+
+def new45(name):
+    return name in JOBS45 or name.partition("-")[0] in {f"TP{i}" for i in range(202, 213)}
+
+
+def registration45(root):
+    require_pin(root / PACKET45, PIN45)
+    rev = subprocess.check_output(["git","log","--diff-filter=A","-1","--format=%H","--",PACKET45],cwd=root,text=True).strip()
+    if not rev or hashlib.sha256(subprocess.check_output(["git","show",rev+":"+PACKET45],cwd=root)).hexdigest()!=PIN45:
+        raise ValueError("December 18 registration changed")
+    return rev
+
 SHEET16 = "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md"
 PIN16 = "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c"
 LINE_PIN = "a9670189771d0f06064262da193ec5c41fc67fa7e6ce1325977fdc1a3f677043"
@@ -23,7 +39,7 @@ LOCAL16 = {"TP197-line", "TP197-cal-line", "TP197-signs", "TP197-table", "TP197-
 
 def is_unit(name):
     stem = name.partition("-")[0]
-    if name in LOCAL16 or name in ("TP197-bind", "TP198-bind"):
+    if new45(name) or name in LOCAL16 or name in ("TP197-bind", "TP198-bind"):
         return True
     return name in READER_JOBS or name == "TP181-status" or (
         stem.startswith("TP") and stem[2:].isdigit() and 183 <= int(stem[2:]) <= 196
@@ -72,6 +88,10 @@ def qualify(week, dest, check):
 
 def measure(week, name, dest, check):
     sys.path.insert(0, str(week / "bundle44/ops"))
+    if new45(name):
+        from w39_week42_r45 import study
+        require_pin(week.parents[1]/PACKET45,PIN45)
+        return dict(study(week,name,dest,check),unit=name,packetPin=PIN45,bundlePin=BUNDLE_PIN)
     if name in ("TP183-qualify-spark", "TP183-qualify-workstation"):
         data = qualify(week, dest, check)
     elif name in ("TP198-cal", "TP198-next"):

@@ -49,7 +49,7 @@ def unit(plan, name, refs, pins):
         "expected": [wk + "/" + target],
         "needs_files": [wk + "/" + path for path in refs],
         "inputPins": pins,
-        "packetPin": current.PACKET_PIN if current.is_unit(name) else topup.PACKET_PIN if topup.is_unit(name) else PACKET_PIN,
+        "packetPin": current.PIN45 if current.new45(name) else current.PACKET_PIN if current.is_unit(name) else topup.PACKET_PIN if topup.is_unit(name) else PACKET_PIN,
         "bundlePin": current.BUNDLE_PIN if current.is_unit(name) else topup.BUNDLE_PIN if topup.is_unit(name) else BUNDLE_PIN,
         "filler": name in FILLERS or name.split("-")[0] == "TP181",
         "report": "docs/exchange/r48/"
@@ -73,6 +73,9 @@ def start(number, lanes, *, prepare_only=False):
     has44 = any(current.is_unit(name) for entries in lanes.values() for name in entries)
     if has44:
         revision = current.registration(reg.ROOT)
+    has45 = any(current.new45(name) for entries in lanes.values() for name in entries)
+    if has45:
+        revision = current.registration45(reg.ROOT)
     if (
         not lanes
         or not all(lanes.values())
@@ -107,6 +110,8 @@ def start(number, lanes, *, prepare_only=False):
                         bundle44Pin=current.BUNDLE_PIN)
             if label.endswith("_cpu"):
                 plan["fillerFamily"] = "ID/IE"
+        if has45:
+            plan["packet45Pin"] = current.PIN45
         if interrupt.intersection(entries):
             plan["interruptPin"] = SHEET_PIN
         code = json.loads((public / (host + "-code.json")).read_bytes())

@@ -135,7 +135,7 @@ def embeds(out, guard):
 
 def cold_start_ready(block, job):
     """Protect the last G59/G60 load attempts after the block 100 server stalls."""
-    if job not in ("G59", "G60") or block.name != "workstation_gpu":
+    if job not in ("G59", "G60", "G66", "G67") or block.name != "workstation_gpu":
         return True
     # 7,116 MiB free without the reader and 353 MiB during the failed load.
     # Keep one GiB free over that observed difference during cold start.
@@ -153,7 +153,9 @@ def cold_start_ready(block, job):
 
 def run(week, job, name):
     if os.name == "nt" and (week / "workstation-gpu-hold.json").exists():
-        raise Park("Workstation GPU reserved for the owner")
+        from w39_week42_r45_permit import released
+        if not released(week,Path(os.environ["W39_BLOCK_DIR"]),job):
+            raise Park("Workstation GPU reserved for the owner")
     gpu.END = END
     if gpu.END != END:
         raise RuntimeError("Wrong inherited cutoff")

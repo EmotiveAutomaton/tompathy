@@ -51,6 +51,9 @@ JOBS = {
     "G64": "event-marks",
     "Q92": "request-clarity",
     "G65": "request-clarity",
+    "G66": "independent-clarity",
+    "G67": "small-talk",
+    "Q93": "unread-edges",
 }
 FILLERS = {"Q85", "G60"}
 CARDS = dict(

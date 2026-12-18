@@ -15,7 +15,7 @@ from w39_source import SCALES
 
 def request_for(out, role, payload, guard):
     """Allow a slow local response without retrying a request or changing the answer budget."""
-    single = out.parent.name in {"G64", "G65", "G60"}
+    single = out.parent.name in {"G64", "G65", "G60", "G66", "G67"}
     battles = (out.parent.parent.name == "G59" and out.parent.name == "to-5000"
                and out.name in {"W-r42_finished", "W-r42_learn"})
     if role == "W" and (single or battles):
@@ -24,7 +24,7 @@ def request_for(out, role, payload, guard):
 
 
 def protocol(kind):
-    if kind in ("r44_event", "r44_clarity"):
+    if kind in ("r44_event", "r44_clarity", "r45_talk"):
         from w39_week42_r44_gpu import protocol as current_protocol
 
         return current_protocol(kind)
@@ -261,7 +261,7 @@ def arm(week, out, items, role, kind, guard, *, roster_limit=None, handoff=False
             response_hash = None
             reason = "empty or full context uncertified"
             token = {"r43_outcome": "[wording]", "r44_event": "[text]",
-                     "r44_clarity": "[request]"}.get(kind)
+                     "r44_clarity": "[request]", "r45_talk": "[turn]"}.get(kind)
             text = prompt.replace(token, item["text"], 1) if token else prompt + item["text"]
             if (
                 item["text"].strip()
