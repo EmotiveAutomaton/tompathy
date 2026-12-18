@@ -1,0 +1,53 @@
+{
+  "unit": "TP203-unmixed",
+  "pacificDate": "2026-12-18",
+  "armPin": "e5f9ad48ab7ef6eff946d085381c2bd9e50ca87b15790f59d0c605d6667775ed",
+  "sourceReceiptPin": "62e5410e42aa06d7c943312f4aceb6b6deb217a33fb3be151ff124ced69d0514",
+  "codePin": "fb103f280b2f47c9d28469900a8f02a27018b4e97dd9deed72d2e27e18bd2c72",
+  "queuePin": "621dcfb4dcb5096a5d0c3c4ee19a0068077b9699bc5c3bb76e48a0b04ce8ace5",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      [
+        "enVENT",
+        false
+      ],
+      [
+        "ISEAR",
+        false
+      ]
+    ],
+    "seconds": 0.0025971001014113426,
+    "unit": "TP203-unmixed"
+  },
+  "sheet": {
+    "question": "Can either panel distinguish reports of unmixed feelings?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR and enVENT field inventories.",
+    "size": "Run time 0.003 seconds.",
+    "columns": [
+      "Source",
+      "Other-feeling ratings available"
+    ],
+    "rows": [
+      [
+        "enVENT",
+        false
+      ],
+      [
+        "ISEAR",
+        false
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Neither instrument records the amount of each other feeling in the event. No unmixed subset was selected.",
+    "limit": "ISEAR has no clear measure of how much the event mattered. The line remains open. Retrospective reports cannot establish what caused the feeling.",
+    "prior": "Use the existing TP212 field inventory and 22 enVENT ratings. A single feeling label does not measure the other feelings.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_corner.py",
+      "docs/exchange/r48/R42-TP212-fields.md"
+    ]
+  }
+}
