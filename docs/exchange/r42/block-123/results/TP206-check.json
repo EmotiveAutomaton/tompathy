@@ -1,0 +1,74 @@
+{
+  "unit": "TP206-check",
+  "pacificDate": "2026-12-18",
+  "sourceReceiptPin": "e724aa4eeecd0ed955dd7a26d2daa8c64bc59b111bc029772acad81cc481c3d0",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "registrationPin": "53f012bf7b68f9af782b03ce45bc23224e74556f95bca4587ee817b7d21170f6",
+  "planPin": "29b40876f60f490f1537aad03c36657124f8a2a2d52fe2186fd44b2f2b5c84d5",
+  "codePin": "2b966dcb2cef38e7ec01b9b2740cade05078d3d90849adc7e247e1ce157327d5",
+  "aggregate": {
+    "passed": true,
+    "seconds": 0.24294178374111652,
+    "spreads": {
+      "6b1": 1.207695277116727e-09,
+      "6b2": 3.3438851687606075e-09,
+      "7b1": 3.3793412512750365e-10,
+      "7b2": 9.8137320492242e-10
+    },
+    "tests": [
+      3.0325356716697893e-12,
+      3.0410814548372737e-12,
+      2.204878439420225e-10
+    ]
+  },
+  "sheet": {
+    "question": "Can the solver recover the constructed tables and satisfy nesting and restart checks?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR coping table, TP185-coping-table. Warriner, Kuperman and Brysbaert (2013) norms. Goodman (1979).",
+    "size": "Six and seven rows, five codes. 0.243 seconds.",
+    "columns": [
+      "Model test",
+      "Deviance or spread"
+    ],
+    "rows": [
+      [
+        "Exact b1",
+        3.0325356716697893e-12
+      ],
+      [
+        "Exact b2",
+        3.0410814548372737e-12
+      ],
+      [
+        "Exact c",
+        2.204878439420225e-10
+      ],
+      [
+        "6b1",
+        1.207695277116727e-09
+      ],
+      [
+        "6b2",
+        3.3438851687606075e-09
+      ],
+      [
+        "7b1",
+        3.3793412512750365e-10
+      ],
+      [
+        "7b2",
+        9.8137320492242e-10
+      ]
+    ],
+    "verdict": "description",
+    "headline": "All constructed deviances were below 1e-6. All order checks passed. The largest 20-start spread was below 4e-9.",
+    "limit": "The table was already seen. Independent row draws omit shared respondents. Single words stand in for feelings. Answers followed the event.",
+    "prior": "Conditional multinomial likelihood profiles row totals. Models 0, b1, b2, c and c3 use independence, one or two free axes, and two or three fixed norms. Weighted orthonormal b2 row axes. References use 300 refitted multinomial tables per model when shown.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-123/counts45C-plan.json",
+      "scripts/w39_week42_cpu16.py",
+      "scripts/w39_week42_r45_b.py"
+    ]
+  }
+}
