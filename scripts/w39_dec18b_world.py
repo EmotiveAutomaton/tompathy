@@ -23,6 +23,7 @@ def run(w, name, dest, check):
         "TP221-tasks": tasks,
         "TP221-transfer": transfer,
         "TP222-factorial": factorial,
+        "TP222-expand": lambda guard: factorial(guard, range(3, 8)),
         "TP222-power": power,
     }[name](check)
 
@@ -554,10 +555,10 @@ def pilot(seed, steps, check):
     return rows, time.monotonic() - t0
 
 
-def factorial(check):
+def factorial(check, seeds=range(3)):
     rows = []
     times = []
-    for s in range(3):
+    for s in seeds:
         rows_s, t = pilot(s, 2000, check)
         rows.extend(rows_s)
         times.append(t)

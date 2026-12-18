@@ -35,14 +35,14 @@ JOBS = {
 UNITS = {
     "TP213": "inventory prefix mirror budget known",
     "TP214": "audit floor contest cross",
-    "TP215": "bind six retain",
+    "TP215": "bind six retain depth",
     "TP216": "made corner visible transfer",
     "TP217": "source regimes",
     "TP218": "anchor shift online",
     "TP219": "practice",
     "TP220": "editor replay",
     "TP221": "tasks transfer",
-    "TP222": "optimizer factorial power human",
+    "TP222": "optimizer factorial expand power human",
     "TP223": "table",
 }
 KNOWN = {k + "-" + u for k, s in UNITS.items() for u in s.split()}
@@ -68,6 +68,14 @@ def routes(name):
         from w39_dec18b_menu import bind
 
         return bind
+    if name == "TP215-depth":
+        from w39_dec18b_depth import run
+
+        return run
+    if name in ("TP213-prefix", "TP213-mirror", "TP220-editor"):
+        from w39_dec18b_prefix import run
+
+        return run
     if name in (
         "TP215-six",
         "TP215-retain",
@@ -235,10 +243,17 @@ def arm(number, label, names):
                     "../readers/tp19-b/intake.json",
                     "../../docs/exchange/r42/block-91/results/TP196-bind.json",
                 ]
-            if name in ("TP215-six", "TP215-retain", "TP220-replay"):
+            if name in ("TP215-six", "TP215-retain", "TP215-depth", "TP220-replay"):
                 refs = ["cards/TP215-bind/result.json", "cards/TP215-bind/menus.jsonl"]
-                if name == "TP220-replay":
-                    refs += ["jobs/G68/done.json"]
+                if name == "TP215-depth":
+                    refs += [
+                        "cards/TP215-six/result.json",
+                        "../../docs/exchange/r42/dec18b/HISTORY.md",
+                    ]
+            if name == "TP220-editor":
+                refs = ["../../research/dec18b/cases.json"]
+            if name == "TP220-replay":
+                refs += ["jobs/G68/done.json"]
         else:
             from w39_dec18b_gpu import inputs
 
