@@ -1,18 +1,18 @@
-**CPU W active since 07:35 Pacific. CPU B active since 07:25 Pacific. Neither lane was dry at the 07:37 check on December 18.**
+**CPU W dry since 09:08 Pacific on December 18. CPU B was active at 07:37. Its current state and dry time are unknown because Spark is unreachable.**
 
 # December 18 unit inventory
 
-The 45 linked rows are filed. The other rows show the current dependency or active block. Times are Pacific.
+The 48 linked rows are filed. The other rows show the current dependency or active block. Times are Pacific.
 
 | Unit | Lane | Status | Result or dependency |
 |---|---|---|---|
-| TP202-cal-deep | W | Running | Block 131, 100 sets per cell including the original 20. |
-| TP203-cal-deep | W | Runnable | Block 131 after TP202. Keep the larger margin. |
-| TP204-cal-deep | W | Runnable | Block 131 after TP203. Keep the larger margin. |
-| TP205-cal-deep | B | Running | 1,020 of 1,500 trial and dose combinations saved at 07:37 including the original 300. |
-| Q85 | B GPU | Running | 200,601 valid rows of 304,346. GPU lease verified. |
+| [TP202-cal-deep](../r48/R42-TP202-cal-deep.md) | W | Landed | Recovery rose on both layouts. Both reached 80% at .15. The margin rose from .025688 to .036383. The own-only signal met the rule in 100 of 100 shame trials and 96 of 100 anger trials. The five saved classifications stand. |
+| [TP203-cal-deep](../r48/R42-TP203-cal-deep.md) | W | Landed | Recovery rose from zero of 100 at .05 and .10 to 100 of 100 at .20 and .30. The radial control set the margin at .137095, up from .127514. The observed link of .09246 remains below it. |
+| [TP204-cal-deep](../r48/R42-TP204-cal-deep.md) | W | Landed | The margin rose from .010119 to .011564. Recovery rose to only 20 of 100 at the largest displacement. None reached 80 of 100. The original naming comparisons remain void. |
+| TP205-cal-deep | B | Unverified | Engine awaits Spark access. Last verified at 07:37 with 1,020 of 1,500 combinations saved. |
+| Q85 | B GPU | Unverified | Last verified at 07:37 with 200,601 valid rows of 304,346 and a GPU lease. Check the original worker when reachable. |
 | Q93 | B GPU | Runnable | The engine has frozen the 44,216-edge order. Start only after verified Q85 exit and release. |
-| G66 | W GPU | Blocked | Host memory. Dispatcher admitted to wait. No scored rows. Needs 7,787 MiB free. |
+| G66 | W GPU | Blocked | Waiting for GPU memory. At 10:50, 4,914 of 7,787 MiB required were free. No scored rows. |
 | G67 | W GPU | Blocked | Engine waits for G66 to finish and W memory admission. Then the original hold stands. |
 | TP207-confirm | W | Blocked | Engine needs G67 kappa at least .60 on the labelled turns. The binding cleared its calibration check. |
 | TP209-cal | B | Blocked | Engine needs verified G66 codes, then kappa at least .60 on the 600 gate requests. |

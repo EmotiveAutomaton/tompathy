@@ -1,0 +1,88 @@
+{
+  "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "asOf": "2026-12-18T10:50:42-08:00",
+  "previousCheckpointPin": "498dea729eb6939932ff7d29ac0a798d0263315e834c809073f052724f83c3df",
+  "issuedReports": {
+    "TP202-cal-deep": {
+      "sourceReceiptPin": "7160b366b4df5346ceb653610a7118d8733092746549f1103347a89b036e704d",
+      "aggregatePin": "84199414c3ccee7e807639a0fe9e23c01ec36bb095f6e669721d89bb82d612d6",
+      "reportPin": "09df5e9d9558c2e46cc061b89bde9778cffbc1bf38a3d6ba494b715927acb6a0",
+      "effectiveMargin": 0.036382771254803534,
+      "exit": 0,
+      "verifiedCountedRelease": true,
+      "ended": "2026-12-18T16:33:07.175629+00:00"
+    },
+    "TP203-cal-deep": {
+      "sourceReceiptPin": "1913c6297057c005829a566f846e7c91468f765ff624f41cd5167037f32bd67b",
+      "aggregatePin": "22dfcbaa1d06a06eca6836304937cc8bb93fe8197e26a8fd3ce3af8bfafa07af",
+      "reportPin": "5736916b4a8f7fe7d011136d74209e2bcd11a55f6df2e4c6ed835a5d0e86dad6",
+      "effectiveMargin": 0.13709547082305046,
+      "exit": 0,
+      "verifiedCountedRelease": true,
+      "ended": "2026-12-18T16:33:23.260817+00:00"
+    },
+    "TP204-cal-deep": {
+      "sourceReceiptPin": "c0b76fb6810bd011b9c8578de01d4b50f81339a9e048e061b0d24ff6fff5a4a9",
+      "aggregatePin": "9771a80f27a0f107abc9b141d1fbe48602c2fef07eebb3823d293492abed4686",
+      "reportPin": "d729ec9fb93efca6663cd094bcc727fd976c1102e54259fe0e34a9351834b734",
+      "effectiveMargin": 0.011563882857370228,
+      "exit": 0,
+      "verifiedCountedRelease": true,
+      "ended": "2026-12-18T17:08:00.035123+00:00"
+    }
+  },
+  "armPin": "472d423598c02728f1240e8b9abb9e718718d955d3bcae17f3d87ce0225b11f7",
+  "snapshotPin": "7ed76d0000afcb3e35431555e2583dae0f89c213abedc0fb1a3b8a17dff58477",
+  "cpu": {
+    "workstation": {
+      "block": 131,
+      "active": null,
+      "verifiedRelease": true,
+      "drySince": "2026-12-18T09:08:00-08:00"
+    },
+    "spark": {
+      "block": 123,
+      "attempt": "deep45A",
+      "state": "unreachable",
+      "lastVerifiedPacific": "2026-12-18T07:37:22-08:00",
+      "lastObserved": {
+        "block": 123,
+        "attempt": "deep45A",
+        "workerVerified": true,
+        "flock": true,
+        "active": "TP205-cal-deep",
+        "saved": 1020,
+        "total": 1500
+      }
+    }
+  },
+  "gpu": {
+    "spark": {
+      "job": "Q85",
+      "valid": 200601,
+      "total": 304346,
+      "leaseVerified": null,
+      "next": "Q93",
+      "edgeCount": 44216,
+      "state": "unreachable",
+      "lastVerifiedPacific": "2026-12-18T07:37:22-08:00",
+      "leaseVerifiedAtLastContact": true
+    },
+    "workstation": {
+      "block": 124,
+      "job": "G66",
+      "state": "memory wait",
+      "neededMiB": 7787,
+      "next": "G67",
+      "hold": "G60",
+      "returnedCodes": 0,
+      "lastAdmission": "2026-12-18T18:50:02.930471+00:00",
+      "freeMiB": 4914,
+      "requiredMiB": 7787,
+      "guardUntilPacific": "2026-12-18T12:46:46-08:00"
+    }
+  },
+  "nextCheckPacific": "2026-12-18T11:15:00-08:00",
+  "endUnix": 1797868800
+}

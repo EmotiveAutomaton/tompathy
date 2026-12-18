@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "TP170 first at first wake on or after December 18 20:00 Pacific. Reconcile IW controls. Q93 after Q85. W exception G66 then G67. TP211 stage one on B last.",
-    "workstationCPU": "Block 131 TP202-cal-deep, then TP203-cal-deep and TP204-cal-deep.",
+    "nextPriority": "TP170 first on the first wake from December 18 20:00 Pacific. Verify B access and recover the existing TP205-cal-deep and Q85 states before advancing. No parallel replacement. Q93 after Q85. W exception G66 then G67. TP211 stage one on B last.",
+    "workstationCPU": "Dry since 09:08 Pacific. Block 131 released. TP207-confirm requires G67. No remaining eligible IW or ID unit.",
     "gate": {
       "opened": [
         "finished"
@@ -5562,6 +5562,7 @@
       "TP200-find",
       "TP202-anger-second",
       "TP202-cal",
+      "TP202-cal-deep",
       "TP202-disgust-second",
       "TP202-fear-second",
       "TP202-first",
@@ -5573,12 +5574,14 @@
       "TP202-shame-second",
       "TP202-tally",
       "TP203-cal",
+      "TP203-cal-deep",
       "TP203-corner-second",
       "TP203-halves-second",
       "TP203-unmixed",
       "TP203-vector",
       "TP204-adds",
       "TP204-cal",
+      "TP204-cal-deep",
       "TP204-gate",
       "TP204-handoff-form",
       "TP204-outside",
@@ -5606,7 +5609,7 @@
       "TP212-readings",
       "TP212-rescore"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-131/dec18-checkpoint.json",
+    "lastCheckpoint": "docs/exchange/r42/block-131/workstation-release.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5631,63 +5634,14 @@
     },
     "latestCompletion": {
       "blocks": [
-        123,
-        124,
-        125,
-        126,
-        127,
-        128,
-        129,
-        130
+        131
       ],
       "newUnits": [
-        "TP202-anger-second",
-        "TP202-cal",
-        "TP202-disgust-second",
-        "TP202-fear-second",
-        "TP202-first",
-        "TP202-fitted",
-        "TP202-halves-second",
-        "TP202-lattice-first",
-        "TP202-lattice-second",
-        "TP202-sadness-second",
-        "TP202-shame-second",
-        "TP202-tally",
-        "TP203-cal",
-        "TP203-corner-second",
-        "TP203-halves-second",
-        "TP203-unmixed",
-        "TP203-vector",
-        "TP204-adds",
-        "TP204-cal",
-        "TP204-gate",
-        "TP204-handoff-form",
-        "TP204-outside",
-        "TP205-anger-first",
-        "TP205-build",
-        "TP205-cal",
-        "TP205-disgust-first",
-        "TP205-fear-first",
-        "TP205-sadness-first",
-        "TP205-second",
-        "TP205-shame-first",
-        "TP205-tally",
-        "TP206-check",
-        "TP206-fits",
-        "TP206-joy",
-        "TP206-made",
-        "TP207-bind",
-        "TP208-count",
-        "TP208-table",
-        "TP210-gap",
-        "TP210-made",
-        "TP210-rotated",
-        "TP212-fields",
-        "TP212-ints",
-        "TP212-readings",
-        "TP212-rescore"
+        "TP202-cal-deep",
+        "TP203-cal-deep",
+        "TP204-cal-deep"
       ],
-      "verified": "docs/exchange/r42/block-131/dec18-checkpoint.json"
+      "verified": "docs/exchange/r42/block-131/workstation-release.json"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5700,14 +5654,15 @@
     },
     "cpuDry": {
       "workstation": {
-        "dry": false,
-        "drySince": null,
-        "activeSince": "2026-12-18T07:35:52-08:00"
+        "dry": true,
+        "drySince": "2026-12-18T09:08:00-08:00",
+        "activeSince": null
       },
       "spark": {
-        "dry": false,
+        "dry": null,
         "drySince": null,
-        "activeSince": "2026-12-18T07:25:16.961900-08:00"
+        "lastVerifiedPacific": "2026-12-18T07:37:22-08:00",
+        "state": "unreachable"
       }
     },
     "december15": {
@@ -5893,7 +5848,7 @@
         ]
       }
     },
-    "sparkCPU": "Block 123 deep45A TP205-cal-deep.",
+    "sparkCPU": "Last seen in TP205-cal-deep at 07:37 Pacific. Network unavailable at this check. Verify before filing or starting new work.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -5940,16 +5895,19 @@
       "inventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
       "earlierReports": "docs/exchange/r42/DEC18_IU.md",
       "priorReports": 40,
-      "landed": 45,
-      "checkpointPin": "498dea729eb6939932ff7d29ac0a798d0263315e834c809073f052724f83c3df",
+      "landed": 48,
+      "checkpointPin": "2e187f3fea1e7fc25fdad8c77b1f7b6723cab3b70c417adf87e34b7544a60f7a",
       "readerScope": {
         "spark": {
           "job": "Q85",
           "valid": 200601,
           "total": 304346,
-          "leaseVerified": true,
+          "leaseVerified": null,
           "next": "Q93",
-          "edgeCount": 44216
+          "edgeCount": 44216,
+          "state": "unreachable",
+          "lastVerifiedPacific": "2026-12-18T07:37:22-08:00",
+          "leaseVerifiedAtLastContact": true
         },
         "workstation": {
           "block": 124,
@@ -5958,7 +5916,11 @@
           "neededMiB": 7787,
           "next": "G67",
           "hold": "G60",
-          "returnedCodes": 0
+          "returnedCodes": 0,
+          "lastAdmission": "2026-12-18T18:50:02.930471+00:00",
+          "freeMiB": 4914,
+          "requiredMiB": 7787,
+          "guardUntilPacific": "2026-12-18T12:46:46-08:00"
         }
       },
       "permission": "Only 894 G66 clarity codes or missing values in verified order, no other fields.",

@@ -1,3 +1,21 @@
+**CPU W dry since 09:08 Pacific on December 18. CPU B was active at 07:37. Its current state and dry time are unknown because Spark is unreachable.**
+
+## December 18 · workstation controls and reader availability
+
+The three [enlarged calibrations](r42/block-131/DEEP.md) added 2,480 trials across 31 conditions. All three workstation processes exited and released their slots. The December 18 packet now has 48 filed reports. The lattice controls are complete and the earlier dry list has no eligible unrun roster. TP207 confirmation still needs G67.
+
+| Calibration | Margin in force | What changed |
+|---|---:|---|
+| [TP202](r48/R42-TP202-cal-deep.md) | .036383 | Recovery reached 80% at .15 on both layouts. Only sadness met the observed rule and three kinds had bounded nulls. The overall question remains open. |
+| [TP203](r48/R42-TP203-cal-deep.md) | .137095 | The radial control still exceeds the observed link. The result remains descriptive. |
+| [TP204](r48/R42-TP204-cal-deep.md) | .011564 | Only 20 of 100 trials recovered the largest planted difference. Neither naming comparison supports a conclusion. |
+
+At 10:50 Pacific the G66 dispatcher found 4,914 MiB free against 7,787 required. No model loaded and no answers were produced. The dispatcher checks for room until 12:46 Pacific. G67 follows G66. The original G60 reservation remains in force.
+
+Spark last held the Q85 lease with 200,601 valid rows out of 304,346. TP205-cal-deep had saved 1,020 of 1,500 combinations. The connection failed before authentication. Neither job has a verified stop or completion. Recover the original processes or receipts before any successor starts. [Unit status](r42/DEC18_UNIT_STATE.md) · [Release and report pins](r42/block-131/workstation-release.json)
+
+---
+
 **CPU W active since 07:35 Pacific. CPU B active since 07:25 Pacific. Neither lane was dry at the 07:37 check on December 18.**
 
 ## December 18 · first return for the new packet

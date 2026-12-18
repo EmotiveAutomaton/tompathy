@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**CPU W dry since 09:08 Pacific on December 18. CPU B was active at 07:37. Its current state and dry time are unknown because Spark is unreachable.** The 48 reports include all three enlarged workstation calibrations. Their higher margins leave the original interpretations unchanged. G66 is waiting for GPU memory. The last confirmed Q85 count was 200,601. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Unit inventory](docs/exchange/r42/DEC18_UNIT_STATE.md)
+
 **CPU W active since 07:35 Pacific. CPU B active since 07:25 Pacific. Neither lane was dry at the 07:37 check on December 18.** The December 18 packet has 45 new reports. Q85 reached 200,601 of 304,346. G66 waits for workstation GPU memory. TP202 and TP205 were inconclusive. TP203 is descriptive, and TP204 did not improve on the feeling-only baseline. [Current return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [All units](docs/exchange/r42/DEC18_UNIT_STATE.md)
 
 **CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17.** At 17:20 Pacific Q85 held the Spark GPU with 160,901 valid answers of 304,346. The workstation GPU remains reserved. G60 is parked at 16,120. [TP193 results and controls](docs/exchange/THEORY_RETURN_2026-12-18.md)
