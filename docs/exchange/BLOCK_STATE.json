@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-18T11:15:00-08:00",
+    "nextCheckPacific": "2026-12-18T17:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "TP170 first on the first wake from December 18 20:00 Pacific. Q85 continues under the existing lease, then Q93. W exception G66 then G67 under the existing memory gate. TP211 stage one on B last. No unfiled IW controls.",
-    "workstationCPU": "Dry since 09:08 Pacific. Block 131 released. TP207-confirm requires G67. No remaining eligible IW or ID unit.",
+    "nextPriority": "TP170 first at the first wake on or after December 18 20:00 Pacific. Q85 continues, then Q93 after release. TP211 stage one only on Spark last. W GPU reserved. No further eligible ID or IW units.",
+    "workstationCPU": "Dry since 15:07 Pacific. The G67 agreement gate missed. Seven exploratory studies filed separately. No eligible remaining CPU unit.",
     "gate": {
       "opened": [
         "finished"
@@ -5209,6 +5209,8 @@
       "G61",
       "G62",
       "G63",
+      "G66",
+      "G67",
       "Q78",
       "Q79",
       "Q80",
@@ -5572,6 +5574,8 @@
       "TP202-lattice-second",
       "TP202-sadness-second",
       "TP202-shame-second",
+      "TP202-split",
+      "TP202-style",
       "TP202-tally",
       "TP203-cal",
       "TP203-cal-deep",
@@ -5597,11 +5601,18 @@
       "TP205-tally",
       "TP206-check",
       "TP206-fits",
+      "TP206-held",
       "TP206-joy",
       "TP206-made",
+      "TP206-third",
       "TP207-bind",
+      "TP207-confirm",
+      "TP207-dialogues",
+      "TP207-overlap",
       "TP208-count",
       "TP208-table",
+      "TP209-cal",
+      "TP209-missing",
       "TP210-gap",
       "TP210-made",
       "TP210-rotated",
@@ -5610,7 +5621,7 @@
       "TP212-readings",
       "TP212-rescore"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-131/spark-recovery.json",
+    "lastCheckpoint": "docs/exchange/r42/block-134/receipt.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5635,12 +5646,26 @@
     },
     "latestCompletion": {
       "blocks": [
-        123
+        123,
+        124,
+        132,
+        133,
+        134
       ],
       "newUnits": [
-        "TP205-cal-deep"
+        "G66",
+        "G67",
+        "TP202-split",
+        "TP202-style",
+        "TP206-held",
+        "TP206-third",
+        "TP207-confirm",
+        "TP207-dialogues",
+        "TP207-overlap",
+        "TP209-cal",
+        "TP209-missing"
       ],
-      "verified": "docs/exchange/r42/block-131/spark-recovery.json"
+      "verified": "docs/exchange/r42/block-134/receipt.json"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5654,12 +5679,12 @@
     "cpuDry": {
       "workstation": {
         "dry": true,
-        "drySince": "2026-12-18T09:08:00-08:00",
+        "drySince": "2026-12-18T15:07:17-08:00",
         "activeSince": null
       },
       "spark": {
         "dry": true,
-        "drySince": "2026-12-18T07:43:36-08:00",
+        "drySince": "2026-12-18T14:54:52-08:00",
         "activeSince": null
       }
     },
@@ -5846,7 +5871,7 @@
         ]
       }
     },
-    "sparkCPU": "Dry since 07:43 Pacific. TP205-cal-deep released. TP209-cal needs G66. TP211 stage one follows existing Spark work.",
+    "sparkCPU": "Dry since 14:54 Pacific. TP209 agreement failed. Calibration and the vote test remain closed. TP211 stage one follows the earlier Spark work.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -5893,35 +5918,51 @@
       "inventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
       "earlierReports": "docs/exchange/r42/DEC18_IU.md",
       "priorReports": 40,
-      "landed": 49,
-      "checkpointPin": "2d94c454a9fa389aa34af50f2fb042e064a44e5b134b9ab7b0e60ba5c2398200",
+      "landed": 60,
+      "checkpointPin": "01bfa8b8b160656d65008ee08bf1af0416c1df75dcea89644ffced9384deb8db",
       "readerScope": {
         "spark": {
           "job": "Q85",
-          "valid": 209761,
+          "valid": 220881,
           "total": 304346,
           "state": "running",
           "leaseVerified": true,
-          "lastProgress": "2026-12-18T18:54:49.651352+00:00",
+          "lastProgress": "2026-12-18T22:54:03.405772+00:00",
           "next": "Q93",
           "edgeCount": 44216
         },
         "workstation": {
           "block": 124,
-          "job": "G66",
-          "state": "memory wait",
-          "neededMiB": 7787,
-          "next": "G67",
+          "state": "released and reserved",
+          "jobs": [
+            "G66",
+            "G67"
+          ],
+          "valid": [
+            875,
+            11919
+          ],
+          "total": [
+            894,
+            11919
+          ],
+          "released": "2026-12-18T12:33:38-08:00",
           "hold": "G60",
-          "returnedCodes": 0,
-          "lastAdmission": "2026-12-18T18:55:08.382456+00:00",
-          "freeMiB": 7079,
-          "requiredMiB": 7787,
-          "guardUntilPacific": "2026-12-18T12:46:46-08:00"
+          "returnedCodes": 894,
+          "missing": 19
         }
       },
       "permission": "Only 894 G66 clarity codes or missing values in verified order, no other fields.",
-      "stageOne": "Both releases. TP211 stage one on Spark after all other work."
+      "stageOne": "Both releases. TP211 stage one on Spark after all other work.",
+      "exploratoryReports": [
+        "TP202-split",
+        "TP202-style",
+        "TP206-held",
+        "TP206-third",
+        "TP207-dialogues",
+        "TP207-overlap",
+        "TP209-missing"
+      ]
     }
   }
 }

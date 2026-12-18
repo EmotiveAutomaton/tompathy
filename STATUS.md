@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**CPU W dry since 15:07 Pacific and CPU B dry since 14:54 Pacific on December 18. All seven exploratory checks are filed.** G66 and G67 finished. Both agreement checks missed .60. The workstation GPU is reserved. Spark Q85 reached 220,881 of 304,346 at 14:54 Pacific. Q93 follows its release. The 60 filed reports include a persistent small-talk recall gap, an unusual split in the sadness results and better held-out coping prediction with a third dimension. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Units](docs/exchange/r42/DEC18_UNIT_STATE.md) · [Verification](docs/exchange/r42/block-134/receipt.json)
+
 **CPU W dry since 09:08 Pacific and CPU B dry since 07:43 Pacific on December 18. All four enlarged calibrations are filed.** Spark is reachable again. The original Q85 worker held the GPU with 209,761 valid answers at 10:54 Pacific. G66 is waiting for memory. The packet has 49 reports. [Current return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Unit table](docs/exchange/r42/DEC18_UNIT_STATE.md)
 
 **CPU W dry since 09:08 Pacific on December 18. CPU B was active at 07:37. Its current state and dry time are unknown because Spark is unreachable.** The 48 reports include all three enlarged workstation calibrations. Their higher margins leave the original interpretations unchanged. G66 is waiting for GPU memory. The last confirmed Q85 count was 200,601. [Return](docs/exchange/THEORY_RETURN_2026-12-18.md) · [Unit inventory](docs/exchange/r42/DEC18_UNIT_STATE.md)

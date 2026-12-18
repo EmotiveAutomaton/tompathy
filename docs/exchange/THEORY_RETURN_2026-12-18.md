@@ -1,3 +1,22 @@
+**CPU W dry since 15:07 Pacific and CPU B dry since 14:54 Pacific on December 18. All seven exploratory checks are filed.**
+
+## December 18 · What the reader misses and what the ratings predict
+
+The workstation finished [G66](r48/R42-G66.md) with 875 usable clarity marks from 894 requests and [G67](r48/R42-G67.md) with 11,919 usable small-talk marks. The original GPU reservation resumed at 12:33 Pacific. Only the 894 ordered G66 codes or missing values went back to Spark. The G67 release preceded the 14:54 review by about 2 hours 21 minutes. The follow-on CPU checks waited for that review, verification and the permitted return. Both reader agreement requirements were .60.
+
+| Question | Original result | What the follow-ups found |
+| --- | --- | --- |
+| Where did the small-talk reader struggle? | [TP207-confirm](r48/R42-TP207-confirm.md) missed at .599223 across 4,615 annotated turns. | [TP207-dialogues](r48/R42-TP207-dialogues.md) found 78.4% recall on first and last turns versus 55.4% inside. Leaving out one dialogue at a time crossed the bar in 57 of 396 cases. All remain in the result. [TP207-overlap](r48/R42-TP207-overlap.md) put both groups at the same mix of single and multiple strategies. A 19.9 percentage point gap remained, with a 95% interval of 13.7 to 26.0 points. |
+| Could the missing clarity answers change the outcome? | [TP209-cal](r48/R42-TP209-cal.md) missed at .382604 across 581 comparable pairs. | [TP209-missing](r48/R42-TP209-missing.md) enumerated 1,540 ways to distribute the 19 missing pairs across the agreement table. The highest possible agreement was .445. Calibration, the 294-request vote comparison and the unlabelled small-talk test remain closed. |
+| Does the sadness link just reflect how people use the scale? | [TP202-sadness-second](r48/R42-TP202-sadness-second.md) motivated a test of response style. | [TP202-style](r48/R42-TP202-style.md) found a change from .1765 to .1723 after accounting for the other six ratings. The original halves differed by .1449. In [TP202-split](r48/R42-TP202-split.md) only 40 of 2,000 reallocations gave a gap that large. The contrast's advantage over the sadness score alone was uncertain. An independent panel would help resolve the split. |
+| How much detail does coping prediction need? | [TP206-fits](r48/R42-TP206-fits.md) described how well models fit the observed counts. | [TP206-held](r48/R42-TP206-held.md) found two dimensions improved prediction over one, with a further gain from a direct table. In [TP206-third](r48/R42-TP206-third.md), a third dimension saved .005238 nats per held-out answer over two, with a 95% interval of .002674 to .007799. The difference from the table spanned zero. These data cannot establish equivalence or count underlying psychological mechanisms. |
+
+The [first four](r42/block-133/EXPLORATORY.md) and [last three](r42/block-134/EXPLORATORY.md) questions were registered separately after inspecting their respective parents. All seven are exploratory. The two blocks used one Gear 1 workstation CPU thread for 25.18 seconds of dispatcher time, including 8.67 seconds inside the analyses. The [receipt](r42/block-134/receipt.json) gives each cost and source pin. Eight constructed checks passed. No additional allowance or reader call was needed. Further study would benefit from fresh labelled conversations or independent ratings. The original decisions stand.
+
+Spark's original Q85 worker held its GPU lease with 220,881 of 304,346 valid readings at 14:54 Pacific. Q93 follows its verified release. TP211 stage one comes last on Spark. The local GPU remains reserved and G60 stays parked. No eligible CPU unit remains under IW or ID. TP170 takes priority at the first wake on or after 20:00 Pacific. [60 reports and dependencies](r42/DEC18_UNIT_STATE.md)
+
+---
+
 **CPU W dry since 09:08 Pacific and CPU B dry since 07:43 Pacific on December 18. All four enlarged calibrations are filed.**
 
 ## December 18 · Spark verification restored

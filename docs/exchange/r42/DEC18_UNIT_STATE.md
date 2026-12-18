@@ -1,8 +1,8 @@
-**CPU W dry since 09:08 Pacific and CPU B dry since 07:43 Pacific on December 18. All four enlarged calibrations are filed.**
+**CPU W dry since 15:07 Pacific and CPU B dry since 14:54 Pacific on December 18. All seven exploratory checks are filed.**
 
 # December 18 unit inventory
 
-The 49 linked rows are filed. The other rows show the current dependency or active block. Times are Pacific.
+The 60 linked rows include seven exploratory reports. The other rows show the current dependency or active block. Times are Pacific.
 
 | Unit | Lane | Status | Result or dependency |
 |---|---|---|---|
@@ -10,13 +10,13 @@ The 49 linked rows are filed. The other rows show the current dependency or acti
 | [TP203-cal-deep](../r48/R42-TP203-cal-deep.md) | W | Landed | Recovery rose from zero of 100 at .05 and .10 to 100 of 100 at .20 and .30. The radial control set the margin at .137095, up from .127514. The observed link of .09246 remains below it. |
 | [TP204-cal-deep](../r48/R42-TP204-cal-deep.md) | W | Landed | The margin rose from .010119 to .011564. Recovery rose to only 20 of 100 at the largest displacement. None reached 80 of 100. The original naming comparisons remain void. |
 | [TP205-cal-deep](../r48/R42-TP205-cal-deep.md) | B | Landed | Recovery increased for every feeling. Across 500 trials per link it rose from 177 (35.4%) to 316 (63.2%) to 372 (74.4%). Only the first condition was tested. The two-source verdict remains inconclusive. |
-| Q85 | B GPU | Running | Original worker and lease verified. 209,761 valid rows of 304,346 at 10:54. |
+| Q85 | B GPU | Running | Original worker and lease verified. 220,881 valid rows of 304,346 at 14:54. |
 | Q93 | B GPU | Runnable | The engine has frozen the 44,216-edge order. Start only after verified Q85 exit and release. |
-| G66 | W GPU | Blocked | Waiting for GPU memory. At 10:55, 7,079 of 7,787 MiB required were free. No scored rows. |
-| G67 | W GPU | Blocked | Engine waits for G66 to finish and W memory admission. Then the original hold stands. |
-| TP207-confirm | W | Blocked | Engine needs G67 kappa at least .60 on the labelled turns. The binding cleared its calibration check. |
-| TP209-cal | B | Blocked | Engine needs verified G66 codes, then kappa at least .60 on the 600 gate requests. |
-| TP209-test | B | Blocked | Engine needs the .60 gate and rising calibration before grouping votes. |
+| [G66](../r48/R42-G66.md) | W GPU | Landed | 875 usable marks among 894 requests. Only ordered codes or missing values returned to B. |
+| [G67](../r48/R42-G67.md) | W GPU | Landed | 11,919 usable marks on 11,919 ordinary turns. Device released at 12:33. The reservation stands. |
+| [TP207-confirm](../r48/R42-TP207-confirm.md) | W | Landed | Agreement failed at .599223 against .60. No unlabelled confirmation. |
+| [TP209-cal](../r48/R42-TP209-cal.md) | B | Landed | Agreement failed at .382604 on 581 of 600. No calibration or outcome test. |
+| TP209-test | B | Blocked | Closed under the failed agreement rule. No vote comparison. |
 | TP211-bind | B | Blocked | Engine waits for Q85 and Q93 and other B work. Check installed activation access before scoring. |
 | TP211-passages | B | Blocked | Stage one only. Engine to write and commit the 660 original passages after the earlier work. |
 | TP211-directions | B | Blocked | Engine needs accessible activations, a frozen split and the passages. |
@@ -67,3 +67,10 @@ The 49 linked rows are filed. The other rows show the current dependency or acti
 | [TP212-ints](../r48/R42-TP212-ints.md) | W | Landed | Description. Higher codes indicate greater intensity under the indirect binding rule. Body and head agreed in both halves. Only two of five first-panel length intervals excluded zero, so length did not vote. |
 | [TP212-readings](../r48/R42-TP212-readings.md) | W | Landed | Description. The first panel has constant SHAME. Omit it from contrasts. All ten second-archive readings vary. The stored nine were checked against the weights and PRIDE was reconstructed from the held head. |
 | [TP212-rescore](../r48/R42-TP212-rescore.md) | W | Landed | Description. SADNESS met the whole-sample rule. The other four missed. Both sadness halves were positive. The prior results stand. |
+| [TP207-dialogues](../r48/R42-TP207-dialogues.md) | W | Landed | Exploratory. Kappa crossed .60 in 57 of 396 single-dialogue deletions. All dialogues retained. |
+| [TP207-overlap](../r48/R42-TP207-overlap.md) | W | Landed | Exploratory. The 23.04 percentage point recall gap shrank to 19.90 points after adjusting for multiple strategies. |
+| [TP209-missing](../r48/R42-TP209-missing.md) | W | Landed | Exploratory. All 1,540 completion tables fell below .60. The upper bound was .445. |
+| [TP202-style](../r48/R42-TP202-style.md) | W | Landed | Exploratory. The sadness contrast link changed from .17648 to .17229 after controlling for six other ratings. |
+| [TP202-split](../r48/R42-TP202-split.md) | W | Landed | Exploratory. 40 of 2,000 alternative splits gave a gap at least as large. The advantage over the own reading was uncertain. |
+| [TP206-held](../r48/R42-TP206-held.md) | W | Landed | Exploratory. Rank two improved on rank one in both halves. The direct table beat rank two in both. |
+| [TP206-third](../r48/R42-TP206-third.md) | W | Landed | Exploratory. Rank three improved on rank two by .005238 nats per answer. Its difference from the direct table was unresolved. |
