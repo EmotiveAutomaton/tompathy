@@ -1,3 +1,15 @@
+**CPU W dry since 09:08 Pacific and CPU B dry since 07:43 Pacific on December 18. All four enlarged calibrations are filed.**
+
+## December 18 · Spark verification restored
+
+Spark reconnected with the same boot, dispatcher, Q85 worker and GPU lease. At 10:54 Pacific Q85 had 209,761 valid readings of 304,346. During the connection gap, 166 monitor samples recorded 52–56 °C and no thermal slowdown flags. The longest gap between samples was 5.06 seconds. The cause of the lost connection is unknown.
+
+[TP205-cal-deep](r48/R42-TP205-cal-deep.md) added 1,200 combinations to the original 300. For planted links of .10, .20 and .30, recovery rose from 35.4% to 63.2% to 74.4%. It rose separately in each of five feelings. This checks strength recovery alone. The two-source comparison remains inconclusive. The worker released its CPU slot at 07:43:36 Pacific.
+
+G66 is still waiting for GPU memory. At 10:55 Pacific 7,079 MiB were free against 7,787 required. No answer was requested. G67 follows G66. Q93 follows Q85. Both CPU lanes have exhausted the eligible dry list. TP209 needs G66, TP207 confirmation needs G67, and TP211 stage one is last on Spark. [49 filed units and dependencies](r42/DEC18_UNIT_STATE.md) · [Verified checkpoint](r42/block-131/spark-recovery.json)
+
+---
+
 **CPU W dry since 09:08 Pacific on December 18. CPU B was active at 07:37. Its current state and dry time are unknown because Spark is unreachable.**
 
 ## December 18 · workstation controls and reader availability

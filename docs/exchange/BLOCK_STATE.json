@@ -5185,7 +5185,7 @@
         2379
       ]
     },
-    "nextPriority": "TP170 first on the first wake from December 18 20:00 Pacific. Verify B access and recover the existing TP205-cal-deep and Q85 states before advancing. No parallel replacement. Q93 after Q85. W exception G66 then G67. TP211 stage one on B last.",
+    "nextPriority": "TP170 first on the first wake from December 18 20:00 Pacific. Q85 continues under the existing lease, then Q93. W exception G66 then G67 under the existing memory gate. TP211 stage one on B last. No unfiled IW controls.",
     "workstationCPU": "Dry since 09:08 Pacific. Block 131 released. TP207-confirm requires G67. No remaining eligible IW or ID unit.",
     "gate": {
       "opened": [
@@ -5588,6 +5588,7 @@
       "TP205-anger-first",
       "TP205-build",
       "TP205-cal",
+      "TP205-cal-deep",
       "TP205-disgust-first",
       "TP205-fear-first",
       "TP205-sadness-first",
@@ -5609,7 +5610,7 @@
       "TP212-readings",
       "TP212-rescore"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-131/workstation-release.json",
+    "lastCheckpoint": "docs/exchange/r42/block-131/spark-recovery.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5634,14 +5635,12 @@
     },
     "latestCompletion": {
       "blocks": [
-        131
+        123
       ],
       "newUnits": [
-        "TP202-cal-deep",
-        "TP203-cal-deep",
-        "TP204-cal-deep"
+        "TP205-cal-deep"
       ],
-      "verified": "docs/exchange/r42/block-131/workstation-release.json"
+      "verified": "docs/exchange/r42/block-131/spark-recovery.json"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5659,10 +5658,9 @@
         "activeSince": null
       },
       "spark": {
-        "dry": null,
-        "drySince": null,
-        "lastVerifiedPacific": "2026-12-18T07:37:22-08:00",
-        "state": "unreachable"
+        "dry": true,
+        "drySince": "2026-12-18T07:43:36-08:00",
+        "activeSince": null
       }
     },
     "december15": {
@@ -5848,7 +5846,7 @@
         ]
       }
     },
-    "sparkCPU": "Last seen in TP205-cal-deep at 07:37 Pacific. Network unavailable at this check. Verify before filing or starting new work.",
+    "sparkCPU": "Dry since 07:43 Pacific. TP205-cal-deep released. TP209-cal needs G66. TP211 stage one follows existing Spark work.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -5895,19 +5893,18 @@
       "inventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
       "earlierReports": "docs/exchange/r42/DEC18_IU.md",
       "priorReports": 40,
-      "landed": 48,
-      "checkpointPin": "2e187f3fea1e7fc25fdad8c77b1f7b6723cab3b70c417adf87e34b7544a60f7a",
+      "landed": 49,
+      "checkpointPin": "2d94c454a9fa389aa34af50f2fb042e064a44e5b134b9ab7b0e60ba5c2398200",
       "readerScope": {
         "spark": {
           "job": "Q85",
-          "valid": 200601,
+          "valid": 209761,
           "total": 304346,
-          "leaseVerified": null,
+          "state": "running",
+          "leaseVerified": true,
+          "lastProgress": "2026-12-18T18:54:49.651352+00:00",
           "next": "Q93",
-          "edgeCount": 44216,
-          "state": "unreachable",
-          "lastVerifiedPacific": "2026-12-18T07:37:22-08:00",
-          "leaseVerifiedAtLastContact": true
+          "edgeCount": 44216
         },
         "workstation": {
           "block": 124,
@@ -5917,8 +5914,8 @@
           "next": "G67",
           "hold": "G60",
           "returnedCodes": 0,
-          "lastAdmission": "2026-12-18T18:50:02.930471+00:00",
-          "freeMiB": 4914,
+          "lastAdmission": "2026-12-18T18:55:08.382456+00:00",
+          "freeMiB": 7079,
           "requiredMiB": 7787,
           "guardUntilPacific": "2026-12-18T12:46:46-08:00"
         }
