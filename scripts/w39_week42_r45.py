@@ -196,6 +196,9 @@ def study(w,name,dest,check):
         cells=cal['cells'];curve=[r['recovered'] for r in cells if r['typed'] and r['beta']==0]
         result=dict(turns=len(rows),unlabelled=sum(r[0] not in marked for r in rows),dims=dict(dims),
                     cells=cells,rises=bool(curve==sorted(curve) and curve[-1]>curve[0]))
+    elif name.startswith('TP203-'):
+        from w39_week42_r45_corner import study203
+        result=study203(w,name,dest,check)
     else:
         from w39_week42_r45_contrast import run45
         result=run45(w,name,dest,check)
