@@ -1,0 +1,74 @@
+{
+  "unit": "TP204-gate",
+  "pacificDate": "2026-12-18",
+  "armPin": "bb7309f7e000790671bf4f6a74d4379a3ce466b81e7292da011cfc0d5f4f5259",
+  "sourceReceiptPin": "8deb03963c3429ba3a09f3617ff562b5442567fdb9dcfbfa159ffd18513606fd",
+  "codePin": "68200623165ae7201937215d1f9bf30f5512a22aac6afd8dc61265bc70ad36a7",
+  "queuePin": "3deb6e0399ad29c08b45131a816d598eb7d317f5775bb42705da4fd337c1a07a",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "opened": true,
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      [
+        0,
+        2182,
+        -0.004124259022276849,
+        -0.15142901973673986,
+        -0.040864775472868,
+        true
+      ],
+      [
+        1,
+        2148,
+        -0.0021920293485849676,
+        -0.17689456007061286,
+        -0.06320805515118363,
+        true
+      ]
+    ],
+    "seconds": 0.9994485001079738,
+    "unit": "TP204-gate"
+  },
+  "sheet": {
+    "question": "Can the within-feeling reader predict coping ticks on held respondents?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR and the TP197-name controls.",
+    "size": "4,330 training candidates among 7,666 ISEAR reports. 1.00 seconds.",
+    "columns": [
+      "Half",
+      "N",
+      "Log gain",
+      "Band low",
+      "Band high",
+      "Above band"
+    ],
+    "rows": [
+      [
+        0,
+        2182,
+        -0.004124259022276849,
+        -0.15142901973673986,
+        -0.040864775472868,
+        true
+      ],
+      [
+        1,
+        2148,
+        -0.0021920293485849676,
+        -0.17689456007061286,
+        -0.06320805515118363,
+        true
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The formal rotation-band gate passed in both halves. Both log gains were negative. The head did worse than the feeling-only baseline, so these data do not support predictive improvement.",
+    "limit": "A report followed the feeling. The tick cannot establish the options available at the time.",
+    "prior": "Check mean log score against feeling-only training shares. Require gain above the upper rotation band on each held half. The intercepts enter tick predictions only.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_option.py",
+      "docs/exchange/r48/R42-TP197-name.md"
+    ]
+  }
+}
