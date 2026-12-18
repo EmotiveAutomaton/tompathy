@@ -1,0 +1,96 @@
+{
+  "unit": "TP204-handoff-form",
+  "pacificDate": "2026-12-18",
+  "armPin": "bb7309f7e000790671bf4f6a74d4379a3ce466b81e7292da011cfc0d5f4f5259",
+  "sourceReceiptPin": "5b042a2da37248761dbf77c5da956ef01834723d33bf140fbe52298d6e99773a",
+  "codePin": "68200623165ae7201937215d1f9bf30f5512a22aac6afd8dc61265bc70ad36a7",
+  "queuePin": "3deb6e0399ad29c08b45131a816d598eb7d317f5775bb42705da4fd337c1a07a",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "margin": 0.010119020350733187,
+    "met": false,
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      {
+        "gain": {
+          "above_band": false,
+          "band_hi": 0.01729491842634309,
+          "band_lo": -0.000615959302142921,
+          "est": 0.008521789536964808,
+          "hi": 0.014088969891039195,
+          "lo": 0.0030323224173707704,
+          "n_scores": 3
+        },
+        "half": 0,
+        "n": 1563,
+        "verdict": "void"
+      },
+      {
+        "gain": {
+          "above_band": true,
+          "band_hi": 0.018736643609629674,
+          "band_lo": -0.0004487492946987199,
+          "est": 0.02751004081299409,
+          "hi": 0.03643091888770838,
+          "lo": 0.01820792826683141,
+          "n_scores": 3
+        },
+        "half": 1,
+        "n": 1582,
+        "verdict": "void"
+      }
+    ],
+    "seconds": 7.535266599850729,
+    "unit": "TP204-handoff-form"
+  },
+  "sheet": {
+    "question": "Do the option scores improve naming beyond the other controls?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR and the TP197-name controls.",
+    "size": "4,330 training candidates among 7,666 ISEAR reports. 7.54 seconds.",
+    "columns": [
+      "Half",
+      "N",
+      "Gain",
+      "2.5%",
+      "97.5%",
+      "Band low",
+      "Band high",
+      "Above band",
+      "Operator"
+    ],
+    "rows": [
+      [
+        0,
+        1563,
+        0.008521789536964808,
+        0.0030323224173707704,
+        0.014088969891039195,
+        -0.000615959302142921,
+        0.01729491842634309,
+        false,
+        "void"
+      ],
+      [
+        1,
+        1582,
+        0.02751004081299409,
+        0.01820792826683141,
+        0.03643091888770838,
+        -0.0004487492946987199,
+        0.018736643609629674,
+        true,
+        "void"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "Both qualified-operator decisions were void. No joint pass is available. Margin 0.010119.",
+    "limit": "A report followed the feeling. The tick cannot establish the options available at the time.",
+    "prior": "Train on one half of respondents and score the other both ways. Use a ridge multinomial head with penalty 1, a common intercept per tick and the original vectors. Hold 17 need scores, intensity indicators and pleasantness in naming. Compare 200 joint rotations. Use five respondent folds, 500 resamples and 50 shuffles for naming.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_option.py",
+      "docs/exchange/r48/R42-TP197-name.md"
+    ]
+  }
+}
