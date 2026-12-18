@@ -1,0 +1,283 @@
+{
+  "unit": "TP212-rescore",
+  "pacificDate": "2026-12-18",
+  "armPin": "f2e63980e5433d1dff24f05e7f75f5354116d92b83a6be49f0fb5a0367c9ad62",
+  "sourceReceiptPin": "37cccc64499d09338f58fe49a2a526ef6a2464b4c990fa8e86359a057599fcee",
+  "codePin": "1a6c08f32544abf3ddfa20ac350c909a10dcfabf3e6e10e06bf48a3c7ea2152b",
+  "queuePin": "57b76e985c4258226b719facbceb7b2b88b73638dcc3681ea54b4c39f91c9e18",
+  "aggregate": {
+    "bundlePin": "5a160168e1bac31e3a3ca8a4358fbdd04ec0065181488d898c340a3e4325743c",
+    "direction": 1,
+    "margin": 0.06724173809929411,
+    "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+    "rows": [
+      [
+        "TP188-anger-second",
+        "anger",
+        null,
+        0.021763245702038442,
+        -0.002143012629433727,
+        "missed"
+      ],
+      [
+        "TP188-fear-second",
+        "fear",
+        null,
+        0.061179046643726115,
+        -0.005739499172996931,
+        "missed"
+      ],
+      [
+        "TP188-sadness-second",
+        "sadness",
+        null,
+        0.18405208963456865,
+        0.17188676088043334,
+        "met"
+      ],
+      [
+        "TP188-disgust-second",
+        "disgust",
+        null,
+        -0.04705777590515238,
+        0.007946542157406151,
+        "missed"
+      ],
+      [
+        "TP188-shame-second",
+        "shame",
+        null,
+        0.0076424916413395634,
+        -0.0027791811329307397,
+        "missed"
+      ],
+      [
+        "TP188-halves-second",
+        "anger",
+        0,
+        0.026754408243504186,
+        -0.001404846673262565,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "anger",
+        1,
+        0.016357220970636976,
+        -0.0036696940297230446,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "fear",
+        0,
+        0.032774442854614776,
+        -0.022486443967215053,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "fear",
+        1,
+        0.0918791295198021,
+        -0.003932690148802265,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "sadness",
+        0,
+        0.1297244021169541,
+        0.21888877043327246,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "sadness",
+        1,
+        0.2350514986903873,
+        0.17370916717132606,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "shame",
+        0,
+        -0.028624794849601624,
+        0.03610447630983074,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "shame",
+        1,
+        0.04510909682231283,
+        0.006145510779736508,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "disgust",
+        0,
+        -0.03553856073269937,
+        0.011127715162952606,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "disgust",
+        1,
+        -0.057206140287730294,
+        -0.029878950629622772,
+        "description"
+      ]
+    ],
+    "seconds": 0.44881139998324215,
+    "unit": "TP212-rescore"
+  },
+  "sheet": {
+    "question": "Which saved intensity gains meet the original rule under ascending intensity?",
+    "prediction": "Descriptive comparison. No new threshold.",
+    "source": "ISEAR, retrospective reports.",
+    "size": "7,666 reports from 1,096 people. 0.449 seconds.",
+    "columns": [
+      "Parent",
+      "Kind",
+      "Half (0 or 1)",
+      "Partial rank link",
+      "Gain",
+      "Decision"
+    ],
+    "rows": [
+      [
+        "TP188-anger-second",
+        "anger",
+        null,
+        0.021763245702038442,
+        -0.002143012629433727,
+        "missed"
+      ],
+      [
+        "TP188-fear-second",
+        "fear",
+        null,
+        0.061179046643726115,
+        -0.005739499172996931,
+        "missed"
+      ],
+      [
+        "TP188-sadness-second",
+        "sadness",
+        null,
+        0.18405208963456865,
+        0.17188676088043334,
+        "met"
+      ],
+      [
+        "TP188-disgust-second",
+        "disgust",
+        null,
+        -0.04705777590515238,
+        0.007946542157406151,
+        "missed"
+      ],
+      [
+        "TP188-shame-second",
+        "shame",
+        null,
+        0.0076424916413395634,
+        -0.0027791811329307397,
+        "missed"
+      ],
+      [
+        "TP188-halves-second",
+        "anger",
+        0,
+        0.026754408243504186,
+        -0.001404846673262565,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "anger",
+        1,
+        0.016357220970636976,
+        -0.0036696940297230446,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "fear",
+        0,
+        0.032774442854614776,
+        -0.022486443967215053,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "fear",
+        1,
+        0.0918791295198021,
+        -0.003932690148802265,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "sadness",
+        0,
+        0.1297244021169541,
+        0.21888877043327246,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "sadness",
+        1,
+        0.2350514986903873,
+        0.17370916717132606,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "shame",
+        0,
+        -0.028624794849601624,
+        0.03610447630983074,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "shame",
+        1,
+        0.04510909682231283,
+        0.006145510779736508,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "disgust",
+        0,
+        -0.03553856073269937,
+        0.011127715162952606,
+        "description"
+      ],
+      [
+        "TP188-halves-second",
+        "disgust",
+        1,
+        -0.057206140287730294,
+        -0.029878950629622772,
+        "description"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "SADNESS met the whole-sample rule. The other four missed. Both sadness halves were positive. The prior results stand.",
+    "limit": "Indirect evidence. The original item wording is unavailable. No inference about what fired a channel.",
+    "prior": "Reuse TP188 gains, shuffle counts and bands with the qualified verdict function at margin 0.06724174. Signed partial rank links hold log words. The halves are descriptions. No model refitted. Other uses of INTS as a categorical adjustment do not require a sign.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45.py",
+      "docs/exchange/r42/block-126/armed.json"
+    ]
+  }
+}
