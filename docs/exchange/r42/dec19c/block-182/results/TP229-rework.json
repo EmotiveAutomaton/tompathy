@@ -1,0 +1,133 @@
+{
+  "unit": "TP229-rework",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "5a8b0e71ab2e5de03c47fc66e30e1d714c3eb9482b905b47900c1ff893856891",
+  "planPin": "5d603f52c9d50b9c9cbc23cb1986b33826f31ab9cdd9c42ed41ce68fbc560e2a",
+  "queuePin": "5c82001810cd81d1374bc06e391a19e199741a8c6e95587c692ad15e28d88abe",
+  "codePin": "3666363970a28770bd7990a54a4d242d31a5dda33df3bbcc18d5cfaf7a2a15b8",
+  "operatorPin": "6a59ca1b89a8b7b3bc5b5b0e5eab83cd576c755a1143ea5ada64fd33a4e98160",
+  "seconds": 15.090581299969926,
+  "aggregate": {
+    "columns": [
+      "endpoint",
+      "ordinary",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "prompt gain",
+      "lo",
+      "hi",
+      "bound lo",
+      "bound hi",
+      "chosen ordinary",
+      "chosen added"
+    ],
+    "forecastPin": "db5d2e999565353cf3842c235aa2b7682f42437abd0420f6d1a3d56dbe474718",
+    "observed": 5565,
+    "options": 36536,
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "planPin": "5d603f52c9d50b9c9cbc23cb1986b33826f31ab9cdd9c42ed41ce68fbc560e2a",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        "binary",
+        0.40490546703317376,
+        0.4046988661819498,
+        0.0005579375800768114,
+        0.00012687391629488372,
+        0.0010006115975078134,
+        0.00021068013440277703,
+        8.560324513510187e-05,
+        0.00034187535414887483,
+        0.00013859727712222655,
+        0.0002640657932046357,
+        0.2248295431972213,
+        0.22450512781110996
+      ],
+      [
+        "fraction",
+        0.40854313918403945,
+        0.40835242121597953,
+        0.0005514539587481806,
+        0.0001135613524728154,
+        0.0010110909688204178,
+        0.00019914132153636715,
+        7.500368475458489e-05,
+        0.00033713867607461037,
+        0.00012258746482925626,
+        0.00024844894795923413,
+        0.17947333550297734,
+        0.17928367039333948
+      ]
+    ],
+    "seconds": 15.090581299969926,
+    "unit": "TP229-rework",
+    "unknown": 134
+  },
+  "sheet": {
+    "question": "Can the chosen option and its later survival be predicted together?",
+    "prediction": "Compare ordinary with the frozen addition on both grouping axes.",
+    "source": "CoAuthor display logs (Lee, Liang and Yang). Exposed panel, local processing and aggregate reporting.",
+    "size": "7,334 menus. 5565 observed selections and 134 censored selections. Elapsed 15.091 seconds.",
+    "columns": [
+      "endpoint",
+      "ordinary",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "prompt gain",
+      "lo",
+      "hi",
+      "bound lo",
+      "bound hi",
+      "chosen ordinary",
+      "chosen added"
+    ],
+    "rows": [
+      [
+        "binary",
+        0.40490546703317376,
+        0.4046988661819498,
+        0.0005579375800768114,
+        0.00012687391629488372,
+        0.0010006115975078134,
+        0.00021068013440277703,
+        8.560324513510187e-05,
+        0.00034187535414887483,
+        0.00013859727712222655,
+        0.0002640657932046357,
+        0.2248295431972213,
+        0.22450512781110996
+      ],
+      [
+        "fraction",
+        0.40854313918403945,
+        0.40835242121597953,
+        0.0005514539587481806,
+        0.0001135613524728154,
+        0.0010110909688204178,
+        0.00019914132153636715,
+        7.500368475458489e-05,
+        0.00033713867607461037,
+        0.00012258746482925626,
+        0.00024844894795923413,
+        0.17947333550297734,
+        0.17928367039333948
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The table separates joint event loss from the conditional loss for selected text.",
+    "limit": "Fixed forecasts, 2,000 writer or task resamples. Bounds are option-weighted. A zero for an unchosen option means the joint event did not happen. How it would have survived if selected is unknown.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_joint.py",
+      "docs/exchange/r42/dec19c/block-182/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,6 +1,8 @@
 # ToMpathy status
 
-**December 19, 03:58 Pacific · Both CPU lanes active in Gear 2.** W is comparing unlabelled representations and B is testing how much the preceding post adds beyond timing and history. G73–78 are verified. G80 is running on the workstation and Spark retains Q85. The [new campaign return](docs/exchange/THEORY_RETURN_2026-12-20_C.md) records 22 aggregate reports, the [complete inventory](docs/exchange/r42/DEC19C_UNIT_STATE.md) and a [local editor](research/dec19c/README.md). The selector passed 40 of 192 authored choices before filtering. The explicit verifier passed all 192. No live behavior changed.
+**December 19, 05:16 Pacific · Both Gear 2 CPU lanes and both devices were active at verification.** The [campaign return](docs/exchange/THEORY_RETURN_2026-12-20_C.md) now covers 31 reports. Predicting which suggestions a writer would select and retain saved less than .001 nats under either weighting, below the .005 target. The multistep simulation missed its optimizer tolerance. W started the masked grid and an earlier-layer comparison. Spark started independent planning seeds and continued Q85. The [ledger](docs/exchange/r42/DEC19C_UNIT_STATE.md) separates prepared work from measurements.
+
+**December 19, 04:17 Pacific · Both CPU lanes active in Gear 2.** W is checking the matched length control and Spark is comparing short-sighted editing with planning. G73–78 are verified. G80 and Q85 are running. The first 22 campaign reports are published and three further reports have passed verification. The [current return](docs/exchange/THEORY_RETURN_2026-12-20_C.md) records the text and recency comparisons, the [fitted practice editor](research/dec19c/README.md) and the [updated queue](docs/exchange/r42/DEC19C_UNIT_STATE.md). The selector passed 40 of 192 authored choices before filtering. The explicit verifier passed all 192. No live behavior changed.
 
 ## December 18 close
 

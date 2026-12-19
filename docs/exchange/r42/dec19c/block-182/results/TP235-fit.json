@@ -1,0 +1,62 @@
+{
+  "unit": "TP235-fit",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "781aac8078959e8203ce065dcd00777992a92b88544a346603d38fa11dcf38a9",
+  "planPin": "ff029de113ac5aa0d5e1eb13658ca248250047f237ff326c3c1907b098c422c5",
+  "queuePin": "5c82001810cd81d1374bc06e391a19e199741a8c6e95587c692ad15e28d88abe",
+  "codePin": "3666363970a28770bd7990a54a4d242d31a5dda33df3bbcc18d5cfaf7a2a15b8",
+  "operatorPin": "9cc13d0df8def1c5ba29170d893688af8d76dec0b269e014eb1c29f90e9bcb33",
+  "seconds": 7.480092399986461,
+  "aggregate": {
+    "columns": [
+      "cases",
+      "training displays",
+      "maximum discrepancy"
+    ],
+    "demo": "94cdc7023739bf2e3e2320479f21e4ee476646b4a03188a04d56a1b4e35dffcc",
+    "head": "03352b67177be82f2784157feb2115c8149105d4e5496ee24b6bcb6f41eefbf0",
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "parent": "ed718e82d77eb7296a1a6c38152f986866581e380853c15a24aafcfba6e63ac5",
+    "planPin": "ff029de113ac5aa0d5e1eb13658ca248250047f237ff326c3c1907b098c422c5",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        24,
+        3464,
+        1.1102230246251565e-16
+      ]
+    ],
+    "seconds": 7.480092399986461,
+    "unit": "TP235-fit"
+  },
+  "sheet": {
+    "question": "Do the editor's forecasts match independent scalar calculations?",
+    "prediction": "Match all 24 generated menus to numerical tolerance.",
+    "source": "CoAuthor display logs (Lee, Liang and Yang). Exposed panel, local processing and aggregate reporting.",
+    "size": "The head fits only the earlier training split. The editor uses invented menus. Elapsed 7.480 seconds.",
+    "columns": [
+      "cases",
+      "training displays",
+      "maximum discrepancy"
+    ],
+    "rows": [
+      [
+        24,
+        3464,
+        1.1102230246251565e-16
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The batch and scalar calculations agreed on all 24 menus.",
+    "limit": "Arithmetic check only. Menus are illustrative and the display has no human outcome.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_editor.py",
+      "docs/exchange/r42/dec19c/block-182/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

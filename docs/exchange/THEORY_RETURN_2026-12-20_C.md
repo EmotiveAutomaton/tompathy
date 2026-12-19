@@ -1,10 +1,45 @@
-**December 19 · W CPU active on TP225-shapes. B CPU active on TP233-context. Neither lane is dry.** W resumed work at 03:01 Pacific and B at 03:09 after being dry since 23:35:13 and 23:35:23 on December 18 respectively.
+**December 19, Pacific · W CPU active on the masked grid at 05:15. B CPU active on the fresh planning seeds at 05:16. Neither lane was dry at verification.**
 
 # Can the writer change their mind?
 
 [Unit ledger and commands](r42/DEC19C_UNIT_STATE.md) · [Campaign registration](r42/dec19c/REGISTRATION.md) · [Prior Sunday return](THEORY_RETURN_2026-12-20.md) · [Exchange check](NS1/T/dec19c/01-bind/INDEX.md)
 
 **Corrections.** The earlier 23.55% loss figure counted any loss of text. Only 100 of 5,699 insertions disappeared completely by session end. The replay originally conflated assigned and eligible training writers. Of 36 assigned, 35 had qualifying displays. The 12 calibration and 13 test writers were unchanged. The old gain reproduced on its 1,628 test displays. A Windows file replacement failed during a later fit. We checked all 71 completed fits before resuming at the first missing one.
+
+### Second return · Saturday, December 19 at the 05:15 Pacific check
+
+Six more reports passed release checks. The campaign now has **31 reports**, including 22 in the first published snapshot and three filed between returns. No finding has a promotion ledger row.
+
+**Would a writer both pick and keep the suggestion?** Across 7,334 menus, 5,565 selections had an observed outcome and 134 were censored. Predicting selection and at least 80% survival through 50 edits [saved .000558 nats per option](r48/R42-TP229-rework.md) with equal writer weights, 95% interval [.000127, .001001]. With equal prompt weights the gain was .000211 [.000086, .000342]. Both fell short of .005. A kept suggestion tells us nothing about how an unchosen suggestion would have fared. The [fitted editor](r48/R42-TP235-fit.md) reproduced its 24 calculations to within 1.12e−16 and remains a local demonstration on invented menus.
+
+**Does masking pick out a special structure?** At 14 principal components, the [masked inputs](r48/R42-TP225-masked.md) explained .4937 and .4960 of development variance on Crowd-enVENT and ISEAR. The [matched length control](r48/R42-TP225-control.md) reached .4936 and .4981. These are descriptive values from 280 fits per arm. In [3,000 new G80 fits](r48/R42-G80.md), increasing the continuous width from 20 to 32 improved reconstruction on both sources while agreement between halves deteriorated. The [upper boundary remains open](r42/dec19c/BOUNDARY.md). The outer groups remain sealed. No basis was selected or named.
+
+**What does planning buy?** In an [invented eight-step task](r48/R42-TP228-recovery.md) with an 8% chance of changed instructions, edit cost .35 and KL penalty .1, exact planning gained .025848 utility per decision over the immediate policy. The optimizer fell .002380 short of exact planning on average across eight seeds, with seed SD .000013 and a 95% interval of [.002372, .002389] from 2,000 resamples of those eight saved gaps (Python random seed 19228100). No fit was repeated. The worst gap across all 35 settings and eight seeds was .009242, above .001. Parity failed. These known-world calculations confer no evidence of human benefit.
+
+**Coverage and next work.** W CPU finished at 04:23:11 and restarted at 05:14:48. B CPU finished at 04:22:23 and restarted at 05:15:43. G80 exited at 05:10:29 after 4,539 seconds, of which 2,427 were device calls. Its earlier-layer pass was armed at 05:14:25. At 05:13:16 Spark Q85 held its device with 260,761 saved, 260,760 valid of 304,346. The recent pace implies roughly 15–16 hours left before Q93, subject to load. The workstation retains its G60 reservation.
+
+From the prior completed runs and excluded pilots, the CPU blocks could empty around 06:05–06:35 on W and 05:35–05:42 on B. The W device could finish around 06:39–07:05. The next scheduled check is 11:15 Pacific. These short blocks leave a gap, and the 72-hour reserve target remains unmet. Two follow-on units per lane are prepared for separate admission. W has the matched control and wider geometry, its device has the later layer and wider masked fits, and B has [posting and reversion checks](r42/dec19c/OBSERVATION.md). At intake neither host had a qualified PRISM, Cheng or SycoDrift marker. No private rows moved. The earlier weekend return and its deadline remain separate.
+
+**Remaining reserve at the check.** The following are upper bounds from the two prepared units per lane, excluding the block underway. Each lane has at most one worker. The ceilings substantially overstate likely occupancy. The last seven-clock Spark comparison took only 36.4 seconds. The full-slot target for a 24-hour window is 72 hours of distinct work. This table charges zero for unmeasured builds, unavailable inputs and unsupported model runs.
+
+| Lane | Prepared units | Maximum hours at registered ceilings | Minimum shortfall against 72 h |
+|---|---|---:|---:|
+| W CPU | matched grid, wider vector fits | 8.78 | 63.22 |
+| B CPU | posting, reversion | 4.00 | 68.00 |
+| W GPU | later layer, wider masked fits | 8.22 | 63.78 |
+| B GPU | Q85 and its inherited successors have priority | 0 new hours credited | no free campaign slot established |
+
+Personal history, timing rivals and source-matched baselines remain in development. The three external source checks are blocked on staging. Later device starts still require fresh capacity, verified release and the original cutoff.
+
+### After the first return · December 19 at 04:17 Pacific
+
+There are now 25 verified reports. The [first published snapshot](https://github.com/EmotiveAutomaton/tompathy/tree/12d0aece3a5a566cd5bc5e634dfb8f560a554ea7) has 22. It also contains the first NS1.2 fixture. Publication does not establish recipient acceptance.
+
+* **What helps forecast the next post?** In 6,224 next posts within seven days from 558 writers, adding the [previous text vector](r48/R42-TP233-context.md) to timing, season and history cost .004958 nats per decision when writers receive equal weight. The 95% interval for the gain was −.009429 to −.000647. [Giving more weight to recent history](r48/R42-TP233-memory.md) changed the same baseline by −.000271 nats, interval −.001309 to .000809. Neither cleared .005. A small improvement when weighting posts individually disappears when weighting writers equally. The continuous memory arm produced 178 false passes in 200 rotations and is void. These are reader scores conditional on a later post.
+* **Can the editor use the new fit?** The local [practice editor](../../research/dec19c/README.md) now displays the two-part forecast trained on 3,464 earlier displays when its private files verify. Independent arithmetic differed by at most 1.12e−16. All 24 invented menus passed the isolated Chrome exercise again. Explicit role and constraint rules still decide which edits are allowed. The associated block is open and awaits its full release before formal filing.
+* **What is still running?** W verified all [1,970 additional blind fits](r48/R42-TP225-shapes.md), preserving the 71 recovered fits. The matching control followed the 280 masked fits on W. B started the [known-world planning comparison](r42/dec19c/RECOVERY.md) after two shorter studies. Its three excluded eight-step trials took 1.84, 1.84 and 1.87 seconds each. G80 reached 1,102 of 1,503 saved fits in its first archive. Q85 reached 258,141 saved, 258,140 valid of 304,346. Both GPU workers and leases verified.
+
+At this check W's CPU control has about seven minutes of work at the masked rate. B's present bank may take about nine minutes in total at the eight-step pilot rate, less at shorter horizons. Neither forecast guarantees occupancy until the next scheduled check at 05:15 Pacific. The two W grid extensions, two G80 depth studies and three B planning extensions are prepared for separate admission. The 72-hour reserve target per fully available slot is still unmet. No test result is carried past a failed gate.
 
 ### First return · Saturday, December 19 at 03:58 Pacific
 

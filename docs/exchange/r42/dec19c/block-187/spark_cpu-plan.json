@@ -1,0 +1,31 @@
+{
+  "block": 187,
+  "codePin": "3815da6ee992bd9adc295e9629dbd9f6681da112bfcc15af898f8b0a0480598e",
+  "lane": "spark_cpu",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "queuePin": "aa68cb79c01cf78f353630ae9a9fa905fa69b67d158943c02ee365ca9358912a",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "units": [
+    {
+      "expected": "cards/TP228-repeat/result.json",
+      "id": "TP228-repeat",
+      "inputPins": [],
+      "maxSeconds": 14400,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP228-price/result.json",
+      "id": "TP228-price",
+      "inputPins": [],
+      "maxSeconds": 14400,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP228-price-repeat/result.json",
+      "id": "TP228-price-repeat",
+      "inputPins": [],
+      "maxSeconds": 14400,
+      "park": 1797780600
+    }
+  ]
+}
