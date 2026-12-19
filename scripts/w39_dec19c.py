@@ -50,6 +50,17 @@ OBSERVATION = (
 B += list(OBSERVATION)
 ABLATIONS = ("TP228-overlap", "TP228-interaction", "TP228-finish-free")
 B += list(ABLATIONS)
+OMISSIONS = {
+    "TP228-completion": ((8, 9), ()),
+    "TP228-size": ((0, 1), ()),
+    "TP228-subwords": ((), (1,)),
+    "TP228-words": ((), (0, 2)),
+    "TP228-layout": ((2, 5, 6), ()),
+    "TP228-tone": ((3, 4, 7), ()),
+    "TP228-diction": ((), (0, 1, 2)),
+    "TP228-presentation": (tuple(range(7)), ()),
+}
+B += list(OMISSIONS)
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -63,6 +74,7 @@ DEPTH["G80-control"] = 4
 JOBS["G80-control"] = "length-control-layer-4"
 DEVICE_BLOCKS = {"G80-wide": 191, "G80-control": 196}
 RUNTIME = {
+    **{k: 5200 for k in OMISSIONS},
     **{k: 8400 for k in ABLATIONS},
     **{k: 7200 for k in OBSERVATION},
     "TP233-endpoints": 900,
@@ -118,6 +130,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in OMISSIONS:
+        from w39_dec19c_omission import run
+
+        return run
     if name in ABLATIONS:
         from w39_dec19c_ablation import run
 
@@ -198,7 +214,11 @@ def inputs(w, name):
         from w39_dec19c_data import tap_files
 
         return tap_files(w)
-    if name in ("TP228-refit", "TP228-null", *ABLATIONS):
+    if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS):
+        if name in OMISSIONS:
+            from w39_dec19c_omission import fixture
+
+            assert fixture()
         if name in ABLATIONS:
             from w39_dec19c_ablation import fixture
 
@@ -538,7 +558,7 @@ def arm(number, label, names):
                 pins[base + "/cards/TP233-opening/panel.npz"]
                 == parent["value"]["panel"]
             )
-        if name in ("TP228-refit", "TP228-null", *ABLATIONS):
+        if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS):
             parent = lane.read(wk / CACHE / "B172.json")
             for top in ("TP228-arena", "TP228-votes"):
                 if (
@@ -644,12 +664,14 @@ def main():
         from w39_dec19c_dictionary import boundary_fixture
         from w39_dec19c_history import fixture as history_fixture
         from w39_dec19c_observation import fixture as opportunity_fixture
+        from w39_dec19c_omission import fixture as omission_fixture
 
         fixtures()
         assert boundary_fixture()
         assert history_fixture()
         assert opportunity_fixture()
         assert ablation_fixture()
+        assert omission_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
@@ -689,6 +711,7 @@ def main():
             ("workstation_cpu", ["TP225-control-grid"]),
             ("workstation_cpu", ["TP229-history"]),
             ("spark_cpu", ["TP233-hazard"]),
+            ("spark_cpu", list(OMISSIONS)),
             ("workstation_cpu", ["TP225-shapes-wide"]),
         ]:
             ready = [name for name in candidates if name not in used]

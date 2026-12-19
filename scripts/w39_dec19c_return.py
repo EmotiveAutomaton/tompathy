@@ -8,6 +8,7 @@ from w39_dec18b_reports import save, sha
 from w39_dec19c import (
     ABLATIONS,
     OBSERVATION,
+    OMISSIONS,
     PACKET,
     PIN,
     PUBLIC,
@@ -23,6 +24,25 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k in OMISSIONS:
+        return (
+            "omission",
+            {
+                "TP228-completion": "Does the finished mark add information beyond text and style?",
+                "TP228-size": "Do explicit length measures help when both text representations remain?",
+                "TP228-subwords": "What do character trigrams add beyond words and style?",
+                "TP228-words": "What do words and their prompt overlap add beyond character trigrams?",
+                "TP228-layout": "Does visible formatting contribute after controlling for length and text?",
+                "TP228-tone": "Do punctuation and refusal prefixes add information beyond text?",
+                "TP228-diction": "Can style and prompt interactions recover the full text forecast?",
+                "TP228-presentation": "What does presentation add beyond lexical, refusal and completion cues?",
+            }[k],
+            "Full forecast must save .005 nats with a positive lower endpoint. Void at 21 false passes.",
+            AR,
+            "Decisive ballots on distinct usable pairs only. Subsets and splits overlap.",
+            "Compare the saved full forecast to a refitted reduced model. Retune 200 sign controls per split on the omitted block only.",
+            "Exploratory. Fixed-forecast 95% intervals resample prompt groups 2,000 times. Correlated cues can substitute for each other. No causal or welfare claim.",
+        )
     if k in RECOVERY:
         return (
             "recovery",
@@ -433,6 +453,8 @@ def build():
                 files.append(PUBLIC + "/MEMORY.md")
             if op == "observation":
                 files.append(PUBLIC + "/OBSERVATION.md")
+            if k in OMISSIONS:
+                files.append(PUBLIC + "/RESERVE.md")
             if op == "ablation" or k in OBSERVATION[2:]:
                 files.append(PUBLIC + "/RIVALS.md")
             if k in ("G80-wide", "TP225-shapes-wide"):
