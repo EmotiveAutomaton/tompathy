@@ -8,13 +8,25 @@ from pathlib import Path
 import rapid_gpu
 import word_table_lane as lane
 from w39_dec18b_gpu import device
-from w39_dec19c import DEPTH, DRAIN, HOLD, PIN, REG, RUNTIME, authorize, cutoff, digest
+from w39_dec19c import (
+    DEPTH,
+    DEVICE_BLOCKS,
+    DRAIN,
+    HOLD,
+    PIN,
+    REG,
+    RUNTIME,
+    authorize,
+    cutoff,
+    digest,
+)
 from w39_dec19c_states import extract
 from w39_dec19c_states import inputs as state_inputs
 from w39_lock import Park, check
 
 SPECS = {
     **{n: set(range(180, 194)) for n in DEPTH},
+    **{name: {number} for name, number in DEVICE_BLOCKS.items()},
     "G77": {177, 178, 179, 180, 181, 182},
     "G78": {177, 178, 179, 180, 181, 182, 183},
     "G75": {175, 176, 177},

@@ -1,0 +1,47 @@
+{
+  "schema": "NS1.2",
+  "sender": "T",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "sourcePins": {
+    "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "docs/exchange/r42/dec19c/block-189/spark-code.json": "355851e3ff3c5c388214cf7fb12ea367f6b6c8c91976f1a040a67b2d2a4e0e0b",
+    "docs/exchange/r42/dec19c/block-189/spark_cpu-plan.json": "62132448f091b777cc89cbb2628650a7bb8138db1eecee40eb6a39d54b7ca0d2",
+    "docs/exchange/r42/dec19c/block-189/results/TP228-overlap.json": "2e9686cfbf441f76a0ca16bb670c5f4eae44665f667b5e611116d3a4fd684065",
+    "docs/exchange/r48/R42-TP228-overlap.md": "c154974a257134f855a72412e2dfa1bc74e6fc5be7a8e49148d037b2736ba341",
+    "docs/exchange/r42/dec19c/block-189/results/TP233-balanced.json": "5339b1ce31156b50435acde06c0e3fe937b0c26a9e0678d90d3283bdf96bd2df",
+    "docs/exchange/r48/R42-TP233-balanced.md": "a923c850fd515dfeafba6f1f08f7349b6085d19dde486eae2ea31a6a20a67c05"
+  },
+  "operatorPins": {
+    "scripts/w39_dec19c_observation.py": "755317fcb7ae9a5980f66cb2f5deeb4c21be0c537842ecdfaa8309258bd824ad",
+    "scripts/w39_dec19c_ablation.py": "2908aac87dd3270fff312d2de58925db8e00d99e7fb018f10b3734e58745d284",
+    "scripts/w39_dec19c_exchange.py": "f427834fbbbd865c4c23461659d9e200e3006dde51c60585ada519cbf8c0d44b",
+    "scripts/w39_dec19c_ns1.py": "9d07957a0ce222b8dbdea86eea3f463d16b129fdae42edce76648f7f6d026b54"
+  },
+  "releaseClass": "Class P aggregates only",
+  "seed": {
+    "G": 19228,
+    "S": 19267633
+  },
+  "splitVersion": {
+    "G": "draw",
+    "S": "frozen panel, later months, seven days"
+  },
+  "utc": "2026-12-19T19:41:32.469547+00:00",
+  "files": {
+    "INDEX.md": {
+      "bytes": 1778,
+      "sha256": "7918177ffdd18435c1a1dc05119b8ac6df200769ecfd5577aae6d72f245edd0d",
+      "rows": 9
+    },
+    "to-G.jsonl": {
+      "bytes": 955,
+      "sha256": "0b07a84cf81d4f765962f7ec56a6a211cf5848c7f2617f06dc39b89b9fa15ab5",
+      "rows": 1
+    },
+    "to-S.jsonl": {
+      "bytes": 1077,
+      "sha256": "c236c3bc19c5caaa2d6c9a0841847576f60f917a84a8ddda0f83a1cee1995748",
+      "rows": 1
+    }
+  }
+}

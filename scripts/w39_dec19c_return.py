@@ -48,7 +48,13 @@ def summary(k, z):
             "Exploratory. Two thousand resamples of prompt groups on fixed predictions. Feature orientation is a falsification check. A ballot need not reflect the questioner's aims.",
         )
     if k in OBSERVATION:
-        reappears = k in ("TP233-observation", "TP233-balanced")
+        reappears = k in (
+            "TP233-observation",
+            "TP233-balanced",
+            "TP233-cadence",
+            "TP233-innovation",
+            "TP233-hazard",
+        )
         primary = z["diagnostics"]["7"]
         if reappears:
             detail = f"{primary['seen']} recorded returns in the seven-day test window. Calendar and posting history versus adding readings."
@@ -70,7 +76,19 @@ def summary(k, z):
             )
         if k == "TP233-endpoints":
             detail = "Separate endpoint indicators at one and five. " + detail
-        if k == "TP233-balanced":
+        if k in ("TP233-cadence", "TP233-hazard"):
+            detail = (
+                "The control includes recent posting counts and the share of short completed gaps. "
+                + detail
+            )
+        if k == "TP233-innovation":
+            detail = f"{primary['seen']} recorded returns. Add only the current deviation from earlier readings to the posting and reading history."
+        if k == "TP233-hazard":
+            detail = "Logistic probabilities for both losses. " + detail
+        if k in OBSERVATION[4:]:
+            path = ", ".join(f"{n:.6f}" for n in primary["weightPath"])
+            detail += f" Seven-day gain as writer weight varies with post count to powers 0, .25, .5, .75 and 1 is {path}."
+        if k in ("TP233-balanced", *OBSERVATION[4:]):
             detail = "Both fits give each training writer equal total weight. " + detail
         return (
             "observation",
@@ -136,11 +154,12 @@ def summary(k, z):
             finding,
             "Threshold and transition estimates use the first months only. The primary gain is .005 nats with a positive lower limit. Intervals resample whole writers 2,000 times on fixed forecasts. Donors preserve the outcomes and the baseline. Later openings depend on observation. This is a reader score. No human state or independent replication.",
         )
-    if k in ("G77", "G78", "G80", "G80-early", "G80-late", "G80-wide"):
+    if k in ("G77", "G78", "G80", "G80-early", "G80-late", "G80-wide", "G80-control"):
         view = (
             "raw simplex and cone"
             if k == "G77"
-            else f"masked sparse and continuous tied autoencoders at layer {z.get('layer', 4)}"
+            else ("length-control" if k == "G80-control" else "masked")
+            + f" sparse and continuous tied autoencoders at layer {z.get('layer', 4)}"
         )
         return (
             "dictionary",
@@ -160,6 +179,16 @@ def summary(k, z):
             "The head fits only the earlier training split. The editor uses invented menus.",
             "The batch and scalar calculations agreed on all 24 menus.",
             "Arithmetic check only. Menus are illustrative and the display has no human outcome.",
+        )
+    if k == "TP229-history":
+        return (
+            "history",
+            "Can earlier choices by this writer improve a new prompt forecast?",
+            "Compare six-way losses with ordinary forecasts and matched donors. Retain both writer and prompt intervals.",
+            "CoAuthor. Same previously studied displays as TP229-click. No new exposure.",
+            f"{z['displays']} displays and {z['sessions']} sessions. Rows require the indicated earlier history. Missing donors stay missing.",
+            "Positive gains favor own history. Overall loss decomposes into the gate and the chosen option conditional on acceptance. Intervals resample fixed forecasts 2,000 times.",
+            "Exploratory. Both writer and prompt buckets held out. Earlier closed sessions only. Grouped donor recency and opportunity are approximate. No policy or personalization claim.",
         )
     if k == "TP229-rework":
         return (
@@ -408,6 +437,14 @@ def build():
                 files.append(PUBLIC + "/RIVALS.md")
             if k in ("G80-wide", "TP225-shapes-wide"):
                 files.append(PUBLIC + "/BOUNDARY.md")
+            if k in (
+                "G80-control",
+                "TP233-cadence",
+                "TP233-innovation",
+                "TP233-hazard",
+                "TP229-history",
+            ):
+                files.append(PUBLIC + "/NEXT.md")
             if op == "recovery":
                 files.append(PUBLIC + "/RECOVERY.md")
             date = (

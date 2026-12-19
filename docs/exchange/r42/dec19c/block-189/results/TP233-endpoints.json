@@ -1,0 +1,342 @@
+{
+  "unit": "TP233-endpoints",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "804097ea216f967aeb0ec7305b7a1332d94a0bafa5d3e1ab0b51deb51c0458a9",
+  "planPin": "89200d26025c699878f8952489edf9a349e1f3141110a5e802217e46192a7e4e",
+  "queuePin": "fcb3cef9cc6d84dfa26ecd54f6c8599bf58fcc33090d0a3e23a14eaf151a1560",
+  "codePin": "355851e3ff3c5c388214cf7fb12ea367f6b6c8c91976f1a040a67b2d2a4e0e0b",
+  "operatorPin": "755317fcb7ae9a5980f66cb2f5deeb4c21be0c537842ecdfaa8309258bd824ad",
+  "seconds": 19.4698468525894,
+  "aggregate": {
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "diagnostics": {
+      "1": {
+        "dev": 4719,
+        "fixed": 187,
+        "high": {
+          "change": [
+            -1.651516106442577,
+            -1.7824579831932772,
+            -1.5300891398225955
+          ],
+          "count": 844,
+          "writers": 340
+        },
+        "low": {
+          "change": [
+            2.1926397873206382,
+            2.047372211614233,
+            2.328161586738714
+          ],
+          "count": 574,
+          "writers": 282
+        },
+        "pilot": [
+          0.022355627734214067,
+          0.024510330986231565,
+          0.024583967868238688
+        ],
+        "train": 11905,
+        "trainingLimits": [
+          1.0,
+          5.0
+        ]
+      },
+      "3": {
+        "dev": 7549,
+        "fixed": 99,
+        "high": {
+          "change": [
+            -1.6501725517344714,
+            -1.7524894150697945,
+            -1.5432664628886765
+          ],
+          "count": 1385,
+          "writers": 425
+        },
+        "low": {
+          "change": [
+            2.2708122734860705,
+            2.1511957347218043,
+            2.3872885848554297
+          ],
+          "count": 921,
+          "writers": 363
+        },
+        "pilot": [
+          0.0317261996679008,
+          0.03196926601231098,
+          0.027358863037079573
+        ],
+        "train": 20225,
+        "trainingLimits": [
+          1.0,
+          5.0
+        ]
+      },
+      "7": {
+        "dev": 8890,
+        "fixed": 77,
+        "high": {
+          "change": [
+            -1.6667927329368273,
+            -1.766827575210624,
+            -1.5700793136136828
+          ],
+          "count": 1669,
+          "writers": 459
+        },
+        "low": {
+          "change": [
+            2.3141009620222355,
+            2.206056877429334,
+            2.4301040606301
+          ],
+          "count": 1100,
+          "writers": 399
+        },
+        "pilot": [
+          0.03320599813014269,
+          0.036054985132068396,
+          0.03653727471828461
+        ],
+        "train": 24979,
+        "trainingLimits": [
+          1.0,
+          5.0
+        ]
+      }
+    },
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "parent": "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2",
+    "penaltyGrid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "planPin": "89200d26025c699878f8952489edf9a349e1f3141110a5e802217e46192a7e4e",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        7,
+        "log loss",
+        6224,
+        558,
+        0.6771726452002176,
+        0.6768994413521695,
+        0.00016239795718762202,
+        -0.00016908320033869062,
+        0.0004906836744197813,
+        0,
+        2,
+        2
+      ],
+      [
+        7,
+        "squared error",
+        6224,
+        558,
+        2.02390499474654,
+        2.0239113354861815,
+        -0.0002457109551281244,
+        -0.0025858648566493736,
+        0.0021976078797532952,
+        123,
+        2,
+        2
+      ],
+      [
+        3,
+        "log loss",
+        5268,
+        545,
+        0.6787116830249107,
+        0.6784938461824751,
+        0.00016199797521643242,
+        -0.00013880251458125363,
+        0.0004717454668002799,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "squared error",
+        5268,
+        545,
+        2.0191993816209877,
+        2.019296042181753,
+        -8.091305103798616e-05,
+        -0.0023750690204121525,
+        0.0022447719836950564,
+        122,
+        2,
+        2
+      ],
+      [
+        1,
+        "log loss",
+        3297,
+        516,
+        0.6776851701856446,
+        0.6773084651023401,
+        -0.0002533223980391274,
+        -0.0012545464667285439,
+        0.0007288102098242508,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "squared error",
+        3297,
+        516,
+        2.0156052321766675,
+        2.0149795398288575,
+        -0.0020992847765576622,
+        -0.006589106149649504,
+        0.0022910822636912857,
+        0,
+        0,
+        0
+      ]
+    ],
+    "seconds": 19.4698468525894,
+    "unit": "TP233-endpoints"
+  },
+  "sheet": {
+    "question": "Do extreme readings add information beyond linear reversion?",
+    "prediction": "Seven-day log loss needs .005 nats and a positive writer interval. Withhold at 21 false passes.",
+    "source": "Blog Authorship, previously examined 852-writer opening panel. All measurements remain on Spark.",
+    "size": "Only untied origins. Counts in the table use future months. Separate endpoint indicators at one and five. Next recorded reading within seven days. low tail, 1100 pairs from 399 writers, change 2.314101 [2.206057, 2.430104]. high tail, 1669 pairs from 459 writers, change -1.666793 [-1.766828, -1.570079]. Elapsed 19.470 seconds.",
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "rows": [
+      [
+        7,
+        "log loss",
+        6224,
+        558,
+        0.6771726452002176,
+        0.6768994413521695,
+        0.00016239795718762202,
+        -0.00016908320033869062,
+        0.0004906836744197813,
+        0,
+        2,
+        2
+      ],
+      [
+        7,
+        "squared error",
+        6224,
+        558,
+        2.02390499474654,
+        2.0239113354861815,
+        -0.0002457109551281244,
+        -0.0025858648566493736,
+        0.0021976078797532952,
+        123,
+        2,
+        2
+      ],
+      [
+        3,
+        "log loss",
+        5268,
+        545,
+        0.6787116830249107,
+        0.6784938461824751,
+        0.00016199797521643242,
+        -0.00013880251458125363,
+        0.0004717454668002799,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "squared error",
+        5268,
+        545,
+        2.0191993816209877,
+        2.019296042181753,
+        -8.091305103798616e-05,
+        -0.0023750690204121525,
+        0.0022447719836950564,
+        122,
+        2,
+        2
+      ],
+      [
+        1,
+        "log loss",
+        3297,
+        516,
+        0.6776851701856446,
+        0.6773084651023401,
+        -0.0002533223980391274,
+        -0.0012545464667285439,
+        0.0007288102098242508,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "squared error",
+        3297,
+        516,
+        2.0156052321766675,
+        2.0149795398288575,
+        -0.0020992847765576622,
+        -0.006589106149649504,
+        0.0022910822636912857,
+        0,
+        0,
+        0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Refit 200 rotations of the added features per window. Test losses average openings. Paired gains weight writers equally.",
+    "limit": "Exploratory. Intervals use 2,000 writer resamples of fixed predictions. A later opening is required. Deviations can shrink by regression to the mean. No emotion label.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_observation.py",
+      "docs/exchange/r42/dec19c/block-189/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md",
+      "docs/exchange/r42/dec19c/OBSERVATION.md",
+      "docs/exchange/r42/dec19c/RIVALS.md"
+    ]
+  }
+}

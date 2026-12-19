@@ -36,12 +36,16 @@ TAPS = {
 W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
 W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid", "TP225-shapes-wide"]
+W += ["TP229-history"]
 B += B_NEXT + ["TP228-parity"] + SERIES + ["TP233-context", "TP233-memory"]
 OBSERVATION = (
     "TP233-observation",
     "TP233-rebound",
     "TP233-endpoints",
     "TP233-balanced",
+    "TP233-cadence",
+    "TP233-innovation",
+    "TP233-hazard",
 )
 B += list(OBSERVATION)
 ABLATIONS = ("TP228-overlap", "TP228-interaction", "TP228-finish-free")
@@ -55,10 +59,16 @@ RECOVERY = {
 B += list(RECOVERY)
 DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5, "G80-wide": 4}
 JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
+DEPTH["G80-control"] = 4
+JOBS["G80-control"] = "length-control-layer-4"
+DEVICE_BLOCKS = {"G80-wide": 191, "G80-control": 196}
 RUNTIME = {
     **{k: 8400 for k in ABLATIONS},
     **{k: 7200 for k in OBSERVATION},
     "TP233-endpoints": 900,
+    "TP233-cadence": 900,
+    "TP233-innovation": 900,
+    "TP233-hazard": 3600,
     **{k: 14400 for k in RECOVERY},
     "TP233-memory": 7200,
     "TP233-context": 12600,
@@ -68,6 +78,7 @@ RUNTIME = {
     "G78": 10800,
     "TP235-fit": 600,
     "TP229-rework": 2400,
+    "TP229-history": 1800,
     "TP225-masked": 3600,
     "TP225-control": 3600,
     "TP225-mask-grid": 15800,
@@ -135,6 +146,8 @@ def routes(name):
         from w39_dec19c_editor import fit as run
     elif name == "TP229-rework":
         from w39_dec19c_joint import run
+    elif name == "TP229-history":
+        from w39_dec19c_history import run
     elif name in B_NEXT:
         from w39_dec19c_transfer import run
     elif name == "TP228-parity":
@@ -205,8 +218,17 @@ def inputs(w, name):
         refs = ["cards/TP215-bind/result.json", "cards/TP215-bind/menus.jsonl"]
         if name == "TP229-replay":
             refs += ["cards/TP215-joint/result.json", "cards/TP215-joint/joint.npz"]
-        if name in ("TP235-fit", "TP229-rework"):
+        if name in ("TP235-fit", "TP229-rework", "TP229-history"):
             refs += ["cards/TP229-click/oof.npz", "cards/TP229-click/result.json"]
+        if name == "TP229-history":
+            from w39_dec19c_history import fixture
+
+            assert fixture()
+            prior = lane.read(w / CACHE / "W170.json")
+            click = prior["results"]["TP229-click"]
+            assert prior["state"]["released"] and not prior["state"]["native"]
+            assert lane.pin(w / refs[-1]) == click["pin"]
+            assert lane.pin(w / refs[-2]) == click["value"]["forecastPin"]
         if name in ("TP229-click", "TP229-rework"):
             refs += ["jobs/G68/done.json", "../../research/dec18b/cases.json"]
             for kind in ["base", "option"]:
@@ -379,6 +401,10 @@ def arm(number, label, names):
     fixtures()
     for name in names:
         scope(name, label)
+        if (name in DEVICE_BLOCKS or number in DEVICE_BLOCKS.values()) and (
+            DEVICE_BLOCKS.get(name) != number or len(names) != 1
+        ):
+            raise ValueError("Wrong reserved device block")
         if name in ("G80-wide", "TP225-shapes-wide"):
             verify_open_boundary(wk, name)
     if set(names) & set(SERIES):
@@ -616,10 +642,12 @@ def main():
         from w39_dec19c_ablation import fixture as ablation_fixture
         from w39_dec19c_checks import fixtures
         from w39_dec19c_dictionary import boundary_fixture
+        from w39_dec19c_history import fixture as history_fixture
         from w39_dec19c_observation import fixture as opportunity_fixture
 
         fixtures()
         assert boundary_fixture()
+        assert history_fixture()
         assert opportunity_fixture()
         assert ablation_fixture()
 
@@ -654,22 +682,33 @@ def main():
             ("spark_cpu", ["TP233-context"]),
             ("spark_cpu", ["TP233-memory"]),
             *(("spark_cpu", [key]) for key in RECOVERY),
-            *(("spark_cpu", [key]) for key in OBSERVATION),
+            *(("spark_cpu", [key]) for key in OBSERVATION[:4]),
+            ("spark_cpu", list(OBSERVATION[4:6])),
             *(("spark_cpu", [key]) for key in ABLATIONS),
             ("workstation_cpu", ["TP225-mask-grid"]),
             ("workstation_cpu", ["TP225-control-grid"]),
+            ("workstation_cpu", ["TP229-history"]),
+            ("spark_cpu", ["TP233-hazard"]),
             ("workstation_cpu", ["TP225-shapes-wide"]),
         ]:
             ready = [name for name in candidates if name not in used]
             if ready:
+                while n in DEVICE_BLOCKS.values():
+                    n += 1
+                block = DEVICE_BLOCKS.get(ready[0], n)
+                if (wk / f"week42/blocks/{block}").exists():
+                    raise ValueError(
+                        f"Block {block} already exists. Reconcile before binding"
+                    )
                 print(
                     "& $p -B scripts/w39_dec19c.py --bind-and-arm-reviewed",
-                    n,
+                    block,
                     label,
                     *ready,
                 )
-                print("& $p -B scripts/w39_dec19c.py --collect", n)
-                n += 1
+                print("& $p -B scripts/w39_dec19c.py --collect", block)
+                if block == n:
+                    n += 1
     elif a.bind_and_arm_reviewed:
         num, label, *names = a.bind_and_arm_reviewed
         arm(int(num), label, names)

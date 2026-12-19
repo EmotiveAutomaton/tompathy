@@ -285,6 +285,7 @@ def boundary_fixture():
     jobs = [set(cells_for(k)) for k in ("G78", "G80", "G80-wide")]
     assert list(map(len, jobs)) == [180, 1500, 400] and len(set.union(*jobs)) == 2080
     assert len(cells_for("G80-early")) == len(cells_for("G80-late")) == 1680
+    assert set(cells_for("G80-control")) == jobs[0] | jobs[1]
     for k in (48, 64):
         points = np.eye(k, dtype=np.float32)[[-1, 0, 1, k // 2]]
         values, _ = positive(points, 2)
@@ -311,7 +312,7 @@ def fit(w, out, safe, u):
         out
     ).free > 25 * 2**30
     index = adapter()
-    view = int(job != "G77")
+    view = 2 if job == "G80-control" else int(job != "G77")
     layer = DEPTH.get(job, 4)
     agg = {}
     shards = []

@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-19T11:15:00-08:00",
+    "nextCheckPacific": "2026-12-19T17:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "Reconcile 185, 186, 189 and inherited Q85. Preserve G60. Verify every sidecar, land only new aggregate results, use the prepared successors once released. No Q85 full analysis until exact release and keyed overlap audit.",
-    "workstationCPU": "186 masked grid, 25 of 985 in source one at 05:15",
+    "nextPriority": "Verify 190, 192, 193 and Q85 at the next check. Require native exit, lease release and every saved shard before filing. Keep G60 held. See NEXT.md for both CPU queues and the two separate G80 permits. Retain Sunday cutoffs.",
+    "workstationCPU": "192 TP225-control-grid, 40 of 985 first-source fits at 11:22",
     "gate": {
       "opened": [
         "finished"
@@ -5223,6 +5223,7 @@
       "G77",
       "G78",
       "G80",
+      "G80-early",
       "Q78",
       "Q79",
       "Q80",
@@ -5675,11 +5676,13 @@
       "TP222-stop",
       "TP225-blind",
       "TP225-control",
+      "TP225-mask-grid",
       "TP225-masked",
       "TP225-shapes",
       "TP228-arena",
       "TP228-null",
       "TP228-optimizer",
+      "TP228-overlap",
       "TP228-parity",
       "TP228-price",
       "TP228-price-repeat",
@@ -5693,17 +5696,19 @@
       "TP229-rework",
       "TP229-survival",
       "TP231-key",
+      "TP233-balanced",
       "TP233-change",
       "TP233-chronology",
       "TP233-context",
       "TP233-donor",
+      "TP233-endpoints",
       "TP233-memory",
       "TP233-observation",
       "TP233-opening",
       "TP233-rebound",
       "TP235-fit"
     ],
-    "lastCheckpoint": "docs/exchange/r42/dec19c/block-189/armed.json",
+    "lastCheckpoint": "docs/exchange/r42/dec19c/block-193/armed.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5728,24 +5733,16 @@
     },
     "latestCompletion": {
       "blocks": [
-        180,
-        182,
-        184,
-        187,
-        188
+        185,
+        186,
+        189
       ],
       "newUnits": [
-        "G80",
-        "TP225-control",
-        "TP225-masked",
-        "TP228-price",
-        "TP228-price-repeat",
-        "TP228-recovery",
-        "TP228-repeat",
-        "TP229-rework",
-        "TP233-observation",
-        "TP233-rebound",
-        "TP235-fit"
+        "G80-early",
+        "TP225-mask-grid",
+        "TP228-overlap",
+        "TP233-balanced",
+        "TP233-endpoints"
       ],
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md"
     },
@@ -5762,14 +5759,14 @@
       "workstation": {
         "dry": false,
         "drySince": null,
-        "activeSince": "2026-12-19T05:14:48-08:00",
-        "previousDrySince": "2026-12-19T04:23:11-08:00"
+        "previousDrySince": "2026-12-19T06:16:59-08:00",
+        "activeSince": "2026-12-19T11:21:39-08:00"
       },
       "spark": {
         "dry": false,
         "drySince": null,
-        "activeSince": "2026-12-19T05:41:41-08:00",
-        "previousDrySince": "2026-12-19T05:36:44-08:00"
+        "previousDrySince": "2026-12-19T06:16:23-08:00",
+        "activeSince": "2026-12-19T11:21:52-08:00"
       }
     },
     "december15": {
@@ -5955,7 +5952,7 @@
         ]
       }
     },
-    "sparkCPU": "189 TP228-overlap at 05:42 following endpoints and balanced. Both quick units await full release.",
+    "sparkCPU": "193 TP228-interaction, seven of 200 draw controls at 11:22. TP228-finish-free follows.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -6832,7 +6829,7 @@
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
       "inventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
       "started": "2026-12-19T10:53:17+00:00",
-      "status": "Second return, 36 filed. G80 layer two, masked grid, prompt overlap and inherited Q85 admitted.",
+      "status": "Third return. 41 verified reports. G80-late, TP225-control-grid, TP228-interaction then TP228-finish-free, inherited Q85. Gear 2 on both hosts.",
       "freeze": 1797775200,
       "drain": 1797780600,
       "evidence": 1797783300,
@@ -7051,6 +7048,34 @@
           ],
           "queuePin": "fcb3cef9cc6d84dfa26ecd54f6c8599bf58fcc33090d0a3e23a14eaf151a1560",
           "codePin": "355851e3ff3c5c388214cf7fb12ea367f6b6c8c91976f1a040a67b2d2a4e0e0b"
+        },
+        "190": {
+          "plan": "docs/exchange/r42/dec19c/block-190/workstation_gpu-plan.json",
+          "lane": "workstation_gpu",
+          "units": [
+            "G80-late"
+          ],
+          "queuePin": "08638b43a51866b74cb272e083c21dd82568c79abc0fbbc40a3262f511662d53",
+          "codePin": "9d76d186cf77f81532f56ebaae46795f9f66643cf3c0ec676b1bf1fd639adf55"
+        },
+        "192": {
+          "plan": "docs/exchange/r42/dec19c/block-192/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP225-control-grid"
+          ],
+          "queuePin": "5df41eb7108eb03baba9a972847755d4583033513831c10ea98c3a62ab8d57db",
+          "codePin": "9d76d186cf77f81532f56ebaae46795f9f66643cf3c0ec676b1bf1fd639adf55"
+        },
+        "193": {
+          "plan": "docs/exchange/r42/dec19c/block-193/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP228-interaction",
+            "TP228-finish-free"
+          ],
+          "queuePin": "8ce452a78dd5b09b9763d2620c0428d7aaa7368d500234e21efffd36312feac7",
+          "codePin": "355851e3ff3c5c388214cf7fb12ea367f6b6c8c91976f1a040a67b2d2a4e0e0b"
         }
       },
       "reports": [
@@ -7061,13 +7086,16 @@
         "G77",
         "G78",
         "G80",
+        "G80-early",
         "TP225-blind",
         "TP225-control",
+        "TP225-mask-grid",
         "TP225-masked",
         "TP225-shapes",
         "TP228-arena",
         "TP228-null",
         "TP228-optimizer",
+        "TP228-overlap",
         "TP228-parity",
         "TP228-price",
         "TP228-price-repeat",
@@ -7081,10 +7109,12 @@
         "TP229-rework",
         "TP229-survival",
         "TP231-key",
+        "TP233-balanced",
         "TP233-change",
         "TP233-chronology",
         "TP233-context",
         "TP233-donor",
+        "TP233-endpoints",
         "TP233-memory",
         "TP233-observation",
         "TP233-opening",
@@ -7092,11 +7122,11 @@
         "TP235-fit"
       ],
       "ns1ManifestPin": "94eae38f21e2404b450d71f4e7dc11fb00cc64b32c5dd8e328d3744b2944da09",
-      "asOf": "2026-12-19T05:42:52-08:00",
+      "asOf": "2026-12-19T11:22:42-08:00",
       "active": {
-        "workstation_gpu": "G80-early",
-        "workstation_cpu": "TP225-mask-grid",
-        "spark_cpu": "TP228-overlap",
+        "workstation_gpu": "G80-late",
+        "workstation_cpu": "TP225-control-grid",
+        "spark_cpu": "TP228-interaction",
         "spark_gpu": "Q85"
       },
       "waiting": [
@@ -7106,21 +7136,27 @@
       ],
       "successors": {
         "workstation_cpu": [
-          "TP225-control-grid",
+          "TP229-history",
           "TP225-shapes-wide"
         ],
         "spark_cpu": [
-          "TP228-interaction",
-          "TP228-finish-free"
+          "TP233-cadence",
+          "TP233-innovation",
+          "TP233-hazard"
         ],
         "workstation_gpu": [
-          "G80-late",
-          "G80-wide"
+          "G80-wide",
+          "G80-control"
         ],
         "spark_gpu": [
           "Q93",
           "TP211 stage one"
         ]
+      },
+      "ns1Checks": {
+        "path": "docs/exchange/NS1/T/dec19c/02-check/manifest.json",
+        "manifestPin": "9176797b4e42d843c3522c836f35ec09ca0f9bd25e08f1615b1f778a2ae8b0c8",
+        "status": "two checked aggregate estimates, recipient review unknown"
       }
     }
   }
