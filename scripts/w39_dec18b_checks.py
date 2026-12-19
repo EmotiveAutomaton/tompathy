@@ -48,4 +48,19 @@ def fixtures():
             refuses(duplicate, lane.Busy)
         with lane.lease(lock):
             pass
+        import numpy as np
+        from w39_dec18b_gpu import intact
+
+        stem = w / "shard"
+        dst = stem.with_suffix(".npy")
+        with partial.open("wb") as f:
+            np.save(f, np.arange(12), allow_pickle=False)
+        assert not intact(stem, "first")
+        partial.replace(dst)
+        assert not intact(stem, "first")
+        lane.write(stem.with_suffix(".json"), {"key": "first", "pin": lane.pin(dst)})
+        assert intact(stem, "first")
+        refuses(lambda: intact(stem, "changed"))
+        dst.write_bytes(b"broken")
+        refuses(lambda: intact(stem, "first"))
     print("Dispatch checks and 11 CoAuthor cases passed.")

@@ -1,0 +1,150 @@
+{
+  "unit": "TP213-known",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "edcb8e979a756bbb3f6bff5a3438496ec9108b9d89fe12f8dde007b6dc4de128",
+  "planPin": "88c9a300b67363932f7144dbdccac0288b6f168708cb1cb81f50aa6a3bb846df",
+  "queuePin": "70ed5de9c55734fcb7b536f0f8267bb20747526155c4eef6d5d9791c8ad25c70",
+  "codePin": "fc759b687d9267a7188f53618221aab5f19d54bf6093ffef20147b48684d2479",
+  "operatorPin": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+  "seconds": 0.003564167767763138,
+  "aggregate": {
+    "columns": [
+      "World",
+      "People",
+      "Decisions",
+      "Raw order bias",
+      "Adapted Brier"
+    ],
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "88c9a300b67363932f7144dbdccac0288b6f168708cb1cb81f50aa6a3bb846df",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "null",
+        50,
+        600,
+        0.0,
+        0.2180857956606449
+      ],
+      [
+        "taste",
+        50,
+        600,
+        0.0,
+        0.1998861268155268
+      ],
+      [
+        "drift",
+        50,
+        600,
+        0.0,
+        0.21759290824978866
+      ],
+      [
+        "compliance",
+        50,
+        600,
+        0.0,
+        0.2820599931214241
+      ],
+      [
+        "order",
+        50,
+        600,
+        0.3909036833667493,
+        0.2389494381891684
+      ],
+      [
+        "twin",
+        50,
+        600,
+        0.0,
+        0.2180857956606449
+      ],
+      [
+        "reversal",
+        50,
+        600,
+        0.0,
+        0.22617780370714125
+      ]
+    ],
+    "seconds": 0.003564167767763138,
+    "unit": "TP213-known"
+  },
+  "sheet": {
+    "question": "Can the comparison distinguish order bias from an identical twin?",
+    "prediction": "Order affects the raw vote. A twin must match its original.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "50 invented people and 12 decisions in each of seven worlds. Elapsed 0.004 seconds.",
+    "columns": [
+      "World",
+      "People",
+      "Decisions",
+      "Raw order bias",
+      "Adapted Brier"
+    ],
+    "rows": [
+      [
+        "null",
+        50,
+        600,
+        0.0,
+        0.2180857956606449
+      ],
+      [
+        "taste",
+        50,
+        600,
+        0.0,
+        0.1998861268155268
+      ],
+      [
+        "drift",
+        50,
+        600,
+        0.0,
+        0.21759290824978866
+      ],
+      [
+        "compliance",
+        50,
+        600,
+        0.0,
+        0.2820599931214241
+      ],
+      [
+        "order",
+        50,
+        600,
+        0.3909036833667493,
+        0.2389494381891684
+      ],
+      [
+        "twin",
+        50,
+        600,
+        0.0,
+        0.2180857956606449
+      ],
+      [
+        "reversal",
+        50,
+        600,
+        0.0,
+        0.22617780370714125
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "The null and its twin both gave .218086 Brier loss. The order case had .390904 mean raw asymmetry.",
+    "limit": "These are code checks, with no sensitivity gate or tested human label.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_math.py",
+      "docs/exchange/r42/dec18b/block-136/spark_cpu-plan.json"
+    ]
+  }
+}

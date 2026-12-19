@@ -1,0 +1,184 @@
+{
+  "unit": "TP215-bind",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+  "planPin": "ca25d75b9804e8340ee5a12cf1c3b27d35f14424131e9fc74f568eeedad4f4c0",
+  "queuePin": "480df8d4a3c097988143a9b3d9dd7e166f2c6ba500f2f320c5d778d7db3fc4f5",
+  "codePin": "735e02a3817f10f3eca25e8cc0d117181c55bfdc162bdc2ee30615913bf23306",
+  "operatorPin": "120de37b7188b43223615132db5650628becc590523948f64ab435783d80c49a",
+  "seconds": 384.5249773999676,
+  "aggregate": {
+    "accepted": 5699,
+    "audited": 280,
+    "bound": 16855,
+    "byAction": {
+      "accept": 9553,
+      "dismiss": 4038,
+      "edit": 3128,
+      "ignore": 136
+    },
+    "byStatus": {
+      "accept": 4385,
+      "ambiguous": 1547,
+      "dismissal": 1635,
+      "duplicate": 45,
+      "edit": 1314,
+      "ignored": 62,
+      "other size": 7867
+    },
+    "completeLoss": 100,
+    "duplicate": 102,
+    "eligible": 7334,
+    "events": {
+      "raw": 16889,
+      "requests": 17977,
+      "unbound": 34
+    },
+    "logs": 1445,
+    "lost20": 75,
+    "menusPin": "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+    "omittedLogs": 9,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "people": 61,
+    "planPin": "ca25d75b9804e8340ee5a12cf1c3b27d35f14424131e9fc74f568eeedad4f4c0",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "reopened": 0,
+    "requested": 16716,
+    "rosterPin": "b6527b4c90cc830383f6c7562c7e24dd99c327581350603e144c202e9292a8d1",
+    "seconds": 384.5249773999676,
+    "splitPin": "54bc3dc996663c6ef8cc4349c31379fe0aeda1a958e4fa4430f78edb243bc7e6",
+    "splits": {
+      "calibration": 12,
+      "test": 13,
+      "train": 36
+    },
+    "unit": "TP215-bind"
+  },
+  "sheet": {
+    "question": "Which logged displays support an observed choice?",
+    "prediction": "An edit requires an index and insertion match. A dismissal requires a display.",
+    "source": "CoAuthor (Lee, Liang and Yang), held native logs and TP19 ledger. Local research and aggregate reporting only.",
+    "size": "1,445 native logs, 61 previously used writers and 280 deterministic audit cases. Elapsed 384.525 seconds.",
+    "columns": [
+      "step",
+      "count"
+    ],
+    "rows": [
+      [
+        "logs",
+        1445
+      ],
+      [
+        "omittedLogs",
+        9
+      ],
+      [
+        "bound",
+        16855
+      ],
+      [
+        "people",
+        61
+      ],
+      [
+        "audited",
+        280
+      ],
+      [
+        "eligible",
+        7334
+      ],
+      [
+        "accepted",
+        5699
+      ],
+      [
+        "completeLoss",
+        100
+      ],
+      [
+        "lost20",
+        75
+      ],
+      [
+        "events / raw",
+        16889
+      ],
+      [
+        "events / requests",
+        17977
+      ],
+      [
+        "events / unbound",
+        34
+      ],
+      [
+        "byAction / accept",
+        9553
+      ],
+      [
+        "byAction / dismiss",
+        4038
+      ],
+      [
+        "byAction / edit",
+        3128
+      ],
+      [
+        "byAction / ignore",
+        136
+      ],
+      [
+        "byStatus / accept",
+        4385
+      ],
+      [
+        "byStatus / ambiguous",
+        1547
+      ],
+      [
+        "byStatus / dismissal",
+        1635
+      ],
+      [
+        "byStatus / duplicate",
+        45
+      ],
+      [
+        "byStatus / edit",
+        1314
+      ],
+      [
+        "byStatus / ignored",
+        62
+      ],
+      [
+        "byStatus / other size",
+        7867
+      ],
+      [
+        "splits / calibration",
+        12
+      ],
+      [
+        "splits / test",
+        13
+      ],
+      [
+        "splits / train",
+        36
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "7,334 menus qualified. Writers chose 5,699 suggestions and dismissed 1,635 menus. Nine logs were omitted and 34 recorded events fell outside the ledger.",
+    "limit": "Some writers never supplied a qualifying five-way menu. Duplicate and ambiguous rows stay out. An ignored display is not a dismissal.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_menu.py",
+      "docs/exchange/r42/dec18b/block-135/workstation_cpu-plan.json"
+    ]
+  }
+}

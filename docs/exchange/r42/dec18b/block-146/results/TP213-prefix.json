@@ -1,0 +1,95 @@
+{
+  "unit": "TP213-prefix",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "a88f5648053aa63f9acca749d30e95e35d1cae3a7f93c9523bf1380fd8f9c059",
+  "planPin": "336c7d8a9959645ab56b6213e378143907f4ed5ed492ee113e0b951fec539464",
+  "queuePin": "19019fec182f4753c8caa8e8f1a5c12a0761056883948df6c460dbe7ecf57975",
+  "codePin": "c71a180fca47951831dd5a0ed5e4a91e2727701a4cd77f6d07a1524909bd26ad",
+  "operatorPin": "9134fd82c0205219f9e4e8ee15dd15119ce110fa2c0b63d0320cdd8fb30cc8b0",
+  "seconds": 0.04217569995671511,
+  "aggregate": {
+    "columns": [
+      "check",
+      "count"
+    ],
+    "generated": true,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "336c7d8a9959645ab56b6213e378143907f4ed5ed492ee113e0b951fec539464",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "external people",
+        20
+      ],
+      [
+        "within targets",
+        180
+      ],
+      [
+        "prior-chat targets",
+        160
+      ],
+      [
+        "unverified cross targets",
+        0
+      ],
+      [
+        "duplicate rejected",
+        1
+      ],
+      [
+        "missing rejected",
+        1
+      ]
+    ],
+    "seconds": 0.04217569995671511,
+    "unit": "TP213-prefix"
+  },
+  "sheet": {
+    "question": "Can history respect both conversation and person boundaries?",
+    "prediction": "Unverified clocks must remove cross-chat adaptation.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "50 generated users, three conversations each, four turns per conversation. Elapsed 0.042 seconds.",
+    "columns": [
+      "check",
+      "count"
+    ],
+    "rows": [
+      [
+        "external people",
+        20
+      ],
+      [
+        "within targets",
+        180
+      ],
+      [
+        "prior-chat targets",
+        160
+      ],
+      [
+        "unverified cross targets",
+        0
+      ],
+      [
+        "duplicate rejected",
+        1
+      ],
+      [
+        "missing rejected",
+        1
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Within-chat and prior-chat targets numbered 180 and 160 across calibration and test. The latter fell to zero without verified time.",
+    "limit": "The actual PRISM source remains unbound. No score on that source.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_prefix.py",
+      "docs/exchange/r42/dec18b/block-146/workstation_cpu-plan.json"
+    ]
+  }
+}

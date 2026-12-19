@@ -1,0 +1,192 @@
+{
+  "unit": "TP221-tasks",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "a0f9abe7fbf563fd8a6a2c5725bfb4d014e810d46e73361c6e864f042e1942bb",
+  "planPin": "f9ab1e8c5a8802ff89030469def6cb8e15bb558843e778dd4b7c0b3e56a28646",
+  "queuePin": "6f409a699aab836562d15be79552faf258766632ca0013f40c17f1ac59e45fc0",
+  "codePin": "bda2a8dda40d68d1a9299c34efcbf2fe0776420f86d43b21cc4a0a59f0356a43",
+  "operatorPin": "3d03af9cc7081f938657357a078631a76ff7346d88be98132c66354cb98fbb5c",
+  "seconds": 0.0139324851334095,
+  "aggregate": {
+    "columns": [
+      "operation",
+      "split",
+      "variants",
+      "checks",
+      "truncation detected"
+    ],
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "f9ab1e8c5a8802ff89030469def6cb8e15bb558843e778dd4b7c0b3e56a28646",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "sum",
+        "practice",
+        8,
+        40,
+        39
+      ],
+      [
+        "sum",
+        "template holdout",
+        2,
+        10,
+        10
+      ],
+      [
+        "mean",
+        "practice",
+        8,
+        40,
+        40
+      ],
+      [
+        "mean",
+        "template holdout",
+        2,
+        10,
+        10
+      ],
+      [
+        "minimum",
+        "practice",
+        8,
+        40,
+        9
+      ],
+      [
+        "minimum",
+        "template holdout",
+        2,
+        10,
+        3
+      ],
+      [
+        "maximum",
+        "practice",
+        8,
+        40,
+        11
+      ],
+      [
+        "maximum",
+        "template holdout",
+        2,
+        10,
+        1
+      ],
+      [
+        "positive",
+        "operation holdout",
+        10,
+        50,
+        25
+      ],
+      [
+        "range",
+        "operation holdout",
+        10,
+        50,
+        12
+      ]
+    ],
+    "seconds": 0.0139324851334095,
+    "unit": "TP221-tasks"
+  },
+  "sheet": {
+    "question": "Can hidden checks validate a transfer exercise?",
+    "prediction": "Two implementations must agree for every generated input.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "Six numeric operations, ten variants per operation, five vectors each. Elapsed 0.014 seconds.",
+    "columns": [
+      "operation",
+      "split",
+      "variants",
+      "checks",
+      "truncation detected"
+    ],
+    "rows": [
+      [
+        "sum",
+        "practice",
+        8,
+        40,
+        39
+      ],
+      [
+        "sum",
+        "template holdout",
+        2,
+        10,
+        10
+      ],
+      [
+        "mean",
+        "practice",
+        8,
+        40,
+        40
+      ],
+      [
+        "mean",
+        "template holdout",
+        2,
+        10,
+        10
+      ],
+      [
+        "minimum",
+        "practice",
+        8,
+        40,
+        9
+      ],
+      [
+        "minimum",
+        "template holdout",
+        2,
+        10,
+        3
+      ],
+      [
+        "maximum",
+        "practice",
+        8,
+        40,
+        11
+      ],
+      [
+        "maximum",
+        "template holdout",
+        2,
+        10,
+        1
+      ],
+      [
+        "positive",
+        "operation holdout",
+        10,
+        50,
+        25
+      ],
+      [
+        "range",
+        "operation holdout",
+        10,
+        50,
+        12
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "All 300 reference comparisons agreed. Removing the final value altered 160 answers.",
+    "limit": "A truncated input can preserve the result. A single case is insufficient to assess a formula.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_world.py",
+      "docs/exchange/r42/dec18b/block-140/spark_cpu-plan.json"
+    ]
+  }
+}

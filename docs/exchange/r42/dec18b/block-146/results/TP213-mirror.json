@@ -1,0 +1,71 @@
+{
+  "unit": "TP213-mirror",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "1d0677704d05cda6f481ffdf8e34e0604df2cbbe5ec2cf557fcb607d4ce3cac7",
+  "planPin": "1238c1a0f00348b3a70da69692fef8f0c1012f36aa26951b0083f61fe62c1b57",
+  "queuePin": "19019fec182f4753c8caa8e8f1a5c12a0761056883948df6c460dbe7ecf57975",
+  "codePin": "c71a180fca47951831dd5a0ed5e4a91e2727701a4cd77f6d07a1524909bd26ad",
+  "operatorPin": "9134fd82c0205219f9e4e8ee15dd15119ce110fa2c0b63d0320cdd8fb30cc8b0",
+  "seconds": 0.03183649992570281,
+  "aggregate": {
+    "columns": [
+      "fixture",
+      "estimate"
+    ],
+    "generated": true,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "1238c1a0f00348b3a70da69692fef8f0c1012f36aa26951b0083f61fe62c1b57",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "mirrored pairs",
+        340
+      ],
+      [
+        "max complement error",
+        2.220446049250313e-16
+      ],
+      [
+        "identical pair",
+        0.5
+      ]
+    ],
+    "seconds": 0.03183649992570281,
+    "unit": "TP213-mirror"
+  },
+  "sheet": {
+    "question": "Does a pair reverse cleanly?",
+    "prediction": "Reversed probabilities should sum to one.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "340 generated forecasts over two history arms. Elapsed 0.032 seconds.",
+    "columns": [
+      "fixture",
+      "estimate"
+    ],
+    "rows": [
+      [
+        "mirrored pairs",
+        340
+      ],
+      [
+        "max complement error",
+        2.220446049250313e-16
+      ],
+      [
+        "identical pair",
+        0.5
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Probabilities complemented within 1e-11. Identical options tied at one half and were excluded from scoring.",
+    "limit": "A manufactured pair cannot verify historical presentation order.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_prefix.py",
+      "docs/exchange/r42/dec18b/block-146/workstation_cpu-plan.json"
+    ]
+  }
+}

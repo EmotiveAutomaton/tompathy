@@ -336,7 +336,7 @@ def main():
         from w39_dec18b_checks import fixtures
 
         fixtures()
-    elif a.inventory:
+    elif a.inventory or a.plan:
         print(
             json.dumps(
                 {
@@ -345,6 +345,11 @@ def main():
                     "registration": REG,
                     "freeze": FREEZE,
                     "park": DRAIN,
+                    "plans": sorted(
+                        p.as_posix() for p in Path(PUBLIC).glob("block-*/*-plan.json")
+                    )
+                    if a.plan
+                    else [],
                 }
             )
         )

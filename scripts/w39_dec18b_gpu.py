@@ -32,7 +32,38 @@ def inputs(w, job):
     if job not in SPECS:
         raise ValueError("Device permit not issued")
     if job == "G69":
-        return FROZEN[:3] + ["jobs/G68/done.json", "workstation-gpu-hold.json"]
+        rec = lane.read(w / "jobs/G68/done.json")
+        candidates = [w / CACHE / f"W{n}.json" for n in sorted(SPECS["G68"])]
+        matches = [
+            a for a in candidates if a.exists() and "G68" in lane.read(a)["results"]
+        ]
+        if len(matches) != 1:
+            raise ValueError("Missing unique verified G68 predecessor")
+        verified = lane.read(matches[0])
+        if not (
+            verified["state"]["released"]
+            and not verified["state"]["native"]
+            and verified["gpuFreeAtVerification"]
+            and rec["packetPin"] == PIN
+            and lane.pin(w / "jobs/G68/done.json") == verified["results"]["G68"]["pin"]
+        ):
+            raise ValueError("G68 release or receipt mismatch")
+        return (
+            FROZEN[:3]
+            + [
+                matches[0].relative_to(w).as_posix(),
+                "jobs/G68/done.json",
+                "workstation-gpu-hold.json",
+            ]
+            + [
+                CACHE + "/runtime/onnxruntime/capi/" + k
+                for k in (
+                    "DirectML.dll",
+                    "onnxruntime.dll",
+                    "onnxruntime_pybind11_state.pyd",
+                )
+            ]
+        )
     return (
         FROZEN
         + [

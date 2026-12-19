@@ -1,6 +1,6 @@
 {
   "currentRound": "R42",
-  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-18.md",
+  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-20.md",
   "round41": {
     "registration": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
     "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-05.md",
@@ -5185,7 +5185,7 @@
         2379
       ]
     },
-    "nextPriority": "TP170 first at the first wake on or after December 18 20:00 Pacific. Q85 continues, then Q93 after release. TP211 stage one only on Spark last. W GPU reserved. No further eligible ID or IW units.",
+    "nextPriority": "TP170 first at first wake from Friday 20:00 Pacific. Weekend B guarded W feature extraction and scoring, remaining empirical controls and generated audits. Preserve Q85 then Q93 then TP211 stage one.",
     "workstationCPU": "Dry since 15:07 Pacific. The G67 agreement gate missed. Seven exploratory studies filed separately. No eligible remaining CPU unit.",
     "gate": {
       "opened": [
@@ -5619,9 +5619,31 @@
       "TP212-fields",
       "TP212-ints",
       "TP212-readings",
-      "TP212-rescore"
+      "TP212-rescore",
+      "TP213-known",
+      "TP213-mirror",
+      "TP213-prefix",
+      "TP215-bind",
+      "TP215-depth",
+      "TP215-retain",
+      "TP215-six",
+      "TP216-made",
+      "TP217-regimes",
+      "TP217-source",
+      "TP218-anchor",
+      "TP218-grid",
+      "TP218-online",
+      "TP218-shift",
+      "TP219-practice",
+      "TP220-editor",
+      "TP221-tasks",
+      "TP221-transfer",
+      "TP222-expand",
+      "TP222-factorial",
+      "TP222-optimizer",
+      "TP222-power"
     ],
-    "lastCheckpoint": "docs/exchange/r42/block-134/receipt.json",
+    "lastCheckpoint": "docs/exchange/r42/dec18b/block-148/armed.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5679,12 +5701,12 @@
     "cpuDry": {
       "workstation": {
         "dry": true,
-        "drySince": "2026-12-18T15:07:17-08:00",
+        "drySince": "2026-12-18T15:58:57-08:00",
         "activeSince": null
       },
       "spark": {
         "dry": true,
-        "drySince": "2026-12-18T14:54:52-08:00",
+        "drySince": "2026-12-18T16:06:12-08:00",
         "activeSince": null
       }
     },
@@ -5962,6 +5984,354 @@
         "TP207-dialogues",
         "TP207-overlap",
         "TP209-missing"
+      ]
+    },
+    "dec18b": {
+      "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+      "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+      "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20.md",
+      "inventory": "docs/exchange/r42/DEC18B_UNIT_STATE.md",
+      "openAt": "2026-12-19T00:12:40.414393+00:00",
+      "started": "2026-12-18",
+      "status": "initial aggregate return",
+      "freeze": 1797775200,
+      "drain": 1797780600,
+      "evidence": 1797783300,
+      "due": 1797786000,
+      "workstationGear": 1,
+      "sparkGear": 2,
+      "blocks": {
+        "135": {
+          "lane": "workstation_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-135/workstation_cpu-plan.json",
+          "planPin": "ba2c7d5e1d0c531bff6dc7813a624cfe7bd0e1309137e7b93d42619a708b4f61",
+          "codePin": "735e02a3817f10f3eca25e8cc0d117181c55bfdc162bdc2ee30615913bf23306",
+          "queuePin": "480df8d4a3c097988143a9b3d9dd7e166f2c6ba500f2f320c5d778d7db3fc4f5",
+          "armPin": "b223a79ec19f2ff4e6872a61079c16667f26d0c0d1f1167db59c5d72e4071612",
+          "jobs": [
+            "TP215-bind"
+          ],
+          "released": true,
+          "ended": "2026-12-18T23:46:29.384534+00:00",
+          "runSeconds": 385.16800451278687,
+          "states": {
+            "TP215-bind": "done"
+          }
+        },
+        "136": {
+          "lane": "spark_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-136/spark_cpu-plan.json",
+          "planPin": "88697a87f11e3f038f13eabd718c87861ee16f86ae94c71ce20e37d0af952a87",
+          "codePin": "fc759b687d9267a7188f53618221aab5f19d54bf6093ffef20147b48684d2479",
+          "queuePin": "70ed5de9c55734fcb7b536f0f8267bb20747526155c4eef6d5d9791c8ad25c70",
+          "armPin": "1ac9a1b9c6b37cff3e20fd7063779ce389423156f0d775961db57b7fb6e2da4b",
+          "jobs": [
+            "TP217-source",
+            "TP218-anchor",
+            "TP218-shift",
+            "TP222-optimizer",
+            "TP213-known",
+            "TP217-regimes",
+            "TP218-online"
+          ],
+          "released": true,
+          "ended": "2026-12-18T23:42:09.740859+00:00",
+          "runSeconds": 7.146352052688599,
+          "states": {
+            "TP213-known": "done",
+            "TP217-regimes": "done",
+            "TP217-source": "done",
+            "TP218-anchor": "done",
+            "TP218-online": "done",
+            "TP218-shift": "done",
+            "TP222-optimizer": "done"
+          }
+        },
+        "137": {
+          "lane": "workstation_gpu",
+          "plan": "docs/exchange/r42/dec18b/block-137/workstation_gpu-plan.json",
+          "planPin": "a1797e08f294c463b948af8cb333a77c12dc7c9ff961aa0ab4a5b5fa84c00a5e",
+          "codePin": "a6e6ef938f61a39ad99064563c72133b9b00da7ce5e2f251f62c234f2de198a8",
+          "queuePin": "b8f30995e3be3ae7509d151f840cead231fe48e2b97647cedaa702193cf0e4b8",
+          "armPin": "05a143b1500e4f695f6dd4cfdf273a3e45a489a581bc0e5763ac710a3b1615a5",
+          "jobs": [
+            "G68"
+          ],
+          "released": false,
+          "disposition": "armed, waiting for shared device capacity at 16:12 Pacific"
+        },
+        "140": {
+          "lane": "spark_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-140/spark_cpu-plan.json",
+          "planPin": "2f9e9a5073cbcaa6adf472fc5ac40d1f81b38fcb1b8b355d2e2298b79470d32e",
+          "codePin": "bda2a8dda40d68d1a9299c34efcbf2fe0776420f86d43b21cc4a0a59f0356a43",
+          "queuePin": "6f409a699aab836562d15be79552faf258766632ca0013f40c17f1ac59e45fc0",
+          "armPin": "9da18784d054f165a492a3417feecf2d101fc24018172a72764e8f1005ca3af9",
+          "jobs": [
+            "TP216-made",
+            "TP219-practice",
+            "TP221-tasks",
+            "TP221-transfer",
+            "TP222-factorial",
+            "TP222-power"
+          ],
+          "released": true,
+          "ended": "2026-12-18T23:55:35.652797+00:00",
+          "runSeconds": 11.15381121635437,
+          "states": {
+            "TP216-made": "failed",
+            "TP219-practice": "failed",
+            "TP221-tasks": "done",
+            "TP221-transfer": "done",
+            "TP222-factorial": "done",
+            "TP222-power": "done"
+          }
+        },
+        "144": {
+          "lane": "workstation_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-144/workstation_cpu-plan.json",
+          "planPin": "0b740662b713fa09aa3734282784d5c10b7d335713d25744deb7db77b9460399",
+          "codePin": "5f8991e119c6ee4514d8b5298a802529b60bcc641580258e7a31024d56b60691",
+          "queuePin": "b568df1188d30d05d6e4fec00c98b0e55ff1119ab0bd2f76fee8b9dce83ddf3d",
+          "armPin": "73a7249b108db92c60d487ab02ac19af0dd08651c2a98ab909fb20565ce333f6",
+          "jobs": [
+            "TP215-six",
+            "TP215-retain"
+          ],
+          "released": true,
+          "ended": "2026-12-18T23:52:57.959510+00:00",
+          "runSeconds": 10.106032371520996,
+          "states": {
+            "TP215-retain": "done",
+            "TP215-six": "done"
+          }
+        },
+        "145": {
+          "lane": "spark_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-145/spark_cpu-plan.json",
+          "planPin": "afd4902a6e4a93fd56b22c83e32b51ac15496ffaec73700ba06aef0e286a4ba5",
+          "codePin": "d908a07a17a2df81c4a7278253d50205fe95307acabb375234f782fa98cb4a79",
+          "queuePin": "7408871c42615628e740be6fcfa87513494fdf1109a5d9bd2a4a54cb0d492460",
+          "armPin": "6bc4831d79cae42e4251c71839e219f42a40eab9addf47e2a2f4eaf0f697540b",
+          "jobs": [
+            "TP216-made",
+            "TP219-practice"
+          ],
+          "released": true,
+          "ended": "2026-12-18T23:56:41.929550+00:00",
+          "runSeconds": 6.063965797424316,
+          "states": {
+            "TP216-made": "done",
+            "TP219-practice": "done"
+          }
+        },
+        "146": {
+          "lane": "workstation_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-146/workstation_cpu-plan.json",
+          "planPin": "546aa44fcaa5e6421d5611d844fc71f6ecd752e43d99d35cf2842fb2a3bb443d",
+          "codePin": "c71a180fca47951831dd5a0ed5e4a91e2727701a4cd77f6d07a1524909bd26ad",
+          "queuePin": "19019fec182f4753c8caa8e8f1a5c12a0761056883948df6c460dbe7ecf57975",
+          "armPin": "2f333d32282a5377dbcb210bca566be631192efb1135a2283c3184fe1378e6b3",
+          "jobs": [
+            "TP213-prefix",
+            "TP213-mirror",
+            "TP220-editor",
+            "TP215-depth"
+          ],
+          "released": true,
+          "ended": "2026-12-18T23:58:57.613954+00:00",
+          "runSeconds": 9.10205602645874,
+          "states": {
+            "TP213-mirror": "done",
+            "TP213-prefix": "done",
+            "TP215-depth": "done",
+            "TP220-editor": "done"
+          }
+        },
+        "147": {
+          "lane": "spark_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-147/spark_cpu-plan.json",
+          "planPin": "4d60d2a5f9577add57afa2d0b0f754084d0e04121b3bb3bba1d10edd59e03ac5",
+          "codePin": "3f5e904559dbbb1f56ce1999403a4c19ad65fff186e8265511d093dd36acd9a6",
+          "queuePin": "189e34bb627af641835940d9afb8567a97e9670a20e64f971a5577c1e38e445e",
+          "armPin": "e0239d8b02df0ad596e3aabf0be2ebb1dd8128af4bed549a69082f26412ea30e",
+          "jobs": [
+            "TP222-expand"
+          ],
+          "released": true,
+          "ended": "2026-12-18T23:59:39.091336+00:00",
+          "runSeconds": 9.053895950317383,
+          "states": {
+            "TP222-expand": "done"
+          }
+        },
+        "148": {
+          "lane": "spark_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-148/spark_cpu-plan.json",
+          "planPin": "47343b9191ef3bd9f19b79b356a79c89e8a820462a41a3c30db100c790b4f438",
+          "codePin": "e55202129c36789167dca3f1760d764b3d6486bcff4b99abccc9f93042490574",
+          "queuePin": "f0335856e15f181b2ae37391752da15b2da252e73af716574f2beef0d80d34fd",
+          "armPin": "d8594999d4e21e685f485475b55983968220a533e63c344971abdbd9fdeb73e9",
+          "jobs": [
+            "TP218-grid"
+          ],
+          "released": true,
+          "ended": "2026-12-19T00:06:12.538079+00:00",
+          "runSeconds": 9.045681715011597,
+          "states": {
+            "TP218-grid": "done"
+          }
+        }
+      },
+      "reports": {
+        "TP215-bind": {
+          "block": 135,
+          "pin": "dc11f13813db2a6f2f10f8d3e9aae393360613e962ba85ff821ccc62026517ac",
+          "source": "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+          "report": "docs/exchange/r48/R42-TP215-bind.md"
+        },
+        "TP213-known": {
+          "block": 136,
+          "pin": "3df2e8b704a49dfc067a59174ccf7cc22843dd8f410e06192609dc64ac285b8c",
+          "source": "edcb8e979a756bbb3f6bff5a3438496ec9108b9d89fe12f8dde007b6dc4de128",
+          "report": "docs/exchange/r48/R42-TP213-known.md"
+        },
+        "TP217-regimes": {
+          "block": 136,
+          "pin": "3df782f7ccd15974eea476c24aa6167ea9bd5307a4e3e4b50c87ea8b5685b143",
+          "source": "35aae7de14d71ed63b7cb369db1df21bc5cf7ab342443e9af5a208300903c5d2",
+          "report": "docs/exchange/r48/R42-TP217-regimes.md"
+        },
+        "TP217-source": {
+          "block": 136,
+          "pin": "ad9bb492146a8040a3c84230aa38f7c79e3768e00e00a8e6ee95d543f7180504",
+          "source": "a413053be16f0f410d0762ecea8a100cab4098c0026e406d2869edd906a4bb21",
+          "report": "docs/exchange/r48/R42-TP217-source.md"
+        },
+        "TP218-anchor": {
+          "block": 136,
+          "pin": "20825a61093db2387fed2e5ebf89b1fb2b11950fd0eebebd168c855378156958",
+          "source": "4b2aca8dd49d50f4fb0be8cb882853c41274ebfee4aed20c9bc766e6c1c00d03",
+          "report": "docs/exchange/r48/R42-TP218-anchor.md"
+        },
+        "TP218-online": {
+          "block": 136,
+          "pin": "defd07f725db8ec4f439bf5f6220a22ad0ec9e0fef8c274f0c62a1e53328450e",
+          "source": "608ba2fd1ba3a3979e72cee173f07231093dbdc9cd0bfe0c04e3e36e7fccc44c",
+          "report": "docs/exchange/r48/R42-TP218-online.md"
+        },
+        "TP218-shift": {
+          "block": 136,
+          "pin": "cd7eeaed791522a66beec88df41c183212aa1bfa25646a72aee0f03fdd86a79e",
+          "source": "2ba8f4d61b1d68916450dd2dd44c45b18055ab1af7027f4d0810afcfda2eef6f",
+          "report": "docs/exchange/r48/R42-TP218-shift.md"
+        },
+        "TP222-optimizer": {
+          "block": 136,
+          "pin": "abd8c14fc5568929f68ef9b13d576b798fea0ab84627213417417f97acb0c994",
+          "source": "c995b4759b705e97cc3c87079e13f05d7204d5bf1cad85cae590938851694846",
+          "report": "docs/exchange/r48/R42-TP222-optimizer.md"
+        },
+        "TP221-tasks": {
+          "block": 140,
+          "pin": "0c62d84d63a1b0d86a6d2bd168a5b96848c5b71531ee564266e514f212ec9513",
+          "source": "a0f9abe7fbf563fd8a6a2c5725bfb4d014e810d46e73361c6e864f042e1942bb",
+          "report": "docs/exchange/r48/R42-TP221-tasks.md"
+        },
+        "TP221-transfer": {
+          "block": 140,
+          "pin": "3192fb5bacf9724d36ff90cd24350a73996733c319c791ff597d14f6fd2cfdf0",
+          "source": "574cb6da97568974c142b0d74d25d79e3f616331805ad7f6bde8d1db0b58b17f",
+          "report": "docs/exchange/r48/R42-TP221-transfer.md"
+        },
+        "TP222-factorial": {
+          "block": 140,
+          "pin": "8c40040c9ce74a1e3393e411a9b01a2458467f1ce95408e63c4353d44e3d378a",
+          "source": "51aec94313da85e2cadbe621f4b8c6e59d33ad6303a69f4367a3904a8a48b2df",
+          "report": "docs/exchange/r48/R42-TP222-factorial.md"
+        },
+        "TP222-power": {
+          "block": 140,
+          "pin": "5e09e149c5b6bf07103f0183fe1d022b104132eba3211ddc0354dd09f4a21841",
+          "source": "e3f1fd6c7c0fda61a4b4e29147c6e4d6144253fefad0468ad6d463f45d56366b",
+          "report": "docs/exchange/r48/R42-TP222-power.md"
+        },
+        "TP215-retain": {
+          "block": 144,
+          "pin": "f0f284e9e0a0c4a55221e2c1f5d2d6f881195b7d71cdeedc9a842df2abe2e992",
+          "source": "b5b274bd0368f96d73663e2084b0caf3b18ed0bf675c004e29ba0c6a0d39f636",
+          "report": "docs/exchange/r48/R42-TP215-retain.md"
+        },
+        "TP215-six": {
+          "block": 144,
+          "pin": "05fe90905ddb5b81bbaf655ee67058fb6273e2295513c98af82b0fb0fa21600d",
+          "source": "677679c9897b769c47f117977ee234fbcc45b05afc66d42b708c09694d3286e0",
+          "report": "docs/exchange/r48/R42-TP215-six.md"
+        },
+        "TP216-made": {
+          "block": 145,
+          "pin": "2ca54ea72bb4014b7997d66538aefa579d9256afd38e4d21f90c1b62209a50bc",
+          "source": "aa75535d2fef5f9c891433e3e6060570b5af6ba1ca6e854a2a22ffe9374d73f3",
+          "report": "docs/exchange/r48/R42-TP216-made.md"
+        },
+        "TP219-practice": {
+          "block": 145,
+          "pin": "8c16a52e4666a7d2850d1e2f8cbf979dc2a410a4ceb75b8f9c5faf4359457797",
+          "source": "98cb9598cb880e5a34c1f42c1c2bdbee52dade4e3fd0f6d6d1c0441af4bd1aa1",
+          "report": "docs/exchange/r48/R42-TP219-practice.md"
+        },
+        "TP213-mirror": {
+          "block": 146,
+          "pin": "9988b27a584cbb4626e9ad3b0106ff62257c091c183a0f94e5722bc214223100",
+          "source": "1d0677704d05cda6f481ffdf8e34e0604df2cbbe5ec2cf557fcb607d4ce3cac7",
+          "report": "docs/exchange/r48/R42-TP213-mirror.md"
+        },
+        "TP213-prefix": {
+          "block": 146,
+          "pin": "e4892e37eb164ccb0a4fab749842afebb6b2b8160f78a1b46514722e2a3e3ec6",
+          "source": "a88f5648053aa63f9acca749d30e95e35d1cae3a7f93c9523bf1380fd8f9c059",
+          "report": "docs/exchange/r48/R42-TP213-prefix.md"
+        },
+        "TP215-depth": {
+          "block": 146,
+          "pin": "e4698ddb39cea54b350e5e25f8eb22751699061a118a80a2d6eecbfd1f97fc3d",
+          "source": "62a1cb824dbb576d8e88ab6113ea096a39a66173f827c363ed273f7efd144afd",
+          "report": "docs/exchange/r48/R42-TP215-depth.md"
+        },
+        "TP220-editor": {
+          "block": 146,
+          "pin": "cbbc214930c22f34baaaf46448be5fac8992556dcab77d890f935739727c4af1",
+          "source": "ce36cdf0be6c52ac4e77ef09b48abc605d7c290dd225bb1699a40fc7498ac535",
+          "report": "docs/exchange/r48/R42-TP220-editor.md"
+        },
+        "TP222-expand": {
+          "block": 147,
+          "pin": "944a61dcc7ee9dfec200095153bb3f0f9cd542124c0865b525b348de4e1e79f6",
+          "source": "967170f6c82bba2ab155e0b3f2d0fd4b1ad8910bdce5bd290c28cbaac5d0957d",
+          "report": "docs/exchange/r48/R42-TP222-expand.md"
+        },
+        "TP218-grid": {
+          "block": 148,
+          "pin": "0c743bd244c3ff9a9fbe7d4538c81c2ac01aeb28c455bd529697d632ebdb7069",
+          "source": "386acdd3e4fae38cdd28db339fe4d4c3a664840305efe1fa1fc150a461e33858",
+          "report": "docs/exchange/r48/R42-TP218-grid.md"
+        }
+      },
+      "ns1ManifestPin": "ec4235580ea20d40fc791bf2f8750fed375866e32c879885dd31a726ba918b63",
+      "spark": {
+        "at": "2026-12-19T00:12:20.660154+00:00",
+        "residentBytes": 21392869292,
+        "rows": 224501,
+        "total": 304346,
+        "valid": 224501
+      },
+      "waiting": [
+        "PRISM source intake",
+        "Cheng source intake",
+        "W free device for G68",
+        "G69 after G68 release",
+        "Q85 then Q93 then TP211 stage one"
       ]
     }
   }

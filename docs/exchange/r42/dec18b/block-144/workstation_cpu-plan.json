@@ -1,0 +1,30 @@
+{
+  "block": 144,
+  "codePin": "5f8991e119c6ee4514d8b5298a802529b60bcc641580258e7a31024d56b60691",
+  "lane": "workstation_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "b568df1188d30d05d6e4fec00c98b0e55ff1119ab0bd2f76fee8b9dce83ddf3d",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP215-six/result.json",
+      "id": "TP215-six",
+      "inputPins": [
+        "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+        "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP215-retain/result.json",
+      "id": "TP215-retain",
+      "inputPins": [
+        "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+        "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

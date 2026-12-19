@@ -1,0 +1,24 @@
+{
+  "block": 145,
+  "codePin": "d908a07a17a2df81c4a7278253d50205fe95307acabb375234f782fa98cb4a79",
+  "lane": "spark_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "7408871c42615628e740be6fcfa87513494fdf1109a5d9bd2a4a54cb0d492460",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP216-made/result.json",
+      "id": "TP216-made",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP219-practice/result.json",
+      "id": "TP219-practice",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

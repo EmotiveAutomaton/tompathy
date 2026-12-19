@@ -1,0 +1,128 @@
+{
+  "unit": "TP217-regimes",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "35aae7de14d71ed63b7cb369db1df21bc5cf7ab342443e9af5a208300903c5d2",
+  "planPin": "b9bd54d7758ec8d00846d4009976066d2fbe69fbfefd3306c8a69f631e321da1",
+  "queuePin": "70ed5de9c55734fcb7b536f0f8267bb20747526155c4eef6d5d9791c8ad25c70",
+  "codePin": "fc759b687d9267a7188f53618221aab5f19d54bf6093ffef20147b48684d2479",
+  "operatorPin": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+  "seconds": 0.0014775767922401428,
+  "aggregate": {
+    "columns": [
+      "Earlier pairs",
+      "P(independent | same)",
+      "Fresh payoff",
+      "After reversal",
+      "First wrong source after switch",
+      "Always archive",
+      "Always repeat"
+    ],
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "b9bd54d7758ec8d00846d4009976066d2fbe69fbfefd3306c8a69f631e321da1",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        0,
+        0.5,
+        0.7806000000000001,
+        0.7806000000000001,
+        0.0,
+        0.7806,
+        0.763
+      ],
+      [
+        1,
+        0.40476190476190477,
+        0.7830640000000002,
+        0.7725040000000001,
+        0.15999999999999998,
+        0.7806,
+        0.763
+      ],
+      [
+        4,
+        0.1761503840589186,
+        0.7866536340480001,
+        0.7607094881280001,
+        0.39309311999999996,
+        0.7806,
+        0.763
+      ],
+      [
+        16,
+        0.0020856233610428276,
+        0.788283907136468,
+        0.7553528765516057,
+        0.49895500886154814,
+        0.7806,
+        0.763
+      ]
+    ],
+    "seconds": 0.0014775767922401428,
+    "unit": "TP217-regimes"
+  },
+  "sheet": {
+    "question": "Can a stale error model hurt verification?",
+    "prediction": "Regime evidence should help with stable roles and may harm after a switch.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "Four evidence depths under the two-regime law. Elapsed 0.001 seconds.",
+    "columns": [
+      "Earlier pairs",
+      "P(independent | same)",
+      "Fresh payoff",
+      "After reversal",
+      "First wrong source after switch",
+      "Always archive",
+      "Always repeat"
+    ],
+    "rows": [
+      [
+        0,
+        0.5,
+        0.7806000000000001,
+        0.7806000000000001,
+        0.0,
+        0.7806,
+        0.763
+      ],
+      [
+        1,
+        0.40476190476190477,
+        0.7830640000000002,
+        0.7725040000000001,
+        0.15999999999999998,
+        0.7806,
+        0.763
+      ],
+      [
+        4,
+        0.1761503840589186,
+        0.7866536340480001,
+        0.7607094881280001,
+        0.39309311999999996,
+        0.7806,
+        0.763
+      ],
+      [
+        16,
+        0.0020856233610428276,
+        0.788283907136468,
+        0.7553528765516057,
+        0.49895500886154814,
+        0.7806,
+        0.763
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "At 16 pairs fresh payoff was .788284. After reversal it fell to .755353 against .7806 for the archive.",
+    "limit": "These exact expected values assume independent draws or perfect copying. Unobserved partial copying can alter the decision.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_math.py",
+      "docs/exchange/r42/dec18b/block-136/spark_cpu-plan.json"
+    ]
+  }
+}

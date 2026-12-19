@@ -1,0 +1,59 @@
+{
+  "block": 136,
+  "codePin": "fc759b687d9267a7188f53618221aab5f19d54bf6093ffef20147b48684d2479",
+  "lane": "spark_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "70ed5de9c55734fcb7b536f0f8267bb20747526155c4eef6d5d9791c8ad25c70",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP217-source/result.json",
+      "id": "TP217-source",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP218-anchor/result.json",
+      "id": "TP218-anchor",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP218-shift/result.json",
+      "id": "TP218-shift",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP222-optimizer/result.json",
+      "id": "TP222-optimizer",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP213-known/result.json",
+      "id": "TP213-known",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP217-regimes/result.json",
+      "id": "TP217-regimes",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP218-online/result.json",
+      "id": "TP218-online",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

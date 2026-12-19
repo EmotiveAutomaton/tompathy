@@ -1,0 +1,134 @@
+{
+  "unit": "TP222-optimizer",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "c995b4759b705e97cc3c87079e13f05d7204d5bf1cad85cae590938851694846",
+  "planPin": "9918bf9cb0472680a89b85eb7e449d467377bd035f1a17367328900e400ebf93",
+  "queuePin": "70ed5de9c55734fcb7b536f0f8267bb20747526155c4eef6d5d9791c8ad25c70",
+  "codePin": "fc759b687d9267a7188f53618221aab5f19d54bf6093ffef20147b48684d2479",
+  "operatorPin": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+  "seconds": 0.2275588777847588,
+  "aggregate": {
+    "columns": [
+      "Seed",
+      "Exact baseline gap",
+      "Learned baseline gap"
+    ],
+    "exact": [
+      0.5714285714285714,
+      0.32142857142857145,
+      0.10714285714285711
+    ],
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "9918bf9cb0472680a89b85eb7e449d467377bd035f1a17367328900e400ebf93",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        0,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        2.220446049250313e-16,
+        2.220446049250313e-16
+      ],
+      [
+        2,
+        2.220446049250313e-16,
+        0.0
+      ],
+      [
+        3,
+        0.0,
+        -2.220446049250313e-16
+      ],
+      [
+        4,
+        0.0,
+        0.0
+      ],
+      [
+        5,
+        0.0,
+        0.0
+      ],
+      [
+        6,
+        0.0,
+        0.0
+      ],
+      [
+        7,
+        0.0,
+        0.0
+      ]
+    ],
+    "seconds": 0.2275588777847588,
+    "unit": "TP222-optimizer",
+    "worst": 2.220446049250313e-16
+  },
+  "sheet": {
+    "question": "Does the one-state policy reach the Gibbs target?",
+    "prediction": "Each seed must stay within .0001 objective units.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "Eight seeded fits on manufactured adjacent pair counts with exact and learned baselines. Elapsed 0.228 seconds.",
+    "columns": [
+      "Seed",
+      "Exact baseline gap",
+      "Learned baseline gap"
+    ],
+    "rows": [
+      [
+        0,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        2.220446049250313e-16,
+        2.220446049250313e-16
+      ],
+      [
+        2,
+        2.220446049250313e-16,
+        0.0
+      ],
+      [
+        3,
+        0.0,
+        -2.220446049250313e-16
+      ],
+      [
+        4,
+        0.0,
+        0.0
+      ],
+      [
+        5,
+        0.0,
+        0.0
+      ],
+      [
+        6,
+        0.0,
+        0.0
+      ],
+      [
+        7,
+        0.0,
+        0.0
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Both baselines matched the optimum within numerical precision across all eight seeds.",
+    "limit": "A single state does not establish multi-state optimizer parity.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_math.py",
+      "docs/exchange/r42/dec18b/block-136/spark_cpu-plan.json"
+    ]
+  }
+}

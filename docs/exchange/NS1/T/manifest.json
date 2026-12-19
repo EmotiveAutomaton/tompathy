@@ -1,0 +1,55 @@
+{
+  "schema": "NS1.1",
+  "sender": "T",
+  "utc": "2026-12-19T00:11:50.045182+00:00",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourcePins": {
+    "TP217-source": "a413053be16f0f410d0762ecea8a100cab4098c0026e406d2869edd906a4bb21",
+    "TP217-regimes": "35aae7de14d71ed63b7cb369db1df21bc5cf7ab342443e9af5a208300903c5d2",
+    "TP218-anchor": "4b2aca8dd49d50f4fb0be8cb882853c41274ebfee4aed20c9bc766e6c1c00d03",
+    "TP218-shift": "2ba8f4d61b1d68916450dd2dd44c45b18055ab1af7027f4d0810afcfda2eef6f",
+    "TP218-grid": "386acdd3e4fae38cdd28db339fe4d4c3a664840305efe1fa1fc150a461e33858",
+    "TP216-made": "aa75535d2fef5f9c891433e3e6060570b5af6ba1ca6e854a2a22ffe9374d73f3",
+    "TP219-practice": "98cb9598cb880e5a34c1f42c1c2bdbee52dade4e3fd0f6d6d1c0441af4bd1aa1",
+    "TP222-expand": "967170f6c82bba2ab155e0b3f2d0fd4b1ad8910bdce5bd290c28cbaac5d0957d",
+    "TP215-bind": "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+    "TP215-six": "677679c9897b769c47f117977ee234fbcc45b05afc66d42b708c09694d3286e0",
+    "TP215-depth": "62a1cb824dbb576d8e88ab6113ea096a39a66173f827c363ed273f7efd144afd",
+    "TP215-retain": "b5b274bd0368f96d73663e2084b0caf3b18ed0bf675c004e29ba0c6a0d39f636",
+    "TP220-editor": "ce36cdf0be6c52ac4e77ef09b48abc605d7c290dd225bb1699a40fc7498ac535",
+    "TP221-tasks": "a0f9abe7fbf563fd8a6a2c5725bfb4d014e810d46e73361c6e864f042e1942bb",
+    "TP222-power": "e3f1fd6c7c0fda61a4b4e29147c6e4d6144253fefad0468ad6d463f45d56366b"
+  },
+  "operatorPins": {
+    "TP217-source": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+    "TP217-regimes": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+    "TP218-anchor": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+    "TP218-shift": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+    "TP218-grid": "d53b14aa3080653286d6093cc2f40343c7de9a72fff31e3026633a60e54ca100",
+    "TP216-made": "b7a12d9e2ee603fe429d2dfb79143f870aa5040e458c274bb4e9fcb1e0363298",
+    "TP219-practice": "b7a12d9e2ee603fe429d2dfb79143f870aa5040e458c274bb4e9fcb1e0363298",
+    "TP222-expand": "31bd5ff6dcde2d3e669dcdb7cbc84e943638e2d0b601c2a7fed2e5acb0909727",
+    "TP215-bind": "120de37b7188b43223615132db5650628becc590523948f64ab435783d80c49a",
+    "TP215-six": "b68faf7010b87d2039b907959476d89fbcff9b0e64f956eed0a1bbf45b613d2c",
+    "TP215-depth": "0b5bb6f3879d81dee126abc2526c92c1ede9a26d6e5ce382922bdbadaf38d935",
+    "TP215-retain": "b68faf7010b87d2039b907959476d89fbcff9b0e64f956eed0a1bbf45b613d2c",
+    "TP220-editor": "9134fd82c0205219f9e4e8ee15dd15119ce110fa2c0b63d0320cdd8fb30cc8b0",
+    "TP221-tasks": "3d03af9cc7081f938657357a078631a76ff7346d88be98132c66354cb98fbb5c",
+    "TP222-power": "3d03af9cc7081f938657357a078631a76ff7346d88be98132c66354cb98fbb5c"
+  },
+  "releaseClass": "P aggregates and generated fixtures",
+  "seedSplit": "seed 0 per unit, TP218 registered anchor 91391 + i, exposed person 60/20/20",
+  "files": {
+    "to-G.jsonl": {
+      "bytes": 19366,
+      "sha256": "c96d34c0420bbc8bc9c7cee35c3e797a10790f4f0a498d767744e9acc7b1a891",
+      "rows": 23
+    },
+    "to-S.jsonl": {
+      "bytes": 23295,
+      "sha256": "2dc9de529b1e6dde6959b942b00a4a28834b9db7b871e4c23fa8e7b2bd3fbbfc",
+      "rows": 28
+    }
+  }
+}

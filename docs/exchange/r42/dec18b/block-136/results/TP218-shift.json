@@ -1,0 +1,119 @@
+{
+  "unit": "TP218-shift",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "2ba8f4d61b1d68916450dd2dd44c45b18055ab1af7027f4d0810afcfda2eef6f",
+  "planPin": "4d6a069775c3f82de98b520ecf0f346275823e322b2ac4cb18d073c5e9ac3942",
+  "queuePin": "70ed5de9c55734fcb7b536f0f8267bb20747526155c4eef6d5d9791c8ad25c70",
+  "codePin": "fc759b687d9267a7188f53618221aab5f19d54bf6093ffef20147b48684d2479",
+  "operatorPin": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+  "seconds": 0.4883341947570443,
+  "aggregate": {
+    "columns": [
+      "Condition",
+      "Risk",
+      "Gain over silent original"
+    ],
+    "matched": true,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "4d6a069775c3f82de98b520ecf0f346275823e322b2ac4cb18d073c5e9ac3942",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "Silent",
+        1.1734213736907522,
+        0.0
+      ],
+      [
+        ".90 belief / .65 true",
+        1.2238995024199784,
+        -0.05047812872922619
+      ],
+      [
+        ".65 belief / .65 true",
+        1.1264507520996898,
+        0.046970621591062356
+      ],
+      [
+        ".90 belief / .50 true",
+        1.3671089424874452,
+        -0.19368756879669302
+      ],
+      [
+        "High-risk half declines at .65",
+        1.1879661975056994,
+        -0.01454482381494726
+      ],
+      [
+        "25% latent sign swap",
+        1.1669162210994437,
+        0.006505152591308461
+      ],
+      [
+        "Latent goal reversed",
+        1.7120135774751735,
+        -0.5385922037844213
+      ]
+    ],
+    "seconds": 0.4883341947570443,
+    "unit": "TP218-shift"
+  },
+  "sheet": {
+    "question": "Can an overconfident question cause harm?",
+    "prediction": "Assuming .90 at .65 actual reliability can reverse the benefit.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "The same 100,000 simulated priors and seven response or goal conditions. Elapsed 0.488 seconds.",
+    "columns": [
+      "Condition",
+      "Risk",
+      "Gain over silent original"
+    ],
+    "rows": [
+      [
+        "Silent",
+        1.1734213736907522,
+        0.0
+      ],
+      [
+        ".90 belief / .65 true",
+        1.2238995024199784,
+        -0.05047812872922619
+      ],
+      [
+        ".65 belief / .65 true",
+        1.1264507520996898,
+        0.046970621591062356
+      ],
+      [
+        ".90 belief / .50 true",
+        1.3671089424874452,
+        -0.19368756879669302
+      ],
+      [
+        "High-risk half declines at .65",
+        1.1879661975056994,
+        -0.01454482381494726
+      ],
+      [
+        "25% latent sign swap",
+        1.1669162210994437,
+        0.006505152591308461
+      ],
+      [
+        "Latent goal reversed",
+        1.7120135774751735,
+        -0.5385922037844213
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Silence scored 1.173421. Overconfidence raised risk to 1.223900. Matching reliability brought it down to 1.126451.",
+    "limit": "No empirical reliability calibration or observed human reversal. The fixed original silent reference for shifted priors is a diagnostic.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_math.py",
+      "docs/exchange/r42/dec18b/block-136/spark_cpu-plan.json"
+    ]
+  }
+}

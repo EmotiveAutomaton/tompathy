@@ -1,0 +1,45 @@
+{
+  "block": 146,
+  "codePin": "c71a180fca47951831dd5a0ed5e4a91e2727701a4cd77f6d07a1524909bd26ad",
+  "lane": "workstation_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "19019fec182f4753c8caa8e8f1a5c12a0761056883948df6c460dbe7ecf57975",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP213-prefix/result.json",
+      "id": "TP213-prefix",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP213-mirror/result.json",
+      "id": "TP213-mirror",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP220-editor/result.json",
+      "id": "TP220-editor",
+      "inputPins": [
+        "a688379ad687a5f292e1a0c16229051f03d30948d9fea65ff85019e187747426"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP215-depth/result.json",
+      "id": "TP215-depth",
+      "inputPins": [
+        "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+        "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+        "677679c9897b769c47f117977ee234fbcc45b05afc66d42b708c09694d3286e0",
+        "3b1ffd8b020ec030ab3d08c2e5b2985636abc3ad0c278c6105f9d465643ef378"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

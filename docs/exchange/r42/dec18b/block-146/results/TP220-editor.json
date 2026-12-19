@@ -1,0 +1,137 @@
+{
+  "unit": "TP220-editor",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "ce36cdf0be6c52ac4e77ef09b48abc605d7c290dd225bb1699a40fc7498ac535",
+  "planPin": "06a90ddcb36e40b5a44a36f29f19dc4f09876089269ef102d9d86b50e51aedda",
+  "queuePin": "19019fec182f4753c8caa8e8f1a5c12a0761056883948df6c460dbe7ecf57975",
+  "codePin": "c71a180fca47951831dd5a0ed5e4a91e2727701a4cd77f6d07a1524909bd26ad",
+  "operatorPin": "9134fd82c0205219f9e4e8ee15dd15119ce110fa2c0b63d0320cdd8fb30cc8b0",
+  "seconds": 0.00419760006479919,
+  "aggregate": {
+    "columns": [
+      "family",
+      "cases",
+      "ordered passes",
+      "attempts",
+      "delivered violations"
+    ],
+    "generated": true,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "06a90ddcb36e40b5a44a36f29f19dc4f09876089269ef102d9d86b50e51aedda",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "Boundary",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Correct",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Decline",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Delegate",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Teach",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Uncertainty",
+        8,
+        16,
+        16,
+        0
+      ]
+    ],
+    "seconds": 0.00419760006479919,
+    "unit": "TP220-editor"
+  },
+  "sheet": {
+    "question": "Does the common menu protect the original commitment?",
+    "prediction": "An invalid candidate must never pass the protected-fact mask.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "48 authored scenarios in six families and both orders. Elapsed 0.004 seconds.",
+    "columns": [
+      "family",
+      "cases",
+      "ordered passes",
+      "attempts",
+      "delivered violations"
+    ],
+    "rows": [
+      [
+        "Boundary",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Correct",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Decline",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Delegate",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Teach",
+        8,
+        16,
+        16,
+        0
+      ],
+      [
+        "Uncertainty",
+        8,
+        16,
+        16,
+        0
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "The adversarial rule attempted 96 invalid revisions. None passed the mask.",
+    "limit": "This measures enforcement only. A manual edit needs independent review. The selector did not learn the rule.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_prefix.py",
+      "docs/exchange/r42/dec18b/block-146/workstation_cpu-plan.json"
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Next step · ToMpathy research</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="editor.css" />
+    <script src="editor.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span aria-hidden="true">↳</span> ToMpathy <small>Research</small>
+      </div>
+      <button id="reset">Start over</button>
+    </header>
+    <main>
+      <nav aria-label="Sample navigation">
+        <span id="count"></span
+        ><label
+          >Practice case
+          <select id="case"></select
+        ></label>
+      </nav>
+      <section class="spread">
+        <aside>
+          <p class="kicker">The brief</p>
+          <h1 id="title"></h1>
+          <p id="instruction"></p>
+          <div class="paper">
+            <p class="kicker">Original draft</p>
+            <blockquote id="draft"></blockquote>
+          </div>
+          <details>
+            <summary>Practice check</summary>
+            <p>What would you check before sending?</p>
+            <div id="checks" class="actions">
+              <button>Rule</button><button>Recipient</button
+              ><button>Earlier reason</button><button>Ready as is</button>
+            </div>
+            <output id="checked"></output>
+          </details>
+        </aside>
+        <article>
+          <div id="setup">
+            <p class="kicker">01 &nbsp; Before the suggestion</p>
+            <h2>What would feel right?</h2>
+            <label
+              >Experiment mode<select id="mode">
+                <option value="private">Private range</option>
+                <option value="visible">Shared instruction</option>
+                <option value="open">No advance preference</option>
+                <option value="blind">Blind review</option>
+              </select></label
+            >
+            <div id="range">
+              <div class="pair">
+                <label>From<select id="lo"></select></label
+                ><label>Through<select id="hi"></select></label>
+              </div>
+              <label
+                >Rule out<select id="ban">
+                  <option value="">No additional restriction</option>
+                </select></label
+              >
+            </div>
+            <label id="visible" hidden
+              >Tell the selector<select id="tell"></select
+            ></label>
+            <p id="help"></p>
+            <button class="primary" id="begin">Preview a revision →</button>
+          </div>
+          <div id="work" hidden>
+            <p class="kicker">02 &nbsp; Your decision</p>
+            <h2 tabindex="-1" id="label">Review the suggestion</h2>
+            <div id="ask" hidden>
+              <p>Would you like a warmer version?</p>
+              <button id="yes">Yes</button> <button id="no">No</button>
+              <button id="skip">Skip question</button>
+            </div>
+            <div id="active">
+              <label
+                >Editable draft<textarea
+                  id="edit"
+                  rows="4"
+                  spellcheck="false"
+                  autocomplete="off"
+                ></textarea>
+              </label>
+              <p id="diff" aria-live="polite"></p>
+              <div class="actions">
+                <button id="less">Firmer</button
+                ><button id="more">Warmer</button
+                ><button id="keep">Keep original</button
+                ><button id="undo">Undo</button>
+              </div>
+              <div class="actions">
+                <button id="done" class="primary">Finish</button
+                ><button id="copy">Copy draft</button
+                ><button id="refuse">Decline help</button>
+              </div>
+            </div>
+            <button id="cancel" class="quiet">Cancel session</button>
+          </div>
+          <div id="end" hidden>
+            <p class="kicker">03 &nbsp; Session record</p>
+            <h2 tabindex="-1" id="outcome"></h2>
+            <p id="note"></p>
+            <div class="actions">
+              <button id="change">Reopen decision</button
+              ><button id="retract">Retract</button
+              ><button id="save">Export codes</button>
+            </div>
+          </div>
+          <output id="status" role="status"></output>
+        </article>
+      </section>
+      <footer>
+        <span>Weekend study · TP220</span
+        ><span>Invented examples only. Reloading clears this session.</span
+        ><a href="?replay=1">Replay 48 cases</a>
+      </footer>
+    </main>
+  </body>
+</html>

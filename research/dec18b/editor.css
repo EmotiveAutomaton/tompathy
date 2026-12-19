@@ -1,0 +1,279 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #163932;
+  --muted: #50665f;
+  --line: #c9d4ca;
+  --mint: #e5f1e9;
+  --paper: #f6f6f0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    16px/1.48 system-ui,
+    sans-serif;
+}
+body {
+  margin: 0;
+}
+header,
+nav,
+footer,
+.brand,
+.actions,
+.pair {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header,
+nav,
+footer {
+  justify-content: space-between;
+}
+header {
+  background: #153d36;
+  color: white;
+  padding: 16px max(5vw, calc(50% - 554px));
+}
+.brand {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+.brand span {
+  font-size: 26px;
+  color: #a6edcc;
+}
+small {
+  font-size: 12px;
+  font-weight: 500;
+  color: #b8ddcf;
+  letter-spacing: 0.02em;
+  border-left: 1px solid #8cabab;
+  padding-left: 14px;
+}
+main {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 24px 26px;
+}
+nav {
+  margin-bottom: 22px;
+}
+nav label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+nav select {
+  width: auto;
+}
+nav label,
+nav span,
+footer {
+  font-size: 14px;
+  color: var(--muted);
+}
+.spread {
+  display: grid;
+  grid-template-columns: 44% 56%;
+  box-shadow: 0 8px 32px #13312709;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+aside,
+article {
+  padding: clamp(24px, 4vw, 54px);
+  min-width: 0;
+}
+aside {
+  background: var(--mint);
+}
+article {
+  background: #fff;
+}
+h1,
+h2,
+blockquote {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -0.03em;
+}
+h1 {
+  font-size: clamp(42px, 5.6vw, 70px);
+  margin: 18px 0;
+}
+h2 {
+  font-size: clamp(28px, 3.3vw, 40px);
+  margin: 14px 0 26px;
+}
+blockquote {
+  font-size: 25px;
+  margin: 14px 0 0;
+  line-height: 1.35;
+}
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 11px;
+  font-weight: 750;
+  margin: 0;
+  color: #336659;
+}
+.paper {
+  margin: 32px 0;
+  padding: 24px 0;
+  border-block: 1px solid #adc6b8;
+}
+button,
+select,
+textarea {
+  font: inherit;
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 10px 14px;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+}
+button {
+  font-weight: 600;
+  font-size: 14px;
+}
+button:hover {
+  background: var(--mint);
+  border-color: #6f9986;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+header button {
+  background: transparent;
+  border-color: #688981;
+  color: white;
+}
+header button:hover {
+  background: #28564d;
+}
+button.primary {
+  background: #126049;
+  color: white;
+  padding: 14px 20px;
+  border: none;
+}
+button.primary:hover {
+  background: #0a4938;
+}
+.quiet {
+  border: none;
+  text-decoration: underline;
+  margin-top: 8px;
+}
+label,
+summary {
+  font-weight: 600;
+  font-size: 14px;
+}
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin: 6px 0 20px;
+  font-weight: 400;
+  font-size: 16px;
+}
+textarea {
+  resize: vertical;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+nav select {
+  margin: 0;
+  font-size: 14px;
+}
+.pair > * {
+  flex: 1;
+  min-width: 140px;
+}
+#help,
+#diff,
+details p,
+#note {
+  color: var(--muted);
+}
+#help {
+  margin: 0 0 24px;
+}
+.actions {
+  gap: 7px;
+  margin: 12px 0 16px;
+}
+.actions button {
+  padding: 10px 12px;
+}
+#diff {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+ins {
+  background: #d8f4e4;
+  color: #16573b;
+}
+del {
+  background: #fce9dd;
+  color: #914623;
+}
+output {
+  display: block;
+  font-size: 14px;
+  color: #844517;
+}
+output:not(:empty) {
+  margin-top: 14px;
+}
+footer {
+  margin-top: 28px;
+}
+a {
+  color: var(--ink);
+}
+:focus-visible {
+  outline: 3px solid #ce7820;
+  outline-offset: 3px;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 780px) {
+  .spread {
+    display: block;
+  }
+  main {
+    padding: 16px;
+  }
+  .paper {
+    margin: 22px 0;
+    padding: 16px 0;
+  }
+  blockquote {
+    font-size: 21px;
+  }
+  header {
+    padding: 12px 16px;
+  }
+  nav select {
+    max-width: 205px;
+  }
+  footer {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "unit": "TP217-source",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "a413053be16f0f410d0762ecea8a100cab4098c0026e406d2869edd906a4bb21",
+  "planPin": "5c1bd8396f8172204ead1f8ca01987fcd271dc4009a134fbd3053608e859336e",
+  "queuePin": "70ed5de9c55734fcb7b536f0f8267bb20747526155c4eef6d5d9791c8ad25c70",
+  "codePin": "fc759b687d9267a7188f53618221aab5f19d54bf6093ffef20147b48684d2479",
+  "operatorPin": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
+  "seconds": 0.0010251677595078945,
+  "aggregate": {
+    "columns": [
+      "Copy rate",
+      "Act",
+      "Repeat",
+      "Archive"
+    ],
+    "cross": 0.1604166666666675,
+    "fixed": 0.7806000000000001,
+    "informed": 0.7883000000000001,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "5c1bd8396f8172204ead1f8ca01987fcd271dc4009a134fbd3053608e859336e",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        0.0,
+        0.75,
+        0.7960000000000002,
+        0.7806000000000001
+      ],
+      [
+        0.1604166666666675,
+        0.75,
+        0.7806,
+        0.7806000000000001
+      ],
+      [
+        0.5,
+        0.75,
+        0.7480000000000001,
+        0.7806000000000001
+      ],
+      [
+        1.0,
+        0.75,
+        0.73,
+        0.7806000000000001
+      ]
+    ],
+    "seconds": 0.0010251677595078945,
+    "unit": "TP217-source"
+  },
+  "sheet": {
+    "question": "When should the second source change?",
+    "prediction": "Independent enumeration should agree with the analytic crossing to 1e−10.",
+    "source": "Generated fixtures only, under the weekend B registration.",
+    "size": "Two binary fault regimes with an equally likely prior and one additional look. Elapsed 0.001 seconds.",
+    "columns": [
+      "Copy rate",
+      "Act",
+      "Repeat",
+      "Archive"
+    ],
+    "rows": [
+      [
+        0.0,
+        0.75,
+        0.7960000000000002,
+        0.7806000000000001
+      ],
+      [
+        0.1604166666666675,
+        0.75,
+        0.7806,
+        0.7806000000000001
+      ],
+      [
+        0.5,
+        0.75,
+        0.7480000000000001,
+        0.7806000000000001
+      ],
+      [
+        1.0,
+        0.75,
+        0.73,
+        0.7806000000000001
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "The crossover was .160416667 copying. Archive payoff .7806 was best when uninformed. Disclosed regimes gave .7883, gaining .0077.",
+    "limit": "Exact expectation under the specified fallback and costs. This is a fixture.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_math.py",
+      "docs/exchange/r42/dec18b/block-136/spark_cpu-plan.json"
+    ]
+  }
+}

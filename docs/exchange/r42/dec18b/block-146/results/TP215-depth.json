@@ -1,0 +1,198 @@
+{
+  "unit": "TP215-depth",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "62a1cb824dbb576d8e88ab6113ea096a39a66173f827c363ed273f7efd144afd",
+  "planPin": "7c9df4cc89300a6f6134ea28a67752a76f3b1e25c9bb07f650f24c767cb695c8",
+  "queuePin": "19019fec182f4753c8caa8e8f1a5c12a0761056883948df6c460dbe7ecf57975",
+  "codePin": "c71a180fca47951831dd5a0ed5e4a91e2727701a4cd77f6d07a1524909bd26ad",
+  "operatorPin": "0b5bb6f3879d81dee126abc2526c92c1ede9a26d6e5ce382922bdbadaf38d935",
+  "seconds": 3.7640566998161376,
+  "aggregate": {
+    "columns": [
+      "history",
+      "people",
+      "menus",
+      "chosen",
+      "joint",
+      "gate",
+      "option"
+    ],
+    "comparisons": {
+      "1": {
+        "gain": 0.009182253464300804,
+        "halves": [
+          0.011645691448387178,
+          0.006718815480214434
+        ],
+        "interval": [
+          -0.019895483972967098,
+          0.0401695021371744
+        ],
+        "people": 10,
+        "taskGain": -0.01359753919538125,
+        "taskInterval": [
+          -0.0320747708123455,
+          0.0033555343102083636
+        ],
+        "tasks": 20
+      },
+      "donor": {
+        "gain": 5.721241978857437e-19,
+        "halves": [
+          2.9486377120496305e-18,
+          -1.804389316278143e-18
+        ],
+        "interval": [
+          -3.302676873544816e-18,
+          4.713210953597363e-18
+        ],
+        "people": 10,
+        "taskGain": 2.162285099462212e-18,
+        "taskInterval": [
+          -5.003661393202757e-19,
+          4.834116645540978e-18
+        ],
+        "tasks": 20
+      },
+      "ordinary": {
+        "gain": -0.020729940714355646,
+        "halves": [
+          -0.022401195418601205,
+          -0.019058686010110088
+        ],
+        "interval": [
+          -0.05551740941518492,
+          0.010568375792012304
+        ],
+        "people": 10,
+        "taskGain": -0.013090880901926722,
+        "taskInterval": [
+          -0.031141138618618044,
+          0.0051831888494230875
+        ],
+        "tasks": 20
+      }
+    },
+    "donorChanges": 0,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "parent": "9405b1afd8a420e5544b1b67ca74e91129baa401b25f081ccf5514c34662256b",
+    "planPin": "7c9df4cc89300a6f6134ea28a67752a76f3b1e25c9bb07f650f24c767cb695c8",
+    "rateInterval": [
+      0.0,
+      0.01827534035513624
+    ],
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "ordinary",
+        10,
+        1515,
+        1137,
+        1.7401989320244293,
+        0.5572269193845412,
+        1.5785884748955086
+      ],
+      [
+        "1",
+        10,
+        1515,
+        1137,
+        1.7701111262030857,
+        0.5594118572750912,
+        1.616710915911537
+      ],
+      [
+        "8",
+        10,
+        1515,
+        1137,
+        1.7609288727387853,
+        0.5706600486736331,
+        1.5857300502607725
+      ],
+      [
+        "donor",
+        10,
+        1515,
+        1137,
+        1.7609288727387853,
+        0.5706600486736331,
+        1.5857300502607725
+      ]
+    ],
+    "seconds": 3.7640566998161376,
+    "shuffledClear": 0,
+    "swapRange": [
+      0,
+      4
+    ],
+    "uniqueMappings": 4,
+    "unit": "TP215-depth",
+    "vectorsPin": "10a1e0d816c308de16e04c10e666b91be9d2da8933b808032bc99e3cc9b9dfbe",
+    "void": false
+  },
+  "sheet": {
+    "question": "Does fixing the amount of prior evidence preserve the earlier advantage?",
+    "prediction": "An eight-choice history should beat the ordinary rival on the identical eligible cohort.",
+    "source": "CoAuthor (Lee, Liang and Yang), held native logs and TP19 ledger. Local research and aggregate reporting only.",
+    "size": "1,515 decisions and 1,137 selections from 10 exposed evaluation writers. Elapsed 3.764 seconds.",
+    "columns": [
+      "history",
+      "people",
+      "menus",
+      "chosen",
+      "joint",
+      "gate",
+      "option"
+    ],
+    "rows": [
+      [
+        "ordinary",
+        10,
+        1515,
+        1137,
+        1.7401989320244293,
+        0.5572269193845412,
+        1.5785884748955086
+      ],
+      [
+        "1",
+        10,
+        1515,
+        1137,
+        1.7701111262030857,
+        0.5594118572750912,
+        1.616710915911537
+      ],
+      [
+        "8",
+        10,
+        1515,
+        1137,
+        1.7609288727387853,
+        0.5706600486736331,
+        1.5857300502607725
+      ],
+      [
+        "donor",
+        10,
+        1515,
+        1137,
+        1.7609288727387853,
+        0.5706600486736331,
+        1.5857300502607725
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Eight decisions cost .020730 more nats than the ordinary model. Gain interval [−.055517, .010568]. Both writer halves favored the ordinary model.",
+    "limit": "The assigned donor was the original writer in every case. Four feasible shuffle mappings changed zero to four people and zero of 200 cleared. The donor contrast is unidentified. This exploratory sensitivity leaves the parent intact.",
+    "prior": "No ledger row. No change to any previously filed gate.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_depth.py",
+      "docs/exchange/r42/dec18b/block-146/workstation_cpu-plan.json"
+    ]
+  }
+}
