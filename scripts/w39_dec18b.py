@@ -38,7 +38,7 @@ UNITS = {
     "TP215": "bind six retain depth",
     "TP216": "made corner visible transfer",
     "TP217": "source regimes",
-    "TP218": "anchor shift online",
+    "TP218": "anchor shift online grid",
     "TP219": "practice",
     "TP220": "editor replay",
     "TP221": "tasks transfer",
@@ -64,6 +64,10 @@ def cutoff(start, seconds=0, now=None):
 def routes(name):
     if name not in KNOWN:
         raise ValueError("Unknown weekend unit: " + name)
+    if name == "TP218-grid":
+        from w39_dec18b_grid import run
+
+        return run
     if name == "TP215-bind":
         from w39_dec18b_menu import bind
 
