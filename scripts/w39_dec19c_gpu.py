@@ -13,7 +13,12 @@ from w39_dec19c_states import extract
 from w39_dec19c_states import inputs as gpu_inputs
 from w39_lock import Park, check
 
-SPECS = {"G73": {173, 174, 175}, "G74": {173, 174, 175, 176, 177, 178}}
+SPECS = {
+    "G75": {175, 176, 177},
+    "G76": {175, 176, 177, 178, 179},
+    "G73": {173, 174, 175},
+    "G74": {173, 174, 175, 176, 177, 178},
+}
 
 
 def permit(w, block, q):
@@ -24,7 +29,7 @@ def permit(w, block, q):
     ):
         raise ValueError("Newer reservation or unregistered campaign")
     jobs = [u["id"] for u in q["units"]]
-    if jobs not in (["G73"], ["G74"], ["G73", "G74"]):
+    if jobs not in (["G73"], ["G74"], ["G73", "G74"], ["G75"], ["G76"], ["G75", "G76"]):
         raise ValueError("Unregistered device plan")
     for u in q["units"]:
         if not (w / "jobs" / u["id"] / "done.json").exists():

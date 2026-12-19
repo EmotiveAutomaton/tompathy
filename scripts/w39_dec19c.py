@@ -21,7 +21,7 @@ HOLD = "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e"
 CACHE = "week42/dec19c"
 PUBLIC = "docs/exchange/r42/dec19c"
 
-JOBS = {"G73": "events", "G74": "isear"}
+JOBS = {"G73": "events", "G74": "isear", "G75": "menus", "G76": "arena"}
 ARENA = "/home/agent/.local/share/sounding-line-archive/20261205-r41/arena-human-preference-55k"
 W = ["TP229-replay", "TP229-survival", "TP229-click", "TP225-blind", "TP225-shapes"]
 B = ["TP228-arena", "TP228-votes", "TP228-optimizer", "TP228-refit", "TP228-null"]
@@ -30,6 +30,8 @@ RUNTIME = {
     "TP228-null": 14400,
     "G73": 7200,
     "G74": 7800,
+    "G75": 6800,
+    "G76": 9700,
     "TP225-blind": 3600,
     "TP225-shapes": 15800,
     "TP229-click": 3600,
@@ -242,6 +244,15 @@ def arm(number, label, names):
     ):
         raise ValueError("Lane or units")
     cutoff(True, sum(RUNTIME.get(n, 600) for n in names))
+    if set(names) & {"G75", "G76"}:
+        z = lane.read(wk / CACHE / "W173.json")
+        assert (
+            z["gpuFreeAtVerification"]
+            and z["state"]["released"]
+            and not z["state"]["native"]
+        )
+        for j in ("G73", "G74"):
+            assert z["results"][j]["pin"] == lane.pin(wk / "jobs" / j / "done.json")
     folder = wk / f"week42/blocks/{number}"
     public = reg.ROOT / PUBLIC / f"block-{number}"
     if (folder / "armed.json").exists() or number < 169:
@@ -319,6 +330,7 @@ def arm(number, label, names):
                         "TP228-optimizer": ["TP228-votes"],
                         "TP229-click": ["TP229-replay"],
                         "G74": ["G73"],
+                        "G76": ["G75"],
                     }.get(name, [])
                     if x in names
                 ],

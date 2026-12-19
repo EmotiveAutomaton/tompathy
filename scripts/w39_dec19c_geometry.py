@@ -144,6 +144,19 @@ def screen(x, g, k, fold, seed, kind, check):
     return c, mu, m
 
 
+def progress(path, value, check, write=lane.write):
+    # Antivirus or a reader can temporarily deny replacement on Windows.
+    for attempt in range(6):
+        check()
+        try:
+            write(path, value)
+            return
+        except PermissionError as exc:
+            if getattr(exc, "winerror", None) not in (5, 32, 33) or attempt == 5:
+                raise
+            time.sleep(0.05 * 2**attempt)
+
+
 def run(w, name, dest, check):
     import psutil
 
@@ -220,7 +233,7 @@ def run(w, name, dest, check):
                     result["seconds"],
                 ]
             )
-            lane.write(
+            progress(
                 dest / "progress.json",
                 {
                     "source": src,
@@ -230,6 +243,7 @@ def run(w, name, dest, check):
                     "at": lane.now(),
                     "peakBytes": psutil.Process().memory_info().rss,
                 },
+                check,
             )
     lane.write(dest / "index.json", files)
     summary = []

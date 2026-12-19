@@ -235,11 +235,53 @@ def hooktest(model, tok):
     }
 
 
+JOBS = {"G73": "events", "G74": "isear", "G75": "menus", "G76": "arena"}
+MENU = ["cards/TP215-bind/menus.jsonl", "cards/TP215-bind/result.json"]
+BATTLES = [
+    "week41/inputs/arena-expanded/blind.jsonl",
+    "week41/inputs/arena-expanded/source.json",
+    "week42/inputs/arena-second/gate300.jsonl",
+]
+
+
+def material(w, which):
+    if which in ("events", "isear"):
+        ids, _, texts = roster(w, which)
+        return ids, texts, VIEWS, None
+    if which == "menus":
+        from w39_dec18b_selector import records
+
+        rows = records(w)
+        assert len(rows) == 7334 and all(r["audit"] for r in rows)
+        # Save candidate-only and pre-menu states separately. No selection is encoded.
+        groups = [[r["prefix"], *r["menu"]] for r in rows]
+        names = ["pre-menu", *[f"option-{i}" for i in range(5)]]
+    else:
+        assert which == "arena"
+        assert (
+            lane.pin(w / BATTLES[0])
+            == lane.read(w / BATTLES[1])["payloadPin"]
+            == "9bea195dfdfba74d019945406441821cd05babf35e67b8cf88d79740c29d5d6e"
+        )
+        assert (
+            lane.pin(w / BATTLES[2])
+            == "dbfe14567cb1ee84681e939a34ec8a2519ebb95c058dd658f0fe6f23a45f17a2"
+        )
+        rows = []
+        for name in BATTLES[::2]:
+            with (w / name).open("rb") as stream:
+                rows.extend(map(json.loads, stream))
+        assert len(rows) == len({r["id"] for r in rows}) == 20300
+        groups = [[r["prompt"], r["a"], r["b"]] for r in rows]
+        names = ["prompt sequence", "dialogue A", "dialogue B"]
+    return [r["id"] for r in rows], [g[0] for g in groups], names, groups
+
+
 def inputs(w, job):
     from w39_dec18b_gpu import BASE
     from w39_dec19c_data import inputs as sources
 
-    which = {"G73": "events", "G74": "isear"}[job]
+    which = JOBS[job]
     return [
         "workstation-gpu-hold.json",
         *[
@@ -259,7 +301,7 @@ def inputs(w, job):
                 "onnxruntime_pybind11_state.pyd",
             )
         ],
-        *sources(which, False),
+        *(MENU if job == "G75" else BATTLES if job == "G76" else sources(which, False)),
     ]
 
 
@@ -280,7 +322,7 @@ def extract(w, out, safe, u):
         attn_implementation="eager",
     ).eval()
     load = time.monotonic() - then
-    which = {"G73": "events", "G74": "isear"}[u["id"]]
+    which = JOBS[u["id"]]
     results = []
     for cap in [128, 512]:
         safe()
@@ -290,18 +332,21 @@ def extract(w, out, safe, u):
         parity = enc.parity(model)
         if cap == 128:
             hook = hooktest(model, enc.token)
-            ids, _, texts = roster(w, which)
+            ids, texts, views, groups = material(w, which)
             order = sorted(range(len(ids)), key=lambda j: digest(["dec19c", ids[j]]))
             assert (
                 shutil.disk_usage(w).free
-                > 25 * 2**30 + len(ids) * 2 * len(VIEWS) * 3 * 2 * 384 * 4
+                > 25 * 2**30 + len(ids) * 2 * len(views) * 3 * 2 * 384 * 4
             )
-            variants_by_row = [variants(texts[i], i + 224) for i in order]
+            variants_by_row = [
+                variants(texts[i], i + 224) if groups is None else (groups[i], 0, 0)
+                for i in order
+            ]
             batch = [z[0] for z in variants_by_row]
             n = len(batch)
         checkset = np.random.default_rng(224).choice(n, size=10, replace=False)
         binding = digest(
-            [u["inputPins"], cap, TAPS, VIEWS, digest(order), lane.pin(__file__)]
+            [u["inputPins"], cap, TAPS, views, digest(order), lane.pin(__file__)]
         )
         pilots = []
         for pilot in range(3):
@@ -340,8 +385,8 @@ def extract(w, out, safe, u):
                     stats.append(flags)
                     busy += secs
                 take = [ix[s] for s in x]
-                z = np.vstack(chunks)[take].reshape(-1, len(VIEWS), 3, 2, 384)
-                flags = np.vstack(stats)[take].reshape(-1, len(VIEWS), 2)
+                z = np.vstack(chunks)[take].reshape(-1, len(views), 3, 2, 384)
+                flags = np.vstack(stats)[take].reshape(-1, len(views), 2)
                 assert np.isfinite(z).all()
                 checked = []
                 for idx in checkset:
@@ -399,7 +444,7 @@ def extract(w, out, safe, u):
     return {
         "source": which,
         "total": n,
-        "views": VIEWS,
+        "views": views,
         "taps": TAPS,
         "hook": hook,
         "devicePasses": results,
