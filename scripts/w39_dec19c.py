@@ -116,7 +116,13 @@ CPU_VIEWS = {
     "TP225-late-control": (2, 5, 0),
 }
 TRANSPORT = ("TP225-transport", "TP225-transport-control")
-W += list(CPU_VIEWS) + list(TRANSPORT)
+ROTATIONS = ("TP225-orientation", "TP225-orientation-control")
+CARRY = {
+    "TP225-carry-main": (4, ((177, "G78"), (180, "G80"))),
+    "TP225-carry-early": (2, ((185, "G80-early"),)),
+    "TP225-carry-late": (5, ((190, "G80-late"),)),
+}
+W += list(CPU_VIEWS) + list(TRANSPORT) + list(ROTATIONS) + list(CARRY)
 
 
 def check_device_order(number, names):
@@ -134,6 +140,8 @@ def view_name(spec):
 RUNTIME = {
     **{k: 8400 for k in CPU_VIEWS},
     **{k: 2400 for k in TRANSPORT},
+    **{k: 1800 for k in ROTATIONS},
+    **{k: 2400 for k in CARRY},
     **{k: 5200 for k in OMISSIONS},
     **{k: 7200 for k in TIES},
     **{k: 8400 for k in ABLATIONS},
@@ -192,6 +200,14 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in CARRY:
+        from w39_dec19c_carry import run
+
+        return run
+    if name in ROTATIONS:
+        from w39_dec19c_orientation import run
+
+        return run
     if name in TIES:
         from w39_dec19c_ties import run
 
@@ -252,6 +268,16 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in CARRY:
+        from w39_dec19c_carry import refs
+
+        return refs(w, name)
+    if name in ROTATIONS:
+        from w39_dec19c_data import tap_files
+        from w39_dec19c_orientation import fixture
+
+        assert fixture()
+        return tap_files(w)
     if name in TRANSPORT:
         from w39_dec19c_transport import refs
 
@@ -764,12 +790,14 @@ def main():
     a = ap.parse_args()
     if a.fixture:
         from w39_dec19c_ablation import fixture as ablation_fixture
+        from w39_dec19c_carry import fixture as carry_fixture
         from w39_dec19c_checks import fixtures
         from w39_dec19c_dictionary import boundary_fixture
         from w39_dec19c_geometry import views_fixture
         from w39_dec19c_history import fixture as history_fixture
         from w39_dec19c_observation import fixture as opportunity_fixture
         from w39_dec19c_omission import fixture as omission_fixture
+        from w39_dec19c_orientation import fixture as orientation_fixture
         from w39_dec19c_ties import fixture as tie_fixture
         from w39_dec19c_transport import fixture as transport_fixture
 
@@ -779,6 +807,8 @@ def main():
         assert opportunity_fixture()
         assert ablation_fixture()
         assert omission_fixture()
+        assert orientation_fixture()
+        assert carry_fixture()
         assert tie_fixture()
         assert views_fixture() and transport_fixture()
 
@@ -830,7 +860,7 @@ def main():
             ("spark_cpu", ["TP233-hazard"]),
             ("spark_cpu", list(OMISSIONS)),
             ("workstation_cpu", ["TP225-shapes-wide"]),
-            ("workstation_cpu", [*TRANSPORT, *list(CPU_VIEWS)[:4]]),
+            ("workstation_cpu", [*TRANSPORT, *ROTATIONS, *CARRY, *list(CPU_VIEWS)[:4]]),
             ("workstation_cpu", list(CPU_VIEWS)[4:]),
             ("spark_cpu", list(TIES)[:4]),
             ("spark_cpu", list(TIES)[4:]),

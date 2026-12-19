@@ -7,6 +7,7 @@ from pathlib import Path
 from w39_dec18b_reports import save, sha
 from w39_dec19c import (
     ABLATIONS,
+    CARRY,
     CPU_VIEWS,
     DEPTH,
     DEVICE_VIEWS,
@@ -17,6 +18,7 @@ from w39_dec19c import (
     PUBLIC,
     RECOVERY,
     REG,
+    ROTATIONS,
     TIES,
     TRANSPORT,
     digest,
@@ -30,6 +32,28 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k in CARRY:
+        assert z["layer"] == CARRY[k][0] and z["outerRead"] is False
+        return (
+            "carry",
+            "Do continuous and sparse features reconstruct stories in a different archive?",
+            "Subtract native reconstruction from strict and recentered transfer at each width and support.",
+            STORY,
+            f"{z['pairs']} paired dictionaries from masked layer {z['layer']}. Every pairing runs in both directions.",
+            "Reuse both fitted bases without changing weights. Restore each original development score before comparing transfer.",
+            "Repeated development folds share reports. Similar scores cannot establish shared human states or performance on the sealed outer groups.",
+        )
+    if k in ROTATIONS:
+        assert not z["outerRead"] and z["view"] == ROTATIONS.index(k) + 1
+        return (
+            "orientation",
+            "Do sparse rotations recover directions when only the shared space looks stable?",
+            "Preserve reconstruction exactly. Compare PCA, independent random rotations and varimax on disjoint halves.",
+            STORY,
+            f"{z['fits']} varimax fits using " + view_name((z["view"], 4, 0)) + ".",
+            "Overlap measures the shared space independently of direction. Matches summarize absolute cosines after pairing.",
+            "Each width shares its observations and reconstruction with every rotation. Counts at the iteration limit are disclosed. No named directions or outer scores.",
+        )
     if k in TIES:
         return (
             "ties",
@@ -524,7 +548,14 @@ def build():
                 files.append(PUBLIC + "/MEMORY.md")
             if op == "observation":
                 files.append(PUBLIC + "/OBSERVATION.md")
-            if k in OMISSIONS or k in DEVICE_VIEWS or k in TRANSPORT or k in CPU_VIEWS:
+            if (
+                k in CARRY
+                or k in OMISSIONS
+                or k in DEVICE_VIEWS
+                or k in TRANSPORT
+                or k in CPU_VIEWS
+                or k in ROTATIONS
+            ):
                 files.append(PUBLIC + "/RESERVE.md")
             if k in TIES:
                 files.append(PUBLIC + "/TIES.md")

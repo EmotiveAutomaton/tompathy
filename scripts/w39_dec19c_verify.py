@@ -4,7 +4,7 @@ from collections import defaultdict
 
 import numpy as np
 import word_table_lane as lane
-from w39_dec19c import CPU_VIEWS, OMISSIONS, TIES, TRANSPORT, digest
+from w39_dec19c import CARRY, CPU_VIEWS, OMISSIONS, ROTATIONS, TIES, TRANSPORT, digest
 
 
 def shard(path, key=None):
@@ -201,6 +201,16 @@ def audit(w, n, report, inventory, remote):
             )
         elif k == "TP229-history":
             details = check_history(path, z, inventory["scripts/w39_dec19c_history.py"])
+        elif k in CARRY:
+            from w39_dec19c_carry import audit as check_carry
+
+            details = check_carry(path, z, inventory["scripts/w39_dec19c_carry.py"])
+        elif k in ROTATIONS:
+            from w39_dec19c_orientation import audit as check_rotations
+
+            details = check_rotations(
+                path, z, inventory["scripts/w39_dec19c_orientation.py"]
+            )
         elif k in TRANSPORT:
             details = check_transport(
                 path, z, inventory["scripts/w39_dec19c_transport.py"]
