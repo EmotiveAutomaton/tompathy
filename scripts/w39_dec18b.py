@@ -37,12 +37,12 @@ UNITS = {
     "TP214": "audit floor contest cross",
     "TP215": "bind six retain depth augment joint",
     "TP216": "made corner visible transfer replication interaction cost",
-    "TP217": "source regimes",
+    "TP217": "source regimes hidden",
     "TP218": "anchor shift online grid",
-    "TP219": "practice removal",
+    "TP219": "practice removal correction",
     "TP220": "editor replay layout",
-    "TP221": "tasks transfer",
-    "TP222": "optimizer factorial expand power human",
+    "TP221": "tasks transfer reversal",
+    "TP222": "optimizer factorial expand power human stop",
     "TP223": "table",
 }
 KNOWN = {k + "-" + u for k, s in UNITS.items() for u in s.split()}
@@ -65,6 +65,10 @@ def cutoff(start, seconds=0, now=None):
 def routes(name):
     if name not in KNOWN:
         raise ValueError("Unknown weekend unit: " + name)
+    if name in ("TP217-hidden", "TP219-correction", "TP221-reversal", "TP222-stop"):
+        from w39_dec18b_stress import run
+
+        return run
     if name in ("TP213-resolution", "TP220-layout", "TP216-cost"):
         from w39_dec18b_reserve import run
 

@@ -45,6 +45,8 @@ def collect(n):
             if not set(names) <= {
                 "TP213-known",
                 "TP217-regimes",
+                "TP217-hidden",
+                "TP222-stop",
                 "TP217-source",
                 "TP218-anchor",
                 "TP218-online",
