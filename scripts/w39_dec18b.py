@@ -37,9 +37,9 @@ UNITS = {
     "TP214": "audit floor contest cross",
     "TP215": "bind six retain depth augment joint",
     "TP216": "made corner visible transfer replication interaction cost",
-    "TP217": "source regimes hidden",
+    "TP217": "source regimes hidden hazard",
     "TP218": "anchor shift online grid",
-    "TP219": "practice removal correction",
+    "TP219": "practice removal correction portability",
     "TP220": "editor replay layout",
     "TP221": "tasks transfer reversal",
     "TP222": "optimizer factorial expand power human stop",
@@ -65,6 +65,10 @@ def cutoff(start, seconds=0, now=None):
 def routes(name):
     if name not in KNOWN:
         raise ValueError("Unknown weekend unit: " + name)
+    if name in ("TP217-hazard", "TP219-portability"):
+        from w39_dec18b_reversals import run
+
+        return run
     if name in ("TP217-hidden", "TP219-correction", "TP221-reversal", "TP222-stop"):
         from w39_dec18b_stress import run
 

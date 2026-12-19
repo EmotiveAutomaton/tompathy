@@ -46,6 +46,7 @@ def collect(n):
                 "TP213-known",
                 "TP217-regimes",
                 "TP217-hidden",
+                "TP217-hazard",
                 "TP222-stop",
                 "TP217-source",
                 "TP218-anchor",
