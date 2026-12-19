@@ -37,8 +37,15 @@ W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
 W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid", "TP225-shapes-wide"]
 B += B_NEXT + ["TP228-parity"] + SERIES + ["TP233-context", "TP233-memory"]
-OBSERVATION = ("TP233-observation", "TP233-rebound")
+OBSERVATION = (
+    "TP233-observation",
+    "TP233-rebound",
+    "TP233-endpoints",
+    "TP233-balanced",
+)
 B += list(OBSERVATION)
+ABLATIONS = ("TP228-overlap", "TP228-interaction", "TP228-finish-free")
+B += list(ABLATIONS)
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -49,7 +56,9 @@ B += list(RECOVERY)
 DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5, "G80-wide": 4}
 JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
 RUNTIME = {
+    **{k: 8400 for k in ABLATIONS},
     **{k: 7200 for k in OBSERVATION},
+    "TP233-endpoints": 900,
     **{k: 14400 for k in RECOVERY},
     "TP233-memory": 7200,
     "TP233-context": 12600,
@@ -98,6 +107,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in ABLATIONS:
+        from w39_dec19c_ablation import run
+
+        return run
     if name in OBSERVATION:
         from w39_dec19c_observation import run
 
@@ -172,7 +185,11 @@ def inputs(w, name):
         from w39_dec19c_data import tap_files
 
         return tap_files(w)
-    if name in ("TP228-refit", "TP228-null"):
+    if name in ("TP228-refit", "TP228-null", *ABLATIONS):
+        if name in ABLATIONS:
+            from w39_dec19c_ablation import fixture
+
+            assert fixture()
         return [
             "cards/TP228-votes/weights.npz",
             "cards/TP228-votes/result.json",
@@ -495,7 +512,7 @@ def arm(number, label, names):
                 pins[base + "/cards/TP233-opening/panel.npz"]
                 == parent["value"]["panel"]
             )
-        if name in ("TP228-refit", "TP228-null"):
+        if name in ("TP228-refit", "TP228-null", *ABLATIONS):
             parent = lane.read(wk / CACHE / "B172.json")
             for top in ("TP228-arena", "TP228-votes"):
                 if (
@@ -596,6 +613,7 @@ def main():
     ap.add_argument("--saturate-forecast", action="store_true")
     a = ap.parse_args()
     if a.fixture:
+        from w39_dec19c_ablation import fixture as ablation_fixture
         from w39_dec19c_checks import fixtures
         from w39_dec19c_dictionary import boundary_fixture
         from w39_dec19c_observation import fixture as opportunity_fixture
@@ -603,6 +621,7 @@ def main():
         fixtures()
         assert boundary_fixture()
         assert opportunity_fixture()
+        assert ablation_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
@@ -636,6 +655,7 @@ def main():
             ("spark_cpu", ["TP233-memory"]),
             *(("spark_cpu", [key]) for key in RECOVERY),
             *(("spark_cpu", [key]) for key in OBSERVATION),
+            *(("spark_cpu", [key]) for key in ABLATIONS),
             ("workstation_cpu", ["TP225-mask-grid"]),
             ("workstation_cpu", ["TP225-control-grid"]),
             ("workstation_cpu", ["TP225-shapes-wide"]),

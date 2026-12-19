@@ -5,7 +5,16 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from w39_dec18b_reports import save, sha
-from w39_dec19c import PACKET, PIN, PUBLIC, RECOVERY, REG, digest
+from w39_dec19c import (
+    ABLATIONS,
+    OBSERVATION,
+    PACKET,
+    PIN,
+    PUBLIC,
+    RECOVERY,
+    REG,
+    digest,
+)
 
 ROOT = Path(".local/week-20261129")
 CO = "CoAuthor display logs (Lee, Liang and Yang). Exposed panel, local processing and aggregate reporting."
@@ -24,8 +33,22 @@ def summary(k, z):
             f"Maximum regularized gap per decision {z['maxGap']:.8f}. The table separates the immediate policy from exact planning.",
             "Known dynamics and exact evaluation favor the optimizer. Seeds measure numerical sensitivity. No evidence of human preference, no human trajectory and no change to the original parity failure.",
         )
-    if k in ("TP233-observation", "TP233-rebound"):
-        reappears = k == "TP233-observation"
+    if k in ABLATIONS:
+        return (
+            "ablation",
+            {
+                "TP228-overlap": "Do shared prompt words improve the vote forecast?",
+                "TP228-interaction": "Do prompt and style interactions improve the vote forecast?",
+                "TP228-finish-free": "Does context help without the finished mark?",
+            }[k],
+            "Require .005 nats and a positive lower endpoint. Withhold at 21 false passes.",
+            AR,
+            "Decision counts exclude ties and identical or unusable answers. Split and subgroup rows overlap.",
+            "Ablation against the development-selected rival. The two split summaries each have 200 refitted prompt-group sign controls.",
+            "Exploratory. Two thousand resamples of prompt groups on fixed predictions. Feature orientation is a falsification check. A ballot need not reflect the questioner's aims.",
+        )
+    if k in OBSERVATION:
+        reappears = k in ("TP233-observation", "TP233-balanced")
         primary = z["diagnostics"]["7"]
         if reappears:
             detail = f"{primary['seen']} recorded returns in the seven-day test window. Calendar and posting history versus adding readings."
@@ -45,6 +68,10 @@ def summary(k, z):
                 + tail("high")
                 + "."
             )
+        if k == "TP233-endpoints":
+            detail = "Separate endpoint indicators at one and five. " + detail
+        if k == "TP233-balanced":
+            detail = "Both fits give each training writer equal total weight. " + detail
         return (
             "observation",
             "Does the latest reading predict whether another opening appears?"
@@ -377,6 +404,8 @@ def build():
                 files.append(PUBLIC + "/MEMORY.md")
             if op == "observation":
                 files.append(PUBLIC + "/OBSERVATION.md")
+            if op == "ablation" or k in OBSERVATION[2:]:
+                files.append(PUBLIC + "/RIVALS.md")
             if k in ("G80-wide", "TP225-shapes-wide"):
                 files.append(PUBLIC + "/BOUNDARY.md")
             if op == "recovery":
