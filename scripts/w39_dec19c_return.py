@@ -42,11 +42,11 @@ def summary(k, z):
             finding,
             "Threshold and transition estimates use the first months only. The primary gain is .005 nats with a positive lower limit. Intervals resample whole writers 2,000 times on fixed forecasts. Donors preserve the outcomes and the baseline. Later openings depend on observation. This is a reader score. No human state or independent replication.",
         )
-    if k in ("G77", "G78"):
+    if k in ("G77", "G78", "G80", "G80-early", "G80-late"):
         view = (
             "raw simplex and cone"
             if k == "G77"
-            else "masked sparse and continuous tied autoencoders"
+            else f"masked sparse and continuous tied autoencoders at layer {z.get('layer', 4)}"
         )
         return (
             "dictionary",

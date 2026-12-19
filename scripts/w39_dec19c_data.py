@@ -143,7 +143,7 @@ def tap_files(w):
     return refs
 
 
-def tapped(w, which, check, view):
+def tapped(w, which, check, view, layer=4):
     """Validate complete layer-four content means and restore source order before folding."""
     assert view in (0, 1, 2) and which in SOURCES
     ids, people, texts = roster(w, which)
@@ -168,7 +168,7 @@ def tapped(w, which, check, view):
                 raise ValueError(
                     "Unusable item in a paired view. Rebind the common roster."
                 )
-            x[part] = z["x"][:, view, 1, 0]
+            x[part] = z["x"][:, view, done["taps"].index(layer), 0]
         receipts.append(rec)
     assert digest(receipts) == expected["pin"] and np.isfinite(x).all()
     return x, groups(people, texts)

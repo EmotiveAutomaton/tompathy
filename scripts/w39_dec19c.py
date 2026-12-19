@@ -37,7 +37,10 @@ W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
 W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid"]
 B += B_NEXT + ["TP228-parity"] + SERIES
+DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5}
+JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
 RUNTIME = {
+    **{k: 14800 for k in DEPTH},
     "TP233-donor": 8400,
     "G77": 7200,
     "G78": 10800,
@@ -297,6 +300,20 @@ def arm(number, label, names):
     ):
         raise ValueError("Lane or units")
     cutoff(True, sum(RUNTIME.get(n, 600) for n in names))
+    if set(names) & set(DEPTH):
+        assert len(names) == 1
+        prev = lane.read(wk / CACHE / "W177.json")
+        assert (
+            prev["gpuFreeAtVerification"]
+            and prev["state"]["released"]
+            and not prev["state"]["native"]
+        )
+        audit = lane.read(wk / CACHE / "177-gpu-check.json")
+        for j in ("G77", "G78"):
+            assert (
+                prev["results"][j]["pin"] == lane.pin(wk / "jobs" / j / "done.json")
+                and audit[j]["pin"] == prev["results"][j]["value"]["index"]
+            )
     if set(names) & {"G77", "G78"}:
         for j in ("G75", "G76"):
             prev = lane.read(wk / CACHE / "W176.json")
@@ -514,6 +531,7 @@ def main():
             ("spark_cpu", B[:5]),
             ("workstation_gpu", list(JOBS)[:4]),
             ("workstation_gpu", ["G77", "G78"]),
+            *(("workstation_gpu", [j]) for j in DEPTH),
             ("spark_cpu", B_NEXT),
             ("workstation_cpu", W_NEXT),
             ("spark_cpu", ["TP228-parity"]),

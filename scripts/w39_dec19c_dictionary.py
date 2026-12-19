@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 import word_table_lane as lane
-from w39_dec19c import digest
+from w39_dec19c import DEPTH, digest
 from w39_dec19c_data import SOURCES, tapped
 from w39_dec19c_geometry import code, match, norm, progress, project
 
@@ -177,6 +177,42 @@ def smoke():
     return True
 
 
+def packed_rates(p, c, mu, v, s):
+    # One fixed-width support per row. Even a zeroed slot incurs its full cost.
+    ix = np.argsort(-abs(p), axis=1)[:, :s] if s else None
+    values = np.take_along_axis(p, ix, axis=1) if s else p
+
+    def pack(x, b):
+        z = np.unpackbits(x.astype(">u2").view(np.uint8)).reshape(-1, 16)[:, -b:]
+        return np.packbits(z)
+
+    support = pack(ix, int(np.ceil(np.log2(p.shape[1])))) if s else b""
+    out = []
+    for bits in (4, 8, 16):
+        scale = np.float32(max(float(abs(values).max()), 1.0e-12))
+        m = (1 << (bits - 1)) - 1
+        codes = np.rint(values / scale * m).astype(np.int32) + m
+        stream = pack(codes, bits)
+        decoded = np.unpackbits(stream, count=values.size * bits).reshape(
+            -1, bits
+        ).astype(np.int32) @ (1 << np.arange(bits - 1, -1, -1))
+        assert np.array_equal(decoded, codes.ravel())
+        q = (decoded.reshape(codes.shape) - m) * float(scale) / m
+        if s:
+            a = np.zeros_like(p)
+            np.put_along_axis(a, ix, q, axis=1)
+        else:
+            a = q
+        length = len(stream) + len(support) + c.nbytes + mu.nbytes + 4
+        out.extend(
+            [
+                8 * length / len(p),
+                1 - float(np.square(v - a @ c).sum() / np.square(v).sum()),
+            ]
+        )
+    return out
+
+
 def row(prod, g, fold, k, kind, s, seed, check):
     t = time.monotonic()
     inside = g % 5 != fold
@@ -206,6 +242,7 @@ def row(prod, g, fold, k, kind, s, seed, check):
             "explained": score,
             "dead": int(np.sum(~(abs(p) > 1e-6).any(0))),
             "matches": sim,
+            "rate": packed_rates(p, c, mu, v, s),
             "seconds": time.monotonic() - t,
         },
     )
@@ -219,9 +256,12 @@ def fit(w, out, safe, u):
 
     assert smoke()
     job = u["id"]
-    assert job in ("G77", "G78") and shutil.disk_usage(out).free > 25 * 2**30
+    assert (job in ("G77", "G78") or job in DEPTH) and shutil.disk_usage(
+        out
+    ).free > 25 * 2**30
     index = adapter()
-    view = int(job == "G78")
+    view = int(job != "G77")
+    layer = DEPTH.get(job, 4)
     agg = {}
     shards = []
     pilots = []
@@ -229,7 +269,7 @@ def fit(w, out, safe, u):
     calls = 0.0
     compile_secs = 0.0
     for src in SOURCES:
-        x, g = tapped(w, src, safe, view)
+        x, g = tapped(w, src, safe, view, layer)
         binding = digest([job, src, lane.pin(__file__), u["inputPins"], g.tolist()])
         prod = Products(x)
         start = time.monotonic()
@@ -237,7 +277,7 @@ def fit(w, out, safe, u):
         compile_secs += time.monotonic() - start
         checks.extend(prod.parity)
         cells = []
-        for k in [2, 4, 8, 14]:
+        for k in [2, 4, 8, 14, 3, 6, 10, 20, 32] if job in DEPTH else [2, 4, 8, 14]:
             algorithms = (
                 [("simplex", 0), ("cone", 0)]
                 if job == "G77"
@@ -247,7 +287,8 @@ def fit(w, out, safe, u):
                 (k, kind, s, fold, seed)
                 for kind, s in algorithms
                 for fold in range(5)
-                for seed in range(2)
+                for seed in range(8 if job in DEPTH else 2)
+                if not (job == "G80" and k in (2, 4, 8, 14) and seed < 2)
             )
         for j, params in enumerate(
             [(4, cells[0][1], 0, 0, -1 - i) for i in range(3)] + cells
@@ -290,6 +331,7 @@ def fit(w, out, safe, u):
                         np.median(metric["matches"]),
                         metric["dead"],
                         rec["wall"],
+                        *metric["rate"],
                     ]
                 )
             progress(
@@ -317,6 +359,12 @@ def fit(w, out, safe, u):
             "mean median half-match",
             "dead",
             "s/fit",
+            "bits/row at 4",
+            "R2 at 4",
+            "bits/row at 8",
+            "R2 at 8",
+            "bits/row at 16",
+            "R2 at 16",
         ],
         "rows": [
             [*k, len(v), *np.mean(v, axis=0).tolist()] for k, v in sorted(agg.items())
@@ -324,6 +372,7 @@ def fit(w, out, safe, u):
         "deviceSeconds": calls,
         "pilot": pilots,
         "view": view,
+        "layer": layer,
         "compileSeconds": compile_secs,
         "parity": checks,
         "index": lane.pin(out / "index.json"),
