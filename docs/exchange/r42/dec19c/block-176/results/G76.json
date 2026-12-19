@@ -1,0 +1,186 @@
+{
+  "unit": "G76",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "a064b35040e30c592e5a8cd936f407a5b0d88027c4d3e249e53661a970364d31",
+  "planPin": "3ab864b01938a372ada835a757576ececcb7d46151ba1031c075ca94a135af44",
+  "queuePin": "3541690820eabbfc13bbe0825218c138b231dd745257a85ad96ecb1b8aad50ed",
+  "codePin": "7683bf78f0ad74b992fba5fce2fa165561ac4ecbf947737226e09a03b55a55ca",
+  "operatorPin": "5f5413243eaec37cc738da18bb4c815281c90b5958c331ac51725b24f7a10b73",
+  "seconds": 660.2930505000986,
+  "aggregate": {
+    "controls": 0,
+    "devicePasses": [
+      {
+        "bytes": 562450400,
+        "cap": 128,
+        "checks": 2.7120113372802734e-06,
+        "compileSec": 3.254115999909118,
+        "device": 55.792197302449495,
+        "parity": {
+          "maxError": 4.291534423828125e-06,
+          "nodes": 1
+        },
+        "pilot": [
+          0.48849959997460246,
+          0.3146108000073582,
+          0.29394280002452433
+        ],
+        "pin": "3d53c33219a40a6dfcfb46586d7213ef8ff49792ba6d27343e4c7fbcbf876346",
+        "short": [
+          [
+            2614,
+            79
+          ],
+          [
+            15306,
+            79
+          ],
+          [
+            15346,
+            79
+          ]
+        ],
+        "wall": 158.94977870048024
+      },
+      {
+        "bytes": 562450400,
+        "cap": 512,
+        "checks": 4.082918167114258e-06,
+        "compileSec": 1.646960600046441,
+        "device": 258.4927958988119,
+        "parity": {
+          "maxError": 4.291534423828125e-06,
+          "nodes": 1
+        },
+        "pilot": [
+          1.1314527001231909,
+          0.8783986999187618,
+          0.8732567001134157
+        ],
+        "pin": "c8e0e08fbc57804a8ac9dc38d25ce6141a658958287936f692174167b0687cce",
+        "short": [
+          [
+            596,
+            79
+          ],
+          [
+            4410,
+            79
+          ],
+          [
+            4440,
+            79
+          ]
+        ],
+        "wall": 471.80838410020806
+      }
+    ],
+    "ended": "2026-12-19T11:36:50.601538+00:00",
+    "hook": {
+      "derivative": 0.2912438213825226,
+      "finiteDifference": 0.2912759780883789,
+      "layer": 4,
+      "output": "encoder coordinate, no generation logits",
+      "zeroExact": true
+    },
+    "loadSeconds": 0.3900985000655055,
+    "maskHits": 0,
+    "minObservedFreeMiB": 5682,
+    "model": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "orderPin": "037863d1385e050dfea04c38e091a5dcb94a7d95f9d9aadaf0bf71ed779b31e4",
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "planPin": "3ab864b01938a372ada835a757576ececcb7d46151ba1031c075ca94a135af44",
+    "seconds": 660.2930505000986,
+    "source": "arena",
+    "startFreeMiB": 6586,
+    "taps": [
+      2,
+      4,
+      5
+    ],
+    "tokenizer": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "total": 20300,
+    "unit": "G76",
+    "views": [
+      "prompt sequence",
+      "dialogue A",
+      "dialogue B"
+    ],
+    "columns": [
+      "tokens",
+      "rows",
+      "DirectML max error",
+      "10 single checks max error",
+      "device seconds",
+      "wall seconds",
+      "bytes"
+    ],
+    "rows": [
+      [
+        128,
+        20300,
+        4.291534423828125e-06,
+        2.7120113372802734e-06,
+        55.792197302449495,
+        158.94977870048024,
+        562450400
+      ],
+      [
+        512,
+        20300,
+        4.291534423828125e-06,
+        4.082918167114258e-06,
+        258.4927958988119,
+        471.80838410020806,
+        562450400
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "Can the local encoder reproduce its CPU reference at three depths?",
+    "prediction": "Require max absolute deviation below .001 and exact identity under a zero hook.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0. Two previously studied conversation panels.",
+    "size": "20,300 arena records. Final content token and content mean at layers 2, 4 and 5. Elapsed 660.293 seconds.",
+    "columns": [
+      "tokens",
+      "rows",
+      "DirectML max error",
+      "10 single checks max error",
+      "device seconds",
+      "wall seconds",
+      "bytes"
+    ],
+    "rows": [
+      [
+        128,
+        20300,
+        4.291534423828125e-06,
+        2.7120113372802734e-06,
+        55.792197302449495,
+        158.94977870048024,
+        562450400
+      ],
+      [
+        512,
+        20300,
+        4.291534423828125e-06,
+        4.082918167114258e-06,
+        258.4927958988119,
+        471.80838410020806,
+        562450400
+      ]
+    ],
+    "verdict": "Engineering check",
+    "headline": "Both lengths passed. The layer-four perturbation changed a downstream coordinate and the zero hook preserved all states.",
+    "limit": "First 128 or 512 tokens. This encoder has no generation logits. Random mask controls match length and suffix approximately, without validated part-of-speech matching. Device seconds measure synchronous calls. These are engineering checks only.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_states.py",
+      "docs/exchange/r42/dec19c/block-176/workstation_gpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

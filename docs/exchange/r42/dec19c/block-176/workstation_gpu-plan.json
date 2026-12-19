@@ -1,0 +1,47 @@
+{
+  "block": 176,
+  "codePin": "7683bf78f0ad74b992fba5fce2fa165561ac4ecbf947737226e09a03b55a55ca",
+  "lane": "workstation_gpu",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "queuePin": "3541690820eabbfc13bbe0825218c138b231dd745257a85ad96ecb1b8aad50ed",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "units": [
+    {
+      "expected": "jobs/G75/done.json",
+      "id": "G75",
+      "inputPins": [
+        "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e",
+        "e1d74ca91f391fa702a0aa8c395761c260a3fccd928c2855e5cc20c35f8e22b1",
+        "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "9f7d19ab3bec5488bbcd572942c202c8ad2cd23d4f6ecf00000a2200e574b6c9",
+        "3345de4dc2bb7a71ed615e711db3bb47b532b1e1e3ca9b3aae4eb6e02e286dd2",
+        "b2edc582261d179998096a008a61216aa44b91f4773aa0ad4063c8fda1f79b40",
+        "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+        "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c"
+      ],
+      "maxSeconds": 6800,
+      "park": 1797780600
+    },
+    {
+      "expected": "jobs/G76/done.json",
+      "id": "G76",
+      "inputPins": [
+        "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e",
+        "e1d74ca91f391fa702a0aa8c395761c260a3fccd928c2855e5cc20c35f8e22b1",
+        "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "9f7d19ab3bec5488bbcd572942c202c8ad2cd23d4f6ecf00000a2200e574b6c9",
+        "3345de4dc2bb7a71ed615e711db3bb47b532b1e1e3ca9b3aae4eb6e02e286dd2",
+        "b2edc582261d179998096a008a61216aa44b91f4773aa0ad4063c8fda1f79b40",
+        "9bea195dfdfba74d019945406441821cd05babf35e67b8cf88d79740c29d5d6e",
+        "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188",
+        "dbfe14567cb1ee84681e939a34ec8a2519ebb95c058dd658f0fe6f23a45f17a2"
+      ],
+      "maxSeconds": 9700,
+      "park": 1797780600
+    }
+  ]
+}

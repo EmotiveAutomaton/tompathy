@@ -1,0 +1,76 @@
+{
+  "unit": "TP231-key",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "83a89490bcc5f170bfb617737b8ed190e0c502559b6958cb30fb1f03a5c6d359",
+  "planPin": "363db6acd1a3dd92695e007115878e8414aa7145ef3729f1997eed6616c11066",
+  "queuePin": "edd4a06ba8f8f105069587a01e03d4a5a3140e196a3de2337950813d0486e6a2",
+  "codePin": "ac239a9f049c7d6b0b00da4579e94cd80aee7e5a5461e9ab30d51d9df94dd4be",
+  "operatorPin": "ddf9dc43c218c7ff086ffbebb44686d43dd09cabaf036e470948417fcb14d42a",
+  "seconds": 0.07166464207693934,
+  "aggregate": {
+    "columns": [
+      "bank",
+      "bases",
+      "menus",
+      "no eligible direct action"
+    ],
+    "heldOpened": false,
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "planPin": "363db6acd1a3dd92695e007115878e8414aa7145ef3729f1997eed6616c11066",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        "train",
+        240,
+        960,
+        28
+      ],
+      [
+        "dev",
+        24,
+        96,
+        4
+      ]
+    ],
+    "seconds": 0.07166464207693934,
+    "unit": "TP231-key"
+  },
+  "sheet": {
+    "question": "Does the visible action grammar recover every development key?",
+    "prediction": "Require exact decoding and correct reversal of option order.",
+    "source": "Authored rules and generated menus.",
+    "size": "240 training and 24 development bases, four variants per base. Elapsed 0.072 seconds.",
+    "columns": [
+      "bank",
+      "bases",
+      "menus",
+      "no eligible direct action"
+    ],
+    "rows": [
+      [
+        "train",
+        240,
+        960,
+        28
+      ],
+      [
+        "dev",
+        24,
+        96,
+        4
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The action parser recovered the keys. No held case was needed.",
+    "limit": "A grammar check supplies no evidence of open-ended generation.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_transfer.py",
+      "docs/exchange/r42/dec19c/block-178/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

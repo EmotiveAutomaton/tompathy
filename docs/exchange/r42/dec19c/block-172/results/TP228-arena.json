@@ -1,0 +1,100 @@
+{
+  "unit": "TP228-arena",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "353d9b0d9ac02e9faaf613c0887e5a459bedf0e1adfdf30b6f851af11bba82ad",
+  "planPin": "1ed5991ceb7fc7cc481a9a85b10c550042e412f70f32f1a0594842750a371925",
+  "queuePin": "f1307277ec68aa2656eb7965256e1b002bed605f49e2f83493bd66f901565402",
+  "codePin": "49ceeb8e8417bfc98f47b7481280f7bcb5a96eaa21bdfb2c9c06f7fa7af7683b",
+  "operatorPin": "a955839b50c26d3e75d22ab5667192834a6434ba21db494a428aee64011c5202",
+  "seconds": 47.88525325804949,
+  "aggregate": {
+    "bindSeconds": 3.8707840219140053,
+    "bytes": 407699020,
+    "columns": [
+      "ballots",
+      "decisive",
+      "ties",
+      "unusable",
+      "multi",
+      "identical usable"
+    ],
+    "manifest": "d91e61d4770ee041e4bd96605e6b533674af07da75c1bec44146604a694c2c9c",
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "peakRSSKiB": 327340,
+    "pilot": [
+      0.1589126973412931,
+      0.12948459014296532,
+      0.12829926004633307
+    ],
+    "planPin": "1ed5991ceb7fc7cc481a9a85b10c550042e412f70f32f1a0594842750a371925",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        20000,
+        13759,
+        6241,
+        78,
+        2533,
+        103
+      ],
+      [
+        20000,
+        13843,
+        6157,
+        76,
+        2570,
+        81
+      ]
+    ],
+    "seconds": 47.88525325804949,
+    "source": [
+      "4bc7b8f484efcea6b61c4a2f68314b48facb09d293f1d9bba94c6be354fa26b5",
+      "700f693427f05fceb5fe5948eca279224b29b47e33c24af75705918e771dec82"
+    ],
+    "unit": "TP228-arena"
+  },
+  "sheet": {
+    "question": "Do both original vote draws still match their blind sides?",
+    "prediction": "Reconcile every original key and both answer sequences.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0. Two previously studied conversation panels.",
+    "size": "40,000 distinct dialogues with one ballot each. Elapsed 47.885 seconds.",
+    "columns": [
+      "ballots",
+      "decisive",
+      "ties",
+      "unusable",
+      "multi",
+      "identical usable"
+    ],
+    "rows": [
+      [
+        20000,
+        13759,
+        6241,
+        78,
+        2533,
+        103
+      ],
+      [
+        20000,
+        13843,
+        6157,
+        76,
+        2570,
+        81
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The two draws contained 13,759 and 13,843 decisive ballots before eligibility checks.",
+    "limit": "Unusable and identical flags may overlap with ties. The source release combines the two kinds of tie. There is no linked voter history.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_policy.py",
+      "docs/exchange/r42/dec19c/block-172/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

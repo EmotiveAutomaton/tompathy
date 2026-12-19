@@ -1,0 +1,351 @@
+{
+  "unit": "TP228-votes",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "0dac006b88d8f011181998f6e7770b5e5fb8f417cbd34e5eda262628e6e992a9",
+  "planPin": "15d4c25bcd0330259004d7e7bd73ed10adb0692018ab83d11b56fb4369adc893",
+  "queuePin": "f1307277ec68aa2656eb7965256e1b002bed605f49e2f83493bd66f901565402",
+  "codePin": "49ceeb8e8417bfc98f47b7481280f7bcb5a96eaa21bdfb2c9c06f7fa7af7683b",
+  "operatorPin": "a955839b50c26d3e75d22ab5667192834a6434ba21db494a428aee64011c5202",
+  "seconds": 24.151579813100398,
+  "aggregate": {
+    "clipped": 11025,
+    "columns": [
+      "split",
+      "model",
+      "train",
+      "dev",
+      "test",
+      "dev nats",
+      "test nats",
+      "accuracy",
+      "penalty",
+      "scale"
+    ],
+    "missingFinish": 5080,
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "paired": [
+      [
+        "draw",
+        "all",
+        1,
+        13784,
+        0.0003530532085539543,
+        -0.0006953626903617732,
+        0.001298500818291105
+      ],
+      [
+        "draw",
+        "single",
+        1,
+        11943,
+        0.0005032069704806905,
+        -0.000594564542942119,
+        0.0015310246487853008
+      ],
+      [
+        "draw",
+        "multi",
+        1,
+        1841,
+        -0.0006210295609685942,
+        -0.0034709187480360627,
+        0.002361296519539685
+      ],
+      [
+        "draw",
+        "long",
+        1,
+        4091,
+        -0.0007105890026861561,
+        -0.0025362056037554403,
+        0.0013006946616709457
+      ],
+      [
+        "draw",
+        "unseen group",
+        1,
+        12667,
+        0.0001796623911124362,
+        -0.0007566047045587448,
+        0.0011236961174713026
+      ],
+      [
+        "pooled",
+        "all",
+        1,
+        5422,
+        -0.0008009377139532585,
+        -0.0025094512236679017,
+        0.0008797688121843452
+      ],
+      [
+        "pooled",
+        "single",
+        1,
+        4729,
+        -0.0009294984416933739,
+        -0.0026115310664539463,
+        0.0006349310605433682
+      ],
+      [
+        "pooled",
+        "multi",
+        1,
+        693,
+        7.635475571919067e-05,
+        -0.005255512102064653,
+        0.004925137270350398
+      ],
+      [
+        "pooled",
+        "long",
+        1,
+        1628,
+        -0.001271735215839032,
+        -0.004395625398542834,
+        0.0017919525517525138
+      ],
+      [
+        "pooled",
+        "unseen group",
+        1,
+        5422,
+        -0.0008009377139532585,
+        -0.0025094512236679017,
+        0.0008797688121843452
+      ]
+    ],
+    "planPin": "15d4c25bcd0330259004d7e7bd73ed10adb0692018ab83d11b56fb4369adc893",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        "draw",
+        "style",
+        10978,
+        2720,
+        13784,
+        0.6225195077442427,
+        0.608889640798339,
+        0.670269878119559,
+        100.0,
+        1.25
+      ],
+      [
+        "draw",
+        "pooled",
+        10978,
+        2720,
+        13784,
+        0.6137280071414881,
+        0.601352246035942,
+        0.672301218804411,
+        10.0,
+        1.0
+      ],
+      [
+        "draw",
+        "context",
+        10978,
+        2720,
+        13784,
+        0.6147430638814226,
+        0.6009991928273879,
+        0.672228670922809,
+        10.0,
+        1.0
+      ],
+      [
+        "draw",
+        "three-way",
+        15940,
+        0,
+        19924,
+        null,
+        1.0203877139740725,
+        null,
+        10.0,
+        1.0
+      ],
+      [
+        "pooled",
+        "style",
+        16656,
+        5404,
+        5422,
+        0.5999975619430138,
+        0.6215535624771332,
+        0.6556621172998893,
+        100.0,
+        1.25
+      ],
+      [
+        "pooled",
+        "pooled",
+        16656,
+        5404,
+        5422,
+        0.5911847528198155,
+        0.6116210903053431,
+        0.6615639985245297,
+        10.0,
+        1.0
+      ],
+      [
+        "pooled",
+        "context",
+        16656,
+        5404,
+        5422,
+        0.5902141778277048,
+        0.6124220280192962,
+        0.6610106971597196,
+        10.0,
+        1.0
+      ],
+      [
+        "pooled",
+        "three-way",
+        24064,
+        0,
+        7883,
+        null,
+        1.0279051758975957,
+        null,
+        10.0,
+        1.0
+      ]
+    ],
+    "seconds": 24.151579813100398,
+    "sideAWins": 13947,
+    "unit": "TP228-votes",
+    "weights": "7f6343f8f3c96a5f9c436c388ad25344cb57772ff31d66be2244eb5fafa6f70a"
+  },
+  "sheet": {
+    "question": "Do prompt interactions improve prediction beyond the best ordinary reward?",
+    "prediction": "Save .005 nats on second-draw choices against the development-selected rival.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0. Two previously studied conversation panels.",
+    "size": "40,000 conversations. The second draw has 13,784 usable distinct decisive pairs. Both draws were exposed. Elapsed 24.152 seconds.",
+    "columns": [
+      "split",
+      "model",
+      "train",
+      "dev",
+      "test",
+      "dev nats",
+      "test nats",
+      "accuracy",
+      "penalty",
+      "scale"
+    ],
+    "rows": [
+      [
+        "draw",
+        "style",
+        10978,
+        2720,
+        13784,
+        0.6225195077442427,
+        0.608889640798339,
+        0.670269878119559,
+        100.0,
+        1.25
+      ],
+      [
+        "draw",
+        "pooled",
+        10978,
+        2720,
+        13784,
+        0.6137280071414881,
+        0.601352246035942,
+        0.672301218804411,
+        10.0,
+        1.0
+      ],
+      [
+        "draw",
+        "context",
+        10978,
+        2720,
+        13784,
+        0.6147430638814226,
+        0.6009991928273879,
+        0.672228670922809,
+        10.0,
+        1.0
+      ],
+      [
+        "draw",
+        "three-way",
+        15940,
+        0,
+        19924,
+        null,
+        1.0203877139740725,
+        null,
+        10.0,
+        1.0
+      ],
+      [
+        "pooled",
+        "style",
+        16656,
+        5404,
+        5422,
+        0.5999975619430138,
+        0.6215535624771332,
+        0.6556621172998893,
+        100.0,
+        1.25
+      ],
+      [
+        "pooled",
+        "pooled",
+        16656,
+        5404,
+        5422,
+        0.5911847528198155,
+        0.6116210903053431,
+        0.6615639985245297,
+        10.0,
+        1.0
+      ],
+      [
+        "pooled",
+        "context",
+        16656,
+        5404,
+        5422,
+        0.5902141778277048,
+        0.6124220280192962,
+        0.6610106971597196,
+        10.0,
+        1.0
+      ],
+      [
+        "pooled",
+        "three-way",
+        24064,
+        0,
+        7883,
+        null,
+        1.0279051758975957,
+        null,
+        10.0,
+        1.0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Adding context saved .000353 nats on draw two (95% interval −.000695 to .001299). On pooled grouped testing it cost .000801 (gain interval −.002509 to .000880).",
+    "limit": "2,000 paired prompt-cluster resamples of fixed scores. Three-way loss includes ties. Word and character features are capped at 512 words and 2,048 characters. Shared normalized first 32 words approximate duplicate groups. No estimate for new model families, flattery or individual welfare.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_policy.py",
+      "docs/exchange/r42/dec19c/block-172/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

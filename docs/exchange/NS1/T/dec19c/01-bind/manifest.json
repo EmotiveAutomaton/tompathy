@@ -1,0 +1,33 @@
+{
+  "schema": "NS1.2",
+  "sender": "T",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "sourcePins": {
+    "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8"
+  },
+  "operatorPins": {
+    "scripts/w39_dec19c_ns1.py": "9d07957a0ce222b8dbdea86eea3f463d16b129fdae42edce76648f7f6d026b54",
+    "scripts/w39_dec19c_checks.py": "ac1ffe06be19c5935f588e46065e87d6654a55c4e8c5a3d3a2ae3006d8b435c7"
+  },
+  "releaseClass": "public exact fixture",
+  "seed": "exact enumeration",
+  "splitVersion": "REVISION-1",
+  "utc": "2026-12-19T11:35:17.299561+00:00",
+  "files": {
+    "INDEX.md": {
+      "bytes": 1568,
+      "sha256": "33ae2d021701f2ef7103d94dd851a9bd84fe5cfba26fd84e59864962c4ad7c33",
+      "rows": 11
+    },
+    "to-G.jsonl": {
+      "bytes": 762,
+      "sha256": "d9e2bfae39ec418260cad90f7172224c8375ebe08cec1e2873bbb426632188ef",
+      "rows": 1
+    },
+    "to-S.jsonl": {
+      "bytes": 762,
+      "sha256": "798975991ecd183709626dfd3e584b4b874628f33de86748c8e93f82119a8c3a",
+      "rows": 1
+    }
+  }
+}

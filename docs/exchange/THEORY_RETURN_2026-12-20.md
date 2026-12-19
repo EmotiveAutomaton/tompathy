@@ -184,3 +184,7 @@ node scripts/check-weekend-editor.cjs
 The packet commit is `abe1d20e55f4d46c064bac7b5ce01db9f53f1104`. [Block plans](r42/dec18b) bind script, queue and input hashes. The private root is `.local/week-20261129`. Plans and exact dispatch receipts are in `week42/blocks/<block>`. A CPU result is `cards/<unit>/result.json` and a device completion is `jobs/<id>/done.json`. The collector checks native releases and writes `week42/dec18b/{W,B}<block>.json`. Only cleared summaries enter `docs/exchange/r42/dec18b/block-*/results`. The editor case file SHA-256 is `a688379ad687a5f292e1a0c16229051f03d30948d9fea65ff85019e187747426`. The [NS1 manifest](NS1/T/manifest.json) SHA-256 is `ec4235580ea20d40fc791bf2f8750fed375866e32c879885dd31a726ba918b63`. Receipt by either sibling remains unconfirmed.
 
 One schedule remains at 05:15, 11:15, 17:15 and 23:15 Pacific. The next scheduled check is Friday at 17:15. No delivery is inferred. Friday's TP170 remains first at the first eligible wake at or after 20:00. Prepare Sunday’s close before the 06:00 science freeze. The [unit register](r42/DEC18B_UNIT_STATE.md) gives the shortfall, support restrictions and remaining work.
+
+## December 19, 2026
+
+[The new campaign has a separate Sunday return](THEORY_RETURN_2026-12-20_C.md). Its clock, controls and reports are independent of this return.

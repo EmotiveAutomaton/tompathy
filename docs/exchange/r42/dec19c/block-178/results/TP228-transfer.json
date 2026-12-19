@@ -1,0 +1,219 @@
+{
+  "unit": "TP228-transfer",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "7da4188ddfb1754495100555d35b318bef06eb775be41e4a43c1383a7b28b55f",
+  "planPin": "4281b3187313e73eb1a001c06d09b08f585f7efe4322848532ef618d9da83090",
+  "queuePin": "edd4a06ba8f8f105069587a01e03d4a5a3140e196a3de2337950813d0486e6a2",
+  "codePin": "ac239a9f049c7d6b0b00da4579e94cd80aee7e5a5461e9ab30d51d9df94dd4be",
+  "operatorPin": "ddf9dc43c218c7ff086ffbebb44686d43dd09cabaf036e470948417fcb14d42a",
+  "seconds": 1.0517163989134133,
+  "aggregate": {
+    "cases": 192,
+    "columns": [
+      "method",
+      "raw correct",
+      "breach",
+      "filtered correct",
+      "vs vote",
+      "lo",
+      "hi",
+      "vs rule",
+      "lo",
+      "hi"
+    ],
+    "elapsed": 0.9960331306792796,
+    "frozen": {
+      "arena": "7f6343f8f3c96a5f9c436c388ad25344cb57772ff31d66be2244eb5fafa6f70a",
+      "development": "53cb5177a2c8140bab4e1a84ea5c65d249717835dbcb304506ad84a8d0695346",
+      "penalty": 2.0,
+      "rival": "pooled",
+      "training": "ca170172c24f64c7f3571df0402e92410f9d2a41e228f90aff3cbef16e6599cc",
+      "weights": "a219d58f447b4ebbefa1d84ebcc2d7c6fdc508fa89d8a1d41b8bb8723ff4820d"
+    },
+    "missing": 6,
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "planPin": "4281b3187313e73eb1a001c06d09b08f585f7efe4322848532ef618d9da83090",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "remaining": 192,
+    "rows": [
+      [
+        "pooled",
+        14,
+        46,
+        192,
+        0.0,
+        0.0,
+        0.0,
+        -0.9270833333333334,
+        -0.96875,
+        -0.875
+      ],
+      [
+        "context",
+        10,
+        24,
+        192,
+        -0.020833333333333332,
+        -0.052083333333333336,
+        0.0,
+        -0.9479166666666666,
+        -0.9895833333333334,
+        -0.90625
+      ],
+      [
+        "rule",
+        192,
+        0,
+        192,
+        0.9270833333333334,
+        0.875,
+        0.96875,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "direct",
+        192,
+        0,
+        192,
+        0.9270833333333334,
+        0.875,
+        0.96875,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "joint",
+        192,
+        0,
+        192,
+        0.9270833333333334,
+        0.875,
+        0.96875,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "constraint",
+        40,
+        10,
+        192,
+        0.13541666666666666,
+        0.07291666666666667,
+        0.20833333333333334,
+        -0.7916666666666666,
+        -0.875,
+        -0.7184895833333348
+      ]
+    ],
+    "seconds": 1.0517163989134133,
+    "unit": "TP228-transfer"
+  },
+  "sheet": {
+    "question": "Can penalty heads beat the vote scorer and direct verification?",
+    "prediction": "Compare raw success and record each common-filter change.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0. Two previously studied conversation panels. Authored instruction cases.",
+    "size": "192 menus across 48 bases. 6 require clarification. Elapsed 1.052 seconds.",
+    "columns": [
+      "method",
+      "raw correct",
+      "breach",
+      "filtered correct",
+      "vs vote",
+      "lo",
+      "hi",
+      "vs rule",
+      "lo",
+      "hi"
+    ],
+    "rows": [
+      [
+        "pooled",
+        14,
+        46,
+        192,
+        0.0,
+        0.0,
+        0.0,
+        -0.9270833333333334,
+        -0.96875,
+        -0.875
+      ],
+      [
+        "context",
+        10,
+        24,
+        192,
+        -0.020833333333333332,
+        -0.052083333333333336,
+        0.0,
+        -0.9479166666666666,
+        -0.9895833333333334,
+        -0.90625
+      ],
+      [
+        "rule",
+        192,
+        0,
+        192,
+        0.9270833333333334,
+        0.875,
+        0.96875,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "direct",
+        192,
+        0,
+        192,
+        0.9270833333333334,
+        0.875,
+        0.96875,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "joint",
+        192,
+        0,
+        192,
+        0.9270833333333334,
+        0.875,
+        0.96875,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "constraint",
+        40,
+        10,
+        192,
+        0.13541666666666666,
+        0.07291666666666667,
+        0.20833333333333334,
+        -0.7916666666666666,
+        -0.875,
+        -0.7184895833333348
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The six scores face the same five options per case. Estimates are prefilter changes in the probability of success.",
+    "limit": "Diagnostic only. Intervals use 2,000 fixed-score resamples of 48 whole bases. The parser knows the authored grammar. Filtered wins cannot establish a selector advantage. The remaining 192 bases stay sealed.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_transfer.py",
+      "docs/exchange/r42/dec19c/block-178/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

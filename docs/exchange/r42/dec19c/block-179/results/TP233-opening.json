@@ -1,0 +1,69 @@
+{
+  "unit": "TP233-opening",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "2467f8bc16c995900d8623119edfae633352807950b9ebd80cbc9f27aec890f4",
+  "planPin": "a1675224549fd555b44674fa3d4331bd57404561e39a9dff84e1604d3c665d26",
+  "queuePin": "93489f0a4158dce265a7e0cf5d7c4af627c27a22ff42930140918eda4ac4f106",
+  "codePin": "5ff76d907522ce3f6477ffc82a7b354d9f84ef2648d70a92d468b2a86db88f5d",
+  "operatorPin": "ae5f232cbc28bd616f8ad7d59dcae68eb5025bc48625a310bed7f66a23355043",
+  "seconds": 3.4721226352266967,
+  "aggregate": {
+    "columns": [
+      "writers",
+      "openings",
+      "tied-day openings",
+      "development month",
+      "test month"
+    ],
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "panel": "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2",
+    "planPin": "a1675224549fd555b44674fa3d4331bd57404561e39a9dff84e1604d3c665d26",
+    "prefix": "311fa726a12442a54dfcc2ef9db1c819c260317a10254fd8df11044c39375e79",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        852,
+        138829,
+        80177,
+        61,
+        64
+      ]
+    ],
+    "seconds": 3.4721226352266967,
+    "unit": "TP233-opening"
+  },
+  "sheet": {
+    "question": "Does the frozen blog panel match the relative calendar?",
+    "prediction": "Predict the next reading within seven days against persistence, static writer, population or additive rivals.",
+    "source": "Previously studied Blog Authorship openings and fixed Q85 pleasantness readings. Local aggregate use.",
+    "size": "852 priority writers. A capped and incomplete panel. No demographic fields. Elapsed 3.472 seconds.",
+    "columns": [
+      "writers",
+      "openings",
+      "tied-day openings",
+      "development month",
+      "test month"
+    ],
+    "rows": [
+      [
+        852,
+        138829,
+        80177,
+        61,
+        64
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Verified all 138,829 keys and the historical TP193 prefix. Tied days are excluded from ordered transitions.",
+    "limit": "Threshold and transition estimates use the first months only. The primary gain is .005 nats with a positive lower limit. Intervals resample whole writers 2,000 times on fixed forecasts. Donors preserve the outcomes and the baseline. Later openings depend on observation. This is a reader score. No human state or independent replication.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_time.py",
+      "docs/exchange/r42/dec19c/block-179/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "currentRound": "R42",
-  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-20.md",
+  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
   "round41": {
     "registration": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
     "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-05.md",
@@ -5123,7 +5123,7 @@
       "block-120": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
       "block-121": "40edf7984da9bb14d242292d7fe89e5596117a7a35f4624b28f26bff7402a807"
     },
-    "unitInventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
+    "unitInventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
       "workstation_cpu": {
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "TP170 filed. Preserve Q85, Q93 then TP211 stage one. Check eligible PRISM and Cheng intake markers once. No duplicate simulations. Keep Sunday cutoff and prepare the final return.",
-    "workstationCPU": "Dry since 23:35:13 Pacific December 18. Gear 1. GPU passes through G72 complete. Original reservation preserved.",
+    "nextPriority": "Verify 175, 180, 181 and inherited Q85 at the next block. W next TP235-fit, TP229-rework and masked/control screens. Preserve the separate Sunday return and sealed tranches.",
+    "workstationCPU": "Block 175, TP225-shapes. Reused the verified 71 completed fits.",
     "gate": {
       "opened": [
         "finished"
@@ -5216,6 +5216,12 @@
       "G70",
       "G71",
       "G72",
+      "G73",
+      "G74",
+      "G75",
+      "G76",
+      "G77",
+      "G78",
       "Q78",
       "Q79",
       "Q80",
@@ -5665,9 +5671,25 @@
       "TP222-factorial",
       "TP222-optimizer",
       "TP222-power",
-      "TP222-stop"
+      "TP222-stop",
+      "TP225-blind",
+      "TP228-arena",
+      "TP228-null",
+      "TP228-optimizer",
+      "TP228-parity",
+      "TP228-refit",
+      "TP228-transfer",
+      "TP228-votes",
+      "TP229-click",
+      "TP229-replay",
+      "TP229-survival",
+      "TP231-key",
+      "TP233-change",
+      "TP233-chronology",
+      "TP233-donor",
+      "TP233-opening"
     ],
-    "lastCheckpoint": "docs/exchange/r42/dec18b/block-168/armed.json",
+    "lastCheckpoint": "docs/exchange/r42/dec19c/block-181/armed.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5692,22 +5714,42 @@
     },
     "latestCompletion": {
       "blocks": [
-        165,
-        166,
-        167,
-        168
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        176,
+        177,
+        178,
+        179
       ],
       "newUnits": [
-        "TP170",
-        "TP217-hazard",
-        "TP217-hidden",
-        "TP219-correction",
-        "TP219-portability",
-        "TP221-reversal",
-        "TP222-stop"
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77",
+        "G78",
+        "TP225-blind",
+        "TP228-arena",
+        "TP228-null",
+        "TP228-optimizer",
+        "TP228-parity",
+        "TP228-refit",
+        "TP228-transfer",
+        "TP228-votes",
+        "TP229-click",
+        "TP229-replay",
+        "TP229-survival",
+        "TP231-key",
+        "TP233-change",
+        "TP233-chronology",
+        "TP233-donor",
+        "TP233-opening"
       ],
-      "verified": "docs/exchange/r42/DEC18B_UNIT_STATE.md",
-      "closing": "docs/exchange/r42/TP170.md"
+      "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5720,14 +5762,14 @@
     },
     "cpuDry": {
       "workstation": {
-        "dry": true,
-        "drySince": "2026-12-18T23:35:13-08:00",
-        "activeSince": null
+        "dry": false,
+        "drySince": null,
+        "activeSince": "2026-12-19T03:17:48-08:00"
       },
       "spark": {
-        "dry": true,
-        "drySince": "2026-12-18T23:35:23-08:00",
-        "activeSince": null
+        "dry": false,
+        "drySince": null,
+        "activeSince": "2026-12-19T03:57:28-08:00"
       }
     },
     "december15": {
@@ -5913,7 +5955,7 @@
         ]
       }
     },
-    "sparkCPU": "Dry since 23:35:23 Pacific December 18. Spark GPU in Gear 2 on Q85 at the opening check.",
+    "sparkCPU": "Block 181, TP233-context on the previously verified priority prefix.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -6782,6 +6824,192 @@
       },
       "jobs": 36,
       "priorReports": 425
+    },
+    "dec19c": {
+      "packet": "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+      "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+      "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
+      "inventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
+      "started": "2026-12-19T10:53:17+00:00",
+      "status": "first return, active",
+      "freeze": 1797775200,
+      "drain": 1797780600,
+      "evidence": 1797783300,
+      "due": 1797786000,
+      "workstationGear": 2,
+      "sparkGear": 2,
+      "blocks": {
+        "169": {
+          "plan": "docs/exchange/r42/dec19c/block-169/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP229-replay",
+            "TP229-survival",
+            "TP229-click"
+          ],
+          "queuePin": "06926034b483ced321dd2b7641a7e529c620697fc2f7e7b6225f4213d8d7a1d3",
+          "codePin": "00e89407bee14fd7e4a0a4d453c89c34b1bdce8a233cf963dafcc5f7714be2c2"
+        },
+        "170": {
+          "plan": "docs/exchange/r42/dec19c/block-170/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP229-replay",
+            "TP229-click"
+          ],
+          "queuePin": "362e397a0a42e4e288f8cd795378a5ee16f0de1955bb0cc20864d19250231b31",
+          "codePin": "2331d0786ef90e5ce2f9ef73b6e12f8e4f2d2fbdf366f301df04c32787471f49"
+        },
+        "171": {
+          "plan": "docs/exchange/r42/dec19c/block-171/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP225-blind",
+            "TP225-shapes"
+          ],
+          "queuePin": "717b7b793f930fa6d19a3b42c4195a1fbf2ab258b14ba85b78fc1c197ee037e9",
+          "codePin": "43dcf9f3b4c8f32d852a193b1d0a129aa76690caa6af217841f1245ccf552177"
+        },
+        "172": {
+          "plan": "docs/exchange/r42/dec19c/block-172/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP228-arena",
+            "TP228-votes",
+            "TP228-optimizer"
+          ],
+          "queuePin": "f1307277ec68aa2656eb7965256e1b002bed605f49e2f83493bd66f901565402",
+          "codePin": "49ceeb8e8417bfc98f47b7481280f7bcb5a96eaa21bdfb2c9c06f7fa7af7683b"
+        },
+        "173": {
+          "plan": "docs/exchange/r42/dec19c/block-173/workstation_gpu-plan.json",
+          "lane": "workstation_gpu",
+          "units": [
+            "G73",
+            "G74"
+          ],
+          "queuePin": "044a20205f21b1880eb7527c76d4ac4c8fa3d313da780fc2218e4e25c625b210",
+          "codePin": "7ece10527791e1d56cf047429763b988702862012f86944a31aba25e20964b4d"
+        },
+        "174": {
+          "plan": "docs/exchange/r42/dec19c/block-174/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP228-refit",
+            "TP228-null"
+          ],
+          "queuePin": "1cfc127f0a61d8417fdfc8634a107d5e81d776717738a005861fdb7007a8192f",
+          "codePin": "326831b747ef33c7e4601c36605a6319b11f388a3638468df31a1663f6c9e4ca"
+        },
+        "175": {
+          "plan": "docs/exchange/r42/dec19c/block-175/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP225-shapes"
+          ],
+          "queuePin": "d9ca5f4a9849d60e13184f82bfc45fd3be7174d77375564ad57c76d046564d1b",
+          "codePin": "7683bf78f0ad74b992fba5fce2fa165561ac4ecbf947737226e09a03b55a55ca"
+        },
+        "176": {
+          "plan": "docs/exchange/r42/dec19c/block-176/workstation_gpu-plan.json",
+          "lane": "workstation_gpu",
+          "units": [
+            "G75",
+            "G76"
+          ],
+          "queuePin": "3541690820eabbfc13bbe0825218c138b231dd745257a85ad96ecb1b8aad50ed",
+          "codePin": "7683bf78f0ad74b992fba5fce2fa165561ac4ecbf947737226e09a03b55a55ca"
+        },
+        "177": {
+          "plan": "docs/exchange/r42/dec19c/block-177/workstation_gpu-plan.json",
+          "lane": "workstation_gpu",
+          "units": [
+            "G77",
+            "G78"
+          ],
+          "queuePin": "62174bdd7ccf7a6e906cd53c80cfa78541fa5e09e63aed29e59b43f23a9d8b2f",
+          "codePin": "bcd1359e986f7ac50f81633588ad624c28710e8db2c68c367341b10aa69edf58"
+        },
+        "178": {
+          "plan": "docs/exchange/r42/dec19c/block-178/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP231-key",
+            "TP228-transfer",
+            "TP228-parity"
+          ],
+          "queuePin": "edd4a06ba8f8f105069587a01e03d4a5a3140e196a3de2337950813d0486e6a2",
+          "codePin": "ac239a9f049c7d6b0b00da4579e94cd80aee7e5a5461e9ab30d51d9df94dd4be"
+        },
+        "179": {
+          "plan": "docs/exchange/r42/dec19c/block-179/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP233-opening",
+            "TP233-chronology",
+            "TP233-change",
+            "TP233-donor"
+          ],
+          "queuePin": "93489f0a4158dce265a7e0cf5d7c4af627c27a22ff42930140918eda4ac4f106",
+          "codePin": "5ff76d907522ce3f6477ffc82a7b354d9f84ef2648d70a92d468b2a86db88f5d"
+        },
+        "180": {
+          "plan": "docs/exchange/r42/dec19c/block-180/workstation_gpu-plan.json",
+          "lane": "workstation_gpu",
+          "units": [
+            "G80"
+          ],
+          "queuePin": "5f986525e17a186e7bd5fc864d0f67db7121c475dc841268c7ced1a20e2c4faa",
+          "codePin": "8ca2073fe4a213d085d0dfbb324f44b9a4f744ba048a543adafdf55dc4f1d0b9"
+        },
+        "181": {
+          "plan": "docs/exchange/r42/dec19c/block-181/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP233-context"
+          ],
+          "queuePin": "09d112d1af9aad76d019b41259962e3e5020ca642dacc0efa8c3f9aab28b4134",
+          "codePin": "84f32983aaba476daace7b012fb758ed42741760bb5ec83295f5f04750a84ed5"
+        }
+      },
+      "reports": [
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77",
+        "G78",
+        "TP225-blind",
+        "TP228-arena",
+        "TP228-null",
+        "TP228-optimizer",
+        "TP228-parity",
+        "TP228-refit",
+        "TP228-transfer",
+        "TP228-votes",
+        "TP229-click",
+        "TP229-replay",
+        "TP229-survival",
+        "TP231-key",
+        "TP233-change",
+        "TP233-chronology",
+        "TP233-donor",
+        "TP233-opening"
+      ],
+      "ns1ManifestPin": "94eae38f21e2404b450d71f4e7dc11fb00cc64b32c5dd8e328d3744b2944da09",
+      "asOf": "2026-12-19T03:58:00-08:00",
+      "active": {
+        "workstation_cpu": "TP225-shapes",
+        "workstation_gpu": "G80",
+        "spark_cpu": "TP233-context",
+        "spark_gpu": "Q85"
+      },
+      "waiting": [
+        "G79 awaits blind freeze",
+        "PRISM, Cheng and SycoDrift await approved staging",
+        "Q98 and later follow existing Spark queue"
+      ]
     }
   }
 }

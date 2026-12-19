@@ -9,3 +9,7 @@ Third issue. Both payloads preserve the second issue at `1176620` byte for byte 
 * [Joint transfer](../../r48/R42-TP215-joint.md) uses the same exposed writers. The task estimate is substantially smaller than the writer estimate. [Role exchange](../../r48/R42-TP216-interaction.md) compares an engineered mapping against a direct interaction on generated trials. [Removal](../../r48/R42-TP219-removal.md) and [layout](../../r48/R42-TP220-layout.md) are simulated or authored checks.
 * The planning and generated rows are protocol checks and simulations. Consult each row's linked report for the relevant denominator and limits. An unavailable interval or count is left empty with a reason. The operator rejects a duplicate with changed contents and a stale revision. Exact duplicates are ignored. No text, identifiers, forecasts, embeddings or study weights are exchanged.
 * This issue adds 11 Ghost rows and 13 Sounding Line rows, all generated. [Source switching](../../r48/R42-TP217-hazard.md), [preparation and correction](../../r48/R42-TP219-correction.md), [revised goals](../../r48/R42-TP221-reversal.md) and [credit for stopping](../../r48/R42-TP222-stop.md) are conditional checks. The 480 generated cases count simulated people and the 12 contexts count scenarios. No participant data is included.
+
+## December 19, 2026
+
+[Campaign C binding and REVISION-1](dec19c/01-bind/INDEX.md) adds a separate NS1.2 check for each recipient. The NS1.1 streams above are unchanged.

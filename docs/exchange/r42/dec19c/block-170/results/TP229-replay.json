@@ -1,0 +1,98 @@
+{
+  "unit": "TP229-replay",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "ccbe5c94321dfa3dd617415c5aba0a1c71dfe13ac5fd7cec4ca063d12bb8b871",
+  "planPin": "2cc33f5963bb0b55582372bc0d00164ced8a58de195e18faf9f5f7c1a1e476de",
+  "queuePin": "362e397a0a42e4e288f8cd795378a5ee16f0de1955bb0cc20864d19250231b31",
+  "codePin": "2331d0786ef90e5ce2f9ef73b6e12f8e4f2d2fbdf366f301df04c32787471f49",
+  "operatorPin": "2cd1549baf92710683480694151b20966d391578ad7b9a590889b239f1f92f54",
+  "seconds": 0.31805370002985,
+  "aggregate": {
+    "assigned": [
+      36,
+      12,
+      13
+    ],
+    "checksumOnly": true,
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "parent": "10fe39baba5243bd4bd99be291894f5c960f60011f6900ab8f661c8bb65aec4d",
+    "planPin": "2cc33f5963bb0b55582372bc0d00164ced8a58de195e18faf9f5f7c1a1e476de",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        [
+          36,
+          12,
+          13
+        ],
+        [
+          35,
+          12,
+          13
+        ],
+        1628,
+        0.0058854596950040595,
+        0.0008789702918230316
+      ]
+    ],
+    "seconds": 0.31805370002985,
+    "split": [
+      35,
+      12,
+      13
+    ],
+    "taskGain": 0.0008789702918230316,
+    "test": 1628,
+    "unit": "TP229-replay",
+    "writerGain": 0.0058854596950040595,
+    "columns": [
+      "assigned",
+      "eligible",
+      "test displays",
+      "writer gain",
+      "prompt gain"
+    ]
+  },
+  "sheet": {
+    "question": "Can the original joint scores be recovered from the saved forecasts?",
+    "prediction": "Recompute both weighted differences within 1e-11.",
+    "source": "CoAuthor display logs (Lee, Liang and Yang). Exposed panel, local processing and aggregate reporting.",
+    "size": "7,334 eligible decisions from 60 of the 61 assigned writers. Elapsed 0.318 seconds.",
+    "columns": [
+      "assigned",
+      "eligible",
+      "test displays",
+      "writer gain",
+      "prompt gain"
+    ],
+    "rows": [
+      [
+        [
+          36,
+          12,
+          13
+        ],
+        [
+          35,
+          12,
+          13
+        ],
+        1628,
+        0.0058854596950040595,
+        0.0008789702918230316
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Both saved differences reproduced on the same 13 test writers.",
+    "limit": "One training writer had no eligible display. This is a checksum of the exposed result.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_choice.py",
+      "docs/exchange/r42/dec19c/block-170/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md"
+    ]
+  }
+}

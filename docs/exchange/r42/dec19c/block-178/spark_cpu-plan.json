@@ -1,0 +1,34 @@
+{
+  "block": 178,
+  "codePin": "ac239a9f049c7d6b0b00da4579e94cd80aee7e5a5461e9ab30d51d9df94dd4be",
+  "lane": "spark_cpu",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "queuePin": "edd4a06ba8f8f105069587a01e03d4a5a3140e196a3de2337950813d0486e6a2",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "units": [
+    {
+      "expected": "cards/TP231-key/result.json",
+      "id": "TP231-key",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP228-transfer/result.json",
+      "id": "TP228-transfer",
+      "inputPins": [
+        "7f6343f8f3c96a5f9c436c388ad25344cb57772ff31d66be2244eb5fafa6f70a",
+        "0dac006b88d8f011181998f6e7770b5e5fb8f417cbd34e5eda262628e6e992a9"
+      ],
+      "maxSeconds": 1200,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP228-parity/result.json",
+      "id": "TP228-parity",
+      "inputPins": [],
+      "maxSeconds": 3600,
+      "park": 1797780600
+    }
+  ]
+}

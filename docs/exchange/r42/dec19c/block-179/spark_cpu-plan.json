@@ -1,0 +1,68 @@
+{
+  "block": 179,
+  "codePin": "5ff76d907522ce3f6477ffc82a7b354d9f84ef2648d70a92d468b2a86db88f5d",
+  "lane": "spark_cpu",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "queuePin": "93489f0a4158dce265a7e0cf5d7c4af627c27a22ff42930140918eda4ac4f106",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "units": [
+    {
+      "expected": "cards/TP233-opening/result.json",
+      "id": "TP233-opening",
+      "inputPins": [
+        "f9c0cce37c87c1a095dae20dda346b3d78c27d6e079ef98cd90206da8a37b134",
+        "dd5579d130c2fa4b415e862c17aca6574cc78e7ec460d3c4fc45e542e60277fd",
+        "43a56d1fb27b9912ef94959cbcdbb6a22a259c0dd7b44eb8ce784699661c49ab",
+        "e11fd8c64bc579495271a3d7096fa26a5ed53ed56ab931a5b275e60e3f531785",
+        "e446ccdbd8409df9902026065d66ef2eac0456b5dbe20a7c0d996dab511f4dd7",
+        "ccadabbf09cbf50f4500332262525c79f346e44e0b21a10af1db3560cae9e956",
+        "4cec97e0d8f298f7897dfd82c5fef0c467a8687d0c2498ef2b081f1fed0b4e05",
+        "fbb438dcac163f028d0ded85e5717c0e29ca84f80519a567514895b3ddae5e4e",
+        "a2383b1e704ffb4beb120bfbf550c3fc111a61ab06cba85185aa5d2e3db93a64"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600,
+      "readerPrefix": {
+        "job": "Q85",
+        "rows": 138967,
+        "sha256": "311fa726a12442a54dfcc2ef9db1c819c260317a10254fd8df11044c39375e79"
+      }
+    },
+    {
+      "expected": "cards/TP233-chronology/result.json",
+      "id": "TP233-chronology",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600,
+      "readerPrefix": {
+        "job": "Q85",
+        "rows": 138967,
+        "sha256": "311fa726a12442a54dfcc2ef9db1c819c260317a10254fd8df11044c39375e79"
+      }
+    },
+    {
+      "expected": "cards/TP233-change/result.json",
+      "id": "TP233-change",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600,
+      "readerPrefix": {
+        "job": "Q85",
+        "rows": 138967,
+        "sha256": "311fa726a12442a54dfcc2ef9db1c819c260317a10254fd8df11044c39375e79"
+      }
+    },
+    {
+      "expected": "cards/TP233-donor/result.json",
+      "id": "TP233-donor",
+      "inputPins": [],
+      "maxSeconds": 8400,
+      "park": 1797780600,
+      "readerPrefix": {
+        "job": "Q85",
+        "rows": 138967,
+        "sha256": "311fa726a12442a54dfcc2ef9db1c819c260317a10254fd8df11044c39375e79"
+      }
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # ToMpathy status
 
+**December 19, 03:58 Pacific · Both CPU lanes active in Gear 2.** W is comparing unlabelled representations and B is testing how much the preceding post adds beyond timing and history. G73–78 are verified. G80 is running on the workstation and Spark retains Q85. The [new campaign return](docs/exchange/THEORY_RETURN_2026-12-20_C.md) records 22 aggregate reports, the [complete inventory](docs/exchange/r42/DEC19C_UNIT_STATE.md) and a [local editor](research/dec19c/README.md). The selector passed 40 of 192 authored choices before filtering. The explicit verifier passed all 192. No live behavior changed.
+
+## December 18 close
+
 **CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.** The [weekly close](docs/exchange/r42/TP170.md) covers 425 prior reports and all 36 reader jobs. One of the five primary sources kept a lead, two counted as losses and two remained undecided. Three losses were required. Spark Q85 was active with 244,441 of 304,346 valid at 23:21 Pacific. The workstation GPU remains reserved.
 
 The [third weekend return](docs/exchange/THEORY_RETURN_2026-12-20.md) adds six generated checks, bringing that packet to 45 reports. At the constructed prices, a fixed independent source overtook old evidence above a 16.04% chance of reversal with no refusals. This is a sensitivity calculation. Neither PRISM nor Cheng was staged. [Unit inventory](docs/exchange/r42/DEC18B_UNIT_STATE.md) · [Exchange](docs/exchange/NS1/T/INDEX.md)
