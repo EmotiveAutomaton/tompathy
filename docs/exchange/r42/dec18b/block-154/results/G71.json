@@ -1,0 +1,194 @@
+{
+  "unit": "G71",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "306985606464a6cdf41cf1a9078298d17990c0bc9ef0d7e67c59ebc5f98d681f",
+  "planPin": "0aa2bded8cf782ad8c1df5b89b371b65799865e3e2b4f7ff6d6ad785b527048f",
+  "queuePin": "6def2cd456322b809a220fe8b836e3d65bc4839c789705a2b23829aaa30e8f28",
+  "codePin": "1a50513ce05cb05700c7c90782176903b71eadba882fe003cf461d1d9ea038ed",
+  "operatorPin": "5e7e1e682f0806243556f4240db067b7cfcfddd125a8f4225e30c6be9de104eb",
+  "seconds": 4.205325500108302,
+  "aggregate": {
+    "clock": "Earlier completed sessions only. Rotation checks equal capacity. Only the first uptake bit is shuffled. Limited donor support cannot qualify the whole history block.",
+    "columns": [
+      "model",
+      "train",
+      "dev",
+      "test",
+      "test events",
+      "dev nats",
+      "test nats",
+      "max error",
+      "cold 32 s",
+      "warm 32 s"
+    ],
+    "donors": 12,
+    "drawsChangingCodes": 184,
+    "ended": "2026-12-19T01:26:00.950630+00:00",
+    "focal": "history",
+    "forecastPin": "6eb5b2adaf145d19ada1fe0022a756d9720cd4de0d1fb0159625e8d6054f5246",
+    "maxMoved": 8,
+    "minObservedFreeMiB": 8081,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "gain": 0.007017616147501306,
+      "halves": [
+        0.0038412664964554226,
+        0.010723357407054837
+      ],
+      "interval": [
+        -0.0029796286338520275,
+        0.01671174960070039
+      ],
+      "people": 13,
+      "taskGain": 0.01588963672879594,
+      "taskInterval": [
+        0.008350333726419766,
+        0.02367261220339281
+      ],
+      "tasks": 20
+    },
+    "passes": 0,
+    "planPin": "0aa2bded8cf782ad8c1df5b89b371b65799865e3e2b4f7ff6d6ad785b527048f",
+    "projectionGap": 9.5367431640625e-07,
+    "rival": "last",
+    "rows": [
+      [
+        "fixed",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5144547604569263,
+        0.5460796921717772,
+        5.126336692917732e-07,
+        0.05497650010511279,
+        0.0007701998110860586
+      ],
+      [
+        "last",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5082491069328242,
+        0.54926635561453,
+        5.9458269063839e-07,
+        0.008883499773219228,
+        0.0003027000930160284
+      ],
+      [
+        "rotated",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.48907558551927166,
+        0.5422487373246021,
+        3.0250713534130114e-07,
+        0.0021751001477241516,
+        0.00025969999842345715
+      ],
+      [
+        "history",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.48907558453215455,
+        0.5422487394516577,
+        9.411989267960053e-07,
+        0.0024216000456362963,
+        0.00021799979731440544
+      ]
+    ],
+    "seconds": 4.205325500108302,
+    "shuffleInterval": [
+      0.0,
+      0.01827534035513624
+    ],
+    "source": "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+    "startFreeMiB": 8081,
+    "unit": "G71",
+    "void": false
+  },
+  "sheet": {
+    "question": "Does earlier choice history predict uptake beyond the last action?",
+    "prediction": "Longer histories could stabilize uptake predictions.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only.",
+    "size": "1,628 decisions from 13 held writers, 12 with donor support considered. Elapsed 4.205 seconds.",
+    "columns": [
+      "model",
+      "train",
+      "dev",
+      "test",
+      "test events",
+      "dev nats",
+      "test nats",
+      "max error",
+      "cold 32 s",
+      "warm 32 s"
+    ],
+    "rows": [
+      [
+        "fixed",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5144547604569263,
+        0.5460796921717772,
+        5.126336692917732e-07,
+        0.05497650010511279,
+        0.0007701998110860586
+      ],
+      [
+        "last",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5082491069328242,
+        0.54926635561453,
+        5.9458269063839e-07,
+        0.008883499773219228,
+        0.0003027000930160284
+      ],
+      [
+        "rotated",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.48907558551927166,
+        0.5422487373246021,
+        3.0250713534130114e-07,
+        0.0021751001477241516,
+        0.00025969999842345715
+      ],
+      [
+        "history",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.48907558453215455,
+        0.5422487394516577,
+        9.411989267960053e-07,
+        0.0024216000456362963,
+        0.00021799979731440544
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "History saved .007018 nats by writer [−.002980, .016712]. Task gain .015890. Zero of 200 first-bit shuffles cleared the rule. Only 184 changed a code.",
+    "limit": "The shuffle tests one flag only. The orthogonal rotation preserves predictions within 9.54e-7 and cannot establish personal specificity.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_follow.py",
+      "docs/exchange/r42/dec18b/block-154/workstation_gpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md"
+    ]
+  }
+}

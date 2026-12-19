@@ -1,0 +1,124 @@
+{
+  "unit": "G68",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+  "planPin": "3971baf972e713050a429ffacf886adde77a098691373ebf34a9e199fa932e64",
+  "queuePin": "b8f30995e3be3ae7509d151f840cead231fe48e2b97647cedaa702193cf0e4b8",
+  "codePin": "a6e6ef938f61a39ad99064563c72133b9b00da7ce5e2f251f62c234f2de198a8",
+  "operatorPin": "1890c99d8a0603adf23e6ca262a7024845d8283dee32c00ba76fa04077ddffb5",
+  "seconds": 200.17749750008807,
+  "aggregate": {
+    "batch": 64,
+    "binding": "9de7e70bfe1d4261d5291d953db5da177d02e9676e39dcdc90c1ba8f131aaaa9",
+    "ended": "2026-12-19T00:28:21.138043+00:00",
+    "features": {
+      "base": {
+        "pilot": {
+          "cold": 0.10824829991906881,
+          "directMLNodes": 2,
+          "maxError": 3.6135315895080566e-07,
+          "warm": 0.09254610002972186
+        },
+        "reused": 0,
+        "truncated": 1237,
+        "width": 413
+      },
+      "option": {
+        "pilot": {
+          "cold": 0.09703620010986924,
+          "directMLNodes": 2,
+          "maxError": 2.868473529815674e-07,
+          "warm": 0.09918850008398294
+        },
+        "reused": 0,
+        "truncated": 1237,
+        "width": 21
+      }
+    },
+    "minObservedFreeMiB": 3353,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "3971baf972e713050a429ffacf886adde77a098691373ebf34a9e199fa932e64",
+    "seconds": 200.17749750008807,
+    "source": "08eaf3d5915c0f292601abfc55b2670e9b9f75f61fff900bf40a1b0dd447daad",
+    "startFreeMiB": 3803,
+    "tokenCap": 128,
+    "unique": 53181,
+    "unit": "G68",
+    "columns": [
+      "component",
+      "width",
+      "parts",
+      "shortened",
+      "device max error",
+      "cold s",
+      "warm s"
+    ],
+    "rows": [
+      [
+        "base",
+        413,
+        104,
+        1237,
+        3.6135315895080566e-07,
+        0.10824829991906881,
+        0.09254610002972186
+      ],
+      [
+        "option",
+        21,
+        104,
+        1237,
+        2.868473529815674e-07,
+        0.09703620010986924,
+        0.09918850008398294
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "Did both frozen encoders reproduce their reference features?",
+    "prediction": "Each device pilot must match its reference before extraction.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only. Includes locally authored editor cases.",
+    "size": "53,181 distinct inputs from displayed menus and 48 generated editor cases. Elapsed 200.177 seconds.",
+    "columns": [
+      "component",
+      "width",
+      "parts",
+      "shortened",
+      "device max error",
+      "cold s",
+      "warm s"
+    ],
+    "rows": [
+      [
+        "base",
+        413,
+        104,
+        1237,
+        3.6135315895080566e-07,
+        0.10824829991906881,
+        0.09254610002972186
+      ],
+      [
+        "option",
+        21,
+        104,
+        1237,
+        2.868473529815674e-07,
+        0.09703620010986924,
+        0.09918850008398294
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "All 208 shards verified. Maximum pilot deviations were 3.61e-7 and 2.87e-7. Each encoder truncated 1,237 inputs at 128 tokens.",
+    "limit": "Two independent frozen encoders. This establishes numerical agreement on the pilots only. No PRISM records.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_gpu.py",
+      "docs/exchange/r42/dec18b/block-137/workstation_gpu-plan.json",
+      "docs/exchange/r42/dec18b/COMPARISONS.md"
+    ]
+  }
+}

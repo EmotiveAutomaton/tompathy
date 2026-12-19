@@ -1,0 +1,266 @@
+{
+  "unit": "TP216-visible",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "2ef4164ca0f3fd65a650a0059ea1dcb312956f792c705809f988cbf45b952a8f",
+  "planPin": "d6835b55411ffa124b9981aa450ae0a93a38a7e9629e0437ca2d97ea7c5eab1c",
+  "queuePin": "cfd075c767cbdec2b13a7975a97a9429c4af0590116d9750ab656598f5c91fac",
+  "codePin": "bf0cf65d6608bff7861fb678b31c14a96ad5c5073572199199b5f2b0bd926f82",
+  "operatorPin": "3cee7ef1173661331628ffec327da1490bbae597ffc7e7b5ac6e158e058aaa98",
+  "seconds": 1.5584735001903027,
+  "aggregate": {
+    "columns": [
+      "target",
+      "model",
+      "held",
+      "positive",
+      "development nats",
+      "test nats",
+      "under 30s left",
+      "nats excluding under 30s"
+    ],
+    "limit": "Exposed. Stopping means no later logged suggestion display of any size, even when the final decision is ambiguous. No inference about unseen search or intent.",
+    "lossPin": "360ce6f27a35302143ec40df9eebdbeb1955f606e3031ee500cba769dd49afe8",
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "dismiss": {
+        "rival": "random",
+        "sparseVsRival": {
+          "gain": -0.011787197751501945,
+          "halves": [
+            -0.009676207924684032,
+            -0.014250019216122845
+          ],
+          "interval": [
+            -0.028756830715192763,
+            0.002475413088948204
+          ],
+          "people": 13,
+          "taskGain": -0.0010110078513357861,
+          "taskInterval": [
+            -0.0078045446583528905,
+            0.004566191722143685
+          ],
+          "tasks": 20
+        }
+      },
+      "lastDisplay": {
+        "rival": "ordinary",
+        "sparseVsRival": {
+          "gain": 0.00033222048124621143,
+          "halves": [
+            -0.0012683867696583677,
+            0.0021995956073015536
+          ],
+          "interval": [
+            -0.0026392012072568895,
+            0.0033994938132514666
+          ],
+          "people": 13,
+          "taskGain": -0.0009559108498273258,
+          "taskInterval": [
+            -0.0029817475236182255,
+            0.001400057326061381
+          ],
+          "tasks": 20
+        }
+      }
+    },
+    "planPin": "d6835b55411ffa124b9981aa450ae0a93a38a7e9629e0437ca2d97ea7c5eab1c",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "dismiss",
+        "ordinary",
+        1628,
+        407,
+        0.5052740452339289,
+        0.5213096436672278,
+        36,
+        0.5168825515591309
+      ],
+      [
+        "dismiss",
+        "random",
+        1628,
+        407,
+        0.4974391824392344,
+        0.5170429480359418,
+        36,
+        0.5121589224603059
+      ],
+      [
+        "dismiss",
+        "smooth",
+        1628,
+        407,
+        0.49837663527454473,
+        0.5158604632815297,
+        36,
+        0.5102827022619632
+      ],
+      [
+        "dismiss",
+        "sparse",
+        1628,
+        407,
+        0.5129078319270838,
+        0.5288301457874438,
+        36,
+        0.5248661639235896
+      ],
+      [
+        "lastDisplay",
+        "ordinary",
+        2004,
+        189,
+        0.21193723238999104,
+        0.3166066577193219,
+        40,
+        0.24003841579508117
+      ],
+      [
+        "lastDisplay",
+        "random",
+        2004,
+        189,
+        0.2173869926204208,
+        0.3208049484687662,
+        40,
+        0.23925905157249983
+      ],
+      [
+        "lastDisplay",
+        "smooth",
+        2004,
+        189,
+        0.2141276167108942,
+        0.3146870207721989,
+        40,
+        0.23807488165097337
+      ],
+      [
+        "lastDisplay",
+        "sparse",
+        2004,
+        189,
+        0.21363169533623516,
+        0.3162744372380758,
+        40,
+        0.24045293877113966
+      ]
+    ],
+    "seconds": 1.5584735001903027,
+    "tiedExcluded": 0,
+    "unit": "TP216-visible"
+  },
+  "sheet": {
+    "question": "Do sparse summaries predict dismissal or the final recorded display?",
+    "prediction": "Direct timing and menu features may suffice.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only.",
+    "size": "13 held writers. 1,628 known decisions and 2,004 displays with identifiable order. Elapsed 1.558 seconds.",
+    "columns": [
+      "target",
+      "model",
+      "held",
+      "positive",
+      "development nats",
+      "test nats",
+      "under 30s left",
+      "nats excluding under 30s"
+    ],
+    "rows": [
+      [
+        "dismiss",
+        "ordinary",
+        1628,
+        407,
+        0.5052740452339289,
+        0.5213096436672278,
+        36,
+        0.5168825515591309
+      ],
+      [
+        "dismiss",
+        "random",
+        1628,
+        407,
+        0.4974391824392344,
+        0.5170429480359418,
+        36,
+        0.5121589224603059
+      ],
+      [
+        "dismiss",
+        "smooth",
+        1628,
+        407,
+        0.49837663527454473,
+        0.5158604632815297,
+        36,
+        0.5102827022619632
+      ],
+      [
+        "dismiss",
+        "sparse",
+        1628,
+        407,
+        0.5129078319270838,
+        0.5288301457874438,
+        36,
+        0.5248661639235896
+      ],
+      [
+        "lastDisplay",
+        "ordinary",
+        2004,
+        189,
+        0.21193723238999104,
+        0.3166066577193219,
+        40,
+        0.24003841579508117
+      ],
+      [
+        "lastDisplay",
+        "random",
+        2004,
+        189,
+        0.2173869926204208,
+        0.3208049484687662,
+        40,
+        0.23925905157249983
+      ],
+      [
+        "lastDisplay",
+        "smooth",
+        2004,
+        189,
+        0.2141276167108942,
+        0.3146870207721989,
+        40,
+        0.23807488165097337
+      ],
+      [
+        "lastDisplay",
+        "sparse",
+        2004,
+        189,
+        0.21363169533623516,
+        0.3162744372380758,
+        40,
+        0.24045293877113966
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Sparse gain was −.011787 for dismissal [−.028757, .002475] and .000332 for the last display [−.002639, .003399].",
+    "limit": "A final display in the log does not identify deliberate stopping. The remaining-time sensitivity is a post-hoc subset only. No selective impairment test.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_trace.py",
+      "docs/exchange/r42/dec18b/block-149/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md"
+    ]
+  }
+}

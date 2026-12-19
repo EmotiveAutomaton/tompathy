@@ -1,0 +1,167 @@
+{
+  "unit": "TP216-interaction",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "7836fe6c8961daaf950d69dc6bd30ee824f3e498183287fbf5780fa4d7dce2d8",
+  "planPin": "905f1ffd23154e641d272f0a679e4135c37a8d97e28de43dd1f523750c25aa7e",
+  "queuePin": "ae87e2bc33805c2be4b4aeb8a841eb4bb0f208685a7962fb340cf3b2d0bdaced",
+  "codePin": "6476a8a45fdfbc80345f92b23af87394e23e3717c6278d27f1dd29a481f32fd5",
+  "operatorPin": "5356a76304765109c57e37dbd47b71b70ac92b973ef97237b3be70685f861c90",
+  "seconds": 0.5471003842540085,
+  "aggregate": {
+    "columns": [
+      "rival",
+      "swapped trials",
+      "worlds",
+      "alignment gain",
+      "low",
+      "high",
+      "positive worlds"
+    ],
+    "limit": "Generated worlds only. The ordinary crossed model can express the same alignment. World intervals do not measure human uncertainty.",
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "905f1ffd23154e641d272f0a679e4135c37a8d97e28de43dd1f523750c25aa7e",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "additive",
+        "all",
+        20,
+        0.18199824875277318,
+        0.17621156178992156,
+        0.18798259208883478,
+        20
+      ],
+      [
+        "additive",
+        "observed",
+        20,
+        0.2430541078672906,
+        0.23551922943157888,
+        0.25071857736795516,
+        20
+      ],
+      [
+        "additive",
+        "absent",
+        20,
+        -0.0011693285907790891,
+        -0.0030622428505611087,
+        0.0006964650211354067,
+        10
+      ],
+      [
+        "crossed",
+        "all",
+        20,
+        -0.00010350691843055598,
+        -0.0004004138900914473,
+        0.00018908366361582103,
+        11
+      ],
+      [
+        "crossed",
+        "observed",
+        20,
+        -0.00011739277100480447,
+        -0.0005103303016545143,
+        0.00027143274612610014,
+        11
+      ],
+      [
+        "crossed",
+        "absent",
+        20,
+        -6.18493607078104e-05,
+        -0.00010711850327744821,
+        -1.662580272804743e-05,
+        4
+      ]
+    ],
+    "seconds": 0.5471003842540085,
+    "unit": "TP216-interaction"
+  },
+  "sheet": {
+    "question": "Can ordinary source-by-role interactions account for the apparent gain?",
+    "prediction": "Crossed inputs can express the supplied alignment.",
+    "source": "Generated fixtures only, weekend B registration.",
+    "size": "20 fresh worlds of 300 held people each, four exchanged tasks per person. Elapsed 0.547 seconds.",
+    "columns": [
+      "rival",
+      "swapped trials",
+      "worlds",
+      "alignment gain",
+      "low",
+      "high",
+      "positive worlds"
+    ],
+    "rows": [
+      [
+        "additive",
+        "all",
+        20,
+        0.18199824875277318,
+        0.17621156178992156,
+        0.18798259208883478,
+        20
+      ],
+      [
+        "additive",
+        "observed",
+        20,
+        0.2430541078672906,
+        0.23551922943157888,
+        0.25071857736795516,
+        20
+      ],
+      [
+        "additive",
+        "absent",
+        20,
+        -0.0011693285907790891,
+        -0.0030622428505611087,
+        0.0006964650211354067,
+        10
+      ],
+      [
+        "crossed",
+        "all",
+        20,
+        -0.00010350691843055598,
+        -0.0004004138900914473,
+        0.00018908366361582103,
+        11
+      ],
+      [
+        "crossed",
+        "observed",
+        20,
+        -0.00011739277100480447,
+        -0.0005103303016545143,
+        0.00027143274612610014,
+        11
+      ],
+      [
+        "crossed",
+        "absent",
+        20,
+        -6.18493607078104e-05,
+        -0.00010711850327744821,
+        -1.662580272804743e-05,
+        4
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Alignment saved .181998 nats against additive inputs and −.000104 [−.000400, .000189] against ordinary interactions.",
+    "limit": "Simulation only. The favorable comparison depends on restricting the rival. No specialized route established.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_augment.py",
+      "docs/exchange/r42/dec18b/block-161/spark_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+      "docs/exchange/r42/dec18b/AUGMENT.md"
+    ]
+  }
+}

@@ -1,6 +1,78 @@
-CPU W dry since 15:58:57 Pacific and CPU B dry since 16:06:12 Pacific on Friday, December 18. All eight CPU blocks ended. The workstation GPU is waiting for capacity. Spark is running Q85.
+CPU W dry since 17:32:22 Pacific and CPU B dry since 17:32:36 Pacific on Friday, December 18. Both finished their eligible reserve comparisons. The workstation GPU is released. Spark was running Q85 at the opening check.
 
-# ToMpathy · weekend B · first return
+# ToMpathy · weekend B · second return
+
+**Correction to the earlier status.** G68 got the workstation GPU at 16:25 after the admission wait. All five workstation passes finished. The original GPU reservation stands. There are 17 new reports, 39 for this packet. No earlier result changed. The rankings use previously studied writers. Neither the PRISM nor Cheng intake marker was present. No new ledger row or deployment.
+
+[Unit register](r42/DEC18B_UNIT_STATE.md) · [Seven-part reports](HELD_RESULTS_DIGEST.md) · [Block receipts](BLOCK_STATE.json) · [Aggregate exchange](NS1/T/INDEX.md) · [Previous week](THEORY_RETURN_2026-12-18.md)
+
+## What survives the stronger comparison
+
+Keep the ordinary two-part model as the reference. It first estimates whether the writer will take a suggestion, then ranks the five options. The full frozen model by itself **lost .04560 nats per decision** to this inexpensive model. Adding lightly weighted frozen features to the ordinary model was more promising. The development set chose the smallest tested weight, .03. We kept it fixed when excluding entire prompts as well as writers.
+
+The table gives loss saved against the ordinary model. Positive values favor the addition. Each interval uses 2,000 resamples of fixed losses grouped by the indicated unit. The same 1,628 decisions came from 13 writers and 20 prompts. They included 407 dismissals.
+
+| Comparison | Equal writer weight | Equal prompt weight | Interpretation |
+| --- | --- | --- | --- |
+| [Frozen replacement](r48/R42-TP220-replay.md) | −.04560 [−.09072, −.00388] | −0.04986 [−0.07750, −0.02138] | The ordinary model has stronger everyday cues. |
+| [Add frozen features](r48/R42-TP215-augment.md) | .00723 [.00237, .01303] | .00182 [−.00022, .00372] | Twelve of 200 option rotations passed. |
+| [Exclude each target prompt bucket](r48/R42-TP215-joint.md) | .00589 [.00118, .01218] | .00088 [−.00061, .00213] | None of 200 option rotations passed. |
+| [Add to the gate alone](r48/R42-TP215-joint.md) | .00137 [−.00059, .00374] | .00032 [−.00048, .00108] | Little measurable uptake advantage. |
+| [Add to the ranking alone](r48/R42-TP215-joint.md) | .00452 [.00071, .00908] | .00056 [−.00073, .00183] | Ranking accounts for most of the writer gain. |
+
+The prompt-weighted estimate is the strongest caution. Dropping one writer at a time left .00336 to .00654 nats of writer gain. Dropping one prompt left .00324 to .00655. Both ranges straddle the .005 practical target. The [conditional check](r48/R42-TP213-resolution.md) recovered a planted .005 on both axes in only 53/200 and 45/200 panels under the two noise laws. This check holds fitted forecasts fixed. It cannot establish sensitivity for the full fitting procedure. **A new sample with balanced prompt exposure would distinguish a repeatable ranking benefit from one concentrated in frequent prompts.** Keep the feature addition in research only.
+
+## Workstation observations and limits
+
+| Pass | Execution | Result |
+| --- | --- | --- |
+| [G68](r48/R42-G68.md) | 200.18 s | 53,181 distinct inputs, 208 checked feature files. Both reference errors below .000001. Each encoder shortened 1,237 inputs. |
+| [G69](r48/R42-G69.md) | 3.21 s | Versus a compact direct ranker, full saved .00810 nats per writer-weighted decision but lost .03657 by task. Transport reversal changed no scores. |
+| [G70](r48/R42-G70.md) | 3.09 s | The semantic model cost .02017 nats for predicting loss of inserted text after 20 changes. Of 5,699 insertions, 75 lacked that horizon. |
+| [G71](r48/R42-G71.md) | 4.21 s | Earlier history saved .00702 [−.00298, .01671] against the last action. Rotating the same information preserved predictions. Only the first uptake flag was shuffled. |
+| [G72](r48/R42-G72.md) | 4.64 s | For uptake alone on jointly excluded writers and prompts, extra semantic inputs cost .05247 nats. Both halves favored the compact rival. |
+
+The [sparse display comparison](r48/R42-TP216-visible.md) showed no clear improvement for dismissal or the final recorded menu. A log ending does not establish intent. The [layout check](r48/R42-TP220-layout.md) found no prohibited delivery or routing change across 17,280 permutations of saved scores. Only 48 drafts were distinct. Before the mask, the full ranker preferred five prohibited changes. After filtering it chose the strongest step on 41 drafts. That concentration is a reason to retain direct controls and undo. Try **Decline**, choose **Warmer**, then **Undo** in the [local editor](../../research/dec18b/README.md). The browser still uses its deterministic selector.
+
+## What the generated comparisons changed
+
+* [Role exchange](r48/R42-TP216-transfer.md) favored the supplied alignment by .18060 nats against an additive model. In [20 fresh worlds](r48/R42-TP216-interaction.md) that gain disappeared against ordinary source-by-role interactions, −.00010 [−.00040, .00019]. The crossed rival can express the same operation.
+* [Distance sampling](r48/R42-TP216-corner.md) led by .004996 in six worlds. [Sixty fresh worlds](r48/R42-TP216-replication.md) gave .00261 [.00127, .00389]. The [memory grid](r48/R42-TP216-cost.md) covered 1,920 paired settings. Pricing a coordinate at .02 suppressed every direct scalar signal as well as every direct null signal.
+* [Rule removal](r48/R42-TP219-removal.md) reduced checking from 62.9% to 20.6% in paired simulated paths. The gain for voluntary rework was .00095 [−.00624, .00780]. The hidden motive remained unidentified.
+
+No human-benefit trial, new preference training or external deployment occurred. The provider and consent limits in the first return still apply.
+
+## Operations and reproducibility
+
+At 17:15:58 Pacific the original Spark Q85 worker and GPU lease were verified. All 227,461 of 304,346 processed rows were valid. The latest interval added 2,960 rows in 3,818 seconds. At that rate Q85 would end around Saturday 20:49 Pacific, subject to machine availability. Q93 and TP211 stage one come next. No B GPU time is guaranteed for new work. All W device passes released by 17:26:36. The original G60 hold is unchanged. W used one CPU thread in Gear 1. Spark stayed in Gear 2. Every new dispatcher exited and released its lane. The [register](r42/DEC18B_UNIT_STATE.md) gives costs and missing prerequisites.
+
+The following are the executed block arguments, shown for audit. Each used the same registered interpreter and dispatcher. Block IDs are single use. Run the verification commands at the end to check the retained receipts with the private artifacts present.
+
+~~~powershell
+$p = '.local/readers-venv/Scripts/python.exe'
+$env:PYTHONPATH = 'scripts;engine;.local/week-20261129/week42'
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 137 workstation_gpu G68
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 141 workstation_gpu G69
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 149 workstation_cpu TP220-replay TP216-visible
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 150 spark_cpu TP216-corner TP216-transfer TP219-removal
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 151 workstation_gpu G70
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 154 workstation_gpu G71
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 157 workstation_gpu G72
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 160 workstation_cpu TP215-augment
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 161 spark_cpu TP216-replication TP216-interaction
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 162 workstation_cpu TP215-joint
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 163 workstation_cpu TP213-resolution TP220-layout
+# & $p -B scripts/w39_dec18b.py --bind-and-arm-reviewed 164 spark_cpu TP216-cost
+& $p -B scripts/w39_dec18b_return2.py
+& $p -B scripts/r48_reports.py --check
+& $p -B scripts/w39_dec18b_ns1.py
+~~~
+
+[Plans and code](r42/dec18b) bind the exact operators. [Second issue](NS1/T/manifest.json) SHA-256 is `1c1e49d539f7dd8b0a1c8c2cf040bcfb2e9fb96e8680b8d24d1828f6e0a226c3`. The first issue is preserved at `b29606a3150e4774af2f7c1e70998c2bbf06f131`. The next scheduled check is Friday 23:15 Pacific, with TP170 first. That time is a schedule only. The Sunday science freeze remains 06:00 Pacific.
+
+---
+
+## Historical first return · December 18 at 16:12 Pacific
 
 **Corrections and scope.** The earlier December 18 return covers the inherited work. Its seven exploratory checks and the two agreement failures stand. One repair here replaced unavailable sklearn on Spark with a checked equivalent solver for two pilots. The eight-choice comparison drew an identity donor, so it cannot identify personal specificity. There is no PRISM or Cheng reading. These 22 reports contain exposed descriptions and generated checks. No new claim or ledger row.
 

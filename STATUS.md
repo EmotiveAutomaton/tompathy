@@ -1,5 +1,11 @@
 # ToMpathy status
 
+**December 18 · CPU W dry since 17:32:22 Pacific and CPU B dry since 17:32:36 Pacific.** The 17:15 block added 17 verified reports, bringing weekend B to 39. All five scoped W GPU passes finished and the device was released. The local hold remains in place. Spark Q85 was active with 227,461 of 304,346 valid at the check, ahead of Q93 and TP211 stage one. TP170 is first at the next scheduled wake, 23:15 Pacific.
+
+Adding lightly weighted readings to the ordinary model saved .00589 nats per decision across writers and .00088 across prompts on the joint holdout. The prompt interval includes zero and the panel was previously studied. The current comparison supports a fresh test only. PRISM and Cheng remain unstaged. [Weekend return](docs/exchange/THEORY_RETURN_2026-12-20.md) · [Roster and costs](docs/exchange/r42/DEC18B_UNIT_STATE.md) · [Exchange](docs/exchange/NS1/T/INDEX.md)
+
+### First weekend return · December 18 at 16:12 Pacific
+
 **CPU W dry since 15:58:57 Pacific and CPU B dry since 16:06:12 Pacific on December 18.** Weekend B has 22 checked aggregate reports. Spark Q85 was active at 224,501 of 304,346 at 16:12. Q93 and TP211 stage one retain priority. The workstation remains in Gear 1 with G68 waiting for GPU capacity. Its frozen features and the menu comparison remain unmeasured. The initial CoAuthor comparison found no clear advantage from one prior choice. The simulated question benefit reversed under mistaken reliability. PRISM and Cheng require staging. [Weekend return](docs/exchange/THEORY_RETURN_2026-12-20.md) · [Roster](docs/exchange/r42/DEC18B_UNIT_STATE.md) · [Local practice demo](research/dec18b/README.md) · [Exchange](docs/exchange/NS1/T/INDEX.md)
 
 ### Earlier December 18 checkpoint

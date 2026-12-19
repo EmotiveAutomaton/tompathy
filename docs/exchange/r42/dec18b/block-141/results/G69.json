@@ -1,0 +1,146 @@
+{
+  "unit": "G69",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "d5cd87a38badb12012afc1bf271fa2aaf18b795fd6d11db0893c88e9dca6c226",
+  "planPin": "eab6c041b7bfaab846140b4a7f3734b1c5ca5836312848e809caf20ec9667799",
+  "queuePin": "42de3f285ac7db4c05b6bdccd0e3d43431ad67f60e7071fa77b8a0f448c03c3d",
+  "codePin": "4929dba5c452496239be7f660d186cb688aab65b50dfbaef04611b1abea6105e",
+  "operatorPin": "5011ac49cf4e0a2133a0abaa42f9f9a8770607d0f5900e57b00922a90b58d986",
+  "seconds": 3.2089601999614388,
+  "aggregate": {
+    "columns": [
+      "ranker",
+      "test menus",
+      "development nats",
+      "test nats",
+      "device error",
+      "order difference"
+    ],
+    "cost": 2.4934372000861913,
+    "demonstration": [
+      [
+        "direct",
+        48,
+        0,
+        0
+      ],
+      [
+        "needs_channels",
+        48,
+        1,
+        0
+      ],
+      [
+        "full",
+        48,
+        5,
+        0
+      ]
+    ],
+    "ended": "2026-12-19T01:16:55.235188+00:00",
+    "forecastPin": "925d4885fadc4b8539f01ef22e7f351070e1eb6c35717346dc7eaabb98eeeefe",
+    "minObservedFreeMiB": 8421,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "gain": 0.00810487653394637,
+      "halves": [
+        0.047090978367272204,
+        -0.0373789089382671
+      ],
+      "interval": [
+        -0.05551148410829923,
+        0.10888858162232261
+      ],
+      "people": 13,
+      "taskGain": -0.03656745095419424,
+      "taskInterval": [
+        -0.061464039921915084,
+        -0.013652021717560248
+      ],
+      "tasks": 20
+    },
+    "planPin": "eab6c041b7bfaab846140b4a7f3734b1c5ca5836312848e809caf20ec9667799",
+    "rows": [
+      [
+        "direct",
+        1628,
+        1.7698808006037565,
+        1.776328892920838,
+        8.704982057405886e-08,
+        0.0
+      ],
+      [
+        "needs_channels",
+        1628,
+        1.7918311920494432,
+        1.7702884065654465,
+        1.767708440070237e-06,
+        0.0
+      ],
+      [
+        "full",
+        1628,
+        1.807512395790047,
+        1.7682240163868916,
+        1.7328553258977308e-06,
+        0.0
+      ]
+    ],
+    "seconds": 3.2089601999614388,
+    "source": "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+    "startFreeMiB": 8421,
+    "unit": "G69"
+  },
+  "sheet": {
+    "question": "Do frozen readings improve joint menu loss over a compact direct model?",
+    "prediction": "Better option ranking may offset worse uptake prediction.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only. Includes locally authored editor cases.",
+    "size": "1,628 five-way displays, 1,221 selections, 13 held writers and 20 prompts. Elapsed 3.209 seconds.",
+    "columns": [
+      "ranker",
+      "test menus",
+      "development nats",
+      "test nats",
+      "device error",
+      "order difference"
+    ],
+    "rows": [
+      [
+        "direct",
+        1628,
+        1.7698808006037565,
+        1.776328892920838,
+        8.704982057405886e-08,
+        0.0
+      ],
+      [
+        "needs_channels",
+        1628,
+        1.7918311920494432,
+        1.7702884065654465,
+        1.767708440070237e-06,
+        0.0
+      ],
+      [
+        "full",
+        1628,
+        1.807512395790047,
+        1.7682240163868916,
+        1.7328553258977308e-06,
+        0.0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Full saved .008105 nats per decision by writer, interval [−.055511, .108889]. Equal prompt weighting gave −.036567. Raw transport differences were zero.",
+    "limit": "The compact baseline lacks several ordinary covariates. See TP220-replay against the stronger rival. Reversing transport retains original positions.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_rank.py",
+      "docs/exchange/r42/dec18b/block-141/workstation_gpu-plan.json",
+      "docs/exchange/r42/dec18b/COMPARISONS.md"
+    ]
+  }
+}

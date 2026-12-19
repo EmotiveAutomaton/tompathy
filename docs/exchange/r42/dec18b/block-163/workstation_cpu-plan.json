@@ -1,0 +1,35 @@
+{
+  "block": 163,
+  "codePin": "cdf9c227a1f61b60cefb8f1347fd7f8533f6b23d4290517ca8c807ed6d1d4d2a",
+  "lane": "workstation_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "b2ba66c7df4c1d9ac09291d7934598e4756ea44fcb734f0a33f449005fbcc0fa",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP213-resolution/result.json",
+      "id": "TP213-resolution",
+      "inputPins": [
+        "12f4e0f04ac8317a80d44bad705633352bc9fb9891feaebe92c85688192cc922",
+        "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+        "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+        "f473a3b8e97bd235e01e4a6884fb16b593b495d4fa69a5e1f3e96f2076797d94",
+        "10fe39baba5243bd4bd99be291894f5c960f60011f6900ab8f661c8bb65aec4d"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP220-layout/result.json",
+      "id": "TP220-layout",
+      "inputPins": [
+        "12f4e0f04ac8317a80d44bad705633352bc9fb9891feaebe92c85688192cc922",
+        "a688379ad687a5f292e1a0c16229051f03d30948d9fea65ff85019e187747426",
+        "d5cd87a38badb12012afc1bf271fa2aaf18b795fd6d11db0893c88e9dca6c226",
+        "925d4885fadc4b8539f01ef22e7f351070e1eb6c35717346dc7eaabb98eeeefe"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

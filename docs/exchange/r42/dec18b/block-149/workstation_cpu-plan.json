@@ -1,0 +1,40 @@
+{
+  "block": 149,
+  "codePin": "bf0cf65d6608bff7861fb678b31c14a96ad5c5073572199199b5f2b0bd926f82",
+  "lane": "workstation_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "cfd075c767cbdec2b13a7975a97a9429c4af0590116d9750ab656598f5c91fac",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP220-replay/result.json",
+      "id": "TP220-replay",
+      "inputPins": [
+        "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+        "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+        "a688379ad687a5f292e1a0c16229051f03d30948d9fea65ff85019e187747426",
+        "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+        "867a58308570521a9127360481ec326940319dc2a1e7c7617c6c0f529d551b19",
+        "d5cd87a38badb12012afc1bf271fa2aaf18b795fd6d11db0893c88e9dca6c226",
+        "925d4885fadc4b8539f01ef22e7f351070e1eb6c35717346dc7eaabb98eeeefe",
+        "677679c9897b769c47f117977ee234fbcc45b05afc66d42b708c09694d3286e0",
+        "9405b1afd8a420e5544b1b67ca74e91129baa401b25f081ccf5514c34662256b"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP216-visible/result.json",
+      "id": "TP216-visible",
+      "inputPins": [
+        "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
+        "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+        "a688379ad687a5f292e1a0c16229051f03d30948d9fea65ff85019e187747426",
+        "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+        "867a58308570521a9127360481ec326940319dc2a1e7c7617c6c0f529d551b19"
+      ],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

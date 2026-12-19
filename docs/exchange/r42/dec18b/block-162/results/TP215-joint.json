@@ -1,0 +1,221 @@
+{
+  "unit": "TP215-joint",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "f473a3b8e97bd235e01e4a6884fb16b593b495d4fa69a5e1f3e96f2076797d94",
+  "planPin": "9ab2c93669c94bcf8cf18fb5951df3a6c0d21fc7292b3939db447443c1486a8a",
+  "queuePin": "99547db7f0fba0d41208e28be542b3568c5767f2154c0f1fa2461a2e17dc5e47",
+  "codePin": "bbf86baf55a9d6553e2bccfbe952a1609ef6b7050956296ea8e1e13e6c9d5112",
+  "operatorPin": "c4011fccf2ea9ac372afcfe680d07027b8ef5ef3662a55401c72a8c3d94ef85b",
+  "seconds": 5.114980800077319,
+  "aggregate": {
+    "columns": [
+      "added to ordinary",
+      "nats",
+      "writer gain",
+      "lo",
+      "hi",
+      "task gain",
+      "lo task",
+      "hi task",
+      "half 1",
+      "half 2"
+    ],
+    "folds": [
+      [
+        0,
+        3007,
+        185
+      ],
+      [
+        1,
+        3030,
+        194
+      ],
+      [
+        2,
+        2376,
+        509
+      ],
+      [
+        3,
+        2993,
+        244
+      ],
+      [
+        4,
+        2450,
+        496
+      ]
+    ],
+    "limit": "Same exposed sample, training excludes the whole target bucket. Frozen .03 was chosen on previous development writers. Rotation perturbs only the option alignment, leaving the gate unchanged.",
+    "lossPin": "10fe39baba5243bd4bd99be291894f5c960f60011f6900ab8f661c8bb65aec4d",
+    "omitTask": [
+      0.003238563946552519,
+      0.006554898898097141
+    ],
+    "omitWriter": [
+      0.0033586882096236625,
+      0.006537111035480425
+    ],
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "gain": 0.0058854596950040595,
+      "halves": [
+        0.009150812259656195,
+        0.0020758817029099025
+      ],
+      "interval": [
+        0.0011786781986919347,
+        0.012179456976224808
+      ],
+      "people": 13,
+      "taskGain": 0.0008789702918230316,
+      "taskInterval": [
+        -0.000606527584800779,
+        0.002134353822507227
+      ],
+      "tasks": 20
+    },
+    "passes": 0,
+    "planPin": "9ab2c93669c94bcf8cf18fb5951df3a6c0d21fc7292b3939db447443c1486a8a",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "ordinary",
+        1.7203125224721896,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "gate only",
+        1.7189458005550686,
+        0.001366721917121103,
+        -0.0005877836708703116,
+        0.0037435894692946477,
+        0.00032368802232348164,
+        -0.00048305215423123584,
+        0.0010836832927307927,
+        0.0018723843870547526,
+        0.000776782368865179
+      ],
+      [
+        "option only",
+        1.715793784694307,
+        0.00451873777788297,
+        0.0007101341158138626,
+        0.009077560323180363,
+        0.0005552822694995477,
+        -0.0007272066061848142,
+        0.001829181985390446,
+        0.00727842787260147,
+        0.0012990993340447196
+      ],
+      [
+        "both",
+        1.7144270627771856,
+        0.0058854596950040595,
+        0.0011786781986919347,
+        0.012179456976224808,
+        0.0008789702918230316,
+        -0.000606527584800779,
+        0.002134353822507227,
+        0.009150812259656195,
+        0.0020758817029099025
+      ]
+    ],
+    "seconds": 5.114980800077319,
+    "shuffleInterval": [
+      0.0,
+      0.01827534035513624
+    ],
+    "unit": "TP215-joint",
+    "void": false
+  },
+  "sheet": {
+    "question": "Does the augmented model transfer across writers and prompts together?",
+    "prediction": "The gain may depend on how often each prompt appears.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only.",
+    "size": "1,628 displayed menus across 13 held writers and 20 tasks. Five prompt buckets. Elapsed 5.115 seconds.",
+    "columns": [
+      "added to ordinary",
+      "nats",
+      "writer gain",
+      "lo",
+      "hi",
+      "task gain",
+      "lo task",
+      "hi task",
+      "half 1",
+      "half 2"
+    ],
+    "rows": [
+      [
+        "ordinary",
+        1.7203125224721896,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "gate only",
+        1.7189458005550686,
+        0.001366721917121103,
+        -0.0005877836708703116,
+        0.0037435894692946477,
+        0.00032368802232348164,
+        -0.00048305215423123584,
+        0.0010836832927307927,
+        0.0018723843870547526,
+        0.000776782368865179
+      ],
+      [
+        "option only",
+        1.715793784694307,
+        0.00451873777788297,
+        0.0007101341158138626,
+        0.009077560323180363,
+        0.0005552822694995477,
+        -0.0007272066061848142,
+        0.001829181985390446,
+        0.00727842787260147,
+        0.0012990993340447196
+      ],
+      [
+        "both",
+        1.7144270627771856,
+        0.0058854596950040595,
+        0.0011786781986919347,
+        0.012179456976224808,
+        0.0008789702918230316,
+        -0.000606527584800779,
+        0.002134353822507227,
+        0.009150812259656195,
+        0.0020758817029099025
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "At .03, writer gain was .005885 [ .001179, .012179 ]. Task gain .000879 [−.000607, .002134]. Zero of 200 rotations passed.",
+    "limit": "These writers and tasks were exposed in prior analyses. Only the focal option logits rotate. A task-general gain is unestablished.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_joint.py",
+      "docs/exchange/r42/dec18b/block-162/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+      "docs/exchange/r42/dec18b/JOINT.md"
+    ]
+  }
+}

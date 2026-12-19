@@ -1,0 +1,31 @@
+{
+  "block": 150,
+  "codePin": "b1fab83f12e7fe5fbbc600e2763964ab77050fd3ddba7b57f708babe904700b1",
+  "lane": "spark_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "bcd9cfd1758222054660d775e4b87ef77c252e72edd5130f95775291a7fb88c7",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP216-corner/result.json",
+      "id": "TP216-corner",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP216-transfer/result.json",
+      "id": "TP216-transfer",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP219-removal/result.json",
+      "id": "TP219-removal",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

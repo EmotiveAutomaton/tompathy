@@ -1,0 +1,203 @@
+{
+  "unit": "TP216-transfer",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "7e9b5771dbf014ac08e046a63c3a4d5de48c90a631556bdbf4c10e86e955df8b",
+  "planPin": "9c7615eb32c5512fbfb7b36a5ff713aa6b93df8dbec4653add4ad5198c290a8e",
+  "queuePin": "bcd9cfd1758222054660d775e4b87ef77c252e72edd5130f95775291a7fb88c7",
+  "codePin": "b1fab83f12e7fe5fbbc600e2763964ab77050fd3ddba7b57f708babe904700b1",
+  "operatorPin": "4c52bbcb65c0ff748bd5854da4882ebe91e0d9fed3f75378ec9c416799cbc2cf",
+  "seconds": 0.0654428107663989,
+  "aggregate": {
+    "columns": [
+      "model",
+      "availability",
+      "held trials",
+      "development nats",
+      "test nats"
+    ],
+    "contrast": {
+      "halves": [
+        0.18186146574398823,
+        0.17934536210590327
+      ],
+      "person": [
+        0.18060341392494575,
+        0.15060665707880627,
+        0.209720381223975
+      ],
+      "task": [
+        0.1806034139249458,
+        0.1558809786749027,
+        0.20656077164036996
+      ]
+    },
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "passed": 0,
+    "planPin": "9c7615eb32c5512fbfb7b36a5ff713aa6b93df8dbec4653add4ad5198c290a8e",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rival": "direct",
+    "rows": [
+      [
+        "direct",
+        "all",
+        1200,
+        0.6485667417168838,
+        0.731388609937472
+      ],
+      [
+        "direct",
+        "absent",
+        300,
+        0.6485667417168838,
+        0.6857165590131757
+      ],
+      [
+        "direct",
+        "observed",
+        900,
+        0.6485667417168838,
+        0.7466126269122376
+      ],
+      [
+        "scrambled",
+        "all",
+        1200,
+        0.6495056171609654,
+        0.7317672509846604
+      ],
+      [
+        "scrambled",
+        "absent",
+        300,
+        0.6495056171609654,
+        0.6857463153436845
+      ],
+      [
+        "scrambled",
+        "observed",
+        900,
+        0.6495056171609654,
+        0.7471075628649857
+      ],
+      [
+        "aligned",
+        "all",
+        1200,
+        0.5469320749939074,
+        0.5507851960125263
+      ],
+      [
+        "aligned",
+        "absent",
+        300,
+        0.5469320749939074,
+        0.6917093622211841
+      ],
+      [
+        "aligned",
+        "observed",
+        900,
+        0.5469320749939074,
+        0.5038104739429736
+      ]
+    ],
+    "scope": "Generated, role mapping supplied. Add one cue interaction. Hold each rival forecast and direct inputs fixed during intact within-availability person shuffles.",
+    "seconds": 0.0654428107663989,
+    "shuffleInterval": [
+      0.0,
+      0.01827534035513624
+    ],
+    "unit": "TP216-transfer",
+    "void": false
+  },
+  "sheet": {
+    "question": "Can a supplied cue mapping survive role reversal?",
+    "prediction": "A known alignment should help an additive model under reversal.",
+    "source": "Generated fixtures only, weekend B registration.",
+    "size": "300 unseen generated people with four unseen tasks each, 300 absent observations. Elapsed 0.065 seconds.",
+    "columns": [
+      "model",
+      "availability",
+      "held trials",
+      "development nats",
+      "test nats"
+    ],
+    "rows": [
+      [
+        "direct",
+        "all",
+        1200,
+        0.6485667417168838,
+        0.731388609937472
+      ],
+      [
+        "direct",
+        "absent",
+        300,
+        0.6485667417168838,
+        0.6857165590131757
+      ],
+      [
+        "direct",
+        "observed",
+        900,
+        0.6485667417168838,
+        0.7466126269122376
+      ],
+      [
+        "scrambled",
+        "all",
+        1200,
+        0.6495056171609654,
+        0.7317672509846604
+      ],
+      [
+        "scrambled",
+        "absent",
+        300,
+        0.6495056171609654,
+        0.6857463153436845
+      ],
+      [
+        "scrambled",
+        "observed",
+        900,
+        0.6495056171609654,
+        0.7471075628649857
+      ],
+      [
+        "aligned",
+        "all",
+        1200,
+        0.5469320749939074,
+        0.5507851960125263
+      ],
+      [
+        "aligned",
+        "absent",
+        300,
+        0.5469320749939074,
+        0.6917093622211841
+      ],
+      [
+        "aligned",
+        "observed",
+        900,
+        0.5469320749939074,
+        0.5038104739429736
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Aligned cues saved .180603 nats [ .150607, .209720 ] against direct additive inputs. Zero of 200 matched shuffles passed.",
+    "limit": "The mapping was supplied. This does not show that it was learned. See TP216-interaction for an ordinary crossed rival.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_roles.py",
+      "docs/exchange/r42/dec18b/block-150/spark_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md"
+    ]
+  }
+}

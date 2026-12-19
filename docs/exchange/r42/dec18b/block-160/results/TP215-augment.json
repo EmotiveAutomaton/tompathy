@@ -1,0 +1,137 @@
+{
+  "unit": "TP215-augment",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "5e8297824f2f6f11ac79abe87dcb9a5f7e5f5c2d650fbee5856c7f90d8d6ac1f",
+  "planPin": "d3e0148a2c073bb95a3ee17e35cff9bea22bc147ea8d950d9452e4d62b2f5a0c",
+  "queuePin": "7d045ea39a57806538e20edf734c7c436985b927d44965ef571e6de66de18000",
+  "codePin": "585cfef109d3d7bb7d10792a0d4af8f7530efd507727635d833456774a010749",
+  "operatorPin": "5356a76304765109c57e37dbd47b71b70ac92b973ef97237b3be70685f861c90",
+  "seconds": 5.0135733999777585,
+  "aggregate": {
+    "columns": [
+      "multiplier",
+      "dev nats",
+      "test nats",
+      "uptake",
+      "option if taken"
+    ],
+    "limit": "Exposed, descriptive. The same candidate rotation per person applies only to the extra option logits. Gate and ordinary terms are fixed.",
+    "lossPin": "13015d160c0297285ae8468d961767058bc322afa3df7a1e63d977135ce22c9a",
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "gain": 0.007232450277216761,
+      "halves": [
+        0.008980687073603739,
+        0.005192840681431956
+      ],
+      "interval": [
+        0.0023704435911648322,
+        0.013026188988425032
+      ],
+      "people": 13,
+      "taskGain": 0.0018237618623601372,
+      "taskInterval": [
+        -0.00022003243976289214,
+        0.0037246324737046613
+      ],
+      "tasks": 20
+    },
+    "passes": 12,
+    "planPin": "d3e0148a2c073bb95a3ee17e35cff9bea22bc147ea8d950d9452e4d62b2f5a0c",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        0.03,
+        1.7427458692960884,
+        1.7153951491494372,
+        0.5281601847256924,
+        1.5372179115705906
+      ],
+      [
+        0.1,
+        1.7483819255444197,
+        1.6937493694021117,
+        0.5236646812322472,
+        1.516741216324475
+      ],
+      [
+        0.3,
+        1.759409780074545,
+        1.692291489242082,
+        0.5313750100731114,
+        1.5082827152842961
+      ],
+      [
+        1.0,
+        1.7722890903636535,
+        1.7230844986075537,
+        0.5628416412874683,
+        1.509647752632311
+      ]
+    ],
+    "seconds": 5.0135733999777585,
+    "selected": 0.03,
+    "shuffleInterval": [
+      0.03138395389348346,
+      0.10246183130832441
+    ],
+    "unit": "TP215-augment",
+    "void": false
+  },
+  "sheet": {
+    "question": "Do frozen readings help when ordinary covariates remain available?",
+    "prediction": "Heavy regularization may protect the ordinary gate.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only.",
+    "size": "1,628 exposed displays, 13 held writers, 20 prompts. Four scales tried on development. Elapsed 5.014 seconds.",
+    "columns": [
+      "multiplier",
+      "dev nats",
+      "test nats",
+      "uptake",
+      "option if taken"
+    ],
+    "rows": [
+      [
+        0.03,
+        1.7427458692960884,
+        1.7153951491494372,
+        0.5281601847256924,
+        1.5372179115705906
+      ],
+      [
+        0.1,
+        1.7483819255444197,
+        1.6937493694021117,
+        0.5236646812322472,
+        1.516741216324475
+      ],
+      [
+        0.3,
+        1.759409780074545,
+        1.692291489242082,
+        0.5313750100731114,
+        1.5082827152842961
+      ],
+      [
+        1.0,
+        1.7722890903636535,
+        1.7230844986075537,
+        0.5628416412874683,
+        1.509647752632311
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Development chose .03. Writer gain .007232 [ .002370, .013026 ]. Task gain .001824 [−.000220, .003725]. Twelve of 200 option rotations passed.",
+    "limit": "Candidate rotations leave the uptake gate fixed. The exploratory gain changes with the averaging unit. No independent confirmation.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_augment.py",
+      "docs/exchange/r42/dec18b/block-160/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+      "docs/exchange/r42/dec18b/AUGMENT.md"
+    ]
+  }
+}

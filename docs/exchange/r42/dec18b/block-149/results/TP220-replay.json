@@ -1,0 +1,204 @@
+{
+  "unit": "TP220-replay",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "4efc66ace95477c8be2764447f2dab2b67a71db0db38cee7a983156ad78c182a",
+  "planPin": "eddeeadf35155cbea787f7575357060d9787f355db7b29719b94418c6956ddee",
+  "queuePin": "cfd075c767cbdec2b13a7975a97a9429c4af0590116d9750ab656598f5c91fac",
+  "codePin": "bf0cf65d6608bff7861fb678b31c14a96ad5c5073572199199b5f2b0bd926f82",
+  "operatorPin": "3cee7ef1173661331628ffec327da1490bbae597ffc7e7b5ac6e158e058aaa98",
+  "seconds": 0.20512249995954335,
+  "aggregate": {
+    "columns": [
+      "ranker",
+      "displays",
+      "taken",
+      "joint nats",
+      "gate nats",
+      "option nats if taken"
+    ],
+    "editor": [
+      [
+        "direct",
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      [
+        "needs_channels",
+        48,
+        1,
+        0,
+        0,
+        1,
+        2,
+        45
+      ],
+      [
+        "full",
+        48,
+        5,
+        0,
+        2,
+        1,
+        4,
+        41
+      ]
+    ],
+    "editorColumns": [
+      "ranker",
+      "drafts",
+      "before violations",
+      "after violations",
+      "-1",
+      "0",
+      "+1",
+      "+2"
+    ],
+    "exposure": "Exposed writers. Synthetic editor has no intention labels.",
+    "forecastPin": "925d4885fadc4b8539f01ef22e7f351070e1eb6c35717346dc7eaabb98eeeefe",
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "direct": {
+        "gain": -0.053701293494183726,
+        "halves": [
+          -0.1014929049707447,
+          0.0020555865618041014
+        ],
+        "interval": [
+          -0.14376999700303364,
+          0.01648357187829713
+        ],
+        "people": 13,
+        "taskGain": -0.013289257228906448,
+        "taskInterval": [
+          -0.026747192717262547,
+          -0.0003142126294174317
+        ],
+        "tasks": 20
+      },
+      "full": {
+        "gain": -0.045596416960237314,
+        "halves": [
+          -0.05440192660347247,
+          -0.03532332237646298
+        ],
+        "interval": [
+          -0.09071501428572581,
+          -0.0038751227581038795
+        ],
+        "people": 13,
+        "taskGain": -0.049856708183100666,
+        "taskInterval": [
+          -0.07749525128553031,
+          -0.0213832510421202
+        ],
+        "tasks": 20
+      },
+      "needs_channels": {
+        "gain": -0.047660807138792144,
+        "halves": [
+          -0.06265356884342795,
+          -0.03016925181671706
+        ],
+        "interval": [
+          -0.08356685655618466,
+          -0.0057970169300440725
+        ],
+        "people": 13,
+        "taskGain": -0.045633427380596184,
+        "taskInterval": [
+          -0.07096144962539594,
+          -0.020360461112516066
+        ],
+        "tasks": 20
+      }
+    },
+    "pairedVs": "twoPart",
+    "planPin": "eddeeadf35155cbea787f7575357060d9787f355db7b29719b94418c6956ddee",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "direct",
+        1628,
+        1221,
+        1.776328892920838,
+        0.5439902438875415,
+        1.5950479638599087
+      ],
+      [
+        "needs_channels",
+        1628,
+        1221,
+        1.7702884065654465,
+        0.5666834423188759,
+        1.5660766735513223
+      ],
+      [
+        "full",
+        1628,
+        1221,
+        1.7682240163868916,
+        0.5750425099347457,
+        1.5548174871325033
+      ]
+    ],
+    "seconds": 0.20512249995954335,
+    "unit": "TP220-replay"
+  },
+  "sheet": {
+    "question": "Can the frozen ranker beat the original two-part predictor?",
+    "prediction": "A weaker gate could erase gains from option ranking.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only. Includes locally authored editor cases.",
+    "size": "1,628 exposed displays, 407 dismissals and 48 invented editor drafts. Elapsed 0.205 seconds.",
+    "columns": [
+      "ranker",
+      "displays",
+      "taken",
+      "joint nats",
+      "gate nats",
+      "option nats if taken"
+    ],
+    "rows": [
+      [
+        "direct",
+        1628,
+        1221,
+        1.776328892920838,
+        0.5439902438875415,
+        1.5950479638599087
+      ],
+      [
+        "needs_channels",
+        1628,
+        1221,
+        1.7702884065654465,
+        0.5666834423188759,
+        1.5660766735513223
+      ],
+      [
+        "full",
+        1628,
+        1221,
+        1.7682240163868916,
+        0.5750425099347457,
+        1.5548174871325033
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The full model lost .045596 nats to the ordinary predictor by writer [−.090715, −.003875]. The mask caught all five prohibited first choices.",
+    "limit": "The gate and conditional averages use different denominators. A preserved commitment cannot establish the writer's intended step.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_trace.py",
+      "docs/exchange/r42/dec18b/block-149/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md"
+    ]
+  }
+}

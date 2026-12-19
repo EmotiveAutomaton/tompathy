@@ -243,6 +243,137 @@ def rows():
         "four arms",
         "planning only",
     )
+    # Append new identifiers. Previously issued records stay byte-identical.
+    if "G68" not in results:
+        return
+    for k, question in [
+        ("G69", "full menu against compact direct"),
+        ("G70", "any loss of inserted span at 20 changes"),
+        ("G71", "uptake with earlier completed-session history"),
+        ("G72", "uptake on doubly held tasks and writers"),
+        ("TP215-augment", "ordinary menu augmented at development scale"),
+        ("TP215-joint", "augmented menu with prompt exclusion"),
+        ("TP220-replay", "frozen menu against ordinary two-part"),
+    ]:
+        z = results[k]
+        a = z["paired"]["full"] if k == "TP220-replay" else z["paired"]
+        yield (
+            "S",
+            k,
+            "CW",
+            "exposed",
+            question,
+            a["gain"],
+            "nats per decision, writer average",
+            "higher",
+            a["people"],
+            z.get("rival", "direct" if k == "G69" else "ordinary two-part"),
+            a["interval"],
+        )
+    z = results["TP215-joint"]["paired"]
+    yield (
+        "GS",
+        "TP215-joint",
+        "CW",
+        "exposed",
+        "joint loss with equal task weighting",
+        z["taskGain"],
+        "nats per decision, task average",
+        "higher",
+        z["tasks"],
+        "ordinary two-part",
+        z["taskInterval"],
+    )
+    for target, item in results["TP216-visible"]["paired"].items():
+        a = item["sparseVsRival"]
+        yield (
+            "GS",
+            "TP216-visible",
+            "D",
+            "exposed",
+            target + " sparse gain",
+            a["gain"],
+            "nats per decision, writer average",
+            "higher",
+            a["people"],
+            item["rival"],
+            a["interval"],
+        )
+    for target, item in results["TP219-removal"]["paired"].items():
+        a = item["person"]
+        yield (
+            "GS",
+            "TP219-removal",
+            "RELEASE",
+            "synthetic",
+            target + " under removal",
+            a[0],
+            "nats per generated person",
+            "higher",
+            194,
+            "planning",
+            a[1:],
+        )
+    for k in ("TP216-replication", "TP216-interaction"):
+        for t in results[k]["rows"]:
+            if k == "TP216-interaction" and t[1] != "all":
+                continue
+            n, v, lo, hi, _ = t[-5:]
+            yield (
+                "G",
+                k,
+                "D",
+                "synthetic",
+                t[0] + " independent worlds",
+                v,
+                "nats saved",
+                "higher",
+                n,
+                "random" if k == "TP216-replication" else t[0],
+                [lo, hi],
+            )
+    a = results["TP216-transfer"]["contrast"]["person"]
+    yield (
+        "G",
+        "TP216-transfer",
+        "D",
+        "synthetic",
+        "supplied source mapping",
+        a[0],
+        "nats saved",
+        "higher",
+        300,
+        "additive",
+        a[1:],
+    )
+    for t in results["TP216-cost"]["rows"]:
+        if t[0] in ("null", "scalar") and t[1] == "direct" and t[2] in (0, 0.02):
+            yield (
+                "G",
+                "TP216-cost",
+                "D",
+                "synthetic",
+                f"{t[0]} width at {t[2]:g}",
+                t[5],
+                "coordinates",
+                "descriptive",
+                t[3],
+                "direct development selection",
+                None,
+            )
+    yield (
+        "S",
+        "TP220-layout",
+        "RELEASE",
+        "fixture",
+        "unsafe outputs after stable routing",
+        sum(t[-2] for t in results["TP220-layout"]["rows"]),
+        "violations",
+        "lower",
+        17280,
+        "unfiltered routing",
+        None,
+    )
 
 
 def validate(last, row):
@@ -311,6 +442,14 @@ def release():
                     "TP215-six": "before selection",
                     "TP215-depth": "strictly earlier completed sessions",
                     "TP217-source": "after the first reading",
+                    "G69": "before selection",
+                    "G70": "after verified insertion",
+                    "G71": "earlier completed sessions only",
+                    "G72": "before uptake on excluded prompt bucket",
+                    "TP215-augment": "before selection",
+                    "TP215-joint": "before selection on excluded prompt bucket",
+                    "TP220-replay": "before selection",
+                    "TP216-visible": "at menu display",
                 }.get(k, "fixed generated scenario before outcome"),
                 "outcome": target,
                 "metric": metric,
@@ -327,12 +466,30 @@ def release():
                 "action": "check only",
                 "report": f"../../r48/R42-{k}.md",
             }
+            if k == "TP215-joint" and "task average" in metric:
+                line["reason"] = "fixed task-vector bootstrap"
+            if k in (
+                "TP216-replication",
+                "TP216-interaction",
+                "TP219-removal",
+                "TP216-transfer",
+            ):
+                line["reason"] = (
+                    "whole generated worlds"
+                    if k in ("TP216-replication", "TP216-interaction")
+                    else "generated person bootstrap"
+                )
             assert validate(sent, line)
             lines.append(dumps(line))
         p = ROOT / f"to-{recipient}.jsonl"
         payload = ("\n".join(lines) + "\n").encode()
         if p.exists():
-            assert p.read_bytes() == payload
+            old = p.read_bytes()
+            if not payload.startswith(old):
+                raise ValueError("Existing NS1 rows changed")
+            if old != payload:
+                with p.open("ab") as f:
+                    f.write(payload[len(old) :])
         else:
             p.write_bytes(payload)
         paths[p.name] = {"bytes": len(payload), "sha256": digest(p), "rows": len(lines)}
@@ -366,9 +523,13 @@ def release():
         "seedSplit": "seed 0 per unit, TP218 registered anchor 91391 + i, exposed person 60/20/20",
         "files": paths,
     }
-    if path.exists():
-        assert json.loads(path.read_bytes()) == doc
-    else:
+    previous = json.loads(path.read_bytes()) if path.exists() else None
+    if previous != doc:
+        if previous:
+            assert previous["registration"] == REG and previous["packetPin"] == PIN
+            for field in ["sourcePins", "operatorPins"]:
+                assert all(doc[field][k] == v for k, v in previous[field].items())
+            doc["utc"] = datetime.now(UTC).isoformat()
         path.write_bytes((json.dumps(doc, indent=2) + "\n").encode())
     print(paths)
 

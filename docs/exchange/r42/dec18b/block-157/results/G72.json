@@ -1,0 +1,163 @@
+{
+  "unit": "G72",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "8fde91c2470049c318db18d11a7a045b20da3567e6d998326565fbe4f94fcbb7",
+  "planPin": "cf46b953871e499ae11ac141f77a1be482f3cc14d04d9dac674ffab355c3e6b5",
+  "queuePin": "8b24839574bd54c49fbd597180f4811fc2d780e7060834c56e970619b9feb624",
+  "codePin": "1a50513ce05cb05700c7c90782176903b71eadba882fe003cf461d1d9ea038ed",
+  "operatorPin": "5e7e1e682f0806243556f4240db067b7cfcfddd125a8f4225e30c6be9de104eb",
+  "seconds": 4.637126900022849,
+  "aggregate": {
+    "byBucket": [
+      [
+        0,
+        3007,
+        185
+      ],
+      [
+        1,
+        3030,
+        194
+      ],
+      [
+        2,
+        2376,
+        509
+      ],
+      [
+        3,
+        2993,
+        244
+      ],
+      [
+        4,
+        2450,
+        496
+      ]
+    ],
+    "clock": "Uptake before response. Five disjoint task buckets within the fixed writer split. Train denotes available pool. Actual training rows vary by bucket. Timings are worst of five device calls, excluding fitting and editor rendering.",
+    "columns": [
+      "model",
+      "train",
+      "dev",
+      "test",
+      "test events",
+      "dev nats",
+      "test nats",
+      "max error",
+      "cold 32 s",
+      "warm 32 s"
+    ],
+    "ended": "2026-12-19T01:26:35.240354+00:00",
+    "focal": "semantic",
+    "forecastPin": "e637bd96d028f5ab5c3a61ff29964b4a6de87532d76d9fcd41eda5893b35c388",
+    "minObservedFreeMiB": 8081,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "gain": -0.0524734018111217,
+      "halves": [
+        -0.023482758221782363,
+        -0.08629581933201762
+      ],
+      "interval": [
+        -0.08476799600691876,
+        -0.014569056307337349
+      ],
+      "people": 13,
+      "taskGain": -0.05829273123613758,
+      "taskInterval": [
+        -0.08795788512671456,
+        -0.03406655570912237
+      ],
+      "tasks": 20
+    },
+    "planPin": "cf46b953871e499ae11ac141f77a1be482f3cc14d04d9dac674ffab355c3e6b5",
+    "rival": "direct",
+    "rows": [
+      [
+        "direct",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5056143020799219,
+        0.5453631954532748,
+        2.8828593467977726e-07,
+        0.05729990010149777,
+        0.0011001999955624342
+      ],
+      [
+        "semantic",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5372185466691285,
+        0.5978365967941579,
+        3.3112170516602646e-06,
+        0.0031811001244932413,
+        0.0003521000035107136
+      ]
+    ],
+    "seconds": 4.637126900022849,
+    "source": "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+    "startFreeMiB": 8081,
+    "unit": "G72"
+  },
+  "sheet": {
+    "question": "Does semantic uptake prediction transfer to withheld tasks and writers?",
+    "prediction": "A real transfer advantage should survive withholding both axes.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only.",
+    "size": "1,628 held displays in five disjoint prompt buckets, 13 writers and 20 prompts. Elapsed 4.637 seconds.",
+    "columns": [
+      "model",
+      "train",
+      "dev",
+      "test",
+      "test events",
+      "dev nats",
+      "test nats",
+      "max error",
+      "cold 32 s",
+      "warm 32 s"
+    ],
+    "rows": [
+      [
+        "direct",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5056143020799219,
+        0.5453631954532748,
+        2.8828593467977726e-07,
+        0.05729990010149777,
+        0.0011001999955624342
+      ],
+      [
+        "semantic",
+        3464,
+        2242,
+        1628,
+        1221,
+        0.5372185466691285,
+        0.5978365967941579,
+        3.3112170516602646e-06,
+        0.0031811001244932413,
+        0.0003521000035107136
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Semantic predictors cost .052473 nats by writer, gain interval [−.084768, −.014569]. Both halves and the task contrast favored direct inputs.",
+    "limit": "Uptake only. Actual training counts vary by bucket. Cold and warm timings cover device calls for 32 examples, excluding fitting and the UI.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_follow.py",
+      "docs/exchange/r42/dec18b/block-157/workstation_gpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md"
+    ]
+  }
+}

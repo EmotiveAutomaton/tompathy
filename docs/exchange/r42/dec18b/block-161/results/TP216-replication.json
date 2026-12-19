@@ -1,0 +1,96 @@
+{
+  "unit": "TP216-replication",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "04d536d02357b73a9e927cb8b30507b33cedd0031153f05a24a6cda61575bdb9",
+  "planPin": "32046e7eadefe8e652c13861cd3275ad87cd23416787861c5eb0196a84aef70e",
+  "queuePin": "ae87e2bc33805c2be4b4aeb8a841eb4bb0f208685a7962fb340cf3b2d0bdaced",
+  "codePin": "6476a8a45fdfbc80345f92b23af87394e23e3717c6278d27f1dd29a481f32fd5",
+  "operatorPin": "5356a76304765109c57e37dbd47b71b70ac92b973ef97237b3be70685f861c90",
+  "seconds": 1.759784818161279,
+  "aggregate": {
+    "columns": [
+      "law",
+      "worlds",
+      "distance gain",
+      "low",
+      "high",
+      "positive worlds"
+    ],
+    "limit": "Independent generated world resampling. The 400 labels come from development. No selection worlds enter this interval.",
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "pairedLaw": [
+      60,
+      -0.0010440565350251026,
+      -0.002272378941697493,
+      0.0001406810438297902,
+      17
+    ],
+    "planPin": "32046e7eadefe8e652c13861cd3275ad87cd23416787861c5eb0196a84aef70e",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "original",
+        60,
+        0.0026097286558391533,
+        0.0012711768237619362,
+        0.00389449021001226,
+        41
+      ],
+      [
+        "linear",
+        60,
+        0.003653785190864256,
+        0.00235182222113381,
+        0.004993022248822027,
+        49
+      ]
+    ],
+    "seconds": 1.759784818161279,
+    "unit": "TP216-replication"
+  },
+  "sheet": {
+    "question": "Does distance sampling retain its initial gain in fresh worlds?",
+    "prediction": "Its six-world lead may reflect selection.",
+    "source": "Generated fixtures only, weekend B registration.",
+    "size": "Sixty fresh paired streams per law, 400 selected labels and 2,400 test examples per stream. Elapsed 1.760 seconds.",
+    "columns": [
+      "law",
+      "worlds",
+      "distance gain",
+      "low",
+      "high",
+      "positive worlds"
+    ],
+    "rows": [
+      [
+        "original",
+        60,
+        0.0026097286558391533,
+        0.0012711768237619362,
+        0.00389449021001226,
+        41
+      ],
+      [
+        "linear",
+        60,
+        0.003653785190864256,
+        0.00235182222113381,
+        0.004993022248822027,
+        49
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Distance saved .002610 [ .001271, .003894 ] nats in the original law and .003654 under the linear law.",
+    "limit": "Intervals resample independent worlds. They do not establish sensitivity on human labels.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_augment.py",
+      "docs/exchange/r42/dec18b/block-161/spark_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+      "docs/exchange/r42/dec18b/AUGMENT.md"
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "unit": "G70",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "cc929ec35fb215415da1509f29a3dcda1617490a4806419c3ad4364b9256c4c9",
+  "planPin": "6f065afc3d7536916584b4add2fee2deecbe827039f74e0056a086ddff7dda76",
+  "queuePin": "b4868ce544ed1fc36df710afdd832548f840c23d38ceeb331412702418f4f4ed",
+  "codePin": "1a50513ce05cb05700c7c90782176903b71eadba882fe003cf461d1d9ea038ed",
+  "operatorPin": "5e7e1e682f0806243556f4240db067b7cfcfddd125a8f4225e30c6be9de104eb",
+  "seconds": 3.0881409000139683,
+  "aggregate": {
+    "accepted": 5699,
+    "censored": 75,
+    "clock": "After insertion. Loss of any original span by operation 20 among observed insertions, including replacements.",
+    "columns": [
+      "model",
+      "train",
+      "dev",
+      "test",
+      "test events",
+      "dev nats",
+      "test nats",
+      "max error",
+      "cold 32 s",
+      "warm 32 s"
+    ],
+    "ended": "2026-12-19T01:25:35.313604+00:00",
+    "focal": "semantic",
+    "forecastPin": "1748521ab88303d63eb3bf66c2160d92bb50e75719eab95a30d4313b402972a8",
+    "minObservedFreeMiB": 8081,
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "paired": {
+      "gain": -0.020172802078181305,
+      "halves": [
+        -0.034159193508115984,
+        -0.003855345409924177
+      ],
+      "interval": [
+        -0.043749476904396095,
+        0.0061823522790649624
+      ],
+      "people": 13,
+      "taskGain": -0.02695674680544549,
+      "taskInterval": [
+        -0.043022919570425616,
+        -0.012226553435936144
+      ],
+      "tasks": 20
+    },
+    "planPin": "6f065afc3d7536916584b4add2fee2deecbe827039f74e0056a086ddff7dda76",
+    "rival": "direct",
+    "rows": [
+      [
+        "direct",
+        2539,
+        1886,
+        1199,
+        220,
+        0.44194874266123935,
+        0.4719076459364858,
+        2.3351233191526433e-07,
+        0.10622230009175837,
+        0.0007945001125335693
+      ],
+      [
+        "semantic",
+        2539,
+        1886,
+        1199,
+        220,
+        0.4870217550141977,
+        0.49208044796303313,
+        9.038982655695804e-07,
+        0.002802700037136674,
+        0.00025379983708262444
+      ]
+    ],
+    "seconds": 3.0881409000139683,
+    "source": "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+    "startFreeMiB": 8081,
+    "unit": "G70"
+  },
+  "sheet": {
+    "question": "Can the chosen option predict later loss of inserted text?",
+    "prediction": "Semantic differences might flag later corrections.",
+    "source": "CoAuthor (Lee, Liang and Yang), held display logs and TP19 ledger. Local analysis and aggregate reporting only.",
+    "size": "5,699 insertions, 75 censored, 1,199 held and observed, 220 with loss. Elapsed 3.088 seconds.",
+    "columns": [
+      "model",
+      "train",
+      "dev",
+      "test",
+      "test events",
+      "dev nats",
+      "test nats",
+      "max error",
+      "cold 32 s",
+      "warm 32 s"
+    ],
+    "rows": [
+      [
+        "direct",
+        2539,
+        1886,
+        1199,
+        220,
+        0.44194874266123935,
+        0.4719076459364858,
+        2.3351233191526433e-07,
+        0.10622230009175837,
+        0.0007945001125335693
+      ],
+      [
+        "semantic",
+        2539,
+        1886,
+        1199,
+        220,
+        0.4870217550141977,
+        0.49208044796303313,
+        9.038982655695804e-07,
+        0.002802700037136674,
+        0.00025379983708262444
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Semantic features cost .020173 nats by writer. Gain interval [−.043749, .006182]. The task gain was −.026957.",
+    "limit": "Conditional on insertion and 20 observed changes. Editing includes replacements. No counterfactual for declined options.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_follow.py",
+      "docs/exchange/r42/dec18b/block-151/workstation_gpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md"
+    ]
+  }
+}

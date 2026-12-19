@@ -1,0 +1,180 @@
+{
+  "unit": "TP216-corner",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "c979a6e5f7747cc78168021fa471f696a3d78396a34d09bc94ae964d2bf8b998",
+  "planPin": "f4198264643ad09b347875c7cd323f43d0a94973648f70ba76c07669a7f577fe",
+  "queuePin": "bcd9cfd1758222054660d775e4b87ef77c252e72edd5130f95775291a7fb88c7",
+  "codePin": "b1fab83f12e7fe5fbbc600e2763964ab77050fd3ddba7b57f708babe904700b1",
+  "operatorPin": "4c52bbcb65c0ff748bd5854da4882ebe91e0d9fed3f75378ec9c416799cbc2cf",
+  "seconds": 0.2287056646309793,
+  "aggregate": {
+    "columns": [
+      "selection",
+      "worlds",
+      "additional labels",
+      "test per world",
+      "nats",
+      "gain vs random",
+      "worst world",
+      "best world"
+    ],
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "planPin": "f4198264643ad09b347875c7cd323f43d0a94973648f70ba76c07669a7f577fe",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "winning margin",
+        6,
+        400,
+        2400,
+        1.0853118445351164,
+        0.0007631398317862242,
+        -0.004741417823767646,
+        0.007769383538639484
+      ],
+      [
+        "terminal tie",
+        6,
+        400,
+        2400,
+        1.0847390242703503,
+        0.0013359600965523629,
+        -0.003330670699455971,
+        0.006049237979731739
+      ],
+      [
+        "other centre",
+        6,
+        400,
+        2400,
+        1.0810786486031547,
+        0.00499633576374779,
+        -0.006572526123552183,
+        0.012119471906671462
+      ],
+      [
+        "intensity",
+        6,
+        400,
+        2400,
+        1.0816298608544896,
+        0.004445123512412901,
+        -0.00467820775343442,
+        0.012638285082445822
+      ],
+      [
+        "random",
+        6,
+        400,
+        2400,
+        1.0860749843669026,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "disagreement",
+        6,
+        400,
+        2400,
+        1.0825202546424544,
+        0.003554729724448311,
+        -0.0021507306172822466,
+        0.008022000908070103
+      ]
+    ],
+    "scope": "Generated sampling pilot. Scores use labelled reference predictions, never held outcomes. Independent worlds are descriptive.",
+    "seconds": 0.2287056646309793,
+    "unit": "TP216-corner"
+  },
+  "sheet": {
+    "question": "Which sampling rule improves on random selection?",
+    "prediction": "High-margin cases may help less than disagreements.",
+    "source": "Generated fixtures only, weekend B registration.",
+    "size": "Six independent worlds, 800 reference and 400 additional labels, 2,400 held people per world. Elapsed 0.229 seconds.",
+    "columns": [
+      "selection",
+      "worlds",
+      "additional labels",
+      "test per world",
+      "nats",
+      "gain vs random",
+      "worst world",
+      "best world"
+    ],
+    "rows": [
+      [
+        "winning margin",
+        6,
+        400,
+        2400,
+        1.0853118445351164,
+        0.0007631398317862242,
+        -0.004741417823767646,
+        0.007769383538639484
+      ],
+      [
+        "terminal tie",
+        6,
+        400,
+        2400,
+        1.0847390242703503,
+        0.0013359600965523629,
+        -0.003330670699455971,
+        0.006049237979731739
+      ],
+      [
+        "other centre",
+        6,
+        400,
+        2400,
+        1.0810786486031547,
+        0.00499633576374779,
+        -0.006572526123552183,
+        0.012119471906671462
+      ],
+      [
+        "intensity",
+        6,
+        400,
+        2400,
+        1.0816298608544896,
+        0.004445123512412901,
+        -0.00467820775343442,
+        0.012638285082445822
+      ],
+      [
+        "random",
+        6,
+        400,
+        2400,
+        1.0860749843669026,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "disagreement",
+        6,
+        400,
+        2400,
+        1.0825202546424544,
+        0.003554729724448311,
+        -0.0021507306172822466,
+        0.008022000908070103
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Conventional distance led by .00499634 nats over random. Every nonrandom rule had at least one adverse world.",
+    "limit": "Sampling screen only. No threshold rounding. An independent check follows in TP216-replication.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_roles.py",
+      "docs/exchange/r42/dec18b/block-150/spark_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md"
+    ]
+  }
+}
