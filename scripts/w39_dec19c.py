@@ -36,10 +36,11 @@ TAPS = {
 W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
 W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid"]
-B += B_NEXT + ["TP228-parity"] + SERIES + ["TP233-context"]
+B += B_NEXT + ["TP228-parity"] + SERIES + ["TP233-context", "TP233-memory"]
 DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5}
 JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
 RUNTIME = {
+    "TP233-memory": 7200,
     "TP233-context": 12600,
     **{k: 14800 for k in DEPTH},
     "TP233-donor": 8400,
@@ -85,6 +86,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name == "TP233-memory":
+        from w39_dec19c_memory import run
+
+        return run
     if name == "TP233-context":
         from w39_dec19c_context import run
 
@@ -115,6 +120,11 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name == "TP233-memory":
+        from w39_dec19c_memory import fixture
+
+        assert fixture()
+        return ["cards/TP233-opening/result.json", "cards/TP233-opening/panel.npz"]
     if name == "TP233-context":
         from w39_dec19c_context import fixture, refs
 
@@ -413,7 +423,7 @@ def arm(number, label, names):
                 raise ValueError("Vote model changed")
             if "TP231-key" not in names[: names.index(name)]:
                 raise ValueError("Run the sealed key check first in this block")
-        if name == "TP233-context":
+        if name in ("TP233-context", "TP233-memory"):
             parent = lane.read(wk / CACHE / "B179.json")["results"]["TP233-opening"]
             assert pins[base + "/cards/TP233-opening/result.json"] == parent["pin"]
             assert (
@@ -554,6 +564,7 @@ def main():
             ("spark_cpu", ["TP228-parity"]),
             ("spark_cpu", SERIES),
             ("spark_cpu", ["TP233-context"]),
+            ("spark_cpu", ["TP233-memory"]),
             ("workstation_cpu", ["TP225-mask-grid"]),
             ("workstation_cpu", ["TP225-control-grid"]),
         ]:

@@ -14,6 +14,16 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k == "TP233-memory":
+        return (
+            "memory",
+            "Does decaying history help beyond the latest reading and a running average?",
+            "Require .005 nats and positive lower limit for the first seven-day binary forecast.",
+            "Previously exposed Blog Authorship panel, fixed TP233-opening scores and dates.",
+            "852 writers before exclusions. Counts condition on an observed later opening.",
+            "Compare timing and running history with four jointly fitted recency features. Each clock has 200 within-writer and period rotations.",
+            "Exploratory. Only the recency features rotate. At 21 false passes the corresponding screen is void. Two thousand paired resamples of writers on fixed forecasts. No human emotion inference.",
+        )
     if k == "TP233-context":
         return (
             "context",
@@ -316,6 +326,8 @@ def build():
             files = [PACKET, file, plan.as_posix(), PUBLIC + "/REGISTRATION.md"]
             if op == "audit":
                 files.append(PUBLIC + "/AUDIT.md")
+            if op == "memory":
+                files.append(PUBLIC + "/MEMORY.md")
             date = (
                 datetime.fromisoformat(rec["ended"])
                 .astimezone(timezone(timedelta(hours=-8)))

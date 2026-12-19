@@ -1,0 +1,9 @@
+# TP233-memory · Does the recent past help?
+
+This exploratory extension follows TP233-change and TP233-context. The personal residual lost .000366 nats on the first seven-day question and the text addition lost .004958. A writer's recent departures from their own history might matter even when their long-run correction and a large text vector do poorly.
+
+Reuse only the exposed 852-writer dated panel frozen by [TP233-opening](CHRONOLOGY.md). Both arms see the current reading, previous reading, strictly earlier mean and count, previous gap and seasonal terms. The challenger adds four numbers at the origin. For each half-life of 1, 3, 7 or 30 days, weight each strictly earlier unique-day reading by elapsed days, subtract the earlier unweighted mean from each reading and divide the weighted sum of deviations by one plus the sum of weights. An empty history gives zero. No later or tied reading can enter the predictor.
+
+Use the same split months, masks, first training mean and ridge grid as [TP233-context](CONTEXT.md). Standardize on training observations and choose the penalty on development writers for each arm and outcome. Resample test writers with their paired losses 2,000 times. The primary comparison requires an average saving of .005 nats and positive 95% lower endpoint for the first next reading above the training mean within seven days. Continuous squared error and second and third readings and shorter clocks are descriptive. The target is a reader measurement conditional on a later post.
+
+Refit 200 deliberately false alignments at each clock, rotating only the four added columns as a block within writer and period. At 21 false passes withhold the corresponding interpretation. Keep all original estimates. The three timing trials at each clock are excluded. Use one Spark CPU slot for at most 7,200 seconds, with no device or data transfer. A result worth pursuing would need a fresh chronological block before a personal claim.
