@@ -37,9 +37,17 @@ W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
 W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid"]
 B += B_NEXT + ["TP228-parity"] + SERIES + ["TP233-context", "TP233-memory"]
+RECOVERY = {
+    "TP228-recovery": (0.35, 0),
+    "TP228-repeat": (0.35, 8),
+    "TP228-price": (0.70, 0),
+    "TP228-price-repeat": (0.70, 8),
+}
+B += list(RECOVERY)
 DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5}
 JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
 RUNTIME = {
+    **{k: 14400 for k in RECOVERY},
     "TP233-memory": 7200,
     "TP233-context": 12600,
     **{k: 14800 for k in DEPTH},
@@ -86,6 +94,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in RECOVERY:
+        from w39_dec19c_recovery import run
+
+        return run
     if name == "TP233-memory":
         from w39_dec19c_memory import run
 
@@ -120,6 +132,11 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in RECOVERY:
+        from w39_dec19c_recovery import fixture
+
+        assert fixture()
+        return []
     if name == "TP233-memory":
         from w39_dec19c_memory import fixture
 
@@ -565,6 +582,7 @@ def main():
             ("spark_cpu", SERIES),
             ("spark_cpu", ["TP233-context"]),
             ("spark_cpu", ["TP233-memory"]),
+            *(("spark_cpu", [key]) for key in RECOVERY),
             ("workstation_cpu", ["TP225-mask-grid"]),
             ("workstation_cpu", ["TP225-control-grid"]),
         ]:

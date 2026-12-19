@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from w39_dec18b_reports import save, sha
-from w39_dec19c import PACKET, PIN, PUBLIC, REG, digest
+from w39_dec19c import PACKET, PIN, PUBLIC, RECOVERY, REG, digest
 
 ROOT = Path(".local/week-20261129")
 CO = "CoAuthor display logs (Lee, Liang and Yang). Exposed panel, local processing and aggregate reporting."
@@ -14,6 +14,16 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k in RECOVERY:
+        return (
+            "recovery",
+            "How much does a short-sighted policy lose when an instruction can change?",
+            "Compare exact and learned utility per decision. Withhold parity above .001 on any seed.",
+            "Invented, fully observed two-action system. No human data. Both actions always available.",
+            f"35 settings, eight searches per setting. Price {z['price']}, seeds {z['firstSeed']} to {z['firstSeed'] + 7}.",
+            f"Maximum regularized gap per decision {z['maxGap']:.8f}. The table separates the immediate policy from exact planning.",
+            "Known dynamics and exact evaluation favor the optimizer. Seeds measure numerical sensitivity. No evidence of human preference, no human trajectory and no change to the original parity failure.",
+        )
     if k == "TP233-memory":
         return (
             "memory",
@@ -328,6 +338,8 @@ def build():
                 files.append(PUBLIC + "/AUDIT.md")
             if op == "memory":
                 files.append(PUBLIC + "/MEMORY.md")
+            if op == "recovery":
+                files.append(PUBLIC + "/RECOVERY.md")
             date = (
                 datetime.fromisoformat(rec["ended"])
                 .astimezone(timezone(timedelta(hours=-8)))
