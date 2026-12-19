@@ -16,7 +16,9 @@ WIDTH = 32
 class Products:
     """Each graph sees one source matrix. Nontraining weights are exactly zero."""
 
-    def __init__(self, x):
+    def __init__(self, x, width=WIDTH):
+        assert width in (32, 64)
+        self.width = width
         self.x = x
         self.s = {}
         self.device = 0.0
@@ -30,8 +32,8 @@ class Products:
         for left in (False, True):
             # A single product per graph. Inputs are float32, padded only on the rank axis.
             a = self.x if left else self.x.T.copy()
-            ti = h.make_tensor_value_info("a", 1, [a.shape[1], WIDTH])
-            to = h.make_tensor_value_info("out", 1, [a.shape[0], WIDTH])
+            ti = h.make_tensor_value_info("a", 1, [a.shape[1], self.width])
+            to = h.make_tensor_value_info("out", 1, [a.shape[0], self.width])
             graph = h.make_graph(
                 [h.make_node("MatMul", ["x", "a"], ["out"])],
                 "project",
@@ -59,7 +61,7 @@ class Products:
             self.s[left] = session
             r = (
                 np.random.default_rng(66)
-                .normal(0, 0.01, (a.shape[1], WIDTH))
+                .normal(0, 0.01, (a.shape[1], self.width))
                 .astype("f")
             )
             obs = self.mul(r, left)
@@ -76,8 +78,8 @@ class Products:
     def mul(self, v, left):
         if not self.s:
             return (self.x if left else self.x.T) @ v
-        assert v.dtype == np.float32 and v.shape[1] <= WIDTH
-        buf = np.zeros((len(v), WIDTH), np.float32)
+        assert v.dtype == np.float32 and v.shape[1] <= self.width
+        buf = np.zeros((len(v), self.width), np.float32)
         buf[:, : v.shape[1]] = v
         t = time.monotonic()
         result = self.s[left].run(None, {"a": buf})[0]
@@ -186,7 +188,13 @@ def packed_rates(p, c, mu, v, s):
         z = np.unpackbits(x.astype(">u2").view(np.uint8)).reshape(-1, 16)[:, -b:]
         return np.packbits(z)
 
-    support = pack(ix, int(np.ceil(np.log2(p.shape[1])))) if s else b""
+    index_bits = int(np.ceil(np.log2(p.shape[1])))
+    support = pack(ix, index_bits) if s else b""
+    if s:
+        indices = np.unpackbits(support, count=ix.size * index_bits).reshape(
+            -1, index_bits
+        ) @ (1 << np.arange(index_bits - 1, -1, -1))
+        assert np.array_equal(ix.ravel(), indices)
     out = []
     for bits in (4, 8, 16):
         scale = np.float32(max(float(abs(values).max()), 1.0e-12))
@@ -248,6 +256,49 @@ def row(prod, g, fold, k, kind, s, seed, check):
     )
 
 
+def cells_for(job):
+    sizes = [2, 4, 8, 14, 3, 6, 10, 20, 32] if job in DEPTH else [2, 4, 8, 14]
+    cells = []
+    for k in [48, 64] if job == "G80-wide" else sizes:
+        algorithms = (
+            [("simplex", 0), ("cone", 0)]
+            if job == "G77"
+            else [("linear", 0)] + [("sparse", s) for s in range(1, min(k, 4) + 1)]
+        )
+        cells.extend(
+            (k, kind, s, fold, seed)
+            for kind, s in algorithms
+            for fold in range(5)
+            for seed in range(8 if job in DEPTH else 2)
+            if not (job == "G80" and k in (2, 4, 8, 14) and seed < 2)
+        )
+    return cells
+
+
+def boundary_fixture():
+    from w39_dec19c_geometry import cases_for
+
+    grid = [
+        set(cases_for(k)) for k in ("TP225-blind", "TP225-shapes", "TP225-shapes-wide")
+    ]
+    assert list(map(len, grid)) == [140, 985, 250] and len(set.union(*grid)) == 1375
+    jobs = [set(cells_for(k)) for k in ("G78", "G80", "G80-wide")]
+    assert list(map(len, jobs)) == [180, 1500, 400] and len(set.union(*jobs)) == 2080
+    assert len(cells_for("G80-early")) == len(cells_for("G80-late")) == 1680
+    for k in (48, 64):
+        points = np.eye(k, dtype=np.float32)[[-1, 0, 1, k // 2]]
+        values, _ = positive(points, 2)
+        rates = packed_rates(
+            values,
+            np.eye(k, dtype=np.float32),
+            np.zeros(k, dtype=np.float32),
+            points,
+            2,
+        )
+        assert min(rates[1::2]) == 1.0
+    return True
+
+
 def fit(w, out, safe, u):
     import shutil
 
@@ -271,27 +322,16 @@ def fit(w, out, safe, u):
     for src in SOURCES:
         x, g = tapped(w, src, safe, view, layer)
         binding = digest([job, src, lane.pin(__file__), u["inputPins"], g.tolist()])
-        prod = Products(x)
+        width = 64 if job == "G80-wide" else WIDTH
+        prod = Products(x, width)
         start = time.monotonic()
         prod.connect(out, index)
         compile_secs += time.monotonic() - start
         checks.extend(prod.parity)
-        cells = []
-        for k in [2, 4, 8, 14, 3, 6, 10, 20, 32] if job in DEPTH else [2, 4, 8, 14]:
-            algorithms = (
-                [("simplex", 0), ("cone", 0)]
-                if job == "G77"
-                else [("linear", 0)] + [("sparse", s) for s in range(1, min(k, 4) + 1)]
-            )
-            cells.extend(
-                (k, kind, s, fold, seed)
-                for kind, s in algorithms
-                for fold in range(5)
-                for seed in range(8 if job in DEPTH else 2)
-                if not (job == "G80" and k in (2, 4, 8, 14) and seed < 2)
-            )
+        cells = cells_for(job)
+        pilot_k = 64 if job == "G80-wide" else 4
         for j, params in enumerate(
-            [(4, cells[0][1], 0, 0, -1 - i) for i in range(3)] + cells
+            [(pilot_k, cells[0][1], 0, 0, -1 - i) for i in range(3)] + cells
         ):
             safe()
             k, kind, s, f, seed = params

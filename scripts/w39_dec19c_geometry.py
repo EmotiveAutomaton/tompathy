@@ -157,6 +157,20 @@ def progress(path, value, check, write=lane.write):
             time.sleep(0.05 * 2**attempt)
 
 
+def cases_for(name):
+    wide = name == "TP225-shapes-wide"
+    expanded = wide or name == "TP225-shapes" or name.endswith("-grid")
+    sizes = [2, 3, 4, 6, 8, 10, 14, 20, 32] if expanded else [2, 4, 8, 14]
+    return [
+        (k, f, s, t)
+        for k in ([48, 64] if wide else sizes)
+        for f in range(5)
+        for s in range(8 if expanded else 2)
+        for t in ("PCA", "hard", "simplex", "cone")
+        if (s == 0 or t != "PCA") and not (expanded and k in (2, 4, 8, 14) and s < 2)
+    ]
+
+
 def run(w, name, dest, check):
     import psutil
     from w39_dec19c import TAPS
@@ -173,7 +187,8 @@ def run(w, name, dest, check):
         tic = time.monotonic()
         src = "events"
         x, g = source(src)
-        c, mu, _r = screen(x, g, 8, 0, 23000 + i, "simplex", check)
+        k = 64 if name == "TP225-shapes-wide" else 8
+        c, mu, _r = screen(x, g, k, 0, 23000 + i, "simplex", check)
         out = dest / f"bench-{i}.npz"
         np.savez(out, c=c, mu=mu)
         with np.load(out, allow_pickle=False) as a:
@@ -184,24 +199,13 @@ def run(w, name, dest, check):
         artifact(dest / f"bench-{i}.json", digest([name, i]), lambda i=i: bench(i))
         for i in range(3)
     ]
-    expanded = name == "TP225-shapes" or name.endswith("-grid")
     table = []
     files = []
     for src in SOURCES:
         check()
         x, g = source(src)
         key = digest([src, g.tolist(), digest_bytes(x), 1])
-        cases = [
-            (k, f, s, t)
-            for k in (
-                [2, 4, 8, 14] if not expanded else [2, 3, 4, 6, 8, 10, 14, 20, 32]
-            )
-            for f in range(5)
-            for s in range(8 if expanded else 2)
-            for t in ("PCA", "hard", "simplex", "cone")
-            if (s == 0 or t != "PCA")
-            and not (expanded and k in (2, 4, 8, 14) and s < 2)
-        ]
+        cases = cases_for(name)
         for i, (k, f, s, kind) in enumerate(cases):
             check()
             prefix = f"{src}-{kind}-{k}-{f}-{s}"

@@ -35,8 +35,10 @@ TAPS = {
 }
 W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
-W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid"]
+W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid", "TP225-shapes-wide"]
 B += B_NEXT + ["TP228-parity"] + SERIES + ["TP233-context", "TP233-memory"]
+OBSERVATION = ("TP233-observation", "TP233-rebound")
+B += list(OBSERVATION)
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -44,9 +46,10 @@ RECOVERY = {
     "TP228-price-repeat": (0.70, 8),
 }
 B += list(RECOVERY)
-DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5}
+DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5, "G80-wide": 4}
 JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
 RUNTIME = {
+    **{k: 7200 for k in OBSERVATION},
     **{k: 14400 for k in RECOVERY},
     "TP233-memory": 7200,
     "TP233-context": 12600,
@@ -70,6 +73,7 @@ RUNTIME = {
     "G76": 9700,
     "TP225-blind": 3600,
     "TP225-shapes": 15800,
+    "TP225-shapes-wide": 15800,
     "TP229-click": 3600,
     "TP228-arena": 3600,
     "TP228-votes": 5400,
@@ -94,6 +98,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in OBSERVATION:
+        from w39_dec19c_observation import run
+
+        return run
     if name in RECOVERY:
         from w39_dec19c_recovery import run
 
@@ -132,6 +140,11 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in OBSERVATION:
+        from w39_dec19c_observation import fixture
+
+        assert fixture()
+        return ["cards/TP233-opening/result.json", "cards/TP233-opening/panel.npz"]
     if name in RECOVERY:
         from w39_dec19c_recovery import fixture
 
@@ -304,6 +317,39 @@ def execute(week, name, guard):
     return 0
 
 
+def verify_open_boundary(wk, name):
+    """Require both development archives to improve, with no outer scores."""
+    from w39_dec19c_dictionary import boundary_fixture
+
+    assert boundary_fixture()
+    device = name == "G80-wide"
+    n, job = (180, "G80") if device else (175, "TP225-shapes")
+    root = wk / CACHE
+    record = lane.read(root / f"W{n}.json")
+    result = record["results"][job]
+    assert record["state"]["released"] and not record["state"]["native"]
+    if device:
+        assert record["gpuFreeAtVerification"]
+        audit = lane.read(root / "180-gpu-check.json")[job]
+    else:
+        audit = lane.read(root / "175-geometry-check.json")
+    folder = wk / ("jobs" if device else "cards") / job
+    assert (
+        lane.pin(folder / ("done.json" if device else "result.json")) == result["pin"]
+    )
+    assert lane.pin(folder / "index.json") == audit["pin"] == result["value"]["index"]
+    assert result["value"]["outerRead"] is False
+    kind = "linear" if device else "PCA"
+    for src in ("events", "isear"):
+        scores = {
+            r[1]: r[5 if device else 4]
+            for r in result["value"]["rows"]
+            if r[0] == src and r[2] == kind
+        }
+        if not scores[32] > scores[20]:
+            raise ValueError("No open development boundary")
+
+
 def arm(number, label, names):
     import w39_register as reg
     from w39_leg40_block import dump, launch
@@ -316,6 +362,8 @@ def arm(number, label, names):
     fixtures()
     for name in names:
         scope(name, label)
+        if name in ("G80-wide", "TP225-shapes-wide"):
+            verify_open_boundary(wk, name)
     if set(names) & set(SERIES):
         from w39_dec19c_time import fixture
 
@@ -440,7 +488,7 @@ def arm(number, label, names):
                 raise ValueError("Vote model changed")
             if "TP231-key" not in names[: names.index(name)]:
                 raise ValueError("Run the sealed key check first in this block")
-        if name in ("TP233-context", "TP233-memory"):
+        if name in ("TP233-context", "TP233-memory", *OBSERVATION):
             parent = lane.read(wk / CACHE / "B179.json")["results"]["TP233-opening"]
             assert pins[base + "/cards/TP233-opening/result.json"] == parent["pin"]
             assert (
@@ -549,8 +597,12 @@ def main():
     a = ap.parse_args()
     if a.fixture:
         from w39_dec19c_checks import fixtures
+        from w39_dec19c_dictionary import boundary_fixture
+        from w39_dec19c_observation import fixture as opportunity_fixture
 
         fixtures()
+        assert boundary_fixture()
+        assert opportunity_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
@@ -583,8 +635,10 @@ def main():
             ("spark_cpu", ["TP233-context"]),
             ("spark_cpu", ["TP233-memory"]),
             *(("spark_cpu", [key]) for key in RECOVERY),
+            *(("spark_cpu", [key]) for key in OBSERVATION),
             ("workstation_cpu", ["TP225-mask-grid"]),
             ("workstation_cpu", ["TP225-control-grid"]),
+            ("workstation_cpu", ["TP225-shapes-wide"]),
         ]:
             ready = [name for name in candidates if name not in used]
             if ready:

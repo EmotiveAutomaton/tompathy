@@ -124,7 +124,8 @@ print(json.dumps(dict(state=s,results=out,exit=read(w/f'week42/blocks/{{n}}/spar
     if (
         kind == "gpu"
         and z["results"]
-        and set(z["results"]) <= {"G77", "G78", "G80", "G80-early", "G80-late"}
+        and set(z["results"])
+        <= {"G77", "G78", "G80", "G80-early", "G80-late", "G80-wide"}
     ):
         import word_table_lane as lane
 

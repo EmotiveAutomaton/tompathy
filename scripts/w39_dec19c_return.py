@@ -24,6 +24,43 @@ def summary(k, z):
             f"Maximum regularized gap per decision {z['maxGap']:.8f}. The table separates the immediate policy from exact planning.",
             "Known dynamics and exact evaluation favor the optimizer. Seeds measure numerical sensitivity. No evidence of human preference, no human trajectory and no change to the original parity failure.",
         )
+    if k in ("TP233-observation", "TP233-rebound"):
+        reappears = k == "TP233-observation"
+        primary = z["diagnostics"]["7"]
+        if reappears:
+            detail = f"{primary['seen']} recorded returns in the seven-day test window. Calendar and posting history versus adding readings."
+        else:
+
+            def tail(key):
+                item = primary.get(key)
+                if not item:
+                    return key + " withheld for sparse coverage"
+                value, lo, hi = item["change"]
+                return f"{key} tail, {item['count']} pairs from {item['writers']} writers, change {value:.6f} [{lo:.6f}, {hi:.6f}]"
+
+            detail = (
+                "Next recorded reading within seven days. "
+                + tail("low")
+                + ". "
+                + tail("high")
+                + "."
+            )
+        return (
+            "observation",
+            "Does the latest reading predict whether another opening appears?"
+            if reappears
+            else "Do extreme readings add information beyond linear reversion?",
+            "Seven-day log loss needs .005 nats and a positive writer interval. Withhold at 21 false passes.",
+            "Blog Authorship, previously examined 852-writer opening panel. All measurements remain on Spark.",
+            "Only untied origins. Counts in the table use future months. " + detail,
+            "Refit 200 rotations of the added features per window. Test losses average openings. Paired gains weight writers equally.",
+            "Exploratory. Intervals use 2,000 writer resamples of fixed predictions. "
+            + (
+                "Missing posts can reflect the limits of the archive. No inference about actual silence."
+                if reappears
+                else "A later opening is required. Deviations can shrink by regression to the mean. No emotion label."
+            ),
+        )
     if k == "TP233-memory":
         return (
             "memory",
@@ -72,7 +109,7 @@ def summary(k, z):
             finding,
             "Threshold and transition estimates use the first months only. The primary gain is .005 nats with a positive lower limit. Intervals resample whole writers 2,000 times on fixed forecasts. Donors preserve the outcomes and the baseline. Later openings depend on observation. This is a reader score. No human state or independent replication.",
         )
-    if k in ("G77", "G78", "G80", "G80-early", "G80-late"):
+    if k in ("G77", "G78", "G80", "G80-early", "G80-late", "G80-wide"):
         view = (
             "raw simplex and cone"
             if k == "G77"
@@ -211,7 +248,7 @@ def summary(k, z):
         n = z["fits"]
         source = (
             "These are held-vector diagnostics."
-            if k in ("TP225-blind", "TP225-shapes")
+            if k in ("TP225-blind", "TP225-shapes", "TP225-shapes-wide")
             else (
                 "Length-control, layer four, content mean."
                 if "control" in k
@@ -338,6 +375,10 @@ def build():
                 files.append(PUBLIC + "/AUDIT.md")
             if op == "memory":
                 files.append(PUBLIC + "/MEMORY.md")
+            if op == "observation":
+                files.append(PUBLIC + "/OBSERVATION.md")
+            if k in ("G80-wide", "TP225-shapes-wide"):
+                files.append(PUBLIC + "/BOUNDARY.md")
             if op == "recovery":
                 files.append(PUBLIC + "/RECOVERY.md")
             date = (
