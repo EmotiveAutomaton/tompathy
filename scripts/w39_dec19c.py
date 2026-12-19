@@ -61,6 +61,15 @@ OMISSIONS = {
     "TP228-presentation": (tuple(range(7)), ()),
 }
 B += list(OMISSIONS)
+TIES = {
+    "TP228-tie-text": ((), ("words", "grams")),
+    "TP228-tie-context": (("words", "grams"), ("products", "overlap")),
+    "TP228-tie-words": ((), ("words",)),
+    "TP228-tie-grams": ((), ("grams",)),
+    "TP228-tie-overlap": (("words", "grams", "products"), ("overlap",)),
+    "TP228-tie-products": (("words", "grams", "overlap"), ("products",)),
+}
+B += list(TIES)
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -126,6 +135,7 @@ RUNTIME = {
     **{k: 8400 for k in CPU_VIEWS},
     **{k: 2400 for k in TRANSPORT},
     **{k: 5200 for k in OMISSIONS},
+    **{k: 7200 for k in TIES},
     **{k: 8400 for k in ABLATIONS},
     **{k: 7200 for k in OBSERVATION},
     "TP233-endpoints": 900,
@@ -182,6 +192,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in TIES:
+        from w39_dec19c_ties import run
+
+        return run
     if name in TRANSPORT:
         from w39_dec19c_transport import run
 
@@ -279,7 +293,11 @@ def inputs(w, name):
             assert views_fixture()
 
         return tap_files(w)
-    if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS):
+    if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS, *TIES):
+        if name in TIES:
+            from w39_dec19c_ties import fixture
+
+            assert fixture()
         if name in OMISSIONS:
             from w39_dec19c_omission import fixture
 
@@ -642,7 +660,7 @@ def arm(number, label, names):
                 pins[base + "/cards/TP233-opening/panel.npz"]
                 == parent["value"]["panel"]
             )
-        if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS):
+        if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS, *TIES):
             parent = lane.read(wk / CACHE / "B172.json")
             for top in ("TP228-arena", "TP228-votes"):
                 if (
@@ -752,6 +770,7 @@ def main():
         from w39_dec19c_history import fixture as history_fixture
         from w39_dec19c_observation import fixture as opportunity_fixture
         from w39_dec19c_omission import fixture as omission_fixture
+        from w39_dec19c_ties import fixture as tie_fixture
         from w39_dec19c_transport import fixture as transport_fixture
 
         fixtures()
@@ -760,11 +779,19 @@ def main():
         assert opportunity_fixture()
         assert ablation_fixture()
         assert omission_fixture()
+        assert tie_fixture()
         assert views_fixture() and transport_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
         plans = sorted(Path(PUBLIC).glob("block-*/*-plan.json"))
+        # Keep CPU permits separate from the three exact workstation GPU sequences.
+        reserved_cpu = {
+            TRANSPORT[0]: 198,
+            "TP225-match-final": 200,
+            "TP228-tie-text": 202,
+            "TP228-tie-overlap": 204,
+        }
         n = 1 + max(
             int(p.name) for p in (wk / "week42/blocks").iterdir() if p.name.isdigit()
         )
@@ -805,12 +832,14 @@ def main():
             ("workstation_cpu", ["TP225-shapes-wide"]),
             ("workstation_cpu", [*TRANSPORT, *list(CPU_VIEWS)[:4]]),
             ("workstation_cpu", list(CPU_VIEWS)[4:]),
+            ("spark_cpu", list(TIES)[:4]),
+            ("spark_cpu", list(TIES)[4:]),
         ]:
             ready = [name for name in candidates if name not in used]
             if ready:
-                while n in DEVICE_BLOCKS.values():
+                while n in DEVICE_BLOCKS.values() or n in reserved_cpu.values():
                     n += 1
-                block = DEVICE_BLOCKS.get(ready[0], n)
+                block = DEVICE_BLOCKS.get(ready[0], reserved_cpu.get(ready[0], n))
                 if (wk / f"week42/blocks/{block}").exists():
                     raise ValueError(
                         f"Block {block} already exists. Reconcile before binding"

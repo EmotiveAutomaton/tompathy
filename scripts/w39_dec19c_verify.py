@@ -4,7 +4,7 @@ from collections import defaultdict
 
 import numpy as np
 import word_table_lane as lane
-from w39_dec19c import CPU_VIEWS, OMISSIONS, TRANSPORT, digest
+from w39_dec19c import CPU_VIEWS, OMISSIONS, TIES, TRANSPORT, digest
 
 
 def shard(path, key=None):
@@ -147,7 +147,7 @@ def check_history(path, z, code):
 def spark_check(remote, k, pin, code):
     from w39_register import REMOTE
 
-    assert k in OMISSIONS
+    assert k in OMISSIONS or k in TIES
     return remote(f"""
 import json,hashlib,math
 from pathlib import Path
@@ -191,7 +191,11 @@ def audit(w, n, report, inventory, remote):
     for k, item in report["results"].items():
         z = item["value"]
         path = w / "cards" / k
-        if k in OMISSIONS:
+        if k in TIES:
+            details = spark_check(
+                remote, k, item["pin"], inventory["scripts/w39_dec19c_ties.py"]
+            )
+        elif k in OMISSIONS:
             details = spark_check(
                 remote, k, item["pin"], inventory["scripts/w39_dec19c_omission.py"]
             )

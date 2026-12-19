@@ -17,6 +17,7 @@ from w39_dec19c import (
     PUBLIC,
     RECOVERY,
     REG,
+    TIES,
     TRANSPORT,
     digest,
     view_name,
@@ -29,6 +30,23 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k in TIES:
+        return (
+            "ties",
+            {
+                "TP228-tie-text": "Can answer wording predict ties beyond style and identical answers?",
+                "TP228-tie-context": "Do prompt features improve tie forecasts beyond wording and style?",
+                "TP228-tie-words": "Can word differences alone improve the style model for ties?",
+                "TP228-tie-grams": "Can character differences improve the style model for ties?",
+                "TP228-tie-overlap": "Does shared prompt vocabulary add information about ties beyond the other cues?",
+                "TP228-tie-products": "Do prompt and style interactions help beyond shared prompt words?",
+            }[k],
+            "Expanded forecast must save .005 nats with positive lower endpoint. Void at 21 false passes.",
+            AR,
+            "All usable ballots, including identical pairs. Full dialogue is the unit. No separate tie subtypes.",
+            "Compare tie against any decision. Swap only the added features across matched whole prompt groups in 200 refits.",
+            "Both panels were previously seen. Conditional forecast differences say nothing about personal indifference, answer quality or voter history.",
+        )
     if k in OMISSIONS:
         return (
             "omission",
@@ -461,7 +479,7 @@ def build():
         assert set(audit["results"]) == {
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
-        if n in (195, 197, 198, 200):
+        if n in (195, 197, 198, 200) or set(audit["results"]) & TIES.keys():
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
             assert proof["block"] == n and proof["released"] == audit["exit"]["at"]
             assert {k: v["source"] for k, v in proof["results"].items()} == {
@@ -508,6 +526,8 @@ def build():
                 files.append(PUBLIC + "/OBSERVATION.md")
             if k in OMISSIONS or k in DEVICE_VIEWS or k in TRANSPORT or k in CPU_VIEWS:
                 files.append(PUBLIC + "/RESERVE.md")
+            if k in TIES:
+                files.append(PUBLIC + "/TIES.md")
             if op == "ablation" or k in OBSERVATION[2:]:
                 files.append(PUBLIC + "/RIVALS.md")
             if k in ("G80-wide", "TP225-shapes-wide"):

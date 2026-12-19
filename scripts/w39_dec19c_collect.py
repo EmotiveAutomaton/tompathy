@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 def collect(n):
-    from w39_dec19c import DEPTH, PIN, PUBLIC, REG
+    from w39_dec19c import DEPTH, PIN, PUBLIC, REG, TIES
 
     w = Path(".local/week-20261129").resolve()
     home = w / "week42"
@@ -118,7 +118,7 @@ print(json.dumps(dict(state=s,results=out,exit=read(w/f'week42/blocks/{{n}}/spar
                 assert not ctx["exact"](data["value"]["owner"]) and z.get(
                     "gpuFreeAtVerification"
                 )
-    if kind == "cpu" and n in (195, 197, 198, 200):
+    if kind == "cpu" and (n in (195, 197, 198, 200) or set(z["results"]) & TIES.keys()):
         from w39_dec19c_verify import audit
 
         report = out.parent / f"{n}-followup-check.json"
