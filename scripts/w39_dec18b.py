@@ -35,8 +35,8 @@ JOBS = {
 UNITS = {
     "TP213": "inventory prefix mirror budget known",
     "TP214": "audit floor contest cross",
-    "TP215": "bind six retain depth",
-    "TP216": "made corner visible transfer",
+    "TP215": "bind six retain depth augment",
+    "TP216": "made corner visible transfer replication interaction",
     "TP217": "source regimes",
     "TP218": "anchor shift online grid",
     "TP219": "practice removal",
@@ -47,6 +47,7 @@ UNITS = {
 }
 KNOWN = {k + "-" + u for k, s in UNITS.items() for u in s.split()}
 RUNTIME = {"TP215-bind": 5400, "G68": 1190, "G69": 900, "TP222-factorial": 1800}
+RUNTIME.update({"G70": 900, "G71": 900, "G72": 900})
 
 
 def digest(obj):
@@ -64,6 +65,10 @@ def cutoff(start, seconds=0, now=None):
 def routes(name):
     if name not in KNOWN:
         raise ValueError("Unknown weekend unit: " + name)
+    if name in ("TP215-augment", "TP216-replication", "TP216-interaction"):
+        from w39_dec18b_augment import run
+
+        return run
     if name in ("TP220-replay", "TP216-visible"):
         from w39_dec18b_trace import run
 
@@ -264,13 +269,19 @@ def arm(number, label, names):
                     ]
             if name == "TP220-editor":
                 refs = ["../../research/dec18b/cases.json"]
-            if name in ("TP220-replay", "TP216-visible"):
+            if name in ("TP220-replay", "TP216-visible", "TP215-augment"):
                 refs = [
                     "cards/TP215-bind/result.json",
                     "cards/TP215-bind/menus.jsonl",
                     "../../research/dec18b/cases.json",
                     "jobs/G68/done.json",
                     "../../docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+                ]
+            if name == "TP215-augment":
+                refs += [
+                    "cards/TP215-six/result.json",
+                    "cards/TP215-six/paired.npz",
+                    "../../docs/exchange/r42/dec18b/AUGMENT.md",
                 ]
             if name == "TP220-replay":
                 refs += [

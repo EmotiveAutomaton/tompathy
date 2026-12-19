@@ -26,11 +26,34 @@ FROZEN = [
     "workstation-gpu-hold.json",
 ]
 SPECS = {"G68": {137, 138, 139}, "G69": {141, 142, 143}}
+SPECS.update({"G70": {151, 152, 153}, "G71": {154, 155, 156}, "G72": {157, 158, 159}})
 
 
 def inputs(w, job):
     if job not in SPECS:
         raise ValueError("Device permit not issued")
+    if job in ("G70", "G71", "G72"):
+        prev = {"G70": "G69", "G71": "G70", "G72": "G71"}[job]
+        audits = [w / CACHE / f"W{i}.json" for i in sorted(SPECS[prev])]
+        (audit,) = [p for p in audits if p.exists() and prev in lane.read(p)["results"]]
+        release = lane.read(audit)
+        done = f"jobs/{prev}/done.json"
+        rec = lane.read(w / done)
+        predictions = f"jobs/{prev}/predictions.npz"
+        if not (
+            release["state"]["released"]
+            and not release["state"]["native"]
+            and release["gpuFreeAtVerification"]
+            and rec["unit"] == prev
+            and rec["packetPin"] == PIN
+            and lane.pin(w / done) == release["results"][prev]["pin"]
+            and lane.pin(w / predictions) == rec["forecastPin"]
+        ):
+            raise ValueError("Predecessor verification failed")
+        paths = inputs(w, prev) + [audit.relative_to(w).as_posix(), done, predictions]
+        if job == "G70":
+            paths.append("../../docs/exchange/r42/dec18b/SECOND_BLOCK.md")
+        return paths
     if job == "G69":
         rec = lane.read(w / "jobs/G68/done.json")
         candidates = [w / CACHE / f"W{n}.json" for n in sorted(SPECS["G68"])]
@@ -377,6 +400,10 @@ def main(w, name):
                 from w39_dec18b_rank import gpu_menu
 
                 result = gpu_menu(w, out, safe)
+            elif name in ("G70", "G71", "G72"):
+                from w39_dec18b_follow import measure
+
+                result = measure(w, out, safe, name)
             else:
                 raise ValueError(name)
             safe()

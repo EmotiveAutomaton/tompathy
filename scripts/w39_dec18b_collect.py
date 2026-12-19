@@ -53,6 +53,8 @@ def collect(n):
                 "TP216-made",
                 "TP216-corner",
                 "TP216-transfer",
+                "TP216-replication",
+                "TP216-interaction",
                 "TP219-removal",
                 "TP219-practice",
                 "TP221-tasks",
