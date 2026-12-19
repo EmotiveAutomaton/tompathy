@@ -1,0 +1,30 @@
+{
+  "block": 188,
+  "codePin": "17ae1190a3f493f80c4e3d41172dbf6a88e9baa9a72011e799b6bb66f584aca3",
+  "lane": "spark_cpu",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "queuePin": "44da15b623597ab2a41df62214f681c244dce128224d67a4ea767e11ee1af615",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "units": [
+    {
+      "expected": "cards/TP233-observation/result.json",
+      "id": "TP233-observation",
+      "inputPins": [
+        "2467f8bc16c995900d8623119edfae633352807950b9ebd80cbc9f27aec890f4",
+        "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2"
+      ],
+      "maxSeconds": 7200,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP233-rebound/result.json",
+      "id": "TP233-rebound",
+      "inputPins": [
+        "2467f8bc16c995900d8623119edfae633352807950b9ebd80cbc9f27aec890f4",
+        "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2"
+      ],
+      "maxSeconds": 7200,
+      "park": 1797780600
+    }
+  ]
+}

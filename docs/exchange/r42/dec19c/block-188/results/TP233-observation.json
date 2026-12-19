@@ -1,0 +1,278 @@
+{
+  "unit": "TP233-observation",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "7195023abe6c64950089bae89f81fe8fab747c7f1a39eee63a12a8e2f757e7aa",
+  "planPin": "764bfb864dd2c60efc17a030dcc73490863ac7dce0c504f69793dbb1f4fd5092",
+  "queuePin": "44da15b623597ab2a41df62214f681c244dce128224d67a4ea767e11ee1af615",
+  "codePin": "17ae1190a3f493f80c4e3d41172dbf6a88e9baa9a72011e799b6bb66f584aca3",
+  "operatorPin": "a271349fe9e5c63c62df0649ddd46664b9b0e04d723b3c640e561b16a475a612",
+  "seconds": 30.2203459427692,
+  "aggregate": {
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "diagnostics": {
+      "1": {
+        "dev": 12589,
+        "fixed": 53,
+        "pilot": [
+          0.0503332307562232,
+          0.049966061022132635,
+          0.04925468098372221
+        ],
+        "seen": 4913,
+        "train": 35948
+      },
+      "3": {
+        "dev": 12334,
+        "fixed": 64,
+        "pilot": [
+          0.04783448297530413,
+          0.04263259982690215,
+          0.04754649801179767
+        ],
+        "seen": 7571,
+        "train": 35682
+      },
+      "7": {
+        "dev": 11652,
+        "fixed": 56,
+        "pilot": [
+          0.04843880934640765,
+          0.04750870820134878,
+          0.04003162682056427
+        ],
+        "seen": 8790,
+        "train": 35071
+      }
+    },
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "parent": "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2",
+    "penaltyGrid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "planPin": "764bfb864dd2c60efc17a030dcc73490863ac7dce0c504f69793dbb1f4fd5092",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        7,
+        "log loss",
+        9763,
+        604,
+        0.31672568805834755,
+        0.3218723185713272,
+        0.005236122817383109,
+        -0.0015609209357401418,
+        0.012408623417812039,
+        0,
+        3,
+        2
+      ],
+      [
+        7,
+        "Brier",
+        9763,
+        604,
+        0.08867773698645433,
+        0.08881103378363409,
+        0.0005926238795642268,
+        2.6311138654376618e-05,
+        0.0012656818145009821,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        "log loss",
+        9763,
+        604,
+        0.5255292813458133,
+        0.526020617302113,
+        0.0011608386450323738,
+        -0.0006487391141212189,
+        0.0036886085144145066,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "Brier",
+        9763,
+        604,
+        0.17155522384145808,
+        0.17221325539265628,
+        0.0006013143927988857,
+        -0.00014821190787541542,
+        0.0014330741724922261,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        "log loss",
+        9763,
+        604,
+        0.6922521632143077,
+        0.6923432164497612,
+        -9.634442714246013e-05,
+        -0.00018776229376791183,
+        -9.230446497622315e-06,
+        0,
+        3,
+        3
+      ],
+      [
+        1,
+        "Brier",
+        9763,
+        604,
+        0.24869905291164146,
+        0.24890325993888404,
+        -0.00014033855394006363,
+        -0.00045581797742856887,
+        0.00017394186881032365,
+        1,
+        2,
+        2
+      ]
+    ],
+    "seconds": 30.2203459427692,
+    "unit": "TP233-observation"
+  },
+  "sheet": {
+    "question": "Does the latest reading predict whether another opening appears?",
+    "prediction": "Seven-day log loss needs .005 nats and a positive writer interval. Withhold at 21 false passes.",
+    "source": "Blog Authorship, previously examined 852-writer opening panel. All measurements remain on Spark.",
+    "size": "Only untied origins. Counts in the table use future months. 8790 recorded returns in the seven-day test window. Calendar and posting history versus adding readings. Elapsed 30.220 seconds.",
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "rows": [
+      [
+        7,
+        "log loss",
+        9763,
+        604,
+        0.31672568805834755,
+        0.3218723185713272,
+        0.005236122817383109,
+        -0.0015609209357401418,
+        0.012408623417812039,
+        0,
+        3,
+        2
+      ],
+      [
+        7,
+        "Brier",
+        9763,
+        604,
+        0.08867773698645433,
+        0.08881103378363409,
+        0.0005926238795642268,
+        2.6311138654376618e-05,
+        0.0012656818145009821,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        "log loss",
+        9763,
+        604,
+        0.5255292813458133,
+        0.526020617302113,
+        0.0011608386450323738,
+        -0.0006487391141212189,
+        0.0036886085144145066,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "Brier",
+        9763,
+        604,
+        0.17155522384145808,
+        0.17221325539265628,
+        0.0006013143927988857,
+        -0.00014821190787541542,
+        0.0014330741724922261,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        "log loss",
+        9763,
+        604,
+        0.6922521632143077,
+        0.6923432164497612,
+        -9.634442714246013e-05,
+        -0.00018776229376791183,
+        -9.230446497622315e-06,
+        0,
+        3,
+        3
+      ],
+      [
+        1,
+        "Brier",
+        9763,
+        604,
+        0.24869905291164146,
+        0.24890325993888404,
+        -0.00014033855394006363,
+        -0.00045581797742856887,
+        0.00017394186881032365,
+        1,
+        2,
+        2
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Refit 200 rotations of the added features per window. Test losses average openings. Paired gains weight writers equally.",
+    "limit": "Exploratory. Intervals use 2,000 writer resamples of fixed predictions. Missing posts can reflect the limits of the archive. No inference about actual silence.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_observation.py",
+      "docs/exchange/r42/dec19c/block-188/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md",
+      "docs/exchange/r42/dec19c/OBSERVATION.md"
+    ]
+  }
+}

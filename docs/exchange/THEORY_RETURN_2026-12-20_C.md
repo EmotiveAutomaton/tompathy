@@ -1,4 +1,4 @@
-**December 19, Pacific · W CPU active on the masked grid at 05:15. B CPU active on the fresh planning seeds at 05:16. Neither lane was dry at verification.**
+**December 19, Pacific · W CPU active on the masked grid at 05:15. B CPU active on prompt overlap at 05:42. Neither lane was dry at its latest verification.**
 
 # Can the writer change their mind?
 
@@ -6,9 +6,28 @@
 
 **Corrections.** The earlier 23.55% loss figure counted any loss of text. Only 100 of 5,699 insertions disappeared completely by session end. The replay originally conflated assigned and eligible training writers. Of 36 assigned, 35 had qualifying displays. The 12 calibration and 13 test writers were unchanged. The old gain reproduced on its 1,628 test displays. A Windows file replacement failed during a later fit. We checked all 71 completed fits before resuming at the first missing one.
 
-### Second return · Saturday, December 19 at the 05:15 Pacific check
+### Second return · additional results through 05:43 Pacific
 
-Six more reports passed release checks. The campaign now has **31 reports**, including 22 in the first published snapshot and three filed between returns. No finding has a promotion ledger row.
+**36 reports filed.** Eleven came from newly released blocks during this check. Three others had passed review after the first published 22. The [unit ledger](r42/DEC19C_UNIT_STATE.md) separates these from two quick computations that have ended inside a still-active block.
+
+**Does another post appear?** The [seven-day comparison](r48/R42-TP233-observation.md) observed another opening after 8,790 of 9,763 starting posts from 604 writers. Adding the reader scores saved .005236 nats with equal writer weights, but the 95% interval [−.001561, .012409] included zero. Weighting each post equally increased loss from .316726 to .321872. The primary check failed. The archive cannot tell us whether a writer stopped writing. The secondary binary squared error used raw forecasts. Only the log-loss calculation clipped probabilities.
+
+**Was a rebound measurable?** The [strict-tail comparison](r48/R42-TP233-rebound.md) could not test this. Its training cutoffs coincided with the ends of the scale, 1 and 5. Both added columns were zero. The recorded zero difference is a property of the test. We registered two [separate exploratory checks](r42/dec19c/RIVALS.md), one using exact endpoints and one weighting training writers equally. Both finished inside block 189. Their scores await the block's release.
+
+**Did independent seeds change the optimizer verdict?** All three additional banks missed the .001 parity requirement. In the primary eight-step setting, doubling the edit cost from .35 to .70 more than doubled the mean shortfall. The intervals resample just eight saved training seeds 2,000 times within a bank. They do not measure uncertainty about people or other worlds.
+
+| Bank | Cost | Mean gap to exact planning | 95% seed interval | Worst gap across all settings |
+|---|---:|---:|---:|---:|
+| [Initial](r48/R42-TP228-recovery.md) | .35 | .002380 | [.002372, .002389] | .009242 |
+| [Fresh seeds](r48/R42-TP228-repeat.md) | .35 | .002395 | [.002382, .002407] | .009664 |
+| [Higher cost](r48/R42-TP228-price.md) | .70 | .005132 | [.005108, .005158] | .009998 |
+| [Higher cost, fresh seeds](r48/R42-TP228-price-repeat.md) | .70 | .005176 | [.005146, .005206] | .009874 |
+
+**Queue coverage.** Spark CPU resumed at 05:35:53 and 05:41:41 following verified exits at 05:35:06 and 05:36:44. The [word-overlap test](r42/dec19c/RIVALS.md) is running. Its three excluded pilots took 3.74, 3.87 and 3.70 seconds. At similar rates it could finish around 06:08–06:23. Two further comparisons are ready for admission on B, totaling at most 4.67 hours against the 72-hour full-slot target, a shortfall of at least 67.33 hours. The W estimates below are unchanged. The single next check is scheduled for 11:15 Pacific. There is no extra watcher.
+
+### Earlier in this check · Saturday, December 19 at 05:15 Pacific
+
+Six more reports passed release checks. The campaign then had **31 reports**, including 22 in the first published snapshot and three filed between returns. No finding has a promotion ledger row.
 
 **Would a writer both pick and keep the suggestion?** Across 7,334 menus, 5,565 selections had an observed outcome and 134 were censored. Predicting selection and at least 80% survival through 50 edits [saved .000558 nats per option](r48/R42-TP229-rework.md) with equal writer weights, 95% interval [.000127, .001001]. With equal prompt weights the gain was .000211 [.000086, .000342]. Both fell short of .005. A kept suggestion tells us nothing about how an unchosen suggestion would have fared. The [fitted editor](r48/R42-TP235-fit.md) reproduced its 24 calculations to within 1.12e−16 and remains a local demonstration on invented menus.
 

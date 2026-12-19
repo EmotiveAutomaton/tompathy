@@ -1,0 +1,287 @@
+{
+  "unit": "TP233-rebound",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "7fed573c3c73721a63fff396bbd061714578369c295e5194ee4a3d97933e7c47",
+  "planPin": "bf6ae86d0c6f7ef327c58d404bf3dd4fd575b8565649641d045eb186fa94876e",
+  "queuePin": "44da15b623597ab2a41df62214f681c244dce128224d67a4ea767e11ee1af615",
+  "codePin": "17ae1190a3f493f80c4e3d41172dbf6a88e9baa9a72011e799b6bb66f584aca3",
+  "operatorPin": "a271349fe9e5c63c62df0649ddd46664b9b0e04d723b3c640e561b16a475a612",
+  "seconds": 19.29201131267473,
+  "aggregate": {
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "diagnostics": {
+      "1": {
+        "dev": 4719,
+        "fixed": 187,
+        "pilot": [
+          0.02394276624545455,
+          0.024906243197619915,
+          0.023153369780629873
+        ],
+        "train": 11905,
+        "trainingLimits": [
+          1.0,
+          5.0
+        ]
+      },
+      "3": {
+        "dev": 7549,
+        "fixed": 99,
+        "pilot": [
+          0.03131005400791764,
+          0.02954666828736663,
+          0.030283487867563963
+        ],
+        "train": 20225,
+        "trainingLimits": [
+          1.0,
+          5.0
+        ]
+      },
+      "7": {
+        "dev": 8890,
+        "fixed": 77,
+        "pilot": [
+          0.036603283137083054,
+          0.03569996589794755,
+          0.03807034669443965
+        ],
+        "train": 24979,
+        "trainingLimits": [
+          1.0,
+          5.0
+        ]
+      }
+    },
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "parent": "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2",
+    "penaltyGrid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "planPin": "bf6ae86d0c6f7ef327c58d404bf3dd4fd575b8565649641d045eb186fa94876e",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        7,
+        "log loss",
+        6224,
+        558,
+        0.6771726452002176,
+        0.6771726452002182,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        7,
+        "squared error",
+        6224,
+        558,
+        2.02390499474654,
+        2.0239049947465415,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "log loss",
+        5268,
+        545,
+        0.6787116830249107,
+        0.6787116830249122,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "squared error",
+        5268,
+        545,
+        2.0191993816209877,
+        2.0191993816209943,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        "log loss",
+        3297,
+        516,
+        0.6776851701856446,
+        0.677685170185643,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "squared error",
+        3297,
+        516,
+        2.0156052321766675,
+        2.0156052321766715,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "seconds": 19.29201131267473,
+    "unit": "TP233-rebound"
+  },
+  "sheet": {
+    "question": "Do extreme readings add information beyond linear reversion?",
+    "prediction": "Seven-day log loss needs .005 nats and a positive writer interval. Withhold at 21 false passes.",
+    "source": "Blog Authorship, previously examined 852-writer opening panel. All measurements remain on Spark.",
+    "size": "Only untied origins. Counts in the table use future months. Next recorded reading within seven days. low withheld for sparse coverage. high withheld for sparse coverage. Elapsed 19.292 seconds.",
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "rows": [
+      [
+        7,
+        "log loss",
+        6224,
+        558,
+        0.6771726452002176,
+        0.6771726452002182,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        7,
+        "squared error",
+        6224,
+        558,
+        2.02390499474654,
+        2.0239049947465415,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "log loss",
+        5268,
+        545,
+        0.6787116830249107,
+        0.6787116830249122,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        3,
+        "squared error",
+        5268,
+        545,
+        2.0191993816209877,
+        2.0191993816209943,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        "log loss",
+        3297,
+        516,
+        0.6776851701856446,
+        0.677685170185643,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "squared error",
+        3297,
+        516,
+        2.0156052321766675,
+        2.0156052321766715,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Refit 200 rotations of the added features per window. Test losses average openings. Paired gains weight writers equally.",
+    "limit": "Exploratory. Intervals use 2,000 writer resamples of fixed predictions. A later opening is required. Deviations can shrink by regression to the mean. No emotion label.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_observation.py",
+      "docs/exchange/r42/dec19c/block-188/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md",
+      "docs/exchange/r42/dec19c/OBSERVATION.md"
+    ]
+  }
+}
