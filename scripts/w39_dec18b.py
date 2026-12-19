@@ -39,7 +39,7 @@ UNITS = {
     "TP216": "made corner visible transfer",
     "TP217": "source regimes",
     "TP218": "anchor shift online grid",
-    "TP219": "practice",
+    "TP219": "practice removal",
     "TP220": "editor replay",
     "TP221": "tasks transfer",
     "TP222": "optimizer factorial expand power human",
@@ -64,6 +64,14 @@ def cutoff(start, seconds=0, now=None):
 def routes(name):
     if name not in KNOWN:
         raise ValueError("Unknown weekend unit: " + name)
+    if name in ("TP220-replay", "TP216-visible"):
+        from w39_dec18b_trace import run
+
+        return run
+    if name in ("TP216-corner", "TP216-transfer", "TP219-removal"):
+        from w39_dec18b_roles import run
+
+        return run
     if name == "TP218-grid":
         from w39_dec18b_grid import run
 
@@ -256,8 +264,21 @@ def arm(number, label, names):
                     ]
             if name == "TP220-editor":
                 refs = ["../../research/dec18b/cases.json"]
+            if name in ("TP220-replay", "TP216-visible"):
+                refs = [
+                    "cards/TP215-bind/result.json",
+                    "cards/TP215-bind/menus.jsonl",
+                    "../../research/dec18b/cases.json",
+                    "jobs/G68/done.json",
+                    "../../docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+                ]
             if name == "TP220-replay":
-                refs += ["jobs/G68/done.json"]
+                refs += [
+                    "jobs/G69/done.json",
+                    "jobs/G69/predictions.npz",
+                    "cards/TP215-six/result.json",
+                    "cards/TP215-six/paired.npz",
+                ]
         else:
             from w39_dec18b_gpu import inputs
 
