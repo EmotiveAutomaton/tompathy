@@ -118,6 +118,20 @@ print(json.dumps(dict(state=s,results=out,exit=read(w/f'week42/blocks/{{n}}/spar
                 assert not ctx["exact"](data["value"]["owner"]) and z.get(
                     "gpuFreeAtVerification"
                 )
+    if kind == "cpu" and n in (195, 197, 198, 200):
+        from w39_dec19c_verify import audit
+
+        report = out.parent / f"{n}-followup-check.json"
+        inputs = json.loads((folder / f"{device}-code.json").read_bytes())
+        if not report.exists():
+            checks = audit(w, n, z, inputs, r.remote)
+            with report.open("x") as f:
+                json.dump(checks, f, allow_nan=False)
+        checks = json.loads(report.read_bytes())
+        assert checks["block"] == n and checks["released"] == z["exit"]["at"]
+        assert {k: v["source"] for k, v in checks["results"].items()} == {
+            k: v["pin"] for k, v in z["results"].items()
+        }
     if not out.exists():
         with out.open("x") as f:
             json.dump(z, f, allow_nan=False)

@@ -461,6 +461,12 @@ def build():
         assert set(audit["results"]) == {
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
+        if n in (195, 197, 198, 200):
+            proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
+            assert proof["block"] == n and proof["released"] == audit["exit"]["at"]
+            assert {k: v["source"] for k, v in proof["results"].items()} == {
+                k: v["pin"] for k, v in audit["results"].items()
+            }
         for u in p["units"]:
             k = u["id"]
             if k not in audit["results"]:

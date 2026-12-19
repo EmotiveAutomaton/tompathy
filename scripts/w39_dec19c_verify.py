@@ -1,0 +1,209 @@
+"""Audit private follow-up shards where they were produced. Only counts and pins travel."""
+
+from collections import defaultdict
+
+import numpy as np
+import word_table_lane as lane
+from w39_dec19c import CPU_VIEWS, OMISSIONS, TRANSPORT, digest
+
+
+def shard(path, key=None):
+    data = lane.read(path)
+    assert key is None or digest(key) == data["key"]
+    assert digest(data["value"]) == data["pin"]
+    return data["value"]
+
+
+def rollup(rows, groups):
+    assert len(groups) == len(rows)
+    for row in rows:
+        key = tuple(row[:3])
+        assert row[3] == len(groups[key])
+        np.testing.assert_allclose(
+            row[4:], np.mean(groups.pop(key), axis=0), atol=1e-10, rtol=1e-10
+        )
+    assert not groups
+
+
+def check_grid(path, z):
+    from w39_dec19c_data import SOURCES
+    from w39_dec19c_geometry import cases_for
+
+    assert not z["outerRead"] and z["blind"]
+    index = path / "index.json"
+    assert lane.pin(index) == z["index"]
+    items = lane.read(index)
+    expected = {
+        f"{src}-{method}-{k}-{f}-{s}": (src, k, method)
+        for k, f, s, method in cases_for(path.name)
+        for src in SOURCES
+    }
+    assert len(items) == z["fits"] == len(expected)
+    groups = defaultdict(list)
+    for tag, pin in items:
+        key = expected.pop(tag)
+        record = shard(path / f"{tag}.json")
+        blob = path / f"{tag}.npz"
+        assert (
+            blob.stat().st_size == record["bytes"]
+            and lane.pin(blob) == record["pin"] == pin
+        )
+        m = record["metrics"]
+        assert len(m["matched"]) == key[1]
+        groups[key].append(
+            [
+                m["explained"],
+                float(np.median(m["matched"])),
+                m["dead"],
+                record["seconds"],
+            ]
+        )
+    rollup(z["rows"], groups)
+    assert len(z["bench"]) == 3
+    for i, val in enumerate(z["bench"]):
+        assert shard(path / f"bench-{i}.json", [path.name, i]) == val
+        assert lane.pin(path / f"bench-{i}.npz") == val[1]
+    return {"index": z["index"], "fits": len(items), "pilots": 3}
+
+
+def check_transport(path, z, code):
+    from w39_dec19c_data import SOURCES
+    from w39_dec19c_geometry import cases_for
+    from w39_dec19c_transport import parents
+
+    units = [j for _, j in parents(path.name)]
+    guard = digest(
+        [code, path.name, [lane.pin(path.parent / j / "index.json") for j in units]]
+    )
+    index = path / "index.json"
+    assert not z["outerRead"] and lane.pin(index) == z["index"]
+    items = lane.read(index)
+    expected = {
+        f"{method}-{k}-{f}-{s}": (k, method)
+        for j in units
+        for k, f, s, method in cases_for(j)
+    }
+    assert len(items) == z["pairs"] == len(expected) == 1125
+    groups = defaultdict(list)
+    for tag, pin in items:
+        k, method = expected.pop(tag)
+        p = path / f"{tag}.json"
+        assert lane.pin(p) == pin
+        for src, row in zip(SOURCES, shard(p, [guard, tag]), strict=True):
+            assert len(row) == 7 and np.isfinite(row).all()
+            np.testing.assert_allclose(
+                row[3:5], np.array(row[1:3]) - row[0], atol=1e-10
+            )
+            groups[src, k, method].append(row)
+    rollup(z["rows"], groups)
+    assert len(z["pilotPins"]) == len(z["pilot"]) == 3
+    for i, h in enumerate(z["pilotPins"]):
+        p = path / f"pilot-{i}.json"
+        assert lane.pin(p) == h and len(shard(p, [guard, "pilot", i])) == 7
+    return {"index": z["index"], "pairs": len(items), "pilots": 3}
+
+
+def check_history(path, z, code):
+    from w39_dec19c_editor import PIN
+
+    assert lane.pin(path.parent / "TP229-click/oof.npz") == z["parent"] == PIN
+    bind = digest([code, PIN, lane.pin(path.parent / "TP215-bind/menus.jsonl")])
+    assert set(z["forecastPins"]) == {"1", "4", "8", "all"}
+    size = z["displays"]
+    seen = []
+    for label, pin in z["forecastPins"].items():
+        p = path / f"prob-{label}.npz"
+        assert lane.pin(p) == pin
+        with np.load(p, allow_pickle=False) as arrays:
+            for key in ("own", "donor"):
+                values = arrays[key]
+                assert (
+                    values.shape == (size, 6)
+                    and np.isfinite(values).all()
+                    and (values > 0).all()
+                )
+                np.testing.assert_allclose(values.sum(axis=1), 1)
+            for key in ("matched", "eligible"):
+                assert arrays[key].dtype == bool and arrays[key].shape == (size,)
+            assert (arrays["eligible"] | ~arrays["matched"]).all()
+            for arm, mask in (("history", "eligible"), ("matched donor", "matched")):
+                rows = [r for r in z["rows"] if r[:3] == [label, "all", arm]]
+                assert rows and rows[0][4] == int(arrays[mask].sum())
+        for pos in range(z["sessions"]):
+            p = path / f"{label}-{pos}.json"
+            own, donor = shard(p, [bind, label, pos])
+            assert not donor or len(own) == len(donor)
+            assert all(0 <= i < size for i in own + donor)
+            seen.append(lane.pin(p))
+    return {
+        "displays": size,
+        "sessions": z["sessions"],
+        "shards": len(seen),
+        "forecasts": z["forecastPins"],
+        "cache": digest(seen),
+    }
+
+
+def spark_check(remote, k, pin, code):
+    from w39_register import REMOTE
+
+    assert k in OMISSIONS
+    return remote(f"""
+import json,hashlib,math
+from pathlib import Path
+p=Path({REMOTE!r})/'cards'/{k!r}
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def h(obj):return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+assert sha(p/'result.json')=={pin!r}
+z=json.loads((p/'result.json').read_bytes())
+assert z['parent']==sha(p.parent/'TP228-votes/weights.npz')
+assert set(z['diagnostics'])=={{'draw','pooled'}}
+checked=[]
+for kind in ('draw','pooled'):
+ stamp=[p.name,{code!r},z['parent'],kind]
+ def verify(i):
+  path=p/f'{{kind}}-{{i}}.json'
+  r=json.loads(path.read_bytes())
+  assert r['key']==h(stamp+[i]) and r['pin']==h(r['value'])
+  checked.append(sha(path))
+  return r['value']
+ meta=z['diagnostics'][kind]
+ rival=verify('rival')
+ assert checked[-1]==meta['rivalPin'] and [rival['lambda'],rival['scale'],rival['seconds']]==[meta['penalty'],meta['scale'],meta['reducedSeconds']]
+ records=[verify(i) for i in (-3,-2,-1,-4,*range(200))]
+ assert h(checked[-204:])==meta['shardsPin']
+ assert len(meta['pilots'])==3 and all(a>=b['seconds']>0 for a,b in zip(meta['pilots'],records[:3]))
+ rows=[r for r in z['rows'] if r[0]==kind]
+ assert len(rows)==len(records[3]['gains']) and sum(r[1]=='all' for r in rows)==1
+ for row in rows:
+  assert row[2:9]==records[3]['gains'][row[1]]
+  if row[1]=='all':
+   assert len(rival['logits'])==row[2] and all(math.isfinite(x) for x in rival['logits'])
+   assert row[9]==sum(r['gains']['all'][-3]>=.005 and r['gains']['all'][-2]>0 for r in records[4:])
+  else:assert row[9] is None
+assert len(checked)==410
+print(json.dumps(dict(shards=len(checked),orderedDigest=h(checked),aggregate={pin!r})))
+""")
+
+
+def audit(w, n, report, inventory, remote):
+    result = {}
+    for k, item in report["results"].items():
+        z = item["value"]
+        path = w / "cards" / k
+        if k in OMISSIONS:
+            details = spark_check(
+                remote, k, item["pin"], inventory["scripts/w39_dec19c_omission.py"]
+            )
+        elif k == "TP229-history":
+            details = check_history(path, z, inventory["scripts/w39_dec19c_history.py"])
+        elif k in TRANSPORT:
+            details = check_transport(
+                path, z, inventory["scripts/w39_dec19c_transport.py"]
+            )
+        elif k == "TP225-shapes-wide" or k in CPU_VIEWS:
+            details = check_grid(path, z)
+        else:
+            raise ValueError(k)
+        result[k] = {"source": item["pin"], "checked": details}
+    return {"block": n, "released": report["exit"]["at"], "results": result}
