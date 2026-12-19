@@ -1,7 +1,7 @@
 {
   "schema": "NS1.1",
   "sender": "T",
-  "utc": "2026-12-19T01:34:58.104577+00:00",
+  "utc": "2026-12-19T07:36:54.358121+00:00",
   "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
   "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
   "sourcePins": {
@@ -20,6 +20,11 @@
     "TP216-interaction": "7836fe6c8961daaf950d69dc6bd30ee824f3e498183287fbf5780fa4d7dce2d8",
     "TP216-transfer": "7e9b5771dbf014ac08e046a63c3a4d5de48c90a631556bdbf4c10e86e955df8b",
     "TP216-cost": "38c30ce56144c87f6c470c69b260744bb40fea32db1aac84639165c11814e2b0",
+    "TP217-hidden": "5fc03d3b8c01381c979da28db8cfc4b948fd76ba580e2b5aba5ad180ffcd562d",
+    "TP217-hazard": "0d1adbfc7388ee5fb4443aa752e4e40f469c803bfb0e08f757057737ba978701",
+    "TP219-correction": "646e2e16edc15c5f2dbd4b8168dad0493efd45618881d74818fa9e0100388890",
+    "TP219-portability": "f76602675976e335ee84ad3b45b29d6db410300babc99b0bd9a7b16321c75c9c",
+    "TP222-stop": "c8999f1800a85dd057455745ddc61b7a31d655e0394bb4bb4024b379e323ff5a",
     "TP215-bind": "c10c7004e1431db157f2fbcea77ca5019aadae257abcb924b3127c0f11fdb30c",
     "TP215-six": "677679c9897b769c47f117977ee234fbcc45b05afc66d42b708c09694d3286e0",
     "TP215-depth": "62a1cb824dbb576d8e88ab6113ea096a39a66173f827c363ed273f7efd144afd",
@@ -33,7 +38,8 @@
     "G72": "8fde91c2470049c318db18d11a7a045b20da3567e6d998326565fbe4f94fcbb7",
     "TP215-augment": "5e8297824f2f6f11ac79abe87dcb9a5f7e5f5c2d650fbee5856c7f90d8d6ac1f",
     "TP220-replay": "4efc66ace95477c8be2764447f2dab2b67a71db0db38cee7a983156ad78c182a",
-    "TP220-layout": "d766828ba9feb6edac2538b58307e15fb58994ccc3ead4c1382ef2872fb4d1bd"
+    "TP220-layout": "d766828ba9feb6edac2538b58307e15fb58994ccc3ead4c1382ef2872fb4d1bd",
+    "TP221-reversal": "3a91712bda6a786294fee48d13f72987205144a1c535f25de5031ec2bfe73b23"
   },
   "operatorPins": {
     "TP217-source": "e4256b0c31bb277688d8475f339dd995bbdc46d7d4eeed38b2d1362c46ac14be",
@@ -51,6 +57,11 @@
     "TP216-interaction": "5356a76304765109c57e37dbd47b71b70ac92b973ef97237b3be70685f861c90",
     "TP216-transfer": "4c52bbcb65c0ff748bd5854da4882ebe91e0d9fed3f75378ec9c416799cbc2cf",
     "TP216-cost": "8939a87a551a59558c714970a268a7f0ba7148ada052fb380a7791b49a110d33",
+    "TP217-hidden": "3cb9384588134b3100aeddfbd9d06b25c4e53b430d79d29e5d5da86d7d8f7088",
+    "TP217-hazard": "7dabbe9ab1185b2575a670571413f7929dff3d1dfe233e77f72ca523402906b4",
+    "TP219-correction": "3cb9384588134b3100aeddfbd9d06b25c4e53b430d79d29e5d5da86d7d8f7088",
+    "TP219-portability": "7dabbe9ab1185b2575a670571413f7929dff3d1dfe233e77f72ca523402906b4",
+    "TP222-stop": "3cb9384588134b3100aeddfbd9d06b25c4e53b430d79d29e5d5da86d7d8f7088",
     "TP215-bind": "120de37b7188b43223615132db5650628becc590523948f64ab435783d80c49a",
     "TP215-six": "b68faf7010b87d2039b907959476d89fbcff9b0e64f956eed0a1bbf45b613d2c",
     "TP215-depth": "0b5bb6f3879d81dee126abc2526c92c1ede9a26d6e5ce382922bdbadaf38d935",
@@ -64,20 +75,21 @@
     "G72": "5e7e1e682f0806243556f4240db067b7cfcfddd125a8f4225e30c6be9de104eb",
     "TP215-augment": "5356a76304765109c57e37dbd47b71b70ac92b973ef97237b3be70685f861c90",
     "TP220-replay": "3cee7ef1173661331628ffec327da1490bbae597ffc7e7b5ac6e158e058aaa98",
-    "TP220-layout": "8939a87a551a59558c714970a268a7f0ba7148ada052fb380a7791b49a110d33"
+    "TP220-layout": "8939a87a551a59558c714970a268a7f0ba7148ada052fb380a7791b49a110d33",
+    "TP221-reversal": "3cb9384588134b3100aeddfbd9d06b25c4e53b430d79d29e5d5da86d7d8f7088"
   },
   "releaseClass": "P aggregates and generated fixtures",
   "seedSplit": "seed 0 per unit, TP218 registered anchor 91391 + i, exposed person 60/20/20",
   "files": {
     "to-G.jsonl": {
-      "bytes": 30437,
-      "sha256": "e0dcf9d8ab3622fa18ed5ea73d7b360408bd4fcf2b042db4a53499a437ccad13",
-      "rows": 37
+      "bytes": 41640,
+      "sha256": "623d02233a80c4eb7a9c3feb605b9276d1ea2889d22a32faa5d8dd7c2185c015",
+      "rows": 48
     },
     "to-S.jsonl": {
-      "bytes": 33805,
-      "sha256": "4fb7a38a1270a0df920d788a60d3e9e1faf8fd01b5d2c21cf1946021fb5a08e8",
-      "rows": 41
+      "bytes": 47056,
+      "sha256": "be987e552132751aa5362f293ddfebbeb6eb5eb71b889fdee13e625cdb9817c9",
+      "rows": 54
     }
   }
 }

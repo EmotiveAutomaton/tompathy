@@ -1,3 +1,64 @@
+CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18. The six new simulations finished. Spark’s GPU was running Q85 at the check. The workstation GPU is reserved.
+
+# ToMpathy · weekend B · third return
+
+**Weekly close.** [TP170](r42/TP170.md) was the first duty at this wake. The original comparison yielded one lead and four undecided results across the five primary sources. After allowing for reader noise, Wikipedia talk kept its lead, negotiation and forum trailed, and stories and CoSoWELL remained undecided. Both losses count. The threshold was three. The [closing report](r48/R42-TP170.md) is separate from the 45 weekend reports.
+
+**Correction and scope.** The early talk subset has been superseded by its full panel. G66 and G67 finished as reader passes. The two agreement gates still failed. No old study, reader pass or scientific gate was rerun. The new work uses generated cases exclusively. No new ledger row, source transfer, human-benefit claim or display change.
+
+## When yesterday’s evidence hurts
+
+An independent check paid more than relying on an apparently stable source once the source role changed often enough. In the constructed example with no refusal, that crossing came at **16.04%**. With a quarter of queries refused it came at **19.51%**. At 60% refusal, the archive itself paid less than stopping. No measured rate of change or refusal is available for a real writer.
+
+| Question | Result | What it changes |
+| --- | --- | --- |
+| [Does an old source still help?](r48/R42-TP217-hidden.md) | After 16 pairs and no refusal, expected payoff was .78828 with a stable source, .74038 after a hidden reversal and .78822 after a disclosed reversal. | A hidden flip sent the first move to the wrong source 99.90% of the time in that condition. This measures a choice of source. Final answers can still be correct. |
+| [When should the source be checked?](r48/R42-TP217-hazard.md) | At 25% changes and no refusal, using old evidence paid .77631 versus .78060 for the archive. At 60% refusal the archive paid .74424 versus .75000 for stopping. | The useful choice depends on both the chance of change and the cost of asking. |
+| [What survives a rule’s removal?](r48/R42-TP219-correction.md) | Among 480 generated people the practice trend saved .00318 nats on preparation [−.00018, .00651] and .01481 [.00697, .02251] on correction. Planning won both development comparisons. | Preparation changed sign across halves. Neither set of 200 blocked shuffles passed. The intervals resample whole generated people 2,000 times. This cannot identify a writer’s motive. |
+| [Does correction transfer?](r48/R42-TP219-portability.md) | At .75 trend reliability an old-purpose forecast lost its advantage at a .24830 switch rate. | This second, simpler model shows a possible failure mechanism. It does not estimate the first model’s switch rate. |
+| [What if a learner now wants delegation?](r48/R42-TP221-reversal.md) | At .40 switches among three goals, following the revised goal raised the lower bound for initially learning from .50661 to .53300. | The missing-outcome bounds overlap. No one was enrolled. |
+| [Can a correct optimizer reward quitting?](r48/R42-TP222-stop.md) | At KL penalty .1, adding one point for stopping raised early stops from .055% to 91.92%. Completion fell from .74602 to .12994, below the .51925 reference. | This is the strongest counterexample in this block. The exact optimum followed a misspecified reward. A separate completion outcome is essential. |
+
+**Practical choice.** Keep the inexpensive uptake model and five-way ranker as the comparison for observed menus. In the joint holdout, adding the frozen features saved .00589 nats by writer but only .00088 by prompt, with a prompt interval spanning zero. The [observed comparison](r48/R42-TP215-joint.md) used previously studied writers. Direct controls and undo remain available. In the [local editor](../../research/dec18b/README.md) try **Decline**, then **Warmer**, then **Undo**. Verify that the refusal and the request for a different reviewer survive.
+
+## What is ready and what is waiting
+
+| Scope | Status at the check |
+| --- | --- |
+| Observed and fitted | TP215 and the TP220 offline replay use earlier CoAuthor data. G68–G72 finished with exact releases. W stays in Gear 1 with one CPU thread. The GPU reservation and G60 checkpoint are intact. |
+| Generated and tested | TP213, TP216–TP219, TP221 and TP222 include engineering checks. The earlier eight-seed optimization and the new closed-form objective check answer different questions. TP223 integrates the results here. |
+| Waiting for data collection | TP214 and Q94 need staged PRISM and source eligibility checks. The development replay helper passed on invented pairs. Cheng needs its staged outcomes. Neither staging marker was present. |
+| Waiting for the engine | Q93 has 44,216 edges ready behind Q85. TP211 stage one follows the inherited jobs. Any Q94–Q97 pass needs actual inputs and a reviewed permit. No time is guaranteed for these passes. |
+| Untested | Unexposed writer transfer, an independently calibrated new detector, real learning, time, welfare, and human ratification. No fresh human assignment or steering result. |
+
+### Operations
+
+The original Q85 worker identity, Spark boot and start ticks, dispatcher and device lease matched at 23:21:23 Pacific. There were 244,441 valid answers out of 304,346. It added 16,980 in 21,925 seconds, .77445 per second. Holding that rate puts the end near Saturday 20:51 Pacific. This is an estimate. Spark remains in Gear 2. No other GPU work took its slot.
+
+The previous CPU work ended at 17:32:22 on W and 17:32:36 on B. The first new dispatches started at 23:32:37 and 23:32:51 respectively, about six hours later. The two follow-ups started at 23:35:11 and 23:35:21. All four dispatchers exited with matching releases. The six units used their existing ten-minute ceilings. No allocation change. The [register](r42/DEC18B_UNIT_STATE.md) gives dependencies and actual costs. [Block state](BLOCK_STATE.json) binds every queue, code inventory, arming stamp, result and source receipt. The [aggregate exchange](NS1/T/INDEX.md) now has 48 rows for Ghost and 54 for Sounding Line. Receipt and use are separate.
+
+The next scheduled check is Saturday 05:15 Pacific. New weekend work freezes Sunday 06:00, park is 07:30, evidence freezes 08:15 and the return is due 09:00. The weekly Monday lock is unchanged.
+
+### Reproduction
+
+The first two commands operate on the local demonstration. The next commands check the closing table, print the development fixture result, verify the retained private receipts, and check the public reports. The block numbers in the inventory are spent. Do not rearm them.
+
+~~~powershell
+python -m http.server 8765 --bind 127.0.0.1 --directory research/dec18b
+# Stop the demo server before the isolated browser check.
+node scripts/check-weekend-editor.cjs
+$p = '.local/readers-venv/Scripts/python.exe'
+$env:PYTHONPATH = 'scripts;engine;.local/week-20261129/week42'
+& $p -B scripts/r42_close.py --check
+& $p -B -c "import w39_dec18b_replay as r; print(r.selftest())"
+& $p -B scripts/w39_dec18b_return3.py
+& $p -B scripts/r48_reports.py --check
+~~~
+
+[Third block](r42/dec18b/STRESS.md) · [Switch-rate follow-ups](r42/dec18b/REVERSALS.md) · [All reports](HELD_RESULTS_DIGEST.md) · [Friday close](THEORY_RETURN_2026-12-18.md)
+
+---
+
 CPU W dry since 17:32:22 Pacific and CPU B dry since 17:32:36 Pacific on Friday, December 18. Both finished their eligible reserve comparisons. The workstation GPU is released. Spark was running Q85 at the opening check.
 
 # ToMpathy · weekend B · second return

@@ -1,3 +1,7 @@
+**CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.** [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). Q85 was running with 244,441 valid answers of 304,346 at 23:21.
+
+## Earlier inventory and dispositions
+
 **CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17.** At 17:20 Pacific Q85 held the Spark GPU with 160,901 valid answers of 304,346. The workstation GPU remains reserved. G60 is parked at 16,120.
 
 Block 122 closed. Both TP193 reports filed.
@@ -48,7 +52,7 @@ The 18 pending reports and four new checks are filed. In both 548-person halves,
 | Q82 | Landed | 48,943 of 49,812 usable. [Report](../r48/R42-Q82.md) |
 | Q83 | Landed | 37,472 of 37,486 complete. The registered T1 panels and native release were verified. [Report](../r48/R42-Q83.md) |
 | Q84 | Landed | 20,000 blinded battles complete at 17:12:53. Reader B marked 36,129/40,000 answer sides and 19,663/20,000 prompts. Both registered vote fits have landed. [Sheet](../r48/R42-Q84.md) |
-| Q85 | Running | Spark, 160,901 of 304,346 valid at 17:20 Pacific December 17. |
+| Q85 | Running | Spark’s original worker and lease were verified at 23:21 Pacific, December 18. 244,441 valid of 304,346. |
 | Q86 | Landed | Verified retained feature sets. Zero new encodings. [Sheet](../r48/R42-Q86.md) |
 | Q87 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
 | Q88 | Blocked | Data collection owns staging of the rater source. After intake, Spark encodes and then reads it. |
@@ -201,7 +205,7 @@ The 18 pending reports and four new checks are filed. In both 548-person halves,
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
-| TP170 | Blocked | Engine files at the first wake at or after Friday 18 December, 20:00 Pacific. |
+| [TP170](TP170.md) | Landed | [Closing report](../r48/R42-TP170.md). One kept, two counted losses and two undecided. |
 
 ## TP171
 

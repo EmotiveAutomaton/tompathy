@@ -1,0 +1,248 @@
+{
+  "unit": "TP219-correction",
+  "pacificDate": "2026-12-18",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "sourceReceiptPin": "646e2e16edc15c5f2dbd4b8168dad0493efd45618881d74818fa9e0100388890",
+  "planPin": "d481d89b038ff2fdf5a803a1ce271f8866ce538718d3a90680dba3a5bc99dfcb",
+  "queuePin": "6a4085e8c832c42f490601df998f82b7a71f11b83c332e6af51d5efa15eb2596",
+  "codePin": "9bd6a743490d1203687a3b6a942b6267a81e592de0a3bc6f117ca9d73bc709f4",
+  "operatorPin": "3cb9384588134b3100aeddfbd9d06b25c4e53b430d79d29e5d5da86d7d8f7088",
+  "seconds": 1.2755247000604868,
+  "aggregate": {
+    "columns": [
+      "endpoint",
+      "rival",
+      "rival loss",
+      "trend loss",
+      "gain",
+      "low",
+      "high",
+      "half 1",
+      "half 2",
+      "task",
+      "task low",
+      "task high",
+      "passes / 200",
+      "null lower",
+      "null upper",
+      "on rate",
+      "removed rate"
+    ],
+    "comparisons": {
+      "correct": {
+        "aliasMax": 0,
+        "controls": {
+          "enforcement": [
+            0.6647613039738884,
+            0.6667000201661923
+          ],
+          "expertise": [
+            0.6850540974321989,
+            0.6867991018211304
+          ],
+          "last": [
+            0.6881595580543994,
+            0.6883587987264163
+          ],
+          "planning": [
+            0.6537177773464043,
+            0.6570654914276406
+          ],
+          "prior uptake": [
+            0.688301333009957,
+            0.6883766515155516
+          ],
+          "raw": [
+            0.6879649235279529,
+            0.6883982378862508
+          ],
+          "vigilance": [
+            0.6875292528805045,
+            0.6882843456274992
+          ]
+        },
+        "passes": 0,
+        "person": [
+          0.014812626779377131,
+          0.006968050463825891,
+          0.022509719039026033
+        ],
+        "task": [
+          0.014812626779377133,
+          0.011669151759860519,
+          0.01836675761934155
+        ],
+        "void": false
+      },
+      "prepare": {
+        "aliasMax": 0,
+        "controls": {
+          "enforcement": [
+            1.2929671388289181,
+            1.298711419509792
+          ],
+          "expertise": [
+            1.4673522722000156,
+            1.4594190128997349
+          ],
+          "last": [
+            1.473994687397084,
+            1.4668732996420641
+          ],
+          "planning": [
+            1.2368319140402986,
+            1.2437051036014866
+          ],
+          "prior uptake": [
+            1.4738780267619622,
+            1.4666346138747741
+          ],
+          "raw": [
+            1.472440892390473,
+            1.4667116735760655
+          ],
+          "vigilance": [
+            1.4641796263127742,
+            1.4609091898194708
+          ]
+        },
+        "passes": 0,
+        "person": [
+          0.003182095736513006,
+          -0.0001813124996489567,
+          0.0065087010817091225
+        ],
+        "task": [
+          0.003182095736513006,
+          0.0013777052350993867,
+          0.0054533162213473586
+        ],
+        "void": false
+      }
+    },
+    "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+    "people": 480,
+    "planPin": "d481d89b038ff2fdf5a803a1ce271f8866ce538718d3a90680dba3a5bc99dfcb",
+    "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+    "rows": [
+      [
+        "prepare",
+        "planning",
+        1.2437051036014866,
+        1.2405230078649736,
+        0.003182095736513006,
+        -0.0001813124996489567,
+        0.0065087010817091225,
+        -5.8291921299631624e-05,
+        0.0064224833943256465,
+        0.003182095736513006,
+        0.0013777052350993867,
+        0.0054533162213473586,
+        0,
+        0.0,
+        0.01827534035513624,
+        0.5871527777777777,
+        0.14618055555555556
+      ],
+      [
+        "correct",
+        "planning",
+        0.6570654914276406,
+        0.6422528646482635,
+        0.014812626779377131,
+        0.006968050463825891,
+        0.022509719039026033,
+        0.0105126148584217,
+        0.019112638700332564,
+        0.014812626779377133,
+        0.011669151759860519,
+        0.01836675761934155,
+        0,
+        0.0,
+        0.01827534035513624,
+        0.5472222222222223,
+        0.40694444444444444
+      ]
+    ],
+    "seconds": 1.2755247000604868,
+    "tasks": 6,
+    "unit": "TP219-correction"
+  },
+  "sheet": {
+    "question": "Does practice timing predict preparation and correction after a rule ends?",
+    "prediction": "Compare each endpoint with the strongest ordinary development rival. Keep rule removal paired within simulated people and tasks.",
+    "source": "Generated fixtures only, weekend B registration.",
+    "size": "1,440 train, 480 development and 480 held generated people. Six unseen tasks, 2,880 removed-arm cases per endpoint and their matched rule-present twins. Elapsed 1.276 seconds.",
+    "columns": [
+      "endpoint",
+      "rival",
+      "rival loss",
+      "trend loss",
+      "gain",
+      "low",
+      "high",
+      "half 1",
+      "half 2",
+      "task",
+      "task low",
+      "task high",
+      "passes / 200",
+      "null lower",
+      "null upper",
+      "on rate",
+      "removed rate"
+    ],
+    "rows": [
+      [
+        "prepare",
+        "planning",
+        1.2437051036014866,
+        1.2405230078649736,
+        0.003182095736513006,
+        -0.0001813124996489567,
+        0.0065087010817091225,
+        -5.8291921299631624e-05,
+        0.0064224833943256465,
+        0.003182095736513006,
+        0.0013777052350993867,
+        0.0054533162213473586,
+        0,
+        0.0,
+        0.01827534035513624,
+        0.5871527777777777,
+        0.14618055555555556
+      ],
+      [
+        "correct",
+        "planning",
+        0.6570654914276406,
+        0.6422528646482635,
+        0.014812626779377131,
+        0.006968050463825891,
+        0.022509719039026033,
+        0.0105126148584217,
+        0.019112638700332564,
+        0.014812626779377133,
+        0.011669151759860519,
+        0.01836675761934155,
+        0,
+        0.0,
+        0.01827534035513624,
+        0.5472222222222223,
+        0.40694444444444444
+      ]
+    ],
+    "verdict": "Constructed check",
+    "headline": "Planning won both development comparisons. The late-minus-early contrast saved .00318 nats on preparation [−.00018, .00651] and .01481 on correction [.00697, .02251]. Neither set of 200 matched shuffles passed even once. The preparation halves changed sign. The compliance preparation rate went from .5872 to .1462, and correction from .5472 to .4069.",
+    "limit": "Each row reports person and task intervals from 2,000 resamples of fixed losses. The two final columns give compliance preparation or correction rates. The shuffle intervals are exact binomial bounds. Matching fixes earlier count, last action, skill and vigilance. Neither a calibrated detector nor human ownership was tested. The first interval includes .005.",
+    "prior": "No ledger row. Earlier measurements retain their original status.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
+      "scripts/w39_dec18b_stress.py",
+      "docs/exchange/r42/dec18b/block-165/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+      "docs/exchange/r42/dec18b/STRESS.md"
+    ]
+  }
+}

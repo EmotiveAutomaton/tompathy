@@ -254,7 +254,7 @@ def build():
                 plan.as_posix(),
                 "docs/exchange/r42/dec18b/SECOND_BLOCK.md",
             ]
-            if op in ("joint", "augment", "reserve"):
+            if op in ("joint", "augment", "reserve", "stress", "reversals"):
                 files.append(f"docs/exchange/r42/dec18b/{op.upper()}.md")
             sheet = {
                 "question": q,

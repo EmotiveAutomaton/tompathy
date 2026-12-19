@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-18T23:15:00-08:00",
+    "nextCheckPacific": "2026-12-19T05:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "TP170 first at first wake from Friday 20:00 Pacific. Preserve Q85, Q93 and TP211 stage one order. Then check new intake markers and prepare next eligible weekend comparisons.",
-    "workstationCPU": "Dry since 17:32:22 Pacific after block 163. All authorized workstation GPU passes through G72 finished. Hold remains.",
+    "nextPriority": "TP170 filed. Preserve Q85, Q93 then TP211 stage one. Check eligible PRISM and Cheng intake markers once. No duplicate simulations. Keep Sunday cutoff and prepare the final return.",
+    "workstationCPU": "Dry since 23:35:13 Pacific December 18. Gear 1. GPU passes through G72 complete. Original reservation preserved.",
     "gate": {
       "opened": [
         "finished"
@@ -5331,6 +5331,7 @@
       "TP168-coso-prompts",
       "TP169-TP168-TP95-adds",
       "TP169-TP171-waves-adds",
+      "TP170",
       "TP171-chat-event-keys",
       "TP171-chat-named-loss",
       "TP171-chat-transfer",
@@ -5642,25 +5643,31 @@
       "TP216-replication",
       "TP216-transfer",
       "TP216-visible",
+      "TP217-hazard",
+      "TP217-hidden",
       "TP217-regimes",
       "TP217-source",
       "TP218-anchor",
       "TP218-grid",
       "TP218-online",
       "TP218-shift",
+      "TP219-correction",
+      "TP219-portability",
       "TP219-practice",
       "TP219-removal",
       "TP220-editor",
       "TP220-layout",
       "TP220-replay",
+      "TP221-reversal",
       "TP221-tasks",
       "TP221-transfer",
       "TP222-expand",
       "TP222-factorial",
       "TP222-optimizer",
-      "TP222-power"
+      "TP222-power",
+      "TP222-stop"
     ],
-    "lastCheckpoint": "docs/exchange/r42/dec18b/block-164/armed.json",
+    "lastCheckpoint": "docs/exchange/r42/dec18b/block-168/armed.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5685,39 +5692,22 @@
     },
     "latestCompletion": {
       "blocks": [
-        137,
-        141,
-        149,
-        150,
-        151,
-        154,
-        157,
-        160,
-        161,
-        162,
-        163,
-        164
+        165,
+        166,
+        167,
+        168
       ],
       "newUnits": [
-        "G68",
-        "G69",
-        "G70",
-        "G71",
-        "G72",
-        "TP213-resolution",
-        "TP215-augment",
-        "TP215-joint",
-        "TP216-corner",
-        "TP216-cost",
-        "TP216-interaction",
-        "TP216-replication",
-        "TP216-transfer",
-        "TP216-visible",
-        "TP219-removal",
-        "TP220-layout",
-        "TP220-replay"
+        "TP170",
+        "TP217-hazard",
+        "TP217-hidden",
+        "TP219-correction",
+        "TP219-portability",
+        "TP221-reversal",
+        "TP222-stop"
       ],
-      "verified": "docs/exchange/r42/DEC18B_UNIT_STATE.md"
+      "verified": "docs/exchange/r42/DEC18B_UNIT_STATE.md",
+      "closing": "docs/exchange/r42/TP170.md"
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5731,12 +5721,12 @@
     "cpuDry": {
       "workstation": {
         "dry": true,
-        "drySince": "2026-12-18T17:32:22-08:00",
+        "drySince": "2026-12-18T23:35:13-08:00",
         "activeSince": null
       },
       "spark": {
         "dry": true,
-        "drySince": "2026-12-18T17:32:36-08:00",
+        "drySince": "2026-12-18T23:35:23-08:00",
         "activeSince": null
       }
     },
@@ -5923,7 +5913,7 @@
         ]
       }
     },
-    "sparkCPU": "Dry since 17:32:36 Pacific after block 164. Q85 active on Spark GPU at the opening check.",
+    "sparkCPU": "Dry since 23:35:23 Pacific December 18. Spark GPU in Gear 2 on Q85 at the opening check.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -5975,11 +5965,11 @@
       "readerScope": {
         "spark": {
           "job": "Q85",
-          "valid": 220881,
+          "valid": 244441,
           "total": 304346,
           "state": "running",
           "leaseVerified": true,
-          "lastProgress": "2026-12-18T22:54:03.405772+00:00",
+          "lastProgress": "2026-12-19T07:21:23.916739+00:00",
           "next": "Q93",
           "edgeCount": 44216
         },
@@ -6024,7 +6014,7 @@
       "inventory": "docs/exchange/r42/DEC18B_UNIT_STATE.md",
       "openAt": "2026-12-19T00:12:40.414393+00:00",
       "started": "2026-12-18",
-      "status": "Second aggregate return. G68 through G72 complete with verified release. No scientific promotion.",
+      "status": "Third return. 45 verified reports, including six new generated checks. Both CPUs dry. Q85 active, workstation device held.",
       "freeze": 1797775200,
       "drain": 1797780600,
       "evidence": 1797783300,
@@ -6413,6 +6403,78 @@
           "states": {
             "TP216-cost": "done"
           }
+        },
+        "165": {
+          "lane": "workstation_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-165/workstation_cpu-plan.json",
+          "planPin": "2aa01507b44aa4071dcab26e063000729c9f48abdf2e44f2fb86dccaf340f4cf",
+          "codePin": "9bd6a743490d1203687a3b6a942b6267a81e592de0a3bc6f117ca9d73bc709f4",
+          "queuePin": "6a4085e8c832c42f490601df998f82b7a71f11b83c332e6af51d5efa15eb2596",
+          "armPin": "ec98a0bb263649020051c87586aaeb13338b2ff10f10829190b8aa14eea7994f",
+          "jobs": [
+            "TP219-correction",
+            "TP221-reversal"
+          ],
+          "released": true,
+          "ended": "2026-12-19T07:32:42.835649+00:00",
+          "runSeconds": 5.056156158447266,
+          "states": {
+            "TP219-correction": "done",
+            "TP221-reversal": "done"
+          }
+        },
+        "166": {
+          "lane": "spark_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-166/spark_cpu-plan.json",
+          "planPin": "33d778f83006b0c867e1a4daf97ae5c5004947163f7e766c3717cdaac019b89c",
+          "codePin": "cac03848e60a81bc58b4e9f7c3d5f3cd7a5ae1eccf0d3ff7dd0f6c32f3961299",
+          "queuePin": "258064514746ec06f7bbd43c4845a299f84b8fb860d4097456b49e4f7a044a9e",
+          "armPin": "bf77abf840b550aa65a3a161433c9103011d555a8f80fa35539536359259db13",
+          "jobs": [
+            "TP217-hidden",
+            "TP222-stop"
+          ],
+          "released": true,
+          "ended": "2026-12-19T07:32:54.044117+00:00",
+          "runSeconds": 2.075744867324829,
+          "states": {
+            "TP217-hidden": "done",
+            "TP222-stop": "done"
+          }
+        },
+        "167": {
+          "lane": "workstation_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-167/workstation_cpu-plan.json",
+          "planPin": "95aeb32ae7072525a413d9fe22e53cb5b637f8b96a8044b1a383b31927012a14",
+          "codePin": "5ac7940fc00d4747662edfe0545c463c12318aa4d1f7d81aea002553943dad02",
+          "queuePin": "10a5358bab5b2cb49d693948f353947ea6d89379bac9c5a0a784f15aa8e7fb42",
+          "armPin": "a635da6ad7adc744decd7ed4010b9ae77fe09ebde32d9ec21e58501830c6e04a",
+          "jobs": [
+            "TP219-portability"
+          ],
+          "released": true,
+          "ended": "2026-12-19T07:35:13.296373+00:00",
+          "runSeconds": 2.03643536567688,
+          "states": {
+            "TP219-portability": "done"
+          }
+        },
+        "168": {
+          "lane": "spark_cpu",
+          "plan": "docs/exchange/r42/dec18b/block-168/spark_cpu-plan.json",
+          "planPin": "85cba8e92f57d0de4b6c41b9f269fe924c96171075138a3d49741eff9137af6e",
+          "codePin": "794a2850324f26dd0c38b02b708b35bb9b62996dd2730a95ab3a7e228414dacf",
+          "queuePin": "1e38430894444c86a71f4cb15953357118e3801f066b927f5054ae1d55fe4c32",
+          "armPin": "f493d07dcb6ac1938283c1c7fdaa5559d180a03079429adcbecbd3941f25f7c4",
+          "jobs": [
+            "TP217-hazard"
+          ],
+          "released": true,
+          "ended": "2026-12-19T07:35:23.022056+00:00",
+          "runSeconds": 2.0422074794769287,
+          "states": {
+            "TP217-hazard": "done"
+          }
         }
       },
       "reports": {
@@ -6649,15 +6711,51 @@
           "pin": "deaa908dd485cb2cd9fbe33a5f935f53fbacfcd097577b19670baf71db4fc598",
           "source": "38c30ce56144c87f6c470c69b260744bb40fea32db1aac84639165c11814e2b0",
           "report": "docs/exchange/r48/R42-TP216-cost.md"
+        },
+        "TP219-correction": {
+          "block": 165,
+          "pin": "7496b7f44493a2c511189c4b1f6869c45caf05eae6ca11a68bf4e8999b671fad",
+          "source": "646e2e16edc15c5f2dbd4b8168dad0493efd45618881d74818fa9e0100388890",
+          "report": "docs/exchange/r48/R42-TP219-correction.md"
+        },
+        "TP221-reversal": {
+          "block": 165,
+          "pin": "6f39ebcf4ad48f899633e599b7dd01db0ef16290291e8ce5419ce5780a3d491a",
+          "source": "3a91712bda6a786294fee48d13f72987205144a1c535f25de5031ec2bfe73b23",
+          "report": "docs/exchange/r48/R42-TP221-reversal.md"
+        },
+        "TP217-hidden": {
+          "block": 166,
+          "pin": "c66586ee6e5fa6afb3b2440554e49467e0069128c9ba492932a60ec0f125f51d",
+          "source": "5fc03d3b8c01381c979da28db8cfc4b948fd76ba580e2b5aba5ad180ffcd562d",
+          "report": "docs/exchange/r48/R42-TP217-hidden.md"
+        },
+        "TP222-stop": {
+          "block": 166,
+          "pin": "6cd7458f23bd44cc79fa37de326728a9d8bbac70d667e486299e491b7c8361b8",
+          "source": "c8999f1800a85dd057455745ddc61b7a31d655e0394bb4bb4024b379e323ff5a",
+          "report": "docs/exchange/r48/R42-TP222-stop.md"
+        },
+        "TP219-portability": {
+          "block": 167,
+          "pin": "99ef565a3cb0a0f43436df18bc61a89d3a311d226f529380787d601ca5fc986b",
+          "source": "f76602675976e335ee84ad3b45b29d6db410300babc99b0bd9a7b16321c75c9c",
+          "report": "docs/exchange/r48/R42-TP219-portability.md"
+        },
+        "TP217-hazard": {
+          "block": 168,
+          "pin": "98d705d0d683f230d52a58b25c284dd6bec763ae1a904092a752269393c5b2db",
+          "source": "0d1adbfc7388ee5fb4443aa752e4e40f469c803bfb0e08f757057737ba978701",
+          "report": "docs/exchange/r48/R42-TP217-hazard.md"
         }
       },
-      "ns1ManifestPin": "1c1e49d539f7dd8b0a1c8c2cf040bcfb2e9fb96e8680b8d24d1828f6e0a226c3",
+      "ns1ManifestPin": "322b6fdf78fb814170b00fa04d0f29796015c13bcf824f1e996479403da02758",
       "spark": {
-        "at": "2026-12-19T01:15:58.754112+00:00",
+        "at": "2026-12-19T07:21:23.916739+00:00",
         "residentBytes": 21392869292,
-        "rows": 227461,
+        "rows": 244441,
         "total": 304346,
-        "valid": 227461
+        "valid": 244441
       },
       "waiting": [
         "PRISM intake and binding for TP214 and Q94",
@@ -6665,7 +6763,25 @@
         "Q85 then Q93 then TP211 stage one before new Spark GPU work",
         "Fresh human evaluation and review for generalization"
       ],
-      "latestWakePacific": "2026-12-18T17:15:00-08:00"
+      "latestWakePacific": "2026-12-18T23:19:27-08:00"
+    },
+    "tp170": {
+      "state": "landed",
+      "snapshot": "1176620b60323fbcc4776580b8db26f13467fade",
+      "report": "docs/exchange/r48/R42-TP170.md",
+      "table": "docs/exchange/r42/TP170.md",
+      "sourceReceiptPin": "6842b071385fc75b6b9859d21a862d7867004dae6a7c4f9379fc2bfe19a35d7a",
+      "pin": "7b68fc7fa2e85862acb237c99019813dbadc44a15df5a40260f6abb6d22eadd9",
+      "counts": {
+        "counted gone": 2,
+        "gone": 2,
+        "handoff met": 1,
+        "handoff undecided": 4,
+        "kept": 1,
+        "undecided": 2
+      },
+      "jobs": 36,
+      "priorReports": 425
     }
   }
 }

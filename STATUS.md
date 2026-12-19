@@ -1,5 +1,11 @@
 # ToMpathy status
 
+**CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.** The [weekly close](docs/exchange/r42/TP170.md) covers 425 prior reports and all 36 reader jobs. One of the five primary sources kept a lead, two counted as losses and two remained undecided. Three losses were required. Spark Q85 was active with 244,441 of 304,346 valid at 23:21 Pacific. The workstation GPU remains reserved.
+
+The [third weekend return](docs/exchange/THEORY_RETURN_2026-12-20.md) adds six generated checks, bringing that packet to 45 reports. At the constructed prices, a fixed independent source overtook old evidence above a 16.04% chance of reversal with no refusals. This is a sensitivity calculation. Neither PRISM nor Cheng was staged. [Unit inventory](docs/exchange/r42/DEC18B_UNIT_STATE.md) · [Exchange](docs/exchange/NS1/T/INDEX.md)
+
+## Earlier checkpoints
+
 **December 18 · CPU W dry since 17:32:22 Pacific and CPU B dry since 17:32:36 Pacific.** The 17:15 block added 17 verified reports, bringing weekend B to 39. All five scoped W GPU passes finished and the device was released. The local hold remains in place. Spark Q85 was active with 227,461 of 304,346 valid at the check, ahead of Q93 and TP211 stage one. TP170 is first at the next scheduled wake, 23:15 Pacific.
 
 Adding lightly weighted readings to the ordinary model saved .00589 nats per decision across writers and .00088 across prompts on the joint holdout. The prompt interval includes zero and the panel was previously studied. The current comparison supports a fresh test only. PRISM and Cheng remain unstaged. [Weekend return](docs/exchange/THEORY_RETURN_2026-12-20.md) · [Roster and costs](docs/exchange/r42/DEC18B_UNIT_STATE.md) · [Exchange](docs/exchange/NS1/T/INDEX.md)

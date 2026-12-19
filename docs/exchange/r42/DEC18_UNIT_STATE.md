@@ -1,3 +1,7 @@
+**CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.** [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). Q85 was running with 244,441 valid answers of 304,346 at 23:21.
+
+## Earlier inventory and dispositions
+
 **CPU W dry since 15:07 Pacific and CPU B dry since 14:54 Pacific on December 18. All seven exploratory checks are filed.**
 
 # December 18 unit inventory
@@ -10,7 +14,7 @@ The 60 linked rows include seven exploratory reports. The other rows show the cu
 | [TP203-cal-deep](../r48/R42-TP203-cal-deep.md) | W | Landed | Recovery rose from zero of 100 at .05 and .10 to 100 of 100 at .20 and .30. The radial control set the margin at .137095, up from .127514. The observed link of .09246 remains below it. |
 | [TP204-cal-deep](../r48/R42-TP204-cal-deep.md) | W | Landed | The margin rose from .010119 to .011564. Recovery rose to only 20 of 100 at the largest displacement. None reached 80 of 100. The original naming comparisons remain void. |
 | [TP205-cal-deep](../r48/R42-TP205-cal-deep.md) | B | Landed | Recovery increased for every feeling. Across 500 trials per link it rose from 177 (35.4%) to 316 (63.2%) to 372 (74.4%). Only the first condition was tested. The two-source verdict remains inconclusive. |
-| Q85 | B GPU | Running | Original worker and lease verified. 220,881 valid rows of 304,346 at 14:54. |
+| Q85 | B GPU | Running | Spark’s original worker and lease were verified at 23:21 Pacific, December 18. 244,441 valid of 304,346. |
 | Q93 | B GPU | Runnable | The engine has frozen the 44,216-edge order. Start only after verified Q85 exit and release. |
 | [G66](../r48/R42-G66.md) | W GPU | Landed | 875 usable marks among 894 requests. Only ordered codes or missing values returned to B. |
 | [G67](../r48/R42-G67.md) | W GPU | Landed | 11,919 usable marks on 11,919 ordinary turns. Device released at 12:33. The reservation stands. |
@@ -21,7 +25,7 @@ The 60 linked rows include seven exploratory reports. The other rows show the cu
 | TP211-passages | B | Blocked | Stage one only. Engine to write and commit the 660 original passages after the earlier work. |
 | TP211-directions | B | Blocked | Engine needs accessible activations, a frozen split and the passages. |
 | TP211-baseline | B | Blocked | Engine needs layer and gradient access. Build and check only. No steering result. |
-| TP170 | Both | Blocked | Time. First action at the first wake on or after Friday 20:00 Pacific. |
+| [TP170](TP170.md) | Both | Landed | [Closing report](../r48/R42-TP170.md). One kept, two counted losses and two undecided. |
 | [TP202-anger-second](../r48/R42-TP202-anger-second.md) | W | Landed | Missed. Whole sample only. mean gain -0.0029 [-0.0235, 0.0187], band [-0.0180, 0.0213], interval high end below m 0.0257. The combined rule is in TP202-tally. |
 | [TP202-cal](../r48/R42-TP202-cal.md) | W | Landed | Calibration. Both layouts recovered .15. The largest null margin was 0.025688. Planting a link in only the own reading gave 20 of 20 hits on the smaller layout and 19 of 20 on the larger. |
 | [TP202-disgust-second](../r48/R42-TP202-disgust-second.md) | W | Landed | Could not say. Whole sample only. mean gain 0.0050 [-0.0295, 0.0391], band [-0.0283, 0.0281]. The combined rule is in TP202-tally. |

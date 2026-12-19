@@ -1,3 +1,15 @@
+CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.
+
+# TP170 · December 18 close
+
+**Only the full Wikipedia talk panel retained its lead among the five primary sources.** Its corrected advantage was .17515 [95% interval .12537, .21379]. Negotiation and forum trailed their ordinary comparisons. Both count as losses. Stories and CoSoWELL remained undecided. The original rule gave one lead and four undecided results. The revised rule counted two losses against a threshold of three. Neither a general win nor a general loss follows.
+
+The [eight-source table and full inventory](r42/TP170.md) link all 425 prior aggregate reports from the weekly series, including seven carried rows. They account for all 36 reader jobs and list closed, incomplete, reused and pending arms separately. The [receipt](r48/R42-TP170.md) binds the [manifest](r42/closing/manifest.json). This first eligible wake began at 23:19 Pacific. The latest Q85 reading at 23:21 was 244,441 valid of 304,346. Q93 and then TP211 stage one keep their place. No prior gate was reopened. The Monday lock stands.
+
+The [weekend return](THEORY_RETURN_2026-12-20.md) covers the separate experiments and the most recent CPU releases.
+
+---
+
 **CPU W dry since 15:07 Pacific and CPU B dry since 14:54 Pacific on December 18. All seven exploratory checks are filed.**
 
 ## December 18 · What the reader misses and what the ratings predict
@@ -80,7 +92,7 @@ The old CPU queues ran dry on December 17 at 05:25 on W and 11:22 on B. Both hav
 | TP203-cal-deep | W | Runnable | Block 131 after TP202. Keep the larger margin. |
 | TP204-cal-deep | W | Runnable | Block 131 after TP203. Keep the larger margin. |
 | TP205-cal-deep | B | Running | 1,020 of 1,500 trial and dose combinations saved at 07:37 including the original 300. |
-| Q85 | B GPU | Running | 200,601 valid rows of 304,346. GPU lease verified. |
+| Q85 | B GPU | Running | Spark’s original worker and lease were verified at 23:21 Pacific, December 18. 244,441 valid of 304,346. |
 | Q93 | B GPU | Runnable | The engine has frozen the 44,216-edge order. Start only after verified Q85 exit and release. |
 | G66 | W GPU | Blocked | Host memory. Dispatcher admitted to wait. No scored rows. Needs 7,787 MiB free. |
 | G67 | W GPU | Blocked | Engine waits for G66 to finish and W memory admission. Then the original hold stands. |
@@ -91,7 +103,7 @@ The old CPU queues ran dry on December 17 at 05:25 on W and 11:22 on B. Both hav
 | TP211-passages | B | Blocked | Stage one only. Engine to write and commit the 660 original passages after the earlier work. |
 | TP211-directions | B | Blocked | Engine needs accessible activations, a frozen split and the passages. |
 | TP211-baseline | B | Blocked | Engine needs layer and gradient access. Build and check only. No steering result. |
-| TP170 | Both | Blocked | Time. First action at the first wake on or after Friday 20:00 Pacific. |
+| [TP170](r42/TP170.md) | Both | Landed | [Closing report](r48/R42-TP170.md). One kept, two counted losses and two undecided. |
 | [TP202-anger-second](r48/R42-TP202-anger-second.md) | W | Landed | Missed. Whole sample only. mean gain -0.0029 [-0.0235, 0.0187], band [-0.0180, 0.0213], interval high end below m 0.0257. The combined rule is in TP202-tally. |
 | [TP202-cal](r48/R42-TP202-cal.md) | W | Landed | Calibration. Both layouts recovered .15. The largest null margin was 0.025688. Planting a link in only the own reading gave 20 of 20 hits on the smaller layout and 19 of 20 on the larger. |
 | [TP202-disgust-second](r48/R42-TP202-disgust-second.md) | W | Landed | Could not say. Whole sample only. mean gain 0.0050 [-0.0295, 0.0391], band [-0.0283, 0.0281]. The combined rule is in TP202-tally. |

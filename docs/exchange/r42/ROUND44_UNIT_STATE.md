@@ -1,3 +1,7 @@
+**CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.** [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). Q85 was running with 244,441 valid answers of 304,346 at 23:21.
+
+## Earlier inventory and dispositions
+
 **CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17.** At 17:20 Pacific Q85 held the Spark GPU with 160,901 valid answers of 304,346. The workstation GPU remains reserved. G60 is parked at 16,120.
 
 Block 122 closed. Both TP193 reports filed.
@@ -179,7 +183,7 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 |---|---|---|
 | Q91 | Landed | Exact release and every saved answer verified. Reader coverage only. |
 | Q92 | Landed | [19,895 of 20,300 valid](../r48/R42-Q92.md). Finished at 18:36:29 Pacific after 71.07 elapsed minutes. The original 600-item gate still requires G65. |
-| Q85 | Running | Spark, 160,901 of 304,346 valid at 17:20 Pacific December 17. |
+| Q85 | Running | Spark’s original worker and lease were verified at 23:21 Pacific, December 18. 244,441 valid of 304,346. |
 | G58 | Closed incomplete | 80,114 saved, 79,117 usable. No paired talk result. |
 | G64 | Closed incomplete | 57 saved, 47 usable. Retries exhausted. |
 | G65 | Closed incomplete | One saved and usable. Retries exhausted. |
@@ -188,7 +192,7 @@ Both CPU lanes have completed TP183. The earlier idle intervals began at 12:06:5
 | TP177-agree | Landed | [26 of 31 complete subject labels agree](../r48/R42-TP177-agree.md), kappa .687. Time is constant, so its kappa is undefined. |
 | TP177-sort | Landed | [TP177-sort](../r48/R42-TP177-sort.md) Kind had kappa 0.687. Time had undefined kappa. Only one prospective outcome was available. |
 | TP165, Q87, Q88 | Blocked | Data collection thread, pending rater source. Takes priority over unstarted work once staged. |
-| TP170 | Blocked | Engine, Friday's scheduled closing table includes this leg. |
+| [TP170](TP170.md) | Landed | [Closing report](../r48/R42-TP170.md). One kept, two counted losses and two undecided. |
 
 ### Implementation record
 

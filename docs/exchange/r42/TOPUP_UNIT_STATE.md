@@ -1,3 +1,7 @@
+**CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.** [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). Q85 was running with 244,441 valid answers of 304,346 at 23:21.
+
+## Earlier inventory and dispositions
+
 **CPU W dry since 05:25 Pacific and CPU B dry since 11:22 Pacific on December 17.** At 17:20 Pacific Q85 held the Spark GPU with 160,901 valid answers of 304,346. The workstation GPU remains reserved. G60 is parked at 16,120.
 
 Block 122 closed. Both TP193 reports filed.

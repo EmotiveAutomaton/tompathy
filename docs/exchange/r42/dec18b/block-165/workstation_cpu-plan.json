@@ -1,0 +1,24 @@
+{
+  "block": 165,
+  "codePin": "9bd6a743490d1203687a3b6a942b6267a81e592de0a3bc6f117ca9d73bc709f4",
+  "lane": "workstation_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "6a4085e8c832c42f490601df998f82b7a71f11b83c332e6af51d5efa15eb2596",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP219-correction/result.json",
+      "id": "TP219-correction",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP221-reversal/result.json",
+      "id": "TP221-reversal",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}

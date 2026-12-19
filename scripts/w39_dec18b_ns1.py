@@ -374,6 +374,96 @@ def rows():
         "unfiltered routing",
         None,
     )
+    for a in results["TP217-hidden"]["rows"]:
+        if a[0] == 0 and a[1] == 16 and a[3] == "payoff":
+            yield (
+                "GS",
+                "TP217-hidden",
+                "SOURCE",
+                "synthetic",
+                f"wrong first source after 16 pairs, no refusal, {a[2]}",
+                a[6],
+                "probability",
+                "lower",
+                None,
+                "fully informed first decision",
+                None,
+            )
+    for a in results["TP217-hazard"]["rows"]:
+        if a[0] == 16 and a[1] in (0, 0.25) and a[2] == 0:
+            yield (
+                "GS",
+                "TP217-hazard",
+                "SOURCE",
+                "synthetic",
+                f"archive crosses stable history after 16 pairs, refusal {a[1]:g}",
+                a[10],
+                "flip probability",
+                "descriptive",
+                None,
+                "fixed archive",
+                None,
+            )
+    for key, value in results["TP219-correction"]["comparisons"].items():
+        x = value["person"]
+        yield (
+            "GS",
+            "TP219-correction",
+            "RELEASE",
+            "synthetic",
+            f"{key} after removal, practice trend",
+            x[0],
+            "nats saved per decision",
+            "higher",
+            480,
+            "planning",
+            x[1:],
+        )
+    for a in results["TP219-portability"]["rows"]:
+        if a[0] == 0.75 and a[1] == 0:
+            yield (
+                "GS",
+                "TP219-portability",
+                "RELEASE",
+                "synthetic",
+                "reversal crossing, .75 trend reliability",
+                a[7],
+                "flip probability",
+                "descriptive",
+                None,
+                "history-blind correction",
+                None,
+            )
+    for a in results["TP221-reversal"]["rows"]:
+        if a[0] == "learn" and a[1] == 0.4:
+            yield (
+                "S",
+                "TP221-reversal",
+                "GAME",
+                "synthetic",
+                f"learning start, .40 changes, {a[2]} goal",
+                a[7],
+                "target lower bound",
+                "higher",
+                None,
+                "common difficulty and missing-outcome rule",
+                None,
+            )
+    for a in results["TP222-stop"]["rows"]:
+        if a[0] == 1 and a[1] == 0.1:
+            yield (
+                "GS",
+                "TP222-stop",
+                "RELEASE",
+                "synthetic",
+                f"completion under stop credit one, tau .1, {a[2]}",
+                a[5],
+                "completion probability",
+                "higher",
+                12,
+                "same reference and available plans",
+                None,
+            )
 
 
 def validate(last, row):
@@ -472,6 +562,7 @@ def release():
                 "TP216-replication",
                 "TP216-interaction",
                 "TP219-removal",
+                "TP219-correction",
                 "TP216-transfer",
             ):
                 line["reason"] = (

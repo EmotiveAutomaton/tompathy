@@ -1,0 +1,24 @@
+{
+  "block": 166,
+  "codePin": "cac03848e60a81bc58b4e9f7c3d5f3cd7a5ae1eccf0d3ff7dd0f6c32f3961299",
+  "lane": "spark_cpu",
+  "packetPin": "9e8e8387b390265c1b700878402df98f6ac2827a422f9db01121f3f630aaa334",
+  "queuePin": "258064514746ec06f7bbd43c4845a299f84b8fb860d4097456b49e4f7a044a9e",
+  "registration": "abe1d20e55f4d46c064bac7b5ce01db9f53f1104",
+  "units": [
+    {
+      "expected": "cards/TP217-hidden/result.json",
+      "id": "TP217-hidden",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP222-stop/result.json",
+      "id": "TP222-stop",
+      "inputPins": [],
+      "maxSeconds": 600,
+      "park": 1797780600
+    }
+  ]
+}
