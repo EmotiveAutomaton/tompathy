@@ -1,0 +1,301 @@
+{
+  "unit": "TP233-hazard",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "9be1a729645d79e14a10f3b8a3a14f27f66bf427dcf81fdfce23650f067749c8",
+  "planPin": "2f32b21daf5b23baaf86a9e3c0a7f6d04ef2a0164f2ecdb5f1df0ea2a14e73e1",
+  "queuePin": "f1ced6f7068193f3d547e0e84c4dc4fa01c3fb2ce6de2bc99c8313705cb286b7",
+  "codePin": "d292652daaa9650c3222776acd1e0e1ddcae87fabd0df8846178ba1ae7e94059",
+  "operatorPin": "a1bc3d585c5959a4063828232bce1d80611c955d0b20ac5992bf743702acbf9a",
+  "seconds": 107.2404948566109,
+  "aggregate": {
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "diagnostics": {
+      "1": {
+        "dev": 12589,
+        "fixed": 53,
+        "pilot": [
+          0.19417584920302033,
+          0.19472054624930024,
+          0.1916440548375249
+        ],
+        "seen": 4913,
+        "train": 35948,
+        "weightPath": [
+          -6.066300466636363e-05,
+          -5.7094736394124836e-05,
+          -4.2957407709370634e-05,
+          -2.35972399191705e-05,
+          -2.8156322484257864e-06
+        ]
+      },
+      "3": {
+        "dev": 12334,
+        "fixed": 64,
+        "pilot": [
+          0.17741722706705332,
+          0.17963613383471966,
+          0.1744369468651712
+        ],
+        "seen": 7571,
+        "train": 35682,
+        "weightPath": [
+          -2.632579136309696e-05,
+          -8.38370271328699e-05,
+          -0.00014266307620191957,
+          -0.0001963115911041706,
+          -0.00024212329462746548
+        ]
+      },
+      "7": {
+        "dev": 11652,
+        "fixed": 56,
+        "pilot": [
+          0.1836145669221878,
+          0.1879353723488748,
+          0.17155133513733745
+        ],
+        "seen": 8790,
+        "train": 35071,
+        "weightPath": [
+          -0.0014962150352611306,
+          -0.0012271295671752443,
+          -0.0010611833087570868,
+          -0.0009528881940416596,
+          -0.000874328482299326
+        ]
+      }
+    },
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "parent": "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2",
+    "penaltyGrid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "planPin": "2f32b21daf5b23baaf86a9e3c0a7f6d04ef2a0164f2ecdb5f1df0ea2a14e73e1",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        7,
+        "log loss",
+        9763,
+        604,
+        0.3019707659539161,
+        0.3028450944362155,
+        -0.0014962150352611306,
+        -0.002950093755773086,
+        -0.00016455055797890423,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        "Brier",
+        9763,
+        604,
+        0.08537410087983734,
+        0.08558937192657629,
+        -0.0003791454308801702,
+        -0.0009025859305105819,
+        0.000134357309384046,
+        9,
+        0,
+        0
+      ],
+      [
+        3,
+        "log loss",
+        9763,
+        604,
+        0.5050369935309797,
+        0.5052791168256079,
+        -2.632579136309696e-05,
+        -0.00041382374302075914,
+        0.00038275405742882105,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        "Brier",
+        9763,
+        604,
+        0.16459764188030312,
+        0.16469644425616498,
+        -1.8852642086752946e-05,
+        -0.0001890289919345425,
+        0.00015801795972869562,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "log loss",
+        9763,
+        604,
+        0.6718582778607862,
+        0.6718610934930385,
+        -6.066300466636363e-05,
+        -0.00031804851438579267,
+        0.00023079577343230448,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "Brier",
+        9763,
+        604,
+        0.23985050991476872,
+        0.23985091246907736,
+        -3.126548069607416e-05,
+        -0.00015082297728157012,
+        0.0001042016719112123,
+        9,
+        0,
+        0
+      ]
+    ],
+    "seconds": 107.2404948566109,
+    "unit": "TP233-hazard"
+  },
+  "sheet": {
+    "question": "Does the latest reading predict whether another opening appears?",
+    "prediction": "Seven-day log loss needs .005 nats and a positive writer interval. Withhold at 21 false passes.",
+    "source": "Blog Authorship, previously examined 852-writer opening panel. All measurements remain on Spark.",
+    "size": "Only untied origins. Counts in the table use future months. Both fits give each training writer equal total weight. Logistic probabilities for both losses. The control includes recent posting counts and the share of short completed gaps. 8790 recorded returns in the seven-day test window. Calendar and posting history versus adding readings. Seven-day gain as writer weight varies with post count to powers 0, .25, .5, .75 and 1 is -0.001496, -0.001227, -0.001061, -0.000953, -0.000874. Elapsed 107.240 seconds.",
+    "columns": [
+      "days",
+      "metric",
+      "test",
+      "writers",
+      "baseline",
+      "added",
+      "writer gain",
+      "lo",
+      "hi",
+      "false passes",
+      "base penalty index",
+      "added penalty index"
+    ],
+    "rows": [
+      [
+        7,
+        "log loss",
+        9763,
+        604,
+        0.3019707659539161,
+        0.3028450944362155,
+        -0.0014962150352611306,
+        -0.002950093755773086,
+        -0.00016455055797890423,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        "Brier",
+        9763,
+        604,
+        0.08537410087983734,
+        0.08558937192657629,
+        -0.0003791454308801702,
+        -0.0009025859305105819,
+        0.000134357309384046,
+        9,
+        0,
+        0
+      ],
+      [
+        3,
+        "log loss",
+        9763,
+        604,
+        0.5050369935309797,
+        0.5052791168256079,
+        -2.632579136309696e-05,
+        -0.00041382374302075914,
+        0.00038275405742882105,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        "Brier",
+        9763,
+        604,
+        0.16459764188030312,
+        0.16469644425616498,
+        -1.8852642086752946e-05,
+        -0.0001890289919345425,
+        0.00015801795972869562,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "log loss",
+        9763,
+        604,
+        0.6718582778607862,
+        0.6718610934930385,
+        -6.066300466636363e-05,
+        -0.00031804851438579267,
+        0.00023079577343230448,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        "Brier",
+        9763,
+        604,
+        0.23985050991476872,
+        0.23985091246907736,
+        -3.126548069607416e-05,
+        -0.00015082297728157012,
+        0.0001042016719112123,
+        9,
+        0,
+        0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Refit 200 rotations of the added features per window. Test losses average openings. Paired gains weight writers equally.",
+    "limit": "Exploratory. Intervals use 2,000 writer resamples of fixed predictions. Missing posts can reflect the limits of the archive. No inference about actual silence.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_observation.py",
+      "docs/exchange/r42/dec19c/block-194/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md",
+      "docs/exchange/r42/dec19c/OBSERVATION.md",
+      "docs/exchange/r42/dec19c/RIVALS.md",
+      "docs/exchange/r42/dec19c/NEXT.md"
+    ]
+  }
+}

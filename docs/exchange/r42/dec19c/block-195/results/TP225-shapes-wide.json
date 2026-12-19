@@ -1,0 +1,401 @@
+{
+  "unit": "TP225-shapes-wide",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "126530f6783531b1c7ebbeb740e012d599daa536a3f7f3ef3405e7c1838ba911",
+  "planPin": "5a7e7812b7f8204d0af43ddab365f9f92b9d5d019eb0000a287eccda636632c4",
+  "queuePin": "3399089d9509de0f51c2f86ba570511da30406060abca5f89e2733af7c66a30f",
+  "codePin": "43c87f594555dfa4e8794ea1cbec536564932029eaf1513ab1294f5c27f8d15a",
+  "operatorPin": "948e28e1477bebd4ce66a2bd09d14cc5cf2857a31910fdf00384c532c253cb89",
+  "seconds": 2523.9681963999756,
+  "aggregate": {
+    "bench": [
+      [
+        12.35729409987107,
+        "b1c4af6dcdaf2312912aebfd4b3b20d75671a6a377475e759fe045b851ed92e1",
+        100332
+      ],
+      [
+        12.7940920998808,
+        "bb8ab9493ca159e6ba46fbfdc108f56db15b77d059a477e9c57e8426ce4aaf4b",
+        100332
+      ],
+      [
+        12.655900600133464,
+        "7e13113b02a63b3d223d8d2cc65f8e9d9e4356db100c4f1c3a9a930deb37e585",
+        100332
+      ]
+    ],
+    "blind": true,
+    "columns": [
+      "source",
+      "K",
+      "method",
+      "fits",
+      "development R2 vs mean",
+      "mean median half-match",
+      "dead",
+      "s/fit"
+    ],
+    "fits": 500,
+    "index": "af967598ef0cd889364c1a48c4a6786333cec85e954b708f967068a01250733e",
+    "outerRead": false,
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "planPin": "5a7e7812b7f8204d0af43ddab365f9f92b9d5d019eb0000a287eccda636632c4",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        "events",
+        48,
+        "PCA",
+        5,
+        0.5983727468431322,
+        0.501822093129158,
+        0.0,
+        0.17299437997862696
+      ],
+      [
+        "events",
+        48,
+        "cone",
+        40,
+        0.5763729016672186,
+        0.38988363519310953,
+        0.0,
+        1.428353492496535
+      ],
+      [
+        "events",
+        48,
+        "hard",
+        40,
+        0.23456609221523728,
+        0.6982698261737823,
+        0.1,
+        3.0808021074859426
+      ],
+      [
+        "events",
+        48,
+        "simplex",
+        40,
+        0.25120197622343465,
+        0.2727791802957654,
+        0.0,
+        7.99650461502024
+      ],
+      [
+        "events",
+        64,
+        "PCA",
+        5,
+        0.6627375641664434,
+        0.4449667692184448,
+        0.0,
+        0.1718271399382502
+      ],
+      [
+        "events",
+        64,
+        "cone",
+        40,
+        0.636505250677674,
+        0.37323734201490877,
+        0.0,
+        2.69021445751423
+      ],
+      [
+        "events",
+        64,
+        "hard",
+        40,
+        0.24701458069435822,
+        0.6470670446753501,
+        0.5,
+        3.5655175550142304
+      ],
+      [
+        "events",
+        64,
+        "simplex",
+        40,
+        0.2860355456624236,
+        0.29173269532620905,
+        0.0,
+        11.458584677486215
+      ],
+      [
+        "isear",
+        48,
+        "PCA",
+        5,
+        0.5948555581248973,
+        0.516298559308052,
+        0.0,
+        0.19800788001157343
+      ],
+      [
+        "isear",
+        48,
+        "cone",
+        40,
+        0.5705213850337613,
+        0.38528150990605353,
+        0.0,
+        1.5096278325014283
+      ],
+      [
+        "isear",
+        48,
+        "hard",
+        40,
+        0.22833899710987823,
+        0.684191070497036,
+        0.2,
+        3.2416437100037
+      ],
+      [
+        "isear",
+        48,
+        "simplex",
+        40,
+        0.2401272390607268,
+        0.2709833987057209,
+        0.0,
+        8.375323250010842
+      ],
+      [
+        "isear",
+        64,
+        "PCA",
+        5,
+        0.6590413547966516,
+        0.4500063359737396,
+        0.0,
+        0.18207281990908086
+      ],
+      [
+        "isear",
+        64,
+        "cone",
+        40,
+        0.631878933001676,
+        0.3625508524477482,
+        0.0,
+        2.834883602510672
+      ],
+      [
+        "isear",
+        64,
+        "hard",
+        40,
+        0.24040263745499063,
+        0.6479242786765098,
+        0.3,
+        3.7862808824924286
+      ],
+      [
+        "isear",
+        64,
+        "simplex",
+        40,
+        0.2702852505682615,
+        0.2844900473952293,
+        0.0,
+        11.796115375007503
+      ]
+    ],
+    "seconds": 2523.9681963999756,
+    "unit": "TP225-shapes-wide"
+  },
+  "sheet": {
+    "question": "Does a small dictionary reconstruct events from new writer groups?",
+    "prediction": "Compare reconstruction with the training mean and match directions across disjoint halves.",
+    "source": "Crowd-enVENT and ISEAR, held locally for research. No response, story, writer key or state released.",
+    "size": "6,600 and 7,666 reports. 500 development fits with each outer fold sealed. Elapsed 2523.968 seconds.",
+    "columns": [
+      "source",
+      "K",
+      "method",
+      "fits",
+      "development R2 vs mean",
+      "mean median half-match",
+      "dead",
+      "s/fit"
+    ],
+    "rows": [
+      [
+        "events",
+        48,
+        "PCA",
+        5,
+        0.5983727468431322,
+        0.501822093129158,
+        0.0,
+        0.17299437997862696
+      ],
+      [
+        "events",
+        48,
+        "cone",
+        40,
+        0.5763729016672186,
+        0.38988363519310953,
+        0.0,
+        1.428353492496535
+      ],
+      [
+        "events",
+        48,
+        "hard",
+        40,
+        0.23456609221523728,
+        0.6982698261737823,
+        0.1,
+        3.0808021074859426
+      ],
+      [
+        "events",
+        48,
+        "simplex",
+        40,
+        0.25120197622343465,
+        0.2727791802957654,
+        0.0,
+        7.99650461502024
+      ],
+      [
+        "events",
+        64,
+        "PCA",
+        5,
+        0.6627375641664434,
+        0.4449667692184448,
+        0.0,
+        0.1718271399382502
+      ],
+      [
+        "events",
+        64,
+        "cone",
+        40,
+        0.636505250677674,
+        0.37323734201490877,
+        0.0,
+        2.69021445751423
+      ],
+      [
+        "events",
+        64,
+        "hard",
+        40,
+        0.24701458069435822,
+        0.6470670446753501,
+        0.5,
+        3.5655175550142304
+      ],
+      [
+        "events",
+        64,
+        "simplex",
+        40,
+        0.2860355456624236,
+        0.29173269532620905,
+        0.0,
+        11.458584677486215
+      ],
+      [
+        "isear",
+        48,
+        "PCA",
+        5,
+        0.5948555581248973,
+        0.516298559308052,
+        0.0,
+        0.19800788001157343
+      ],
+      [
+        "isear",
+        48,
+        "cone",
+        40,
+        0.5705213850337613,
+        0.38528150990605353,
+        0.0,
+        1.5096278325014283
+      ],
+      [
+        "isear",
+        48,
+        "hard",
+        40,
+        0.22833899710987823,
+        0.684191070497036,
+        0.2,
+        3.2416437100037
+      ],
+      [
+        "isear",
+        48,
+        "simplex",
+        40,
+        0.2401272390607268,
+        0.2709833987057209,
+        0.0,
+        8.375323250010842
+      ],
+      [
+        "isear",
+        64,
+        "PCA",
+        5,
+        0.6590413547966516,
+        0.4500063359737396,
+        0.0,
+        0.18207281990908086
+      ],
+      [
+        "isear",
+        64,
+        "cone",
+        40,
+        0.631878933001676,
+        0.3625508524477482,
+        0.0,
+        2.834883602510672
+      ],
+      [
+        "isear",
+        64,
+        "hard",
+        40,
+        0.24040263745499063,
+        0.6479242786765098,
+        0.3,
+        3.7862808824924286
+      ],
+      [
+        "isear",
+        64,
+        "simplex",
+        40,
+        0.2702852505682615,
+        0.2844900473952293,
+        0.0,
+        11.796115375007503
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Development reconstruction and direction matching are recorded separately. No dictionary has been selected.",
+    "limit": "These are held-vector diagnostics. One inner validation partition per outer split. Sparse and continuous controls, matched nulls, transport and a blind freeze remain required. Centroids and labels are unavailable to this fit.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_geometry.py",
+      "docs/exchange/r42/dec19c/block-195/workstation_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md",
+      "docs/exchange/r42/dec19c/BOUNDARY.md"
+    ]
+  }
+}

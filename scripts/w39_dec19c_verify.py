@@ -210,6 +210,12 @@ def audit(w, n, report, inventory, remote):
             )
         elif k == "TP229-history":
             details = check_history(path, z, inventory["scripts/w39_dec19c_history.py"])
+        elif k == "TP229-propensity":
+            from w39_dec19c_propensity import audit as check_propensity
+
+            details = check_propensity(
+                path, z, inventory["scripts/w39_dec19c_propensity.py"]
+            )
         elif k in CARRY:
             from w39_dec19c_carry import audit as check_carry
 

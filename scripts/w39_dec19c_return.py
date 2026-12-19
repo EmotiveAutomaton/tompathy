@@ -33,6 +33,16 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k == "TP229-propensity":
+        return (
+            "propensity",
+            "Does knowing past positions help beyond knowing how often the writer accepts?",
+            "Compare the six-way history forecast with an acceptance-only update that preserves the ordinary option odds.",
+            CO,
+            "7,334 displays on 60 writers and 20 tasks. The conditional outcome uses chosen displays only.",
+            "Gains favor the candidate. Uncertainty groups fixed predictions by writer and by prompt. Drop limits omit one prompt at a time.",
+            "Observed history is not exchangeable across writers, tasks or ordered suggestions. No randomization claim. The request groups and four depths overlap.",
+        )
     if k in CARRY:
         assert z["layer"] == CARRY[k][0] and z["outerRead"] is False
         return (
@@ -572,6 +582,8 @@ def build():
                 or k in ROTATIONS
             ):
                 files.append(PUBLIC + "/RESERVE.md")
+            if k == "TP229-propensity":
+                files.append(PUBLIC + "/PROPENSITY.md")
             if k in TIES or k in TURN_TRANSFER:
                 files.append(PUBLIC + "/TIES.md")
             if op == "ablation" or k in OBSERVATION[2:]:

@@ -1,0 +1,40 @@
+{
+  "block": 194,
+  "codePin": "d292652daaa9650c3222776acd1e0e1ddcae87fabd0df8846178ba1ae7e94059",
+  "lane": "spark_cpu",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "queuePin": "f1ced6f7068193f3d547e0e84c4dc4fa01c3fb2ce6de2bc99c8313705cb286b7",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "units": [
+    {
+      "expected": "cards/TP233-cadence/result.json",
+      "id": "TP233-cadence",
+      "inputPins": [
+        "2467f8bc16c995900d8623119edfae633352807950b9ebd80cbc9f27aec890f4",
+        "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2"
+      ],
+      "maxSeconds": 900,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP233-innovation/result.json",
+      "id": "TP233-innovation",
+      "inputPins": [
+        "2467f8bc16c995900d8623119edfae633352807950b9ebd80cbc9f27aec890f4",
+        "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2"
+      ],
+      "maxSeconds": 900,
+      "park": 1797780600
+    },
+    {
+      "expected": "cards/TP233-hazard/result.json",
+      "id": "TP233-hazard",
+      "inputPins": [
+        "2467f8bc16c995900d8623119edfae633352807950b9ebd80cbc9f27aec890f4",
+        "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2"
+      ],
+      "maxSeconds": 3600,
+      "park": 1797780600
+    }
+  ]
+}

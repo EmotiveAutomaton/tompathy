@@ -123,7 +123,13 @@ CARRY = {
     "TP225-carry-early": (2, ((185, "G80-early"),)),
     "TP225-carry-late": (5, ((190, "G80-late"),)),
 }
-W += list(CPU_VIEWS) + list(TRANSPORT) + list(ROTATIONS) + list(CARRY)
+W += (
+    list(CPU_VIEWS)
+    + list(TRANSPORT)
+    + list(ROTATIONS)
+    + list(CARRY)
+    + ["TP229-propensity"]
+)
 
 
 def check_device_order(number, names):
@@ -179,6 +185,7 @@ RUNTIME = {
     "TP225-shapes": 15800,
     "TP225-shapes-wide": 15800,
     "TP229-click": 3600,
+    "TP229-propensity": 600,
     "TP228-arena": 3600,
     "TP228-votes": 5400,
     "TP228-optimizer": 3000,
@@ -202,6 +209,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name == "TP229-propensity":
+        from w39_dec19c_propensity import run
+
+        return run
     if name in CARRY:
         from w39_dec19c_carry import run
 
@@ -270,6 +281,10 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name == "TP229-propensity":
+        from w39_dec19c_propensity import refs
+
+        return refs(w)
     if name in CARRY:
         from w39_dec19c_carry import refs
 
@@ -814,6 +829,7 @@ def main():
         from w39_dec19c_observation import fixture as opportunity_fixture
         from w39_dec19c_omission import fixture as omission_fixture
         from w39_dec19c_orientation import fixture as orientation_fixture
+        from w39_dec19c_propensity import fixture as propensity_fixture
         from w39_dec19c_ties import fixture as tie_fixture
         from w39_dec19c_transport import fixture as transport_fixture
 
@@ -824,6 +840,7 @@ def main():
         assert ablation_fixture()
         assert omission_fixture()
         assert orientation_fixture()
+        assert propensity_fixture()
         assert carry_fixture()
         assert tie_fixture()
         assert views_fixture() and transport_fixture()
@@ -834,7 +851,7 @@ def main():
         # Keep CPU permits separate from the three exact workstation GPU sequences.
         reserved_cpu = {
             TRANSPORT[0]: 198,
-            "TP225-match-final": 200,
+            "TP229-propensity": 200,
             "TP228-tie-text": 202,
             "TP228-one-to-many": 204,
         }
@@ -877,7 +894,7 @@ def main():
             ("spark_cpu", list(OMISSIONS)),
             ("workstation_cpu", ["TP225-shapes-wide"]),
             ("workstation_cpu", [*TRANSPORT, *ROTATIONS, *CARRY, *list(CPU_VIEWS)[:4]]),
-            ("workstation_cpu", list(CPU_VIEWS)[4:]),
+            ("workstation_cpu", ["TP229-propensity", *list(CPU_VIEWS)[4:]]),
             ("spark_cpu", list(TIES)[:4]),
             ("spark_cpu", [*TURN_TRANSFER, *list(TIES)[4:]]),
         ]:

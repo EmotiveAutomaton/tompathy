@@ -1,10 +1,56 @@
-**December 19, 11:22 Pacific · W CPU active on the length control and B CPU active on prompt interactions. W was dry from 06:16:59 to 11:21:39 and B from 06:16:23 to 11:21:52 between checks.**
+**Both CPUs active in Gear 2. W was free 12:19:58–12:25:01 and 13:09:23–13:10:07 Pacific. B was free 12:28:34–12:29:24 and 12:32:23–12:33:35. The gaps were for checks and handoffs.**
 
 # Can the writer change their mind?
 
 [Unit ledger and commands](r42/DEC19C_UNIT_STATE.md) · [Campaign registration](r42/dec19c/REGISTRATION.md) · [Prior Sunday return](THEORY_RETURN_2026-12-20.md) · [Exchange check](NS1/T/dec19c/01-bind/INDEX.md) · [Two aggregate estimates](NS1/T/dec19c/02-check/INDEX.md)
 
 **Corrections.** The earlier 23.55% loss figure counted any loss of text. Only 100 of 5,699 insertions disappeared completely by session end. The replay originally conflated assigned and eligible training writers. Of 36 assigned, 35 had qualifying displays. The 12 calibration and 13 test writers were unchanged. The old gain reproduced on its 1,628 test displays. A Windows file replacement failed during a later fit. We checked all 71 completed fits before resuming at the first missing one.
+
+### Fourth return · Saturday, December 19 at 13:15 Pacific
+
+**50 verified campaign reports, nine new.** **The seven-day result did not survive a stronger test.** Earlier, when each writer counted equally, adding the reader score saved .005011 nats. A simple alternative explanation was that writers who post frequently are both easier to predict and more heavily represented. We held the same 9,763 openings from 604 writers fixed. There were 8,790 returns within seven days. Giving the comparison model the writer’s recent posting rhythm reversed the result.
+
+| Seven-day comparison | Mean loss per opening, rival → expanded | Gain per writer in nats, 95% interval |
+|---|---|---|
+| [Recent posting frequency on both sides](r48/R42-TP233-cadence.md) | .306575 → .307494 | −.001304 [−.002326, −.000408] |
+| [Latest reading above or below the earlier mean](r48/R42-TP233-innovation.md) | .306664 → .307696 | −.001390 [−.002130, −.000702] |
+| [Probability model with no clipping](r48/R42-TP233-hazard.md) | .301971 → .302845 | −.001496 [−.002950, −.000165] |
+
+Negative gain means a worse forecast. All five weighting rules from equal writers to equal openings gave negative seven-day gains in all three checks. Each had zero false passes among 200 rotations. Intervals use 2,000 whole-writer resamples of the saved forecasts. The three-day deviation estimate was positive at .000086 [.000032, .000165], far below .005. These exploratory comparisons reuse the same records. **STALLED** for the extra forecasting value of the readings. An opening in an archive tells us little about a writer’s reason for returning.
+
+**What explains the vote?** Adding [prompt and style interactions](r48/R42-TP228-interaction.md) saved .000317 nats [−.000632, .001159] on 13,784 second-draw decisions. The pooled split gave −.000457 [−.002074, .001159] on 5,422 decisions. With [completion cues removed](r48/R42-TP228-finish-free.md), adding prompt interactions and shared words together gave −.000415 [−.001134, .000279] and −.000764 [−.001998, .000524]. All four missed .005. Each had zero false passes in 200 refits. The panels overlap. These are forecasts of recorded votes, with no individual history or later welfare outcome.
+
+**What does masking change?** At width 32, [matched length control](r48/R42-TP225-control-grid.md) versus [emotion mask](r48/R42-TP225-mask-grid.md) gave PCA reconstruction R² of .659963 versus .659963 in Crowd-enVENT and .663066 versus .662514 in ISEAR. Agreement between independent training halves was .619 versus .610 and .653 versus .619. Similar reconstruction under both masks makes it especially important to check whether the directions transfer and whether a smooth cloud can produce the same stability.
+
+**Acceptance and choice gave different answers.** In [TP229-history](r48/R42-TP229-history.md) a writer’s earlier closed sessions could inform a later task. No session from the target task bucket could supply history. There were 7,334 displays from 60 writers on 20 tasks. With all eligible earlier choices and the ordinary forecast where no history was available, the overall six-way gain was .014097 nats by writer [.000184, .029731] and .014331 by prompt [−.024816, .050806].
+
+| What history predicted | Writer gain [95% interval] | Prompt gain [95% interval] |
+|---|---|---|
+| Accept or dismiss, 7,334 displays | .012433 [.004073, .021556] | .020515 [.010745, .031105] |
+| Which of five, 5,699 selections | .004960 [−.012309, .024509] | −.004318 [−.044091, .034574] |
+
+**PROMISING · DESCRIPTIVE ONLY** for acceptance. The gain does not establish a better choice of text. Only 13 displays from six writers had a comparable donor for the full history. The score for that comparison was withheld. The [next control](r42/dec19c/PROPENSITY.md) discards all information about positions in the earlier menus and asks how much gain remains. Four history depths, 5,092 session records and all four forecast files verified. The study took 131.1 seconds.
+
+**Wider representations.** On the [original held vectors](r48/R42-TP225-shapes-wide.md), going from 48 to 64 PCA axes raised reconstruction R² from .598 to .663 in Crowd-enVENT and .595 to .659 in ISEAR. At the same time, average median agreement between training halves fell from .502 to .445 and .516 to .450. The upper boundary is still open. These 500 new fits and three pilots took 2,524.0 seconds. No additional width is authorized and this vector series is separate from the masked layer comparisons.
+
+The [late-layer fit](r48/R42-G80-late.md) raised continuous width-32 reconstruction to .621 in Crowd-enVENT and .645 in ISEAR, from .608 and .610 at layer four. Yet median direction matches averaged just .315 and .314 across starts and folds, well below .85. That is why the next comparisons test rotation, transfer between archives and smooth simulated data before attempting any interpretation.
+
+**Verification.** The device used 3,204.6 of 5,710.0 elapsed seconds, with at least 6,108 MiB free at the checks and a maximum observed matrix-product difference of 7.28 × 10⁻⁶ or less. All 3,366 arrays and sidecars matched. The control grid took 3,494.8 seconds for 1,970 fits and three excluded pilots. Spark verified 816 vote and 1,836 reappearance records where they were produced. The two vote studies took 2,150.3 and 1,849.5 seconds. The three reappearance studies took 35.0, 34.1 and 107.2 seconds. All new reports are exploratory with **no ledger row** for promotion.
+
+### How long could these queues last?
+
+At the checks both machines were in Gear 2. [Workstation CPU block 198](r42/dec19c/block-198/) started at 13:10:07. By 13:14 it had finished the first two transfers, 1,125 pairs each, and entered the orientation check. Its eleven units share a release. Their results await that verification. At the previous grid rate the four large grids alone take about 4.7 hours, putting the earliest rough finish near 18:00 before the other work. The workstation device [started four comparisons](r42/dec19c/block-199/) at 12:57:23. G80-wide had saved 96 of 806 files at 13:06. Control, raw and last-token views follow in that order. At the wider fit’s initial rate and the last completed layer’s 1.70 seconds per fit, this places the device near 18:55. G60 stays reserved.
+
+Spark's [eight conditional vote comparisons](r42/dec19c/block-197/) started at 12:33:35. At 13:14 the first had finished draw controls and saved 189 of 200 pooled controls. Its draw trials took 4.63–4.77 seconds and pooled trials took 7.66–7.95. The earlier related fits and this first pace imply roughly 17:00–18:30 for the block. Q85 separately held the Spark GPU at 13:06 with 282,761 of 304,346 rows saved, 282,760 valid. The last 1,960 rows took 42 minutes. At that pace the rest would run to about 20:53, ahead of Q93 and TP211 stage one. The posting comparisons use an older frozen prefix. No partial Q85 result is used as a completed panel.
+
+| Lane | Backlog measured or estimated from closely related runs | Remaining shortfall against about 55 hours per lane |
+|---|---|---|
+| W CPU | About 4.7 hours of grids in [198](r42/dec19c/block-198/) plus 4.4 in reserve. Transfers and rotations add time. | About 46 hours |
+| W GPU | About 5.7 hours of active work and 9.5 of conditional reserve | About 40 hours |
+| B CPU | About 4–5 hours of conditional refits. Eight more comparisons are built. | About 50–51 hours |
+| B GPU | About 7.8 hours remaining on Q85. Later work retains its existing order. | About 47 hours |
+
+Only one runner per lane. The target is three times the roughly 18.3 hours left to the Sunday park. The estimates have at least 25% uncertainty. The extra [workstation comparisons](r42/dec19c/RESERVE.md) and [Spark tests of ties and transfer](r42/dec19c/TIES.md) have their own IDs. No measured hours are credited for methods without comparable timing, unverified staging, or work still in development. No new process has been armed for an occupied slot. PRISM, Cheng and SycoDrift still lack approved staging markers. The next existing check is 17:15 Pacific. Starts close Sunday at 06:00, park is at 07:30, evidence locks at 08:15 and the return is due at 09:00. A cap or scheduled check provides no guarantee of continuous coverage.
 
 ### Third return · December 19 at the 11:15 Pacific check
 

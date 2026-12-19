@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "Verify 190, 192, 193 and Q85 at the next check. Require native exit, lease release and every saved shard before filing. Keep G60 held. See NEXT.md for both CPU queues and the two separate G80 permits. Retain Sunday cutoffs.",
-    "workstationCPU": "192 TP225-control-grid, 40 of 985 first-source fits at 11:22",
+    "nextPriority": "At the next scheduled check verify 197, 198, 199 and Q85 once against their exact owner receipts. The CPU workers turn over inside each signed queue. Require the recorded dispatchers, then check each current unit’s own lease and identity. Verify releases, all sidecars and follow-up checks before landing. Keep existing reservations and Sunday cutoffs. Check the remaining clock before sizing fresh successors.",
+    "workstationCPU": "198, 11 units across transfer, orientation and matched controls",
     "gate": {
       "opened": [
         "finished"
@@ -5224,6 +5224,7 @@
       "G78",
       "G80",
       "G80-early",
+      "G80-late",
       "Q78",
       "Q79",
       "Q80",
@@ -5676,10 +5677,14 @@
       "TP222-stop",
       "TP225-blind",
       "TP225-control",
+      "TP225-control-grid",
       "TP225-mask-grid",
       "TP225-masked",
       "TP225-shapes",
+      "TP225-shapes-wide",
       "TP228-arena",
+      "TP228-finish-free",
+      "TP228-interaction",
       "TP228-null",
       "TP228-optimizer",
       "TP228-overlap",
@@ -5692,23 +5697,27 @@
       "TP228-transfer",
       "TP228-votes",
       "TP229-click",
+      "TP229-history",
       "TP229-replay",
       "TP229-rework",
       "TP229-survival",
       "TP231-key",
       "TP233-balanced",
+      "TP233-cadence",
       "TP233-change",
       "TP233-chronology",
       "TP233-context",
       "TP233-donor",
       "TP233-endpoints",
+      "TP233-hazard",
+      "TP233-innovation",
       "TP233-memory",
       "TP233-observation",
       "TP233-opening",
       "TP233-rebound",
       "TP235-fit"
     ],
-    "lastCheckpoint": "docs/exchange/r42/dec19c/block-193/armed.json",
+    "lastCheckpoint": "docs/exchange/r42/dec19c/block-198/armed.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5733,16 +5742,22 @@
     },
     "latestCompletion": {
       "blocks": [
-        185,
-        186,
-        189
+        190,
+        192,
+        193,
+        194,
+        195
       ],
       "newUnits": [
-        "G80-early",
-        "TP225-mask-grid",
-        "TP228-overlap",
-        "TP233-balanced",
-        "TP233-endpoints"
+        "G80-late",
+        "TP225-control-grid",
+        "TP225-shapes-wide",
+        "TP228-finish-free",
+        "TP228-interaction",
+        "TP229-history",
+        "TP233-cadence",
+        "TP233-hazard",
+        "TP233-innovation"
       ],
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md"
     },
@@ -5759,14 +5774,14 @@
       "workstation": {
         "dry": false,
         "drySince": null,
-        "previousDrySince": "2026-12-19T06:16:59-08:00",
-        "activeSince": "2026-12-19T11:21:39-08:00"
+        "previousDrySince": "2026-12-19T13:09:23-08:00",
+        "activeSince": "2026-12-19T13:10:07-08:00"
       },
       "spark": {
         "dry": false,
         "drySince": null,
-        "previousDrySince": "2026-12-19T06:16:23-08:00",
-        "activeSince": "2026-12-19T11:21:52-08:00"
+        "previousDrySince": "2026-12-19T12:32:23-08:00",
+        "activeSince": "2026-12-19T12:33:35-08:00"
       }
     },
     "december15": {
@@ -5952,7 +5967,7 @@
         ]
       }
     },
-    "sparkCPU": "193 TP228-interaction, seven of 200 draw controls at 11:22. TP228-finish-free follows.",
+    "sparkCPU": "197, eight conditional votes. First comparison at 189 of 200 pooled refits at 13:14.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -6829,7 +6844,7 @@
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
       "inventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
       "started": "2026-12-19T10:53:17+00:00",
-      "status": "Third return. 41 verified reports. G80-late, TP225-control-grid, TP228-interaction then TP228-finish-free, inherited Q85. Gear 2 on both hosts.",
+      "status": "Fourth return. 50 verified reports. Gear 2 on both machines. CPU blocks 198 and 197, workstation device 199 and inherited Q85. See the current plan for each queue and the private observation time for each worker.",
       "freeze": 1797775200,
       "drain": 1797780600,
       "evidence": 1797783300,
@@ -7076,6 +7091,74 @@
           ],
           "queuePin": "8ce452a78dd5b09b9763d2620c0428d7aaa7368d500234e21efffd36312feac7",
           "codePin": "355851e3ff3c5c388214cf7fb12ea367f6b6c8c91976f1a040a67b2d2a4e0e0b"
+        },
+        "194": {
+          "plan": "docs/exchange/r42/dec19c/block-194/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP233-cadence",
+            "TP233-innovation",
+            "TP233-hazard"
+          ],
+          "queuePin": "f1ced6f7068193f3d547e0e84c4dc4fa01c3fb2ce6de2bc99c8313705cb286b7",
+          "codePin": "d292652daaa9650c3222776acd1e0e1ddcae87fabd0df8846178ba1ae7e94059"
+        },
+        "195": {
+          "plan": "docs/exchange/r42/dec19c/block-195/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP229-history",
+            "TP225-shapes-wide"
+          ],
+          "queuePin": "3399089d9509de0f51c2f86ba570511da30406060abca5f89e2733af7c66a30f",
+          "codePin": "43c87f594555dfa4e8794ea1cbec536564932029eaf1513ab1294f5c27f8d15a"
+        },
+        "197": {
+          "plan": "docs/exchange/r42/dec19c/block-197/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP228-completion",
+            "TP228-size",
+            "TP228-subwords",
+            "TP228-words",
+            "TP228-layout",
+            "TP228-tone",
+            "TP228-diction",
+            "TP228-presentation"
+          ],
+          "queuePin": "d1a7e927297563a775bf3127072b4bc39e2c36e06c0415df46c7ba017b424bb7",
+          "codePin": "b2edbceec63b1d4dea136f3cb21eab976b69e92c1720680ba3020f23ea09c69e"
+        },
+        "198": {
+          "plan": "docs/exchange/r42/dec19c/block-198/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP225-transport",
+            "TP225-transport-control",
+            "TP225-orientation",
+            "TP225-orientation-control",
+            "TP225-carry-main",
+            "TP225-carry-early",
+            "TP225-carry-late",
+            "TP225-smooth",
+            "TP225-final",
+            "TP225-early",
+            "TP225-late"
+          ],
+          "queuePin": "c039b218924336a6cd868c7396a43651ae0c8ac040432b4e60330bf76229f4f6",
+          "codePin": "c68192457040f5a72438c41653034b8b59ebea95ef4c80ad35ab9fc307ca0d7f"
+        },
+        "199": {
+          "plan": "docs/exchange/r42/dec19c/block-199/workstation_gpu-plan.json",
+          "lane": "workstation_gpu",
+          "units": [
+            "G80-wide",
+            "G80-control",
+            "G80-raw",
+            "G80-final"
+          ],
+          "queuePin": "4ab20e3365cff2833f32e7d297ee39bd4c95dc32e635b3c383ceb06b6c0782c3",
+          "codePin": "cdd8f7fe748d8e3a5ab1f8fa417af969f442bef60145572fff64733ea04eb1c9"
         }
       },
       "reports": [
@@ -7087,12 +7170,17 @@
         "G78",
         "G80",
         "G80-early",
+        "G80-late",
         "TP225-blind",
         "TP225-control",
+        "TP225-control-grid",
         "TP225-mask-grid",
         "TP225-masked",
         "TP225-shapes",
+        "TP225-shapes-wide",
         "TP228-arena",
+        "TP228-finish-free",
+        "TP228-interaction",
         "TP228-null",
         "TP228-optimizer",
         "TP228-overlap",
@@ -7105,16 +7193,20 @@
         "TP228-transfer",
         "TP228-votes",
         "TP229-click",
+        "TP229-history",
         "TP229-replay",
         "TP229-rework",
         "TP229-survival",
         "TP231-key",
         "TP233-balanced",
+        "TP233-cadence",
         "TP233-change",
         "TP233-chronology",
         "TP233-context",
         "TP233-donor",
         "TP233-endpoints",
+        "TP233-hazard",
+        "TP233-innovation",
         "TP233-memory",
         "TP233-observation",
         "TP233-opening",
@@ -7122,11 +7214,11 @@
         "TP235-fit"
       ],
       "ns1ManifestPin": "94eae38f21e2404b450d71f4e7dc11fb00cc64b32c5dd8e328d3744b2944da09",
-      "asOf": "2026-12-19T11:22:42-08:00",
+      "asOf": "2026-12-19T13:15:22-08:00",
       "active": {
-        "workstation_gpu": "G80-late",
-        "workstation_cpu": "TP225-control-grid",
-        "spark_cpu": "TP228-interaction",
+        "spark_cpu": "TP228-completion",
+        "workstation_cpu": "TP225-orientation",
+        "workstation_gpu": "G80-wide",
         "spark_gpu": "Q85"
       },
       "waiting": [
@@ -7136,17 +7228,29 @@
       ],
       "successors": {
         "workstation_cpu": [
-          "TP229-history",
-          "TP225-shapes-wide"
+          "TP229-propensity",
+          "TP225-match-final",
+          "TP225-raw-final",
+          "TP225-early-control",
+          "TP225-late-control"
         ],
         "spark_cpu": [
-          "TP233-cadence",
-          "TP233-innovation",
-          "TP233-hazard"
+          "TP228-tie-text",
+          "TP228-tie-context",
+          "TP228-tie-words",
+          "TP228-tie-grams",
+          "TP228-one-to-many",
+          "TP228-many-to-one",
+          "TP228-tie-overlap",
+          "TP228-tie-products"
         ],
         "workstation_gpu": [
-          "G80-wide",
-          "G80-control"
+          "G80-raw-final",
+          "G80-control-final",
+          "G80-early-final",
+          "G80-late-final",
+          "G80-early-raw",
+          "G80-late-raw"
         ],
         "spark_gpu": [
           "Q93",
