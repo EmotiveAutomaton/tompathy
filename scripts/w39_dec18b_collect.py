@@ -55,6 +55,7 @@ def collect(n):
                 "TP216-transfer",
                 "TP216-replication",
                 "TP216-interaction",
+                "TP216-cost",
                 "TP219-removal",
                 "TP219-practice",
                 "TP221-tasks",

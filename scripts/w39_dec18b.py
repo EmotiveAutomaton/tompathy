@@ -33,14 +33,14 @@ JOBS = {
     "Q97": "B-transfer",
 }
 UNITS = {
-    "TP213": "inventory prefix mirror budget known",
+    "TP213": "inventory prefix mirror budget known resolution",
     "TP214": "audit floor contest cross",
-    "TP215": "bind six retain depth augment",
-    "TP216": "made corner visible transfer replication interaction",
+    "TP215": "bind six retain depth augment joint",
+    "TP216": "made corner visible transfer replication interaction cost",
     "TP217": "source regimes",
     "TP218": "anchor shift online grid",
     "TP219": "practice removal",
-    "TP220": "editor replay",
+    "TP220": "editor replay layout",
     "TP221": "tasks transfer",
     "TP222": "optimizer factorial expand power human",
     "TP223": "table",
@@ -65,6 +65,14 @@ def cutoff(start, seconds=0, now=None):
 def routes(name):
     if name not in KNOWN:
         raise ValueError("Unknown weekend unit: " + name)
+    if name in ("TP213-resolution", "TP220-layout", "TP216-cost"):
+        from w39_dec18b_reserve import run
+
+        return run
+    if name == "TP215-joint":
+        from w39_dec18b_joint import run
+
+        return run
     if name in ("TP215-augment", "TP216-replication", "TP216-interaction"):
         from w39_dec18b_augment import run
 
@@ -254,6 +262,21 @@ def arm(number, label, names):
             routes(name)
             args = ["card42", name]
             target = f"cards/{name}/result.json"
+            if name in ("TP213-resolution", "TP220-layout"):
+                refs = ["../../docs/exchange/r42/dec18b/RESERVE.md"]
+                if name == "TP213-resolution":
+                    refs += [
+                        "cards/TP215-bind/menus.jsonl",
+                        "cards/TP215-bind/result.json",
+                        "cards/TP215-joint/result.json",
+                        "cards/TP215-joint/joint.npz",
+                    ]
+                else:
+                    refs += [
+                        "../../research/dec18b/cases.json",
+                        "jobs/G69/done.json",
+                        "jobs/G69/predictions.npz",
+                    ]
             if name == "TP215-bind":
                 refs = [
                     "../bench/two-day-input-config.json",
@@ -269,13 +292,24 @@ def arm(number, label, names):
                     ]
             if name == "TP220-editor":
                 refs = ["../../research/dec18b/cases.json"]
-            if name in ("TP220-replay", "TP216-visible", "TP215-augment"):
+            if name in (
+                "TP220-replay",
+                "TP216-visible",
+                "TP215-augment",
+                "TP215-joint",
+            ):
                 refs = [
                     "cards/TP215-bind/result.json",
                     "cards/TP215-bind/menus.jsonl",
                     "../../research/dec18b/cases.json",
                     "jobs/G68/done.json",
                     "../../docs/exchange/r42/dec18b/SECOND_BLOCK.md",
+                ]
+            if name == "TP215-joint":
+                refs += [
+                    "cards/TP215-augment/result.json",
+                    "jobs/G72/done.json",
+                    "../../docs/exchange/r42/dec18b/JOINT.md",
                 ]
             if name == "TP215-augment":
                 refs += [
