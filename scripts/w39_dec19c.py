@@ -9,6 +9,7 @@ import time
 from pathlib import Path
 
 import word_table_lane as lane
+from w39_dec19c_time import SERIES
 from w39_lock import END, Park, check
 
 PACKET = "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md"
@@ -35,8 +36,9 @@ TAPS = {
 W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
 W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid"]
-B += B_NEXT + ["TP228-parity"]
+B += B_NEXT + ["TP228-parity"] + SERIES
 RUNTIME = {
+    "TP233-donor": 8400,
     "G77": 7200,
     "G78": 10800,
     "TP235-fit": 600,
@@ -79,6 +81,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in SERIES:
+        from w39_dec19c_time import run
+
+        return run
     if name == "TP235-fit":
         from w39_dec19c_editor import fit as run
     elif name == "TP229-rework":
@@ -101,6 +107,10 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in SERIES:
+        from w39_dec19c_time import PATHS
+
+        return PATHS if name == SERIES[0] else []
     if name in ("TP231-key", "TP228-parity"):
         return []
     if name == "TP228-transfer":
@@ -266,6 +276,10 @@ def arm(number, label, names):
     fixtures()
     for name in names:
         scope(name, label)
+    if set(names) & set(SERIES):
+        from w39_dec19c_time import fixture
+
+        assert fixture()
     if (
         lane.pin(reg.ROOT / PACKET) != PIN
         or hashlib.sha256(
@@ -344,6 +358,11 @@ def arm(number, label, names):
             args = ["card42", name]
             target = f"cards/{name}/result.json"
             refs = inputs(wk, name)
+            if name in SERIES[1:] and SERIES[0] not in names[: names.index(name)]:
+                refs = [
+                    "cards/TP233-opening/panel.npz",
+                    "cards/TP233-opening/result.json",
+                ]
         else:
             from w39_dec19c_gpu import gpu_inputs
 
@@ -392,6 +411,9 @@ def arm(number, label, names):
                         "G74": ["G73"],
                         "G76": ["G75"],
                         "G78": ["G77"],
+                        "TP233-chronology": ["TP233-opening"],
+                        "TP233-change": ["TP233-opening", "TP233-chronology"],
+                        "TP233-donor": ["TP233-opening", "TP233-change"],
                     }.get(name, [])
                     if x in names
                 ],
@@ -404,6 +426,14 @@ def arm(number, label, names):
                 "filler": False,
             }
         )
+        if name in SERIES:
+            from w39_dec19c_time import PREFIX
+
+            plan["units"][-1]["readerPrefix"] = {
+                "rows": 138967,
+                "sha256": PREFIX,
+                "job": "Q85",
+            }
     if plan["deadline_unix"] != END:
         raise ValueError("Old clock changed")
     if remote:
@@ -433,6 +463,11 @@ def arm(number, label, names):
                     "maxSeconds": u["maxSeconds"],
                     "park": DRAIN,
                     "inputPins": list(u["inputPins"].values()),
+                    **(
+                        {"readerPrefix": u["readerPrefix"]}
+                        if "readerPrefix" in u
+                        else {}
+                    ),
                     "expected": u["expected"][0][len(base) + 1 :],
                 }
                 for u in plan["units"]
@@ -482,6 +517,7 @@ def main():
             ("spark_cpu", B_NEXT),
             ("workstation_cpu", W_NEXT),
             ("spark_cpu", ["TP228-parity"]),
+            ("spark_cpu", SERIES),
             ("workstation_cpu", ["TP225-mask-grid"]),
             ("workstation_cpu", ["TP225-control-grid"]),
         ]:

@@ -14,6 +14,34 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k.startswith("TP233-"):
+        title, finding = {
+            "TP233-opening": (
+                "Does the frozen blog panel match the relative calendar?",
+                "Verified all 138,829 keys and the historical TP193 prefix. Tied days are excluded from ordered transitions.",
+            ),
+            "TP233-chronology": (
+                "How much dated transition evidence survives strict ordering?",
+                "Transition counts use strictly increasing unique dates, including every intervening opening. Boundary-crossing pairs are excluded.",
+            ),
+            "TP233-change": (
+                "Do personal transition residuals improve future pleasantness forecasts?",
+                "The first seven-day lag is primary. The comparison uses the simplest development winner and future months only.",
+            ),
+            "TP233-donor": (
+                "Can a different writer's transition residual mimic the result?",
+                "Each screen uses 200 locally matched donor permutations. At 21 false passes the corresponding interpretation is void.",
+            ),
+        }[k]
+        return (
+            "time",
+            title,
+            "Predict the next reading within seven days against persistence, static writer, population or additive rivals.",
+            "Previously studied Blog Authorship openings and fixed Q85 pleasantness readings. Local aggregate use.",
+            "852 priority writers. A capped and incomplete panel. No demographic fields.",
+            finding,
+            "Threshold and transition estimates use the first months only. The primary gain is .005 nats with a positive lower limit. Intervals resample whole writers 2,000 times on fixed forecasts. Donors preserve the outcomes and the baseline. Later openings depend on observation. This is a reader score. No human state or independent replication.",
+        )
     if k in ("G77", "G78"):
         view = (
             "raw simplex and cone"
