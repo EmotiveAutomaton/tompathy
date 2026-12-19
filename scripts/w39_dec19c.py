@@ -21,11 +21,13 @@ HOLD = "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e"
 CACHE = "week42/dec19c"
 PUBLIC = "docs/exchange/r42/dec19c"
 
-JOBS = {}
+JOBS = {"G73": "events", "G74": "isear"}
 ARENA = "/home/agent/.local/share/sounding-line-archive/20261205-r41/arena-human-preference-55k"
 W = ["TP229-replay", "TP229-survival", "TP229-click", "TP225-blind", "TP225-shapes"]
 B = ["TP228-arena", "TP228-votes", "TP228-optimizer"]
 RUNTIME = {
+    "G73": 7200,
+    "G74": 7800,
     "TP225-blind": 3600,
     "TP225-shapes": 15800,
     "TP229-click": 3600,
