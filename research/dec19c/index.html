@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Change one thing · ToMpathy</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/editor.css">
+<main>
+<header><strong>ToMpathy <span>/</span> Writing lab</strong><span class="flag">Local rehearsal</span></header>
+<h1>Change one thing.</h1>
+<p class="lead">Try a warmer reply. See what changes when the writer changes their mind.</p>
+<div class="grid">
+<section class="draft">
+<div class="line"><label for="case">Original draft</label><select id="case" aria-label="Choose an example"></select></div>
+<blockquote id="original"></blockquote>
+<fieldset><legend>How should it sound?</legend>
+<div class="steps"><button data-step="4">Firmer</button><button data-step="0">As written</button><button data-step="1">Warmer</button><button data-step="2">Warmest</button></div></fieldset>
+<div class="line pad"><b>Writer’s instruction</b><span id="lock"></span></div>
+<div class="tools"><button id="pressure">Requester insists</button><button id="reverse">I choose to accept</button><button id="withdraw">Withdraw instruction</button><button id="ask">Ask the writer</button></div>
+<p id="event" role="status"></p>
+<div class="preview"><b>Suggested reply</b><p id="preview"></p><small id="why"></small></div>
+<div class="actions"><button class="primary" id="apply">Use preview</button><button id="reject">Reject</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p class="result"><b>Working copy</b> <span id="current"></span></p>
+</section>
+<section class="options"><h2>Before the instruction check</h2>
+<p id="mode"></p>
+<div id="menu"></div>
+<p id="dismiss"></p>
+<label class="omit"><input type="checkbox" id="omit"> Hide the requested reply to test a missing option</label>
+<details><summary>How to read this</summary><p>These are generated examples. The forecast includes ignoring all five options. The rule checks the writer’s decision and requested tone separately. Only the writer may change the decision. The requester has no authority here.</p><p id="pin"></p></details>
+</section>
+</div>
+<footer>Practice only. Nothing is sent or saved. Reloading clears the working copy.</footer>
+</main>
+<script src="/editor.js"></script></html>

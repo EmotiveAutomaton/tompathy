@@ -10,15 +10,36 @@ import word_table_lane as lane
 from w39_dec18b_gpu import device
 from w39_dec19c import DRAIN, HOLD, PIN, REG, RUNTIME, authorize, cutoff, digest
 from w39_dec19c_states import extract
-from w39_dec19c_states import inputs as gpu_inputs
+from w39_dec19c_states import inputs as state_inputs
 from w39_lock import Park, check
 
 SPECS = {
+    "G77": {177, 178, 179, 180, 181, 182},
+    "G78": {177, 178, 179, 180, 181, 182, 183},
     "G75": {175, 176, 177},
     "G76": {175, 176, 177, 178, 179},
     "G73": {173, 174, 175},
     "G74": {173, 174, 175, 176, 177, 178},
 }
+
+
+def gpu_inputs(w, name):
+    if name in ("G77", "G78"):
+        from w39_dec19c_data import tap_files
+
+        return [
+            "workstation-gpu-hold.json",
+            *[
+                f"week42/dec18b/runtime/onnxruntime/capi/{s}"
+                for s in (
+                    "DirectML.dll",
+                    "onnxruntime.dll",
+                    "onnxruntime_pybind11_state.pyd",
+                )
+            ],
+            *tap_files(w),
+        ]
+    return state_inputs(w, name)
 
 
 def permit(w, block, q):
@@ -29,7 +50,17 @@ def permit(w, block, q):
     ):
         raise ValueError("Newer reservation or unregistered campaign")
     jobs = [u["id"] for u in q["units"]]
-    if jobs not in (["G73"], ["G74"], ["G73", "G74"], ["G75"], ["G76"], ["G75", "G76"]):
+    if jobs not in (
+        ["G73"],
+        ["G74"],
+        ["G73", "G74"],
+        ["G75"],
+        ["G76"],
+        ["G75", "G76"],
+        ["G77"],
+        ["G78"],
+        ["G77", "G78"],
+    ):
         raise ValueError("Unregistered device plan")
     for u in q["units"]:
         if not (w / "jobs" / u["id"] / "done.json").exists():
@@ -135,7 +166,12 @@ def main(w, name):
                         raise lane.Pause("Reserve")
 
             safe()
-            result = extract(w, out, safe, u)
+            if name in ("G77", "G78"):
+                from w39_dec19c_dictionary import fit
+
+                result = fit(w, out, safe, u)
+            else:
+                result = extract(w, out, safe, u)
             safe()
         lane.write(
             out / "done.json",

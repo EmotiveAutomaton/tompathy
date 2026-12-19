@@ -159,13 +159,20 @@ def progress(path, value, check, write=lane.write):
 
 def run(w, name, dest, check):
     import psutil
+    from w39_dec19c import TAPS
+    from w39_dec19c_data import tapped
 
     assert validate(check)
+
+    def source(src):
+        if name in TAPS:
+            return tapped(w, src, check, TAPS[name])
+        return matrix(w, src, check)
 
     def bench(i):
         tic = time.monotonic()
         src = "events"
-        x, g = matrix(w, src, check)
+        x, g = source(src)
         c, mu, _r = screen(x, g, 8, 0, 23000 + i, "simplex", check)
         out = dest / f"bench-{i}.npz"
         np.savez(out, c=c, mu=mu)
@@ -177,12 +184,12 @@ def run(w, name, dest, check):
         artifact(dest / f"bench-{i}.json", digest([name, i]), lambda i=i: bench(i))
         for i in range(3)
     ]
-    expanded = name == "TP225-shapes"
+    expanded = name == "TP225-shapes" or name.endswith("-grid")
     table = []
     files = []
     for src in SOURCES:
         check()
-        x, g = matrix(w, src, check)
+        x, g = source(src)
         key = digest([src, g.tolist(), digest_bytes(x), 1])
         cases = [
             (k, f, s, t)

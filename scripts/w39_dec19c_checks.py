@@ -91,6 +91,12 @@ def manufactured():
 
 def fixtures():
     from w39_dec19c import DRAIN, FREEZE, Park, artifact, cutoff, scope
+    from w39_dec19c_intake import fixture as intake
+    from w39_dec19c_parity import fixture as parity
+    from w39_dec19c_transfer import fixtures as compiler
+
+    assert intake() and compiler()
+    parity()
 
     with TemporaryDirectory() as temp:
         p = Path(temp) / "ok.json"

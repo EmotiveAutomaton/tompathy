@@ -1,0 +1,321 @@
+"""Publish only completed aggregate receipts whose exact native owners and pins verified."""
+
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from w39_dec18b_reports import save, sha
+from w39_dec19c import PACKET, PIN, PUBLIC, REG, digest
+
+ROOT = Path(".local/week-20261129")
+CO = "CoAuthor display logs (Lee, Liang and Yang). Exposed panel, local processing and aggregate reporting."
+AR = "LMArena Arena Human Preference 55K, Apache 2.0. Two previously studied conversation panels."
+STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, writer key or state released."
+
+
+def summary(k, z):
+    if k in ("G77", "G78"):
+        view = (
+            "raw simplex and cone"
+            if k == "G77"
+            else "masked sparse and continuous tied autoencoders"
+        )
+        return (
+            "dictionary",
+            "Which reconstructions survive an independent writer split?",
+            "Check reconstruction and half-match with all outer outcomes sealed.",
+            STORY,
+            f"6,600 and 7,666 stories. {z['fits']} development fits of {view}.",
+            "Each fit holds the outer writer groups out. The table summarizes its inner development and stability comparisons.",
+            "Hybrid CPU and verified DirectML matrix products. The mask and raw comparisons use different methods. No cross-view advantage, selected basis or inferred human state.",
+        )
+    if k == "TP235-fit":
+        return (
+            "editor",
+            "Do the editor's forecasts match independent scalar calculations?",
+            "Match all 24 generated menus to numerical tolerance.",
+            CO,
+            "The head fits only the earlier training split. The editor uses invented menus.",
+            "The batch and scalar calculations agreed on all 24 menus.",
+            "Arithmetic check only. Menus are illustrative and the display has no human outcome.",
+        )
+    if k == "TP229-rework":
+        return (
+            "joint",
+            "Can the chosen option and its later survival be predicted together?",
+            "Compare ordinary with the frozen addition on both grouping axes.",
+            CO,
+            f"7,334 menus. {z['observed']} observed selections and {z['unknown']} censored selections.",
+            "The table separates joint event loss from the conditional loss for selected text.",
+            "Fixed forecasts, 2,000 writer or task resamples. Bounds are option-weighted. A zero for an unchosen option means the joint event did not happen. How it would have survived if selected is unknown.",
+        )
+    if k == "TP231-key":
+        return (
+            "transfer",
+            "Does the visible action grammar recover every development key?",
+            "Require exact decoding and correct reversal of option order.",
+            "Authored rules and generated menus.",
+            "240 training and 24 development bases, four variants per base.",
+            "The action parser recovered the keys. No held case was needed.",
+            "A grammar check supplies no evidence of open-ended generation.",
+        )
+    if k == "TP228-transfer":
+        return (
+            "transfer",
+            "Can penalty heads beat the vote scorer and direct verification?",
+            "Compare raw success and record each common-filter change.",
+            AR + " Authored instruction cases.",
+            f"{z['cases']} menus across 48 bases. {z['missing']} require clarification.",
+            "The six scores face the same five options per case. Estimates are prefilter changes in the probability of success.",
+            "Diagnostic only. Intervals use 2,000 fixed-score resamples of 48 whole bases. The parser knows the authored grammar. Filtered wins cannot establish a selector advantage. The remaining 192 bases stay sealed.",
+        )
+    if k == "TP228-parity":
+        return (
+            "parity",
+            "How closely does PPO approach the known optimum?",
+            "Check the KL objective against its exact maximum with identical support.",
+            "Uniform binary reference and simulated signed reward differences.",
+            "Two scales on the same 2,000 test states, three temperatures and eight seeds.",
+            f"Largest objective gap {z['maxGap']:.6f}.",
+            "The underlying states are reused. Withhold comparative PPO claims unless the known-world check qualifies.",
+        )
+    if k == "TP229-replay":
+        z["columns"] = [
+            "assigned",
+            "eligible",
+            "test displays",
+            "writer gain",
+            "prompt gain",
+        ]
+        z["rows"] = [
+            [z["assigned"], z["split"], z["test"], z["writerGain"], z["taskGain"]]
+        ]
+        return (
+            "choice",
+            "Can the original joint scores be recovered from the saved forecasts?",
+            "Recompute both weighted differences within 1e-11.",
+            CO,
+            "7,334 eligible decisions from 60 of the 61 assigned writers.",
+            "Both saved differences reproduced on the same 13 test writers.",
+            "One training writer had no eligible display. This is a checksum of the exposed result.",
+        )
+    if k == "TP229-survival":
+        return (
+            "choice",
+            "How much selected text is still present after fifty edits?",
+            "Count literal survival above or equal to 80% at each clock.",
+            CO,
+            "5,699 selections and 1,635 dismissals. 7,867 other sizes, 1,547 ambiguous, 62 ignored and 45 duplicate records excluded.",
+            "5,257 met the threshold at 50 operations. With 134 censored, the possible share spans 92.24% to 94.60%.",
+            "End-of-session loss of any amount differs from complete removal. Selection and editing were observed. Alternative outcomes and endorsement are unknown.",
+        )
+    if k == "TP229-click":
+        return (
+            "choice",
+            "Do the frozen features improve prediction for unseen writers and tasks?",
+            "Look for .005 nats saved over ordinary two-part choice on both axes.",
+            CO,
+            "7,334 decisions, 60 eligible writers, 20 tasks and all 25 intersections. Each fit excludes the target writers and tasks.",
+            "The .03 addition saved .003168 nats with equal writer weights and .001118 with equal task weights. Both missed .005.",
+            "Intervals use 2,000 resamples of each axis with forecasts fixed. Calibration and inputs were previously studied. The richer text score replaces the option model only. No personal or causal claim.",
+        )
+    if k == "TP228-arena":
+        return (
+            "policy",
+            "Do both original vote draws still match their blind sides?",
+            "Reconcile every original key and both answer sequences.",
+            AR,
+            "40,000 distinct dialogues with one ballot each.",
+            "The two draws contained 13,759 and 13,843 decisive ballots before eligibility checks.",
+            "Unusable and identical flags may overlap with ties. The source release combines the two kinds of tie. There is no linked voter history.",
+        )
+    if k == "TP228-votes":
+        return (
+            "policy",
+            "Do prompt interactions improve prediction beyond the best ordinary reward?",
+            "Save .005 nats on second-draw choices against the development-selected rival.",
+            AR,
+            "40,000 conversations. The second draw has 13,784 usable distinct decisive pairs. Both draws were exposed.",
+            "Adding context saved .000353 nats on draw two (95% interval −.000695 to .001299). On pooled grouped testing it cost .000801 (gain interval −.002509 to .000880).",
+            "2,000 paired prompt-cluster resamples of fixed scores. Three-way loss includes ties. Word and character features are capped at 512 words and 2,048 characters. Shared normalized first 32 words approximate duplicate groups. No estimate for new model families, flattery or individual welfare.",
+        )
+    if k == "TP228-optimizer":
+        return (
+            "policy",
+            "Can the learned policy attain the exact two-choice reward optimum?",
+            "Compare utility at each fixed penalty against the reference-weighted exponential solution.",
+            AR,
+            "13,784 transport decisions, three temperatures, eight PPO seeds and a uniform two-answer reference.",
+            "PPO fell short of the exact optimum at all three temperatures. Its largest discrepancy is at the lowest temperature.",
+            "The learned head rescales a fixed vote reward. DPO uses strict preference pairs and has a different objective. Comparison remains diagnostic pending known-world parity. No end-to-end assistant was trained.",
+        )
+    if k.startswith("TP225-"):
+        n = z["fits"]
+        source = (
+            "These are held-vector diagnostics."
+            if k in ("TP225-blind", "TP225-shapes")
+            else (
+                "Length-control, layer four, content mean."
+                if "control" in k
+                else "Masked, layer four, content mean."
+            )
+        )
+        return (
+            "geometry",
+            "Does a small dictionary reconstruct events from new writer groups?",
+            "Compare reconstruction with the training mean and match directions across disjoint halves.",
+            STORY,
+            f"6,600 and 7,666 reports. {n} development fits with each outer fold sealed.",
+            "Development reconstruction and direction matching are recorded separately. No dictionary has been selected.",
+            source
+            + " One inner validation partition per outer split. Sparse and continuous controls, matched nulls, transport and a blind freeze remain required. Centroids and labels are unavailable to this fit.",
+        )
+    if k in ("G73", "G74", "G75", "G76"):
+        z["columns"] = [
+            "tokens",
+            "rows",
+            "DirectML max error",
+            "10 single checks max error",
+            "device seconds",
+            "wall seconds",
+            "bytes",
+        ]
+        z["rows"] = [
+            [
+                r["cap"],
+                z["total"],
+                r["parity"]["maxError"],
+                r["checks"],
+                r["device"],
+                r["wall"],
+                r["bytes"],
+            ]
+            for r in z["devicePasses"]
+        ]
+        return (
+            "states",
+            "Can the local encoder reproduce its CPU reference at three depths?",
+            "Require max absolute deviation below .001 and exact identity under a zero hook.",
+            {"G73": STORY, "G74": STORY, "G75": CO, "G76": AR}[k],
+            f"{z['total']:,} {z['source']} records. Final content token and content mean at layers 2, 4 and 5.",
+            "Both lengths passed. The layer-four perturbation changed a downstream coordinate and the zero hook preserved all states.",
+            "First 128 or 512 tokens. This encoder has no generation logits. Random mask controls match length and suffix approximately, without validated part-of-speech matching. Device seconds measure synchronous calls. These are engineering checks only.",
+        )
+    if k in ("TP228-refit", "TP228-null"):
+        return (
+            "audit",
+            "How often does the contextual model clear the positive screen?",
+            "Check refitting variability and the 21-in-200 false-pass threshold separately.",
+            AR,
+            f"{z['draws']} repetitions using {z['generator']}.",
+            f"{z['passes']} repetitions cleared .005 with a positive interval. Median gain was {z['quantiles'][2]:.6f} nats.",
+            "Refits overlap. Simulated outcomes condition on the pooled reward. Neither gives randomization inference on actual votes.",
+        )
+    raise ValueError(k)
+
+
+def build():
+    seen = set()
+    for path in sorted((ROOT / "week42/dec19c").glob("[BW][0-9]*.json")):
+        stem = path.stem
+        if not stem[1:].isdigit():
+            continue
+        n = int(stem[1:])
+        base = Path(PUBLIC) / f"block-{n}"
+        (plan,) = base.glob("*-plan.json")
+        (inv,) = base.glob("*-code.json")
+        p = json.loads(plan.read_bytes())
+        inventory = json.loads(inv.read_bytes())
+        raw = ROOT / f"week42/blocks/{n}/{p['lane']}.json"
+        assert (
+            p["registration"] == REG
+            and p["packetPin"] == PIN
+            and sha(inv) == p["codePin"]
+            and sha(raw) == p["queuePin"]
+        )
+        full = {u["id"]: u for u in json.loads(raw.read_bytes())["units"]}
+        audit = json.loads(path.read_bytes())
+        assert (
+            not audit["state"]["native"]
+            and audit["state"]["released"]
+            and audit["exit"]["owner"] == audit["state"]["dispatcher"]
+        )
+        assert set(audit["results"]) == {
+            k for k, v in audit["state"]["units"].items() if v["state"] == "done"
+        }
+        for u in p["units"]:
+            k = u["id"]
+            if k not in audit["results"]:
+                continue
+            rec = audit["state"]["units"][k]
+            item = audit["results"][k]
+            z = item["value"]
+            assert (
+                k not in seen
+                and rec["exit"] == 0
+                and rec["nativeExited"]
+                and not rec.get("workerNative")
+            )
+            assert (
+                z["unit"] == k
+                and z["packetPin"] == PIN
+                and digest(full[k]) == z["planPin"]
+            )
+            if stem[0] == "W":
+                assert sha(ROOT / u["expected"]) == item["pin"]
+                if k.startswith("G"):
+                    assert (
+                        audit["gpuFreeAtVerification"]
+                        and (path.parent / f"{n}-gpu-check.json").is_file()
+                    )
+                    z.pop("owner")
+                else:
+                    assert rec["verifiedCountedRelease"]
+            seen.add(k)
+            op, q, pred, source, size, headline, limit = summary(k, z)
+            file = f"scripts/w39_dec19c_{op}.py"
+            assert len(q.split()) <= 15
+            files = [PACKET, file, plan.as_posix(), PUBLIC + "/REGISTRATION.md"]
+            if op == "audit":
+                files.append(PUBLIC + "/AUDIT.md")
+            date = (
+                datetime.fromisoformat(rec["ended"])
+                .astimezone(timezone(timedelta(hours=-8)))
+                .date()
+                .isoformat()
+            )
+            sheet = {
+                "question": q,
+                "prediction": pred,
+                "source": source,
+                "size": size + f" Elapsed {z['seconds']:.3f} seconds.",
+                "columns": z["columns"],
+                "rows": z["rows"],
+                "verdict": "Description" if op != "states" else "Engineering check",
+                "headline": headline,
+                "limit": limit,
+                "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+                "files": files,
+            }
+            save(
+                base / "results" / (k + ".json"),
+                {
+                    "unit": k,
+                    "pacificDate": date,
+                    "registration": REG,
+                    "packetPin": PIN,
+                    "sourceReceiptPin": item["pin"],
+                    "planPin": z["planPin"],
+                    "queuePin": p["queuePin"],
+                    "codePin": p["codePin"],
+                    "operatorPin": inventory[file],
+                    "seconds": z["seconds"],
+                    "aggregate": z,
+                    "sheet": sheet,
+                },
+            )
+    print(len(seen), "verified reports", sorted(seen))
+
+
+if __name__ == "__main__":
+    build()

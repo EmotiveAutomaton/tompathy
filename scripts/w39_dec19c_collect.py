@@ -121,3 +121,33 @@ print(json.dumps(dict(state=s,results=out,exit=read(w/f'week42/blocks/{{n}}/spar
     if not out.exists():
         with out.open("x") as f:
             json.dump(z, f, allow_nan=False)
+    if kind == "gpu" and z["results"] and set(z["results"]) <= {"G77", "G78"}:
+        import word_table_lane as lane
+
+        evidence = {}
+        for job, row in z["results"].items():
+            index = w / "jobs" / job / "index.json"
+            item = row["value"]
+            assert lane.pin(index) == item["index"]
+            entries = lane.read(index)
+            assert (
+                len(entries)
+                == len({a[0] for a in entries})
+                == item["fits"] + len(item["pilot"])
+            )
+            for prefix, metadata, blob in entries:
+                assert Path(prefix).name == prefix
+                path = index.parent / (prefix + ".json")
+                assert (
+                    lane.pin(path) == metadata
+                    and lane.pin(path.with_suffix(".npz"))
+                    == lane.read(path)["pin"]
+                    == blob
+                )
+            evidence[job] = {"files": len(entries), "pin": item["index"]}
+        report = out.parent / f"{n}-gpu-check.json"
+        if report.exists():
+            assert lane.read(report) == evidence
+        else:
+            with report.open("x") as f:
+                json.dump(evidence, f)

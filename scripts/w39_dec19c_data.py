@@ -121,3 +121,54 @@ def matrix(w, which, check):
         x = np.vstack(parts)
     assert x.shape == (len(ids), 384) and np.isfinite(x).all()
     return x.astype(np.float32), groups(people, texts)
+
+
+def tap_files(w):
+    from w39_dec19c import CACHE
+
+    receipt = lane.read(w / CACHE / "W173.json")
+    if not receipt["state"]["released"] or not receipt["gpuFreeAtVerification"]:
+        raise ValueError("Unverified device release")
+    refs = []
+    for job, src, size in [("G73", "events", 6600), ("G74", "isear", 7666)]:
+        done = f"jobs/{job}/done.json"
+        if lane.pin(w / done) != receipt["results"][job]["pin"]:
+            raise ValueError("Device receipt changed")
+        refs.extend([*inputs(src, False), done])
+        refs.extend(
+            f"jobs/{job}/cap512-{i:05d}.{ext}"
+            for i in range(0, size, 256)
+            for ext in ("npz", "json")
+        )
+    return refs
+
+
+def tapped(w, which, check, view):
+    """Validate complete layer-four content means and restore source order before folding."""
+    assert view in (0, 1, 2) and which in SOURCES
+    ids, people, texts = roster(w, which)
+    base = w / "jobs" / ("G73" if which == "events" else "G74")
+    done = lane.read(base / "done.json")
+    order = sorted(range(len(ids)), key=lambda j: digest(["dec19c", ids[j]]))
+    assert done["source"] == which and digest(order) == done["orderPin"]
+    assert done["views"][1:3] == ["mask", "length-control"] and done["taps"][1] == 4
+    expected = done["devicePasses"][1]
+    assert expected["cap"] == 512
+    receipts = []
+    x = np.full((len(ids), 384), np.nan, dtype=np.float32)
+    for i in range(0, len(ids), 256):
+        check()
+        f = base / f"cap512-{i:05d}.npz"
+        rec = lane.read(f.with_suffix(".json"))
+        part = order[i : i + 256]
+        assert lane.pin(f) == rec["pin"] and rec["rows"] == len(part)
+        with np.load(f, allow_pickle=False) as z:
+            assert z["order"].tolist() == part
+            if z["flags"][:, :3, 1].any():
+                raise ValueError(
+                    "Unusable item in a paired view. Rebind the common roster."
+                )
+            x[part] = z["x"][:, view, 1, 0]
+        receipts.append(rec)
+    assert digest(receipts) == expected["pin"] and np.isfinite(x).all()
+    return x, groups(people, texts)

@@ -22,10 +22,31 @@ CACHE = "week42/dec19c"
 PUBLIC = "docs/exchange/r42/dec19c"
 
 JOBS = {"G73": "events", "G74": "isear", "G75": "menus", "G76": "arena"}
+JOBS.update(G77="raw-dictionary", G78="masked-autoencoder")
 ARENA = "/home/agent/.local/share/sounding-line-archive/20261205-r41/arena-human-preference-55k"
 W = ["TP229-replay", "TP229-survival", "TP229-click", "TP225-blind", "TP225-shapes"]
 B = ["TP228-arena", "TP228-votes", "TP228-optimizer", "TP228-refit", "TP228-null"]
+TAPS = {
+    "TP225-masked": 1,
+    "TP225-control": 2,
+    "TP225-mask-grid": 1,
+    "TP225-control-grid": 2,
+}
+W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
+B_NEXT = ["TP231-key", "TP228-transfer"]
+W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid"]
+B += B_NEXT + ["TP228-parity"]
 RUNTIME = {
+    "G77": 7200,
+    "G78": 10800,
+    "TP235-fit": 600,
+    "TP229-rework": 2400,
+    "TP225-masked": 3600,
+    "TP225-control": 3600,
+    "TP225-mask-grid": 15800,
+    "TP225-control-grid": 15800,
+    "TP228-parity": 3600,
+    "TP228-transfer": 1200,
     "TP228-refit": 1500,
     "TP228-null": 14400,
     "G73": 7200,
@@ -58,7 +79,15 @@ def artifact(path, key, compute):
 
 
 def routes(name):
-    if name in W and name.startswith("TP225-"):
+    if name == "TP235-fit":
+        from w39_dec19c_editor import fit as run
+    elif name == "TP229-rework":
+        from w39_dec19c_joint import run
+    elif name in B_NEXT:
+        from w39_dec19c_transfer import run
+    elif name == "TP228-parity":
+        from w39_dec19c_parity import run
+    elif name in W and name.startswith("TP225-"):
         from w39_dec19c_geometry import run
     elif name in W:
         from w39_dec19c_choice import run
@@ -72,6 +101,14 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in ("TP231-key", "TP228-parity"):
+        return []
+    if name == "TP228-transfer":
+        return ["cards/TP228-votes/weights.npz", "cards/TP228-votes/result.json"]
+    if name in TAPS:
+        from w39_dec19c_data import tap_files
+
+        return tap_files(w)
     if name in ("TP228-refit", "TP228-null"):
         return [
             "cards/TP228-votes/weights.npz",
@@ -88,7 +125,9 @@ def inputs(w, name):
         refs = ["cards/TP215-bind/result.json", "cards/TP215-bind/menus.jsonl"]
         if name == "TP229-replay":
             refs += ["cards/TP215-joint/result.json", "cards/TP215-joint/joint.npz"]
-        if name == "TP229-click":
+        if name in ("TP235-fit", "TP229-rework"):
+            refs += ["cards/TP229-click/oof.npz", "cards/TP229-click/result.json"]
+        if name in ("TP229-click", "TP229-rework"):
             refs += ["jobs/G68/done.json", "../../research/dec18b/cases.json"]
             for kind in ["base", "option"]:
                 refs.extend(
@@ -244,6 +283,16 @@ def arm(number, label, names):
     ):
         raise ValueError("Lane or units")
     cutoff(True, sum(RUNTIME.get(n, 600) for n in names))
+    if set(names) & {"G77", "G78"}:
+        for j in ("G75", "G76"):
+            prev = lane.read(wk / CACHE / "W176.json")
+            assert (
+                prev["gpuFreeAtVerification"]
+                and prev["state"]["released"]
+                and not prev["state"]["native"]
+            )
+            assert prev["results"][j]["pin"] == lane.pin(wk / "jobs" / j / "done.json")
+        assert (wk / CACHE / "176-gpu-check.json").is_file()
     if set(names) & {"G75", "G76"}:
         z = lane.read(wk / CACHE / "W173.json")
         assert (
@@ -308,6 +357,16 @@ def arm(number, label, names):
             if remote
             else {base + "/" + p: lane.pin(wk / p) for p in refs}
         )
+        if name == "TP228-transfer":
+            prev = lane.read(wk / CACHE / "B172.json")["results"]["TP228-votes"]
+            if (
+                pins[base + "/cards/TP228-votes/result.json"] != prev["pin"]
+                or pins[base + "/cards/TP228-votes/weights.npz"]
+                != prev["value"]["weights"]
+            ):
+                raise ValueError("Vote model changed")
+            if "TP231-key" not in names[: names.index(name)]:
+                raise ValueError("Run the sealed key check first in this block")
         if name in ("TP228-refit", "TP228-null"):
             parent = lane.read(wk / CACHE / "B172.json")
             for top in ("TP228-arena", "TP228-votes"):
@@ -329,8 +388,10 @@ def arm(number, label, names):
                         "TP228-votes": ["TP228-arena"],
                         "TP228-optimizer": ["TP228-votes"],
                         "TP229-click": ["TP229-replay"],
+                        "TP228-transfer": ["TP231-key"],
                         "G74": ["G73"],
                         "G76": ["G75"],
+                        "G78": ["G77"],
                     }.get(name, [])
                     if x in names
                 ],
@@ -414,9 +475,15 @@ def main():
             )
         )
         for label, candidates in [
-            ("workstation_cpu", W),
-            ("spark_cpu", B),
-            ("workstation_gpu", list(JOBS)),
+            ("workstation_cpu", W[:5]),
+            ("spark_cpu", B[:5]),
+            ("workstation_gpu", list(JOBS)[:4]),
+            ("workstation_gpu", ["G77", "G78"]),
+            ("spark_cpu", B_NEXT),
+            ("workstation_cpu", W_NEXT),
+            ("spark_cpu", ["TP228-parity"]),
+            ("workstation_cpu", ["TP225-mask-grid"]),
+            ("workstation_cpu", ["TP225-control-grid"]),
         ]:
             ready = [name for name in candidates if name not in used]
             if ready:

@@ -1,0 +1,332 @@
+"""Development-only dictionary comparisons. DirectML matrix products, CPU constrained updates."""
+
+import json
+import time
+from pathlib import Path
+
+import numpy as np
+import word_table_lane as lane
+from w39_dec19c import digest
+from w39_dec19c_data import SOURCES, tapped
+from w39_dec19c_geometry import code, match, norm, progress, project
+
+WIDTH = 32
+
+
+class Products:
+    """Each graph sees one source matrix. Nontraining weights are exactly zero."""
+
+    def __init__(self, x):
+        self.x = x
+        self.s = {}
+        self.device = 0.0
+        self.parity = []
+
+    def connect(self, folder, idx):
+        import onnx
+        import onnxruntime as ort
+        from onnx import helper as h
+
+        for left in (False, True):
+            # A single product per graph. Inputs are float32, padded only on the rank axis.
+            a = self.x if left else self.x.T.copy()
+            ti = h.make_tensor_value_info("a", 1, [a.shape[1], WIDTH])
+            to = h.make_tensor_value_info("out", 1, [a.shape[0], WIDTH])
+            graph = h.make_graph(
+                [h.make_node("MatMul", ["x", "a"], ["out"])],
+                "project",
+                [ti],
+                [to],
+                [onnx.numpy_helper.from_array(a, name="x")],
+            )
+            model = h.make_model(
+                graph, opset_imports=[h.make_opsetid("", 17)], ir_version=9
+            )
+            onnx.checker.check_model(model)
+            opts = ort.SessionOptions()
+            opts.intra_op_num_threads = opts.inter_op_num_threads = 1
+            opts.enable_mem_pattern = False
+            opts.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL
+            opts.enable_profiling = True
+            opts.profile_file_prefix = str(folder / f"product-{left}")
+            opts.add_session_config_entry("session.disable_cpu_ep_fallback", "1")
+            session = ort.InferenceSession(
+                model.SerializeToString(),
+                sess_options=opts,
+                providers=[("DmlExecutionProvider", {"device_id": str(idx)})],
+            )
+            session.disable_fallback()
+            self.s[left] = session
+            r = (
+                np.random.default_rng(66)
+                .normal(0, 0.01, (a.shape[1], WIDTH))
+                .astype("f")
+            )
+            obs = self.mul(r, left)
+            nodes = json.loads(Path(session.end_profiling()).read_bytes())
+            assert any(
+                z.get("args", {}).get("provider") == "DmlExecutionProvider"
+                for z in nodes
+            )
+            err = float(np.max(abs(obs - a @ r)))
+            if not err < 0.001:
+                raise ValueError("GPU parity")
+            self.parity.append(err)
+
+    def mul(self, v, left):
+        if not self.s:
+            return (self.x if left else self.x.T) @ v
+        assert v.dtype == np.float32 and v.shape[1] <= WIDTH
+        buf = np.zeros((len(v), WIDTH), np.float32)
+        buf[:, : v.shape[1]] = v
+        t = time.monotonic()
+        result = self.s[left].run(None, {"a": buf})[0]
+        self.device += time.monotonic() - t
+        return result[:, : v.shape[1]]
+
+
+def positive(z, s):
+    if s == 0:
+        return z, np.ones_like(z)
+    mask = np.zeros_like(z)
+    top = np.argpartition(z, -s, axis=1)[:, -s:]
+    np.put_along_axis(mask, top, 1.0, axis=1)
+    mask[z <= 0] = 0
+    return z * mask, mask
+
+
+def train(prod, ix, k, seed, kind, s, check):
+    x = prod.x[ix]
+    mu = x.mean(0)
+    x = x - mu
+    rng = np.random.default_rng(seed)
+    init = rng.choice(len(x), k, replace=False)
+    c = x[init].copy()
+
+    def forward(c):
+        return prod.mul(c.T, True)[ix] - mu @ c.T
+
+    def backward(a):
+        p = np.zeros((len(prod.x), a.shape[1]), np.float32)
+        p[ix] = a
+        return prod.mul(p, False).T - a.sum(0)[:, None] * mu
+
+    if kind == "simplex":
+        support = np.zeros((k, len(x)), np.float32)
+        support[np.arange(k), init] = 1
+        cap = max(float(np.linalg.eigvalsh(x.T @ x)[-1]), 1.0e-6)
+    else:
+        c = norm(c)
+    m = np.zeros_like(c)
+    v = m.copy()
+    for i in range(32 if kind in ("simplex", "cone") else 80):
+        if i % 8 == 0:
+            check()
+        z = forward(c)
+        g = c @ c.T
+        if kind in ("simplex", "cone"):
+            step = 1.0 / max(float(np.linalg.eigvalsh(g)[-1]), 1.0e-7)
+            a = np.zeros_like(z)
+            for _ in range(12):
+                t = a + step * (z - a @ g)
+                a = project(t) if kind == "simplex" else np.maximum(0, t)
+            gram = a.T @ a
+            step = 1.0 / max(float(np.linalg.eigvalsh(gram)[-1]), 1.0e-7)
+            atx = backward(a)
+            for _ in range(4):
+                grad = gram @ c - atx
+                if kind == "simplex":
+                    support = project(support - (step / cap) * forward(grad).T)
+                    c = backward(support.T)
+                else:
+                    c = norm(c - step * grad)
+        else:
+            a, mask = positive(z, s)
+            # Tied encoder and decoder, squared error, gradient through the selected support.
+            grad = ((a.T @ a) @ c - backward(a) + backward((a @ g - z) * mask)) / len(x)
+            m = 0.9 * m + 0.1 * grad
+            v = 0.999 * v + 0.001 * grad**2
+            c = norm(
+                c
+                - 0.003
+                * (m / (1 - 0.9 ** (i + 1)))
+                / (np.sqrt(v / (1 - 0.999 ** (i + 1))) + 1e-8)
+            )
+        assert np.isfinite(c).all()
+    if kind == "simplex":
+        assert support.min() >= 0 and np.max(abs(support.sum(1) - 1)) < 0.0001
+    return c, mu
+
+
+def predict(x, c, kind, s):
+    if kind in ("simplex", "cone"):
+        return code(x, c, kind == "cone", 60)
+    return positive(x @ c.T, s)[0]
+
+
+def smoke():
+    x = np.random.default_rng(51).dirichlet([0.1] * 4, 220).astype("f")
+    ix = np.arange(190)
+    for kind, s in (("simplex", 0), ("cone", 0), ("linear", 0), ("sparse", 2)):
+        a, mu = train(Products(x), ix, 4, 230, kind, s, lambda: None)
+        v = x[190:] - mu
+        p = predict(v, a, kind, s)
+        if s:
+            assert (p > 0).sum(1).max() <= s
+        assert np.square(v - p @ a).sum() < np.square(v).sum()
+    return True
+
+
+def row(prod, g, fold, k, kind, s, seed, check):
+    t = time.monotonic()
+    inside = g % 5 != fold
+    dev = inside & (g // 5 % 5 == 0)
+    trainset = inside & ~dev
+    c, mu = train(prod, np.flatnonzero(trainset), k, seed, kind, s, check)
+    halves = [
+        train(
+            prod,
+            np.flatnonzero(trainset & (g // 25 % 2 == j)),
+            k,
+            seed + 11 + j,
+            kind,
+            s,
+            check,
+        )[0]
+        for j in range(2)
+    ]
+    v = prod.x[dev] - mu
+    p = predict(v, c, kind, s)
+    score = 1 - float(np.square(v - p @ c).sum() / np.square(v).sum())
+    sim = match(*halves, "PCA" if kind == "linear" else kind)
+    return (
+        c,
+        mu,
+        {
+            "explained": score,
+            "dead": int(np.sum(~(abs(p) > 1e-6).any(0))),
+            "matches": sim,
+            "seconds": time.monotonic() - t,
+        },
+    )
+
+
+def fit(w, out, safe, u):
+    import shutil
+
+    import psutil
+    from w39_dec18b_dml import adapter
+
+    assert smoke()
+    job = u["id"]
+    assert job in ("G77", "G78") and shutil.disk_usage(out).free > 25 * 2**30
+    index = adapter()
+    view = int(job == "G78")
+    agg = {}
+    shards = []
+    pilots = []
+    checks = []
+    calls = 0.0
+    compile_secs = 0.0
+    for src in SOURCES:
+        x, g = tapped(w, src, safe, view)
+        binding = digest([job, src, lane.pin(__file__), u["inputPins"], g.tolist()])
+        prod = Products(x)
+        start = time.monotonic()
+        prod.connect(out, index)
+        compile_secs += time.monotonic() - start
+        checks.extend(prod.parity)
+        cells = []
+        for k in [2, 4, 8, 14]:
+            algorithms = (
+                [("simplex", 0), ("cone", 0)]
+                if job == "G77"
+                else [("linear", 0)] + [("sparse", s) for s in range(1, min(k, 4) + 1)]
+            )
+            cells.extend(
+                (k, kind, s, fold, seed)
+                for kind, s in algorithms
+                for fold in range(5)
+                for seed in range(2)
+            )
+        for j, params in enumerate(
+            [(4, cells[0][1], 0, 0, -1 - i) for i in range(3)] + cells
+        ):
+            safe()
+            k, kind, s, f, seed = params
+            name = f"{src}-{j:04d}"
+            stamp = digest([binding, params])
+            base = out / (name + ".npz")
+            info = base.with_suffix(".json")
+            if not info.is_file():
+                start = time.monotonic()
+                init = 192250 + seed if seed >= 0 else 194000 + seed
+                c, mu, metrics = row(prod, g, f, k, kind, s, init, safe)
+                with base.with_suffix(".tmp").open("wb") as stream:
+                    np.savez(stream, c=c, mu=mu)
+                base.with_suffix(".tmp").replace(base)
+                with np.load(base, allow_pickle=False) as z:
+                    assert np.array_equal(c, z["c"]) and np.array_equal(mu, z["mu"])
+                progress(
+                    info,
+                    {
+                        "key": stamp,
+                        "pin": lane.pin(base),
+                        "metrics": metrics,
+                        "wall": time.monotonic() - start,
+                    },
+                    safe,
+                )
+            rec = lane.read(info)
+            assert rec["key"] == stamp and rec["pin"] == lane.pin(base)
+            shards.append([name, lane.pin(info), rec["pin"]])
+            if seed < 0:
+                pilots.append(rec["wall"])
+            else:
+                metric = rec["metrics"]
+                agg.setdefault((src, k, kind, s), []).append(
+                    [
+                        metric["explained"],
+                        np.median(metric["matches"]),
+                        metric["dead"],
+                        rec["wall"],
+                    ]
+                )
+            progress(
+                out / "progress.json",
+                {
+                    "at": lane.now(),
+                    "source": src,
+                    "saved": j + 1,
+                    "total": len(cells) + 3,
+                    "peakBytes": psutil.Process().memory_info().rss,
+                },
+                safe,
+            )
+        calls += prod.device
+        del prod
+    progress(out / "index.json", shards, safe)
+    return {
+        "columns": [
+            "source",
+            "K",
+            "method",
+            "s",
+            "fits",
+            "dev R2",
+            "mean median half-match",
+            "dead",
+            "s/fit",
+        ],
+        "rows": [
+            [*k, len(v), *np.mean(v, axis=0).tolist()] for k, v in sorted(agg.items())
+        ],
+        "deviceSeconds": calls,
+        "pilot": pilots,
+        "view": view,
+        "compileSeconds": compile_secs,
+        "parity": checks,
+        "index": lane.pin(out / "index.json"),
+        "fits": len(shards) - len(pilots),
+        "outerRead": False,
+    }
