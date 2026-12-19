@@ -199,6 +199,9 @@ def suite(week, dest, mode, check, *, topup=False, round44=False):
 
 
 def card(week, name, check):
+    if name.partition("-")[0] in {f"TP{i}" for i in range(224, 236)}:
+        from w39_dec19c import execute
+        return execute(week, name, check)
     if name.partition("-")[0] in {f"TP{i}" for i in range(213, 224)}:
         from w39_dec18b import execute
         return execute(week, name, check)

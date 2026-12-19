@@ -1,0 +1,408 @@
+"""Campaign C. Bind independent units to the existing weekly runner and resource gates."""
+
+import argparse
+import hashlib
+import json
+import os
+import subprocess
+import time
+from pathlib import Path
+
+import word_table_lane as lane
+from w39_lock import END, Park, check
+
+PACKET = "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md"
+PIN = "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8"
+REG = "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc"
+FREEZE = 1797775200
+DRAIN = 1797780600
+DUE = 1797786000
+HOLD = "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e"
+CACHE = "week42/dec19c"
+PUBLIC = "docs/exchange/r42/dec19c"
+
+JOBS = {}
+ARENA = "/home/agent/.local/share/sounding-line-archive/20261205-r41/arena-human-preference-55k"
+W = ["TP229-replay", "TP229-survival", "TP229-click", "TP225-blind", "TP225-shapes"]
+B = ["TP228-arena", "TP228-votes", "TP228-optimizer"]
+RUNTIME = {
+    "TP225-blind": 3600,
+    "TP225-shapes": 15800,
+    "TP229-click": 3600,
+    "TP228-arena": 3600,
+    "TP228-votes": 5400,
+    "TP228-optimizer": 3000,
+}
+
+
+def scope(name, label):
+    expected = {"workstation_cpu": W, "spark_cpu": B, "workstation_gpu": JOBS}
+    if name not in expected.get(label, []):
+        raise ValueError("Unregistered unit or lane")
+
+
+def artifact(path, key, compute):
+    if not path.exists():
+        value = compute()
+        lane.write(path, {"key": key, "value": value, "pin": digest(value)})
+    r = lane.read(path)
+    if r["key"] != key or digest(r["value"]) != r["pin"]:
+        raise ValueError("Stale shard")
+    return r["value"]
+
+
+def routes(name):
+    if name in W and name.startswith("TP225-"):
+        from w39_dec19c_geometry import run
+    elif name in W:
+        from w39_dec19c_choice import run
+    elif name in B:
+        from w39_dec19c_policy import run
+    else:
+        raise ValueError(name)
+    return run
+
+
+def inputs(w, name):
+    if name.startswith("TP225-"):
+        from w39_dec19c_data import inputs as data
+
+        return data("events") + data("isear")
+    if name in W:
+        refs = ["cards/TP215-bind/result.json", "cards/TP215-bind/menus.jsonl"]
+        if name == "TP229-replay":
+            refs += ["cards/TP215-joint/result.json", "cards/TP215-joint/joint.npz"]
+        if name == "TP229-click":
+            refs += ["jobs/G68/done.json", "../../research/dec18b/cases.json"]
+            for kind in ["base", "option"]:
+                refs.extend(
+                    p.relative_to(w).as_posix()
+                    for p in sorted((w / "jobs/G68" / kind).glob("*.npy"))
+                )
+        return refs
+    if name in B:
+        return [
+            ARENA + "/STAGED.json",
+            ARENA + "/train.csv",
+            "cards/TP179-draw/result.json",
+            *[
+                f"{p}/{n}"
+                for p in [
+                    "jobs/Q84/to-5000/B-r42_finished",
+                    "jobs/Q84/to-20000/B-r42_finished",
+                    "jobs/Q90/B-r42_finished",
+                ]
+                for n in ["rows.jsonl", "done.json", "protocol.json"]
+            ],
+        ] + [
+            p + "/" + n
+            for p in ("week41/inputs/arena-expanded", "week42/inputs/arena-second")
+            for n in ("source.json", "blind.jsonl")
+        ]
+    raise ValueError(name)
+
+
+def remote_pins(base, refs):
+    from w39_leg40_block import remote
+
+    paths = [p if p.startswith("/") else base + "/" + p for p in refs]
+    return remote(
+        "import json,hashlib,shutil\nfrom pathlib import Path\nassert shutil.disk_usage("
+        + repr(base)
+        + ").free>30*2**30\nprint(json.dumps({p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest() for p in "
+        + repr(paths)
+        + "}))"
+    )
+
+
+def digest(obj):
+    return hashlib.sha256(
+        json.dumps(obj, sort_keys=True, allow_nan=False, separators=(",", ":")).encode()
+    ).hexdigest()
+
+
+def cutoff(start, seconds=0, now=None):
+    t = time.time() if now is None else now
+    if t >= DRAIN or (start and (t >= FREEZE or t + seconds + 120 >= DRAIN)):
+        raise Park("Campaign C local cutoff")
+
+
+def verify_inputs(pins):
+    for path, pin in pins.items():
+        if lane.pin(Path(path)) != pin:
+            raise ValueError("Input digest changed")
+
+
+def authorize(week, block, name):
+    device = "gpu" if name in JOBS else "cpu"
+    expected = ("workstation" if os.name == "nt" else "spark") + "_" + device
+    if (
+        block.name != expected
+        or block.parent.parent.resolve() != (week / "week42/blocks").resolve()
+    ):
+        raise ValueError("Wrong host or lane")
+    scope(name, expected)
+    q = block.parent / (block.name + ".json")
+    stamp = lane.read(block.parent / "armed.json")
+    if stamp["registeredCommit"] != REG or stamp["queues"][expected] != lane.pin(q):
+        raise ValueError("Stale permit")
+    plan = lane.read(q)
+    unit = next(u for u in plan["units"] if u["id"] == name)
+    if (
+        plan["lane"] != expected
+        or plan["block"] != int(block.parent.name)
+        or unit["packetPin"] != PIN
+        or unit["park"] != DRAIN
+    ):
+        raise ValueError("Permit scope")
+    if (
+        Path(__file__).resolve().parents[1] != Path(plan["cwd"]).resolve()
+        or lane.pin(__file__) != plan["code"]["scripts/w39_dec19c.py"]
+    ):
+        raise ValueError("Snapshot")
+    if Path(unit["expected"][0]).exists():
+        raise ValueError("Terminal output exists")
+    verify_inputs(unit["inputPins"])
+    cutoff(True, unit["maxSeconds"])
+    return unit
+
+
+def execute(week, name, guard):
+    block = Path(os.environ["W39_BLOCK_DIR"])
+    u = authorize(week, block, name)
+    op = routes(name)
+    start = time.monotonic()
+
+    def safe():
+        guard()
+        cutoff(False)
+        if time.monotonic() - start >= u["maxSeconds"]:
+            raise Park("Unit budget")
+
+    safe()
+    from w39_dec19c_checks import manufactured
+
+    manufactured()
+    dest = week / "cards" / name
+    dest.mkdir(parents=True, exist_ok=True)
+    result = op(week, name, dest, safe)
+    safe()
+    result.update(
+        unit=name,
+        packetPin=PIN,
+        seconds=time.monotonic() - start,
+        registration=REG,
+        planPin=digest(u),
+    )
+    json.dumps(result, allow_nan=False)
+    lane.write(dest / "result.json", result)
+    return 0
+
+
+def arm(number, label, names):
+    import w39_register as reg
+    from w39_leg40_block import dump, launch
+    from w39_runner import verify
+
+    wk = reg.WEEK
+    check(wk)
+    from w39_dec19c_checks import fixtures
+
+    fixtures()
+    for name in names:
+        scope(name, label)
+    if (
+        lane.pin(reg.ROOT / PACKET) != PIN
+        or hashlib.sha256(
+            subprocess.check_output(["git", "show", REG + ":" + PACKET])
+        ).hexdigest()
+        != PIN
+    ):
+        raise ValueError("Registration")
+    host, device = label.split("_")
+    if (
+        host not in ["workstation", "spark"]
+        or device not in ["cpu", "gpu"]
+        or not names
+        or len(names) != len(set(names))
+    ):
+        raise ValueError("Lane or units")
+    cutoff(True, sum(RUNTIME.get(n, 600) for n in names))
+    folder = wk / f"week42/blocks/{number}"
+    public = reg.ROOT / PUBLIC / f"block-{number}"
+    if (folder / "armed.json").exists() or number < 169:
+        raise ValueError("Used block")
+    remote = host == "spark"
+    if remote:
+        if device == "gpu":
+            raise ValueError("Inherited Spark order outstanding")
+        for p in [
+            *reg.ROOT.glob("scripts/w39_dec19c*.py"),
+            reg.ROOT / "scripts/w39_week42.py",
+        ]:
+            if subprocess.check_output(
+                ["git", "show", "HEAD:" + p.relative_to(reg.ROOT).as_posix()]
+            ) != p.read_bytes().replace(b"\r\n", b"\n"):
+                raise ValueError("Uncommitted Spark source")
+    reg.freeze(4200 + number, public, hosts=(host,), draft=True)
+    plan = reg.build(label, PIN, None, 4200 + number, public, draft=True)
+    code = lane.read(public / (host + "-code.json"))
+    plan["code"].update(
+        {k: v for k, v in code.items() if k.startswith("scripts/w39_dec19c")}
+    )
+    base = plan["week"]
+    plan.update(
+        units=[],
+        block=number,
+        campaignPin=PIN,
+        state_dir=f"{base}/week42/blocks/{number}/{label}",
+    )
+    exe = (
+        "/home/agent/venvs/engine/bin/python"
+        if remote
+        else (wk.parent / "readers-venv/Scripts/python.exe").as_posix()
+    )
+    driver = "scripts/w39_cpu.py" if device == "cpu" else "scripts/w39_dec19c_gpu.py"
+    for name in names:
+        refs = []
+        if device == "cpu":
+            routes(name)
+            args = ["card42", name]
+            target = f"cards/{name}/result.json"
+            refs = inputs(wk, name)
+        else:
+            from w39_dec19c_gpu import gpu_inputs
+
+            refs = gpu_inputs(wk, name)
+            args = [name]
+            target = f"jobs/{name}/done.json"
+        if not remote and (wk / target).exists():
+            raise ValueError("Already complete")
+        pins = (
+            remote_pins(base, refs)
+            if remote
+            else {base + "/" + p: lane.pin(wk / p) for p in refs}
+        )
+        plan["units"].append(
+            {
+                "id": name,
+                "cmd": [exe, "-B", driver, base, *args],
+                "cwd": plan["cwd"],
+                "script": driver,
+                "scriptPin": code[driver],
+                "needs": [
+                    x
+                    for x in {
+                        "TP228-votes": ["TP228-arena"],
+                        "TP228-optimizer": ["TP228-votes"],
+                        "TP229-click": ["TP229-replay"],
+                    }.get(name, [])
+                    if x in names
+                ],
+                "expected": [base + "/" + target],
+                "needs_files": list(pins),
+                "inputPins": pins,
+                "packetPin": PIN,
+                "park": DRAIN,
+                "maxSeconds": RUNTIME.get(name, 600),
+                "filler": False,
+            }
+        )
+    if plan["deadline_unix"] != END:
+        raise ValueError("Old clock changed")
+    if remote:
+        from w39_leg40_block import remote as query
+
+        if not query(
+            "import json\nfrom pathlib import Path\nprint(json.dumps(not any(Path(p).exists() for p in "
+            + repr([u["expected"][0] for u in plan["units"]])
+            + ")))"
+        ):
+            raise ValueError("Terminal output present on B")
+    else:
+        verify(plan)
+    dump(folder / (label + ".json"), plan)
+    dump(
+        public / (label + "-plan.json"),
+        {
+            "block": number,
+            "lane": label,
+            "packetPin": PIN,
+            "registration": REG,
+            "queuePin": lane.pin(folder / (label + ".json")),
+            "codePin": lane.pin(public / (host + "-code.json")),
+            "units": [
+                {
+                    "id": u["id"],
+                    "maxSeconds": u["maxSeconds"],
+                    "park": DRAIN,
+                    "inputPins": list(u["inputPins"].values()),
+                    "expected": u["expected"][0][len(base) + 1 :],
+                }
+                for u in plan["units"]
+            ],
+        },
+    )
+    launch(number, {label: names}, folder, public, {label: plan}, REG, "week42")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fixture", choices=["all"])
+    ap.add_argument("--inventory", action="store_true")
+    ap.add_argument("--plan", action="store_true")
+    ap.add_argument("--bind-and-arm-reviewed", nargs="+")
+    ap.add_argument("--collect", type=int)
+    ap.add_argument("--saturate-forecast", action="store_true")
+    a = ap.parse_args()
+    if a.fixture:
+        from w39_dec19c_checks import fixtures
+
+        fixtures()
+
+    elif a.inventory or a.plan:
+        wk = Path(".local/week-20261129")
+        plans = sorted(Path(PUBLIC).glob("block-*/*-plan.json"))
+        n = 1 + max(
+            int(p.name) for p in (wk / "week42/blocks").iterdir() if p.name.isdigit()
+        )
+        used = {u["id"] for p in plans for u in lane.read(p)["units"]}
+        print(
+            json.dumps(
+                {
+                    "registration": REG,
+                    "freeze": FREEZE,
+                    "park": DRAIN,
+                    "planned": sorted(used),
+                    "measuredOnly": True,
+                }
+            )
+        )
+        for label, candidates in [
+            ("workstation_cpu", W),
+            ("spark_cpu", B),
+            ("workstation_gpu", list(JOBS)),
+        ]:
+            ready = [name for name in candidates if name not in used]
+            if ready:
+                print(
+                    "& $p -B scripts/w39_dec19c.py --bind-and-arm-reviewed",
+                    n,
+                    label,
+                    *ready,
+                )
+                print("& $p -B scripts/w39_dec19c.py --collect", n)
+                n += 1
+    elif a.bind_and_arm_reviewed:
+        num, label, *names = a.bind_and_arm_reviewed
+        arm(int(num), label, names)
+    elif a.collect:
+        from w39_dec19c_collect import collect
+
+        collect(a.collect)
+    else:
+        ap.error("Choose an operation")
+
+
+if __name__ == "__main__":
+    main()
