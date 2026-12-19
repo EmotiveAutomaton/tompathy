@@ -14,6 +14,16 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k == "TP233-context":
+        return (
+            "context",
+            "Does the last post help after timing, season and history?",
+            "Save .005 nats with a positive writer interval at the next seven-day observation.",
+            "Open Blog Authorship priority panel. Previous Q57 vectors and TP233-opening. Local aggregates only.",
+            "852 writers before date and clock exclusions. Each test denominator appears in the table.",
+            "Paired losses compare history alone with history plus a frozen text vector. There are 200 rotated controls per clock.",
+            "Exploratory, previously read panel. Conditional on observed follow-up. Each control rotates text inside writer and period. At 21 false passes withhold the associated contrast. No inference about human affect.",
+        )
     if k.startswith("TP233-"):
         title, finding = {
             "TP233-opening": (

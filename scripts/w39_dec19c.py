@@ -36,10 +36,11 @@ TAPS = {
 W_NEXT = ["TP235-fit", "TP229-rework", "TP225-masked", "TP225-control"]
 B_NEXT = ["TP231-key", "TP228-transfer"]
 W += W_NEXT + ["TP225-mask-grid", "TP225-control-grid"]
-B += B_NEXT + ["TP228-parity"] + SERIES
+B += B_NEXT + ["TP228-parity"] + SERIES + ["TP233-context"]
 DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5}
 JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
 RUNTIME = {
+    "TP233-context": 12600,
     **{k: 14800 for k in DEPTH},
     "TP233-donor": 8400,
     "G77": 7200,
@@ -84,6 +85,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name == "TP233-context":
+        from w39_dec19c_context import run
+
+        return run
     if name in SERIES:
         from w39_dec19c_time import run
 
@@ -110,6 +115,11 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name == "TP233-context":
+        from w39_dec19c_context import fixture, refs
+
+        assert fixture()
+        return refs()
     if name in SERIES:
         from w39_dec19c_time import PATHS
 
@@ -403,6 +413,13 @@ def arm(number, label, names):
                 raise ValueError("Vote model changed")
             if "TP231-key" not in names[: names.index(name)]:
                 raise ValueError("Run the sealed key check first in this block")
+        if name == "TP233-context":
+            parent = lane.read(wk / CACHE / "B179.json")["results"]["TP233-opening"]
+            assert pins[base + "/cards/TP233-opening/result.json"] == parent["pin"]
+            assert (
+                pins[base + "/cards/TP233-opening/panel.npz"]
+                == parent["value"]["panel"]
+            )
         if name in ("TP228-refit", "TP228-null"):
             parent = lane.read(wk / CACHE / "B172.json")
             for top in ("TP228-arena", "TP228-votes"):
@@ -536,6 +553,7 @@ def main():
             ("workstation_cpu", W_NEXT),
             ("spark_cpu", ["TP228-parity"]),
             ("spark_cpu", SERIES),
+            ("spark_cpu", ["TP233-context"]),
             ("workstation_cpu", ["TP225-mask-grid"]),
             ("workstation_cpu", ["TP225-control-grid"]),
         ]:
