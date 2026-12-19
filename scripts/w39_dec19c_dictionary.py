@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 import word_table_lane as lane
-from w39_dec19c import DEPTH, digest
+from w39_dec19c import DEPTH, DEVICE_QUEUES, DEVICE_VIEWS, check_device_order, digest
 from w39_dec19c_data import SOURCES, tapped
 from w39_dec19c_geometry import code, match, norm, progress, project
 
@@ -286,6 +286,21 @@ def boundary_fixture():
     assert list(map(len, jobs)) == [180, 1500, 400] and len(set.union(*jobs)) == 2080
     assert len(cells_for("G80-early")) == len(cells_for("G80-late")) == 1680
     assert set(cells_for("G80-control")) == jobs[0] | jobs[1]
+    assert set(DEVICE_VIEWS) == {j for seq in DEVICE_QUEUES.values() for j in seq}
+    assert len(set(DEVICE_VIEWS.values())) == len(DEVICE_VIEWS)
+    assert not (set(DEVICE_VIEWS.values()) - {(1, 4, 0)}) & {
+        (1, 2, 0),
+        (1, 4, 0),
+        (1, 5, 0),
+    }
+    for n, names in DEVICE_QUEUES.items():
+        check_device_order(n, names)
+        for invalid in (names[::-1], names[:1], names + names[:1], names + ("G60",)):
+            try:
+                check_device_order(n, invalid)
+            except ValueError:
+                continue
+            raise AssertionError("Out-of-order device jobs")
     for k in (48, 64):
         points = np.eye(k, dtype=np.float32)[[-1, 0, 1, k // 2]]
         values, _ = positive(points, 2)
@@ -312,8 +327,7 @@ def fit(w, out, safe, u):
         out
     ).free > 25 * 2**30
     index = adapter()
-    view = 2 if job == "G80-control" else int(job != "G77")
-    layer = DEPTH.get(job, 4)
+    view, layer, pool = DEVICE_VIEWS.get(job, (int(job != "G77"), DEPTH.get(job, 4), 0))
     agg = {}
     shards = []
     pilots = []
@@ -321,7 +335,7 @@ def fit(w, out, safe, u):
     calls = 0.0
     compile_secs = 0.0
     for src in SOURCES:
-        x, g = tapped(w, src, safe, view, layer)
+        x, g = tapped(w, src, safe, view, layer, pool)
         binding = digest([job, src, lane.pin(__file__), u["inputPins"], g.tolist()])
         width = 64 if job == "G80-wide" else WIDTH
         prod = Products(x, width)
@@ -413,6 +427,7 @@ def fit(w, out, safe, u):
         "deviceSeconds": calls,
         "pilot": pilots,
         "view": view,
+        "pool": pool,
         "layer": layer,
         "compileSeconds": compile_secs,
         "parity": checks,

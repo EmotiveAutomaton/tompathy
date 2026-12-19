@@ -143,15 +143,20 @@ def tap_files(w):
     return refs
 
 
-def tapped(w, which, check, view, layer=4):
-    """Validate complete layer-four content means and restore source order before folding."""
+def tapped(w, which, check, view, layer=4, pool=0):
+    """Validate full paired taps and restore source order before folding."""
+    assert pool in (0, 1) and layer in (2, 4, 5)
     assert view in (0, 1, 2) and which in SOURCES
     ids, people, texts = roster(w, which)
     base = w / "jobs" / ("G73" if which == "events" else "G74")
     done = lane.read(base / "done.json")
     order = sorted(range(len(ids)), key=lambda j: digest(["dec19c", ids[j]]))
     assert done["source"] == which and digest(order) == done["orderPin"]
-    assert done["views"][1:3] == ["mask", "length-control"] and done["taps"][1] == 4
+    assert done["views"][:3] == ["raw", "mask", "length-control"] and done["taps"] == [
+        2,
+        4,
+        5,
+    ]
     expected = done["devicePasses"][1]
     assert expected["cap"] == 512
     receipts = []
@@ -168,7 +173,7 @@ def tapped(w, which, check, view, layer=4):
                 raise ValueError(
                     "Unusable item in a paired view. Rebind the common roster."
                 )
-            x[part] = z["x"][:, view, done["taps"].index(layer), 0]
+            x[part] = z["x"][:, view, done["taps"].index(layer), pool]
         receipts.append(rec)
     assert digest(receipts) == expected["pin"] and np.isfinite(x).all()
     return x, groups(people, texts)

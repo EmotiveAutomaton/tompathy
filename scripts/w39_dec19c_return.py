@@ -7,6 +7,9 @@ from pathlib import Path
 from w39_dec18b_reports import save, sha
 from w39_dec19c import (
     ABLATIONS,
+    CPU_VIEWS,
+    DEPTH,
+    DEVICE_VIEWS,
     OBSERVATION,
     OMISSIONS,
     PACKET,
@@ -14,7 +17,9 @@ from w39_dec19c import (
     PUBLIC,
     RECOVERY,
     REG,
+    TRANSPORT,
     digest,
+    view_name,
 )
 
 ROOT = Path(".local/week-20261129")
@@ -174,13 +179,18 @@ def summary(k, z):
             finding,
             "Threshold and transition estimates use the first months only. The primary gain is .005 nats with a positive lower limit. Intervals resample whole writers 2,000 times on fixed forecasts. Donors preserve the outcomes and the baseline. Later openings depend on observation. This is a reader score. No human state or independent replication.",
         )
-    if k in ("G77", "G78", "G80", "G80-early", "G80-late", "G80-wide", "G80-control"):
+    if k in ("G77", "G78", *DEPTH):
         view = (
             "raw simplex and cone"
             if k == "G77"
             else ("length-control" if k == "G80-control" else "masked")
             + f" sparse and continuous tied autoencoders at layer {z.get('layer', 4)}"
         )
+        if k in DEVICE_VIEWS:
+            assert (z["view"], z["layer"], z["pool"]) == DEVICE_VIEWS[k]
+            view = "sparse and continuous autoencoders using " + view_name(
+                DEVICE_VIEWS[k]
+            )
         return (
             "dictionary",
             "Which reconstructions survive an independent writer split?",
@@ -188,7 +198,9 @@ def summary(k, z):
             STORY,
             f"6,600 and 7,666 stories. {z['fits']} development fits of {view}.",
             "Each fit holds the outer writer groups out. The table summarizes its inner development and stability comparisons.",
-            "Hybrid CPU and verified DirectML matrix products. The mask and raw comparisons use different methods. No cross-view advantage, selected basis or inferred human state.",
+            "Hybrid CPU and verified DirectML matrix products. Same training grid across matched views. No selected basis, outer test or inferred human state."
+            if k in DEVICE_VIEWS
+            else "Hybrid CPU and verified DirectML matrix products. The mask and raw comparisons use different methods. No cross-view advantage, selected basis or inferred human state.",
         )
     if k == "TP235-fit":
         return (
@@ -319,6 +331,41 @@ def summary(k, z):
             "13,784 transport decisions, three temperatures, eight PPO seeds and a uniform two-answer reference.",
             "PPO fell short of the exact optimum at all three temperatures. Its largest discrepancy is at the lowest temperature.",
             "The learned head rescales a fixed vote reward. DPO uses strict preference pairs and has a different objective. Comparison remains diagnostic pending known-world parity. No end-to-end assistant was trained.",
+        )
+    if k in TRANSPORT:
+        assert z["view"] == TRANSPORT.index(k) + 1 and z["outerRead"] is False
+        return (
+            "transport",
+            "Do directions learned in one archive reconstruct stories in the other?",
+            "Compare native, imported and locally recentered reconstructions against the same target training mean.",
+            STORY,
+            f"{z['pairs']} paired dictionaries in both directions with "
+            + view_name((z["view"], 4, 0))
+            + ".",
+            "Each row averages development fits. Both differences subtract native reconstruction. Recentering changes only the mean.",
+            "Outer folds stayed sealed. Paired fits share stories. Direction similarity is descriptive and does not establish common psychological categories.",
+        )
+    if k in CPU_VIEWS:
+        null = k == "TP225-smooth"
+        return (
+            "geometry",
+            "Can a smooth cloud reproduce the observed direction stability?"
+            if null
+            else "Does development reconstruction survive a change of layer, masking or pooling?",
+            "Compare development reconstruction and half-split matching at fixed width and method.",
+            STORY,
+            f"{z['fits']} fits using "
+            + (
+                "simulated draws with training covariance in expectation."
+                if null
+                else view_name(CPU_VIEWS[k]) + "."
+            ),
+            "A covariance control can reproduce stable axes without discrete groups."
+            if null
+            else "Each row summarizes inner validation with outer folds sealed.",
+            "Simulated data only. The generator uses training moments within each split."
+            if null
+            else "The same stories recur across fits. These are paired sensitivity checks with no new outcome, selection or category claim.",
         )
     if k.startswith("TP225-"):
         n = z["fits"]
@@ -453,7 +500,7 @@ def build():
                 files.append(PUBLIC + "/MEMORY.md")
             if op == "observation":
                 files.append(PUBLIC + "/OBSERVATION.md")
-            if k in OMISSIONS:
+            if k in OMISSIONS or k in DEVICE_VIEWS or k in TRANSPORT or k in CPU_VIEWS:
                 files.append(PUBLIC + "/RESERVE.md")
             if op == "ablation" or k in OBSERVATION[2:]:
                 files.append(PUBLIC + "/RIVALS.md")

@@ -7,7 +7,7 @@ import numpy as np
 import word_table_lane as lane
 from scipy.optimize import linear_sum_assignment
 from scipy.spatial.distance import cdist
-from w39_dec19c import artifact, digest
+from w39_dec19c import CPU_VIEWS, artifact, digest
 from w39_dec19c_data import SOURCES, matrix
 
 
@@ -158,6 +158,15 @@ def progress(path, value, check, write=lane.write):
 
 
 def cases_for(name):
+    if name in CPU_VIEWS:
+        return [
+            (k, f, s, method)
+            for f in range(5)
+            for s in range(8)
+            for k in (2, 3, 4, 6, 8, 10, 14, 20, 32)
+            for method in ("PCA", "hard", "simplex", "cone")
+            if method != "PCA" or s == 0 or name == "TP225-smooth"
+        ]
     wide = name == "TP225-shapes-wide"
     expanded = wide or name == "TP225-shapes" or name.endswith("-grid")
     sizes = [2, 3, 4, 6, 8, 10, 14, 20, 32] if expanded else [2, 4, 8, 14]
@@ -171,14 +180,54 @@ def cases_for(name):
     ]
 
 
+def smooth(x, g, f, seed, source):
+    """Independent normal draws with training covariance in expectation. Never use outer moments."""
+    train = (g % 5 != f) & (g // 5 % 5 != 0)
+    z = x[train].astype(float)
+    z -= z.mean(0)
+    values, axes = np.linalg.eigh(z.T @ z / (len(z) - 1))
+    root = (axes * np.sqrt(np.maximum(0, values))) @ axes.T
+    rng = np.random.default_rng([192251, source, f, seed])
+    draws = np.zeros_like(x)
+    inside = g % 5 != f
+    draws[inside] = rng.normal(size=(int(inside.sum()), x.shape[1])) @ root
+    return draws
+
+
+def views_fixture():
+    g = np.arange(600)
+    x = np.random.default_rng(47).normal(size=(600, 6)).astype("f")
+    x[:, 5] = x[:, 0] + x[:, 1]
+    cloud = smooth(x, g, 0, 1, 0)
+    assert np.all(cloud[g % 5 == 0] == 0)
+    np.testing.assert_allclose(cloud[:, 5], cloud[:, 0] + cloud[:, 1], atol=1e-5)
+    x[(g % 5 == 0) | (g // 5 % 5 == 0)] = 100
+    np.testing.assert_array_equal(cloud, smooth(x, g, 0, 1, 0))
+    assert not np.array_equal(cloud, smooth(x, g, 0, 2, 0))
+    for name in CPU_VIEWS:
+        cases = cases_for(name)
+        assert (
+            len(set(cases)) == len(cases) == (1440 if name == "TP225-smooth" else 1125)
+        )
+        if name != "TP225-smooth":
+            assert set(cases) == set(cases_for("TP225-masked")) | set(
+                cases_for("TP225-mask-grid")
+            )
+    return True
+
+
 def run(w, name, dest, check):
     import psutil
     from w39_dec19c import TAPS
     from w39_dec19c_data import tapped
 
     assert validate(check)
+    if name in CPU_VIEWS:
+        assert views_fixture()
 
     def source(src):
+        if name in CPU_VIEWS:
+            return tapped(w, src, check, *CPU_VIEWS[name])
         if name in TAPS:
             return tapped(w, src, check, TAPS[name])
         return matrix(w, src, check)
@@ -187,6 +236,8 @@ def run(w, name, dest, check):
         tic = time.monotonic()
         src = "events"
         x, g = source(src)
+        if name == "TP225-smooth":
+            x = smooth(x, g, 0, 100 + i, 0)
         k = 64 if name == "TP225-shapes-wide" else 8
         c, mu, _r = screen(x, g, k, 0, 23000 + i, "simplex", check)
         out = dest / f"bench-{i}.npz"
@@ -205,14 +256,21 @@ def run(w, name, dest, check):
         check()
         x, g = source(src)
         key = digest([src, g.tolist(), digest_bytes(x), 1])
+        if name in CPU_VIEWS:
+            key = digest([key, name, lane.pin(__file__), CPU_VIEWS[name]])
         cases = cases_for(name)
+        data = x
+        last = None
         for i, (k, f, s, kind) in enumerate(cases):
             check()
+            if name == "TP225-smooth" and last != (f, s):
+                data = smooth(x, g, f, s, list(SOURCES).index(src))
+                last = (f, s)
             prefix = f"{src}-{kind}-{k}-{f}-{s}"
             file = dest / (prefix + ".npz")
             stamp = digest([key, prefix])
 
-            def fit(k=k, f=f, s=s, kind=kind, file=file, x=x, g=g):
+            def fit(k=k, f=f, s=s, kind=kind, file=file, x=data, g=g):
                 tic = time.monotonic()
                 c, mu, m = screen(x, g, k, f, 192250 + s, kind, check)
                 with file.with_suffix(".tmp").open("wb") as stream:

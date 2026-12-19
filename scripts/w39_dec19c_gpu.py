@@ -11,12 +11,14 @@ from w39_dec18b_gpu import device
 from w39_dec19c import (
     DEPTH,
     DEVICE_BLOCKS,
+    DEVICE_QUEUES,
     DRAIN,
     HOLD,
     PIN,
     REG,
     RUNTIME,
     authorize,
+    check_device_order,
     cutoff,
     digest,
 )
@@ -63,6 +65,7 @@ def permit(w, block, q):
     ):
         raise ValueError("Newer reservation or unregistered campaign")
     jobs = [u["id"] for u in q["units"]]
+    check_device_order(q["block"], jobs)
     if jobs not in (
         ["G73"],
         ["G74"],
@@ -73,7 +76,8 @@ def permit(w, block, q):
         ["G77"],
         ["G78"],
         ["G77", "G78"],
-        *([name] for name in DEPTH),
+        *([name] for name in DEPTH if name not in DEVICE_BLOCKS),
+        *(list(seq) for seq in DEVICE_QUEUES.values()),
     ):
         raise ValueError("Unregistered device plan")
     for u in q["units"]:

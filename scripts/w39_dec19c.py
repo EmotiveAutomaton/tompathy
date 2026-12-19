@@ -72,8 +72,59 @@ DEPTH = {"G80": 4, "G80-early": 2, "G80-late": 5, "G80-wide": 4}
 JOBS.update({k: "masked-layer-" + str(v) for k, v in DEPTH.items()})
 DEPTH["G80-control"] = 4
 JOBS["G80-control"] = "length-control-layer-4"
-DEVICE_BLOCKS = {"G80-wide": 191, "G80-control": 196}
+# Only fresh campaign blocks use these sequences. No issued block is changed.
+DEVICE_QUEUES = {
+    199: ("G80-wide", "G80-control", "G80-raw", "G80-final"),
+    201: ("G80-raw-final", "G80-control-final", "G80-early-final"),
+    203: ("G80-late-final", "G80-early-raw", "G80-late-raw"),
+}
+DEVICE_BLOCKS = {k: n for n, queue in DEVICE_QUEUES.items() for k in queue}
+# Entries are view, layer and pooling index in the verified 512-token taps.
+DEVICE_VIEWS = {
+    "G80-wide": (1, 4, 0),
+    "G80-control": (2, 4, 0),
+    "G80-raw": (0, 4, 0),
+    "G80-final": (1, 4, 1),
+    "G80-raw-final": (0, 4, 1),
+    "G80-control-final": (2, 4, 1),
+    "G80-early-final": (1, 2, 1),
+    "G80-late-final": (1, 5, 1),
+    "G80-early-raw": (0, 2, 0),
+    "G80-late-raw": (0, 5, 0),
+}
+for _job, (_view, _layer, _pool) in DEVICE_VIEWS.items():
+    DEPTH[_job] = _layer
+    JOBS[_job] = f"view-{_view}-layer-{_layer}-pool-{_pool}"
+
+CPU_VIEWS = {
+    "TP225-smooth": (1, 4, 0),
+    "TP225-final": (1, 4, 1),
+    "TP225-early": (1, 2, 0),
+    "TP225-late": (1, 5, 0),
+    "TP225-match-final": (2, 4, 1),
+    "TP225-raw-final": (0, 4, 1),
+    "TP225-early-control": (2, 2, 0),
+    "TP225-late-control": (2, 5, 0),
+}
+TRANSPORT = ("TP225-transport", "TP225-transport-control")
+W += list(CPU_VIEWS) + list(TRANSPORT)
+
+
+def check_device_order(number, names):
+    if (
+        number in DEVICE_QUEUES or set(names) & DEVICE_BLOCKS.keys()
+    ) and DEVICE_QUEUES.get(number) != tuple(names):
+        raise ValueError("Wrong device block or job order")
+
+
+def view_name(spec):
+    view, layer, pool = spec
+    return f"{('raw', 'masked', 'length-control')[view]} layer {layer} {('content mean', 'last usable token')[pool]}"
+
+
 RUNTIME = {
+    **{k: 8400 for k in CPU_VIEWS},
+    **{k: 2400 for k in TRANSPORT},
     **{k: 5200 for k in OMISSIONS},
     **{k: 8400 for k in ABLATIONS},
     **{k: 7200 for k in OBSERVATION},
@@ -85,6 +136,7 @@ RUNTIME = {
     "TP233-memory": 7200,
     "TP233-context": 12600,
     **{k: 14800 for k in DEPTH},
+    **{k: 9000 for k in DEVICE_VIEWS if k not in ("G80-wide", "G80-control")},
     "TP233-donor": 8400,
     "G77": 7200,
     "G78": 10800,
@@ -130,6 +182,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in TRANSPORT:
+        from w39_dec19c_transport import run
+
+        return run
     if name in OMISSIONS:
         from w39_dec19c_omission import run
 
@@ -182,6 +238,10 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in TRANSPORT:
+        from w39_dec19c_transport import refs
+
+        return refs(w, name)
     if name in OBSERVATION:
         from w39_dec19c_observation import fixture
 
@@ -210,8 +270,13 @@ def inputs(w, name):
         return []
     if name == "TP228-transfer":
         return ["cards/TP228-votes/weights.npz", "cards/TP228-votes/result.json"]
-    if name in TAPS:
+    if name in TAPS or name in CPU_VIEWS:
         from w39_dec19c_data import tap_files
+
+        if name in CPU_VIEWS:
+            from w39_dec19c_geometry import views_fixture
+
+            assert views_fixture()
 
         return tap_files(w)
     if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS):
@@ -419,12 +484,9 @@ def arm(number, label, names):
     from w39_dec19c_checks import fixtures
 
     fixtures()
+    check_device_order(number, names)
     for name in names:
         scope(name, label)
-        if (name in DEVICE_BLOCKS or number in DEVICE_BLOCKS.values()) and (
-            DEVICE_BLOCKS.get(name) != number or len(names) != 1
-        ):
-            raise ValueError("Wrong reserved device block")
         if name in ("G80-wide", "TP225-shapes-wide"):
             verify_open_boundary(wk, name)
     if set(names) & set(SERIES):
@@ -449,7 +511,29 @@ def arm(number, label, names):
         raise ValueError("Lane or units")
     cutoff(True, sum(RUNTIME.get(n, 600) for n in names))
     if set(names) & set(DEPTH):
-        assert len(names) == 1
+        if number not in DEVICE_QUEUES and len(names) != 1:
+            raise ValueError("No device sequence registered")
+        if number in DEVICE_QUEUES:
+            from w39_dec19c_dictionary import boundary_fixture
+
+            assert boundary_fixture()
+            if any(
+                (wk / f"week42/blocks/{old}/armed.json").exists() for old in (191, 196)
+            ):
+                raise ValueError("Conflicting prior reservation")
+            previous = {199: 190, 201: 199, 203: 201}[number]
+            audit = lane.read(wk / CACHE / f"W{previous}.json")
+            verified = lane.read(wk / CACHE / f"{previous}-gpu-check.json")
+            required = DEVICE_QUEUES.get(previous, ("G80-late",))
+            assert (
+                audit["gpuFreeAtVerification"]
+                and audit["state"]["released"]
+                and not audit["state"]["native"]
+            )
+            for k in required:
+                prior = audit["results"][k]
+                assert verified[k]["pin"] == prior["value"]["index"]
+                assert lane.pin(wk / "jobs" / k / "done.json") == prior["pin"]
         prev = lane.read(wk / CACHE / "W177.json")
         assert (
             prev["gpuFreeAtVerification"]
@@ -573,7 +657,9 @@ def arm(number, label, names):
                 "cwd": plan["cwd"],
                 "script": driver,
                 "scriptPin": code[driver],
-                "needs": [
+                "needs": list(names[: names.index(name)])
+                if number in DEVICE_QUEUES
+                else [
                     x
                     for x in {
                         "TP228-votes": ["TP228-arena"],
@@ -662,9 +748,11 @@ def main():
         from w39_dec19c_ablation import fixture as ablation_fixture
         from w39_dec19c_checks import fixtures
         from w39_dec19c_dictionary import boundary_fixture
+        from w39_dec19c_geometry import views_fixture
         from w39_dec19c_history import fixture as history_fixture
         from w39_dec19c_observation import fixture as opportunity_fixture
         from w39_dec19c_omission import fixture as omission_fixture
+        from w39_dec19c_transport import fixture as transport_fixture
 
         fixtures()
         assert boundary_fixture()
@@ -672,6 +760,7 @@ def main():
         assert opportunity_fixture()
         assert ablation_fixture()
         assert omission_fixture()
+        assert views_fixture() and transport_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
@@ -696,7 +785,8 @@ def main():
             ("spark_cpu", B[:5]),
             ("workstation_gpu", list(JOBS)[:4]),
             ("workstation_gpu", ["G77", "G78"]),
-            *(("workstation_gpu", [j]) for j in DEPTH),
+            *(("workstation_gpu", [j]) for j in DEPTH if j not in DEVICE_BLOCKS),
+            *(("workstation_gpu", list(jobs)) for jobs in DEVICE_QUEUES.values()),
             ("spark_cpu", B_NEXT),
             ("workstation_cpu", W_NEXT),
             ("spark_cpu", ["TP228-parity"]),
@@ -713,6 +803,8 @@ def main():
             ("spark_cpu", ["TP233-hazard"]),
             ("spark_cpu", list(OMISSIONS)),
             ("workstation_cpu", ["TP225-shapes-wide"]),
+            ("workstation_cpu", [*TRANSPORT, *list(CPU_VIEWS)[:4]]),
+            ("workstation_cpu", list(CPU_VIEWS)[4:]),
         ]:
             ready = [name for name in candidates if name not in used]
             if ready:

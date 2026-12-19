@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 def collect(n):
-    from w39_dec19c import PIN, PUBLIC, REG
+    from w39_dec19c import DEPTH, PIN, PUBLIC, REG
 
     w = Path(".local/week-20261129").resolve()
     home = w / "week42"
@@ -121,12 +121,7 @@ print(json.dumps(dict(state=s,results=out,exit=read(w/f'week42/blocks/{{n}}/spar
     if not out.exists():
         with out.open("x") as f:
             json.dump(z, f, allow_nan=False)
-    if (
-        kind == "gpu"
-        and z["results"]
-        and set(z["results"])
-        <= {"G77", "G78", "G80", "G80-early", "G80-late", "G80-wide", "G80-control"}
-    ):
+    if kind == "gpu" and z["results"] and set(z["results"]) <= {"G77", "G78", *DEPTH}:
         import word_table_lane as lane
 
         evidence = {}
