@@ -21,6 +21,7 @@ from w39_dec19c import (
     ROTATIONS,
     TIES,
     TRANSPORT,
+    TURN_TRANSFER,
     digest,
     view_name,
 )
@@ -53,6 +54,18 @@ def summary(k, z):
             f"{z['fits']} varimax fits using " + view_name((z["view"], 4, 0)) + ".",
             "Overlap measures the shared space independently of direction. Matches summarize absolute cosines after pairing.",
             "Each width shares its observations and reconstruction with every rotation. Counts at the iteration limit are disclosed. No named directions or outer scores.",
+        )
+    if k in TURN_TRANSFER:
+        return (
+            "ties",
+            "Do prompt interactions learned on single turns help on longer conversations?"
+            if k == TURN_TRANSFER[0]
+            else "Do prompt interactions learned on longer conversations help on single turns?",
+            "Save .005 nats with a positive lower endpoint. Void at 21 false passes.",
+            AR,
+            "Decisive usable ballots only. Train and tune in one dialogue-length group. Score entirely in the other.",
+            "Compare pooled features to the same features plus prompt interactions and overlap with 200 whole-prompt sign controls.",
+            "Previously studied panels overlap. A dialogue contributes one ballot. Changes in topic and model mix could also affect transfer.",
         )
     if k in TIES:
         return (
@@ -503,7 +516,9 @@ def build():
         assert set(audit["results"]) == {
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
-        if n in (195, 197, 198, 200) or set(audit["results"]) & TIES.keys():
+        if n in (195, 197, 198, 200) or set(audit["results"]) & (
+            TIES.keys() | set(TURN_TRANSFER)
+        ):
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
             assert proof["block"] == n and proof["released"] == audit["exit"]["at"]
             assert {k: v["source"] for k, v in proof["results"].items()} == {
@@ -557,7 +572,7 @@ def build():
                 or k in ROTATIONS
             ):
                 files.append(PUBLIC + "/RESERVE.md")
-            if k in TIES:
+            if k in TIES or k in TURN_TRANSFER:
                 files.append(PUBLIC + "/TIES.md")
             if op == "ablation" or k in OBSERVATION[2:]:
                 files.append(PUBLIC + "/RIVALS.md")

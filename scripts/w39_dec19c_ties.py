@@ -1,4 +1,4 @@
-"""Which cues predict a recorded tie? Spark, frozen ballot archives and whole prompts only."""
+"""Symmetric tie scoring and transfer between dialogue lengths on frozen Spark panels."""
 
 import time
 from collections import defaultdict
@@ -6,10 +6,27 @@ from collections import defaultdict
 import numpy as np
 import word_table_lane as lane
 from scipy import sparse
-from w39_dec19c import RUNTIME, TIES, artifact, digest
-from w39_dec19c_ablation import fit
+from w39_dec19c import RUNTIME, TIES, TURN_TRANSFER, artifact, digest
+from w39_dec19c_ablation import fit, flip
 from w39_dec19c_omission import compare, masks
 from w39_dec19c_policy import STYLE, WIDTH, design, loss
+from w39_dec19c_policy import splits as decisive
+
+
+def transfer_slots(m, name):
+    assert name in TURN_TRANSFER
+    learn = (m[:, 1] == 1) if name == TURN_TRANSFER[0] else (m[:, 1] > 1)
+    for kind, tr, dev, te in decisive(m):
+        yield kind, tr & learn, dev & learn, te & ~learn
+
+
+def transfer_blocks(x):
+    x = x.tocsr()
+    assert x.shape[1] == 50 + WIDTH * 3
+    return (
+        sparse.hstack((x[:, :STYLE], x[:, 50 : 50 + 2 * WIDTH]), format="csr"),
+        sparse.hstack((x[:, STYLE:50], x[:, 50 + 2 * WIDTH :]), format="csr"),
+    )
 
 
 def splits(m):
@@ -89,6 +106,16 @@ def fixture():
         assert all((a != b).nnz == 0 for a, b in zip(blocks1, blocks2, strict=True))
         specs.add(TIES[k])
     assert len(specs) == len(TIES)
+    lex, ctx = transfer_blocks(x)
+    assert (
+        lex.nnz + ctx.nnz == x.nnz
+        and lex.shape[1] == 10 + 2 * WIDTH
+        and ctx.shape[1] == 40 + WIDTH
+    )
+    for name in TURN_TRANSFER:
+        for _, tr, dev, te in transfer_slots(m, name):
+            assert not set(m[tr | dev, 1]) & set(m[te, 1])
+            assert (m[tr | dev | te, 0] >= 0).all() and not m[tr | dev | te, 2].any()
     for _, tr, dev, te in splits(m):
         bins = strata(m, (tr, dev, te))
         ix = shuffle(n, bins, 421)
@@ -108,30 +135,49 @@ def run(w, name, dest, check):
     assert lane.pin(path) == parent["weights"]
     x, m = design(w, check)
     assert len(m) == 40000
-    base, focal = blocks(x, m, name)
+    tie = name in TIES
+    base, focal = blocks(x, m, name) if tie else transfer_blocks(x)
     del x
-    y = (m[:, 0] < 0).astype(int)
+    y = (m[:, 0] < 0).astype(int) if tie else m[:, 0]
     g = m[:, 3]
     table = []
     details = {}
-    for kind, tr, dev, te in splits(m):
+    for kind, tr, dev, te in splits(m) if tie else transfer_slots(m, name):
         slots = tr, dev, te
-        b = strata(m, slots)
+        assert all(len(np.unique(g[q])) >= 11 for q in slots)
+        b = strata(m, slots) if tie else []
         movable = np.zeros(len(y), bool)
         for part in b:
             movable[part] = True
+        if not tie:
+            movable = tr | dev | te
+            assert not set(m[tr | dev, 1]) & set(m[te, 1])
         assert all(np.sum(movable & keep) >= 0.5 * keep.sum() for keep in slots)
         if kind == "pooled":
             assert not set(g[te]) & set(g[tr | dev])
-        # First verify the original three-way loss, keeping the observed A/B contribution fixed.
+        # Restore the original mixed-length comparison before changing the training domain.
         with np.load(path, allow_pickle=False) as z:
-            logit = base[te, :12] @ z[kind + "tie"]
-            conditional = loss(m[te, 0], z[kind + "scores"][te, -1])
-        three = loss(y[te], logit) + np.where(y[te], 0, conditional)
-        ref = next(r for r in parent["rows"] if r[:2] == [kind, "three-way"])
-        assert len(three) == ref[4] and abs(three.mean() - ref[6]) < 1e-10
+            if tie:
+                logit = base[te, :12] @ z[kind + "tie"]
+                conditional = loss(m[te, 0], z[kind + "scores"][te, -1])
+                old = loss(y[te], logit) + np.where(y[te], 0, conditional)
+                model = "three-way"
+                extra = {"threeWay": float(old.mean()), "tieRate": float(y[te].mean())}
+            else:
+                prior = next(p for key, _, _, p in decisive(m) if key == kind)
+                scores = z[kind + "scores"][:, -1]
+                old = loss(y[prior], scores[prior])
+                model = "context"
+                extra = {
+                    "originalTestNats": float(old.mean()),
+                    "mixedTrainingOnTargetNats": float(loss(y[te], scores[te]).mean()),
+                }
+        ref = next(r for r in parent["rows"] if r[:2] == [kind, model])
+        assert len(old) == ref[4] and abs(old.mean() - ref[6]) < 1.0e-10
         use = masks(m, tr, dev, te)
-        for label, q in [("distinct", m[:, 2] == 0), ("identical", m[:, 2] == 1)]:
+        for label, q in (
+            [("distinct", m[:, 2] == 0), ("identical", m[:, 2] == 1)] if tie else []
+        ):
             if len(np.unique(g[te & q])) >= 11:
                 use.append((label, te & q))
         stamp = [name, lane.pin(__file__), parent["weights"], kind]
@@ -154,7 +200,12 @@ def run(w, name, dest, check):
 
         def measure(j, b=b, te=te, left=left, use=use, estimate=estimate):
             tic = time.monotonic()
-            block = focal if j == -4 else focal[shuffle(len(y), b, 19228500 + j)]
+            if j == -4:
+                block = focal
+            elif tie:
+                block = focal[shuffle(len(y), b, 19228500 + j)]
+            else:
+                block = flip(focal, g, 19228700 + j)
             v = estimate(sparse.hstack([base, block], format="csr"))
             right = np.zeros(len(y))
             right[te] = loss(y[te], np.array(v.pop("logits")))
@@ -214,8 +265,7 @@ def run(w, name, dest, check):
             "reducedSeconds": rival["seconds"],
             "rivalPin": lane.pin(f),
             "shardsPin": digest(saved),
-            "threeWay": float(three.mean()),
-            "tieRate": float(y[te].mean()),
+            **extra,
             "movable": [int((movable & q).sum()) for q in slots],
             "counts": [int(q.sum()) for q in slots],
         }

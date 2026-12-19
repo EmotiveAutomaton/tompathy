@@ -69,7 +69,8 @@ TIES = {
     "TP228-tie-overlap": (("words", "grams", "products"), ("overlap",)),
     "TP228-tie-products": (("words", "grams", "overlap"), ("products",)),
 }
-B += list(TIES)
+TURN_TRANSFER = ("TP228-one-to-many", "TP228-many-to-one")
+B += list(TIES) + list(TURN_TRANSFER)
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -144,6 +145,7 @@ RUNTIME = {
     **{k: 2400 for k in CARRY},
     **{k: 5200 for k in OMISSIONS},
     **{k: 7200 for k in TIES},
+    **{k: 5200 for k in TURN_TRANSFER},
     **{k: 8400 for k in ABLATIONS},
     **{k: 7200 for k in OBSERVATION},
     "TP233-endpoints": 900,
@@ -208,7 +210,7 @@ def routes(name):
         from w39_dec19c_orientation import run
 
         return run
-    if name in TIES:
+    if name in TIES or name in TURN_TRANSFER:
         from w39_dec19c_ties import run
 
         return run
@@ -319,8 +321,15 @@ def inputs(w, name):
             assert views_fixture()
 
         return tap_files(w)
-    if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS, *TIES):
-        if name in TIES:
+    if name in (
+        "TP228-refit",
+        "TP228-null",
+        *ABLATIONS,
+        *OMISSIONS,
+        *TIES,
+        *TURN_TRANSFER,
+    ):
+        if name in TIES or name in TURN_TRANSFER:
             from w39_dec19c_ties import fixture
 
             assert fixture()
@@ -686,7 +695,14 @@ def arm(number, label, names):
                 pins[base + "/cards/TP233-opening/panel.npz"]
                 == parent["value"]["panel"]
             )
-        if name in ("TP228-refit", "TP228-null", *ABLATIONS, *OMISSIONS, *TIES):
+        if name in (
+            "TP228-refit",
+            "TP228-null",
+            *ABLATIONS,
+            *OMISSIONS,
+            *TIES,
+            *TURN_TRANSFER,
+        ):
             parent = lane.read(wk / CACHE / "B172.json")
             for top in ("TP228-arena", "TP228-votes"):
                 if (
@@ -820,7 +836,7 @@ def main():
             TRANSPORT[0]: 198,
             "TP225-match-final": 200,
             "TP228-tie-text": 202,
-            "TP228-tie-overlap": 204,
+            "TP228-one-to-many": 204,
         }
         n = 1 + max(
             int(p.name) for p in (wk / "week42/blocks").iterdir() if p.name.isdigit()
@@ -863,7 +879,7 @@ def main():
             ("workstation_cpu", [*TRANSPORT, *ROTATIONS, *CARRY, *list(CPU_VIEWS)[:4]]),
             ("workstation_cpu", list(CPU_VIEWS)[4:]),
             ("spark_cpu", list(TIES)[:4]),
-            ("spark_cpu", list(TIES)[4:]),
+            ("spark_cpu", [*TURN_TRANSFER, *list(TIES)[4:]]),
         ]:
             ready = [name for name in candidates if name not in used]
             if ready:
