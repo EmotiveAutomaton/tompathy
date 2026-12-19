@@ -24,8 +24,10 @@ PUBLIC = "docs/exchange/r42/dec19c"
 JOBS = {"G73": "events", "G74": "isear"}
 ARENA = "/home/agent/.local/share/sounding-line-archive/20261205-r41/arena-human-preference-55k"
 W = ["TP229-replay", "TP229-survival", "TP229-click", "TP225-blind", "TP225-shapes"]
-B = ["TP228-arena", "TP228-votes", "TP228-optimizer"]
+B = ["TP228-arena", "TP228-votes", "TP228-optimizer", "TP228-refit", "TP228-null"]
 RUNTIME = {
+    "TP228-refit": 1500,
+    "TP228-null": 14400,
     "G73": 7200,
     "G74": 7800,
     "TP225-blind": 3600,
@@ -58,6 +60,8 @@ def routes(name):
         from w39_dec19c_geometry import run
     elif name in W:
         from w39_dec19c_choice import run
+    elif name in ("TP228-refit", "TP228-null"):
+        from w39_dec19c_audit import run
     elif name in B:
         from w39_dec19c_policy import run
     else:
@@ -66,6 +70,14 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in ("TP228-refit", "TP228-null"):
+        return [
+            "cards/TP228-votes/weights.npz",
+            "cards/TP228-votes/result.json",
+            "cards/TP228-arena/result.json",
+            "cards/TP228-arena/parts.json",
+            *[f"cards/TP228-arena/part-{i}.npz" for i in range(0, 40000, 500)],
+        ]
     if name.startswith("TP225-"):
         from w39_dec19c_data import inputs as data
 
@@ -285,6 +297,14 @@ def arm(number, label, names):
             if remote
             else {base + "/" + p: lane.pin(wk / p) for p in refs}
         )
+        if name in ("TP228-refit", "TP228-null"):
+            parent = lane.read(wk / CACHE / "B172.json")
+            for top in ("TP228-arena", "TP228-votes"):
+                if (
+                    pins[base + "/cards/" + top + "/result.json"]
+                    != parent["results"][top]["pin"]
+                ):
+                    raise ValueError("Source receipt changed")
         plan["units"].append(
             {
                 "id": name,
@@ -298,6 +318,7 @@ def arm(number, label, names):
                         "TP228-votes": ["TP228-arena"],
                         "TP228-optimizer": ["TP228-votes"],
                         "TP229-click": ["TP229-replay"],
+                        "G74": ["G73"],
                     }.get(name, [])
                     if x in names
                 ],
