@@ -310,12 +310,58 @@ print(json.dumps(dict(aggregate={pin!r},shards=2,rows=len(rows))))
 """)
 
 
+def support_check(remote, pin, code):
+    from w39_register import REMOTE
+
+    return remote(f"""
+import json,hashlib
+from pathlib import Path
+p=Path({REMOTE!r})/'cards/TP233-support'
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def h(obj):return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+assert sha(p/'result.json')=={pin!r}
+z=json.loads((p/'result.json').read_bytes())
+f=p.parent/'TP233-full/result.json'
+assert z['parent']==sha(f)
+assert z['anchor']==h([{code!r},p.name,z['parent']])
+rows=[]
+for label in ('additional writers','dependent union'):
+    (ref,)=[r for r in json.loads(f.read_bytes())['rows'] if r[0]==label and r[6:9]==['above training mean',1,7]]
+    key=label.split()[0]
+    path=p/(key+'.json')
+    item=json.loads(path.read_bytes())
+    assert sha(path)==z['files'][key] and item['key']==h([z['anchor'],key])
+    sub=item['value']
+    assert h(sub)==item['pin'] and [r[1] for r in sub]==['none','1 to 9','10 or more']
+    assert [sum(r[i] for r in sub) for i in (2,3)]==ref[9:11]
+    assert sub[0][4]==0 and sub[0][7] in (None,0)
+    for r in sub:
+        assert len(r)==10 and r[0]==label and 0<=r[4]<=r[2] and 0<=r[3]<=r[2]
+        if r[3]<11: assert r[5:]==[None]*5
+        else: assert r[8]<=r[9] and min(r[5:7])>=0
+    if all(r[3]==0 or r[3]>=11 for r in sub):
+        for n,m,i in ((2,5,13),(2,6,14),(3,7,15)):
+            assert abs(sum(r[n]*(r[m] or 0) for r in sub)/ref[9+n-2]-ref[i])<1e-10
+    rows.extend(sub)
+assert rows==z['rows'] and len(z['files'])==2
+print(json.dumps(dict(aggregate={pin!r},shards=2,rows=len(rows))))
+""")
+
+
 def audit(w, n, report, inventory, remote):
     result = {}
     for k, item in report["results"].items():
         z = item["value"]
         path = w / "cards" / k
-        if k == "TP228-length-balance":
+        if k == "TP233-support":
+            details = support_check(
+                remote, item["pin"], inventory["scripts/w39_dec19c_support.py"]
+            )
+        elif k == "TP229-session":
+            from w39_dec19c_support import audit as check_session
+
+            details = check_session(path, z, inventory["scripts/w39_dec19c_support.py"])
+        elif k == "TP228-length-balance":
             details = length_check(
                 remote, item["pin"], inventory["scripts/w39_dec19c_sunday.py"]
             )

@@ -77,9 +77,11 @@ LATE_CPU = {
     210: ("workstation_cpu", "TP229-recency", "W", 206),
     211: ("spark_cpu", "TP228-length-balance", "B", 209),
     212: ("workstation_cpu", "TP229-weight", "W", 210),
+    213: ("spark_cpu", "TP233-support", "B", 211),
+    214: ("workstation_cpu", "TP229-session", "W", 212),
 }
-B.extend(["TP233-full", "TP228-length-balance"])
-W.extend(["TP229-recency", "TP229-weight"])
+B.extend(["TP233-full", "TP228-length-balance", "TP233-support"])
+W.extend(["TP229-recency", "TP229-weight", "TP229-session"])
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -207,6 +209,8 @@ RUNTIME = {
     "TP233-full": 1200,
     "TP228-length-balance": 300,
     "TP229-weight": 180,
+    "TP233-support": 300,
+    "TP229-session": 180,
     "TP228-arena": 3600,
     "TP228-votes": 5400,
     "TP228-optimizer": 3000,
@@ -230,6 +234,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in ("TP233-support", "TP229-session"):
+        from w39_dec19c_support import run
+
+        return run
     if name in ("TP228-length-balance", "TP229-weight"):
         from w39_dec19c_sunday import run
 
@@ -322,6 +330,12 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in ("TP233-support", "TP229-session"):
+        from w39_dec19c_support import PARENTS
+
+        n, parent = PARENTS[name]
+        assert parent in lane.read(w / CACHE / f"{n}-followup-check.json")["results"]
+        return [*inputs(w, parent), f"cards/{parent}/result.json"]
     if name in ("TP228-length-balance", "TP229-weight"):
         from w39_dec19c_sunday import refs
 
@@ -658,8 +672,9 @@ def late_boundary(wk, number, label, names):
     from w39_dec19c_full import fixture as full
     from w39_dec19c_recency import fixture as recency
     from w39_dec19c_sunday import fixture as sunday
+    from w39_dec19c_support import fixture as support
 
-    assert full() and recency() and sunday()
+    assert full() and recency() and sunday() and support()
     _, _, host, prior = LATE_CPU[number]
     closed = lane.read(wk / CACHE / f"{host}{prior}.json")
     proof = lane.read(wk / CACHE / f"{prior}-followup-check.json")
@@ -856,13 +871,16 @@ def arm(number, label, names):
                 raise ValueError("Vote model changed")
             if "TP231-key" not in names[: names.index(name)]:
                 raise ValueError("Run the sealed key check first in this block")
-        if name == "TP233-full":
+        if name in ("TP233-full", "TP233-support"):
             from w39_dec19c_full import ANSWER, DONE, FLAT, RECEIPT
 
             assert pins[base + "/" + ANSWER] == FLAT
             assert pins[base + "/" + RECEIPT] == DONE
-        if number in (211, 212):
-            from w39_dec19c_sunday import PARENTS
+        if number in (211, 212, 213, 214):
+            if number in (213, 214):
+                from w39_dec19c_support import PARENTS
+            else:
+                from w39_dec19c_sunday import PARENTS
 
             source, parent_name = PARENTS[name]
             verified = lane.read(wk / CACHE / f"{source}-followup-check.json")
@@ -870,7 +888,13 @@ def arm(number, label, names):
                 pins[f"{base}/cards/{parent_name}/result.json"]
                 == verified["results"][parent_name]["source"]
             )
-        if name in ("TP233-context", "TP233-memory", "TP233-full", *OBSERVATION):
+        if name in (
+            "TP233-context",
+            "TP233-memory",
+            "TP233-full",
+            "TP233-support",
+            *OBSERVATION,
+        ):
             parent = lane.read(wk / CACHE / "B179.json")["results"]["TP233-opening"]
             assert pins[base + "/cards/TP233-opening/result.json"] == parent["pin"]
             assert (
@@ -1043,6 +1067,9 @@ def main():
         assert gap_fixture()
         assert full_fixture() and recency_fixture()
         assert sunday_fixture()
+        from w39_dec19c_support import fixture as support_fixture
+
+        assert support_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")

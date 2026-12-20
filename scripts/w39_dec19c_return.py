@@ -36,6 +36,26 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k == "TP233-support":
+        return (
+            "support",
+            "Did writers with more training transitions benefit from a personal forecast?",
+            "Compare the same next-post predictions by number of earlier training pairs. Count matching writer and starting-state observations.",
+            "Blog Authorship Corpus, Schler et al. (2006). Previously scored Q85 marks and calendar, held locally.",
+            "39,080 pairs on 4,139 additional writers. The dependent union has 45,304 pairs on 4,697 writers. Ties and missing marks break chains.",
+            "Seen state pairs count test cases with at least one matching training transition. Positive gain favors the personal forecast in nats. Intervals use 2,000 writer draws.",
+            "Groups with fewer than 11 writers have counts only. Writers with different history sizes may differ for other reasons. These are reader marks.",
+        )
+    if k == "TP229-session":
+        return (
+            "support",
+            "Does counting earlier sessions equally improve the acceptance forecast?",
+            "Replace display counts with session counts, first keeping the original rate and then averaging rates equally across sessions.",
+            CO,
+            "6,646 eligible displays across 42 writers and 20 prompts. Same 688 exclusions as the parent.",
+            "Displays uses full history. Reduced uses the session count at the display rate. Sessions also weights each session equally. Gains in nats favor the candidate. Intervals use 2,000 writer and prompt draws.",
+            "Observed menus only. Session frequency may reflect task or opportunity. No value or benefit claim.",
+        )
     if k == "TP228-length-balance":
         return (
             "sunday",
@@ -588,7 +608,7 @@ def build():
         assert set(audit["results"]) == {
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
-        if n in (195, 197, 198, 200, 209, 210, 211, 212) or set(audit["results"]) & (
+        if n in (195, 197, 198, 200, 209, 210, 211, 212, 213, 214) or set(audit["results"]) & (
             TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS) | {GAP}
         ):
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
@@ -633,6 +653,8 @@ def build():
                 files.append(PUBLIC + "/COMPLETE_PANEL.md")
             if op == "sunday":
                 files.append(PUBLIC + "/SUNDAY_CONTROLS.md")
+            if op == "support":
+                files.append(PUBLIC + "/SUPPORT.md")
             if k == GAP:
                 files.extend(
                     [
