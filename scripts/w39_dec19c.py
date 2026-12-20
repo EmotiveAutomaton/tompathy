@@ -70,7 +70,8 @@ TIES = {
     "TP228-tie-products": (("words", "grams", "overlap"), ("products",)),
 }
 TURN_TRANSFER = ("TP228-one-to-many", "TP228-many-to-one")
-B += list(TIES) + list(TURN_TRANSFER)
+GAP = "TP228-finish-gap"
+B += list(TIES) + list(TURN_TRANSFER) + [GAP]
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -84,7 +85,7 @@ DEPTH["G80-control"] = 4
 JOBS["G80-control"] = "length-control-layer-4"
 # Only fresh campaign blocks use these sequences. No issued block is changed.
 DEVICE_QUEUES = {
-    199: ("G80-wide", "G80-control", "G80-raw", "G80-final"),
+    207: ("G80-wide", "G80-control", "G80-raw", "G80-final"),
     201: ("G80-raw-final", "G80-control-final", "G80-early-final"),
     203: ("G80-late-final", "G80-early-raw", "G80-late-raw"),
 }
@@ -149,6 +150,7 @@ def view_name(spec):
 
 
 RUNTIME = {
+    GAP: 600,
     **{k: 1500 for k in RATE},
     **{k: 6600 for k in CLOUDS},
     **{k: 8400 for k in CPU_VIEWS},
@@ -169,6 +171,7 @@ RUNTIME = {
     "TP233-context": 12600,
     **{k: 14800 for k in DEPTH},
     **{k: 9000 for k in DEVICE_VIEWS if k not in ("G80-wide", "G80-control")},
+    "G80-wide": 14800 - 4022,  # Round up the portion charged to retired block 199.
     "TP233-donor": 8400,
     "G77": 7200,
     "G78": 10800,
@@ -215,6 +218,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name == GAP:
+        from w39_dec19c_gap import run
+
+        return run
     if name in RATE + CLOUDS:
         from w39_dec19c_blind import run
 
@@ -353,11 +360,21 @@ def inputs(w, name):
     if name in (
         "TP228-refit",
         "TP228-null",
+        GAP,
         *ABLATIONS,
         *OMISSIONS,
         *TIES,
         *TURN_TRANSFER,
     ):
+        additional = []
+        if name == GAP:
+            from w39_dec19c_gap import fixture
+
+            assert fixture()
+            additional = [
+                "cards/TP228-completion/" + leaf
+                for leaf in ("result.json", "draw-rival.json", "pooled-rival.json")
+            ]
         if name in TIES or name in TURN_TRANSFER:
             from w39_dec19c_ties import fixture
 
@@ -375,6 +392,7 @@ def inputs(w, name):
             "cards/TP228-votes/result.json",
             "cards/TP228-arena/result.json",
             "cards/TP228-arena/parts.json",
+            *additional,
             *[f"cards/TP228-arena/part-{i}.npz" for i in range(0, 40000, 500)],
         ]
     if name.startswith("TP225-"):
@@ -556,6 +574,46 @@ def verify_open_boundary(wk, name):
             raise ValueError("No open development boundary")
 
 
+def parked_199(wk):
+    """Only the verified owner pause can supply the prefix for block 207."""
+    folder = wk / "week42/blocks/199"
+    state = folder / "workstation_gpu"
+    queue = folder / "workstation_gpu.json"
+    receipt = wk / CACHE / "gear1-dec19-1403-verified.json"
+    index = wk / CACHE / "gear1-dec19-1403-index.json"
+    if (
+        lane.pin(queue)
+        != "4ab20e3365cff2833f32e7d297ee39bd4c95dc32e635b3c383ceb06b6c0782c3"
+        or lane.pin(receipt)
+        != "5b43e51075ed7ca50dc189caf7d84c16fe27bbb703f4d1e07d12ed67b41f3443"
+        or lane.read(folder / "armed.json")["queues"]["workstation_gpu"]
+        != lane.pin(queue)
+    ):
+        raise ValueError("Wrong G80 parent or pause receipt")
+    old, audit = lane.read(queue), lane.read(receipt)
+    operator = "scripts/w39_dec19c_dictionary.py"
+    if (
+        not all(audit[k] for k in ("nativeExit", "deviceLockFree", "runnerLockFree"))
+        or not (state / "RETIRE").is_file()
+        or lane.read(state / "runner-exit.json") != audit["exit"]
+        or lane.read(state / "status.json")["units"] != audit["rawState"]
+        or lane.pin(state / "G80-wide.log") != audit["logPin"]
+        or lane.pin(index) != audit["shardsPin"]
+        or lane.pin(Path(__file__).with_name(Path(operator).name))
+        != old["code"][operator]
+        or lane.pin(wk / "workstation-gpu-hold.json") != HOLD
+    ):
+        raise ValueError("Incomplete G80 handoff or changed operator")
+    out = wk / "jobs/G80-wide"
+    for stem, meta, data in lane.read(index):
+        if (
+            lane.pin(out / (stem + ".json")) != meta
+            or lane.pin(out / (stem + ".npz")) != data
+        ):
+            raise ValueError("Changed G80 checkpoint")
+    return old["units"]
+
+
 def arm(number, label, names):
     import w39_register as reg
     from w39_leg40_block import dump, launch
@@ -563,6 +621,17 @@ def arm(number, label, names):
 
     wk = reg.WEEK
     check(wk)
+    if GAP in names:
+        if number != 204 or names[0] != GAP or label != "spark_cpu":
+            raise ValueError("Run the length check first in the next Spark CPU block")
+        closed = lane.read(wk / CACHE / "B202.json")
+        evidence = lane.read(wk / CACHE / "202-followup-check.json")
+        assert closed["state"]["released"] and not closed["state"]["native"]
+        assert closed["exit"]["owner"] == closed["state"]["dispatcher"]
+        assert evidence["released"] == closed["exit"]["at"]
+        assert {k: v["pin"] for k, v in closed["results"].items()} == {
+            k: v["source"] for k, v in evidence["results"].items()
+        }
     if number in W_RESERVE or set(names) & set(RATE + CLOUDS):
         if label != "workstation_cpu" or tuple(names) != W_RESERVE.get(number):
             raise ValueError("Wrong blind follow-up queue")
@@ -615,7 +684,7 @@ def arm(number, label, names):
                 (wk / f"week42/blocks/{old}/armed.json").exists() for old in (191, 196)
             ):
                 raise ValueError("Conflicting prior reservation")
-            previous = {199: 190, 201: 199, 203: 201}[number]
+            previous = {207: 190, 201: 207, 203: 201}[number]
             audit = lane.read(wk / CACHE / f"W{previous}.json")
             verified = lane.read(wk / CACHE / f"{previous}-gpu-check.json")
             required = DEVICE_QUEUES.get(previous, ("G80-late",))
@@ -739,6 +808,7 @@ def arm(number, label, names):
         if name in (
             "TP228-refit",
             "TP228-null",
+            GAP,
             *ABLATIONS,
             *OMISSIONS,
             *TIES,
@@ -751,6 +821,15 @@ def arm(number, label, names):
                     != parent["results"][top]["pin"]
                 ):
                     raise ValueError("Source receipt changed")
+        if name == GAP:
+            parent = lane.read(wk / CACHE / "B197.json")["results"]["TP228-completion"]
+            prefix = base + "/cards/TP228-completion/"
+            if pins[prefix + "result.json"] != parent["pin"] or any(
+                pins[prefix + kind + "-rival.json"]
+                != parent["value"]["diagnostics"][kind]["rivalPin"]
+                for kind in ("draw", "pooled")
+            ):
+                raise ValueError("Completion forecasts differ from block 197")
         plan["units"].append(
             {
                 "id": name,
@@ -795,6 +874,18 @@ def arm(number, label, names):
             }
     if plan["deadline_unix"] != END:
         raise ValueError("Old clock changed")
+    if number == 207:
+        for old, new in zip(parked_199(wk), plan["units"], strict=True):
+            if any(
+                old[k] != new[k]
+                for k in ("id", "cmd", "needs", "inputPins", "park", "expected")
+            ):
+                raise ValueError("G80 continuation changed the registered comparison")
+            if (
+                new["maxSeconds"] + (4022 if new["id"] == "G80-wide" else 0)
+                != old["maxSeconds"]
+            ):
+                raise ValueError("G80 continuation changed the cumulative allowance")
     if remote:
         from w39_leg40_block import remote as query
 
@@ -851,6 +942,7 @@ def main():
         from w39_dec19c_carry import fixture as carry_fixture
         from w39_dec19c_checks import fixtures
         from w39_dec19c_dictionary import boundary_fixture
+        from w39_dec19c_gap import fixture as gap_fixture
         from w39_dec19c_geometry import views_fixture
         from w39_dec19c_history import fixture as history_fixture
         from w39_dec19c_observation import fixture as opportunity_fixture
@@ -872,6 +964,7 @@ def main():
         assert tie_fixture()
         assert views_fixture() and transport_fixture()
         assert blind_fixture()
+        assert gap_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
@@ -882,12 +975,18 @@ def main():
             TRANSPORT[0]: 198,
             "TP229-propensity": 200,
             "TP228-tie-text": 202,
+            GAP: 204,
             "TP228-one-to-many": 204,
         }
         n = 1 + max(
             int(p.name) for p in (wk / "week42/blocks").iterdir() if p.name.isdigit()
         )
-        used = {u["id"] for p in plans for u in lane.read(p)["units"]}
+        used = {
+            u["id"]
+            for p in plans
+            if p.parent.name != "block-199" or p.name != "workstation_gpu-plan.json"
+            for u in lane.read(p)["units"]
+        }
         print(
             json.dumps(
                 {
@@ -926,7 +1025,7 @@ def main():
             ("workstation_cpu", ["TP229-propensity", *list(CPU_VIEWS)[4:]]),
             *(("workstation_cpu", list(queue)) for queue in W_RESERVE.values()),
             ("spark_cpu", list(TIES)[:4]),
-            ("spark_cpu", [*TURN_TRANSFER, *list(TIES)[4:]]),
+            ("spark_cpu", [GAP, *TURN_TRANSFER, *list(TIES)[4:]]),
         ]:
             if label == "workstation_gpu":
                 hold = wk / "workstation-gpu-hold.json"

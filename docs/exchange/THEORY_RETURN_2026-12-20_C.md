@@ -1,10 +1,31 @@
-**W CPU active in Gear 1 after a gap from 15:48:59 to 17:15:04 Pacific. B CPU active in Gear 2 with no new gap observed. W’s GPU is reserved. Spark’s GPU was running Q85.**
+**W CPU active since 17:15 Pacific. B CPU active since 18:11 after a gap from 18:04:40 to 18:11:32. Both machines are in Gear 2. W’s GPU advanced to G80-control and Spark’s GPU continued Q85.**
 
 # Can the writer change their mind?
 
 [Unit ledger and commands](r42/DEC19C_UNIT_STATE.md) · [Campaign registration](r42/dec19c/REGISTRATION.md) · [Prior Sunday return](THEORY_RETURN_2026-12-20.md) · [Exchange check](NS1/T/dec19c/01-bind/INDEX.md) · [Two aggregate estimates](NS1/T/dec19c/02-check/INDEX.md)
 
 **Corrections.** The earlier 23.55% loss figure counted any loss of text. Only 100 of 5,699 insertions disappeared completely by session end. The replay originally conflated assigned and eligible training writers. Of 36 assigned, 35 had qualifying displays. The 12 calibration and 13 test writers were unchanged. The old gain reproduced on its 1,628 test displays. A Windows file replacement failed during a later fit. We checked all 71 completed fits before resuming at the first missing one.
+
+### Sixth return · Saturday, December 19 · 18:10–18:22 Pacific checks
+
+**69 verified reports, eight new.** Does knowing whether an answer looks finished help predict which one won? On 13,784 decisive ballots from the second draw, including that information reduced average log loss from .63554 to .60100 nats. The improvement was .03454 nats (95% interval .03043 to .03886). It was .03153 (.02390 to .03853) on the overlapping 5,422-ballot test grouped by prompt.
+
+The size of the gain depended on answer length. When both answers had at most 2,048 characters, it was .05017 and .04596 nats respectively. When either answer was longer, it was −.00251 and −.00211, with both intervals spanning zero. The [next comparison](r42/dec19c/FINISH_GAP.md) will give equal weight to pairs with matching and opposite marks. It uses the same saved predictions. This is a forecast of votes. It cannot tell us whether an answer was correct or helpful to the person asking.
+
+| Information removed and refitted | Gain from including it, second draw | Gain, pooled prompt split | Cleared .005 nats with a positive lower bound |
+|---|---:|---:|---|
+| [Finished mark and missing indicator](r48/R42-TP228-completion.md) | .03454 | .03153 | Both |
+| [Character and word counts](r48/R42-TP228-size.md) | .00084 | .00081 | Neither |
+| [Character trigrams](r48/R42-TP228-subwords.md) | .00181 | .00233 | Neither |
+| [Words and prompt overlap](r48/R42-TP228-words.md) | .00195 | .00131 | Neither |
+| [Layout](r48/R42-TP228-layout.md) | .00366 | .00637 | Pooled only |
+| [Punctuation and refusal prefix](r48/R42-TP228-tone.md) | .00051 | −.00001 | Neither |
+| [Both text representations and overlap](r48/R42-TP228-diction.md) | .01026 | .00874 | Both |
+| [Length, layout and punctuation together](r48/R42-TP228-presentation.md) | .01105 | .00767 | Both |
+
+Each comparison removed one family and its interactions. Correlated cues can substitute for each other. Adding the gains would double count evidence. Every comparison had zero false passes in 200 control refits per split. Intervals use 2,000 prompt-group resamples of fixed forecasts. These are exploratory checks on two previously studied, overlapping panels. No ledger row.
+
+**Dispatch and cost.** Spark [197](r42/dec19c/block-197/spark_cpu-plan.json) took 19,865 seconds including dispatch. All 3,280 private checkpoint files verified on Spark. [202](r42/dec19c/block-202/spark_cpu-plan.json) started with the tie forecast. W [207](r42/dec19c/block-207/workstation_gpu-plan.json) resumed G80-wide after the owner released the campaign pause. All 724 original file pairs matched. The remaining 82 fits finished at 18:20:50. G80-control took over two seconds later. The device comparison awaits full release and verification. The [unit ledger](r42/DEC19C_UNIT_STATE.md) records estimates, preparation and remaining limits. The next regular check is 23:15 Pacific.
 
 ### Fifth return · Saturday, December 19 · 17:13–17:15 Pacific checks
 

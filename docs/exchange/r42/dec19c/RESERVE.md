@@ -46,3 +46,9 @@ Only these exact serial plans qualify. Replace the unused 191 and 196 drafts wit
 | 203 | G80-late-final, G80-early-raw, G80-late-raw | Late-token replication and raw layer effects |
 
 Reserve plans never extend the Sunday cutoffs. The one-standard-error rule inside a measured rate band, median half-match of at least .85 and the matched-null 95th percentile still apply. No individual curve, population swap or pooling choice earns a label or restores a failed gate.
+
+### December 19 · Gear 2 resumption
+
+The owner paused [199](block-199/workstation_gpu-plan.json) during G80-wide. Its original dispatcher recorded exit 1 when the cooperative pause reached the worker. The exit, device release and all 724 saved pairs verified. Those pairs cover six pilots and 718 of 800 development fits. Block 199 stays retired.
+
+Fresh permit 207 continues the same four jobs in the same order. Match the paused queue, input hashes, fitting code, per-fit keys and saved bytes before reusing the prefix. Start at the first missing fit. Charge 4,022 seconds for the 4,021.697 seconds used in 199, leaving 10,778 seconds for G80-wide. Other caps and the Sunday cutoffs stay fixed. Block 201 now requires verified release and complete results from 207. The separate G60 reservation stays in force.

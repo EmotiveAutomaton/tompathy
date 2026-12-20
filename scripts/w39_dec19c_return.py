@@ -12,6 +12,7 @@ from w39_dec19c import (
     CPU_VIEWS,
     DEPTH,
     DEVICE_VIEWS,
+    GAP,
     OBSERVATION,
     OMISSIONS,
     PACKET,
@@ -35,6 +36,16 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k == GAP:
+        return (
+            "gap",
+            "Does the mix of completion marks explain the length difference?",
+            "Compare the original short-minus-long gain with equal weighting of matching and opposite observed marks.",
+            AR,
+            "Decisive distinct pairs only. Long means at least one answer exceeds 2,048 characters.",
+            "Gains are reduced minus full log loss in nats. The difference subtracts long from short. Equal mix uses the counts of all fully marked pairs.",
+            "Exploratory. Joint intervals resample whole prompt groups 2,000 times on fixed forecasts. Report only comparisons with at least 11 groups per side. Split panels overlap. No causal interpretation or decision threshold.",
+        )
     if k in RATE + CLOUDS:
         from w39_dec19c_blind import description
 
@@ -533,7 +544,7 @@ def build():
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
         if n in (195, 197, 198, 200) or set(audit["results"]) & (
-            TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS)
+            TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS) | {GAP}
         ):
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
             assert proof["block"] == n and proof["released"] == audit["exit"]["at"]
@@ -573,6 +584,13 @@ def build():
             file = f"scripts/w39_dec19c_{op}.py"
             assert len(q.split()) <= 15
             files = [PACKET, file, plan.as_posix(), PUBLIC + "/REGISTRATION.md"]
+            if k == GAP:
+                files.extend(
+                    [
+                        PUBLIC + "/FINISH_GAP.md",
+                        PUBLIC + "/block-197/results/TP228-completion.json",
+                    ]
+                )
             if op == "audit":
                 files.append(PUBLIC + "/AUDIT.md")
             if op == "memory":
@@ -614,11 +632,25 @@ def build():
                 .date()
                 .isoformat()
             )
+            elapsed = f" Elapsed {z['seconds']:.3f} seconds."
+            if k == "G80-wide" and n == 207:
+                pause = ROOT / "week42/dec19c/gear1-dec19-1403-verified.json"
+                assert (
+                    sha(pause)
+                    == "5b43e51075ed7ca50dc189caf7d84c16fe27bbb703f4d1e07d12ed67b41f3443"
+                )
+                prior = json.loads(pause.read_bytes())
+                assert prior["studyFits"] == 718 and z["fits"] == 800
+                spent = prior["rawState"][k]["seconds"]
+                elapsed = (
+                    f" Block 199 used {spent:.3f} seconds of dispatcher time before the owner pause."
+                    f" Block 207 reused all 718 fits and six pilots and took {z['seconds']:.3f} worker seconds."
+                )
             sheet = {
                 "question": q,
                 "prediction": pred,
                 "source": source,
-                "size": size + f" Elapsed {z['seconds']:.3f} seconds.",
+                "size": size + elapsed,
                 "columns": z["columns"],
                 "rows": z["rows"],
                 "verdict": "Description" if op != "states" else "Engineering check",

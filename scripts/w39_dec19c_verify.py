@@ -8,6 +8,7 @@ from w39_dec19c import (
     CARRY,
     CLOUDS,
     CPU_VIEWS,
+    GAP,
     OMISSIONS,
     RATE,
     ROTATIONS,
@@ -197,12 +198,51 @@ print(json.dumps(dict(shards=len(checked),orderedDigest=h(checked),aggregate={pi
 """)
 
 
+def gap_check(remote, pin, code):
+    from w39_register import REMOTE
+
+    return remote(f"""
+import json, hashlib, math
+from pathlib import Path
+p = Path({REMOTE!r}) / 'cards' / {GAP!r}
+def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
+def h(obj): return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+assert sha(p / 'result.json') == {pin!r}
+z = json.loads((p / 'result.json').read_bytes())
+assert z['parent'] == sha(p.parent / 'TP228-completion/result.json')
+rows = []
+for kind in ('draw','pooled'):
+    file = p / (kind + '.json')
+    assert sha(file) == z['panels'][kind]
+    part = json.loads(file.read_bytes())
+    assert part['key'] == h([p.name, {code!r}, z['parent'], kind])
+    assert part['pin'] == h(part['value'])
+    cells = dict((r[0], r) for r in part['value'])
+    assert 'all' in cells and len(cells) == len(part['value'])
+    assert ('equal mix' in cells) == ('match' in cells and 'opposite' in cells)
+    for r in part['value']:
+        assert len(r) == 10 and min(r[3:5]) >= 11 and r[1] >= r[3] and r[2] >= r[4]
+        assert math.isclose(r[5]-r[6], r[7], abs_tol=1e-12)
+        assert r[8:] == [None,None] or r[8] <= r[9]
+        rows.append([kind, *r])
+    if 'equal mix' in cells:
+        for i in (5,6,7):
+            assert math.isclose(cells['equal mix'][i], (cells['match'][i]+cells['opposite'][i])/2, abs_tol=1e-12)
+assert rows == z['rows']
+print(json.dumps(dict(shards=2,aggregate={pin!r},rows=len(rows))))
+""")
+
+
 def audit(w, n, report, inventory, remote):
     result = {}
     for k, item in report["results"].items():
         z = item["value"]
         path = w / "cards" / k
-        if k in RATE + CLOUDS:
+        if k == GAP:
+            details = gap_check(
+                remote, item["pin"], inventory["scripts/w39_dec19c_gap.py"]
+            )
+        elif k in RATE + CLOUDS:
             from w39_dec19c_blind import audit as blind_audit
 
             details = blind_audit(path, z, inventory["scripts/w39_dec19c_blind.py"])
