@@ -1,0 +1,355 @@
+{
+  "unit": "TP228-one-to-many",
+  "pacificDate": "2026-12-19",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+  "sourceReceiptPin": "bf46466d04b21f36fe96129e47c38150592885fe31dbe18b48ca50bd9fb7b742",
+  "planPin": "837079bdd4e8e0f59cc3193aa8aa5190456fcf61dcc04214ebed6ff5a30507a6",
+  "queuePin": "6d569ca617cb675c7f9a337da039789367678720e7805594f35c9dac9052d472",
+  "codePin": "e732d6df6778f1288125c15a7ff3668ed6a5a8171391db6613d4b620c324e681",
+  "operatorPin": "17b6bbf1c8bc4a2dc587f57a0663159b8b941d641df9cc0d80042f345ea840f4",
+  "seconds": 1698.6598215769045,
+  "aggregate": {
+    "columns": [
+      "split",
+      "subset",
+      "ballots",
+      "groups",
+      "rival nats",
+      "expanded nats",
+      "gain",
+      "lo",
+      "hi",
+      "false passes"
+    ],
+    "diagnostics": {
+      "draw": {
+        "counts": [
+          9489,
+          2395,
+          1841
+        ],
+        "mixedTrainingOnTargetNats": 0.6246557064374614,
+        "movable": [
+          9489,
+          2395,
+          1841
+        ],
+        "originalTestNats": 0.6009991928273879,
+        "penalty": 10.0,
+        "pilots": [
+          2.085426119156182,
+          2.1377478279173374,
+          2.1877662925980985
+        ],
+        "reducedSeconds": 1.7518756836652756,
+        "rivalPin": "d0747270bafeb33779daa7f0f85f6ecddb6e5223f508e96da2e32344ad837cec",
+        "scale": 1.0,
+        "shardsPin": "750da6f50a08c336a204eaa09b91c1c1d408888bdf979bca80585dbbd6036c8b"
+      },
+      "pooled": {
+        "counts": [
+          14437,
+          4661,
+          693
+        ],
+        "mixedTrainingOnTargetNats": 0.6264453338860179,
+        "movable": [
+          14437,
+          4661,
+          693
+        ],
+        "originalTestNats": 0.6124220280192962,
+        "penalty": 10.0,
+        "pilots": [
+          5.560002193786204,
+          5.445969495922327,
+          5.302527086343616
+        ],
+        "reducedSeconds": 4.349786620121449,
+        "rivalPin": "b8d9c5ec926b8642a146cba6c558958b3b97b2f689f44683f95889b41f5c76f4",
+        "scale": 1.0,
+        "shardsPin": "5a41a914a166ca9b2ee9129c0ffc60b3a73afd9678adac88c98a1a9e0eb943fb"
+      }
+    },
+    "packetPin": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "parent": "7f6343f8f3c96a5f9c436c388ad25344cb57772ff31d66be2244eb5fafa6f70a",
+    "planPin": "837079bdd4e8e0f59cc3193aa8aa5190456fcf61dcc04214ebed6ff5a30507a6",
+    "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+    "rows": [
+      [
+        "draw",
+        "all",
+        1841,
+        1822,
+        0.6269841054300856,
+        0.629410116570255,
+        -0.0024260111401693558,
+        -0.0053701334118315255,
+        0.0006480861312426385,
+        0
+      ],
+      [
+        "draw",
+        "at most 2048",
+        580,
+        571,
+        0.5985809489945955,
+        0.5990386953894875,
+        -0.00045774639489199023,
+        -0.005631964395731384,
+        0.004100178262375892,
+        null
+      ],
+      [
+        "draw",
+        "multi",
+        1841,
+        1822,
+        0.6269841054300856,
+        0.629410116570255,
+        -0.0024260111401693558,
+        -0.0053701334118315255,
+        0.0006480861312426385,
+        null
+      ],
+      [
+        "draw",
+        "over 2048",
+        1261,
+        1255,
+        0.6400482059317384,
+        0.6433795252021702,
+        -0.003331319270431745,
+        -0.007259194123155962,
+        0.00043026182928454157,
+        null
+      ],
+      [
+        "draw",
+        "unseen prompt",
+        1808,
+        1799,
+        0.6255732499169673,
+        0.628021232511713,
+        -0.0024479825947456174,
+        -0.005326276217251743,
+        0.0005982393105366401,
+        null
+      ],
+      [
+        "pooled",
+        "all",
+        693,
+        675,
+        0.6292853772673722,
+        0.6310616026881594,
+        -0.001776225420787167,
+        -0.008484010760673864,
+        0.004171438409000194,
+        0
+      ],
+      [
+        "pooled",
+        "at most 2048",
+        209,
+        205,
+        0.6166938628925211,
+        0.6235066843788508,
+        -0.006812821486329644,
+        -0.018812953266174635,
+        0.003403403320776224,
+        null
+      ],
+      [
+        "pooled",
+        "multi",
+        693,
+        675,
+        0.6292853772673722,
+        0.6310616026881594,
+        -0.001776225420787167,
+        -0.008484010760673864,
+        0.004171438409000194,
+        null
+      ],
+      [
+        "pooled",
+        "over 2048",
+        484,
+        474,
+        0.6347226221110578,
+        0.6343239537762699,
+        0.0003986683347879931,
+        -0.007163754684922156,
+        0.007832860264502025,
+        null
+      ],
+      [
+        "pooled",
+        "unseen prompt",
+        693,
+        675,
+        0.6292853772673722,
+        0.6310616026881594,
+        -0.001776225420787167,
+        -0.008484010760673864,
+        0.004171438409000194,
+        null
+      ]
+    ],
+    "seconds": 1698.6598215769045,
+    "unit": "TP228-one-to-many"
+  },
+  "sheet": {
+    "question": "Do prompt interactions learned on single turns help on longer conversations?",
+    "prediction": "Save .005 nats with a positive lower endpoint. Void at 21 false passes.",
+    "source": "LMArena Arena Human Preference 55K, Apache 2.0. Two previously studied conversation panels.",
+    "size": "Decisive usable ballots only. Train and tune in one dialogue-length group. Score entirely in the other. Elapsed 1698.660 seconds.",
+    "columns": [
+      "split",
+      "subset",
+      "ballots",
+      "groups",
+      "rival nats",
+      "expanded nats",
+      "gain",
+      "lo",
+      "hi",
+      "false passes"
+    ],
+    "rows": [
+      [
+        "draw",
+        "all",
+        1841,
+        1822,
+        0.6269841054300856,
+        0.629410116570255,
+        -0.0024260111401693558,
+        -0.0053701334118315255,
+        0.0006480861312426385,
+        0
+      ],
+      [
+        "draw",
+        "at most 2048",
+        580,
+        571,
+        0.5985809489945955,
+        0.5990386953894875,
+        -0.00045774639489199023,
+        -0.005631964395731384,
+        0.004100178262375892,
+        null
+      ],
+      [
+        "draw",
+        "multi",
+        1841,
+        1822,
+        0.6269841054300856,
+        0.629410116570255,
+        -0.0024260111401693558,
+        -0.0053701334118315255,
+        0.0006480861312426385,
+        null
+      ],
+      [
+        "draw",
+        "over 2048",
+        1261,
+        1255,
+        0.6400482059317384,
+        0.6433795252021702,
+        -0.003331319270431745,
+        -0.007259194123155962,
+        0.00043026182928454157,
+        null
+      ],
+      [
+        "draw",
+        "unseen prompt",
+        1808,
+        1799,
+        0.6255732499169673,
+        0.628021232511713,
+        -0.0024479825947456174,
+        -0.005326276217251743,
+        0.0005982393105366401,
+        null
+      ],
+      [
+        "pooled",
+        "all",
+        693,
+        675,
+        0.6292853772673722,
+        0.6310616026881594,
+        -0.001776225420787167,
+        -0.008484010760673864,
+        0.004171438409000194,
+        0
+      ],
+      [
+        "pooled",
+        "at most 2048",
+        209,
+        205,
+        0.6166938628925211,
+        0.6235066843788508,
+        -0.006812821486329644,
+        -0.018812953266174635,
+        0.003403403320776224,
+        null
+      ],
+      [
+        "pooled",
+        "multi",
+        693,
+        675,
+        0.6292853772673722,
+        0.6310616026881594,
+        -0.001776225420787167,
+        -0.008484010760673864,
+        0.004171438409000194,
+        null
+      ],
+      [
+        "pooled",
+        "over 2048",
+        484,
+        474,
+        0.6347226221110578,
+        0.6343239537762699,
+        0.0003986683347879931,
+        -0.007163754684922156,
+        0.007832860264502025,
+        null
+      ],
+      [
+        "pooled",
+        "unseen prompt",
+        693,
+        675,
+        0.6292853772673722,
+        0.6310616026881594,
+        -0.001776225420787167,
+        -0.008484010760673864,
+        0.004171438409000194,
+        null
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Compare pooled features to the same features plus prompt interactions and overlap with 200 whole-prompt sign controls.",
+    "limit": "Previously studied panels overlap. A dialogue contributes one ballot. Changes in topic and model mix could also affect transfer.",
+    "prior": "No ledger row. Earlier exposures and missing evidence remain in force.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md",
+      "scripts/w39_dec19c_ties.py",
+      "docs/exchange/r42/dec19c/block-204/spark_cpu-plan.json",
+      "docs/exchange/r42/dec19c/REGISTRATION.md",
+      "docs/exchange/r42/dec19c/TIES.md"
+    ]
+  }
+}

@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-20T05:15:00-08:00",
+    "nextCheckPacific": "2026-12-20T11:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "Gear 2 on both hosts. Check CPU 204 and 206, GPU 201 and Q93 in 208. Audit and file released work. Run 209 and 210 on eligible free CPUs before Sunday 06:00. Prepare both Sunday handoffs at the 05:15 check. Preserve the earlier Monday clock on Q93. Keep G60 held.",
-    "workstationCPU": "200 released 19:39:11. 205 ran both storage checks 23:20:23 to 23:24:11. 206 started the two cloud checks at 23:24:40 Pacific.",
+    "nextPriority": "Keep Gear 2 on both hosts with the separate G60 hold. Preserve the two Sunday handoffs and original locks. Check Q93 in 208 once, then verify release and file on terminal. TP211 stage one follows earlier admitted Spark work. No rollover. Review ACCEL-BENCH-1 prerequisites at the next regular wake only.",
+    "workstationCPU": "206 released at 01:17:06 Pacific. 210, 212 and 214 complete. Dry since 05:30:36.",
     "gate": {
       "opened": [
         "finished"
@@ -5224,10 +5224,13 @@
       "G78",
       "G80",
       "G80-control",
+      "G80-control-final",
       "G80-early",
+      "G80-early-final",
       "G80-final",
       "G80-late",
       "G80-raw",
+      "G80-raw-final",
       "G80-wide",
       "Q78",
       "Q79",
@@ -5684,6 +5687,8 @@
       "TP225-carry-early",
       "TP225-carry-late",
       "TP225-carry-main",
+      "TP225-cloud",
+      "TP225-cloud-control",
       "TP225-control",
       "TP225-control-grid",
       "TP225-early",
@@ -5708,9 +5713,13 @@
       "TP228-completion",
       "TP228-diction",
       "TP228-finish-free",
+      "TP228-finish-gap",
       "TP228-interaction",
       "TP228-layout",
+      "TP228-length-balance",
+      "TP228-many-to-one",
       "TP228-null",
+      "TP228-one-to-many",
       "TP228-optimizer",
       "TP228-overlap",
       "TP228-parity",
@@ -5724,6 +5733,8 @@
       "TP228-subwords",
       "TP228-tie-context",
       "TP228-tie-grams",
+      "TP228-tie-overlap",
+      "TP228-tie-products",
       "TP228-tie-text",
       "TP228-tie-words",
       "TP228-tone",
@@ -5733,9 +5744,12 @@
       "TP229-click",
       "TP229-history",
       "TP229-propensity",
+      "TP229-recency",
       "TP229-replay",
       "TP229-rework",
+      "TP229-session",
       "TP229-survival",
+      "TP229-weight",
       "TP231-key",
       "TP233-balanced",
       "TP233-cadence",
@@ -5744,15 +5758,17 @@
       "TP233-context",
       "TP233-donor",
       "TP233-endpoints",
+      "TP233-full",
       "TP233-hazard",
       "TP233-innovation",
       "TP233-memory",
       "TP233-observation",
       "TP233-opening",
       "TP233-rebound",
+      "TP233-support",
       "TP235-fit"
     ],
-    "lastCheckpoint": "docs/exchange/r42/dec19c/block-206/armed.json",
+    "lastCheckpoint": "docs/exchange/NS1/T/dec19c/04-close/manifest.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5777,31 +5793,39 @@
     },
     "latestCompletion": {
       "blocks": [
-        92,
-        200,
-        202,
-        205,
-        207
+        201,
+        204,
+        206,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
       ],
       "newUnits": [
-        "G80-control",
-        "G80-final",
-        "G80-raw",
-        "G80-wide",
-        "Q85",
-        "TP225-early-control",
-        "TP225-late-control",
-        "TP225-match-final",
-        "TP225-rate",
-        "TP225-rate-control",
-        "TP225-raw-final",
-        "TP228-tie-context",
-        "TP228-tie-grams",
-        "TP228-tie-text",
-        "TP228-tie-words",
-        "TP229-propensity"
+        "G80-control-final",
+        "G80-early-final",
+        "G80-raw-final",
+        "TP225-cloud",
+        "TP225-cloud-control",
+        "TP228-finish-gap",
+        "TP228-length-balance",
+        "TP228-many-to-one",
+        "TP228-one-to-many",
+        "TP228-tie-overlap",
+        "TP228-tie-products",
+        "TP229-recency",
+        "TP229-session",
+        "TP229-weight",
+        "TP233-full",
+        "TP233-support"
       ],
-      "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md"
+      "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
+      "failedBeforeScoring": [
+        213
+      ]
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5814,16 +5838,16 @@
     },
     "cpuDry": {
       "workstation": {
-        "dry": false,
-        "drySince": null,
+        "dry": true,
+        "drySince": "2026-12-20T05:30:36-08:00",
         "previousDrySince": "2026-12-19T23:24:11-08:00",
-        "activeSince": "2026-12-19T23:24:40-08:00"
+        "activeSince": null
       },
       "spark": {
-        "dry": false,
-        "drySince": null,
+        "dry": true,
+        "drySince": "2026-12-20T05:32:39-08:00",
         "previousDrySince": "2026-12-19T21:36:05-08:00",
-        "activeSince": "2026-12-19T23:20:32-08:00"
+        "activeSince": null
       }
     },
     "december15": {
@@ -6009,7 +6033,7 @@
         ]
       }
     },
-    "sparkCPU": "202 released 21:36:05. 204 began 23:20:32. TP228-finish-gap exited in 9 seconds, pending block audit. TP228-one-to-many active at verification.",
+    "sparkCPU": "204 released at 02:45:36 Pacific. 209 and 211 complete. 213 stopped on a serialization check before scoring. 215 complete. Dry since 05:32:39.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -6062,16 +6086,18 @@
         "spark": {
           "job": "Q93",
           "block": 208,
-          "valid": 41,
+          "valid": 16601,
           "total": 44216,
           "state": "running",
           "leaseVerified": true,
-          "lastProgress": "2026-12-20T07:24:02.414369+00:00",
+          "lastProgress": "2026-12-20T13:12:11.874594+00:00",
           "next": "TP211 stage one after prior work",
           "queuePin": "fba174871e9931051c7a6c98fca830154afecb41c4d49785d885ca068fbeabd6",
           "orderPin": "91b13cc829a7d357fcbf0e5732023c083c44248c39d97827dde4effad1a30d2e",
           "plan": "docs/exchange/r42/block-208/spark_gpu.json",
-          "endUnix": 1797868800
+          "endUnix": 1797868800,
+          "saved": 16621,
+          "missing": 20
         },
         "workstation": {
           "block": 124,
@@ -6900,7 +6926,7 @@
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
       "inventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
       "started": "2026-12-19T10:53:17+00:00",
-      "status": "Seventh return. 84 campaign reports verified. Both hosts in Gear 2. All of 200, 202, 205 and 207 filed. W CPU 206, B CPU 204, W GPU 201 and B GPU 208 verified active. Q85 is filed separately.",
+      "status": "Sunday handoff. Gear 2 on both hosts. 100 campaign reports verified, 16 new. All Sunday campaign workers released. Spark Q93 continues separately under the Monday lock.",
       "freeze": 1797775200,
       "drain": 1797780600,
       "evidence": 1797783300,
@@ -7296,6 +7322,69 @@
           ],
           "queuePin": "f21e93e6fb24ff7e655d1d1a27047789ce962084024dee9f75c820fd09cc3aaa",
           "codePin": "3ee8869144b185fc1c111220ed215dc50e1775adc867ae58a6f436b33aee640b"
+        },
+        "209": {
+          "plan": "docs/exchange/r42/dec19c/block-209/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP233-full"
+          ],
+          "queuePin": "23bd18838e69cc64fd1c7662acbd1ecbc74f64faca8b5f2e502279e24589eb55",
+          "codePin": "fbb4112ebf9e9712ae063d332d361f9f6c85e3d33c8704515d440252f72b292f"
+        },
+        "210": {
+          "plan": "docs/exchange/r42/dec19c/block-210/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP229-recency"
+          ],
+          "queuePin": "b9330c5918874a77ef6bb2dfc9239e09eae396f2fd3e2d61e850e08565a268f0",
+          "codePin": "c9594f3cf4a13e8c6776d2cd1dd211daf1c6b3b15ffb5112259de68c9e3823f1"
+        },
+        "211": {
+          "plan": "docs/exchange/r42/dec19c/block-211/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP228-length-balance"
+          ],
+          "queuePin": "163a2d15e4da36477b5ea903e6052dac45ea95a0759f655da4bc2426ed9e5738",
+          "codePin": "5c31f41b6fef5c8e5395a8c9ef232e1abdd874c0ccd639a4e5ae6ec4b3b3a452"
+        },
+        "212": {
+          "plan": "docs/exchange/r42/dec19c/block-212/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP229-weight"
+          ],
+          "queuePin": "25bee79777e89b71941eaf9e7a1e9e87a798de2861bb36eb8407d3d48e7b52a7",
+          "codePin": "5d3a3d60781403d2ec04cf752729586ae85df5e3247f7e851398bf9999982487"
+        },
+        "213": {
+          "plan": "docs/exchange/r42/dec19c/block-213/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP233-support"
+          ],
+          "queuePin": "01ea61d9aeb9853eec5f5df37d37efe9f1180dcbd42438e870579b89040daa84",
+          "codePin": "bb025fbf4c9f600b392f30a002cb7e89db35f960e65ca85daac988f5050cbbb0"
+        },
+        "214": {
+          "plan": "docs/exchange/r42/dec19c/block-214/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP229-session"
+          ],
+          "queuePin": "58dbdbb913000dc6393fcc91199e664b0e39c798d2224dc1710a3adaef751ad5",
+          "codePin": "46eb50125b1766cd74bbf4b82321aacbfe04f0ea34d89e1b3ae2df8e09eaa7c7"
+        },
+        "215": {
+          "plan": "docs/exchange/r42/dec19c/block-215/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP233-support"
+          ],
+          "queuePin": "291cec24761957365bc2c1ca6a8d3e900c4536c2165ae3508666e72c640036a1",
+          "codePin": "2163a159298f0ba3cfb419628187a459988865968900eb180eb28074f35d5f74"
         }
       },
       "reports": [
@@ -7307,15 +7396,20 @@
         "G78",
         "G80",
         "G80-control",
+        "G80-control-final",
         "G80-early",
+        "G80-early-final",
         "G80-final",
         "G80-late",
         "G80-raw",
+        "G80-raw-final",
         "G80-wide",
         "TP225-blind",
         "TP225-carry-early",
         "TP225-carry-late",
         "TP225-carry-main",
+        "TP225-cloud",
+        "TP225-cloud-control",
         "TP225-control",
         "TP225-control-grid",
         "TP225-early",
@@ -7340,9 +7434,13 @@
         "TP228-completion",
         "TP228-diction",
         "TP228-finish-free",
+        "TP228-finish-gap",
         "TP228-interaction",
         "TP228-layout",
+        "TP228-length-balance",
+        "TP228-many-to-one",
         "TP228-null",
+        "TP228-one-to-many",
         "TP228-optimizer",
         "TP228-overlap",
         "TP228-parity",
@@ -7356,6 +7454,8 @@
         "TP228-subwords",
         "TP228-tie-context",
         "TP228-tie-grams",
+        "TP228-tie-overlap",
+        "TP228-tie-products",
         "TP228-tie-text",
         "TP228-tie-words",
         "TP228-tone",
@@ -7365,9 +7465,12 @@
         "TP229-click",
         "TP229-history",
         "TP229-propensity",
+        "TP229-recency",
         "TP229-replay",
         "TP229-rework",
+        "TP229-session",
         "TP229-survival",
+        "TP229-weight",
         "TP231-key",
         "TP233-balanced",
         "TP233-cadence",
@@ -7376,47 +7479,37 @@
         "TP233-context",
         "TP233-donor",
         "TP233-endpoints",
+        "TP233-full",
         "TP233-hazard",
         "TP233-innovation",
         "TP233-memory",
         "TP233-observation",
         "TP233-opening",
         "TP233-rebound",
+        "TP233-support",
         "TP235-fit"
       ],
       "ns1ManifestPin": "94eae38f21e2404b450d71f4e7dc11fb00cc64b32c5dd8e328d3744b2944da09",
-      "asOf": "2026-12-19T23:25:08-08:00",
+      "asOf": "2026-12-20T05:40:18-08:00",
       "active": {
-        "workstation_cpu": "TP225-cloud",
-        "spark_cpu": "TP228-one-to-many",
+        "workstation_cpu": null,
+        "spark_cpu": null,
         "spark_gpu": "Q93",
-        "workstation_gpu": "G80-raw-final"
+        "workstation_gpu": null
       },
       "waiting": [
-        "G79 awaits blind freeze",
-        "PRISM, Cheng and SycoDrift await approved staging",
-        "Q98 and later follow existing Spark queue",
-        "G60 remains held. Block 203 needs 27,000 seconds plus guard after verified 201 release. It does not fit at the next scheduled check.",
-        "209 and 210 need full release and audit of 204 and 206 respectively, fresh admission and time before Sunday freeze."
+        "203 needs 27,000 seconds plus a 120-second guard and cannot fit. No split or permit extension. G60 remains separately held.",
+        "No new campaign CPU block ready. Verify a new window before new campaign work.",
+        "PRISM, Cheng and SycoDrift await qualified staging. TP226 and G79 require a blind freeze.",
+        "Prior Spark order and qualification precede new device work."
       ],
       "successors": {
-        "workstation_cpu": [
-          "TP225-cloud-control",
-          "TP229-recency"
-        ],
-        "spark_cpu": [
-          "TP228-many-to-one",
-          "TP228-tie-overlap",
-          "TP228-tie-products",
-          "TP233-full"
-        ],
-        "workstation_gpu": [
-          "G80-control-final",
-          "G80-early-final"
-        ],
+        "workstation_cpu": [],
+        "spark_cpu": [],
+        "workstation_gpu": [],
         "spark_gpu": [
-          "TP211 stage one",
-          "prior eligible work"
+          "TP211 stage one after prior work",
+          "earlier eligible jobs under their original clocks"
         ]
       },
       "ns1Checks": {
@@ -7449,6 +7542,39 @@
           "firstFinished": "2026-12-19T18:20:50-08:00",
           "status": "207 released. All 10,904 pairs verified. All four results filed. G60 remains held."
         }
+      },
+      "ns1Close": {
+        "path": "docs/exchange/NS1/T/dec19c/04-close",
+        "manifestPin": "a13f3ba2c7de2d50b52d9c545e7e234129d8747359cccf3ad8f8128c2a4fb686",
+        "status": "Two verified aggregate rows. No receipt or recipient replay assumed."
+      },
+      "sunday": {
+        "released": [
+          201,
+          204,
+          206,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215
+        ],
+        "unissued": 203,
+        "held": [
+          "G80-late-final",
+          "G80-early-raw",
+          "G80-late-raw"
+        ],
+        "failedAttempt": 213,
+        "repairedIn": 215,
+        "gear": 2,
+        "readerSeparate": 208,
+        "receiptCount": 100,
+        "latestReturn": "Eighth handoff",
+        "park": 1797780600,
+        "earlyHandoff": true
       }
     }
   }

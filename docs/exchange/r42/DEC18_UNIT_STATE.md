@@ -1,4 +1,4 @@
-**W CPU active since 23:24 Pacific and B CPU since 23:20 on Saturday, December 19 under the [campaign](DEC19C_UNIT_STATE.md).** [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). The December 18 CPU list ran dry on Friday at 23:35:13 on W and 23:35:23 on B.
+**Sunday, December 20 · W CPU dry since 05:30 Pacific and B CPU dry since 05:32. Both hosts are in Gear 2. Spark is running Q93. W finished block 201 at 01:42 and the next complete GPU block cannot fit before the Sunday stop.** [Campaign](DEC19C_UNIT_STATE.md) · [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). The December 18 CPU list ran dry on Friday at 23:35:13 on W and 23:35:23 on B.
 
 ## Earlier inventory and dispositions
 
@@ -15,7 +15,7 @@ The 62 completed rows link the 60 packet reports, including seven exploratory re
 | [TP204-cal-deep](../r48/R42-TP204-cal-deep.md) | W | Landed | The margin rose from .010119 to .011564. Recovery rose to only 20 of 100 at the largest displacement. None reached 80 of 100. The original naming comparisons remain void. |
 | [TP205-cal-deep](../r48/R42-TP205-cal-deep.md) | B | Landed | Recovery increased for every feeling. Across 500 trials per link it rose from 177 (35.4%) to 316 (63.2%) to 372 (74.4%). Only the first condition was tested. The two-source verdict remains inconclusive. |
 | [Q85](../r48/R42-Q85.md) | B GPU | Landed | December 19 at 20:49 Pacific. Complete roster and release checked. 304,345 valid of 304,346, including the preserved 153-answer carry. |
-| [Q93](block-208/spark_gpu.json) | B GPU | Running | Started at 23:23 Pacific on December 19 after Q85 release. The 44,216-edge order matched. The first 41 answers were valid. |
+| [Q93](block-208/spark_gpu.json) | B GPU | Running | Started at 23:23 Pacific on December 19 after Q85 release. The 44,216-edge order matched. At Sunday's 05:12 Pacific check the owner and device lease verified. Saved 16,621 of 44,216 answers, 16,601 valid and 20 missing. No terminal result. Monday 08:00 cutoff retained. |
 | [G66](../r48/R42-G66.md) | W GPU | Landed | 875 usable marks among 894 requests. Only ordered codes or missing values returned to B. |
 | [G67](../r48/R42-G67.md) | W GPU | Landed | 11,919 usable marks on 11,919 ordinary turns. Device released at 12:33. The reservation stands. |
 | [TP207-confirm](../r48/R42-TP207-confirm.md) | W | Landed | Agreement failed at .599223 against .60. No unlabelled confirmation. |

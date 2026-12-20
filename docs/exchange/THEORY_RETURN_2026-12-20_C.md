@@ -1,10 +1,48 @@
-**W CPU active since 23:24 Pacific and B CPU active since 23:20 on December 19. Both GPUs are in Gear 2. W started block 201 and Spark moved from Q85 to Q93.**
+**Sunday, December 20 · W CPU dry since 05:30 Pacific and B CPU dry since 05:32. Both hosts are in Gear 2. Spark is running Q93. W finished block 201 at 01:42 and the next complete GPU block cannot fit before the Sunday stop.**
 
 # Can the writer change their mind?
 
 [Unit ledger and commands](r42/DEC19C_UNIT_STATE.md) · [Campaign registration](r42/dec19c/REGISTRATION.md) · [Prior Sunday return](THEORY_RETURN_2026-12-20.md) · [Exchange check](NS1/T/dec19c/01-bind/INDEX.md) · [Two aggregate estimates](NS1/T/dec19c/02-check/INDEX.md)
 
 **Corrections.** The earlier 23.55% loss figure counted any loss of text. Only 100 of 5,699 insertions disappeared completely by session end. The replay originally conflated assigned and eligible training writers. Of 36 assigned, 35 had qualifying displays. The 12 calibration and 13 test writers were unchanged. The old gain reproduced on its 1,628 test displays. A Windows file replacement failed during a later fit. We checked all 71 completed fits before resuming at the first missing one.
+
+## Sunday handoff · December 20
+
+**100 campaign reports verified, including 16 new ones.** The [unit ledger](r42/DEC19C_UNIT_STATE.md) gives the cost, disposition, remaining work and links for every new comparison. The [earlier weekend return](THEORY_RETURN_2026-12-20.md) remains separate. All Sunday campaign workers have exited and released their leases. At 05:12 Pacific, [Q93](r42/DEC18_UNIT_STATE.md) had saved 16,621 of 44,216 answers, 16,601 valid and 20 missing. It retains its Monday cutoff. The next scheduled check is 11:15 Pacific.
+
+### Who can reverse a refusal?
+
+In the [local editor](../../research/dec19c/README.md), start with “I can't take this on.” Make the refusal warmer, let the requester press the point, then have the writer decide they can help after all. Only the writer's change permits an acceptance. The fitted forecast still puts dismissal first at 33.7% on this menu. Following the instruction and forecasting a choice are separate operations.
+
+On [192 authored menus from 48 situations](r48/R42-TP228-transfer.md), the vote scorer got 14 right, the constraint scorer 40 and the explicit rule 192 before filtering. The constraint scorer gained 13.54 percentage points over voting (95% interval 7.29 to 20.83), but lost 79.17 points to the rule (−87.50 to −71.85). The comparison took 1.05 seconds. After filtering **every method got 192**, because only one choice remained. The grammar exposes the roles directly. The separate Spark weights stay on Spark.
+
+**Pursuit · OPENED. Warrant · BOUNDARY ESTABLISHED.** Keep the role and withdrawal controls. The cheap test of a stronger selector is whether it still helps when at least two options are allowed. No new selector qualifies from this example.
+
+### How much should four clicks count?
+
+A writer has just dismissed several suggestions. Giving their four most recent choices the authority of their entire history [increased acceptance loss](r48/R42-TP229-weight.md) by .05479 nats per display with equal writer weights (95% interval .03319 to .08176). Giving the four choices only four votes avoided that penalty. The [four most recent versus four earliest](r48/R42-TP229-recency.md) gain was .00554 (−.00822 to .02033). Counting [each previous session once](r48/R42-TP229-session.md) also failed to improve the writer estimate (−.00166, −.01037 to .00851). With equal prompt weights the session change hurt (−.00625, −.01082 to −.00147).
+
+All three checks used 6,646 displays from 42 writers across 20 prompts, excluding 688 displays under the history rule. Intervals use 2,000 draws of writers or prompts on fixed forecasts. The three checks cost 3.85 worker seconds together. The same people appeared in earlier work.
+
+**Pursuit · PROMISING for acceptance. Warrant · DESCRIPTIVE ONLY.** Earlier behavior helped forecast whether a writer would take anything. The recent choices alone do not justify a sudden high-confidence change. Which suggestion a writer wants and whether accepting it helped remain open.
+
+### When does a personal forecast even differ?
+
+Suppose a person posts twice in a week. Could their own earlier transitions help predict the next reader mark? The [completed panel](r48/R42-TP233-full.md) added 4,574 writers. Of 4,139 with eligible test pairs, **3,523 had zero eligible training transitions**. On 34,581 of the 39,080 pairs the two forecasts therefore agreed by construction, before counting any unseen states among other writers.
+
+The [coverage check](r48/R42-TP233-support.md) separated these writers from 342 with one to nine earlier pairs and 274 with at least ten. Even in the last group, with 2,064 of 2,069 starting states previously seen for that writer, the estimated gain was only .00014 nats (95% writer interval −.00119 to .00136). The middle group showed −.00037 (−.00096 to .00021). The full comparison and successful check cost 13.90 worker seconds, plus 7.12 wall seconds for the preserved input-format stop. The union reuses the original writers. Archive gaps and tied dates limit coverage.
+
+**Pursuit · STALLED. Warrant · DESCRIPTIVE ONLY.** A long archive need not give a writer enough history. Denser training did not establish a gain here either. A reader's mark cannot establish the writer's mood. Before fitting another personal model, check how many future cases could actually use a learned transition.
+
+### Evidence and next decisions
+
+[Closing aggregate exchange](NS1/T/dec19c/04-close/INDEX.md) · [Length and history tests](r42/dec19c/SUNDAY_CONTROLS.md) · [Coverage tests and repair](r42/dec19c/SUPPORT.md) · [Ledger and reserve work](r42/DEC19C_UNIT_STATE.md#eighth-handoff--sunday-december-20) · [Earlier transfer results](NS1/T/dec19c/03-transfer/INDEX.md). The [length comparison](r48/R42-TP228-length-balance.md) still favors the finished mark much more on short answers. None of the 108 [stability comparisons](r48/R42-TP225-cloud.md) including the [length controls](r48/R42-TP225-cloud-control.md) exceeded the continuous reference's 95th percentile. These results grant no category, intervention or product admission. No ledger row.
+
+1. When several replies satisfy an instruction, what evidence should decide among them?
+2. What observation should count as a genuine change of intent rather than ordinary variation in acceptance?
+3. How much usable personal history would justify a forecast beyond the population and writer baselines?
+
+---
 
 ### Seventh return · Saturday, December 19 · 23:19–23:25 Pacific checks
 

@@ -17,3 +17,7 @@ Third issue. Both payloads preserve the second issue at `1176620` byte for byte 
 [December 19 campaign comparisons](dec19c/02-check/INDEX.md) adds one prompt-group estimate for Ghost and one writer-weighted estimate for Sounding Line. Both use previously examined data. The two immutable NS1.2 leaves have separate manifests.
 
 [Cross-archive transfer](dec19c/03-transfer/INDEX.md) gives each recipient the same two development contrasts. The sources overlap across fits. Count the contrasts once. The [earlier result](dec19c/02-check/INDEX.md) on posting frequency also has a [stronger comparison](../../r48/R42-TP233-cadence.md) that reverses the seven-day result. The earlier files stay intact.
+
+## December 20, 2026
+
+[Sunday comparison](dec19c/04-close/INDEX.md) gives Ghost the transfer from single to multiple turns and Sounding Line the comparison of session and display weighting. Separate measured units, no pooling. Consumer acceptance remains unverified.

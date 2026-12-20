@@ -1,0 +1,43 @@
+{
+  "schema": "NS1.2",
+  "sender": "T",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "sourcePins": {
+    "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "docs/exchange/r42/dec19c/block-204/spark_cpu-plan.json": "82ce24ee1bdf0b11a5a4308ff5cd3ea273abecedb659c1fa8475008a096a64a1",
+    "docs/exchange/r42/dec19c/block-204/spark-code.json": "e732d6df6778f1288125c15a7ff3668ed6a5a8171391db6613d4b620c324e681",
+    "docs/exchange/r42/dec19c/block-204/results/TP228-one-to-many.json": "2d055fc4f3ca4180f95cb7834e2f43e9d64f2bdf2f561a81be885ea2b130c246",
+    "docs/exchange/r48/R42-TP228-one-to-many.md": "856e7bb81cf6d8ed38bac31118c8d5355fff264a15e3cfa7a114f0936873984e",
+    "docs/exchange/r42/dec19c/block-214/workstation_cpu-plan.json": "6473f2da7753371599c72ed93631166271db00c3b0fb758e4068c50beef026a6",
+    "docs/exchange/r42/dec19c/block-214/workstation-code.json": "46eb50125b1766cd74bbf4b82321aacbfe04f0ea34d89e1b3ae2df8e09eaa7c7",
+    "docs/exchange/r42/dec19c/block-214/results/TP229-session.json": "f28d20c0c0acbf44500efc5415d9070a3ce8ea7c85f373eaf21f8c4fa333dce1",
+    "docs/exchange/r48/R42-TP229-session.md": "b1efcb58918e2dcf849afaeee1e94855d50f836590670b32acdcd1e95f8a4a27"
+  },
+  "operatorPins": {
+    "scripts/w39_dec19c_ns1.py": "9d07957a0ce222b8dbdea86eea3f463d16b129fdae42edce76648f7f6d026b54",
+    "scripts/w39_dec19c_close.py": "826945e98b24ba36ee104f5eb73a52f599ba97dc0d7b067d67eee2535681d3b1",
+    "scripts/w39_dec19c_ties.py": "17b6bbf1c8bc4a2dc587f57a0663159b8b941d641df9cc0d80042f345ea840f4",
+    "scripts/w39_dec19c_support.py": "465573be8071ac3b6e87ade9189e0d47c3b709d8164591b9141e4571b56c5b18"
+  },
+  "seed": "prompt groups 19228, sign controls 19228700 + j, writer draws keyed by TP229-propensity/all/displays/sessions",
+  "splitVersion": "draw two and held-task menu forecasts",
+  "releaseClass": "Class P aggregate only",
+  "utc": "2026-12-20T13:36:34.063249+00:00",
+  "files": {
+    "INDEX.md": {
+      "bytes": 1648,
+      "sha256": "2acdb458acb747dc42dd519bb37bb57bc362c8ac1b8a685d91f8541afa25ac1c",
+      "rows": 9
+    },
+    "to-G.jsonl": {
+      "bytes": 970,
+      "sha256": "c1efd89990a6d4bd6d358a0f7a649fe2b0471352411d6adb4f6f97052e3eaee6",
+      "rows": 1
+    },
+    "to-S.jsonl": {
+      "bytes": 982,
+      "sha256": "28f872bcea8a91a60db1e9ad1e9de876b6194ed469d0bb11fd210eef44534f63",
+      "rows": 1
+    }
+  }
+}
