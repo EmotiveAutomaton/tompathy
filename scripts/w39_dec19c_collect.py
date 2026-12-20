@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 def collect(n):
-    from w39_dec19c import DEPTH, PIN, PUBLIC, REG, TIES, TURN_TRANSFER
+    from w39_dec19c import CLOUDS, DEPTH, PIN, PUBLIC, RATE, REG, TIES, TURN_TRANSFER
 
     w = Path(".local/week-20261129").resolve()
     home = w / "week42"
@@ -120,7 +120,7 @@ print(json.dumps(dict(state=s,results=out,exit=read(w/f'week42/blocks/{{n}}/spar
                 )
     if kind == "cpu" and (
         n in (195, 197, 198, 200)
-        or set(z["results"]) & (TIES.keys() | set(TURN_TRANSFER))
+        or set(z["results"]) & (TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS))
     ):
         from w39_dec19c_verify import audit
 

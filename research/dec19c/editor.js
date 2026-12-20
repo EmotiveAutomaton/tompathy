@@ -17,6 +17,13 @@ async function openLab(){
    const row=data.cases[s.i], rate=data.scores?.[s.i];
    const target=s.act==="accept"?3:s.act==="open"?null:s.step;
    const available=target!==null&&!s.omit;
+   const best=rate?rate.indexOf(Math.max(...rate)):null;
+   $("raw").textContent=rate?(best===0?"Dismiss all five":row.menu[best-1])+" · "+percent(rate[best]):"Forecast unavailable";
+   $("comparison").textContent=!rate?"Only the instruction check is available.":
+     !available?"No reply can be applied. Ask the writer.":
+     best===target+1?"This matches the current request.":
+     best===0?"The forecast favors dismissal. The instruction still sets the preview.":
+     "The most likely reply falls outside the current request.";
    $("case").value=s.i;
    $("original").textContent=row.draft;
    $("current").textContent=s.current;

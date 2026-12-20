@@ -15,3 +15,5 @@ Third issue. Both payloads preserve the second issue at `1176620` byte for byte 
 [Campaign C binding and REVISION-1](dec19c/01-bind/INDEX.md) adds a separate NS1.2 check for each recipient. The NS1.1 streams above are unchanged. The first campaign fixture was published in [12d0aec](https://github.com/EmotiveAutomaton/tompathy/tree/12d0aece3a5a566cd5bc5e634dfb8f560a554ea7/docs/exchange/NS1/T/dec19c/01-bind). Its manifest SHA-256 is `94eae38f21e2404b450d71f4e7dc11fb00cc64b32c5dd8e328d3744b2944da09`. Receipt and independent replay are unverified.
 
 [December 19 campaign comparisons](dec19c/02-check/INDEX.md) adds one prompt-group estimate for Ghost and one writer-weighted estimate for Sounding Line. Both use previously examined data. The two immutable NS1.2 leaves have separate manifests.
+
+[Cross-archive transfer](dec19c/03-transfer/INDEX.md) gives each recipient the same two development contrasts. The sources overlap across fits. Count the contrasts once. The [earlier result](dec19c/02-check/INDEX.md) on posting frequency also has a [stronger comparison](../../r48/R42-TP233-cadence.md) that reverses the seven-day result. The earlier files stay intact.

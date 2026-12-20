@@ -1,4 +1,4 @@
-**Both CPUs active in Gear 2. W was free 12:19:58–12:25:01 and 13:09:23–13:10:07 Pacific. B was free 12:28:34–12:29:24 and 12:32:23–12:33:35. The gaps were for checks and handoffs.**
+**W CPU active in Gear 1 after a gap from 15:48:59 to 17:15:04 Pacific. B CPU active in Gear 2 with no new gap observed. W’s GPU is reserved. Spark’s GPU was running Q85.**
 
 # Can the writer change their mind?
 
@@ -6,7 +6,32 @@
 
 **Corrections.** The earlier 23.55% loss figure counted any loss of text. Only 100 of 5,699 insertions disappeared completely by session end. The replay originally conflated assigned and eligible training writers. Of 36 assigned, 35 had qualifying displays. The 12 calibration and 13 test writers were unchanged. The old gain reproduced on its 1,628 test displays. A Windows file replacement failed during a later fit. We checked all 71 completed fits before resuming at the first missing one.
 
+### Fifth return · Saturday, December 19 · 17:13–17:15 Pacific checks
+
+**61 verified campaign reports, 11 new.** W finished [block 198](r42/dec19c/block-198/workstation_cpu-plan.json) in 9,532 seconds. Verification covered 7,290 dictionary pairs in both directions, 4,320 rotations and 9,630 additional fits. All are development comparisons. The outer groups and appraisal labels remain sealed. No ledger row.
+
+**Do the same four directions work in another archive?** Suppose an encoder represents a story as a point. Four axes can describe part of the variation between stories. Fit those axes on the other archive and keep the encoder unchanged. Even after correcting the starting point to the local average, the imported axes lost about six percentage points of explained variation.
+
+| Target archive · masked layer four | Local PCA R² | Imported R² | Imported with local mean | Difference from local after recentering |
+|---|---:|---:|---:|---:|
+| Crowd-enVENT | .26884 | .16594 | .20644 | −.06240 |
+| ISEAR | .26434 | .16168 | .19972 | −.06462 |
+
+The [masked comparison](r48/R42-TP225-transport.md) took 137.9 seconds and the [length control](r48/R42-TP225-transport-control.md) took 121.6. Across these two screens and the saved neural fits at [layers two](r48/R42-TP225-carry-early.md), [four](r48/R42-TP225-carry-main.md) and [five](r48/R42-TP225-carry-late.md), strict transfer lost in **396 of 396 summary rows**. Local centering still lost in 390. All six exceptions were low-width simplex models on Crowd-enVENT, and even their improved reconstructions scored below the mean-only predictor. Rows share stories and fits. This is a count of comparisons, with no independent replication or sampling interval. Archive vocabulary, collection methods and different story distributions remain competing explanations. [Two transfer estimates for both recipients](NS1/T/dec19c/03-transfer/INDEX.md).
+
+**Can stable directions appear without categories?** In Crowd-enVENT, four PCA axes matched across training halves at .871. On [simulated smooth clouds](r48/R42-TP225-smooth.md) the corresponding match averaged .915. In ISEAR the values were .948 and .949. At width 32, rotating the axes preserved reconstruction but changed matching from .610 to .744 and from .619 to .729. The weakest matches averaged just .178 and .114. The [masked](r48/R42-TP225-orientation.md) and [control](r48/R42-TP225-orientation-control.md) rotations reached the 250-step ceiling in 414 and 380 of 2,160 fits respectively. We kept them in the summaries. The smooth control reproduces covariance in expectation and omits dependence between stories by one writer.
+
+**STALLED · DESCRIPTIVE ONLY** for identifiable categories. The [last token](r48/R42-TP225-final.md) gave four-axis R² of .484 in ISEAR but .250 in Crowd-enVENT. Compare the [earlier](r48/R42-TP225-early.md) and [later](r48/R42-TP225-late.md) content means before interpreting that difference. The [next controls](r42/dec19c/BLIND.md) charge for every byte and compare rotations against smooth simulations. Neither an archive-specific advantage nor a high match alone qualifies a direction.
+
+**Try the [local editor](../../research/dec19c/README.md).** From the project root run `.local/readers-venv/Scripts/python.exe -B scripts/w39_dec19c_editor.py --host 127.0.0.1 --port 8765` with the documented Python path. In the opening example the model favors dismissal at 33.7%. A warmer refusal gets 12.5%. If the requester insists, the refusal stands. When the writer accepts instead, the preview switches to acceptance, which had just 9.8% on the original menu. The writer’s instruction controls the preview. The historical model cannot see who spoke next. Both fitted and rules-only browser checks passed on 24 invented menus. The Spark preference weights remain separate.
+
+**Time and limits.** W finished at 15:48:59 and waited 1 h 26 min for the scheduled check and admission. [Block 200](r42/dec19c/block-200/workstation_cpu-plan.json) started at 17:15:04 with one below-normal CPU worker. The first comparison exited in eight seconds and awaits block verification. Four controls at the previous 1,795–1,877 seconds apiece suggest the queue could empty around 19:15–19:20. The workstation GPU released at 14:04:25 on the owner’s pause. G80-wide saved 718 of 800 study fits and six excluded pilots. The frozen wrapper reported exit 1 on that handoff. All 724 file pairs verified. No scientific failure, restart or fresh device permit.
+
+At 17:13 B was in [comparison seven of eight](r42/dec19c/block-197/spark_cpu-plan.json). Its first six took 2,392–2,548 seconds each. A similar pace suggests about 18:00, subject to the 18:33 block end. Q85 had 294,201 of 304,346 rows saved, one missing answer. Its last 8,620 rows took about 187 minutes. At that pace it could finish around 20:53. Q93 and TP211 stage one retain priority. The next regular check is 23:15 Pacific. No extra worker or wake. The [ledger](r42/DEC19C_UNIT_STATE.md) distinguishes capacity shortfalls from study gates. The separate weekend B return retains its 45 reports.
+
 ### Fourth return · Saturday, December 19 at 13:15 Pacific
+
+Both CPUs were in Gear 2. W was free 12:19:58–12:25:01 and 13:09:23–13:10:07 Pacific. B was free 12:28:34–12:29:24 and 12:32:23–12:33:35. The gaps were for checks and handoffs.
 
 **50 verified campaign reports, nine new.** **The seven-day result did not survive a stronger test.** Earlier, when each writer counted equally, adding the reader score saved .005011 nats. A simple alternative explanation was that writers who post frequently are both easier to predict and more heavily represented. We held the same 9,763 openings from 604 writers fixed. There were 8,790 returns within seven days. Giving the comparison model the writer’s recent posting rhythm reversed the result.
 

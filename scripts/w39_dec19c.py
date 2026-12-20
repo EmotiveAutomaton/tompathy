@@ -118,6 +118,9 @@ CPU_VIEWS = {
 }
 TRANSPORT = ("TP225-transport", "TP225-transport-control")
 ROTATIONS = ("TP225-orientation", "TP225-orientation-control")
+RATE = ("TP225-rate", "TP225-rate-control")
+CLOUDS = ("TP225-cloud", "TP225-cloud-control")
+W_RESERVE = {205: RATE, 206: CLOUDS}
 CARRY = {
     "TP225-carry-main": (4, ((177, "G78"), (180, "G80"))),
     "TP225-carry-early": (2, ((185, "G80-early"),)),
@@ -129,6 +132,7 @@ W += (
     + list(ROTATIONS)
     + list(CARRY)
     + ["TP229-propensity"]
+    + list(RATE + CLOUDS)
 )
 
 
@@ -145,6 +149,8 @@ def view_name(spec):
 
 
 RUNTIME = {
+    **{k: 1500 for k in RATE},
+    **{k: 6600 for k in CLOUDS},
     **{k: 8400 for k in CPU_VIEWS},
     **{k: 2400 for k in TRANSPORT},
     **{k: 1800 for k in ROTATIONS},
@@ -209,6 +215,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in RATE + CLOUDS:
+        from w39_dec19c_blind import run
+
+        return run
     if name == "TP229-propensity":
         from w39_dec19c_propensity import run
 
@@ -281,6 +291,10 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in RATE + CLOUDS:
+        from w39_dec19c_blind import refs
+
+        return refs(w, name)
     if name == "TP229-propensity":
         from w39_dec19c_propensity import refs
 
@@ -549,6 +563,18 @@ def arm(number, label, names):
 
     wk = reg.WEEK
     check(wk)
+    if number in W_RESERVE or set(names) & set(RATE + CLOUDS):
+        if label != "workstation_cpu" or tuple(names) != W_RESERVE.get(number):
+            raise ValueError("Wrong blind follow-up queue")
+        prior = 200 if number == 205 else 205
+        state = lane.read(wk / CACHE / f"W{prior}.json")
+        evidence = lane.read(wk / CACHE / f"{prior}-followup-check.json")
+        assert state["state"]["released"] and not state["state"]["native"]
+        assert evidence["released"] == state["exit"]["at"]
+        assert state["exit"]["owner"] == state["state"]["dispatcher"]
+        assert {k: v["pin"] for k, v in state["results"].items()} == {
+            k: v["source"] for k, v in evidence["results"].items()
+        }
     from w39_dec19c_checks import fixtures
 
     fixtures()
@@ -821,6 +847,7 @@ def main():
     a = ap.parse_args()
     if a.fixture:
         from w39_dec19c_ablation import fixture as ablation_fixture
+        from w39_dec19c_blind import fixture as blind_fixture
         from w39_dec19c_carry import fixture as carry_fixture
         from w39_dec19c_checks import fixtures
         from w39_dec19c_dictionary import boundary_fixture
@@ -844,12 +871,14 @@ def main():
         assert carry_fixture()
         assert tie_fixture()
         assert views_fixture() and transport_fixture()
+        assert blind_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
         plans = sorted(Path(PUBLIC).glob("block-*/*-plan.json"))
         # Keep CPU permits separate from the three exact workstation GPU sequences.
         reserved_cpu = {
+            **{queue[0]: number for number, queue in W_RESERVE.items()},
             TRANSPORT[0]: 198,
             "TP229-propensity": 200,
             "TP228-tie-text": 202,
@@ -895,9 +924,14 @@ def main():
             ("workstation_cpu", ["TP225-shapes-wide"]),
             ("workstation_cpu", [*TRANSPORT, *ROTATIONS, *CARRY, *list(CPU_VIEWS)[:4]]),
             ("workstation_cpu", ["TP229-propensity", *list(CPU_VIEWS)[4:]]),
+            *(("workstation_cpu", list(queue)) for queue in W_RESERVE.values()),
             ("spark_cpu", list(TIES)[:4]),
             ("spark_cpu", [*TURN_TRANSFER, *list(TIES)[4:]]),
         ]:
+            if label == "workstation_gpu":
+                hold = wk / "workstation-gpu-hold.json"
+                if not hold.is_file() or lane.pin(hold) != HOLD:
+                    continue
             ready = [name for name in candidates if name not in used]
             if ready:
                 while n in DEVICE_BLOCKS.values() or n in reserved_cpu.values():

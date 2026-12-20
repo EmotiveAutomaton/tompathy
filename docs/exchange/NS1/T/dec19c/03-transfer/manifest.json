@@ -1,0 +1,38 @@
+{
+  "schema": "NS1.2",
+  "sender": "T",
+  "registration": "7b6d4b3ae52987f0a189e5bd33649547f5cf16dc",
+  "sourcePins": {
+    "TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md": "63985db3c7cdd6dee5911b72d3646e064a1f2044172f391676cea426c4abeaa8",
+    "docs/exchange/r42/dec19c/block-198/workstation_cpu-plan.json": "26d98075686be24fa610f19181a45f312b16d540ce7df22e9a81552a5a211ecf",
+    "docs/exchange/r42/dec19c/block-198/workstation-code.json": "c68192457040f5a72438c41653034b8b59ebea95ef4c80ad35ab9fc307ca0d7f",
+    "docs/exchange/r42/dec19c/block-198/results/TP225-transport.json": "c3912f89406a8f0c6866dc1434bd667a60823109fb55523c19beebb5fa12dd1d",
+    "docs/exchange/r48/R42-TP225-transport.md": "34d70504386de0cced056c359fb11bb7b4a52f7071574dd6dfe9b20d0b9aa0a2"
+  },
+  "operatorPins": {
+    "scripts/w39_dec19c_transport.py": "481fedb4321572af36ae745afbc342ba4ab5388e6c0b00e3830e1bc3ce03f5fe",
+    "scripts/w39_dec19c_ns1.py": "9d07957a0ce222b8dbdea86eea3f463d16b129fdae42edce76648f7f6d026b54",
+    "scripts/w39_dec19c_transfer_leaf.py": "49107ab0a33f4f91f35e7fb5cf7bac8e964ad66bf41b64dd72614c86840b452d"
+  },
+  "seed": "deterministic PCA, no random initialization",
+  "splitVersion": "TP225 masked layer four, five grouped development splits",
+  "releaseClass": "Class P aggregate only",
+  "utc": "2026-12-20T01:24:10.676756+00:00",
+  "files": {
+    "INDEX.md": {
+      "bytes": 1084,
+      "sha256": "c4ced28aeda192d022a8bbe3696f5393c6549bb5bb8562f1a62f011231b72045",
+      "rows": 7
+    },
+    "to-G.jsonl": {
+      "bytes": 1957,
+      "sha256": "38112de56a90f95c8489b3986ac28eb835cc05bd509ba3b0698edfb8e53a47d9",
+      "rows": 2
+    },
+    "to-S.jsonl": {
+      "bytes": 1961,
+      "sha256": "4ab1462c0097606c17bfc0897ef12eec1e5bde3ad1b562d8bbdccf43e6f33bad",
+      "rows": 2
+    }
+  }
+}

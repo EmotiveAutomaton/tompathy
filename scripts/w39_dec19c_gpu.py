@@ -211,5 +211,7 @@ def main(w, name):
 if __name__ == "__main__":
     try:
         sys.exit(main(Path(sys.argv[1]), sys.argv[2]))
+    except Park:
+        sys.exit(76)
     except (lane.Busy, lane.Pause):
         sys.exit(74)

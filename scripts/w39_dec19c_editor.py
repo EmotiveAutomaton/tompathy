@@ -11,6 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "research/dec19c"
 WEEK = ROOT / ".local/week-20261129"
 PIN = "ed718e82d77eb7296a1a6c38152f986866581e380853c15a24aafcfba6e63ac5"
+# Block 182's verified, private result. A changed score file paired with a
+# changed local receipt must not turn into a new model in the practice UI.
+FIT_PIN = "781aac8078959e8203ce065dcd00777992a92b88544a346603d38fa11dcf38a9"
 CASES = [
     "this",
     "the night shift",
@@ -141,12 +144,16 @@ def data(w=WEEK):
             raise ValueError("Changed source")
         d = w / "cards/TP235-fit"
         if (d / "result.json").exists():
+            if lane.pin(d / "result.json") != FIT_PIN:
+                raise ValueError("Unrecognized fit receipt")
             rec = lane.read(d / "result.json")
-            assert rec["parent"] == PIN and rec["demo"] == lane.pin(d / "demo.json")
+            if rec["parent"] != PIN or rec["demo"] != lane.pin(d / "demo.json"):
+                raise ValueError("Changed demonstration scores")
             doc = lane.read(d / "demo.json")
-            assert doc["bank"] == digest(cases) and doc["model"] == rec[
-                "head"
-            ] == lane.pin(d / "head.npz")
+            if doc["bank"] != digest(cases) or not (
+                doc["model"] == rec["head"] == lane.pin(d / "head.npz")
+            ):
+                raise ValueError("Changed case bank or fitted weights")
             rates = np.asarray(doc["scores"])
             mode = "Two-part writer model · transfer to invented replies"
             pin = doc["model"]
@@ -157,11 +164,13 @@ def data(w=WEEK):
             rates = np.tile(prior, (24, 1))
             mode = "Display-position baseline · ignores wording"
             pin = PIN
-        assert (
+        if not (
             rates.shape == (24, 6)
+            and np.isfinite(rates).all()
             and np.allclose(rates.sum(1), 1)
             and np.all(rates >= 0)
-        )
+        ):
+            raise ValueError("Invalid probabilities")
         default = {"mode": mode, "model": pin, "scores": rates.tolist()}
     except (AssertionError, ValueError, OSError, KeyError):
         pass

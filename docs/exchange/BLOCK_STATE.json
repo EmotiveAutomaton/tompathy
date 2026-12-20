@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-19T17:15:00-08:00",
+    "nextCheckPacific": "2026-12-19T23:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "At the next scheduled check verify 197, 198, 199 and Q85 once against their exact owner receipts. The CPU workers turn over inside each signed queue. Require the recorded dispatchers, then check each current unit’s own lease and identity. Verify releases, all sidecars and follow-up checks before landing. Keep existing reservations and Sunday cutoffs. Check the remaining clock before sizing fresh successors.",
-    "workstationCPU": "198, 11 units across transfer, orientation and matched controls",
+    "nextPriority": "Keep W at Gear 1 with the GPU reserved. Verify 200, 197 and Q85 at the next check. File released CPU blocks and advance independent successors in order within the Sunday clocks. Keep the two weekend returns separate.",
+    "workstationCPU": "200, TP229-propensity exited. TP225-match-final verified active. Three further grid controls queued.",
     "gate": {
       "opened": [
         "finished"
@@ -5676,12 +5676,23 @@
       "TP222-power",
       "TP222-stop",
       "TP225-blind",
+      "TP225-carry-early",
+      "TP225-carry-late",
+      "TP225-carry-main",
       "TP225-control",
       "TP225-control-grid",
+      "TP225-early",
+      "TP225-final",
+      "TP225-late",
       "TP225-mask-grid",
       "TP225-masked",
+      "TP225-orientation",
+      "TP225-orientation-control",
       "TP225-shapes",
       "TP225-shapes-wide",
+      "TP225-smooth",
+      "TP225-transport",
+      "TP225-transport-control",
       "TP228-arena",
       "TP228-finish-free",
       "TP228-interaction",
@@ -5717,7 +5728,7 @@
       "TP233-rebound",
       "TP235-fit"
     ],
-    "lastCheckpoint": "docs/exchange/r42/dec19c/block-198/armed.json",
+    "lastCheckpoint": "docs/exchange/r42/dec19c/block-200/armed.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5742,22 +5753,20 @@
     },
     "latestCompletion": {
       "blocks": [
-        190,
-        192,
-        193,
-        194,
-        195
+        198
       ],
       "newUnits": [
-        "G80-late",
-        "TP225-control-grid",
-        "TP225-shapes-wide",
-        "TP228-finish-free",
-        "TP228-interaction",
-        "TP229-history",
-        "TP233-cadence",
-        "TP233-hazard",
-        "TP233-innovation"
+        "TP225-carry-early",
+        "TP225-carry-late",
+        "TP225-carry-main",
+        "TP225-early",
+        "TP225-final",
+        "TP225-late",
+        "TP225-orientation",
+        "TP225-orientation-control",
+        "TP225-smooth",
+        "TP225-transport",
+        "TP225-transport-control"
       ],
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md"
     },
@@ -5774,8 +5783,8 @@
       "workstation": {
         "dry": false,
         "drySince": null,
-        "previousDrySince": "2026-12-19T13:09:23-08:00",
-        "activeSince": "2026-12-19T13:10:07-08:00"
+        "previousDrySince": "2026-12-19T15:48:59-08:00",
+        "activeSince": "2026-12-19T17:15:04-08:00"
       },
       "spark": {
         "dry": false,
@@ -5967,7 +5976,7 @@
         ]
       }
     },
-    "sparkCPU": "197, eight conditional votes. First comparison at 189 of 200 pooled refits at 13:14.",
+    "sparkCPU": "197, six conditional vote studies exited. TP228-diction active, TP228-presentation pending at check.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -6844,12 +6853,12 @@
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
       "inventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
       "started": "2026-12-19T10:53:17+00:00",
-      "status": "Fourth return. 50 verified reports. Gear 2 on both machines. CPU blocks 198 and 197, workstation device 199 and inherited Q85. See the current plan for each queue and the private observation time for each worker.",
+      "status": "Fifth return. 61 verified reports. Workstation CPU block 200, Spark CPU block 197 and Q85 active at inspection. W GPU reserved, block 199 retired on request.",
       "freeze": 1797775200,
       "drain": 1797780600,
       "evidence": 1797783300,
       "due": 1797786000,
-      "workstationGear": 2,
+      "workstationGear": 1,
       "sparkGear": 2,
       "blocks": {
         "169": {
@@ -7159,6 +7168,19 @@
           ],
           "queuePin": "4ab20e3365cff2833f32e7d297ee39bd4c95dc32e635b3c383ceb06b6c0782c3",
           "codePin": "cdd8f7fe748d8e3a5ab1f8fa417af969f442bef60145572fff64733ea04eb1c9"
+        },
+        "200": {
+          "plan": "docs/exchange/r42/dec19c/block-200/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP229-propensity",
+            "TP225-match-final",
+            "TP225-raw-final",
+            "TP225-early-control",
+            "TP225-late-control"
+          ],
+          "queuePin": "a5af35ba3416a90232530590817427e1744f98be896eb0304dc7becbc41521e7",
+          "codePin": "e9d12dee0975b6e17bc08c4d0d5c09387816fec7e11953f7968163a445e4f47a"
         }
       },
       "reports": [
@@ -7172,12 +7194,23 @@
         "G80-early",
         "G80-late",
         "TP225-blind",
+        "TP225-carry-early",
+        "TP225-carry-late",
+        "TP225-carry-main",
         "TP225-control",
         "TP225-control-grid",
+        "TP225-early",
+        "TP225-final",
+        "TP225-late",
         "TP225-mask-grid",
         "TP225-masked",
+        "TP225-orientation",
+        "TP225-orientation-control",
         "TP225-shapes",
         "TP225-shapes-wide",
+        "TP225-smooth",
+        "TP225-transport",
+        "TP225-transport-control",
         "TP228-arena",
         "TP228-finish-free",
         "TP228-interaction",
@@ -7214,25 +7247,24 @@
         "TP235-fit"
       ],
       "ns1ManifestPin": "94eae38f21e2404b450d71f4e7dc11fb00cc64b32c5dd8e328d3744b2944da09",
-      "asOf": "2026-12-19T13:15:22-08:00",
+      "asOf": "2026-12-19T17:15:40-08:00",
       "active": {
-        "spark_cpu": "TP228-completion",
-        "workstation_cpu": "TP225-orientation",
-        "workstation_gpu": "G80-wide",
+        "workstation_cpu": "TP225-match-final",
+        "spark_cpu": "TP228-diction",
         "spark_gpu": "Q85"
       },
       "waiting": [
         "G79 awaits blind freeze",
         "PRISM, Cheng and SycoDrift await approved staging",
-        "Q98 and later follow existing Spark queue"
+        "Q98 and later follow existing Spark queue",
+        "Workstation GPU held by owner. G80-wide requires fresh authority before a new permit."
       ],
       "successors": {
         "workstation_cpu": [
-          "TP229-propensity",
-          "TP225-match-final",
-          "TP225-raw-final",
-          "TP225-early-control",
-          "TP225-late-control"
+          "TP225-rate",
+          "TP225-rate-control",
+          "TP225-cloud",
+          "TP225-cloud-control"
         ],
         "spark_cpu": [
           "TP228-tie-text",
@@ -7244,14 +7276,7 @@
           "TP228-tie-overlap",
           "TP228-tie-products"
         ],
-        "workstation_gpu": [
-          "G80-raw-final",
-          "G80-control-final",
-          "G80-early-final",
-          "G80-late-final",
-          "G80-early-raw",
-          "G80-late-raw"
-        ],
+        "workstation_gpu": [],
         "spark_gpu": [
           "Q93",
           "TP211 stage one"
@@ -7261,6 +7286,23 @@
         "path": "docs/exchange/NS1/T/dec19c/02-check/manifest.json",
         "manifestPin": "9176797b4e42d843c3522c836f35ec09ca0f9bd25e08f1615b1f778a2ae8b0c8",
         "status": "two checked aggregate estimates, recipient review unknown"
+      },
+      "parked": {
+        "workstation_gpu": {
+          "block": 199,
+          "unit": "G80-wide",
+          "fits": 718,
+          "pilots": 6,
+          "remaining": 82,
+          "ended": "2026-12-19T22:04:25.726512+00:00",
+          "exit": 1,
+          "reason": "Owner pause, uncaught cooperative handoff. Verified exit, release and 724 saved pairs. No automatic restart. G60 held."
+        }
+      },
+      "ns1Transfer": {
+        "path": "docs/exchange/NS1/T/dec19c/03-transfer",
+        "manifestPin": "c6ffd8732ee11d08f7e4ffa08f8760e773d28bfc37e192f3fb8140f278625bd4",
+        "status": "Two distinct aggregate transfer estimates. Recipient acceptance unknown."
       }
     }
   }

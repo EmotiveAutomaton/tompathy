@@ -8,6 +8,7 @@ from w39_dec18b_reports import save, sha
 from w39_dec19c import (
     ABLATIONS,
     CARRY,
+    CLOUDS,
     CPU_VIEWS,
     DEPTH,
     DEVICE_VIEWS,
@@ -16,6 +17,7 @@ from w39_dec19c import (
     PACKET,
     PIN,
     PUBLIC,
+    RATE,
     RECOVERY,
     REG,
     ROTATIONS,
@@ -33,6 +35,10 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k in RATE + CLOUDS:
+        from w39_dec19c_blind import description
+
+        return description(k, z, STORY)
     if k == "TP229-propensity":
         return (
             "propensity",
@@ -527,7 +533,7 @@ def build():
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
         if n in (195, 197, 198, 200) or set(audit["results"]) & (
-            TIES.keys() | set(TURN_TRANSFER)
+            TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS)
         ):
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
             assert proof["block"] == n and proof["released"] == audit["exit"]["at"]
@@ -584,6 +590,8 @@ def build():
                 files.append(PUBLIC + "/RESERVE.md")
             if k == "TP229-propensity":
                 files.append(PUBLIC + "/PROPENSITY.md")
+            if k in RATE + CLOUDS:
+                files.append(PUBLIC + "/BLIND.md")
             if k in TIES or k in TURN_TRANSFER:
                 files.append(PUBLIC + "/TIES.md")
             if op == "ablation" or k in OBSERVATION[2:]:

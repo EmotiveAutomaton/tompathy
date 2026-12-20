@@ -6,8 +6,10 @@ import numpy as np
 import word_table_lane as lane
 from w39_dec19c import (
     CARRY,
+    CLOUDS,
     CPU_VIEWS,
     OMISSIONS,
+    RATE,
     ROTATIONS,
     TIES,
     TRANSPORT,
@@ -200,7 +202,11 @@ def audit(w, n, report, inventory, remote):
     for k, item in report["results"].items():
         z = item["value"]
         path = w / "cards" / k
-        if k in TIES or k in TURN_TRANSFER:
+        if k in RATE + CLOUDS:
+            from w39_dec19c_blind import audit as blind_audit
+
+            details = blind_audit(path, z, inventory["scripts/w39_dec19c_blind.py"])
+        elif k in TIES or k in TURN_TRANSFER:
             details = spark_check(
                 remote, k, item["pin"], inventory["scripts/w39_dec19c_ties.py"]
             )
