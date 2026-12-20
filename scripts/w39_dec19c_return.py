@@ -36,6 +36,31 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k == "TP233-full":
+        c = z["coverage"]
+        return (
+            "full",
+            "Does a writer's transition estimate help on the additional writers?",
+            "Compare against development-selected simple forecasts on future months. Separate additional writers from the dependent union.",
+            "Blog Authorship Corpus, Schler et al. (2006). Q85 reader ratings and relative calendar. Held locally.",
+            (
+                f"Earlier panel 852 writers. Added {c['newWriters']} writers, {c['addedWriterDays']} writer-days and {c['addedCalendarDays']} calendar dates. "
+                f"{c['additionalOldWriterRows']} more openings on earlier writers. {c['unscoredSlots']} unscored calendar slots, {c['offCalendar']} unmatched answers and one missing mark. "
+                f"Tied openings in additional writers and union {c['additional writers']['tied']} and {c['dependent union']['tied']}."
+            ),
+            "A positive writer gain favors personal transitions. Loss averages test pairs. Intervals resample writers 2,000 times. Returns count another dated opening under the archive cap.",
+            "Reader marks only. Ties and missing marks break chains. The union overlaps both panels. Earlier misses against stronger rivals stand.",
+        )
+    if k == "TP229-recency":
+        return (
+            "recency",
+            "Does recent acceptance history outperform equally many older choices?",
+            "Compare the latest four and earliest four eligible prior displays. Hold current suggestion odds and shrinkage fixed.",
+            CO,
+            f"{z['eligible']} eligible displays and {z['excluded']} exclusions from 7,334. Earlier tasks outside the target task fold only.",
+            "Positive paired log-loss gains favor the first named history in each comparison. The primary row is recent vs early across all eligible displays.",
+            "Writer and prompt intervals use fixed forecasts. History content and timing can both change. No causal or selection claim.",
+        )
     if k == GAP:
         return (
             "gap",
@@ -543,7 +568,7 @@ def build():
         assert set(audit["results"]) == {
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
-        if n in (195, 197, 198, 200) or set(audit["results"]) & (
+        if n in (195, 197, 198, 200, 209, 210) or set(audit["results"]) & (
             TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS) | {GAP}
         ):
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
@@ -584,6 +609,8 @@ def build():
             file = f"scripts/w39_dec19c_{op}.py"
             assert len(q.split()) <= 15
             files = [PACKET, file, plan.as_posix(), PUBLIC + "/REGISTRATION.md"]
+            if k in ("TP233-full", "TP229-recency"):
+                files.append(PUBLIC + "/COMPLETE_PANEL.md")
             if k == GAP:
                 files.extend(
                     [

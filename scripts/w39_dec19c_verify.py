@@ -233,12 +233,65 @@ print(json.dumps(dict(shards=2,aggregate={pin!r},rows=len(rows))))
 """)
 
 
+def full_check(remote, pin, code):
+    from w39_dec19c_full import CLOCKS, DONE, FLAT
+    from w39_register import REMOTE
+
+    return remote(f"""
+import json, hashlib
+from pathlib import Path
+w = Path({REMOTE!r})
+p = w / 'cards/TP233-full'
+def sha(path):
+    with path.open('rb') as f: return hashlib.file_digest(f,'sha256').hexdigest()
+def h(obj): return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+assert sha(p / 'result.json') == {pin!r}
+z = json.loads((p / 'result.json').read_bytes())
+assert z['receipt'] == {DONE!r} == sha(w / 'jobs/Q85/done.json')
+assert sha(w / 'jobs/Q85/hs/rows.jsonl') == {FLAT!r}
+assert z['panel'] == sha(w / 'cards/TP233-opening/panel.npz')
+c=z['coverage']
+assert z['anchor'] == h([{code!r},z['receipt'],{FLAT!r},z['panel'],c])
+assert c['originalWriters']==852 and c['originalOpenings']==138829
+assert c['dependent union']['writers']==852+c['newWriters']
+assert c['dependent union']['slots']==304346-c['offCalendar']+c['unscoredSlots']
+rows=[]
+i=0
+for label in ['additional writers','dependent union']:
+    stats=c[label]
+    n,k=stats['opportunityAndReturns']
+    assert 0 <= k <= n <= stats['slots'] and stats['usable'] <= stats['marked']
+    for lag,days in {CLOCKS!r}:
+        file=p/(str(i)+'.json')
+        assert sha(file)==z['shards'][i]
+        data=json.loads(file.read_bytes())
+        assert data['key']==h([z['anchor'],label,lag,days]) and data['pin']==h(data['value'])
+        for r,outcome in zip(data['value'],['above training mean','level'],strict=True):
+            assert len(r)==12 and r[:3]==[outcome,lag,days] and r[3]>=r[4]
+            assert r[5:]==[None]*7 or (r[4]>=11 and r[6] in (2,8,32,128) and r[10]<=r[11])
+            rows.append([label,stats['writers'],stats['marked'],stats['usable'],n,k,*r])
+        i+=1
+assert z['rows']==rows and i==len(z['shards'])==14
+print(json.dumps(dict(shards=i,aggregate={pin!r},rows=len(rows))))
+""")
+
+
 def audit(w, n, report, inventory, remote):
     result = {}
     for k, item in report["results"].items():
         z = item["value"]
         path = w / "cards" / k
-        if k == GAP:
+        if k == "TP233-full":
+            details = full_check(
+                remote, item["pin"], inventory["scripts/w39_dec19c_full.py"]
+            )
+        elif k == "TP229-recency":
+            from w39_dec19c_recency import audit as check_recency
+
+            details = check_recency(
+                path, z, inventory["scripts/w39_dec19c_recency.py"]
+            )
+        elif k == GAP:
             details = gap_check(
                 remote, item["pin"], inventory["scripts/w39_dec19c_gap.py"]
             )

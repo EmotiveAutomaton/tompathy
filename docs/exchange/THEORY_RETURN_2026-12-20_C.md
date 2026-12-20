@@ -1,10 +1,42 @@
-**W CPU active since 17:15 Pacific. B CPU active since 18:11 after a gap from 18:04:40 to 18:11:32. Both machines are in Gear 2. W’s GPU advanced to G80-control and Spark’s GPU continued Q85.**
+**W CPU active since 23:24 Pacific and B CPU active since 23:20 on December 19. Both GPUs are in Gear 2. W started block 201 and Spark moved from Q85 to Q93.**
 
 # Can the writer change their mind?
 
 [Unit ledger and commands](r42/DEC19C_UNIT_STATE.md) · [Campaign registration](r42/dec19c/REGISTRATION.md) · [Prior Sunday return](THEORY_RETURN_2026-12-20.md) · [Exchange check](NS1/T/dec19c/01-bind/INDEX.md) · [Two aggregate estimates](NS1/T/dec19c/02-check/INDEX.md)
 
 **Corrections.** The earlier 23.55% loss figure counted any loss of text. Only 100 of 5,699 insertions disappeared completely by session end. The replay originally conflated assigned and eligible training writers. Of 36 assigned, 35 had qualifying displays. The 12 calibration and 13 test writers were unchanged. The old gain reproduced on its 1,628 test displays. A Windows file replacement failed during a later fit. We checked all 71 completed fits before resuming at the first missing one.
+
+### Seventh return · Saturday, December 19 · 23:19–23:25 Pacific checks
+
+**84 verified campaign reports, 15 new.** We could better predict whether a writer would take a suggestion by looking at how often they had accepted suggestions in earlier tasks. We still have little evidence that learning their preferred position in the menu helps. The original decision tests remain on record.
+
+On [7,334 displays from 60 writers across 20 prompts](r48/R42-TP229-propensity.md), the acceptance update kept the relative odds of the five options fixed. It used only completed earlier displays from other task folds. The table gives gains in log loss, in nats, using all available history. Each interval resamples the indicated group on fixed forecasts.
+
+| Added information | Gain with equal weight per writer (95% interval) | Gain with equal weight per prompt (95% interval) |
+|---|---:|---:|
+| Earlier acceptance vs ordinary forecast | .01238 (.00390 to .02097) | .02085 (.01099 to .03132) |
+| Earlier positions beyond acceptance | .00172 (−.00941 to .01462) | −.00652 (−.04011 to .02418) |
+
+These are previously studied writers. History length and the kinds of tasks a writer encountered can both matter. The [next registered comparison](r42/dec19c/COMPLETE_PANEL.md) will hold the number of earlier displays fixed at four and vary how recent they were.
+
+**When did voters call a tie?** Adding answer text to the presentation controls helped in both overlapping Arena panels. Adding its interaction with the prompt fell short of the .005-nat margin in both. A tie includes cases in which the voter disliked both answers. The data here cannot separate those cases from indifference.
+
+| Information added | Second draw, 19,924 votes | Pooled prompt split, 7,883 votes |
+|---|---:|---:|
+| [Words](r48/R42-TP228-tie-words.md) | .00791 | .00836 |
+| [Character trigrams](r48/R42-TP228-tie-grams.md) | .00855 | .00882 |
+| [Both](r48/R42-TP228-tie-text.md) | .01041 (.00848 to .01240) | .01020 (.00660 to .01370) |
+| [Prompt interactions and overlap beyond both](r48/R42-TP228-tie-context.md) | .00080 (.00021 to .00140) | .00029 (−.00063 to .00118) |
+
+The two splits have 18,319 and 6,938 prompt groups respectively. Intervals use 2,000 whole-prompt resamples. None of the 200 controls in each comparison passed. Differences between the competing feature sets are descriptive.
+
+**How much of a story vector can we retain?** In [G80-wide](r48/R42-G80-wide.md), increasing the linear representation from 48 to 64 coordinates raised development R² from .658 to .684 on Crowd-enVENT and from .658 to .684 on ISEAR. Agreement between independent halves fell from .263 to .243 and .257 to .235, respectively. These values miss the .85 requirement for identifying stable directions. The wider representation recovered more variation without identifying a stable set of categories.
+
+The [storage check](r48/R42-TP225-rate.md) reused 2,250 saved dictionaries per view. At four PCA coordinates and eight bits per coefficient, rounding cost .000014 and .000015 R² respectively. Including the shared costs gave 91.26 and 76.86 bits per item. The [matched length control](r48/R42-TP225-rate-control.md) had similar rounding losses. The full cost tables keep every tested width and method. No held-out labels were opened.
+
+**Earlier packet.** [Q85](r48/R42-Q85.md) returned 304,345 valid eight-field answers for 304,346 distinct blog openings. The original 153 answers and frozen 138,967-row prefix match exactly. The 165,379 later rows contain one missing answer. TP233-full will count how many writers and dates those rows add before fitting. Q93 began on Spark at 23:23 Pacific with the registered order of 44,216 items. The first 41 answers were valid.
+
+[The handoff ledger](r42/DEC19C_UNIT_STATE.md) records queue gaps, costs, active checks, remaining limits and both CPU successors. No new claim entered the ledger and no application setting changed.
 
 ### Sixth return · Saturday, December 19 · 18:10–18:22 Pacific checks
 

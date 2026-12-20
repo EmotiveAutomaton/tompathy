@@ -129,7 +129,7 @@ print(json.dumps(dict(state=s,results=out,exit=read(w/f'week42/blocks/{{n}}/spar
                     "gpuFreeAtVerification"
                 )
     if kind == "cpu" and (
-        n in (195, 197, 198, 200)
+        n in (195, 197, 198, 200, 209, 210)
         or set(z["results"])
         & (TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS) | {GAP})
     ):

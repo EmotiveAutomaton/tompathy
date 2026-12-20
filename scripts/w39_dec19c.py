@@ -72,6 +72,12 @@ TIES = {
 TURN_TRANSFER = ("TP228-one-to-many", "TP228-many-to-one")
 GAP = "TP228-finish-gap"
 B += list(TIES) + list(TURN_TRANSFER) + [GAP]
+LATE_CPU = {
+    209: ("spark_cpu", "TP233-full", "B", 204),
+    210: ("workstation_cpu", "TP229-recency", "W", 206),
+}
+B.append("TP233-full")
+W.append("TP229-recency")
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -195,6 +201,8 @@ RUNTIME = {
     "TP225-shapes-wide": 15800,
     "TP229-click": 3600,
     "TP229-propensity": 600,
+    "TP229-recency": 600,
+    "TP233-full": 1200,
     "TP228-arena": 3600,
     "TP228-votes": 5400,
     "TP228-optimizer": 3000,
@@ -218,6 +226,14 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name == "TP233-full":
+        from w39_dec19c_full import run
+
+        return run
+    if name == "TP229-recency":
+        from w39_dec19c_recency import run
+
+        return run
     if name == GAP:
         from w39_dec19c_gap import run
 
@@ -298,6 +314,14 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name == "TP233-full":
+        from w39_dec19c_full import refs
+
+        return refs(w)
+    if name == "TP229-recency":
+        from w39_dec19c_recency import refs
+
+        return refs(w)
     if name in RATE + CLOUDS:
         from w39_dec19c_blind import refs
 
@@ -614,6 +638,26 @@ def parked_199(wk):
     return old["units"]
 
 
+def late_boundary(wk, number, label, names):
+    if number not in LATE_CPU and not set(names) & {v[1] for v in LATE_CPU.values()}:
+        return
+    if number not in LATE_CPU or (label, *names) != LATE_CPU[number][:2]:
+        raise ValueError("Wrong complete-panel or recency block")
+    from w39_dec19c_full import fixture as full
+    from w39_dec19c_recency import fixture as recency
+
+    assert full() and recency()
+    _, _, host, prior = LATE_CPU[number]
+    closed = lane.read(wk / CACHE / f"{host}{prior}.json")
+    proof = lane.read(wk / CACHE / f"{prior}-followup-check.json")
+    assert closed["state"]["released"] and not closed["state"]["native"]
+    assert closed["exit"]["owner"] == closed["state"]["dispatcher"]
+    assert proof["block"] == prior and proof["released"] == closed["exit"]["at"]
+    assert {k: v["pin"] for k, v in closed["results"].items()} == {
+        k: v["source"] for k, v in proof["results"].items()
+    }
+
+
 def arm(number, label, names):
     import w39_register as reg
     from w39_leg40_block import dump, launch
@@ -621,6 +665,7 @@ def arm(number, label, names):
 
     wk = reg.WEEK
     check(wk)
+    late_boundary(wk, number, label, names)
     if GAP in names:
         if number != 204 or names[0] != GAP or label != "spark_cpu":
             raise ValueError("Run the length check first in the next Spark CPU block")
@@ -798,7 +843,12 @@ def arm(number, label, names):
                 raise ValueError("Vote model changed")
             if "TP231-key" not in names[: names.index(name)]:
                 raise ValueError("Run the sealed key check first in this block")
-        if name in ("TP233-context", "TP233-memory", *OBSERVATION):
+        if name == "TP233-full":
+            from w39_dec19c_full import ANSWER, DONE, FLAT, RECEIPT
+
+            assert pins[base + "/" + ANSWER] == FLAT
+            assert pins[base + "/" + RECEIPT] == DONE
+        if name in ("TP233-context", "TP233-memory", "TP233-full", *OBSERVATION):
             parent = lane.read(wk / CACHE / "B179.json")["results"]["TP233-opening"]
             assert pins[base + "/cards/TP233-opening/result.json"] == parent["pin"]
             assert (
@@ -942,6 +992,7 @@ def main():
         from w39_dec19c_carry import fixture as carry_fixture
         from w39_dec19c_checks import fixtures
         from w39_dec19c_dictionary import boundary_fixture
+        from w39_dec19c_full import fixture as full_fixture
         from w39_dec19c_gap import fixture as gap_fixture
         from w39_dec19c_geometry import views_fixture
         from w39_dec19c_history import fixture as history_fixture
@@ -949,6 +1000,7 @@ def main():
         from w39_dec19c_omission import fixture as omission_fixture
         from w39_dec19c_orientation import fixture as orientation_fixture
         from w39_dec19c_propensity import fixture as propensity_fixture
+        from w39_dec19c_recency import fixture as recency_fixture
         from w39_dec19c_ties import fixture as tie_fixture
         from w39_dec19c_transport import fixture as transport_fixture
 
@@ -965,12 +1017,14 @@ def main():
         assert views_fixture() and transport_fixture()
         assert blind_fixture()
         assert gap_fixture()
+        assert full_fixture() and recency_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")
         plans = sorted(Path(PUBLIC).glob("block-*/*-plan.json"))
         # Keep CPU permits separate from the three exact workstation GPU sequences.
         reserved_cpu = {
+            **{v[1]: n for n, v in LATE_CPU.items()},
             **{queue[0]: number for number, queue in W_RESERVE.items()},
             TRANSPORT[0]: 198,
             "TP229-propensity": 200,
@@ -1026,6 +1080,7 @@ def main():
             *(("workstation_cpu", list(queue)) for queue in W_RESERVE.values()),
             ("spark_cpu", list(TIES)[:4]),
             ("spark_cpu", [GAP, *TURN_TRANSFER, *list(TIES)[4:]]),
+            *((v[0], [v[1]]) for v in LATE_CPU.values()),
         ]:
             if label == "workstation_gpu":
                 hold = wk / "workstation-gpu-hold.json"

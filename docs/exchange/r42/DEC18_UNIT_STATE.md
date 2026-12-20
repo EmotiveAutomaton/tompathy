@@ -1,4 +1,4 @@
-**CPU W dry since 23:35:13 Pacific and CPU B dry since 23:35:23 Pacific on Friday, December 18.** [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). Q85 was running with 244,441 valid answers of 304,346 at 23:21.
+**W CPU active since 23:24 Pacific and B CPU since 23:20 on Saturday, December 19 under the [campaign](DEC19C_UNIT_STATE.md).** [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). The December 18 CPU list ran dry on Friday at 23:35:13 on W and 23:35:23 on B.
 
 ## Earlier inventory and dispositions
 
@@ -6,7 +6,7 @@
 
 # December 18 unit inventory
 
-The 60 linked rows include seven exploratory reports. The other rows show the current dependency or active block. Times are Pacific.
+The 62 completed rows link the 60 packet reports, including seven exploratory reports, plus the earlier TP170 table and Q85 reader receipt. Other rows show the current dependency or active block. Times are Pacific.
 
 | Unit | Lane | Status | Result or dependency |
 |---|---|---|---|
@@ -14,14 +14,14 @@ The 60 linked rows include seven exploratory reports. The other rows show the cu
 | [TP203-cal-deep](../r48/R42-TP203-cal-deep.md) | W | Landed | Recovery rose from zero of 100 at .05 and .10 to 100 of 100 at .20 and .30. The radial control set the margin at .137095, up from .127514. The observed link of .09246 remains below it. |
 | [TP204-cal-deep](../r48/R42-TP204-cal-deep.md) | W | Landed | The margin rose from .010119 to .011564. Recovery rose to only 20 of 100 at the largest displacement. None reached 80 of 100. The original naming comparisons remain void. |
 | [TP205-cal-deep](../r48/R42-TP205-cal-deep.md) | B | Landed | Recovery increased for every feeling. Across 500 trials per link it rose from 177 (35.4%) to 316 (63.2%) to 372 (74.4%). Only the first condition was tested. The two-source verdict remains inconclusive. |
-| Q85 | B GPU | Running | Spark’s original worker and lease were verified at 23:21 Pacific, December 18. 244,441 valid of 304,346. |
-| Q93 | B GPU | Runnable | The engine has frozen the 44,216-edge order. Start only after verified Q85 exit and release. |
+| [Q85](../r48/R42-Q85.md) | B GPU | Landed | December 19 at 20:49 Pacific. Complete roster and release checked. 304,345 valid of 304,346, including the preserved 153-answer carry. |
+| [Q93](block-208/spark_gpu.json) | B GPU | Running | Started at 23:23 Pacific on December 19 after Q85 release. The 44,216-edge order matched. The first 41 answers were valid. |
 | [G66](../r48/R42-G66.md) | W GPU | Landed | 875 usable marks among 894 requests. Only ordered codes or missing values returned to B. |
 | [G67](../r48/R42-G67.md) | W GPU | Landed | 11,919 usable marks on 11,919 ordinary turns. Device released at 12:33. The reservation stands. |
 | [TP207-confirm](../r48/R42-TP207-confirm.md) | W | Landed | Agreement failed at .599223 against .60. No unlabelled confirmation. |
 | [TP209-cal](../r48/R42-TP209-cal.md) | B | Landed | Agreement failed at .382604 on 581 of 600. No calibration or outcome test. |
 | TP209-test | B | Blocked | Closed under the failed agreement rule. No vote comparison. |
-| TP211-bind | B | Blocked | Engine waits for Q85 and Q93 and other B work. Check installed activation access before scoring. |
+| TP211-bind | B | Blocked | Engine waits for Q93 and other B work. Check installed activation access before scoring. |
 | TP211-passages | B | Blocked | Stage one only. Engine to write and commit the 660 original passages after the earlier work. |
 | TP211-directions | B | Blocked | Engine needs accessible activations, a frozen split and the passages. |
 | TP211-baseline | B | Blocked | Engine needs layer and gradient access. Build and check only. No steering result. |

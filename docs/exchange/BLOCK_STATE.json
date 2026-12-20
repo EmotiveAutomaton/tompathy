@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-19T23:15:00-08:00",
+    "nextCheckPacific": "2026-12-20T05:15:00-08:00",
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5185,8 +5185,8 @@
         2379
       ]
     },
-    "nextPriority": "Both hosts in Gear 2. Reconcile CPU blocks 200 and 202, GPU 207 and Q85. Keep the G60 reservation. File released blocks, audit all checkpoints including the reused G80 prefix and admit only clock-eligible successors. Preserve both weekend handoffs.",
-    "workstationCPU": "Block 200. TP229-propensity and TP225-match-final exited. TP225-raw-final verified active at 18:10. The early and late controls follow.",
+    "nextPriority": "Gear 2 on both hosts. Check CPU 204 and 206, GPU 201 and Q93 in 208. Audit and file released work. Run 209 and 210 on eligible free CPUs before Sunday 06:00. Prepare both Sunday handoffs at the 05:15 check. Preserve the earlier Monday clock on Q93. Keep G60 held.",
+    "workstationCPU": "200 released 19:39:11. 205 ran both storage checks 23:20:23 to 23:24:11. 206 started the two cloud checks at 23:24:40 Pacific.",
     "gate": {
       "opened": [
         "finished"
@@ -5223,8 +5223,12 @@
       "G77",
       "G78",
       "G80",
+      "G80-control",
       "G80-early",
+      "G80-final",
       "G80-late",
+      "G80-raw",
+      "G80-wide",
       "Q78",
       "Q79",
       "Q80",
@@ -5232,6 +5236,7 @@
       "Q82",
       "Q83",
       "Q84",
+      "Q85",
       "Q86",
       "Q89",
       "Q90",
@@ -5682,12 +5687,18 @@
       "TP225-control",
       "TP225-control-grid",
       "TP225-early",
+      "TP225-early-control",
       "TP225-final",
       "TP225-late",
+      "TP225-late-control",
       "TP225-mask-grid",
       "TP225-masked",
+      "TP225-match-final",
       "TP225-orientation",
       "TP225-orientation-control",
+      "TP225-rate",
+      "TP225-rate-control",
+      "TP225-raw-final",
       "TP225-shapes",
       "TP225-shapes-wide",
       "TP225-smooth",
@@ -5711,12 +5722,17 @@
       "TP228-repeat",
       "TP228-size",
       "TP228-subwords",
+      "TP228-tie-context",
+      "TP228-tie-grams",
+      "TP228-tie-text",
+      "TP228-tie-words",
       "TP228-tone",
       "TP228-transfer",
       "TP228-votes",
       "TP228-words",
       "TP229-click",
       "TP229-history",
+      "TP229-propensity",
       "TP229-replay",
       "TP229-rework",
       "TP229-survival",
@@ -5736,7 +5752,7 @@
       "TP233-rebound",
       "TP235-fit"
     ],
-    "lastCheckpoint": "docs/exchange/r42/dec19c/block-207/armed.json",
+    "lastCheckpoint": "docs/exchange/r42/dec19c/block-206/armed.json",
     "firstReturnProgressAtReceipt": {
       "spark": {
         "progress": {
@@ -5761,17 +5777,29 @@
     },
     "latestCompletion": {
       "blocks": [
-        197
+        92,
+        200,
+        202,
+        205,
+        207
       ],
       "newUnits": [
-        "TP228-completion",
-        "TP228-diction",
-        "TP228-layout",
-        "TP228-presentation",
-        "TP228-size",
-        "TP228-subwords",
-        "TP228-tone",
-        "TP228-words"
+        "G80-control",
+        "G80-final",
+        "G80-raw",
+        "G80-wide",
+        "Q85",
+        "TP225-early-control",
+        "TP225-late-control",
+        "TP225-match-final",
+        "TP225-rate",
+        "TP225-rate-control",
+        "TP225-raw-final",
+        "TP228-tie-context",
+        "TP228-tie-grams",
+        "TP228-tie-text",
+        "TP228-tie-words",
+        "TP229-propensity"
       ],
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md"
     },
@@ -5788,14 +5816,14 @@
       "workstation": {
         "dry": false,
         "drySince": null,
-        "previousDrySince": "2026-12-19T15:48:59-08:00",
-        "activeSince": "2026-12-19T17:15:04-08:00"
+        "previousDrySince": "2026-12-19T23:24:11-08:00",
+        "activeSince": "2026-12-19T23:24:40-08:00"
       },
       "spark": {
         "dry": false,
         "drySince": null,
-        "previousDrySince": "2026-12-19T18:04:40-08:00",
-        "activeSince": "2026-12-19T18:11:32-08:00"
+        "previousDrySince": "2026-12-19T21:36:05-08:00",
+        "activeSince": "2026-12-19T23:20:32-08:00"
       }
     },
     "december15": {
@@ -5981,7 +6009,7 @@
         ]
       }
     },
-    "sparkCPU": "197 released at 18:04:40. Four tie comparisons in 202 began at 18:11:32, starting with TP228-tie-text.",
+    "sparkCPU": "202 released 21:36:05. 204 began 23:20:32. TP228-finish-gap exited in 9 seconds, pending block audit. TP228-one-to-many active at verification.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -6032,14 +6060,18 @@
       "checkpointPin": "01bfa8b8b160656d65008ee08bf1af0416c1df75dcea89644ffced9384deb8db",
       "readerScope": {
         "spark": {
-          "job": "Q85",
-          "valid": 244441,
-          "total": 304346,
+          "job": "Q93",
+          "block": 208,
+          "valid": 41,
+          "total": 44216,
           "state": "running",
           "leaseVerified": true,
-          "lastProgress": "2026-12-19T07:21:23.916739+00:00",
-          "next": "Q93",
-          "edgeCount": 44216
+          "lastProgress": "2026-12-20T07:24:02.414369+00:00",
+          "next": "TP211 stage one after prior work",
+          "queuePin": "fba174871e9931051c7a6c98fca830154afecb41c4d49785d885ca068fbeabd6",
+          "orderPin": "91b13cc829a7d357fcbf0e5732023c083c44248c39d97827dde4effad1a30d2e",
+          "plan": "docs/exchange/r42/block-208/spark_gpu.json",
+          "endUnix": 1797868800
         },
         "workstation": {
           "block": 124,
@@ -6060,6 +6092,16 @@
           "hold": "G60",
           "returnedCodes": 894,
           "missing": 19
+        },
+        "Q85": {
+          "job": "Q85",
+          "valid": 304345,
+          "total": 304346,
+          "missing": 1,
+          "state": "landed",
+          "release": "2026-12-20T04:49:02.177833+00:00",
+          "sourceReceiptPin": "ea4f8d16bb4e475c142d8d992712166ed2321f39edd0bb47840ca23d4cc26cbd",
+          "report": "docs/exchange/r48/R42-Q85.md"
         }
       },
       "permission": "Only 894 G66 clarity codes or missing values in verified order, no other fields.",
@@ -6858,7 +6900,7 @@
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
       "inventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
       "started": "2026-12-19T10:53:17+00:00",
-      "status": "Sixth return. 69 verified campaign reports. Both hosts in Gear 2. Workstation CPU 200, Spark CPU 202, Q85 and workstation GPU 207 verified. G80-wide finished and G80-control started. File device results at block release.",
+      "status": "Seventh return. 84 campaign reports verified. Both hosts in Gear 2. All of 200, 202, 205 and 207 filed. W CPU 206, B CPU 204, W GPU 201 and B GPU 208 verified active. Q85 is filed separately.",
       "freeze": 1797775200,
       "drain": 1797780600,
       "evidence": 1797783300,
@@ -7210,6 +7252,50 @@
           ],
           "queuePin": "c471cfafd3fb17d877c5f1ca99dbe8a163638f4d811d8bc1667768681325b513",
           "codePin": "dbc848acd0eebea584d02e82e31d4d874a281e0a5cb69b5aea4f20591fb0cefc"
+        },
+        "201": {
+          "plan": "docs/exchange/r42/dec19c/block-201/workstation_gpu-plan.json",
+          "lane": "workstation_gpu",
+          "units": [
+            "G80-raw-final",
+            "G80-control-final",
+            "G80-early-final"
+          ],
+          "queuePin": "91dfc33b70bd61d0f47abb388c2afd8fdb1fc96e3fd4aa6fdb4868f9907df781",
+          "codePin": "3ee8869144b185fc1c111220ed215dc50e1775adc867ae58a6f436b33aee640b"
+        },
+        "204": {
+          "plan": "docs/exchange/r42/dec19c/block-204/spark_cpu-plan.json",
+          "lane": "spark_cpu",
+          "units": [
+            "TP228-finish-gap",
+            "TP228-one-to-many",
+            "TP228-many-to-one",
+            "TP228-tie-overlap",
+            "TP228-tie-products"
+          ],
+          "queuePin": "6d569ca617cb675c7f9a337da039789367678720e7805594f35c9dac9052d472",
+          "codePin": "e732d6df6778f1288125c15a7ff3668ed6a5a8171391db6613d4b620c324e681"
+        },
+        "205": {
+          "plan": "docs/exchange/r42/dec19c/block-205/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP225-rate",
+            "TP225-rate-control"
+          ],
+          "queuePin": "b40202aacb74230b4ded3d4c06da300a8e82aaa6af4c75eee483c07ce105f339",
+          "codePin": "3ee8869144b185fc1c111220ed215dc50e1775adc867ae58a6f436b33aee640b"
+        },
+        "206": {
+          "plan": "docs/exchange/r42/dec19c/block-206/workstation_cpu-plan.json",
+          "lane": "workstation_cpu",
+          "units": [
+            "TP225-cloud",
+            "TP225-cloud-control"
+          ],
+          "queuePin": "f21e93e6fb24ff7e655d1d1a27047789ce962084024dee9f75c820fd09cc3aaa",
+          "codePin": "3ee8869144b185fc1c111220ed215dc50e1775adc867ae58a6f436b33aee640b"
         }
       },
       "reports": [
@@ -7220,8 +7306,12 @@
         "G77",
         "G78",
         "G80",
+        "G80-control",
         "G80-early",
+        "G80-final",
         "G80-late",
+        "G80-raw",
+        "G80-wide",
         "TP225-blind",
         "TP225-carry-early",
         "TP225-carry-late",
@@ -7229,12 +7319,18 @@
         "TP225-control",
         "TP225-control-grid",
         "TP225-early",
+        "TP225-early-control",
         "TP225-final",
         "TP225-late",
+        "TP225-late-control",
         "TP225-mask-grid",
         "TP225-masked",
+        "TP225-match-final",
         "TP225-orientation",
         "TP225-orientation-control",
+        "TP225-rate",
+        "TP225-rate-control",
+        "TP225-raw-final",
         "TP225-shapes",
         "TP225-shapes-wide",
         "TP225-smooth",
@@ -7258,12 +7354,17 @@
         "TP228-repeat",
         "TP228-size",
         "TP228-subwords",
+        "TP228-tie-context",
+        "TP228-tie-grams",
+        "TP228-tie-text",
+        "TP228-tie-words",
         "TP228-tone",
         "TP228-transfer",
         "TP228-votes",
         "TP228-words",
         "TP229-click",
         "TP229-history",
+        "TP229-propensity",
         "TP229-replay",
         "TP229-rework",
         "TP229-survival",
@@ -7284,44 +7385,38 @@
         "TP235-fit"
       ],
       "ns1ManifestPin": "94eae38f21e2404b450d71f4e7dc11fb00cc64b32c5dd8e328d3744b2944da09",
-      "asOf": "2026-12-19T18:22:02-08:00",
+      "asOf": "2026-12-19T23:25:08-08:00",
       "active": {
-        "workstation_cpu": "TP225-raw-final",
-        "spark_cpu": "TP228-tie-text",
-        "spark_gpu": "Q85",
-        "workstation_gpu": "G80-control"
+        "workstation_cpu": "TP225-cloud",
+        "spark_cpu": "TP228-one-to-many",
+        "spark_gpu": "Q93",
+        "workstation_gpu": "G80-raw-final"
       },
       "waiting": [
         "G79 awaits blind freeze",
         "PRISM, Cheng and SycoDrift await approved staging",
         "Q98 and later follow existing Spark queue",
-        "G60 remains held outside the campaign permits. Admit block 201 only after full release and validation of 207 and only if time remains."
+        "G60 remains held. Block 203 needs 27,000 seconds plus guard after verified 201 release. It does not fit at the next scheduled check.",
+        "209 and 210 need full release and audit of 204 and 206 respectively, fresh admission and time before Sunday freeze."
       ],
       "successors": {
         "workstation_cpu": [
-          "TP225-rate",
-          "TP225-rate-control",
-          "TP225-cloud",
-          "TP225-cloud-control"
+          "TP225-cloud-control",
+          "TP229-recency"
         ],
         "spark_cpu": [
-          "TP228-finish-gap",
-          "TP228-one-to-many",
           "TP228-many-to-one",
           "TP228-tie-overlap",
-          "TP228-tie-products"
+          "TP228-tie-products",
+          "TP233-full"
         ],
         "workstation_gpu": [
-          "G80-raw-final",
           "G80-control-final",
-          "G80-early-final",
-          "G80-late-final",
-          "G80-early-raw",
-          "G80-late-raw"
+          "G80-early-final"
         ],
         "spark_gpu": [
-          "Q93",
-          "TP211 stage one"
+          "TP211 stage one",
+          "prior eligible work"
         ]
       },
       "ns1Checks": {
@@ -7352,7 +7447,7 @@
           "additionalFits": 82,
           "completedFits": 800,
           "firstFinished": "2026-12-19T18:20:50-08:00",
-          "status": "G60 held. G80-wide complete pending block audit. Control then raw and final views."
+          "status": "207 released. All 10,904 pairs verified. All four results filed. G60 remains held."
         }
       }
     }

@@ -1,0 +1,84 @@
+{
+  "unit": "Q85",
+  "pacificDate": "2026-12-19",
+  "packetCommit": "5938f02d99aa73cddcb409f3b12ce36d556a8d92",
+  "armPin": "b0f30e9fa1d9caef341723c07383bf45bf4e46bc39964b7e6c8be3bbf328f4bf",
+  "sourceReceiptPin": "ea4f8d16bb4e475c142d8d992712166ed2321f39edd0bb47840ca23d4cc26cbd",
+  "aggregate": {
+    "armRoot": "hs",
+    "arms": {
+      "B-features": {
+        "activeSeconds": 392817.7905094237,
+        "protocolPin": "e446ccdbd8409df9902026065d66ef2eac0456b5dbe20a7c0d996dab511f4dd7",
+        "rows": 304346,
+        "rowsPin": "1a3acfd68d0b3d4a33c4260242dfa9efb1f4aaed6ba8df5d696a13f8f96840f2",
+        "valid": 304345
+      }
+    },
+    "at": "2026-12-20T04:49:01.989747+00:00",
+    "carry": {
+      "block": 73,
+      "newProtocolPin": "e446ccdbd8409df9902026065d66ef2eac0456b5dbe20a7c0d996dab511f4dd7",
+      "protocolPin": "fbb438dcac163f028d0ded85e5717c0e29ca84f80519a567514895b3ddae5e4e",
+      "rows": 153,
+      "rowsPin": "5d992c77003167c4ae0f3c76b757a3e5f98121ba210e3498b9d0873d8178cf47"
+    },
+    "rows": 304346,
+    "rowsPin": "538d3d53f033f66d887747dca87ee97606a24ee4135125aeababc1cb58691e66",
+    "sourceBinding": "4cec97e0d8f298f7897dfd82c5fef0c467a8687d0c2498ef2b081f1fed0b4e05",
+    "overlapAudit": {
+      "orderPin": "752a5c265cbf5680e3b8f47ee2021b56f5c808ca810dd3e1fd46cefda5647e3a",
+      "prefixPin": "311fa726a12442a54dfcc2ef9db1c819c260317a10254fd8df11044c39375e79",
+      "priority": 138829,
+      "prefixRows": 138967,
+      "prefixValid": 138967,
+      "newRows": 165379,
+      "newValid": 165378,
+      "carried": 153
+    }
+  },
+  "sheet": {
+    "question": "How many blog openings received all eight appraisal marks from reader B?",
+    "prediction": "Keep the original 153 answers byte for byte. Give priority to the Q57 roster. Require the original prompt, model and eight integer marks from 1 to 5. Compare the final keyed records with the entire roster, the fixed TP233 prefix and the arm output.",
+    "source": "Blog Authorship Corpus, Schler et al. (2006). Research use only. Study openings and coded answers stay on Spark. No demographic variables.",
+    "size": "304,346 distinct openings. The first 138,967 rows contain all 138,829 matched openings from the 852-writer priority panel. The later rows include other openings. The reader recorded 392,817.79 active seconds over all attempts.",
+    "columns": [
+      "Part of the saved order",
+      "Openings",
+      "Valid",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "Previously frozen prefix",
+        138967,
+        138967,
+        0
+      ],
+      [
+        "Additional rows",
+        165379,
+        165378,
+        1
+      ],
+      [
+        "Complete roster",
+        304346,
+        304345,
+        1
+      ]
+    ],
+    "verdict": "description",
+    "headline": "304,345 of 304,346 openings have valid eight-field answers. The preserved prefix matches exactly.",
+    "limit": "Coverage alone cannot establish a writer’s experience or a transition. The complete panel overlaps the earlier panel. One answer is missing.",
+    "prior": "No new inference during verification. The 153 original rows are part of the prefix and count once. No ledger row.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-09.md",
+      "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
+      "scripts/w39_week42_rosters.py",
+      "scripts/w39_week42_gpu.py",
+      "scripts/w39_rate.py",
+      "docs/exchange/r42/block-92/armed.json"
+    ]
+  }
+}
