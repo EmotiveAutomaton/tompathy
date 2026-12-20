@@ -75,9 +75,11 @@ B += list(TIES) + list(TURN_TRANSFER) + [GAP]
 LATE_CPU = {
     209: ("spark_cpu", "TP233-full", "B", 204),
     210: ("workstation_cpu", "TP229-recency", "W", 206),
+    211: ("spark_cpu", "TP228-length-balance", "B", 209),
+    212: ("workstation_cpu", "TP229-weight", "W", 210),
 }
-B.append("TP233-full")
-W.append("TP229-recency")
+B.extend(["TP233-full", "TP228-length-balance"])
+W.extend(["TP229-recency", "TP229-weight"])
 RECOVERY = {
     "TP228-recovery": (0.35, 0),
     "TP228-repeat": (0.35, 8),
@@ -203,6 +205,8 @@ RUNTIME = {
     "TP229-propensity": 600,
     "TP229-recency": 600,
     "TP233-full": 1200,
+    "TP228-length-balance": 300,
+    "TP229-weight": 180,
     "TP228-arena": 3600,
     "TP228-votes": 5400,
     "TP228-optimizer": 3000,
@@ -226,6 +230,10 @@ def artifact(path, key, compute):
 
 
 def routes(name):
+    if name in ("TP228-length-balance", "TP229-weight"):
+        from w39_dec19c_sunday import run
+
+        return run
     if name == "TP233-full":
         from w39_dec19c_full import run
 
@@ -314,6 +322,10 @@ def routes(name):
 
 
 def inputs(w, name):
+    if name in ("TP228-length-balance", "TP229-weight"):
+        from w39_dec19c_sunday import refs
+
+        return refs(w, name)
     if name == "TP233-full":
         from w39_dec19c_full import refs
 
@@ -642,11 +654,12 @@ def late_boundary(wk, number, label, names):
     if number not in LATE_CPU and not set(names) & {v[1] for v in LATE_CPU.values()}:
         return
     if number not in LATE_CPU or (label, *names) != LATE_CPU[number][:2]:
-        raise ValueError("Wrong complete-panel or recency block")
+        raise ValueError("Wrong Sunday CPU block")
     from w39_dec19c_full import fixture as full
     from w39_dec19c_recency import fixture as recency
+    from w39_dec19c_sunday import fixture as sunday
 
-    assert full() and recency()
+    assert full() and recency() and sunday()
     _, _, host, prior = LATE_CPU[number]
     closed = lane.read(wk / CACHE / f"{host}{prior}.json")
     proof = lane.read(wk / CACHE / f"{prior}-followup-check.json")
@@ -848,6 +861,15 @@ def arm(number, label, names):
 
             assert pins[base + "/" + ANSWER] == FLAT
             assert pins[base + "/" + RECEIPT] == DONE
+        if number in (211, 212):
+            from w39_dec19c_sunday import PARENTS
+
+            source, parent_name = PARENTS[name]
+            verified = lane.read(wk / CACHE / f"{source}-followup-check.json")
+            assert (
+                pins[f"{base}/cards/{parent_name}/result.json"]
+                == verified["results"][parent_name]["source"]
+            )
         if name in ("TP233-context", "TP233-memory", "TP233-full", *OBSERVATION):
             parent = lane.read(wk / CACHE / "B179.json")["results"]["TP233-opening"]
             assert pins[base + "/cards/TP233-opening/result.json"] == parent["pin"]
@@ -859,6 +881,7 @@ def arm(number, label, names):
             "TP228-refit",
             "TP228-null",
             GAP,
+            "TP228-length-balance",
             *ABLATIONS,
             *OMISSIONS,
             *TIES,
@@ -871,7 +894,7 @@ def arm(number, label, names):
                     != parent["results"][top]["pin"]
                 ):
                     raise ValueError("Source receipt changed")
-        if name == GAP:
+        if name in (GAP, "TP228-length-balance"):
             parent = lane.read(wk / CACHE / "B197.json")["results"]["TP228-completion"]
             prefix = base + "/cards/TP228-completion/"
             if pins[prefix + "result.json"] != parent["pin"] or any(
@@ -1001,6 +1024,7 @@ def main():
         from w39_dec19c_orientation import fixture as orientation_fixture
         from w39_dec19c_propensity import fixture as propensity_fixture
         from w39_dec19c_recency import fixture as recency_fixture
+        from w39_dec19c_sunday import fixture as sunday_fixture
         from w39_dec19c_ties import fixture as tie_fixture
         from w39_dec19c_transport import fixture as transport_fixture
 
@@ -1018,6 +1042,7 @@ def main():
         assert blind_fixture()
         assert gap_fixture()
         assert full_fixture() and recency_fixture()
+        assert sunday_fixture()
 
     elif a.inventory or a.plan:
         wk = Path(".local/week-20261129")

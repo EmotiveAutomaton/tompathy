@@ -276,21 +276,61 @@ print(json.dumps(dict(shards=i,aggregate={pin!r},rows=len(rows))))
 """)
 
 
+def length_check(remote, pin, code):
+    from w39_register import REMOTE
+
+    return remote(f"""
+import json,hashlib
+from pathlib import Path
+p=Path({REMOTE!r})/'cards/TP228-length-balance'
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def h(obj):return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+assert sha(p/'result.json')=={pin!r}
+z=json.loads((p/'result.json').read_bytes())
+assert z['parent']==sha(p.parent/'TP228-finish-gap/result.json')
+assert z['anchor']==h([{code!r},p.name,z['parent']])
+rows=[]
+for label,counts in [('draw',[3248,798]),('pooled',[1248,324])]:
+    path=p/(label+'.json')
+    item=json.loads(path.read_bytes())
+    assert sha(path)==z['files'][label] and item['key']==h([z['anchor'],label])
+    assert h(item['value'])==item['pin']
+    cells={{r[0]:r for r in item['value']}}
+    assert cells['observed'][1:3]==counts
+    for r in item['value']:
+        assert len(r)==12 and min(r[3:5])>=11 and all(0<=x<=1 for x in r[5:7])
+        assert abs(r[7]-r[8]-r[9])<1e-10 and (r[10:] == [None,None] or r[10]<=r[11])
+        rows.append([label,*r])
+    if 'equal bands' in cells:
+        bands=[cells[k] for k in ('finished shorter','similar','finished longer')]
+        for i in (1,2): assert sum(r[i] for r in bands)==counts[i-1]
+        for i in range(5,10): assert abs(cells['equal bands'][i]-sum(r[i] for r in bands)/3)<1e-10
+assert rows==z['rows']
+print(json.dumps(dict(aggregate={pin!r},shards=2,rows=len(rows))))
+""")
+
+
 def audit(w, n, report, inventory, remote):
     result = {}
     for k, item in report["results"].items():
         z = item["value"]
         path = w / "cards" / k
-        if k == "TP233-full":
+        if k == "TP228-length-balance":
+            details = length_check(
+                remote, item["pin"], inventory["scripts/w39_dec19c_sunday.py"]
+            )
+        elif k == "TP229-weight":
+            from w39_dec19c_sunday import audit as check_weight
+
+            details = check_weight(path, z, inventory["scripts/w39_dec19c_sunday.py"])
+        elif k == "TP233-full":
             details = full_check(
                 remote, item["pin"], inventory["scripts/w39_dec19c_full.py"]
             )
         elif k == "TP229-recency":
             from w39_dec19c_recency import audit as check_recency
 
-            details = check_recency(
-                path, z, inventory["scripts/w39_dec19c_recency.py"]
-            )
+            details = check_recency(path, z, inventory["scripts/w39_dec19c_recency.py"])
         elif k == GAP:
             details = gap_check(
                 remote, item["pin"], inventory["scripts/w39_dec19c_gap.py"]

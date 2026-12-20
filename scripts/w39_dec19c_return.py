@@ -36,6 +36,26 @@ STORY = "Crowd-enVENT and ISEAR, held locally for research. No response, story, 
 
 
 def summary(k, z):
+    if k == "TP228-length-balance":
+        return (
+            "sunday",
+            "Does relative answer length explain the difference between short and long pairs?",
+            "Give shorter, similar and longer finished answers equal weight among opposite marks. Compare the short and long gains.",
+            AR,
+            "4,046 decisive opposite-mark pairs on draw two and 1,572 in the overlapping pooled panel. Counts on equal bands show the underlying ballots.",
+            "Win share is the proportion choosing the finished answer. Gain is the reduction in log loss in nats from adding finish information. Intervals resample whole prompts 2,000 times.",
+            "Equal weighting changes the mix of relative lengths only. Content, model and opportunity to finish can still differ. Exploratory, no causal claim.",
+        )
+    if k == "TP229-weight":
+        return (
+            "sunday",
+            "Do more earlier choices help through the estimated rate or its weight?",
+            "Replace the recent-four rate with the all-history rate at fixed weight four. Then change only the weight. Check the reverse order.",
+            CO,
+            "6,646 of 7,334 displays on 42 writers and 20 prompts. Require eight earlier displays outside the held task fold and unambiguous boundaries.",
+            "First term identifies the rate, second the weight. Positive nats favor the candidate. Fixed forecasts are resampled 2,000 times by writer and by prompt.",
+            "Recent-full deliberately treats four observations as strongly as the full history. Subsets overlap. No benefit, endorsement or selection inference.",
+        )
     if k == "TP233-full":
         c = z["coverage"]
         return (
@@ -568,7 +588,7 @@ def build():
         assert set(audit["results"]) == {
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
-        if n in (195, 197, 198, 200, 209, 210) or set(audit["results"]) & (
+        if n in (195, 197, 198, 200, 209, 210, 211, 212) or set(audit["results"]) & (
             TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS) | {GAP}
         ):
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())
@@ -611,6 +631,8 @@ def build():
             files = [PACKET, file, plan.as_posix(), PUBLIC + "/REGISTRATION.md"]
             if k in ("TP233-full", "TP229-recency"):
                 files.append(PUBLIC + "/COMPLETE_PANEL.md")
+            if op == "sunday":
+                files.append(PUBLIC + "/SUNDAY_CONTROLS.md")
             if k == GAP:
                 files.extend(
                     [
