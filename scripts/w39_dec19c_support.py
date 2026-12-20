@@ -139,6 +139,8 @@ def sessions(w, parent, check):
 
 
 def fixture():
+    assert digest({"returns": (12, 10)}) == digest({"returns": [12, 10]})
+    assert digest({"returns": (12, 10)}) != digest({"returns": [12, 11]})
     rows = [{"session": "a", "y": 0}] * 3 + [{"session": "b", "y": 1}]
     assert per_session(rows, range(4)) == (1, 2)
     assert per_session(rows, [0, 3]) == (1, 2)
@@ -196,7 +198,8 @@ def run(w, name, dest, check):
         from w39_dec19c_full import bind
 
         panels, coverage = bind(w, check)
-        assert parent["coverage"] == coverage
+        # opportunity() returns a tuple and the parent round trip yields a JSON list.
+        assert digest(parent["coverage"]) == digest(coverage)
         for key, panel in panels.items():
             (ref,) = [
                 r

@@ -608,7 +608,7 @@ def build():
         assert set(audit["results"]) == {
             k for k, v in audit["state"]["units"].items() if v["state"] == "done"
         }
-        if n in (195, 197, 198, 200, 209, 210, 211, 212, 213, 214) or set(audit["results"]) & (
+        if n in (195, 197, 198, 200, 209, 210, 211, 212, 213, 214, 215) or set(audit["results"]) & (
             TIES.keys() | set(TURN_TRANSFER) | set(RATE + CLOUDS) | {GAP}
         ):
             proof = json.loads((path.parent / f"{n}-followup-check.json").read_bytes())

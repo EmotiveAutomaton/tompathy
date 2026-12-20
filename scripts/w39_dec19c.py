@@ -77,8 +77,8 @@ LATE_CPU = {
     210: ("workstation_cpu", "TP229-recency", "W", 206),
     211: ("spark_cpu", "TP228-length-balance", "B", 209),
     212: ("workstation_cpu", "TP229-weight", "W", 210),
-    213: ("spark_cpu", "TP233-support", "B", 211),
     214: ("workstation_cpu", "TP229-session", "W", 212),
+    215: ("spark_cpu", "TP233-support", "B", 213),
 }
 B.extend(["TP233-full", "TP228-length-balance", "TP233-support"])
 W.extend(["TP229-recency", "TP229-weight", "TP229-session"])
@@ -678,6 +678,12 @@ def late_boundary(wk, number, label, names):
     _, _, host, prior = LATE_CPU[number]
     closed = lane.read(wk / CACHE / f"{host}{prior}.json")
     proof = lane.read(wk / CACHE / f"{prior}-followup-check.json")
+    if number == 215:
+        assert lane.pin(wk / CACHE / "B213.json") == (
+            "d34d6d076ab5961177d0a73a13f4e77cf4e4f608900138ad7befec4513478b7e"
+        )
+        assert closed["state"]["units"][names[0]]["state"] == "failed"
+        assert not closed["results"]
     assert closed["state"]["released"] and not closed["state"]["native"]
     assert closed["exit"]["owner"] == closed["state"]["dispatcher"]
     assert proof["block"] == prior and proof["released"] == closed["exit"]["at"]
@@ -876,8 +882,8 @@ def arm(number, label, names):
 
             assert pins[base + "/" + ANSWER] == FLAT
             assert pins[base + "/" + RECEIPT] == DONE
-        if number in (211, 212, 213, 214):
-            if number in (213, 214):
+        if number in (211, 212, 214, 215):
+            if number in (214, 215):
                 from w39_dec19c_support import PARENTS
             else:
                 from w39_dec19c_sunday import PARENTS
