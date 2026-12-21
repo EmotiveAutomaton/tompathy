@@ -273,6 +273,10 @@ cache = {}
 
 
 def compute(w, root, unit, check):
+    if unit.startswith("TP236-") and unit != "TP236-bind":
+        import r43_reserved
+
+        return r43_reserved.compute(root, unit, check)
     if unit == "TP239-bind":
         return bind239(w, check)
     if "archive" not in cache:
