@@ -273,6 +273,10 @@ cache = {}
 
 
 def compute(w, root, unit, check):
+    if unit.startswith("TP237-"):
+        import r43_incidents
+
+        return r43_incidents.compute(w, root, unit, check)
     if unit.startswith("TP236-") and unit != "TP236-bind":
         import r43_reserved
 

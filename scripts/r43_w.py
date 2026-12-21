@@ -219,6 +219,10 @@ def bind243(w):
 
 
 def compute(w, root, name, check):
+    if name in ("TP240-cal", "TP240-cal-deep"):
+        from r43_menu import calibration
+
+        return calibration(w, root, check, menus, name.endswith("deep"))
     if name == "TP240-bind":
         return menus(w, check)[0]
     if name == "TP241-bind":
