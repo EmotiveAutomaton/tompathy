@@ -273,6 +273,15 @@ cache = {}
 
 
 def compute(w, root, unit, check):
+    if unit in (
+        "TP237-person",
+        "TP237-cal-person",
+        "TP237-cal-person-deep",
+        "TP237-other-early",
+    ):
+        import r43_person
+
+        return r43_person.compute(w, root, unit, check)
     if unit.startswith("TP237-"):
         import r43_incidents
 
