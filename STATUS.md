@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 21 · [TP236 missed](docs/exchange/r48/R43-TP236-test.md).** On the reserved panel the estimate was +.00816, 95% interval [−.00964, +.02547]. The calibration passed. The result opens the remaining authorized analyses of these replies. The three-test adjustment awaits TP237.
+
 **December 21, 06:13 Pacific · [Round 43 opening](docs/exchange/THEORY_RETURN_2026-12-21.md).** The [six bindings](docs/exchange/r43/dec21a/ROW_STATUS.md) are filed. The reserved reply test reproduced the four earlier counts and clears both sample floors. Reader job B started on Spark with 39,535 sides, followed by A. W's GPU stays reserved. [The new registration](docs/exchange/r43/dec21a/REGISTRATION.md) has independent blocks and no cutoff. Historical locks stay intact.
 
 **December 20, 17:27 Pacific · [Spark reader checks](docs/exchange/THEORY_RETURN_2026-12-20_D.md).** W CPU dry since 05:30 and B CPU dry again since 17:27. [Q93](docs/exchange/r48/R42-Q93.md) completed 44,173 of 44,216 eight-field ratings. The combined talk panel has 90,862 complete replies among 90,905. The [passages](docs/exchange/r48/R42-TP211-passages.md) and [matched controls](docs/exchange/r48/R42-TP211-baseline.md) are ready. [Layer access](docs/exchange/r48/R42-TP211-bind.md) prevents the model comparison. No steering result. Both hosts remain in Gear 2, with G60 reserved. All eligible work has released its leases. The Sunday handoffs and original deadlines stand.

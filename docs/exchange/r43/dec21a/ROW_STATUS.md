@@ -1,6 +1,6 @@
 # December 21 · dec21a row status
 
-Opening bindings, 06:13 Pacific. [Registration](REGISTRATION.md) · [Return](../../THEORY_RETURN_2026-12-21.md). A runnable row has its scientific inputs. Only an armed, verified implementation counts toward queue coverage. The first six rows have receipts. No grants or runs carry across the old boundary.
+Updated after TP236, December 21. [Registration](REGISTRATION.md) · [Return](../../THEORY_RETURN_2026-12-21.md). A runnable row has its scientific inputs. Only an armed, verified implementation counts toward queue coverage. The first six rows have receipts. No grants or runs carry across the old boundary.
 
 | Lane | Unit | Status | Responsible party and next event |
 | --- | --- | --- | --- |
@@ -12,17 +12,17 @@ Opening bindings, 06:13 Pacific. [Registration](REGISTRATION.md) · [Return](../
 | W | [TP243-bind](../../r48/R43-TP243-bind.md) | Landed | Both sources, shared splitter |
 | B GPU | B | Running | Reader B on 39,535 unmarked sides |
 | B GPU | A | Blocked | Engine, follows B automatically under the same lease |
-| B | TP236-cal | Runnable | Engine, first fit |
-| B | TP236-test | Blocked | Engine, calibration |
-| B | TP236-beside | Blocked | Engine, main result |
-| B | TP237-bind | Blocked | Engine, file TP236-test first |
+| B | [TP236-cal](../../r48/R43-TP236-cal.md) | Landed | Passed, minimum .3 SD |
+| B | [TP236-test](../../r48/R43-TP236-test.md) | Landed | Missed, lower bound −.00964 |
+| B | [TP236-beside](../../r48/R43-TP236-beside.md) | Landed | All five intervals span zero |
+| B | TP237-bind | Runnable | Engine, TP236-test now filed |
 | B | TP237-cal-tempo, TP237-cal-person | Blocked | Engine, incident roster and exposure check |
 | B | TP237-tempo, TP237-person | Blocked | Engine, respective calibrations and floors |
 | B | TP237-beside | Blocked | Engine, tempo fit |
 | B | TP237-other, parts 1 and 2 | Blocked | Engine, tempo, then 20,000 A replies for part 2 |
 | B | TP238-cal | Runnable | Engine, build tournament and time excluded set |
 | B | TP238-talk, TP238-blog, TP238-gap | Blocked | Engine, calibrated tournament |
-| B | TP238-take, TP238-outside | Blocked | Engine, TP236 filing and tournament, outside only on finding modes |
+| B | TP238-take, TP238-outside | Blocked | Engine, tournament, outside only on finding modes |
 | W | TP238-session | Blocked | Engine, later session stream check |
 | B | TP238-tally | Blocked | Engine, methods by source and gap |
 | B | TP239-rule | Runnable | Engine, after priority work |

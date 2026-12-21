@@ -1,12 +1,16 @@
 # Round 43 · December 21 · First filing
 
+**TP236 missed.** Among 640 reserved triples from 429 writers the next RAGE reading was **0.00816 higher** after a pleasant reply from the same person, adjusting for initial RAGE and log hours. The 95% whole-writer interval was **−0.00964 to +0.02547**. This rules out a decrease larger than about 0.085 standard deviations under the fitted comparison. The one-sided tail share was .82059, above the early .01667 threshold. The final three-test Holm calculation remains due.
+
+[Calibration](r48/R43-TP236-cal.md) made 8 positive calls and 9 opposite calls on 200 null shuffles. At reductions of .1, .2, .3 and .5 SD, it recovered 5, 13, 20 and 20 of 20. [The registered test](r48/R43-TP236-test.md) and [all five comparisons](r48/R43-TP236-beside.md) retained intervals spanning zero. Reader scores cannot establish anger or what ended it. People choose whom to answer. The panels share writers and the reserved replies came from less active writers.
+
 **W and B have CPU work to build.** Both completed their first bindings. Spark is reading draw one. The workstation GPU remains reserved. [Row status](r43/dec21a/ROW_STATUS.md) · [Registration](r43/dec21a/REGISTRATION.md) · [Bind exchange](NS1/T/dec21a/01-bind/INDEX.md).
 
 ## Who replied?
 
 The [reserved check](r48/R43-TP236-bind.md) matched all four earlier cells exactly. Same sender and other sender had 537 and 169 pleasant replies, then 1,550 and 444 other replies. In the reserved panel the corresponding counts are 476 and 164 pleasant, then 1,246 and 473 other. The pleasant cells contain 330 and 140 writers. Both meet the floor. The earlier and reserved pleasant groups share 103 index writers. Of the formerly unread triples, 242 lack a qualifying evaluation answer. The cut stays at 4. The bind makes no comparison of the next reading.
 
-The eight fields in order are `pleasantness`, `unpleasantness`, `self_responsblt`, `goal_support`, `social_norms`, `other_responsblt`, `standards` and `suddenness`. The reserved fields stay exclusive to TP236 through filing of its test. Job A supplies only TP237-other.
+The eight fields in order are `pleasantness`, `unpleasantness`, `self_responsblt`, `goal_support`, `social_norms`, `other_responsblt`, `standards` and `suddenness`. The TP236 filing opens the reserved fields to the remaining listed cards. Job A supplies only TP237-other.
 
 ## Other bindings
 

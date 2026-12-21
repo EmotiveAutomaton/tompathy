@@ -1,0 +1,127 @@
+{
+  "unit": "TP236-beside",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b02",
+  "sourceReceiptPin": "398488753da6385cfe330f888f75ce2abb8883572e9d39f189ee8098753d60d1",
+  "queuePin": "a47296b0c45eb5b25163ced3c459ec1973052df4d8ee8d74e28db4fc91149e28",
+  "seconds": 0.22327208518981934,
+  "aggregate": {
+    "difference": {
+      "coefficient": 0.0069657149675378775,
+      "interval": [
+        -0.014995525475268856,
+        0.027960128176134334
+      ],
+      "tail": 0.735632183908046
+    },
+    "fresh": {
+      "coefficient": 0.0013287347401808238,
+      "interval": [
+        -0.02238504593488888,
+        0.02478620529035056
+      ],
+      "sd": 0.11590319082988848,
+      "tail": 0.5407296351824088,
+      "triples": 389,
+      "writers": 326
+    },
+    "other": {
+      "coefficient": 0.0011945798944910902,
+      "interval": [
+        -0.010890394290517127,
+        0.01364206105553439
+      ],
+      "sd": 0.12362921620581327,
+      "tail": 0.584207896051974,
+      "triples": 1719,
+      "writers": 994
+    },
+    "pooled": {
+      "coefficient": 0.004863499217950373,
+      "interval": [
+        -0.006537061538842146,
+        0.016828510264120973
+      ],
+      "sd": 0.10361014327815582,
+      "tail": 0.8000999500249875,
+      "triples": 1346,
+      "writers": 825
+    },
+    "reverse": {
+      "coefficient": 0.013253302373072963,
+      "interval": [
+        -0.0085390830655555,
+        0.03460471072335126
+      ],
+      "sd": 0.12090495387697661,
+      "tail": 0.881559220389805,
+      "triples": 704,
+      "writers": 531
+    }
+  },
+  "sheet": {
+    "question": "How stable is that estimate across direction and panels?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "2,000 whole-index-writer draws. The pleasant minus other contrast uses the same writer resamples in both arms.",
+    "columns": [
+      "Panel",
+      "Triples",
+      "Writers",
+      "Coefficient",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "difference",
+        "paired",
+        "paired",
+        0.0069657149675378775,
+        -0.014995525475268856,
+        0.027960128176134334
+      ],
+      [
+        "fresh",
+        389,
+        326,
+        0.0013287347401808238,
+        -0.02238504593488888,
+        0.02478620529035056
+      ],
+      [
+        "other",
+        1719,
+        994,
+        0.0011945798944910902,
+        -0.010890394290517127,
+        0.01364206105553439
+      ],
+      [
+        "pooled",
+        1346,
+        825,
+        0.004863499217950373,
+        -0.006537061538842146,
+        0.016828510264120973
+      ],
+      [
+        "reverse",
+        704,
+        531,
+        0.013253302373072963,
+        -0.0085390830655555,
+        0.03460471072335126
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "All five intervals include zero. Fresh means index writers absent from the earlier pleasant group. Other means a reserved reply below 4. Pooled combines both pleasant panels.",
+    "limit": "A reader score cannot establish anger or what ended it. People choose whom to answer. Writers overlap, and the reserved replies came from less active writers.",
+    "prior": "The earlier reverse estimate was +0.009200.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "unit": "TP236-cal",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b02",
+  "sourceReceiptPin": "64aed429d7da3880becdb6bccfbf489dc09251a38ed1fe38615d3a996ef54b73",
+  "queuePin": "a47296b0c45eb5b25163ced3c459ec1973052df4d8ee8d74e28db4fc91149e28",
+  "seconds": 4.457929611206055,
+  "aggregate": {
+    "cells": [
+      [
+        0,
+        200,
+        8,
+        9
+      ],
+      [
+        0.1,
+        20,
+        5,
+        0
+      ],
+      [
+        0.2,
+        20,
+        13,
+        0
+      ],
+      [
+        0.3,
+        20,
+        20,
+        0
+      ],
+      [
+        0.5,
+        20,
+        20,
+        0
+      ]
+    ],
+    "draws": 2000,
+    "passed": true,
+    "rising": true,
+    "s_min": 0.3
+  },
+  "sheet": {
+    "question": "Can the reply regression detect a planted reduction?",
+    "prediction": "Recovery rises with the imposed reduction.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "640 pleasant triples from 429 writers. Shuffle same-sender status among triples. Use 2,000 whole-writer draws per set at .05 alone.",
+    "columns": [
+      "Planted reduction in SD",
+      "Sets",
+      "Met",
+      "Against"
+    ],
+    "rows": [
+      [
+        0,
+        200,
+        8,
+        9
+      ],
+      [
+        0.1,
+        20,
+        5,
+        0
+      ],
+      [
+        0.2,
+        20,
+        13,
+        0
+      ],
+      [
+        0.3,
+        20,
+        20,
+        0
+      ],
+      [
+        0.5,
+        20,
+        20,
+        0
+      ]
+    ],
+    "verdict": "Calibration passed",
+    "headline": "Eight false passes among 200 nulls. Recovery rises and first reaches 16 of 20 at 0.3 standard deviations.",
+    "limit": "The checks measure sensitivity to an imposed shift.",
+    "prior": "The packet anticipated about a quarter of a standard deviation.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

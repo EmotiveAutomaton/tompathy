@@ -1,0 +1,54 @@
+{
+  "unit": "TP236-test",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b02",
+  "sourceReceiptPin": "b955904161aed3296e6406d3b553f98470d20fd480ffe2fcfc3580caaa8b5421",
+  "queuePin": "a47296b0c45eb5b25163ced3c459ec1973052df4d8ee8d74e28db4fc91149e28",
+  "seconds": 0.08718299865722656,
+  "aggregate": {
+    "alpha": 0.016666666666666666,
+    "boundSD": -0.08504279766320257,
+    "coefficient": 0.008160294862028968,
+    "draws": 2000,
+    "interval": [
+      -0.009638041279853784,
+      0.02547127529611207
+    ],
+    "sd": 0.1133316582319363,
+    "tail": 0.8205897051474262,
+    "triples": 640,
+    "word": "missed",
+    "writers": 429
+  },
+  "sheet": {
+    "question": "Does a pleasant reply from the same person precede a lower next RAGE reading?",
+    "prediction": "Lower RAGE after a pleasant reply from the same person.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "640 triples from 429 index writers. Adjust for index RAGE and log hours. 2,000 whole-writer draws, 95% percentile limits.",
+    "columns": [
+      "Same minus other",
+      "Lower",
+      "Upper",
+      "Lower in SD",
+      "Tail share"
+    ],
+    "rows": [
+      [
+        0.008160294862028968,
+        -0.009638041279853784,
+        0.02547127529611207,
+        -0.08504279766320257,
+        0.8205897051474262
+      ]
+    ],
+    "verdict": "Missed",
+    "headline": "The interval includes zero. It excludes a reduction greater than 0.009638 reading units, about 0.085 SD. Early threshold .05/3. The full three-test step remains due.",
+    "limit": "A reader score cannot establish anger or what ended it. People choose whom to answer. Writers overlap, and the reserved replies came from less active writers.",
+    "prior": "Earlier exposed estimate +0.001647. The reserved result uses another set of replies.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}
