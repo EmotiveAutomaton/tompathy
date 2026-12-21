@@ -1,0 +1,179 @@
+{
+  "unit": "TP237-beside",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b03",
+  "sourceReceiptPin": "52a54581d30bea12103ba438b623d41dc4443aee5a3253477a641165715f28fa",
+  "queuePin": "e4ccd4079ddae47604eccbb67151a84b3e847731cc45e6a7ed17aaebebb83b7e",
+  "seconds": 0.46645498275756836,
+  "aggregate": {
+    "circular": {
+      "estimate": [
+        0.0019874332041245305
+      ],
+      "interval": [
+        [
+          0.0016952544718632683,
+          0.0022690116303819476
+        ]
+      ],
+      "n": 19287,
+      "tail": [
+        1.0
+      ],
+      "writers": 2568
+    },
+    "fear": {
+      "estimate": [
+        0.00013036085008400226
+      ],
+      "interval": [
+        [
+          -0.0005411432644724597,
+          0.0007979046475891769
+        ]
+      ],
+      "n": 19147,
+      "tail": [
+        0.6521739130434783
+      ],
+      "writers": 2561
+    },
+    "final": {
+      "estimate": [
+        7.128774929344071e-05
+      ],
+      "interval": [
+        [
+          -0.0073937741604102125,
+          0.007285741866461412
+        ]
+      ],
+      "n": 18775,
+      "tail": [
+        0.5037481259370314
+      ],
+      "writers": 2526
+    },
+    "length": {
+      "estimate": [
+        0.11325972063057572
+      ],
+      "interval": [
+        [
+          0.07708836603679768,
+          0.14858606615673553
+        ]
+      ],
+      "n": 18775,
+      "tail": [
+        1.0
+      ],
+      "writers": 2526
+    },
+    "rage": {
+      "estimate": [
+        0.013734484263130379
+      ],
+      "interval": [
+        [
+          0.010326151619320451,
+          0.016962557914863147
+        ]
+      ],
+      "n": 19147,
+      "tail": [
+        1.0
+      ],
+      "writers": 2561
+    },
+    "slope": {
+      "estimate": [
+        -0.027676153032032146
+      ],
+      "interval": [
+        [
+          -0.054701105223718946,
+          -0.0015509164790637989
+        ]
+      ],
+      "n": 6934,
+      "tail": [
+        0.018490754622688656
+      ],
+      "writers": 1322
+    }
+  },
+  "sheet": {
+    "question": "What else differs after these replies?",
+    "prediction": "Description only.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "Writer-centered comparisons with 2,000 draws. Slope requires four sentences.",
+    "columns": [
+      "Comparison",
+      "Incidents",
+      "Writers",
+      "Estimate",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "circular",
+        19287,
+        2568,
+        0.0019874332041245305,
+        0.0016952544718632683,
+        0.0022690116303819476
+      ],
+      [
+        "fear",
+        19147,
+        2561,
+        0.00013036085008400226,
+        -0.0005411432644724597,
+        0.0007979046475891769
+      ],
+      [
+        "final",
+        18775,
+        2526,
+        7.128774929344071e-05,
+        -0.0073937741604102125,
+        0.007285741866461412
+      ],
+      [
+        "length",
+        18775,
+        2526,
+        0.11325972063057572,
+        0.07708836603679768,
+        0.14858606615673553
+      ],
+      [
+        "rage",
+        19147,
+        2561,
+        0.013734484263130379,
+        0.010326151619320451,
+        0.016962557914863147
+      ],
+      [
+        "slope",
+        6934,
+        1322,
+        -0.027676153032032146,
+        -0.054701105223718946,
+        -0.0015509164790637989
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Length is log words. Final counts stops and exclamation marks. Slope is the rank association of position with sentence length. The circular comparison relates sentence length and RAGE in the same message.",
+    "limit": "An unpleasant reply is a model rating. The speaker chooses whom to answer. Matching length does not match tone. One editor community, seven days.",
+    "prior": "TP208 and TP236 used high-RAGE triples. Neither measured unrestricted incidents or the present tempo contrast.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

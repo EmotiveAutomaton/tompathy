@@ -1,10 +1,26 @@
 # Round 43 · December 21 · First filing
 
-**TP236 missed.** Among 640 reserved triples from 429 writers the next RAGE reading was **0.00816 higher** after a pleasant reply from the same person, adjusting for initial RAGE and log hours. The 95% whole-writer interval was **−0.00964 to +0.02547**. This rules out a decrease larger than about 0.085 standard deviations under the fitted comparison. The one-sided tail share was .82059, above the early .01667 threshold. The final three-test Holm calculation remains due.
+**TP236 missed.** Among 640 reserved triples from 429 writers the next RAGE reading was **0.00816 higher** after a pleasant reply from the same person, adjusting for initial RAGE and log hours. The 95% whole-writer interval was **−0.00964 to +0.02547**. This rules out a decrease larger than about 0.085 standard deviations under the fitted comparison. The one-sided tail share was .82059, above the early .01667 threshold. The final three-test step leaves this word unchanged.
 
 [Calibration](r48/R43-TP236-cal.md) made 8 positive calls and 9 opposite calls on 200 null shuffles. At reductions of .1, .2, .3 and .5 SD, it recovered 5, 13, 20 and 20 of 20. [The registered test](r48/R43-TP236-test.md) and [all five comparisons](r48/R43-TP236-beside.md) retained intervals spanning zero. Reader scores cannot establish anger or what ended it. People choose whom to answer. The panels share writers and the reserved replies came from less active writers.
 
 **W and B have CPU work to build.** Both completed their first bindings. Spark is reading draw one. The workstation GPU remains reserved. [Row status](r43/dec21a/ROW_STATUS.md) · [Registration](r43/dec21a/REGISTRATION.md) · [Bind exchange](NS1/T/dec21a/01-bind/INDEX.md).
+
+## The three registered results
+
+| Test | Judgment | Bound and interpretation |
+| --- | --- | --- |
+| [Same sender](r48/R43-TP236-test.md) | Missed | +.00816 [−.00964, +.02547] in RAGE units. Answering is selective. |
+| [Tempo](r48/R43-TP237-tempo.md) | Against | **+.627 words per sentence** [.382, .876] after an unpleasant reply. Both writer halves went in the opposite direction to the prediction. Holding total words too gives +.134 [−.064, .328]. A model rated the reply. |
+| [Writer share](r48/R43-TP237-person.md) | Could not say | The [calibration](r48/R43-TP237-cal-person.md) produced 5 false calls in 60 null sets. All three positive levels scored 20/20, starting at 1.25. The required rise was absent at this ceiling. No real share was fitted. |
+
+Holm inputs in order are .82059, 1 and 1, with the last assigned by rule. The first exceeds .05/3, so no test passes. No word changed. No display or ledger change.
+
+The [incident bind](r48/R43-TP237-bind.md) froze unpleasant at 2 or lower. Earlier tests used only the high-RAGE subset. The unrestricted writer comparison uses the frozen split of ordinal writer keys by seed 5868263054978800112. The [tempo calibration](r48/R43-TP237-cal-tempo.md) gave 1/20 and 2/20 false passes. Planted reductions of .25, .5, 1 and 2 words gave 0, 0, 20 and 20 passes in 20 each. The observed short minus long gap contrast is +.695 [.062, 1.332] with separate reply-length weights. [Additional contrasts](r48/R43-TP237-beside.md) include the partly circular same-message comparison. [Other conversations](r48/R43-TP237-other-early.md) give +.682 [.353, 1.039] on earlier ratings. Job A remains due for the second comparison.
+
+## Menu calibration closed
+
+[All 100 made worlds](r48/R43-TP240-cal.md) are filed. Six of 120 null arm comparisons passed, at the allowed maximum. Every moving cell recovered the hidden state in 20/20 sets and the mean latent gain rose. The unregularized rank was lower in **0/20** sharpest sets, below 16. The separate seed comparison also missed. No real fit, seed or weight grid follows. The linked table is the closing tally for this card. The first attempt stopped on a NumPy batch index before saving a set. After exact release, converting that index to a tensor allowed the unchanged calibration to finish.
 
 ## Who replied?
 

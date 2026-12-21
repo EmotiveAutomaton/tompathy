@@ -1,0 +1,208 @@
+{
+  "unit": "TP240-cal",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w04",
+  "sourceReceiptPin": "c24837e9e80195ba35bfa832d3a5242cf19ae8a335e1c8306bddc0dae6f858ca",
+  "queuePin": "b4fa3a0968896378ac5e37f0bfbf1ae49fe3c3fde59f27a9446c3a4f73a79141",
+  "seconds": 215.23439955711365,
+  "aggregate": {
+    "false": 6,
+    "fixture": [
+      1.2583833932876587,
+      383.5971984863281
+    ],
+    "groups": [
+      {
+        "gains": [
+          -0.00486916179490579,
+          0.003286690594116731,
+          0.00275031847847659
+        ],
+        "passes": [
+          0,
+          2,
+          1
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.813250927273996,
+          15.034500652910044
+        ],
+        "recovered": 20,
+        "sets": 20,
+        "sharpness": -1
+      },
+      {
+        "gains": [
+          -0.006127842549015821,
+          -0.0012557722983499281,
+          -0.0020338968490971644
+        ],
+        "passes": [
+          0,
+          2,
+          1
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.679323765496117,
+          15.031028968593631
+        ],
+        "recovered": 20,
+        "sets": 20,
+        "sharpness": 0
+      },
+      {
+        "gains": [
+          0.012122788113288386,
+          0.006926898693318114,
+          0.013211663992726011
+        ],
+        "passes": [
+          3,
+          3,
+          4
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.706225940586006,
+          14.958555405606294
+        ],
+        "recovered": 20,
+        "sets": 20,
+        "sharpness": 0.125
+      },
+      {
+        "gains": [
+          0.2625457918192555,
+          0.032999054329490345,
+          0.2234719988323249
+        ],
+        "passes": [
+          19,
+          6,
+          20
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.656173557029538,
+          15.025487720152068
+        ],
+        "recovered": 20,
+        "sets": 20,
+        "sharpness": 0.5
+      },
+      {
+        "gains": [
+          0.890731633566207,
+          0.056301047153705784,
+          0.7601965931898607
+        ],
+        "passes": [
+          20,
+          11,
+          20
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.585843822649042,
+          15.075787614894463
+        ],
+        "recovered": 20,
+        "sets": 20,
+        "sharpness": 2
+      }
+    ],
+    "passed": false,
+    "rising": true,
+    "s_min": null,
+    "seedGain": [
+      0.00035233675444032995,
+      0.008330024877795949
+    ],
+    "seedPass": false
+  },
+  "sheet": {
+    "question": "Does the latent menu comparison pass all four controls?",
+    "prediction": "With regularization, the held representation should retain more dimensions.",
+    "source": "Synthetic states and the Stanford CoAuthor transition counts.",
+    "size": "100 made worlds of 6,061 menus. Hold out writer and task buckets together. The first two rows are random choices, first without and then with dynamics. Gains are nats per menu over the refitted position prior.",
+    "columns": [
+      "Sharpness",
+      "R1 passes",
+      "L1 passes",
+      "L3 passes",
+      "R1 gain",
+      "L1 gain",
+      "L3 gain",
+      "Hidden recovered",
+      "L2 rank below L1"
+    ],
+    "rows": [
+      [
+        -1,
+        0,
+        2,
+        1,
+        -0.00486916179490579,
+        0.003286690594116731,
+        0.00275031847847659,
+        20,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        -0.006127842549015821,
+        -0.0012557722983499281,
+        -0.0020338968490971644,
+        20,
+        0
+      ],
+      [
+        0.125,
+        3,
+        3,
+        4,
+        0.012122788113288386,
+        0.006926898693318114,
+        0.013211663992726011,
+        20,
+        0
+      ],
+      [
+        0.5,
+        19,
+        6,
+        20,
+        0.2625457918192555,
+        0.032999054329490345,
+        0.2234719988323249,
+        20,
+        0
+      ],
+      [
+        2,
+        20,
+        11,
+        20,
+        0.890731633566207,
+        0.056301047153705784,
+        0.7601965931898607,
+        20,
+        0
+      ]
+    ],
+    "verdict": "Calibration closed",
+    "headline": "Six false calls among 120 null comparisons. Hidden-state recovery passed and L1 gain rose. The required rank ordering occurred in 0 of 20 strongest sets. No L1 level reached 16 passes. The seed gain was .00035 at one quarter and .00833 at full training size. Both branches close.",
+    "limit": "Constructed controls only. No inference on real menu choices.",
+    "prior": "[LeJEPA v3](https://arxiv.org/html/2511.08544v3), §4.3. SIGReg at .05 with 32 random directions and 17 integration points. Gaussian and collapsed checks were 1.258 and 383.597.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

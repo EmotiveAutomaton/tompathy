@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 21 · [Three registered outcomes](docs/exchange/THEORY_RETURN_2026-12-21.md).** Same sender missed. Sentences lengthened by .627 words after an unpleasant reply, against the prediction. The saturated calibration left the writer-share question open. No Holm pass. The menu rank control failed. Job A remains due for the second descriptive comparison.
+
 **December 21 · [TP236 missed](docs/exchange/r48/R43-TP236-test.md).** On the reserved panel the estimate was +.00816, 95% interval [−.00964, +.02547]. The calibration passed. The result opens the remaining authorized analyses of these replies. The three-test adjustment awaits TP237.
 
 **December 21, 06:13 Pacific · [Round 43 opening](docs/exchange/THEORY_RETURN_2026-12-21.md).** The [six bindings](docs/exchange/r43/dec21a/ROW_STATUS.md) are filed. The reserved reply test reproduced the four earlier counts and clears both sample floors. Reader job B started on Spark with 39,535 sides, followed by A. W's GPU stays reserved. [The new registration](docs/exchange/r43/dec21a/REGISTRATION.md) has independent blocks and no cutoff. Historical locks stay intact.

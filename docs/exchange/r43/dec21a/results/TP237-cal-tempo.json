@@ -1,0 +1,123 @@
+{
+  "unit": "TP237-cal-tempo",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b03",
+  "sourceReceiptPin": "e6d39a6384aa8e07cc543c3e361d78a480b789217dbe31f7aed75fd864f0e514",
+  "queuePin": "e4ccd4079ddae47604eccbb67151a84b3e847731cc45e6a7ed17aaebebb83b7e",
+  "seconds": 10.351205825805664,
+  "aggregate": {
+    "cells": [
+      [
+        "shuffle",
+        20,
+        1,
+        1,
+        0
+      ],
+      [
+        "style",
+        20,
+        2,
+        0,
+        0
+      ],
+      [
+        0.25,
+        20,
+        0,
+        20,
+        0
+      ],
+      [
+        0.5,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        20,
+        20,
+        0,
+        0
+      ],
+      [
+        2,
+        20,
+        20,
+        0,
+        0
+      ]
+    ],
+    "passed": true,
+    "rising": true,
+    "s_min": 1
+  },
+  "sheet": {
+    "question": "Does the tempo comparison recover shorter sentences?",
+    "prediction": "Description only.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "2,000 paired writer draws per set. The two halves also have to agree.",
+    "columns": [
+      "Change",
+      "Sets",
+      "Met",
+      "Against",
+      "Unavailable"
+    ],
+    "rows": [
+      [
+        "shuffle",
+        20,
+        1,
+        1,
+        0
+      ],
+      [
+        "style",
+        20,
+        2,
+        0,
+        0
+      ],
+      [
+        0.25,
+        20,
+        0,
+        20,
+        0
+      ],
+      [
+        0.5,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        20,
+        20,
+        0,
+        0
+      ],
+      [
+        2,
+        20,
+        20,
+        0,
+        0
+      ]
+    ],
+    "verdict": "Calibration passed",
+    "headline": "Three false calls in 40 null sets. Recovery reached 16 of 20 first at one word. Planted changes lower the observed sentences. The background association remains.",
+    "limit": "An unpleasant reply is a model rating. The speaker chooses whom to answer. Matching length does not match tone. One editor community, seven days.",
+    "prior": "TP208 and TP236 used high-RAGE triples. Neither measured unrestricted incidents or the present tempo contrast.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

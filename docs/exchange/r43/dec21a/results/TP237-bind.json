@@ -1,0 +1,116 @@
+{
+  "unit": "TP237-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b03",
+  "sourceReceiptPin": "1c5eeb2d8afe2b6a3bd9ebe983a8042f5146dad8ac1156c38daaa7cc8c086fb6",
+  "queuePin": "e4ccd4079ddae47604eccbb67151a84b3e847731cc45e6a7ed17aaebebb83b7e",
+  "seconds": 8.584545135498047,
+  "aggregate": {
+    "bands": [
+      [
+        7496,
+        2634
+      ],
+      [
+        3400,
+        919
+      ],
+      [
+        5310,
+        1729
+      ]
+    ],
+    "both": 1820,
+    "complete": 20437,
+    "counts": [
+      [
+        2,
+        851
+      ],
+      [
+        3,
+        504
+      ],
+      [
+        4,
+        340
+      ],
+      [
+        5,
+        256
+      ]
+    ],
+    "cut": 2.0,
+    "direct": 0.49087862993298587,
+    "halfSeed": 5868263054978800112,
+    "incidents": 21488,
+    "m": 5,
+    "pin": "898c1e9ff87576ee06bd2fea5c7e25542c4afad7645ba3184cf717892e6b9378",
+    "prior": "TP208 and TP236 selected high-RAGE triples. No earlier unrestricted incident or sentence-length study identified.",
+    "splitter": "22b10b7b51089e71b7c503b488bd9e26a4cee8e6dcd28cb521af645652153bd4",
+    "wps": [
+      [
+        21120,
+        5.0,
+        8.0,
+        12.0,
+        17.2,
+        23.0
+      ],
+      [
+        21152,
+        4.0,
+        7.25,
+        11.6,
+        17.0,
+        23.0
+      ],
+      [
+        20965,
+        4.0,
+        7.333333333333333,
+        11.6,
+        17.0,
+        22.75
+      ]
+    ],
+    "writers": 4304
+  },
+  "sheet": {
+    "question": "How often can a writer be compared with herself?",
+    "prediction": "Description only.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "21,488 incidents, 4,304 writers. 20,437 complete sentence triples, 1,820 writers in both regimes.",
+    "columns": [
+      "Band",
+      "Same sender",
+      "Another sender"
+    ],
+    "rows": [
+      [
+        "Unpleasant",
+        7496,
+        2634
+      ],
+      [
+        "Middle",
+        3400,
+        919
+      ],
+      [
+        "Pleasant",
+        5310,
+        1729
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The lower third froze at 2. With two through five distinct conversations per regime the counts are 851, 504, 340 and 256. Median words per sentence for index, reply and next message are 12, 11.6 and 11.6. Direct replies constitute 49.09%. The receipt gives the splitter hash, writer split seed and 10th, 25th, 50th, 75th and 90th percentiles.",
+    "limit": "An unpleasant reply is a model rating. The speaker chooses whom to answer. Matching length does not match tone. One editor community, seven days.",
+    "prior": "TP208 and TP236 used high-RAGE triples. Neither measured unrestricted incidents or the present tempo contrast.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

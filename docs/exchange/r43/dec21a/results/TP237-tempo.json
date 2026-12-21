@@ -1,0 +1,268 @@
+{
+  "unit": "TP237-tempo",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b03",
+  "sourceReceiptPin": "5ec4f6e64a0320ce924a75cdc3262dec46ea1a66b475e86df97c7db1df2c1394",
+  "queuePin": "e4ccd4079ddae47604eccbb67151a84b3e847731cc45e6a7ed17aaebebb83b7e",
+  "seconds": 0.5840320587158203,
+  "aggregate": {
+    "adjusted": {
+      "estimate": [
+        0.13422208268159846
+      ],
+      "interval": [
+        [
+          -0.06375240110822317,
+          0.32758852049004417
+        ]
+      ],
+      "n": 18775,
+      "tail": [
+        0.9090454772613693
+      ],
+      "writers": 2526
+    },
+    "common": {
+      "estimate": [
+        0.8560860120444322,
+        0.7310216821360747,
+        -0.14378117362702691,
+        0.9998671856714592
+      ],
+      "interval": [
+        [
+          0.5019797323415198,
+          1.210549818406724
+        ],
+        [
+          0.32652520084907605,
+          1.1361309299089646
+        ],
+        [
+          -0.6346719246824404,
+          0.32834427058143323
+        ],
+        [
+          0.3693819974447385,
+          1.6451695849022647
+        ]
+      ],
+      "n": 18775,
+      "tail": [
+        1.0,
+        1.0,
+        0.2868565717141429,
+        0.999000499750125
+      ],
+      "writers": 2526
+    },
+    "direct": [
+      {
+        "estimate": [
+          0.9482285563013749
+        ],
+        "interval": [
+          [
+            0.5895775738889585,
+            1.320936110938445
+          ]
+        ],
+        "n": 8686,
+        "tail": [
+          1.0
+        ],
+        "writers": 1663
+      },
+      {
+        "estimate": [
+          0.352042350264108
+        ],
+        "interval": [
+          [
+            -0.00603137777713547,
+            0.6970680831710939
+          ]
+        ],
+        "n": 8853,
+        "tail": [
+          0.9735132433783108
+        ],
+        "writers": 1436
+      }
+    ],
+    "estimate": [
+      0.6270821007737037
+    ],
+    "halves": [
+      0.5558325770904946,
+      0.7017681378644076
+    ],
+    "interval": [
+      [
+        0.38243451217720625,
+        0.8758318845741025
+      ]
+    ],
+    "n": 18775,
+    "separate": {
+      "estimate": [
+        0.7787974631888065,
+        0.7434988347553632,
+        0.08412703499352685,
+        0.6946704281952797
+      ],
+      "interval": [
+        [
+          0.42348813701778537,
+          1.1282959682844778
+        ],
+        [
+          0.32604499364619216,
+          1.165731378708012
+        ],
+        [
+          -0.4329671060745939,
+          0.5691613410924908
+        ],
+        [
+          0.062237571919309446,
+          1.3315537591488922
+        ]
+      ],
+      "n": 18775,
+      "tail": [
+        1.0,
+        1.0,
+        0.632183908045977,
+        0.9825087456271864
+      ],
+      "writers": 2526
+    },
+    "tail": [
+      1.0
+    ],
+    "word": "against",
+    "writers": 2526
+  },
+  "sheet": {
+    "question": "Does sentence length fall after an unpleasant reply?",
+    "prediction": "Fewer words per sentence in the next message.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "Writer means removed, index and reply sentence lengths and log hours held. 95% limits from 2,000 whole-writer resamples. Separate and common refer to the coefficient on reply length across the three gap bands.",
+    "columns": [
+      "Comparison",
+      "Incidents",
+      "Writers",
+      "Estimate",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "Primary",
+        18775,
+        2526,
+        0.6270821007737037,
+        0.38243451217720625,
+        0.8758318845741025
+      ],
+      [
+        "separate <1h",
+        18775,
+        2526,
+        0.7787974631888065,
+        0.42348813701778537,
+        1.1282959682844778
+      ],
+      [
+        "separate 1–24h",
+        18775,
+        2526,
+        0.7434988347553632,
+        0.32604499364619216,
+        1.165731378708012
+      ],
+      [
+        "separate >24h",
+        18775,
+        2526,
+        0.08412703499352685,
+        -0.4329671060745939,
+        0.5691613410924908
+      ],
+      [
+        "separate short minus long",
+        18775,
+        2526,
+        0.6946704281952797,
+        0.062237571919309446,
+        1.3315537591488922
+      ],
+      [
+        "common <1h",
+        18775,
+        2526,
+        0.8560860120444322,
+        0.5019797323415198,
+        1.210549818406724
+      ],
+      [
+        "common 1–24h",
+        18775,
+        2526,
+        0.7310216821360747,
+        0.32652520084907605,
+        1.1361309299089646
+      ],
+      [
+        "common >24h",
+        18775,
+        2526,
+        -0.14378117362702691,
+        -0.6346719246824404,
+        0.32834427058143323
+      ],
+      [
+        "common short minus long",
+        18775,
+        2526,
+        0.9998671856714592,
+        0.3693819974447385,
+        1.6451695849022647
+      ],
+      [
+        "Direct",
+        8686,
+        1663,
+        0.9482285563013749,
+        0.5895775738889585,
+        1.320936110938445
+      ],
+      [
+        "Other",
+        8853,
+        1436,
+        0.352042350264108,
+        -0.00603137777713547,
+        0.6970680831710939
+      ],
+      [
+        "Also hold total length",
+        18775,
+        2526,
+        0.13422208268159846,
+        -0.06375240110822317,
+        0.32758852049004417
+      ]
+    ],
+    "verdict": "Against",
+    "headline": "It rose in both writer halves (+.556 and +.702). Tail share 1. The gap-specific mirroring fit puts the short minus long contrast above zero. The registered fading criterion fails. No display change.",
+    "limit": "An unpleasant reply is a model rating. The speaker chooses whom to answer. Matching length does not match tone. One editor community, seven days.",
+    "prior": "TP208 and TP236 used high-RAGE triples. Neither measured unrestricted incidents or the present tempo contrast.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

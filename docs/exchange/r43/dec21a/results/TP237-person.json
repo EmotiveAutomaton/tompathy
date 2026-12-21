@@ -1,0 +1,40 @@
+{
+  "unit": "TP237-person",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b04",
+  "sourceReceiptPin": "89a86d97d1df423cd0275c4b536c851c66b38409999d5fce6868fdbd57d32fe4",
+  "queuePin": "e00e416e4dd9af08081ff5e2b5d3429da1e381f09d592060b395a413210818c5",
+  "seconds": 0.08574414253234863,
+  "aggregate": {
+    "reason": "calibration",
+    "tail": 1,
+    "word": "could not say"
+  },
+  "sheet": {
+    "question": "Does the writer share rise after a challenge?",
+    "prediction": "Higher share under challenge.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "256 eligible writers. The Holm input of 1 is a placeholder required by JI.",
+    "columns": [
+      "Eligible writers",
+      "Incidents per regime",
+      "Holm input"
+    ],
+    "rows": [
+      [
+        256,
+        5,
+        1
+      ]
+    ],
+    "verdict": "Could not say",
+    "headline": "The calibration recovered every planted size equally often. No real writer-share estimate was opened.",
+    "limit": "An unpleasant reply is a model rating. The speaker chooses whom to answer. Matching length does not match tone. One editor community, seven days.",
+    "prior": "TP208 and TP236 used high-RAGE triples. Neither measured unrestricted incidents or the present tempo contrast.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

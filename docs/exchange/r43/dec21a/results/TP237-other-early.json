@@ -1,0 +1,57 @@
+{
+  "unit": "TP237-other-early",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b04",
+  "sourceReceiptPin": "3b20c19e3f7b0e0a0d4c73654815e4aa9110b31dd231ee9468d550aa1db43e3d",
+  "queuePin": "e00e416e4dd9af08081ff5e2b5d3429da1e381f09d592060b395a413210818c5",
+  "seconds": 9.378828525543213,
+  "aggregate": {
+    "estimate": [
+      0.6822936682471471
+    ],
+    "interval": [
+      [
+        0.3526939881149962,
+        1.0389959458387967
+      ]
+    ],
+    "n": 10114,
+    "tail": [
+      1.0
+    ],
+    "writers": 1613
+  },
+  "sheet": {
+    "question": "Does the direction recur on earlier ratings outside the evaluation half?",
+    "prediction": "Description only.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "Earlier Q80 and Q81 replies only. Same model and cut, 2,000 whole-writer draws.",
+    "columns": [
+      "Comparison",
+      "Incidents",
+      "Writers",
+      "Estimate",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "Other conversations",
+        10114,
+        1613,
+        0.6822936682471471,
+        0.3526939881149962,
+        1.0389959458387967
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The direction is again positive. The writers may overlap. The job A comparison remains pending.",
+    "limit": "An unpleasant reply is a model rating. The speaker chooses whom to answer. Matching length does not match tone. One editor community, seven days.",
+    "prior": "TP208 and TP236 used high-RAGE triples. Neither measured unrestricted incidents or the present tempo contrast.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}
