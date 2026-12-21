@@ -273,6 +273,10 @@ cache = {}
 
 
 def compute(w, root, unit, check):
+    if unit in ("TP238-cal", "TP238-cal-deep"):
+        import r43_modes
+
+        return r43_modes.run(root, check, unit.endswith("deep"))
     if unit in (
         "TP237-person",
         "TP237-cal-person",
