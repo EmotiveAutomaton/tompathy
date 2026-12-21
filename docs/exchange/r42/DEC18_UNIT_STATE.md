@@ -1,4 +1,4 @@
-**Sunday, December 20 · W CPU dry since 05:30 Pacific and B CPU dry since 05:32. Both hosts are in Gear 2. Spark is running Q93. W finished block 201 at 01:42 and the next complete GPU block cannot fit before the Sunday stop.** [Campaign](DEC19C_UNIT_STATE.md) · [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). The December 18 CPU list ran dry on Friday at 23:35:13 on W and 23:35:23 on B.
+**Sunday, December 20 · W CPU dry since 05:30 Pacific. B CPU dry again since 17:27 after its brief binding. Q93 finished at 14:42. Both hosts remain in Gear 2.** [Q93 and stage one](../THEORY_RETURN_2026-12-20_D.md) · [Campaign](DEC19C_UNIT_STATE.md) · [TP170 closing table](TP170.md) · [Weekend inventory](DEC18B_UNIT_STATE.md). The December 18 CPU list first ran dry on Friday at 23:35:13 on W and 23:35:23 on B.
 
 ## Earlier inventory and dispositions
 
@@ -6,7 +6,7 @@
 
 # December 18 unit inventory
 
-The 62 completed rows link the 60 packet reports, including seven exploratory reports, plus the earlier TP170 table and Q85 reader receipt. Other rows show the current dependency or active block. Times are Pacific.
+The 66 completed rows link 64 packet reports, including seven exploratory reports, plus the earlier TP170 table and Q85 reader receipt. TP211-bind and TP211-baseline share one execution. TP211-passages records authored material. Other rows show the current dependency. Times are Pacific.
 
 | Unit | Lane | Status | Result or dependency |
 |---|---|---|---|
@@ -15,16 +15,16 @@ The 62 completed rows link the 60 packet reports, including seven exploratory re
 | [TP204-cal-deep](../r48/R42-TP204-cal-deep.md) | W | Landed | The margin rose from .010119 to .011564. Recovery rose to only 20 of 100 at the largest displacement. None reached 80 of 100. The original naming comparisons remain void. |
 | [TP205-cal-deep](../r48/R42-TP205-cal-deep.md) | B | Landed | Recovery increased for every feeling. Across 500 trials per link it rose from 177 (35.4%) to 316 (63.2%) to 372 (74.4%). Only the first condition was tested. The two-source verdict remains inconclusive. |
 | [Q85](../r48/R42-Q85.md) | B GPU | Landed | December 19 at 20:49 Pacific. Complete roster and release checked. 304,345 valid of 304,346, including the preserved 153-answer carry. |
-| [Q93](block-208/spark_gpu.json) | B GPU | Running | Started at 23:23 Pacific on December 19 after Q85 release. The 44,216-edge order matched. At Sunday's 05:12 Pacific check the owner and device lease verified. Saved 16,621 of 44,216 answers, 16,601 valid and 20 missing. No terminal result. Monday 08:00 cutoff retained. |
+| [Q93](../r48/R42-Q93.md) | B GPU | Landed | 44,173 complete answers in 44,216 replies. All 26 earlier misses and 17 new ones lack the eight fields. The roster, original call, 11 artifacts, both exits and releases verified. The analyst owns any confirmation. |
 | [G66](../r48/R42-G66.md) | W GPU | Landed | 875 usable marks among 894 requests. Only ordered codes or missing values returned to B. |
 | [G67](../r48/R42-G67.md) | W GPU | Landed | 11,919 usable marks on 11,919 ordinary turns. Device released at 12:33. The reservation stands. |
 | [TP207-confirm](../r48/R42-TP207-confirm.md) | W | Landed | Agreement failed at .599223 against .60. No unlabelled confirmation. |
 | [TP209-cal](../r48/R42-TP209-cal.md) | B | Landed | Agreement failed at .382604 on 581 of 600. No calibration or outcome test. |
 | TP209-test | B | Blocked | Closed under the failed agreement rule. No vote comparison. |
-| TP211-bind | B | Blocked | Engine waits for Q93 and other B work. Check installed activation access before scoring. |
-| TP211-passages | B | Blocked | Stage one only. Engine to write and commit the 660 original passages after the earlier work. |
-| TP211-directions | B | Blocked | Engine needs accessible activations, a frozen split and the passages. |
-| TP211-baseline | B | Blocked | Engine needs layer and gradient access. Build and check only. No steering result. |
+| [TP211-bind](../r48/R42-TP211-bind.md) | B CPU | Landed | The installed 32-layer 9B reader exposes no supported layer interface. No readable model file or matching cache entry. No latency estimate. |
+| [TP211-passages](../r48/R42-TP211-passages.md) | Authored | Landed | [660 original sentences](block-216/TP211-passages.tsv). Freeze 40 settings for fitting and 20 held, with all 11 labels in each. No model pass. |
+| TP211-directions | B | Blocked | Operator built and checked on invented arrays. The owner would need to provide compatible activation access to the pinned reader under an active permit. No passage AUC or layer comparison. |
+| [TP211-baseline](../r48/R42-TP211-baseline.md) | B CPU | Landed | Synthetic check only. All 200 controls preserved norm and signed gradient projection. No model gradient or steering result. |
 | [TP170](TP170.md) | Both | Landed | [Closing report](../r48/R42-TP170.md). One kept, two counted losses and two undecided. |
 | [TP202-anger-second](../r48/R42-TP202-anger-second.md) | W | Landed | Missed. Whole sample only. mean gain -0.0029 [-0.0235, 0.0187], band [-0.0180, 0.0213], interval high end below m 0.0257. The combined rule is in TP202-tally. |
 | [TP202-cal](../r48/R42-TP202-cal.md) | W | Landed | Calibration. Both layouts recovered .15. The largest null margin was 0.025688. Planting a link in only the own reading gave 20 of 20 hits on the smaller layout and 19 of 20 on the larger. |

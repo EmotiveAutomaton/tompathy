@@ -1,0 +1,95 @@
+{
+  "unit": "Q93",
+  "pacificDate": "2026-12-20",
+  "packetCommit": "3f18c8602a58074756cc74ee641454c281fe2e35",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "sourceReceiptPin": "a26ae6930664631105288d59db2403898c3ac2f9685e25e3a99b88c37370f26b",
+  "armPin": "a0c53885b29d01ad210b6a208bee08eaa04c668a5fb7f2bbd33a9acb48000d89",
+  "sparkArmPin": "c06755a5c83c857378edd7c29b232f407fa1c14d1fb64b9b9a4117bafffc41cc",
+  "queuePin": "fba174871e9931051c7a6c98fca830154afecb41c4d49785d885ca068fbeabd6",
+  "runnerExitPin": "15b90694d0d3703d29f3d612bdce19659428aaa157365d4f39d5a019dbfcb6a4",
+  "aggregate": {
+    "arms": {
+      "B-features": {
+        "activeSeconds": 54572.63354319148,
+        "protocolPin": "d499000bd0668a8ef96b25a8dcc1d1a8e07981825bed89d7dbc8521d11c105bc",
+        "rows": 44216,
+        "rowsPin": "e23ffd410f3425ab1ee816c3a0ec283a8a9b6cd0cdb2eb3269378e500fbd61b0",
+        "valid": 44173
+      }
+    },
+    "at": "2026-12-20T22:42:33.593237+00:00",
+    "rows": 44216,
+    "rowsPin": "34821f9179caec83d901300ba31877965d2e29cc7d60502cf275f410de3e21ac",
+    "sourceBinding": "dd3e4f80614fb979730dba1c39b19dff2cee24e0e1cf97125efb0069a334bda9",
+    "orderPin": "91b13cc829a7d357fcbf0e5732023c083c44248c39d97827dde4effad1a30d2e",
+    "previouslyMissing": 26,
+    "previouslyMissingNowValid": 0,
+    "missingReasons": {
+      "empty or full context uncertified": 43
+    },
+    "first100Seconds": 125.74336786195636,
+    "elapsedSeconds": 55171.67858219147,
+    "verifiedArtifacts": 11,
+    "frozenFiles": 397,
+    "sourceInputs": 8
+  },
+  "sheet": {
+    "question": "How many of the remaining Wikipedia replies received all eight appraisal ratings?",
+    "prediction": "Use the unchanged Q80 and Q81 reader, prompt, options and eight 1–5 fields. Check each ordered identifier and answer against the frozen TP208 roster and both output files.",
+    "source": "Wikipedia talk pages via ConvoKit, CC BY-SA 4.0. Only the previously incomplete evaluation edges were in the seed-0 roster. Text and keyed answers stay on Spark.",
+    "size": "44,216 unique replies. The first 100 took 125.74 active seconds. Reader time was 54,572.63 seconds and total worker time was 55,171.68 seconds.",
+    "columns": [
+      "Panel",
+      "Edges",
+      "All eight fields",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "Earlier complete edges",
+        46689,
+        46689,
+        0
+      ],
+      [
+        "Q93 first encounters",
+        44190,
+        44173,
+        17
+      ],
+      [
+        "Q93 earlier missing",
+        26,
+        0,
+        26
+      ],
+      [
+        "Q93 total",
+        44216,
+        44173,
+        43
+      ],
+      [
+        "Combined evaluation set",
+        90905,
+        90862,
+        43
+      ]
+    ],
+    "verdict": "description",
+    "headline": "44,173 of 44,216 Q93 replies have complete answers. Across both panels, 90,862 of 90,905 edges now have all eight fields.",
+    "limit": "The input check groups blank and unconfirmed context lengths together. The 43 excluded rows include all 26 earlier misses. Coverage does not test whether a pleasant response changes a later reply.",
+    "prior": "TP208 used the earlier complete edges. Its description stays fixed. Confirmation on the reserved edges requires a separate registration from the analyst. No ledger row.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "scripts/w39_week42_r45_q93.py",
+      "scripts/w39_week42_r45_talk.py",
+      "scripts/w39_week42_gpu.py",
+      "scripts/w39_rate.py",
+      "docs/exchange/r42/block-208/armed.json",
+      "docs/exchange/r42/block-208/spark_gpu.json",
+      "docs/exchange/r48/R42-TP208-count.md"
+    ]
+  }
+}

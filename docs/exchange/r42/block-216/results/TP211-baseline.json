@@ -1,0 +1,69 @@
+{
+  "unit": "TP211-baseline",
+  "pacificDate": "2026-12-20",
+  "packetCommit": "3f18c8602a58074756cc74ee641454c281fe2e35",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "sourceReceiptPin": "2b0246ab099f3301f20ffaa7f5c5aa5ac930c21abdc93921f1fab5caf020cbd2",
+  "registrationPin": "a12138836dda1b271fc4913be82a107e77a2cf87e4c7f0f280847bbe5deadfa3",
+  "planPin": "66f74ab295fc6f0645322ee0e38b387aa55ab17b29c86e0276462825cda0bb20",
+  "codePin": "18a7fef5e7537bb821d3f004f3d19a9a699216484903b742f5d92427c44bc499",
+  "aggregate": {
+    "syntheticOnly": true,
+    "controls": 200,
+    "gradientError": 0.0,
+    "knownOrder": 12,
+    "normError": 2.220446049250313e-16,
+    "projectionError": 2.220446049250313e-16,
+    "tie": 0.5,
+    "modelPasses": 0,
+    "activationSeconds": null,
+    "steering": false
+  },
+  "sheet": {
+    "question": "Does the first-token control preserve length and signed gradient projection on a known example?",
+    "prediction": "Use the difference of log probabilities for two alternative first tokens. Hold the component along its gradient fixed and draw 200 random orthogonal components of the required length.",
+    "source": "Invented 16-dimensional states and three toy logits. The fixture ran inside the TP211 binding and contributes no additional model observation.",
+    "size": "One analytic gradient, 200 matched draws and a separate constructed six-channel ranking check.",
+    "columns": [
+      "Constructed check",
+      "Result"
+    ],
+    "rows": [
+      [
+        "Largest gradient error",
+        0.0
+      ],
+      [
+        "Largest norm error",
+        2.220446049250313e-16
+      ],
+      [
+        "Largest signed projection error",
+        2.220446049250313e-16
+      ],
+      [
+        "Correct centre and corner rankings out of 12",
+        12
+      ],
+      [
+        "Tied ranking AUC",
+        0.5
+      ],
+      [
+        "Real reader changes",
+        0
+      ]
+    ],
+    "verdict": "engineering check",
+    "headline": "All 200 controls preserved both quantities within 1e-12 in the constructed example.",
+    "limit": "The actual layer gradient and single-token openings remain unverified. No reader intervention was evaluated. The known-answer rankings are not estimates for the 660 passages.",
+    "prior": "This tests the matched-control calculation only. It shares the TP211-bind receipt. No ledger row.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-216/tp211AccessA-plan.json",
+      "scripts/w39_week42_tp211.py",
+      "docs/exchange/r42/block-216/README.md",
+      "scripts/test_w39_week42_tp211.py"
+    ]
+  }
+}

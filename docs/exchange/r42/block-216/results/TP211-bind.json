@@ -1,0 +1,79 @@
+{
+  "unit": "TP211-bind",
+  "pacificDate": "2026-12-20",
+  "packetCommit": "3f18c8602a58074756cc74ee641454c281fe2e35",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "sourceReceiptPin": "2b0246ab099f3301f20ffaa7f5c5aa5ac930c21abdc93921f1fab5caf020cbd2",
+  "registrationPin": "a12138836dda1b271fc4913be82a107e77a2cf87e4c7f0f280847bbe5deadfa3",
+  "planPin": "66f74ab295fc6f0645322ee0e38b387aa55ab17b29c86e0276462825cda0bb20",
+  "codePin": "18a7fef5e7537bb821d3f004f3d19a9a699216484903b742f5d92427c44bc499",
+  "aggregate": {
+    "activationSeconds": null,
+    "capabilities": [
+      "completion",
+      "thinking",
+      "tools",
+      "vision"
+    ],
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "format": "gguf",
+    "ggufModule": false,
+    "ggufReadable": false,
+    "hfCandidates": 0,
+    "layers": 32,
+    "metadataSeconds": 0.0038305469788610935,
+    "model": "qwen3.5:9b",
+    "modelPasses": 0,
+    "quantization": "Q4_K_M",
+    "runtime": "0.40.16",
+    "steering": false,
+    "width": 4096
+  },
+  "sheet": {
+    "question": "Can the installed 9B reader expose its internal layers on Spark?",
+    "prediction": "Bind the installed Qwen 3.5 9B digest and check for a supported way to read activations and differentiate a first-token contrast. No installation, generation or intervention.",
+    "source": "Local Ollama 0.40.16 metadata and the approved model cache, after the Q93 release.",
+    "size": "One pinned Q4_K_M GGUF, 32 layers of width 4,096. The metadata query took 0.003831 seconds.",
+    "columns": [
+      "Check",
+      "Observation"
+    ],
+    "rows": [
+      [
+        "Advertised capabilities",
+        "completion, thinking, tools, vision"
+      ],
+      [
+        "Directly readable GGUF",
+        "No"
+      ],
+      [
+        "Compatible 9B Qwen cache candidates",
+        0
+      ],
+      [
+        "Installed gguf Python module",
+        "No"
+      ],
+      [
+        "Timed activation reads",
+        0
+      ],
+      [
+        "Seconds per activation read",
+        "unavailable"
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The installed service does not expose the requested activations or gradients through its advertised interface.",
+    "limit": "An internal read could not be timed. A response from the text service would measure a different operation. This check is specific to the installed reader and access available on Spark.",
+    "prior": "No download, change of reader or steering test. The owner would need to make compatible layer access available before an empirical comparison. No ledger row.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-216/tp211AccessA-plan.json",
+      "scripts/w39_week42_tp211.py",
+      "docs/exchange/r42/block-216/README.md",
+      "docs/exchange/r48/R42-TP192-bind.md"
+    ]
+  }
+}

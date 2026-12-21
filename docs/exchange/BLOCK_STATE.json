@@ -1,6 +1,6 @@
 {
   "currentRound": "R42",
-  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
+  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-20_D.md",
   "round41": {
     "registration": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
     "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-05.md",
@@ -5022,7 +5022,7 @@
     "handoffPin": "938feb8c9060db98b10e8a36f087beb873380507e6e9854952f6de9e6e494222",
     "endUnix": 1797868800,
     "firstWakePacific": "2026-12-10T05:11:37-08:00",
-    "nextCheckPacific": "2026-12-20T11:15:00-08:00",
+    "nextCheckPacific": null,
     "registrationArms": {
       "block-01": "f38881ee150c09da4b76e06e5aebe0c8e2758b0d6a4207f48a0ffea11e6ac953",
       "block-02": "e65fe8872dc75ebd8a3b794522b9c6042f5556416612dedc1e4bd46b2144c37f",
@@ -5123,7 +5123,7 @@
       "block-120": "142ebc26be146c6e8a10ca57f39f3961147258a2f631806bbb3b65decaf81858",
       "block-121": "40edf7984da9bb14d242292d7fe89e5596117a7a35f4624b28f26bff7402a807"
     },
-    "unitInventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
+    "unitInventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
     "fullReplay": "Complete. All five tables identical across four constructed simulations.",
     "progressAtReceipt": {
       "workstation_cpu": {
@@ -5185,7 +5185,7 @@
         2379
       ]
     },
-    "nextPriority": "Keep Gear 2 on both hosts with the separate G60 hold. Preserve the two Sunday handoffs and original locks. Check Q93 in 208 once, then verify release and file on terminal. TP211 stage one follows earlier admitted Spark work. No rollover. Review ACCEL-BENCH-1 prerequisites at the next regular wake only.",
+    "nextPriority": "No eligible unit remains. Keep G60 held. TP211 requires accessible reader layers on Spark. TP208 confirmation requires analyst registration. Both Sunday windows are closed. No rollover under the Monday lock.",
     "workstationCPU": "206 released at 01:17:06 Pacific. 210, 212 and 214 complete. Dry since 05:30:36.",
     "gate": {
       "opened": [
@@ -5245,6 +5245,7 @@
       "Q90",
       "Q91",
       "Q92",
+      "Q93",
       "TP139-negotiation-B",
       "TP147-paired",
       "TP154-TP137-needs",
@@ -5639,6 +5640,9 @@
       "TP210-gap",
       "TP210-made",
       "TP210-rotated",
+      "TP211-baseline",
+      "TP211-bind",
+      "TP211-passages",
       "TP212-fields",
       "TP212-ints",
       "TP212-readings",
@@ -5793,39 +5797,19 @@
     },
     "latestCompletion": {
       "blocks": [
-        201,
-        204,
-        206,
-        209,
-        210,
-        211,
-        212,
-        213,
-        214,
-        215
+        208,
+        216
       ],
       "newUnits": [
-        "G80-control-final",
-        "G80-early-final",
-        "G80-raw-final",
-        "TP225-cloud",
-        "TP225-cloud-control",
-        "TP228-finish-gap",
-        "TP228-length-balance",
-        "TP228-many-to-one",
-        "TP228-one-to-many",
-        "TP228-tie-overlap",
-        "TP228-tie-products",
-        "TP229-recency",
-        "TP229-session",
-        "TP229-weight",
-        "TP233-full",
-        "TP233-support"
+        "Q93",
+        "TP211-baseline",
+        "TP211-bind",
+        "TP211-passages"
       ],
-      "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
-      "failedBeforeScoring": [
-        213
-      ]
+      "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_D.md",
+      "asOfPacific": "2026-12-20T17:41:07-08:00",
+      "verifiedReaderRelease": true,
+      "verifiedCpuRelease": true
     },
     "topup": {
       "packet": "TOMPATHY_0.3_ENGINE_TOPUP_2026-12-12.md",
@@ -5845,9 +5829,10 @@
       },
       "spark": {
         "dry": true,
-        "drySince": "2026-12-20T05:32:39-08:00",
-        "previousDrySince": "2026-12-19T21:36:05-08:00",
-        "activeSince": null
+        "drySince": "2026-12-20T17:27:26-08:00",
+        "previousDrySince": "2026-12-20T05:32:39-08:00",
+        "activeSince": null,
+        "lastActiveFrom": "2026-12-20T17:27:25-08:00"
       }
     },
     "december15": {
@@ -6033,7 +6018,7 @@
         ]
       }
     },
-    "sparkCPU": "204 released at 02:45:36 Pacific. 209 and 211 complete. 213 stopped on a serialization check before scoring. 215 complete. Dry since 05:32:39.",
+    "sparkCPU": "TP211 binding and toy controls in block 216 released at 17:27:26 Pacific. No model pass. Dry again after the check.",
     "december16": {
       "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md",
       "packetPin": "a50a050b904209d184f48943ed2e12e95e44ab83513db664b8aa591beb623c8c",
@@ -6080,24 +6065,28 @@
       "inventory": "docs/exchange/r42/DEC18_UNIT_STATE.md",
       "earlierReports": "docs/exchange/r42/DEC18_IU.md",
       "priorReports": 40,
-      "landed": 60,
+      "landed": 64,
       "checkpointPin": "01bfa8b8b160656d65008ee08bf1af0416c1df75dcea89644ffced9384deb8db",
       "readerScope": {
         "spark": {
           "job": "Q93",
           "block": 208,
-          "valid": 16601,
+          "valid": 44173,
           "total": 44216,
-          "state": "running",
+          "state": "landed",
           "leaseVerified": true,
-          "lastProgress": "2026-12-20T13:12:11.874594+00:00",
-          "next": "TP211 stage one after prior work",
+          "lastProgress": "2026-12-20T22:42:33.388621+00:00",
+          "next": "Reserved edges require analyst registration before analysis.",
           "queuePin": "fba174871e9931051c7a6c98fca830154afecb41c4d49785d885ca068fbeabd6",
           "orderPin": "91b13cc829a7d357fcbf0e5732023c083c44248c39d97827dde4effad1a30d2e",
           "plan": "docs/exchange/r42/block-208/spark_gpu.json",
           "endUnix": 1797868800,
-          "saved": 16621,
-          "missing": 20
+          "saved": 44216,
+          "missing": 43,
+          "ended": "2026-12-20T22:42:34.609372+00:00",
+          "exitAndReleaseVerified": true,
+          "sourceReceiptPin": "a26ae6930664631105288d59db2403898c3ac2f9685e25e3a99b88c37370f26b",
+          "report": "docs/exchange/r48/R42-Q93.md"
         },
         "workstation": {
           "block": 124,
@@ -6128,10 +6117,30 @@
           "release": "2026-12-20T04:49:02.177833+00:00",
           "sourceReceiptPin": "ea4f8d16bb4e475c142d8d992712166ed2321f39edd0bb47840ca23d4cc26cbd",
           "report": "docs/exchange/r48/R42-Q85.md"
+        },
+        "Q93": {
+          "job": "Q93",
+          "block": 208,
+          "valid": 44173,
+          "total": 44216,
+          "state": "landed",
+          "leaseVerified": true,
+          "lastProgress": "2026-12-20T22:42:33.388621+00:00",
+          "next": "Reserved edges require analyst registration before analysis.",
+          "queuePin": "fba174871e9931051c7a6c98fca830154afecb41c4d49785d885ca068fbeabd6",
+          "orderPin": "91b13cc829a7d357fcbf0e5732023c083c44248c39d97827dde4effad1a30d2e",
+          "plan": "docs/exchange/r42/block-208/spark_gpu.json",
+          "endUnix": 1797868800,
+          "saved": 44216,
+          "missing": 43,
+          "ended": "2026-12-20T22:42:34.609372+00:00",
+          "exitAndReleaseVerified": true,
+          "sourceReceiptPin": "a26ae6930664631105288d59db2403898c3ac2f9685e25e3a99b88c37370f26b",
+          "report": "docs/exchange/r48/R42-Q93.md"
         }
       },
       "permission": "Only 894 G66 clarity codes or missing values in verified order, no other fields.",
-      "stageOne": "Both releases. TP211 stage one on Spark after all other work.",
+      "stageOne": "B 216 released. TP211 binding filed after Q93. The 660 authored passages and synthetic baseline checks are complete. Layer study blocked on compatible reader access. No steering.",
       "exploratoryReports": [
         "TP202-split",
         "TP202-style",
@@ -6140,7 +6149,10 @@
         "TP207-dialogues",
         "TP207-overlap",
         "TP209-missing"
-      ]
+      ],
+      "inventoryPin": "8555f389e1d3775bc28a58aadfc58d71f0965a20d220b71e0fdd15f05201bd94",
+      "stageOnePlan": "docs/exchange/r42/block-216/tp211AccessA-plan.json",
+      "stageOneSource": "2b0246ab099f3301f20ffaa7f5c5aa5ac930c21abdc93921f1fab5caf020cbd2"
     },
     "dec18b": {
       "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md",
@@ -6899,7 +6911,8 @@
         "Q85 then Q93 then TP211 stage one before new Spark GPU work",
         "Fresh human evaluation and review for generalization"
       ],
-      "latestWakePacific": "2026-12-18T23:19:27-08:00"
+      "latestWakePacific": "2026-12-18T23:19:27-08:00",
+      "postHandoff": "Separate Q85 and Q93 work complete. TP211 layer access unavailable. Weekend clock closed, no successor."
     },
     "tp170": {
       "state": "landed",
@@ -6926,7 +6939,7 @@
       "returnPath": "docs/exchange/THEORY_RETURN_2026-12-20_C.md",
       "inventory": "docs/exchange/r42/DEC19C_UNIT_STATE.md",
       "started": "2026-12-19T10:53:17+00:00",
-      "status": "Sunday handoff. Gear 2 on both hosts. 100 campaign reports verified, 16 new. All Sunday campaign workers released. Spark Q93 continues separately under the Monday lock.",
+      "status": "Closed. The Sunday handoff has 100 verified reports and all campaign leases released. The separately registered Q93 has now finished. No new campaign permit.",
       "freeze": 1797775200,
       "drain": 1797780600,
       "evidence": 1797783300,
@@ -7494,23 +7507,20 @@
       "active": {
         "workstation_cpu": null,
         "spark_cpu": null,
-        "spark_gpu": "Q93",
+        "spark_gpu": null,
         "workstation_gpu": null
       },
       "waiting": [
         "203 needs 27,000 seconds plus a 120-second guard and cannot fit. No split or permit extension. G60 remains separately held.",
         "No new campaign CPU block ready. Verify a new window before new campaign work.",
         "PRISM, Cheng and SycoDrift await qualified staging. TP226 and G79 require a blind freeze.",
-        "Prior Spark order and qualification precede new device work."
+        "The prior Spark queue reached TP211 stage one. The model arm lacks layer access. All Sunday starts are closed."
       ],
       "successors": {
         "workstation_cpu": [],
         "spark_cpu": [],
         "workstation_gpu": [],
-        "spark_gpu": [
-          "TP211 stage one after prior work",
-          "earlier eligible jobs under their original clocks"
-        ]
+        "spark_gpu": []
       },
       "ns1Checks": {
         "path": "docs/exchange/NS1/T/dec19c/02-check/manifest.json",

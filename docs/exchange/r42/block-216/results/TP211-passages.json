@@ -1,0 +1,131 @@
+{
+  "unit": "TP211-passages",
+  "pacificDate": "2026-12-20",
+  "packetCommit": "3f18c8602a58074756cc74ee641454c281fe2e35",
+  "packetPin": "e66856cd8f9a5c70fec3ff83e12c712ae7f2b1184ae02b6910642bcf431e9c27",
+  "sourceReceiptPin": "18a450b62ca5054127eb3771b7758233d0dee386640ddf4146ec83265284ccb0",
+  "splitPin": "59722fb981c913234cb85dc09aefeb4f2c3e2c854d7c7007abaa1130b4ddc82f",
+  "releasedFilePins": {
+    "docs/exchange/r42/block-216/TP211-passages.tsv": "18a450b62ca5054127eb3771b7758233d0dee386640ddf4146ec83265284ccb0",
+    "docs/exchange/r42/block-216/TP211-split.json": "59722fb981c913234cb85dc09aefeb4f2c3e2c854d7c7007abaa1130b4ddc82f"
+  },
+  "aggregate": {
+    "settings": 60,
+    "labels": [
+      "RAGE",
+      "FEAR",
+      "SADNESS",
+      "SHAME",
+      "CARE",
+      "SEEKING",
+      "neutral",
+      "pleasant",
+      "unpleasant",
+      "stirred",
+      "calm"
+    ],
+    "fit": 440,
+    "held": 220,
+    "unique": 660,
+    "sharedSettings": 0,
+    "modelPasses": 0
+  },
+  "sheet": {
+    "question": "Which passages are reserved for the layer check?",
+    "prediction": "Keep eleven original first-person variants of each setting together. Sort the settings by the registered SHA-256 key, fit on the first 40 and withhold the last 20.",
+    "source": "Purpose-written lines. No dataset, original conversation or participant answer contributed a passage.",
+    "size": "60 settings, 11 labels and 660 distinct sentences. The two partitions share no setting keys.",
+    "columns": [
+      "Label",
+      "Fit",
+      "Held",
+      "Total"
+    ],
+    "rows": [
+      [
+        "RAGE",
+        40,
+        20,
+        60
+      ],
+      [
+        "FEAR",
+        40,
+        20,
+        60
+      ],
+      [
+        "SADNESS",
+        40,
+        20,
+        60
+      ],
+      [
+        "SHAME",
+        40,
+        20,
+        60
+      ],
+      [
+        "CARE",
+        40,
+        20,
+        60
+      ],
+      [
+        "SEEKING",
+        40,
+        20,
+        60
+      ],
+      [
+        "neutral",
+        40,
+        20,
+        60
+      ],
+      [
+        "pleasant",
+        40,
+        20,
+        60
+      ],
+      [
+        "unpleasant",
+        40,
+        20,
+        60
+      ],
+      [
+        "stirred",
+        40,
+        20,
+        60
+      ],
+      [
+        "calm",
+        40,
+        20,
+        60
+      ],
+      [
+        "All",
+        440,
+        220,
+        660
+      ]
+    ],
+    "verdict": "description",
+    "headline": "The split reserves 220 sentences from 20 whole settings.",
+    "limit": "Similar phrasing across settings may still help a reader. No accuracy, internal ranking or model behavior was measured.",
+    "prior": "These are constructed text fixtures. The model would receive only a sentence, without the scene key or label. No ledger row.",
+    "files": [
+      "TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md",
+      "docs/exchange/r42/block-216/TP211-passages.tsv",
+      "docs/exchange/r42/block-216/TP211-split.json",
+      "docs/exchange/r42/block-216/README.md",
+      "scripts/w39_week42_tp211.py",
+      "scripts/test_w39_week42_tp211.py"
+    ]
+  }
+}
