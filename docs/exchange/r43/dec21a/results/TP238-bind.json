@@ -1,0 +1,132 @@
+{
+  "unit": "TP238-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b01",
+  "sourceReceiptPin": "dacbde406d55050dc4aa83f1b3a366b2dd66cc46797eeb664248522482504870",
+  "queuePin": "ba534772761f3f8321357d819cde8c57ac457fa41ac7707943651c78cb2b6b02",
+  "seconds": 0.09736967086791992,
+  "aggregate": {
+    "blogPin": "852d070b8590baab142d53b26569ccd326cd108fbbaa761ab0cff4e0807b5ed2",
+    "blogPrecision": "day",
+    "blogs": {
+      "floors": [
+        [
+          20,
+          852,
+          138829
+        ],
+        [
+          40,
+          852,
+          138829
+        ],
+        [
+          80,
+          852,
+          138829
+        ]
+      ],
+      "gapHours": [
+        0.0,
+        0.0,
+        24.0,
+        48.0,
+        144.0,
+        43200.0
+      ],
+      "n": 138829,
+      "sameStamp": 54074,
+      "writers": 852
+    },
+    "libraries": [],
+    "talk": {
+      "floors": [
+        [
+          20,
+          3862,
+          289209
+        ],
+        [
+          40,
+          2124,
+          241356
+        ],
+        [
+          80,
+          927,
+          175443
+        ]
+      ],
+      "gapHours": [
+        0.0,
+        0.65,
+        20.90833333333333,
+        190.83333333333334,
+        2744.127500000011,
+        363694.3002777778
+      ],
+      "n": 391294,
+      "sameStamp": 24024,
+      "writers": 38462
+    }
+  },
+  "sheet": {
+    "question": "How many writer sequences meet each minimum?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark. Blog Authorship Corpus, original 852-writer panel.",
+    "size": "391,294 messages and 138,829 blog openings.",
+    "columns": [
+      "Source",
+      "Minimum",
+      "Writers",
+      "Messages"
+    ],
+    "rows": [
+      [
+        "talk",
+        20,
+        3862,
+        289209
+      ],
+      [
+        "talk",
+        40,
+        2124,
+        241356
+      ],
+      [
+        "talk",
+        80,
+        927,
+        175443
+      ],
+      [
+        "blogs",
+        20,
+        852,
+        138829
+      ],
+      [
+        "blogs",
+        40,
+        852,
+        138829
+      ],
+      [
+        "blogs",
+        80,
+        852,
+        138829
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Median gaps are 20.91 hours on talk and one day on blogs. The aggregate records the minimum, quartiles, 95th percentile and maximum in hours.",
+    "limit": "Blog gaps have day precision. Equal dates do not identify an order within the day. No eight-field talk answers enter the binding.",
+    "prior": "TP233 supplied the blog calendar. No installed switching linear dynamics library qualified for A7.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

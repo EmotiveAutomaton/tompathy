@@ -1,0 +1,167 @@
+{
+  "unit": "TP243-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w01",
+  "sourceReceiptPin": "714fb579e6082610ec91cdc2080b77d6dd589464d593814706b04b3a1fff3e23",
+  "queuePin": "4060b0edbeff58b8daf701f30ee8fd2615a25f6d460029ab5fd8a90b4b476fdb",
+  "seconds": 0.15824151039123535,
+  "aggregate": {
+    "first": {
+      "labels": {
+        "anger": 550,
+        "boredom": 550,
+        "disgust": 550,
+        "fear": 550,
+        "guilt": 275,
+        "joy": 550,
+        "no-emotion": 550,
+        "pride": 550,
+        "relief": 550,
+        "sadness": 550,
+        "shame": 275,
+        "surprise": 550,
+        "trust": 550
+      },
+      "multiple": 1152,
+      "n": 6600,
+      "people": 2379
+    },
+    "second": {
+      "labels": {
+        "1": 1094,
+        "2": 1095,
+        "3": 1096,
+        "4": 1096,
+        "5": 1096,
+        "6": 1096,
+        "7": 1093
+      },
+      "multiple": 1096,
+      "n": 7666,
+      "people": 1096
+    },
+    "splitter": "22b10b7b51089e71b7c503b488bd9e26a4cee8e6dcd28cb521af645652153bd4"
+  },
+  "sheet": {
+    "question": "How many recalled events have a writer and a feeling?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "Crowd-enVENT (CC BY 4.0) and ISEAR (noncommercial research).",
+    "size": "6,600 events from 2,379 writers and 7,666 reports from 1,096 respondents.",
+    "columns": [
+      "Source",
+      "Author label or code",
+      "Reports"
+    ],
+    "rows": [
+      [
+        "first",
+        "anger",
+        550
+      ],
+      [
+        "first",
+        "boredom",
+        550
+      ],
+      [
+        "first",
+        "disgust",
+        550
+      ],
+      [
+        "first",
+        "fear",
+        550
+      ],
+      [
+        "first",
+        "guilt",
+        275
+      ],
+      [
+        "first",
+        "joy",
+        550
+      ],
+      [
+        "first",
+        "no-emotion",
+        550
+      ],
+      [
+        "first",
+        "pride",
+        550
+      ],
+      [
+        "first",
+        "relief",
+        550
+      ],
+      [
+        "first",
+        "sadness",
+        550
+      ],
+      [
+        "first",
+        "shame",
+        275
+      ],
+      [
+        "first",
+        "surprise",
+        550
+      ],
+      [
+        "first",
+        "trust",
+        550
+      ],
+      [
+        "second",
+        "1",
+        1094
+      ],
+      [
+        "second",
+        "2",
+        1095
+      ],
+      [
+        "second",
+        "3",
+        1096
+      ],
+      [
+        "second",
+        "4",
+        1096
+      ],
+      [
+        "second",
+        "5",
+        1096
+      ],
+      [
+        "second",
+        "6",
+        1096
+      ],
+      [
+        "second",
+        "7",
+        1093
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "1,152 first-panel writers and 1,096 second-panel writers have multiple labels. The same frozen splitter applies on both hosts.",
+    "limit": "Recalling an event can bring some of the state back.",
+    "prior": "TP174 and TP175 supplied the source bindings.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

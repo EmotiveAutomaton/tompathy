@@ -1,0 +1,61 @@
+{
+  "unit": "TP240-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w02",
+  "sourceReceiptPin": "7516695c95425d249155fb2c255ec7565385d8901483c49ba87e9ea9a50c56ce",
+  "queuePin": "9d14f8451578e310823c3bb5813751d39a2b9b5e8d7862bd8d25f063c05850e4",
+  "seconds": 1.3013916015625,
+  "aggregate": {
+    "buckets": [
+      5,
+      5
+    ],
+    "censored": 1273,
+    "channels": "G68 stored",
+    "dismissed": 1635,
+    "eligible": 7334,
+    "enrolled": 61,
+    "occupied": 25,
+    "selected": 5699,
+    "sessions": 1273,
+    "source": "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+    "transitions": 6061,
+    "users": 60,
+    "vectors": "034cdb03dcab8683f4a1d76b94d3daa512934e0d20dc8711bf9b83bfab54debb",
+    "width": 384,
+    "writers": 57
+  },
+  "sheet": {
+    "question": "How many menu prefixes have an observed successor?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "Stanford CoAuthor, public download. The original intake recorded internal research use and no express redistribution grant.",
+    "size": "61 enrolled writers, 60 with eligible menus.",
+    "columns": [
+      "Eligible",
+      "Selections",
+      "Dismissals",
+      "Sessions",
+      "Transitions",
+      "Writers"
+    ],
+    "rows": [
+      [
+        7334,
+        5699,
+        1635,
+        1273,
+        6061,
+        57
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "All 25 writer by task intersections occur. Stored G68 features include the 384-dimensional state and ten channels.",
+    "limit": "The next strictly later eligible opening in the same session supplies the next state. A session boundary gives no target. Small intersections stay private.",
+    "prior": "The preserved initial check incorrectly used session end as menu end and counted zero. Only this binding was corrected, before fitting. The TP229 folds are unchanged.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

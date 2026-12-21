@@ -1,0 +1,27 @@
+# Round 43 · December 21 · First filing
+
+**W and B have CPU work to build.** Both completed their first bindings. Spark is reading draw one. The workstation GPU remains reserved. [Row status](r43/dec21a/ROW_STATUS.md) · [Registration](r43/dec21a/REGISTRATION.md) · [Bind exchange](NS1/T/dec21a/01-bind/INDEX.md).
+
+## Who replied?
+
+The [reserved check](r48/R43-TP236-bind.md) matched all four earlier cells exactly. Same sender and other sender had 537 and 169 pleasant replies, then 1,550 and 444 other replies. In the reserved panel the corresponding counts are 476 and 164 pleasant, then 1,246 and 473 other. The pleasant cells contain 330 and 140 writers. Both meet the floor. The earlier and reserved pleasant groups share 103 index writers. Of the formerly unread triples, 242 lack a qualifying evaluation answer. The cut stays at 4. The bind makes no comparison of the next reading.
+
+The eight fields in order are `pleasantness`, `unpleasantness`, `self_responsblt`, `goal_support`, `social_norms`, `other_responsblt`, `standards` and `suddenness`. The reserved fields stay exclusive to TP236 through filing of its test. Job A supplies only TP237-other.
+
+## Other bindings
+
+| Source | Observed support | What it permits |
+| --- | --- | --- |
+| [Talk and blog sequences](r48/R43-TP238-bind.md) | At 20, 40 and 80 messages the talk counts are 3,862, 2,124 and 927 writers. All 852 blog writers clear each minimum. | Median gaps are 20.91 hours and one day. Blog time has day precision. No A7 library was found. |
+| [Arena](r48/R43-TP239-bind.md) | 13,698 and 13,784 usable decisive ballots. Both finish marks on 11,960 and 11,983 of those. | 465 and 36,204 sides have the question mark. No vote contrast yet. |
+| [Menus](r48/R43-TP240-bind.md) | 61 enrolled, 60 with eligible displays, 57 with successors. Of 7,334 displays, 5,699 were selections and 1,635 dismissals. | 6,061 transitions across the 25 writer and task intersections. The last display of each of 1,273 sessions is censored. G68 has the channels. |
+| [Negotiation](r48/R43-TP241-bind.md) | 396 annotated dialogues, 4,618 ordinary turns, 792 stated orders. | The 389 agreements averaged 37.931 joint points against 36 uninformed. |
+| [Recalled events](r48/R43-TP243-bind.md) | 6,600 reports and 7,666 reports. The linked sheet gives every label count. | 1,152 of 2,379 writers and 1,096 of 1,096 respondents contributed multiple labels. |
+
+## Reader traffic and verification
+
+Spark began job B at 06:04 Pacific. The first 100 sides took 40.53 active seconds, about 8,882 sides an hour. At 06:07:57 it had saved 561, including 506 usable answers. The six-field pilot left 135 of 600 unanswered, so the missing roster has 39,535 sides. At that early rate B needs about 4.4 more hours. A is next, approximately 158,929 messages at the earlier 2,885 an hour, about 55 hours. The queue estimate is Wednesday December 23 around 17:40 Pacific, subject to actual throughput and final roster checks. This is an estimate only.
+
+One worker was admitted on each CPU lane. Both released. The reader holds the separate Spark GPU lease. The initial W menu check used session end in place of a display boundary. The preserved zero was a binding fault. The corrected check uses successive strictly ordered eligible prefixes in one session. No fit was repeated. The Windows launch receipt matched after normalizing line endings to the exact Spark serialization. Native identity and the live lease were verified before proceeding.
+
+No study budget, cutoff or protected time share is set. No lane has exhausted the reserve. Forecast coverage for the CPU work remains unmeasured. No display, claim ledger or model default changes.

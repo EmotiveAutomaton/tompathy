@@ -1774,6 +1774,7 @@ def build(s):
             *leg_reports(s, Report),
             *round41_reports(s, Report),
             *round41_reports(s, Report, root="docs/exchange/r42/", prefix="R42-"),
+            *round41_reports(s, Report, root="docs/exchange/r43/", prefix="R43-"),
             *blog_sentence_report(s),
             feature_delivery(s),
         ],
@@ -1835,6 +1836,9 @@ def build(s):
             next_step = r.held
         elif r.code.startswith("R42-"):
             hold = "Registered December 9 source, constructed check or study result."
+            next_step = r.held
+        elif r.code.startswith("R43-"):
+            hold = "December 21 successor registration, including its reserved tests."
             next_step = r.held
         elif r.code == "EV4":
             hold = "The feature handoff used dictionary hashes pending the corpus terms check."

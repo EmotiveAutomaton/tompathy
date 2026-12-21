@@ -1,0 +1,120 @@
+{
+  "unit": "TP236-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b01",
+  "sourceReceiptPin": "1c5f823bb1e9cf3f508d6540b2c66f9b37a1121737e5c6dbbfa593d8b4685c8f",
+  "queuePin": "ba534772761f3f8321357d819cde8c57ac457fa41ac7707943651c78cb2b6b02",
+  "seconds": 20.505711317062378,
+  "aggregate": {
+    "cut": 4,
+    "earlier": [
+      [
+        537,
+        403
+      ],
+      [
+        169,
+        143
+      ],
+      [
+        1550,
+        937
+      ],
+      [
+        444,
+        333
+      ]
+    ],
+    "eligible": true,
+    "fields": [
+      "pleasantness",
+      "unpleasantness",
+      "self_responsblt",
+      "goal_support",
+      "social_norms",
+      "other_responsblt",
+      "standards",
+      "suddenness"
+    ],
+    "missing": 242,
+    "order": [
+      "same pleasant",
+      "other pleasant",
+      "same rest",
+      "other rest"
+    ],
+    "overlap": 103,
+    "pin": "af3a71dff6bfd41bbb1c54b9b0917f0f0c9de94e1217eab597c6bb0b2e90ded6",
+    "reserved": [
+      [
+        476,
+        330
+      ],
+      [
+        164,
+        140
+      ],
+      [
+        1246,
+        779
+      ],
+      [
+        473,
+        357
+      ]
+    ],
+    "talkPin": "645f8ae7910de89c12af596cdbaa0292598aec662e3e0dbd513ec7b8109424ff"
+  },
+  "sheet": {
+    "question": "Can the reserved replies support the registered comparison?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Q33, Q80, Q81 and Q93 on Spark.",
+    "size": "90,905 evaluation replies. 46,689 earlier and 44,173 reserved complete readings.",
+    "columns": [
+      "Reply and sender",
+      "Earlier triples",
+      "Earlier writers",
+      "Reserved triples",
+      "Reserved writers"
+    ],
+    "rows": [
+      [
+        "same pleasant",
+        537,
+        403,
+        476,
+        330
+      ],
+      [
+        "other pleasant",
+        169,
+        143,
+        164,
+        140
+      ],
+      [
+        "same rest",
+        1550,
+        937,
+        1246,
+        779
+      ],
+      [
+        "other rest",
+        444,
+        333,
+        473,
+        357
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The four earlier counts matched. Both new pleasant cells clear 150 triples and 80 writers. The two pleasant panels share 103 index writers. The frozen cut is 4.",
+    "limit": "A reader score cannot establish anger or what ended it. People choose whom to answer. Writers overlap, and the reserved replies came from less active writers.",
+    "prior": "TP208 was descriptive. The 242 unclassified triples include replies outside the evaluation set.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

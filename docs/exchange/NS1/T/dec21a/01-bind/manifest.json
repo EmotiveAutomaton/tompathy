@@ -1,0 +1,37 @@
+{
+  "schema": "NS1.2",
+  "sender": "T",
+  "utc": "2026-12-21T14:14:25.529816+00:00",
+  "registration": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "sourcePins": {
+    "TOMPATHY_0.3_ENGINE_PACKET_2026-12-21_B.md": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+    "docs/exchange/r43/dec21a/results/TP241-bind.json": "d0cf175aff528a985e55aa844e0de3b01ec967843ea34f49ba54281ebeb38d0c",
+    "docs/exchange/r43/dec21a/results/TP238-bind.json": "ccb32ede29bd2832fa8c3f4436fd0346f3f3fa8c4f78516915ab74365db532a2"
+  },
+  "operatorPins": {
+    "scripts/r43_w.py": "ace64f3f94f685e880ae5c82f997f0131bcf2e826e23a8347755558bfc0464a1",
+    "scripts/r43_b.py": "5c80da1002b5367df90774642e92181314a5d9ae438353c0a59b81dae14889b9",
+    "scripts/r43_lock.py": "be8e3ba3dd425397ed1f59297bb5b86b716f43a97599a312692e219764204d17",
+    "scripts/r43_tempo.py": "22b10b7b51089e71b7c503b488bd9e26a4cee8e6dcd28cb521af645652153bd4"
+  },
+  "releaseClass": "aggregate only",
+  "seed": "dec21a",
+  "splitVersion": "dec21a-bind",
+  "files": {
+    "INDEX.md": {
+      "bytes": 864,
+      "sha256": "3c9f1cbd1b7091341c2ed615e59647454f1cca446a422531c403e9f053867c61",
+      "rows": 9
+    },
+    "to-S.jsonl": {
+      "bytes": 753,
+      "sha256": "1c9c257ac042f035f26ef015436bed1c34e5106a1f11381e7643538e868120a2",
+      "rows": 1
+    },
+    "to-G.jsonl": {
+      "bytes": 757,
+      "sha256": "12a16665d5f6946b4c51ff0f3ce876c3e97e636aa9a9e91abcdfaccb6fe5cbdf",
+      "rows": 1
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit": "TP241-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w01",
+  "sourceReceiptPin": "1146bbcd0740a91a11e5c2158471680dd56896251fd7c628ca72cfdc2ad47ec8",
+  "queuePin": "4060b0edbeff58b8daf701f30ee8fd2615a25f6d460029ab5fd8a90b4b476fdb",
+  "seconds": 1.3169872760772705,
+  "aggregate": {
+    "agreements": 389,
+    "dialogues": 396,
+    "joint": 37.9305912596401,
+    "orders": 792,
+    "source": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "turns": 4618,
+    "vectors": "8478e1600f8e81e3c5530d4867f20840e705643fab70514014395d8095a3c5b4",
+    "width": 384
+  },
+  "sheet": {
+    "question": "What did the annotated negotiators agree to?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "CaSiNo, Chawla et al. (2021), annotated dialogues only. Q62 turn vectors.",
+    "size": "396 dialogues and 792 assigned orders.",
+    "columns": [
+      "Ordinary turns",
+      "Agreements",
+      "Mean joint points",
+      "Uninformed reference"
+    ],
+    "rows": [
+      [
+        4618,
+        389,
+        37.9305912596401,
+        36
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Mean joint points are 37.93 among agreements. Accepted allocations were scored with weights 5, 4 and 3.",
+    "limit": "Stated orders and small stakes. A proposed allocation is never put to the negotiators.",
+    "prior": "In this packet the dialogue is the sampling unit.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

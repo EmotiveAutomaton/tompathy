@@ -1,6 +1,21 @@
 {
-  "currentRound": "R42",
-  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-20_D.md",
+  "currentRound": "R43",
+  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-21.md",
+  "round43": {
+    "identity": "r43/dec21a",
+    "registration": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+    "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-21_B.md",
+    "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+    "lock": "scripts/r43_lock.py",
+    "end": null,
+    "cpuBudget": null,
+    "rowStatus": "docs/exchange/r43/dec21a/ROW_STATUS.md",
+    "bindingBlocks": ["dec21a-b01", "dec21a-w01", "dec21a-w02"],
+    "readerBlock": "dec21a-g01",
+    "readerOrder": ["B", "A"],
+    "workstationGPU": "reserved",
+    "historicalFields": "The earlier round clocks, blocks and permits below are archival only."
+  },
   "round41": {
     "registration": "d4e933d984cc18688ff7781b9f84a5698b7ce480",
     "packet": "TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-05.md",

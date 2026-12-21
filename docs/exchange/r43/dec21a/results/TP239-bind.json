@@ -1,0 +1,72 @@
+{
+  "unit": "TP239-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b01",
+  "sourceReceiptPin": "6756e8afb4f85ae55fc8fcf475929d7d881ddd940585434622d1e981276024a7",
+  "queuePin": "ba534772761f3f8321357d819cde8c57ac457fa41ac7707943651c78cb2b6b02",
+  "seconds": 0.39190125465393066,
+  "aggregate": {
+    "draws": [
+      {
+        "asks_back": 465,
+        "ballots": 20000,
+        "decisive": 13698,
+        "r42_finished": 36129,
+        "r42_learn": 19663,
+        "ties": 6241,
+        "withBothFinished": 11960
+      },
+      {
+        "asks_back": 36204,
+        "ballots": 20000,
+        "decisive": 13784,
+        "r42_finished": 36077,
+        "r42_learn": 19669,
+        "ties": 6157,
+        "withBothFinished": 11983
+      }
+    ],
+    "source": "d91e61d4770ee041e4bd96605e6b533674af07da75c1bec44146604a694c2c9c"
+  },
+  "sheet": {
+    "question": "What can each ballot panel compare?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "Two previously examined Arena draws, retained TP228 exclusions and reader B ledgers.",
+    "size": "20,000 battles per draw. Marks count sides except learn, which counts prompts.",
+    "columns": [
+      "Draw",
+      "Decisive usable",
+      "With both finish marks",
+      "Finished",
+      "Learn",
+      "Asks back"
+    ],
+    "rows": [
+      [
+        1,
+        13698,
+        11960,
+        36129,
+        19663,
+        465
+      ],
+      [
+        2,
+        13784,
+        11983,
+        36077,
+        19669,
+        36204
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Job B covers the 39,535 sides missing an answer on draw one.",
+    "limit": "The voter is unknown. A ballot gives no later judgment.",
+    "prior": "The six-field Q78 pilot covered 600 sides. Of these, 465 have a usable answer.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}
