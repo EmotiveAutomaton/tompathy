@@ -1,0 +1,73 @@
+{
+  "unit": "TP239-model",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b07",
+  "sourceReceiptPin": "39f9a708c3362e1ff4c6c0d4c5695bdd5217ef8867dea7fdade9d151201ee79b",
+  "queuePin": "32ca33ef7315ba87e01e6ad6598b78fe4afabce213ed092cc2b659d47278d1ef",
+  "seconds": 7.788562774658203,
+  "aggregate": {
+    "counts": [
+      9647,
+      2386,
+      12047
+    ],
+    "gain": [
+      0.00115253229979309,
+      0.0003268606036599831,
+      0.0019365358654440576
+    ],
+    "lossPin": "e1506ed09c3c2aa072115528d5f91be66d30f659215d2dd27909b4b5aec8bc96",
+    "models": [
+      [
+        0.6152143877278803,
+        10.0,
+        1.0,
+        0.5981871650841291
+      ],
+      [
+        0.6148324298461095,
+        10.0,
+        1.0,
+        0.597034632784336
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "Do the three additional marks lower vote prediction loss on draw two?",
+    "prediction": "Descriptive comparison. The intervals use 2,000 whole-battle draws.",
+    "source": "Two Arena draws, 20,000 ballots each. TP228 exclusions for decisive comparisons. Q84 and Q90 supply finish and learning codes. Missing answers remain missing.",
+    "size": "Only decisive, unequal answers with nonempty turns enter the vote comparisons.",
+    "columns": [
+      "Model",
+      "Validation loss",
+      "Penalty",
+      "Scale",
+      "Test loss"
+    ],
+    "rows": [
+      [
+        "TP228 context",
+        0.6152143877278803,
+        10.0,
+        1.0,
+        0.5981871650841291
+      ],
+      [
+        "Context plus three marks",
+        0.6148324298461095,
+        10.0,
+        1.0,
+        0.597034632784336
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Fit on 9,647, selected on 2,386 and tested on 12,047 battles. Paired loss reduction +0.001153 nats per decision [+0.000327, +0.001937]. Both models use length, finish and the older short refusal cue. Gains measure added information.",
+    "limit": "One vote per dialogue. Both draws have been examined before. No human judged the literal marks. Offering a route can also mean writing a longer answer. A vote cannot show later benefit.",
+    "prior": "The original Q78 gate and job B together cover 36,263 of 40,000 sides. Q90 covers 36,204 sides on draw two. TP162 supported descriptive use only.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

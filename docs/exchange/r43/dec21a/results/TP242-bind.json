@@ -1,0 +1,53 @@
+{
+  "unit": "TP242-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b07",
+  "sourceReceiptPin": "287df443863400b87c626360844389185fe3ee80e6027373324ba73837821dd1",
+  "queuePin": "32ca33ef7315ba87e01e6ad6598b78fe4afabce213ed092cc2b659d47278d1ef",
+  "seconds": 0.5698509216308594,
+  "aggregate": {
+    "atRisk": 3862,
+    "days": 19018.648622685185,
+    "passed": false,
+    "pin": "a2dbf0bb995b4ff9baeb8e37c4fe53ea10c6e826139231547b625889a83a5318",
+    "smaller": 51,
+    "three": 103,
+    "usable": 103,
+    "withinWindow": 0.5048543689320388
+  },
+  "sheet": {
+    "question": "Are there enough writers for the long follow-up?",
+    "prediction": "Binding only. No outcome comparison.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. The original evaluation incidents and Q80, Q81 and Q93 ratings supply the early predictors.",
+    "size": "Writers with at least 360 days of possible observation after message 20. A return means writing between days 180 and 360 inclusive.",
+    "columns": [
+      "Archive span in days",
+      "Writers at risk",
+      "Three early incidents",
+      "Usable",
+      "Returned",
+      "No return in interval",
+      "Return share"
+    ],
+    "rows": [
+      [
+        19018.649,
+        3862,
+        103,
+        103,
+        52,
+        51,
+        0.5048543689320388
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The comparison closes at its binding. Only 103 writers qualified and the smaller class had 51. The calibration, model and expanded calibration did not run.",
+    "limit": "The timestamp span is unusually long. The central 98% spans about 2,515 days. The original endpoints were retained. Absence from the archive has many causes.",
+    "prior": "The registered minimum was 500 writers and 80 in the smaller class. The archived message times come from the same editor community as TP237.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

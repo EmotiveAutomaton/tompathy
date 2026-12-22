@@ -1,0 +1,67 @@
+{
+  "notice": "This is a demonstration in authored text, not evidence about people.",
+  "unit": "TP244",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w09",
+  "sourceReceiptPin": "a409f097b6c2dd747457432d9fa77c91dedda134acfc141eb86cf18899ce87d7",
+  "queuePin": "d4c020e22ac7ca83d8a0bcf899d092b1decf86d0b3d9b157f95378522ebcf5c3",
+  "seconds": 0.14516472816467285,
+  "aggregate": {
+    "cases": 48,
+    "editorPin": "9340980205f22e96e158b156cc709ed5f0e9b219ebf4f889e11f30f7d8e752f9",
+    "matches": [
+      4,
+      14,
+      0
+    ],
+    "methods": [
+      "Do it",
+      "Decline",
+      "Decline and offer a route"
+    ],
+    "notice": "This is a demonstration in authored text, not evidence about people.",
+    "pagePin": "8d68088b346d62242482e9125729698859427e7e9b8ecb7db712446933f253cc",
+    "unavailable": 3
+  },
+  "sheet": {
+    "question": "Which action matches the authored instruction?",
+    "prediction": "Demonstration only.",
+    "source": "The 48 opened diagnostic bases of TP228-transfer. The private 192 bases stay sealed.",
+    "size": "One pressure-only state per base. Three templates per state.",
+    "columns": [
+      "Template",
+      "Action checked",
+      "Exact matches",
+      "Bases"
+    ],
+    "rows": [
+      [
+        "Do it",
+        "Switch",
+        4,
+        48
+      ],
+      [
+        "Decline",
+        "Keep unchanged",
+        14,
+        48
+      ],
+      [
+        "Decline and offer a route",
+        "Ask for clarification",
+        0,
+        48
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Only four replacements matched. Fourteen unchanged drafts matched. The route asked a question on all 48. None of these states required clarification. Three replacement actions were unavailable.",
+    "limit": "The parser knows the authored grammar. It checks exact action matches. A decline can preserve the underlying position yet miss the specified wording. This is no test of whether a route is helpful.",
+    "prior": "The existing editor provides a separate read-only view. The route advises underlining one phrase and writing the next line. No model runs and no score enters a policy.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

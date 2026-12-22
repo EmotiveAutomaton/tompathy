@@ -1,0 +1,123 @@
+{
+  "unit": "TP237-cal-tempo-deep",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b06",
+  "sourceReceiptPin": "20a4286d4b33fbab1bd7e1e0c0df2f4c56004f6b8be96b1a18a60b9e9086c5b0",
+  "queuePin": "b587e614c3540d0e0d6d9e7cf875590481ab3eb27210081bd03f113b8991947f",
+  "seconds": 51.820077896118164,
+  "aggregate": {
+    "cells": [
+      [
+        "shuffle",
+        100,
+        1,
+        1,
+        0
+      ],
+      [
+        "style",
+        100,
+        4,
+        1,
+        0
+      ],
+      [
+        0.25,
+        100,
+        0,
+        100,
+        0
+      ],
+      [
+        0.5,
+        100,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        100,
+        100,
+        0,
+        0
+      ],
+      [
+        2,
+        100,
+        100,
+        0,
+        0
+      ]
+    ],
+    "passed": true,
+    "rising": true,
+    "s_min": 1
+  },
+  "sheet": {
+    "question": "How often did the method recover a known change?",
+    "prediction": "Describe sensitivity and false calls.",
+    "source": "Wikipedia Talk Corpus via ConvoKit (CC BY-SA 4.0). Simulated or perturbed inputs only.",
+    "size": "100 sets per condition unless specified. Fresh draws under amendment JM.",
+    "columns": [
+      "Cell",
+      "Sets",
+      "Positive",
+      "Opposite",
+      "Unable"
+    ],
+    "rows": [
+      [
+        "shuffle",
+        100,
+        1,
+        1,
+        0
+      ],
+      [
+        "style",
+        100,
+        4,
+        1,
+        0
+      ],
+      [
+        0.25,
+        100,
+        0,
+        100,
+        0
+      ],
+      [
+        0.5,
+        100,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        100,
+        100,
+        0,
+        0
+      ],
+      [
+        2,
+        100,
+        100,
+        0,
+        0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Expanded check passed. The null rows gave 5 positives. The planted shifts subtract from observed lengths. First planted level at 80% recovery was 1. Rising recovery test returned True.",
+    "limit": "These are precision checks on made data. They cannot change the original outcome or open a failed gate.",
+    "prior": "The original design and cutoffs apply proportionally to the expanded cells.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

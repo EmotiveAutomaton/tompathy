@@ -1,0 +1,208 @@
+{
+  "unit": "TP240-cal-deep",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w10",
+  "sourceReceiptPin": "23a792aae821f91c0cb12686a3682fa06927315d8fc94edb0557afbc27559746",
+  "queuePin": "6fa0f3c89244fe4c0bdd8889906f9286484ed76892efe164173331a8de4323d6",
+  "seconds": 1242.1900341510773,
+  "aggregate": {
+    "false": 26,
+    "fixture": [
+      1.2583833932876587,
+      383.5971984863281
+    ],
+    "groups": [
+      {
+        "gains": [
+          -0.006429483805755804,
+          0.0019343535116668404,
+          0.0008936550483294536
+        ],
+        "passes": [
+          1,
+          6,
+          7
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.848115879755908,
+          15.175245244846348
+        ],
+        "recovered": 100,
+        "sets": 100,
+        "sharpness": -1
+      },
+      {
+        "gains": [
+          -0.005712269718734786,
+          -0.0017135051648816573,
+          -0.004772722644835497
+        ],
+        "passes": [
+          2,
+          7,
+          3
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.746196466143694,
+          15.086193584794572
+        ],
+        "recovered": 100,
+        "sets": 100,
+        "sharpness": 0
+      },
+      {
+        "gains": [
+          0.013392074459141203,
+          0.0004969447660507893,
+          0.01324793315174974
+        ],
+        "passes": [
+          15,
+          5,
+          24
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.677911880372472,
+          15.022507870612355
+        ],
+        "recovered": 100,
+        "sets": 100,
+        "sharpness": 0.125
+      },
+      {
+        "gains": [
+          0.2386112018221542,
+          0.0327977643159057,
+          0.20774567779380043
+        ],
+        "passes": [
+          94,
+          33,
+          96
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.670404044129478,
+          15.054416538697359
+        ],
+        "recovered": 100,
+        "sets": 100,
+        "sharpness": 0.5
+      },
+      {
+        "gains": [
+          0.9055633662548194,
+          0.08382568222201442,
+          0.8004423083368184
+        ],
+        "passes": [
+          100,
+          54,
+          100
+        ],
+        "rankLower": 0,
+        "ranks": [
+          6.580141682477961,
+          15.033336073982573
+        ],
+        "recovered": 100,
+        "sets": 100,
+        "sharpness": 2
+      }
+    ],
+    "passed": false,
+    "rising": true,
+    "s_min": null,
+    "seedGain": [
+      0.0012892143502904218,
+      -0.011062739965273067
+    ],
+    "seedPass": true
+  },
+  "sheet": {
+    "question": "How often did the method recover a known change?",
+    "prediction": "Describe sensitivity and false calls.",
+    "source": "Simulated menus with CoAuthor writer and task structure.",
+    "size": "100 sets per condition unless specified. Fresh draws under amendment JM.",
+    "columns": [
+      "Sharpness",
+      "R1 passes",
+      "L1 passes",
+      "L3 passes",
+      "R1 gain",
+      "L1 gain",
+      "L3 gain",
+      "Recovered",
+      "Lower rank"
+    ],
+    "rows": [
+      [
+        -1,
+        1,
+        6,
+        7,
+        -0.006429483805755804,
+        0.0019343535116668404,
+        0.0008936550483294536,
+        100,
+        0
+      ],
+      [
+        0,
+        2,
+        7,
+        3,
+        -0.005712269718734786,
+        -0.0017135051648816573,
+        -0.004772722644835497,
+        100,
+        0
+      ],
+      [
+        0.125,
+        15,
+        5,
+        24,
+        0.013392074459141203,
+        0.0004969447660507893,
+        0.01324793315174974,
+        100,
+        0
+      ],
+      [
+        0.5,
+        94,
+        33,
+        96,
+        0.2386112018221542,
+        0.0327977643159057,
+        0.20774567779380043,
+        100,
+        0
+      ],
+      [
+        2,
+        100,
+        54,
+        100,
+        0.9055633662548194,
+        0.08382568222201442,
+        0.8004423083368184,
+        100,
+        0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Expanded check failed. The two null cells gave 26 passes among 600 comparisons. In the sharpest condition rank was lower in 0 of 100. First L1 dose at 80% recovery was none. Seed gains at quarter and full size were 0.00128921 and -0.0110627.",
+    "limit": "These are precision checks on made data. They cannot change the original outcome or open a failed gate.",
+    "prior": "The original design and cutoffs apply proportionally to the expanded cells.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

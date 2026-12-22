@@ -1,0 +1,99 @@
+{
+  "unit": "TP236-cal-deep",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b06",
+  "sourceReceiptPin": "95d665f7a9e12229b6716a640a06b368bc3e7865192e972d175a2d0752648580",
+  "queuePin": "b587e614c3540d0e0d6d9e7cf875590481ab3eb27210081bd03f113b8991947f",
+  "seconds": 9.570193529129028,
+  "aggregate": {
+    "cells": [
+      [
+        0,
+        200,
+        9,
+        17
+      ],
+      [
+        0.1,
+        100,
+        33,
+        0
+      ],
+      [
+        0.2,
+        100,
+        82,
+        0
+      ],
+      [
+        0.3,
+        100,
+        100,
+        0
+      ],
+      [
+        0.5,
+        100,
+        100,
+        0
+      ]
+    ],
+    "draws": 2000,
+    "passed": true,
+    "rising": true,
+    "s_min": 0.2
+  },
+  "sheet": {
+    "question": "How often did the method recover a known change?",
+    "prediction": "Describe sensitivity and false calls.",
+    "source": "Wikipedia Talk Corpus via ConvoKit (CC BY-SA 4.0). Simulated or perturbed inputs only.",
+    "size": "100 sets per condition unless specified. Fresh draws under amendment JM.",
+    "columns": [
+      "SD",
+      "Sets",
+      "Positive",
+      "Opposite"
+    ],
+    "rows": [
+      [
+        0,
+        200,
+        9,
+        17
+      ],
+      [
+        0.1,
+        100,
+        33,
+        0
+      ],
+      [
+        0.2,
+        100,
+        82,
+        0
+      ],
+      [
+        0.3,
+        100,
+        100,
+        0
+      ],
+      [
+        0.5,
+        100,
+        100,
+        0
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Expanded check passed. The null keeps 200 shuffles. First planted level at 80% recovery was 0.2. Rising recovery test returned True.",
+    "limit": "These are precision checks on made data. They cannot change the original outcome or open a failed gate.",
+    "prior": "The original design and cutoffs apply proportionally to the expanded cells.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

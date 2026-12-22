@@ -1,0 +1,130 @@
+{
+  "unit": "TP239-length",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b09",
+  "sourceReceiptPin": "3e2855b4c9a8433323fcee8cabc5e106fa8caa65a397c6aa02eb06f6a806a2dd",
+  "queuePin": "5c2c04a3559932ed656fa9d6acca733a4e36e3563ea17594aa4864714c70d656",
+  "seconds": 1.1623477935791016,
+  "aggregate": {
+    "1": {
+      "decline": {
+        "all": [
+          183,
+          0.40437158469945356,
+          0.33879781420765026,
+          0.4808743169398907
+        ],
+        "route": {
+          "difference": [
+            -0.08725794884054505,
+            -0.22796139134592394,
+            0.05464080803251248
+          ],
+          "one": [
+            89,
+            0.3595505617977528,
+            0.25842696629213485,
+            0.4606741573033708
+          ],
+          "zero": [
+            94,
+            0.44680851063829785,
+            0.35106382978723405,
+            0.5425531914893617
+          ]
+        }
+      },
+      "finish": {
+        "all": [
+          882,
+          0.7698412698412699,
+          0.7403628117913832,
+          0.7970521541950113
+        ]
+      },
+      "retained": 3472
+    },
+    "2": {
+      "decline": {
+        "all": [
+          208,
+          0.2932692307692308,
+          0.23545673076923077,
+          0.3557692307692308
+        ],
+        "route": {
+          "difference": [
+            -0.041666666666666685,
+            -0.16220238095238096,
+            0.07738095238095238
+          ],
+          "one": [
+            96,
+            0.2708333333333333,
+            0.18723958333333335,
+            0.3645833333333333
+          ],
+          "zero": [
+            112,
+            0.3125,
+            0.23214285714285715,
+            0.4017857142857143
+          ]
+        }
+      },
+      "finish": {
+        "all": [
+          955,
+          0.749738219895288,
+          0.7204188481675393,
+          0.7769633507853403
+        ]
+      },
+      "retained": 3633
+    }
+  },
+  "sheet": {
+    "question": "Do similar-length answers show the same vote patterns?",
+    "prediction": "Check whether the direction of each descriptive contrast persists in this subset.",
+    "source": "Two previously examined Arena draws. Saved TP228 length differences and TP239 marks only, with TP228 exclusions.",
+    "size": "Among decisive ballots, the longer character count plus one was at most 1.25 times the shorter count plus one. Each share counts wins for the only side with the mark. Each 95% interval uses 2,000 within-draw battle resamples.",
+    "columns": [
+      "Draw",
+      "Retained",
+      "Decline",
+      "With route",
+      "Without route",
+      "Route difference",
+      "Finish"
+    ],
+    "rows": [
+      [
+        "1",
+        3472,
+        "183 battles, 0.4044 [0.3388, 0.4809]",
+        "89 battles, 0.3596 [0.2584, 0.4607]",
+        "94 battles, 0.4468 [0.3511, 0.5426]",
+        "-0.0873 [-0.2280, +0.0546]",
+        "882 battles, 0.7698 [0.7404, 0.7971]"
+      ],
+      [
+        "2",
+        3633,
+        "208 battles, 0.2933 [0.2355, 0.3558]",
+        "96 battles, 0.2708 [0.1872, 0.3646]",
+        "112 battles, 0.3125 [0.2321, 0.4018]",
+        "-0.0417 [-0.1622, +0.0774]",
+        "955 battles, 0.7497 [0.7204, 0.7770]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The declining side won 40.4% and 29.3%. The finished side won 77.0% and 75.0%. Both route intervals included zero.",
+    "limit": "A length restriction changes the sample. The route differences changed sign compared with the full draws and both estimates are imprecise. This cannot isolate the effects of declining or offering an alternative.",
+    "prior": "Exploratory follow-up to TP239-decline and TP239-finish. The protocol was recorded at aebe9d8 after the original comparisons and before the restricted counts. The original results stand.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

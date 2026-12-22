@@ -1,0 +1,60 @@
+{
+  "unit": "B",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-g01",
+  "sourceReceiptPin": "cf3b307caefc8bb34fd95f7b1b4930fe1b2cd4a236a90f97152c2c6c7b499e32",
+  "queuePin": "ed048242dd8da371c4c46b567ee122bb783fc0194fa7703f19641e3825429867",
+  "seconds": 15232.2305560112,
+  "aggregate": {
+    "activeSeconds": 14725.310054678004,
+    "binding": "b9681bb447f34ea8406e4c590eec9165679cc1c65a52b64b07023ca25ca1d2ac",
+    "draw": "a494e628d1634ebd95d0f5a5a98c19e3390ffab9dd454ad84b30bd06e56d5188",
+    "missingGate": 135,
+    "prior": 465,
+    "protocolPin": "7b4fba295ed3f7d5225716951b03aaef1f22fe61aa0b481d8a937e2089a18ccb",
+    "rows": 39535,
+    "rowsPin": "14a95cb3cad250c11dc3d87f6cdff735e4d83e818d324aa5065807bf0e02e487",
+    "valid": 35798
+  },
+  "sheet": {
+    "question": "How many first-draw Arena answers have a usable asks-back mark?",
+    "prediction": "Report coverage and processing speed only.",
+    "source": "The first 20,000 Arena battles. The retained Q78 pilot contributes only its 465 usable marks. Reader B used the unchanged Q90 question on the remaining sides.",
+    "size": "40,000 answer sides. The 135 missing pilot marks are included in the new roster.",
+    "columns": [
+      "Coverage",
+      "Answer sides",
+      "Valid",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "First active hour of B",
+        9662,
+        8746,
+        916
+      ],
+      [
+        "All of B",
+        39535,
+        35798,
+        3737
+      ],
+      [
+        "Full draw including saved marks",
+        40000,
+        36263,
+        3737
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Job B finished at 10:18 Pacific. It averaged 9,344 sides per wall hour. Calls took 14,725.31 seconds. The first hour is a subset of B.",
+    "limit": "These are counts of usable reader marks. Agreement with a person and the voters’ preferences cannot be inferred from coverage. A missing answer remains missing.",
+    "prior": "TP162-gate supported descriptive use. The first draw now has the inputs for TP239. The two jobs share one GPU worker, which continued into A.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

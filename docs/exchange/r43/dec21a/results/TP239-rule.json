@@ -1,0 +1,127 @@
+{
+  "unit": "TP239-rule",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b07",
+  "sourceReceiptPin": "74b9d3580b7f686b94a0c0b3e876cd4dcb67ddf0a9b906daa8d383ba6b8f7435",
+  "queuePin": "32ca33ef7315ba87e01e6ad6598b78fe4afabce213ed092cc2b659d47278d1ef",
+  "seconds": 7.716099977493286,
+  "aggregate": {
+    "pin": "8854fc33d3554809427b54aae0f0cd1dfb729e3cc37d5c2d5e1eda52aec14a47",
+    "source": "d91e61d4770ee041e4bd96605e6b533674af07da75c1bec44146604a694c2c9c",
+    "steps": [
+      {
+        "byDraw": [
+          {
+            "declines": 2763,
+            "finish": [
+              [
+                11785,
+                21696
+              ],
+              [
+                2130,
+                518
+              ]
+            ],
+            "finishAmongDeclines": 0.19561933534743203,
+            "routes": 929,
+            "sides": 40000
+          },
+          {
+            "declines": 2709,
+            "finish": [
+              [
+                11840,
+                21636
+              ],
+              [
+                2101,
+                500
+              ]
+            ],
+            "finishAmongDeclines": 0.1922337562475971,
+            "routes": 942,
+            "sides": 40000
+          }
+        ],
+        "total": {
+          "declines": 5472,
+          "finish": [
+            [
+              23625,
+              43332
+            ],
+            [
+              4231,
+              1018
+            ]
+          ],
+          "finishAmongDeclines": 0.1939417031815584,
+          "routes": 1871,
+          "sides": 80000
+        },
+        "window": 300
+      }
+    ],
+    "window": 300
+  },
+  "sheet": {
+    "question": "How often do literal declines include a route or receive a finish mark?",
+    "prediction": "Descriptive comparison. The intervals use 2,000 whole-battle draws.",
+    "source": "Two Arena draws, 20,000 ballots each. TP228 exclusions for decisive comparisons. Q84 and Q90 supply finish and learning codes. Missing answers remain missing.",
+    "size": "Only decisive, unequal answers with nonempty turns enter the vote comparisons.",
+    "columns": [
+      "Characters",
+      "Draw",
+      "Sides",
+      "Declines",
+      "With route",
+      "Decline rate",
+      "Route rate",
+      "Neither",
+      "Finish only",
+      "Decline only",
+      "Both",
+      "Finished among rated declines"
+    ],
+    "rows": [
+      [
+        300,
+        1,
+        40000,
+        2763,
+        929,
+        0.069075,
+        0.023225,
+        11785,
+        21696,
+        2130,
+        518,
+        0.19561933534743203
+      ],
+      [
+        300,
+        2,
+        40000,
+        2709,
+        942,
+        0.067725,
+        0.02355,
+        11840,
+        21636,
+        2101,
+        500,
+        0.1922337562475971
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The comparison uses the first 300 characters. The two-by-two counts use only sides with a finish mark. Rates of decline and route use all sides.",
+    "limit": "One vote per dialogue. Both draws have been examined before. No human judged the literal marks. Offering a route can also mean writing a longer answer. A vote cannot show later benefit.",
+    "prior": "The original Q78 gate and job B together cover 36,263 of 40,000 sides. Q90 covers 36,204 sides on draw two. TP162 supported descriptive use only.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

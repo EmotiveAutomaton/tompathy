@@ -1,0 +1,200 @@
+{
+  "unit": "TP241-read",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w06",
+  "sourceReceiptPin": "6d328b20664f44b9a9feaffd165c5b743fe59860ba0f2fe20e65c3b077d28e5e",
+  "queuePin": "a30fa4322e10538aafc555eb8895f3bdd0dd27273e6bb1c6eab1e3bd4722cd3d",
+  "seconds": 0.9540948867797852,
+  "aggregate": {
+    "n": 396,
+    "pin": "f7f0e6d5304bb0867e130058af58761f3ab208c39a6427ec9f99c9f5fbd88da0",
+    "split": 12498107068550800896,
+    "table": {
+      "2": {
+        "mentions": [
+          0.22874579124579122,
+          0.21632996632996637,
+          0.2413773148148148
+        ],
+        "needs": [
+          0.20707070707070707,
+          0.172979797979798,
+          0.24119318181818172
+        ],
+        "order": [
+          0.25252525252525254,
+          0.22348484848484856,
+          0.2803030303030304
+        ],
+        "top": [
+          0.4671717171717172,
+          0.43308080808080807,
+          0.5012941919191918
+        ],
+        "versusChance": [
+          0.0858585858585859,
+          0.056818181818181865,
+          0.11363636363636365
+        ],
+        "versusNames": [
+          0.0237794612794613,
+          -0.005471380471380441,
+          0.05282512626262626
+        ]
+      },
+      "4": {
+        "mentions": [
+          0.30113636363636365,
+          0.2824021464646465,
+          0.3202861952861953
+        ],
+        "needs": [
+          0.5315656565656566,
+          0.4822916666666666,
+          0.5820707070707071
+        ],
+        "order": [
+          0.3106060606060606,
+          0.27777777777777785,
+          0.3434343434343434
+        ],
+        "top": [
+          0.5833333333333334,
+          0.5467171717171717,
+          0.6174242424242423
+        ],
+        "versusChance": [
+          0.14393939393939395,
+          0.11111111111111113,
+          0.1767676767676768
+        ],
+        "versusNames": [
+          0.00946969696969698,
+          -0.02462647306397305,
+          0.04293455387205386
+        ]
+      },
+      "6": {
+        "mentions": [
+          0.3173400673400673,
+          0.2950284090909091,
+          0.34091435185185187
+        ],
+        "needs": [
+          0.8106060606060606,
+          0.7499999999999999,
+          0.8686868686868685
+        ],
+        "order": [
+          0.3383838383838384,
+          0.3055555555555556,
+          0.3712121212121212
+        ],
+        "top": [
+          0.6035353535353535,
+          0.5707070707070706,
+          0.6376262626262625
+        ],
+        "versusChance": [
+          0.1717171717171717,
+          0.1388888888888889,
+          0.20454545454545464
+        ],
+        "versusNames": [
+          0.02104377104377105,
+          -0.016003787878787878,
+          0.05892781986531987
+        ]
+      },
+      "pre-offer": {
+        "mentions": [
+          0.3057659932659933,
+          0.2803030303030303,
+          0.33186553030303034
+        ],
+        "needs": [
+          1.207070707070707,
+          1.130018939393939,
+          1.291666666666666
+        ],
+        "order": [
+          0.27904040404040403,
+          0.24747474747474754,
+          0.31186868686868696
+        ],
+        "top": [
+          0.5189393939393939,
+          0.48358585858585856,
+          0.5555555555555556
+        ],
+        "versusChance": [
+          0.1123737373737374,
+          0.08080808080808083,
+          0.14520202020202022
+        ],
+        "versusNames": [
+          -0.026725589225589222,
+          -0.06397832491582493,
+          0.01326283670033667
+        ]
+      }
+    }
+  },
+  "sheet": {
+    "question": "How much of the full order is readable?",
+    "prediction": "Descriptive. No registered decision.",
+    "source": "CaSiNo, Chawla and colleagues, CC BY 4.0. Only the annotated subset and its Q62 turn vectors.",
+    "size": "396 dialogues, 792 roles. Five folds keep partners together. Intervals use 2,000 paired whole-dialogue draws on fixed predictions.",
+    "columns": [
+      "Cut",
+      "Exact order",
+      "First item",
+      "Name count",
+      "Reader minus names",
+      "Self-need count per role"
+    ],
+    "rows": [
+      [
+        "2",
+        "0.2525 [0.2235, 0.2803]",
+        "0.4672 [0.4331, 0.5013]",
+        "0.2287 [0.2163, 0.2414]",
+        "0.0238 [-0.0055, 0.0528]",
+        "0.2071 [0.1730, 0.2412]"
+      ],
+      [
+        "4",
+        "0.3106 [0.2778, 0.3434]",
+        "0.5833 [0.5467, 0.6174]",
+        "0.3011 [0.2824, 0.3203]",
+        "0.0095 [-0.0246, 0.0429]",
+        "0.5316 [0.4823, 0.5821]"
+      ],
+      [
+        "6",
+        "0.3384 [0.3056, 0.3712]",
+        "0.6035 [0.5707, 0.6376]",
+        "0.3173 [0.2950, 0.3409]",
+        "0.0210 [-0.0160, 0.0589]",
+        "0.8106 [0.7500, 0.8687]"
+      ],
+      [
+        "pre-offer",
+        "0.2790 [0.2475, 0.3119]",
+        "0.5189 [0.4836, 0.5556]",
+        "0.3058 [0.2803, 0.3319]",
+        "-0.0267 [-0.0640, 0.0133]",
+        "1.2071 [1.1300, 1.2917]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Order accuracy exceeds one sixth at all cuts. Each interval against item names includes zero.",
+    "limit": "Assigned priorities in small-stakes dialogues. A scored proposal was never put to anyone. Writers cannot be held out across dialogues. The sources overlap earlier work.",
+    "prior": "Mean own turns through dialogue turn 2, 4, 6 or before the first formal offer. Zero vector if silent. Center and scale to unit root mean squared norm in each training fold. Ridge penalty 1 and softmax of six times the six scores. Count named items, sharing ties equally. Only unique exact annotation matches count for the separate self-need reference.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

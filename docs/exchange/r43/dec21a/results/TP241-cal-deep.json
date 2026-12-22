@@ -1,0 +1,105 @@
+{
+  "unit": "TP241-cal-deep",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w10",
+  "sourceReceiptPin": "8b33b2278f0feb738897abede4b9475bc50ff9a6dd72119f0a770aa9c5de5169",
+  "queuePin": "6fa0f3c89244fe4c0bdd8889906f9286484ed76892efe164173331a8de4323d6",
+  "seconds": 43.90770983695984,
+  "aggregate": {
+    "dimensions": 384,
+    "noiseSD": 0.25,
+    "passed": true,
+    "sMin": 0.2,
+    "source": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "split": 12498107068550800896,
+    "table": [
+      [
+        0,
+        100,
+        6,
+        [
+          0.1658838383838383,
+          0.14055334595959607,
+          0.19203440656565662
+        ]
+      ],
+      [
+        0.1,
+        100,
+        14,
+        [
+          0.1775883838383838,
+          0.1516376262626263,
+          0.20440940656565648
+        ]
+      ],
+      [
+        0.2,
+        100,
+        80,
+        [
+          0.20929292929292914,
+          0.18158712121212126,
+          0.23771843434343432
+        ]
+      ],
+      [
+        0.4,
+        100,
+        100,
+        [
+          0.3127272727272727,
+          0.28066729797979834,
+          0.34507986111111094
+        ]
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "How often did the method recover a known change?",
+    "prediction": "Describe sensitivity and false calls.",
+    "source": "Made directions over real orders in 396 annotated CaSiNo dialogues. Chawla and colleagues, CC BY 4.0.",
+    "size": "100 sets per condition unless specified. Fresh draws under amendment JM.",
+    "columns": [
+      "Strength",
+      "Sets",
+      "Above 1/6",
+      "Mean accuracy"
+    ],
+    "rows": [
+      [
+        0,
+        100,
+        6,
+        0.165884
+      ],
+      [
+        0.1,
+        100,
+        14,
+        0.177588
+      ],
+      [
+        0.2,
+        100,
+        80,
+        0.209293
+      ],
+      [
+        0.4,
+        100,
+        100,
+        0.312727
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Expanded check passed. Noise gave 6 positives in 100. Recovery at the first 80% level was at strength 0.2. Five dialogue folds.",
+    "limit": "These are precision checks on made data. They cannot change the original outcome or open a failed gate.",
+    "prior": "The original design and cutoffs apply proportionally to the expanded cells.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

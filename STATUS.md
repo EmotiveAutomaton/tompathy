@@ -1,5 +1,15 @@
 # ToMpathy status
 
+**December 21, 18:35 Pacific · [Recovery and new results](docs/exchange/THEORY_RETURN_2026-12-21.md).** W CPU dry since 07:04. Spark CPU dry since 18:34 pending 20,000 replies from A. W GPU stays reserved. Spark resumed A at 18:27 with all 11,089 saved answers accounted for, including eight beyond the progress marker. The first new checkpoint retained that prefix and added 12 answers. All 33 earlier reports reconciled and 11 new ones landed. [The vote comparison](docs/exchange/r48/R43-TP239-tally.md) gained .00115 nats per decision. [TP242](docs/exchange/r48/R43-TP242-bind.md) closed below both sample floors.
+
+**December 21, 12:48 Pacific · [Round 43 return](docs/exchange/THEORY_RETURN_2026-12-21.md).** W CPU dry since 07:04. B CPU idle since 07:29 with TP239 awaiting the committed Spark code. [Job B](docs/exchange/r48/R43-B.md) finished with 35,798 usable answers on 39,535 sides. [Job A](docs/exchange/r43/dec21a/JOB_A_FIRST_HOUR.md) has saved 7,381 replies, 7,212 valid. W GPU remains reserved. The four expanded calibrations left every primary judgment unchanged. The switching method misclassified all 100 smooth-drift controls.
+
+**December 21, 07:06 Pacific · [Round 43 update](docs/exchange/THEORY_RETURN_2026-12-21.md).** W CPU dry since 07:04 after the 900 expanded sets. B CPU is running the 1,400-set switching check. [Reader B](docs/exchange/r43/dec21a/JOB_B_FIRST_HOUR.md) saved 9,701 of 39,535 sides, including 8,780 valid answers. A follows under the same lease. The workstation GPU stays reserved. No earlier verdict changed.
+
+**December 21, 06:55 Pacific · [Recalled reports and the editor](docs/exchange/THEORY_RETURN_2026-12-21.md).** Both pooled sentence-length intervals include zero. The editor demonstration covers 48 opened cases. W10 and B06 are running the expanded calibrations. No primary result changes. Spark is still on reader B, then A. The [row table](docs/exchange/r43/dec21a/ROW_STATUS.md) lists the unrun comparisons.
+
+**December 21, 06:36 Pacific · [Negotiation and switching](docs/exchange/THEORY_RETURN_2026-12-21.md).** The pre-offer text proposal scored 36.527 points against 37.931 for the pairs on 389 agreements. No consistent advantage over item counts. The switching calibration made 50 false calls in 100 controls. No real-data modes claim follows. Spark reader B continues ahead of A. The workstation GPU remains reserved.
+
 **December 21 · [Three registered outcomes](docs/exchange/THEORY_RETURN_2026-12-21.md).** Same sender missed. Sentences lengthened by .627 words after an unpleasant reply, against the prediction. The saturated calibration left the writer-share question open. No Holm pass. The menu rank control failed. Job A remains due for the second descriptive comparison.
 
 **December 21 · [TP236 missed](docs/exchange/r48/R43-TP236-test.md).** On the reserved panel the estimate was +.00816, 95% interval [−.00964, +.02547]. The calibration passed. The result opens the remaining authorized analyses of these replies. The three-test adjustment awaits TP237.

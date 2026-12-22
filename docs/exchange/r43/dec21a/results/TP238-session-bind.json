@@ -1,0 +1,75 @@
+{
+  "unit": "TP238-session-bind",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w08",
+  "sourceReceiptPin": "1003e942f4e2b72259ec2982dda90d76a090e07d71c5c0b2d3602f6864f18578",
+  "queuePin": "ae24ca023f0e6e55398b7d1d657848093e39d3e839be0a21afb6c89abad8b9af",
+  "seconds": 32.53338694572449,
+  "aggregate": {
+    "missing": 0,
+    "realTournament": "closed by TP238-cal",
+    "rosterPin": "b6527b4c90cc830383f6c7562c7e24dd99c327581350603e144c202e9292a8d1",
+    "sessions": 1436,
+    "sessionsByType": {
+      "cursor-backward": 1308,
+      "cursor-forward": 1310,
+      "cursor-select": 1045,
+      "text-delete": 1436,
+      "text-insert": 1436
+    },
+    "stamped": {
+      "cursor-backward": 15398,
+      "cursor-forward": 21835,
+      "cursor-select": 6923,
+      "text-delete": 201939,
+      "text-insert": 2288127
+    }
+  },
+  "sheet": {
+    "question": "Do the writing sessions have a stamped event stream?",
+    "prediction": "Bind only.",
+    "source": "CoAuthor session logs, event names and timestamps only.",
+    "size": "1436 retained sessions from the earlier reconstruction.",
+    "columns": [
+      "Event",
+      "Stamped records",
+      "Sessions"
+    ],
+    "rows": [
+      [
+        "cursor-backward",
+        15398,
+        1308
+      ],
+      [
+        "cursor-forward",
+        21835,
+        1310
+      ],
+      [
+        "cursor-select",
+        6923,
+        1045
+      ],
+      [
+        "text-delete",
+        201939,
+        1436
+      ],
+      [
+        "text-insert",
+        2288127,
+        1436
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Inserts, deletions and cursor movement are present. The failed TP238 calibration bars the real tournament.",
+    "limit": "Coverage alone cannot establish states or transitions.",
+    "prior": "The existing nine intake exclusions remain. No timing fit or model comparison.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

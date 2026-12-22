@@ -21,3 +21,7 @@ Third issue. Both payloads preserve the second issue at `1176620` byte for byte 
 ## December 20, 2026
 
 [Sunday comparison](dec19c/04-close/INDEX.md) gives Ghost the transfer from single to multiple turns and Sounding Line the comparison of session and display weighting. Separate measured units, no pooling. Consumer acceptance remains unverified.
+
+## December 21, 2026
+
+[Round 43 binding](dec21a/01-bind/INDEX.md) identifies the 389 agreements and the sequence census for the two comparisons. Verify its operator pins at `d137a86`. The [current return](../../THEORY_RETURN_2026-12-21.md) records the calibration limits. The closing exchange is pending.

@@ -1,0 +1,154 @@
+{
+  "unit": "TP237-cal-person-deep",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b06",
+  "sourceReceiptPin": "6809156fc806669d94700b38d4326e163e5c1d2b79f992e585b434e0609281dd",
+  "queuePin": "b587e614c3540d0e0d6d9e7cf875590481ab3eb27210081bd03f113b8991947f",
+  "seconds": 8.008244276046753,
+  "aggregate": {
+    "cells": [
+      [
+        1,
+        1,
+        0,
+        100,
+        4,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        100,
+        7,
+        1
+      ],
+      [
+        1.5,
+        1.5,
+        0,
+        100,
+        7,
+        3
+      ],
+      [
+        1.25,
+        1,
+        0,
+        100,
+        100,
+        0
+      ],
+      [
+        1.5,
+        1,
+        0,
+        100,
+        100,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        100,
+        100,
+        0
+      ],
+      [
+        1,
+        1.5,
+        0,
+        100,
+        0,
+        100
+      ]
+    ],
+    "m": 5,
+    "n": 256,
+    "passed": false,
+    "rising": false,
+    "s_min": 1.25
+  },
+  "sheet": {
+    "question": "How often did the method recover a known change?",
+    "prediction": "Describe sensitivity and false calls.",
+    "source": "Wikipedia Talk Corpus via ConvoKit (CC BY-SA 4.0). Simulated or perturbed inputs only.",
+    "size": "100 sets per condition unless specified. Fresh draws under amendment JM.",
+    "columns": [
+      "Spread",
+      "Noise",
+      "Shift",
+      "Sets",
+      "Positive",
+      "Opposite"
+    ],
+    "rows": [
+      [
+        1,
+        1,
+        0,
+        100,
+        4,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        100,
+        7,
+        1
+      ],
+      [
+        1.5,
+        1.5,
+        0,
+        100,
+        7,
+        3
+      ],
+      [
+        1.25,
+        1,
+        0,
+        100,
+        100,
+        0
+      ],
+      [
+        1.5,
+        1,
+        0,
+        100,
+        100,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        100,
+        100,
+        0
+      ],
+      [
+        1,
+        1.5,
+        0,
+        100,
+        0,
+        100
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Expanded check failed. The three null rows gave 18 positives. The larger noise cell is separate. First planted level at 80% recovery was 1.25. Rising recovery test returned False.",
+    "limit": "These are precision checks on made data. They cannot change the original outcome or open a failed gate.",
+    "prior": "The original design and cutoffs apply proportionally to the expanded cells.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

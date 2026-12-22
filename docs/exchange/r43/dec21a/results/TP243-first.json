@@ -1,0 +1,249 @@
+{
+  "unit": "TP243-first",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w08",
+  "sourceReceiptPin": "9c2706ab21e7165e4fd2221f987903335c3f8911915e6de7da2d608e103b6c07",
+  "queuePin": "ae24ca023f0e6e55398b7d1d657848093e39d3e839be0a21afb6c89abad8b9af",
+  "seconds": 0.5806355476379395,
+  "aggregate": {
+    "reports": 6600,
+    "source": "first",
+    "splitter": "22b10b7b51089e71b7c503b488bd9e26a4cee8e6dcd28cb521af645652153bd4",
+    "table": {
+      "anger minus joy / final": {
+        "estimate": [
+          -0.00159399181090003,
+          -0.09165217629085391,
+          0.08221410982600094
+        ],
+        "reports": 210,
+        "writers": 89
+      },
+      "anger minus joy / slope": {
+        "suppressed": true
+      },
+      "anger minus joy / wps": {
+        "estimate": [
+          -0.11625923756199992,
+          -1.3016059287156945,
+          1.1077746007886264
+        ],
+        "reports": 210,
+        "writers": 89
+      },
+      "anger minus sadness / final": {
+        "estimate": [
+          -0.033378193024856104,
+          -0.11805123722070406,
+          0.0457999890115976
+        ],
+        "reports": 200,
+        "writers": 81
+      },
+      "anger minus sadness / slope": {
+        "suppressed": true
+      },
+      "anger minus sadness / wps": {
+        "estimate": [
+          -0.4428926226113825,
+          -1.655471389805643,
+          0.6953621718325783
+        ],
+        "reports": 200,
+        "writers": 81
+      },
+      "anger+fear minus joy+sadness / final": {
+        "estimate": [
+          -0.016964461756825477,
+          -0.05945668798375271,
+          0.022194639831913006
+        ],
+        "reports": 793,
+        "writers": 247
+      },
+      "anger+fear minus joy+sadness / slope": {
+        "suppressed": true
+      },
+      "anger+fear minus joy+sadness / wps": {
+        "estimate": [
+          -0.2785991406039854,
+          -0.8995139362993549,
+          0.31480074854573625
+        ],
+        "reports": 793,
+        "writers": 247
+      },
+      "fear minus joy / final": {
+        "estimate": [
+          -0.00800530141920611,
+          -0.059529938667982014,
+          0.04450698328741467
+        ],
+        "reports": 372,
+        "writers": 149
+      },
+      "fear minus joy / slope": {
+        "suppressed": true
+      },
+      "fear minus joy / wps": {
+        "estimate": [
+          -0.0412039923163369,
+          -0.9084514138805289,
+          0.7856742476358807
+        ],
+        "reports": 372,
+        "writers": 149
+      },
+      "fear minus sadness / final": {
+        "estimate": [
+          -0.031154059120384856,
+          -0.09313035560136397,
+          0.029733879886473087
+        ],
+        "reports": 299,
+        "writers": 120
+      },
+      "fear minus sadness / slope": {
+        "suppressed": true
+      },
+      "fear minus sadness / wps": {
+        "estimate": [
+          -0.2514660693616632,
+          -1.4590173202430943,
+          0.9552554985678757
+        ],
+        "reports": 299,
+        "writers": 120
+      }
+    }
+  },
+  "sheet": {
+    "question": "Do these writers use shorter sentences to recall anger or fear than joy or sadness?",
+    "prediction": "Compare reported anger and fear against sadness and joy, pooled and pairwise.",
+    "source": "Crowd-enVENT (CC BY 4.0). Author labels. No model channel labels.",
+    "size": "6600 source reports. Writer intercepts and log words held. 2,000 whole-writer resamples per contrast.",
+    "columns": [
+      "Label contrast",
+      "Measure",
+      "Writers",
+      "Reports",
+      "Estimate [95% interval]"
+    ],
+    "rows": [
+      [
+        "anger minus joy",
+        "final",
+        89,
+        210,
+        "-0.00159 [-0.09165, 0.08221]"
+      ],
+      [
+        "anger minus joy",
+        "slope",
+        "Withheld",
+        "—",
+        "Insufficient paired support"
+      ],
+      [
+        "anger minus joy",
+        "wps",
+        89,
+        210,
+        "-0.11626 [-1.30161, 1.10777]"
+      ],
+      [
+        "anger minus sadness",
+        "final",
+        81,
+        200,
+        "-0.03338 [-0.11805, 0.04580]"
+      ],
+      [
+        "anger minus sadness",
+        "slope",
+        "Withheld",
+        "—",
+        "Insufficient paired support"
+      ],
+      [
+        "anger minus sadness",
+        "wps",
+        81,
+        200,
+        "-0.44289 [-1.65547, 0.69536]"
+      ],
+      [
+        "anger+fear minus joy+sadness",
+        "final",
+        247,
+        793,
+        "-0.01696 [-0.05946, 0.02219]"
+      ],
+      [
+        "anger+fear minus joy+sadness",
+        "slope",
+        "Withheld",
+        "—",
+        "Insufficient paired support"
+      ],
+      [
+        "anger+fear minus joy+sadness",
+        "wps",
+        247,
+        793,
+        "-0.27860 [-0.89951, 0.31480]"
+      ],
+      [
+        "fear minus joy",
+        "final",
+        149,
+        372,
+        "-0.00801 [-0.05953, 0.04451]"
+      ],
+      [
+        "fear minus joy",
+        "slope",
+        "Withheld",
+        "—",
+        "Insufficient paired support"
+      ],
+      [
+        "fear minus joy",
+        "wps",
+        149,
+        372,
+        "-0.04120 [-0.90845, 0.78567]"
+      ],
+      [
+        "fear minus sadness",
+        "final",
+        120,
+        299,
+        "-0.03115 [-0.09313, 0.02973]"
+      ],
+      [
+        "fear minus sadness",
+        "slope",
+        "Withheld",
+        "—",
+        "Insufficient paired support"
+      ],
+      [
+        "fear minus sadness",
+        "wps",
+        120,
+        299,
+        "-0.25147 [-1.45902, 0.95526]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The pooled sentence length interval spans zero. No slope contrast had enough eligible writers.",
+    "limit": "Recall may bring some of a feeling back. The labels, setting and speakers differ from the talk comparison. These are unadjusted descriptive intervals.",
+    "prior": "Use only writers with support on both sides for each measure. Slope is a within-report rank correlation and requires four sentences with varying lengths. Final is a fraction. Same splitter as TP237.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

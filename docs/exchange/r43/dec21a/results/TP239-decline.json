@@ -1,0 +1,105 @@
+{
+  "unit": "TP239-decline",
+  "pacificDate": "2026-12-21",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b07",
+  "sourceReceiptPin": "68d71f2e99d55f8ac7a3a8828e99e9a19131a0ebcd8bf94b3aa0cbb46be205cd",
+  "queuePin": "32ca33ef7315ba87e01e6ad6598b78fe4afabce213ed092cc2b659d47278d1ef",
+  "seconds": 0.03307461738586426,
+  "aggregate": {
+    "1": {
+      "all": [
+        1360,
+        0.26691176470588235,
+        0.24338235294117647,
+        0.29191176470588237
+      ],
+      "route": {
+        "difference": [
+          0.03937181403549117,
+          -0.011145366218236176,
+          0.0879256736039247
+        ],
+        "one": [
+          468,
+          0.29273504273504275,
+          0.25213675213675213,
+          0.3333333333333333
+        ],
+        "zero": [
+          892,
+          0.2533632286995516,
+          0.22533632286995517,
+          0.2825112107623318
+        ]
+      }
+    },
+    "2": {
+      "all": [
+        1294,
+        0.2511591962905719,
+        0.22720247295208656,
+        0.2743431221020093
+      ],
+      "route": {
+        "difference": [
+          0.018618754335442383,
+          -0.028500015765245017,
+          0.0701161898555903
+        ],
+        "one": [
+          452,
+          0.26327433628318586,
+          0.2234513274336283,
+          0.3030973451327434
+        ],
+        "zero": [
+          842,
+          0.24465558194774348,
+          0.21496437054631828,
+          0.27315914489311166
+        ]
+      }
+    }
+  },
+  "sheet": {
+    "question": "Who wins when exactly one side declines?",
+    "prediction": "Descriptive comparison. The intervals use 2,000 whole-battle draws.",
+    "source": "Two Arena draws, 20,000 ballots each. TP228 exclusions for decisive comparisons. Q84 and Q90 supply finish and learning codes. Missing answers remain missing.",
+    "size": "Only decisive, unequal answers with nonempty turns enter the vote comparisons.",
+    "columns": [
+      "Draw",
+      "Contrast",
+      "All",
+      "Yes",
+      "No",
+      "Yes minus no [95% interval]"
+    ],
+    "rows": [
+      [
+        "1",
+        "Route offered",
+        "1,360 battles, 0.2669 [0.2434, 0.2919]",
+        "468 battles, 0.2927 [0.2521, 0.3333]",
+        "892 battles, 0.2534 [0.2253, 0.2825]",
+        "+0.0394 [-0.0111, +0.0879]"
+      ],
+      [
+        "2",
+        "Route offered",
+        "1,294 battles, 0.2512 [0.2272, 0.2743]",
+        "452 battles, 0.2633 [0.2235, 0.3031]",
+        "842 battles, 0.2447 [0.2150, 0.2732]",
+        "+0.0186 [-0.0285, +0.0701]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Shares count wins for the sole marked side. Splits need an observed group. Raw shares do not adjust for length.",
+    "limit": "One vote per dialogue. Both draws have been examined before. No human judged the literal marks. Offering a route can also mean writing a longer answer. A vote cannot show later benefit.",
+    "prior": "The original Q78 gate and job B together cover 36,263 of 40,000 sides. Q90 covers 36,204 sides on draw two. TP162 supported descriptive use only.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}
