@@ -175,6 +175,79 @@ def reader(w, root, job, guard):
     return dict(**result, binding=lane.pin(dest / "binding.json"), **proof)
 
 
+def check_resume(root, plan, owner):
+    """Admit A alone after a reboot, under the GPU lease and a fresh block."""
+    proof = plan["resume"]
+    parent = root / "dec21a-g01"
+    require(plan["block"] != parent.name and plan["units"] == ["A"], "Resume A only")
+    rapid_gpu.require_pin(parent / "plan.json", proof["parentPlan"])
+    original = lane.read(parent / "plan.json")
+    original_owner = lane.read(parent / "owner.json")
+    launch = lane.read(parent / "launch.json")
+    active = lane.read(parent / "active.json")
+    require(
+        original["identity"] == plan["identity"]
+        and original["packet"] == plan["packet"]
+        and original["refs"] == plan["refs"]
+        and original["units"] == ["B", "A"]
+        and original_owner == launch["owner"] == active["owner"]
+        and launch["plan"] == active["plan"] == proof["parentPlan"]
+        and active["unit"] == "A"
+        and original_owner["bootId"] != owner["bootId"],
+        "Original worker did not end on the previous boot",
+    )
+    for name, pin in original["scripts"].items():
+        rapid_gpu.require_pin(parent / name, pin)
+    completed = root / "results/B.json"
+    rapid_gpu.require_pin(completed, proof["bReceipt"])
+    saved = lane.read(completed)
+    require(
+        saved["block"] == parent.name
+        and saved["owner"] == original_owner
+        and saved["plan"] == proof["parentPlan"],
+        "Invalid B handoff",
+    )
+    rapid_gpu.require_pin(root / "reader/B/arm/rows.jsonl", saved["result"]["rowsPin"])
+    folder = root / "reader/A"
+    arm = folder / "arm"
+    require(
+        not (root / "results/A.json").exists() and not (arm / "done.json").exists(),
+        "A is complete",
+    )
+    rapid_gpu.require_pin(folder / "binding.json", proof["binding"])
+    rapid_gpu.require_pin(arm / "protocol.json", proof["protocol"])
+    rows = arm / "rows.jsonl"
+    rapid_gpu.require_pin(rows, proof["prefixPin"])
+    with rows.open("rb") as stream:
+        count = valid = 0
+        for line in stream:
+            require(line.endswith(b"\n"), "Incomplete ledger row")
+            item = json.loads(line)
+            require(
+                item["index"] == count and item["binding"] == proof["protocol"],
+                "Prefix order or binding changed",
+            )
+            count += 1
+            valid += item["values"] is not None
+    require(
+        0 < count == proof["rows"] < lane.read(folder / "binding.json")["count"]
+        and valid == proof["valid"]
+        and lane.read(arm / "progress.json")["rows"] <= count,
+        "Resume coverage changed",
+    )
+    # reader() reconstructs the exact roster and rate.arm checks every ID before
+    # appending. Preserve the previous progress marker separately from that log.
+    lane.write(
+        root / plan["block"] / "recovery.json",
+        {
+            "owner": owner,
+            "previousOwner": original_owner,
+            "previousProgress": lane.read(arm / "progress.json"),
+            "verified": proof,
+        },
+    )
+
+
 def run(root, block):
     w = root.parent.parent / "week-20261129"
     out = root / block
@@ -189,7 +262,7 @@ def run(root, block):
         rapid_gpu.require_pin(out / f, h)
     gpu = plan["lane"] == "gpu"
     require(
-        (gpu and plan["units"] == ["B", "A"])
+        (gpu and plan["units"] == (["A"] if "resume" in plan else ["B", "A"]))
         or (plan["lane"] == "cpu" and all(x.startswith("TP") for x in plan["units"])),
         "Lane mismatch",
     )
@@ -236,6 +309,9 @@ def run(root, block):
             if host.available() < 14 or host.c_resident():
                 raise lane.Busy("Spark admission")
             with lane.core.Guard(out, 0, deadline=float("inf")) as thermal:
+                if gpu and "resume" in plan:
+                    controls.check()
+                    check_resume(root, plan, owner)
                 for unit in plan["units"]:
                     controls.check()
                     dest = root / "results" / (unit + ".json")
