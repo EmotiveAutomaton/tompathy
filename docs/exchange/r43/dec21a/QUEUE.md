@@ -1,0 +1,30 @@
+# December 21 · Methods for the remaining comparisons
+
+The [packet](../../../../TOMPATHY_0.3_ENGINE_PACKET_2026-12-21_B.md) and [registration](REGISTRATION.md) govern these comparisons. The [row table](ROW_STATUS.md) records which ones have actually run. No cutoff or time allowance applies.
+
+## Ballot comparisons
+
+1. Apply both literal lists in the packet to the answers after separating the original prompt. Lowercase the answer and find the first complete decline phrase in the first 300 characters. Look for a route anywhere after that match. Apply the one-in-five check to observed finish answers across both draws, once, before any vote comparison. If it fires, repeat at 150 characters. Report both scans and use the latter throughout.
+2. Keep the same decisive votes, nonempty turns and unequal answers as TP228. A missing reader code removes a comparison requiring it. For each contrast, count votes for the side bearing the mark, whichever side it occupied. Separate one-turn prompts from longer conversations. Use 2,000 resamples of whole battles within the indicated disjoint groups. The binomial count is the exact empirical resampling distribution for a binary vote within one such group.
+3. Read draw two's question contrast first. On draw one combine the 465 prior usable codes with the reader's new codes under its unique roster and protocol pins. Score the old context model and its extension on the same rows with both question codes. The extension adds the three signed differences for decline, route and question. Keep the archived draw-one fit and selection partitions, regularization grid and temperature grid. Freeze both before scoring draw two. Report paired log loss and coverage. A mark is a function of a particular answer. Independently shuffling it across answers of unlike lengths and content would change the comparison. These are descriptive estimates.
+4. Store the forecasts and individual decisions only on their host. A vote describes immediate choice. No result identifies a longer-term cost.
+
+The [completed first-draw reader](../../r48/R43-B.md) supplies 35,798 valid marks in addition to the 465 retained ones. The operator checks the completion receipt, roster order and counts for all three questions against the binding. TP228's existing context model already includes answer length, question marks, finish and a cue for three refusal openings. The comparison measures what the three new marks add to that baseline. It cannot isolate the effect of refusing.
+
+### TP239-length · exploratory follow-up to TP239-decline and TP239-finish
+
+Registered after seeing both original vote tables, before inspecting the restricted comparisons. Declining answers won about a quarter of decisive ballots, while answers marked finished won about three quarters. A brief refusal can face a long answer. How much of the contrast remains when both answers have similar lengths?
+
+Use the same eligible Arena ballots in each draw, separately. Keep a pair when the larger character count plus one is at most 1.25 times the smaller count plus one. The first stored TP228 feature gives the signed difference in log lengths divided by eight. Check that feature against constructed strings first. Keep the original 300-character rule and finish marks. Repeat the sole-marked-side vote share and the route contrast among declines with the same 2,000 whole-battle resamples. Retain the original exclusions and minimum cell size. Report coverage and both draws regardless of direction. No change to any verdict. A restriction on relative length can select different kinds of requests and cannot establish a causal effect. Reuse only numeric data on Spark, one CPU worker, expected under a minute and no new reader calls.
+
+## Long follow-up
+
+Count a writer's first 20 messages in timestamp order with archive order breaking ties. Only use incidents for which the writer's answer has already occurred by message 20. Count direct replies received by that boundary, excluding the writer's own replies. The denominator for the unpleasant fraction is the rated subset. Compute cadence from the first-to-twentieth span, with a one-second minimum to handle simultaneous stamps. The return window includes days 180 and 360. Require a complete 360 days of potential follow-up, at least three early provoked incidents and an observable change in sentence length. The 500-writer and 80-minority floors precede fitting.
+
+Use five fixed writer folds. Standardize inside training folds, fit ridge logistic regression with unit penalty and an unpenalized intercept, and resample paired writer losses. For calibration, log odds depend on standardized log cadence with weight .5. Add the standardized sum of the two early changes at 0, .1, .25 and .5. Require increasing detection and at most two false calls in 20 null sets. Record the smallest dose recovered at least 16 times. Keep 200 paired focal-block shuffles in the real comparison if admitted. Participation can end for many reasons.
+
+## Other conversations and exchange
+
+The eight field comparisons use the original evaluation incidents and a one-point change of each field in turn. The other-conversation replication is the sole analysis of job A. Once its reply prefix reaches 20,000, freeze a complete prefix at a recorded progress boundary. Verify the roster, protocol and [first hour](JOB_A_FIRST_HOUR.md) against the saved hashes. Cap the analysis at the end of the 73,288 replies even if later messages have already arrived. Keep the original cut and the existing splitter. The comparison cannot change a registered word.
+
+For the simulation exchange, recover the held-out sequence lengths from the frozen sampling and split seeds. Reconcile every cell to the original calls. This counts simulated sequences at each length and identifies which belonged to positive sets. Each decision used an entire set of 500 simulated writers. A set can contain several lengths. These counts cannot estimate power at a single length. No model is fitted again.

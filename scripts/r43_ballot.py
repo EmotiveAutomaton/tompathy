@@ -279,7 +279,67 @@ def model(w, root, a, question, check):
     }
 
 
+def similar_lengths(x):
+    # TP228 stores (log1p(characters A) - log1p(characters B)) / 8.
+    delta = x[:, 0].toarray().ravel() * 8
+    assert np.isfinite(delta).all()
+    return np.abs(delta) <= np.log(1.25) + 1e-12
+
+
+def length_check(w, root, check):
+    from w39_dec19c_policy import design, matrix
+
+    test, _ = matrix(
+        [
+            {
+                "a": "a" * a,
+                "b": "b" * b,
+                "prompt": "test",
+                "turns": 1,
+                "y": 1,
+                "finish": [0, 1],
+            }
+            for a, b in [(7, 9), (9, 7), (7, 10), (10, 7), (20, 20)]
+        ]
+    )
+    assert similar_lengths(test).tolist() == [True, True, False, False, True]
+    folder = root / "results"
+    rule = folder / "TP239-rule.json"
+    assert (
+        lane.pin(rule)
+        == "74b9d3580b7f686b94a0c0b3e876cd4dcb67ddf0a9b906daa8d383ba6b8f7435"
+    )
+    assert lane.pin(folder / "TP239-bind.json") == DRAW_BIND
+    saved = lane.read(rule)["result"]
+    assert saved["window"] == 300
+    assert lane.pin(w / "cards/TP228-arena/parts.json") == saved["source"]
+    file = root / "TP239-side.npz"
+    assert lane.pin(file) == saved["pin"]
+    x, meta = design(w, check)
+    matched = similar_lengths(x)
+    result = {}
+    with np.load(file, allow_pickle=False) as data:
+        assert np.array_equal(data["m"], meta)
+        for j in (0, 1):
+            check()
+            sl = slice(j * 20000, (j + 1) * 20000)
+            ok = data["ok"][sl] & matched[sl]
+            y = meta[sl, 0][ok]
+            tag = "TP239-length-" + str(j + 1)
+            result[str(j + 1)] = {
+                "retained": int(ok.sum()),
+                "decline": contest(
+                    y, data["d"][sl][ok], {"route": data["r"][sl][ok]}, tag + "-d"
+                ),
+                "finish": contest(y, data["f"][sl][ok], {}, tag + "-f"),
+            }
+    return result
+
+
 def compute(w, root, unit, check):
+    if unit == "TP239-length":
+        fixture()
+        return length_check(w, root, check)
     if unit == "TP239-rule":
         fixture()
         return bind(w, root, check)
