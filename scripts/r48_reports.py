@@ -106,7 +106,12 @@ class Report:
             self.code,
         ):
             limit_label += "\n\nLimit:"
-        return f"""# {self.code} · {self.question}
+        preamble = (
+            "This is a demonstration in authored text, not evidence about people.\n\n"
+            if self.code == "R43-TP244"
+            else ""
+        )
+        return f"""{preamble}# {self.code} · {self.question}
 
 **1. Question and prediction.** {self.question} {self.prediction}
 

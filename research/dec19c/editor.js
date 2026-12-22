@@ -68,4 +68,26 @@ async function openLab(){
  $("reset").onclick=()=>{s=initial(0);history=[];render();};
  render();
 }
-openLab().catch(()=>{$("mode").textContent="Examples unavailable. Reload the local server."});
+function openShortcuts(examples){
+ const chooser=$("case");
+ examples.forEach((example,i)=>chooser.add(new Option(String(i+1)+" / "+examples.length,i)));
+ function show(){
+   const row=examples[chooser.selectedIndex];
+   $("subject").textContent=row.subject;
+   $("draft").textContent=row.draft;
+   $("target").textContent="Required action · "+row.target+"  /  Available answer · "+row.selected;
+   $("answers").replaceChildren(...row.answers.map(item=>{
+     const box=document.createElement("article"), title=document.createElement("strong"),
+           text=document.createElement("p"), mark=document.createElement("small");
+     title.textContent=item.label;
+     text.textContent=item.reply;
+     mark.textContent=item.action+" · "+(item.match?"Matches the requested action":"Does not match the requested action");
+     box.append(title,text,mark);
+     return box;
+   }));
+ }
+ chooser.onchange=show;
+ show();
+}
+if($("shortcuts"))openShortcuts(JSON.parse($("shortcuts").textContent));
+else openLab().catch(()=>{$("mode").textContent="Examples unavailable. Reload the local server."});

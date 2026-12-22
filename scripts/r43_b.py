@@ -273,6 +273,18 @@ cache = {}
 
 
 def compute(w, root, unit, check):
+    if unit.startswith("TP239-") and unit != "TP239-bind":
+        import r43_ballot
+
+        return r43_ballot.compute(w, root, unit, check)
+    if unit.startswith("TP242-") or unit in (
+        "TP237-fields",
+        "TP237-other-A",
+        "TP238-lengths",
+    ):
+        import r43_follow
+
+        return r43_follow.run(w, root, unit, check)
     if unit in ("TP238-cal", "TP238-cal-deep"):
         import r43_modes
 

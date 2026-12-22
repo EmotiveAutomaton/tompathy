@@ -229,6 +229,22 @@ def compute(w, root, name, check):
         return negotiation(w, check)[0]
     if name == "TP243-bind":
         return bind243(w)
+    if name in ("TP243-first", "TP243-second"):
+        from r43_event import event
+
+        return event(w, root, name, check, recalled)
+    if name == "TP238-session-bind":
+        from r43_event import session
+
+        return session(w, root, check)
+    if name == "TP244":
+        from r43_demo import run as demo
+
+        return demo(root, check)
+    if name.startswith("TP241-"):
+        from r43_trade import run as trade
+
+        return trade(w, root, name, check, negotiation)
     raise ValueError(name)
 
 
