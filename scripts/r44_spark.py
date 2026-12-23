@@ -1,0 +1,132 @@
+"""Single admitted dec22a lane on Spark. Historical snapshots supply code and inputs only."""
+
+import os
+import sys
+import time
+from pathlib import Path
+
+import day_topic_spark as host
+import r44_lock as lock
+import rapid_gpu
+import word_table_lane as lane
+
+
+def require(ok, reason):
+    if not ok:
+        raise ValueError(reason)
+
+
+def run(root, block):
+    w = root.parent.parent / "week-20261129"
+    out = root / block
+    plan = lane.read(out / "plan.json")
+    require(
+        plan["block"] == block
+        and plan["packet"] == lock.PACKET
+        and plan["identity"] == lock.IDENTITY,
+        "Plan mismatch",
+    )
+    for f, h in plan["scripts"].items():
+        rapid_gpu.require_pin(out / f, h)
+    require(
+        plan["lane"] == "cpu" and all(x.startswith("TP") for x in plan["units"]),
+        "CPU only",
+    )
+    lock.check(root, block, [w])
+    os.umask(0o077)
+    os.sched_setaffinity(0, {min(os.sched_getaffinity(0))})
+    if os.getpriority(os.PRIO_PROCESS, 0) < 10:
+        os.setpriority(os.PRIO_PROCESS, 0, 10)
+    shared = host.LOCK
+    owner = lane.identity()
+    started = time.time()
+
+    class Controls:
+        def check(self):
+            lock.check(
+                root,
+                block,
+                [
+                    w,
+                    w / "week42",
+                    host.DAY,
+                    host.OLD,
+                    *(
+                        w.parent / x
+                        for x in (
+                            "week-20261122",
+                            "person-teacher-20261121",
+                            "person-teacher-20261121/cb",
+                            "word-table-20261120",
+                        )
+                    ),
+                ],
+            )
+            thermal.check()
+            if host.available() < 8:
+                raise lane.Busy("Spark RAM floor")
+
+    controls = Controls()
+    with lane.lease(shared):
+        require(not (out / "owner.json").exists(), "Block already ran")
+        lane.write(out / "owner.json", owner)
+        try:
+            if host.available() < 14 or host.c_resident():
+                raise lane.Busy("Spark admission")
+            with lane.core.Guard(out, 0, deadline=float("inf")) as thermal:
+                for unit in plan["units"]:
+                    controls.check()
+                    dest = root / "results" / (unit + ".json")
+                    require(not dest.exists(), "Completed unit")
+                    begin = time.time()
+                    lane.write(
+                        out / "active.json",
+                        {
+                            "unit": unit,
+                            "started": begin,
+                            "owner": owner,
+                            "plan": lane.pin(out / "plan.json"),
+                        },
+                    )
+                    import r44_b
+
+                    res = r44_b.compute(w, root, unit, controls.check)
+                    controls.check()
+                    lane.write(
+                        dest,
+                        {
+                            "identity": lock.IDENTITY,
+                            "block": block,
+                            "unit": unit,
+                            "owner": owner,
+                            "plan": lane.pin(out / "plan.json"),
+                            "started": begin,
+                            "ended": time.time(),
+                            "result": res,
+                        },
+                    )
+            lane.write(
+                out / "done.json",
+                {"owner": owner, "started": started, "ended": time.time()},
+            )
+        except BaseException as exc:
+            lane.write(
+                out / "failed.json",
+                {"owner": owner, "error": type(exc).__name__, "at": time.time()},
+            )
+            raise
+        finally:
+            lane.write(out / "exiting.json", {"owner": owner, "at": time.time()})
+
+
+if __name__ == "__main__":
+    folder = Path(sys.argv[1]) / sys.argv[2]
+    try:
+        run(Path(sys.argv[1]), sys.argv[2])
+    finally:
+        if (folder / "exiting.json").exists() and lane.read(folder / "exiting.json")[
+            "owner"
+        ] == lane.identity():
+            lane.write(
+                folder / "released.json", {"owner": lane.identity(), "at": time.time()}
+            )
