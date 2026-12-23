@@ -1,0 +1,45 @@
+{
+  "unit": "TP247-parity",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b10",
+  "queuePin": "b08a5ef4034fccc285f0319d356a19f364e74bdfab44ed619d2463aad6a1d69c",
+  "sourceReceiptPin": "dfd53639153da1f02e74b7baed9a698e04d731577effa0828f1a2bedd98eb127",
+  "seconds": 0.07567930221557617,
+  "aggregate": {
+    "difference": 5.204170427930421e-17,
+    "recomputed": 0.003465851494191599,
+    "rows": 1530,
+    "tolerance": 1e-06
+  },
+  "sheet": {
+    "question": "Does direct least squares recover the registered coefficient?",
+    "prediction": "Reserve 4. Recompute only the point estimate.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Frozen Q33 and Q80/81/93 readings.",
+    "size": "Rebuild the design from held rows and use NumPy least squares instead of cluster cross-products.",
+    "columns": [
+      "Rows",
+      "Recomputed",
+      "Absolute gap",
+      "Tolerance"
+    ],
+    "rows": [
+      [
+        1530,
+        0.003465851494191599,
+        "5.2e-17",
+        "1e-6"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Agreement is within the registered tolerance.",
+    "limit": "Numerical agreement does not establish a causal interpretation.",
+    "prior": "Both implementations share the bound row definitions. No new reader scores.",
+    "decision": "Leave the lead unchanged.",
+    "gate": "Independent numerical audit, tolerance 1e-6.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

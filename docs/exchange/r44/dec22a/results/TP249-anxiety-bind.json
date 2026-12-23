@@ -1,0 +1,51 @@
+{
+  "unit": "TP249-anxiety-bind",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-w02",
+  "queuePin": "886586f8fb18177e51eed069c48b231e7483e26d9a92a79b6d6262857f1cc83a",
+  "sourceReceiptPin": "55970ca18ad1a27044dd1b336b82b1c38af9834ba94d7b9ba2d1d475dc73403c",
+  "seconds": 1.059539556503296,
+  "aggregate": {
+    "crowd": 6600,
+    "crowdWriters": 2379,
+    "directAnxiety": false,
+    "labels": 7,
+    "reason": "ISEAR has seven assigned feelings. It cannot supply a separate anxiety or worry rating.",
+    "reports": 7666,
+    "writers": 1096
+  },
+  "sheet": {
+    "question": "Does ISEAR separate anxiety from fear?",
+    "prediction": "Registered binding. No outcome comparison.",
+    "source": "ISEAR and Crowd-enVENT.",
+    "size": "Use only the held feeling and response projections.",
+    "columns": [
+      "Panel",
+      "Reports",
+      "Writers"
+    ],
+    "rows": [
+      [
+        "ISEAR",
+        7666,
+        1096
+      ],
+      [
+        "Crowd-enVENT",
+        6600,
+        2379
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "ISEAR has seven assigned feelings and no separate anxiety rating.",
+    "limit": "The labels describe recalled events.",
+    "prior": "Do not infer anxiety from the wording of a fear report.",
+    "decision": "Use the direct Worry Waves ratings on Spark where eligible.",
+    "gate": "This binding precedes calibration.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

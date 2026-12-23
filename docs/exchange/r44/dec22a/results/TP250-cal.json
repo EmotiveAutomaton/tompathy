@@ -1,0 +1,72 @@
+{
+  "unit": "TP250-cal",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b03",
+  "queuePin": "acbb1a2419b0a8aa8ec4b6ab61f344b2ff7f3b6e78f85613c1cea0b70414c568",
+  "sourceReceiptPin": "2819015c33f65514ac1eadf024198ab34d1eb8b08f59e60cee284bff4d963de1",
+  "seconds": 3.9659745693206787,
+  "aggregate": {
+    "calls": {
+      "0.15": 0,
+      "0.3": 18,
+      "0.5": 20,
+      "shift": 0,
+      "speaker": 0
+    },
+    "first100": {},
+    "nullN": 100,
+    "passDose": true,
+    "passNull": true,
+    "sMin": 0.3,
+    "singleSeconds": 0.015513592996285297
+  },
+  "sheet": {
+    "question": "Does the method reject its competing explanations?",
+    "prediction": "Registered confound check under KD.",
+    "source": "Generated outcomes, dec22a random seeds.",
+    "size": "The first panel took 0.01551 seconds. Numeric rows give planted magnitudes.",
+    "columns": [
+      "World or dose",
+      "Calls",
+      "Trials"
+    ],
+    "rows": [
+      [
+        "shift",
+        0,
+        100
+      ],
+      [
+        "speaker",
+        0,
+        100
+      ],
+      [
+        "0.15",
+        0,
+        20
+      ],
+      [
+        "0.3",
+        18,
+        20
+      ],
+      [
+        "0.5",
+        20,
+        20
+      ]
+    ],
+    "verdict": "Calibration",
+    "headline": "At least 16 recoveries in 20 first occur at 0.3.",
+    "limit": "Recovery in a made world establishes performance only for that construction.",
+    "prior": "Fixed pairs are compared with rotated meeting pressure and deranged listener identity. Each panel contains 100 four-person meetings.",
+    "decision": "No change to a real-data verdict. Separate real evidence is required.",
+    "gate": "Each null must stay at or below one in ten. This check cleared the ceiling.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit": "TP248-tally",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b06",
+  "queuePin": "18ee08493d9324e60be651a80acccedab7f1b4e774a5b4db4331df60e023757a",
+  "sourceReceiptPin": "340d6b5085d9c98e9d156b1de46f1adc0877f832dca4a010906cf7ccc4996826",
+  "seconds": 0.0041656494140625,
+  "aggregate": {
+    "eligible": false,
+    "reason": "Below 200 discordant battles per draw after permitted widening.",
+    "votesOpened": false
+  },
+  "sheet": {
+    "question": "Do two routes beat one on a first vote?",
+    "prediction": "Registered description.",
+    "source": "LMArena and the proposed HH transfer.",
+    "size": "Two previously exposed panels of 20,000 battles. Both opening widths fail support.",
+    "columns": [
+      "Width",
+      "Floor",
+      "Usable contrast"
+    ],
+    "rows": [
+      [
+        240,
+        200,
+        "Unavailable"
+      ],
+      [
+        360,
+        200,
+        "Unavailable"
+      ]
+    ],
+    "verdict": "Could not say",
+    "headline": "No eligible comparison or trained transfer model. No votes opened.",
+    "limit": "No effect on voters can be estimated.",
+    "prior": "Neither model identity nor markdown adjustment can restore missing discordant comparisons.",
+    "decision": "Demonstrate the response without changing the template default.",
+    "gate": "Spline 3/100, swap 1/100. At +.15 log odds only 12/20 recovered.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

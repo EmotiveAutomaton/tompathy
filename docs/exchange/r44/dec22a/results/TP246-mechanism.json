@@ -1,0 +1,128 @@
+{
+  "unit": "TP246-mechanism",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b08",
+  "queuePin": "4491c7af7d21c428c5a9a0d75d6b45023dfb6483f74504e0643ab8a916f99a0a",
+  "sourceReceiptPin": "3cc616ac8ac27bceec34ef5efe629550b6319411c1c365c44e359ba8bee44a9c",
+  "seconds": 0.8615422248840332,
+  "aggregate": {
+    "all": {
+      "clusters": 114,
+      "estimate": [
+        0.19165874414600143
+      ],
+      "interval": [
+        [
+          0.08191907534725111,
+          0.3115621516790493
+        ]
+      ],
+      "n": 31074,
+      "tail": [
+        0.0004997501249375312
+      ]
+    },
+    "ami": {
+      "clusters": 85,
+      "estimate": [
+        0.1421580275553812
+      ],
+      "interval": [
+        [
+          -0.005377134825231675,
+          0.2820259657396138
+        ]
+      ],
+      "n": 12738,
+      "tail": [
+        0.02948525737131434
+      ]
+    },
+    "icsi": {
+      "clusters": 29,
+      "estimate": [
+        0.26058328578195267
+      ],
+      "interval": [
+        [
+          0.0970036234866251,
+          0.48083223610408526
+        ]
+      ],
+      "n": 18336,
+      "tail": [
+        0.001999000499750125
+      ]
+    },
+    "multi": {
+      "clusters": 85,
+      "estimate": [
+        0.2218937371154161
+      ],
+      "interval": [
+        [
+          0.1175613659892136,
+          0.32561145206065606
+        ]
+      ],
+      "n": 19794,
+      "tail": [
+        0.0004997501249375312
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Do disagreement and overlap point in different directions within the same speakers?",
+    "prediction": "Exploratory follow-up to TP246-split, registered separately after seeing the signs.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "Require three examples of each single event and routine speech. Model both events separately and include an indicator for their joint occurrence. 2,000 stratified speaker refits.",
+    "columns": [
+      "Subset",
+      "Speakers",
+      "Difference in words per active second",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "all",
+        114,
+        0.19165874414600143,
+        0.08191907534725111,
+        0.3115621516790493
+      ],
+      [
+        "ami",
+        85,
+        0.1421580275553812,
+        -0.005377134825231675,
+        0.2820259657396138
+      ],
+      [
+        "icsi",
+        29,
+        0.26058328578195267,
+        0.0970036234866251,
+        0.48083223610408526
+      ],
+      [
+        "multi",
+        85,
+        0.2218937371154161,
+        0.1175613659892136,
+        0.32561145206065606
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Disagreement without overlap precedes faster speech than overlap alone. The difference persists after excluding one-word replies.",
+    "limit": "The contrast does not identify why the speaker changed pace.",
+    "prior": "Prior and partner pace, partner word count and quarter of the meeting enter all rows. AMI alone includes zero. This comparison was prompted by TP246-split.",
+    "decision": "Keep interruption and explicit disagreement separate in future analyses. The registered finding against acceleration stands.",
+    "gate": "Parent controls 2/50 and 4/50. No new decision threshold.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

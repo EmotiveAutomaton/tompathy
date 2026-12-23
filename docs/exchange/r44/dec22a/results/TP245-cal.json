@@ -1,0 +1,79 @@
+{
+  "unit": "TP245-cal",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-w03",
+  "queuePin": "a45a3c15ac283d688f7ffbce00f46fd038549e9b539d3c3a07a16d6be2e4c58f",
+  "sourceReceiptPin": "d1c88e5d6c8c6c4c5dea6848d13349bf0664b36065fa4e0047ca45c3b3442c60",
+  "seconds": 2.384936809539795,
+  "aggregate": {
+    "calls": {
+      "0.1": 1,
+      "0.25": 15,
+      "0.45": 20,
+      "lexical": 2,
+      "timbre": 0
+    },
+    "first100": {},
+    "meanGain": {
+      "0.1": -0.014179730666738355,
+      "0.25": 0.01494867735644326,
+      "0.45": 0.07928132532810506,
+      "lexical": -0.023553253916528447,
+      "timbre": -0.012828867273367057
+    },
+    "nullN": 50,
+    "passDose": true,
+    "passNull": true,
+    "sMin": 0.45,
+    "singleSeconds": 0.021943600004306063
+  },
+  "sheet": {
+    "question": "Does the method reject its competing explanations?",
+    "prediction": "Registered confound check under KD.",
+    "source": "Generated outcomes, dec22a random seeds.",
+    "size": "The first panel took 0.02194 seconds. Numeric rows give planted magnitudes.",
+    "columns": [
+      "World or dose",
+      "Calls",
+      "Trials"
+    ],
+    "rows": [
+      [
+        "lexical",
+        2,
+        50
+      ],
+      [
+        "timbre",
+        0,
+        50
+      ],
+      [
+        "0.1",
+        1,
+        20
+      ],
+      [
+        "0.25",
+        15,
+        20
+      ],
+      [
+        "0.45",
+        20,
+        20
+      ]
+    ],
+    "verdict": "Calibration",
+    "headline": "At least 16 recoveries in 20 first occur at 0.45.",
+    "limit": "Recovery in a made world establishes performance only for that construction.",
+    "prior": "Each panel uses one continuous surrogate response, without simulating joint reliability of two human ratings. The four heads use five held folds, a compact rank-12 isometry for text, 16 acoustic dimensions and a training-only projection. The observed fold sizes and repeated speakers are retained.",
+    "decision": "No change to a real-data verdict. Separate real evidence is required.",
+    "gate": "Each null must stay at or below one in ten. This check cleared the ceiling.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

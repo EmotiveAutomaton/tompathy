@@ -1,0 +1,84 @@
+{
+  "unit": "TP247-cal",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b03",
+  "queuePin": "acbb1a2419b0a8aa8ec4b6ab61f344b2ff7f3b6e78f85613c1cea0b70414c568",
+  "sourceReceiptPin": "7e80c9f67078a93344a586431b658bd968ec3c4d3aee028fb955213ad44d7ca8",
+  "seconds": 0.18767762184143066,
+  "aggregate": {
+    "calls": {
+      "0.05": 5,
+      "0.1": 10,
+      "0.2": 17,
+      "0.35": 20,
+      "activity": 2,
+      "quotation": 0,
+      "shuffle": 4
+    },
+    "first100": {},
+    "nullN": 100,
+    "passDose": true,
+    "passNull": true,
+    "sMin": 0.2,
+    "singleSeconds": 0.00066522101406008
+  },
+  "sheet": {
+    "question": "Does the method reject its competing explanations?",
+    "prediction": "Registered confound check under KD.",
+    "source": "Generated outcomes, dec22a random seeds.",
+    "size": "The first panel took 0.00067 seconds. Numeric rows give planted magnitudes.",
+    "columns": [
+      "World or dose",
+      "Calls",
+      "Trials"
+    ],
+    "rows": [
+      [
+        "activity",
+        2,
+        100
+      ],
+      [
+        "quotation",
+        0,
+        100
+      ],
+      [
+        "shuffle",
+        4,
+        100
+      ],
+      [
+        "0.05",
+        5,
+        20
+      ],
+      [
+        "0.1",
+        10,
+        20
+      ],
+      [
+        "0.2",
+        17,
+        20
+      ],
+      [
+        "0.35",
+        20,
+        20
+      ]
+    ],
+    "verdict": "Calibration",
+    "headline": "At least 16 recoveries in 20 first occur at 0.2.",
+    "limit": "Recovery in a made world establishes performance only for that construction.",
+    "prior": "Quote control uses injected lines with a deterministic stripping check. It tests preprocessing, not the frozen reader. Real rows containing recognized quotations were excluded. The additional .05 SD dose fills the fourth set of 20 plants.",
+    "decision": "No change to a real-data verdict. Separate real evidence is required.",
+    "gate": "Each null must stay at or below one in ten. This check cleared the ceiling.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

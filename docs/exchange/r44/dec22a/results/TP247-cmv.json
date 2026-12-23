@@ -1,0 +1,60 @@
+{
+  "unit": "TP247-cmv",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b07",
+  "queuePin": "25e877a5f5811712dbb9e60afb3286395221c2d523b7ed44c09b09e764db8cff",
+  "sourceReceiptPin": "57025ba2450f9cf9843a6c7ee6199a2327e7341815257e90d7ed986857c21a50",
+  "seconds": 12.17734670639038,
+  "aggregate": {
+    "effect": {
+      "clusters": 1418,
+      "estimate": [
+        0.015341409567258822
+      ],
+      "interval": [
+        [
+          0.0007303487823520033,
+          0.029947579955579725
+        ]
+      ],
+      "n": 6369,
+      "tail": [
+        0.020989505247376312
+      ]
+    },
+    "eligible": true,
+    "matched": 3051,
+    "scored": 3046
+  },
+  "sheet": {
+    "question": "Do practical trade-offs win more awards than blame language?",
+    "prediction": "Registered companion, previously used discussions.",
+    "source": "ChangeMyView Winning Arguments, Tan et al. (2016). TP137 attribution and Q64 scores.",
+    "size": "3,046 scored openings. Match discussion size, reply ranks and word lengths uniquely to existing attributed sequences. Select the upper third on either initial anger or disgust. 6,369 matched replies in 1,418 discussions. 2,000 whole-thread draws.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "Adjusted award probability",
+        0.015341409567258822,
+        0.0007303487823520033,
+        0.029947579955579725
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Practical replies had a 1.53 percentage point advantage, with an interval from 0.07 to 2.99 points.",
+    "limit": "The person choosing a reply can differ in skill as well as language.",
+    "prior": "Require a cost, option or mechanism term plus conditional wording and no blame. Compare inside common politeness and half-log-length bands with continuous log length.",
+    "decision": "Study this distinction separately from apology. Do not change a conflict policy on award rates alone.",
+    "gate": "TP247 controls passed at .20 SD on Talk. The award comparison is separate and descriptive.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

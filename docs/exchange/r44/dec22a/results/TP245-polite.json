@@ -1,0 +1,45 @@
+{
+  "unit": "TP245-polite",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-w05",
+  "queuePin": "8806a3db2f937b4016479258a93616cb4813dcc376bd33f586a58506507f3e5c",
+  "sourceReceiptPin": "c77fe421644ad214d52cd59d1cd8d680f3862e00e1d667f6cb3524b176773eba",
+  "seconds": 0.1114356517791748,
+  "aggregate": {
+    "eligible": false,
+    "reason": "IPC codes describe prompts. The held file list gives no speaker-to-A/B role crosswalk or independently rated speaker IPC outcomes.",
+    "status": "could not say",
+    "tail": 1.0
+  },
+  "sheet": {
+    "question": "Does sound help on polite transcripts?",
+    "prediction": "Prespecified companion or audit.",
+    "source": "Seamless audio and annotations on the workstation. Meta, Seamless Interaction (CC BY-NC 4.0).",
+    "size": "483 paired first-person and 1,652 third-person sides. The file list cannot assign interpersonal prompt roles to independently rated states.",
+    "columns": [
+      "Audio floor",
+      "Joint gain",
+      "Interval",
+      "Holm contribution"
+    ],
+    "rows": [
+      [
+        "Cleared",
+        "Unavailable",
+        "Unavailable",
+        "1 for framing"
+      ]
+    ],
+    "verdict": "Could not say",
+    "headline": "The joint outcome cannot be constructed. No observed gain or interval.",
+    "limit": "No conclusion about inner states follows from a missing target.",
+    "prior": "An assigned question and a free-text annotation do not supply interchangeable numeric outcomes.",
+    "decision": "Retain the transcript baseline. Measure next objections separately.",
+    "gate": "Lexical noise 2/50, timbre 0/50. First dose clearing 16/20 was .45 SD.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

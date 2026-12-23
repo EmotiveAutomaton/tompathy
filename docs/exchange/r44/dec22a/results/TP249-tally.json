@@ -1,0 +1,43 @@
+{
+  "unit": "TP249-tally",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b10",
+  "queuePin": "b08a5ef4034fccc285f0319d356a19f364e74bdfab44ed619d2463aad6a1d69c",
+  "sourceReceiptPin": "84449955b2ddd1b9cdd9134c002548d44d570fcd0ed4175a9c071c87cd44383f",
+  "seconds": 0.005597114562988281,
+  "aggregate": {
+    "evaluated": true,
+    "powered": 0,
+    "prototypes": 5,
+    "rankValidated": 0
+  },
+  "sheet": {
+    "question": "Can this tournament establish a number of states?",
+    "prediction": "Registered descriptive tally.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "All five prototypes across ranks 3, 4, 6, 8, 10, 12 and 16.",
+    "columns": [
+      "Prototypes",
+      "Recovered signal",
+      "Validated rank"
+    ],
+    "rows": [
+      [
+        5,
+        0,
+        0
+      ]
+    ],
+    "verdict": "Could not say",
+    "headline": "No rank qualified. Neither switching nor the absence of switching is established.",
+    "limit": "This test cannot rule out discrete states in other measures.",
+    "prior": "The registered drift and cloud comparisons are conditional on the feature extractor and filter.",
+    "decision": "Retain continuous descriptions. No mandatory sensor change.",
+    "gate": "0/100 false calls per rival, no minimum recovery dose.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "unit": "TP245-bind",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-w02",
+  "queuePin": "886586f8fb18177e51eed069c48b231e7483e26d9a92a79b6d6262857f1cc83a",
+  "sourceReceiptPin": "0202cbef11f1bb7fbe03564eef07252aa0ca4b41ea69e61bc0f16a5bd151fddf",
+  "seconds": 281.04920864105225,
+  "aggregate": {
+    "available": true,
+    "cache": "fb3d5df4fb7e24f87b7c895511131795b2ba320276644013fbc977a0164f84da",
+    "eligible": false,
+    "encoding": [
+      "float"
+    ],
+    "first": 483,
+    "firstComponents": 27,
+    "firstSpeakers": 132,
+    "folds": 5,
+    "hasAudio": true,
+    "headers": 1662,
+    "ipcEnough": false,
+    "latencies": 116269,
+    "minimumFold": 41,
+    "paired": 1652,
+    "reason": "IPC codes describe prompts. The held file list gives no speaker-to-A/B role crosswalk or independently rated speaker IPC outcomes.",
+    "segments": 97496,
+    "sources": [
+      "bafdae6f760894ca85cbe7fdbee90f65e1b1dcad5b2df9fd3dea930572bab95a",
+      "4de08c351b7a2d7a9d9a0448816f6fc8ca0ce80633f820b0b1dcbe15ae36a813",
+      "e8ecdfd690286502193489b638208b70d1834dc3e25e2145050618e14dd568dc",
+      "af692f173b346fb3c0985ecce64eb0f6602d7958d3fdd9139bc0a65971485318"
+    ],
+    "speakers": 205,
+    "third": 1652
+  },
+  "sheet": {
+    "question": "Can speech and text be linked to both proposed targets?",
+    "prediction": "Registered binding. No outcome comparison.",
+    "source": "Seamless audio and annotations on the workstation.",
+    "size": "1,652 paired sides with valid timing. Require at least 200. The original standard WAV reader rejected floating-point audio. W02 checked the format and frame lengths without conversion.",
+    "columns": [
+      "First-person sides",
+      "Speakers",
+      "Connected groups",
+      "Folds",
+      "Smallest fold"
+    ],
+    "rows": [
+      [
+        483,
+        132,
+        27,
+        5,
+        41
+      ]
+    ],
+    "verdict": "Could not say",
+    "headline": "The audio floor clears. The joint target does not bind.",
+    "limit": "An assigned prompt cannot establish a speaker’s experienced need.",
+    "prior": "The two interpersonal codes are prompt attributes. No documented role crosswalk links the pair to independently rated states.",
+    "decision": "Keep the transcript baseline and assign the unavailable joint lead a tail of 1.",
+    "gate": "This binding precedes calibration.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

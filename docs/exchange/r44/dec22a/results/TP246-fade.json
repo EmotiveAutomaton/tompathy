@@ -1,0 +1,80 @@
+{
+  "unit": "TP246-fade",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b06",
+  "queuePin": "18ee08493d9324e60be651a80acccedab7f1b4e774a5b4db4331df60e023757a",
+  "sourceReceiptPin": "c6d116848206c885137fb12b87e61e06e97493707b50f32766710db906a53a16",
+  "seconds": 0.7692651748657227,
+  "aggregate": {
+    "121": null,
+    "15": {
+      "clusters": 235,
+      "estimate": [
+        -0.05617857121054869
+      ],
+      "interval": [
+        [
+          -0.09072769438135293,
+          -0.021754058985440215
+        ]
+      ],
+      "n": 39374,
+      "tail": [
+        1.0
+      ]
+    },
+    "60": {
+      "clusters": 25,
+      "estimate": [
+        0.056510507609726
+      ],
+      "interval": [
+        [
+          -0.41540987221499254,
+          0.6762916360350993
+        ]
+      ],
+      "n": 79,
+      "tail": [
+        0.40679660169915044
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Does the pace difference persist after a delay?",
+    "prediction": "Registered description in words per active second.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "Require both types of event within speaker and lag band. The original 120-second maximum applies. 2,000 speaker refits.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "Under 15 seconds",
+        -0.05617857121054869,
+        -0.09072769438135293,
+        -0.021754058985440215
+      ],
+      [
+        "15 to under 60 seconds",
+        0.056510507609726,
+        -0.41540987221499254,
+        0.6762916360350993
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The early estimate is negative. The middle band covers 79 triples from 25 speakers. The last band lacks releasable support.",
+    "limit": "The 60–300 second band cannot be estimated beyond the registered 120-second limit.",
+    "prior": "Response delay is part of the response itself and can select a different set of turns.",
+    "decision": "No time-decay setting is warranted.",
+    "gate": "TP246-cal passed with .05 SD sensitivity.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

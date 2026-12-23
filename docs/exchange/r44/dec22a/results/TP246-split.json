@@ -1,0 +1,161 @@
+{
+  "unit": "TP246-split",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b06",
+  "queuePin": "18ee08493d9324e60be651a80acccedab7f1b4e774a5b4db4331df60e023757a",
+  "sourceReceiptPin": "3cb80eaff5da020056322d0728b53d0b1a6abf22f5790d38899719c2789fbd30",
+  "seconds": 1.0849823951721191,
+  "aggregate": {
+    "all": {
+      "clusters": 235,
+      "estimate": [
+        2.312731957073566,
+        2.5418432398650532,
+        -0.026533914613498504,
+        0.0913530196233742
+      ],
+      "interval": [
+        [
+          1.9590084559098464,
+          2.7008862310777535
+        ],
+        [
+          2.3225904783008677,
+          2.7405973053713435
+        ],
+        [
+          -0.03459211029451969,
+          -0.018019337296629336
+        ],
+        [
+          0.08027704249901188,
+          0.1011408306464206
+        ]
+      ],
+      "n": 39642,
+      "tail": [
+        0.0004997501249375312,
+        0.0004997501249375312,
+        1.0,
+        0.0004997501249375312
+      ]
+    },
+    "disagree": {
+      "clusters": 235,
+      "estimate": [
+        0.12325174447457417,
+        -0.4489157119958755,
+        -1.0626109852613046
+      ],
+      "interval": [
+        [
+          0.012060949949817809,
+          0.24135268688765707
+        ],
+        [
+          -1.050377548996872,
+          0.26601118936018586
+        ],
+        [
+          -1.4851927594089336,
+          -0.6892365701915226
+        ]
+      ],
+      "n": 21556,
+      "tail": [
+        0.014492753623188406,
+        0.9050474762618691,
+        1.0
+      ]
+    },
+    "overlap": {
+      "clusters": 235,
+      "estimate": [
+        -0.06832598654434988,
+        2.519846878514627,
+        2.8565835119932816
+      ],
+      "interval": [
+        [
+          -0.1017600808769331,
+          -0.035806707084168284
+        ],
+        [
+          2.142478379546088,
+          2.9494356782068123
+        ],
+        [
+          2.632817258609896,
+          3.0417337923475
+        ]
+      ],
+      "n": 37506,
+      "tail": [
+        1.0,
+        0.0004997501249375312,
+        0.0004997501249375312
+      ]
+    }
+  },
+  "sheet": {
+    "question": "What happens to length, timing and speed separately?",
+    "prediction": "Registered description.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "Same 235 speakers. Each singly defined event excludes the other event. 2,000 stratified speaker refits.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "Words",
+        2.312731957073566,
+        1.9590084559098464,
+        2.7008862310777535
+      ],
+      [
+        "Signed log latency",
+        2.5418432398650532,
+        2.3225904783008677,
+        2.7405973053713435
+      ],
+      [
+        "Long fast prompt reply",
+        -0.026533914613498504,
+        -0.03459211029451969,
+        -0.018019337296629336
+      ],
+      [
+        "Short delayed reply",
+        0.0913530196233742,
+        0.08027704249901188,
+        0.1011408306464206
+      ],
+      [
+        "overlap pace",
+        -0.06832598654434988,
+        -0.1017600808769331,
+        -0.035806707084168284
+      ],
+      [
+        "disagree pace",
+        0.12325174447457417,
+        0.012060949949817809,
+        0.24135268688765707
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Longer replies coexist with slower pooled pace. Overlap and disagreement have opposite pace signs in words per active second.",
+    "limit": "Timing alone does not distinguish anger from retreat.",
+    "prior": "Short latency is at most .7 seconds. Long and short refer to speaker means. The comparison pools may differ.",
+    "decision": "Split the event types in exploratory work.",
+    "gate": "TP246-cal passed both nulls with a detectable shift of .05 SD.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

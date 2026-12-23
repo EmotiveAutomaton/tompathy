@@ -1,0 +1,73 @@
+{
+  "unit": "TP246-bind",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b01",
+  "queuePin": "783f90824653de0687af8db4fd64a1208bf711579b53613525de2ecc157c5e7a",
+  "sourceReceiptPin": "bc907562e7810b2d0ed5e2a3064b8d29028a1dcd6683f17e1801cef2c5d12f57",
+  "seconds": 17.242852449417114,
+  "aggregate": {
+    "cache": "22a555e94e02decd535a8721f48ded82f9589436e113e51b3333caca2d980912",
+    "eligible": true,
+    "rule": "2bbc681ab235b2006273a160c3aedbd60b194a1cafb09c4675e22cf068511372",
+    "sources": {
+      "ami": {
+        "challenged": 9301,
+        "eligibleSpeakers": 188,
+        "meetings": 171,
+        "pin": "1bfc7f99f39aec0774300471cbc1721ee3f9f76b511e537db5a8cd2fef1cdf0a",
+        "routine": 11177,
+        "turns": 83471,
+        "words": 978193
+      },
+      "icsi": {
+        "challenged": 9918,
+        "eligibleSpeakers": 47,
+        "meetings": 75,
+        "pin": "3a03e4db26c5ac987c2c422148be61e376d679012a21cf458e6d2284423e58b2",
+        "routine": 9246,
+        "turns": 97452,
+        "words": 722450
+      }
+    }
+  },
+  "sheet": {
+    "question": "Are there enough recurrent speakers to test pace?",
+    "prediction": "Registered binding. No outcome comparison.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "Require three challenged and three routine triples per speaker. Omit empty, unaligned or unordered turns and gaps over 120 seconds.",
+    "columns": [
+      "Source",
+      "Meetings",
+      "Eligible speakers",
+      "Challenged",
+      "Routine"
+    ],
+    "rows": [
+      [
+        "AMI",
+        171,
+        188,
+        9301,
+        11177
+      ],
+      [
+        "ICSI",
+        75,
+        47,
+        9918,
+        9246
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "235 speakers clear the floor of 80.",
+    "limit": "Aligned words per active second estimate speaking pace.",
+    "prior": "Overlapping speech and a partner’s own pace may both mimic acceleration.",
+    "decision": "Open the mirroring and shuffle tests.",
+    "gate": "This binding precedes calibration.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "unit": "TP247-repair",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b05",
+  "queuePin": "93da35dd5f32c5b98f6c56b517d5ca461a2eee465795548c092b107696e93c5a",
+  "sourceReceiptPin": "388a71c5e34df6f0a0875568cdb2750e42ea57b78f762d1205d4555646718b28",
+  "seconds": 0.692755937576294,
+  "aggregate": {
+    "activity": {
+      "clusters": 1134,
+      "estimate": [
+        0.005030410748671899
+      ],
+      "interval": [
+        [
+          -0.007526188686187884,
+          0.017848989039158304
+        ]
+      ],
+      "n": 1530,
+      "tail": [
+        0.7946026986506747
+      ]
+    },
+    "all": {
+      "clusters": 1134,
+      "estimate": [
+        0.003465851494191651
+      ],
+      "interval": [
+        [
+          -0.009715715695430758,
+          0.01664731113661751
+        ]
+      ],
+      "n": 1530,
+      "tail": [
+        0.7131434282858571
+      ]
+    },
+    "interaction": {
+      "clusters": 1134,
+      "estimate": [
+        -0.0059111886180364965
+      ],
+      "interval": [
+        [
+          -0.03369030393315633,
+          0.022046792323359307
+        ]
+      ],
+      "n": 1530,
+      "tail": [
+        0.6491754122938531
+      ]
+    },
+    "plain": {
+      "clusters": 1134,
+      "estimate": [
+        0.0004941256012453301
+      ],
+      "interval": [
+        [
+          -0.011785718377436916,
+          0.013591565683703798
+        ]
+      ],
+      "n": 1530,
+      "tail": [
+        0.5357321339330335
+      ]
+    },
+    "tail": 0.7131434282858571
+  },
+  "sheet": {
+    "question": "Does concrete repair reduce later expressed anger more than warmth?",
+    "prediction": "Registered negative direction, direct replies only. The earlier overall warmth study is separate.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Frozen Q33 and Q80/81/93 readings.",
+    "size": "1,530 triples from 1,134 writers. The coefficient is the adjusted action-minus-warmth difference in the following text score. Intervals use 2,000 whole-writer refits.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "all",
+        0.003465851494191651,
+        -0.009715715695430758,
+        0.01664731113661751
+      ],
+      [
+        "plain",
+        0.0004941256012453301,
+        -0.011785718377436916,
+        0.013591565683703798
+      ],
+      [
+        "activity",
+        0.005030410748671899,
+        -0.007526188686187884,
+        0.017848989039158304
+      ],
+      [
+        "interaction",
+        -0.0059111886180364965,
+        -0.03369030393315633,
+        0.022046792323359307
+      ]
+    ],
+    "verdict": "Missed",
+    "headline": "The difference was +.00347 [−.00972, +.01665]. Raw cooling tail .71314 and Holm 1. Reductions beyond .00972 lie below this interval.",
+    "limit": "Writers choose when to concede, and a score reads expression rather than emotion.",
+    "prior": "The full model controls initial anger, pleasantness, log length, returning sender and log delay. Plain controls length and pleasantness. Activity adds posting history. Interaction estimates the difference by sender continuity.",
+    "decision": "No reason to replace acknowledgment with a repair-only rule.",
+    "gate": "Shuffle 4/100, quotation 0/100, activity 2/100. First detectable planted drop .20 SD.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "unit": "TP250-room",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b08",
+  "queuePin": "4491c7af7d21c428c5a9a0d75d6b45023dfb6483f74504e0643ab8a916f99a0a",
+  "sourceReceiptPin": "b81681c0e53f3f8a4567373260eddba50be4ea3f97b2cdb5cc7dfec5b6879b3d",
+  "seconds": 4.040696859359741,
+  "aggregate": {
+    "all": {
+      "cases": 8371,
+      "gain": [
+        -0.006725075449060178,
+        -0.015421718733395269,
+        0.004519508049355748
+      ],
+      "interval": [
+        [
+          -0.012583993546443177,
+          -0.0007215613286935774
+        ],
+        [
+          -0.02107346286861031,
+          -0.009475460377209236
+        ],
+        [
+          0.002240709932414957,
+          0.00654512296089251
+        ]
+      ],
+      "loss": [
+        0.5589047186680798,
+        0.574326437401475,
+        0.5810515128505381
+      ],
+      "meetings": 236
+    },
+    "ami": {
+      "cases": 3487,
+      "gain": [
+        0.009149095988144774,
+        -0.0040884883339993225,
+        0.0021201497746661706
+      ],
+      "interval": [
+        [
+          0.002202443100200754,
+          0.01650048674122079
+        ],
+        [
+          -0.010138307703669927,
+          0.0021448512935214226
+        ],
+        [
+          -0.0016847271013568077,
+          0.0060733577291600515
+        ]
+      ],
+      "loss": [
+        0.6960284651280868,
+        0.7001169534620876,
+        0.6909678574739406
+      ],
+      "meetings": 162
+    },
+    "icsi": {
+      "cases": 4884,
+      "gain": [
+        -0.018058661813010576,
+        -0.023513236833864953,
+        0.006232563394122836
+      ],
+      "interval": [
+        [
+          -0.026720577078848503,
+          -0.009824750035473551
+        ],
+        [
+          -0.03095956717347131,
+          -0.0157352956728809
+        ],
+        [
+          0.0038872465610492453,
+          0.008373328139135133
+        ]
+      ],
+      "loss": [
+        0.4610033050919046,
+        0.4845165419257708,
+        0.5025752037387806
+      ],
+      "meetings": 74
+    }
+  },
+  "sheet": {
+    "question": "Can group pressure predict who will reopen a proposal?",
+    "prediction": "Registered descriptive comparison. A gain of .005 nats with positive lower bound and both source signs would be needed.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "8,371 checkpoints from 236 meetings. Only speakers who were quiet or briefly assented enter. Freeze predictors 15 seconds after each proposal. Five participant-connected folds and 2,000 meeting resamples.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "all",
+        -0.006725075449060178,
+        -0.012583993546443177,
+        -0.0007215613286935774
+      ],
+      [
+        "ami",
+        0.009149095988144774,
+        0.002202443100200754,
+        0.01650048674122079
+      ],
+      [
+        "icsi",
+        -0.018058661813010576,
+        -0.026720577078848503,
+        -0.009824750035473551
+      ],
+      [
+        "Dyad over volume",
+        -0.015421718733395269,
+        -0.02107346286861031,
+        -0.009475460377209236
+      ],
+      [
+        "Room over prior-floor model",
+        0.004519508049355748,
+        0.002240709932414957,
+        0.00654512296089251
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Adding room features lost .00673 nats per decision overall. AMI and ICSI have opposite signs.",
+    "limit": "An issue-word match may miss a paraphrase and does not establish a private veto.",
+    "prior": "A held objection must repeat an issue word. Role is proxied by earlier proposals. Speaker share and timing outperform both richer models overall. One connected ICSI fold tests cross-corpus transfer. B07 stopped before fitting when a component representative changed. B08 recovered the original folds by membership and rejected ambiguous assignments in a fixture.",
+    "decision": "Keep group pressure out of the mediation contract. Retain a simple speaking-history comparison.",
+    "gate": "0/100 after meeting shift and 0/100 after listener derangement. Minimum recovered dose .30 log odds.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

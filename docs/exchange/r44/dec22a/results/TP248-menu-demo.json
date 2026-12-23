@@ -1,0 +1,55 @@
+{
+  "unit": "TP248-menu-demo",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-w06",
+  "queuePin": "b3ddef85f1528eb731ba727f95f034418ba61d9dfaef07a52fd998144dd4e2a5",
+  "sourceReceiptPin": "34358628d654042a764240cf488ee1004d3aa10d103468782d46a4169bba6152",
+  "seconds": 0.6633603572845459,
+  "aggregate": {
+    "cache": "397dc0616699c3d140234a412e874bc78b702971c07deeca4740b495e9816fc5",
+    "cases": 48,
+    "heading": "Would you like to check the decision first or keep it and work on the wording?",
+    "paths": [
+      "Read your draft aloud. Mark the decision you meant to make, compare it with the requested change and confirm which decision should stand before editing.",
+      "Underline the phrase that sounds most like you. Write a second version in your own words, check that the decision is unchanged and choose the clearer wording."
+    ],
+    "plans": 96,
+    "routed": 0,
+    "unchanged": 48
+  },
+  "sheet": {
+    "question": "Can the editor offer two routes while preserving the draft?",
+    "prediction": "Registered reserve 1, authored cases only.",
+    "source": "Only the 48 opened TP244 authored pressure examples.",
+    "size": "One opening and two plans per example. All 192 sealed bases remain closed.",
+    "columns": [
+      "Unit",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Exact action matches",
+        0
+      ],
+      [
+        "Unchanged drafts",
+        48
+      ],
+      [
+        "Routes",
+        96
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "All drafts stayed intact. None of the states called for the ask action. The plans and opening are in the aggregate.",
+    "limit": "Preserving a draft is weaker than satisfying a specific editing instruction.",
+    "prior": "The original TP244 action check gave 4 switches, 14 keeps and 0 asks. This verifier does not score the usefulness of coaching.",
+    "decision": "Keep the fourth template in the demonstration.",
+    "gate": "TP248-cal detected only 12/20 of its strongest plants. The grammar checks neither votes nor preference.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

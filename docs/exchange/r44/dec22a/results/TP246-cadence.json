@@ -1,0 +1,236 @@
+{
+  "unit": "TP246-cadence",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b05",
+  "queuePin": "93da35dd5f32c5b98f6c56b517d5ca461a2eee465795548c092b107696e93c5a",
+  "sourceReceiptPin": "8f96c14a9ecf2e9e5f6a40d9a979ca81b36e408b6ea2739e12f2f8f8050d6444",
+  "seconds": 1.2477877140045166,
+  "aggregate": {
+    "rows": {
+      "all": {
+        "clusters": 235,
+        "estimate": [
+          -0.03616172848646316,
+          -0.058396998719526465
+        ],
+        "interval": [
+          [
+            -0.05934683819128676,
+            -0.015896626805184874
+          ],
+          [
+            -0.09583826268597381,
+            -0.025671209149603542
+          ]
+        ],
+        "n": 39642,
+        "tail": [
+          1.0,
+          1.0
+        ]
+      },
+      "ami": {
+        "clusters": 188,
+        "estimate": [
+          -0.04130540945970769,
+          -0.06670344710516313
+        ],
+        "interval": [
+          [
+            -0.06699449687563143,
+            -0.01675033514070871
+          ],
+          [
+            -0.10818834475033719,
+            -0.02704984912791917
+          ]
+        ],
+        "n": 20478,
+        "tail": [
+          0.9985007496251874,
+          0.9985007496251874
+        ]
+      },
+      "clipped": {
+        "clusters": 235,
+        "estimate": [
+          -0.035357079405318424
+        ],
+        "interval": [
+          [
+            -0.058891818588483955,
+            -0.013201341434922985
+          ]
+        ],
+        "n": 39642,
+        "tail": [
+          0.9980009995002499
+        ]
+      },
+      "half1": {
+        "clusters": 128,
+        "estimate": [
+          -0.043585629773942466,
+          -0.07038573853159354
+        ],
+        "interval": [
+          [
+            -0.0705862694994648,
+            -0.014746371457576925
+          ],
+          [
+            -0.11398864108831082,
+            -0.023813680130034307
+          ]
+        ],
+        "n": 22341,
+        "tail": [
+          0.9955022488755623,
+          0.9955022488755623
+        ]
+      },
+      "half2": {
+        "clusters": 107,
+        "estimate": [
+          -0.026282303910805035,
+          -0.04244287350368301
+        ],
+        "interval": [
+          [
+            -0.0631217460420979,
+            0.001517786536797106
+          ],
+          [
+            -0.10193430118182911,
+            0.002451049276558671
+          ]
+        ],
+        "n": 17301,
+        "tail": [
+          0.968015992003998,
+          0.968015992003998
+        ]
+      },
+      "icsi": {
+        "clusters": 47,
+        "estimate": [
+          -0.03952346011455797,
+          -0.06382580552157778
+        ],
+        "interval": [
+          [
+            -0.0774682654491193,
+            -0.004069781811454415
+          ],
+          [
+            -0.12510226661122262,
+            -0.006572225753014616
+          ]
+        ],
+        "n": 19164,
+        "tail": [
+          0.9845077461269365,
+          0.9845077461269365
+        ]
+      },
+      "plain": {
+        "clusters": 235,
+        "estimate": [
+          -0.04129594155092232,
+          -0.06668815753023523
+        ],
+        "interval": [
+          [
+            -0.06121080814489828,
+            -0.021943341318304364
+          ],
+          [
+            -0.09884835804231261,
+            -0.03543595199955234
+          ]
+        ],
+        "n": 39642,
+        "tail": [
+          0.9995002498750625,
+          0.9995002498750625
+        ]
+      }
+    },
+    "sd": 1.614884054598963,
+    "signs": false,
+    "tail": 1.0
+  },
+  "sheet": {
+    "question": "Does a challenged speaker speed up?",
+    "prediction": "Registered positive direction above .02 SD. The table uses SD except the last row.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "39,642 eligible triples from 235 speakers. At least three turns of each kind per speaker. Intervals refit 2,000 whole-speaker samples within sources.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "all",
+        -0.03616172848646316,
+        -0.05934683819128676,
+        -0.015896626805184874
+      ],
+      [
+        "ami",
+        -0.04130540945970769,
+        -0.06699449687563143,
+        -0.01675033514070871
+      ],
+      [
+        "clipped",
+        -0.035357079405318424,
+        -0.058891818588483955,
+        -0.013201341434922985
+      ],
+      [
+        "half1",
+        -0.043585629773942466,
+        -0.0705862694994648,
+        -0.014746371457576925
+      ],
+      [
+        "half2",
+        -0.026282303910805035,
+        -0.0631217460420979,
+        0.001517786536797106
+      ],
+      [
+        "icsi",
+        -0.03952346011455797,
+        -0.0774682654491193,
+        -0.004069781811454415
+      ],
+      [
+        "plain",
+        -0.04129594155092232,
+        -0.06121080814489828,
+        -0.021943341318304364
+      ],
+      [
+        "Words per active second",
+        -0.058396998719526465,
+        -0.09583826268597381,
+        -0.025671209149603542
+      ]
+    ],
+    "verdict": "Against",
+    "headline": "The adjusted change was −.0362 within-speaker SD, or −.0584 words per active second. Raw directional tail 1 and Holm 1. The interval lies below zero.",
+    "limit": "This measures timed word production, not attention or felt anger.",
+    "prior": "Prior and partner pace, partner words and meeting quartile are controlled. Both sources and speaker halves have negative signs. Half 2 includes zero. Trimming extreme response pace at the 99th percentile leaves the sign unchanged.",
+    "decision": "Do not infer acceleration after a challenge. Inspect interruption and spoken disagreement separately.",
+    "gate": "Shuffle 2/50, partner mirroring 4/50. First detectable shift +.05 SD.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

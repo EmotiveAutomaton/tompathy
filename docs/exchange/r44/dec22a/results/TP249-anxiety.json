@@ -1,0 +1,306 @@
+{
+  "unit": "TP249-anxiety",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b09",
+  "queuePin": "670ebdd706ae575df1e7ed020e739bfa8e937180387c36af2d93f1b4a30285b8",
+  "sourceReceiptPin": "6b932acd8764e58c388da3a595f96eebab159d0b2839c754cd1ea64eba46cccd",
+  "seconds": 1.5011701583862305,
+  "aggregate": {
+    "arms": {
+      "anger": {
+        "adjusted": {
+          "clusters": 870,
+          "estimate": [
+            0.128566775909252,
+            0.07162545615220142,
+            0.09958224989638854,
+            -0.02489665695973109,
+            -0.15181048902812763,
+            -0.0020090040572377783,
+            0.07913390014848752
+          ],
+          "interval": [
+            [
+              0.04368587331656132,
+              0.21404813942315418
+            ],
+            [
+              0.02163362010273649,
+              0.12054633157894344
+            ],
+            [
+              0.07312454982767455,
+              0.12320614411304007
+            ],
+            [
+              -0.0593127588735896,
+              0.006893302783949681
+            ],
+            [
+              -0.20399146315933364,
+              -0.10258847382576192
+            ],
+            [
+              -0.04170470679174468,
+              0.03526538090464686
+            ],
+            [
+              0.05265570935470914,
+              0.10449298369494986
+            ]
+          ],
+          "n": 1456,
+          "tail": [
+            0.001999000499750125,
+            0.001999000499750125,
+            0.0004997501249375312,
+            0.935032483758121,
+            1.0,
+            0.5257371314342829,
+            0.0004997501249375312
+          ]
+        },
+        "episodes": 135,
+        "levels": [
+          1.1691908668837052,
+          0.5291537297727389,
+          0.11713095963093337,
+          0.19611871585210783,
+          0.32500415472776234,
+          0.205943127089367,
+          0.15580304269982934
+        ],
+        "writers": 112
+      },
+      "anxious": {
+        "episodes": 1321,
+        "levels": [
+          1.2717893491620433,
+          0.5844929705288024,
+          0.2294380273168524,
+          0.1680543188652314,
+          0.17888490143745164,
+          0.19973333769643076,
+          0.2238894146840337
+        ],
+        "weightCI": [
+          [
+            0.21916667873156095,
+            0.2396463071446125
+          ],
+          [
+            0.15901067527476015,
+            0.17753332150513593
+          ],
+          [
+            0.1700651707221958,
+            0.18812185702023987
+          ],
+          [
+            0.18858215778000567,
+            0.2113278342606085
+          ],
+          [
+            0.21566023418394045,
+            0.23266664488388475
+          ]
+        ],
+        "writers": 818
+      },
+      "fear": {
+        "adjusted": {
+          "clusters": 836,
+          "estimate": [
+            -0.021724087566605967,
+            -0.004000556225797697,
+            -0.04466699120935108,
+            0.04405964880503359,
+            0.006948270724789415,
+            0.014679718241231847,
+            -0.021020646561245176
+          ],
+          "interval": [
+            [
+              -0.08484284102341114,
+              0.0444806277560516
+            ],
+            [
+              -0.05060352957300185,
+              0.041527368870684506
+            ],
+            [
+              -0.11568113163416412,
+              0.027501976216543243
+            ],
+            [
+              0.004934018900485609,
+              0.07626961631362598
+            ],
+            [
+              -0.051297162500586455,
+              0.05912658431077609
+            ],
+            [
+              -0.03438573776332813,
+              0.06152738350513178
+            ],
+            [
+              -0.06582885883531699,
+              0.020507435729798774
+            ]
+          ],
+          "n": 1359,
+          "tail": [
+            0.7661169415292354,
+            0.6046976511744128,
+            0.9005497251374313,
+            0.017491254372813594,
+            0.37381309345327335,
+            0.2593703148425787,
+            0.8365817091454273
+          ]
+        },
+        "episodes": 38,
+        "levels": [
+          1.2656300951483075,
+          0.5779111168780077,
+          0.29566933721135746,
+          0.10916045209395572,
+          0.17821355068091135,
+          0.131407749747931,
+          0.28554891026584434
+        ],
+        "writers": 38
+      },
+      "sadness": {
+        "adjusted": {
+          "clusters": 951,
+          "estimate": [
+            0.11053220800874987,
+            0.06472463390948364,
+            0.08189227788886341,
+            -0.13964451156609609,
+            -0.011328801853000104,
+            0.0035919229659641776,
+            0.06548911256425335
+          ],
+          "interval": [
+            [
+              0.0645698496644403,
+              0.1594490062046306
+            ],
+            [
+              0.03827044289896,
+              0.09323199790694649
+            ],
+            [
+              0.0639902478612553,
+              0.10129834597609656
+            ],
+            [
+              -0.1711225547253844,
+              -0.1101298533304501
+            ],
+            [
+              -0.03392705273779342,
+              0.010792302970381949
+            ],
+            [
+              -0.020566069959739072,
+              0.027149869225312907
+            ],
+            [
+              0.049961545247975615,
+              0.08175471126425617
+            ]
+          ],
+          "n": 1699,
+          "tail": [
+            0.0004997501249375312,
+            0.0004997501249375312,
+            0.0004997501249375312,
+            1.0,
+            0.8415792103948025,
+            0.38980509745127434,
+            0.0004997501249375312
+          ]
+        },
+        "episodes": 378,
+        "levels": [
+          1.168608370160992,
+          0.525133403815496,
+          0.1380900581258344,
+          0.3132228749804009,
+          0.18806604355104461,
+          0.19911065616209475,
+          0.161510367180625
+        ],
+        "writers": 305
+      }
+    },
+    "available": 3456,
+    "order": [
+      "entropy",
+      "distance",
+      "fear",
+      "sadness",
+      "rage",
+      "seeking",
+      "worryProxy"
+    ],
+    "retained": 1872,
+    "sourcePin": "ecd33ff45c179f1df3688f512089e9977db803c7ad135ac1ae6dd0790efd888e",
+    "writers": 993
+  },
+  "sheet": {
+    "question": "Are worry and anxiety texts more mixed than other negative reports?",
+    "prediction": "Registered mixture description, with worry used as a stress proxy.",
+    "source": "Real World Worry Waves, three waves. Q37 text vectors and the saved worry scalar.",
+    "size": "3,456 long reports. Retain 1,872 observations from 993 writers with a unique leading group and intensity at least 6 of 9. 1,321 anxiety or worry reports. Use 2,000 whole-writer draws.",
+    "columns": [
+      "Comparator",
+      "Reports",
+      "Writers",
+      "Adjusted entropy difference",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "anger",
+        135,
+        112,
+        0.128566775909252,
+        0.04368587331656132,
+        0.21404813942315418
+      ],
+      [
+        "fear",
+        38,
+        38,
+        -0.021724087566605967,
+        -0.08484284102341114,
+        0.0444806277560516
+      ],
+      [
+        "sadness",
+        378,
+        305,
+        0.11053220800874987,
+        0.0645698496644403,
+        0.1594490062046306
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The entropy difference is positive against sadness and anger but unresolved against fear. The five mean weights in the anxiety group are .229 fear, .168 sadness, .179 rage, .200 seeking and .224 worry proxy.",
+    "limit": "These are relative scores on writing from one pandemic panel.",
+    "prior": "Winning rating, mean negative and positive scores, wave and log length enter the comparison. The aggregate includes vertex distances and all weights. Only 38 reports qualify in the fear arm. ISEAR lacks separate anxiety ratings. Neither Crowd-enVENT labels nor GoEmotions tags replace these matched ratings.",
+    "decision": "Keep the mixture descriptive. The softmax scale itself assigns positive weights.",
+    "gate": "The switching calibration is a separate instrument. This descriptive transform has no admission threshold.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

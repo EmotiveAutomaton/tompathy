@@ -1,0 +1,40 @@
+{
+  "unit": "TP246-rapid",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b08",
+  "queuePin": "4491c7af7d21c428c5a9a0d75d6b45023dfb6483f74504e0643ab8a916f99a0a",
+  "sourceReceiptPin": "dadf9d89289a3868611e3c1e9b1fe17d0114a90be72302c5c3378be920b8e59f",
+  "seconds": 1.4661235809326172,
+  "aggregate": {
+    "eligible": false,
+    "triples": 48,
+    "writers": 42
+  },
+  "sheet": {
+    "question": "Can rapid written replies check the pace split?",
+    "prediction": "Reserve 2. The second screen follows the sparse workstation result.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Frozen Q33 and Q80/81/93 readings.",
+    "size": "Strictly positive turn gaps under 120 seconds. Require three lexical challenge and three routine examples within each contributor.",
+    "columns": [
+      "Rapid triples",
+      "Writers"
+    ],
+    "rows": [
+      [
+        48,
+        42
+      ]
+    ],
+    "verdict": "Could not say",
+    "headline": "The repeated contrast lacks 11 eligible writers. No estimate is released.",
+    "limit": "Message timestamps do not measure active speaking time.",
+    "prior": "The workstation screen uses ordered room triples. Spark uses direct parent chains and previously eligible partner messages.",
+    "decision": "Do not infer a cross-medium effect.",
+    "gate": "The live speech calibration recovered .05 SD. This text check closed on support.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

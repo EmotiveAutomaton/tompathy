@@ -1,0 +1,61 @@
+{
+  "unit": "TP249-oracle",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b09",
+  "queuePin": "670ebdd706ae575df1e7ed020e739bfa8e937180387c36af2d93f1b4a30285b8",
+  "sourceReceiptPin": "2a1fff39a38947c744e2fd99766116a84e610dc8fb3902b175a8fb116d25d9e8",
+  "seconds": 0.3500211238861084,
+  "aggregate": {
+    "12": [
+      0.6904178803857753,
+      1.0192048504612272
+    ],
+    "4": [
+      0.6362848108029052,
+      1.0029917476413808
+    ],
+    "8": [
+      0.6624335958110867,
+      1.0140788287381746
+    ]
+  },
+  "sheet": {
+    "question": "Does the innovation filter leave the planted state easy to forecast?",
+    "prediction": "Exploratory follow-up to TP249-cal.",
+    "source": "Constructed sequences using the same generator and fresh seeds.",
+    "size": "20 panels per rank at 1.25 SD. Predict from the actual preceding planted vector.",
+    "columns": [
+      "Planted rank",
+      "Normalized level error",
+      "Normalized innovation error"
+    ],
+    "rows": [
+      [
+        "12",
+        0.6904178803857753,
+        1.0192048504612272
+      ],
+      [
+        "4",
+        0.6362848108029052,
+        1.0029917476413808
+      ],
+      [
+        "8",
+        0.6624335958110867,
+        1.0140788287381746
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Even privileged state information predicted levels better than innovations. Innovation errors were near the variance-only reference of one.",
+    "limit": "The diagnostic cannot distinguish every mechanism by which whitening may attenuate a signal.",
+    "prior": "Only the predicted target changes. This check uses a linear predictor with true simulated states, unavailable in recordings.",
+    "decision": "Test signal preservation before considering another switch detector. Do not reopen the failed power checks.",
+    "gate": "The original five methods missed the strongest signal. This is a separate diagnostic without a new gate.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

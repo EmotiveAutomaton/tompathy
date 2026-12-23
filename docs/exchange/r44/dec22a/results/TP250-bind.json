@@ -1,0 +1,69 @@
+{
+  "unit": "TP250-bind",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b02",
+  "queuePin": "b3fa80ee86a760c46bdc4e3f2c5c1605189dfe593924e027d9d3df64f365281d",
+  "sourceReceiptPin": "e4c715dfd5d752d00db346e5166d9caa7b165855dd7e1fc9ec90610754648091",
+  "seconds": 0.5087025165557861,
+  "aggregate": {
+    "eligible": true,
+    "foldPin": "b2035db115b5f22a7e8a4e5b802679517f02729a3180d289c593e572a0f41087",
+    "folds": 5,
+    "rule": "2bbc681ab235b2006273a160c3aedbd60b194a1cafb09c4675e22cf068511372",
+    "sources": {
+      "ami": {
+        "cases": 3487,
+        "components": 34,
+        "fourPlus": 166,
+        "heldFolds": 5,
+        "meetings": 171,
+        "withCases": 162
+      },
+      "icsi": {
+        "cases": 4884,
+        "components": 1,
+        "fourPlus": 74,
+        "heldFolds": 1,
+        "meetings": 75,
+        "withCases": 74
+      }
+    }
+  },
+  "sheet": {
+    "question": "Are there enough proposals with a quiet participant?",
+    "prediction": "Registered binding. No outcome comparison.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0.",
+    "size": "Four or more speakers. A proposal and its 15-second response window must end before the last third.",
+    "columns": [
+      "Panel",
+      "Meetings with cases",
+      "Cases",
+      "Held folds"
+    ],
+    "rows": [
+      [
+        "AMI",
+        162,
+        3487,
+        5
+      ],
+      [
+        "ICSI",
+        74,
+        4884,
+        1
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "8,371 participant checkpoints across 236 meetings and five connected folds.",
+    "limit": "A quiet participant may agree or may simply be listening.",
+    "prior": "ICSI occupies one held fold so cross-corpus transfer is part of this test.",
+    "decision": "Compare group evidence with the speaker–proposer history.",
+    "gate": "This binding precedes calibration.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "unit": "TP249-cal",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b04",
+  "queuePin": "e45f160a40968be63273066310dec3e7e94e7eec6cdb64ed3c5c21ab2d017c3a",
+  "sourceReceiptPin": "65e02842007e227d65a4a433aaf8bf49c9093caeb0eebc08d7a215dde0e93be1",
+  "seconds": 29.915741205215454,
+  "aggregate": {
+    "models": {
+      "potts": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passDose": false,
+        "passNull": true,
+        "plants": {
+          "12": {
+            "0.4": {
+              "detected": 0,
+              "exact": 3,
+              "meanRank": 6.75
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 2,
+              "meanRank": 7.95
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 6.15
+            }
+          },
+          "4": {
+            "0.4": {
+              "detected": 0,
+              "exact": 2,
+              "meanRank": 5.3
+            },
+            "0.8": {
+              "detected": 1,
+              "exact": 2,
+              "meanRank": 6.75
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 3,
+              "meanRank": 7.35
+            }
+          },
+          "8": {
+            "0.4": {
+              "detected": 0,
+              "exact": 3,
+              "meanRank": 7.25
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 6.8
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 6.05
+            }
+          }
+        },
+        "rankValidated": false,
+        "sMin": null
+      },
+      "prefix": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passDose": false,
+        "passNull": true,
+        "plants": {
+          "12": {
+            "0.4": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.3
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.2
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.25
+            }
+          },
+          "4": {
+            "0.4": {
+              "detected": 0,
+              "exact": 4,
+              "meanRank": 3.35
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 2,
+              "meanRank": 3.1
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 5,
+              "meanRank": 3.55
+            }
+          },
+          "8": {
+            "0.4": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 3.35
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.2
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.55
+            }
+          }
+        },
+        "rankValidated": false,
+        "sMin": null
+      },
+      "seqNMF": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passDose": false,
+        "passNull": true,
+        "plants": {
+          "12": {
+            "0.4": {
+              "detected": 0,
+              "exact": 3,
+              "meanRank": 6.95
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 6.85
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 4,
+              "meanRank": 7.6
+            }
+          },
+          "4": {
+            "0.4": {
+              "detected": 0,
+              "exact": 4,
+              "meanRank": 6.35
+            },
+            "0.8": {
+              "detected": 1,
+              "exact": 2,
+              "meanRank": 9.4
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 4,
+              "meanRank": 8.15
+            }
+          },
+          "8": {
+            "0.4": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 6.65
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 7.55
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 2,
+              "meanRank": 8.6
+            }
+          }
+        },
+        "rankValidated": false,
+        "sMin": null
+      },
+      "switchAR": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passDose": false,
+        "passNull": true,
+        "plants": {
+          "12": {
+            "0.4": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.05
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.15
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.8
+            }
+          },
+          "4": {
+            "0.4": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 3.05
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 3.05
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 2,
+              "meanRank": 3.5
+            }
+          },
+          "8": {
+            "0.4": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.05
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.05
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.15
+            }
+          }
+        },
+        "rankValidated": false,
+        "sMin": null
+      },
+      "transport": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passDose": false,
+        "passNull": true,
+        "plants": {
+          "12": {
+            "0.4": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.95
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 6.1
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 5.35
+            }
+          },
+          "4": {
+            "0.4": {
+              "detected": 0,
+              "exact": 3,
+              "meanRank": 4.0
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 3,
+              "meanRank": 4.1
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 5,
+              "meanRank": 4.5
+            }
+          },
+          "8": {
+            "0.4": {
+              "detected": 0,
+              "exact": 1,
+              "meanRank": 3.95
+            },
+            "0.8": {
+              "detected": 0,
+              "exact": 0,
+              "meanRank": 3.4
+            },
+            "1.25": {
+              "detected": 0,
+              "exact": 2,
+              "meanRank": 4.5
+            }
+          }
+        },
+        "rankValidated": false,
+        "sMin": null
+      }
+    },
+    "nullN": 100,
+    "singleSeconds": 0.08645355199405458
+  },
+  "sheet": {
+    "question": "Can the forecasts distinguish switching from smooth drift?",
+    "prediction": "Registered calibration under KD. No human labels.",
+    "source": "Constructed 10-coordinate sequences. Each panel uses ten training, five development and nine separate test sequences.",
+    "size": "Each null has 100 panels. Each rank and dose combination has 20 panels. The last three columns show the strongest dose, 1.25 SD. Calls and exact rank choices are separate counts.",
+    "columns": [
+      "Method",
+      "Smooth drift",
+      "Single shock",
+      "K4 calls / exact",
+      "K8 calls / exact",
+      "K12 calls / exact"
+    ],
+    "rows": [
+      [
+        "potts",
+        0,
+        0,
+        "0 / 0",
+        "0 / 3",
+        "0 / 0"
+      ],
+      [
+        "prefix",
+        0,
+        0,
+        "0 / 0",
+        "0 / 5",
+        "0 / 0"
+      ],
+      [
+        "seqNMF",
+        0,
+        0,
+        "0 / 4",
+        "0 / 4",
+        "0 / 2"
+      ],
+      [
+        "switchAR",
+        0,
+        0,
+        "0 / 0",
+        "0 / 2",
+        "0 / 0"
+      ],
+      [
+        "transport",
+        0,
+        0,
+        "0 / 0",
+        "0 / 5",
+        "0 / 2"
+      ]
+    ],
+    "verdict": "Calibration",
+    "headline": "Every method missed every strongest planted signal. No minimum detectable dose or validated rank. The complete rank and dose grid is in the aggregate.",
+    "limit": "A method that misses known states cannot prove their absence in speech.",
+    "prior": "A one-sided trend filter with Student-t innovations competes with a covariance-matched Gaussian. Each model chooses a rank on development sequences. The prefix uses proxies and transport uses the fixed channel order.",
+    "decision": "Keep switching and rank claims out of the engine. Predictive losses on actual transcripts remain descriptive.",
+    "gate": "Counts below are false calls per 100 null panels. The ceiling is 10%. Each call needs both density gains at least .005 nats and positive lower bounds.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

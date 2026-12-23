@@ -1,0 +1,73 @@
+{
+  "unit": "TP249-smorgasbord-bind",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b02",
+  "queuePin": "b3fa80ee86a760c46bdc4e3f2c5c1605189dfe593924e027d9d3df64f365281d",
+  "sourceReceiptPin": "9db66c8d70c9e6c78da022b704ea7d1024ce657a820c23e9b692d44f6417699a",
+  "seconds": 0.48520493507385254,
+  "aggregate": {
+    "ami": {
+      "groups": 34,
+      "inRange": 24,
+      "meetings": 171,
+      "minutes": 5878.963000000001,
+      "windows": 11550
+    },
+    "complete": 1152,
+    "fields": [
+      "anxiety_wave1",
+      "worry_wave1",
+      "fear_wave1",
+      "anger_wave1",
+      "sadness_wave1",
+      "text_long_wave1"
+    ],
+    "icsi": {
+      "groups": 1,
+      "inRange": 58,
+      "meetings": 75,
+      "minutes": 4271.20715,
+      "windows": 8176
+    },
+    "rapidPairs": 38335,
+    "worryPin": "f942201356376e0046a9ac38fafbc269181ccca2e5c9493b8e6bdd9a5783ff12",
+    "writers": 7511
+  },
+  "sheet": {
+    "question": "Which sequences can test switches and mixtures?",
+    "prediction": "Registered binding. No outcome comparison.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003), CC BY 4.0. Real World Worry Waves and Wikipedia Talk (CC BY-SA 4.0).",
+    "size": "Require 45–90 minute meetings. Worry Waves has 1,152 complete first-wave entries.",
+    "columns": [
+      "Source",
+      "All meetings",
+      "In range",
+      "Occupied 30 s bins before length selection"
+    ],
+    "rows": [
+      [
+        "AMI",
+        171,
+        24,
+        11550
+      ],
+      [
+        "ICSI",
+        75,
+        58,
+        8176
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Talk has 38,335 strictly ordered adjacent within-writer gaps under 15 minutes across 7,511 writers.",
+    "limit": "Self-reports and transcript features measure different aspects of an event.",
+    "prior": "All ICSI sessions connect through recurring speakers. A random session split would leak speakers.",
+    "decision": "Test continuous drift and isolated shocks before any search for distinct modes.",
+    "gate": "This binding precedes calibration.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

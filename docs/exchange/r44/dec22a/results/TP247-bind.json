@@ -1,0 +1,83 @@
+{
+  "unit": "TP247-bind",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b02",
+  "queuePin": "b3fa80ee86a760c46bdc4e3f2c5c1605189dfe593924e027d9d3df64f365281d",
+  "sourceReceiptPin": "2cd6de8759be710efa8ecd6aada8e4887e66cf17cc97abc13d49f744ea311b93",
+  "seconds": 3.9350075721740723,
+  "aggregate": {
+    "cache": "8f407cbfd5e3351bcc58e92d6f8824d2e6aaba0adecbc43467e381da58575190",
+    "cmv": true,
+    "counts": {
+      "H": [
+        794,
+        642
+      ],
+      "M": [
+        216,
+        182
+      ],
+      "N": [
+        4501,
+        2570
+      ],
+      "R": [
+        736,
+        615
+      ]
+    },
+    "edges": 90862,
+    "eligible": true,
+    "raw": 12444,
+    "rule": "1c7035aea6b7c60bcc2486f6c73635cade3a60317cd9a524d9d2e2e89fd768c4",
+    "source": [
+      "645f8ae7910de89c12af596cdbaa0292598aec662e3e0dbd513ec7b8109424ff",
+      "af3a71dff6bfd41bbb1c54b9b0917f0f0c9de94e1217eab597c6bb0b2e90ded6"
+    ],
+    "withoutQuotes": 12361
+  },
+  "sheet": {
+    "question": "Are there enough repairs and apologies after high expressed anger?",
+    "prediction": "Registered binding. No outcome comparison.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Frozen Q33 and Q80/81/93 readings.",
+    "size": "90,862 completed edges. Of 12,444 direct-reply triples, 12,361 remain after excluding empty or marked quotations in the next message. Require 150 triples and 80 writers per primary class.",
+    "columns": [
+      "Rule",
+      "Triples",
+      "Writers"
+    ],
+    "rows": [
+      [
+        "Action",
+        736,
+        615
+      ],
+      [
+        "Warmth",
+        794,
+        642
+      ],
+      [
+        "Blame",
+        216,
+        182
+      ],
+      [
+        "Factual",
+        4501,
+        2570
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Both primary classes clear their floors.",
+    "limit": "A repair verb may refer to someone else’s act.",
+    "prior": "Ambiguous combinations stay outside the contrast. The next strictly later untied message must arrive within seven days.",
+    "decision": "Test sender selection and lexical leakage before reading the response.",
+    "gate": "This binding precedes calibration.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

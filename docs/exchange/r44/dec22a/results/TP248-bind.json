@@ -1,0 +1,59 @@
+{
+  "unit": "TP248-bind",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b02",
+  "queuePin": "b3fa80ee86a760c46bdc4e3f2c5c1605189dfe593924e027d9d3df64f365281d",
+  "sourceReceiptPin": "69527469862f17f15fb539e93aa8f9ea7b68992289c500cc4400aa3cd5fbe6f7",
+  "seconds": 5.211504220962524,
+  "aggregate": {
+    "cache": "02c29baa95a0eae02fd81809b5b0f74224181f8ef28c57fdf88bb5ffcbd44860",
+    "draws": [
+      20000,
+      20000
+    ],
+    "eligible": false,
+    "hh": true,
+    "prefix": 360,
+    "rule": "1c7035aea6b7c60bcc2486f6c73635cade3a60317cd9a524d9d2e2e89fd768c4",
+    "source": "8854fc33d3554809427b54aae0f0cd1dfb729e3cc37d5c2d5e1eda52aec14a47",
+    "support": [
+      "sparse",
+      "sparse"
+    ],
+    "votesOpened": false
+  },
+  "sheet": {
+    "question": "Can these ballots price a two-route opening?",
+    "prediction": "Registered binding. No outcome comparison.",
+    "source": "Two previously examined LMArena draws.",
+    "size": "Require a one-sentence choice with two developed plans, a finished mark and 200 battles with one such side per draw.",
+    "columns": [
+      "Opening length",
+      "Battles screened",
+      "Coverage"
+    ],
+    "rows": [
+      [
+        240,
+        40000,
+        "Sparse"
+      ],
+      [
+        360,
+        40000,
+        "Sparse"
+      ]
+    ],
+    "verdict": "Could not say",
+    "headline": "The permitted widening did not reach the floor. Votes stayed closed and small cells stay private.",
+    "limit": "This screen cannot estimate voter preference for rare openings.",
+    "prior": "A long answer or numbered list may mimic a plan. HH lacks the matching frozen finish and question marks.",
+    "decision": "Keep the design as a demonstration only.",
+    "gate": "This binding precedes calibration.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

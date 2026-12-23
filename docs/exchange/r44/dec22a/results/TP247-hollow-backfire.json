@@ -1,0 +1,58 @@
+{
+  "unit": "TP247-hollow-backfire",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b06",
+  "queuePin": "18ee08493d9324e60be651a80acccedab7f1b4e774a5b4db4331df60e023757a",
+  "sourceReceiptPin": "0cbb1b9db1f30094a1ca59a9733b1d02d893849b3a9999b895765e4601277ea0",
+  "seconds": 0.4681835174560547,
+  "aggregate": {
+    "all": {
+      "clusters": 2880,
+      "estimate": [
+        -0.002535006426155645
+      ],
+      "interval": [
+        [
+          -0.01145070590629422,
+          0.0069378487474594025
+        ]
+      ],
+      "n": 5295,
+      "tail": [
+        0.7031484257871065
+      ]
+    },
+    "bands": 5
+  },
+  "sheet": {
+    "question": "Does acknowledgment precede more anger than factual replies?",
+    "prediction": "Registered description.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Frozen Q33 and Q80/81/93 readings.",
+    "size": "5,295 triples, 2,880 writers and five shared pleasantness strata. Intervals refit 2,000 writer samples.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "Warmth minus factual",
+        -0.002535006426155645,
+        -0.01145070590629422,
+        0.0069378487474594025
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The interval crosses zero.",
+    "limit": "Factual words are an imperfect proxy for neutral intent.",
+    "prior": "Use exact pleasantness strata plus initial reading, length, delay and sender continuity.",
+    "decision": "No backfire rule.",
+    "gate": "TP247-cal passed at .20 SD.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "unit": "TP249-cal-deep",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b10",
+  "queuePin": "b08a5ef4034fccc285f0319d356a19f364e74bdfab44ed619d2463aad6a1d69c",
+  "sourceReceiptPin": "002d87c6f7caa5037ab6efd03e7e21390a8cd9542be73fdebbdfe7c5871f500f",
+  "seconds": 75.86295008659363,
+  "aggregate": {
+    "models": {
+      "potts": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passNull": true,
+        "plants": {}
+      },
+      "prefix": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passNull": true,
+        "plants": {}
+      },
+      "seqNMF": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passNull": true,
+        "plants": {}
+      },
+      "switchAR": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passNull": true,
+        "plants": {}
+      },
+      "transport": {
+        "first100": {
+          "drift": 0,
+          "shot": 0
+        },
+        "null": {
+          "drift": 0,
+          "shot": 0
+        },
+        "passNull": true,
+        "plants": {}
+      }
+    },
+    "nullN": 500,
+    "singleSeconds": 0.07634777500061318
+  },
+  "sheet": {
+    "question": "Can the forecasts distinguish switching from smooth drift?",
+    "prediction": "Registered calibration under KD. No human labels.",
+    "source": "Constructed 10-coordinate sequences. Each panel uses ten training, five development and nine separate test sequences.",
+    "size": "Each null has 500 panels. Independent expansion.",
+    "columns": [
+      "Method",
+      "Smooth drift",
+      "Single shock"
+    ],
+    "rows": [
+      [
+        "potts",
+        0,
+        0
+      ],
+      [
+        "prefix",
+        0,
+        0
+      ],
+      [
+        "seqNMF",
+        0,
+        0
+      ],
+      [
+        "switchAR",
+        0,
+        0
+      ],
+      [
+        "transport",
+        0,
+        0
+      ]
+    ],
+    "verdict": "Calibration",
+    "headline": "The larger null panels measure specificity only.",
+    "limit": "A method that misses known states cannot prove their absence in speech.",
+    "prior": "A one-sided trend filter with Student-t innovations competes with a covariance-matched Gaussian. Each model chooses a rank on development sequences. The prefix uses proxies and transport uses the fixed channel order.",
+    "decision": "Keep switching and rank claims out of the engine. Predictive losses on actual transcripts remain descriptive.",
+    "gate": "Counts below are false calls per 500 null panels. The ceiling is 10%. Each call needs both density gains at least .005 nats and positive lower bounds.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

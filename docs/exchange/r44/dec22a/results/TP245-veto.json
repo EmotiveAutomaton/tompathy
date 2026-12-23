@@ -1,0 +1,54 @@
+{
+  "unit": "TP245-veto",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-w05",
+  "queuePin": "8806a3db2f937b4016479258a93616cb4813dcc376bd33f586a58506507f3e5c",
+  "sourceReceiptPin": "179688696ffd39a7f8fcabda4464ce507ef9225bf56786af7c946d9e3da09c20",
+  "seconds": 75.71841549873352,
+  "aggregate": {
+    "cases": 17359,
+    "eligible": true,
+    "gain": -0.0014472577946528498,
+    "interval": [
+      -0.0025079595006823456,
+      -0.00047662346228868814
+    ],
+    "losses": [
+      0.18553036267799636,
+      0.18697762047264918
+    ],
+    "objections": 776,
+    "sessions": 213
+  },
+  "sheet": {
+    "question": "Does hesitation help predict an objection after assent?",
+    "prediction": "Prespecified next-objection alternative, descriptive.",
+    "source": "Seamless audio and annotations on the workstation. Meta, Seamless Interaction (CC BY-NC 4.0).",
+    "size": "17,359 assent openers in 213 sessions, with 776 next objection openers. The next same-speaker segment must start within 120 seconds. Use five speaker-connected folds and 2,000 whole-session draws.",
+    "columns": [
+      "Comparison",
+      "Estimate",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "Gain in nats",
+        -0.0014472577946528498,
+        -0.0025079595006823456,
+        -0.00047662346228868814
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The timing features worsened held forecasts. Log loss rose from .18553 to .18698.",
+    "limit": "An explicit objection opener is a behavioral proxy and does not establish reluctance.",
+    "prior": "The baseline uses turn size, wording and punctuation. The added features use the partner voice interval, overlap and a delay over .7 s. This is the timing-only branch.",
+    "decision": "Do not flag reluctant assent on this basis.",
+    "gate": "TP245-cal 2/50 lexical and 0/50 pitch false calls, .45 SD minimum. This narrower timing description has no independent admission test.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}
