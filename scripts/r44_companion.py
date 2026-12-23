@@ -201,6 +201,19 @@ def cases(seq, check):
         yield np.r_[first, dyad], room, int(target)
 
 
+def frozen_folds(grouping, folds):
+    # Union-find representatives can change when sets iterate in a new process.
+    # Each frozen representative is itself a meeting in the original component.
+    by_component = {}
+    for key, value in folds.items():
+        if key in grouping:
+            group = grouping[key]
+            assert group not in by_component
+            by_component[group] = value
+    assert set(by_component) == set(grouping.values())
+    return {key: by_component[group] for key, group in grouping.items()}
+
+
 def room(root, check):
     assert (
         lane.pin(root / "meeting-folds.json") == receipt(root, "TP250-bind")["foldPin"]
@@ -212,13 +225,14 @@ def room(root, check):
     split = []
     for tag, corp in load(root).items():
         grouping = grouped(corp)
+        assignments = frozen_folds(grouping, folds)
         for key, seq in corp.items():
             check()
             for item in cases(seq, check):
                 rows.append(item)
                 clusters.append(key)
                 corpus.append(tag)
-                split.append(folds[grouping[key]])
+                split.append(assignments[key])
     x, r, y = map(np.array, zip(*rows, strict=True))
     f = np.array(split)
     assert len(np.unique(f)) == 5
