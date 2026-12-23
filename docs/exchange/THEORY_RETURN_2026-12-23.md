@@ -1,8 +1,25 @@
 # Round 44 · December 22 opening and December 23 return
 
-W CPU drained at 17:04:45 Pacific and Spark CPU at 17:27:43 on December 22. W GPU stays reserved. Spark GPU still belongs to Round 43 job A. Its 17:24 checkpoint recorded 83,081 of 158,929 messages, including 80,847 valid readings. No new GPU work.
+W CPU drained at 17:04:45 Pacific and Spark CPU at 17:27:43 on December 22. W GPU stays reserved. Spark GPU is running Round 43 job A. One Round 44 replication still depends on it.
 
 [Registration](r44/dec22a/REGISTRATION.md) · [Live table and reports](r44/dec22a/ROW_STATUS.md)
+
+## December 23, 02:13 Pacific · What remains
+
+**111,621 of 158,929 messages saved (70.2%).** Of these, 107,712 had all eight readings. The worker, GPU lock, scripts, roster order, first active hour and 11,089 rows saved before the outage all checked out. The [checkpoint](BLOCK_STATE.json) records the hash of the saved rows. The [earlier sentence-length analysis](r48/R43-TP237-other-A.md) stays fixed at 31,181 replies.
+
+**47,308 messages remain.** After Spark finishes, verify the complete roster, earlier hashes, active time and GPU release. Then file the Round 43 reader receipt, final table and closing exchange. Only then can the [one-time repair replication](../../scripts/r44_replication.py) run on Spark CPU. Round 44 closes after that result or a documented lack of eligible replies. No partial result has been used for this replication.
+
+All 42 available reports have matching aggregate receipts, 11 from W and 31 from Spark. They include 12 calibrations, 18 descriptions, ten reports that could not answer their question, one result against the prediction and one miss. The [previous return](THEORY_RETURN_2026-12-22.md) covers the 11 additional Round 43 reports.
+
+| Card | What the filed work supports |
+|---|---|
+| [TP245 · Speech and framing](r48/R44-TP245-framing.md) | The audio was available. The interpersonal labels could not be linked to individual speakers. Only the separate [timing test](r48/R44-TP245-veto.md) produced a held-out estimate. |
+| [TP246 · Pace](r48/R44-TP246-cadence.md) | Both spoken corpora showed slower speech after challenge. Neither rapid writing sample supported a within-writer comparison. |
+| [TP247 · Repair](r48/R44-TP247-repair.md) | The first comparison found no clear cooling advantage. The replication on newly scored replies is pending. Writers can recur. |
+| [TP248 · Two-option replies](r48/R44-TP248-tally.md) | Too few ballots qualified, even with the wider opening. Votes stayed closed. The [48-draft demonstration](r48/R44-TP248-menu-demo.md) measures template behavior only. |
+| [TP249 · Switching](r48/R44-TP249-cal.md) | All five methods missed the strongest planted signals. The zero false calls on drift cannot establish that real switches are absent. |
+| [TP250 · Group decisions](r48/R44-TP250-room.md) | Group features helped in AMI and hurt in ICSI. They lost overall, so the engine keeps its existing behavior. |
 
 ## December 22, 17:28 Pacific · CPU queue complete
 

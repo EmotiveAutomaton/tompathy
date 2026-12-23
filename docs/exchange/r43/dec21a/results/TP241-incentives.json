@@ -1,0 +1,132 @@
+{
+  "unit": "TP241-incentives",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w12",
+  "sourceReceiptPin": "5284cc9766dae48911ae60ee4ab7ff7ccf26edf4285de7fd99bc58e8060e32ed",
+  "queuePin": "1825fd1c8a7605fbd559fbf0b89f6bfff4348b9a12a204a45a8845349235ef93",
+  "seconds": 0.0767362117767334,
+  "aggregate": {
+    "agreements": 389,
+    "incentives": {
+      "answers": {
+        "points": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "share": null
+      },
+      "combined": {
+        "points": [
+          0.7557840616966581,
+          0.6786632390745501,
+          0.8457904884318763
+        ],
+        "share": [
+          0.31233933161953725,
+          0.2866323907455012,
+          0.3393316195372749
+        ]
+      }
+    },
+    "parent": "d2338b8994f3474bd8e90c8b7739043df8c112a899d05aaae1596ba1ab8f328c",
+    "rule": "ea1c3f62dba3b5083702d2fec8908cb98a57a50727e02807ac1901a72e44f702",
+    "textAdded": {
+      "balanced": [
+        [
+          0.07969151670951156,
+          -0.044987146529562955,
+          0.20183161953727485
+        ],
+        [
+          -0.5025706940874036,
+          -0.6195694087403599,
+          -0.384318766066838
+        ]
+      ],
+      "original": [
+        [
+          0.08740359897172237,
+          -0.0334190231362468,
+          0.21593830334190228
+        ],
+        [
+          -0.4832904884318766,
+          -0.5990359897172236,
+          -0.365038560411311
+        ]
+      ],
+      "reversed": [
+        [
+          0.07197943444730077,
+          -0.07204370179948587,
+          0.21343187660668345
+        ],
+        [
+          -0.5218508997429306,
+          -0.6504498714652958,
+          -0.3933161953727506
+        ]
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Could a different seat or priority report change the outcome?",
+    "prediction": "Exploratory. No registered judgment changes.",
+    "source": "CaSiNo, Chawla and colleagues, CC BY 4.0. Saved TP241 pre-offer forecasts from the annotated subset and assigned item values only.",
+    "size": "389 agreements. Two partners kept together. The lower score is the smaller payoff in each pair. 2,000 paired dialogue resamples on fixed forecasts. Average over both seat orders before choosing a unilateral alternative. Hold the other side truthful and include zero when switching cannot help.",
+    "columns": [
+      "Condition",
+      "Joint change",
+      "Lower change",
+      "Personal gain",
+      "Share of roles with gain"
+    ],
+    "rows": [
+      [
+        "original seats, added text",
+        "0.087 [-0.033, 0.216]",
+        "-0.483 [-0.599, -0.365]",
+        "—",
+        "—"
+      ],
+      [
+        "reversed seats, added text",
+        "0.072 [-0.072, 0.213]",
+        "-0.522 [-0.650, -0.393]",
+        "—",
+        "—"
+      ],
+      [
+        "balanced seats, added text",
+        "0.080 [-0.045, 0.202]",
+        "-0.503 [-0.620, -0.384]",
+        "—",
+        "—"
+      ],
+      [
+        "answers only, best unilateral switch",
+        "—",
+        "—",
+        "0.000 [0.000, 0.000]",
+        "Withheld"
+      ],
+      [
+        "combined only, best unilateral switch",
+        "—",
+        "—",
+        "0.756 [0.679, 0.846]",
+        "0.312 [0.287, 0.339]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Averaging seat orders, adding text to correct priorities lowered the smaller payoff by 0.503 points. With text, the best unilateral switch gained 0.756 points per role on average. Answers alone gave zero average gain.",
+    "limit": "This upper bound chooses the better false report in hindsight with the other answer and both forecasts known. The share for answers alone is suppressed under the support rule. Small stakes and assigned preferences. No one was asked to disclose a priority or accept the proposed split. The calculations hold the other information fixed.",
+    "prior": "TP241-ask suggested a lower smaller payoff when adding text. Scores and intervals use the same agreement sample. [Local design](../r43/dec21a/SENSITIVITY_2026-12-22.md).",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

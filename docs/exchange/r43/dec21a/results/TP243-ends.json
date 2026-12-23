@@ -1,0 +1,54 @@
+{
+  "unit": "TP243-ends",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w11",
+  "sourceReceiptPin": "01e043fd5116303797f441423f39312ada9e53e9423005f7d7bbca03c5cf3e73",
+  "queuePin": "6f1734d1a075e3f4a3174211e75a8237e3f56c0e8962a5aa1916b2ca091f97aa",
+  "seconds": 1.1557338237762451,
+  "aggregate": {
+    "controlPin": "d6b64b0613e2742e037382ce1d14a7b18632a0d5d1ec02a37fb92623f760cd9f",
+    "mapping": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "rule": "a20d6315a1916202aff7a6df02421bcb1f326728114a72441fdc8caf40d86529",
+    "splitter": "22b10b7b51089e71b7c503b488bd9e26a4cee8e6dcd28cb521af645652153bd4",
+    "table": {
+      "first": {
+        "suppressed": true
+      },
+      "second": {
+        "suppressed": true
+      }
+    }
+  },
+  "sheet": {
+    "question": "Do questions account for the difference in sentence endings?",
+    "prediction": "Exploratory. No registered judgment changes.",
+    "source": "Crowd-enVENT (CC BY 4.0) and ISEAR (noncommercial research). Author labels, original cleaning and paired writers. Anger and fear minus joy and sadness.",
+    "size": "6,600 and 7,666 source reports respectively. Intervals use 2,000 whole-writer resamples, separately by source.",
+    "columns": [
+      "Source",
+      "Question ending",
+      "Unmarked ending"
+    ],
+    "rows": [
+      [
+        "Crowd-enVENT",
+        "Withheld",
+        "Withheld"
+      ],
+      [
+        "ISEAR",
+        "Withheld",
+        "Withheld"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Neither source cleared paired contributor support for both components. The decomposition is unavailable.",
+    "limit": "The joint withholding prevents recovering a sparse component by subtraction. No estimate or zero can be inferred.",
+    "prior": "TP243-first and TP243-second count periods and exclamation marks together. Each positive component required eleven contributors on each side. [Local design](../r43/dec21a/FOLLOWUPS_2026-12-22.md).",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "unit": "TP241-243-check",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w11",
+  "sourceReceiptPin": "d6b64b0613e2742e037382ce1d14a7b18632a0d5d1ec02a37fb92623f760cd9f",
+  "queuePin": "6f1734d1a075e3f4a3174211e75a8237e3f56c0e8962a5aa1916b2ca091f97aa",
+  "seconds": 0.4465000629425049,
+  "aggregate": {
+    "break": {
+      "calls": [
+        1,
+        16,
+        20,
+        20
+      ],
+      "minimum": 0.1,
+      "passed": true
+    },
+    "draws": 2000,
+    "levels": [
+      0.0,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "orderPairs": 36,
+    "perSet": 389,
+    "rule": "a20d6315a1916202aff7a6df02421bcb1f326728114a72441fdc8caf40d86529",
+    "sets": 20,
+    "top": {
+      "calls": [
+        0,
+        8,
+        19,
+        20
+      ],
+      "minimum": 0.25,
+      "passed": true
+    }
+  },
+  "sheet": {
+    "question": "Can the follow-up checks recover signals with known answers?",
+    "prediction": "Exploratory. No registered judgment changes.",
+    "source": "Constructed priority reports, paired binary outcomes and sentence fixtures only.",
+    "size": "20 sets of 389 pairs per fraction, 2,000 paired draws each. Counts are intervals strictly above zero.",
+    "columns": [
+      "Planted fraction",
+      "Top item calls",
+      "Opening break calls"
+    ],
+    "rows": [
+      [
+        0.0,
+        0,
+        1
+      ],
+      [
+        0.1,
+        8,
+        16
+      ],
+      [
+        0.25,
+        19,
+        20
+      ],
+      [
+        0.5,
+        20,
+        20
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Both checks passed. The first fractions with at least 16 calls were .25 for priorities and .10 for breaks. All 36 order pairs agreed with exhaustive scoring.",
+    "limit": "Constructed inputs check the calculation. They do not establish human behavior or the accuracy of a text reader.",
+    "prior": "Null maximum two in 20. Counts must rise without a reversal. The opening fixtures include a 20-word boundary, quotations and signatures. [Local design](../r43/dec21a/FOLLOWUPS_2026-12-22.md).",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

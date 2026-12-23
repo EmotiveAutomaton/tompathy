@@ -1,6 +1,32 @@
 {
-  "currentRound": "R43",
-  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-21.md",
+  "currentRound": "R44",
+  "currentReturn": "docs/exchange/THEORY_RETURN_2026-12-23.md",
+  "round44": {
+    "identity": "r44/dec22a",
+    "registration": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+    "packet": "TOMPATHY_0.3_ENGINE_PACKET_2026-12-22.md",
+    "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+    "lock": "scripts/r44_lock.py",
+    "end": null,
+    "cpuBudget": null,
+    "rowStatus": "docs/exchange/r44/dec22a/ROW_STATUS.md",
+    "holm": "docs/exchange/r44/dec22a/HOLM.json",
+    "lastObservationPacific": "2026-12-23T02:13:54-08:00",
+    "cpuBlocks": {"W": null, "B": null},
+    "workstationLastRelease": "2026-12-22T17:04:45.471233-08:00",
+    "sparkLastCpuRelease": "2026-12-22T17:27:43.334797-08:00",
+    "filedReports": {"W": 11, "B": 31},
+    "ready": [],
+    "workstationGPU": "reserved",
+    "sparkGPU": {"identity": "r43/dec21a", "block": "dec21a-g02", "observation": "round43.readerObservation"},
+    "pending": {
+      "unit": "TP247-reserve-A",
+      "status": "blocked",
+      "queued": false,
+      "requires": ["verified full A roster and release", "R43-A receipt", "R43 NS1.2 02-close"],
+      "after": "File the single replication and finish R44 accounting and NS1.2 02-close."
+    }
+  },
   "round43": {
     "identity": "r43/dec21a",
     "registration": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
@@ -25,13 +51,21 @@
       "newQueuePin": "052473461837714c2fd054b327fe519fcb12e91d1d1bffaa41cbadabf18fec12"
     },
     "readerOrder": ["B", "A"],
-    "lastObservationPacific": "2026-12-21T18:34:49-08:00",
+    "lastObservationPacific": "2026-12-23T02:13:54-08:00",
     "cpuBlocks": {"W": null, "B": null},
-    "workstationLastRelease": "2026-12-21T07:04:50-08:00",
-    "sparkLastCpuRelease": "2026-12-21T18:34:49-08:00",
-    "cpuState": {"W": "reserve exhausted", "B": "waiting for 20000 replies from A for TP237-other"},
+    "workstationLastRelease": "2026-12-22T07:02:25-08:00",
+    "sparkLastCpuRelease": "2026-12-22T00:55:42-08:00",
+    "cpuState": {"W": "reserve and exploratory follow-ups filed", "B": "reserve exhausted, TP237-other-A filed"},
+    "exploratoryBlocks": {
+      "dec21a-w11": ["TP241-243-check", "TP241-frontier", "TP241-ask", "TP243-ends", "TP243-opening"],
+      "dec21a-w12": ["TP241-incentives", "TP243-lines"],
+      "dec21a-w13": ["TP241-fixed"],
+      "dec21a-w14": ["TP241-veto"],
+      "dec21a-w15": ["TP241-swap"]
+    },
+    "otherConversationRepeat": {"unit": "TP237-other-A", "block": "dec21a-b10", "replyPrefix": 31181, "valid": 30393, "receipt": "docs/exchange/r43/dec21a/results/TP237-other-A.json"},
     "readerCompleted": {"job": "B", "endedPacific": "2026-12-21T10:18:07-08:00", "rows": 39535, "valid": 35798, "firstActiveHour": 9662},
-    "readerObservation": {"job": "A", "atPacific": "2026-12-21T18:27:35-08:00", "rows": 11101, "valid": 10840, "total": 158929, "firstActiveHour": 2946, "replyRoster": 73288},
+    "readerObservation": {"job": "A", "atPacific": "2026-12-23T02:13:41-08:00", "rows": 111621, "valid": 107712, "total": 158929, "firstActiveHour": 2946, "replyRoster": 73288, "savedPrefixPin": "5484505c983c3ffe75691393fad7c01905a376f6a857c290a13e63726ae959b7"},
     "workstationGPU": "reserved",
     "historicalFields": "The earlier round clocks, blocks and permits below are archival only."
   },

@@ -219,6 +219,32 @@ def bind243(w):
 
 
 def compute(w, root, name, check):
+    if name == "TP241-swap":
+        from r43_swap import run_swap
+
+        return run_swap(root, check)
+    if name == "TP241-veto":
+        from r43_veto import run_veto
+
+        return run_veto(root, check)
+    if name == "TP241-fixed":
+        from r43_fixed import run_fixed
+
+        return run_fixed(root, check)
+    if name in ("TP241-incentives", "TP243-lines"):
+        from r43_sensitivity import sensitivity
+
+        return sensitivity(w, root, name, check, recalled)
+    if name in (
+        "TP241-243-check",
+        "TP241-frontier",
+        "TP241-ask",
+        "TP243-ends",
+        "TP243-opening",
+    ):
+        from r43_extensions import extension
+
+        return extension(w, root, name, check, recalled)
     if name in ("TP240-cal", "TP240-cal-deep"):
         from r43_menu import calibration
 

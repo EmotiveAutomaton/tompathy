@@ -1,0 +1,62 @@
+{
+  "unit": "TP237-other-A",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-b10",
+  "sourceReceiptPin": "89081498ba4c8be79ebf2b6fe7cb1e32c0b60e8d3dfad49d58bce21fc7b6686b",
+  "queuePin": "d62c6b49ffefbbfd6c452b3b2fff87ee561eb72911cad80c5f5bd57c4ef151a4",
+  "seconds": 8.98436450958252,
+  "aggregate": {
+    "fit": {
+      "estimate": [
+        0.5746635851566501
+      ],
+      "interval": [
+        [
+          -0.029291269886375693,
+          1.2027844314086498
+        ]
+      ],
+      "n": 2939,
+      "tail": [
+        0.9650174912543729
+      ],
+      "writers": 679
+    },
+    "pin": "c9407c489864bc3378eea76f9856b0d3ed844988e97f06e2e365bd83edb5f6ab",
+    "prefix": 31181,
+    "valid": 30393
+  },
+  "sheet": {
+    "question": "Do less active writers’ replies show the earlier sentence-length pattern?",
+    "prediction": "Descriptive repeat of the same within-writer comparison on previously unrated replies.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Job A rated replies outside the evaluation half.",
+    "size": "The frozen sample covers 31,181 of 73,288 replies in seed 0 order. All eight ratings were present on 30,393 (97.47%). The analysis keeps writers with at least two complete incidents. Within each writer, compare the next message after an unpleasant reply (pleasantness at most 2) with the next message after other replies. Adjust for words per sentence in the original message and reply, and for log hours to the next message. The 95% interval uses 2,000 whole-writer draws.",
+    "columns": [
+      "Sample",
+      "Incidents",
+      "Writers",
+      "Difference in words per sentence",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "Job A",
+        2939,
+        679,
+        0.5746635851566501,
+        -0.029291269886375693,
+        1.2027844314086498
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The next message averaged 0.575 more words per sentence after an unpleasant reply. The interval includes zero.",
+    "limit": "The reader rated the reply. The next message had to occur within seven days. Writers may overlap across samples. This comparison cannot establish a change in emotion or the speed of writing.",
+    "prior": "TP237-other-early used earlier ratings in other conversations. TP237-tempo retains its registered judgment.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

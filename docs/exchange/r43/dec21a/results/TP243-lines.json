@@ -1,0 +1,162 @@
+{
+  "unit": "TP243-lines",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w12",
+  "sourceReceiptPin": "bd5012f353dd4c315df6abb840262a162324fcc732a46d98f2f63a0af2373067",
+  "queuePin": "1825fd1c8a7605fbd559fbf0b89f6bfff4348b9a12a204a45a8845349235ef93",
+  "seconds": 2.3417272567749023,
+  "aggregate": {
+    "mapping": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "parent": "eec8318999567b34624cc378a67001680a75a7ce73a81a655ef05d7cd784d1f0",
+    "rule": "ea1c3f62dba3b5083702d2fec8908cb98a57a50727e02807ac1901a72e44f702",
+    "splitter": "22b10b7b51089e71b7c503b488bd9e26a4cee8e6dcd28cb521af645652153bd4",
+    "table": {
+      "first": {
+        "joinedRate": 0.43333333333333335,
+        "opening": {
+          "breakShare": [
+            -0.051639344262295085,
+            -0.17706967213114755,
+            0.07049180327868854
+          ],
+          "cappedWords": [
+            0.4513661202185792,
+            -0.5623087431693989,
+            1.5224043715846993
+          ],
+          "reports": 180,
+          "writers": 61
+        },
+        "priorRate": 0.43333333333333335,
+        "slope": {
+          "suppressed": true
+        },
+        "words": {
+          "estimate": [
+            -0.2785991406039854,
+            -0.904298533186061,
+            0.36613121560239703
+          ],
+          "reports": 793,
+          "writers": 247
+        }
+      },
+      "second": {
+        "joinedRate": 0.5232044198895027,
+        "opening": {
+          "breakShare": [
+            -0.04195804195804196,
+            -0.08918269230769232,
+            0.005244755244755238
+          ],
+          "cappedWords": [
+            0.8129370629370629,
+            0.34090909090909094,
+            1.2814903846153842
+          ],
+          "reports": 1810,
+          "writers": 572
+        },
+        "priorRate": 1.0,
+        "slope": {
+          "estimate": [
+            0.029626704342499782,
+            -0.2499201569705629,
+            0.29426863126669855
+          ],
+          "reports": 87,
+          "writers": 36
+        },
+        "words": {
+          "estimate": [
+            0.18689543391787236,
+            -0.1445174128920889,
+            0.5170692735168502
+          ],
+          "reports": 4381,
+          "writers": 1096
+        }
+      }
+    }
+  },
+  "sheet": {
+    "question": "How much do the recall comparisons depend on line breaks?",
+    "prediction": "Exploratory. No registered judgment changes.",
+    "source": "Crowd-enVENT (CC BY 4.0) and ISEAR (noncommercial research). Author labels, original cleaning and paired writers. Anger and fear minus joy and sadness.",
+    "size": "6,600 and 7,666 source reports respectively. Intervals use 2,000 whole-writer resamples, separately by source. Join retained lines with one space and preserve punctuation. Word totals matched in every included report. Opening contrasts weight writers equally. Full-report contrasts retain the writer and log word controls.",
+    "columns": [
+      "Source",
+      "After joining lines",
+      "Writers",
+      "Reports",
+      "Difference [95% interval]"
+    ],
+    "rows": [
+      [
+        "Crowd-enVENT",
+        "Opening break share",
+        61,
+        180,
+        "-0.0516 [-0.1771, 0.0705]"
+      ],
+      [
+        "Crowd-enVENT",
+        "First segment capped at 20",
+        61,
+        180,
+        "0.4514 [-0.5623, 1.5224]"
+      ],
+      [
+        "Crowd-enVENT",
+        "Words per sentence",
+        247,
+        793,
+        "-0.2786 [-0.9043, 0.3661]"
+      ],
+      [
+        "Crowd-enVENT",
+        "Length by position",
+        "Withheld",
+        "—",
+        "Insufficient support"
+      ],
+      [
+        "ISEAR",
+        "Opening break share",
+        572,
+        1810,
+        "-0.0420 [-0.0892, 0.0052]"
+      ],
+      [
+        "ISEAR",
+        "First segment capped at 20",
+        572,
+        1810,
+        "0.8129 [0.3409, 1.2815]"
+      ],
+      [
+        "ISEAR",
+        "Words per sentence",
+        1096,
+        4381,
+        "0.1869 [-0.1445, 0.5171]"
+      ],
+      [
+        "ISEAR",
+        "Length by position",
+        36,
+        87,
+        "0.0296 [-0.2499, 0.2943]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "The ISEAR early-break share across eligible reports fell from 100% to 52.32%, while Crowd-enVENT stayed at 43.33%. The ISEAR words-per-sentence estimate changed from −0.127 to +0.187. Both intervals included zero. The slope comparison retained only 36 of 299 paired writers.",
+    "limit": "Newlines can be intentional. Joining also changes which reports have four sentences for the slope comparison. The sources and labels differ from the talk replies. Reported memories cannot establish writing speed, attention or feelings at the time of writing.",
+    "prior": "TP243-opening saturated in ISEAR. The original reports and withheld punctuation components are preserved. [Local design](../r43/dec21a/SENSITIVITY_2026-12-22.md).",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "unit": "TP241-frontier",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w11",
+  "sourceReceiptPin": "0e4195480656e5faaf7e0e51df623e20e3a560c24589acd32c51ac5c47f403df",
+  "queuePin": "6f1734d1a075e3f4a3174211e75a8237e3f56c0e8962a5aa1916b2ca091f97aa",
+  "seconds": 0.06981396675109863,
+  "aggregate": {
+    "actual": [
+      [
+        37.9305912596401,
+        37.72750642673522,
+        38.12853470437017
+      ],
+      [
+        16.838046272493575,
+        16.652956298200515,
+        17.025706940874034
+      ]
+    ],
+    "bothGainShare": [
+      0.2982005141388175,
+      0.25192802056555264,
+      0.34447300771208217
+    ],
+    "controlPin": "d6b64b0613e2742e037382ce1d14a7b18632a0d5d1ec02a37fb92623f760cd9f",
+    "forecasts": "f7f0e6d5304bb0867e130058af58761f3ab208c39a6427ec9f99c9f5fbd88da0",
+    "known": [
+      [
+        39.138817480719794,
+        38.93052699228791,
+        39.33939588688946
+      ],
+      [
+        18.154241645244216,
+        18.079691516709506,
+        18.23393316195372
+      ]
+    ],
+    "knownVsActual": [
+      [
+        1.2082262210796915,
+        1.0642030848329045,
+        1.3522493573264776
+      ],
+      [
+        1.3161953727506426,
+        1.1336760925449867,
+        1.4936375321336757
+      ]
+    ],
+    "knownVsText": [
+      [
+        2.6118251928020566,
+        2.3033419023136243,
+        2.9460154241645244
+      ],
+      [
+        1.4884318766066837,
+        1.2904241645244212,
+        1.6941516709511566
+      ]
+    ],
+    "n": 389,
+    "possibleGain": [
+      1.455012853470437,
+      1.3007712082262208,
+      1.606683804627249
+    ],
+    "preservingGain": [
+      0.922879177377892,
+      0.7789203084832903,
+      1.0643316195372747
+    ],
+    "preservingShare": [
+      0.33161953727506427,
+      0.2827763496143959,
+      0.3804627249357325
+    ],
+    "rule": "a20d6315a1916202aff7a6df02421bcb1f326728114a72441fdc8caf40d86529",
+    "text": [
+      [
+        36.526992287917736,
+        36.244215938303334,
+        36.796979434447294
+      ],
+      [
+        16.665809768637533,
+        16.475578406169664,
+        16.84839331619537
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "How much joint value was available without making either side worse off?",
+    "prediction": "Exploratory. No registered judgment changes.",
+    "source": "CaSiNo, Chawla and colleagues, CC BY 4.0. Saved TP241 pre-offer forecasts from the annotated subset and assigned item values only.",
+    "size": "389 agreements. Two partners kept together. The lower score is the smaller payoff in each pair. 2,000 paired dialogue resamples on fixed forecasts.",
+    "columns": [
+      "Quantity",
+      "Mean or share [95% interval]"
+    ],
+    "rows": [
+      [
+        "Actual joint",
+        "37.9306 [37.7275, 38.1285]"
+      ],
+      [
+        "Text-only joint",
+        "36.5270 [36.2442, 36.7970]"
+      ],
+      [
+        "Full-order product rule, joint",
+        "39.1388 [38.9305, 39.3394]"
+      ],
+      [
+        "Full-order product rule, lower",
+        "18.1542 [18.0797, 18.2339]"
+      ],
+      [
+        "Full-order minus actual, joint",
+        "1.2082 [1.0642, 1.3522]"
+      ],
+      [
+        "Full-order minus actual, lower",
+        "1.3162 [1.1337, 1.4936]"
+      ],
+      [
+        "Best unconstrained joint gain",
+        "1.4550 [1.3008, 1.6067]"
+      ],
+      [
+        "Best joint gain preserving both payoffs",
+        "0.9229 [0.7789, 1.0643]"
+      ],
+      [
+        "At least one gains and neither loses",
+        "0.3316 [0.2828, 0.3805]"
+      ],
+      [
+        "Both can gain",
+        "0.2982 [0.2519, 0.3445]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "On 129 of 389 agreements another split improved at least one side without hurting the other. Both could improve on 116. Preserving both scores left 0.923 extra joint points on average, counting zero when no gain was possible.",
+    "limit": "These upper bounds require both true orders. The product rule can lower one person’s score even when the joint total rises. Small stakes and assigned preferences. No one was asked to disclose a priority or accept the proposed split. The calculations hold the other information fixed.",
+    "prior": "TP241-mediator scored lower than the parties. Enumerate all 64 splits for each pair. [Local design](../r43/dec21a/FOLLOWUPS_2026-12-22.md).",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

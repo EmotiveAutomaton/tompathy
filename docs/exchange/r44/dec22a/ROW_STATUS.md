@@ -2,7 +2,9 @@
 
 W CPU exhausted its ready list on December 22 at 17:04:45.471233 Pacific (2026-12-23 01:04:45.471233 UTC). W GPU stays reserved. Spark CPU finished this block at 2026-12-22T17:27:43.334797-08:00 Pacific (2026-12-23T01:27:43.334797+00:00 UTC).
 
-Spark GPU stays with Round 43 job A. At 17:24 Pacific on December 22 it had saved 83,081 of 158,929 rows. W GPU remains reserved. Times in the table measure each worker unit, excluding launch.
+At 02:13 Pacific on December 23, [Round 43 job A](../../r43/dec21a/ROW_STATUS.md) held the Spark GPU with 111,621 of 158,929 rows saved and 107,712 valid. No Round 44 worker is queued. [Checkpoint and remaining work](../../THEORY_RETURN_2026-12-23.md).
+
+Landed means the report and aggregate are filed. Ten of the 42 reports record an unavailable estimate or check. Times measure each worker unit, excluding launch.
 
 | Lane | Unit | Status | Owner and next dependency | Seconds |
 |---|---|---|---|---:|
@@ -29,7 +31,7 @@ Spark GPU stays with Round 43 job A. At 17:24 Pacific on December 22 it had save
 | B | [TP247-repair](../../r48/R44-TP247-repair.md) | Landed | Engine | 0.69 |
 | B | [TP247-hollow-backfire](../../r48/R44-TP247-hollow-backfire.md) | Landed | Engine | 0.47 |
 | B | [TP247-cmv](../../r48/R44-TP247-cmv.md) | Landed | Engine | 12.18 |
-| B | TP247-reserve-A | Blocked | Job A · full roster and receipt | — |
+| B | [TP247-reserve-A](../../../../scripts/r44_replication.py) | Blocked | Engine · verify the full A roster and release, file R43-A and close Round 43 before one CPU replication | — |
 | B | [TP247-cal-deep](../../r48/R44-TP247-cal-deep.md) | Landed | Engine | 0.78 |
 | B | [TP247-parity](../../r48/R44-TP247-parity.md) | Landed | Engine | 0.08 |
 | B | [TP248-bind](../../r48/R44-TP248-bind.md) | Landed | Engine | 5.21 |

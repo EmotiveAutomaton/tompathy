@@ -1,0 +1,82 @@
+{
+  "unit": "TP243-opening",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w11",
+  "sourceReceiptPin": "eec8318999567b34624cc378a67001680a75a7ce73a81a655ef05d7cd784d1f0",
+  "queuePin": "6f1734d1a075e3f4a3174211e75a8237e3f56c0e8962a5aa1916b2ca091f97aa",
+  "seconds": 1.2463889122009277,
+  "aggregate": {
+    "controlPin": "d6b64b0613e2742e037382ce1d14a7b18632a0d5d1ec02a37fb92623f760cd9f",
+    "mapping": "31238ba3488636472995e2db95da116e6dd44420ed2fee45cfbe79e8051a8c58",
+    "rule": "a20d6315a1916202aff7a6df02421bcb1f326728114a72441fdc8caf40d86529",
+    "splitter": "22b10b7b51089e71b7c503b488bd9e26a4cee8e6dcd28cb521af645652153bd4",
+    "table": {
+      "first": {
+        "breakShare": [
+          -0.051639344262295085,
+          -0.17051229508196722,
+          0.07297131147540974
+        ],
+        "cappedWords": [
+          0.4513661202185792,
+          -0.5978688524590164,
+          1.454221311475409
+        ],
+        "reports": 180,
+        "writers": 61
+      },
+      "second": {
+        "breakShare": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cappedWords": [
+          0.43006993006993005,
+          0.14508304195804195,
+          0.7080638111888112
+        ],
+        "reports": 1810,
+        "writers": 572
+      }
+    }
+  },
+  "sheet": {
+    "question": "Does a second sentence start within the first 20 words?",
+    "prediction": "Exploratory. No registered judgment changes.",
+    "source": "Crowd-enVENT (CC BY 4.0) and ISEAR (noncommercial research). Author labels, original cleaning and paired writers. Anger and fear minus joy and sadness.",
+    "size": "6,600 and 7,666 source reports respectively. Intervals use 2,000 whole-writer resamples, separately by source. Use only reports with at least 20 words and writers covering both groups. Average first within group and writer, then across writers.",
+    "columns": [
+      "Source",
+      "Writers",
+      "Reports",
+      "Difference in share with early break",
+      "First segment capped at 20, word difference"
+    ],
+    "rows": [
+      [
+        "Crowd-enVENT",
+        61,
+        180,
+        "-0.0516 [-0.1705, 0.0730]",
+        "0.4514 [-0.5979, 1.4542]"
+      ],
+      [
+        "ISEAR",
+        572,
+        1810,
+        "0.0000 [0.0000, 0.0000]",
+        "0.4301 [0.1451, 0.7081]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Crowd-enVENT gave an uncertain difference. ISEAR had no variation in the early break measure. Its first segment averaged 0.430 words longer for anger and fear.",
+    "limit": "The original splitter counts newlines. A zero-width interval can reflect saturation. The sources and labels differ from the talk replies. Reported memories cannot establish writing speed, attention or feelings at the time of writing.",
+    "prior": "TP243-first and TP243-second. Capping at 20 limits the influence of long openings. [Local design](../r43/dec21a/FOLLOWUPS_2026-12-22.md).",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

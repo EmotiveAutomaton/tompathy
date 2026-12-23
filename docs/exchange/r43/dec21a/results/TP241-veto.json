@@ -1,0 +1,155 @@
+{
+  "unit": "TP241-veto",
+  "pacificDate": "2026-12-22",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-w14",
+  "sourceReceiptPin": "ba524a4aa6c5791a39573d491c2778931de60847423fc3cc7c3a93c41ecd49d6",
+  "queuePin": "3ff986c416b25c1bbe768eaf4cad3a08d51365acdfba0ea527fc7bf1eac0a1cb",
+  "seconds": 0.08565020561218262,
+  "aggregate": {
+    "addedText": [
+      0.008997429305912597,
+      -0.06683804627249357,
+      0.08611825192802056
+    ],
+    "bound": [
+      0.922879177377892,
+      0.7814267352185087,
+      1.0668380462724933
+    ],
+    "n": 389,
+    "parents": {
+      "TP241-ask": "d2338b8994f3474bd8e90c8b7739043df8c112a899d05aaae1596ba1ab8f328c",
+      "TP241-frontier": "0e4195480656e5faaf7e0e51df623e20e3a560c24589acd32c51ac5c47f403df"
+    },
+    "rows": {
+      "answers": {
+        "anyLoss": [
+          0.7750642673521851,
+          0.749357326478149,
+          0.8007712082262209
+        ],
+        "gainWithoutLoss": [
+          0.10925449871465295,
+          0.08868894601542415,
+          0.12985218508997412
+        ],
+        "retained": [
+          0.2969151670951157,
+          0.2352185089974293,
+          0.3611825192802056
+        ]
+      },
+      "combined": {
+        "anyLoss": [
+          0.7737789203084833,
+          0.7325835475578402,
+          0.8149100257069404
+        ],
+        "gainWithoutLoss": [
+          0.10796915167095116,
+          0.07969151670951155,
+          0.14138817480719792
+        ],
+        "retained": [
+          0.3059125964010283,
+          0.21850899742930588,
+          0.4061696658097686
+        ]
+      },
+      "known": {
+        "anyLoss": [
+          0.7416452442159382,
+          0.7082262210796914,
+          0.7750642673521848
+        ],
+        "gainWithoutLoss": [
+          0.13239074550128535,
+          0.10796915167095114,
+          0.15809768637532132
+        ],
+        "retained": [
+          0.39460154241645246,
+          0.31233933161953725,
+          0.47814910025706936
+        ]
+      },
+      "text": {
+        "anyLoss": [
+          0.87146529562982,
+          0.8380462724935728,
+          0.9048843187660662
+        ],
+        "gainWithoutLoss": [
+          0.061696658097686374,
+          0.03856041131105398,
+          0.08483290488431876
+        ],
+        "retained": [
+          0.15938303341902313,
+          0.09768637532133675,
+          0.22622107969151672
+        ]
+      }
+    },
+    "rule": "15b51487cf81d8024b54edc09d681dcf53cd5fc5315d4088a320e46c16e3f477"
+  },
+  "sheet": {
+    "question": "Who would lose points if a product-maximizing proposal replaced the actual deal?",
+    "prediction": "Exploratory. No registered judgment changes.",
+    "source": "CaSiNo, Chawla and colleagues, CC BY 4.0. Saved TP241 pre-offer forecasts from the annotated subset and assigned item values only.",
+    "size": "389 agreements. Two partners kept together. The lower score is the smaller payoff in each pair. 2,000 paired dialogue resamples on fixed forecasts. Compare individual payoffs in each seat order before weighting the two orders equally. A hypothetical veto retains the original deal if anyone loses. Intervals are 95% paired percentiles. Unchanged scores enter neither fraction.",
+    "columns": [
+      "Input",
+      "Fraction with any loss",
+      "Fraction improving without loss",
+      "Extra joint points with veto"
+    ],
+    "rows": [
+      [
+        "Text alone",
+        "0.8715 [0.8380, 0.9049]",
+        "0.0617 [0.0386, 0.0848]",
+        "0.1594 [0.0977, 0.2262]"
+      ],
+      [
+        "True first choices",
+        "0.7751 [0.7494, 0.8008]",
+        "0.1093 [0.0887, 0.1299]",
+        "0.2969 [0.2352, 0.3612]"
+      ],
+      [
+        "Both",
+        "0.7738 [0.7326, 0.8149]",
+        "0.1080 [0.0797, 0.1414]",
+        "0.3059 [0.2185, 0.4062]"
+      ],
+      [
+        "Full rankings",
+        "0.7416 [0.7082, 0.7751]",
+        "0.1324 [0.1080, 0.1581]",
+        "0.3946 [0.3123, 0.4781]"
+      ],
+      [
+        "Both minus choices",
+        "—",
+        "—",
+        "0.0090 [-0.0668, 0.0861]"
+      ],
+      [
+        "Maximum respecting both scores",
+        "—",
+        "—",
+        "0.9229 [0.7814, 1.0668]"
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "With true first choices, 77.51% of proposals cost someone points. In 10.93% someone gained and neither lost. A veto retained 0.297 extra joint points on average. The additional 0.009 points with text had an interval crossing zero.",
+    "limit": "Small stakes and assigned preferences. No one was asked to disclose a priority or accept the proposed split. The calculations hold the other information fixed. Comparing the two minima alone can hide a loss if the previously better-off person gives up points. Each side’s original payoff serves as the reference.",
+    "prior": "Compare TP241-ask with TP241-frontier using the existing product rule and both possible seat assignments. [Local design](../r43/dec21a/VETO_2026-12-22.md).",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}
