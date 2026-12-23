@@ -159,4 +159,5 @@ def reports(store, report, *, root=ROOT, prefix="R41-"):
             ),
             P_LIMIT,
             files,
+            **({"details": sheet} if prefix == "R44-" else {}),
         )

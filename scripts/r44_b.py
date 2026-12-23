@@ -2,6 +2,16 @@
 
 
 def compute(w, root, unit, check):
+    if unit == "TP247-reserve-A":
+        from pathlib import Path
+
+        import word_table_lane as lane
+        from r44_replication import replicate
+
+        evidence = Path(__file__).with_name("r44-close.json")
+        if not evidence.is_file():
+            raise ValueError("No filed Round 43 closure")
+        return replicate(w, root, check, lane.read(evidence))
     if unit in ("TP246-bind", "TP249-smorgasbord-bind", "TP250-bind"):
         import r44_meetings
 

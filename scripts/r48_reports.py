@@ -97,6 +97,7 @@ class Report:
     files: list
     status: str = "in full"
     source_class: str = "P"
+    details: dict | None = None
 
     def render(self):
         links = " · ".join(f"[{Path(p).name}](../../../{p})" for p in self.files)
@@ -108,9 +109,31 @@ class Report:
             limit_label += "\n\nLimit:"
         preamble = (
             "This is a demonstration in authored text, not evidence about people.\n\n"
-            if self.code == "R43-TP244"
+            if self.code in ("R43-TP244", "R44-TP248-menu-demo")
             else ""
         )
+        if self.code.startswith("R44-"):
+            sheet = self.details
+            return f"""{preamble}# {self.code} · {self.question}
+
+**1. Question and registration.** {self.question} {self.prediction}
+
+**2. Sample and exclusions.** {self.source} {self.size}
+
+**3. Calibration.** {sheet["gate"]}
+
+**4. Result.** **{self.verdict}.** {self.headline}
+
+{self.quantities}
+
+**5. Competing explanations.** {sheet["prior"]}
+
+**6. Engine decision.** {sheet["decision"]}
+
+**7. Scope.** {sheet["limit"]}
+
+{links} · {SCRIPT}
+"""
         return f"""{preamble}# {self.code} · {self.question}
 
 **1. Question and prediction.** {self.question} {self.prediction}
@@ -1780,6 +1803,7 @@ def build(s):
             *round41_reports(s, Report),
             *round41_reports(s, Report, root="docs/exchange/r42/", prefix="R42-"),
             *round41_reports(s, Report, root="docs/exchange/r43/", prefix="R43-"),
+            *round41_reports(s, Report, root="docs/exchange/r44/", prefix="R44-"),
             *blog_sentence_report(s),
             feature_delivery(s),
         ],
@@ -1844,6 +1868,9 @@ def build(s):
             next_step = r.held
         elif r.code.startswith("R43-"):
             hold = "December 21 successor registration, including its reserved tests."
+            next_step = r.held
+        elif r.code.startswith("R44-"):
+            hold = "December 22 successor registration, including its reserved tests."
             next_step = r.held
         elif r.code == "EV4":
             hold = "The feature handoff used dictionary hashes pending the corpus terms check."
