@@ -53,7 +53,7 @@ can be built and the preceding dispatcher has exited. Keep one runner per
 lane and one wake. Record replay differences. A failed operator selftest
 holds only cards that use it. Keep the Round 39 closing table at its own time.
 
-The current campaign is `TOMPATHY_0.3_ENGINE_PACKET_2026-12-21_B.md` (r43/dec21a, TP236–244, JG–JM). Retain applicable rules and existing work of `TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md` (TP224–235), `TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md` with the Curator Launch Rider, `TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md` (IU to IZ), `TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md` (IN to IP), `TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md` (II), `TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md` and `TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md` (HX to IE).
+The current campaign is `TOMPATHY_0.3_ENGINE_PACKET_2026-12-22.md` (r44/dec22a, TP245-250, JZ-KE). Preserve the running Spark reader and outstanding closeout of `TOMPATHY_0.3_ENGINE_PACKET_2026-12-21_B.md` (r43/dec21a, TP236–244, JG–JM). Retain applicable rules and existing work of `TOMPATHY_0.3_ENGINE_CAMPAIGN_PACKET_2026-12-19.md` (TP224–235), `TOMPATHY_0.3_ENGINE_WEEK_PACKET_2026-12-18_B.md` with the Curator Launch Rider, `TOMPATHY_0.3_ENGINE_PACKET_2026-12-18.md` (IU to IZ), `TOMPATHY_0.3_ENGINE_PACKET_2026-12-16.md` (IN to IP), `TOMPATHY_0.3_ENGINE_INTERRUPT_2026-12-16.md` (II), `TOMPATHY_0.3_ENGINE_PACKET_2026-12-15.md` and `TOMPATHY_0.3_ENGINE_ADDENDUM_2026-12-15_B.md` (HX to IE).
 
 ## Standing ruling, 21 December
 
