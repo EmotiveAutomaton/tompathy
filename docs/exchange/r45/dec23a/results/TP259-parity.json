@@ -1,0 +1,84 @@
+{
+  "unit": "TP259-parity",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b21",
+  "queuePin": "c60a62c8b7368e07dbe05a22c6f47d18f5d3928d01b2c3aecfbbc1faa6bea04b",
+  "sourceReceiptPin": "92c1e627aaa51018926db269fc0fc5b47304ffa180c13f94c0bed20069ec2d95",
+  "seconds": 0.2861297130584717,
+  "aggregate": {
+    "eligible": false,
+    "fields": [
+      "autocorrelation",
+      "Yule-Walker",
+      "Burg",
+      "Burg vs Yule-Walker"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      200
+    ],
+    "max": [
+      6.661338147750939e-16,
+      2.2920901288081552e-14,
+      2.220446049250313e-16,
+      4.521725553915945e-07
+    ],
+    "n": 200,
+    "order": 12,
+    "synthetic": true,
+    "threshold": 1e-10
+  },
+  "sheet": {
+    "question": "Can independent acoustic implementations reproduce each other?",
+    "prediction": "Two implementations of the same estimator should agree.",
+    "source": "Synthetic 512-sample frames at 16 kHz. Half int16 and half float32.",
+    "size": "200 independent constructed fixtures. No human contributors, so no minimum contributor cell applies.",
+    "columns": [
+      "Comparison",
+      "Max difference",
+      "Flags /200",
+      "Flag rate 95%"
+    ],
+    "rows": [
+      [
+        "autocorrelation",
+        "6.661338e-16",
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "Yule-Walker",
+        "2.29209e-14",
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "Burg",
+        "2.220446e-16",
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "Burg vs Yule-Walker",
+        "4.521726e-07",
+        200,
+        "[1.000, 1.000]"
+      ]
+    ],
+    "headline": "Within-method differences stayed below 2.3e-14. Burg and Yule-Walker differed in 200 of 200 fixtures.",
+    "prior": "FFT versus direct lag products, closed solve versus Levinson, error recurrence versus FIR reconstruction. The two estimators use different finite-window criteria.",
+    "decision": "Flag the cross-method discrepancy, maximum 4.52e-7, and keep estimators distinct. The 157/200 human-study eligibility screen stays failed.",
+    "limit": "The calculation checks neither recorded speaker state nor the predictive accuracy of voice cues.",
+    "verdict": "Calibration",
+    "gate": "Every absolute discrepancy over 1e-10 is flagged. Each 95% flag interval resamples the 200 binary fixture results with replacement 2,000 times.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

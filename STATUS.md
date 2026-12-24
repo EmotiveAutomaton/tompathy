@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 23, 17:37 Pacific · [Round 45](docs/exchange/THEORY_RETURN_2026-12-23.md).** [46 verified unit reports](docs/exchange/r45/dec23a/ROW_STATUS.md). W CPU is encoding Wikipedia openings. B CPU is comparing the six saved MiniLM layers on award prediction. Q104 on B GPU saved 158 of 1,244 cases. W GPU unused. [Matching plain inputs](docs/exchange/r48/R45-TP258-order.md) reduced the largest incremental estimate to .000175 nats with an interval spanning zero. No registered lead qualifies. The campaign is open.
+
 **December 23, 16:59 Pacific · [Round 45](docs/exchange/THEORY_RETURN_2026-12-23.md).** [36 reports](docs/exchange/r45/dec23a/ROW_STATUS.md) are filed. W and B CPUs are preparing matched openings and CMV features. Spark started Q104 at 16:54:51 Pacific, after [Job A](docs/exchange/r48/R43-A.md), [Round 43 close](docs/exchange/r43/dec21a/CLOSE.md), the [independent repair comparison](docs/exchange/r48/R44-TP247-reserve-A.md) and [Round 44 close](docs/exchange/r44/dec22a/CLOSE.md). No GPU work on W. No new scientific admission.
 
 **December 23, 16:39 Pacific · [Round 45](docs/exchange/THEORY_RETURN_2026-12-23.md).** [32 verified reports](docs/exchange/r45/dec23a/ROW_STATUS.md), including all eight initial calibration banks. No lead qualifies. W is scoring DeliData and B is extracting hidden states. Spark Job A retains its GPU through natural completion. Q104 requires both earlier closeouts. [R47](docs/exchange/r45/dec23a/R47_PLAN.md) supplied two static safety tests and three preference sources.

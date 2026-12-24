@@ -1,0 +1,86 @@
+{
+  "unit": "TP261-parity",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b21",
+  "queuePin": "c60a62c8b7368e07dbe05a22c6f47d18f5d3928d01b2c3aecfbbc1faa6bea04b",
+  "sourceReceiptPin": "20d9df31b29619a56dfa1a949cef43c57d04a8f4c4feb37a8727f47f13eea147",
+  "seconds": 0.9540433883666992,
+  "aggregate": {
+    "disagreement": 34,
+    "eligible": false,
+    "fields": [
+      "log evidence",
+      "posterior",
+      "log best joint",
+      "path identity"
+    ],
+    "flags": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "max": [
+      2.842170943040401e-14,
+      3.497202527569243e-14,
+      2.842170943040401e-14,
+      0.0
+    ],
+    "meanGap": 0.6170119347601701,
+    "n": 200,
+    "paths": 2187,
+    "synthetic": true,
+    "threshold": 1e-10
+  },
+  "sheet": {
+    "question": "Do exact path sums and best paths agree with independent enumeration?",
+    "prediction": "Each recursion should match exhaustive enumeration for its own target.",
+    "source": "Constructed seven-step, three-state chains with matching six-dimensional Student-t emissions, six degrees of freedom.",
+    "size": "200 independent constructed fixtures. No human contributors, so no minimum contributor cell applies. Enumerate all 2,187 paths per fixture.",
+    "columns": [
+      "Comparison",
+      "Max difference",
+      "Flags /200",
+      "Flag rate 95%"
+    ],
+    "rows": [
+      [
+        "log evidence",
+        "2.842171e-14",
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "posterior",
+        "3.497203e-14",
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "log best joint",
+        "2.842171e-14",
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "path identity",
+        "0",
+        0,
+        "[0.000, 0.000]"
+      ]
+    ],
+    "headline": "Every marginal and best-path check agreed within 3.50e-14. Decoding by per-time marginal or by joint path differed on 34/200 fixtures, 95% rate [0.120, 0.225].",
+    "prior": "The log of total sequence evidence exceeded the log of the most probable joint path by 0.6170 nats on average.",
+    "decision": "Retain the distinct estimands and keep the failed TP261 recovery gate closed.",
+    "limit": "Exact arithmetic on short chains does not validate an instrument for human emotion dynamics.",
+    "verdict": "Calibration",
+    "gate": "Every absolute discrepancy over 1e-10 is flagged. Each 95% flag interval resamples the 200 binary fixture results with replacement 2,000 times.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

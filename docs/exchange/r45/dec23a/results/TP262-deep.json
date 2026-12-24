@@ -1,0 +1,103 @@
+{
+  "unit": "TP262-deep",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b20",
+  "queuePin": "1f312a3addac6f6d2203ff64ddb67d3f6208b59b0896f1e2ce4460e30d410b13",
+  "sourceReceiptPin": "fab66cf10780d20fb453aec9907aced077add2e6448c629035e89f362c2de538",
+  "seconds": 1.494255542755127,
+  "aggregate": {
+    "eligible": true,
+    "new": {
+      "arms": {
+        "care": {
+          "false": 23,
+          "planted": 800,
+          "qualified": true
+        },
+        "carry": {
+          "false": 24,
+          "planted": 800,
+          "qualified": true
+        },
+        "compression": {
+          "false": 17,
+          "planted": 800,
+          "qualified": true
+        }
+      },
+      "eligible": true,
+      "perArm": 800
+    },
+    "perArm": 1000,
+    "pooled": {
+      "care": {
+        "false": 26,
+        "planted": 1000,
+        "qualified": true
+      },
+      "carry": {
+        "false": 27,
+        "planted": 1000,
+        "qualified": true
+      },
+      "compression": {
+        "false": 19,
+        "planted": 1000,
+        "qualified": true
+      }
+    }
+  },
+  "sheet": {
+    "question": "Do the conversation controls hold on a larger synthetic bank?",
+    "prediction": "No more than five percent false calls per arm.",
+    "source": "TP262-cal. Paired made histories.",
+    "size": "Original 200 and 800 new independent made panels per design. No human contributors. The eleven-person floor does not apply.",
+    "columns": [
+      "Arm",
+      "New false /800",
+      "New hits /800",
+      "False /1,000",
+      "False rate 95%",
+      "Hits /1,000"
+    ],
+    "rows": [
+      [
+        "care",
+        23,
+        800,
+        26,
+        "[0.017, 0.036]",
+        1000
+      ],
+      [
+        "carry",
+        24,
+        800,
+        27,
+        "[0.018, 0.038]",
+        1000
+      ],
+      [
+        "compression",
+        17,
+        800,
+        19,
+        "[0.011, 0.028]",
+        1000
+      ]
+    ],
+    "headline": "Null calls range from 19 to 27 in 1,000. Each planted arm recovers 1,000 of 1,000.",
+    "prior": "The paired control preserves the nuisance history.",
+    "decision": "All three pass the pooled 50-call ceiling.",
+    "limit": "The artificial carryover contrast does not measure standing after laughter in people.",
+    "verdict": "Calibration",
+    "gate": "Intervals use 2,000 draws with replacement of the 1,000 binary panel decisions, conditional on the generator. Check pooled counts against both receipts.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

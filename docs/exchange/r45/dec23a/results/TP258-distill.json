@@ -1,0 +1,155 @@
+{
+  "unit": "TP258-distill",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b17",
+  "queuePin": "d47229d5bba12a97bd77420f2162f7acfe7ee6e3f0a6e8fc3583ddd8239a00cf",
+  "sourceReceiptPin": "5485869ccaf64561d2899f1f17f47803ba0f24fae9f6c7c1a7d249ee1c810b35",
+  "seconds": 7.223697900772095,
+  "aggregate": {
+    "base": "9b2dbd27170faf13a08b39b253756dd23bf402c2c35e8b94b0cad948b7c41e05",
+    "counts": [
+      442,
+      108
+    ],
+    "draws": 2000,
+    "eligible": true,
+    "fields": [
+      "pleasantness",
+      "unpleasantness",
+      "self_responsblt",
+      "goal_support",
+      "social_norms",
+      "other_responsblt",
+      "standards",
+      "suddenness"
+    ],
+    "intervals": [
+      [
+        0.09723353334392117,
+        0.20747831808780082
+      ],
+      [
+        0.14426862414995395,
+        0.2527808723897665
+      ],
+      [
+        0.09998095324156472,
+        0.1905538208527503
+      ],
+      [
+        0.004237252319026295,
+        0.10550635617861845
+      ],
+      [
+        -0.014873509112799202,
+        0.06338618251426863
+      ],
+      [
+        0.24092995063768638,
+        0.36141033291106867
+      ],
+      [
+        -0.0023547134705780293,
+        0.08920493784836303
+      ],
+      [
+        0.024071523637783723,
+        0.1112377193789714
+      ]
+    ],
+    "maeGain": [
+      0.1539265847809466,
+      0.20139717350704414,
+      0.14575786047818434,
+      0.05443260021120369,
+      0.024164658306901385,
+      0.30195108632781176,
+      0.04364745961627639,
+      0.07031136450935875
+    ],
+    "n": 6369,
+    "parity": 1.957029276627747e-14,
+    "pin": "c5167c61acbbb774dd6c2eb046d462b4c2187c7c5076c569140491eb6faf8874",
+    "sizes": [
+      1996,
+      496
+    ],
+    "source": "db6229b8e48093b645371406f816b9b629141bc8988eb753cdd30e6b64182f27",
+    "teacher": "76b2b2695f0428d59e0b256e418d873e65c9971543068679d5ef2c71fac6264e"
+  },
+  "sheet": {
+    "question": "Can independent writers supply eight nonconstant appraisal predictions for the reply panel?",
+    "prediction": "Distilled outputs should approximate the teacher on unseen writers.",
+    "source": "Winning Arguments. Frozen Q64 MiniLM vectors and previously saved G52 reader ratings.",
+    "size": "26,282 prior replies screened. Exclude every target thread and writer. Train on 1,996 rows from 442 writers. Evaluate agreement on 496 rows from 108 disjoint writers. No award field entered.",
+    "columns": [
+      "Reader field",
+      "Reduction in absolute error",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "pleasantness",
+        0.1539265847809466,
+        0.09723353334392117,
+        0.20747831808780082
+      ],
+      [
+        "unpleasantness",
+        0.20139717350704414,
+        0.14426862414995395,
+        0.2527808723897665
+      ],
+      [
+        "self_responsblt",
+        0.14575786047818434,
+        0.09998095324156472,
+        0.1905538208527503
+      ],
+      [
+        "goal_support",
+        0.05443260021120369,
+        0.004237252319026295,
+        0.10550635617861845
+      ],
+      [
+        "social_norms",
+        0.024164658306901385,
+        -0.014873509112799202,
+        0.06338618251426863
+      ],
+      [
+        "other_responsblt",
+        0.30195108632781176,
+        0.24092995063768638,
+        0.36141033291106867
+      ],
+      [
+        "standards",
+        0.04364745961627639,
+        -0.0023547134705780293,
+        0.08920493784836303
+      ],
+      [
+        "suddenness",
+        0.07031136450935875,
+        0.024071523637783723,
+        0.1112377193789714
+      ]
+    ],
+    "headline": "All eight point estimates improved over a training mean. The largest decrease in mean absolute error was .302 rating points for responsibility assigned to another.",
+    "prior": "The reader is a model. Matching its outputs does not validate a human judgment.",
+    "decision": "Use all eight columns, without selecting by agreement, in the separate award description.",
+    "limit": "Training and validation concern frequent respondents. This is a check on approximation of one reader.",
+    "verdict": "Description",
+    "gate": "Complete codes only. 2,000 whole-writer draws. Direct ridge and SVD coefficients differed by at most 1.96e-14. All eight columns vary. No human calibration or causal claim.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

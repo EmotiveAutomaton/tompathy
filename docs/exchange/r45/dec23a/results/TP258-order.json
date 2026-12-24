@@ -1,0 +1,237 @@
+{
+  "unit": "TP258-order",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b19",
+  "queuePin": "89300a0dc8aae58627b8c878ed67b101d9b6cf53d8a3e49007b938d4720efa3a",
+  "sourceReceiptPin": "a7c556dccab45976a1623699c9eff446e498a4060434ce67a5e171fed710b4d4",
+  "seconds": 26.97543501853943,
+  "aggregate": {
+    "audit": [
+      {
+        "error": 0.0,
+        "selected": {
+          "full": [
+            "full",
+            10000.0,
+            0.0
+          ],
+          "hybrid": [
+            "hybrid",
+            1000.0,
+            10000.0
+          ],
+          "rank38": [
+            "rank38",
+            1000.0,
+            0.0
+          ],
+          "scores": [
+            "scores",
+            1000.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "error": 0.0,
+        "selected": {
+          "full": [
+            "full",
+            10000.0,
+            0.0
+          ],
+          "hybrid": [
+            "hybrid",
+            1000.0,
+            10000.0
+          ],
+          "rank38": [
+            "rank38",
+            1000.0,
+            0.0
+          ],
+          "scores": [
+            "scores",
+            1000.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "error": 0.0,
+        "selected": {
+          "full": [
+            "plain",
+            0.0,
+            0.0
+          ],
+          "hybrid": [
+            "plain",
+            0.0,
+            0.0
+          ],
+          "rank38": [
+            "rank38",
+            10000.0,
+            0.0
+          ],
+          "scores": [
+            "plain",
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "error": 0.0,
+        "selected": {
+          "full": [
+            "plain",
+            0.0,
+            0.0
+          ],
+          "hybrid": [
+            "hybrid",
+            10000.0,
+            10000.0
+          ],
+          "rank38": [
+            "plain",
+            0.0,
+            0.0
+          ],
+          "scores": [
+            "scores",
+            10000.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "error": 0.0,
+        "selected": {
+          "full": [
+            "plain",
+            0.0,
+            0.0
+          ],
+          "hybrid": [
+            "scores",
+            1000.0,
+            0.0
+          ],
+          "rank38": [
+            "rank38",
+            10000.0,
+            0.0
+          ],
+          "scores": [
+            "scores",
+            1000.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "binaryParity": 5.184221635312625e-09,
+    "draws": 2000,
+    "eligible": true,
+    "estimates": [
+      0.00014260256525927247,
+      0.00017481115859842061,
+      5.442599213556344e-05,
+      2.5823541686374948e-05,
+      3.220859333914832e-05
+    ],
+    "fields": [
+      "scores",
+      "hybrid",
+      "rank38",
+      "full",
+      "hybrid-scores"
+    ],
+    "intervals": [
+      [
+        -0.00012338895066205596,
+        0.00041021338134944257
+      ],
+      [
+        -0.0002304375911610335,
+        0.0005754893933593991
+      ],
+      [
+        -0.00040836444477692876,
+        0.0005312597158949403
+      ],
+      [
+        -0.0002458605289736879,
+        0.0003056271000945661
+      ],
+      [
+        -0.00022326127200584552,
+        0.00030947153963455885
+      ]
+    ],
+    "n": 6369,
+    "pin": "e76943b7ef1d3b5c6460fcd49d6e04c0a64311ad6bd11801175d6e240c6be754",
+    "source": "b59b8dba401581f090ee15ced347eb1c0f6f593b645b11cf778433354adf7142",
+    "threads": 1418
+  },
+  "sheet": {
+    "question": "Do learned features improve award prediction given identical access to reply order?",
+    "prediction": "Giving all models posting order could reduce the gap. No new lead test.",
+    "source": "Winning Arguments, Tan et al. (2016). See docs/exchange/r45/dec23a/ORDER_PLAN.md.",
+    "size": "6,369 replies by 3,901 writers across 1,418 threads, in five thread-disjoint folds. At least 11 writers in both outcomes.",
+    "columns": [
+      "Addition to plain cues",
+      "Gain in nats per reply",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "38 scores",
+        0.0001426,
+        -0.00012339,
+        0.00041021
+      ],
+      [
+        "Scores and residual",
+        0.00017481,
+        -0.00023044,
+        0.00057549
+      ],
+      [
+        "Leading 38 directions",
+        5.443e-05,
+        -0.00040836,
+        0.00053126
+      ],
+      [
+        "Full vector",
+        2.582e-05,
+        -0.00024586,
+        0.00030563
+      ],
+      [
+        "Hybrid versus scores",
+        3.221e-05,
+        -0.00022326,
+        0.00030947
+      ]
+    ],
+    "headline": "The largest gain was 0.000175 nats per reply for scores plus residual. Every interval includes zero.",
+    "prior": "The original comparison gave only the simple model access to length, posting order and courtesy. All models now receive all three. Training-side validation could exclude extra inputs.",
+    "decision": "No addition clears 0.005 nats with a positive lower bound. Keep TP258-in-domain on file and leave the residual unnamed.",
+    "limit": "This exploratory check uses the same threads that suggested it and cannot establish transfer to another forum.",
+    "verdict": "Description",
+    "gate": "TP258-cal returned 0/100 null calls for full and hybrid, 100/100 shift recoveries and 100/100 medium signals. Independent solver discrepancy 5.19e-9 exceeds 1e-10. Baseline predictions matched exactly in all five folds. Intervals use 2,000 paired whole-thread draws.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

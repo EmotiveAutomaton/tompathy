@@ -1,0 +1,66 @@
+{
+  "unit": "TP258-heads",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b16",
+  "queuePin": "9e82256af39c941e9d8a76f427f70f6970fe917105e019b25fdf90a4645af52d",
+  "sourceReceiptPin": "e7d65aa12827ced0545d50da8488c89e32909f19e6c6ef77eab283e5ef60846f",
+  "seconds": 1514.9726281166077,
+  "aggregate": {
+    "base": "9623f9f0e3194edae7845d063e9437471da5c7f4d6234d48d92a0eb409af1ec8",
+    "eligible": true,
+    "groups": 1418,
+    "heads": {
+      "need": {
+        "batchDelta": 4.440892098500626e-16,
+        "head": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+        "model": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "pin": "a6f5e52a02236c6ec8d72dc06a491654a89c72f28c2c39d822789e0691882469",
+        "width": 19
+      },
+      "worry": {
+        "batchDelta": 4.76837158203125e-07,
+        "head": "a8769895cff71ba61bf5a29262a8bac97c94377f11e39760c845f7d7055411b1",
+        "model": "4250c91e06fd7eba3f79728a034f01eb1e691d5b9d7a5cb5548f2f4c9ed31ceb",
+        "pin": "4ffc1704385421bca21edea916554b34e4064fb5829b62e1cc85ad9079b0f2df",
+        "width": 1
+      }
+    },
+    "n": 6369
+  },
+  "sheet": {
+    "question": "Can the original Need and worry encoders align with the saved CMV replies?",
+    "prediction": "The component encoders should reproduce the first vector separately.",
+    "source": "Winning Arguments, Tan et al. (2016). Independently frozen Need and worry weights on CPU.",
+    "size": "6,369 replies, 1,418 threads. Verify the same keys in 200 batches per encoder. No award outcomes.",
+    "columns": [
+      "Head",
+      "Width",
+      "First-row batch difference"
+    ],
+    "rows": [
+      [
+        "need",
+        19,
+        4.440892098500626e-16
+      ],
+      [
+        "worry",
+        1,
+        4.76837158203125e-07
+      ]
+    ],
+    "headline": "All 20 scores are finite and correctly aligned. With the ten channels this gives 30 of the 38 coordinates.",
+    "prior": "Applying either head to an incompatible backbone would mix unrelated feature spaces.",
+    "decision": "Join the appraisal coordinates only after the separate training and writer exclusions pass.",
+    "limit": "A matched input order provides no evidence for the underlying constructs.",
+    "verdict": "Description",
+    "gate": "Verify frozen weight and head hashes. Require the first-row difference below .0001. No population interval for file parity.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

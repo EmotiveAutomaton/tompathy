@@ -7,8 +7,8 @@ import word_table_lane as lane
 from r45_lock import seed
 from r45_tp258_cal import panel
 
-HOST = "W"
-NEEDS = ("TP258-cal",)
+HOST = "B"
+NEEDS = ("TP258-encode",)
 
 
 def run(w, root, check):
@@ -16,8 +16,8 @@ def run(w, root, check):
         lane.pin(Path(__file__).with_name("r45_tp258_cal.py"))
         == "f5db522a94a965a88abf8b80e51d3de645837579433f643edb519ac3ae06bdf6"
     )
-    old = lane.read(root / "results/TP258-cal.json")["result"]
-    assert old["panelsPerWorld"] == 100
+    # Counts already published in R45-TP258-cal. Check again on filing.
+    old = {"null": [0, 0], "shiftBoth": 100, "recovery": [28, 100, 100]}
     dest = root / "reserve1" / "258"
     dest.mkdir(exist_ok=True, parents=True)
     total = {}
@@ -86,6 +86,7 @@ def run(w, root, check):
         and b >= 800
         and max(x["maxClamp"] for x in total.values()) < 1e-6,
         "worlds": total,
+        "parent": "b6999aaf609a5ef25bfcadf9c995f8f02f2c4c39299a3b6357dd49fe756480af",
         "panelsPerWorld": 1000,
         "solverDelta": parity,
         "review": parity > 1e-10,

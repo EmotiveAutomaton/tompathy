@@ -1,0 +1,201 @@
+{
+  "unit": "TP255-deep",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b20",
+  "queuePin": "1f312a3addac6f6d2203ff64ddb67d3f6208b59b0896f1e2ce4460e30d410b13",
+  "sourceReceiptPin": "198e6c250acdbc65bcf5455f6c2a19a52605d3cb3cea71bee09ff7d64fc0faa4",
+  "seconds": 291.3893508911133,
+  "aggregate": {
+    "eligible": true,
+    "new": {
+      "eligible": true,
+      "operator": "c7632b48a51b2589203817714b2976f88712775b384f10c21f17e8d46d71f775",
+      "panels": {
+        "AnnoMI": {
+          "confound": [
+            0
+          ],
+          "degenerate": [
+            0
+          ],
+          "passes": true,
+          "planted": [
+            33,
+            768,
+            800
+          ]
+        },
+        "CMV": {
+          "confound": [
+            0
+          ],
+          "degenerate": [
+            0
+          ],
+          "passes": true,
+          "planted": [
+            56,
+            800,
+            800
+          ]
+        },
+        "Cheng2": {
+          "confound": [
+            0
+          ],
+          "degenerate": [
+            0
+          ],
+          "passes": true,
+          "planted": [
+            35,
+            747,
+            799
+          ]
+        },
+        "Cheng3": {
+          "confound": [
+            0
+          ],
+          "degenerate": [
+            0
+          ],
+          "passes": true,
+          "planted": [
+            24,
+            742,
+            792
+          ]
+        }
+      },
+      "panelsPerBank": 800,
+      "shards": "dda4f0ba625dd1b861b4b56d89dc2219df85f3f0abe98ecd779165af4bde58cf"
+    },
+    "panelsPerBank": 1000,
+    "pooled": {
+      "AnnoMI": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          47,
+          962,
+          1000
+        ]
+      },
+      "CMV": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          71,
+          1000,
+          1000
+        ]
+      },
+      "Cheng2": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          45,
+          934,
+          999
+        ]
+      },
+      "Cheng3": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          36,
+          929,
+          991
+        ]
+      }
+    },
+    "prior": "0d7bdeeb0857cd90f02f35316ab040392af4c704b75c857b2bf2a535092f4e98"
+  },
+  "sheet": {
+    "question": "How stable is repair detection on fresh constructed conflicts?",
+    "prediction": "Require monotone counts and at least 800 medium recoveries.",
+    "source": "TP255-cal. Four constructed arena designs.",
+    "size": "Original 200 and 800 new independent made panels per design. No human contributors. The eleven-person floor does not apply. Each design has 500 confound and 500 degenerate null panels alongside 1,000 dose series.",
+    "columns": [
+      "Design",
+      "New medium /800",
+      "False /1,000",
+      "Low",
+      "Medium",
+      "High",
+      "Medium rate 95%"
+    ],
+    "rows": [
+      [
+        "AnnoMI",
+        768,
+        0,
+        47,
+        962,
+        1000,
+        "[0.950, 0.974]"
+      ],
+      [
+        "CMV",
+        800,
+        0,
+        71,
+        1000,
+        1000,
+        "[1.000, 1.000]"
+      ],
+      [
+        "Cheng2",
+        747,
+        0,
+        45,
+        934,
+        999,
+        "[0.919, 0.950]"
+      ],
+      [
+        "Cheng3",
+        742,
+        0,
+        36,
+        929,
+        991,
+        "[0.913, 0.946]"
+      ]
+    ],
+    "headline": "Medium recovery ranges from 929 to 1,000 of 1,000. No false calls in the four null banks.",
+    "prior": "Length, approval and degenerate actions remain adversarial controls.",
+    "decision": "All four pass the pooled screen. The weak signal is rarely detected.",
+    "limit": "Planted contrasts cannot supply the missing comparison in human replies.",
+    "verdict": "Calibration",
+    "gate": "Intervals use 2,000 draws with replacement of the 1,000 binary panel decisions, conditional on the generator. Check pooled counts against both receipts.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

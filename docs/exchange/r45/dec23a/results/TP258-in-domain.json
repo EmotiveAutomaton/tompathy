@@ -1,0 +1,301 @@
+{
+  "unit": "TP258-in-domain",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b18",
+  "queuePin": "4d130a2e67b74b909a604621ed56c4a160ad5cf705470a218227cfd7777a8265",
+  "sourceReceiptPin": "dfbebdf090ebc89c03a953dffb4b35aca508d7aa73cced2513fde19c0a18b5ba",
+  "seconds": 20.702787399291992,
+  "aggregate": {
+    "audit": [
+      {
+        "cov": 1.5450216652314939e-15,
+        "error": 1.3010426069826053e-15,
+        "hp": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            10.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "cov": 1.103082233348854e-15,
+        "error": 1.582067810090848e-15,
+        "hp": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            100.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "cov": 1.5592621339339937e-15,
+        "error": 1.9220736113823023e-15,
+        "hp": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            1.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "cov": 1.5019339622601338e-15,
+        "error": 3.4833247397614286e-15,
+        "hp": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            1.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "cov": 1.4440886536131533e-15,
+        "error": 2.3973878437999474e-15,
+        "hp": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            1.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "binaryParity": 5.184221635312625e-09,
+    "clusters": 1418,
+    "covariance": 1.5592621339339937e-15,
+    "description": true,
+    "draws": 2000,
+    "eligible": true,
+    "error": 3.4833247397614286e-15,
+    "estimates": [
+      -0.00022270662924800784,
+      -0.023757456444541553,
+      -0.03692337561376924,
+      -0.025244763995405883,
+      -0.03670066898452115,
+      -0.013165919169227608,
+      0.012943212539979598,
+      -0.0023428192453858474,
+      -0.0020986982768906506
+    ],
+    "fields": [
+      "hybrid-full",
+      "scores-plain",
+      "hybrid-plain",
+      "rank38-plain",
+      "full-plain",
+      "hybrid-scores",
+      "scores-full",
+      "fixed",
+      "reprojected"
+    ],
+    "intervals": [
+      [
+        -0.0017020024388374945,
+        0.0013038619148329888
+      ],
+      [
+        -0.029162292327006154,
+        -0.018598231617938978
+      ],
+      [
+        -0.04389745561246096,
+        -0.03013959821258444
+      ],
+      [
+        -0.030510963182690122,
+        -0.01999328207528349
+      ],
+      [
+        -0.04369376145165975,
+        -0.030251726103264206
+      ],
+      [
+        -0.018410144161850262,
+        -0.008069589068004979
+      ],
+      [
+        0.008028193156518915,
+        0.018137233268910098
+      ],
+      [
+        -0.002438674415389895,
+        -0.0022428760486276978
+      ],
+      [
+        -0.0022843182717243874,
+        -0.0019157085608464404
+      ]
+    ],
+    "meanLogLoss": {
+      "full": 0.3358664864866664,
+      "hybrid": 0.33608919311591434,
+      "plain": 0.29916581750214516,
+      "rank38": 0.3244105814975509,
+      "scores": 0.32292327394668663
+    },
+    "n": 6369,
+    "plantedGain": 0.1770009046126572,
+    "predictions": "b59b8dba401581f090ee15ced347eb1c0f6f593b645b11cf778433354adf7142",
+    "writers": 3901
+  },
+  "sheet": {
+    "question": "Do reader scores predict an award better than reply length, order and courtesy?",
+    "prediction": "The hybrid should improve held log likelihood over the full embedding.",
+    "source": "Winning Arguments, Tan et al. (2016). Frozen MiniLM and independently distilled G52 appraisals.",
+    "size": "6,369 replies by 3,901 writers across 1,418 high-conflict threads. Both outcomes have at least 11 writers. Keep each thread in one of five folds.",
+    "columns": [
+      "Held difference",
+      "Estimate",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "hybrid-full",
+        -0.00022270662924800784,
+        -0.0017020024388374945,
+        0.0013038619148329888
+      ],
+      [
+        "scores-plain",
+        -0.023757456444541553,
+        -0.029162292327006154,
+        -0.018598231617938978
+      ],
+      [
+        "hybrid-plain",
+        -0.03692337561376924,
+        -0.04389745561246096,
+        -0.03013959821258444
+      ],
+      [
+        "rank38-plain",
+        -0.025244763995405883,
+        -0.030510963182690122,
+        -0.01999328207528349
+      ],
+      [
+        "full-plain",
+        -0.03670066898452115,
+        -0.04369376145165975,
+        -0.030251726103264206
+      ],
+      [
+        "hybrid-scores",
+        -0.013165919169227608,
+        -0.018410144161850262,
+        -0.008069589068004979
+      ],
+      [
+        "scores-full",
+        0.012943212539979598,
+        0.008028193156518915,
+        0.018137233268910098
+      ],
+      [
+        "fixed",
+        -0.0023428192453858474,
+        -0.002438674415389895,
+        -0.0022428760486276978
+      ],
+      [
+        "reprojected",
+        -0.0020986982768906506,
+        -0.0022843182717243874,
+        -0.0019157085608464404
+      ]
+    ],
+    "headline": "Plain log loss .299166 was lowest. The 38 scores beat the full vector by .012943 nats but trailed plain by .023757. Hybrid minus full was −.000223 nats. The residual failed the .005 threshold.",
+    "prior": "The plain arm alone includes reply order. Last two rows are probability changes for a one-SD RAGE increase, holding the residual fixed or recomputing it. Other rows are nats.",
+    "decision": "No residual naming or transfer win. Check whether adding the plain covariates to each arm changes the interpretation.",
+    "limit": "Selected conflict threads on one forum. Neither a model perturbation nor an award establishes conflict resolution.",
+    "verdict": "Description",
+    "gate": "300 calibration worlds. 100 of 100 shifts passed and the first 20 medium signals were recovered. Solver discrepancy 5.19e-9. Fixed residual intervention discrepancy below 3.5e-15. 2,000 whole-thread draws. No Holm slot for this description.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

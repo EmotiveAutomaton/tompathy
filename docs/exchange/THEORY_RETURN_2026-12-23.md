@@ -1,8 +1,23 @@
 # Round 45 · December 23
 
-At 17:17 Pacific both CPU lanes have work. W is encoding 1,714 matched Wikipedia pairs. Spark is adding frozen Need and worry scores to 6,369 replies. Q104 holds the Spark GPU. W GPU had 5,344 MiB free at 15:47 Pacific, below the 7.5 GiB minimum.
+At 17:37 Pacific neither CPU lane is dry. W is encoding 1,714 matched Wikipedia pairs. Spark is comparing six saved MiniLM layers. Q104 holds the Spark GPU with 158 of 1,244 cases and 1,422 calls saved, zero invalid so far. W GPU had 5,344 MiB free at 15:47 Pacific, below the 7.5 GiB minimum, and remains unused.
 
 [Registration](r45/dec23a/REGISTRATION.md) · [Pre-score review](r45/dec23a/GPT_PREFLIGHT_REVIEW.md) · [Units and receipts](r45/dec23a/ROW_STATUS.md) · [Holm family](r45/dec23a/HOLM.json)
+
+## 17:37 Pacific · 46 verified unit reports
+
+**What predicts an award?** Across 6,369 ChangeMyView replies by 3,901 writers in 1,418 threads, the lowest [original log loss](r48/R45-TP258-in-domain.md) came from length, reply order and courtesy (.299166). The 38 scores did better than the full embedding by .012943 nats per reply but trailed the simple model by .023757. [Ten channels, 19 needs and worry](r48/R45-TP258-heads.md) were combined with [eight separate appraisals](r48/R45-TP258-distill.md). The appraisal fit excluded the evaluation writers and threads.
+
+Only the simple arm originally had reply order. The [follow-up](r45/dec23a/ORDER_PLAN.md) kept the five folds and gave every arm the same three plain inputs. All five original baseline predictions matched exactly by fold. The [largest gain](r48/R45-TP258-order.md) was .000175 nats for scores plus residual, 95% interval [−.000230, .000575]. No estimate cleared .005 with a positive lower limit. The new comparison took 26.98 Spark CPU seconds with no allowance change. No residual direction qualifies for naming. The separate [layer comparison](r45/dec23a/LAYER_PLAN.md) tests whether depth or nonlinear capacity changes that picture. This within-source description cannot fill the transfer slot.
+
+| Reserve work | What the checks support |
+|---|---|
+| [Repair](r48/R45-TP255-deep.md), [role](r48/R45-TP256-deep.md), [conversation](r48/R45-TP262-deep.md) | 800 new panels per design. All three pooled screens passed. Across the conversation tests 19 to 27 false calls occurred in 1,000. |
+| [Representation](r48/R45-TP258-deep.md) | Each world began with 100 panels. The 900 additions per world on Spark brought each to 1,000. Original counts verified, no earlier panel rerun. Maximum difference between QR and SVD was 4.86e-16. The separate binary fixture differed by 5.19e-9, above the 1e-10 reporting threshold. |
+| [Acoustic methods](r48/R45-TP259-parity.md) | Independent calculations of each method agreed. Burg and Yule–Walker differed by more than 1e-10 in every constructed frame. Their finite-sample objectives differ. |
+| [Sequence decoding](r48/R45-TP261-parity.md) | Each recursion matched exhaustive enumeration. Taking the best whole path and the most likely state at each step gave different sequences on 34 of 200 fixtures. |
+
+All five protected comparisons retain their original slots. No scientific claim has qualified. The workstation still owes its separate display calibration after the Wikipedia pass. Spark has begun the MiniLM part of Tier 2 with one of 30 layer folds complete. The full layer grid, the constructed 18-method comparison and eligible [nearby studies](r45/dec23a/GPT_PREFLIGHT_REVIEW.md) remain open. [Staging](r45/dec23a/R47_PLAN.md) remains partial. TP251 requires local weights, TP264 requires the approved task release, and missing TP265 sources remain separate from the two available sources. TP266 has static descriptions only. The 9B run uses a same-model judge and includes 144 synthetic probes alongside 1,100 source prompts. Its timing and validity counts do not establish a winner.
 
 ## 17:17 Pacific · Timing pilot and local display
 

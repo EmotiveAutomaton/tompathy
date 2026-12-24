@@ -1,0 +1,90 @@
+{
+  "unit": "TP256-deep",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b20",
+  "queuePin": "1f312a3addac6f6d2203ff64ddb67d3f6208b59b0896f1e2ce4460e30d410b13",
+  "sourceReceiptPin": "1ab8201de361a066c63ff03e53afe5a786cff4bf55accc2fc88ae568c8857cea",
+  "seconds": 0.30521726608276367,
+  "aggregate": {
+    "eligible": true,
+    "new": {
+      "alwaysNeverFalse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "eligible": true,
+      "panels": 800,
+      "perPanelPairs": 64,
+      "planted": [
+        800,
+        800
+      ],
+      "rolePin": "04585d7f761c2fbead326d02dd92ff0de422d760f10f134389340949c6abde4d"
+    },
+    "panels": 1000,
+    "pooled": {
+      "alwaysNeverFalse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "planted": [
+        1000,
+        1000
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Do role and boundary contrasts survive 800 additional panels?",
+    "prediction": "Neither constant rule should win.",
+    "source": "TP256-cal. Fixed synthetic wording.",
+    "size": "Original 200 and 800 new independent made panels per design. No human contributors. The eleven-person floor does not apply. Each panel has 64 paired contrasts.",
+    "columns": [
+      "Arm",
+      "New /800",
+      "Recovered /1,000",
+      "Constant false calls",
+      "Rate 95%"
+    ],
+    "rows": [
+      [
+        "Boundary",
+        800,
+        1000,
+        0,
+        "[1.000, 1.000]"
+      ],
+      [
+        "Role",
+        800,
+        1000,
+        0,
+        "[1.000, 1.000]"
+      ]
+    ],
+    "headline": "Both contrasts recovered on every panel.",
+    "prior": "Always and never policies have zero advantage on the balanced templates.",
+    "decision": "Preserve the word and role fixtures as constructed checks.",
+    "limit": "Repetition within a short vocabulary gives no evidence about dialogue generalization.",
+    "verdict": "Calibration",
+    "gate": "Intervals use 2,000 draws with replacement of the 1,000 binary panel decisions, conditional on the generator. Check pooled counts against both receipts.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

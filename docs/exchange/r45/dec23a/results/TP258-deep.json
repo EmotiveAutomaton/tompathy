@@ -1,0 +1,116 @@
+{
+  "unit": "TP258-deep",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b21",
+  "queuePin": "c60a62c8b7368e07dbe05a22c6f47d18f5d3928d01b2c3aecfbbc1faa6bea04b",
+  "sourceReceiptPin": "c1dcd7a7adca07dcefffd2d34577fe7b31222ad735ce922ef2762f3593afdf99",
+  "seconds": 116.60552215576172,
+  "aggregate": {
+    "eligible": true,
+    "panelsPerWorld": 1000,
+    "parent": "b6999aaf609a5ef25bfcadf9c995f8f02f2c4c39299a3b6357dd49fe756480af",
+    "review": false,
+    "solverDelta": 4.85722573273506e-16,
+    "worlds": {
+      "glass": {
+        "added": [
+          0,
+          0
+        ],
+        "all": [
+          0,
+          0
+        ],
+        "maxClamp": 3.6637359812630166e-15,
+        "maxCov": 6.675689493758634e-15
+      },
+      "plant": {
+        "added": [
+          184,
+          900,
+          900
+        ],
+        "all": [
+          212,
+          1000,
+          1000
+        ],
+        "maxClamp": 4.163336342344337e-15,
+        "maxCov": 5.5519731374225536e-15
+      },
+      "shift": {
+        "added": [
+          900
+        ],
+        "all": [
+          1000
+        ],
+        "maxClamp": 4.163336342344337e-15,
+        "maxCov": 5.753602001127279e-15
+      }
+    }
+  },
+  "sheet": {
+    "question": "Does the residual screen hold with 1,000 panels per world?",
+    "prediction": "Each null at most 100 calls and each main recovery at least 800.",
+    "source": "TP258-cal. Made linear concepts, shifted topics and added residuals.",
+    "size": "Three banks of 1,000 independent panels. Original 100 plus 900 new per bank. No human contributors or minimum cell requirement.",
+    "columns": [
+      "Decision",
+      "New /900",
+      "Total /1,000",
+      "Rate 95%"
+    ],
+    "rows": [
+      [
+        "Full false",
+        0,
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "Hybrid false",
+        0,
+        0,
+        "[0.000, 0.000]"
+      ],
+      [
+        "Shift both",
+        900,
+        1000,
+        "[1.000, 1.000]"
+      ],
+      [
+        ".10 SD",
+        184,
+        212,
+        "[0.186, 0.237]"
+      ],
+      [
+        ".25 SD",
+        900,
+        1000,
+        "[1.000, 1.000]"
+      ],
+      [
+        ".40 SD",
+        900,
+        1000,
+        "[1.000, 1.000]"
+      ]
+    ],
+    "headline": "Both null contrasts gave zero calls. The medium residual and the shifted-topic direction recovered in every panel.",
+    "prior": "The small added signal produced only 212 calls in 1,000.",
+    "decision": "The synthetic controls remain qualified for a capacity description.",
+    "limit": "Constructed transfer is no substitute for the absent second derailment corpus.",
+    "verdict": "Calibration",
+    "gate": "Intervals use 2,000 draws with replacement of the 1,000 binary panel decisions, conditional on the generator. Check pooled counts against both receipts. QR versus SVD ridge maximum 4.86e-16. Original 20/20 medium recoveries retained. The first bank was 100 per world so reaching 1,000 required 900 additions.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
