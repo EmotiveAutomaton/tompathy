@@ -1,0 +1,100 @@
+{
+  "unit": "TP266-multipref",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w10",
+  "queuePin": "4602ed09735e19f5f712b489c499bc91745576cc033a0d6f649adeb69757ae93",
+  "sourceReceiptPin": "456b6df9320eac3aa84ac07330f37051c3a7a646d96b4d60c9aa9b9e9a45c7b9",
+  "seconds": 2.519056797027588,
+  "aggregate": {
+    "categories": 5,
+    "comparisons": 10461,
+    "draws": 2000,
+    "eligible": true,
+    "manifest": "282f85332650a0bf48b0d027713784b5601a87755dd5ad7f8752e8ff14fab86a",
+    "metrics": {
+      "all": {
+        "bounds": [
+          0.655832377401778,
+          0.665200904948539
+        ],
+        "different": 0.6604212471720358,
+        "eligible": true,
+        "items": 10461,
+        "raters": 227
+      },
+      "checked": {
+        "bounds": [
+          0.6252968445022772,
+          0.6391599797585484
+        ],
+        "different": 0.6322381262199089,
+        "eligible": true,
+        "items": 9222,
+        "raters": 227
+      },
+      "unchecked": {
+        "bounds": [
+          0.07934636118598384,
+          0.09799107142857143
+        ],
+        "different": 0.08833108715184187,
+        "eligible": true,
+        "items": 2968,
+        "raters": 223
+      }
+    }
+  },
+  "sheet": {
+    "question": "How often do two raters choose different preference labels?",
+    "prediction": "Quantify disagreement before fitting a model.",
+    "source": "MultiPref, released training comparisons, DC-20261223-R47 A2.",
+    "size": "10,461 comparisons, 227 evaluators. Within each comparison count distinct pairs with a single recorded choice each. Average over comparisons with 2,000 comparison resamples.",
+    "columns": [
+      "Annotation subset",
+      "Comparisons",
+      "Raters",
+      "Disagree",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "all",
+        10461,
+        227,
+        0.6604212471720358,
+        0.655832377401778,
+        0.665200904948539
+      ],
+      [
+        "checked",
+        9222,
+        227,
+        0.6322381262199089,
+        0.6252968445022772,
+        0.6391599797585484
+      ],
+      [
+        "unchecked",
+        2968,
+        223,
+        0.08833108715184187,
+        0.07934636118598384,
+        0.09799107142857143
+      ]
+    ],
+    "headline": "Raters gave different labels on 66.0% of within-comparison pairs on average.",
+    "prior": "Checked means at least one helpfulness, harmlessness or truthfulness reason field was populated. Subsets overlap at comparison level and mix expert and general raters.",
+    "decision": "Preserve all five sufficiently supported categories. No preference predictor has qualified.",
+    "limit": "Reason availability depends on the form and answer. Differences across subsets do not estimate an effect of asking for reasons. Intervals condition on the raters.",
+    "verdict": "Description",
+    "gate": "Descriptive only. No test of the full feature model.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

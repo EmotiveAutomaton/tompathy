@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice lab · ToMpathy</title>
+<link rel="icon" href="/voice.svg"><link rel="stylesheet" href="/hud.css">
+<script defer src="/hud.js"></script>
+</head>
+<body>
+<main>
+<header><div class="brand"><svg viewBox="0 0 36 32" width="34" height="32" aria-hidden="true"><path d="M2 18h5l4-12 6 22 6-24 4 14h7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg>ToMpathy <span>Voice lab</span></div><small>TP260 &nbsp; / &nbsp; Research preview</small></header>
+<div class="intro"><div><h1>Inside a reply</h1><p>Follow a synthetic voice one quarter-second at a time.</p></div>
+<form id="unlock"><label for="key">Local session key</label><div class="join"><input type="password" id="key" spellcheck="false" autocomplete="off" maxlength="64" required><button>Connect</button></div></form>
+<span id="online" hidden>● &nbsp; Local session</span></div>
+<div id="status" role="status">Enter the key from the local player. Microphone access is off.</div>
+<section class="monitor" aria-label="Synthetic signal">
+<div class="bar"><label for="scene">Fixture</label><select id="scene"><option value="offer">A change of plan</option><option value="debate">A disputed choice</option></select><span class="timer" id="clock">00.00 / 08.00 s</span></div>
+<div class="scope"><svg id="trace" role="img" aria-label="Pitch history in hertz" viewBox="0 0 900 90" preserveAspectRatio="none"><path class="grid" d="M0 10H900 M0 45H900 M0 80H900"/><path id="path"/></svg>
+<div class="ticks"><span>260 Hz</span><span>180 Hz</span><span>100 Hz</span></div></div>
+<div class="bar"><button type="button" id="play" disabled>▶ &nbsp; Play</button><button type="button" id="reset" disabled>Restart</button><output id="words">Waiting for a frame</output><small>250 ms / frame</small></div>
+<input type="range" id="seek" min="1" max="32" value="1" disabled aria-label="Inspect a recorded fixture frame">
+</section>
+<div class="panels">
+<section><h2>Channel activity</h2><p>Word matches in this frame</p><div id="channels" class="meters"></div><div class="result"><small>Transition</small><b id="transition">—</b></div></section>
+<section><h2>Needs</h2><p>Threat (−) to surplus (+)</p><div id="needs" class="meters"></div>
+<h2 class="second">Vocal cues</h2><dl><dt>Pitch</dt><dd id="pitch">—</dd><dt>Level change</dt><dd id="jump">—</dd><dt>Planning load</dt><dd id="load">—</dd><dt>Body / stress</dt><dd>Uncalibrated</dd></dl></section>
+<section class="answer"><h2>Words and sound</h2><p>Assent cue minus spectral warmth</p><div class="number" id="gap">—</div><div id="flag">No reading yet</div>
+<div class="suggest"><small>Possible response</small><p id="move">Play a fixture to inspect a response.</p></div></section>
+</div>
+<details><summary>Inspect the 26 acoustic and timing features</summary><dl id="raw"></dl></details>
+<footer>These counters follow supplied words and tones. On noise, the joint check passed but the rotation check alone exceeded the limit. Speaker specificity remains untested. A flag cannot establish disagreement, stress or intent. No recordings are made.</footer>
+</main>
+</body></html>

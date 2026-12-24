@@ -1,0 +1,90 @@
+{
+  "unit": "TP259-bind",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w01",
+  "queuePin": "1a0385b18161051272be930d825d5424092bc5f8dcbc2170ff6a86f1cc149025",
+  "sourceReceiptPin": "f38c22a612ef4a39480dfc029fd82f4d86545681d0661e8241e281fdbbc9e6cc",
+  "seconds": 1254.6544246673584,
+  "aggregate": {
+    "eligible": true,
+    "hiltonPairs": 404,
+    "ravdess": {
+      "actors": 24,
+      "formats": {
+        "int16": 1435,
+        "int16-duplicate": 5
+      },
+      "pin": "5d208e01632cc3e5242106fa2af3273e6dc5239fb8143131979ac74c4aa40657"
+    },
+    "seamless": {
+      "components": 27,
+      "first": 481,
+      "firstSegments": 646,
+      "folds": [
+        208,
+        153,
+        40,
+        40,
+        40
+      ],
+      "formats": {
+        "float32": 1652
+      },
+      "index": "fb3d5df4fb7e24f87b7c895511131795b2ba320276644013fbc977a0164f84da",
+      "medianReadSeconds": 0.7326175999914994,
+      "receipt": "dd2c4c86b8a5a114bddb538de1b458816f4cd5d78efcb4ae278695d5288a59f0",
+      "sides": 1652,
+      "speakers": 132,
+      "third": 1643
+    }
+  },
+  "sheet": {
+    "question": "Which annotated speech sides decode with verified source bytes?",
+    "prediction": "Pre-score audit.",
+    "source": "Seamless Interaction, RAVDESS and Hilton–Moser. Frozen TP245 paths and connected components.",
+    "size": "1,652 sides. The first-party roster has 132 speakers in 27 connected components. 24 actors in RAVDESS.",
+    "columns": [
+      "Check",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Float32 sides",
+        1652
+      ],
+      [
+        "Third-party sides with annotation records",
+        1643
+      ],
+      [
+        "First-party sides with annotation records",
+        481
+      ],
+      [
+        "First-party annotated segments",
+        646
+      ],
+      [
+        "16-bit actor clips",
+        1440
+      ],
+      [
+        "Hilton–Moser pairs",
+        404
+      ]
+    ],
+    "headline": "All 1,652 indexed speech sides decoded. The first-party counts by fold are 208, 153, 40, 40 and 40.",
+    "prior": "The packet anticipated 483 sides. Only 481 met the frozen index and annotation rules. SciPy skipped an ancillary WAV chunk. All sample formats and duplicate stereo checks passed.",
+    "decision": "The source clears the 350-side minimum. Check known effects first.",
+    "limit": "A side can have multiple annotations. File coverage alone says nothing about a voice classifier.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

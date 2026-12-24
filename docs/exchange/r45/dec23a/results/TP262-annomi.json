@@ -1,0 +1,78 @@
+{
+  "unit": "TP262-annomi",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b12",
+  "queuePin": "3c65a702117d6954e2a696e61ea3e0818901100121d01380f47705a1a9c3ed98",
+  "sourceReceiptPin": "4ac3d6db88334b9b6475ce930caeb0f9e6e51951ebdd0e6e8c8ee2edeec9b7b6",
+  "seconds": 0.3845231533050537,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "folds": 5,
+    "metrics": {
+      "continued": {
+        "eligible": false
+      },
+      "support": {
+        "clusters": 133,
+        "eligible": true,
+        "estimate": [
+          2.090776550737458e-05,
+          0.02321969131661165
+        ],
+        "interval": [
+          [
+            -0.0003172658935703257,
+            0.0004265064700497417
+          ],
+          [
+            -0.020178018326148142,
+            0.08259617246969266
+          ]
+        ],
+        "n": 4582
+      }
+    },
+    "sessions": 133,
+    "source": "AnnoMI"
+  },
+  "sheet": {
+    "question": "Do distress cues predict support and then a change in helper language?",
+    "prediction": "After support, continued difficulty should precede more distress language in the helper.",
+    "source": "AnnoMI with explicit alternating client and helper roles.",
+    "size": "Whole sessions with five held folds. Each eligible contrast has at least 11 clusters on each binary side.",
+    "columns": [
+      "Endpoint",
+      "Windows",
+      "Sessions",
+      "Nats",
+      "95% range",
+      "Partial slope",
+      "95% range"
+    ],
+    "rows": [
+      [
+        "support",
+        4582,
+        133,
+        "+0.000021",
+        "-0.000317 to +0.000427",
+        "+0.023220",
+        "-0.020178 to +0.082596"
+      ]
+    ],
+    "headline": "The support comparison includes zero. The later contrast lacks sufficient support and is withheld.",
+    "prior": "Prior helper distress and length are controls. The second comparison includes immediate mimicry and requires a vulnerable opening followed by a support cue.",
+    "decision": "Retain separate source estimates. The adversarial comparison remains open.",
+    "limit": "A dictionary detects language and cannot establish a change in a helper’s feelings.",
+    "verdict": "Description",
+    "gate": "The simulated care arm cleared its ten-call null limit. Paired intervals use 2,000 session draws on fixed five-fold forecasts. No second solver yet.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "unit": "A",
+  "pacificDate": "2026-12-23",
+  "packetCommit": "ae670fc31a384d9e95fafca2bd4024b13b2d0ee1",
+  "packetPin": "3d9ce07b7aec7ee620e08080b04ec3e434515772b216c3ba285e2dad46212893",
+  "block": "dec21a-g02",
+  "sourceReceiptPin": "68bdce65fb8ee3518253e72b7d9cce73895a77ac3b531243b4ad697ff06838f5",
+  "queuePin": "052473461837714c2fd054b327fe519fcb12e91d1d1bffaa41cbadabf18fec12",
+  "seconds": 167090.4529118538,
+  "aggregate": {
+    "activeSeconds": 178346.8105133994,
+    "archive": "9995d3b885338e9332496193a0b7b01453174c2d6008ec88634ad7cb884f8f41",
+    "binding": "a575f8cacdb7d9797aeeae7f387db0926fa600cc98996ae0cecf54d6a5bc366a",
+    "prior": 232365,
+    "protocolPin": "2dc4b1011ecc700eade1625001605ff06b4f09e171f4632bd158c0667f5bd812",
+    "replies": 73288,
+    "rest": 85641,
+    "rows": 158929,
+    "rowsPin": "1bded605d8b32724fa03fd96ae6231c90017c0f45f09dc286e07ac765dc74feb",
+    "valid": 152170
+  },
+  "sheet": {
+    "question": "How many previously unrated talk messages received all eight fields?",
+    "prediction": "Coverage and timing only.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Fixed Q93 protocol on Spark, seed 0, replies first.",
+    "size": "158,929 new messages, 73,288 replies and 85,641 other messages. The 232,365 previously covered messages are outside this roster.",
+    "columns": [
+      "Coverage",
+      "Messages",
+      "Complete",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "First active hour",
+        2946,
+        2886,
+        60
+      ],
+      [
+        "Saved before outage",
+        11089,
+        10828,
+        261
+      ],
+      [
+        "Entire job",
+        158929,
+        152170,
+        6759
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Job A finished December 23 at 16:52 Pacific with 152,170 complete readings. The first active hour covered 2,946 messages. The full pass used 178,346.81 active seconds including 165,134.87 after recovery.",
+    "limit": "Coverage cannot establish reader accuracy. The two smaller rows overlap the total. Missing readings remain missing.",
+    "prior": "The recovered prefix of 11,089 rows counted once. The earlier TP237-other-A comparison remains frozen at 31,181 replies.",
+    "files": [
+      "docs/exchange/r43/dec21a/REGISTRATION.md"
+    ]
+  }
+}

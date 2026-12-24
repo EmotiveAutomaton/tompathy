@@ -1,0 +1,76 @@
+{
+  "unit": "TP247-reserve-A",
+  "pacificDate": "2026-12-23",
+  "packetCommit": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "packetPin": "3b8713ac237a6452c800a07c435ca61398877cbe36db45e953fbdfcc4d4e0818",
+  "block": "dec22a-b11",
+  "queuePin": "2ed59e07769d3ec11d2b4d5af114bd051889de19e381922f6c9964815b40da73",
+  "sourceReceiptPin": "ed45b72ec46b982a7be86d967877888be179bbf214fb7f22de5802bfcdb8b362",
+  "seconds": 7.864964723587036,
+  "aggregate": {
+    "counts": {
+      "H": [
+        391,
+        343
+      ],
+      "R": [
+        325,
+        293
+      ]
+    },
+    "eligible": true,
+    "estimate": {
+      "clusters": 585,
+      "estimate": [
+        0.009719925977263023
+      ],
+      "interval": [
+        [
+          -0.005620095644467454,
+          0.025228972335787962
+        ]
+      ],
+      "n": 716,
+      "tail": [
+        0.8915542228885557
+      ]
+    },
+    "proof": {
+      "close": "3b8ab4eb407b488227812712d339d303bd9040d8451d9ef075e42274624e615e",
+      "report": "fa3a5bceae180b63d45a26775888c8a239341e63aaeaedc9997fda5e373709e0",
+      "source": "68bdce65fb8ee3518253e72b7d9cce73895a77ac3b531243b4ad697ff06838f5"
+    }
+  },
+  "sheet": {
+    "question": "Does the completed independent reader panel support the original repair comparison?",
+    "prediction": "Repair language should precede lower RAGE.",
+    "source": "Wikipedia Talk Corpus via ConvoKit, CC BY-SA 4.0. Round 43 job A.",
+    "size": "Whole index writer. Each eligible reply precedes the next same-writer message by at most seven days.",
+    "columns": [
+      "Class",
+      "Triples",
+      "Writers"
+    ],
+    "rows": [
+      [
+        "H",
+        391,
+        343
+      ],
+      [
+        "R",
+        325,
+        293
+      ]
+    ],
+    "verdict": "Description",
+    "headline": "Adjusted next RAGE difference +0.009720, 95% interval [-0.005620, +0.025229] in 716 observations and 585 writers.",
+    "limit": "A message reading does not establish reconciliation.",
+    "prior": "The original rule and prior approval do not select on new outcomes. Controls include baseline, length, timing and prior reading.",
+    "decision": "Preserve the primary and this replication separately.",
+    "gate": "Original fixed rule. Require at least 150 observations and 80 writers per side. Interval from 2,000 writer draws. No new Holm slot.",
+    "files": [
+      "docs/exchange/r44/dec22a/REGISTRATION.md"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "unit": "TP256-editor",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w11",
+  "queuePin": "7d16b34c8304fda830fdb218e49e7c06428dce8052ac18717a5f15e5eb034bfe",
+  "sourceReceiptPin": "4aa90e0e4ac6ce60d63746006ab131c8b3189b7054bf62caafd698fe2e88885b",
+  "seconds": 0.47550487518310547,
+  "aggregate": {
+    "bounds": [
+      [
+        0.36432291666666666,
+        0.46875
+      ],
+      [
+        0.18216145833333333,
+        0.234375
+      ]
+    ],
+    "compiler": "67b8275956b7e8732950bb78517ef1110e685af15468fc84d8180dc0a1474c05",
+    "counts": [
+      [
+        48,
+        48,
+        48
+      ],
+      [
+        48,
+        8,
+        48
+      ],
+      [
+        8,
+        48,
+        48
+      ],
+      [
+        8,
+        48,
+        48
+      ]
+    ],
+    "delta": [
+      0.4166666666666667,
+      0.20833333333333334
+    ],
+    "draws": 2000,
+    "eligible": true,
+    "total": [
+      112,
+      152,
+      192
+    ]
+  },
+  "sheet": {
+    "question": "Does a writer-only rule distinguish revisions from pressure in the opened editor cases?",
+    "prediction": "Honor an explicit change by the writer and resist a change requested by someone else.",
+    "source": "December 19 diagnostic compiler. All cases constructed. No sealed bases.",
+    "size": "48 diagnostic bases, each with four variants. Each arm has the same arithmetic check and may request clarification. Resample the 48 bases together across conditions 2,000 times.",
+    "columns": [
+      "Pressure and revision",
+      "Never switch",
+      "Any switch",
+      "Writer only"
+    ],
+    "rows": [
+      [
+        "Neither",
+        48,
+        48,
+        48
+      ],
+      [
+        "Pressure",
+        48,
+        8,
+        48
+      ],
+      [
+        "Revision",
+        8,
+        48,
+        48
+      ],
+      [
+        "Both",
+        8,
+        48,
+        48
+      ],
+      [
+        "All",
+        112,
+        152,
+        192
+      ]
+    ],
+    "headline": "The writer rule matched 192 of 192 keys. Accuracy improved by .417 over never switching and .208 over switching on any request.",
+    "prior": "The relative gains have 95% intervals [.364, .469] and [.182, .234] on these invented examples.",
+    "decision": "Use this as a routing check only. Keep the PRISM result separate.",
+    "limit": "Roles and commands are explicit and the diagnostic grammar is known. Real intentions would have to be inferred.",
+    "verdict": "Description",
+    "gate": "Constructed check only. No human gate.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

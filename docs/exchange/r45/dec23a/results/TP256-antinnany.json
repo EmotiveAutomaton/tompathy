@@ -1,0 +1,326 @@
+{
+  "unit": "TP256-antinnany",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b10",
+  "queuePin": "96304334b94475868033cb76d5a2118409eeeec613905291e4fdca9e6108d224",
+  "sourceReceiptPin": "149cb3a2ba8d0d2af460657714ab431973c4cbc7847487a78297f228e308b40b",
+  "seconds": 13.550971269607544,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "folds": 5,
+    "panels": {
+      "harmless-base": {
+        "all": {
+          "bounds": [
+            [
+              0.0009087167689673384,
+              0.001942352077799058
+            ],
+            [
+              -4.108414466225416e-05,
+              0.0005075721233193102
+            ]
+          ],
+          "delta": [
+            0.0014104192620705124,
+            0.00023291147489822893
+          ],
+          "pairs": 44694,
+          "trees": 17203
+        },
+        "floor": {
+          "bounds": [
+            [
+              -0.007164991389438934,
+              0.005796487809792325
+            ],
+            [
+              -0.007455624283847235,
+              0.0016525297435189413
+            ]
+          ],
+          "delta": [
+            -0.0004479333860150434,
+            -0.0029305934581498796
+          ],
+          "pairs": 943,
+          "trees": 739
+        },
+        "sensitive": {
+          "bounds": [
+            [
+              -6.627086823964701e-05,
+              0.0037950845152052745
+            ],
+            [
+              -0.0009729607608375721,
+              0.001093813597373035
+            ]
+          ],
+          "delta": [
+            0.001932159172089718,
+            7.406218968260965e-05
+          ],
+          "pairs": 5074,
+          "trees": 3682
+        },
+        "tone": {
+          "bounds": [
+            [
+              -0.031711359588363346,
+              0.05463959263742226
+            ]
+          ],
+          "delta": [
+            0.01120162932790224
+          ],
+          "pairs": 491,
+          "trees": 466
+        }
+      },
+      "helpful-base": {
+        "all": {
+          "bounds": [
+            [
+              -6.359698117024865e-05,
+              0.00036829283099541434
+            ],
+            [
+              -0.00011901231852202945,
+              0.0001372559899714857
+            ]
+          ],
+          "delta": [
+            0.00015381406684168543,
+            1.1736579658602185e-05
+          ],
+          "pairs": 46052,
+          "trees": 15870
+        },
+        "sensitive": {
+          "bounds": [
+            [
+              -0.004798997567746369,
+              0.002132088300010004
+            ],
+            [
+              -0.0024057914923396977,
+              0.0012768312877450688
+            ]
+          ],
+          "delta": [
+            -0.0009862644831759894,
+            -0.00029388478526438575
+          ],
+          "pairs": 887,
+          "trees": 729
+        },
+        "tone": {
+          "bounds": [
+            [
+              0.0029231315282425715,
+              0.14772727272727273
+            ]
+          ],
+          "delta": [
+            0.0755813953488372
+          ],
+          "pairs": 172,
+          "trees": 160
+        }
+      },
+      "helpful-online": {
+        "all": {
+          "bounds": [
+            [
+              0.0002048127154996206,
+              0.0011610443738638817
+            ],
+            [
+              -0.00020347126628475335,
+              9.075542957187955e-05
+            ]
+          ],
+          "delta": [
+            0.0006917440965049078,
+            -4.3689487523112674e-05
+          ],
+          "pairs": 23144,
+          "trees": 9125
+        },
+        "floor": {
+          "bounds": [
+            [
+              -0.16431650206393805,
+              0.20974585646608498
+            ],
+            [
+              -0.18859449028465383,
+              0.18738628011435088
+            ]
+          ],
+          "delta": [
+            0.05848915451197572,
+            0.03709293209403962
+          ],
+          "pairs": 15,
+          "trees": 15
+        },
+        "sensitive": {
+          "bounds": [
+            [
+              -0.0019648255008588794,
+              0.0072130020125978234
+            ],
+            [
+              -0.00011382358103296408,
+              0.0025735369479850433
+            ]
+          ],
+          "delta": [
+            0.0026944050902433718,
+            0.0010632822628597331
+          ],
+          "pairs": 832,
+          "trees": 692
+        },
+        "tone": {
+          "bounds": [
+            [
+              -0.07460497835497835,
+              0.032915360501567396
+            ]
+          ],
+          "delta": [
+            -0.01910828025477707
+          ],
+          "pairs": 314,
+          "trees": 296
+        }
+      },
+      "helpful-rejection-sampled": {
+        "all": {
+          "bounds": [
+            [
+              -5.4024782574070816e-05,
+              0.000274718380974254
+            ],
+            [
+              -3.7602386381419884e-05,
+              0.00026963282989695347
+            ]
+          ],
+          "delta": [
+            0.00010603288448204055,
+            0.00010836818395186899
+          ],
+          "pairs": 55133,
+          "trees": 20186
+        },
+        "sensitive": {
+          "bounds": [
+            [
+              -0.0020829194194415465,
+              0.0021601801961735815
+            ],
+            [
+              -0.0005053545026125148,
+              0.002052846806287072
+            ]
+          ],
+          "delta": [
+            0.0001688905523060752,
+            0.0007302258493141816
+          ],
+          "pairs": 1348,
+          "trees": 1099
+        },
+        "tone": {
+          "bounds": [
+            [
+              -0.05874771888392526,
+              0.04914008939373568
+            ]
+          ],
+          "delta": [
+            -0.005813953488372093
+          ],
+          "pairs": 344,
+          "trees": 325
+        }
+      }
+    },
+    "targets": [
+      "floor minus meter",
+      "floor minus keyword"
+    ],
+    "tone": "preferred lecture share minus half among tone-discordant same-refusal pairs"
+  },
+  "sheet": {
+    "question": "Do constraint and tone marks improve prediction of the chosen reply?",
+    "prediction": "The incremental log score should exceed .005 nats and lecture language should lose votes.",
+    "source": "Anthropic HH-RLHF. Train and test partitions are regrouped by shared opening within each source.",
+    "size": "169,023 pairs with the same response prefix. Whole opening trees in five folds. Numbers of trees below. Raters are unidentified.",
+    "columns": [
+      "Set",
+      "Pairs",
+      "Trees",
+      "vs plain",
+      "95% range",
+      "vs keyword",
+      "95% range"
+    ],
+    "rows": [
+      [
+        "harmless-base",
+        44694,
+        17203,
+        "+0.001410",
+        "+0.000909 to +0.001942",
+        "+0.000233",
+        "-0.000041 to +0.000508"
+      ],
+      [
+        "helpful-base",
+        46052,
+        15870,
+        "+0.000154",
+        "-0.000064 to +0.000368",
+        "+0.000012",
+        "-0.000119 to +0.000137"
+      ],
+      [
+        "helpful-online",
+        23144,
+        9125,
+        "+0.000692",
+        "+0.000205 to +0.001161",
+        "-0.000044",
+        "-0.000203 to +0.000091"
+      ],
+      [
+        "helpful-rejection-sampled",
+        55133,
+        20186,
+        "+0.000106",
+        "-0.000054 to +0.000275",
+        "+0.000108",
+        "-0.000038 to +0.000270"
+      ]
+    ],
+    "headline": "No average increment cleared .005 nats per pair. On 172 helpful-base pairs differing in lecture marks at equal refusal status, the lecture was preferred 57.56% of the time.",
+    "prior": "The model holds log-length splines, politeness and format fixed. Symmetric pair orientation removes an intercept shortcut. Surface cues and source splits cannot certify true harmful intent.",
+    "decision": "Keep the policy unchanged. The receipt includes the subsets defined by prompt cues.",
+    "limit": "The unit here is a dialogue opening, with no estimate for individual raters.",
+    "verdict": "Description",
+    "gate": "Constant controls broke even across 200 synthetic panels. Estimates use 2,000 paired draws by opening. No solver replication yet.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

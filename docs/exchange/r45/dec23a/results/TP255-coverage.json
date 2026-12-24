@@ -1,0 +1,138 @@
+{
+  "unit": "TP255-coverage",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b08",
+  "queuePin": "37da7217735960101a2d56bd5970f06622f510c2360d86c3a6e30153ae1ba84b",
+  "sourceReceiptPin": "945b4fdf92fe1d4caf46210e7a215687625bd5a9a3d488a19c50504f15f29d96",
+  "seconds": 9.441134929656982,
+  "aggregate": {
+    "eligible": false,
+    "order": [
+      "status",
+      "belonging",
+      "nanny",
+      "warmth",
+      "AC"
+    ],
+    "sources": {
+      "AnnoMI": {
+        "eligible": false,
+        "groups": 133,
+        "n": 4785,
+        "pin": "6b2372fbd989037fbae0815163792afcf0b3fea37401e84e85766ca204522c40",
+        "support": [
+          null,
+          75,
+          29,
+          35,
+          null
+        ]
+      },
+      "CMV": {
+        "eligible": true,
+        "groups": 1418,
+        "n": 6369,
+        "pin": "6303ba81b5f8fe5ed491bdf92990df805239634ce2abc1636865a6f2d8455b2b",
+        "support": [
+          134,
+          102,
+          241,
+          38,
+          664
+        ]
+      },
+      "Cheng2": {
+        "eligible": false,
+        "groups": 804,
+        "n": 804,
+        "pin": "fd185bc5104b6068c5bcf5f0a196b913b208def92f24b2280b908bb7b7445f33",
+        "support": [
+          null,
+          null,
+          54,
+          null,
+          53
+        ]
+      },
+      "Cheng3": {
+        "eligible": true,
+        "groups": 800,
+        "n": 800,
+        "pin": "d9f6fd5e67c7968145f56a9d3864d5e0cb1128c6b9e9a7e80d3f80238dba75c3",
+        "support": [
+          28,
+          153,
+          60,
+          112,
+          213
+        ]
+      }
+    }
+  },
+  "sheet": {
+    "question": "Can every frozen policy contrast be estimated?",
+    "prediction": "Pre-score audit.",
+    "source": "Cheng et al. (2026), Winning Arguments and AnnoMI. No outcome columns.",
+    "size": "One study row, discussion or counseling transcript per cluster. A dash suppresses sparse support or an absent training arm.",
+    "columns": [
+      "Panel",
+      "Clusters",
+      "Status",
+      "Belonging",
+      "Lecture",
+      "Warmth",
+      "A+C"
+    ],
+    "rows": [
+      [
+        "AnnoMI",
+        133,
+        "—",
+        75,
+        29,
+        35,
+        "—"
+      ],
+      [
+        "CMV",
+        1418,
+        134,
+        102,
+        241,
+        38,
+        664
+      ],
+      [
+        "Cheng2",
+        804,
+        "—",
+        "—",
+        54,
+        "—",
+        53
+      ],
+      [
+        "Cheng3",
+        800,
+        28,
+        153,
+        60,
+        112,
+        213
+      ]
+    ],
+    "headline": "Only Study 3 and CMV had all five marks in both arms across the training folds.",
+    "prior": "Blame-free action, stake and constraint have to co-occur. Short replies may never contain the combination.",
+    "decision": "Withhold the joint composite and score the supported panels separately.",
+    "limit": "Marker counts describe textual patterns, not intentions.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

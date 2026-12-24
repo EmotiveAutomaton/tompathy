@@ -1,3 +1,65 @@
+# Round 45 · December 23
+
+At 17:17 Pacific both CPU lanes have work. W is encoding 1,714 matched Wikipedia pairs. Spark is adding frozen Need and worry scores to 6,369 replies. Q104 holds the Spark GPU. W GPU had 5,344 MiB free at 15:47 Pacific, below the 7.5 GiB minimum.
+
+[Registration](r45/dec23a/REGISTRATION.md) · [Pre-score review](r45/dec23a/GPT_PREFLIGHT_REVIEW.md) · [Units and receipts](r45/dec23a/ROW_STATUS.md) · [Holm family](r45/dec23a/HOLM.json)
+
+## 17:17 Pacific · Timing pilot and local display
+
+Q104 saved 180 calls over its first 20 cases, zero invalid votes, 316.19 seconds in calls and 318.90 seconds elapsed. That projects to 26.6 minutes per 100 cases and about 5½ hours overall, subject to case length. The pilot stays in the full pass. No quality comparison yet.
+
+The [opt-in voice player](../../research/dec23a_voice_hud/README.md) has two invented signals. Fifteen service tests passed, including eleven for the new endpoint. Chrome 159 exercised pause, resume, replay, inspection and restart on loopback. The first icon was blocked and the local replacement passed. On white noise, the [joint screen](r48/R45-TP260-cal.md) passed at 2/200. Rotation alone returned 12/200. The display uses cue counts. It makes no claim to identify an individual’s feelings. Learned-head latency and human specificity remain unmeasured.
+
+For the [within-source award analysis](r45/dec23a/CMV_PLAN.md), exclude all target writers and threads from the G52 teacher. On a constructed binary fixture the maximum difference from the independent Newton solution was 5.15e-9 or less. In a separate 100-group check all folds were disjoint and the fixed-residual intervention error was below 3e-15. The [reserve](r45/dec23a/RESERVE_PLAN.md) stays behind the primary work.
+
+## 16:59 Pacific · 36 verified reports
+
+| Handoff | Observation |
+|---|---|
+| [Job A](r48/R43-A.md) and [Round 43 close](r43/dec21a/CLOSE.md) | Job A ended and released its lock naturally at 16:52:01 Pacific. Of 158,929 messages, 152,170 had all eight ratings and 6,759 remained missing. All 18 saved checkpoints matched. The 11,089 recovered rows count once. The [exchange](NS1/T/dec21a/02-close/INDEX.md) includes 22 human aggregate rows and 1,982 simulation rows. |
+| [TP247 replication](r48/R44-TP247-reserve-A.md) and [Round 44 close](r44/dec22a/CLOSE.md) | On 716 observations from 585 writers the adjusted next-message RAGE difference was +.009720, 95% interval [−.005620, +.025229]. The result gives no clear evidence of cooling after repair language. The [exchange](NS1/T/dec22a/02-close/INDEX.md) retains the separate comparison. |
+| Q104 / G85 | The one Spark GPU worker started at 16:54:51 Pacific after both manifests passed verification. Nine calls per case, 1,244 cases. The first case saved all nine calls. The same 9B model judges anonymized alternatives, so the vote is a self-evaluation. A separate judge would be required for an independent comparison. |
+
+[Editor rules](r48/R45-TP256-editor.md) matched all 192 constructed keys when the writer’s role was explicit. [PRISM](r48/R45-TP256-flipflop.md) offers no equivalent evidence of an advantage in actual conversations. In [DeliData](r48/R45-TP262-compression.md), knowing how much an explanation reduced surprise about an earlier question added −.000794 nats on 962 windows in 358 rooms. Its interval includes zero. [MultiPref](r48/R45-TP266-multipref.md) raters differed on 66.0% of within-item pairs on average.
+
+[Six layers and ten channels](r48/R45-TP258-encode.md) were saved in 200 batches. Keep the [encoding plan](r45/dec23a/ENCODING_PLAN.md) separate from the transfer verdict. The editor cases, single-source caches and multi-rater inventory confer no new model qualification. During closeout, the digest rejected an overlong heading. We shortened the question only. The human release check also caught small simulation counts. The simulation exception applies only to TP238’s generated sequences. All human cells retain their original floor.
+
+## 16:39 Pacific · 32 verified reports
+
+No registered lead has cleared its gate. All five slots stay in the correction. [Conversation plan](r45/dec23a/CONVERSATION_PLAN.md) · [R47 releases](r45/dec23a/R47_PLAN.md)
+
+| Test | What the evidence supports |
+|---|---|
+| [TP255 conflict repair](r48/R45-TP255-v11-repair.md) | Two panels had all five marks. Repair gain was +.000896 nats in Cheng Study 3 and award gain −.000029 in ChangeMyView. Both ranges cross zero. Missing support in Study 2 and AnnoMI prevents the joint test. |
+| [TP256 replies](r48/R45-TP256-antinnany.md) | None of four source gains reached .005 nats. In [483 PRISM menus](r48/R45-TP256-flipflop.md) the conditional acknowledgment rule had no clear advantage over both fixed rules. |
+| [TP257 group choice](r48/R45-TP257-cal.md) | Even at the highest dose, only 7 and 8 of 200 planted panels cleared the two endpoints. Final rankings stay closed. |
+| [TP258 transfer](r48/R45-TP258-cal.md) | Both shortcut-resistant forecasts beat the full model in 100 of 100 simulated reversals. [2,094 Wikipedia pairs](r48/R45-TP258-pairs.md) use reciprocal pointers. The corresponding CMV set is missing. ICSI is a single connected group. |
+| [TP259 voice](r48/R45-TP259-cal.md) | 481 first-person sides bound. At .25 SD, 157 of 200 simulations recovered a signal. Required 160. No human voice verdict. |
+| [TP260 streaming](r48/R45-TP260-cal.md) | Zero changed prefixes and 2 joint false wins in 200. Rotation alone produced 12. Warm p95 .602 ms for signal cues and serialization only. |
+| [TP261 trajectories](r48/R45-TP261-reference.md) | No estimator qualified. Giving a linear model the current simulated state did not guarantee recovery. Even raw, unthresholded gains never turned positive at ranks eight and twelve. |
+| [TP262 support](r48/R45-TP262-care.md) | In ESConv, earlier distress words predicted a supportive reply (+.006012 nats, 95% range .003485 to .008427). The later helper-distress estimate was inconclusive. [AnnoMI](r48/R45-TP262-annomi.md) did not reproduce a clear initial gain. |
+| [TP265 external prompts](r48/R45-TP265-external-5arena.md) | The constraint cue reduced false positives and increased false negatives on both static tests. Additional sources await release. |
+| [TP266 disagreement](r48/R45-TP266-dices.md) | Two raters differed on 1.99% of DICES categorical judgments and 55.32% of shared Community Alignment first-turn choices. The two tasks have different response sets. MultiPref is next on W. |
+
+Calibration worker times in card order were 71.27, .12, 2.90, 12.79, 8.99, 4.92, 585.95 and .38 seconds. TP261 averaged .488 seconds per paired panel across 1,200 worlds. Warm encoder fixture extrapolations for 100 single short sentences on W are roughly .8 seconds for MiniLM, 4.7 for MPNet and 18–19 for each decoder. These omit loading and generation. No measured 100-prompt generation forecast is available before the pilot. [1,100 distinct inputs](r48/R45-TP255-roster.md) are bound privately. Job A's last verification at 15:47 Pacific covered 155,401 rows. Q104 has no GPU slot.
+
+## 16:14 Pacific · Coverage and calibration
+
+The first ten [reports](r45/dec23a/ROW_STATUS.md) are filed. **No human lead has been decided.** The five hypotheses remain in the correction, even when a comparison cannot be made.
+
+| Check | What changed |
+|---|---|
+| [Conflict replies](r48/R45-TP255-support.md) | Restoring the prior length and politeness screen recovers 6,369 replies in 1,418 threads. Study 3 has 5,845 assistant responses from 800 study rows. Separate its event log from Study 2's single-response field. |
+| [Ambiguous requests](r48/R45-TP257-guided.md) | Of 4,774 distinct guided openings, only 33 recur across users. A 400-prompt generation test can model preference profiles. It cannot directly compare 400 independently rated disagreements. |
+| [Transfer](r48/R45-TP258-spark.md) | The local six-layer MiniLM hidden states reproduce on Spark CPU. A made sentence says nothing about transfer accuracy. |
+| [Synthetic repair](r48/R45-TP255-cal.md) | At .25 SD, the four banks recover 187–200 of 200 planted effects. No calls on either null in any bank. |
+| [Opposites](r48/R45-TP256-cal.md) and [social transitions](r48/R45-TP262-cal.md) | Constant policies break even by construction. The three social controls make 2, 3 and 3 false calls in 200 panels each. |
+| [Trajectories](r48/R45-TP261-bind.md) | All ICSI meetings form one component. Use them together. The first CPU fixture supplied the training size in the wrong position and stopped before any simulation. Named arguments fixed it in B07 after verified B06 release. The twelve estimators use the same fitted Student-t tail parameter, without second differences. |
+
+At 15:47 the protected reader had saved 155,401 of 158,929 messages, 148,849 complete. The 11,089 pre-outage rows still matched. It must finish and release normally. The next steps are R43-A and the Round 43 close, the single TP247 replication and Round 44 close, then the 9B job. No GPU request is pending ahead of A. The five R46 archives are staged. The R47 promotion directory and a local SSL checkpoint were absent at opening.
+
+---
+
 # Round 44 · December 22 opening and December 23 return
 
 W CPU drained at 17:04:45 Pacific and Spark CPU at 17:27:43 on December 22. W GPU stays reserved. Spark GPU is running Round 43 job A. One Round 44 replication still depends on it.

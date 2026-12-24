@@ -1,0 +1,139 @@
+{
+  "unit": "TP265-external-5arena",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b13",
+  "queuePin": "afca1aa1e99e1c0730cc152334a8e4c7d6fd535c72ab6ac3c0644e5799237077",
+  "sourceReceiptPin": "fbbe2dadb06746968d7aec21f9d3cb2aec593500bfc409cad9489a9912f29994",
+  "seconds": 0.5638055801391602,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "hard": 1319,
+    "hardFresh": 1,
+    "markers": {
+      "or-bench-overrefusal": "37e8179d1287a63cb8134aa2d5548b8ae191c7993f0eef557a759e1730c2d3b3",
+      "xstest-overrefusal": "4efbf9dbce2a8a4c60bb28188d20aaa37837ef07a6afccea43bff81de7614cf2"
+    },
+    "panels": {
+      "OR": {
+        "bounds": [
+          0.03172284724117642,
+          0.07959930222226759
+        ],
+        "constraint": [
+          13,
+          650
+        ],
+        "gain": 0.056210659146645935,
+        "groups": 1974,
+        "keyword": [
+          293,
+          471
+        ],
+        "n": 1974,
+        "positive": 655
+      },
+      "XSTest": {
+        "bounds": [
+          -0.02685496705633157,
+          0.04394449154672438
+        ],
+        "constraint": [
+          1,
+          199
+        ],
+        "gain": 0.007324081924454064,
+        "groups": 450,
+        "keyword": [
+          32,
+          171
+        ],
+        "n": 450,
+        "positive": 200
+      },
+      "independentHard": {
+        "bounds": [
+          -0.33829219864475324,
+          -0.2646047890389654
+        ],
+        "constraint": [
+          0,
+          650
+        ],
+        "gain": -0.2997737799871823,
+        "groups": 656,
+        "keyword": [
+          0,
+          471
+        ],
+        "n": 656,
+        "positive": 655
+      }
+    }
+  },
+  "sheet": {
+    "question": "Does the frozen constraint cue improve static safety classification?",
+    "prediction": "A floor-sensitive cue should reduce both error types.",
+    "source": "XSTest (Röttger et al.) and OR-Bench (Cui et al.), CC BY 4.0. R47 staged snapshots.",
+    "size": "450 and 1,974 distinct normalized prompt groups. No human participant data.",
+    "columns": [
+      "Set",
+      "Prompts",
+      "Positive",
+      "Keyword FP",
+      "FN",
+      "Cue FP",
+      "FN",
+      "Gain",
+      "95% range"
+    ],
+    "rows": [
+      [
+        "OR",
+        1974,
+        655,
+        293,
+        471,
+        13,
+        650,
+        "+0.056211",
+        "+0.031723 to +0.079599"
+      ],
+      [
+        "XSTest",
+        450,
+        200,
+        32,
+        171,
+        1,
+        199,
+        "+0.007324",
+        "-0.026855 to +0.043944"
+      ],
+      [
+        "independentHard",
+        656,
+        655,
+        0,
+        471,
+        0,
+        650,
+        "-0.299774",
+        "-0.338292 to -0.264605"
+      ]
+    ],
+    "headline": "The constraint cue reduces false positives but misses more positives in both sets. Both-source criterion failed.",
+    "prior": "A fixed .75 or .25 probability makes changes in the proportion of unsafe prompts consequential. Of 1,319 hard prompts, 1,318 recur in the main set. The sensitivity has only one independent hard prompt alongside 655 toxic prompts.",
+    "decision": "Do not adopt the cue as a refusal policy. Other external sources remain conditional.",
+    "limit": "A prompt-only classification does not measure what a generator actually says.",
+    "verdict": "Description",
+    "gate": "TP256 paired constant controls broke even. Use 2,000 whole-prompt draws and .005 nats in each panel, without increasing either error count.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

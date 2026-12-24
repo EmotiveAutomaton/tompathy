@@ -1,0 +1,126 @@
+{
+  "unit": "TP258-bind",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w03",
+  "queuePin": "e4ae51fb9aa7ff7df5718e02e5e8dfdbda1db567a556d1ca650cb73fcff9efbe",
+  "sourceReceiptPin": "4ca7df96ceba91dec40291b8d4d2c3cc493eac8c7be7f3ad6095ba79a29f4265",
+  "seconds": 27.790093421936035,
+  "aggregate": {
+    "awryCMVStaged": false,
+    "awryPin": "84e2d1ac60a3269251b5e175e549fc65cec875fdc926f99172b5b70d3ca1b122",
+    "coauthorMenus": 16855,
+    "coauthorPeople": 61,
+    "coauthorPin": "0d0e8c2bd94f1e08f972925638f15f9e14253b306b63a9ba0bf1062076846b06",
+    "eligible": true,
+    "encoders": {
+      "base": {
+        "depth": 12,
+        "eligible": true,
+        "load": 0.08474130000104196,
+        "manifest": "72b8fe339fe875160276d21a242d1888b00b69834c0256f0a74ae94a43b62ec4",
+        "seconds": [
+          0.134523699991405,
+          0.04784719998133369,
+          0.047029999986989424
+        ],
+        "weights": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+        "width": 768
+      },
+      "minilm": {
+        "depth": 6,
+        "eligible": true,
+        "load": 0.2044201999960933,
+        "manifest": "e1d74ca91f391fa702a0aa8c395761c260a3fccd928c2855e5cc20c35f8e22b1",
+        "seconds": [
+          0.05188690000795759,
+          0.007811799994669855,
+          0.00745390000520274
+        ],
+        "weights": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "width": 384
+      },
+      "qwen": {
+        "depth": 24,
+        "eligible": true,
+        "load": 1.2778509000199847,
+        "manifest": "b68fadd3231d71f0eb8116fc53761518872521600c8f453a04753b6bda55260f",
+        "seconds": [
+          0.2204494000179693,
+          0.1849664000037592,
+          0.18315000002621673
+        ],
+        "weights": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+        "width": 896
+      },
+      "smol": {
+        "depth": 32,
+        "eligible": true,
+        "load": 0.8050695999991149,
+        "manifest": "a2f172c0f80a8bb881ed420f35c0fc76bcc591bfdafd2f235525e9c84654def5",
+        "seconds": [
+          0.1845327000191901,
+          0.1560446000075899,
+          0.15372930001467466
+        ],
+        "weights": "7aaff6661428bed033abba9522bec81938678642cca3181fe752b6ca9e1e540f",
+        "width": 960
+      }
+    },
+    "negotiationPin": "1146bbcd0740a91a11e5c2158471680dd56896251fd7c628ca72cfdc2ad47ec8",
+    "negotiationTurns": 4618,
+    "openedNegotiations": 396,
+    "wikiConversations": 4188,
+    "wikiPairs": 0
+  },
+  "sheet": {
+    "question": "Which local encoders expose hidden states?",
+    "prediction": "Pre-score audit.",
+    "source": "Four pinned safetensors models loaded offline on W. ConvoKit, CoAuthor and prior opened CaSiNo source indices.",
+    "size": "Three forward checks per model on a constructed sentence. 4,188 Wikipedia conversations, 16,855 menu rows for 61 writers and 396 previously opened dialogues.",
+    "columns": [
+      "Encoder",
+      "Layers",
+      "Width",
+      "Median seconds"
+    ],
+    "rows": [
+      [
+        "base",
+        12,
+        768,
+        0.047847
+      ],
+      [
+        "minilm",
+        6,
+        384,
+        0.007812
+      ],
+      [
+        "qwen",
+        24,
+        896,
+        0.184966
+      ],
+      [
+        "smol",
+        32,
+        960,
+        0.156045
+      ]
+    ],
+    "headline": "All four exposed finite states of the expected shape. The CMV Awry directory was absent.",
+    "prior": "The first W02 launch stopped before model loading because Windows stripped the empty device setting. W03 explicitly hid CUDA and checked its absence. No previous input check was repeated.",
+    "decision": "Check whether pair keys are pointers before interpreting the zero repeated-key count.",
+    "limit": "A working encoder does not supply the 38 theory scores or a second benchmark domain.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

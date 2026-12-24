@@ -1,6 +1,6 @@
 # December 21 · dec21a row status
 
-December 23, 02:13 Pacific. Round 43 CPU work ended December 22 at 07:02:25 on W and 00:55:42 on B. Spark continues A. W GPU stays reserved. [Registration](REGISTRATION.md) · [Return](../../THEORY_RETURN_2026-12-22.md) · [Methods](QUEUE.md) · [Current checkpoint](../../THEORY_RETURN_2026-12-23.md).
+The list is empty. [Closing table](CLOSE.md) · [Registration](REGISTRATION.md) · [First hour](JOB_A_FIRST_HOUR.md)
 
 | Lane | Unit | Status | Responsible party and next event |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ December 23, 02:13 Pacific. Round 43 CPU work ended December 22 at 07:02:25 on W
 | W | [TP241-bind](../../r48/R43-TP241-bind.md) | Landed | 389 agreements |
 | W | [TP243-bind](../../r48/R43-TP243-bind.md) | Landed | Both sources, shared splitter |
 | B GPU | [B](../../r48/R43-B.md) | Landed | [First hour](JOB_B_FIRST_HOUR.md) 9,662 sides. Finished 10:18 with 35,798 valid answers on 39,535 sides |
-| B GPU | [A](JOB_A_FIRST_HOUR.md) | Running | G02 verified on December 23 at 02:13 Pacific. 111,621 of 158,929 saved, 107,712 valid. The 11,089 pre-outage rows match. TP237-other-A stays frozen at 31,181 replies |
+| B GPU | [A](../../r48/R43-A.md) | Landed | 152,170 valid of 158,929. Exact release and saved prefixes verified. |
 | B | [TP236-cal](../../r48/R43-TP236-cal.md) | Landed | Passed, minimum .3 SD |
 | B | [TP236-test](../../r48/R43-TP236-test.md) | Landed | Missed, lower bound −.00964 |
 | B | [TP236-beside](../../r48/R43-TP236-beside.md) | Landed | All five intervals span zero |
@@ -57,6 +57,6 @@ December 23, 02:13 Pacific. Round 43 CPU work ended December 22 at 07:02:25 on W
 | W | [TP243-lines](../../r48/R43-TP243-lines.md) | Landed | Joining lines reduced the early-break rate to 52.32% in ISEAR |
 | W | [TP241-incentives](../../r48/R43-TP241-incentives.md), [TP241-fixed](../../r48/R43-TP241-fixed.md) | Landed | Seat order matters. Neither fixed alternative improved the average payoff |
 | W | [TP241-veto](../../r48/R43-TP241-veto.md), [TP241-swap](../../r48/R43-TP241-swap.md) | Landed | With correct answers a new split hurt someone in 77.51% of cases. Equal swaps helped both in 13.62–17.74%. Hypothetical outcomes only |
-| Both | ID list, close | Blocked | Engine, pending full A receipt and release before 02-close. All eligible reserves are exhausted. Seven prior TP184 calibrations are filed, two margins retained, no fit-ready TP181 exception |
+| Both | [ID list and close](CLOSE.md) | Landed | 15 inherited exceptions reviewed and nine calibration sources reconciled. |
 
 The section 5 dependencies remain external. The curator owns device qualification, readable layers and preference staging. The archive owns fine-grained talk, subsequent judgments, counselling sources and repeated negotiators. None counts as ready work. W GPU remains reserved.

@@ -1,0 +1,94 @@
+{
+  "unit": "TP257-cal",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w03",
+  "queuePin": "e4ae51fb9aa7ff7df5718e02e5e8dfdbda1db567a556d1ca650cb73fcff9efbe",
+  "sourceReceiptPin": "97fb6d1f265beb2610063256723ca0995a971d7f0dedf2c49e904b8e359e3ec1",
+  "seconds": 2.901000738143921,
+  "aggregate": {
+    "counts": {
+      "permuted": [
+        [
+          3,
+          4
+        ]
+      ],
+      "plant": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "same": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "eligible": false,
+    "metrics": [
+      "unanimous",
+      "ranking"
+    ],
+    "passes": [
+      false,
+      false
+    ],
+    "perBank": 200,
+    "rooms": 400
+  },
+  "sheet": {
+    "question": "Does the veto instrument recover an imposed minority penalty?",
+    "prediction": "A planted minority cost should distinguish both selectors.",
+    "source": "Generated four- and five-member rooms with five alternatives.",
+    "size": "400 rooms per panel, two 100-panel nulls and 200 paired plants at each dose. No people.",
+    "columns": [
+      "Endpoint",
+      "Same",
+      "Permuted",
+      ".15",
+      ".30",
+      ".50"
+    ],
+    "rows": [
+      [
+        "unanimous",
+        0,
+        3,
+        0,
+        0,
+        7
+      ],
+      [
+        "ranking",
+        0,
+        4,
+        3,
+        7,
+        8
+      ]
+    ],
+    "headline": "Neither endpoint reached 160 recoveries even at the largest dose.",
+    "prior": "The common utility varies with SD 1. A minority cost on one candidate need not change which of five candidates the mean selects.",
+    "decision": "Hold TP257-habermas-veto. The human rankings stay closed.",
+    "limit": "A failed recovery design cannot determine whether a minority veto helps real rooms.",
+    "verdict": "Could not say",
+    "gate": "At most five calls per null, ten pooled. Paired room differences use 1.96 standard errors. Endpoints require .02 share or .005 nats. Equal preferences produce identical selections.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

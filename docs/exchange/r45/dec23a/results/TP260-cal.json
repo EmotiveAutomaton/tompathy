@@ -1,0 +1,75 @@
+{
+  "unit": "TP260-cal",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w06",
+  "queuePin": "f1a790fb6e3973ae2a3b529562dd86442d48b2ba7557560ef205889f0ad1ff93",
+  "sourceReceiptPin": "5dc1ed43ca5be08333299847b6535e4264fc81a229dc1259df3aa4ed39fd8608",
+  "seconds": 4.920257091522217,
+  "aggregate": {
+    "eligible": true,
+    "falseBoth": 2,
+    "fixtureSessions": 100,
+    "frames": 2000,
+    "marginals": [
+      7,
+      12,
+      10
+    ],
+    "ms": [
+      0.486,
+      0.6019149999999999,
+      0.7329739999999998
+    ],
+    "operator": "7ed254d9d5761abeb37911739985e2e7abe2b563680effc32b797cc444517a08",
+    "panels": 200,
+    "prefixChanges": 0,
+    "replayPin": "afa31fa96c37d17edd32f4ce6c3e6a6a86a8c16d4cc0c91bf4d47e48bcd2beb6",
+    "scope": "250 ms cue extraction and SSE serialization only. No learned state head, device IO, ASR, transport or human validation.",
+    "warmSamples": 3960
+  },
+  "sheet": {
+    "question": "Do future inputs alter a frame, and how often do both shams lose by chance?",
+    "prediction": "A prefix-only implementation should reproduce earlier frames.",
+    "source": "Synthetic 16 kHz streams and independent white-noise arrays.",
+    "size": "100 sessions, 2,000 frames. Separately 200 null panels of 32 sessions with 20 steps and 14 coordinates.",
+    "columns": [
+      "Check",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Changed earlier frames",
+        0
+      ],
+      [
+        "Yoked only test",
+        7
+      ],
+      [
+        "Orthogonal rotation test",
+        12
+      ],
+      [
+        "Signed permutation test",
+        10
+      ],
+      [
+        "Both required comparisons",
+        2
+      ]
+    ],
+    "headline": "All encoded frames replayed exactly. Two of 200 panels beat both controls. The rotation test on its own exceeded ten calls.",
+    "prior": "A common rotation preserves vector norms, while signed permutations retain the individual time series up to sign and order. Yoking used the next synthetic stranger.",
+    "decision": "Proceed with the engineering demonstration only. Warm frame creation and serialization p50, p95 and p99 were 0.486, 0.602, 0.733 ms over 3,960 timed frames.",
+    "limit": "This excludes model inference, network and rendering, and tests no human state.",
+    "verdict": "Calibration",
+    "gate": "Zero changes before the replaced suffix. At most 10 joint null wins in 200. Yoked lower bound from 2,000 session draws and 95th percentile of 200 rotations.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

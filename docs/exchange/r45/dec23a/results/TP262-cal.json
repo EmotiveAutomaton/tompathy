@@ -1,0 +1,70 @@
+{
+  "unit": "TP262-cal",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b05",
+  "queuePin": "bc75989668fd545642ef861969fab92a8396550f3e481a7d4db54b92a9499038",
+  "sourceReceiptPin": "51f7500c56c52c0b7c5957ca9b74f56abe6c007edd0e6d36506088b15560239f",
+  "seconds": 0.38445520401000977,
+  "aggregate": {
+    "arms": {
+      "care": {
+        "false": 3,
+        "planted": 200,
+        "qualified": true
+      },
+      "carry": {
+        "false": 3,
+        "planted": 200,
+        "qualified": true
+      },
+      "compression": {
+        "false": 2,
+        "planted": 200,
+        "qualified": true
+      }
+    },
+    "eligible": true,
+    "perArm": 200
+  },
+  "sheet": {
+    "question": "Can raw surprise, stable standing or mood inertia mimic the three effects?",
+    "prediction": "The controls should reject simple carryover as an explanation for a new change.",
+    "source": "Generated session histories.",
+    "size": "200 panels per arm, 96 independent streams per panel with 30 observations.",
+    "columns": [
+      "Arm",
+      "False calls",
+      "Recovered .25 SD"
+    ],
+    "rows": [
+      [
+        "care",
+        3,
+        200
+      ],
+      [
+        "carry",
+        3,
+        200
+      ],
+      [
+        "compression",
+        2,
+        200
+      ]
+    ],
+    "headline": "Each arm made at most three false calls in 200 controls.",
+    "prior": "The controls hold raw surprise, pre-bout standing or a direct echo plus lagged mood. Known features are measured without transcription error.",
+    "decision": "Keep the three observation arms separate.",
+    "limit": "Recovering constructed effects does not validate an emotion label.",
+    "verdict": "Calibration",
+    "gate": "Maximum ten null calls in 200 per arm. Cluster sandwich standard errors with the 1.985 cutoff. These are panel counts.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

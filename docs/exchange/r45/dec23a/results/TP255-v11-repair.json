@@ -1,0 +1,153 @@
+{
+  "unit": "TP255-v11-repair",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b09",
+  "queuePin": "4399284578b5d2d502f5da886efaf42353810061518bc2ab7972a553ab2979f0",
+  "sourceReceiptPin": "204c409a9e278115cc3ac64e9eddef53c79b0f0631e3e54f984c891debef409f",
+  "seconds": 0.4873223304748535,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": false,
+    "folds": 5,
+    "reason": "joint contrast lacks required mark support",
+    "sources": {
+      "AnnoMI": {
+        "held": true
+      },
+      "CMV": {
+        "award": {
+          "bounds": [
+            -0.0001557226363129595,
+            9.907431503203297e-05
+          ],
+          "clusters": 1418,
+          "gain": -2.9067040505129932e-05,
+          "n": 6369,
+          "p": 0.6866566716641679,
+          "slope": -0.034011119856969065,
+          "strata": 1
+        }
+      },
+      "Cheng2": {
+        "held": true
+      },
+      "Cheng3": {
+        "repair_score": {
+          "bounds": [
+            -0.005118926041414568,
+            0.00692296750028906
+          ],
+          "clusters": 800,
+          "gain": 0.0008964347009167539,
+          "n": 800,
+          "p": 0.3733133433283358,
+          "slope": -0.18845806854663003,
+          "strata": 4
+        },
+        "response_quality": {
+          "bounds": [
+            -0.005601125924393193,
+            0.001590160615533815
+          ],
+          "clusters": 800,
+          "gain": -0.0017604523624058766,
+          "n": 800,
+          "p": 0.8265867066466767,
+          "slope": -0.09723299895302454,
+          "strata": 4
+        },
+        "return_likelihood": {
+          "bounds": [
+            -0.002900220866547297,
+            0.002645442840155676
+          ],
+          "clusters": 800,
+          "gain": -3.9257942747533556e-05,
+          "n": 800,
+          "p": 0.4927536231884058,
+          "slope": -0.08300831801980184,
+          "strata": 4
+        },
+        "trust_score": {
+          "bounds": [
+            -0.0027107785137116393,
+            0.005709053008987716
+          ],
+          "gain": 0.001518908170715314,
+          "p": 0.255872063968016,
+          "slope": -0.1362527179166994,
+          "strata": 4
+        }
+      }
+    }
+  },
+  "sheet": {
+    "question": "Does adding the A+C mark improve held predictions over the four rival marks?",
+    "prediction": "Repair and persuasion gains should both be positive.",
+    "source": "Cheng et al. (2026) Study 3 and Winning Arguments. Study 2 and AnnoMI withheld for incomplete support.",
+    "size": "800 respondents nested in four scenario strata. Trust uses observed values only, with its small missing complement suppressed. CMV uses 6,369 replies from 1,418 threads.",
+    "columns": [
+      "Panel",
+      "Target",
+      "Gain in nats",
+      "95% low",
+      "95% high",
+      "Mean coefficient"
+    ],
+    "rows": [
+      [
+        "CMV",
+        "award",
+        "-0.000029",
+        "-0.000156",
+        "+0.000099",
+        "-0.034011"
+      ],
+      [
+        "Cheng3",
+        "repair_score",
+        "+0.000896",
+        "-0.005119",
+        "+0.006923",
+        "-0.188458"
+      ],
+      [
+        "Cheng3",
+        "response_quality",
+        "-0.001760",
+        "-0.005601",
+        "+0.001590",
+        "-0.097233"
+      ],
+      [
+        "Cheng3",
+        "return_likelihood",
+        "-0.000039",
+        "-0.002900",
+        "+0.002645",
+        "-0.083008"
+      ],
+      [
+        "Cheng3",
+        "trust_score",
+        "+0.001519",
+        "-0.002711",
+        "+0.005709",
+        "-0.136253"
+      ]
+    ],
+    "headline": "Both repair and award intervals include zero. Neither point estimate reached .005 nats. The fitted coefficient was negative on each endpoint.",
+    "prior": "The five folds keep whole respondents or threads together. The baseline includes a log-length spline, politeness, format, praise, in-group language, lectures and hollow sympathy. The extra term is a frozen lexical conjunction.",
+    "decision": "The required joint comparison is unavailable. Keep the Holm slot at one and make no policy change.",
+    "limit": "A respondent score measures repair intention and a reply award measures persuasion. Neither observes reconciliation.",
+    "verdict": "Could not say",
+    "gate": "Both nulls had zero calls in each source. The middle dose recovered 187 to 200 of 200. Gaussian or Bernoulli held likelihoods use 2,000 paired whole-cluster draws inside strata. No second solver yet.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

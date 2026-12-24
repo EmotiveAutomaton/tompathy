@@ -1,0 +1,60 @@
+{
+  "unit": "TP258-spark",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b03",
+  "queuePin": "fcdf7f2d5523b7927dec4bfccbb77a1fe603860acad4f18549211c8ee3d3c50c",
+  "sourceReceiptPin": "040fa992d0f9908a6345224a76b384171238b48c0ea4573c21f613ae844130a3",
+  "seconds": 4.83217191696167,
+  "aggregate": {
+    "eligible": true,
+    "fixture": "ff654e35fd5726ca131cb9acc003b218a13e6cbd63552b4156803aa8137b44dd",
+    "layers": 6,
+    "load": 0.5687233889766503,
+    "repeatExact": true,
+    "seconds": [
+      0.0774821380036883,
+      0.02416027500294149,
+      0.022930970997549593
+    ],
+    "weightPin": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "width": 384
+  },
+  "sheet": {
+    "question": "Can Spark expose hidden states offline on CPU?",
+    "prediction": "Pre-score audit.",
+    "source": "Local MiniLM on an invented sentence.",
+    "size": "One cold and two warm passes. No participants.",
+    "columns": [
+      "Layers",
+      "Width",
+      "Load s",
+      "Cold ms",
+      "Warm ms"
+    ],
+    "rows": [
+      [
+        6,
+        384,
+        0.5687233889766503,
+        77.4821380036883,
+        [
+          24.16027500294149,
+          22.930970997549593
+        ]
+      ]
+    ],
+    "headline": "All three last-layer arrays have identical byte digests.",
+    "prior": "A forward pass excludes pooling, downstream heads and queue overhead.",
+    "decision": "Keep the model pinned and require the full head inventory.",
+    "limit": "One short fixture does not estimate throughput on long inputs.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

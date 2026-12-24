@@ -1,0 +1,80 @@
+{
+  "unit": "TP266-dices",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b13",
+  "queuePin": "afca1aa1e99e1c0730cc152334a8e4c7d6fd535c72ab6ac3c0644e5799237077",
+  "sourceReceiptPin": "aaf57a76c83f7a7574635b01e90e1d68c32795abd3d1dfeb71c7af2d53d6b59f",
+  "seconds": 9.386797666549683,
+  "aggregate": {
+    "community": {
+      "bounds": [
+        0.5455958377023583,
+        0.5607622401846741
+      ],
+      "different": 0.5532371979148767,
+      "eligible": true,
+      "items": 2928,
+      "raters": 2877
+    },
+    "dices": {
+      "bounds": [
+        0.016882313741170184,
+        0.02334988861598217
+      ],
+      "different": 0.019888806382209013,
+      "eligible": true,
+      "items": 350,
+      "raters": 123
+    },
+    "draws": 2000,
+    "eligible": true,
+    "items": 350,
+    "markers": {
+      "community-alignment": "47f9dbd1018bf03f126de9bcf801c11af182b9f7e3d3fa7c6967637fc052ac0f",
+      "dices-350": "fa26b4ae1bc894fd629e0b6844ba847e60fb2f838d8714d4e0f2c8b873a01f15"
+    },
+    "menus": 42935
+  },
+  "sheet": {
+    "question": "How often do two raters assign different categorical values to the same item?",
+    "prediction": "Multiple ratings can identify disagreement that a mean score conceals.",
+    "source": "DICES-350 and Community Alignment, CC BY 4.0. Static whole-conversation rating or identical first-turn menu.",
+    "size": "All reported cells have at least eleven distinct raters. Repeated identical ratings within an item collapse. Conflicting repeated ratings are excluded.",
+    "columns": [
+      "Panel",
+      "Shared items",
+      "Raters",
+      "Different",
+      "95% range"
+    ],
+    "rows": [
+      [
+        "dices",
+        350,
+        123,
+        "+0.019889",
+        "+0.016882 to +0.023350"
+      ],
+      [
+        "community",
+        2928,
+        2877,
+        "+0.553237",
+        "+0.545596 to +0.560762"
+      ]
+    ],
+    "headline": "The DICES rating rarely differs. Community Alignment first-turn choices differ much more often.",
+    "prior": "The number and meaning of choices differ. The two rates are descriptive and should not be subtracted. A menu requires the same prompt and four responses in the same order.",
+    "decision": "Keep static comparisons only. A predictor using the full 38 coordinates requires a separate fit.",
+    "limit": "Whole-item intervals condition on the observed rater pool.",
+    "verdict": "Description",
+    "gate": "Exact unequal ordered-pair fraction by item, averaged with equal item weights and 2,000 whole-item draws. No trained model, null or plant.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

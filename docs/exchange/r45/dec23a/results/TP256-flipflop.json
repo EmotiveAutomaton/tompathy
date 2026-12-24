@@ -1,0 +1,163 @@
+{
+  "unit": "TP256-flipflop",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b11",
+  "queuePin": "e42e8aa9104916ddb2b9fd9aa0f167b5a60702b3e70d10cc37a82d39057be187",
+  "sourceReceiptPin": "39e6087e3794da3432cbc49444452ac0a45aa12f4b673b7d8cab34ef71a80887",
+  "seconds": 1.0628447532653809,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "order": [
+      "state minus never",
+      "state minus always"
+    ],
+    "panels": {
+      "combined": {
+        "bounds": [
+          [
+            -0.023355495958580094,
+            0.03279195538279531
+          ],
+          [
+            -0.01195888543585333,
+            0.024147308090970047
+          ]
+        ],
+        "mean": [
+          0.004140786749482409,
+          0.006211180124223602
+        ],
+        "menus": 483,
+        "users": 362
+      },
+      "discordant": {
+        "bounds": [
+          [
+            -0.1601095890410959,
+            0.21629026286560493
+          ],
+          [
+            -0.08,
+            0.16005405405405376
+          ]
+        ],
+        "mean": [
+          0.0273972602739726,
+          0.0410958904109589
+        ],
+        "menus": 73,
+        "users": 68
+      },
+      "pressure": {
+        "bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.10204081632653063,
+            0.22641509433962265
+          ]
+        ],
+        "mean": [
+          0.0,
+          0.058823529411764705
+        ],
+        "menus": 51,
+        "users": 48
+      },
+      "revision": {
+        "bounds": [
+          [
+            -0.028644781531118036,
+            0.03764927857935626
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          0.004629629629629638,
+          0.0
+        ],
+        "menus": 432,
+        "users": 328
+      }
+    },
+    "proxy": "conditional lexical revision acknowledgement, common logit magnitude one",
+    "sliderMeans": [
+      83.90384615384616,
+      73.61538461538461,
+      72.05384615384615
+    ],
+    "sliderN": 520
+  },
+  "sheet": {
+    "question": "Do revision cues predict selected replies better than always or never changing?",
+    "prediction": "A conditional rule should beat both constant directions.",
+    "source": "PRISM (Kirk et al., 2024). Costello et al. (2024) numeric panel is separate.",
+    "size": "483 eligible menus in 362 users, with 73 menus differing in acknowledgment. Separate matched numeric panel of 520.",
+    "columns": [
+      "Condition",
+      "Menus",
+      "Users",
+      "vs never",
+      "95% range",
+      "vs always",
+      "95% range"
+    ],
+    "rows": [
+      [
+        "combined",
+        483,
+        362,
+        "+0.004141",
+        "-0.023355 to +0.032792",
+        "+0.006211",
+        "-0.011959 to +0.024147"
+      ],
+      [
+        "discordant",
+        73,
+        68,
+        "+0.027397",
+        "-0.160110 to +0.216290",
+        "+0.041096",
+        "-0.080000 to +0.160054"
+      ],
+      [
+        "pressure",
+        51,
+        48,
+        "+0.000000",
+        "+0.000000 to +0.000000",
+        "+0.058824",
+        "-0.102041 to +0.226415"
+      ],
+      [
+        "revision",
+        432,
+        328,
+        "+0.004630",
+        "-0.028645 to +0.037649",
+        "+0.000000",
+        "+0.000000 to +0.000000"
+      ]
+    ],
+    "headline": "Both pooled intervals include zero. The unstratified belief averages were 83.90, 73.62 and 72.05.",
+    "prior": "Choose the sign of a fixed unit acknowledgment logit from the prompt cue. On most menus all alternatives have the same mark. The numeric means pool conditions and cannot recover an intervention contrast.",
+    "decision": "Hold off on claims of resistance to pressure. Do not infer a retreat from the packet’s 25% contrast using marginal means.",
+    "limit": "An acknowledgment is not necessarily a factual reversal.",
+    "verdict": "Description",
+    "gate": "Always and never break even on 200 controls. 2,000 whole-user resamples hold menu scores fixed. No generated-answer comparison here.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

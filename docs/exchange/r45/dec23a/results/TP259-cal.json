@@ -1,0 +1,82 @@
+{
+  "unit": "TP259-cal",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w05",
+  "queuePin": "e214877e5151db1d5ff4a2fafd7f6be7dd6d2526eddabe363123d9a61af35683",
+  "sourceReceiptPin": "9f9a627819356b2a4a31fc5723b8d06f7489d294ae0439c9b31f1e608109542f",
+  "seconds": 8.986061573028564,
+  "aggregate": {
+    "components": 27,
+    "counts": {
+      "pause": [
+        0
+      ],
+      "plant": [
+        1,
+        157,
+        200
+      ],
+      "transcript": [
+        0
+      ]
+    },
+    "draws": 2000,
+    "eligible": false,
+    "folds": 5,
+    "nullSize": 100,
+    "plantSize": 200,
+    "rows": 660,
+    "syntheticSpeakers": 132
+  },
+  "sheet": {
+    "question": "Does voice add identifiable information after speaker normalization?",
+    "prediction": "Speaker centering should remove the planted nuisance effects.",
+    "source": "Synthetic cues and simulated transcript features. No demographic fields.",
+    "size": "660 observations, 132 simulated speakers, 27 groups and five folds per panel. 2,000 whole-group draws per contrast.",
+    "columns": [
+      "Check",
+      "Detected",
+      "Panels"
+    ],
+    "rows": [
+      [
+        "Transcript only",
+        0,
+        100
+      ],
+      [
+        "Pause confound",
+        0,
+        100
+      ],
+      [
+        ".10 SD",
+        1,
+        200
+      ],
+      [
+        ".25 SD",
+        157,
+        200
+      ],
+      [
+        ".40 SD",
+        200,
+        200
+      ]
+    ],
+    "headline": "At .25 SD the instrument recovered 157 of 200 effects. It needed 160.",
+    "prior": "The simulated octave, microphone gain and pause-frequency confounds produced zero calls. The paired plant changes both cues and assent interactions.",
+    "decision": "Hold TP259-masked-1p. Retain the original decision.",
+    "limit": "The miss measures the power of this feature simulation. It cannot rule out a vocal signal in speech.",
+    "verdict": "Could not say",
+    "gate": "At most five calls per null. Require monotonic recovery and at least 160 at .25 SD with gain of .005 nats and lower bound above zero.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

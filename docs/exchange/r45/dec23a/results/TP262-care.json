@@ -1,0 +1,103 @@
+{
+  "unit": "TP262-care",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w08",
+  "queuePin": "bd4978951c4a36f34c7b752b292829a08bbe926f62356fdd384f1fe56bb153d9",
+  "sourceReceiptPin": "91cffd2fa67e6524ce7d570e957c726439480cb650da0dc592c0387093d50387",
+  "seconds": 1.2461793422698975,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "folds": 5,
+    "metrics": {
+      "continued": {
+        "clusters": 277,
+        "eligible": true,
+        "estimate": [
+          -0.0016874584961402146,
+          0.0351062625967547
+        ],
+        "interval": [
+          [
+            -0.006108402262844862,
+            0.0026435520053172895
+          ],
+          [
+            -0.0827271782906731,
+            0.15270116319079766
+          ]
+        ],
+        "n": 314
+      },
+      "support": {
+        "clusters": 1278,
+        "eligible": true,
+        "estimate": [
+          0.006012418261435554,
+          0.12198869838086006
+        ],
+        "interval": [
+          [
+            0.003485257981167302,
+            0.008426820031072261
+          ],
+          [
+            0.09589631095016009,
+            0.14764898585427075
+          ]
+        ],
+        "n": 8472
+      }
+    },
+    "sessions": 1300,
+    "source": "ESConv"
+  },
+  "sheet": {
+    "question": "Do distress cues predict support and then a change in helper language?",
+    "prediction": "After support, continued difficulty should precede more distress language in the helper.",
+    "source": "ESConv with explicit alternating client and helper roles.",
+    "size": "Whole sessions with five held folds. Each eligible contrast has at least 11 clusters on each binary side.",
+    "columns": [
+      "Endpoint",
+      "Windows",
+      "Sessions",
+      "Nats",
+      "95% range",
+      "Partial slope",
+      "95% range"
+    ],
+    "rows": [
+      [
+        "continued",
+        314,
+        277,
+        "-0.001687",
+        "-0.006108 to +0.002644",
+        "+0.035106",
+        "-0.082727 to +0.152701"
+      ],
+      [
+        "support",
+        8472,
+        1278,
+        "+0.006012",
+        "+0.003485 to +0.008427",
+        "+0.121989",
+        "+0.095896 to +0.147649"
+      ]
+    ],
+    "headline": "Initial distress words predict subsequent support cues. The later helper-distress interval spans zero.",
+    "prior": "Prior helper distress and length are controls. The second comparison includes immediate mimicry and requires a vulnerable opening followed by a support cue.",
+    "decision": "Retain separate source estimates. The adversarial comparison remains open.",
+    "limit": "A dictionary detects language and cannot establish a change in a helper’s feelings.",
+    "verdict": "Description",
+    "gate": "The simulated care arm cleared its ten-call null limit. Paired intervals use 2,000 session draws on fixed five-fold forecasts. No second solver yet.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

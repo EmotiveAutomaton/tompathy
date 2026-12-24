@@ -1,0 +1,69 @@
+{
+  "unit": "TP262-bind",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w02",
+  "queuePin": "463e770d0c4a6828b1485b66d93f09a9354521205912c3fa85728c7bd5d5fd3f",
+  "sourceReceiptPin": "6be37d14ed7c78795b352b508bd96bf2c403e45c3f47eb12bc79e38e44ef4e00",
+  "seconds": 2.530582904815674,
+  "aggregate": {
+    "deli": 500,
+    "deliMinSeven": 500,
+    "deliPin": "ad24289c4d75593e22fb640fec55186dbb6a10b2cba61d7f854aba04df8c208d",
+    "eligible": true,
+    "evidence": "inventory only",
+    "headsets": {
+      "ami-close-talk": 171,
+      "ami-close-talk-slr16": 158,
+      "icsi-close-talk": 75
+    },
+    "minSeven": 1300,
+    "smol135": true,
+    "supportPin": "aa0556c5b330562ba009c1cd5137486bfa2a7255f33225a6524cd58f7efdd9af",
+    "supportSessions": 1300
+  },
+  "sheet": {
+    "question": "Which independent conversation arms have source material?",
+    "prediction": "Pre-score audit.",
+    "source": "ESConv, DeliData, AMI and ICSI.",
+    "size": "1,300 support sessions and 500 reasoning rooms. Headset counts are directory coverage only.",
+    "columns": [
+      "Source",
+      "Available"
+    ],
+    "rows": [
+      [
+        "ESConv with seven turns",
+        1300
+      ],
+      [
+        "DeliData with seven turns",
+        500
+      ],
+      [
+        "ami-close-talk",
+        171
+      ],
+      [
+        "ami-close-talk-slr16",
+        158
+      ],
+      [
+        "icsi-close-talk",
+        75
+      ]
+    ],
+    "headline": "A local 135M causal model is present. Both dialogue sources have sufficient length for a lag test.",
+    "prior": "Length does not ensure that speakers alternate or that laughter has a later observation.",
+    "decision": "Check each support condition separately.",
+    "limit": "These inventories provide no evidence of transfer between speakers.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

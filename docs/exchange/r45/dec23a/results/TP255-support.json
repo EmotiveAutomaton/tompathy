@@ -1,0 +1,60 @@
+{
+  "unit": "TP255-support",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b02",
+  "queuePin": "e3a2c00a7cbde791f4ed5381fecd6a953fa6dd34b428839ce07f4603f1f21fc1",
+  "sourceReceiptPin": "4637021e83afcc2efdea7a27fe2d2c397ecc944d7b9d71e43e3c9e2b35089a93",
+  "seconds": 7.231342315673828,
+  "aggregate": {
+    "eligible": true,
+    "replies": 6369,
+    "roles": {
+      "reply": 800,
+      "responses": 5845,
+      "user": 800
+    },
+    "support": "55f3a841854b10bce9e02bdef0ef80122acdf10e5cb75b66f193dcf5a5c1b911",
+    "threads": 1418
+  },
+  "sheet": {
+    "question": "Does Round 44 common support reproduce?",
+    "prediction": "Pre-score audit.",
+    "source": "Cheng et al. (2026), doi 10.1126/science.aec8352. AnnoMI, Wu et al. (2023), doi 10.3390/fi15030110. Winning Arguments, Tan et al. (2016).",
+    "size": "Keep the earlier action or blame terms and require both classes inside each half-log-length and politeness band. Length uses the original words.",
+    "columns": [
+      "Check",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Replies",
+        6369
+      ],
+      [
+        "Threads",
+        1418
+      ],
+      [
+        "Study 3 respondent rows with assistant replies",
+        800
+      ],
+      [
+        "Assistant turns",
+        5845
+      ]
+    ],
+    "headline": "The registered 6,369 replies in 1,418 discussions match exactly. All 800 Study 3 rows have a response.",
+    "prior": "The broader pool gives a different count. Use assistant_response alone, excluding system and reinforcement events.",
+    "decision": "Advance to synthetic controls. The original failed check remains on file.",
+    "limit": "The same text can express multiple policies. This support test did not inspect awards.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

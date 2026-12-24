@@ -1,0 +1,80 @@
+{
+  "schema": "NS1.2",
+  "sender": "T",
+  "utc": "2026-12-24T00:54:40.640701+00:00",
+  "registration": "0796f08d073d8fd0a217414dbf69817424f1a45c",
+  "sourcePins": {
+    "docs/exchange/r44/dec22a/REGISTRATION.md": "631cc1ce9acb17bb97d2f7a35d067889dd7f7bc8381c2fae6cf788b15201c928",
+    "docs/exchange/r44/dec22a/CLOSE.md": "518c8c515f9067a55766d66ad7f68f79c4f2506a06a3f50bc5891c76919dc619",
+    "docs/exchange/r44/dec22a/ROW_STATUS.md": "e0418eecc920b3f2eabe1e530ca92e95760ae0e1f52d730124ee78122fb2783d",
+    "docs/exchange/r44/dec22a/results/TP245-3p.json": "89e40f4c6e5d66fb082084c90e36c60ee396d447873816be6ad14d6968012253",
+    "docs/exchange/r44/dec22a/results/TP245-bind.json": "1db0fd02bd7d2edd65885d95c4e831a23fda02d533133d76106d00daf57f2ed9",
+    "docs/exchange/r44/dec22a/results/TP245-cal-deep.json": "a48e4978761b15a53d1b37f1e918c8dd1dccc0bce4dd924cf4b2c525e485343b",
+    "docs/exchange/r44/dec22a/results/TP245-cal.json": "eaab81f2e454f501c9cce3f6c2daef5cf2ea628a164b4db4dacc54cf2a130e34",
+    "docs/exchange/r44/dec22a/results/TP245-framing.json": "e3c486949025a1010c2c7cdd47a3f881571c93f37994d7cc2cfd128737ef6a6c",
+    "docs/exchange/r44/dec22a/results/TP245-parity.json": "5a51d686585c976df446d63d2152e48ab5576c5aca15a371884a8e67b1b7edf2",
+    "docs/exchange/r44/dec22a/results/TP245-polite.json": "25bd7b56a65d5c846e05ea42bd2d0aa2488adacbad0d3b33f6f66e3faff09868",
+    "docs/exchange/r44/dec22a/results/TP245-veto.json": "959040b93d6e337cf999a8879d9bcbc0f0bfbab67bef031f820facab767dc92d",
+    "docs/exchange/r44/dec22a/results/TP246-bind.json": "47ae72e9b245dcba675cc7ad292fbaf2a9ea8c08157b0c56b85d36a96f5e309f",
+    "docs/exchange/r44/dec22a/results/TP246-cadence.json": "40b814df44c1553979112fade8a83682cc34815a819ca4aa627a60645fccc6d7",
+    "docs/exchange/r44/dec22a/results/TP246-cal-deep.json": "4b22b26180bec41f7e822ffcab5ad58cf915e48404d68fd64e0a3ab3bde67e64",
+    "docs/exchange/r44/dec22a/results/TP246-cal.json": "9b664ae2664da1444fedb2c22798d6c8de2ae34ae11a869b69218e69f2e00542",
+    "docs/exchange/r44/dec22a/results/TP246-convers-check.json": "1a95ba921e107fd340528b4a732daebe611302642139879fe3c58b6e993f754d",
+    "docs/exchange/r44/dec22a/results/TP246-fade.json": "09d120c694e87c12e0343dc457698f4dcc456b66d5e462ef60ad0ce6b247d0be",
+    "docs/exchange/r44/dec22a/results/TP246-mechanism.json": "46523e6d2ebe46c2ae748e579e74e0f5c871243ccd897d5726c3765b04cf261c",
+    "docs/exchange/r44/dec22a/results/TP246-parity.json": "26702e040e051d3ef0ecd9876a3f3d63939082ad3538705a72110ffa6f9a7ca8",
+    "docs/exchange/r44/dec22a/results/TP246-rapid.json": "51f2d804826bf3ad830c609bb04ac0ca4162d1f2ba9b00e561a1f17cefc5825b",
+    "docs/exchange/r44/dec22a/results/TP246-split.json": "66f9381a154da05af01ffefb9fd24a48eb12e7202616fa79c4efc620e25129a0",
+    "docs/exchange/r44/dec22a/results/TP247-bind.json": "0a524e1d20bff6c463f1e052ded110eb6040f0e820c1d8aa17f6bce9f80f6d4a",
+    "docs/exchange/r44/dec22a/results/TP247-cal-deep.json": "535dbcdfcbc283b53c229e1cf2a70dad7fc0776d58ed99634d1fc03ed9a1d8e3",
+    "docs/exchange/r44/dec22a/results/TP247-cal.json": "6f26337a3e44ac03c3058ccf63368e5b2de1b1b01f71b9772ee299f474f53b48",
+    "docs/exchange/r44/dec22a/results/TP247-cmv.json": "f6bdd1ea33dfd6c0c51c1b1c03e7a9f3f6104ec6a9f7f31fb975d0231bcbbf4a",
+    "docs/exchange/r44/dec22a/results/TP247-hollow-backfire.json": "50c05a587dd37d589dc75a12f186654228fcc5321f2d4e77d56960322dcbedb2",
+    "docs/exchange/r44/dec22a/results/TP247-parity.json": "7819906e065d4ec741acf39b33f6d914f96ea02d03a0f90ba9e2c9ebd1406c95",
+    "docs/exchange/r44/dec22a/results/TP247-repair.json": "15525d312eef72381ad916f73e32e6faed84d4acd0725be0fd54d409d6048aa1",
+    "docs/exchange/r44/dec22a/results/TP247-reserve-A.json": "3e1abcbacfd000a0e2674ffdc5f5366909018750d31dfea32714886068d1bd1f",
+    "docs/exchange/r44/dec22a/results/TP248-bind.json": "3bc568c910e15cc336b023f71bd96b5ae6d78707d5e607949fad020359b3f82d",
+    "docs/exchange/r44/dec22a/results/TP248-cal-deep.json": "c6c590acfa4b0eea1411e3b7b7ba86fe16c490b14a8ebb9267f3cda15863899d",
+    "docs/exchange/r44/dec22a/results/TP248-cal.json": "28f2831742aaca3cdecb33c6e03bb4663462fe12b6a386bbcd02a8f77ca5e1a0",
+    "docs/exchange/r44/dec22a/results/TP248-menu-demo.json": "e89455c92c44437bdb4f600f68da36d91a004dbb46b2a7d97e23f3462ca36623",
+    "docs/exchange/r44/dec22a/results/TP248-tally.json": "4003f4c490a37ea971a746c3dd615c254e82a8f4a0c3678ee9c0cf44d880dcfa",
+    "docs/exchange/r44/dec22a/results/TP249-anxiety-bind.json": "9548f097a9497ae4a08b944ba361ecaea5ad2ed1f9a1360da5e4d39ac0021d94",
+    "docs/exchange/r44/dec22a/results/TP249-anxiety.json": "ba2dca4dd22077f9e6950dd547deb49ec830f3e2493af657677e560826b7c9ba",
+    "docs/exchange/r44/dec22a/results/TP249-cal-deep.json": "e87a11f556886e1b6ac7027d66399236ec7cee87366ea04484bda4bb11269141",
+    "docs/exchange/r44/dec22a/results/TP249-cal.json": "1bb7e94be58e5f490f7622858bccfd0fccdae6e1d0c45ab46166059e8587ef09",
+    "docs/exchange/r44/dec22a/results/TP249-oracle.json": "96ada2cf7d78f715ae5f9c597ab5c7a2eecd18d3204f45cfe36c7f3f733f46ee",
+    "docs/exchange/r44/dec22a/results/TP249-smorgasbord-bind.json": "8e6db3ce9b0194d31d4275de700d66b6034805618960357a7b4c20d4a6d1f364",
+    "docs/exchange/r44/dec22a/results/TP249-smorgasbord.json": "26761912ae0c4d7d78261d9cd74bf8ff1456d8a6fbece52a90e86fa77de0cad2",
+    "docs/exchange/r44/dec22a/results/TP249-tally.json": "69fd7040b4093e4119eb4a9f3b7258afca4f53941bc64d13b0faf15ca365d21c",
+    "docs/exchange/r44/dec22a/results/TP250-bind.json": "2bb484a2ce3995f0a6a2c2d76471d11469c7518a87fa33832c16742993bdf4fd",
+    "docs/exchange/r44/dec22a/results/TP250-cal-deep.json": "a3976be4d7343c74b8df68cec66c64fb887e7a95d5e94ffba155177fe14f4fc7",
+    "docs/exchange/r44/dec22a/results/TP250-cal.json": "36fc7b68a83ecb875ad23a2b9c4472fefefa2c6ae24e09ceb521e5b361b60cf2",
+    "docs/exchange/r44/dec22a/results/TP250-room.json": "1ca4f9798c8477aa4154b0c40f94f099c395d4be5762437a0f6b750a9f2e0ba1"
+  },
+  "operatorPins": {
+    "scripts/r44_replication.py": "5326c726dce603ba9f56a5199908c0ce1d4dd441b0780f3458631d0cbe3f6f39",
+    "scripts/r44_text.py": "1c7035aea6b7c60bcc2486f6c73635cade3a60317cd9a524d9d2e2e89fd768c4",
+    "scripts/r44_test.py": "ab802e0b76658e677eb8d49659edf33cc9d1ed13925be1f0cefb9557b85a13b1",
+    "scripts/r44_lock.py": "b5eabaab02c644419b38835fd57a9a649fcc64e7ac385f06d0fa9760f7e5e17d"
+  },
+  "releaseClass": "aggregate only",
+  "seed": "dec22a",
+  "splitVersion": "dec22a-close",
+  "files": {
+    "INDEX.md": {
+      "bytes": 329,
+      "sha256": "da40cefd0db4351c2f9f12b315010b6acd24b30ed8ad045c2abf1ec0aab31a25",
+      "rows": 5
+    },
+    "to-G.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rows": 0
+    },
+    "to-S.jsonl": {
+      "bytes": 883,
+      "sha256": "221a2338f436961d727e83bbc0dbfe9ca770c0b3a396855554b274071dd64fe3",
+      "rows": 1
+    }
+  }
+}

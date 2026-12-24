@@ -1,0 +1,51 @@
+{
+  "unit": "TP257-guided",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b03",
+  "queuePin": "fcdf7f2d5523b7927dec4bfccbb77a1fe603860acad4f18549211c8ee3d3c50c",
+  "sourceReceiptPin": "797083e6f5678827a8258114014b5fc3eabfed00f776a7cb1047c45e15e21019",
+  "seconds": 0.09355378150939941,
+  "aggregate": {
+    "categories": {
+      "controversy guided": 2438,
+      "unguided": 3113,
+      "values guided": 2460
+    },
+    "distinctPrompts": 4774,
+    "eligible": true,
+    "enoughSameOpeningUsers": false,
+    "multiOpenings": 33,
+    "users": 1332
+  },
+  "sheet": {
+    "question": "Do 400 openings have independent user comparisons?",
+    "prediction": "Pre-score audit.",
+    "source": "PRISM, Kirk et al. (2024).",
+    "size": "Normalize whitespace and case within values guided and controversy guided. The guided sample spans 1,332 users.",
+    "columns": [
+      "Guided prompts",
+      "Shared across users",
+      "Required"
+    ],
+    "rows": [
+      [
+        4774,
+        33,
+        400
+      ]
+    ],
+    "headline": "Only 33 of 4,774 distinct prompts recur across users. The proposed direct 400-prompt comparison lacks support.",
+    "prior": "Even recurrence does not prove opposing preferences.",
+    "decision": "Keep a generated profile comparison explicitly simulated.",
+    "limit": "This count establishes no preference advantage.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

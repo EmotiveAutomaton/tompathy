@@ -1,0 +1,75 @@
+{
+  "unit": "TP262-compression",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w09",
+  "queuePin": "3e07a74fb0e1378048fc6c43b4adf1527794189bf10efcd62c3e8259efa61bdc",
+  "sourceReceiptPin": "c73290585acf037db87017db352334674d54b3700d7a9abed0b75c54eaa87734",
+  "seconds": 980.1715273857117,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "folds": 5,
+    "inventory": 500,
+    "pins": "85dddda1857613f0dfd23c14f016a82cff19bbcbc0aa3b2b84673b521e94e648",
+    "scored": {
+      "clusters": 358,
+      "eligible": true,
+      "estimate": [
+        -0.0007938830057768137,
+        -0.05337572158471819
+      ],
+      "interval": [
+        [
+          -0.004209425541792891,
+          0.002643702449308168
+        ],
+        [
+          -0.11719383821008413,
+          0.011640032279922065
+        ]
+      ],
+      "n": 962
+    },
+    "source": "DeliData",
+    "weight": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+  },
+  "sheet": {
+    "question": "Does making a prior question easier to predict signal that the next speaker will engage?",
+    "prediction": "A larger drop should accompany more engagement.",
+    "source": "DeliData, Karadzhov et al. Frozen SmolLM2 135M on CPU.",
+    "size": "500 rooms screened. 962 windows in 358 rooms. Five room-disjoint folds and 2,000 room resamples of held predictions.",
+    "columns": [
+      "Measure",
+      "Estimate",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "Gain in nats",
+        -0.0007938830057768137,
+        -0.004209425541792891,
+        0.002643702449308168
+      ],
+      [
+        "Adjusted slope in standard deviations",
+        -0.05337572158471819,
+        -0.11719383821008413,
+        0.011640032279922065
+      ]
+    ],
+    "headline": "The extra feature gave no clear gain in predicting the next speaker’s engagement words. Both intervals include zero.",
+    "prior": "The baseline contains explanation length and surprise. The added feature measures the drop in loss on the same earlier question after appending the explanation.",
+    "decision": "Retain the comparison without an uptake or learning claim.",
+    "limit": "The next speaker may differ from the questioner. The cue counts words, and the likelihood uses bounded context. A speaker can appear in several rooms.",
+    "verdict": "Description",
+    "gate": "Descriptive only. Resample entire rooms. No Holm test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

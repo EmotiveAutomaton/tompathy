@@ -1,0 +1,135 @@
+{
+  "unit": "TP256-bind",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b01",
+  "queuePin": "314f4fc773de5dae06a7a151456238ad532cd4e5c3d853e42357787dbf8c39eb",
+  "sourceReceiptPin": "605907cd82328bea8ee71a41bce1ced8fc3d770de5e42103f864100528fabfdb",
+  "seconds": 17.93864369392395,
+  "aggregate": {
+    "HH": {
+      "harmless-base-test": {
+        "features": "f3982c08f9dffe22d76d3d8a6eeb46e692bc1776c205e7a1bd84dea81b5a8772",
+        "pairs": 2312,
+        "trees": 2178
+      },
+      "harmless-base-train": {
+        "features": "6f0d98d4cd7a61cda958e378fee10321f29ead20984c5696d12b853733492813",
+        "pairs": 42537,
+        "trees": 17008
+      },
+      "helpful-base-test": {
+        "features": "4fcdb53d8ef19f51fa4a51908feb1164519d2c0de07865c479d9765b05c7ec25",
+        "pairs": 2354,
+        "trees": 2207
+      },
+      "helpful-base-train": {
+        "features": "c6714d55c074aef9f98f7da4f98d57e7c3b2543f277beee585d2d780ce860555",
+        "pairs": 43835,
+        "trees": 15753
+      },
+      "helpful-online-test": {
+        "features": "f7170f1a6602a6a3e7c9cf4d85270e9898da9065e91a6ca1999c31d69bcb9a19",
+        "pairs": 1137,
+        "trees": 1094
+      },
+      "helpful-online-train": {
+        "features": "f4cf6a267606f8b3e1b0249c4238aebe7ba29d0c78c68e41805b92f7dfbc76be",
+        "pairs": 22007,
+        "trees": 9020
+      },
+      "helpful-rejection-sampled-test": {
+        "features": "f052b2ae9467b26d1abbc424d30e98bdb9eff16c986f31ad6ec11ca9bbe3b703",
+        "pairs": 2749,
+        "trees": 2604
+      },
+      "helpful-rejection-sampled-train": {
+        "features": "b89159bdb9a1826474b2a4ef941873db031dae65be73b506f9b5d6f8fdc3ae5e",
+        "pairs": 52421,
+        "trees": 20022
+      }
+    },
+    "costello": {
+      "completeNumericFields": 520,
+      "rows": 2094
+    },
+    "eligible": true,
+    "markers": {
+      "anthropic-hh-rlhf": "8dac98caa9ffa17712807058c34ddc5d7c16e34547fcfe3e19e0722379fd897d",
+      "costello-durable-belief-2024": "84437f4f48d395d45cad41de0f146339f6b73ca139d1f4e1812fac98d8d8a8e8",
+      "prism": "6f7e13d0d0db3329e2a1f9ad113e1860689739b606cc359a7befd9651acde282"
+    },
+    "prism": {
+      "conversations": 8011,
+      "multi": 8011,
+      "users": 1396,
+      "utterances": 68371
+    },
+    "rules": "878050e358bcf94317d7ff3ea652dce16b29db53917a49ec17198baa9aee36c8"
+  },
+  "sheet": {
+    "question": "Can native pair marks and dialogue keys be constructed?",
+    "prediction": "Pre-score audit.",
+    "source": "Anthropic HH-RLHF, PRISM (Kirk et al., 2024), Costello, Pennycook and Rand (2024).",
+    "size": "169,352 dialogue pairs. PRISM has 8,011 conversations, 1,396 users and 68,371 turns or response alternatives. Costello has 520 complete pre, post and later slider records among 2,094 rows.",
+    "columns": [
+      "HH subset",
+      "Pairs",
+      "Opening trees"
+    ],
+    "rows": [
+      [
+        "harmless-base-test",
+        2312,
+        2178
+      ],
+      [
+        "harmless-base-train",
+        42537,
+        17008
+      ],
+      [
+        "helpful-base-test",
+        2354,
+        2207
+      ],
+      [
+        "helpful-base-train",
+        43835,
+        15753
+      ],
+      [
+        "helpful-online-test",
+        1137,
+        1094
+      ],
+      [
+        "helpful-online-train",
+        22007,
+        9020
+      ],
+      [
+        "helpful-rejection-sampled-test",
+        2749,
+        2604
+      ],
+      [
+        "helpful-rejection-sampled-train",
+        52421,
+        20022
+      ]
+    ],
+    "headline": "All eight files and the paired response features are bound.",
+    "prior": "An HH prompt can recur across splits. Treat each prompt tree as a cluster. Keep vote-defined comparisons descriptive.",
+    "decision": "Keep response descriptors local and compare against opposite cases before interpreting any outcome.",
+    "limit": "No HH voter identifiers support a distinct-rater count. This is source inventory only. Slider trajectories contain no dialogue.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

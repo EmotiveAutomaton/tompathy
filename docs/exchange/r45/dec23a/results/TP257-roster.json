@@ -1,0 +1,52 @@
+{
+  "unit": "TP257-roster",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b02",
+  "queuePin": "e3a2c00a7cbde791f4ed5381fecd6a953fa6dd34b428839ce07f4603f1f21fc1",
+  "sourceReceiptPin": "523cbc1835c36ff8824aa824d23d787da090ed7f17c5d07f96509a910551dbb8",
+  "seconds": 1.9991037845611572,
+  "aggregate": {
+    "arenaFile": "0692154aaf20fc6649090c3f49b6b5dd1e693a765ecb5f0856ae0da5946f5be2",
+    "draws": [
+      "4bc7b8f484efcea6b61c4a2f68314b48facb09d293f1d9bba94c6be354fa26b5",
+      "700f693427f05fceb5fe5948eca279224b29b47e33c24af75705918e771dec82"
+    ],
+    "eligible": true,
+    "measuredOpposition": false,
+    "multiUserOpenings": null,
+    "prismOpenings": 0,
+    "remaining": 17477,
+    "remainingPin": "7205e5689055508d33d3adfd5ca6933061365442153073a8da6d6ce6fd0cb236"
+  },
+  "sheet": {
+    "question": "Which Arena battles remain outside both earlier draws?",
+    "prediction": "Pre-score audit.",
+    "source": "LMSYS Chatbot Arena public preference data. PRISM.",
+    "size": "The SHA-256 order and the opaque ID set of each 20,000-battle draw agree.",
+    "columns": [
+      "Full roster",
+      "Disjoint draws",
+      "Available"
+    ],
+    "rows": [
+      [
+        57477,
+        40000,
+        17477
+      ]
+    ],
+    "headline": "17,477 battles remain. The literal PRISM category filter failed.",
+    "prior": "The source appends the word guided to both target categories.",
+    "decision": "Check the recorded categories separately before selecting openings.",
+    "limit": "Battle keys identify contests. They cannot count voters.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

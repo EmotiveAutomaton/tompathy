@@ -1,0 +1,44 @@
+{
+  "identity": "r45/dec23a",
+  "denominator": 5,
+  "alpha": 0.05,
+  "draws": 2000,
+  "final": false,
+  "leads": {
+    "TP255-v11-repair": {
+      "state": "could not say",
+      "p": null,
+      "conservativeInput": 1,
+      "adjusted": null,
+      "reason": "Unsupported joint comparison. Two partial estimates only."
+    },
+    "TP257-habermas-veto": {
+      "state": "could not say",
+      "p": null,
+      "conservativeInput": 1,
+      "adjusted": null,
+      "reason": "Minority recovery failed."
+    },
+    "TP258-glass-transfer": {
+      "state": "blocked",
+      "p": null,
+      "conservativeInput": 1,
+      "adjusted": null,
+      "reason": "CMV Awry absent. ICSI is one connected group."
+    },
+    "TP259-masked-1p": {
+      "state": "could not say",
+      "p": null,
+      "conservativeInput": 1,
+      "adjusted": null,
+      "reason": "Voice recovery 157 of 200."
+    },
+    "TP261-unwhitened-dyadic": {
+      "state": "could not say",
+      "p": null,
+      "conservativeInput": 1,
+      "adjusted": null,
+      "reason": "No calibrated trajectory method."
+    }
+  }
+}

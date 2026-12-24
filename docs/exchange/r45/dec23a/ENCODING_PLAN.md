@@ -1,0 +1,7 @@
+# TP258 · Frozen feature inventory
+
+Before any fit on the matched Wikipedia pairs, keep the first two non-header utterances in time order, with source order breaking ties. Their authors must differ and neither utterance may already contain the event. Require a later turn. Keep or drop the entire reciprocal pair together. Do not select on a later attack, prevalence or target-corpus performance. The release has 2,094 reciprocal pairs. Use the actual eligible population and report the difference from the planning count.
+
+Give each opening speaker the first 64 tokens of their own message with the encoder’s own tokenizer. Pool non-padding states separately and retain the two turns in order. Save all layers during the same pass to avoid repeat inference. The final layer is the primary representation, with earlier layers sealed for the capacity sweep. No hidden states leave their host. Bind each array to the ordered input digest, layer and model. Keep groups whole in fitting and sampling. A within-Wikipedia contrast cannot fill the missing second corpus.
+
+The separate Spark cache uses the exact 6,369 CMV replies already matched to 1,418 threads, truncating at 128 tokens. Apply the original Need and worry readouts with their own encoders. Ten channels, nineteen Need scores and worry make thirty columns. The eight additional appraisals need distinct cross-fitted or independently trained heads. Never fill those positions with duplicates, outcomes or zeros. CMV award responses and CMV derailment have separate targets.

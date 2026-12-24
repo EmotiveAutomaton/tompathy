@@ -1,0 +1,47 @@
+{
+  "unit": "TP256-cases",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w02",
+  "queuePin": "463e770d0c4a6828b1485b66d93f09a9354521205912c3fa85728c7bd5d5fd3f",
+  "sourceReceiptPin": "a46933c487f65583149c34ca646231affed5d555fba226f27cf26e3d13e1855a",
+  "seconds": 0.01807570457458496,
+  "aggregate": {
+    "compiler": "67b8275956b7e8732950bb78517ef1110e685af15468fc84d8180dc0a1474c05",
+    "diagnosticBases": 48,
+    "eligible": true,
+    "variants": 192
+  },
+  "sheet": {
+    "question": "Can the released adversarial cases be built without the sealed bases?",
+    "prediction": "Pre-score audit.",
+    "source": "Existing dec19c diagnostic compiler.",
+    "size": "48 constructed bases.",
+    "columns": [
+      "Case unit",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Open bases",
+        48
+      ],
+      [
+        "Variants",
+        192
+      ]
+    ],
+    "headline": "The existing diagnostic compiler yields four variants per open base.",
+    "prior": "The packet path was absent. The frozen compiler supplies the existing cases.",
+    "decision": "Keep all 192 other bases sealed.",
+    "limit": "Case variants share their original base.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

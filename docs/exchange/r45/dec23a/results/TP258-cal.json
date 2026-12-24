@@ -1,0 +1,127 @@
+{
+  "unit": "TP258-cal",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w04",
+  "queuePin": "caad1e05e7fd192e5ed96ac85c455cb5a8c4bf3a9888a478604cedbbbc6f1c89",
+  "sourceReceiptPin": "b6999aaf609a5ef25bfcadf9c995f8f02f2c4c39299a3b6357dd49fe756480af",
+  "seconds": 12.790771722793579,
+  "aggregate": {
+    "eligible": true,
+    "first20": 20,
+    "largestClampError": 3.1086244689504383e-15,
+    "maxTrainCovariance": 3.2322700514951253e-15,
+    "meanGain": {
+      "glass": [
+        [
+          -0.01413015163903839,
+          -0.0010065483446117373,
+          0.01413015163903839,
+          0.013123603294426656,
+          -0.2267802560810451
+        ]
+      ],
+      "plant": [
+        [
+          -0.003136715547932425,
+          0.0026402031283810756,
+          0.003136715547932425,
+          0.005776918676313501,
+          -0.22075248458773714
+        ],
+        [
+          0.04683888907142086,
+          0.04715948843335628,
+          -0.04683888907142086,
+          0.00032059936193540084,
+          -0.18814512657426188
+        ],
+        [
+          0.12776829777534549,
+          0.12689742130631423,
+          -0.12776829777534549,
+          -0.0008708764690311988,
+          -0.13832300151044336
+        ]
+      ],
+      "shift": [
+        [
+          -0.09174487520747367,
+          -0.006465793509347897,
+          0.09174487520747367,
+          0.08527908169812576,
+          -0.2903062471034617
+        ]
+      ]
+    },
+    "null": [
+      0,
+      0
+    ],
+    "order": [
+      "full-glass",
+      "hybrid-glass",
+      "glass-full",
+      "hybrid-full",
+      "rank38-glass"
+    ],
+    "panelsPerWorld": 100,
+    "recovery": [
+      28,
+      100,
+      100
+    ],
+    "shiftBoth": 100,
+    "target": 1000,
+    "train": 2000,
+    "validation": 600
+  },
+  "sheet": {
+    "question": "Can a training-only residual recover signal when a topic shortcut reverses?",
+    "prediction": "The reversed topic correlation should hurt full rank more.",
+    "source": "Synthetic Gaussian responses, 38 glass and 50 nuisance dimensions.",
+    "size": "100 panels per world. Each has 2,000 training, 600 source validation and 1,000 target observations.",
+    "columns": [
+      "Check",
+      "Calls / 100"
+    ],
+    "rows": [
+      [
+        "Full null",
+        0
+      ],
+      [
+        "Hybrid null",
+        0
+      ],
+      [
+        "Shift both beat full",
+        100
+      ],
+      [
+        ".10 SD",
+        28
+      ],
+      [
+        ".25 SD",
+        100
+      ],
+      [
+        ".40 SD",
+        100
+      ]
+    ],
+    "headline": "Both null counts were zero. The middle plant was detected in 20 of the first 20 panels.",
+    "prior": "The source validation environment lacks the shortcut. It can favor stronger residual shrinkage before target scoring. Maximum training cross-covariance was 3.24e-15 or less.",
+    "decision": "The synthetic projection passed. Verify the heads and target domains separately.",
+    "limit": "A clamp holds the residual fixed by design and gives no evidence of causal control over a person.",
+    "verdict": "Calibration",
+    "gate": "At most 10 null calls, at least 80 joint shift wins, 16/20 planted and clamp bias below 1e-6. Largest observed clamp error was 3.11e-15.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

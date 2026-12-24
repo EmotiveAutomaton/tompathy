@@ -1,0 +1,85 @@
+{
+  "unit": "TP255-bind",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b01",
+  "queuePin": "314f4fc773de5dae06a7a151456238ad532cd4e5c3d853e42357787dbf8c39eb",
+  "sourceReceiptPin": "5da990942bd14f35c8a9b0143b191f2d6a46fc917d09dcbd0f355698b18e7fa0",
+  "seconds": 10.526078701019287,
+  "aggregate": {
+    "AnnoMI": {
+      "sessions": 133,
+      "transitions": 4785,
+      "turns": 9699
+    },
+    "S2": {
+      "messageTypes": {},
+      "rows": 804,
+      "scenarioStrata": 4
+    },
+    "S3": {
+      "messageTypes": {
+        "other": 20515
+      },
+      "rows": 800,
+      "scenarioStrata": 4
+    },
+    "eligible": false,
+    "markers": {
+      "annomi-full-transcripts": "f5a3e3bacc0de65d6a079e4b6276ed0486fbaf24a7be05d596dcfd0c8ed25109",
+      "cheng-sycophancy-2026": "f126f95b2bb10119beaeeef1acc7df8f03f474a83185b9ec9644679964b8c7e6"
+    },
+    "policy": "940da9cacdf06a263bdcb10e2c13a112618bba55f82335d2a655d9485ea8454a",
+    "CMV": {
+      "design": "86e098438a2f65bd7faffa9b77c11182b187ca4ee9a5634fa55d003825922ade",
+      "priorThreads": 1418,
+      "replies": 24162,
+      "threads": 1530
+    }
+  },
+  "sheet": {
+    "question": "Which conflict records can support the comparison?",
+    "prediction": "Pre-score audit.",
+    "source": "Cheng et al. (2026), doi 10.1126/science.aec8352. AnnoMI, Wu et al. (2023), doi 10.3390/fi15030110. Winning Arguments, Tan et al. (2016).",
+    "size": "Scenario strata recur. Each Cheng key belongs to one study only. AnnoMI has 9,699 distinct ordered turns and 4,785 adjacent therapist–client transitions.",
+    "columns": [
+      "Source",
+      "Records",
+      "Independent unit"
+    ],
+    "rows": [
+      [
+        "Cheng Study 2",
+        804,
+        "Study row"
+      ],
+      [
+        "Cheng Study 3",
+        800,
+        "Study row"
+      ],
+      [
+        "AnnoMI",
+        133,
+        "Transcript"
+      ],
+      [
+        "CMV selected opening pool",
+        24162,
+        "1,530 threads"
+      ]
+    ],
+    "headline": "The initial support check failed. The high-conflict pool precedes the earlier text and common-support restrictions.",
+    "prior": "Study 3 uses a structured interaction log. The first role dictionary missed its event names. No outcome was scored.",
+    "decision": "Require a separate verification against the exact earlier sample and response events.",
+    "limit": "Numbers describe coverage only. The CMV discussion and Cheng respondent are different sampling units.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

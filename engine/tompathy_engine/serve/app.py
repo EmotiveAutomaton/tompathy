@@ -139,7 +139,10 @@ def create_app(
     preview_cache=None,
     preview_budget=165,
     preview_preparation=False,
+    research_hud=False,
 ):
+    if type(research_hud) is not bool:
+        raise ValueError("Research HUD requires explicit opt-in")
     if type(preview_preparation) is not bool:
         raise ValueError("Preview preparation must be an explicit boolean")
     if type(preview_budget) is not int or not 165 <= preview_budget <= 600:
@@ -195,7 +198,16 @@ def create_app(
     @app.middleware("http")
     async def authenticate(request: Request, call_next):
         origin = request.headers.get("origin")
-        if origin and origin not in origins:
+        # Only the opt-in local player may post from its own loopback origin.
+        hud = research_hud and request.url.path == "/v1/hud/stream"
+        if hud and request.client and request.client.host not in ("127.0.0.1", "::1"):
+            return JSONResponse({"detail": "Local player only"}, status_code=403)
+        same_player = (
+            hud
+            and request.url.hostname == "127.0.0.1"
+            and origin == f"http://127.0.0.1:{request.url.port or 80}"
+        )
+        if origin and not same_player and (hud or origin not in origins):
             return JSONResponse({"detail": "Origin not allowed"}, status_code=403)
         if request.method != "OPTIONS":
             supplied = request.headers.get("authorization", "")
@@ -204,6 +216,11 @@ def create_app(
         response = await call_next(request)
         response.headers["Cache-Control"] = "no-store"
         return response
+
+    if research_hud:
+        from .r45_endpoint import install
+
+        install(app)
 
     @app.get("/v1/health")
     async def health():

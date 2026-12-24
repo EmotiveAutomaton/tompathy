@@ -1,0 +1,250 @@
+{
+  "unit": "TP261-reference",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b12",
+  "queuePin": "3c65a702117d6954e2a696e61ea3e0818901100121d01380f47705a1a9c3ed98",
+  "sourceReceiptPin": "ffe9a632c5f629042dbbd64498061f3f1f2a6c35915d45cbeb12aa3e819f068f",
+  "seconds": 0.14344000816345215,
+  "aggregate": {
+    "eligible": false,
+    "panelPins": "a2375480b66abc71c2ffec4b8d199c36b2b959b71360f1b78fe106561f9d0148",
+    "worlds": {
+      "plant-12-0.5": {
+        "mean": [
+          -0.2109511656872449,
+          -0.15393238108257987
+        ],
+        "med": [
+          -0.19904453435248742,
+          -0.13527314868476392
+        ],
+        "medianK": 3.0,
+        "positive": [
+          0,
+          0
+        ]
+      },
+      "plant-12-1.0": {
+        "mean": [
+          -0.27572814504783166,
+          -0.2320773281175842
+        ],
+        "med": [
+          -0.2569713835105908,
+          -0.2111067586185798
+        ],
+        "medianK": 3.0,
+        "positive": [
+          0,
+          0
+        ]
+      },
+      "plant-12-2.0": {
+        "mean": [
+          -0.5207265062900261,
+          -0.4616369221942447
+        ],
+        "med": [
+          -0.5065198302625931,
+          -0.4381368982988204
+        ],
+        "medianK": 3.0,
+        "positive": [
+          0,
+          0
+        ]
+      },
+      "plant-4-0.5": {
+        "mean": [
+          -0.11696641120129071,
+          -0.06227505440299347
+        ],
+        "med": [
+          -0.10833714179656145,
+          -0.05489404954533227
+        ],
+        "medianK": 3.0,
+        "positive": [
+          1,
+          2
+        ]
+      },
+      "plant-4-1.0": {
+        "mean": [
+          -0.13184978083187662,
+          -0.08152337417034052
+        ],
+        "med": [
+          -0.11983709101522695,
+          -0.06717888037081934
+        ],
+        "medianK": 3.0,
+        "positive": [
+          2,
+          6
+        ]
+      },
+      "plant-4-2.0": {
+        "mean": [
+          -0.2155124748660149,
+          -0.1539361313814836
+        ],
+        "med": [
+          -0.2022974850031683,
+          -0.14013416135835882
+        ],
+        "medianK": 3.0,
+        "positive": [
+          2,
+          5
+        ]
+      },
+      "plant-8-0.5": {
+        "mean": [
+          -0.18088918926497985,
+          -0.13352414498286508
+        ],
+        "med": [
+          -0.16251377282379434,
+          -0.1083345951822364
+        ],
+        "medianK": 3.0,
+        "positive": [
+          0,
+          0
+        ]
+      },
+      "plant-8-1.0": {
+        "mean": [
+          -0.23890394954238803,
+          -0.20375629736836576
+        ],
+        "med": [
+          -0.20806770200019403,
+          -0.18055488786599283
+        ],
+        "medianK": 3.0,
+        "positive": [
+          0,
+          0
+        ]
+      },
+      "plant-8-2.0": {
+        "mean": [
+          -0.46948574576223284,
+          -0.420766843400546
+        ],
+        "med": [
+          -0.4201458801621479,
+          -0.3878494896522773
+        ],
+        "medianK": 3.0,
+        "positive": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "sheet": {
+    "question": "Why did the known-state control fail to qualify?",
+    "prediction": "Weakness may persist before the confidence threshold.",
+    "source": "The 1,200 saved TP261 panels. Verified full digest with no new fits.",
+    "size": "Nine banks of 100 planted worlds, each with 16 held streams. Three more null banks checked by hash.",
+    "columns": [
+      "World",
+      "Positive vs drift",
+      "vs coupled",
+      "Mean gain vs drift",
+      "vs coupled",
+      "Median selected rank"
+    ],
+    "rows": [
+      [
+        "plant-12-0.5",
+        0,
+        0,
+        "-0.210951",
+        "-0.153932",
+        3.0
+      ],
+      [
+        "plant-12-1.0",
+        0,
+        0,
+        "-0.275728",
+        "-0.232077",
+        3.0
+      ],
+      [
+        "plant-12-2.0",
+        0,
+        0,
+        "-0.520727",
+        "-0.461637",
+        3.0
+      ],
+      [
+        "plant-4-0.5",
+        1,
+        2,
+        "-0.116966",
+        "-0.062275",
+        3.0
+      ],
+      [
+        "plant-4-1.0",
+        2,
+        6,
+        "-0.131850",
+        "-0.081523",
+        3.0
+      ],
+      [
+        "plant-4-2.0",
+        2,
+        5,
+        "-0.215512",
+        "-0.153936",
+        3.0
+      ],
+      [
+        "plant-8-0.5",
+        0,
+        0,
+        "-0.180889",
+        "-0.133524",
+        3.0
+      ],
+      [
+        "plant-8-1.0",
+        0,
+        0,
+        "-0.238904",
+        "-0.203756",
+        3.0
+      ],
+      [
+        "plant-8-2.0",
+        0,
+        0,
+        "-0.469486",
+        "-0.420767",
+        3.0
+      ]
+    ],
+    "headline": "Even before interval screening, the current-state term never improved either score on the rank-eight or rank-twelve panels.",
+    "prior": "Adding an uncentered current state to a linear model of prefix-centered observations does not give an optimal forecast distribution. Held log scores also depend on residual scatter. The saved aggregates do not isolate these mechanisms.",
+    "decision": "Keep the failure. Any later oracle study needs its own prospectively tested forecast distribution.",
+    "limit": "The lowest tested rank was three, so the frequent rank-four matches within two do not demonstrate rank recovery.",
+    "verdict": "Description",
+    "gate": "Original detection used 2,000 draws. Here the sign audit compares saved values directly to both rival scores, verifying the means to 1e-12.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

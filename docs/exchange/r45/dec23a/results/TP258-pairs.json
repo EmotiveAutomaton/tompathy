@@ -1,0 +1,55 @@
+{
+  "unit": "TP258-pairs",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w07",
+  "queuePin": "0fdf2210b98f9e70e186dd94d126b9b4a20db15514c8e5ad11e531fca3fb7d3b",
+  "sourceReceiptPin": "8c39c65a5b19a19bdb8a76ee4fc8678f293df9598d4ae33695c95fb27bcc9090",
+  "seconds": 0.5182867050170898,
+  "aggregate": {
+    "eligible": true,
+    "pointers": {
+      "direct-pair_id": {
+        "keys": 4188,
+        "reciprocal": 2094,
+        "same": 0
+      }
+    },
+    "sources": [
+      "conversations-gone-awry-corpus"
+    ],
+    "unpairedOutcomeOpened": false
+  },
+  "sheet": {
+    "question": "How does the Awry release identify a matched pair?",
+    "prediction": "Pre-score audit.",
+    "source": "ConvoKit Conversations Gone Awry, Wikipedia.",
+    "size": "4,188 conversations. Inventory only.",
+    "columns": [
+      "Rule",
+      "Pairs"
+    ],
+    "rows": [
+      [
+        "Equal ID repeated",
+        0
+      ],
+      [
+        "Reciprocal references",
+        2094
+      ]
+    ],
+    "headline": "Every pair key points back through the other conversation. No paired outcome was read.",
+    "prior": "A repeated key would represent a common group identifier. This release uses a link instead.",
+    "decision": "Keep each reciprocal pair together. The second Awry domain is absent and ICSI has one speaker component. Withhold the pooled transfer verdict.",
+    "limit": "The 2,094 available pairs precede the task-specific opening eligibility screen.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

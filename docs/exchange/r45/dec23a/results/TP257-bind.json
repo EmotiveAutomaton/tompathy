@@ -1,0 +1,75 @@
+{
+  "unit": "TP257-bind",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w02",
+  "queuePin": "463e770d0c4a6828b1485b66d93f09a9354521205912c3fa85728c7bd5d5fd3f",
+  "sourceReceiptPin": "4ffa4a5f7b8de4dba759daaf38ac74948933a4c26c5f0e78c5e2d4cf826ad6e0",
+  "seconds": 4.966920614242554,
+  "aggregate": {
+    "deliInRange": 382,
+    "deliPin": "ad24289c4d75593e22fb640fec55186dbb6a10b2cba61d7f854aba04df8c208d",
+    "deliRooms": 500,
+    "eligible": true,
+    "finalDisjoint": 562,
+    "finalRooms": 2481,
+    "finalWorkers": 2598,
+    "initialRooms": 5996,
+    "linkedRooms": 562,
+    "linkedWorkers": 2598,
+    "manifest": "9a99479b4e702e03e27635abba6732bae1f8b107cc2ac8b5a631b81e9a61c886",
+    "parquet": [
+      "candidate_comparisons",
+      "final_preference_rankings",
+      "position_statement_ratings",
+      "round_survey_responses"
+    ],
+    "pressureImputed": false,
+    "sameCandidateDisjoint": 0,
+    "sameCandidateRooms": 0
+  },
+  "sheet": {
+    "question": "Can withheld candidate rankings be linked to independent rooms?",
+    "prediction": "Pre-score audit.",
+    "source": "Habermas Machine, Tessler et al. (2024), four numerical Parquet tables. DeliData is separate.",
+    "size": "562 worker-disjoint final rooms, 2,598 workers. No voting values or pressure outcomes used.",
+    "columns": [
+      "Join",
+      "Rooms"
+    ],
+    "rows": [
+      [
+        "Initial comparisons",
+        5996
+      ],
+      [
+        "Exactly equal full initial and final panels",
+        0
+      ],
+      [
+        "Final panels",
+        2481
+      ],
+      [
+        "Final candidates each linked for all raters",
+        562
+      ],
+      [
+        "DeliData with three to five speakers",
+        382
+      ]
+    ],
+    "headline": "Initial candidate panels differ from final panels. Linking each final candidate to prior raters gives more than 300 potential rooms.",
+    "prior": "This tests key overlap only. The earlier comparison and final ranking can reflect different rounds.",
+    "decision": "Require the separate calibration and exact per-round chronology before any outcome analysis.",
+    "limit": "A survey answer on an observed proposal cannot label a rejected alternative.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

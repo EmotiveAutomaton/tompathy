@@ -1,0 +1,133 @@
+{
+  "unit": "TP255-cal",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b04",
+  "queuePin": "38c38337f40c02ef6ae6efa436c6fb90d5930f9400ddf200cdb2c9cbdf275694",
+  "sourceReceiptPin": "45668570ef0c74cfbad3a066a0e9ed95dbbd98e1ed9f41dc284479fe2567f123",
+  "seconds": 71.26834630966187,
+  "aggregate": {
+    "eligible": true,
+    "operator": "c7632b48a51b2589203817714b2976f88712775b384f10c21f17e8d46d71f775",
+    "panels": {
+      "AnnoMI": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          14,
+          194,
+          200
+        ]
+      },
+      "CMV": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          15,
+          200,
+          200
+        ]
+      },
+      "Cheng2": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          10,
+          187,
+          200
+        ]
+      },
+      "Cheng3": {
+        "confound": [
+          0
+        ],
+        "degenerate": [
+          0
+        ],
+        "passes": true,
+        "planted": [
+          12,
+          187,
+          199
+        ]
+      }
+    },
+    "panelsPerBank": 200,
+    "shards": "0d7bdeeb0857cd90f02f35316ab040392af4c704b75c857b2bf2a535092f4e98"
+  },
+  "sheet": {
+    "question": "Can the held score recover a known repair signal?",
+    "prediction": "A real signal should rise with dose.",
+    "source": "Wholly constructed examples with the four source sizes.",
+    "size": "Two sets of 100 null panels and 200 panels at each of three doses per source. Five grouped folds and 2,000 cluster resamples of fixed losses.",
+    "columns": [
+      "Panel",
+      "Confound calls",
+      "Degenerate calls",
+      "Recovered at .10 SD",
+      ".25 SD",
+      ".40 SD"
+    ],
+    "rows": [
+      [
+        "AnnoMI",
+        0,
+        0,
+        14,
+        194,
+        200
+      ],
+      [
+        "CMV",
+        0,
+        0,
+        15,
+        200,
+        200
+      ],
+      [
+        "Cheng2",
+        0,
+        0,
+        10,
+        187,
+        200
+      ],
+      [
+        "Cheng3",
+        0,
+        0,
+        12,
+        187,
+        199
+      ]
+    ],
+    "headline": "At .25 SD each source recovered at least 187 of 200 plants. No null produced a call.",
+    "prior": "Nuisance and policy marks are simulated. Support for the joint human contrast still needs checking.",
+    "decision": "The instrument can advance to the registered score.",
+    "limit": "Constructed recovery measures detection under the specified model. It cannot establish that a real reply repairs a conflict.",
+    "verdict": "Calibration",
+    "gate": "Require at most ten calls per null and 18 combined, monotonic recovery and at least 160 recoveries at .25 SD. Held likelihood uses the .005 nat margin. Targets include nuisance variables and adverse praise or lecturing effects.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

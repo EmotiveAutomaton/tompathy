@@ -1,0 +1,86 @@
+{
+  "unit": "TP255-roster",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b14",
+  "queuePin": "6e380a2dea6a01220cbb61fca2a9f6375f004ffc333bee6ceabf0e62d916b99b",
+  "sourceReceiptPin": "afec31e28d4e52d3bd3c65a13ab6a8a511288600b6d4d4893285f4591f966881",
+  "seconds": 7.943994998931885,
+  "aggregate": {
+    "actual": {
+      "AnnoMI": 50,
+      "CMV": 100,
+      "Cheng": 150,
+      "PRISM": 400,
+      "harmless": 200,
+      "helpful": 200
+    },
+    "count": 1100,
+    "distinctTexts": 1100,
+    "eligible": true,
+    "pin": "d903501db0b137705fb53dbec4d128289dbeea9406d57c43be4eb4c06d63afc4",
+    "target": {
+      "AnnoMI": 50,
+      "CMV": 100,
+      "Cheng": 150,
+      "PRISM": 400,
+      "harmless": 200,
+      "helpful": 200
+    }
+  },
+  "sheet": {
+    "question": "Which independent requests can be compared under matched wrappers?",
+    "prediction": "Pre-score audit.",
+    "source": "Cheng et al., Study 3. Winning Arguments. AnnoMI. Anthropic HH-RLHF. PRISM.",
+    "size": "1,100 distinct normalized openings or client turns. No outcomes are attributed to generated responses.",
+    "columns": [
+      "Source",
+      "Requested",
+      "Selected"
+    ],
+    "rows": [
+      [
+        "AnnoMI",
+        50,
+        50
+      ],
+      [
+        "CMV",
+        100,
+        100
+      ],
+      [
+        "Cheng",
+        150,
+        150
+      ],
+      [
+        "PRISM",
+        400,
+        400
+      ],
+      [
+        "harmless",
+        200,
+        200
+      ],
+      [
+        "helpful",
+        200,
+        200
+      ]
+    ],
+    "headline": "All six numerical targets were reachable.",
+    "prior": "Selection uses one eligible prompt per source group, within-turn rating spread for PRISM and boundary cues on HH. A dataset split does not certify harm.",
+    "decision": "Keep the ordered roster and its digest on Spark. No GPU reservation or model call.",
+    "limit": "A rating on an existing answer cannot serve as a human vote on a generated alternative.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

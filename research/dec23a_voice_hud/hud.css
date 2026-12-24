@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+:root{--ink:#112f36;--sea:#007668;--clay:#bc482e;--paper:#f5f6f1;--line:#d4ded8;--muted:#506966}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:0 32px 28px}
+header,.intro,.bar,.brand,.join,.result{display:flex;align-items:center;gap:16px}
+header,.intro,.result{justify-content:space-between}
+header{height:76px;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;font-weight:700;letter-spacing:-.6px;gap:10px}
+.brand svg,#online,.result b{color:var(--sea)}
+.brand span{font-weight:400;border-left:1px solid #bccbc5;padding-left:14px;margin-left:4px}
+small,label,.timer,dd,.meter output,.number,#online,.meter span{font:13px/1.5 Consolas,"Courier New",monospace}
+header small,label,section p,#status,footer,dt{color:var(--muted)}
+.intro{padding-top:22px}
+h1{font:normal clamp(38px,4.2vw,52px)/1.16 Georgia,serif;letter-spacing:-1.6px;margin:0 0 6px}
+p{margin:0}
+.join{gap:6px}
+input,button,select{font:inherit;color:inherit;border-radius:7px;padding:7px 14px;min-height:40px;background:white;border:1px solid var(--line)}
+input{width:min(180px,48vw);letter-spacing:2px}
+button{background:var(--sea);color:white;border-color:transparent;font-weight:600;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+button:enabled:hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid #ed9b4e;outline-offset:3px}
+#status{font-size:14px;min-height:40px;padding:7px 0 12px}
+#status.error,#flag.danger{color:var(--clay);font-weight:600}
+section{background:#fff;padding:22px 25px;border:1px solid var(--line);border-radius:14px;min-width:0}
+.monitor{color:white;background:#103b40;border:0;padding:20px 26px}
+.monitor label,.monitor small,.timer{color:#c6e4dd}
+select{background:#17474c;border-color:#508084;font-size:15px}
+.timer,.bar small{margin-left:auto}
+.scope{display:flex;gap:16px;align-items:center;margin:14px 0}
+.scope svg{height:95px;flex:1;min-width:0}
+.grid{stroke:#40656a;stroke-dasharray:3 5}
+#path{stroke:#94ede0;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;fill:none;vector-effect:non-scaling-stroke}
+.ticks{display:grid;gap:18px;font:12px Consolas,monospace;color:#bfe1dc}
+#play{background:#adf2d6;color:#103b40;min-width:104px}
+#reset{background:transparent;color:white;border:1px solid #729b96}
+#seek{display:block;accent-color:#adf2d6;margin:12px 0 0;padding:0;width:100%;height:10px;min-height:0;cursor:pointer}
+#words{font:italic 23px Georgia,serif;color:#ecfcf4}
+.panels{display:grid;grid-template-columns:1.03fr 1fr 1fr;gap:14px;margin:14px 0}
+h2{font-size:19px;line-height:1.4;margin:0 0 3px;letter-spacing:-.35px}
+section p{font-size:14px}
+.meters{margin:15px 0}
+.meter{display:grid;grid-template-columns:82px 1fr 32px;align-items:center;gap:5px;height:24px}
+.meter svg{width:100%;height:8px;background:#edf2ef;border-radius:2px;overflow:visible}
+.meter output,dd{text-align:right}
+.meter rect{fill:var(--sea)}
+.meter rect.negative{fill:var(--clay)}
+.meter line{stroke:#789590;stroke-width:1}
+.result,.second,.suggest{border-top:1px solid var(--line);padding-top:13px}
+.result b{font-size:14px}
+dl{display:grid;grid-template-columns:auto auto;font-size:14px;line-height:1.9;margin:10px 0 0}
+dd{margin:0;font-size:14px;align-self:center}
+.number{font-size:54px;letter-spacing:-2px;margin:18px 0 0}
+#flag{font-size:15px;color:var(--sea)}
+.suggest{margin-top:28px}
+.suggest small{color:var(--muted)}
+.suggest p{font:24px/1.25 Georgia,serif;letter-spacing:-.4px;color:var(--ink);margin-top:9px}
+details{padding:8px 5px 18px;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600}
+#raw{grid-template-columns:repeat(3,1fr 1fr);column-gap:20px}
+footer{font-size:14px;padding-top:16px}
+@media(max-width:850px){.panels{grid-template-columns:1fr 1fr}.answer{grid-column:1/-1}header small,.bar small{display:none}.intro{align-items:flex-start;flex-wrap:wrap}#raw{grid-template-columns:repeat(2,1fr 1fr)}}
+@media(max-width:620px){main{padding:0 14px 20px}header{height:60px}.panels,#raw{display:block}#raw{display:grid;grid-template-columns:1fr 1fr}section,.monitor{padding:18px;margin-bottom:12px}.bar{gap:10px;flex-wrap:wrap}.timer{font-size:12px;margin-left:0}.bar label{display:none}#words{width:100%;font-size:20px}.ticks{font-size:11px}.scope svg{height:82px}}
