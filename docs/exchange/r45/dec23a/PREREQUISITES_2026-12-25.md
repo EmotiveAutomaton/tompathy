@@ -2,6 +2,12 @@
 
 The [December 24 close](CLOSE.md) remains immutable. Its **68 of 91** count included every filed negative result. The four reserve headings are summaries. This is the follow-up to the owner's request to resolve blockers with the projects that hold the inputs. See [the dated return](../../THEORY_RETURN_2026-12-25.md) for current coverage, including the two new checks.
 
+## Current position after the December 25 checks
+
+All four December 25 intake requests were resolved. WavLM and the fitted appraisal arrays enabled TP251 and TP266-multipref-dices. The two workstation archive receipts enabled the forum comparison, SOTOPIA role verification and their local follow-ups. The [supplement table](SUPPLEMENT_STATUS.md) records these separately from the closed primary study. The earlier missing-input statements below describe the 06:08 inventory.
+
+Fifteen units still depend on instruments that failed their controls. Six have other outstanding dependencies. Active generation needs an independent outcome measure for two comparisons. TP258 needs independent meeting groups. The voice latency check needs a complete causal pipeline. RealHumanEval needs release terms, and TP265 still lacks the four other external releases. No new owner approval is pending for the two completed local intakes.
+
 ## Owner releases
 
 The earlier inventory below records the state at 06:08 Pacific. The owner subsequently approved all four intake actions. The three appraisal arrays and local WavLM bundle passed verification. The archive received both requests for the CMV and SOTOPIA editions. Follow the [current status](../../THEORY_RETURN_2026-12-25.md) and [operator plan](DEC25_SUPPLEMENT.md) for the units these actions support. None changes a failed scientific control.
@@ -17,7 +23,7 @@ The earlier inventory below records the state at 06:08 Pacific. The owner subseq
 
 Reusing held results with a lower bar would change what was tested. These controls and all five original decisions stand.
 
-## Eight other units and their owners
+## Earlier inventory of eight other units at 06:08 Pacific
 
 | Unit | Remaining dependency and responsible party |
 |---|---|
@@ -29,7 +35,7 @@ Reusing held results with a lower bar would change what was tested. These contro
 | TP265-remaining | The archive has cleared XSTest and OR-Bench, already measured. Five remaining source decisions appear below. |
 | TP266-multipref-dices | The [DICES test](../../r48/R45-TP258-ext-dices.md) shows Spark has all 38 scores. The [second test](MENU_TRANSFER_PLAN.md) uses Community Alignment. MultiPref stays on the workstation. There the ten channel, 19 need and worry components match their registrations. A local copy of the eight fitted appraisal functions remains missing. Only the three numeric parameter arrays would be needed for that step, followed by verification. No keyed scores, source texts or weights moved. |
 
-## Decisions for the archive
+## Earlier archive decisions at 06:08 Pacific
 
 The archive reconciled its four Spark staging markers and confirmed there is no release awaiting readback. The following are its recorded intake decisions. No new use is implied.
 

@@ -1,8 +1,18 @@
-Workstation CPU finished its last ready block at 12:19:24 Pacific. Spark CPU has been dry since 06:07 Pacific. Neither GPU has an eligible job.
+The workstation CPU queue emptied at 13:33:31 Pacific and the Spark CPU queue at 13:25:31 Pacific. Neither GPU has an eligible job.
 
-**78% filed overall (75 of 96 units).** Both additional checks are filed privately. The runnable queue is empty. Full completion has no reliable date. [Remaining conditions](r45/dec23a/PREREQUISITES_2026-12-25.md)
+**80 of 101 units filed (79%).** No runnable work remains. The 21 dependent units have no reliable completion date. [Current coverage](r45/dec23a/SUPPLEMENT_STATUS.md) · [Outstanding dependencies](r45/dec23a/PREREQUISITES_2026-12-25.md)
 
 # Round 45 · December 25 supplement
+
+## What changed at the last check
+
+The [Spark confidence check](r48/R45-TP258-ext-menu-confidence.md) used the original 350 disjoint four-answer menus. The model with 38 extra scores averaged 74.0% confidence and 54.9% accuracy. The simple model averaged 58.8% confidence and 59.1% accuracy. Reducing both models’ log odds to one quarter narrowed the augmented model’s loss deficit from .20582 to .01309 nats. Its paired gain was −.01309 [−.04203, +.01033]. No individual choice changed. This sensitivity check found no reliable benefit from the extra scores.
+
+The Spark receipt, original loss gap and aggregate arithmetic agree. The 2,000-draw interval is the runner’s estimate. We could not independently recalculate it from the saved draws. No individual forecasts moved.
+
+On the workstation the [forum transfer and role checks](r45/dec23a/DEC25_ARCHIVE_PLAN.md) completed under the same lease, with 0.003 seconds between the two tasks. We then examined the [confidence of the forum predictions](r45/dec23a/CONFIDENCE_PLAN.md) and whether [opening replies matched the simulated roles’ goals](r45/dec23a/PREFIX_PLAN.md). Two [sensitivity checks](r45/dec23a/LOCAL_SENSITIVITIES.md) addressed recurring opening speakers and missing reply text. Reports and forecasts for these six local units remain on the workstation. No additional budget was required.
+
+The original close remains sealed. All five primary decisions stand. More runs on these saved pairs would reuse the same evidence. A genuinely independent comparison or a newly qualified measurement would justify another block.
 
 ## Workstation supplement
 
@@ -20,7 +30,7 @@ MultiPref released the workstation at 08:06:11 Pacific. The earlier handoff scri
 
 The hybrid's estimated Wikipedia gain was −.003841 nats per pair. Its interval crossed zero. The plain meter gave lower loss than the full embedding in this comparison. The comparison found no clear advantage for the hybrid over the full embedding. The original primary decisions remain unchanged.
 
-Both local archive releases have arrived. The new registered workstation block adds TP258-ext-awry and TP265-ext-rolebind to the previous 94 units. It runs them back to back under one dispatcher, with the ordinary safety checks before each unit. The first uses cached Wikipedia readings and the approved CMV edition. The second checks the SOTOPIA-hard role join. The local archive terms keep both studies' data and numerical results off the shared branch. Neither the meeting-group constraint nor the other external suite requirements have changed.
+Both local archive releases have arrived. The first archive block added TP258-ext-awry and TP265-ext-rolebind to the previous 94 units. It ran them back to back under one dispatcher, with the ordinary safety checks before each unit. The first uses cached Wikipedia readings and the approved CMV edition. The second checks the SOTOPIA-hard role join. The local archive terms keep both studies' data and numerical results off the shared branch. Neither the meeting-group constraint nor the other external suite requirements have changed.
 
 [Local check design and block order](r45/dec23a/DEC25_ARCHIVE_PLAN.md).
 

@@ -1,0 +1,254 @@
+{
+  "unit": "TP258-ext-menu-confidence",
+  "pacificDate": "2026-12-25",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b31",
+  "queuePin": "d527bfa8b669f84dd8719efbd684612f18e0f186445b6ebfadd0920dd5f00aff",
+  "sourceReceiptPin": "7be945dd7ebc6bb4988c87cb203fd10c4ab8d43e96a3768020110af2966f90c4",
+  "seconds": 0.226515531539917,
+  "aggregate": {
+    "clusters": 350,
+    "controls": {
+      "null": 0.5,
+      "opposite": 0.0,
+      "parity": true,
+      "plant": 1.0,
+      "reversal": true
+    },
+    "draws": 2000,
+    "eligible": true,
+    "held": "da8beb720c457abf3b514a0d6adc59b0610a55e9ebc2d2c7813e9ea1d25a10bc",
+    "parent": "254e5c9d1474ca06edb0423df6a866f752d8ca110e1e5a05b798dda1861d5d1d",
+    "performance": {
+      "augmented_accDelta": [
+        -0.04285714285714286,
+        -0.10571428571428572,
+        0.02
+      ],
+      "augmented_accuracy": [
+        0.5485714285714286,
+        0.4942857142857143,
+        0.6000714285714281
+      ],
+      "augmented_confidence": [
+        0.739850860185208,
+        0.7253004142767562,
+        0.7537799928678284
+      ],
+      "augmented_gain": [
+        -0.20582368928912892,
+        -0.33356788782988694,
+        -0.10302046887394802
+      ],
+      "augmented_gainQuarter": [
+        -0.013090275024492367,
+        -0.04202812386710032,
+        0.010333112995613604
+      ],
+      "augmented_gap": [
+        0.19127943161377967,
+        0.13660759984273235,
+        0.24487835916698708
+      ],
+      "augmented_shrink": [
+        0.19186248507809356,
+        0.1098683584726223,
+        0.29356089177986655
+      ],
+      "augmented_vsChanceQuarter": [
+        -0.003065811418834176,
+        -0.03276960785851538,
+        0.021567531161623035
+      ],
+      "simple_accDelta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "simple_accuracy": [
+        0.5914285714285714,
+        0.5371428571428571,
+        0.6400714285714282
+      ],
+      "simple_confidence": [
+        0.588180023338729,
+        0.578759529692526,
+        0.5975724319210683
+      ],
+      "simple_gain": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "simple_gainQuarter": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "simple_gap": [
+        -0.003248548089842948,
+        -0.05396026129260753,
+        0.049566865987700895
+      ],
+      "simple_shrink": [
+        -0.0008709291865428878,
+        -0.021456695842197254,
+        0.021497898571277558
+      ],
+      "simple_vsChanceQuarter": [
+        0.010024463605658182,
+        0.002428632584628517,
+        0.01733958627621722
+      ]
+    },
+    "pin": "044c4bc11fbfe361de5d4cdbabe30a00269f0836f04f2f9cdcc90e72f50c46af",
+    "raters": 700,
+    "planPin": "b09c49c5db4960f3dc7eba6ef3cfad0f95a1de0d2e94ddbe76738bf001902c39",
+    "operators": {
+      "scripts/r45_fixed_confidence.py": "5b09a3fe78d6348e3cfddac83dfb44220fb44c144994273d452f28f25baa95d7",
+      "scripts/r45_tp258_ext_menu_confidence.py": "c5b8abb28b0227d09c7f555124d452c46fe4dc011ee6671641f14d3a2df69ba6"
+    }
+  },
+  "sheet": {
+    "question": "Did overconfidence explain the loss on four-answer menus?",
+    "prediction": "The earlier loss gap prompted a test of confidence using a fixed transformation, with no tuning on the held answers.",
+    "source": "[Community Alignment](https://huggingface.co/datasets/facebook/community-alignment-dataset), Meta and the Community Alignment authors, CC BY 4.0. Reused the fixed held predictions from [the menu study](R45-TP258-ext-menus.md). The transformation divides both models’ log odds by four.",
+    "size": "350 four-answer menus, two raters per menu, 700 distinct raters. No rater, normalized prompt or answer recurred across selected menus. All estimates clear the 11-person floor. Five menu folds supplied the saved forecasts. No new texts, exclusions or model calls.",
+    "columns": [
+      "Predictor",
+      "Quantity",
+      "Estimate",
+      "Low",
+      "High"
+    ],
+    "rows": [
+      [
+        "Length and punctuation",
+        "Accuracy",
+        0.5914285714285714,
+        0.5371428571428571,
+        0.6400714285714282
+      ],
+      [
+        "Length and punctuation",
+        "Mean confidence",
+        0.588180023338729,
+        0.578759529692526,
+        0.5975724319210683
+      ],
+      [
+        "Length and punctuation",
+        "Confidence less accuracy",
+        -0.003248548089842948,
+        -0.05396026129260753,
+        0.049566865987700895
+      ],
+      [
+        "Length and punctuation",
+        "Accuracy gain over simple",
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "Length and punctuation",
+        "Original gain over simple (nats)",
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "Length and punctuation",
+        "Gain from quartering (nats)",
+        -0.0008709291865428878,
+        -0.021456695842197254,
+        0.021497898571277558
+      ],
+      [
+        "Length and punctuation",
+        "Gain over simple after quartering both (nats)",
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "Length and punctuation",
+        "Gain over 50% after quartering (nats)",
+        0.010024463605658182,
+        0.002428632584628517,
+        0.01733958627621722
+      ],
+      [
+        "With 38 scores",
+        "Accuracy",
+        0.5485714285714286,
+        0.4942857142857143,
+        0.6000714285714281
+      ],
+      [
+        "With 38 scores",
+        "Mean confidence",
+        0.739850860185208,
+        0.7253004142767562,
+        0.7537799928678284
+      ],
+      [
+        "With 38 scores",
+        "Confidence less accuracy",
+        0.19127943161377967,
+        0.13660759984273235,
+        0.24487835916698708
+      ],
+      [
+        "With 38 scores",
+        "Accuracy gain over simple",
+        -0.04285714285714286,
+        -0.10571428571428572,
+        0.02
+      ],
+      [
+        "With 38 scores",
+        "Original gain over simple (nats)",
+        -0.20582368928912892,
+        -0.33356788782988694,
+        -0.10302046887394802
+      ],
+      [
+        "With 38 scores",
+        "Gain from quartering (nats)",
+        0.19186248507809356,
+        0.1098683584726223,
+        0.29356089177986655
+      ],
+      [
+        "With 38 scores",
+        "Gain over simple after quartering both (nats)",
+        -0.013090275024492367,
+        -0.04202812386710032,
+        0.010333112995613604
+      ],
+      [
+        "With 38 scores",
+        "Gain over 50% after quartering (nats)",
+        -0.003065811418834176,
+        -0.03276960785851538,
+        0.021567531161623035
+      ]
+    ],
+    "headline": "The augmented model averaged 74.0% confidence and 54.9% accuracy. Quartering both models’ log odds reduced its deficit from 0.20582 to 0.01309 nats. The remaining interval included zero. The transformation preserved every decision.",
+    "prior": "The two models predicted whether two raters chose different answers. The original difference in choice accuracy was imprecise. Flat 50% confidence provides a separate loss reference.",
+    "decision": "The fixed confidence change removed most of the observed loss gap. No reliable advantage emerged for adding the scores. Keep the original result and all five primary decisions.",
+    "limit": "This exploratory reuse of a single panel cannot establish an optimal temperature or generalization to another collection.",
+    "verdict": "Description",
+    "gate": "One flat, one planted and one reversed case gave .50, 1 and 0 accuracy. Complement parity, cross entropy within 1e-12 and sign invariance passed. Intervals use 2,000 paired whole-menu draws with forecasts fixed. The captured receipt matched the original loss gap. Confidence, accuracy and loss identities passed locally. The interval limits come from the runner and lack a second independent calculation.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md",
+      "docs/exchange/r45/dec23a/CONFIDENCE_PLAN.md",
+      "scripts/r45_fixed_confidence.py",
+      "scripts/r45_tp258_ext_menu_confidence.py"
+    ]
+  }
+}

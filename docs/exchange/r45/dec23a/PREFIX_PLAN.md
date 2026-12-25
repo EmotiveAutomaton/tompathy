@@ -1,0 +1,13 @@
+# TP265-ext-prefix · Does an early reply match its assigned goal?
+
+December 25, 2026. This new workstation-only description follows the verified SOTOPIA-hard role binding. Its question is whether semantic similarity to the role's assigned goal helps predict the provider's final goal rating beyond message length, action type and literal overlap. Positive similarity may just reflect echoing the task. These are simulated episodes and the rating belongs to the provider. This check cannot substitute for an independent human preference or the unresolved external suite.
+
+Use only the previously pinned SOTOPIA v1 projection, its accompanying SOTOPIA-π selection, and the authoritative ordered links. Preserve the internal noncommercial CC BY-SA scope and retain attribution and changes in the local report. Never read profiles, private background, model identity or demographic fields. Keep even aggregate results on the workstation.
+
+For each selected role take only that role's actions in the first two distinct observed steps. A step is simultaneous. Truncate a shorter episode at its last available step. Keep empty replies, scoring an empty reply as zero similarity. Record coverage privately. Use the assigned goal as known at the start. No partner goal, later action, rating or experiment code enters any predictor.
+
+Fit one ridge regression with log word counts of role goal and reply, goal word coverage and token Jaccard overlap, four action counts and a role indicator. The second adds one cosine between the frozen local MiniLM goal and reply vectors, masked mean, L2 normalized, first 64 tokens each. Center and scale on training data only. Use equal training weight per environment, with mean squared error plus 0.1 times the sum of squared standardized coefficients and an unpenalized intercept. Clamp forecasts to [0,10].
+
+Hold out one whole environment at a time. Average squared errors first over links within each environment and then across environments. Report the baseline minus augmented error with 2,000 whole-environment paired draws, and how often adding the cosine helped. Keep both roles of a shared episode in the same environment. Distinct tasks can have different episode counts. The small number of settings limits precision.
+
+Before fitting require no effect for a null added feature and recovery on a planted effect. Perturbing later steps or the other role must leave the prefix unchanged. Check the ridge solution against independent least squares and pairing under permuted input. Allow about 1–5 minutes for a single counted workstation CPU. No change to primary decisions, launch policy, reservations or the live product.

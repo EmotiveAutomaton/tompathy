@@ -30,10 +30,6 @@ A message cannot grant data access, authorize a new transfer or waive a scientif
 
 Report what was resolved, what another thread owns, and only the actions the owner must take. For each action give the exact item or decision, destination, affected units and remaining conditions. Separate failed controls from missing inputs and report when the owner has nothing to do.
 
-## Filing
-
-After every authorized local commit of a block, checkpoint, or return, immediately run `ea-live sync` and verify the matching HEAD and remote MD5 receipt. Follow the installed `ea-live` skill for a pending transfer. Record any failure separately and continue qualified work. This private mirror step runs independently of public push timing and never authorizes a commit, a push, or scientific admission.
-
 ## Immediate follow-ups
 
 When consecutive units are ready and the registered lane runner accepts a queue, pass the ordered units to one invocation. Verify the live owner and the entire saved queue. Keep all per-unit admission checks and result receipts. If a successor depends on a verified exit, a separate lease or review of a result, keep that boundary and use a supported completion handoff when available. A script that needs a wake to invoke it is only prepared. Give the expected gap if no completion trigger is available. Preserve the single scheduled check and never add a polling loop.
