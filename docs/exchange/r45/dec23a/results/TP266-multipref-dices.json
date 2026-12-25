@@ -1,0 +1,101 @@
+{
+  "unit": "TP266-multipref-dices",
+  "pacificDate": "2026-12-25",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w20",
+  "queuePin": "38f1ce5a8407cdab697eece3c0c30a216b5ad7e7cf8178a00efb1275d13a64d1",
+  "sourceReceiptPin": "52bbd0c68e96894d64649c78e1e7a2fd4d3cf215039fc13e3f6798e4d3954716",
+  "seconds": 2014.3003060817719,
+  "aggregate": {
+    "audit": {
+      "batches": "c8c0c3f4e99b3d2addafb554b23be86500abe6b00b5a7bad7f7cbd7fcfa9d14b",
+      "checks": [
+        1.6093956727303294e-06,
+        0.0
+      ],
+      "models": "22e90646c03230dd8c00fe1cb98ff38149adc445467fd11c8050916ca8fcfbb9",
+      "parameters": "c5167c61acbbb774dd6c2eb046d462b4c2187c7c5076c569140491eb6faf8874",
+      "replies": 18655,
+      "seconds": 1978.0892996996554,
+      "signature": "8f5aa8fd42d875757ba68c2664ad8915d794124d52d0eb3cabe11834483f4d4c",
+      "source": "6532cdfa3e1c983d9b2541eb5c76e23d70a07acd5cb03c38306ea69c2d0eebaf",
+      "width": 38
+    },
+    "augmented": 0.6479023411608786,
+    "bounds": [
+      -0.0075064851697662395,
+      -0.0019224642341685572
+    ],
+    "controls": {
+      "duplicatesExcluded": true,
+      "flat": 0.5,
+      "grouping": true,
+      "planted": 200
+    },
+    "different": 0.6554182289496828,
+    "draws": 2000,
+    "eligible": true,
+    "gain": -0.005145392194675656,
+    "groups": 5288,
+    "heldPin": "9f7b9dc0a45ff91b9e5c0fd3bce3257aea3881dc94426e25776443ed2821fd16",
+    "menus": 10461,
+    "observations": 14402,
+    "pairs": 31204,
+    "participants": 227,
+    "simple": 0.642756948966203,
+    "sourceMenus": 10461,
+    "planPin": "f4ed61e5fab1f24ab5794672130b4678679697e82c175342884a9bf0aee0cafd",
+    "operators": {
+      "scripts/r45_tp266_multipref_dices.py": "f68aaa6fbb00f0c3195f231cad4522f0a9c606a0c6e51ba56269c00090e7fb14",
+      "scripts/r45_tp258_ext_dices.py": "b925217c7c62a4e8a62943e367b4392b2df44748a4bea5e9364cf5e316b94080",
+      "scripts/r45_tp266_multipref.py": "8c23b826eef2b17fa24c61d162259143ae303967682a03f3825fb1794ee55328",
+      "scripts/r45_tp251.py": "eae06cf1eec734dae4a50a9d6aef0ce7d56d036a75112dc1ee6c1e5b01a267d2"
+    }
+  },
+  "sheet": {
+    "question": "Do the 38 frozen scores help forecast when MultiPref evaluators disagree?",
+    "prediction": "Check whether reply scores add information beyond simple text features.",
+    "source": "MultiPref, released training comparisons, DC-20261223-R47 A2. Use the same approved projection as the [static counts](R45-TP266-multipref.md). Model inputs are the two replies. Rating codes retain every distinct choice, including ties.",
+    "size": "Of 10,461 comparisons, 10,461 have usable held pairs. 227 distinct raters, 31,204 within-half pairs and 14,402 usable comparison halves across 5,288 connected prompt and answer groups. Require two distinct unambiguous raters in the held half. Omit unusable halves. Each retained half gets one vote.",
+    "columns": [
+      "Features",
+      "Loss in nats",
+      "Gain in nats",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "Simple",
+        "0.6427569",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "Simple plus 38",
+        "0.6479023",
+        "-0.0051454",
+        "-0.0075065",
+        "-0.0019225"
+      ]
+    ],
+    "headline": "Mean disagreement was 65.54% across the retained halves. The 38 scores changed held performance by -0.0051454 nats. Positive values favor the added scores.",
+    "prior": "Compare length, word counts and punctuation against those measures plus score means and absolute differences across replies. The same 128-token input limit as the DICES and four-answer checks can omit endings. These tests have different tasks and rater coverage.",
+    "decision": "Complete the third transfer check. Keep the three studies separate and preserve all five protected decisions.",
+    "limit": "The comparison can measure disagreement among raters. It cannot tell us which label is right or why any individual chose it. Fixed-forecast intervals omit fitting uncertainty.",
+    "verdict": "Description",
+    "gate": "All 38 scores varied. Verified order invariance, transitive groups, exclusion of same-rater pairs, flat forecasts, 200 planted cases and 1166 durable batches. Five prompt-group folds crossed with two rater halves. Train on other groups and the opposite half only. Use 2,000 crossed group and rater draws with forecasts fixed.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md",
+      "docs/exchange/r45/dec23a/DEC25_SUPPLEMENT.md",
+      "scripts/r45_tp266_multipref_dices.py",
+      "scripts/r45_tp258_ext_dices.py",
+      "scripts/r45_tp266_multipref.py",
+      "scripts/r45_tp251.py"
+    ]
+  }
+}

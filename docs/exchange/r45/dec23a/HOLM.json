@@ -3,42 +3,43 @@
   "denominator": 5,
   "alpha": 0.05,
   "draws": 2000,
-  "final": false,
+  "final": true,
   "leads": {
     "TP255-v11-repair": {
       "state": "could not say",
       "p": null,
       "conservativeInput": 1,
-      "adjusted": null,
+      "adjusted": 1,
       "reason": "Unsupported joint comparison. Two partial estimates only."
     },
     "TP257-habermas-veto": {
       "state": "could not say",
       "p": null,
       "conservativeInput": 1,
-      "adjusted": null,
+      "adjusted": 1,
       "reason": "Minority recovery failed."
     },
     "TP258-glass-transfer": {
       "state": "blocked",
       "p": null,
       "conservativeInput": 1,
-      "adjusted": null,
+      "adjusted": 1,
       "reason": "CMV Awry absent. ICSI is one connected group."
     },
     "TP259-masked-1p": {
       "state": "could not say",
       "p": null,
       "conservativeInput": 1,
-      "adjusted": null,
+      "adjusted": 1,
       "reason": "Voice recovery 157 of 200."
     },
     "TP261-unwhitened-dyadic": {
       "state": "could not say",
       "p": null,
       "conservativeInput": 1,
-      "adjusted": null,
+      "adjusted": 1,
       "reason": "No calibrated trajectory method."
     }
-  }
+  },
+  "lastReview": "December 24 closing assessment. All five comparisons retain a conservative input of 1 for missing or ineligible tests. No observed p-value was substituted. The layer, timing and sensitivity reports are descriptive."
 }

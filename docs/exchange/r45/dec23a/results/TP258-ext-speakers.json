@@ -1,0 +1,146 @@
+{
+  "unit": "TP258-ext-speakers",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w17",
+  "queuePin": "66efca0d7a60978fb2590fe83c7d6929135784ff910bd0b1cad885c222bac421",
+  "sourceReceiptPin": "829df0a6f495c16af46889464b1d0cc064137d289aab61599c51e713d2f5edc7",
+  "seconds": 9.137031078338623,
+  "aggregate": {
+    "contrasts": [
+      "linear minus plain",
+      "nonlinear minus plain",
+      "nonlinear minus linear"
+    ],
+    "draws": 2000,
+    "eligible": true,
+    "interval": [
+      [
+        0.015493428003072065,
+        0.053153473817466323
+      ],
+      [
+        0.00568957297570226,
+        0.054185930864720754
+      ],
+      [
+        -0.011316993007380129,
+        0.0019073684445894377
+      ],
+      [
+        0.017975806438791885,
+        0.04958447204322737
+      ],
+      [
+        -0.4852642259887289,
+        -0.32286836388782214
+      ],
+      [
+        -0.5068264106735987,
+        -0.367579123858835
+      ]
+    ],
+    "isolatedPairs": 445,
+    "isolatedSpeakers": 1509,
+    "mean": [
+      0.034968211997004714,
+      0.030580578852536573,
+      -0.0043876331444681164,
+      0.0339413095570118,
+      -0.402307704915925,
+      -0.4362490144729366
+    ],
+    "pairs": 1714,
+    "parentPin": "8f25ce02803bf16043412faef694eb015dd52316bf092d1d5216e85ff23aa32b",
+    "parity": 2.220446049250313e-16,
+    "reference": [
+      0.022447738495347327,
+      0.017292759190137914,
+      -0.005154979305209394,
+      0.02188806723806779,
+      -0.4786750561245453,
+      -0.5005631233626142
+    ],
+    "remainingSpeakers": 3057,
+    "widths": [
+      38,
+      "full"
+    ]
+  },
+  "sheet": {
+    "question": "Do the Wikipedia gains persist without recurring opening speakers?",
+    "prediction": "Check the direction of both linear gains after excluding every pair with an opening key elsewhere.",
+    "source": "Conversations Gone Awry, Wikipedia (Zhang et al., 2018). Saved predictions from TP258-wiki-layers. No refit. A key must appear in no other pair, including within the same fold.",
+    "size": "445 isolated pairs with 1,509 opening speaker keys. The remaining 1,269 pairs contain 3,057 keys. Both subsets clear 11 pairs and 11 distinct contributors per outcome.",
+    "columns": [
+      "Width",
+      "Log likelihood contrast",
+      "All 1,714",
+      "Isolated 445",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        38,
+        "linear minus plain",
+        0.022447738495347327,
+        0.034968211997004714,
+        0.015493428003072065,
+        0.053153473817466323
+      ],
+      [
+        38,
+        "nonlinear minus plain",
+        0.017292759190137914,
+        0.030580578852536573,
+        0.00568957297570226,
+        0.054185930864720754
+      ],
+      [
+        38,
+        "nonlinear minus linear",
+        -0.005154979305209394,
+        -0.0043876331444681164,
+        -0.011316993007380129,
+        0.0019073684445894377
+      ],
+      [
+        "full",
+        "linear minus plain",
+        0.02188806723806779,
+        0.0339413095570118,
+        0.017975806438791885,
+        0.04958447204322737
+      ],
+      [
+        "full",
+        "nonlinear minus plain",
+        -0.4786750561245453,
+        -0.402307704915925,
+        -0.4852642259887289,
+        -0.32286836388782214
+      ],
+      [
+        "full",
+        "nonlinear minus linear",
+        -0.5005631233626142,
+        -0.4362490144729366,
+        -0.5068264106735987,
+        -0.367579123858835
+      ]
+    ],
+    "headline": "With isolated opening speakers, the linear model gained .034968 nats per pair at rank 38 and .033941 at full width over plain cues. The rank-38 network gained .030581. Its difference against linear included zero. The full-width network lost .402308 against plain cues.",
+    "prior": "Average held log likelihood differences over layers within each encoder, then weight each encoder equally. The full sample is a reference. Only the isolated sample receives 2,000 paired resamples and pointwise intervals.",
+    "decision": "Recurring opening keys cannot fully explain the gains on these pairs. No test of the difference between subsets was made.",
+    "limit": "Isolation selects a different mix of discussions. A key need not identify a unique person, and speakers outside the openings can recur.",
+    "verdict": "Description",
+    "gate": "The repeated-key fixture, sign reversal and equal-score null passed. Ten constructed fold files reproduced within 7e-17 and two altered controls were rejected. Parent calibration had 0/100 null calls on either contrast and 100/100 medium recoveries. Original layer averages matched within 2.23e-16.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

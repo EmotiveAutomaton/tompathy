@@ -1,0 +1,374 @@
+{
+  "unit": "TP258-ext-scale",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w18",
+  "queuePin": "c491c44ce1f6316b298b00b2d6bc72de77f89c9b1035c6686a979447d33d1cf0",
+  "sourceReceiptPin": "8eaa4c98c716c173fe5dfd3a64680624b53207fe2da25115c558dde99e5407d6",
+  "seconds": 1.4380083084106445,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "interval": [
+      [
+        0.5815992552578211,
+        0.6115867835611479
+      ],
+      [
+        0.5954529073999303,
+        0.5999578223202133
+      ],
+      [
+        -0.013419769362205741,
+        0.01599601388949718
+      ],
+      [
+        0.012242816932927988,
+        0.03207062963232226
+      ],
+      [
+        0.5797661155331443,
+        0.6093362782686009
+      ],
+      [
+        0.6300234223878217,
+        0.6350623634475544
+      ],
+      [
+        0.023542801070704576,
+        0.05230864585940307
+      ],
+      [
+        0.00443834455541664,
+        0.02952843756712751
+      ],
+      [
+        -0.002732480310875456,
+        0.009298860554696222
+      ],
+      [
+        -0.014899333766036154,
+        0.0033149522392180585
+      ],
+      [
+        -0.005206485579933964,
+        0.00122610985366774
+      ],
+      [
+        -0.017103568017331403,
+        -0.004943760458070457
+      ],
+      [
+        0.585915729878591,
+        0.6173591431905291
+      ],
+      [
+        0.5764042007013496,
+        0.5802056985475227
+      ],
+      [
+        -0.039090332139523114,
+        -0.008124505626688424
+      ],
+      [
+        0.012820452720731321,
+        0.030097049429741698
+      ],
+      [
+        0.556297186683891,
+        0.5816900690045559
+      ],
+      [
+        0.8322855766787249,
+        0.8370554863182921
+      ],
+      [
+        0.25320797915070153,
+        0.2779401015605169
+      ],
+      [
+        -0.5257070320521227,
+        -0.4355427444859651
+      ],
+      [
+        0.3356444162881879,
+        0.3808783833114184
+      ],
+      [
+        0.4347908562742233,
+        0.502533523957508
+      ],
+      [
+        -0.16063795280448465,
+        -0.12717451568776567
+      ],
+      [
+        -0.039916970771527505,
+        -0.027500918823976653
+      ],
+      [
+        -0.03595488571011833,
+        -0.01459870047785743
+      ]
+    ],
+    "mean": [
+      0.5966897260654543,
+      0.597670446609634,
+      0.000980720544177792,
+      0.02244773849534733,
+      0.5948283047174533,
+      0.6325070850994279,
+      0.037678780381974544,
+      0.017292759190137914,
+      0.0030637099426925867,
+      -0.006090388351880838,
+      -0.00209126936251682,
+      -0.011245367657090236,
+      0.6024719397677386,
+      0.578281590693478,
+      -0.02419034907426095,
+      0.0218880672380678,
+      0.5695767002833814,
+      0.8346410388186999,
+      0.265064338535319,
+      -0.4786750561245453,
+      0.3573347438599969,
+      0.4671315713193588,
+      -0.14322837950261635,
+      -0.03343155204325512,
+      -0.025251604434072282
+    ],
+    "metrics": [
+      "38.linear.accuracy",
+      "38.linear.confidence",
+      "38.linear.gap",
+      "38.linear.gainPlain",
+      "38.network.accuracy",
+      "38.network.confidence",
+      "38.network.gap",
+      "38.network.gainPlain",
+      "38.network.gainHalf",
+      "38.network.gainQuarter",
+      "38.network.halfMinusLinear",
+      "38.network.quarterMinusLinear",
+      "full.linear.accuracy",
+      "full.linear.confidence",
+      "full.linear.gap",
+      "full.linear.gainPlain",
+      "full.network.accuracy",
+      "full.network.confidence",
+      "full.network.gap",
+      "full.network.gainPlain",
+      "full.network.gainHalf",
+      "full.network.gainQuarter",
+      "full.network.halfMinusLinear",
+      "full.network.quarterMinusLinear",
+      "networkAccuracyDifference"
+    ],
+    "pairs": 1714,
+    "parentPin": "8f25ce02803bf16043412faef694eb015dd52316bf092d1d5216e85ff23aa32b",
+    "parity": 1.6653345369377348e-15
+  },
+  "sheet": {
+    "question": "Does overconfidence explain the full-width network loss?",
+    "prediction": "If excess confidence contributes, attenuating fixed log odds should improve log likelihood with all choices unchanged.",
+    "source": "Conversations Gone Awry, Wikipedia (Zhang et al., 2018). Same held predictions as TP258-wiki-layers. Halve and quarter the network log odds without fitting a temperature.",
+    "size": "1,714 discussion pairs. Of 4,566 distinct opening speaker keys at least 2,768 were on either outcome and 652 were shared across folds. Equal weight per layer within encoder and per encoder across seven models.",
+    "columns": [
+      "Width",
+      "Measure",
+      "Mean",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "38",
+        "Linear choice accuracy",
+        0.5966897260654543,
+        0.5815992552578211,
+        0.6115867835611479
+      ],
+      [
+        "38",
+        "Linear confidence",
+        0.597670446609634,
+        0.5954529073999303,
+        0.5999578223202133
+      ],
+      [
+        "38",
+        "Linear confidence minus accuracy",
+        0.000980720544177792,
+        -0.013419769362205741,
+        0.01599601388949718
+      ],
+      [
+        "38",
+        "Linear vs plain",
+        0.02244773849534733,
+        0.012242816932927988,
+        0.03207062963232226
+      ],
+      [
+        "38",
+        "Network choice accuracy",
+        0.5948283047174533,
+        0.5797661155331443,
+        0.6093362782686009
+      ],
+      [
+        "38",
+        "Network confidence",
+        0.6325070850994279,
+        0.6300234223878217,
+        0.6350623634475544
+      ],
+      [
+        "38",
+        "Network confidence minus accuracy",
+        0.037678780381974544,
+        0.023542801070704576,
+        0.05230864585940307
+      ],
+      [
+        "38",
+        "Network vs plain",
+        0.017292759190137914,
+        0.00443834455541664,
+        0.02952843756712751
+      ],
+      [
+        "38",
+        "Half vs original network",
+        0.0030637099426925867,
+        -0.002732480310875456,
+        0.009298860554696222
+      ],
+      [
+        "38",
+        "Quarter vs original network",
+        -0.006090388351880838,
+        -0.014899333766036154,
+        0.0033149522392180585
+      ],
+      [
+        "38",
+        "Half vs linear",
+        -0.00209126936251682,
+        -0.005206485579933964,
+        0.00122610985366774
+      ],
+      [
+        "38",
+        "Quarter vs linear",
+        -0.011245367657090236,
+        -0.017103568017331403,
+        -0.004943760458070457
+      ],
+      [
+        "Full",
+        "Linear choice accuracy",
+        0.6024719397677386,
+        0.585915729878591,
+        0.6173591431905291
+      ],
+      [
+        "Full",
+        "Linear confidence",
+        0.578281590693478,
+        0.5764042007013496,
+        0.5802056985475227
+      ],
+      [
+        "Full",
+        "Linear confidence minus accuracy",
+        -0.02419034907426095,
+        -0.039090332139523114,
+        -0.008124505626688424
+      ],
+      [
+        "Full",
+        "Linear vs plain",
+        0.0218880672380678,
+        0.012820452720731321,
+        0.030097049429741698
+      ],
+      [
+        "Full",
+        "Network choice accuracy",
+        0.5695767002833814,
+        0.556297186683891,
+        0.5816900690045559
+      ],
+      [
+        "Full",
+        "Network confidence",
+        0.8346410388186999,
+        0.8322855766787249,
+        0.8370554863182921
+      ],
+      [
+        "Full",
+        "Network confidence minus accuracy",
+        0.265064338535319,
+        0.25320797915070153,
+        0.2779401015605169
+      ],
+      [
+        "Full",
+        "Network vs plain",
+        -0.4786750561245453,
+        -0.5257070320521227,
+        -0.4355427444859651
+      ],
+      [
+        "Full",
+        "Half vs original network",
+        0.3573347438599969,
+        0.3356444162881879,
+        0.3808783833114184
+      ],
+      [
+        "Full",
+        "Quarter vs original network",
+        0.4671315713193588,
+        0.4347908562742233,
+        0.502533523957508
+      ],
+      [
+        "Full",
+        "Half vs linear",
+        -0.14322837950261635,
+        -0.16063795280448465,
+        -0.12717451568776567
+      ],
+      [
+        "Full",
+        "Quarter vs linear",
+        -0.03343155204325512,
+        -0.039916970771527505,
+        -0.027500918823976653
+      ],
+      [
+        "Full vs 38",
+        "Network accuracy difference",
+        -0.025251604434072282,
+        -0.03595488571011833,
+        -0.01459870047785743
+      ]
+    ],
+    "headline": "The full-width network chose correctly 56.96% of the time with 83.46% mean confidence. Dividing its log odds by four recovered .4671 nats per pair without changing any choice, leaving it .0334 nats behind the full-width linear model.",
+    "prior": "Confidence and accuracy are fractions with ties scored at half credit. Likelihood differences are nats per pair. Whole-pair resampling with 2,000 paired draws yields pointwise intervals. The full-width network also made fewer correct choices than the rank-38 network, a difference of −2.53 percentage points [−3.60, −1.46].",
+    "decision": "Excess confidence accounts for much of the loss. Choice performance also declined. Neither rescaling is adopted. Further temperature searches on the same sample would select on the outcome.",
+    "limit": "The confidence gap is an average. It does not establish calibration at each probability or transfer to another forum.",
+    "verdict": "Description",
+    "gate": "The sign, tie, identical, informative and overconfidence checks passed. Original likelihood means agreed within 1.67e-15 across the 730 ordered archives. TP258-cal had 0/100 null calls on each contrast and 100/100 middle-dose recoveries.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "unit": "TP258-wiki",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w12",
+  "queuePin": "1f96fbbc6f85834ae514846f96d887bb645f56a02c91bdaa318b7901e9c6a6e3",
+  "sourceReceiptPin": "d928ccd7b77a3fa9fb7a7db229acf9d12fcd3369386f56790a26ef03a7d8f8b3",
+  "seconds": 8783.930072307587,
+  "aggregate": {
+    "eligible": true,
+    "encoders": {
+      "base": {
+        "batches": 429,
+        "delta": 0.0,
+        "layers": 12,
+        "model": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+        "pin": "1b18655c88c8159a91a72c8d3122c4750cc5ee02b222a8c0a1446ea78c2b3248",
+        "seconds": 999.0232174999837
+      },
+      "minilm": {
+        "batches": 429,
+        "delta": 0.0,
+        "layers": 6,
+        "model": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "pin": "bfb57ed455123200e0c2737cc0ae2f32852f8d6221172c591c7fba2355042317",
+        "seconds": 151.95377459999872
+      },
+      "qwen": {
+        "batches": 429,
+        "delta": 0.0,
+        "layers": 24,
+        "model": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+        "pin": "25a9c7f5760fd2a68ac9a1ab254cccc9110632772a28b9e1929a6321596edf0b",
+        "seconds": 3860.814563599997
+      },
+      "smol": {
+        "batches": 429,
+        "delta": 0.0,
+        "layers": 32,
+        "model": "7aaff6661428bed033abba9522bec81938678642cca3181fe752b6ca9e1e540f",
+        "pin": "64dabc6c9108a40776e7a9e746e219e97a2f6e38613107d54701e13645329e12",
+        "seconds": 3755.4877736000053
+      }
+    },
+    "n": 3428,
+    "order": "11b71bcfe1d074f158b08beb0b8d33290d4563a1ad34d98d3d57431d7999e026",
+    "pairs": 1714
+  },
+  "sheet": {
+    "question": "Which frozen encoders produced complete opening representations?",
+    "prediction": "Retain paired openings with distinct speakers, a later turn and no attack in the opening.",
+    "source": "Conversations Gone Awry, Wikipedia (Zhang et al., 2018). Ordered opening exchange. TP258-wiki-audit independently checked the input and all batch pins.",
+    "size": "3,428 conversations in 1,714 matched pairs with 4,566 distinct opening speaker keys. At least 2,768 keys on each outcome. The unit is a pair. Exclude 380 of the 2,094 original pairs at the opening screen.",
+    "columns": [
+      "Encoder",
+      "Layers",
+      "Batches",
+      "Seconds",
+      "Padding discrepancy"
+    ],
+    "rows": [
+      [
+        "MiniLM",
+        6,
+        429,
+        151.954,
+        0.0
+      ],
+      [
+        "MPNet",
+        12,
+        429,
+        999.023,
+        0.0
+      ],
+      [
+        "Qwen",
+        24,
+        429,
+        3860.815,
+        0.0
+      ],
+      [
+        "SmolLM2",
+        32,
+        429,
+        3755.488,
+        0.0
+      ]
+    ],
+    "headline": "All 74 layers from four encoders have finite values in each opening. All 1,716 batches passed the independent integrity check.",
+    "prior": "Compare the same first speaker encoded alone and with its batch, using the same tokenizer and 64-token ceiling.",
+    "decision": "Retain the four caches for the paired capacity comparison without re-encoding.",
+    "limit": "This pass makes no claim about future personal attacks or transfer to another forum.",
+    "verdict": "Description",
+    "gate": "TP258-cal recorded 0/100 null calls on both contrasts and 100/100 medium recoveries. No outcome model in this inventory. Exact counts have no sampling interval.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

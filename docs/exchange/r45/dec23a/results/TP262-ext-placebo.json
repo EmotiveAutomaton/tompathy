@@ -1,0 +1,47 @@
+{
+  "unit": "TP262-ext-placebo",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b25",
+  "queuePin": "7dcd233dc1769681d66d23d1585f2247ff9488a37dacd9570e807470743da256",
+  "sourceReceiptPin": "c4dd77db8655aa3bb9e5ad79723d2fd2868e6cf69550e330e63ff74eed2e57a8",
+  "seconds": 0.0218045711517334,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": false,
+    "paired": {},
+    "parentPin": "77ddb58b100bc7b9dc4ce65fa0f3910e26edce6d83eabb905ce4d860725bf7d2"
+  },
+  "sheet": {
+    "question": "Does later laughter predict the same speaker’s earlier participation?",
+    "prediction": "Compare the same exposure against matched 900-second windows before and after the bout.",
+    "source": "AMI (Carletta et al., 2005). Exact private event windows from TP262-carry.",
+    "size": "The parent had 31 components and 156 speakers for shared laughter, 33 and 178 for the single versus shared contrast. The common earlier and later windows yielded no reportable paired endpoint.",
+    "columns": [
+      "Window",
+      "Seconds from bout"
+    ],
+    "rows": [
+      [
+        "Earlier",
+        "1,500 to 600 before onset"
+      ],
+      [
+        "Later",
+        "300 to 1,200 after end"
+      ]
+    ],
+    "headline": "No paired comparison could be reported. This leaves the earlier-participation explanation open.",
+    "prior": "Require the same speaker, bout, baseline, exposure and endpoint on both sides. Exclude other laughter and require independent components, complete folds and variation.",
+    "decision": "Withhold paired estimates. The original held prediction comparisons remain unchanged.",
+    "limit": "An unavailable earlier window cannot establish the direction of an effect.",
+    "verdict": "Could not say",
+    "gate": "The paired missingness fixture passed. The parent recovered 1,000/1,000 planted effects with 27/1,000 false calls. Require 11 speakers and 11 components per arm. Neither period alone can supply a paired interval.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

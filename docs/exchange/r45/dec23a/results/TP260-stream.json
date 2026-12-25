@@ -1,0 +1,98 @@
+{
+  "unit": "TP260-stream",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w16",
+  "queuePin": "db755e3f48c29ec608f5717ae8559544758ba8395967a4915a507036c613afab",
+  "sourceReceiptPin": "e24f82cfef90aabf695b4e56472bc1f0076f3f6a6cf910b47c6420eb6569b683",
+  "seconds": 11.280355215072632,
+  "aggregate": {
+    "description": true,
+    "draws": 2000,
+    "eligible": true,
+    "errors": {
+      "batch": 0,
+      "prefix": 0,
+      "repeat": 0,
+      "unchangedSuffix": 0
+    },
+    "frames": 1200,
+    "ms": {
+      "f32le": [
+        2.2166499999999996,
+        3.335149999999998,
+        3.845309999999999
+      ],
+      "pooled": [
+        2.21135,
+        3.4253699999999996,
+        4.1735359999999995
+      ],
+      "s16le": [
+        2.2087,
+        3.546165,
+        4.242978999999999
+      ]
+    },
+    "p95Interval": [
+      3.3163,
+      3.5435
+    ],
+    "pin": "b30172d385ab2465e6399285f4fb2d70141395fc778916f8a36b36296d4e27e5",
+    "scope": "In-process authenticated synthetic requests through final bytes only. No learned latency or human specificity.",
+    "sessions": 100,
+    "sourcePins": {
+      "app": "93313aaebb750ef67b567331c49cef0758e7851e0844b8d0b3856f525603dc7f",
+      "r45_endpoint": "79975d83f68a40f9b74f5e91b18b85b5c1f5be584a47c263b068b8886df68c28",
+      "r45_voice": "7ed254d9d5761abeb37911739985e2e7abe2b563680effc32b797cc444517a08"
+    }
+  },
+  "sheet": {
+    "question": "How quickly does a synthetic voice frame reach the in-process client?",
+    "prediction": "Expect byte-identical repeated and batched streams, causal prefixes and a synthetic p95 below 50 ms.",
+    "source": "Opt-in local FastAPI research route. One 250 ms frame per request, from JSON request encoding through receipt of the last event byte. No listener or microphone.",
+    "size": "100 deterministic three-second sessions, 50 per audio format at 16 kHz. All 1,200 warm frame timings retained. Synthetic data with no participants.",
+    "columns": [
+      "Audio format",
+      "Frames",
+      "Median ms",
+      "95th percentile ms",
+      "99th percentile ms"
+    ],
+    "rows": [
+      [
+        "s16le",
+        600,
+        2.2087,
+        3.546165,
+        4.242978999999999
+      ],
+      [
+        "f32le",
+        600,
+        2.2166499999999996,
+        3.335149999999998,
+        3.845309999999999
+      ],
+      [
+        "pooled",
+        1200,
+        2.21135,
+        3.4253699999999996,
+        4.1735359999999995
+      ]
+    ],
+    "headline": "The pooled 95th percentile was 3.425 ms [3.316, 3.544] across 2,000 whole-session resamples. All incremental replays matched the original event bytes and matched one-request batches. None of 100 future changes altered an earlier event. Every altered suffix changed.",
+    "prior": "The earlier signal-only timing excluded validation, request routing and response handling. These sessions cover the in-memory transport with cue extraction.",
+    "decision": "The measured path was below the 50 ms reference. Keep the full learned timing target and real-speaker specificity open as separate, unqualified questions.",
+    "limit": "No physical capture, network, recognition, rendering, learned projection or real speaker outcome was measured.",
+    "verdict": "Engineering",
+    "gate": "Signed 16-bit and float32 fixtures passed. TP260-cal had zero prefix changes and 2/200 joint sham calls, with 12/200 from rotation alone. Rechecked the timing archive hash, session shape, byte comparisons and every displayed percentile. No independent human recovery claim.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

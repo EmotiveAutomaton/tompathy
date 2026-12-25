@@ -9,12 +9,64 @@ from r45_capacity import matrix, partition, positive, predict
 from r45_stats import compare, interval
 from r45_tp258_distill import cache
 from r45_tp258_in_domain import binary, fixture, loglik
+from scipy.special import expit
 
 HOST = "B"
 NEEDS = ("TP258-in-domain", "TP258-deep", "TP258-order")
 RANKS = (8, 19, 38, 76, 152, 384)
 GRID = (0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0)
 REGS = (0.0001, 0.001, 0.01)
+PARENT = "43edc03cd891b508f08d9adc125c4d08a6fc1057835fd604f73a941dab567ff6"
+PREFIX = "415ed3cba4721c417e9a915e9d0c51c3922141e9ec952ef2f5fd870f86fe489f"
+REPAIRS = []
+
+
+def newton(x, y, penalty, check):
+    """Solve the identical summed binary loss with an unpenalized intercept."""
+    assert set(y) == {0, 1} and np.isfinite(x).all()
+    p = y.mean()
+    pre = np.linalg.cholesky(x.T @ x * (p * (1 - p)) + penalty)
+    b = np.zeros(x.shape[1])
+    b[0] = np.log(p / (1 - p))
+
+    def objective(v):
+        pred = x @ v
+        return np.logaddexp(0, pred).sum() - y @ pred + 0.5 * v @ penalty @ v
+
+    for i in range(80):
+        check()
+        h = expit(x @ b)
+        grad = x.T @ (h - y) + penalty @ b
+        error = np.max(abs(np.linalg.solve(pre, grad)))
+        if error < 1.0e-8 and np.isfinite(b).all():
+            return b, i, float(error)
+        step = np.linalg.solve((x.T * (h * (1 - h))) @ x + penalty, grad)
+        val = objective(b)
+        for scale in 0.5 ** np.arange(40):
+            candidate = b - scale * step
+            if objective(candidate) <= val - 1.0e-4 * scale * (
+                grad @ step
+            ) + 1.0e-12 * max(1.0, abs(val)):
+                b = candidate
+                break
+        else:
+            raise ArithmeticError("Newton line search failed")
+    raise ArithmeticError("Newton convergence failed")
+
+
+def solver_check(check):
+    rng = np.random.default_rng(2258)
+    x = np.column_stack((np.ones(500), rng.normal(size=(500, 38))))
+    x[:, 6] = x[:, 5]
+    y = (x[:, 1] + rng.normal(size=len(x)) > 1.6).astype(float)
+    changes = []
+    for lam in GRID:
+        p = np.diag(np.r_[0.0, np.full(38, lam)])
+        b, _, _ = newton(x, y, p, check)
+        ref = binary(x, y, p, check)
+        changes.append(float(abs(expit(x @ b) - expit(x @ ref)).max()))
+    assert max(changes) < 1.0e-6
+    return max(changes)
 
 
 def fit(x, y, test, reg, nonlinear, key, check):
@@ -22,7 +74,13 @@ def fit(x, y, test, reg, nonlinear, key, check):
         return predict(x, y, test, reg, key, check)
     z = np.column_stack((np.ones(len(x)), x))
     penalty = np.diag(np.r_[0.0, np.full(x.shape[1], reg)])
-    coeff = binary(z, y, penalty, check)
+    try:
+        coeff = binary(z, y, penalty, check)
+    except ArithmeticError as err:
+        if str(err) != "Unconverged train likelihood":
+            raise
+        coeff, steps, error = newton(z, y, penalty, check)
+        REPAIRS.append([key, reg, steps, error])
     return test @ coeff[1:] + coeff[0]
 
 
@@ -77,6 +135,22 @@ def effect(outcomes, g, layer):
 
 def run(w, root, check):
     check()
+    REPAIRS.clear()
+    old = root / "dec23a-b22"
+    assert (
+        lane.pin(old / "failed.json")
+        == "d07b26d5538876b141db9c3c2e567596ff1f3fac06130f4b129c61a8a700d720"
+    )
+    assert lane.pin(old / "r45_tp258_layers.py") == PARENT
+    assert lane.read(old / "released.json")["owner"] == lane.read(old / "owner.json")
+    for dep, h in lane.read(old / "plan.json")["scripts"].items():
+        if dep != "r45_tp258_layers.py":
+            assert lane.pin(Path(__file__).with_name(dep)) == h
+    work = root / "258-depth"
+    saved = sorted(work.glob("L*-F*.npz"))
+    assert [p.name for p in saved] == [f"L{1 + i // 5}-F{i % 5}.npz" for i in range(9)]
+    assert hashlib.sha256("".join(map(lane.pin, saved)).encode()).hexdigest() == PREFIX
+    delta_solver = solver_check(check)
     control = positive(check)
     parity, _ = fixture(check)
     # An adversarial change to the test design must not affect the training map.
@@ -140,15 +214,20 @@ def run(w, root, check):
     assert states.shape == (6369, 6, 384) and np.isfinite(states).all()
     work = root / "258-depth"
     work.mkdir(exist_ok=True)
-    key = hashlib.sha256(
-        (
-            enc["pin"]
-            + prior["predictions"]
-            + lane.pin(source)
-            + lane.pin(Path(__file__))
-            + lane.pin(Path(__file__).with_name("r45_capacity.py"))
-        ).encode()
-    ).hexdigest()
+
+    def binding(code):
+        return hashlib.sha256(
+            (
+                enc["pin"]
+                + prior["predictions"]
+                + lane.pin(source)
+                + code
+                + lane.pin(Path(__file__).with_name("r45_capacity.py"))
+            ).encode()
+        ).hexdigest()
+
+    old_key = binding(PARENT)
+    key = binding(lane.pin(Path(__file__)))
     specs = [("scores", 38)] + [
         (arm, rank) for arm in ["direct", "hybrid"] for rank in RANKS
     ]
@@ -175,7 +254,8 @@ def run(w, root, check):
                     check()
                     if j == 0 and layer > 1:
                         with np.load(work / f"L1-F{f}.npz", allow_pickle=False) as old:
-                            assert old["key"].item() == key
+                            assert old["key"].item() == old_key
+                            assert np.array_equal(old["idx"], idx[te])
                             values[te, j] = old["pred"][:, j]
                             coefs.append(old["params"][j].tolist())
                     else:
@@ -217,7 +297,10 @@ def run(w, root, check):
                     )
                 part.replace(path)
             with np.load(path, allow_pickle=False) as d:
-                assert d["key"].item() == key and np.array_equal(d["idx"], idx[te])
+                assert d["key"].item() == (old_key if path in saved else key)
+                assert (
+                    np.array_equal(d["idx"], idx[te]) and np.isfinite(d["params"]).all()
+                )
                 values[te], diag[te] = d["pred"], d["diag"]
                 maxcov = max(maxcov, float(d["cov"]))
             digests.append(lane.pin(path))
@@ -246,7 +329,13 @@ def run(w, root, check):
                 "gains": effect(stats, g, layer),
             }
         )
+    assert hashlib.sha256("".join(digests[:9]).encode()).hexdigest() == PREFIX
     return {
+        "prefix": PREFIX,
+        "oldBinding": old_key,
+        "solverCheck": delta_solver,
+        "repairs": REPAIRS.copy(),
+        "reused": 9,
         "eligible": True,
         "description": True,
         "control": control,

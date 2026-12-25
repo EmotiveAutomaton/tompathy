@@ -1,0 +1,10 @@
+# Round 45 · Do the confidence estimates explain losses?
+
+December 25, 2026. These are two new exploratory checks of already filed forecasts. The Community Alignment and local forum outcomes are known. An apparently weaker predictor might still choose the right side as often while assigning too much confidence to its errors. The [earlier scale check](SCALE_PLAN.md) tested a different set of Wikipedia networks. Use its fixed quarter-logit transformation here. No estimate chooses a temperature. No classifier, score or representation is refit.
+
+* **TP258-ext-menu-confidence** runs on Spark. Compare the simple and augmented models on [the same 350 menus](MENU_TRANSFER_PLAN.md), with 700 distinct raters. Each target is whether two choices differed. The primary contrast of this diagnostic is simple loss minus augmented loss with both sets of logits quartered.
+* **TP258-ext-temperature** stays on the workstation. Keep both directions of the [paired forum transfer](DEC25_ARCHIVE_PLAN.md) separate and compare all five arms with the plain meter. Results remain internal. Preserve the original CMV partitions in the paired resampling.
+
+Report paired changes in log loss, accuracy with half credit for exact ties, mean confidence on the predicted side, and confidence minus accuracy. Report the change from each original forecast to the quarter-strength forecast. A gain against a rival can occur when both fare worse than a 50% forecast. Show that reference too. Require sign preservation, parity with probability-based cross entropy, complement symmetry, a flat 50% fixture and perfect and reversed synthetic signals.
+
+Use 2,000 draws of whole independent menus or whole matched pairs with forecasts fixed. Menu raters and normalized texts were disjoint. Forum authors can recur. This limits interpretation of the pair intervals. Each unit should take under two minutes, with one existing counted CPU slot per host. These supplementary descriptions leave the five protected decisions, allowances and live defaults unchanged.

@@ -1,0 +1,124 @@
+{
+  "unit": "TP258-ext-swap",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b28",
+  "queuePin": "4cd370cfbd0e125310db9156a42dd9ddc6c9200f18a6e55a3eec168fcf2eec07",
+  "sourceReceiptPin": "bbe44830468653129efd0511ebef9c779d3a6653bb021b0e587f0172bc4e7fb6",
+  "seconds": 0.3929784297943115,
+  "aggregate": {
+    "bounds": [
+      [
+        0.0015463204341182259,
+        0.011091998555368498
+      ],
+      [
+        -0.0031184154988405125,
+        0.006284782169945566
+      ],
+      [
+        -0.0002739883647536628,
+        0.0002448250806070124
+      ],
+      [
+        -0.00027688338326079095,
+        0.0002227388283990173
+      ],
+      [
+        0.0017658242008887313,
+        0.0028204742372767437
+      ],
+      [
+        -0.000591173382327897,
+        0.008445957036074054
+      ]
+    ],
+    "draws": 2000,
+    "eligible": true,
+    "mean": [
+      0.006331971287618558,
+      0.0017711240713098276,
+      -9.822590777669113e-06,
+      -1.949500244186183e-05,
+      0.002285259813986462,
+      0.004066206476073958
+    ],
+    "order": [
+      "original",
+      "replace starting score",
+      "replace change",
+      "adjusted",
+      "start contribution",
+      "change contribution"
+    ],
+    "parity": 3.5914196963582334e-19,
+    "pins": [
+      "b59b8dba401581f090ee15ced347eb1c0f6f593b645b11cf778433354adf7142",
+      "e76943b7ef1d3b5c6460fcd49d6e04c0a64311ad6bd11801175d6e240c6be754"
+    ],
+    "rows": 6369,
+    "threads": 1418
+  },
+  "sheet": {
+    "question": "How much of the shift difference follows the starting score?",
+    "prediction": "Exploratory. If only the starting scores matter, exchanging the fitted changes should contribute zero.",
+    "source": "Winning Arguments (Tan et al., 2016). Matched saved logits from TP258-in-domain and TP258-order, tied to TP258-ext-within by both file digests.",
+    "size": "6,369 replies, 1,418 discussions and 3,901 writers. At least 11 writers in either outcome. Keep singleton predictions fixed.",
+    "columns": [
+      "Shift cost or contribution, nats per reply",
+      "Estimate",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "original",
+        0.006331971287618558,
+        0.0015463204341182259,
+        0.011091998555368498
+      ],
+      [
+        "replace starting score",
+        0.0017711240713098276,
+        -0.0031184154988405125,
+        0.006284782169945566
+      ],
+      [
+        "replace change",
+        -9.822590777669113e-06,
+        -0.0002739883647536628,
+        0.0002448250806070124
+      ],
+      [
+        "adjusted",
+        -1.949500244186183e-05,
+        -0.00027688338326079095,
+        0.0002227388283990173
+      ],
+      [
+        "start contribution",
+        0.002285259813986462,
+        0.0017658242008887313,
+        0.0028204742372767437
+      ],
+      [
+        "change contribution",
+        0.004066206476073958,
+        -0.000591173382327897,
+        0.008445957036074054
+      ]
+    ],
+    "headline": "Averaging the two orders of replacement attributed .002285 nats [.001766, .002820] to the starting prediction. The fitted change accounted for a larger point estimate of .004066 nats [−.000591, .008446], with an interval spanning zero.",
+    "prior": "Hold each additional logit fixed while exchanging the starting score, then exchange the added logit and retain the starting score. Both crossed sums are diagnostics. Rotate within each thread, averaging over all nonidentity shifts.",
+    "decision": "Changing the starting prediction accounts for part of the contraction. The size of the second contribution is uncertain. Preserve the original award and equal-cue comparisons.",
+    "limit": "Both fits changed their inputs and selected penalties. Separating them would require an independent, fixed-training comparison. This decomposition alone cannot assign causation to posting order.",
+    "verdict": "Description",
+    "gate": "Both diagonal shift costs reproduced within 1e-10. Identical starting scores and identical changes separately gave zero contribution on constructed controls. Both terms sum to the observed difference. Intervals use 2,000 paired discussion resamples.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

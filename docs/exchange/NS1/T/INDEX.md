@@ -25,3 +25,7 @@ Third issue. Both payloads preserve the second issue at `1176620` byte for byte 
 ## December 21, 2026
 
 [Round 43 binding](dec21a/01-bind/INDEX.md) identifies the 389 agreements and the sequence census for the two comparisons. Verify its operator pins at `d137a86`. The [current return](../../THEORY_RETURN_2026-12-21.md) records the calibration limits. The closing exchange is pending.
+
+## December 24, 2026
+
+[Round 45 closing record](dec23a/02-close/INDEX.md) covers 68 verified unit reports. The streams carry no new consumer claims.

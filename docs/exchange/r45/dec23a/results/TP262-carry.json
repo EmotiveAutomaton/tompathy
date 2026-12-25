@@ -1,0 +1,151 @@
+{
+  "unit": "TP262-carry",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b24",
+  "queuePin": "976fea4411241c149d44022db29d12e8968fab9722c9989f038632c3d80c146d",
+  "sourceReceiptPin": "6ed65fecbcfe6da6b094b0c0b1b0d7441aec2ea45defa1b893470258b0146446",
+  "seconds": 1.0610640048980713,
+  "aggregate": {
+    "arms": {
+      "ami": {
+        "eligible": true,
+        "results": {
+          "alignment": {
+            "bouts": 295,
+            "clusters": 31,
+            "eligible": true,
+            "estimate": [
+              -0.002383838243340139,
+              0.0006432186834124433
+            ],
+            "interval": [
+              [
+                -0.0057948538835842335,
+                0.00037663026501289713
+              ],
+              [
+                -0.07265870640445449,
+                0.0768184605488771
+              ]
+            ],
+            "meetings": 87,
+            "n": 670,
+            "speakers": 156
+          },
+          "oneSided": {
+            "bouts": 971,
+            "clusters": 33,
+            "eligible": true,
+            "estimate": [
+              -0.00016554929648576587,
+              0.018003627453373562
+            ],
+            "interval": [
+              [
+                -0.0008124763085922746,
+                0.0005361461326330146
+              ],
+              [
+                -0.033097830424206894,
+                0.07617625878580929
+              ]
+            ],
+            "meetings": 113,
+            "n": 1346,
+            "speakers": 178
+          },
+          "share": {
+            "bouts": 295,
+            "clusters": 31,
+            "eligible": true,
+            "estimate": [
+              -0.0020624300826823337,
+              0.090618407561326
+            ],
+            "interval": [
+              [
+                -0.014941253161122273,
+                0.007995357428584572
+              ],
+              [
+                0.0013116716440447114,
+                0.18416404642638975
+              ]
+            ],
+            "meetings": 87,
+            "n": 670,
+            "speakers": 156
+          },
+          "uptake": {
+            "eligible": false,
+            "reason": "insufficient disjoint support"
+          }
+        }
+      },
+      "icsi": {
+        "eligible": false,
+        "reason": "insufficient independent clusters"
+      }
+    },
+    "draws": 2000,
+    "eligible": true,
+    "privatePin": "77ddb58b100bc7b9dc4ce65fa0f3910e26edce6d83eabb905ce4d860725bf7d2"
+  },
+  "sheet": {
+    "question": "Does participation during laughter predict speaking share five to twenty minutes later?",
+    "prediction": "The participation measure should improve prediction beyond its baseline.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003). Time-aligned meeting annotations matched to the frozen speech projection.",
+    "size": "On AMI, both shared-bout comparisons cover 156 speakers in 31 components. The single versus shared comparison covers 178 speakers in 33 components. All reported arms clear the eleven-contributor floor. Proposal uptake lacked independent support.",
+    "columns": [
+      "Target",
+      "Bouts",
+      "Speaker observations",
+      "Meetings",
+      "Components",
+      "Gain in nats [95%]",
+      "Partial slope [95%]"
+    ],
+    "rows": [
+      [
+        "Word share",
+        295,
+        670,
+        87,
+        31,
+        "-0.002062 [-0.014941, +0.007995]",
+        "+0.090618 [+0.001312, +0.184164]"
+      ],
+      [
+        "Verbal alignment",
+        295,
+        670,
+        87,
+        31,
+        "-0.002384 [-0.005795, +0.000377]",
+        "+0.000643 [-0.072659, +0.076818]"
+      ],
+      [
+        "Single vs shared, word share",
+        971,
+        1346,
+        113,
+        33,
+        "-0.000166 [-0.000812, +0.000536]",
+        "+0.018004 [-0.033098, +0.076176]"
+      ]
+    ],
+    "headline": "Every held gain was negative and each interval crossed zero. Shared-bout speaking share had a positive partial slope, but held prediction fell by .002062 nats.",
+    "prior": "Adjust for earlier speaking behavior, word counts and elapsed time. The single-laugh comparison also adjusts for exposure share. Keep recurring speakers in one fold.",
+    "decision": "No contrast clears .005 nats with a positive lower bound. Retain the same-speaker earlier-window check.",
+    "limit": "Speech away from laughter is only a proxy for return to work. These data do not identify changes in status or intent.",
+    "verdict": "Description",
+    "gate": "Pooled simulated controls recovered 1,000/1,000 plants with 27/1,000 false calls. Five component folds, 2,000 paired whole-component draws. Verified source and saved windows. No independent fit replay.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

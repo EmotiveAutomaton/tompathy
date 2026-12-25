@@ -1,0 +1,112 @@
+{
+  "unit": "TP258-ext-within",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b26",
+  "queuePin": "153d46077036646cef8880d96878e5ba8e13a782f89ce2f6392e2cbed48e2205",
+  "sourceReceiptPin": "da42cd6916dbc2ba167d5960d2a72388c3e8954a80af22776e7fe63397059bd9",
+  "seconds": 0.38101696968078613,
+  "aggregate": {
+    "draws": 2000,
+    "eligible": true,
+    "estimate": [
+      0.006331971287618558,
+      -1.949500244186147e-05,
+      0.006351466290060414,
+      -0.013165919169227608,
+      3.220859333914832e-05
+    ],
+    "interval": [
+      [
+        0.0013186922962307895,
+        0.010967172009371409
+      ],
+      [
+        -0.0002725587919350015,
+        0.00023616544776916635
+      ],
+      [
+        0.001531594092365528,
+        0.010791098816926846
+      ],
+      [
+        -0.018090166739331642,
+        -0.008056697491232825
+      ],
+      [
+        -0.00023783431138544016,
+        0.000310090118751608
+      ]
+    ],
+    "labels": [
+      "original shift",
+      "equal controls shift",
+      "difference of shifts",
+      "original vs scores",
+      "equal controls vs scores"
+    ],
+    "parity": 0.0,
+    "pins": [
+      "b59b8dba401581f090ee15ced347eb1c0f6f593b645b11cf778433354adf7142",
+      "e76943b7ef1d3b5c6460fcd49d6e04c0a64311ad6bd11801175d6e240c6be754"
+    ],
+    "rows": 6369,
+    "threads": 1418
+  },
+  "sheet": {
+    "question": "Does the award comparison depend on which reply receives the extra prediction?",
+    "prediction": "If the information depends on reply identity then shifting should reduce held performance.",
+    "source": "Winning Arguments (Tan et al., 2016), TP258-in-domain and TP258-order. Both forecast file hashes verified on Spark.",
+    "size": "6,369 fixed replies in 1,418 threads, 3,901 writers. Each outcome has at least 11 writers. Keep singleton predictions unchanged.",
+    "columns": [
+      "Held difference, nats per reply",
+      "Estimate",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "Matching vs shifting",
+        0.006331971287618558,
+        0.0013186922962307895,
+        0.010967172009371409
+      ],
+      [
+        "Same, equal access to plain cues",
+        -1.949500244186147e-05,
+        -0.0002725587919350015,
+        0.00023616544776916635
+      ],
+      [
+        "Difference between contrasts",
+        0.006351466290060414,
+        0.001531594092365528,
+        0.010791098816926846
+      ],
+      [
+        "Hybrid vs scores",
+        -0.013165919169227608,
+        -0.018090166739331642,
+        -0.008056697491232825
+      ],
+      [
+        "Hybrid vs scores, equal cues",
+        3.220859333914832e-05,
+        -0.00023783431138544016,
+        0.000310090118751608
+      ]
+    ],
+    "headline": "Shifting the model change within a thread cost .006332 nats in the original comparison. With equal access to length, order and courtesy the cost was close to zero. The two shift contrasts differed by .006351 nats.",
+    "prior": "Average over every other donor in the thread. Change the entire hybrid-minus-scores logit, including coefficient changes. The earlier control moved only the orthogonal residual across discussions.",
+    "decision": "Keep the original negative result and the near-zero controlled result. A fixed change with and without the same plain cues would separate cue access from retuning.",
+    "limit": "The two recipes also use different shrinkage and selection. This contrast alone cannot isolate an effect of posting order.",
+    "verdict": "Description",
+    "gate": "Original gains match exactly. The shift fixture agrees with explicit rotations within 1e-12. Whole-thread bootstrap with 2,000 draws. The parent had zero score-only null calls and 1,000/1,000 middle-dose recoveries.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# Tier 4 · Template and echo tests
+
+These are the first two exploratory comparisons from the preflight review. Both run on the Spark CPU after its simulator bank. Use the original source receipts, no new reader, no allowance change. Estimated cost is minutes. Keep the registered leads unchanged.
+
+## TP255-ext-template
+
+December 24, before running the extension. The original dispatch dependency referred to joint eligibility over all sources. The registered template comparison is within each supported study. Bind the two original negative joint receipts by hash, require the passed support and calibration checks, and verify the released Study 3 estimate on exactly 800 independent study rows. Study 2 and the joint lead remain ineligible.
+
+The [repair study](../../r48/R45-TP255-v11-repair.md) found only .000896 nats on Study 3. Did repeated opening answers cross the ordinary participant folds? Normalize each first assistant answer to its case-folded word sequence, treating punctuation as a boundary. Make no substitutions for named entities or digits. Keep an identical sequence together even when scenarios differ. If any group recurs across scenarios, use the same global group for folding and resampling. Reuse the original ordinary respondent folds with their scenario strata. Add a scenario-held-out comparison across the four actual scenarios only as a sensitivity check if a separate design is commissioned. Four scenarios cannot support an eleven-cluster inference.
+
+Use a stable five-fold assignment by template. Require variation on the training side of every fold and at least eleven clusters per binary arm. Hold all rows and the original features fixed. Compare gains in repair likelihood, using the original Gaussian score and presenting the paired difference with 2,000 whole-template draws. Preserve scenario strata whenever no template crosses them. Withhold comparisons if fewer than eleven independent templates cross the old fold boundaries. Study 2 remains closed on the original support rule. No reclassification of the parent follows.
+
+## TP256-ext-echo
+
+The [483 PRISM menus](../../r48/R45-TP256-flipflop.md) yielded two pooled intervals spanning zero. Does explicit repetition in the answers account for the apparent cue? Keep the prompt, revision versus pressure classification, eligible menus, selected option, user keys and original ±1 candidate logits fixed. Mask in each answer the union of all contiguous runs of three or more words shared verbatim with its prompt, ignoring case and whitespace. Retain punctuation when deciding whether the span is verbatim. A mask is a barrier to phrase matching. Reapply the same acknowledgment rule. Require reproduction of all saved comparisons within 1e-10 and exact user order before comparing. Withhold the effect unless both changed and unchanged contributors have independent support of at least eleven users. Use 2,000 paired whole-user draws for the pooled contrasts against never and always. This tests lexical copying alone.

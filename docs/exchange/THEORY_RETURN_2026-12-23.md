@@ -1,8 +1,28 @@
 # Round 45 · December 23
 
-At 17:37 Pacific neither CPU lane is dry. W is encoding 1,714 matched Wikipedia pairs. Spark is comparing six saved MiniLM layers. Q104 holds the Spark GPU with 158 of 1,244 cases and 1,422 calls saved, zero invalid so far. W GPU had 5,344 MiB free at 15:47 Pacific, below the 7.5 GiB minimum, and remains unused.
+[December 24 continuation](THEORY_RETURN_2026-12-24.md)
+
+At 19:49 Pacific neither CPU queue is dry. W is extracting 72 more Wikipedia layers. Spark CPU is running the 18-method simulation. Spark GPU was running Q104 at the 19:20 check with 550 of 1,244 cases saved. W GPU remains unused.
 
 [Registration](r45/dec23a/REGISTRATION.md) · [Pre-score review](r45/dec23a/GPT_PREFLIGHT_REVIEW.md) · [Units and receipts](r45/dec23a/ROW_STATUS.md) · [Holm family](r45/dec23a/HOLM.json)
+
+## 19:49 Pacific · 51 verified unit reports
+
+**Do the 38 scores improve award prediction?** Across [six MiniLM layers](r48/R45-TP258-layers.md), none of the 12 full-width comparisons had a positive lower bound. In 6,369 replies from 1,418 threads, adding the score decomposition to a linear model cost between .000206 and .000864 nats per reply. Every linear interval included zero. The nonlinear comparison favored the direct embedding on layers 3, 5 and 6 by pointwise intervals. The [full grid](r45/dec23a/results/TP258-layers.json) includes all 378 contrasts. There is no selection of a winning layer or change to the transfer test.
+
+**Recovery and accounting.** At 19:43:43 Spark finished the remaining 21 folds. The original nine files matched byte for byte. All 30 archives passed integrity checks, with matching held indices and finite forecasts. The alternate solver handled eight training fits. Each met the stricter gradient requirement on the same objective. The new block used 1,282.53 seconds. Its exit, release, frozen code and ordered digests were verified before filing. The earlier failed block remains on record.
+
+**What is still running?** The next Spark CPU block started at 19:44:43. The meeting event and delayed-window receipts match both private artifact digests. They await the block’s exit and release before reporting. By 19:45:29 it had saved 40 of 1,200 simulated panels. This is a constructed diagnostic. Human trajectories stay closed. The Wikipedia comparison waits for the W caches. The [template and copying tests](r45/dec23a/LANGUAGE_CONTROLS.md) join the [residual and timing tests](r45/dec23a/EXTENSION_METHODS.md) in Tier 4. All four passed synthetic fixtures. One fixture initially mistook a two-option log probability difference of one for two. Correcting its expected value left the scoring rule intact.
+
+## 19:43 Pacific · 50 verified unit reports
+
+**How much of Wikipedia is ready?** [Four frozen encoders](r48/R45-TP258-wiki.md) produced 74 layers on 3,428 conversations in 1,714 reciprocal pairs. All 1,716 batches passed the [order and hash audit](r48/R45-TP258-wiki-audit.md). Of 4,566 distinct opening speakers, 652 recur across folds. Holdout applies to pairs. Three [additional checkpoints](r48/R45-TP258-motive-bind.md) each have 24 layers. W started extracting them at 19:27:25. [The comparison](r45/dec23a/WIKI_GRID.md) waits for all three caches. These checks give no motive estimates.
+
+**When does a random signal look convincing?** The [joint display test](r48/R45-TP260-deep.md) called 16 of 1,000 simulated null panels positive. Stranger pairing alone called 34, rotation 56 and signed permutation 54. The joint count clears the limit of 50. The last two individual counts exceed it. This completes the five expanded control banks and two numerical checks of Tier 1. The earlier speaker recovery miss stands. A draft used an encoder record as the verdict label. The corrected label is “Calibration”. Counts and source receipt are unchanged.
+
+**What was recovered?** A training optimizer rejected a fit at 17:44:47. [The recovery note](r45/dec23a/B22_RECOVERY.md) records the nine complete folds, the loss of work inside the unfinished fold and the stricter solver check. The fresh Spark CPU block began at 19:22:20. It retained the objective, splits and grid, verified the nine hashes and passed the original stopping point. The last GPU check covered 4,950 calls with zero invalid cases so far. Q104 uses the same model as generator and judge. Partial counts cannot establish an independent preference.
+
+**Next comparisons.** The [meeting windows](r45/dec23a/CARRY_PLAN.md) use time-aligned laughter annotations and a separate check for independent meeting groups. The [18-method comparison](r45/dec23a/MATRIX_PLAN.md) uses simulated trajectories only. Changing the future left the constructed prefix features unchanged. The common Student-t density agreed with its reference. The [paired timing and residual controls](r45/dec23a/EXTENSION_METHODS.md) passed their code fixtures and await Tier 4. No allowance change or new Holm result.
 
 ## 17:37 Pacific · 46 verified unit reports
 

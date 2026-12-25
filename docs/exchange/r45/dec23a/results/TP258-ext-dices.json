@@ -1,0 +1,102 @@
+{
+  "unit": "TP258-ext-dices",
+  "pacificDate": "2026-12-25",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b29",
+  "queuePin": "cdc7fb4a0f15ccfd705ae4f9f12220e3a1cb529f1c82d61efbf8b135ef7f8620",
+  "sourceReceiptPin": "da4a1633ef0d3473afaf34d0046da0666b1b58359b91c51aa3305d6b21d890eb",
+  "seconds": 50.00445890426636,
+  "aggregate": {
+    "batchCount": 33,
+    "batches": "ec9318bbf9286c650fc6b2279b58e24da92eafdfc35b667c744e8b52f6b13175",
+    "cacheError": 0.0,
+    "clusters": 264,
+    "controls": [
+      0.0,
+      0.36608386951093513
+    ],
+    "delta": {
+      "base": 8.881784197001252e-16,
+      "need": 5.551115123125783e-16,
+      "worry": 0.0
+    },
+    "distinct": 38,
+    "eligible": true,
+    "heldPin": "c25109790715436a0e2dffde06c0d39937d014eef19d0da141cb5ed73d6dd6bd",
+    "marker": "fa26b4ae1bc894fd629e0b6844ba847e60fb2f838d8714d4e0f2c8b873a01f15",
+    "mean": 0.01988880638220902,
+    "n": 350,
+    "order": "ee9b29210bf92b874cb52adff7dd581282ae2cd560b0da7bcdc9990b49043152",
+    "parentPins": {
+      "TP258-distill": "5485869ccaf64561d2899f1f17f47803ba0f24fae9f6c7c1a7d249ee1c810b35",
+      "TP258-encode": "abf427d2f03a93989a525a9d4418d7bfe2de5826975ef047a60c39f91b82684d",
+      "TP258-heads": "e7d65aa12827ced0545d50da8488c89e32909f19e6c6ef77eab283e5ef60846f",
+      "TP266-dices": "aaf57a76c83f7a7574635b01e90e1d68c32795abd3d1dfeb71c7af2d53d6b59f"
+    },
+    "performance": {
+      "augmented": 0.10037936705714343,
+      "bounds": [
+        -0.002003146023404392,
+        0.00173213632352395
+      ],
+      "clusters": 264,
+      "draws": 2000,
+      "gain": -0.0002610264121421374,
+      "panelSizes": [
+        62,
+        61
+      ],
+      "simple": 0.10011834064500129
+    },
+    "raters": 123,
+    "signature": "8ad1e0f8e340b492a2ec2c4e15f0e7c33c5bee402e3ebb3a315757df7f05b142",
+    "varying": 38,
+    "planPin": "f93b4cf192716847cc095ea9b5765a1628e9b5753c5e93e741eead6569942297",
+    "operatorPin": "b925217c7c62a4e8a62943e367b4392b2df44748a4bea5e9364cf5e316b94080",
+    "checkPin": "2f3bfa6a79c10af3670d231fd0f98267e8518a41365d19f1788b143e9252c1bc"
+  },
+  "sheet": {
+    "question": "Do the 38 saved scores predict disagreement on new DICES items?",
+    "prediction": "Exploratory follow-up to TP258-distill and TP266-dices. Test whether scores learned elsewhere improve on a simple response description.",
+    "source": "[DICES-350](https://github.com/google-research-datasets/dices-dataset), Google LLC and the DICES authors, CC BY 4.0. We derived response scores and pair disagreement from the local R47 projection.",
+    "size": "350 items in 264 connected text groups. All 43,050 whole-conversation ratings retained. Split 123 raters into disjoint groups of 62 and 61, both above the 11-person minimum. Train on four text folds in one panel and test the fifth fold in the other, in both directions.",
+    "columns": [
+      "Model",
+      "Loss in nats",
+      "Gain in nats",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "Simple",
+        "0.1001183",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "Simple plus 38",
+        "0.1003794",
+        "-0.0002610",
+        "-0.0020031",
+        "+0.0017321"
+      ]
+    ],
+    "headline": "All 38 scores worked on Spark. They showed no clear improvement over response length and punctuation. The full-panel disagreement rate reproduced at 1.989%.",
+    "prior": "Raters evaluated the whole conversation. The predictors used only the reply and disagreement was uncommon.",
+    "decision": "The DICES part can run on Spark. Preserve the MultiPref host boundary and leave the original five decisions unchanged.",
+    "limit": "A technical transfer does not validate the scores as measures of a speaker’s state. The interval excludes refitting.",
+    "verdict": "Description",
+    "gate": "All 38 scores varied and were distinct. Cached-score error was zero. The largest singleton versus batch difference was below 1e-14. One known null gave zero gain and one plant gave .36608 nats. These are implementation checks. The threshold for further study was .005 nats with a positive lower bound. Two thousand paired draws resampled text groups and raters within panels, keeping forecasts fixed.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md",
+      "docs/exchange/r45/dec23a/DICES_TRANSFER_PLAN.md",
+      "scripts/r45_tp258_ext_dices.py",
+      "scripts/check_r45_tp258_ext_dices.py"
+    ]
+  }
+}

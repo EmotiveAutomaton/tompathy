@@ -1,0 +1,75 @@
+{
+  "unit": "TP260-deep",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w13",
+  "queuePin": "2e80f8b39ed9588f279eb293cc0598478b7456fd0fbe08c5c922249150ea192c",
+  "sourceReceiptPin": "e98750bfa0431459dec9df9781ecbbabfd070cc19a10e4ba5509cf84fe15ebae",
+  "seconds": 5.9912989139556885,
+  "aggregate": {
+    "eligible": true,
+    "falseBoth": 16,
+    "marginals": [
+      34,
+      56,
+      54
+    ],
+    "newFalseBoth": 14,
+    "newMarginals": [
+      27,
+      44,
+      44
+    ],
+    "panels": 1000
+  },
+  "sheet": {
+    "question": "How often does the display pass two controls on random signals?",
+    "prediction": "Require the joint threshold and report each marginal rate.",
+    "source": "TP260-cal. Fixed display operator and synthetic null panels.",
+    "size": "1,000 independent panels of 32 simulated sessions each, including 800 fresh panels. No human contributor cells.",
+    "columns": [
+      "Control",
+      "New false /800",
+      "Pooled false /1,000",
+      "Rate 95%"
+    ],
+    "rows": [
+      [
+        "Joint",
+        14,
+        16,
+        "[0.009, 0.024]"
+      ],
+      [
+        "Stranger",
+        27,
+        34,
+        "[0.023, 0.046]"
+      ],
+      [
+        "Rotation",
+        44,
+        56,
+        "[0.043, 0.071]"
+      ],
+      [
+        "Signed permutation",
+        44,
+        54,
+        "[0.041, 0.068]"
+      ]
+    ],
+    "headline": "The joint screen called 16 of 1,000 nulls positive. Rotation alone called 56 and signed permutation 54.",
+    "prior": "Pair the same null streams with unrelated sessions and rotate or permute the coordinates. Count each individual comparison separately.",
+    "decision": "The joint rate clears the 50/1,000 ceiling. Neither marginal rotation rate clears it. Retain the speaker gate.",
+    "limit": "Random-signal controls cannot demonstrate alignment with the right human speaker.",
+    "verdict": "Calibration",
+    "gate": "Intervals use 2,000 draws with replacement of the 1,000 binary panel decisions, conditional on the generator. Check pooled counts against both receipts. Operator pin matched. The parent fixture saw zero prefix changes in 100 replays. No human recovery test.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit": "TP256-ext-echo",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b25",
+  "queuePin": "7dcd233dc1769681d66d23d1585f2247ff9488a37dacd9570e807470743da256",
+  "sourceReceiptPin": "152219a6755f0ee427b5edbd7918070abe52396d761a0a1e2c65c480755568bb",
+  "seconds": 0.8205447196960449,
+  "aggregate": {
+    "eligible": false,
+    "parity": 0.0,
+    "pin": "3048bf7d57aa06d9f22df238ab06ba43eabfa34c278a6bbac354a7da50c7abd9",
+    "reason": "paired contributor floor"
+  },
+  "sheet": {
+    "question": "Could copied prompt wording drive the acknowledgment comparison?",
+    "prediction": "Compare masked with original gains against both constant responses.",
+    "source": "PRISM (Kirk et al., 2024). Mask exact sequences of three or more words shared with the prompt in each proposed response.",
+    "size": "483 fixed menus in 362 users. Original split and choice order preserved. Withhold small cells and their complements.",
+    "columns": [
+      "Measure",
+      "Result"
+    ],
+    "rows": [
+      [
+        "Original menu replay",
+        "Maximum absolute discrepancy 0"
+      ],
+      [
+        "Masked gain",
+        "Withheld"
+      ]
+    ],
+    "headline": "Removing copied wording did not leave sufficient independent support for the paired change comparison.",
+    "prior": "Only acknowledgment cues were rescored. The user request, choice, candidate menu and policy direction stayed fixed.",
+    "decision": "Retain the original uncertain comparison. Withhold both subgroup counts and the new gain.",
+    "limit": "Lexical copying alone cannot show whether an answer reversed its factual position.",
+    "verdict": "Could not say",
+    "gate": "Both paired controls recovered 200/200 plants with zero false calls by the constant policies. Exact menu replay passed. The eleven-user minimum for both changed and unchanged groups failed before bootstrapping, so no interval applies.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

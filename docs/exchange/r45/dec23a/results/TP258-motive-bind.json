@@ -1,0 +1,78 @@
+{
+  "unit": "TP258-motive-bind",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w13",
+  "queuePin": "2e80f8b39ed9588f279eb293cc0598478b7456fd0fbe08c5c922249150ea192c",
+  "sourceReceiptPin": "b1a4b6739c7728f2febda9c5e41392983cb5ba9302d81a9587242bee50af8590",
+  "seconds": 3.110523223876953,
+  "aggregate": {
+    "eligible": true,
+    "encoders": {
+      "achievement": {
+        "depth": 24,
+        "eligible": true,
+        "manifest": "dd9c07ba6c30f3787edacf888b6d96d7e2af594a191384a3436d889856be6271",
+        "revision": "97fb653e1e6291496a31fbe8407645e874382bd2",
+        "weights": "6e6d059b308d403809b6b7a3efff7b8b0702d9b6d266be6f9d56d9bb63e22b98",
+        "width": 1024
+      },
+      "affiliation": {
+        "depth": 24,
+        "eligible": true,
+        "manifest": "0b54b498e76bafbd44b8020bb3b3519791eac4f108ac7570fab06a0af669e37c",
+        "revision": "95f654a3caec23952d29847ac91575c75674f74e",
+        "weights": "69d452bc44aeef20b3739f4c37ebf47539dce13f09abb0b457b1d1c2f534cf45",
+        "width": 1024
+      },
+      "power": {
+        "depth": 24,
+        "eligible": true,
+        "manifest": "8f6cba98a8d881904834c52786218e244b323ce743fa3ba9d0d4e95201374bab",
+        "revision": "5cd02b6bdd143ffb8db0d223cfaa142edafdf2b3",
+        "weights": "208923dac2c8cc9ca874bf5e9f039e4963522c1d1d68120b9bf250ec84ee5dac",
+        "width": 1024
+      }
+    }
+  },
+  "sheet": {
+    "question": "Which installed motive encoders expose all required attention layers?",
+    "prediction": "Use existing local weights only.",
+    "source": "The Harmony Lab implicit motives RoBERTa-large releases. Locally pinned model manifests.",
+    "size": "Three local model folders. No human examples, clusters or contributor threshold.",
+    "columns": [
+      "Checkpoint",
+      "Layers",
+      "Width"
+    ],
+    "rows": [
+      [
+        "achievement",
+        24,
+        1024
+      ],
+      [
+        "affiliation",
+        24,
+        1024
+      ],
+      [
+        "power",
+        24,
+        1024
+      ]
+    ],
+    "headline": "All three checkpoints have 24 layers and 1,024 hidden units.",
+    "prior": "Verify every intake pin and inspect all query tensor dimensions directly.",
+    "decision": "Allow separate frozen passes on the identical opening roster.",
+    "limit": "Model metadata cannot show whether an encoder predicts motives or dialogue outcomes.",
+    "verdict": "Description",
+    "gate": "No hypothesis test or bootstrap for tensor inventories. Manifest and shape checks passed for each checkpoint.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

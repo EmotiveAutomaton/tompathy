@@ -6,6 +6,8 @@ essay text and image assets unless the owner explicitly requests edits.
 
 For study queues and completed results, apply the [project grind skill](.agents/skills/grind/SKILL.md), including its standing authority for result-driven follow-ups.
 
+The owner grants standing approval across all skills for routine prerequisite work under the [grind skill](.agents/skills/grind/SKILL.md#standing-authority-for-routine-prerequisites). Apply it proactively on every assignment, including equivalent future cases. Resolve and verify ordinary access, model, archive and internal handoff needs without renewed owner confirmation. Preserve specific restrictions, scientific checks, safety and data boundaries.
+
 ## Standing amendments, 25 October
 
 These are the engineering amendments requested by the October 25 engine packet.

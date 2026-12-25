@@ -1,0 +1,136 @@
+{
+  "unit": "TP251",
+  "pacificDate": "2026-12-25",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w19",
+  "queuePin": "c492a83a9f77eb867f3caf36be55f5ffc5d6ec56514078bbae6b98b429eb5400",
+  "sourceReceiptPin": "aba6a8b9de85ee35449d2ae7dc253044655222d806f2ef1f99437040e57c8947",
+  "seconds": 1182.0758504867554,
+  "aggregate": {
+    "actors": 24,
+    "batches": "0ca988a334cf3b54797ccfdc0a3c0c3b1535df69ee574a192f90fb61617dfa3d",
+    "controls": {
+      "flat": 0.5,
+      "planted": 96
+    },
+    "draws": 2000,
+    "eligible": true,
+    "engineering": true,
+    "fields": 22,
+    "heldPin": "9e9ce54a1b178fbb6a3470b4fc068f16619737d18937678169d4da3032a43618",
+    "n": 1344,
+    "pairs": 672,
+    "performance": {
+      "combined": {
+        "accuracy": 0.7492559523809523,
+        "bounds": [
+          -0.1347282201695939,
+          0.02347696407008646
+        ],
+        "gain": -0.050872299556152724,
+        "loss": 0.5855628172191525
+      },
+      "sound16": {
+        "accuracy": 0.6934523809523809,
+        "bounds": [
+          -0.07673539732156003,
+          -0.03429216990013725
+        ],
+        "gain": -0.05654993133188559,
+        "loss": 0.5912404489948854
+      },
+      "sound26": {
+        "accuracy": 0.7410714285714286,
+        "bounds": [
+          0.0,
+          0.0
+        ],
+        "gain": 0.0,
+        "loss": 0.5346905176629997
+      },
+      "wavlm": {
+        "accuracy": 0.7462797619047619,
+        "bounds": [
+          -0.1361282557382181,
+          0.01778036416213192
+        ],
+        "gain": -0.05506988387325355,
+        "loss": 0.5897604015362533
+      }
+    },
+    "pilot": 13.82825690000027,
+    "repeatExact": true,
+    "revision": "4c66d4806a428f2e922ccfa1a962776e232d487b",
+    "seconds": 1143.189316900054,
+    "signature": "19845b62bcd1981162db071b0632bc62270fac66b2cf4a446cd3328438fa6edc",
+    "source": "5d208e01632cc3e5242106fa2af3273e6dc5239fb8143131979ac74c4aa40657",
+    "weight": "3bb273a6ace99408b50cfc81afdbb7ef2de02da2eab0234e18db608ce692fe51",
+    "planPin": "f4ed61e5fab1f24ab5794672130b4678679697e82c175342884a9bf0aee0cafd",
+    "operators": {
+      "scripts/r45_tp251.py": "eae06cf1eec734dae4a50a9d6aef0ce7d56d036a75112dc1ee6c1e5b01a267d2",
+      "scripts/r45_tp258_ext_dices.py": "b925217c7c62a4e8a62943e367b4392b2df44748a4bea5e9364cf5e316b94080",
+      "scripts/r45_tp259_bind.py": "3d358e83975f53aa90ffd7a75f532cf62455e1790f53b2765afd8fab7876fa25",
+      "engine/tompathy_engine/serve/r45_voice.py": "7ed254d9d5761abeb37911739985e2e7abe2b563680effc32b797cc444517a08"
+    }
+  },
+  "sheet": {
+    "question": "Can a frozen speech encoder recover instructed delivery intensity from a new actor?",
+    "prediction": "Compare the frozen final-state mean with the deterministic sound baseline on identical clips.",
+    "source": "[RAVDESS](https://zenodo.org/records/1188976), Livingstone and Russo (2018), [PLOS ONE](https://doi.org/10.1371/journal.pone.0196391). Local research on the audio-only speech archive with [Microsoft WavLM-Base+](https://huggingface.co/microsoft/wavlm-base-plus/tree/4c66d4806a428f2e922ccfa1a962776e232d487b). Derived clip summaries and scores only.",
+    "size": "All 24 actors. Of 1,440 speech clips, 96 neutral clips lacked a strong counterpart. The remaining 672 matched pairs share actor, emotion, statement and repetition. Each actor appears in exactly one test fold. Use the same 1,344 clips for all four fits.",
+    "columns": [
+      "Input",
+      "Loss in nats",
+      "Accuracy",
+      "Gain over sound",
+      "95% interval"
+    ],
+    "rows": [
+      [
+        "Sound, 26 slots",
+        "0.534691",
+        "0.7411",
+        "+0.000000",
+        "[+0.000000, +0.000000]"
+      ],
+      [
+        "Frozen WavLM",
+        "0.589760",
+        "0.7463",
+        "-0.055070",
+        "[-0.136128, +0.017780]"
+      ],
+      [
+        "First 16 sound slots",
+        "0.591240",
+        "0.6935",
+        "-0.056550",
+        "[-0.076735, -0.034292]"
+      ],
+      [
+        "Sound plus WavLM",
+        "0.585563",
+        "0.7493",
+        "-0.050872",
+        "[-0.134728, +0.023477]"
+      ]
+    ],
+    "headline": "WavLM’s estimated gain over the sound baseline was -0.055070 nats per clip [-0.136128, +0.017780]. Positive values favor WavLM.",
+    "prior": "Of the 26 sound slots, 22 varied. The speech scripts and partner supplied no measured disfluency, conversational pace or load inputs. Four slots stayed at zero. The 16-slot sensitivity uses the first 16 of these features. Loudness and acted delivery are plausible shortcuts.",
+    "decision": "Keep this as an offline benchmark. TP259’s failed control stands. No change to serving or the protected family.",
+    "limit": "The label is the intensity instruction. It offers no independent evidence about feelings, masking, dialogue or real-time performance. The sound baseline is the available audio-only implementation, with no interaction channels measured.",
+    "verdict": "Description",
+    "gate": "Flat predictions .5 and 96 of 96 planted predictions correct. The frozen model reproduced its probe exactly. All 84 batches and all held forecasts verified. Training-fold standardization, fixed ridge and 2,000 paired whole-actor resamples of fixed forecasts. No admission threshold.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md",
+      "docs/exchange/r45/dec23a/DEC25_SUPPLEMENT.md",
+      "scripts/r45_tp251.py",
+      "scripts/r45_tp258_ext_dices.py",
+      "scripts/r45_tp259_bind.py",
+      "engine/tompathy_engine/serve/r45_voice.py"
+    ]
+  }
+}

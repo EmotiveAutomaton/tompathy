@@ -1,0 +1,45 @@
+{
+  "unit": "TP255-ext-template",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b25",
+  "queuePin": "7dcd233dc1769681d66d23d1585f2247ff9488a37dacd9570e807470743da256",
+  "sourceReceiptPin": "66a1e408a0afc79dfcd986b8a7a2020248295cc2fcb815b01256523ab88e8bd2",
+  "seconds": 0.2593879699707031,
+  "aggregate": {
+    "eligible": false,
+    "reason": "independent template or training support"
+  },
+  "sheet": {
+    "question": "Could repeated response templates explain the repair comparison?",
+    "prediction": "Compare original and grouped folds only on common supported rows.",
+    "source": "Cheng et al. (2026), Study 3 only. Original policy exposure, eligibility and outcome receipts bound by hash.",
+    "size": "800 distinct study rows in four scenario strata. The parent supported all five marks in Study 3 alone. Study 2 and the joint comparison remain closed.",
+    "columns": [
+      "Check",
+      "Disposition"
+    ],
+    "rows": [
+      [
+        "Original support",
+        "Study 3 only"
+      ],
+      [
+        "Template comparison",
+        "Insufficient support"
+      ]
+    ],
+    "headline": "The template comparison stopped before fitting. Its original row-level repair estimate of .000896 nats remains descriptive.",
+    "prior": "Require repeated opening templates across ordinary folds and both exposure levels in every training set after grouping.",
+    "decision": "Withhold the new comparison. The check combines template and training support and cannot identify which failed.",
+    "limit": "This leaves the sensitivity to repeated phrasing unresolved.",
+    "verdict": "Could not say",
+    "gate": "Require 11 independent repeating templates and at least 11 groups per exposure arm. Normalization and paired resampling fixtures passed. The Study 3 control had zero false calls per 100 in each null and 187/200 middle-dose recoveries. No new estimate or interval.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

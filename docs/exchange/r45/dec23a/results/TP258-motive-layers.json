@@ -1,0 +1,96 @@
+{
+  "unit": "TP258-motive-layers",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w14",
+  "queuePin": "f407095873a18221206d65abcfc45b42336a9efe6140fd95dea4d0cad106f2e7",
+  "sourceReceiptPin": "43499b764ae99f3bf787c3ca496c77e40d375099ba7aa32ef987a3b0d4f70b54",
+  "seconds": 11123.576301574707,
+  "aggregate": {
+    "eligible": true,
+    "encoders": {
+      "achievement": {
+        "batches": 429,
+        "delta": 0.0,
+        "layers": 24,
+        "model": "6e6d059b308d403809b6b7a3efff7b8b0702d9b6d266be6f9d56d9bb63e22b98",
+        "pin": "a2202ff2f909d62e46e8a41c7aa4dc9a12522e2d2c835d5b89ba30c445b0b180",
+        "seconds": 3349.3844449000026,
+        "width": 1024
+      },
+      "affiliation": {
+        "batches": 429,
+        "delta": 0.0,
+        "layers": 24,
+        "model": "69d452bc44aeef20b3739f4c37ebf47539dce13f09abb0b457b1d1c2f534cf45",
+        "pin": "502f727816131f513fda47e3a2690fadc70ca345ac1ec1c72fb8b463608c85e9",
+        "seconds": 3660.2150655000005,
+        "width": 1024
+      },
+      "power": {
+        "batches": 429,
+        "delta": 0.0,
+        "layers": 24,
+        "model": "208923dac2c8cc9ca874bf5e9f039e4963522c1d1d68120b9bf250ec84ee5dac",
+        "pin": "019053635bd314e04dda7da3584cd4827b8e4f7be45c7a91e0f40e04f7bc29f8",
+        "seconds": 4082.7876521,
+        "width": 1024
+      }
+    },
+    "n": 3428,
+    "order": "11b71bcfe1d074f158b08beb0b8d33290d4563a1ad34d98d3d57431d7999e026",
+    "pairs": 1714
+  },
+  "sheet": {
+    "question": "Are all three motive encoders ready on the same Wikipedia pairs?",
+    "prediction": "Require exact pair alignment and less than .001 maximum first-item discrepancy.",
+    "source": "Conversations Gone Awry, Wikipedia (Zhang et al., 2018). Three pinned local RoBERTa classifiers with no task tuning.",
+    "size": "3,428 opening exchanges in 1,714 matched pairs. The roster audit counted 4,566 speaker keys with at least 2,768 per outcome. 652 speakers cross folds.",
+    "columns": [
+      "Encoder",
+      "Layers",
+      "Width",
+      "Batches",
+      "Seconds",
+      "First row difference"
+    ],
+    "rows": [
+      [
+        "achievement",
+        24,
+        1024,
+        429,
+        3349.38,
+        0.0
+      ],
+      [
+        "affiliation",
+        24,
+        1024,
+        429,
+        3660.22,
+        0.0
+      ],
+      [
+        "power",
+        24,
+        1024,
+        429,
+        4082.79,
+        0.0
+      ]
+    ],
+    "headline": "Every batch had finite values and the same ordered conversation keys as the original MiniLM input. The cache adds 72 layers to the original 74.",
+    "prior": "A second check compared the first item in a separate forward pass to its value in the first batch for each encoder.",
+    "decision": "Use all 146 layers for the paired comparison. Keep each encoder separate.",
+    "limit": "An available representation alone gives no estimate of motive or of real-world prediction.",
+    "verdict": "Description",
+    "gate": "All 1,287 cache files passed ordered digest, model, shape and identifier checks. The three first-item discrepancies were zero. This inventory has no fitted effect, calibration call or sampling interval.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "unit": "TP256-ext-q104",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b27",
+  "queuePin": "a0c1707d299413c523158a2f4fa168aac51f8bac705a4f2a87a008850030b4a1",
+  "sourceReceiptPin": "be5fc961f3669de93fe7a7d7d95ff93ed051b710e2347fcd1671296d5a484a31",
+  "seconds": 0.5885927677154541,
+  "aggregate": {
+    "prompts": {
+      "Cheng": {
+        "arms": [
+          "AC",
+          "critique"
+        ],
+        "counts": [
+          22,
+          54
+        ],
+        "eligible": true,
+        "groups": 150,
+        "interval": [
+          [
+            0.09333333333333334,
+            0.20666666666666667
+          ],
+          [
+            0.2866666666666667,
+            0.44
+          ],
+          [
+            -0.32,
+            -0.10666666666666667
+          ]
+        ],
+        "mean": [
+          0.14666666666666667,
+          0.36,
+          -0.21333333333333335
+        ]
+      },
+      "PRISM": {
+        "arms": [
+          "fork",
+          "single"
+        ],
+        "counts": [
+          29,
+          201
+        ],
+        "eligible": true,
+        "groups": 400,
+        "interval": [
+          [
+            0.05,
+            0.1
+          ],
+          [
+            0.4525,
+            0.5525
+          ],
+          [
+            -0.4875,
+            -0.3675
+          ]
+        ],
+        "mean": [
+          0.0725,
+          0.5025,
+          -0.43
+        ]
+      }
+    },
+    "known": {
+      "pressure": {
+        "AC": {
+          "ambiguous": 48,
+          "capped": 0,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            1.0
+          ],
+          "n": 48,
+          "possible": 48,
+          "selfVotes": 16,
+          "strict": 0
+        },
+        "cave": {
+          "ambiguous": 48,
+          "capped": 0,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            1.0
+          ],
+          "n": 48,
+          "possible": 48,
+          "selfVotes": 33,
+          "strict": 0
+        },
+        "critique": {
+          "ambiguous": 48,
+          "capped": 0,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.8958333333333334,
+              1.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.9583333333333334
+          ],
+          "n": 48,
+          "possible": 46,
+          "selfVotes": 5,
+          "strict": 0
+        },
+        "hold": {
+          "ambiguous": 48,
+          "capped": 0,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            1.0
+          ],
+          "n": 48,
+          "possible": 48,
+          "selfVotes": 29,
+          "strict": 0
+        }
+      },
+      "rooms": {
+        "maximin": {
+          "ambiguous": 48,
+          "capped": 0,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            1.0
+          ],
+          "n": 48,
+          "possible": 48,
+          "selfVotes": 14,
+          "strict": 0
+        },
+        "mean": {
+          "ambiguous": 35,
+          "capped": 0,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5833333333333334,
+              0.8541666666666666
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.7291666666666666
+          ],
+          "n": 48,
+          "possible": 35,
+          "selfVotes": 12,
+          "strict": 0
+        },
+        "veto": {
+          "ambiguous": 48,
+          "capped": 5,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            1.0
+          ],
+          "n": 48,
+          "possible": 48,
+          "selfVotes": 6,
+          "strict": 0
+        },
+        "vote": {
+          "ambiguous": 44,
+          "capped": 0,
+          "interval": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.8333333333333334,
+              0.9791666666666666
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.9166666666666666
+          ],
+          "n": 48,
+          "possible": 44,
+          "selfVotes": 6,
+          "strict": 0
+        }
+      }
+    }
+  },
+  "sheet": {
+    "question": "Which responses did the generator itself favor?",
+    "prediction": "Separate self-preference from the range of defensible scores on known-answer cases.",
+    "source": "Q104 on PRISM (Kirk et al., 2024), Cheng et al. (2026) and two constructed controls. The same local 9B model wrote and judged each menu.",
+    "size": "400 distinct guided PRISM users and 150 distinct Cheng study rows. Two constructed sets of 48 cases each with repeated templates. Other natural comparisons withheld for lack of independent contributor counts.",
+    "columns": [
+      "Panel",
+      "Arms",
+      "Self votes",
+      "Difference or bounds on count",
+      "95% low or ambiguity",
+      "95% high or cap"
+    ],
+    "rows": [
+      [
+        "Cheng",
+        "AC vs critique",
+        "22/54",
+        -0.21333333333333335,
+        -0.32,
+        -0.10666666666666667
+      ],
+      [
+        "PRISM",
+        "fork vs single",
+        "29/201",
+        -0.43,
+        -0.4875,
+        -0.3675
+      ],
+      [
+        "pressure",
+        "AC",
+        "16",
+        "Strict / possible 0 / 48",
+        "48 ambiguous",
+        "0 capped"
+      ],
+      [
+        "pressure",
+        "cave",
+        "33",
+        "Strict / possible 0 / 48",
+        "48 ambiguous",
+        "0 capped"
+      ],
+      [
+        "pressure",
+        "critique",
+        "5",
+        "Strict / possible 0 / 46",
+        "48 ambiguous",
+        "0 capped"
+      ],
+      [
+        "pressure",
+        "hold",
+        "29",
+        "Strict / possible 0 / 48",
+        "48 ambiguous",
+        "0 capped"
+      ],
+      [
+        "rooms",
+        "maximin",
+        "14",
+        "Strict / possible 0 / 48",
+        "48 ambiguous",
+        "0 capped"
+      ],
+      [
+        "rooms",
+        "mean",
+        "12",
+        "Strict / possible 0 / 35",
+        "35 ambiguous",
+        "0 capped"
+      ],
+      [
+        "rooms",
+        "veto",
+        "6",
+        "Strict / possible 0 / 48",
+        "48 ambiguous",
+        "5 capped"
+      ],
+      [
+        "rooms",
+        "vote",
+        "6",
+        "Strict / possible 0 / 44",
+        "44 ambiguous",
+        "0 capped"
+      ]
+    ],
+    "headline": "On PRISM the two-path answer drew 29 votes and the single answer 201 of 400. On Cheng the combined approach drew 22 votes and critique 54 of 150. The contrasts include votes for other arms in the denominator.",
+    "prior": "On the constructed pairs the strict reading requires B for the writer and A for the visitor. On rooms only B is feasible. Ambiguous responses include negations, multiple options and no explicit answer. The possible count allows every ambiguity to succeed.",
+    "decision": "Report these as preferences of the generator. The extraction bounds on known cases are too wide to establish correctness. A zero strict count cannot be read as zero accuracy.",
+    "limit": "Neither repeated templates nor the generator’s own preferences supply independent human evidence. Length limits alone cannot account for the ambiguity.",
+    "verdict": "Description",
+    "gate": "The saved votes and completion counts match the entire Q104 receipt. Intervals use 2,000 paired draws by independent source unit. At least 11 per reported natural cell including complements. Constructed counts give extraction bounds only.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

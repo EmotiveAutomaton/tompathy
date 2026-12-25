@@ -1,0 +1,374 @@
+{
+  "unit": "TP258-ext-wiki38",
+  "pacificDate": "2026-12-25",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w21",
+  "queuePin": "5cbd9a960c7f7527c9774a6873473e3144460172834e771ebbbaba6c3cd25915",
+  "sourceReceiptPin": "7488fd731e97123258f353b861c18c30f8b6178a101407d876c20e725d3bba0d",
+  "seconds": 183.76750349998474,
+  "aggregate": {
+    "allPairs": {
+      "full": [
+        0.739776876402874,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hybrid": [
+        0.743617471205775,
+        -0.0038405948029008805,
+        -0.011220035299055272,
+        0.003445993640726941
+      ],
+      "plain": [
+        0.6874457705403857,
+        0.052331105862488514,
+        0.02540227311902391,
+        0.07927999230556015
+      ],
+      "rank38": [
+        0.6753105356020351,
+        0.06446634080083902,
+        0.04142326479873984,
+        0.08803394384586982
+      ],
+      "scores": [
+        0.6875837574772637,
+        0.05219311892561034,
+        0.027818940680319877,
+        0.07742838560193997
+      ]
+    },
+    "arms": [
+      "plain",
+      "scores",
+      "hybrid",
+      "rank38",
+      "full"
+    ],
+    "audit": {
+      "batchDelta": 4.76837158203125e-07,
+      "batches": "1b9bb5f69f4fa87b4017b6bffdbc3ac60ae77599240b227c8e2c8468270521d5",
+      "count": 215,
+      "seconds": 137.12827710006968
+    },
+    "cache": "bfb57ed455123200e0c2737cc0ae2f32852f8d6221172c591c7fba2355042317",
+    "controls": {
+      "fiveFold": 0.86,
+      "fixed": 4.440892098500626e-15,
+      "flat": 0.0,
+      "plant": 0.83125,
+      "swap": 1.7763568394002505e-15,
+      "targetInvariant": true
+    },
+    "draws": 2000,
+    "eligible": true,
+    "foldChecks": [
+      {
+        "clampError": 4.81385764583564e-16,
+        "covariance": 8.908218078539946e-16,
+        "penalties": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            1.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "refinements": [],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        },
+        "swap": 1.2212453270876722e-15
+      },
+      {
+        "clampError": 5.065392549852277e-16,
+        "covariance": 9.20599918209832e-16,
+        "penalties": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            1.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "refinements": [],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        },
+        "swap": 8.881784197001252e-16
+      },
+      {
+        "clampError": 7.91033905045424e-16,
+        "covariance": 7.499798800124397e-16,
+        "penalties": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            100.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "refinements": [],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        },
+        "swap": 1.1102230246251565e-15
+      },
+      {
+        "clampError": 7.494005416219807e-16,
+        "covariance": 8.939086030530292e-16,
+        "penalties": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            100.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "refinements": [],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        },
+        "swap": 1.7763568394002505e-15
+      },
+      {
+        "clampError": 8.153200337090993e-16,
+        "covariance": 1.0194569939408605e-15,
+        "penalties": {
+          "full": [
+            100.0,
+            0.0
+          ],
+          "hybrid": [
+            100.0,
+            100.0
+          ],
+          "plain": [
+            100.0,
+            0.0
+          ],
+          "rank38": [
+            100.0,
+            0.0
+          ],
+          "refinements": [],
+          "scores": [
+            100.0,
+            0.0
+          ]
+        },
+        "swap": 8.881784197001252e-16
+      }
+    ],
+    "heldPin": "1eb563c4b059e07ab4211e1d83f265d3120944296ae96154c45b5e46903af851",
+    "isolated": {
+      "full": [
+        0.7265962900334142,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hybrid": [
+        0.7334830884115815,
+        -0.006886798378167082,
+        -0.020844159474959482,
+        0.007259082505233572
+      ],
+      "plain": [
+        0.6884040705789918,
+        0.03819221945442255,
+        -0.01126701653755494,
+        0.08809479383892213
+      ],
+      "rank38": [
+        0.6681254801788781,
+        0.05847080985453623,
+        0.016443851629720497,
+        0.10186361602567334
+      ],
+      "scores": [
+        0.6804139198098097,
+        0.04618237022360472,
+        -0.00024804577874505603,
+        0.09561520875171563
+      ]
+    },
+    "isolatedPairs": 445,
+    "isolatedPeople": 1509,
+    "pairs": 1714,
+    "parameters": "c5167c61acbbb774dd6c2eb046d462b4c2187c7c5076c569140491eb6faf8874",
+    "parents": {
+      "TP258-cal": "b6999aaf609a5ef25bfcadf9c995f8f02f2c4c39299a3b6357dd49fe756480af",
+      "TP258-ext-speakers": "829df0a6f495c16af46889464b1d0cc064137d289aab61599c51e713d2f5edc7",
+      "TP258-wiki-audit": "47b9fc31d36fd6b8e621de5fe35e778aeaafb1990ce21a4d894088e5f80258f9",
+      "TP258-wiki-layers": "8f25ce02803bf16043412faef694eb015dd52316bf092d1d5216e85ff23aa32b"
+    },
+    "people": 4566,
+    "shift": [
+      0.005863407388398988,
+      -0.02115337389476897
+    ],
+    "signature": "1eee3aa6349f0666201488ea964896982473f9d18fe2a6623a3299387108b8d6",
+    "width": 38,
+    "planPin": "a31d8057b04277d8080f4e49fa93fc22b72f6320ec97c8ba4832abde417fab50",
+    "operators": {
+      "scripts/r45_tp258_ext_wiki38.py": "ef89f96276cbefce853ca8f8222c3a01ede1e3afffa1cead9661b6c5523fd8fa",
+      "scripts/r45_tp258_ext_dices.py": "b925217c7c62a4e8a62943e367b4392b2df44748a4bea5e9364cf5e316b94080",
+      "scripts/r45_awry_transfer.py": "9db199a5b42e3b72358bdd9d55bf9d6e851a1b222927ca9370de95a7d261d19c",
+      "scripts/r45_wiki_probe.py": "35fdd56c965422b8de820416e200817c8c3d058402443a192d3404be6c4e3320",
+      "scripts/r45_tp258_in_domain.py": "8389dec35ddf4308bb373e6f7b720d0c7244f6b69c84312df85395dc06dba6ba",
+      "scripts/r45_tp258_ext_speakers.py": "79d4cdabc8b275b76e13efa598f3cf1582d53087b29c78ce069e8573cdfa52c5",
+      "scripts/r45_tp266_multipref_dices.py": "f68aaa6fbb00f0c3195f231cad4522f0a9c606a0c6e51ba56269c00090e7fb14"
+    }
+  },
+  "sheet": {
+    "question": "Do 38 scores plus residuals improve prediction of later Wikipedia attacks?",
+    "prediction": "Use .005 nats and a positive lower interval limit as the descriptive reference for hybrid versus full.",
+    "source": "[Conversations Gone Awry, Wikipedia](https://convokit.cornell.edu/documentation/awry.html), Zhang et al. (2018). Use the two opening turns and the original fixed pair labels.",
+    "size": "1,714 reciprocal pairs and 4,566 opening speaker keys across five pair folds. The 445 pairs with no opening speaker in any other pair cover 1,509 keys. All released groups clear the contributor minimum.",
+    "columns": [
+      "Panel",
+      "Model",
+      "Loss",
+      "Gain over full",
+      "95% interval"
+    ],
+    "rows": [
+      [
+        "All",
+        "plain",
+        "0.687446",
+        "+0.052331",
+        "[+0.025402, +0.079280]"
+      ],
+      [
+        "All",
+        "scores",
+        "0.687584",
+        "+0.052193",
+        "[+0.027819, +0.077428]"
+      ],
+      [
+        "All",
+        "hybrid",
+        "0.743617",
+        "-0.003841",
+        "[-0.011220, +0.003446]"
+      ],
+      [
+        "All",
+        "rank38",
+        "0.675311",
+        "+0.064466",
+        "[+0.041423, +0.088034]"
+      ],
+      [
+        "All",
+        "full",
+        "0.739777",
+        "+0.000000",
+        "[+0.000000, +0.000000]"
+      ],
+      [
+        "Isolated",
+        "plain",
+        "0.688404",
+        "+0.038192",
+        "[-0.011267, +0.088095]"
+      ],
+      [
+        "Isolated",
+        "scores",
+        "0.680414",
+        "+0.046182",
+        "[-0.000248, +0.095615]"
+      ],
+      [
+        "Isolated",
+        "hybrid",
+        "0.733483",
+        "-0.006887",
+        "[-0.020844, +0.007259]"
+      ],
+      [
+        "Isolated",
+        "rank38",
+        "0.668125",
+        "+0.058471",
+        "[+0.016444, +0.101864]"
+      ],
+      [
+        "Isolated",
+        "full",
+        "0.726596",
+        "+0.000000",
+        "[+0.000000, +0.000000]"
+      ]
+    ],
+    "headline": "The estimated hybrid gain was -0.003841 nats [-0.011220, +0.003446]. A one-unit standardized RAGE perturbation changed mean predicted probability by +0.005863 with the residual fixed and -0.021153 after recomputing it.",
+    "prior": "Plain cues, 38 frozen scores, rank-38 projection, full representation and orthogonal hybrid. Hold pairs together and retain the original group-isolation sensitivity. Repeated people can widen uncertainty beyond pair intervals.",
+    "decision": "Retain the observation as a separate within-forum comparison. The original cross-source decision stands.",
+    "limit": "The isolated subset checks recurrence. The perturbations describe fitted model behavior. They cannot establish a cause of personal attacks or transfer to other communities.",
+    "verdict": "Description",
+    "gate": "Flat gain zero. The known-answer comparison recovered 83.12% of planted labels. Reversing pair order and changing held features preserved the required training controls. Fixed-residual shift errors were below 1e-8. Each interval uses 2,000 fixed-forecast whole-pair draws.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md",
+      "docs/exchange/r45/dec23a/WIKI38_PLAN.md",
+      "scripts/r45_tp258_ext_wiki38.py",
+      "scripts/r45_tp258_ext_dices.py",
+      "scripts/r45_awry_transfer.py",
+      "scripts/r45_wiki_probe.py",
+      "scripts/r45_tp258_in_domain.py",
+      "scripts/r45_tp258_ext_speakers.py",
+      "scripts/r45_tp266_multipref_dices.py"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# TP260-stream · From a request to a displayed event
+
+Written on December 24 before measurement, following the [signal check](../../r48/R45-TP260-cal.md) and [preflight](GPT_PREFLIGHT_REVIEW.md). A direct call to the acoustic operator skips request validation, state lookup and streaming back to the client. Does that boundary preserve the events byte for byte, and how long does it take inside one CPU process?
+
+Run on W at the next free counted CPU boundary after the Wikipedia study. Use the three pinned route sources, authenticated loopback addresses with an in-process ASGI client and invented words only. No listener, microphone, downloads or participant sessions. A construction check covers both encodings with sentinels. It is excluded from timing.
+
+Use 100 deterministic three-second sequences of 12 quarter-second frames at 16 kHz, alternating signed 16-bit and float32. Warm up once per encoding. Measure elapsed wall time from the single-frame request, including JSON encoding, through authenticated routing, cue extraction and the final response byte in memory. Exclude waveform creation, base64 preparation, inspection and clock-independent checks. Report p50, p95 and p99 in milliseconds by format and together. Retain all warm observations, including stalls. File a 95% interval for the pooled p95 with 2,000 whole-session resamples. A private ordered file holds the 100 by 12 timings, cuts and event digests. Recheck its digest, shapes, finiteness and percentiles before filing.
+
+Each incremental sequence must agree byte for byte with an identical replay and a single whole-sequence request. Change every word and waveform from a preselected later cutoff in a fourth request. Count any prefix changes and require at least one later change for each session. A discrepancy is an engineering finding. It must not be repaired by reporting a different subset.
+
+The 50 ms reference applies here only to the synthetic path. Network, rendering, speech recognition and learned projections are absent. This cannot qualify the full latency target, real-person specificity or the failed TP259 instrument. The [player](../../../../research/dec23a_voice_hud/README.md) remains research only. Estimated cost is under two minutes with one W CPU worker. No additional allowance.

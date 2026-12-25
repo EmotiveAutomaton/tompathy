@@ -1,0 +1,88 @@
+{
+  "unit": "TP258-wiki-audit",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-w13",
+  "queuePin": "2e80f8b39ed9588f279eb293cc0598478b7456fd0fbe08c5c922249150ea192c",
+  "sourceReceiptPin": "47b9fc31d36fd6b8e621de5fe35e778aeaafb1990ce21a4d894088e5f80258f9",
+  "seconds": 22.506361961364746,
+  "aggregate": {
+    "audit": {
+      "base": {
+        "batches": 429,
+        "pin": "1b18655c88c8159a91a72c8d3122c4750cc5ee02b222a8c0a1446ea78c2b3248"
+      },
+      "minilm": {
+        "batches": 429,
+        "pin": "bfb57ed455123200e0c2737cc0ae2f32852f8d6221172c591c7fba2355042317"
+      },
+      "qwen": {
+        "batches": 429,
+        "pin": "25a9c7f5760fd2a68ac9a1ab254cccc9110632772a28b9e1929a6321596edf0b"
+      },
+      "smol": {
+        "batches": 429,
+        "pin": "64dabc6c9108a40776e7a9e746e219e97a2f6e38613107d54701e13645329e12"
+      }
+    },
+    "delay": true,
+    "eligible": true,
+    "excluded": 0,
+    "foldSizes": [
+      370,
+      332,
+      341,
+      319,
+      352
+    ],
+    "pairs": 1714,
+    "pin": "de9dd6de5750b1057da7bebaee1f6b3e7dbaafe103222f40e03b7943de1db5f5",
+    "shared": 652,
+    "speakerMin": 2768,
+    "uniqueSpeakers": 4566
+  },
+  "sheet": {
+    "question": "Are opening pairs matched and disjoint by speaker across folds?",
+    "prediction": "Keep each reciprocal pair in one fold and report any repeated speakers.",
+    "source": "Conversations Gone Awry, Wikipedia (Zhang et al., 2018). Ordered opening exchange. TP258-wiki-audit independently checked the input and all batch pins.",
+    "size": "3,428 conversations in 1,714 matched pairs with 4,566 distinct opening speaker keys. At least 2,768 keys on each outcome. The unit is a pair.",
+    "columns": [
+      "Pair fold",
+      "Pairs"
+    ],
+    "rows": [
+      [
+        1,
+        370
+      ],
+      [
+        2,
+        332
+      ],
+      [
+        3,
+        341
+      ],
+      [
+        4,
+        319
+      ],
+      [
+        5,
+        352
+      ]
+    ],
+    "headline": "All 1,714 pairs have complementary labels. Of 4,566 opening speaker keys, 652 occur in more than one fold.",
+    "prior": "Reconstructed the two turns in order and verified all file hashes, dimensions, manifests, IDs, finite values and order before binding targets.",
+    "decision": "Preserve the paired split and complete response-delay field. Interpret only held conversations.",
+    "limit": "Speaker overlap prevents a claim of generalization to unseen speakers.",
+    "verdict": "Description",
+    "gate": "TP258-cal recorded 0/100 null calls on both contrasts and 100/100 medium recoveries. No outcome model in this inventory. Exact counts have no sampling interval.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

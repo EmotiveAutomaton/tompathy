@@ -1,0 +1,65 @@
+{
+  "unit": "TP262-bouts",
+  "pacificDate": "2026-12-23",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b24",
+  "queuePin": "976fea4411241c149d44022db29d12e8968fab9722c9989f038632c3d80c146d",
+  "sourceReceiptPin": "c4a1db66d281b504d9d569ad1bd145366e78c5c4c58b1bd5950238f0cec0c46e",
+  "seconds": 7.569186210632324,
+  "aggregate": {
+    "coverage": {
+      "ami": {
+        "bouts": 6221,
+        "components": 34,
+        "events": 9686,
+        "floor": true,
+        "meetings": 171,
+        "source": "1bfc7f99f39aec0774300471cbc1721ee3f9f76b511e537db5a8cd2fef1cdf0a",
+        "speakers": 189
+      },
+      "icsi": {
+        "components": 1,
+        "floor": false,
+        "source": "3a03e4db26c5ac987c2c422148be61e376d679012a21cf458e6d2284423e58b2"
+      }
+    },
+    "eligible": true,
+    "pin": "b8dd027299bf906e8b2fa766d4f504b2fc355591a0b43e06c18594ab33843dea"
+  },
+  "sheet": {
+    "question": "Which meetings support delayed comparisons after laughter?",
+    "prediction": "Merge overlapping events and gaps up to two seconds. Require 11 people and 11 components for a comparison.",
+    "source": "AMI (Carletta et al., 2005) and ICSI (Janin et al., 2003). Time-aligned meeting annotations matched to the frozen speech projection.",
+    "size": "AMI has 34 connected components. ICSI forms one connected component and fails the speaker support check. Suppress its event counts.",
+    "columns": [
+      "Corpus",
+      "Meetings with events",
+      "Speakers",
+      "Events",
+      "Bouts",
+      "Components"
+    ],
+    "rows": [
+      [
+        "AMI",
+        171,
+        189,
+        9686,
+        6221,
+        34
+      ]
+    ],
+    "headline": "AMI supplies 6,221 distinct bouts after deduplication and grouping. Its 189 linked speakers exceed the eleven-person minimum.",
+    "prior": "The earlier speech-only projection omits vocal events with no words. Read the dedicated event attributes and require a unique speaker on each channel.",
+    "decision": "Evaluate AMI separately. Hold ICSI out of the predictive comparison.",
+    "limit": "Two people laughing nearby does not establish agreement or the intention of either speaker.",
+    "verdict": "Description",
+    "gate": "Event timing and attribution fixtures passed. Artifact and source pins match. This coverage inventory has no estimated effect or interval.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

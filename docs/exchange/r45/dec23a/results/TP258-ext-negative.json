@@ -1,0 +1,87 @@
+{
+  "unit": "TP258-ext-negative",
+  "pacificDate": "2026-12-24",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b25",
+  "queuePin": "7dcd233dc1769681d66d23d1585f2247ff9488a37dacd9570e807470743da256",
+  "sourceReceiptPin": "be53c3ac1058674ee2b3f4d9d4bca4f0b8b01f69c9675207161f2777ed3ff4a7",
+  "seconds": 3.2714476585388184,
+  "aggregate": {
+    "clusters": 1418,
+    "draws": 2000,
+    "eligible": true,
+    "estimate": [
+      -0.013165919169227608,
+      -0.018917491239918198,
+      0.0057515720706905245
+    ],
+    "fields": [
+      "original-scores",
+      "random-scores",
+      "original-random"
+    ],
+    "interval": [
+      [
+        -0.01825687315756299,
+        -0.00823889328740169
+      ],
+      [
+        -0.021284176049939017,
+        -0.01668003825237197
+      ],
+      [
+        0.00045402701834636915,
+        0.010640271454751996
+      ]
+    ],
+    "maxLogitError": 0.0,
+    "moved": 5653,
+    "n": 6369,
+    "parentPin": "b59b8dba401581f090ee15ced347eb1c0f6f593b645b11cf778433354adf7142",
+    "rotations": 200
+  },
+  "sheet": {
+    "question": "Does pairing the residual with the right reply matter?",
+    "prediction": "An informative residual should lose predictive value under reassignment.",
+    "source": "Winning Arguments (Tan et al., 2016). Five thread folds from TP258-in-domain. The prediction rule and chosen penalties are frozen.",
+    "size": "6,369 replies from 3,901 writers in 1,418 threads, with at least 11 writers per outcome. Each rotation moved 5,653 replies, keeping unmatched thread lengths fixed.",
+    "columns": [
+      "Comparison in nats",
+      "Mean",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "Original minus scores",
+        -0.013165919169227608,
+        -0.01825687315756299,
+        -0.00823889328740169
+      ],
+      [
+        "Reassigned minus scores",
+        -0.018917491239918198,
+        -0.021284176049939017,
+        -0.01668003825237197
+      ],
+      [
+        "Original minus reassigned",
+        0.0057515720706905245,
+        0.00045402701834636915,
+        0.010640271454751996
+      ]
+    ],
+    "headline": "Correctly matched residuals beat reassigned residuals by .005752 nats per reply. The original hybrid still lost .013166 nats against the 38 scores alone.",
+    "prior": "Rotate the residual contribution among equal-size held threads inside each fold. Keep reply order and all score terms fixed. This can disrupt between-thread context as well as reply matching.",
+    "decision": "Test next whether a within-thread comparison retains the signal. The residual mining threshold is still unmet.",
+    "limit": "Better than a randomized predictor does not imply improvement over the simpler model or a transferable trait.",
+    "verdict": "Description",
+    "gate": "All original logits reproduced exactly. The expanded score-only null had zero false calls in 1,000 worlds and the middle signal recovered 1,000/1,000. Compare 200 rotations with 2,000 paired whole-thread draws conditional on those rotations. Exploratory interval.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

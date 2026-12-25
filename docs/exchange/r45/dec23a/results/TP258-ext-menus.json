@@ -1,0 +1,108 @@
+{
+  "unit": "TP258-ext-menus",
+  "pacificDate": "2026-12-25",
+  "baseCommit": "5fdeb7ecbb2a4dac74da4d4aa6b41366a3d5cd0a",
+  "packetPin": "8d85ded695107981ff4ca3013b6d715730152459ab1193d50d6401c15a1ac49f",
+  "reviewPin": "a6a1fa9872499a7400910216e9005c6a9c2e831595e3325ada91718c5e6306aa",
+  "block": "dec23a-b30",
+  "queuePin": "ff1b9ca3f8dcd282256bb7c05f96767d2d5fa0ff6c9d71501d95786d4d6520da",
+  "sourceReceiptPin": "254e5c9d1474ca06edb0423df6a866f752d8ca110e1e5a05b798dda1861d5d1d",
+  "seconds": 357.8433458805084,
+  "aggregate": {
+    "batchCount": 132,
+    "batches": "38224bf10626eddc36321e89d9322f654105453f6d733ee3c47643d06bc0b4f9",
+    "cacheError": 0.0,
+    "clusters": 350,
+    "controls": [
+      0.0,
+      0.36608386951093513
+    ],
+    "delta": {
+      "base": 4.440892098500626e-16,
+      "need": 5.551115123125783e-16,
+      "worry": 0.0
+    },
+    "distinct": 38,
+    "eligible": true,
+    "heldPin": "da8beb720c457abf3b514a0d6adc59b0610a55e9ebc2d2c7813e9ea1d25a10bc",
+    "marker": "47f9dbd1018bf03f126de9bcf801c11af182b9f7e3d3fa7c6967637fc052ac0f",
+    "mean": 0.5485714285714286,
+    "menuPin": "0d46e4deb17dc4776f13ee4cfe763ad610fcec4ff4f3a96512d953455e2849d2",
+    "n": 1400,
+    "order": "d085bd534b193ba22869b42b2162770d13df9c70ef0ba303639077b8d78636f3",
+    "parent": "da4a1633ef0d3473afaf34d0046da0666b1b58359b91c51aa3305d6b21d890eb",
+    "parentPins": {
+      "TP258-distill": "5485869ccaf64561d2899f1f17f47803ba0f24fae9f6c7c1a7d249ee1c810b35",
+      "TP258-encode": "abf427d2f03a93989a525a9d4418d7bfe2de5826975ef047a60c39f91b82684d",
+      "TP258-heads": "e7d65aa12827ced0545d50da8488c89e32909f19e6c6ef77eab283e5ef60846f",
+      "TP266-dices": "aaf57a76c83f7a7574635b01e90e1d68c32795abd3d1dfeb71c7af2d53d6b59f"
+    },
+    "performance": {
+      "augmented": 0.888075477056873,
+      "bounds": [
+        -0.3374082740210871,
+        -0.09947759607204075
+      ],
+      "draws": 2000,
+      "gain": -0.20582368928912884,
+      "simple": 0.6822517877677442
+    },
+    "pre": {
+      "different": 0.5532371979148767,
+      "items": 2928,
+      "raters": 2877
+    },
+    "raters": 700,
+    "signature": "51a63c67ede4c3e1598e7aefd3eba8426cdf2299766681149427f0dba26e5bd4",
+    "varying": 38,
+    "planPin": "f3e971320d2c3a5625447a1e00233742b9aa4450c691ae8a769dc87d8c54b382",
+    "operators": {
+      "scripts/r45_tp258_ext_menus.py": "86677e08a26af11ac6556588b08467681413e08dcad98cb147f509840bfad524",
+      "scripts/r45_frozen38.py": "5f5509d8decde01b72278add2be056190970df66c1455d9033c14930ec1da8a2",
+      "scripts/r45_tp258_ext_dices.py": "b925217c7c62a4e8a62943e367b4392b2df44748a4bea5e9364cf5e316b94080"
+    }
+  },
+  "sheet": {
+    "question": "Can the 38 scores predict disagreement about a menu of four replies?",
+    "prediction": "Following the DICES result, test whether variation in scores across answers improves prediction on a different task.",
+    "source": "[Community Alignment](https://huggingface.co/datasets/facebook/community-alignment-dataset), Meta and the Community Alignment authors, CC BY 4.0. We derived blinded menu features and a comparison of two first-turn choices per menu from the local R47 projection.",
+    "size": "Of 2,928 eligible first-turn menus, 350 were selected in seeded order. Across 1,400 replies and 700 distinct raters, no retained menu shared a rater or normalized prompt or reply with another retained menu. Five folds held out whole menus. All released groups clear 11 raters.",
+    "columns": [
+      "Model",
+      "Loss in nats",
+      "Gain in nats",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "Simple",
+        "0.6822518",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "Simple plus 38",
+        "0.8880755",
+        "-0.2058237",
+        "-0.3374083",
+        "-0.0994776"
+      ]
+    ],
+    "headline": "Two independent raters differed on 54.86% of selected menus. Adding score means and spreads to length and punctuation missed the descriptive improvement threshold.",
+    "prior": "Raters chose between complete menus. The models used only the four answers. Selecting disjoint raters and texts changes which menus contribute.",
+    "decision": "This verifies the second Spark branch. MultiPref has separate hosting and model requirements. The five original decisions stand.",
+    "limit": "This comparison cannot identify individual motives or isolate the effect of the higher disagreement rate across datasets.",
+    "verdict": "Description",
+    "gate": "All 38 scores varied. The largest discrepancy for single versus batch input was 5.6e-16. One constructed null gave no gain and one plant gave .36608 nats. Verified rater exclusion, duplicate handling, selection stability under changed votes and order invariance. The comparison required .005 nats and a positive lower bound. Intervals use 2,000 paired whole-menu draws with forecasts fixed.",
+    "files": [
+      "docs/exchange/r45/dec23a/REGISTRATION.md",
+      "docs/exchange/r45/dec23a/GPT_PREFLIGHT_REVIEW.md",
+      "docs/exchange/r45/dec23a/MENU_TRANSFER_PLAN.md",
+      "scripts/r45_tp258_ext_menus.py",
+      "scripts/r45_frozen38.py",
+      "scripts/r45_tp258_ext_dices.py"
+    ]
+  }
+}

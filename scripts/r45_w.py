@@ -68,7 +68,8 @@ def run(block, units):
         )
         guard()
 
-    with lease(sl, out, large=any(n.startswith(("TP258-cal","TP259-masked","TP258-encode")) for n in units), card="ToMpathy-" + block):
+    large_units = ("TP258-cal", "TP259-masked", "TP258-encode", "TP258-motive-layers", "TP258-wiki-layers")
+    with lease(sl, out, large=any(n.startswith(large_units) for n in units), card="ToMpathy-" + block):
         for name in units:
             check()
             dest = root / "results" / (name + ".json")
