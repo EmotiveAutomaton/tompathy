@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 import numpy as np
 import word_table_lane as lane
 from r46_bind import HARM, checked_file, dice_rows, key, menus, old
-from r46_dials import fit, fixture
+from r46_dials import fit, fixture, paired
 from r46_features import batchwrite, encode
 from r46_lock import seed
 
@@ -240,7 +240,7 @@ def run_panel(w, root, host, name, inputs, check):
     x, h, d, meta = encode(w, root, host, name, rows, check)
     parts = build(rows, x, h, d, name == "prism", turns)
     if name == "wiki":
-        parts = tuple(a[::2] - a[1::2] for a in parts)
+        parts = paired(parts)
     dest = root / "glass" / name
     reports = {}
     for target, y in labels.items():

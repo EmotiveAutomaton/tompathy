@@ -1,4 +1,4 @@
-Both CPUs and the Spark GPU are running. The workstation CPU was idle from 12:08 to 12:35 Pacific after a ZIP reader error. The workstation GPU stays reserved.
+Neither CPU lane was dry at 13:35 Pacific. The Spark GPU was generating responses. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
@@ -22,6 +22,14 @@ The registered comparison averages the losses of the Nash and cooperation-weight
 The expanded controls retain each bank’s original 200 panels. [Fairness](r48/R46-TP267-deep.md), [response](r48/R46-TP268-deep.md), [safety](r48/R46-TP269-deep.md) and [room interactions](r48/R46-TP271-deep.md) cleared their larger screens. [Voice recovered 641 of 1,000](r48/R46-TP270-deep.md) and the separate count check recovered 954 within one. These checks do not reopen the failed voice gate.
 
 ## Active work
+
+At 13:35 Pacific all three workers matched their recorded identities, code and leases. The workstation had saved 10,651 of 12,316 recordings. That leaves 13 Hilton–Moser clips and 1,652 longer Seamless recordings. Spark CPU had reached 4,832 of 7,797 texts in the CMV base encoder pass. Q105 had completed 642 of 2,831 prompts and 2,842 of 12,522 calls with no missing output. At that pace generation has roughly 12 hours left. G86 waits for the generator to unload.
+
+Before fitting the paired workstation panels, we [corrected the order of multiplication and subtraction](r46/dec26a/GLASS_PLAN.md) so that swapping a pair reverses its interaction score. Five software tests passed. A small synthetic interaction check remained below 80% and the full-size check cleared it. No study result or primary decision changed.
+
+### Workstation recovery
+
+The workstation CPU lane was idle from 12:08 to 12:35 Pacific after a ZIP reader error.
 
 At 12:40 Pacific the workstation had saved 9,924 of 12,316 recordings. A [ZIP reader repair](r46/dec26a/ACOUSTIC_SCOPE.md) preserved all 9,856 completed outputs and added 68 Hilton–Moser recordings. The first new artifact matched the source waveform at the failed boundary. This is the first engineering retry. It does not repeat the failed calibration or test any voice outcome.
 

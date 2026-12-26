@@ -21,11 +21,48 @@ def ridge(x, y, tr, grid=GRID, rank=None):
 
 
 def inputs(plain, solo, door):
+    if solo.ndim == 3:
+        # A matched pair is an ordered comparison of two full exchanges.
+        # Multiplying two differences instead would be even under reversal.
+        assert solo.shape[1:] == (2, 76) and door.shape == (len(solo), 2, 5)
+        interaction = door * solo[:, :, 38 + INTERACT]
+        both = np.concatenate((solo, door, interaction), axis=2)
+        return np.column_stack((plain, both[:, 0] - both[:, 1]))
     return np.column_stack((plain, solo, door, door * solo[:, 38 + INTERACT]))
+
+
+def paired(parts):
+    """Keep the two uncombined room and reply readings for each pair."""
+    plain, solo, d, hidden = parts
+    assert all(x.ndim == 2 and len(x) == len(plain) for x in parts)
+    assert len(plain) % 2 == 0
+    return (
+        plain[::2] - plain[1::2],
+        solo.reshape(-1, 2, 76),
+        d.reshape(-1, 2, 5),
+        hidden[::2] - hidden[1::2],
+    )
+
+
+def reverse_pair(parts):
+    plain, solo, d, hidden = parts
+    return -plain, solo[:, ::-1], d[:, ::-1], -hidden
 
 
 def path(features, y, tr, te, clamp=False):
     plain, solo, d, hidden = features
+    if solo.ndim == 3:
+        assert not np.any(tr & te)
+        # Give both orientations the same weight in training only. The held
+        # roster, its resampling unit and the number of scored pairs stay fixed.
+        n = int(tr.sum())
+        flipped = reverse_pair(tuple(v[tr] for v in features))
+        plain, solo, d, hidden = (
+            np.concatenate((a, b)) for a, b in zip(features, flipped, strict=True)
+        )
+        y = np.r_[y, 1 - y[tr]]
+        tr = np.r_[tr, np.ones(n, bool)]
+        te = np.r_[te, np.zeros(n, bool)]
     target = y[tr]
     mu = target.mean().clip(0.001, 0.999)
     assert target.shape == (tr.sum(),)
@@ -68,13 +105,29 @@ def path(features, y, tr, te, clamp=False):
         for var in [5, 3, 1, -1]:
             s = solo[te].copy()
             r = d[te].copy()
-            if var >= 0:
+            if s.ndim == 3:
+                if var >= 0:
+                    s[:, 0, 38 + var] += solo[tr, :, 38 + var].std()
+                else:
+                    r[:, 0, 2] += d[tr, :, 2].std()
+            elif var >= 0:
                 s[:, 38 + var] += solo[tr, 38 + var].std()
             else:
                 r[:, 2] += d[tr, 2].std()
             shift = (inputs(plain[te], s, r) - full[te]) / np.maximum(std, 1.0e-8)
             fixed = (shift @ beta) / TEMP[c]
             moved = (shift @ (beta - coef[1:] @ rr[:, b])) / TEMP[c]
+            if solo.ndim == 3:
+                # Check both derivatives against direct forecasts, including
+                # projection of the unmodified base vectors on the changed room.
+                new = (inputs(plain[te], s, r) - full[tr].mean(0)) / np.maximum(
+                    std, 1.0e-8
+                )
+                frozen = new @ beta - p[:, a]
+                changed = h[te] - coef[0] - new @ coef[1:]
+                direct = frozen + changed @ rr[:, b] - other[:, b]
+                np.testing.assert_allclose(fixed, frozen / TEMP[c], atol=1e-7)
+                np.testing.assert_allclose(moved, direct / TEMP[c], atol=1e-7)
             ok = (
                 (np.sign(fixed) == np.sign(moved))
                 & (np.abs(fixed) > 1e-12)

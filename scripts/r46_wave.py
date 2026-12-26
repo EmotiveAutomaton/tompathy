@@ -27,8 +27,21 @@ def compute(w, root, host, name, check, prior):
             )
         return compare(w, root, tail, check)
     if head == "TP271":
+        if tail == "private":
+            assert host == "W"
+            from r46_forums import compare as transfer
+
+            return transfer(w, root, check, prior)
         from r46_text import evaluate
 
+        if tail == "wiki":
+            assert host == "W"
+            from r46_forums import fixture
+
+            controls = fixture(check)
+            result = evaluate(w, root, host, tail, check, prior)
+            result["pairedFixture"] = controls
+            return result
         return evaluate(w, root, host, tail, check, prior)
     if name == "TP270-basins":
         from r46_geometry import compare

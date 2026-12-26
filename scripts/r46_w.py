@@ -79,7 +79,9 @@ def run(block, units):
 
     large_units = (
         "TP270-extract",
+        "TP271-wiki",
         "TP271-multi",
+        "TP271-private",
         "TP270-atlas",
         "TP271-atlas",
         "TP272-latency",
