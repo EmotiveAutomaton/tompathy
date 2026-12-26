@@ -14,6 +14,8 @@ The current extraction owns its lane until normal release. Reconcile its script 
 
 ## Spark
 
+After release and verification of TP271-spark, the [prepared CPU block](SPARK_CPU_PLAN.md) starts with the short TP271-ext-room check, then TP268-human and TP269-human. The latter two fit and verify prediction on recorded responses. They neither wait on nor inspect ongoing GPU output. The policy comparison using those models remains conditional on both GPU receipts.
+
 Keep the shared GPU owner through the full Q105 and G86 sequence. After exact terminal release, [the ledger check](../../../../scripts/r46_reconcile.py) reconstructs each request digest and checks all saved calls against both ledgers. It emits aggregate counts and digests only. The separately leased CPU can finish its reference-direction comparisons without access to GPU case outputs. A release marker with no eligible package does not open either external extension.
 
 ## Before filing TP271

@@ -40,6 +40,11 @@ def run(root, block):
         "Wrong lane",
     )
     lock.check(root, block, [w])
+    if set(plan["units"]) & {"TP271-ext-room", "TP268-human", "TP269-human"}:
+        require(
+            not gpu and lane.read(root / "room-parent.json") == plan["roomParent"],
+            "Missing or changed bank verification",
+        )
     os.umask(0o077)
     os.sched_setaffinity(0, {min(os.sched_getaffinity(0))})
     if os.getpriority(os.PRIO_PROCESS, 0) < 10:

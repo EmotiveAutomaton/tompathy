@@ -5,6 +5,11 @@ import word_table_lane as lane
 
 def compute(w, root, host, name, check, prior):
     head, tail = name.split("-", 1)
+    if head in ("TP268", "TP269") and tail == "human":
+        assert host == "B"
+        from r46_natural import prepare
+
+        return prepare(w, root, int(head[2:]), check, prior)
     if head == "TP267":
         from r46_panels import compare
 
@@ -27,6 +32,11 @@ def compute(w, root, host, name, check, prior):
             )
         return compare(w, root, tail, check)
     if head == "TP271":
+        if tail == "ext-room":
+            assert host == "B"
+            from r46_swap import run as swap
+
+            return swap(w, root, check, prior)
         if tail == "private":
             assert host == "W"
             from r46_forums import compare as transfer
