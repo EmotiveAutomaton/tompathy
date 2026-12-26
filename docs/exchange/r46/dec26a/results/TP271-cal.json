@@ -1,0 +1,74 @@
+{
+  "unit": "TP271-cal",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b02",
+  "queuePin": "7ed6f089c4b8fd38947131f0a343c05591c2742bae4b4ee281ab5ac2c3c14fa1",
+  "sourceReceiptPin": "9534a419bd543929de8a194307fe91febab3696fb42565466574f87489de0aa1",
+  "seconds": 131.30292201042175,
+  "aggregate": {
+    "bank": "a770cfe6dfdc372fb576927f6c99544f23f89c0674f668f4043dc450cdd89d44",
+    "diagnostics": {
+      "maxCov": 1.3352816709329855e-14,
+      "meanECE": 0.01777205761764308
+    },
+    "dose": [
+      0.2,
+      0.3,
+      0.35
+    ],
+    "eligible": true,
+    "nulls": [
+      0,
+      0
+    ],
+    "operator": "643f2fba0e89c0a27866f1de8933ecf80b0e49a067fc123a2edd445fd7d1dada",
+    "panels": 200,
+    "recovery": [
+      47,
+      200,
+      200
+    ],
+    "seconds": 131.2963991165161
+  },
+  "sheet": {
+    "question": "Can calibrated room interactions improve a prediction only when informative?",
+    "prediction": "Recover planted effects and reject null advantages.",
+    "source": "Constructed controls from the registered Round 46 operators.",
+    "size": "16,000 constructed observations per panel with three training folds and a disjoint validation panel.",
+    "columns": [
+      "Test",
+      "Condition order",
+      "Calls per 200"
+    ],
+    "rows": [
+      [
+        "Null trials",
+        "Solo truth, clustered style",
+        "0 / 0"
+      ],
+      [
+        "Planted trials",
+        "0.20 / 0.30 / 0.35 SD",
+        "47 / 200 / 200"
+      ],
+      [
+        "Seconds per panel bank",
+        "200 panels per condition",
+        131.296
+      ]
+    ],
+    "headline": "The calibration passed. Mean calibration error was 0.01777.",
+    "prior": "The synthetic interaction is known. The human room features still need independent anchors.",
+    "decision": "Keep the registered tests separate from their synthetic controls.",
+    "limit": "No observations from an evaluation fold enter the constructed effects.",
+    "verdict": "Description",
+    "gate": "Require 185 at .35, 170 at .30 and mean style-null calibration error below .03. At most 10 per null and 18 pooled in the first 200 panels. The larger reserve scales counts proportionally.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

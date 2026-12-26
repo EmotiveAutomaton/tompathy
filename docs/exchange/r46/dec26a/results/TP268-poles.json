@@ -1,0 +1,57 @@
+{
+  "unit": "TP268-poles",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b02",
+  "queuePin": "7ed6f089c4b8fd38947131f0a343c05591c2742bae4b4ee281ab5ac2c3c14fa1",
+  "sourceReceiptPin": "4b8bc9bdf77f72279285f3e776c0100571993fddbd185d9af8fdc30c2f0e9f74",
+  "seconds": 96.50914859771729,
+  "aggregate": {
+    "control": 89,
+    "controlN": 100,
+    "eligible": true,
+    "head": "7f5bfe1ff5ab5e4a0b93072bb7e1f54f73466ab01ade90fc2ad2c4041d12e7ae",
+    "multi": 82,
+    "reference": 400,
+    "roster": "7bf4b16d9ad05500cde237f723a1dd290cee032460d2c8eab3188d35ac1b26d0",
+    "routes": "c13a7142858aeec7d7228bab12033cf94d04816c8d558f99bf3a08f10e79e444",
+    "tau": 1.3308976992046306,
+    "total": 1198
+  },
+  "sheet": {
+    "question": "How often does the prompt reader choose one direct draft?",
+    "prediction": "Pre-score audit.",
+    "source": "PRISM and the four frozen TMP1 tag groups.",
+    "size": "Independent threshold set of 400 prompts, then 100 reserved factual-form prompts.",
+    "columns": [
+      "Quantity",
+      "Value"
+    ],
+    "rows": [
+      [
+        "Entropy cutoff",
+        1.330898
+      ],
+      [
+        "Single route among 100 controls",
+        89
+      ],
+      [
+        "Two routes across all 1,198 cases",
+        82
+      ]
+    ],
+    "headline": "89 of 100 controls took the direct route.",
+    "prior": "The factual screen uses question wording. It does not establish that every case is unambiguous.",
+    "decision": "Freeze the route and standpoint hashes before any generation.",
+    "limit": "The routing check does not score generated text.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

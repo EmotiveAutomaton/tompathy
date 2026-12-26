@@ -1,0 +1,97 @@
+{
+  "unit": "TP270-cal",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w03",
+  "queuePin": "3b18dac0f3e13e2346d50c001ada8b0bfbfcc6a164601a29dba7ca009dfc6081",
+  "sourceReceiptPin": "1dddfaa3c54cd02f19996ec08bcb26f9482812a8618dc7446f0a6ec5ffbb7285",
+  "seconds": 55.55586576461792,
+  "aggregate": {
+    "bank": "a3c3b97891ac40e9d911ffbbd330fabdb47dfad1bf23ffb94a59acd7a30f79ec",
+    "diagnostics": {
+      "estimatedK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        47,
+        44,
+        5,
+        1,
+        43,
+        3,
+        3,
+        45,
+        5,
+        4
+      ],
+      "kWithinOne": 190,
+      "plantedK": [
+        9,
+        10,
+        13,
+        16
+      ]
+    },
+    "dose": [
+      0.25
+    ],
+    "eligible": false,
+    "nulls": [
+      1,
+      0
+    ],
+    "operator": "b63549757cea419579069ab2913e5c07916247adb300e41a7606b53f5ac69d43",
+    "panels": 200,
+    "recovery": [
+      136,
+      190
+    ],
+    "seconds": 55.55031156539917
+  },
+  "sheet": {
+    "question": "Can the audio test recover both voice signal and basin count?",
+    "prediction": "Recover planted effects and reject null advantages.",
+    "source": "Constructed controls from the registered Round 46 operators.",
+    "size": "2,400 grouped voice observations and 900 ten-dimensional observations per constructed geometry.",
+    "columns": [
+      "Test",
+      "Condition order",
+      "Calls per 200"
+    ],
+    "rows": [
+      [
+        "Null trials",
+        "Pitch and gain nuisance, smooth continuum",
+        "1 / 0"
+      ],
+      [
+        "Planted trials",
+        "Voice at 0.25 SD / number of basins within one",
+        "136 / 190"
+      ],
+      [
+        "Seconds per panel bank",
+        "200 panels per condition",
+        55.55
+      ]
+    ],
+    "headline": "The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening.",
+    "prior": "Mixture recovery does not measure internal states. The voice test also needs sufficient sensitivity.",
+    "decision": "Hold the human test and dependent learned heads. Preserve the miss under its original identity.",
+    "limit": "No observations from an evaluation fold enter the constructed effects.",
+    "verdict": "Description",
+    "gate": "Require 185 voice recoveries and 170 basin recoveries. At most eight false voice calls. At most 10 per null and 18 pooled in the first 200 panels. The larger reserve scales counts proportionally.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "unit": "TP267-cal",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w02",
+  "queuePin": "d5a9c24230c434654efd2ac054315ac0c7895ca53a1537bb64ef4d9f12ebd36b",
+  "sourceReceiptPin": "df88b0d19d9e2413cd3a777f67342d999f2b9c6bb64ab5505da4470261276add",
+  "seconds": 6.784418344497681,
+  "aggregate": {
+    "bank": "5793e65ec6e4e14693eca528e83f19a7a466877683386cc8a3de57c822e8f1d7",
+    "diagnostics": {
+      "leaderZero": 0.19996000000000003,
+      "loudFlip": [
+        0.0,
+        0.07282999999999994,
+        0.22925999999999994,
+        0.24194999999999986,
+        0.23852000000000004,
+        0.24808000000000002
+      ]
+    },
+    "dose": [
+      0.2,
+      0.3,
+      0.35,
+      0.55
+    ],
+    "eligible": true,
+    "nulls": [
+      0,
+      0
+    ],
+    "operator": "ff3d3253b6056a060d4e075970873ffca22d0a6e3d2f67f490630229b9852c8a",
+    "panels": 200,
+    "recovery": [
+      199,
+      200,
+      200,
+      200
+    ],
+    "seconds": 6.302975416183472
+  },
+  "sheet": {
+    "question": "Does the room test detect a conflict on the majority leader?",
+    "prediction": "Recover planted effects and reject null advantages.",
+    "source": "Constructed controls from the registered Round 46 operators.",
+    "size": "500 four-member rooms per panel. The candidate spread is 0.35.",
+    "columns": [
+      "Test",
+      "Condition order",
+      "Calls per 200"
+    ],
+    "rows": [
+      [
+        "Null trials",
+        "Homogeneous, permuted",
+        "0 / 0"
+      ],
+      [
+        "Planted trials",
+        "0.20 / 0.30 / 0.35 / 0.55 SD",
+        "199 / 200 / 200 / 200"
+      ],
+      [
+        "Seconds per panel bank",
+        "200 panels per condition",
+        6.303
+      ]
+    ],
+    "headline": "The calibration passed. The majority leader was index zero in 20.00% of planted rooms at .35 SD.",
+    "prior": "A unanimous order cannot be overturned by multiplying a positive scale. The conflict arm measures separate amplification.",
+    "decision": "Keep the registered tests separate from their synthetic controls.",
+    "limit": "No observations from an evaluation fold enter the constructed effects.",
+    "verdict": "Description",
+    "gate": "Require 180 at .35 and 170 at .30. At most 10 per null and 18 pooled in the first 200 panels. The larger reserve scales counts proportionally.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

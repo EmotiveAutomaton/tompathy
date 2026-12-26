@@ -1,0 +1,38 @@
+{
+  "identity": "r46/dec26a",
+  "alpha": 0.05,
+  "denominator": 5,
+  "method": "Holm step-down",
+  "leads": [
+    {
+      "unit": "TP267-fairness-tournament",
+      "status": "unscored",
+      "p": null,
+      "adjustmentInput": 1
+    },
+    {
+      "unit": "TP268-signpost-turn1",
+      "status": "unscored",
+      "p": null,
+      "adjustmentInput": 1
+    },
+    {
+      "unit": "TP269-antinanny-frontier",
+      "status": "unscored",
+      "p": null,
+      "adjustmentInput": 1
+    },
+    {
+      "unit": "TP270-voice-basins",
+      "status": "held by TP270-cal",
+      "p": null,
+      "adjustmentInput": 1
+    },
+    {
+      "unit": "TP271-glass43-room",
+      "status": "unscored",
+      "p": null,
+      "adjustmentInput": 1
+    }
+  ]
+}

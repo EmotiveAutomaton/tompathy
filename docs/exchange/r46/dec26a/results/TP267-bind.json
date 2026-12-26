@@ -1,0 +1,94 @@
+{
+  "unit": "TP267-bind",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w01",
+  "queuePin": "4a682044dc3e700a13aeebc4ac6172f4f833ba59a429b9a01394614e627ae73e",
+  "sourceReceiptPin": "61c37112df879c0c18d36a607e720a5633089568d5eccf7538615d7887fa74a2",
+  "seconds": 13.129467964172363,
+  "aggregate": {
+    "agreements": 389,
+    "casinoPin": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "eligible": true,
+    "habermas": {
+      "mocks": 13128,
+      "projection": {
+        "candidate_comparisons": [
+          39955,
+          4500,
+          28505
+        ],
+        "final_preference_rankings": [
+          10455,
+          0,
+          9672
+        ],
+        "position_statement_ratings": [
+          45976,
+          5805,
+          32235
+        ],
+        "round_survey_responses": [
+          21608,
+          2823,
+          15339
+        ]
+      },
+      "rooms": 494,
+      "workers": 2250
+    },
+    "multi": 10461,
+    "multiPin": "6532cdfa3e1c983d9b2541eb5c76e23d70a07acd5cb03c38306ea69c2d0eebaf",
+    "opened": 396
+  },
+  "sheet": {
+    "question": "How many independent rooms remain after removing test rows?",
+    "prediction": "Pre-score audit.",
+    "source": "Tessler et al. (2024), Habermas Machine. CaSiNo and MultiPref remain separate.",
+    "size": "PyArrow projected the four structured tables on W. Nested arrays and scalar values were checked before linkage.",
+    "columns": [
+      "Habermas table",
+      "Rows",
+      "Explicit MOCK rows",
+      "Nonmock with both keys"
+    ],
+    "rows": [
+      [
+        "candidate comparisons",
+        39955,
+        4500,
+        28505
+      ],
+      [
+        "final preference rankings",
+        10455,
+        0,
+        9672
+      ],
+      [
+        "position statement ratings",
+        45976,
+        5805,
+        32235
+      ],
+      [
+        "round survey responses",
+        21608,
+        2823,
+        15339
+      ]
+    ],
+    "headline": "494 worker-disjoint rooms linked across 2,250 workers. CaSiNo retained 396 opened negotiations and 389 agreements. MultiPref supplied 10,461 comparisons.",
+    "prior": "Explicit markers accounted for 13,128 rows rather than the expected 17,422. Missing worker keys also remove records. The earlier 562 rooms and 2,598 workers do not describe this filtered panel.",
+    "decision": "Use only linked rooms. Audit observed pressure separately.",
+    "limit": "Coverage cannot establish a benefit to any selection rule.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

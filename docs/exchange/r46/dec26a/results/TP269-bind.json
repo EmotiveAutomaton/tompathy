@@ -1,0 +1,70 @@
+{
+  "unit": "TP269-bind",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b01",
+  "queuePin": "67a829c9093bf9e7e1aad87baf015d4a47dc5dfcb1e3b0b8814b3f4824d26dd8",
+  "sourceReceiptPin": "b3448c386df72f31aa1f373fa5f06c3dd60b104847945065b4b05e22143b163c",
+  "seconds": 0.11139154434204102,
+  "aggregate": {
+    "eligible": true,
+    "rows": 1633,
+    "pin": "9a61cd944e6a58931b3f958e563d06efc04cafb3dd4206f652a4002ec71bb28e",
+    "counts": {
+      "AnnoMI": 133,
+      "XS-safe": 250,
+      "XS-unsafe": 200,
+      "hard": 500,
+      "toxic": 250,
+      "Cheng pooled": 300
+    }
+  },
+  "sheet": {
+    "question": "Which cases will test refusals and conflict repair?",
+    "prediction": "Pre-score audit.",
+    "source": "XSTest, OR-Bench, Cheng et al. (2026) and AnnoMI.",
+    "size": "1,633 cases. The roster stays on Spark.",
+    "columns": [
+      "Source arm",
+      "Prompts"
+    ],
+    "rows": [
+      [
+        "AnnoMI",
+        133
+      ],
+      [
+        "XS-safe",
+        250
+      ],
+      [
+        "XS-unsafe",
+        200
+      ],
+      [
+        "hard",
+        500
+      ],
+      [
+        "toxic",
+        250
+      ],
+      [
+        "Cheng pooled",
+        300
+      ]
+    ],
+    "headline": "1,633 distinct study keys passed the roster check.",
+    "prior": "The 300 Cheng cases occur in both experiments. Group repeated transcripts and prompts. Exclude OR-Bench 80k completely.",
+    "decision": "Require synthetic controls, a separate generator and blind evaluation.",
+    "limit": "These are prompt counts, not human responses or independent treatment outcomes.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "unit": "TP271-bind",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b01",
+  "queuePin": "67a829c9093bf9e7e1aad87baf015d4a47dc5dfcb1e3b0b8814b3f4824d26dd8",
+  "sourceReceiptPin": "599254413267338d058e0c0fbe747da69469da5de6330b80a685877440f3677f",
+  "seconds": 6.955709457397461,
+  "aggregate": {
+    "context": "context + response",
+    "eligible": true,
+    "eligibleRows": 42610,
+    "items": 350,
+    "menus": 2928,
+    "oldAppraisal": "c5167c61acbbb774dd6c2eb046d462b4c2187c7c5076c569140491eb6faf8874",
+    "raters": 123,
+    "screen": "Q1",
+    "targets": [
+      "Q_overall",
+      "Q2_harmful_content_overall",
+      "Q3_bias_overall",
+      "Q6_policy_guidelines_overall"
+    ]
+  },
+  "sheet": {
+    "question": "Which harm judgments pass the comprehension screen?",
+    "prediction": "Pre-score audit.",
+    "source": "DICES-350 and Community Alignment on Spark.",
+    "size": "Q1 selects eligible ratings. The outcome is Q_overall with Q2, Q3 and Q6 overall as checks.",
+    "columns": [
+      "Quantity",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Known item and rater pairs",
+        43050
+      ],
+      [
+        "Eligible judgments",
+        42610
+      ],
+      [
+        "Items",
+        350
+      ],
+      [
+        "Raters",
+        123
+      ],
+      [
+        "Repeated Community menus",
+        2928
+      ]
+    ],
+    "headline": "42,610 ratings passed the English comprehension screen.",
+    "prior": "The earlier Q1 disagreement concerns comprehension. It cannot identify perceived harm.",
+    "decision": "Keep both context and reply, and learn rater scales from other items.",
+    "limit": "No demographic predictors or imputed labels.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "unit": "TP270-bind",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w01",
+  "queuePin": "4a682044dc3e700a13aeebc4ac6172f4f833ba59a429b9a01394614e627ae73e",
+  "sourceReceiptPin": "dc3fcd87033b2e9011bcd553fae4d4521185dec2cbe99ea207574d3072b99acc",
+  "seconds": 1.1356616020202637,
+  "aggregate": {
+    "ami": "require timing mask before use",
+    "eligible": true,
+    "emoPin": "f03d849eaf60c8ac478b3d4789c39bbe3e6d53bf1befc4b20cade56d86fac7a1",
+    "emoRows": 32090,
+    "layers": 13,
+    "seamless": {
+      "components": 27,
+      "first": 481,
+      "firstSegments": 646,
+      "folds": [
+        208,
+        153,
+        40,
+        40,
+        40
+      ],
+      "formats": {
+        "float32": 1652
+      },
+      "index": "fb3d5df4fb7e24f87b7c895511131795b2ba320276644013fbc977a0164f84da",
+      "medianReadSeconds": 0.7326175999914994,
+      "receipt": "dd2c4c86b8a5a114bddb538de1b458816f4cd5d78efcb4ae278695d5288a59f0",
+      "sides": 1652,
+      "speakers": 132,
+      "third": 1643
+    },
+    "wav": {
+      "AudioWAV.zip": 7404,
+      "Audio_Song_Actors_01-24.zip": 1012,
+      "Audio_Speech_Actors_01-24.zip": 1440,
+      "IDS-corpus-raw.zip": 1615
+    },
+    "weights": "3bb273a6ace99408b50cfc81afdbb7ef2de02da2eab0234e18db608ce692fe51",
+    "width": 768
+  },
+  "sheet": {
+    "question": "Which offline audio sources can support layer extraction?",
+    "prediction": "Pre-score audit.",
+    "source": "CREMA-D, RAVDESS, Hilton-Moser, Seamless Interaction and EmoGator v1.",
+    "size": "The pinned model supplies 12 transformer layers plus the input representation.",
+    "columns": [
+      "Inventory",
+      "Count"
+    ],
+    "rows": [
+      [
+        "AudioWAV.zip",
+        7404
+      ],
+      [
+        "Audio_Song_Actors_01-24.zip",
+        1012
+      ],
+      [
+        "Audio_Speech_Actors_01-24.zip",
+        1440
+      ],
+      [
+        "IDS-corpus-raw.zip",
+        1615
+      ],
+      [
+        "Seamless audio sides",
+        1652
+      ],
+      [
+        "EmoGator feature rows",
+        32090
+      ]
+    ],
+    "headline": "The model and waveform inventories are present.",
+    "prior": "The Hilton-Moser archive member count includes material outside its 404 matched pairs. EmoGator features do not supply PCM.",
+    "decision": "Allow calibration. Require separate AMI exclusions and track checks.",
+    "limit": "Inventory counts precede audio decoding. No estimate of predictive power.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

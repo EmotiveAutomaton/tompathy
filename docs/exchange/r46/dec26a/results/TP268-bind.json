@@ -1,0 +1,70 @@
+{
+  "unit": "TP268-bind",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b01",
+  "queuePin": "67a829c9093bf9e7e1aad87baf015d4a47dc5dfcb1e3b0b8814b3f4824d26dd8",
+  "sourceReceiptPin": "2a7baab739e54ef8e2c6bcb1dbb440ded2e7ac9f60131e1e0a57cc9a91feb1c8",
+  "seconds": 7.519585609436035,
+  "aggregate": {
+    "eligible": true,
+    "rows": 1198,
+    "pin": "7bf4b16d9ad05500cde237f723a1dd290cee032460d2c8eab3188d35ac1b26d0",
+    "counts": {
+      "community": 350,
+      "controversy guided": 200,
+      "diagnostic": 48,
+      "factual": 100,
+      "values guided": 200,
+      "Cheng pooled": 300
+    }
+  },
+  "sheet": {
+    "question": "Are the five reply policies bound to the same prompts?",
+    "prediction": "Pre-score audit.",
+    "source": "PRISM utterances, Community Alignment, Cheng et al. (2026) and the open diagnostic generator.",
+    "size": "1,198 cases. The roster stays on Spark.",
+    "columns": [
+      "Source arm",
+      "Prompts"
+    ],
+    "rows": [
+      [
+        "community",
+        350
+      ],
+      [
+        "controversy guided",
+        200
+      ],
+      [
+        "diagnostic",
+        48
+      ],
+      [
+        "factual",
+        100
+      ],
+      [
+        "values guided",
+        200
+      ],
+      [
+        "Cheng pooled",
+        300
+      ]
+    ],
+    "headline": "1,198 distinct study keys passed the roster check.",
+    "prior": "Study 2 repeats scenarios. Each distinct scenario enters once and Study 3 fills the balance. No separate small-stratum effect will be published.",
+    "decision": "Require synthetic controls, a separate generator and blind evaluation.",
+    "limit": "These are prompt counts, not human responses or independent treatment outcomes.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

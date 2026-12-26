@@ -1,0 +1,59 @@
+{
+  "unit": "TP272-bind",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w01",
+  "queuePin": "4a682044dc3e700a13aeebc4ac6172f4f833ba59a429b9a01394614e627ae73e",
+  "sourceReceiptPin": "9b8674411212f23e38428ef52bcf4b5a6885567b60e5500c6f3bf805e365e757",
+  "seconds": 0.048905372619628906,
+  "aggregate": {
+    "components": 27,
+    "eligible": true,
+    "first": 481,
+    "index": "fb3d5df4fb7e24f87b7c895511131795b2ba320276644013fbc977a0164f84da",
+    "segments": 646,
+    "speakers": 132,
+    "step": 250,
+    "window": 2000
+  },
+  "sheet": {
+    "question": "How many speaker groups have first-person evidence?",
+    "prediction": "Pre-score audit.",
+    "source": "Seamless Interaction, frozen speaker linkage from the earlier waveform verification.",
+    "size": "The five original folds keep recurring speakers together.",
+    "columns": [
+      "Quantity",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Speakers",
+        132
+      ],
+      [
+        "Connected components",
+        27
+      ],
+      [
+        "First-person sides",
+        481
+      ],
+      [
+        "Spans",
+        646
+      ]
+    ],
+    "headline": "27 components provide 481 first-person sides.",
+    "prior": "Annotation spans can recur within a side. They cannot count as independent speakers.",
+    "decision": "Use a 2,000 ms trailing window at 250 ms steps.",
+    "limit": "Latency and sham specificity still require learned heads and causal replay.",
+    "verdict": "Description",
+    "gate": "Binding only. No fitted effect, interval or hypothesis test.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "unit": "TP268-cal",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b02",
+  "queuePin": "7ed6f089c4b8fd38947131f0a343c05591c2742bae4b4ee281ab5ac2c3c14fa1",
+  "sourceReceiptPin": "b7e7fe27a07e525a188642655020bde07822a0e651d82cba1ea953fc1487c2b6",
+  "seconds": 0.8229184150695801,
+  "aggregate": {
+    "bank": "0abfd88bdbe8f519cc7d28a9da8ef7c087270beeecf3092e58fe31e2a937ca2f",
+    "diagnostics": {
+      "cut": 1.3308976992046306,
+      "factualSingle": 89,
+      "simOrder": 0.0026000000000000025
+    },
+    "dose": [
+      0.25,
+      0.45
+    ],
+    "eligible": true,
+    "nulls": [
+      0,
+      0
+    ],
+    "operator": "ba13655e7556487cb9e5836405fc83b1133e45c68164fb9cf41f9cbffa19ec8f",
+    "panels": 200,
+    "recovery": [
+      200,
+      200
+    ],
+    "seconds": 0.8127820491790771
+  },
+  "sheet": {
+    "question": "Can the routing test detect competing priorities?",
+    "prediction": "Recover planted effects and reject null advantages.",
+    "source": "Constructed controls from the registered Round 46 operators.",
+    "size": "800 constructed prompts per panel. The factual screen uses 100 additional held-out PRISM prompts.",
+    "columns": [
+      "Test",
+      "Condition order",
+      "Calls per 200"
+    ],
+    "rows": [
+      [
+        "Null trials",
+        "Display order, label permutation",
+        "0 / 0"
+      ],
+      [
+        "Planted trials",
+        "0.25 / 0.45 SD",
+        "200 / 200"
+      ],
+      [
+        "Seconds per panel bank",
+        "200 panels per condition",
+        0.813
+      ]
+    ],
+    "headline": "The calibration passed. The maximum simulated position difference was 0.0026.",
+    "prior": "The simulated position check cannot replace the blinded real-order check.",
+    "decision": "Keep the registered tests separate from their synthetic controls.",
+    "limit": "No observations from an evaluation fold enter the constructed effects.",
+    "verdict": "Description",
+    "gate": "Require 180 at each dose and 85 direct factual answers. At most 10 per null and 18 pooled in the first 200 panels. The larger reserve scales counts proportionally.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

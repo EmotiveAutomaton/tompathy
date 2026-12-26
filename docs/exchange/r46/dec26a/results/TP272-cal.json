@@ -1,0 +1,69 @@
+{
+  "unit": "TP272-cal",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w03",
+  "queuePin": "3b18dac0f3e13e2346d50c001ada8b0bfbfcc6a164601a29dba7ca009dfc6081",
+  "sourceReceiptPin": "fc15cf115079ff0cf9fe98ebcb9503760a3090cdad8cd4473b0879da50cf97e5",
+  "seconds": 2.991987705230713,
+  "aggregate": {
+    "bank": "b6c04bcacba4c317a2d0b130b11359b67f54455050e85ed8b52c72099c5cef47",
+    "diagnostics": {
+      "maxLeak": 0.0
+    },
+    "dose": [
+      0.25
+    ],
+    "eligible": true,
+    "nulls": [
+      0,
+      0
+    ],
+    "operator": "fb4fcd1d05fdcdcc2b1f76411ad4bdaad96ae54fe5f539438ad294a0dc16a77e",
+    "panels": 200,
+    "recovery": [
+      200
+    ],
+    "seconds": 2.4234135150909424
+  },
+  "sheet": {
+    "question": "Can future samples change an earlier frame?",
+    "prediction": "Recover planted effects and reject null advantages.",
+    "source": "Constructed controls from the registered Round 46 operators.",
+    "size": "64 synthetic calls per alignment panel. Separate audio and token prefix comparisons run every 250 ms.",
+    "columns": [
+      "Test",
+      "Condition order",
+      "Calls per 200"
+    ],
+    "rows": [
+      [
+        "Null trials",
+        "Yoked, shifted",
+        "0 / 0"
+      ],
+      [
+        "Planted trials",
+        "0.25 SD",
+        "200"
+      ],
+      [
+        "Seconds per panel bank",
+        "200 panels per condition",
+        2.423
+      ]
+    ],
+    "headline": "The calibration passed. Maximum measured prefix discrepancy was 0.",
+    "prior": "A successful prefix operator check does not establish the speed or specificity of learned heads.",
+    "decision": "Keep the registered tests separate from their synthetic controls.",
+    "limit": "No observations from an evaluation fold enter the constructed effects.",
+    "verdict": "Description",
+    "gate": "Require prefix deviation below 1e-7 and at most ten false calls per null. At most 10 per null and 18 pooled in the first 200 panels. The larger reserve scales counts proportionally.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

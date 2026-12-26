@@ -112,7 +112,7 @@ class Report:
             if self.code in ("R43-TP244", "R44-TP248-menu-demo")
             else ""
         )
-        if self.code.startswith(("R44-", "R45-")):
+        if self.code.startswith(("R44-", "R45-", "R46-")):
             sheet = self.details
             return f"""{preamble}# {self.code} · {self.question}
 
@@ -1805,6 +1805,7 @@ def build(s):
             *round41_reports(s, Report, root="docs/exchange/r43/", prefix="R43-"),
             *round41_reports(s, Report, root="docs/exchange/r44/", prefix="R44-"),
             *round41_reports(s, Report, root="docs/exchange/r45/", prefix="R45-"),
+            *round41_reports(s, Report, root="docs/exchange/r46/", prefix="R46-"),
             *blog_sentence_report(s),
             feature_delivery(s),
         ],

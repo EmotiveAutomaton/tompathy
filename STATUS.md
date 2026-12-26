@@ -1,5 +1,7 @@
 # ToMpathy status
 
+**December 26 · [Round 46](docs/exchange/THEORY_RETURN_2026-12-26.md).** [13 of 55 registered units filed](docs/exchange/r46/dec26a/ROW_STATUS.md). Six intakes and the frozen prompt routes are verified. Five initial control banks passed. The voice test recovered 136 of 200 signals against a required 185. The voice lead and dependent learned HUD remain held. No primary test has qualified. W GPU stays reserved.
+
 **December 25 · [Round 45 supplement](docs/exchange/THEORY_RETURN_2026-12-25.md).** [80 of 101 units filed (79%)](docs/exchange/r45/dec23a/SUPPLEMENT_STATUS.md), including six local reports. The workstation CPU queue emptied at 13:33:31 Pacific and the Spark CPU queue at 13:25:31 Pacific. Neither GPU has an eligible job. No runnable work remains. The 21 dependent units have no reliable completion date. [Outstanding dependencies](docs/exchange/r45/dec23a/PREREQUISITES_2026-12-25.md).
 
 **December 24, 15:55 Pacific · [Round 45 close](docs/exchange/r45/dec23a/CLOSE.md).** The ready list is empty. [68 of 91 units](docs/exchange/r45/dec23a/ROW_STATUS.md) have verified reports (75%). No runnable work remains and the 23 blocked units have no reliable ETA. Both GPUs are free of ToMpathy jobs. No primary test qualified. [Four final reports](docs/exchange/THEORY_RETURN_2026-12-24.md) cover the complete Wikipedia sweep, speaker isolation, confidence and synthetic streaming.
