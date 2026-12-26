@@ -1,10 +1,10 @@
-At 10:28 Pacific both CPU lanes and the Spark GPU were running. W GPU stays reserved. The archive index has no released R48 input yet.
+At 12:01 Pacific both CPU lanes and the Spark GPU were running. The workstation GPU stays reserved. Six archive releases have since passed intake checks.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**23 of 55 units filed (42%).** All six initial checks, all five expanded control banks and five fairness comparisons or stress checks have verified receipts. No primary has qualified. The runnable work may take about two days. Judge speed and the archive releases remain uncertain. There is no cutoff.
+**23 of 55 units filed (42%).** All six initial checks, all five expanded control banks and five fairness comparisons or stress checks have verified receipts. No primary has qualified. Allow about two more days for the currently eligible work. Judge speed and the remaining archive releases make a final date uncertain. There is no cutoff.
 
 ## First comparisons
 
@@ -22,6 +22,14 @@ The registered comparison averages the losses of the Nash and cooperation-weight
 The expanded controls retain each bank’s original 200 panels. [Fairness](r48/R46-TP267-deep.md), [response](r48/R46-TP268-deep.md), [safety](r48/R46-TP269-deep.md) and [room interactions](r48/R46-TP271-deep.md) cleared their larger screens. [Voice recovered 641 of 1,000](r48/R46-TP270-deep.md) and the separate count check recovered 954 within one. These checks do not reopen the failed voice gate.
 
 ## Active work
+
+At 12:01 the three workers matched their original process identities, script hashes and leases. The workstation had saved 7,404 CREMA-D, 1,440 RAVDESS speech and 557 song recordings. The remaining 2,915 include longer clips, so extrapolating from the short ones may understate the time. Spark CPU had reached 4,832 of 14,455 texts in the Community Alignment worry pass. These are feature counts only.
+
+Q105 had completed 344 of 2,831 prompts and 1,524 of 12,522 generation calls with zero missing outputs. Its measured pace suggests about 13 more hours of generation. G86 remains queued behind the verified unload. No judge result is available.
+
+The [archive checks](r46/dec26a/SOURCES.md) now cover one acoustic projection and five benchmark packages. Four also passed an independent Spark file check. TP273 and TP274 remain unfiled. A workstation preflight caught a missing pooling configuration in the compact TP58 runtime. The next block now reads the three original registered encoder folders and keeps the compact heads. All required hashes and the Wikipedia roster pin matched before scoring. The live blocks keep their original snapshots.
+
+### Earlier checks
 
 * Q105 began at 10:10 Pacific. Its 20-prompt pilot took 370.11 seconds, about 30.84 minutes per hundred. At 10:28 it had saved 58 of 2,831 prompts and 256 of 12,522 calls without missing output. At the pilot pace generation takes about 14½ hours in total. G86 waits in the same GPU queue for verified 9B unload. The 35B judge has no measured runtime yet.
 * W CPU had saved 961 of 12,316 recordings across the [outcome-free waveform plan](r46/dec26a/ACOUSTIC_SCOPE.md). No voice outcome, learned latency or speaker specificity was tested. The B CPU [reference-direction audit](r46/dec26a/GLASS_PLAN.md) began at 10:27. Its fixed directions cannot qualify the learned-room lead.

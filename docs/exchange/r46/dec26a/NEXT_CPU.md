@@ -2,6 +2,8 @@
 
 ## Workstation
 
+At noon, a check of the planned inputs caught a packaging difference. TP58 holds compact model files and the frozen heads. It omits encoder metadata and shares the base encoder with the need reader. The next worker uses the full original encoder folders from the November 22 registration and checks each file against that inventory, including the tokenizers. The three encoders, heads, Q21 receipt, appraisal parameters and Wikipedia pair keys passed this check. No test predictions were computed.
+
 The current extraction owns its lane until normal release. Reconcile its script and receipt hashes, check the native process and release, and verify the 12,316 private outputs before using them. Keep the original failed voice decision. The next work uses the same counted scheduler. There is no time or compute cutoff.
 
 * **TP271-wiki and TP271-multi** use the verified Spark calibration receipt `9534a419bd543929de8a194307fe91febab3696fb42565466574f87489de0aa1`. Apply the published [text protocol](GLASS_PLAN.md), including the isolated-speaker comparison. These are diagnostic directions. Preserve the feature banks for independently anchored room effects.

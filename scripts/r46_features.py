@@ -32,13 +32,22 @@ def pins(w, root, host, check):
         import week_spark as fit
 
         home, folder, q = fit.ROOT, fit.MODELS, fit.ROOT / "jobs/Q21"
+        encoders = {key: folder / key for key in ("base", "need", "worry")}
         f = old(root) / "258-appraisal.npz"
         assert lane.pin(f) == APP
         with np.load(f, allow_pickle=False) as z:
             ctr, coef, bias = (z[k] for k in ("center", "coef", "offset"))
     else:
+        assert host == "W"
         home = w.parent / "week-20261122"
         folder = home / "TP58-candidate-b/payload/models"
+        # TP58 ships the heads and a compact runtime. The full encoder
+        # inventories in week_register.py are still available on this host.
+        encoders = {
+            "base": w.parent / "readers/models/minilm",
+            "need": w.parent / "nine-channel/c0-b/rp-need-1/encoder",
+            "worry": w.parent / "trigger/export-worry-a/rp-worry-1/encoder",
+        }
         q = home / "verified-Q21-574e724abfde"
         a = lane.read(old(root) / "tp266-param-return.json")
         assert a["noRows"] and a["source"] == APP and a["bytes"] == 28096
@@ -67,7 +76,9 @@ def pins(w, root, host, check):
             "channels.npz",
         ):
             check()
-            assert lane.pin(folder / k) == h
+            key, _, rel = k.partition("/")
+            path = encoders[key] / rel if key in encoders else folder / k
+            assert lane.pin(path) == h
     assert all(k in files for k in ("worry.npz", "tags.npz", "channels.npz"))
     with np.load(q / "pride.npz", allow_pickle=False) as z:
         pride = z["theta"].ravel()
@@ -81,7 +92,7 @@ def pins(w, root, host, check):
             (c, expit(x @ pride[:-1] + pride[-1]), (x - ctr) @ coef + bias)
         )
 
-    return folder, files, channels
+    return folder, encoders, files, channels
 
 
 def batchwrite(dest, **kwargs):
@@ -100,7 +111,7 @@ def encode(w, root, host, name, rows, check):
     assert not torch.cuda.is_available()
     torch.set_num_threads(1)
     t = time.monotonic()
-    folder, files, channels = pins(w, root, host, check)
+    folder, encoders, files, channels = pins(w, root, host, check)
     vocab = dict.fromkeys([*ANCHORS, *[s for row in rows for s in row]])
     texts = sorted(vocab, key=len)
     lookup = {text: i for i, text in enumerate(texts)}
@@ -124,7 +135,7 @@ def encode(w, root, host, name, rows, check):
                 heads["need"] = expit(base @ z["weights"].T + z["bias"])
             model_pins["need"] = model_pins["base"]
             continue
-        checkpoint = folder / tag
+        checkpoint = encoders[tag]
         check()
         tok = AutoTokenizer.from_pretrained(
             checkpoint, local_files_only=True, trust_remote_code=False
