@@ -1,0 +1,38 @@
+"""Eligible primary analysis dispatch with host-specific inputs and source pins."""
+
+import word_table_lane as lane
+
+
+def compute(w, root, host, name, check, prior):
+    head, tail = name.split("-", 1)
+    if head == "TP267":
+        from r46_panels import compare
+
+        if host == "W":
+            assert tail in (
+                "habermas",
+                "casino",
+                "multipref",
+                "loud-stress",
+                "ext-floor",
+            )
+            assert prior("TP267-cal")["eligible"]
+        else:
+            assert tail == "panels" and prior("TP271-bind")["eligible"]
+            gate = lane.read(root / "TP267-proof.json")
+            assert (
+                gate["eligible"]
+                and gate["bank"]
+                == "5793e65ec6e4e14693eca528e83f19a7a466877683386cc8a3de57c822e8f1d7"
+            )
+        return compare(w, root, tail, check)
+    if head == "TP271":
+        from r46_text import evaluate
+
+        return evaluate(w, root, host, tail, check, prior)
+    if name == "TP270-extract":
+        from r46_audio import extract
+
+        assert host == "W" and prior("TP270-bind")["eligible"]
+        return extract(w, root, check)
+    raise ValueError("No admitted operator for " + name)

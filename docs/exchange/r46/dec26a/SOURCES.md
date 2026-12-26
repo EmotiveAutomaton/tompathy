@@ -1,0 +1,5 @@
+# December 26 · archive admission
+
+The DC-20261226-R48 readiness index dated 18:06:16 UTC listed no released sources at inspection (SHA-256 `791854a42aa5c8442b8d99c2c38e8e91634b0472ccbdfa9fae8388bc154a785a`). TP273 and TP274 wait for their individual releases. Check the named receipt, manifest, schema and timing files by exact size and digest. Require a matching engine readback for each Spark input. Never count two names for the same release as two datasets.
+
+The AMI metadata note (`8bbd463db7ff0dc755da9a6af6103e295bb208e9536b47286ba354a8ace9afd8`) and checksum record (`c5002ae57c1e148ceac5d60cdd0e4e97ed7bbfe880c24962e4519cd7a1c49e5d`) identify 11 warned tracks. Exclude channel 3 in TS3009c and all assigned channels in EN2002a, EN2002c and EN2003a. Exclude the four stereo tracks in ES2010d. Only parse checked mono PCM WAV. The two inventories cover 288 official and 394 supplementary files. The archive record does not certify recurrent-speaker components or extend the separate mirror permission. No supplementary audio is admitted by this note. Keep the 12,316-member waveform block independent of AMI.

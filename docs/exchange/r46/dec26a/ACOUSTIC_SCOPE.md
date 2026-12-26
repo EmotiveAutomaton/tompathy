@@ -1,0 +1,7 @@
+# Acoustic preparation after the voice miss
+
+TP270-cal recovered 136 of 200 planted voice effects at .25 SD. The 185 rule stands. Leave all human voice outcome folds closed, including supervised layer selection and voice judgments, and do not connect an unqualified head to the HUD. The separate constructed mixture check recovered the planted count within one in 190 of 200 panels. A count alone does not validate a channel interpretation. The 1,000-panel extension cannot alter either admission decision.
+
+TP270-extract is private feature preparation only. It reads the pinned waveform members without ratings or transcript judgments. Compute hidden states 0 through 12 in up to eight-second contiguous chunks, concatenate time before averaging, and retain temporal SD and half-to-half change. The 250 ms acoustic matrix has no lexical content. Inactive lexical slots are placeholders, never evidence of a missing event. No frame after the cutoff can enter a causal replay. These whole-waveform embeddings are offline only. Do not use them for the live latency claim.
+
+Expected named inventory excluding AMI is 7,404 CREMA-D, 1,440 speech and 1,012 song RAVDESS, 808 paired Hilton-Moser members and 1,652 Seamless sides. Exclude compressed inputs and unverified AMI tracks from this block. File any later eligible AMI addition separately. Do not open new held-out labels on the strength of an extraction receipt.

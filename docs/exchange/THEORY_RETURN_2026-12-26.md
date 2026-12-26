@@ -1,10 +1,36 @@
-At 10:08:38 Pacific the W and B CPU binding and control blocks had released. Spark GPU awaited the registered generation snapshot. W GPU reserved.
+At 10:28 Pacific both CPU lanes and the Spark GPU were running. W GPU stays reserved. The archive index has no released R48 input yet.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-The first 13 of 55 units have verified receipts, including every initial binding, the frozen prompt routes and all six 200-panel checks. No primary has qualified. Constructed recoveries measure test sensitivity only.
+**23 of 55 units filed (42%).** All six initial checks, all five expanded control banks and five fairness comparisons or stress checks have verified receipts. No primary has qualified. The runnable work may take about two days. Judge speed and the archive releases remain uncertain. There is no cutoff.
+
+## First comparisons
+
+The registered comparison averages the losses of the Nash and cooperation-weighted rules equally. Positive numbers favor that combination over summing the ratings. The 95% intervals use 2,000 resamples of held-out decisions. The samples and outcomes differ, so each row stands on its own.
+
+| Source | Gain in nats | 95% interval |
+| --- | ---: | ---: |
+| [Habermas](r48/R46-TP267-habermas.md) | +.01297 | −.02004 to +.04597 |
+| [MultiPref](r48/R46-TP267-multipref.md) | −.03281 | −.04697 to −.01923 |
+| [DICES overall](r48/R46-TP267-panels.md) | −.25275 | −.39523 to −.09757 |
+| [Community Alignment](r48/R46-TP267-panels.md) | +.00110 | −.02223 to +.02286 |
+
+[CaSiNo](r48/R46-TP267-casino.md) compares hypothetical deals to 389 actual agreements. Joint points fell by 1.46 for summation and 1.40 for Nash. The counterfactuals lack satisfaction ratings and declared individual alternatives. Pressure is missing for some rooms. The joint floor and endorsement criterion remains unavailable. Its Holm slot stays at one. [Scale sensitivity](r48/R46-TP267-loud-stress.md) is descriptive.
+
+The expanded controls retain each bank’s original 200 panels. [Fairness](r48/R46-TP267-deep.md), [response](r48/R46-TP268-deep.md), [safety](r48/R46-TP269-deep.md) and [room interactions](r48/R46-TP271-deep.md) cleared their larger screens. [Voice recovered 641 of 1,000](r48/R46-TP270-deep.md) and the separate count check recovered 954 within one. These checks do not reopen the failed voice gate.
+
+## Active work
+
+* Q105 began at 10:10 Pacific. Its 20-prompt pilot took 370.11 seconds, about 30.84 minutes per hundred. At 10:28 it had saved 58 of 2,831 prompts and 256 of 12,522 calls without missing output. At the pilot pace generation takes about 14½ hours in total. G86 waits in the same GPU queue for verified 9B unload. The 35B judge has no measured runtime yet.
+* W CPU had saved 961 of 12,316 recordings across the [outcome-free waveform plan](r46/dec26a/ACOUSTIC_SCOPE.md). No voice outcome, learned latency or speaker specificity was tested. The B CPU [reference-direction audit](r46/dec26a/GLASS_PLAN.md) began at 10:27. Its fixed directions cannot qualify the learned-room lead.
+* A training-only fixture exposed a matrix shape error before the panels. The repaired fixture passed. Block b03 stopped before launch because a local variable collision replaced its code payload with a receipt index. An explicit snapshot hash check now rejects that error before dispatch. Fresh b04 completed and released its lease. All initial outcomes stand.
+* The R48 archive index at 10:28 had zero ready entries. [Source checks](r46/dec26a/SOURCES.md) track the separate audio exclusions.
+
+## Initial checks
+
+Constructed recoveries measure test sensitivity only.
 
 | Instrument | False calls on two nulls | Main recovery per 200 | What follows |
 | --- | --- | --- | --- |
@@ -19,6 +45,6 @@ The first 13 of 55 units have verified receipts, including every initial binding
 
 [First response](r48/R46-TP268-bind.md) has 1,198 prompts and [safety](r48/R46-TP269-bind.md) has 1,633. The same 300 Cheng cases serve both. The order is 12,522 generated responses, full generator unload, then 5,662 blind panel calls in opposite display orders. No role can see the other's model identity. No user reaction is observed.
 
-The calibration banks took approximately .032, .004, .003, .278, .656 and .012 seconds per panel respectively, including their conditions. Per-100-prompt forecasts await the durable pilot. The two-day planning estimate is not a deadline.
+The calibration banks took approximately .032, .004, .003, .278, .656 and .012 seconds per panel respectively, including their conditions.
 
-The data team owns the optional R48 promotion and the exact AMI warning roster. Unverified tracks, sealed negotiations and internal-only reports remain outside the public analysis. The earlier seals are unchanged.
+The data team owns the optional R48 promotion. Unverified tracks, sealed negotiations and internal-only reports remain outside the public analysis. The earlier seals are unchanged.

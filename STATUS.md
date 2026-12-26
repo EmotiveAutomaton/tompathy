@@ -1,6 +1,6 @@
 # ToMpathy status
 
-**December 26 · [Round 46](docs/exchange/THEORY_RETURN_2026-12-26.md).** [13 of 55 registered units filed](docs/exchange/r46/dec26a/ROW_STATUS.md). Six intakes and the frozen prompt routes are verified. Five initial control banks passed. The voice test recovered 136 of 200 signals against a required 185. The voice lead and dependent learned HUD remain held. No primary test has qualified. W GPU stays reserved.
+**December 26 · [Round 46](docs/exchange/THEORY_RETURN_2026-12-26.md).** [23 of 55 registered units filed](docs/exchange/r46/dec26a/ROW_STATUS.md) (42%). At 10:28 Pacific the workstation CPU was extracting audio features. Spark was encoding both sides of text comparisons and running Q105 on its GPU. The fairness comparison lost on MultiPref and DICES. Its joint endpoint remains incomplete. Voice sensitivity missed in both the original and larger controls. The voice lead and learned HUD stay held. No primary qualified. W GPU stays reserved.
 
 **December 25 · [Round 45 supplement](docs/exchange/THEORY_RETURN_2026-12-25.md).** [80 of 101 units filed (79%)](docs/exchange/r45/dec23a/SUPPLEMENT_STATUS.md), including six local reports. The workstation CPU queue emptied at 13:33:31 Pacific and the Spark CPU queue at 13:25:31 Pacific. Neither GPU has an eligible job. No runnable work remains. The 21 dependent units have no reliable completion date. [Outstanding dependencies](docs/exchange/r45/dec23a/PREREQUISITES_2026-12-25.md).
 

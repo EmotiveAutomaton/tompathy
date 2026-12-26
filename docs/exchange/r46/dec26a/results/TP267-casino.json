@@ -1,0 +1,230 @@
+{
+  "unit": "TP267-casino",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w04",
+  "queuePin": "c211e6f51c4355384fb216bf6f4edeea26ffc2b8eef15b74ac54dc49310634e8",
+  "sourceReceiptPin": "6987ce0d9219afe5549fe49c169fc53f010a5f90f685bb6239a838e3c3319ae1",
+  "seconds": 5.340266227722168,
+  "aggregate": {
+    "actualBatna": false,
+    "arms": [
+      "sum",
+      "Schulze",
+      "floor",
+      "Nash",
+      "kind",
+      "KS"
+    ],
+    "beat": [
+      [
+        0.007712082262210797,
+        0.0,
+        0.017994858611825194
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.07197943444730077,
+        0.04627249357326478,
+        0.09768637532133675
+      ],
+      [
+        0.061696658097686374,
+        0.038560411311053984,
+        0.08740359897172237
+      ],
+      [
+        0.007712082262210797,
+        0.0,
+        0.017994858611825194
+      ],
+      [
+        0.07197943444730077,
+        0.04627249357326478,
+        0.09768637532133675
+      ]
+    ],
+    "change": [
+      [
+        -1.4601542416452442,
+        -1.820051413881748,
+        -1.1208226221079691
+      ],
+      [
+        -1.930591259640103,
+        -2.1362467866323906,
+        -1.7377249357326483
+      ],
+      [
+        -1.365038560411311,
+        -1.686439588688946,
+        -1.0719794344473008
+      ],
+      [
+        -1.4035989717223651,
+        -1.724935732647815,
+        -1.1027634961439592
+      ],
+      [
+        -1.588688946015424,
+        -1.8689588688946015,
+        -1.326478149100257
+      ],
+      [
+        -1.365038560411311,
+        -1.686439588688946,
+        -1.0719794344473008
+      ]
+    ],
+    "dyads": 389,
+    "eligible": true,
+    "factors": [
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      10.0
+    ],
+    "flip3": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "input": "f7f0e6d5304bb0867e130058af58761f3ab208c39a6427ec9f99c9f5fbd88da0",
+    "sweep": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "Do predicted offers improve both sides of a realized deal?",
+    "prediction": "The equal Nash and cooperation contrast should improve held-out loss and cut floor breaches.",
+    "source": "CaSiNo and the frozen pre-offer TP241 probabilities.",
+    "size": "389 agreements among 396 opened dialogues. Intervals resample dyads.",
+    "columns": [
+      "Decision",
+      "Strict Pareto share",
+      "Joint point change",
+      "Threefold flip rate"
+    ],
+    "rows": [
+      [
+        "sum",
+        "+0.00771 [+0.00000, +0.01799]",
+        "-1.46015 [-1.82005, -1.12082]",
+        "+1.00000 [+1.00000, +1.00000]"
+      ],
+      [
+        "Schulze",
+        "+0.00000 [+0.00000, +0.00000]",
+        "-1.93059 [-2.13625, -1.73772]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ],
+      [
+        "floor",
+        "+0.07198 [+0.04627, +0.09769]",
+        "-1.36504 [-1.68644, -1.07198]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ],
+      [
+        "Nash",
+        "+0.06170 [+0.03856, +0.08740]",
+        "-1.40360 [-1.72494, -1.10276]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ],
+      [
+        "kind",
+        "+0.00771 [+0.00000, +0.01799]",
+        "-1.58869 [-1.86896, -1.32648]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ],
+      [
+        "KS",
+        "+0.07198 [+0.04627, +0.09769]",
+        "-1.36504 [-1.68644, -1.07198]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ]
+    ],
+    "headline": "The raw sum changed joint points by -1.46015 [-1.82005, -1.12082]. Nash changed them by -1.40360 [-1.72494, -1.10276].",
+    "prior": "The point calculation uses the recorded priority order only after a proposal has been selected. A negotiation also depends on consent.",
+    "decision": "Report hypothetical changes. Keep the independent satisfaction criterion unmeasured.",
+    "limit": "Zero utility is a mathematical endpoint. It is not a stated alternative to agreement.",
+    "verdict": "Description",
+    "gate": "Mean log loss of the sum rule minus the two candidate losses averaged equally. Report 95% intervals from 2,000 draws. No component alone decides the five-test family.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

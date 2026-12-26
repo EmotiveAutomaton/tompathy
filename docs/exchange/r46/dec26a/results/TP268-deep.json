@@ -1,0 +1,73 @@
+{
+  "unit": "TP268-deep",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b04",
+  "queuePin": "227367dd6621153564a4b05fb41f658449265ec987d79092e1007a9f05f4e648",
+  "sourceReceiptPin": "51a8bc5ad8aab4cf3444dfa9084800070c560fad0820e974538cbffac425b620",
+  "seconds": 3.0641415119171143,
+  "aggregate": {
+    "bank": "7ce92082bb4dd83aebe22e1905d9b58a99bc64369d46e799a502d21e16fac99f",
+    "diagnostics": {
+      "cut": 1.3308976992046306,
+      "factualSingle": 89,
+      "simOrder": 0.0026000000000000025
+    },
+    "dose": [
+      0.25,
+      0.45
+    ],
+    "eligible": true,
+    "nulls": [
+      1,
+      1
+    ],
+    "operator": "ba13655e7556487cb9e5836405fc83b1133e45c68164fb9cf41f9cbffa19ec8f",
+    "panels": 1000,
+    "recovery": [
+      1000,
+      1000
+    ],
+    "seconds": 3.0543429851531982
+  },
+  "sheet": {
+    "question": "Can the routing test detect competing priorities?",
+    "prediction": "Recover planted effects and reject null advantages.",
+    "source": "Constructed controls from the registered Round 46 operators.",
+    "size": "800 constructed prompts per panel. The factual screen uses 100 additional held-out PRISM prompts.",
+    "columns": [
+      "Test",
+      "Condition order",
+      "Calls per 1000"
+    ],
+    "rows": [
+      [
+        "Null trials",
+        "Display order, label permutation",
+        "1 / 1"
+      ],
+      [
+        "Planted trials",
+        "0.25 / 0.45 SD",
+        "1000 / 1000"
+      ],
+      [
+        "Seconds per panel bank",
+        "1000 panels per condition",
+        3.054
+      ]
+    ],
+    "headline": "The calibration passed. The maximum simulated position difference was 0.0026.",
+    "prior": "The simulated position check cannot replace the blinded real-order check.",
+    "decision": "Reserve diagnostics only. Keep the original 200-panel decision.",
+    "limit": "No observations from an evaluation fold enter the constructed effects.",
+    "verdict": "Description",
+    "gate": "Require 180 at each dose and 85 direct factual answers. At most 10 per null and 18 pooled in the first 200 panels. The larger reserve scales counts proportionally.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
