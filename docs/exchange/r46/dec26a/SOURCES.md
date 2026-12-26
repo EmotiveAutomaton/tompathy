@@ -1,5 +1,12 @@
 # December 26 · archive admission
 
+## Workstation releases at 12:33 Pacific
+
+Index SHA-256 `04d5e4763201be58692d6b2a8f9b2cb7e1123683a50758eb8e2af6ad2dee72b6` adds C3, C3b and C4. All three receipts, supporting documents and ten listed files passed byte and digest checks. Nine distinct packet sources have now passed intake. B2 remains unavailable pending source-specific rights clearance. The Spark inventory is unchanged.
+
+* **TP273.** A2 supplies acoustic projections. C3 and C3b supply separate local waveform archives. The [directory check](../../../../scripts/r46_vocal_source.py) projects only file, format and grouping fields. It confirmed the WAV rosters and byte lengths without opening labels. C3b includes stereo members, so its check accounts for both channels in the lower bound on bytes per frame. C3 keeps its mono requirement. Keep repeated PCM together, preserve speaker groups and make no chronological inference from take numbers. No decoded waveform comparison or supervised voice test has run on these releases. VIVAE is credited to Holz, Larrouy-Maestri and Poeppel (2022), Zenodo 4066235, CC BY-NC 4.0. SUBESCO is credited to Sultana et al., Zenodo 4526477, CC BY 4.0.
+* **TP274.** C4 is local, noncommercial and subject to CC BY-NC-SA 4.0. Keep the situated and linguistic editions separate. A turn key alone cannot link them, and observed speakers do not establish the full set of seats or board state. No material or study results from these releases leave W.
+
 ## Noon intake
 
 The December 26 index at 20:03 UTC lists six distinct releases for TP273 and TP274. The [archive verifier](../../../../scripts/r46_archive.py) checked the receipt, source, schema, clocks, manifest and all 37 listed files against their byte lengths and SHA-256 digests. Spark independently verified the four approved staging markers and all 46 files they list, including metadata. No raw data moved between hosts. These checks establish which sources can enter preparation. They provide no benchmark score or primary decision.

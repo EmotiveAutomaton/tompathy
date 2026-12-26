@@ -84,7 +84,7 @@ def fixture():
 
 
 def feature_matrix(w, root, proof, check):
-    from r46_audio import streams
+    from r46_audio import operator_at, streams
 
     work = root / "wave13"
     hashes = []
@@ -109,8 +109,9 @@ def feature_matrix(w, root, proof, check):
             assert re.fullmatch(r"\d{2}", person)
             source = "ravdess"
         with np.load(f, allow_pickle=False) as z:
+            op = operator_at(proof["operator"], proof.get("prefix"), i)
             sig = hashlib.sha256(
-                (proof["operator"] + proof["model"] + tag + member).encode()
+                (op + proof["model"] + tag + member).encode()
             ).hexdigest()
             assert sig == z["signature"].item()
             voice = z["signal"][3:9, 0].astype(float).mean(0)

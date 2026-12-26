@@ -1,4 +1,4 @@
-At 12:01 Pacific both CPU lanes and the Spark GPU were running. The workstation GPU stays reserved. Six archive releases have since passed intake checks.
+Both CPUs and the Spark GPU are running. The workstation CPU was idle from 12:08 to 12:35 Pacific after a ZIP reader error. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
@@ -22,6 +22,14 @@ The registered comparison averages the losses of the Nash and cooperation-weight
 The expanded controls retain each bank’s original 200 panels. [Fairness](r48/R46-TP267-deep.md), [response](r48/R46-TP268-deep.md), [safety](r48/R46-TP269-deep.md) and [room interactions](r48/R46-TP271-deep.md) cleared their larger screens. [Voice recovered 641 of 1,000](r48/R46-TP270-deep.md) and the separate count check recovered 954 within one. These checks do not reopen the failed voice gate.
 
 ## Active work
+
+At 12:40 Pacific the workstation had saved 9,924 of 12,316 recordings. A [ZIP reader repair](r46/dec26a/ACOUSTIC_SCOPE.md) preserved all 9,856 completed outputs and added 68 Hilton–Moser recordings. The first new artifact matched the source waveform at the failed boundary. This is the first engineering retry. It does not repeat the failed calibration or test any voice outcome.
+
+At 12:31 the original Spark workers still held their respective leases. The CPU had encoded 9,312 of 14,455 texts in the Community Alignment worry pass. Q105 had saved 428 of 2,831 prompts and 1,898 of 12,522 generation calls without a missing answer. At that pace roughly 13 hours of generation remained. G86 still waits for the verified 9B unload.
+
+Three additional [workstation releases](r46/dec26a/SOURCES.md) passed intake. The nine verified releases enable preparations for Tier 4. B2 still lacks source-specific clearance. No new score, primary decision or Holm adjustment follows from intake.
+
+### Noon checkpoint
 
 At 12:01 the three workers matched their original process identities, script hashes and leases. The workstation had saved 7,404 CREMA-D, 1,440 RAVDESS speech and 557 song recordings. The remaining 2,915 include longer clips, so extrapolating from the short ones may understate the time. Spark CPU had reached 4,832 of 14,455 texts in the Community Alignment worry pass. These are feature counts only.
 

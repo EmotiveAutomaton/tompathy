@@ -7,10 +7,40 @@ import zipfile
 from pathlib import Path
 
 import numpy as np
+import r46_hilton as hilton
 import word_table_lane as lane
 from r45_tp251 import REV, WEIGHT, save
 from r45_tp259_bind import INDEX, decode, read_file
 from r46_bind import checked_file, data
+
+PREFIX = "8e9384c0214c4a7954810bc31b92c22ec72c810396cb34f779f163d3d9e9654f"
+
+
+def preserved(root):
+    """Allow only the independently verified W05 prefix from before the ZIP error."""
+    path = root / "w05-prefix.json"
+    if not path.exists():
+        return None
+    assert lane.pin(path) == PREFIX
+    a = lane.read(path)
+    d = root / a["block"]
+    for file, key in (
+        ("failed.json", "failedPin"),
+        ("released.json", "releasePin"),
+        ("plan.json", "plan"),
+    ):
+        assert lane.pin(d / file) == a[key]
+    assert lane.read(d / "failed.json") == {
+        "unit": "TP270-extract",
+        "error": "BadZipFile",
+    }
+    assert a["operator"] == lane.pin(d / "snapshot/r46_audio.py")
+    assert a["model"] == WEIGHT and a["rows"] == 9856
+    return {k: a[k] for k in ("rows", "chain", "operator", "plan", "block")}
+
+
+def operator_at(op, prefix, i):
+    return prefix["operator"] if prefix and i < prefix["rows"] else op
 
 
 def reduce_states(states):
@@ -25,7 +55,7 @@ def reduce_states(states):
     )
 
 
-def pcm(member, blob):
+def pcm(member, blob, *, ids=False):
     from scipy.signal import resample_poly
 
     if (
@@ -34,7 +64,10 @@ def pcm(member, blob):
         or blob[8:12] != b"WAVE"
     ):
         raise ValueError("Unsupported audio container")
-    rate, x, _ = decode(blob)
+    if ids:
+        rate, x = hilton.stereo(blob)
+    else:
+        rate, x, _ = decode(blob)
     if rate != 16000:
         d = math.gcd(rate, 16000)
         x = resample_poly(x, 16000 // d, rate // d)
@@ -42,7 +75,7 @@ def pcm(member, blob):
     return x
 
 
-def streams(w, check):
+def streams(w, check, *, verify_ids=False):
     for tag, slug, file in (
         ("crema", "crema-d-wav-multimodal", "AudioWAV.zip"),
         ("speech", "ravdess-audio-validation", "Audio_Speech_Actors_01-24.zip"),
@@ -51,6 +84,8 @@ def streams(w, check):
     ):
         check()
         f = checked_file(slug, file) if tag != "care" else data() / slug / "raw" / file
+        if tag == "care" and verify_ids:
+            hilton.attest(f, check)
         with zipfile.ZipFile(f) as z:
             members = sorted(
                 t
@@ -66,6 +101,14 @@ def streams(w, check):
                     and all(Path(n).stem[:-1] + v in stems for v in "BD")
                 ]
                 assert len(members) == 808
+                infos = hilton.member_table(z)
+                for name in members:
+                    yield (
+                        tag,
+                        name,
+                        lambda entry=infos[name], z=z: hilton.payload(z, entry),
+                    )
+                continue
             for name in members:
                 yield tag, name, lambda name=name, z=z: z.read(name)
     p = w.parent / "r44/dec22a/speech-index.json"
@@ -119,18 +162,22 @@ def extract(w, root, check):
     tone = np.sin(np.arange(16000) * np.pi / 40).astype("f")
     assert np.array_equal(score(tone), score(tone))
     op = lane.pin(Path(__file__))
+    prefix = preserved(root)
     path = root / "wave13"
     path.mkdir(exist_ok=True)
     pins = []
     count = {}
     started = time.monotonic()
-    for i, (slug, name, get) in enumerate(streams(w, check)):
+    for i, (slug, name, get) in enumerate(streams(w, check, verify_ids=True)):
         check()
         dst = path / f"{i:05d}.npz"
-        sig = hashlib.sha256((op + WEIGHT + slug + name).encode()).hexdigest()
+        original = operator_at(op, prefix, i)
+        sig = hashlib.sha256((original + WEIGHT + slug + name).encode()).hexdigest()
+        if prefix and i < prefix["rows"] and not dst.is_file():
+            raise ValueError("Missing preserved waveform artifact")
         if not dst.exists():
             payload = get()
-            x = pcm(name, payload)
+            x = pcm(name, payload, ids=slug == "care")
             z = score(x)
             frames = []
             for j in range(0, len(x) - 3839, 4000):
@@ -160,6 +207,13 @@ def extract(w, root, check):
             )
         count[slug] = count.get(slug, 0) + 1
         pins.append(lane.pin(dst))
+        if prefix and i + 1 <= prefix["rows"]:
+            if i + 1 == prefix["rows"]:
+                assert (
+                    hashlib.sha256("".join(pins).encode()).hexdigest()
+                    == prefix["chain"]
+                )
+            continue
         if i % 10 == 0 or i + 1 == 12316:
             lane.write(
                 path / "progress.json",
@@ -180,4 +234,7 @@ def extract(w, root, check):
         "features": [13, 3, 768],
         "labels": False,
         "operator": op,
+        "prefix": prefix,
+        "idsArchive": hilton.SHA,
+        "idsReader": lane.pin(Path(hilton.__file__)),
     }

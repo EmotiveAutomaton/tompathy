@@ -31,7 +31,7 @@
 | TP269-ext-friction | Pending | Q105 / G86 and aligned human-outcome scoring |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w05. Outcome-free, 12,316 candidate recordings. |
+| TP270-extract | Running | W CPU · dec26a-w06. Reused 9,856 verified outputs from w05. Verified new output past the ZIP failure. No outcomes. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -54,8 +54,8 @@
 | TP272-latency | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-specificity | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-ext-prefix | Prepared | W · engineering check on the frame writer. No learned latency claim. |
-| TP273-emogator-wavlm | Partial intake | [A2 projection verified](SOURCES.md). C3 and C3b waveforms await archive release. Voice gate remains closed. |
-| TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 verified on Spark](SOURCES.md). B5 stays internal on W. B2 needs rights clearance and C4 awaits release. Tier 4 pending. |
+| TP273-emogator-wavlm | Intake verified | [A2, C3 and C3b checked on W](SOURCES.md). Tier 4 can use outcome-free features only. No WavLM result from the projection. |
+| TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
 | Q105 | Running | Spark GPU · dec26a-g01 · 20-prompt timing pilot verified. |
 | G86 | Queued | Same registered owner after 9B completes and unloads. No judge timing yet. |
 | G86-tiebreak | Pending | Requires G86 disagreements and separate 122B admission. |

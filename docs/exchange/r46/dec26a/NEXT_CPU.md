@@ -14,3 +14,7 @@ The current extraction owns its lane until normal release. Reconcile its script 
 ## Spark
 
 Keep the shared GPU owner through the full Q105 and G86 sequence. After exact terminal release, [the ledger check](../../../../scripts/r46_reconcile.py) reconstructs each request digest and checks all saved calls against both ledgers. It emits aggregate counts and digests only. The separately leased CPU can finish its reference-direction comparisons without access to GPU case outputs. A release marker with no eligible package does not open either external extension.
+
+## Before filing TP271
+
+The [text verifier](../../../../scripts/r46_textproof.py) checks each closed block's owner, plan, receipt, all encoder batch hashes, the feature bank and each forecast file on the source host. It checks that groups stay in one fold and recomputes mean loss, paired gain and calibration error directly from saved forecasts. Two constructed tests cover the shared encoder path and reject changed chunks, logits and group assignments. No live job was evaluated by this check.
