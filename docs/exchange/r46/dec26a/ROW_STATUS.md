@@ -33,7 +33,7 @@
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
 | TP270-extract | Running | W CPU · dec26a-w05. Outcome-free, 12,316 candidate recordings. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
-| TP270-basins | Pending | Independent label-free extraction and geometry only. Combined voice claim held. |
+| TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-deep | [Filed](../../r48/R46-TP270-deep.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
 | TP270-atlas | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -53,7 +53,7 @@
 | TP272-cal | [Filed](../../r48/R46-TP272-cal.md) | The calibration passed. Maximum measured prefix discrepancy was 0. |
 | TP272-latency | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-specificity | Held | Voice sensitivity missed. No human voice test or learned display admission. |
-| TP272-ext-prefix | Pending | Tier 4 · parent evidence or causal fixture |
+| TP272-ext-prefix | Prepared | W · engineering check on the frame writer. No learned latency claim. |
 | TP273-emogator-wavlm | Blocked | Archive team · DC-20261226-R48 release and permitted fields |
 | TP274-r48-external-bench | Blocked | Archive team · DC-20261226-R48 release and permitted fields |
 | Q105 | Running | Spark GPU · dec26a-g01 · 20-prompt timing pilot verified. |

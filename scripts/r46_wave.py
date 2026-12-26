@@ -30,6 +30,16 @@ def compute(w, root, host, name, check, prior):
         from r46_text import evaluate
 
         return evaluate(w, root, host, tail, check, prior)
+    if name == "TP270-basins":
+        from r46_geometry import compare
+
+        assert host == "W" and prior("TP270-extract")["eligible"]
+        return compare(w, root, check, prior)
+    if name == "TP272-ext-prefix":
+        from r46_prefix import run
+
+        assert host == "W" and prior("TP272-cal")["eligible"]
+        return run(check)
     if name == "TP270-extract":
         from r46_audio import extract
 

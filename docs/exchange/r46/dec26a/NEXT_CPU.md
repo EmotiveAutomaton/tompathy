@@ -1,0 +1,14 @@
+# Round 46 · next CPU block
+
+## Workstation
+
+The current extraction owns its lane until normal release. Reconcile its script and receipt hashes, check the native process and release, and verify the 12,316 private outputs before using them. Keep the original failed voice decision. The next work uses the same counted scheduler. There is no time or compute cutoff.
+
+* **TP271-wiki and TP271-multi** use the verified Spark calibration receipt `9534a419bd543929de8a194307fe91febab3696fb42565466574f87489de0aa1`. Apply the published [text protocol](GLASS_PLAN.md), including the isolated-speaker comparison. These are diagnostic directions. Preserve the feature banks for independently anchored room effects.
+* **TP270-basins** uses the calibrated Student mixture alone for a narrower, outcome-free check. No voice judgments, channel identities or supervised layer selection. Keep CREMA-D separate from RAVDESS. Combine song and speech for the latter and isolate every actor. Use within-actor centering offline, normalized mean WavLM layers 3 through 8 and the means and dispersions of the 22 nonlexical acoustic summaries. Fit a shared ten-dimensional basis on training actors. Compare the mixture against the continuous Student baseline in the same coordinates. Within each training partition, select among all integers from 8 through 18 by held-out actor density with split-half Hungarian cosine stability breaking ties. File the entire 6 through 24 stability curve separately. The outer test uses five actor folds and the interval resamples 2,000 sets of actor means. This description cannot qualify the joint claim, the other uncalibrated families or a live reader.
+* **TP267-ext-floor** takes bounds directly from the saved pressure arrays, with no re-scoring of room choices.
+* **TP272-ext-prefix** varies all future audio and words separately and together in 200 constructed streams. Compare the event bytes, two-second audio window and tokens to both the original and the truncated prefix. Require a detectable change in later events. This tests the existing research frame writer and prefix boundary only. The learned latency target remains unmeasured.
+
+## Spark
+
+Keep the shared GPU owner through the full Q105 and G86 sequence. After exact terminal release, [the ledger check](../../../../scripts/r46_reconcile.py) reconstructs each request digest and checks all saved calls against both ledgers. It emits aggregate counts and digests only. The separately leased CPU can finish its reference-direction comparisons without access to GPU case outputs. A release marker with no eligible package does not open either external extension.

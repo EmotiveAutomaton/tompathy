@@ -286,7 +286,12 @@ def evaluate(w, root, host, tail, check, prior):
         }
     else:
         assert host == "W" and tail in ("wiki", "multi")
-        assert lane.read(root / "TP271-proof.json")["eligible"]
+        gate = lane.read(root / "TP271-proof.json")
+        assert gate == {
+            "eligible": True,
+            "bank": "a770cfe6dfdc372fb576927f6c99544f23f89c0674f668f4043dc450cdd89d44",
+            "pin": "9534a419bd543929de8a194307fe91febab3696fb42565466574f87489de0aa1",
+        }
         panels = {
             tail: (lambda: wiki(root, check))
             if tail == "wiki"

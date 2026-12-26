@@ -26,7 +26,7 @@ The expanded controls retain each bank’s original 200 panels. [Fairness](r48/R
 * Q105 began at 10:10 Pacific. Its 20-prompt pilot took 370.11 seconds, about 30.84 minutes per hundred. At 10:28 it had saved 58 of 2,831 prompts and 256 of 12,522 calls without missing output. At the pilot pace generation takes about 14½ hours in total. G86 waits in the same GPU queue for verified 9B unload. The 35B judge has no measured runtime yet.
 * W CPU had saved 961 of 12,316 recordings across the [outcome-free waveform plan](r46/dec26a/ACOUSTIC_SCOPE.md). No voice outcome, learned latency or speaker specificity was tested. The B CPU [reference-direction audit](r46/dec26a/GLASS_PLAN.md) began at 10:27. Its fixed directions cannot qualify the learned-room lead.
 * A training-only fixture exposed a matrix shape error before the panels. The repaired fixture passed. Block b03 stopped before launch because a local variable collision replaced its code payload with a receipt index. An explicit snapshot hash check now rejects that error before dispatch. Fresh b04 completed and released its lease. All initial outcomes stand.
-* The R48 archive index at 10:28 had zero ready entries. [Source checks](r46/dec26a/SOURCES.md) track the separate audio exclusions.
+* The R48 archive index at 10:28 had zero ready entries. [Source checks](r46/dec26a/SOURCES.md) track the separate audio exclusions. The [next CPU block](r46/dec26a/NEXT_CPU.md) includes a stability sweep and a future-input test. Its constructed fixtures passed. The current blocks keep their original snapshots.
 
 ## Initial checks
 
