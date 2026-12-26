@@ -1,4 +1,4 @@
-Neither CPU lane was dry at 15:15 Pacific. The Spark GPU was generating responses. The workstation GPU stays reserved.
+Neither CPU lane was dry at 15:45 Pacific. The Spark GPU was generating responses. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
@@ -22,6 +22,12 @@ The registered comparison averages the losses of the Nash and cooperation-weight
 The expanded controls retain each bank’s original 200 panels. [Fairness](r48/R46-TP267-deep.md), [response](r48/R46-TP268-deep.md), [safety](r48/R46-TP269-deep.md) and [room interactions](r48/R46-TP271-deep.md) cleared their larger screens. [Voice recovered 641 of 1,000](r48/R46-TP270-deep.md) and the separate count check recovered 954 within one. These checks do not reopen the failed voice gate.
 
 ## Active work
+
+At 15:45 Pacific the three original workers held their leases. The Spark CPU had encoded 21,792 of 22,121 texts in the last PRISM pass. The held-out fits and artifact checks still have to finish before the next block can start. Q105 had saved 1,046 of 2,831 prompts and 4,630 of 12,522 calls with zero missing outputs. Roughly 9½ hours of generation remained at that pace.
+
+The workstation had saved 10,771 of 12,316 recordings, including 107 Seamless files. The last 20 took about 25 minutes of worker time between saved progress marks. At that pace the remaining 1,545 would take roughly 32 hours. Recording length still makes this estimate uncertain. No new archive release appeared.
+
+### First Seamless timing
 
 At 15:15 Pacific both CPU workers and the Spark GPU worker matched their recorded identities, code and leases. The workstation had saved 10,751 of 12,316 recordings. It finished the Hilton–Moser files and reached 87 of 1,652 longer Seamless recordings. At roughly a minute per new recording, another 27 to 30 hours of extraction is plausible. That estimate is sensitive to recording length.
 

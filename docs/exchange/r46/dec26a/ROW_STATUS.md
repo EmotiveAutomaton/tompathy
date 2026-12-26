@@ -31,7 +31,7 @@
 | TP269-ext-friction | Pending | Q105 / G86 and aligned human-outcome scoring |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w06. At 15:15 Pacific, 10,751 of 12,316 saved, including 87 Seamless recordings. No outcomes. |
+| TP270-extract | Running | W CPU · dec26a-w06. At 15:45 Pacific, 10,771 of 12,316 saved, including 107 Seamless recordings. No outcomes. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -41,7 +41,7 @@
 | TP271-bind | [Filed](../../r48/R46-TP271-bind.md) | 42,610 ratings passed the English comprehension screen. |
 | TP271-cal | [Filed](../../r48/R46-TP271-cal.md) | The calibration passed. Mean calibration error was 0.01777. |
 | TP271-anchors | Pending | Qualify reference dials against independent room structure before a primary test. |
-| TP271-spark | Running | B CPU · dec26a-b05. At 15:15 Pacific, 3,552 of 22,121 PRISM texts in the worry encoder pass. Reference dials only. |
+| TP271-spark | Running | B CPU · dec26a-b05. At 15:45 Pacific, 21,792 of 22,121 PRISM texts in the worry encoder pass. Reference dials only. |
 | TP271-wiki | Prepared | W after extraction. [Pair order and swap checks](GLASS_PLAN.md) prepared before fitting. |
 | TP271-multi | Prepared | W after extraction. Frozen encoder inventories and heads verified. |
 | TP271-private | Prepared | W only after the Wikipedia feature bank and source checks. All outputs and estimates stay local. |
@@ -56,6 +56,6 @@
 | TP272-ext-prefix | Prepared | W · engineering check on the frame writer. No learned latency claim. |
 | TP273-emogator-wavlm | Intake verified | [A2, C3 and C3b checked on W](SOURCES.md). Tier 4 can use outcome-free features only. No WavLM result from the projection. |
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
-| Q105 | Running | Spark GPU · dec26a-g01. At 15:15 Pacific, 953 of 2,831 prompts and 4,216 of 12,522 calls saved, zero missing. |
+| Q105 | Running | Spark GPU · dec26a-g01. At 15:45 Pacific, 1,046 of 2,831 prompts and 4,630 of 12,522 calls saved, zero missing. |
 | G86 | Queued | Same registered owner after 9B completes and unloads. No judge timing yet. |
 | G86-tiebreak | Pending | Requires G86 disagreements and separate 122B admission. |
