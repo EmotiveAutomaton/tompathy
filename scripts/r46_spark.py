@@ -40,6 +40,18 @@ def run(root, block):
         "Wrong lane",
     )
     lock.check(root, block, [w])
+    component = plan.get("component")
+    if component is not None:
+        import r46_transfer
+
+        require(
+            not gpu
+            and component == r46_transfer.PREFIX
+            and plan["units"] == r46_transfer.UNITS
+            and set(plan["units"])
+            <= set(lane.read(root / "registration.json")["units"]),
+            "Unregistered CPU generation component",
+        )
     if set(plan["units"]) & {"TP271-ext-room", "TP268-human", "TP269-human"}:
         require(
             not gpu and lane.read(root / "room-parent.json") == plan["roomParent"],
@@ -90,11 +102,16 @@ def run(root, block):
         try:
             if host.available() < 14 or host.c_resident():
                 raise lane.Busy("Spark admission")
+            if component is not None:
+                (out / "components").mkdir()
             with lane.core.Guard(out, 0, deadline=float("inf")) as thermal:
                 for unit in plan["units"]:
                     controls.check()
                     dest = root / "results" / (unit + ".json")
                     require(not dest.exists(), "Completed unit")
+                    if component is not None:
+                        dest = out / "components" / (unit + ".json")
+                        require(not dest.exists(), "Component already recorded")
                     begin = time.time()
                     lane.write(
                         out / "active.json",
@@ -107,6 +124,8 @@ def run(root, block):
                     )
                     if gpu:
                         res = r46_gpu.benchmark(root, out, controls, unit)
+                    elif component is not None:
+                        res = r46_transfer.run(root, unit, plan, controls.check)
                     else:
                         import r46_units
 
