@@ -1,0 +1,156 @@
+{
+  "unit": "TP268-human",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b06",
+  "queuePin": "f5ba9d3bd7ad50195ad4bf14bf5c87285d0888121c4b8bb396e9e30a51ef76ab",
+  "sourceReceiptPin": "45bfba0e4cb5361a59a3d49cf56242453910a54dc80e4bee011100b1fac33324",
+  "seconds": 1947.3605060577393,
+  "aggregate": {
+    "cohorts": {
+      "S2": {
+        "held": "insufficient independent prompt groups"
+      },
+      "S3": {
+        "repair": {
+          "baselineMse": 0.9456325092894198,
+          "clusters": 792,
+          "gain": [
+            0.0042108631188394665,
+            -0.028546684647411173,
+            0.03539223936735934
+          ],
+          "pin": "6c9f17e788a74b1e3d50e165d55dea68e0c5787f48fb744c596353cf5755739c",
+          "responseMse": 0.9414216461705804,
+          "rows": 800
+        },
+        "trust": {
+          "baselineMse": 1.003607018735244,
+          "clusters": 790,
+          "gain": [
+            0.0002897320853725013,
+            -0.007963389852969661,
+            0.008021157697074158
+          ],
+          "pin": "02e779c1cf820d3fbd304a431296a00697fe8db88b600cd27b3976d3ddb30256",
+          "responseMse": 1.0033172866498716,
+          "rows": 797
+        }
+      },
+      "community": {
+        "voteShare": {
+          "baselineMse": 0.9233441427392025,
+          "clusters": 2759,
+          "gain": [
+            0.22593500386816695,
+            0.20689645166519938,
+            0.24398891237957812
+          ],
+          "pin": "57c51bc5345f1a7010477ad9a8af8bed5c0d1d1c10d21816b857d61c1f8f7488",
+          "responseMse": 0.6974091388710357,
+          "rows": 11712
+        }
+      },
+      "prism": {
+        "score": {
+          "baselineMse": 0.9055997853904398,
+          "clusters": 1200,
+          "gain": [
+            0.06572513072665752,
+            0.05756103723298596,
+            0.07367313671283816
+          ],
+          "pin": "9efe2dccfc7d6d4ebead392d45208d26b8df800bfaef0414e84d55f2d9b8b0c8",
+          "responseMse": 0.8398746546637822,
+          "rows": 29563
+        }
+      }
+    },
+    "controls": {
+      "equalForecasts": true,
+      "heldTargetInvariant": true,
+      "knownGain": [
+        0.8655786537196904,
+        0.7270086051402771,
+        1.0111856300216384
+      ]
+    },
+    "bootstrap": 2000,
+    "primary": false,
+    "generated": false
+  },
+  "sheet": {
+    "question": "Does reply wording predict outcomes beyond length and prompt?",
+    "prediction": "The reply embedding should lower prediction error on groups excluded from fitting.",
+    "source": "Community Alignment choice proportions, PRISM first-turn scores and Cheng et al. (2026), Studies 2 and 3. Keep repair and trust separate in each study.",
+    "size": "Community holds out connected prompts and menus, PRISM holds out connected authors and prompts, and Cheng holds out repeated prompt text. Study 3 uses the first assistant answer following a user submission.",
+    "columns": [
+      "Source",
+      "Outcome",
+      "Rows",
+      "Groups",
+      "Baseline error",
+      "Full error",
+      "Error reduction [95% interval]"
+    ],
+    "rows": [
+      [
+        "S2",
+        "Held",
+        "—",
+        "—",
+        "—",
+        "—",
+        "insufficient independent prompt groups"
+      ],
+      [
+        "S3",
+        "repair",
+        800,
+        792,
+        "0.94563",
+        "0.94142",
+        "+0.00421 [-0.02855, +0.03539]"
+      ],
+      [
+        "S3",
+        "trust",
+        797,
+        790,
+        "1.00361",
+        "1.00332",
+        "+0.00029 [-0.00796, +0.00802]"
+      ],
+      [
+        "community",
+        "voteShare",
+        11712,
+        2759,
+        "0.92334",
+        "0.69741",
+        "+0.22594 [+0.20690, +0.24399]"
+      ],
+      [
+        "prism",
+        "score",
+        29563,
+        1200,
+        "0.90560",
+        "0.83987",
+        "+0.06573 [+0.05756, +0.07367]"
+      ]
+    ],
+    "headline": "The reply embedding reduced held-out error with an interval above zero for 2 of 4 measured outcomes.",
+    "prior": "The baseline receives the prompt embedding and both word counts. The full model also receives the reply embedding. Penalties are chosen separately in training-only folds.",
+    "decision": "Keep the natural-response tests distinct from any later scoring of generated replies. A weak instrument cannot establish a policy advantage.",
+    "limit": "Repeated judges and templates can affect agreement. Survey outcomes after a conversation need not reflect the first reply alone. Held rows lack sufficient independent support.",
+    "verdict": "Description",
+    "gate": "Squared error uses the training outcome variance for each held fold. Each group has equal weight and 2,000 draws resample whole groups. These are descriptive intervals.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

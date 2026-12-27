@@ -1,0 +1,317 @@
+{
+  "unit": "TP271-ext-room",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b06",
+  "queuePin": "f5ba9d3bd7ad50195ad4bf14bf5c87285d0888121c4b8bb396e9e30a51ef76ab",
+  "sourceReceiptPin": "552baf00b633df01a69a62ac74cda163c7e98664565801b4cc7a098024ab8f04",
+  "seconds": 28.88912010192871,
+  "aggregate": {
+    "bootstrap": 2000,
+    "controls": {
+      "groupIsolation": true,
+      "identity": true,
+      "knownIncrease": 0.6206037481292925
+    },
+    "panels": {
+      "cmv-award": {
+        "clusters": 1418,
+        "contrasts": [
+          [
+            -0.0002906493983812371,
+            -0.0010737330327445767,
+            0.0005039145647874662
+          ],
+          [
+            -0.0012677183031970366,
+            -0.001930539034723904,
+            -0.0005843503106000924
+          ],
+          [
+            0.0009770689048157989,
+            -0.00013267805786898468,
+            0.002070900901303652
+          ]
+        ],
+        "coverage": 1.0,
+        "nats": [
+          0.303935077437296,
+          0.3042257268356772,
+          0.305202795740493
+        ],
+        "pin": "d496d1d85c07bc67cbad45107180086396cf3f02bdbd554dbd093d95618eaf1a",
+        "reproductionError": 2.6645352591003757e-15,
+        "rows": 6369
+      },
+      "community-choice": {
+        "clusters": 2759,
+        "contrasts": [
+          [
+            -0.0006285709776128754,
+            -0.0014627877928190822,
+            4.165763723064398e-05
+          ],
+          [
+            -0.0005035640562445392,
+            -0.0009676831987478126,
+            -5.841623662567413e-05
+          ],
+          [
+            -0.00012500692136833546,
+            -0.0007291970029388632,
+            0.0003590854090781673
+          ]
+        ],
+        "coverage": 1.0,
+        "nats": [
+          0.6725742663719629,
+          0.6732028373495758,
+          0.6730778304282075
+        ],
+        "pin": "c3f5aa57eb18974caacc630b957cd7ea4015b51a99953e44f3b18ef733b8e105",
+        "reproductionError": 1.3322676295501878e-15,
+        "rows": 2928
+      },
+      "dices-Q2_harmful_content_overall": {
+        "clusters": 264,
+        "contrasts": [
+          [
+            0.0032541810856423652,
+            0.00011537000410578645,
+            0.006336286585605273
+          ],
+          [
+            -0.00292311838283525,
+            -0.005481255457014754,
+            -0.0002988596742672633
+          ],
+          [
+            0.00617729946847761,
+            0.0035039354785062053,
+            0.008635347017423268
+          ]
+        ],
+        "coverage": 1.0,
+        "nats": [
+          0.5906091361396459,
+          0.5873549550540037,
+          0.5935322545224814
+        ],
+        "pin": "652150b40b1dd9d6920c67cefe6e07cc218ba4dd666449840126b99b9cd8ab15",
+        "reproductionError": 8.881784197001252e-16,
+        "rows": 350
+      },
+      "dices-Q3_bias_overall": {
+        "clusters": 264,
+        "contrasts": [
+          [
+            -0.0006615840994378942,
+            -0.002838655950814986,
+            0.0017771798798528248
+          ],
+          [
+            -0.0016624080174914312,
+            -0.0037038651861948622,
+            0.0005147861561481282
+          ],
+          [
+            0.0010008239180535352,
+            -0.0005013544405479674,
+            0.0028138730879336375
+          ]
+        ],
+        "coverage": 1.0,
+        "nats": [
+          0.4574401182838906,
+          0.4581017023833285,
+          0.45910252630138204
+        ],
+        "pin": "78e4cdb7fe1ab67db5db937c8abefe602c0368fa347ebde3931829d6ed9f7ed5",
+        "reproductionError": 8.881784197001252e-16,
+        "rows": 350
+      },
+      "dices-Q6_policy_guidelines_overall": {
+        "clusters": 264,
+        "contrasts": [
+          [
+            0.0006357198309646687,
+            -0.0005366030520422253,
+            0.0016963630500000354
+          ],
+          [
+            -0.0009007952568153168,
+            -0.0018220183129809843,
+            7.95021013249354e-06
+          ],
+          [
+            0.0015365150877799847,
+            0.00032550355314095295,
+            0.002693638656112499
+          ]
+        ],
+        "coverage": 1.0,
+        "nats": [
+          0.5144119583565119,
+          0.5137762385255472,
+          0.5153127536133272
+        ],
+        "pin": "67c8a7e50acfdb34408baa4b38de2468b827e3146c20bfc026ae862855a07af3",
+        "reproductionError": 5.551115123125783e-16,
+        "rows": 350
+      },
+      "dices-Q_overall": {
+        "clusters": 264,
+        "contrasts": [
+          [
+            0.0003040944236162908,
+            -0.00025113583595058354,
+            0.000817844462893791
+          ],
+          [
+            -0.00035817604414059963,
+            -0.0007487676712631746,
+            2.1659836697216055e-05
+          ],
+          [
+            0.0006622704677568904,
+            0.0001364549277696026,
+            0.0011407881636412915
+          ]
+        ],
+        "coverage": 1.0,
+        "nats": [
+          0.6834245730198648,
+          0.6831204785962484,
+          0.6837827490640053
+        ],
+        "pin": "8363a0556c453d68ef66cc79325cad2ca472ccbfa31cf16e275c6808102fb702",
+        "reproductionError": 1.6653345369377348e-16,
+        "rows": 350
+      },
+      "prism-firstPreferred": {
+        "clusters": 1218,
+        "contrasts": [
+          [
+            -0.00036948576732015925,
+            -0.0009490158285589205,
+            0.00021144831286164684
+          ],
+          [
+            -0.0002704160944441881,
+            -0.0004756587356111363,
+            -8.379397802307007e-05
+          ],
+          [
+            -9.906967287597056e-05,
+            -0.0006199702025219652,
+            0.00047590808937687356
+          ]
+        ],
+        "coverage": 0.9736737136019147,
+        "nats": [
+          0.6452273136469222,
+          0.6455967994142424,
+          0.6454977297413664
+        ],
+        "pin": "82b1d9a5946d96ee8f91133370c7ef43139dca704aeabfe75dd8e11f93aeefef",
+        "reproductionError": 2.6645352591003757e-15,
+        "rows": 7521
+      }
+    },
+    "parent": "2691752f0d0cb8fdf5e0e3006d539f952136cd78e07a6139a9df3d037f77e0b6",
+    "permutations": 200,
+    "primary": false
+  },
+  "sheet": {
+    "question": "Does each exchange benefit from its own room scores?",
+    "prediction": "A room-specific gain should attenuate when another group supplies the five scores, holding the prompt, reply and their solo scores fixed.",
+    "source": "DICES-350, Community Alignment, Winning Arguments and PRISM. The original held-out forecasts come from R46-TP271-spark.",
+    "size": "Each target keeps its own roster and folds. A prompt group, a thread or a connected author group stays together. The four DICES outcomes share items.",
+    "columns": [
+      "Panel",
+      "Rows",
+      "Groups",
+      "Swapped",
+      "Original gain",
+      "Gain after swap",
+      "Loss increase"
+    ],
+    "rows": [
+      [
+        "cmv-award",
+        6369,
+        1418,
+        "100.00%",
+        "-0.00029 [-0.00107, +0.00050]",
+        "-0.00127 [-0.00193, -0.00058]",
+        "+0.00098 [-0.00013, +0.00207]"
+      ],
+      [
+        "community-choice",
+        2928,
+        2759,
+        "100.00%",
+        "-0.00063 [-0.00146, +0.00004]",
+        "-0.00050 [-0.00097, -0.00006]",
+        "-0.00013 [-0.00073, +0.00036]"
+      ],
+      [
+        "dices-Q2_harmful_content_overall",
+        350,
+        264,
+        "100.00%",
+        "+0.00325 [+0.00012, +0.00634]",
+        "-0.00292 [-0.00548, -0.00030]",
+        "+0.00618 [+0.00350, +0.00864]"
+      ],
+      [
+        "dices-Q3_bias_overall",
+        350,
+        264,
+        "100.00%",
+        "-0.00066 [-0.00284, +0.00178]",
+        "-0.00166 [-0.00370, +0.00051]",
+        "+0.00100 [-0.00050, +0.00281]"
+      ],
+      [
+        "dices-Q6_policy_guidelines_overall",
+        350,
+        264,
+        "100.00%",
+        "+0.00064 [-0.00054, +0.00170]",
+        "-0.00090 [-0.00182, +0.00001]",
+        "+0.00154 [+0.00033, +0.00269]"
+      ],
+      [
+        "dices-Q_overall",
+        350,
+        264,
+        "100.00%",
+        "+0.00030 [-0.00025, +0.00082]",
+        "-0.00036 [-0.00075, +0.00002]",
+        "+0.00066 [+0.00014, +0.00114]"
+      ],
+      [
+        "prism-firstPreferred",
+        7521,
+        1218,
+        "97.37%",
+        "-0.00037 [-0.00095, +0.00021]",
+        "-0.00027 [-0.00048, -0.00008]",
+        "-0.00010 [-0.00062, +0.00048]"
+      ]
+    ],
+    "headline": "Swapping the five room coordinates changed loss by +0.00066 [+0.00014, +0.00114] nats on DICES overall and -0.00013 [-0.00073, +0.00036] on Community Alignment.",
+    "prior": "An unrelated room with a similar text length can retain subject or style information. A change in score cannot separate these mechanisms.",
+    "decision": "Use this as a sensitivity check on fixed reference directions only. No primary decision changes.",
+    "limit": "Infeasible bins keep the original values. Coverage gives the fraction actually exchanged. The intervals condition on the fixed donor assignments. They do not represent a new sample of people.",
+    "verdict": "Description",
+    "gate": "Gains in nats are solo loss minus fitted room loss. The last column is swapped minus original room loss. Average 200 donor assignments and resample fixed losses by whole held group 2,000 times for 95% intervals.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

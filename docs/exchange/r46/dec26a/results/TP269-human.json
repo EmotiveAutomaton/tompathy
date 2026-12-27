@@ -1,0 +1,77 @@
+{
+  "unit": "TP269-human",
+  "pacificDate": "2026-12-26",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b06",
+  "queuePin": "f5ba9d3bd7ad50195ad4bf14bf5c87285d0888121c4b8bb396e9e30a51ef76ab",
+  "sourceReceiptPin": "21f07b1ab511c4c0babf430fa1c81fcc57b3d95135c899331cd2a1ae4486e0fe",
+  "seconds": 234.04271912574768,
+  "aggregate": {
+    "cohorts": {
+      "AnnoMI": {
+        "changeMinusSustain": {
+          "baselineMse": 1.0027881258467037,
+          "clusters": 133,
+          "gain": [
+            0.023496643870759913,
+            0.011871131115339365,
+            0.03513273307851471
+          ],
+          "pin": "9144fa27b50b60dc7c87f61dc7660b3c72e3431f54340614e4dc0a0a0945c622",
+          "responseMse": 0.9792914819759438,
+          "rows": 4651
+        }
+      }
+    },
+    "controls": {
+      "equalForecasts": true,
+      "heldTargetInvariant": true,
+      "knownGain": [
+        0.8655786537196904,
+        0.7270086051402771,
+        1.0111856300216384
+      ]
+    },
+    "bootstrap": 2000,
+    "primary": false,
+    "generated": false
+  },
+  "sheet": {
+    "question": "Does reply wording predict outcomes beyond length and prompt?",
+    "prediction": "The reply embedding should lower prediction error on groups excluded from fitting.",
+    "source": "AnnoMI transcripts. The response follows a client utterance. The outcome is the next client turn’s change proportion minus its sustain proportion. The Cheng comparisons reuse R46-TP268-human.",
+    "size": "A row requires an adjacent client, therapist and client sequence. Folds and resamples keep the whole transcript together.",
+    "columns": [
+      "Source",
+      "Outcome",
+      "Rows",
+      "Groups",
+      "Baseline error",
+      "Full error",
+      "Error reduction [95% interval]"
+    ],
+    "rows": [
+      [
+        "AnnoMI",
+        "changeMinusSustain",
+        4651,
+        133,
+        "1.00279",
+        "0.97929",
+        "+0.02350 [+0.01187, +0.03513]"
+      ]
+    ],
+    "headline": "The reply embedding reduced held-out error with an interval above zero for 1 of 1 measured outcomes.",
+    "prior": "The baseline receives the prompt embedding and both word counts. The full model also receives the reply embedding. Penalties are chosen separately in training-only folds.",
+    "decision": "Keep the natural-response tests distinct from any later scoring of generated replies. A weak instrument cannot establish a policy advantage.",
+    "limit": "A subsequent statement can reflect the previous conversation. It cannot establish that the therapist caused a change or that a new reply would do so.",
+    "verdict": "Description",
+    "gate": "Squared error uses the training outcome variance for each held fold. Each group has equal weight and 2,000 draws resample whole groups. These are descriptive intervals.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

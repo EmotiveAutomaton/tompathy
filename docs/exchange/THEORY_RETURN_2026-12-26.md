@@ -1,10 +1,10 @@
-Both CPU lanes had work at 15:54 Pacific. Spark CPU was idle from 15:48 to 15:54 during verification. The Spark GPU was generating responses. The workstation GPU stays reserved.
+Both CPU lanes and the Spark GPU had work at 16:40 Pacific. Spark CPU was between blocks from 16:31 to 16:39 for verification and setup. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**24 of 55 units filed (44%).** The initial checks, five expanded control banks, five fairness comparisons or stress checks and the Spark reference panels have verified receipts. No primary has qualified. Allow roughly two to three more days for the current wave. Judge speed, untimed reserve generators and remaining archive permissions make a final date uncertain. There is no cutoff.
+**27 of 55 units filed (49%).** The latest reports cover a context swap and two studies of recorded responses. No primary has qualified. Allow roughly two to three more days for the current wave. Judge speed, reserve timings and remaining archive permissions make a final date uncertain. There is no cutoff.
 
 ## First comparisons
 
@@ -34,7 +34,39 @@ The [four Spark panels](r48/R46-TP271-spark.md) ask whether interactions between
 
 All four intervals include zero. Among the three secondary DICES checks, only content showed a positive interval (+.00325, +.00018 to +.00614). The secondary estimates are descriptive. Recomputing the hybrid residual changed or erased some predicted shifts on every panel. These reference directions may reflect topic or length. They cannot establish independent room effects or reliable control.
 
+## What the recorded replies predict
+
+The [first-response comparison](r48/R46-TP268-human.md) and [AnnoMI comparison](r48/R46-TP269-human.md) ask how much the wording of a reply adds once the model has seen the prompt and both word counts. Positive numbers mean lower squared error in units of training outcome variance. The 95% intervals use 2,000 resamples of whole held-out groups.
+
+| Outcome | Rows | Groups | Error reduction | 95% interval |
+| --- | ---: | ---: | ---: | ---: |
+| Community Alignment vote share | 11,712 | 2,759 | +.22594 | +.20690 to +.24399 |
+| PRISM first-turn score | 29,563 | 1,200 | +.06573 | +.05756 to +.07367 |
+| Cheng study 3 repair | 800 | 792 | +.00421 | −.02855 to +.03539 |
+| Cheng study 3 trust | 797 | 790 | +.00029 | −.00796 to +.00802 |
+| AnnoMI next client turn, change minus sustain | 4,651 | 133 | +.02350 | +.01187 to +.03513 |
+
+The additional wording helped predict preferences in both panels and the balance of change and sustain language in AnnoMI. The two Cheng intervals include zero. Study 2 had too few independent prompt groups. Keep its estimates missing. These are observations of existing conversations. They do not tell us how a person would react to a generated alternative.
+
+### Does matching the room to the exchange matter?
+
+The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
+
 ## Active work
+
+The Spark CPU block released at 16:31 Pacific. The swap took 29 seconds and the two human-response fits took 32 minutes 27 seconds and 3 minutes 54 seconds. We verified the original owner, release, code, feature batches, predictions and stored estimates before filing all three. The next [CPU block](r46/dec26a/JUDGE_CHECKS.md) started at 16:39. Eight constructed checks passed, including tests with tiny random models of both architectures. The first 20 menus per study and model will be retained. This timing stage adds no completed study.
+
+At 16:34 Q105 had saved 1,208 of 2,831 prompts and 5,339 of 12,522 calls, with zero missing. At its average pace the remaining generation would take about eight and a half hours, before unloading and blind judging. The workstation still reported 10,811 of 12,316 recordings with its original worker and leases. Allow roughly 32 hours for the remaining recordings at the most recent measured pace. The nine archive releases are unchanged.
+
+### Before the CPU handoff
+
+At 16:30 Pacific, Spark CPU had saved receipts for the context swap and the first human-response study. The last study had encoded 6,752 of 7,070 AnnoMI texts. All three await release and independent verification. The count remains 24 of 55.
+
+The workstation had saved 10,811 of 12,316 recordings, including 147 Seamless recordings. The last 30 took about 39 minutes, suggesting roughly 32 hours left at that pace. Q105 had completed 1,194 of 2,831 prompts and 5,278 of 12,522 calls with zero missing outputs. About eight to nine hours of generation remained before the judge handoff. The archive release list was unchanged.
+
+### Spark CPU handoff
+
+The Spark CPU was between blocks from 15:48 to 15:54 Pacific during verification.
 
 Spark CPU finished the reference panels in 5 hours 21 minutes and released its lease at 15:48 Pacific. The independent verifier initially lacked SciPy on its import path. Using the producer’s pinned environment let it check all 2,816 saved batches and seven forecast tables without repeating inference. At 15:54 the [next Spark CPU block](r46/dec26a/SPARK_CPU_PLAN.md) started swapping context scores between groups of similar length. The two studies of recorded human responses follow it in the same verified queue. Neither study can establish the effects of generated replies by itself.
 
