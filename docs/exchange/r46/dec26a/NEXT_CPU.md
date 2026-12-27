@@ -22,7 +22,7 @@ The [second group](JUDGE_CHECKS.md#second-verified-cpu-group) released at 05:20 
 
 The [122B check](../../r48/R46-G86-tiebreak.md) released both leases at 12:14:29 on December 27. The [exploratory instruction split](../../r48/R46-TP268-ext-activation.md) used the saved flags and scores and finished at 12:17:31. Both passed verification and are filed.
 
-The CPU resumed prompts 41–60 on both models at 12:18. The GPU [finished rating prompts 1–40](JUDGE_CHECKS.md#first-verified-blind-rating-group) at 12:38:32. Its inputs, both presentation orders, token chains, pilots and model unloads passed verification. Wait for the CPU block to finish, release and pass the same generation audit as its predecessors. Then advance CPU generation to 61–80 and [rate only 41–60](SMALL_RATINGS.md) on the GPU. Preserve both chains separately. Keep the workstation GPU reserved.
+[Generation](JUDGE_CHECKS.md#third-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#second-verified-blind-rating-group) have both passed verification through prompt 60 for each study and generator. CPU generation for 61–80 began at 15:34 Pacific. After its release and verification, advance CPU generation to 81–100 and [rate only 61–80](SMALL_RATINGS.md) on the GPU. Preserve the two chains separately. Keep the workstation GPU reserved.
 
 ## Before filing TP271
 

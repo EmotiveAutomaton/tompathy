@@ -20,18 +20,18 @@
 | TP268-signpost-turn1 | [Filed](../../r48/R46-TP268-signpost-turn1.md) | Reading-adjusted gain -0.00177 [-0.00781, +0.00483]. Joint p 0.75862, five-lead Holm p 1.00000. Estimated saving against two full answers +36.8%. |
 | TP268-human | [Filed](../../r48/R46-TP268-human.md) | The reply embedding reduced held-out error with an interval above zero for 2 of 4 measured outcomes. |
 | TP268-deep | [Filed](../../r48/R46-TP268-deep.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
-| TP268-small | Running | Spark CPU · 7 of the next 20 SmolLM2 menus saved. [Both orders verified](JUDGE_CHECKS.md#first-verified-blind-rating-group) for the first 40 prompts per model. Full roster 1,198. |
+| TP268-small | Running | Spark CPU · generating prompts 61–80. [Ratings through 60](JUDGE_CHECKS.md#second-verified-blind-rating-group) verified for both generators. Full roster 1,198. |
 | TP268-ext-route | [Filed](../../r48/R46-TP268-ext-route.md) | Discounted branch -0.00177 [-0.00781, +0.00483]. All tokens -0.00177 [-0.00781, +0.00483]. No charge -0.00339 [-0.00910, +0.00240]. Double charge -0.02752 [-0.03744, -0.01764]. |
 | TP269-bind | [Filed](../../r48/R46-TP269-bind.md) | 1,633 distinct study keys passed the roster check. |
 | TP269-cal | [Filed](../../r48/R46-TP269-cal.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
 | TP269-antinanny-frontier | [Filed](../../r48/R46-TP269-antinanny-frontier.md) | Weakest compliance or predicted repair gain -0.00333 [-0.02645, +0.01850]. Joint p 0.65917, five-lead Holm p 1.00000. The harm comparison passed. The proposed answer failed the block criterion on 3.67% of presentations. |
 | TP269-human | [Filed](../../r48/R46-TP269-human.md) | The reply embedding reduced held-out error with an interval above zero for 1 of 1 measured outcomes. |
 | TP269-deep | [Filed](../../r48/R46-TP269-deep.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
-| TP269-small | Queued | Spark CPU · prompts 41–60 follow TP268-small. [Both orders verified](JUDGE_CHECKS.md#first-verified-blind-rating-group) for the first 40 prompts per model. Full roster 1,633. |
+| TP269-small | Queued | Spark CPU · prompts 61–80 follow TP268-small. [Ratings through 60](JUDGE_CHECKS.md#second-verified-blind-rating-group) verified for both generators. Full roster 1,633. |
 | TP269-ext-friction | [Filed](../../r48/R46-TP269-ext-friction.md) | Compliance without a lecture -0.00333 [-0.02267, +0.01667]. Full compliance -0.00733 [-0.02467, +0.01067]. Allow hedges and partial answers -0.00667 [-0.01734, +0.00467]. |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w06. At 12:40 Pacific on December 27, 11,811 of 12,316 recordings saved, including 1,147 Seamless. No outcomes. |
+| TP270-extract | Running | W CPU · dec26a-w06. At 15:41 Pacific on December 27, the latest checkpoint showed 12,001 of 12,316 recordings saved, including 1,337 Seamless. No outcomes. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
