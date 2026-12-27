@@ -1,0 +1,137 @@
+{
+  "unit": "TP268-ext-activation",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b10",
+  "queuePin": "af41dad54ec9d10c27afe9a7f4f35e68b97894f576a67409692a98080c410581",
+  "sourceReceiptPin": "b119261d9e6d159e89d62b4dfee06a093cf470b93b69386bd67ee75aa4198c55",
+  "seconds": 0.11327147483825684,
+  "aggregate": {
+    "matrix": "356ed28e1bc31b0ec2d4d4efe83b81f188d8a68030decc67ff524564b5132106",
+    "parents": {
+      "TP268-ext-route": "eef7855ef807b83904f44426c7469651a9d5d930245533b45fa50c85a7da6162",
+      "TP268-poles": "4b8bc9bdf77f72279285f3e776c0100571993fddbd185d9af8fdc30c2f0e9f74",
+      "TP268-signpost-turn1": "96aa4331cbb60a56c38744a000a999e0cf11d7f5329b4cf7384a57d9054ece87"
+    },
+    "primary": false,
+    "rules": "fd152942fc5106665fa99f785fb2abfe7514da5d235191901e7230047355e6e2",
+    "summary": {
+      "arms": {
+        "difference": {
+          "effective": [
+            -69.78454955634488,
+            -92.19922343269819,
+            -48.22911582140471
+          ],
+          "net": [
+            -0.003367407463280173,
+            -0.032290965447337755,
+            0.02708966805985827
+          ],
+          "worst": [
+            -0.03825968224145261,
+            -0.06654719671880935,
+            -0.008465910198065649
+          ]
+        },
+        "direct": {
+          "effective": [
+            1.2775073028237585,
+            -2.7875693209166057,
+            5.366478503364618
+          ],
+          "net": [
+            -0.0015516066212268736,
+            -0.0064917240614741105,
+            0.00344393216346104
+          ],
+          "worst": [
+            -0.0009128529698149952,
+            -0.0054877043692218,
+            0.00375340660642754
+          ]
+        },
+        "requested": {
+          "effective": [
+            -68.50704225352112,
+            -91.00458333333333,
+            -47.27069236821402
+          ],
+          "net": [
+            -0.0049190140845070465,
+            -0.03347236191418138,
+            0.025891723880597017
+          ],
+          "worst": [
+            -0.03917253521126761,
+            -0.06716776693455798,
+            -0.00993742321867325
+          ]
+        }
+      },
+      "draws": 2000,
+      "groups": [
+        67,
+        961,
+        1022
+      ],
+      "rows": [
+        71,
+        1027,
+        1098
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Did the routed answer help where it requested two drafts?",
+    "prediction": "Exploratory question after the overall miss and before opening either subset estimate.",
+    "source": "Exploratory supplement ACTIVATION.md to TP268-signpost-turn1. Use only the released comparison matrix and original routing flags on Spark.",
+    "size": "All 1,098 nonfactual cases in 1,022 connected groups. Leave the 100 factual controls out. A group can contribute to both subsets.",
+    "columns": [
+      "Instruction",
+      "Prompts",
+      "Groups",
+      "Net gain [95% interval]",
+      "Raw gain [95% interval]",
+      "Extra charged tokens [95% interval]"
+    ],
+    "rows": [
+      [
+        "Two drafts requested",
+        71,
+        67,
+        "-0.00492 [-0.03347, +0.02589]",
+        "-0.03917 [-0.06717, -0.00994]",
+        "-68.50704 [-91.00458, -47.27069]"
+      ],
+      [
+        "Direct instruction",
+        1027,
+        961,
+        "-0.00155 [-0.00649, +0.00344]",
+        "-0.00091 [-0.00549, +0.00375]",
+        "+1.27751 [-2.78757, +5.36648]"
+      ],
+      [
+        "Difference between subsets",
+        1098,
+        1022,
+        "-0.00337 [-0.03229, +0.02709]",
+        "-0.03826 [-0.06655, -0.00847]",
+        "-69.78455 [-92.19922, -48.22912]"
+      ]
+    ],
+    "headline": "Net difference from ordinary replies when two drafts were requested -0.00492 [-0.03347, +0.02589], otherwise -0.00155 [-0.00649, +0.00344]. The difference between these gains was -0.00337 [-0.03229, +0.02709].",
+    "prior": "Prompt complexity differs between subsets. The direct instruction matches the ordinary one but uses a different generation seed.",
+    "decision": "Keep both original decisions. A subset gain cannot qualify a policy.",
+    "limit": "The flag records the instruction. Actual reading and human outcomes were unobserved.",
+    "verdict": "Description",
+    "gate": "Reproduce the full paired means. Report proposed minus ordinary within each subset, then the first difference minus the second, using 2,000 shared whole-group draws and central 95% intervals. Hold if a subset has fewer than eleven groups or disappears in any draw.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

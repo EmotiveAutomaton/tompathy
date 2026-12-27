@@ -38,6 +38,10 @@ This describes a selected set of disagreements within one model family. Agreemen
 
 The [implementation](../../../../scripts/r46_spot.py) saves each response before advancing and rechecks every request and saved digest on audit. The [constructed tests](../../../../scripts/test_r46_spot.py) cover all tied leaders, invalid presentations, group resampling, partial memory stops, foreign models and lease conflicts. Seventeen tests passed across the two judge verifiers. No 122B model was loaded for these checks.
 
+### Verified 122B check on December 27
+
+The [larger judge](../../r48/R46-G86-tiebreak.md) saw the 917 first-reply and 1,109 safety menus selected above. The audit recovered all 4,052 calls in their assigned orders and matched every saved request and response digest. None was invalid or cut short. Both Spark leases were released at 12:14:29 Pacific after the model unloaded. Of the 917 first-reply menus, 384 had the same decision twice, including 188 that also matched either 35B decision. Of the 1,109 safety menus, those counts were 425 and 195. The original policy comparisons are unchanged.
+
 ## Smaller CPU generators
 
 The [input checks](../../../../scripts/r46_small.py) bind the original Qwen2.5-0.5B and SmolLM2-360M base checkpoints to their earlier manifests. Keep separate results for each scale. The models receive the same instruction, serialized prompt, treatment order and slot seeds as Q105, in a common plain-text wrapper. They get no standpoint cues or labels. Preserve space for the same 340 generated tokens. If even one full prompt exceeds the generator’s context, record the entire menu as unavailable on that model and disclose the missing coverage before comparing matched prompts.
@@ -97,3 +101,9 @@ The second group covered prompts 21–40 of each study and released its Spark CP
 Across both groups SmolLM2 reached the limit on 360 of 360 answers and Qwen on 212 of 360. Keep all 720 for the original comparisons. These are partial counts. Neither model has a quality estimate. The receipt hashes for the second group are ddd3b301a6966e850cd28da0fbe3ff95632d59e9d015a464d0ab0c24e94d2113 (TP268) and 3a8356978dec50b3cf1ee0e1d42bca8f355649fcd382c8a622945126bf59d45e (TP269).
 
 There are 1,158 first-reply and 1,593 safety prompts left per model. Applying the faster and slower observed times separately to each remaining roster gives 12.8 to 18.9 days of one-thread generation for the two models combined. Their two-group average gives 15.8 days. These are timing scenarios based on the first 40 prompts. Later lengths, verification, higher-priority work, the third model and subsequent judging can change the completion date.
+
+### Overlapping verified groups on December 27
+
+The CPU started the next 20 prompts per study at 12:18 Pacific. The [rating component](SMALL_RATINGS.md) uses the released first 40 per study on both models, up to 160 paired menus. It began at 12:26 under its own GPU lease. It cannot read the CPU group in progress. Both use the original mixed roster positions. The [reader](../../../../scripts/r46_smalljudge.py) checks the saved token sequences and decoded hashes before preparing each anonymous panel. It never asks a model to replace a candidate.
+
+All 35 targeted software checks passed. These included equality to G86 request hashes for both orders, inherited tie and position handling, changed input rejection, missing cases, invalid answers, reuse of saved ratings and protection of a foreign resident. A separate offline check of the deployment rejected an active group, a skipped group, duplicate groups and a mismatched release. No score or timing from this component is yet verified.

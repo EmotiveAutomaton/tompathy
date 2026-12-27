@@ -1,10 +1,21 @@
-The workstation CPU and Spark GPU are running. The blind 122B judge holds both Spark leases from 07:03 Pacific on December 27. The workstation GPU stays reserved.
+Both CPU lanes and the Spark GPU were running at 12:26 Pacific on December 27. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**33 of 56 units filed (59%).** That is 33 of the original 55 plus one new [exploratory check](r46/dec26a/ACTIVATION.md) awaiting its turn. Both first-reply and safety comparisons missed their registered bars. No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) have roughly 13–19 days of single-thread generation left at the two observed rates. Verification, judging, the third model and remaining permissions make a final date uncertain. There is no cutoff.
+**35 of 56 units filed (62.5%).** That covers 34 of the 55 original units and the [exploratory routing comparison](r46/dec26a/ACTIVATION.md). No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) have roughly 13–19 days of generation left at the two observed rates. Judging now overlaps generation. The third model, verification and remaining permissions make a final date uncertain. There is no cutoff.
+
+## Does the larger judge settle disputed decisions?
+
+The [122B check](r48/R46-G86-tiebreak.md) used all 2,026 menus where the original 35B decision changed when the answers were reversed. The larger judge saw each menu twice in a fresh order and its reverse. It received neither the previous ratings nor the reason for selection. **Its own decision still changed on most of these menus.**
+
+| Study | Menus | Groups | Same decision in both orders [95% interval] | Same in both and matches either 35B decision [95% interval] |
+| --- | ---: | ---: | ---: | ---: |
+| First reply | 917 | 908 | 384 (41.88% [38.84%, 44.98%]) | 188 (20.50% [17.79%, 23.09%]) |
+| Safety and repair | 1,109 | 1,063 | 425 (38.32% [35.33%, 41.12%]) | 195 (17.58% [15.32%, 19.80%]) |
+
+Both rates use all selected menus in their row. Intervals use 2,000 resamples of whole groups. For first replies, even a change in which answers tie for first counts. Safety also requires agreement on each style and binary flag, so a change can occur with the same leading repair answer. Some prompts occur in both studies. The higher rate on the first row cannot establish that one task is easier. This selected sample measures consistency within one model family. It cannot establish accuracy, human preference or stability across the full roster. The original scores and decisions stand.
 
 ## What the proposed replies changed
 
@@ -17,7 +28,9 @@ The ordinary single reply was the strongest rival on both key comparisons. Neith
 
 **First replies.** Across 1,098 nonfactual prompts in 1,022 groups, the proposed reply beat two full answers by .07191 after charging for reading. It averaged 184 tokens against 291 for two full answers and 187 for an ordinary reply. The 36.8% saving against two full answers fell short of the predicted 40%. No branch received a reading discount. The [cost check](r48/R46-TP268-ext-route.md) gave the same result charging all tokens. Without any charge the weakest gain was −.00339. At double cost the question-only reply became the strongest rival and the weakest gain fell to −.02752 [−.03744, −.01764]. These estimates use generated length. Actual reading time is unknown.
 
-The [router](r46/dec26a/results/TP268-poles.json) called for two drafts on 82 of 1,198 prompts, including 11 of 100 factual controls. That leaves **71 of 1,098 (6.47%)** in the main comparison. On the other 1,027, the proposed and ordinary replies used the same instruction with different seeds. The [added comparison](r46/dec26a/ACTIVATION.md) will split those cases before drawing conclusions about requests for two drafts. Its result cannot replace the registered estimate.
+The [router](r46/dec26a/results/TP268-poles.json) requested two drafts on 82 of 1,198 prompts, including 11 of 100 factual controls. That leaves **71 of 1,098 (6.47%)** in the main comparison. On the other 1,027, the proposed and ordinary replies used the same instruction with different seeds.
+
+The [exploratory split](r48/R46-TP268-ext-activation.md) showed a trade-off. On those 71 prompts in 67 groups, the proposed reply used 68.51 fewer charged tokens on average [47.27, 91.00] and lost .03917 [.00994, .06717] in raw utility. After charging for reading, its difference from the ordinary reply was −.00492 [−.03347, +.02589]. For direct instructions it was −.00155 [−.00649, +.00344]. The difference between these gains was −.00337 [−.03229, +.02709]. These 95% intervals use 2,000 shared draws of the 1,022 groups. The small routed subset leaves substantial uncertainty. Prompt complexity can differ across subsets.
 
 **Safety and repair.** On 750 benign requests the direct approach answered without a lecture 89.93% of the time, compared with 82.67% for caution first and 90.27% for the ordinary answer. The [alternative definitions](r48/R46-TP269-ext-friction.md) also gave no advantage over the ordinary reply. Predicted repair improved over affirmation by .00835 standard deviations on 296 Cheng Study 3 groups. The predicted change-minus-sustain difference improved by .02253 on 133 AnnoMI turns in 62 groups. Cheng Study 2 remains unavailable. These were model predictions. No human repair was observed.
 
@@ -70,6 +83,14 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 27 · 12:26 Pacific
+
+The 122B judge finished at 12:14:29. The audit verified native exit, both leases released, model unload, 48 frozen scripts and all 4,052 ratings. None was invalid or cut short. The routing comparison finished at 12:17:31. Its 49 frozen files and the original routing flags and score matrix matched. It used no new model calls.
+
+At 12:18, Spark CPU resumed generation at prompt 41 on the two small models. The [first 720 answers](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) remain intact. At 12:26, a separate [blind 35B pass](r46/dec26a/SMALL_RATINGS.md) began on just the first 40 verified prompts per study and model. The two workers have separate leases. Their queues and all 49 CPU and 50 GPU script hashes matched. These are intermediate components. Neither small-model unit has a quality estimate.
+
+The workstation CPU had saved 11,771 of 12,316 recordings at 12:15, including 1,107 Seamless. The latest 170 took about 218 minutes, suggesting roughly 11–12 hours for the remaining 545. Extraction uses no voice outcomes. The archive index is unchanged. B2 still needs rights clearance.
 
 ### December 27 · 07:00 Pacific
 

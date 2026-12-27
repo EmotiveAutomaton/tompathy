@@ -20,7 +20,9 @@ The GPU worker released its lease at 04:16 Pacific on December 27. The [ledger c
 
 The [second group](JUDGE_CHECKS.md#second-verified-cpu-group) released at 05:20 Pacific and passed verification at 06:27. The [paired policy comparisons](POLICY_CONTRASTS.md) ran from 06:28 to 06:50. Both primary gains missed their bars. The matrices, both ledgers, projections and sensitivity checks passed verification. The five-slot Holm table retains both misses.
 
-The 122B judge acquired both Spark leases at 07:03. After verified release, the first short CPU task is the [exploratory instruction split](ACTIVATION.md). It uses only saved flags and scores. Verify and file that description before resuming small-model generation from prompt 41 of each roster, keeping the original token limit and seeds. The workstation GPU stays reserved.
+The [122B check](../../r48/R46-G86-tiebreak.md) released both leases at 12:14:29 on December 27. The [exploratory instruction split](../../r48/R46-TP268-ext-activation.md) used the saved flags and scores and finished at 12:17:31. Both passed verification and are filed.
+
+The CPU resumed prompts 41–60 on both models at 12:18. After release and verification, advance to 61–80 using the CPU receipts. The GPU began [rating prompts 1–40](SMALL_RATINGS.md) at 12:26. Check both presentation orders, input hashes, original token chains, pilots and model unloads before accepting any rating component. The GPU may take 41–60 only after the CPU group and the preceding GPU group have each released and passed verification. Preserve both chains separately. Keep the workstation GPU reserved.
 
 ## Before filing TP271
 

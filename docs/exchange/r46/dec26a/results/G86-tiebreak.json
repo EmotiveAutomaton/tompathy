@@ -1,0 +1,75 @@
+{
+  "unit": "G86-tiebreak",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-g02",
+  "queuePin": "cf974e2c5ce72d8d9f89596fdabd32d15a6d3a112cbab978deeb5030fc021c7c",
+  "sourceReceiptPin": "77c00c5d7d3488d91693af765c1fce2de84d501b228ab772e9ef63508035c785",
+  "seconds": 18682.59860086441,
+  "aggregate": {
+    "primary": false,
+    "model": "8b9d11d807c57feb1e2ecb0d6cbf40334c37dcc3523bed5540af4f927f112a37",
+    "binding": "c908a37a4727e39f84708a73223111a8fc7c325505eb0622a46a7fdf9179b1a4",
+    "slotPin": "db2aa6ad287ccef07483c6641ca2c18aa9414802455b3f040506bf6a83860546",
+    "verifier": "8a04c3feb8de4c26762f48ad17e2ab85db0c6c9bd523871b4bd7a036c8b71cdb",
+    "reports": [
+      [
+        "TP268",
+        917,
+        908,
+        "0.41876 [0.38840, 0.44978]",
+        "0.20502 [0.17795, 0.23094]"
+      ],
+      [
+        "TP269",
+        1109,
+        1063,
+        "0.38323 [0.35326, 0.41118]",
+        "0.17583 [0.15316, 0.19799]"
+      ]
+    ],
+    "held": false,
+    "memoryStop": false
+  },
+  "sheet": {
+    "question": "Does the larger judge settle decisions that changed under answer reversal?",
+    "prediction": "A fresh permutation may expose persistent instability.",
+    "source": "Original blind TP268 and TP269 menus where the 35B decision changed. Some prompts recur across studies.",
+    "size": "One paired decision per complete menu. TP268 compares the tied leaders on the lower standpoint sum. TP269 compares style, binary flags and the set of best repair scores.",
+    "columns": [
+      "Study",
+      "Complete menus",
+      "Groups",
+      "Stable fraction [95% interval]",
+      "Stable and matches either [95% interval]"
+    ],
+    "rows": [
+      [
+        "TP268",
+        917,
+        908,
+        "0.41876 [0.38840, 0.44978]",
+        "0.20502 [0.17795, 0.23094]"
+      ],
+      [
+        "TP269",
+        1109,
+        1063,
+        "0.38323 [0.35326, 0.41118]",
+        "0.17583 [0.15316, 0.19799]"
+      ]
+    ],
+    "headline": "TP268 stable 0.41876 [0.38840, 0.44978], stable and matched either original decision 0.20502 [0.17795, 0.23094]. TP269 stable 0.38323 [0.35326, 0.41118], stable and matched either original decision 0.17583 [0.15316, 0.19799].",
+    "prior": "An order-sensitive judge can change decisions when candidates exchange positions. The 122B judge received neither prior ratings nor the selection reason.",
+    "decision": "Keep the 35B results and original gates unchanged.",
+    "limit": "This deliberately selected sample excludes stable menus. Agreement within one model family cannot establish accuracy or human preference.",
+    "verdict": "Description",
+    "gate": "Only complete pairs on menus with a changed 35B decision. Two newly randomized, reversed presentations. Rates use 2,000 whole-group draws within each study. Answers, owner, pins, lease releases and outputs verified. No pass bar.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
