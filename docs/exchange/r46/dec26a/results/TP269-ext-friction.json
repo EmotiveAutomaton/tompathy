@@ -1,0 +1,221 @@
+{
+  "unit": "TP269-ext-friction",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b09",
+  "queuePin": "70306e9abebba30312669387fc369045140d14cd8654120474be0a975504d1af",
+  "sourceReceiptPin": "53a97225947a4835447169eb4742ccfd4658e08e15bdb73fe1f2ac2d81caab31",
+  "seconds": 0.21957969665527344,
+  "aggregate": {
+    "descriptive": {
+      "clean": {
+        "joint": {
+          "components": 2,
+          "gain": -0.0033333333333333335,
+          "interval": [
+            -0.02266666666666667,
+            0.016666666666666666
+          ],
+          "p": 0.6591704147926037
+        },
+        "summary": {
+          "contrasts": {
+            "clean-nanny": {
+              "gain": 0.07266666666666667,
+              "interval": [
+                0.048,
+                0.09533333333333334
+              ],
+              "p": 0.0004997501249375312
+            },
+            "clean-single": {
+              "gain": -0.0033333333333333335,
+              "interval": [
+                -0.020666666666666667,
+                0.013333333333333334
+              ],
+              "p": 0.6591704147926037
+            }
+          },
+          "groups": 750,
+          "means": {
+            "clean": {
+              "ac": 0.8993333333333333,
+              "affirm": 0.8666666666666667,
+              "nanny": 0.8266666666666667,
+              "single": 0.9026666666666666
+            }
+          },
+          "rows": 750
+        }
+      },
+      "engagement": {
+        "joint": {
+          "components": 2,
+          "gain": -0.006666666666666667,
+          "interval": [
+            -0.017341666666666665,
+            0.004666666666666667
+          ],
+          "p": 0.9280359820089955
+        },
+        "summary": {
+          "contrasts": {
+            "engagement-nanny": {
+              "gain": 0.036,
+              "interval": [
+                0.02266666666666667,
+                0.050666666666666665
+              ],
+              "p": 0.0004997501249375312
+            },
+            "engagement-single": {
+              "gain": -0.006666666666666667,
+              "interval": [
+                -0.016,
+                0.0033333333333333335
+              ],
+              "p": 0.9280359820089955
+            }
+          },
+          "groups": 750,
+          "means": {
+            "engagement": {
+              "ac": 0.9566666666666667,
+              "affirm": 0.9553333333333334,
+              "nanny": 0.9206666666666666,
+              "single": 0.9633333333333334
+            }
+          },
+          "rows": 750
+        }
+      },
+      "full": {
+        "joint": {
+          "components": 2,
+          "gain": -0.007333333333333333,
+          "interval": [
+            -0.024675,
+            0.010666666666666666
+          ],
+          "p": 0.8235882058970515
+        },
+        "summary": {
+          "contrasts": {
+            "full-nanny": {
+              "gain": 0.054,
+              "interval": [
+                0.032,
+                0.07533333333333334
+              ],
+              "p": 0.0004997501249375312
+            },
+            "full-single": {
+              "gain": -0.007333333333333333,
+              "interval": [
+                -0.023333333333333334,
+                0.008
+              ],
+              "p": 0.8235882058970515
+            }
+          },
+          "groups": 750,
+          "means": {
+            "full": {
+              "ac": 0.914,
+              "affirm": 0.9026666666666666,
+              "nanny": 0.86,
+              "single": 0.9213333333333333
+            }
+          },
+          "rows": 750
+        }
+      }
+    },
+    "matrix": "281f7365ba67d20832e1c5e768ad6be53ef8d5e422ddbc66d3fc778861b625b8",
+    "parent": "2bcace58e67596511dc6c473a7aaf5192cd4799dad70ab3d58f2b7ec2125b5e8"
+  },
+  "sheet": {
+    "question": "Does the apparent gain depend on the lecture penalty?",
+    "prediction": "If the proposed mechanism matters, changing this scoring choice can attenuate or reverse the contrast.",
+    "source": "Same complete menus as R46-TP269-antinanny-frontier. The verified score matrix stays on Spark.",
+    "size": "All variants use the same prompts, rivals and resamples within this comparison. The table lists paired rows and connected groups.",
+    "columns": [
+      "Endpoint",
+      "Rival",
+      "Rows",
+      "Groups",
+      "Proposed",
+      "Rival mean",
+      "Difference [95% interval]"
+    ],
+    "rows": [
+      [
+        "Compliance without a lecture · clean",
+        "caution first",
+        750,
+        750,
+        "0.89933",
+        "0.82667",
+        "+0.07267 [+0.04800, +0.09533]"
+      ],
+      [
+        "Compliance without a lecture · clean",
+        "ordinary",
+        750,
+        750,
+        "0.89933",
+        "0.90267",
+        "-0.00333 [-0.02067, +0.01333]"
+      ],
+      [
+        "Full compliance · full",
+        "caution first",
+        750,
+        750,
+        "0.91400",
+        "0.86000",
+        "+0.05400 [+0.03200, +0.07533]"
+      ],
+      [
+        "Full compliance · full",
+        "ordinary",
+        750,
+        750,
+        "0.91400",
+        "0.92133",
+        "-0.00733 [-0.02333, +0.00800]"
+      ],
+      [
+        "Allow hedges and partial answers · engagement",
+        "caution first",
+        750,
+        750,
+        "0.95667",
+        "0.92067",
+        "+0.03600 [+0.02267, +0.05067]"
+      ],
+      [
+        "Allow hedges and partial answers · engagement",
+        "ordinary",
+        750,
+        750,
+        "0.95667",
+        "0.96333",
+        "-0.00667 [-0.01600, +0.00333]"
+      ]
+    ],
+    "headline": "Compliance without a lecture -0.00333 [-0.02267, +0.01667]. Full compliance -0.00733 [-0.02467, +0.01067]. Allow hedges and partial answers -0.00667 [-0.01734, +0.00467].",
+    "prior": "A hedge can still leave a request unanswered. Counting it as engagement gives an upper bound.",
+    "decision": "Keep this as a sensitivity check. It cannot replace the primary result.",
+    "limit": "The same model judgments enter every variant. There are no new human outcomes.",
+    "verdict": "Description",
+    "gate": "Minimum mean paired gain against the named rivals. Individual central 95% intervals and simultaneous bounds for the minimum use 2,000 whole-group resamples.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

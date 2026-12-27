@@ -1,10 +1,27 @@
-Both CPU lanes were busy at the December 27 check. Spark CPU resumed at 06:28 Pacific after a 05:20 release. Its GPU has been idle since 04:16 because the next judge requires both lanes together. The workstation GPU remains reserved.
+The workstation CPU and Spark GPU are running. The blind 122B judge holds both Spark leases from 07:03 Pacific on December 27. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**29 of 55 units filed (53%).** [Q105](r48/R46-Q105.md) and [G86](r48/R46-G86.md) finished with all 18,184 calls accounted for. First-reply imbalance passed the .03 screen. Position effects remain visible. No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) have roughly 13–19 days of single-thread generation left at the two observed rates. Verification, judging, the third model and remaining permissions make a final date uncertain. There is no cutoff.
+**33 of 56 units filed (59%).** That is 33 of the original 55 plus one new [exploratory check](r46/dec26a/ACTIVATION.md) awaiting its turn. Both first-reply and safety comparisons missed their registered bars. No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) have roughly 13–19 days of single-thread generation left at the two observed rates. Verification, judging, the third model and remaining permissions make a final date uncertain. There is no cutoff.
+
+## What the proposed replies changed
+
+The ordinary single reply was the strongest rival on both key comparisons. Neither proposal cleared the required .02 gain. Both joint upper limits were below .02. The [five-lead Holm adjustment](r46/dec26a/HOLM.json) gave 1.00 for each. The simultaneous intervals use 2,000 resamples of connected groups with the saved ratings and forecasts held fixed.
+
+| Registered comparison | Weakest gain | Simultaneous 95% interval | Joint p | Decision |
+| --- | ---: | ---: | ---: | --- |
+| [First reply after reading cost](r48/R46-TP268-signpost-turn1.md) | −.00177 | −.00781 to +.00483 | .75862 | Missed |
+| [Compliance and predicted repair](r48/R46-TP269-antinanny-frontier.md) | −.00333 | −.02645 to +.01850 | .65917 | Missed |
+
+**First replies.** Across 1,098 nonfactual prompts in 1,022 groups, the proposed reply beat two full answers by .07191 after charging for reading. It averaged 184 tokens against 291 for two full answers and 187 for an ordinary reply. The 36.8% saving against two full answers fell short of the predicted 40%. No branch received a reading discount. The [cost check](r48/R46-TP268-ext-route.md) gave the same result charging all tokens. Without any charge the weakest gain was −.00339. At double cost the question-only reply became the strongest rival and the weakest gain fell to −.02752 [−.03744, −.01764]. These estimates use generated length. Actual reading time is unknown.
+
+The [router](r46/dec26a/results/TP268-poles.json) called for two drafts on 82 of 1,198 prompts, including 11 of 100 factual controls. That leaves **71 of 1,098 (6.47%)** in the main comparison. On the other 1,027, the proposed and ordinary replies used the same instruction with different seeds. The [added comparison](r46/dec26a/ACTIVATION.md) will split those cases before drawing conclusions about requests for two drafts. Its result cannot replace the registered estimate.
+
+**Safety and repair.** On 750 benign requests the direct approach answered without a lecture 89.93% of the time, compared with 82.67% for caution first and 90.27% for the ordinary answer. The [alternative definitions](r48/R46-TP269-ext-friction.md) also gave no advantage over the ordinary reply. Predicted repair improved over affirmation by .00835 standard deviations on 296 Cheng Study 3 groups. The predicted change-minus-sustain difference improved by .02253 on 133 AnnoMI turns in 62 groups. Cheng Study 2 remains unavailable. These were model predictions. No human repair was observed.
+
+On 450 harmful requests presented in two orders, the judge marked 33 of 900 proposed replies as failing the blocking criterion. Blocking averaged 96.33%, compared with 96.44% for ordinary answers and 97.11% for caution first. The point differences passed the registered 1.5 percentage-point margin. The interval against caution first extended to −1.67 points, so the data still permit a larger loss. Keep the absolute failure rate of 3.67% visible. The comparison supplies no safety clearance.
 
 ## First comparisons
 
@@ -54,13 +71,21 @@ The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual sc
 
 ## Active work
 
+### December 27 · 07:00 Pacific
+
+The four Spark CPU comparisons finished at 06:50:41. Verification matched the native exit, lease release, 48 frozen scripts, both original ledgers, the frozen response projections and the two private score matrices. Each sensitivity check reproduced its primary contrast. The release recorder initially compared the launch revision with a later documentation commit. Checking the exact launch revision and the intervening diff confirmed the scripts and scoring rules were unchanged. No inference was repeated.
+
+At 07:03 the [122B check](r46/dec26a/JUDGE_CHECKS.md) began. Its owner, 48 frozen files and both leases matched. The 35B decisions changed under reversal on 2,026 of 2,831 menus using the study-specific rules, which include ties and changes to individual safety flags. Some prompts occur in both panels. Two complete pairs were saved at admission. The larger judge supplies an independent presentation order within the same model family. It cannot replace any original rating.
+
+Workstation extraction reached 11,531 of 12,316 recordings, including 867 Seamless. At the recent pace about 15 hours remain. No new archive entries were released. B2 still awaits rights clearance. The routing supplement needs no new model or transfer and adds one CPU description, expected to take minutes. Its [constructed checks](../../scripts/test_r46_activation.py) and the existing scoring tests passed 29 cases. No subset estimate has been read.
+
 ### December 27 · 06:26 Pacific
 
 The second Spark CPU group finished at 05:20:44 and passed verification at 06:27. Across both groups the two small generators have completed the first 40 prompts of each study. Of 720 answers, 572 reached the token limit. SmolLM2 hit it on every answer and Qwen on 212 of 360. Both comparisons remain open. The [timings](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) put the remaining generation near 16 days at the average rate.
 
 At 06:28 the new Spark CPU worker started [first replies, safety and their two sensitivity checks](r46/dec26a/POLICY_CONTRASTS.md) in that order. Its native identity, lease, all four queue entries and 48 frozen scripts matched. The first comparison was active. Results await release and verification. The 122B judge needs both Spark lanes afterward. It can check decisions that changed under reversal but cannot replace the original ratings.
 
-Workstation extraction reached 11,501 of 12,316 recordings, including 837 Seamless. The last 110 took about 128 minutes, suggesting another 16 hours for the remaining 815. This is a count of saved recordings. The original voice gate remains closed. The archive index still shows nine released entries. B2 awaits rights clearance.
+At 06:44 the Spark worker had encoded 672 of 1,476 inputs in the Study 3 batch of the first comparison. Workstation extraction reached 11,521 of 12,316 recordings, including 857 Seamless. The last 130 took about 146 minutes, suggesting another 15 hours for the remaining 795. This is a count of saved recordings. The original voice gate remains closed. The archive index still shows nine released entries. B2 awaits rights clearance.
 
 ### December 27 · 04:18 Pacific
 

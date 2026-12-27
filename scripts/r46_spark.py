@@ -48,6 +48,19 @@ def run(root, block):
     lock.check(root, block, [w])
     component = plan.get("component")
     policy = "policy" in plan
+    activation = "activation" in plan
+    if activation:
+        import r46_activation
+
+        require(
+            not gpu
+            and component is None
+            and not policy
+            and plan["units"] == [r46_activation.UNIT]
+            and plan["activation"]
+            == {"rules": r46_activation.RULES, "sources": r46_activation.PINS},
+            "Invalid routing supplement",
+        )
     if policy:
         import r46_policy_eval
 
@@ -156,6 +169,8 @@ def run(root, block):
                         res = r46_spot.benchmark(root, out, controls)
                     elif gpu:
                         res = r46_gpu.benchmark(root, out, controls, unit)
+                    elif activation:
+                        res = r46_activation.compute(root, plan, controls.check)
                     elif policy:
                         res = r46_policy_eval.compute(
                             w, root, plan["policy"], unit, controls.check

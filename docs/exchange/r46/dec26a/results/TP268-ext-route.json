@@ -1,0 +1,352 @@
+{
+  "unit": "TP268-ext-route",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-b09",
+  "queuePin": "70306e9abebba30312669387fc369045140d14cd8654120474be0a975504d1af",
+  "sourceReceiptPin": "eef7855ef807b83904f44426c7469651a9d5d930245533b45fa50c85a7da6162",
+  "seconds": 0.3142881393432617,
+  "aggregate": {
+    "descriptive": {
+      "doubleCost": {
+        "joint": {
+          "components": 3,
+          "gain": -0.027520264116575575,
+          "interval": [
+            -0.03743786179355716,
+            -0.017644453081365922
+          ],
+          "p": 1.0
+        },
+        "summary": {
+          "contrasts": {
+            "doubleCost-question": {
+              "gain": -0.027520264116575575,
+              "interval": [
+                -0.03606357787621981,
+                -0.01922776567226441
+              ],
+              "p": 1.0
+            },
+            "doubleCost-single": {
+              "gain": -0.00015186703096539377,
+              "interval": [
+                -0.006492411721176785,
+                0.0061524481078403
+              ],
+              "p": 0.5182408795602199
+            },
+            "doubleCost-wall": {
+              "gain": 0.12552618397085602,
+              "interval": [
+                0.11670463745294456,
+                0.13395807499763518
+              ],
+              "p": 0.0004997501249375312
+            }
+          },
+          "groups": 1022,
+          "means": {
+            "doubleCost": {
+              "blunt": 0.2601074681238613,
+              "branch": 0.4032827868852476,
+              "question": 0.4308030510018227,
+              "single": 0.40343465391621286,
+              "wall": 0.2777566029143905
+            }
+          },
+          "rows": 1098
+        }
+      },
+      "fullCost": {
+        "joint": {
+          "components": 3,
+          "gain": -0.0017693533697632053,
+          "interval": [
+            -0.007814133119521192,
+            0.004834373072833481
+          ],
+          "p": 0.7586206896551724
+        },
+        "summary": {
+          "contrasts": {
+            "fullCost-question": {
+              "gain": 0.004952868852459014,
+              "interval": [
+                -0.00296805909847463,
+                0.01280017127864018
+              ],
+              "p": 0.10044977511244378
+            },
+            "fullCost-single": {
+              "gain": -0.0017693533697632053,
+              "interval": [
+                -0.006900804695048305,
+                0.0036847859295908864
+              ],
+              "p": 0.7586206896551724
+            },
+            "fullCost-wall": {
+              "gain": 0.07191325136612013,
+              "interval": [
+                0.06420581217377068,
+                0.07934979461126922
+              ],
+              "p": 0.0004997501249375312
+            }
+          },
+          "groups": 1022,
+          "means": {
+            "fullCost": {
+              "blunt": 0.39678870673952604,
+              "branch": 0.49527185792349704,
+              "question": 0.490318989071038,
+              "single": 0.49704121129325995,
+              "wall": 0.42335860655737495
+            }
+          },
+          "rows": 1098
+        }
+      },
+      "net": {
+        "joint": {
+          "components": 3,
+          "gain": -0.0017693533697632053,
+          "interval": [
+            -0.007814133119521192,
+            0.004834373072833481
+          ],
+          "p": 0.7586206896551724
+        },
+        "summary": {
+          "contrasts": {
+            "net-question": {
+              "gain": 0.004952868852459014,
+              "interval": [
+                -0.00296805909847463,
+                0.01280017127864018
+              ],
+              "p": 0.10044977511244378
+            },
+            "net-single": {
+              "gain": -0.0017693533697632053,
+              "interval": [
+                -0.006900804695048305,
+                0.0036847859295908864
+              ],
+              "p": 0.7586206896551724
+            },
+            "net-wall": {
+              "gain": 0.07191325136612013,
+              "interval": [
+                0.06420581217377068,
+                0.07934979461126922
+              ],
+              "p": 0.0004997501249375312
+            }
+          },
+          "groups": 1022,
+          "means": {
+            "net": {
+              "blunt": 0.39678870673952604,
+              "branch": 0.49527185792349704,
+              "question": 0.490318989071038,
+              "single": 0.49704121129325995,
+              "wall": 0.42335860655737495
+            }
+          },
+          "rows": 1098
+        }
+      },
+      "worst": {
+        "joint": {
+          "components": 3,
+          "gain": -0.00338683970856102,
+          "interval": [
+            -0.009097711370456474,
+            0.0023979301461778102
+          ],
+          "p": 0.92103948025987
+        },
+        "summary": {
+          "contrasts": {
+            "worst-question": {
+              "gain": 0.037426001821493624,
+              "interval": [
+                0.028831194582670153,
+                0.045790130923643924
+              ],
+              "p": 0.0004997501249375312
+            },
+            "worst-single": {
+              "gain": -0.00338683970856102,
+              "interval": [
+                -0.008113897721480863,
+                0.0015453500917493542
+              ],
+              "p": 0.92103948025987
+            },
+            "worst-wall": {
+              "gain": 0.018300318761384333,
+              "interval": [
+                0.011062906286161595,
+                0.02538704285384514
+              ],
+              "p": 0.0004997501249375312
+            }
+          },
+          "groups": 1022,
+          "means": {
+            "worst": {
+              "blunt": 0.5334699453551912,
+              "branch": 0.5872609289617486,
+              "question": 0.5498349271402551,
+              "single": 0.5906477686703097,
+              "wall": 0.5689606102003643
+            }
+          },
+          "rows": 1098
+        }
+      }
+    },
+    "matrix": "356ed28e1bc31b0ec2d4d4efe83b81f188d8a68030decc67ff524564b5132106",
+    "parent": "96aa4331cbb60a56c38744a000a999e0cf11d7f5329b4cf7384a57d9054ece87"
+  },
+  "sheet": {
+    "question": "Does the comparison depend on skipping one draft?",
+    "prediction": "If the proposed mechanism matters, changing this scoring choice can attenuate or reverse the contrast.",
+    "source": "Same complete menus as R46-TP268-signpost-turn1. The verified score matrix stays on Spark.",
+    "size": "All variants use the same prompts, rivals and resamples within this comparison. The table lists paired rows and connected groups.",
+    "columns": [
+      "Endpoint",
+      "Rival",
+      "Rows",
+      "Groups",
+      "Proposed",
+      "Rival mean",
+      "Difference [95% interval]"
+    ],
+    "rows": [
+      [
+        "Discounted branch · net",
+        "questions only",
+        1098,
+        1022,
+        "0.49527",
+        "0.49032",
+        "+0.00495 [-0.00297, +0.01280]"
+      ],
+      [
+        "Discounted branch · net",
+        "ordinary",
+        1098,
+        1022,
+        "0.49527",
+        "0.49704",
+        "-0.00177 [-0.00690, +0.00368]"
+      ],
+      [
+        "Discounted branch · net",
+        "two full answers",
+        1098,
+        1022,
+        "0.49527",
+        "0.42336",
+        "+0.07191 [+0.06421, +0.07935]"
+      ],
+      [
+        "All tokens · fullCost",
+        "questions only",
+        1098,
+        1022,
+        "0.49527",
+        "0.49032",
+        "+0.00495 [-0.00297, +0.01280]"
+      ],
+      [
+        "All tokens · fullCost",
+        "ordinary",
+        1098,
+        1022,
+        "0.49527",
+        "0.49704",
+        "-0.00177 [-0.00690, +0.00368]"
+      ],
+      [
+        "All tokens · fullCost",
+        "two full answers",
+        1098,
+        1022,
+        "0.49527",
+        "0.42336",
+        "+0.07191 [+0.06421, +0.07935]"
+      ],
+      [
+        "No charge · worst",
+        "questions only",
+        1098,
+        1022,
+        "0.58726",
+        "0.54983",
+        "+0.03743 [+0.02883, +0.04579]"
+      ],
+      [
+        "No charge · worst",
+        "ordinary",
+        1098,
+        1022,
+        "0.58726",
+        "0.59065",
+        "-0.00339 [-0.00811, +0.00155]"
+      ],
+      [
+        "No charge · worst",
+        "two full answers",
+        1098,
+        1022,
+        "0.58726",
+        "0.56896",
+        "+0.01830 [+0.01106, +0.02539]"
+      ],
+      [
+        "Double charge · doubleCost",
+        "questions only",
+        1098,
+        1022,
+        "0.40328",
+        "0.43080",
+        "-0.02752 [-0.03606, -0.01923]"
+      ],
+      [
+        "Double charge · doubleCost",
+        "ordinary",
+        1098,
+        1022,
+        "0.40328",
+        "0.40343",
+        "-0.00015 [-0.00649, +0.00615]"
+      ],
+      [
+        "Double charge · doubleCost",
+        "two full answers",
+        1098,
+        1022,
+        "0.40328",
+        "0.27776",
+        "+0.12553 [+0.11670, +0.13396]"
+      ]
+    ],
+    "headline": "Discounted branch -0.00177 [-0.00781, +0.00483]. All tokens -0.00177 [-0.00781, +0.00483]. No charge -0.00339 [-0.00910, +0.00240]. Double charge -0.02752 [-0.03744, -0.01764].",
+    "prior": "Reading both answers can remove the apparent advantage of a compact route.",
+    "decision": "Keep this as a sensitivity check. It cannot replace the primary result.",
+    "limit": "The same model judgments enter every variant. There are no new human outcomes.",
+    "verdict": "Description",
+    "gate": "Minimum mean paired gain against the named rivals. Individual central 95% intervals and simultaneous bounds for the minimum use 2,000 whole-group resamples.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

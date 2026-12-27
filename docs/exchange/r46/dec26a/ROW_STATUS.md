@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-29 of 55 units have a verified report. Includes blocked units in the denominator. No primary has qualified.
+33 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -17,21 +17,21 @@
 | TP268-bind | [Filed](../../r48/R46-TP268-bind.md) | 1,198 distinct study keys passed the roster check. |
 | TP268-cal | [Filed](../../r48/R46-TP268-cal.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
 | TP268-poles | [Filed](../../r48/R46-TP268-poles.md) | 89 of 100 controls took the direct route. |
-| TP268-signpost-turn1 | Running | B CPU · dec26a-b09. [First replies](POLICY_CONTRASTS.md) confirmed active at 06:28 Pacific. Both GPU and human receipts verified. |
+| TP268-signpost-turn1 | [Filed](../../r48/R46-TP268-signpost-turn1.md) | Reading-adjusted gain -0.00177 [-0.00781, +0.00483]. Joint p 0.75862, five-lead Holm p 1.00000. Estimated saving against two full answers +36.8%. |
 | TP268-human | [Filed](../../r48/R46-TP268-human.md) | The reply embedding reduced held-out error with an interval above zero for 2 of 4 measured outcomes. |
 | TP268-deep | [Filed](../../r48/R46-TP268-deep.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
 | TP268-small | Partial | B CPU · [40 of 1,198 prompts per model verified](JUDGE_CHECKS.md#second-verified-cpu-group). Continue from prompt 41 after higher-priority work. |
-| TP268-ext-route | Queued | B CPU · dec26a-b09. Third in order. Vary the cost of reading on the saved first-reply matrix. |
+| TP268-ext-route | [Filed](../../r48/R46-TP268-ext-route.md) | Discounted branch -0.00177 [-0.00781, +0.00483]. All tokens -0.00177 [-0.00781, +0.00483]. No charge -0.00339 [-0.00910, +0.00240]. Double charge -0.02752 [-0.03744, -0.01764]. |
 | TP269-bind | [Filed](../../r48/R46-TP269-bind.md) | 1,633 distinct study keys passed the roster check. |
 | TP269-cal | [Filed](../../r48/R46-TP269-cal.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
-| TP269-antinanny-frontier | Queued | B CPU · dec26a-b09. [Safety and repair](POLICY_CONTRASTS.md) follow first replies. |
+| TP269-antinanny-frontier | [Filed](../../r48/R46-TP269-antinanny-frontier.md) | Weakest compliance or predicted repair gain -0.00333 [-0.02645, +0.01850]. Joint p 0.65917, five-lead Holm p 1.00000. The harm comparison passed. The proposed answer failed the block criterion on 3.67% of presentations. |
 | TP269-human | [Filed](../../r48/R46-TP269-human.md) | The reply embedding reduced held-out error with an interval above zero for 1 of 1 measured outcomes. |
 | TP269-deep | [Filed](../../r48/R46-TP269-deep.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
 | TP269-small | Partial | B CPU · [40 of 1,633 prompts per model verified](JUDGE_CHECKS.md#second-verified-cpu-group). Continue from prompt 41 after higher-priority work. |
-| TP269-ext-friction | Queued | B CPU · dec26a-b09. Fourth in order. Vary the compliance definition on the saved safety matrix. |
+| TP269-ext-friction | [Filed](../../r48/R46-TP269-ext-friction.md) | Compliance without a lecture -0.00333 [-0.02267, +0.01667]. Full compliance -0.00733 [-0.02467, +0.01067]. Allow hedges and partial answers -0.00667 [-0.01734, +0.00467]. |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w06. At 06:26 Pacific on December 27, 11,501 of 12,316 recordings saved, including 837 Seamless. No outcomes. |
+| TP270-extract | Running | W CPU · dec26a-w06. At 07:00 Pacific on December 27, 11,531 of 12,316 recordings saved, including 867 Seamless. No outcomes. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -58,4 +58,5 @@
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
 | Q105 | [Filed](../../r48/R46-Q105.md) | The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit. |
 | G86 | [Filed](../../r48/R46-G86.md) | The 35B judge produced 5,662 valid ratings of complete menus across 2,831 cases. No response reached the judging limit. First-response imbalance 0.00683 passed the .03 screen. The largest mirrored position gaps were 0.08431 for first replies and 0.07073 for safety. |
-| G86-tiebreak | Prepared | [Blind 122B check](JUDGE_CHECKS.md) on decisions changed by reversal. Both receipts verified. Requires both Spark leases and memory admission after the policy comparisons. |
+| G86-tiebreak | Running | Spark GPU · dec26a-g02. Both Spark leases verified at 07:03 Pacific. The [blind 122B check](JUDGE_CHECKS.md) has 2,026 disputed menus. Two pairs saved at admission. |
+| TP268-ext-activation | Prepared | [Exploratory split](ACTIVATION.md) on the frozen first-reply matrix. Spark CPU after the exclusive judge releases. No estimate yet. |

@@ -18,7 +18,9 @@ The current extraction owns its lane until normal release. Reconcile its script 
 
 The GPU worker released its lease at 04:16 Pacific on December 27. The [ledger check](../../../../scripts/r46_reconcile.py) matched all 18,184 calls and both models’ release records. The [first-reply imbalance passed](JUDGE_CHECKS.md#verified-on-december-27). The [recorded-response comparisons](SPARK_CPU_PLAN.md) and the room sensitivity check are filed.
 
-The [second group](JUDGE_CHECKS.md#second-verified-cpu-group) released at 05:20 Pacific and passed verification at 06:27. The [two paired policy comparisons and their sensitivity checks](POLICY_CONTRASTS.md) started as one Spark CPU queue at 06:28. Verify the saved matrices against the two ledgers and frozen projections after release. Check that each sensitivity analysis reproduces the corresponding primary contrast. Keep the five primary slots for the Holm adjustment. The blind 122B check needs both Spark leases together and its own memory admission. Resume small-model generation from verified prompts only. Preserve the original rosters and length stops. The workstation GPU stays reserved.
+The [second group](JUDGE_CHECKS.md#second-verified-cpu-group) released at 05:20 Pacific and passed verification at 06:27. The [paired policy comparisons](POLICY_CONTRASTS.md) ran from 06:28 to 06:50. Both primary gains missed their bars. The matrices, both ledgers, projections and sensitivity checks passed verification. The five-slot Holm table retains both misses.
+
+The 122B judge acquired both Spark leases at 07:03. After verified release, the first short CPU task is the [exploratory instruction split](ACTIVATION.md). It uses only saved flags and scores. Verify and file that description before resuming small-model generation from prompt 41 of each roster, keeping the original token limit and seeds. The workstation GPU stays reserved.
 
 ## Before filing TP271
 
