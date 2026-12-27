@@ -3,6 +3,7 @@
 import os
 import sys
 import time
+from contextlib import nullcontext
 from pathlib import Path
 
 import day_topic_spark as host
@@ -29,8 +30,13 @@ def run(root, block):
     for f, h in plan["scripts"].items():
         rapid_gpu.require_pin(out / f, h)
     gpu = plan["lane"] == "gpu"
+    spot = gpu and plan["units"] == ["G86-tiebreak"]
     require(
-        (gpu and plan["units"] == ["Q105", "G86"] and "gatePins" in plan)
+        (
+            gpu
+            and "gatePins" in plan
+            and (plan["units"] == ["Q105", "G86"] or (spot and "pair" in plan))
+        )
         or (
             plan["lane"] == "cpu"
             and all(
@@ -77,6 +83,14 @@ def run(root, block):
 
         r46_gpu.validate(root, plan["gatePins"])
         require(shared == Path("/home/agent/gpu.lock"), "Wrong shared GPU lock")
+        if spot:
+            import r46_spot
+
+            require(
+                rapid_gpu.C == (r46_spot.MODEL, r46_spot.PIN)
+                and r46_spot.UNIT in lane.read(root / "registration.json")["units"],
+                "Unregistered judge",
+            )
     owner = lane.identity()
     started = time.time()
 
@@ -106,7 +120,8 @@ def run(root, block):
                 raise lane.Busy("Spark RAM floor")
 
     controls = Controls()
-    with lane.lease(shared):
+    # Role C runs alone. A busy CPU lock leaves the incumbent in place.
+    with lane.lease(shared), lane.lease(host.LOCK) if spot else nullcontext():
         require(not (out / "owner.json").exists(), "Block already ran")
         lane.write(out / "owner.json", owner)
         try:
@@ -132,7 +147,9 @@ def run(root, block):
                             "plan": lane.pin(out / "plan.json"),
                         },
                     )
-                    if gpu:
+                    if spot:
+                        res = r46_spot.benchmark(root, out, controls)
+                    elif gpu:
                         res = r46_gpu.benchmark(root, out, controls, unit)
                     elif component == "small-range-v1":
                         res = r46_range.run(root, unit, plan, controls.check)

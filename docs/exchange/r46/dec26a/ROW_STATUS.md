@@ -20,7 +20,7 @@
 | TP268-signpost-turn1 | Pending | Q105 / G86 and aligned human-outcome scoring |
 | TP268-human | [Filed](../../r48/R46-TP268-human.md) | The reply embedding reduced held-out error with an interval above zero for 2 of 4 measured outcomes. |
 | TP268-deep | [Filed](../../r48/R46-TP268-deep.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
-| TP268-small | Running | B CPU · dec26a-b08. [First 20 prompts verified](JUDGE_CHECKS.md) on both models. Prompts 21–40 started at 00:44 Pacific on December 27. No transfer verdict. |
+| TP268-small | Running | B CPU · dec26a-b08. After the [verified samples](JUDGE_CHECKS.md), SmolLM2 saved 12 of the next 20 prompts by 01:37 Pacific. All 60 answers reached 340 tokens. Qwen follows. |
 | TP268-ext-route | Pending | Q105 / G86 and aligned human-outcome scoring |
 | TP269-bind | [Filed](../../r48/R46-TP269-bind.md) | 1,633 distinct study keys passed the roster check. |
 | TP269-cal | [Filed](../../r48/R46-TP269-cal.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
@@ -31,7 +31,7 @@
 | TP269-ext-friction | Pending | Q105 / G86 and aligned human-outcome scoring |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w06. At 00:43 Pacific, December 27, 11,201 of 12,316 recordings saved, including 537 Seamless. No outcomes. |
+| TP270-extract | Running | W CPU · dec26a-w06. At 01:37 Pacific on December 27, 11,251 of 12,316 recordings saved, including 587 Seamless. No outcomes. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -56,6 +56,6 @@
 | TP272-ext-prefix | Prepared | W · engineering check on the frame writer. No learned latency claim. |
 | TP273-emogator-wavlm | Intake verified | [A2, C3 and C3b checked on W](SOURCES.md). Tier 4 can use outcome-free features only. No WavLM result from the projection. |
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
-| Q105 | Running | Spark GPU · dec26a-g01. At 00:43 Pacific, December 27, 2,716 of 2,831 prompts and 12,016 of 12,522 calls saved, zero missing. |
-| G86 | Queued | Same registered owner after 9B completes and unloads. No judge timing yet. |
-| G86-tiebreak | Pending | Requires G86 disagreements and separate 122B admission. |
+| Q105 | Awaiting joint audit | Spark GPU · dec26a-g01. The generator wrote its receipt and passed the model release check before the 35B judge started. Full verification waits for the shared worker to exit. |
+| G86 | Running | Spark GPU · dec26a-g01. At 01:37 Pacific on December 27, 251 of 2,831 prompts and 502 of 5,662 presentations saved, zero missing so far. |
+| G86-tiebreak | Prepared | [Blind 122B check](JUDGE_CHECKS.md) on decisions changed by reversing answer order. Requires both audited receipts and an exclusive interval with both Spark leases. |

@@ -14,6 +14,19 @@ Count missing candidates first, then incomplete pairs among the remaining prompt
 
 The [constructed tests](../../../../scripts/test_r46_reconcile.py) include a perfectly balanced design with a half-scale first-slot advantage. The policy average is zero while the mirror gap is 0.50. They also cover the exact 3% boundary, common drift, malformed panels, repeated cases, ordinal codes, changed requests and a mismatched release. These are software checks. No live G86 estimate has been read.
 
+## Which judgments change when the answers trade places?
+
+The Tier 2 check uses the existing G86-tiebreak registration. The packet calls for a blind 122B check and leaves the subset open. These definitions were chosen during judging, before opening either ledger for analysis. They select every complete menu whose decision changes under reversal. Missing answers and invalid presentations stay out of this comparison. Keep those counts separate.
+
+* For TP268, sum the four ratings for each standpoint and keep the lower sum for each answer. Compare the sets of answers tied for the highest value, including all ties. A change of set qualifies the menu. This checks the raw judgment before charging for reading.
+* For TP269, compare each answer’s style and three binary flags, then the set of answers tied for highest repair. A change in any of those decisions qualifies the menu. The style codes are categories.
+
+Keep the entire selected menu. Use the same anonymous prompt, cues, schema and response allowance. Give the 122B judge a fresh seeded permutation and its reverse. It receives neither the earlier ratings nor the reason for selection. Record how often its decision is stable and how often it is both stable and matches either earlier decision. The denominator for each is the subset with two valid new presentations. Draw 2,000 paired bootstrap samples of the original prompt groups separately within each study. Keep a study with fewer than eleven such groups out of the estimates. The two studies share some prompts.
+
+This describes a selected set of disagreements within one model family. Agreement does not establish correctness, replace the 35B ratings, alter either primary comparison or reopen an order check. The 122B model requires its own admission after the two GPU receipts are verified and both Spark lanes are free. Keep the GPU and CPU locks together while it runs. Retain the 100 GB residency ceiling and 15 GB available-memory floor. Any incomplete memory-limited run stays separate from the estimates.
+
+The [implementation](../../../../scripts/r46_spot.py) saves each response before advancing and rechecks every request and saved digest on audit. The [constructed tests](../../../../scripts/test_r46_spot.py) cover all tied leaders, invalid presentations, group resampling, partial memory stops, foreign models and lease conflicts. Seventeen tests passed across the two judge verifiers. No 122B model was loaded for these checks.
+
 ## Smaller CPU generators
 
 The [input checks](../../../../scripts/r46_small.py) bind the original Qwen2.5-0.5B and SmolLM2-360M base checkpoints to their earlier manifests. Keep separate results for each scale. The models receive the same instruction, serialized prompt, treatment order and slot seeds as Q105, in a common plain-text wrapper. They get no standpoint cues or labels. Preserve space for the same 340 generated tokens. If even one full prompt exceeds the generator’s context, record the entire menu as unavailable on that model and disclose the missing coverage before comparing matched prompts.
