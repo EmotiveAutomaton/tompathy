@@ -42,12 +42,22 @@ def run(root, block):
     lock.check(root, block, [w])
     component = plan.get("component")
     if component is not None:
+        import r46_range
         import r46_transfer
 
         require(
             not gpu
-            and component == r46_transfer.PREFIX
-            and plan["units"] == r46_transfer.UNITS
+            and (
+                (
+                    component == r46_transfer.PREFIX
+                    and plan["units"] == r46_transfer.UNITS
+                )
+                or (
+                    component == r46_range.COMPONENT
+                    and plan["units"] in (r46_transfer.UNITS, r46_transfer.UNITS[1:])
+                    and "previous" in plan
+                )
+            )
             and set(plan["units"])
             <= set(lane.read(root / "registration.json")["units"]),
             "Unregistered CPU generation component",
@@ -124,6 +134,8 @@ def run(root, block):
                     )
                     if gpu:
                         res = r46_gpu.benchmark(root, out, controls, unit)
+                    elif component == "small-range-v1":
+                        res = r46_range.run(root, unit, plan, controls.check)
                     elif component is not None:
                         res = r46_transfer.run(root, unit, plan, controls.check)
                     else:

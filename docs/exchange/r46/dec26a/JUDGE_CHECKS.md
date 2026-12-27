@@ -27,3 +27,11 @@ Take the first 20 cases of each study in the existing mixed Q105 roster after fi
 Use this first part to measure speed and verify request identity, context coverage, saved token sequences and decoding under both architectures before extending the roster. Keep every completed menu for the full run. Check all four sets against the frozen roster and model pins after release. A slow model, a missed scientific criterion or a length stop cannot justify replacing an answer. No timing threshold, closing time or compute ceiling applies.
 
 These are intermediate checkpoints for two existing units. Neither enters the study count until the comparison is filed. No score is read from the active GPU job. The unlocked CPU work depends on the fixed roster and completed human-response fits, and the eventual comparisons still require the verified primary evidence.
+
+### Continuing the CPU comparison
+
+After the timing block exits and releases its lease, verify each saved menu against the original roster, model, inputs, random seeds, token sequence and decoding. The [continuation](../../../../scripts/r46_range.py) requires the audited block’s plan hash and receipt hashes. It checks the preceding group of files in order and uses the same generation code and model bindings. A changed record stops the check. The verifier cannot generate a replacement.
+
+Process the next 20 prompts in each study on both models in the original order. A block ends at a matched group boundary so that a newly eligible primary comparison can go first at the next admission. Use the remaining prompts in the last group, even when fewer than 20 remain. After all 1,198 first-response prompts are covered, continue the safety study alone through prompt 1,633. Every prompt remains in scope. Counts refer to complete groups of candidate policies, including recorded context exclusions. There is no time or compute cutoff.
+
+The [constructed tests](../../../../scripts/test_r46_range.py) check exact coverage through both final groups, reject a missing scale or mismatched release, and resume a synthetic prefix without generating a saved answer twice. Neither timing nor a completed group is a transfer result. Retain capped generations as recorded and report the stop counts separately from empty replies.
