@@ -47,6 +47,11 @@ def run(root, block):
     )
     lock.check(root, block, [w])
     component = plan.get("component")
+    policy = "policy" in plan
+    if policy:
+        import r46_policy_eval
+
+        r46_policy_eval.validate(root, plan)
     if component is not None:
         import r46_range
         import r46_transfer
@@ -151,6 +156,10 @@ def run(root, block):
                         res = r46_spot.benchmark(root, out, controls)
                     elif gpu:
                         res = r46_gpu.benchmark(root, out, controls, unit)
+                    elif policy:
+                        res = r46_policy_eval.compute(
+                            w, root, plan["policy"], unit, controls.check
+                        )
                     elif component == "small-range-v1":
                         res = r46_range.run(root, unit, plan, controls.check)
                     elif component is not None:
