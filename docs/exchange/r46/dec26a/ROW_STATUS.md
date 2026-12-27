@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-23 of 55 units have a verified report. Includes blocked units in the denominator. No primary has qualified.
+24 of 55 units have a verified report. Includes blocked units in the denominator. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -18,20 +18,20 @@
 | TP268-cal | [Filed](../../r48/R46-TP268-cal.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
 | TP268-poles | [Filed](../../r48/R46-TP268-poles.md) | 89 of 100 controls took the direct route. |
 | TP268-signpost-turn1 | Pending | Q105 / G86 and aligned human-outcome scoring |
-| TP268-human | Prepared | B CPU after the verified text banks. [Recorded responses](SPARK_CPU_PLAN.md) only. Generated reply comparisons await both GPU receipts. |
+| TP268-human | Queued | B CPU · dec26a-b06 after the swap. [Recorded responses](SPARK_CPU_PLAN.md) only. Generated reply comparisons await both GPU receipts. |
 | TP268-deep | [Filed](../../r48/R46-TP268-deep.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
-| TP268-small | Pending | Q105 / G86 and aligned human-outcome scoring |
+| TP268-small | Preparing | Two original model folders verified on B. [Input checks](JUDGE_CHECKS.md) only. Llama 3.2 3B unresolved. No transfer result. |
 | TP268-ext-route | Pending | Q105 / G86 and aligned human-outcome scoring |
 | TP269-bind | [Filed](../../r48/R46-TP269-bind.md) | 1,633 distinct study keys passed the roster check. |
 | TP269-cal | [Filed](../../r48/R46-TP269-cal.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
 | TP269-antinanny-frontier | Pending | Q105 / G86 and aligned human-outcome scoring |
-| TP269-human | Prepared | B CPU after TP268-human. [Next client turn](SPARK_CPU_PLAN.md) and shared Cheng fits. No new human rating. |
+| TP269-human | Queued | B CPU · dec26a-b06 after TP268-human. [Next client turn](SPARK_CPU_PLAN.md) and shared Cheng fits. No new human rating. |
 | TP269-deep | [Filed](../../r48/R46-TP269-deep.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
-| TP269-small | Pending | Q105 / G86 and aligned human-outcome scoring |
+| TP269-small | Preparing | Two original model folders verified on B. [Input checks](JUDGE_CHECKS.md) only. Llama 3.2 3B unresolved. No transfer result. |
 | TP269-ext-friction | Pending | Q105 / G86 and aligned human-outcome scoring |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w06. At 15:45 Pacific, 10,771 of 12,316 saved, including 107 Seamless recordings. No outcomes. |
+| TP270-extract | Running | W CPU · dec26a-w06. At 15:51 Pacific, 10,781 of 12,316 saved, including 117 Seamless recordings. No outcomes. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -41,14 +41,14 @@
 | TP271-bind | [Filed](../../r48/R46-TP271-bind.md) | 42,610 ratings passed the English comprehension screen. |
 | TP271-cal | [Filed](../../r48/R46-TP271-cal.md) | The calibration passed. Mean calibration error was 0.01777. |
 | TP271-anchors | Pending | Qualify reference dials against independent room structure before a primary test. |
-| TP271-spark | Running | B CPU · dec26a-b05. At 15:45 Pacific, 21,792 of 22,121 PRISM texts in the worry encoder pass. Reference dials only. |
+| TP271-spark | [Filed](../../r48/R46-TP271-spark.md) | Reference-direction gains over solo scores in nats were Community Alignment disagreement -0.00063 [-0.00156, +0.00006], DICES-350 overall +0.00030 [-0.00024, +0.00084]. |
 | TP271-wiki | Prepared | W after extraction. [Pair order and swap checks](GLASS_PLAN.md) prepared before fitting. |
 | TP271-multi | Prepared | W after extraction. Frozen encoder inventories and heads verified. |
 | TP271-private | Prepared | W only after the Wikipedia feature bank and source checks. All outputs and estimates stay local. |
 | TP271-glass43-room | Pending | Parent panels and held-out controls |
 | TP271-deep | [Filed](../../r48/R46-TP271-deep.md) | The calibration passed. Mean calibration error was 0.01752. |
 | TP271-atlas | Pending | Parent panels and held-out controls |
-| TP271-ext-room | Prepared | B CPU after the verified reference panels. [Swap room scores between groups](SPARK_CPU_PLAN.md) within held length bins. |
+| TP271-ext-room | Running | B CPU · dec26a-b06 started at 15:54 Pacific. [Swap room scores between groups](SPARK_CPU_PLAN.md) within held length bins. |
 | TP272-bind | [Filed](../../r48/R46-TP272-bind.md) | 27 components provide 481 first-person sides. |
 | TP272-cal | [Filed](../../r48/R46-TP272-cal.md) | The calibration passed. Maximum measured prefix discrepancy was 0. |
 | TP272-latency | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -56,6 +56,6 @@
 | TP272-ext-prefix | Prepared | W · engineering check on the frame writer. No learned latency claim. |
 | TP273-emogator-wavlm | Intake verified | [A2, C3 and C3b checked on W](SOURCES.md). Tier 4 can use outcome-free features only. No WavLM result from the projection. |
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
-| Q105 | Running | Spark GPU · dec26a-g01. At 15:45 Pacific, 1,046 of 2,831 prompts and 4,630 of 12,522 calls saved, zero missing. |
+| Q105 | Running | Spark GPU · dec26a-g01. At 15:51 Pacific, 1,067 of 2,831 prompts and 4,720 of 12,522 calls saved, zero missing. |
 | G86 | Queued | Same registered owner after 9B completes and unloads. No judge timing yet. |
 | G86-tiebreak | Pending | Requires G86 disagreements and separate 122B admission. |

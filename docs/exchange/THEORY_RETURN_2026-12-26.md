@@ -1,10 +1,10 @@
-Neither CPU lane was dry at 15:45 Pacific. The Spark GPU was generating responses. The workstation GPU stays reserved.
+Both CPU lanes had work at 15:54 Pacific. Spark CPU was idle from 15:48 to 15:54 during verification. The Spark GPU was generating responses. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**23 of 55 units filed (42%).** All six initial checks, all five expanded control banks and five fairness comparisons or stress checks have verified receipts. No primary has qualified. Allow roughly two to three more days for the currently eligible work. Judge speed and the remaining archive releases make a final date uncertain. There is no cutoff.
+**24 of 55 units filed (44%).** The initial checks, five expanded control banks, five fairness comparisons or stress checks and the Spark reference panels have verified receipts. No primary has qualified. Allow roughly two to three more days for the current wave. Judge speed, untimed reserve generators and remaining archive permissions make a final date uncertain. There is no cutoff.
 
 ## First comparisons
 
@@ -21,7 +21,30 @@ The registered comparison averages the losses of the Nash and cooperation-weight
 
 The expanded controls retain each bank’s original 200 panels. [Fairness](r48/R46-TP267-deep.md), [response](r48/R46-TP268-deep.md), [safety](r48/R46-TP269-deep.md) and [room interactions](r48/R46-TP271-deep.md) cleared their larger screens. [Voice recovered 641 of 1,000](r48/R46-TP270-deep.md) and the separate count check recovered 954 within one. These checks do not reopen the failed voice gate.
 
+## Reference room comparisons
+
+The [four Spark panels](r48/R46-TP271-spark.md) ask whether interactions between the text scores and five fixed context directions help predict a held-out group. A positive gain means lower loss than the solo scores. The 95% intervals use 2,000 resamples of groups, with the five-fold forecasts fixed.
+
+| Outcome | Rows | Groups | Gain in nats | 95% interval |
+| --- | ---: | ---: | ---: | ---: |
+| ChangeMyView award | 6,369 | 1,418 | −.00029 | −.00114 to +.00054 |
+| Community Alignment disagreement | 2,928 | 2,759 | −.00063 | −.00156 to +.00006 |
+| DICES overall disagreement | 350 | 264 | +.00030 | −.00024 to +.00084 |
+| PRISM preference | 7,521 | 1,218 | −.00037 | −.00093 to +.00020 |
+
+All four intervals include zero. Among the three secondary DICES checks, only content showed a positive interval (+.00325, +.00018 to +.00614). The secondary estimates are descriptive. Recomputing the hybrid residual changed or erased some predicted shifts on every panel. These reference directions may reflect topic or length. They cannot establish independent room effects or reliable control.
+
 ## Active work
+
+Spark CPU finished the reference panels in 5 hours 21 minutes and released its lease at 15:48 Pacific. The independent verifier initially lacked SciPy on its import path. Using the producer’s pinned environment let it check all 2,816 saved batches and seven forecast tables without repeating inference. At 15:54 the [next Spark CPU block](r46/dec26a/SPARK_CPU_PLAN.md) started swapping context scores between groups of similar length. The two studies of recorded human responses follow it in the same verified queue. Neither study can establish the effects of generated replies by itself.
+
+At 15:51 the workstation had saved 10,781 of 12,316 recordings, including 117 of 1,652 longer Seamless recordings. The remaining 1,535 could take about 32 hours. Q105 had saved 1,067 of 2,831 prompts and 4,720 of 12,522 calls with zero missing outputs. At that pace generation has about nine hours left, followed by the blind 35B judge. Both workers held their original leases. The archive release list was unchanged.
+
+### Preparation for judging and transfer
+
+At 16:11 Pacific all 17 files for the two registered base models, Qwen2.5-0.5B and SmolLM2-360M, matched their source hashes on Spark. Only the original model assets and manifests moved. Llama 3.2 3B was absent from the checked Spark model lists. Neither reserve generator has run. The [display and input checks](r46/dec26a/JUDGE_CHECKS.md) passed nine constructed tests. A simulated first-position advantage of .50 disappeared from balanced policy averages and remained visible in the mirrored comparison. This check supplies no evidence about the actual judge.
+
+### Final PRISM batches
 
 At 15:45 Pacific the three original workers held their leases. The Spark CPU had encoded 21,792 of 22,121 texts in the last PRISM pass. The held-out fits and artifact checks still have to finish before the next block can start. Q105 had saved 1,046 of 2,831 prompts and 4,630 of 12,522 calls with zero missing outputs. Roughly 9½ hours of generation remained at that pace.
 
