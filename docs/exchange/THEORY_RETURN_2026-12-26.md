@@ -1,4 +1,4 @@
-Both CPU lanes and the Spark GPU had work at 17:05 Pacific. Spark CPU was between blocks from 16:31 to 16:39 for verification and setup. The workstation GPU stays reserved.
+Both CPU lanes and the Spark GPU had work at 21:40 Pacific. Spark CPU was between blocks from 16:31 to 16:39 for verification and setup. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
@@ -53,6 +53,14 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### 21:40 Pacific
+
+Q105 had saved 2,157 of 2,831 prompts and 9,533 of 12,522 calls with zero missing. About 3.6 hours of generation remained at the observed rate. G86 follows the model unload. The workstation had saved 11,051 of 12,316 recordings, including 387 Seamless recordings. At the recent rate about 26½ hours remained for extraction. All three workers retained their original leases and the nine archive releases were unchanged.
+
+Spark CPU had saved the TP268 timing component for both models. On TP269 it had completed 14 of 20 SmolLM2 prompts, with Qwen next. The 56 calls so far all reached the token limit. The timing block has roughly two to three hours left if the earlier rates hold. Both components await release and independent verification. Neither enters the filed count.
+
+The [held-out model checks](r46/dec26a/SPARK_CPU_PLAN.md#applying-the-saved-models-after-the-gpu-handoff) passed four constructed tests. No live GPU scores were inspected. All policy comparisons still require the verified GPU handoff.
 
 ### First timing on Spark CPU
 

@@ -33,3 +33,9 @@ Compare a baseline using a frozen prompt embedding and both log word counts agai
 A prelaunch check found different hashes for the feature builder in the first Spark snapshot and in the current code. The later workstation path repair changed how the three model folders are resolved. On Spark the resolved folders, model pins, anchors and pooling are unchanged. Keep the original producer identity when verifying old signatures and the new identity for new batches. Both reconstructed signatures matched on the fixed anchors. No prior batch was overwritten.
 
 Eleven constructed tests cover held-target isolation, known and null effects, unchanged lengths, transcript order, repeated prompts and authors, infeasible bins, direct intervention checks, missing targets and changed artifacts. The live tests must still verify every batch, original prediction and receipt at their source. A successful software check supplies no study result.
+
+## Applying the saved models after the GPU handoff
+
+The [fold lookup](../../../../scripts/r46_held.py) takes the two audited GPU receipts and the two audited response-model receipts. It requires the shared GPU worker’s release and checks the original roster order. Each policy for a prompt uses the same fitted coefficients, training mean and training deviation from the fold that excluded its entire group. Keep both the length baseline and the full prediction. Neither prediction is a new human rating.
+
+For each outcome report missing group links separately from incomplete menus. Neither contributes an imputed score. The two policy studies share the same Cheng fits and cannot supply independent replications of each other. A held target stays unavailable. [Four constructed checks](../../../../scripts/test_r46_held.py) exercise group isolation, altered links, incomplete menus, the release guard and reuse of a single Cheng fit across both studies. No live predictions were read to prepare the lookup.
