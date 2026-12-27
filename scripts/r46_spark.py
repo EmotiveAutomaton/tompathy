@@ -31,11 +31,14 @@ def run(root, block):
         rapid_gpu.require_pin(out / f, h)
     gpu = plan["lane"] == "gpu"
     spot = gpu and plan["units"] == ["G86-tiebreak"]
+    ratings = gpu and plan.get("component") == "small-ratings-v1"
     require(
         (
             gpu
             and "gatePins" in plan
-            and (plan["units"] == ["Q105", "G86"] or (spot and "pair" in plan))
+            and (
+                plan["units"] == ["Q105", "G86"] or (spot and "pair" in plan) or ratings
+            )
         )
         or (
             plan["lane"] == "cpu"
@@ -65,7 +68,18 @@ def run(root, block):
         import r46_policy_eval
 
         r46_policy_eval.validate(root, plan)
-    if component is not None:
+    if ratings:
+        import r46_smalljudge
+
+        require(
+            plan["units"] in (r46_smalljudge.tr.UNITS, r46_smalljudge.tr.UNITS[1:])
+            and set(plan["units"])
+            <= set(lane.read(root / "registration.json")["units"])
+            and plan["ratings"]["rules"] == r46_smalljudge.RULES
+            and not (spot or activation or policy),
+            "Invalid small-generator rating component",
+        )
+    elif component is not None:
         import r46_range
         import r46_transfer
 
@@ -167,6 +181,8 @@ def run(root, block):
                     )
                     if spot:
                         res = r46_spot.benchmark(root, out, controls)
+                    elif ratings:
+                        res = r46_smalljudge.run(root, out, unit, controls)
                     elif gpu:
                         res = r46_gpu.benchmark(root, out, controls, unit)
                     elif activation:
