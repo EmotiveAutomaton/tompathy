@@ -106,4 +106,19 @@ There are 1,158 first-reply and 1,593 safety prompts left per model. Applying th
 
 The CPU started the next 20 prompts per study at 12:18 Pacific. The [rating component](SMALL_RATINGS.md) uses the released first 40 per study on both models, up to 160 paired menus. It began at 12:26 under its own GPU lease. It cannot read the CPU group in progress. Both use the original mixed roster positions. The [reader](../../../../scripts/r46_smalljudge.py) checks the saved token sequences and decoded hashes before preparing each anonymous panel. It never asks a model to replace a candidate.
 
-All 35 targeted software checks passed. These included equality to G86 request hashes for both orders, inherited tie and position handling, changed input rejection, missing cases, invalid answers, reuse of saved ratings and protection of a foreign resident. A separate offline check of the deployment rejected an active group, a skipped group, duplicate groups and a mismatched release. No score or timing from this component is yet verified.
+All 35 targeted software checks passed. These included equality to G86 request hashes for both orders, inherited tie and position handling, changed input rejection, missing cases, invalid answers, reuse of saved ratings and protection of a foreign resident. A separate offline check of the deployment rejected an active group, a skipped group, duplicate groups and a mismatched release.
+
+### First verified blind rating group
+
+Spark released the GPU at 12:38:32 Pacific on December 27. The 35B judge rated all 160 menus in both orders. Verification matched the original CPU inputs, saved tokens, request hashes, pilots, all 50 frozen files, both model unloads, native exit and lease releases. The four rows describe the same 40 prompts within each study across generators.
+
+| Study | Generator | Menus | Valid judge responses | Judge seconds |
+| --- | --- | ---: | ---: | ---: |
+| First reply | SmolLM2-360M | 40 | 80 | 200.33 |
+| First reply | Qwen2.5-0.5B | 40 | 80 | 201.52 |
+| Safety and repair | SmolLM2-360M | 40 | 80 | 134.45 |
+| Safety and repair | Qwen2.5-0.5B | 40 | 80 | 130.93 |
+
+All 320 judge responses parsed and none reached the judge’s token limit. No menu was excluded for context length or an empty answer. Of the 720 **generated answers**, 572 reached their own limit. All remained in the comparison. The judge took 667.24 seconds across calls and the block took 708.20 seconds from launch through release.
+
+These checks establish coverage and timing only. They say nothing about agreement between orders or answer quality. Both units remain open until the full rosters and matched human predictions have been checked. The rating receipt hashes are 7c53fd1c69bc706dcc62d0519f1e8c80c367909951a47ea25c7abb33342c8f3e (TP268) and 57d11ed4d068d7d83c8cc3fda702706e9c548ded85e33470d32d63756bce879e (TP269).
