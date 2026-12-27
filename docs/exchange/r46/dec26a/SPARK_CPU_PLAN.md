@@ -39,3 +39,11 @@ Eleven constructed tests cover held-target isolation, known and null effects, un
 The [fold lookup](../../../../scripts/r46_held.py) takes the two audited GPU receipts and the two audited response-model receipts. It requires the shared GPU worker’s release and checks the original roster order. Each policy for a prompt uses the same fitted coefficients, training mean and training deviation from the fold that excluded its entire group. Keep both the length baseline and the full prediction. Neither prediction is a new human rating.
 
 For each outcome report missing group links separately from incomplete menus. Neither contributes an imputed score. The two policy studies share the same Cheng fits and cannot supply independent replications of each other. A held target stays unavailable. [Four constructed checks](../../../../scripts/test_r46_held.py) exercise group isolation, altered links, incomplete menus, the release guard and reuse of a single Cheng fit across both studies. No live predictions were read to prepare the lookup.
+
+### Linking generated answers
+
+The [input builder](../../../../scripts/r46_generated.py) checks the four receipt hashes and GPU release before opening the 9B ledger. It uses the study and the case together so that the same Cheng opening can appear in both studies. Within a case it restores the policy order by name. An empty reply leaves the whole menu missing. A reply that reached the length limit remains in the comparison.
+
+Reconstruct the exact order of the response model’s text bank and verify its digest and pair indices. Reuse vectors for exact matches. Only new strings need the same frozen CPU encoder. Keep the resulting batches separate from the original fits. The audit path can read and compare saved vectors, but cannot load a model or fill missing batches.
+
+[Five constructed tests](../../../../scripts/test_r46_generated.py) cover absent releases, changed menus, incomplete answers, cached vectors, damaged batches and the Cheng join. All 22 related tests passed. The live GPU ledgers remain closed to this code pending both receipts and release of their common lease.

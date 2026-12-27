@@ -41,3 +41,20 @@ The [constructed tests](../../../../scripts/test_r46_range.py) check exact cover
 The original verifier requested the tokenizer’s vocabulary size for each generated token. Ten requests on Spark took 0.050 seconds for SmolLM2 and 0.412 seconds for Qwen. The first timing block retains its original verifier. For later groups, the [range verifier](../../../../scripts/r46_range.py) reads the size once per record and checks it again at the end. It still checks every token, decoded answer and digest against the frozen inputs.
 
 A 346-token fixture gave identical counts with two size requests instead of 346. It rejected a changing vocabulary size, invalid token IDs and a changed text digest. All 13 targeted tests passed. The effect on total run time has yet to be measured.
+
+### First verified CPU timings
+
+The Spark worker finished at 00:09 Pacific on December 27. Its identity, exit and lease release matched the plan. At 00:39 the independent verifier finished checking each request against the original roster. It decoded the saved token sequences and matched their text digests without generating another answer. Both models accepted all 20 prompts in each study. Each of the 360 answers contained text.
+
+| Study | CPU model | Answers | Reached 340 tokens | Generated tokens | Generation seconds |
+| --- | --- | ---: | ---: | ---: | ---: |
+| TP268-small | SmolLM2-360M | 100 | 100 | 34,000 | 5,705.36 |
+| TP268-small | Qwen2.5-0.5B | 100 | 62 | 23,970 | 6,798.82 |
+| TP269-small | SmolLM2-360M | 80 | 80 | 27,200 | 5,193.53 |
+| TP269-small | Qwen2.5-0.5B | 80 | 57 | 22,175 | 6,248.00 |
+
+SmolLM2 hit the limit on every answer. Qwen hit it on 119 of 180. A nonempty answer can still end mid-sentence. Keep every recorded answer. These timings do not measure quality or establish transfer.
+
+The measured time per 20 prompts implies about 460.9 hours of generation for the remaining 1,178 and 1,613 prompts on both models combined on one CPU thread. That is about 19.2 days if lengths and speeds hold. Verification, interruptions for higher priority work, other models and judging add time. The first timing sample stays in the final roster.
+
+The next block began at 00:44 with prompts 21–40 in the same order. The new CPU worker, lease, both queue entries and 43 frozen scripts matched. The two earlier component receipt hashes are `ffbe75c2f0b8675f6ba7758ce1e5d352b742019e25683e8e1a34c52f7dce0c4d` for TP268 and `79b6decb1ca593e97acdb66c689948e49d5956af38b5eb09f663c49cc27e9864` for TP269.

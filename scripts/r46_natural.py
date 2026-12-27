@@ -62,14 +62,15 @@ def reuse(root, name, check):
 
 
 def embed(w, root, dest, name, pairs, check):
-    import torch
-    from transformers import AutoModel, AutoTokenizer
+    return encode_pairs(w, root, dest, name, pairs, check, reuse(root, name, check))
 
-    assert not torch.cuda.is_available()
-    torch.set_num_threads(1)
+
+def encode_pairs(w, root, dest, name, pairs, check, cached, *, audit=False):
+    """Use pinned vectors first. A read-only audit cannot load a model or fill gaps."""
     start = time.monotonic()
     texts = sorted(dict.fromkeys(t for pair in pairs for t in pair), key=len)
-    prior, cache = reuse(root, name, check)
+    prior, cache = cached
+    prior = prior.copy()
     old_index = {text: i for i, text in enumerate(prior)}
     origin = np.array([old_index.get(t, -1) for t in texts])
     missing = [t for t in texts if t not in prior]
@@ -82,7 +83,14 @@ def embed(w, root, dest, name, pairs, check):
         batch = missing[i : i + 32]
         part = dest / f"base-{i:06}.npz"
         if not part.exists():
+            if audit:
+                raise FileNotFoundError(part)
             if model is None:
+                import torch
+                from transformers import AutoModel, AutoTokenizer
+
+                assert not torch.cuda.is_available()
+                torch.set_num_threads(1)
                 _, encoders, _, _ = v.pins(w, root, "B", check)
                 tok = AutoTokenizer.from_pretrained(
                     encoders["base"], local_files_only=True, trust_remote_code=False
@@ -122,9 +130,9 @@ def embed(w, root, dest, name, pairs, check):
             )
         prior.update(zip(batch, a, strict=True))
         chain.update(lane.pin(part).encode())
-        if i % 320 == 0 or i + len(batch) == len(missing):
+        if not audit and (i % 320 == 0 or i + len(batch) == len(missing)):
             lane.write(
-                root / "natural/progress.json",
+                dest.parent / "progress.json",
                 {
                     "cohort": name,
                     "stage": "base",
@@ -138,7 +146,7 @@ def embed(w, root, dest, name, pairs, check):
     ix = np.array([[loc[p], loc[a]] for p, a in pairs])
     lengths = np.array([[len(p.split()), len(a.split())] for p, a in pairs])
     file = dest / "inputs.npz"
-    if not file.exists():
+    if not audit and not file.exists():
         v.batchwrite(file, base=bank, indices=ix, lengths=lengths, origin=origin)
     with np.load(file, allow_pickle=False) as z:
         assert np.array_equal(origin, z["origin"])

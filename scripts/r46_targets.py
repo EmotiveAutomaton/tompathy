@@ -162,7 +162,7 @@ def cohort(rows, name, blind):
     return pairs, np.array(outcomes, dtype=float), cluster, targets
 
 
-def cohort_list(root, number, check):
+def cohort_list(root, number, check, *, cheng_only=False):
     unit = f"TP{number}-bind"
     bind = lane.read(root / "results" / (unit + ".json"))["result"]
     path = root / f"blind-{number}.json"
@@ -175,8 +175,10 @@ def cohort_list(root, number, check):
             ("S2", cheng("S2", check), ["repair", "trust"]),
             ("S3", cheng("S3", check), ["repair", "trust"]),
         ]:
+            if cheng_only and name not in ("S2", "S3"):
+                continue
             check()
             yield name, fields, cohort(values, name, blind)
     else:
-        assert number == 269
+        assert number == 269 and not cheng_only
         yield "AnnoMI", ["changeMinusSustain"], cohort(annomi(check), "AnnoMI", blind)
