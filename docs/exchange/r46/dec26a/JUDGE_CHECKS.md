@@ -82,3 +82,18 @@ SmolLM2 hit the limit on every answer. Qwen hit it on 119 of 180. A nonempty ans
 The measured time per 20 prompts implies about 460.9 hours of generation for the remaining 1,178 and 1,613 prompts on both models combined on one CPU thread. That is about 19.2 days if lengths and speeds hold. Verification, interruptions for higher priority work, other models and judging add time. The first timing sample stays in the final roster.
 
 The next block began at 00:44 with prompts 21–40 in the same order. The new CPU worker, lease, both queue entries and 43 frozen scripts matched. The two earlier component receipt hashes are `ffbe75c2f0b8675f6ba7758ce1e5d352b742019e25683e8e1a34c52f7dce0c4d` for TP268 and `79b6decb1ca593e97acdb66c689948e49d5956af38b5eb09f663c49cc27e9864` for TP269.
+
+### Second verified CPU group
+
+The second group covered prompts 21–40 of each study and released its Spark CPU lease at 05:20:44 Pacific on December 27. Verification at 06:27 matched the owner, 43 frozen scripts, each previous receipt, the token sequences and the decoded text hashes. All 360 answers contained text. None was regenerated.
+
+| Study | CPU model | Answers | Reached 340 tokens | Generated tokens | Generation seconds |
+| --- | --- | ---: | ---: | ---: | ---: |
+| TP268-small | SmolLM2-360M | 100 | 100 | 34,000 | 4,802.32 |
+| TP268-small | Qwen2.5-0.5B | 100 | 49 | 21,950 | 5,201.45 |
+| TP269-small | SmolLM2-360M | 80 | 80 | 27,200 | 3,540.35 |
+| TP269-small | Qwen2.5-0.5B | 80 | 44 | 20,156 | 3,028.22 |
+
+Across both groups SmolLM2 reached the limit on 360 of 360 answers and Qwen on 212 of 360. Keep all 720 for the original comparisons. These are partial counts. Neither model has a quality estimate. The receipt hashes for the second group are ddd3b301a6966e850cd28da0fbe3ff95632d59e9d015a464d0ab0c24e94d2113 (TP268) and 3a8356978dec50b3cf1ee0e1d42bca8f355649fcd382c8a622945126bf59d45e (TP269).
+
+There are 1,158 first-reply and 1,593 safety prompts left per model. Applying the faster and slower observed times separately to each remaining roster gives 12.8 to 18.9 days of one-thread generation for the two models combined. Their two-group average gives 15.8 days. These are timing scenarios based on the first 40 prompts. Later lengths, verification, higher-priority work, the third model and subsequent judging can change the completion date.

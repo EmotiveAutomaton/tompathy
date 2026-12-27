@@ -1,10 +1,10 @@
-Both CPUs were running at 04:18 Pacific on December 27. The Spark GPU has been idle since 04:16 pending the CPU comparisons and exclusive judge check. The workstation GPU stays reserved.
+Both CPU lanes were busy at the December 27 check. Spark CPU resumed at 06:28 Pacific after a 05:20 release. Its GPU has been idle since 04:16 because the next judge requires both lanes together. The workstation GPU remains reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**29 of 55 units filed (53%).** [Q105](r48/R46-Q105.md) and [G86](r48/R46-G86.md) finished with all 18,184 calls accounted for. First-reply imbalance passed the .03 screen. Position effects remain visible. No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md) have roughly 19 days of single-thread generation left at the measured rates. Verification, judging, the third model and remaining permissions make a final date uncertain. There is no cutoff.
+**29 of 55 units filed (53%).** [Q105](r48/R46-Q105.md) and [G86](r48/R46-G86.md) finished with all 18,184 calls accounted for. First-reply imbalance passed the .03 screen. Position effects remain visible. No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) have roughly 13–19 days of single-thread generation left at the two observed rates. Verification, judging, the third model and remaining permissions make a final date uncertain. There is no cutoff.
 
 ## First comparisons
 
@@ -53,6 +53,14 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 27 · 06:26 Pacific
+
+The second Spark CPU group finished at 05:20:44 and passed verification at 06:27. Across both groups the two small generators have completed the first 40 prompts of each study. Of 720 answers, 572 reached the token limit. SmolLM2 hit it on every answer and Qwen on 212 of 360. Both comparisons remain open. The [timings](r46/dec26a/JUDGE_CHECKS.md#second-verified-cpu-group) put the remaining generation near 16 days at the average rate.
+
+At 06:28 the new Spark CPU worker started [first replies, safety and their two sensitivity checks](r46/dec26a/POLICY_CONTRASTS.md) in that order. Its native identity, lease, all four queue entries and 48 frozen scripts matched. The first comparison was active. Results await release and verification. The 122B judge needs both Spark lanes afterward. It can check decisions that changed under reversal but cannot replace the original ratings.
+
+Workstation extraction reached 11,501 of 12,316 recordings, including 837 Seamless. The last 110 took about 128 minutes, suggesting another 16 hours for the remaining 815. This is a count of saved recordings. The original voice gate remains closed. The archive index still shows nine released entries. B2 awaits rights clearance.
 
 ### December 27 · 04:18 Pacific
 
