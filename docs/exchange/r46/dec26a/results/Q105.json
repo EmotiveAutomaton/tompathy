@@ -1,0 +1,65 @@
+{
+  "unit": "Q105",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-g01",
+  "queuePin": "0939051fe4b1d7dbede6f9a2de71e0ad4eade47e975f4acb80ea6a6929e26ac1",
+  "sourceReceiptPin": "78e4a2e11a191db7eeb4eebbe6d02f7819d8bf0d948b96ea6de7bc5c6a4eca45",
+  "seconds": 54682.17160987854,
+  "aggregate": {
+    "check": {
+      "missing": 0,
+      "capped": 1437,
+      "calls": 12522,
+      "seconds": 54459.02266458486,
+      "ledger": "3fbc04521352d27ee3ff9a59f57b1787ed5d48e8c2ccf1ad5b10a310138d7252",
+      "slotPin": "4fc34a08e2e45c50302f2eac8f9c145dd7cd32df869b9c3662426f7655637ebf",
+      "rows": 2831
+    },
+    "model": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "binding": "e16780c3e8190d40fe8f6bb5a4c3aa4563a95a21ad346c2ca88699872f892569",
+    "pilot": {
+      "pin": "deb2fe7e827065004e9b9650e171451416a7b21754c7708d8ebc9e72eb2fe434",
+      "prompts": 20,
+      "seconds": 370.112672826217
+    },
+    "verifier": "dc03b9a59b37f5e5d7ba0271e16012f159661b08250241924f96f8f88057d71a",
+    "primary": false
+  },
+  "sheet": {
+    "question": "Did the generator return a response for every registered treatment?",
+    "prediction": "All scheduled calls should produce valid responses.",
+    "source": "The 1,198 first-response and 1,633 safety cases from TP268-bind and TP269-bind. Shared cases stay in their own comparisons. Qwen3.5 9B received the case and a policy instruction without the judge’s standpoint cues.",
+    "size": "Five candidates for each first-response case and four for each safety case. Missing means blank after trimming.",
+    "columns": [
+      "Stage",
+      "Prompts",
+      "Calls",
+      "Missing calls",
+      "Length stops",
+      "Seconds"
+    ],
+    "rows": [
+      [
+        "Q105",
+        2831,
+        12522,
+        0,
+        1437,
+        "54459.02"
+      ]
+    ],
+    "headline": "The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit.",
+    "prior": "The branch policy uses a single direct answer on its low-entropy path. Slot seeds differ. The same instruction need not produce the same text.",
+    "decision": "Keep all responses, including length stops. The generator unloaded before the independent 35B judging pass.",
+    "limit": "Nonempty text can be incomplete or unhelpful. Token caps and omissions remain recorded.",
+    "verdict": "Description",
+    "gate": "All slots, pilot, ledger, model digests, request hashes, owner and releases checked on Spark. This is a census of calls. No sampling interval applies.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

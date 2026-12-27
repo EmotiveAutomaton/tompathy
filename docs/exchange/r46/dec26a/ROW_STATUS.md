@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-27 of 55 units have a verified report. Includes blocked units in the denominator. No primary has qualified.
+29 of 55 units have a verified report. Includes blocked units in the denominator. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -17,21 +17,21 @@
 | TP268-bind | [Filed](../../r48/R46-TP268-bind.md) | 1,198 distinct study keys passed the roster check. |
 | TP268-cal | [Filed](../../r48/R46-TP268-cal.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
 | TP268-poles | [Filed](../../r48/R46-TP268-poles.md) | 89 of 100 controls took the direct route. |
-| TP268-signpost-turn1 | Prepared | [Paired comparisons](POLICY_CONTRASTS.md) on Spark CPU after both GPU receipts pass audit and the current CPU block releases. |
+| TP268-signpost-turn1 | Prepared | [Paired comparisons](POLICY_CONTRASTS.md) next on Spark CPU after the current block releases and passes audit. Both GPU receipts verified. |
 | TP268-human | [Filed](../../r48/R46-TP268-human.md) | The reply embedding reduced held-out error with an interval above zero for 2 of 4 measured outcomes. |
 | TP268-deep | [Filed](../../r48/R46-TP268-deep.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
 | TP268-small | Awaiting block audit | B CPU · dec26a-b08. Component receipt present for prompts 21–40. Verification waits for TP269-small and release. The comparison remains incomplete. |
 | TP268-ext-route | Prepared | [Sensitivity check](POLICY_CONTRASTS.md) using its parent’s verified table. No additional generation. |
 | TP269-bind | [Filed](../../r48/R46-TP269-bind.md) | 1,633 distinct study keys passed the roster check. |
 | TP269-cal | [Filed](../../r48/R46-TP269-cal.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
-| TP269-antinanny-frontier | Prepared | [Paired comparisons](POLICY_CONTRASTS.md) on Spark CPU after both GPU receipts pass audit and the current CPU block releases. |
+| TP269-antinanny-frontier | Prepared | [Paired comparisons](POLICY_CONTRASTS.md) next on Spark CPU after the current block releases and passes audit. Both GPU receipts verified. |
 | TP269-human | [Filed](../../r48/R46-TP269-human.md) | The reply embedding reduced held-out error with an interval above zero for 1 of 1 measured outcomes. |
 | TP269-deep | [Filed](../../r48/R46-TP269-deep.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
-| TP269-small | Running | B CPU · dec26a-b08. SmolLM2 saved 2 of the next 20 safety prompts by 03:40 Pacific. All eight answers reached the token limit. Qwen follows. |
+| TP269-small | Running | B CPU · dec26a-b08. At 04:18 Pacific SmolLM2 had saved 14 of 20 safety prompts in the second group. All 56 answers reached the token limit. Qwen follows. |
 | TP269-ext-friction | Prepared | [Sensitivity check](POLICY_CONTRASTS.md) using its parent’s verified table. No additional generation. |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w06. At 03:40 Pacific on December 27, 11,351 of 12,316 recordings saved, including 687 Seamless. No outcomes. |
+| TP270-extract | Running | W CPU · dec26a-w06. At 04:18 Pacific on December 27, 11,391 of 12,316 recordings saved, including 727 Seamless. No outcomes. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
@@ -40,7 +40,7 @@
 | TP270-ext-layer | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP271-bind | [Filed](../../r48/R46-TP271-bind.md) | 42,610 ratings passed the English comprehension screen. |
 | TP271-cal | [Filed](../../r48/R46-TP271-cal.md) | The calibration passed. Mean calibration error was 0.01777. |
-| TP271-anchors | Pending | Qualify reference dials against independent room structure before a primary test. |
+| TP271-anchors | Partly prepared | [D3 opening check](GLASS_PLAN.md#independent-check-of-the-conflict-direction) prepared for the next W block. Other room measures still need independent checks. |
 | TP271-spark | [Filed](../../r48/R46-TP271-spark.md) | Reference-direction gains over solo scores in nats were Community Alignment disagreement -0.00063 [-0.00156, +0.00006], DICES-350 overall +0.00030 [-0.00024, +0.00084]. |
 | TP271-wiki | Prepared | W after extraction. [Pair order and swap checks](GLASS_PLAN.md) prepared before fitting. |
 | TP271-multi | Prepared | W after extraction. Frozen encoder inventories and heads verified. |
@@ -56,6 +56,6 @@
 | TP272-ext-prefix | Prepared | W · engineering check on the frame writer. No learned latency claim. |
 | TP273-emogator-wavlm | Intake verified | [A2, C3 and C3b checked on W](SOURCES.md). Tier 4 can use outcome-free features only. No WavLM result from the projection. |
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
-| Q105 | Awaiting joint audit | Spark GPU · dec26a-g01. The generator wrote its receipt and passed the model release check before the 35B judge started. Full verification waits for the shared worker to exit. |
-| G86 | Running | Spark GPU · dec26a-g01. At 03:40 Pacific on December 27, 2,258 of 2,831 prompts and 4,516 of 5,662 presentations saved, zero missing so far. |
-| G86-tiebreak | Prepared | [Blind 122B check](JUDGE_CHECKS.md) on decisions changed by reversing answer order. Requires both audited receipts and an exclusive interval with both Spark leases. |
+| Q105 | [Filed](../../r48/R46-Q105.md) | The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit. |
+| G86 | [Filed](../../r48/R46-G86.md) | The 35B judge produced 5,662 valid ratings of complete menus across 2,831 cases. No response reached the judging limit. First-response imbalance 0.00683 passed the .03 screen. The largest mirrored position gaps were 0.08431 for first replies and 0.07073 for safety. |
+| G86-tiebreak | Prepared | [Blind 122B check](JUDGE_CHECKS.md) on decisions changed by reversal. Both receipts verified. Requires both Spark leases and memory admission after the policy comparisons. |

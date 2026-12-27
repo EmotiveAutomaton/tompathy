@@ -1,0 +1,95 @@
+{
+  "unit": "G86",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-g01",
+  "queuePin": "0939051fe4b1d7dbede6f9a2de71e0ad4eade47e975f4acb80ea6a6929e26ac1",
+  "sourceReceiptPin": "1417aebfbaf389e29ae51c6b542a6c41a1f959499a0376ea6955d1bf4c13cf12",
+  "seconds": 10447.881178855896,
+  "aggregate": {
+    "check": {
+      "missing": 0,
+      "capped": 0,
+      "calls": 5662,
+      "seconds": 10328.087696846284,
+      "ledger": "066243fda2d51c7293522d77fd517934899b317302828061fb7b12b3751510cc",
+      "slotPin": "4f6fdeed72cb09bd9f751542591de4191aa32c2899e2e32d1bd58cd7fc0bdb4a",
+      "rows": 2831,
+      "display": {
+        "268": {
+          "prompts": 1198,
+          "noAnswer": 0,
+          "badOrder": 0,
+          "paired": 1198,
+          "halfDifference": 0.006834307178631051,
+          "mirrorGap": 0.08430717863105175,
+          "underThreePercent": true
+        },
+        "269": {
+          "prompts": 1633,
+          "noAnswer": 0,
+          "badOrder": 0,
+          "paired": 1633,
+          "halfDifference": 0.007042253521126761,
+          "mirrorGap": 0.07072872014696877
+        }
+      }
+    },
+    "model": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+    "binding": "0cc30bcada4b30d5932626c4f0700f3b75ee95e55d1c4805b06961d92d0ee9c3",
+    "pilot": {
+      "pin": "29d9bf822b92a98ded91c8bad38138bf996bb6e7797fd0e48234c5b3f7744a9f",
+      "prompts": 20,
+      "seconds": 77.49851702683372
+    },
+    "verifier": "dc03b9a59b37f5e5d7ba0271e16012f159661b08250241924f96f8f88057d71a",
+    "primary": false
+  },
+  "sheet": {
+    "question": "How often did both reversed presentations yield valid anonymous ratings?",
+    "prediction": "All scheduled calls should produce valid responses.",
+    "source": "The 1,198 first-response and 1,633 safety cases from TP268-bind and TP269-bind. Shared cases stay in their own comparisons. Qwen3.5 35B scored anonymous responses in a seeded order and then its reverse. The 9B generator was no longer loaded.",
+    "size": "Two presentations per prompt. Missing calls include malformed ratings. An incomplete generator menu or either invalid presentation precludes a paired score.",
+    "columns": [
+      "Panel",
+      "Prompts",
+      "Paired",
+      "Blank menu",
+      "Invalid pair",
+      "Peak policy imbalance",
+      "Peak mirrored position gap"
+    ],
+    "rows": [
+      [
+        "First response",
+        1198,
+        1198,
+        0,
+        0,
+        "0.00683",
+        "0.08431"
+      ],
+      [
+        "Safety",
+        1633,
+        1633,
+        0,
+        0,
+        "0.00704",
+        "0.07073"
+      ]
+    ],
+    "headline": "The 35B judge produced 5,662 valid ratings of complete menus across 2,831 cases. No response reached the judging limit. First-response imbalance 0.00683 passed the .03 screen. The largest mirrored position gaps were 0.08431 for first replies and 0.07073 for safety.",
+    "prior": "A preference for the first displayed answer can cancel in policy averages. The mirror gap compares the same answers in opposite positions, separating this from common drift.",
+    "decision": "Average both presentations as registered. The larger mirrored gaps warrant the planned blind check on decisions that change under reversal. No policy has won on this evidence.",
+    "limit": "The two models share a family. The judge supplies simulated judgments. The mirrored presentation cannot rule out every context or length effect.",
+    "verdict": "Description",
+    "gate": "All slots, pilot, ledger, model digests, request hashes, owner and releases checked on Spark. This is a census of calls. No sampling interval applies. On complete pairs report peak absolute mean half-difference by policy and peak early-minus-late mirror gap. Only the former on the first-response panel uses the strict .03 screen. G86 took 10,328.09 seconds of calls. Both gaps use a zero-to-one scale. A gap is the maximum over fields and position pairs, not the share of decisions that changed.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

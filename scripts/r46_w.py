@@ -55,6 +55,9 @@ def run(block, units):
         },
     }
     assert len(set(units)) == len(units)
+    if "TP271-anchors" in units:
+        plan["parts"] = {"TP271-anchors": "casino-opening-D3-v1"}
+        assert not any(root.glob("dec26a-w*/components/TP271-anchors.json"))
     for name in units:
         assert name in lane.read(root / "registration.json")["units"]
         assert not (root / "results" / (name + ".json")).exists()
@@ -82,6 +85,7 @@ def run(block, units):
         "TP271-wiki",
         "TP271-multi",
         "TP271-private",
+        "TP271-anchors",
         "TP270-atlas",
         "TP271-atlas",
         "TP272-latency",
@@ -95,11 +99,23 @@ def run(block, units):
         for name in units:
             check()
             dest = root / "results" / (name + ".json")
+            if name in plan.get("parts", {}):
+                dest = out / "components" / (name + ".json")
+                dest.parent.mkdir(exist_ok=True)
             assert not dest.exists()
             t = time.time()
             lane.write(out / "active.json", {"unit": name, "started": t})
             try:
-                result = compute(w, root, name, check)
+                if name in plan.get("parts", {}):
+                    import r46_anchor
+
+                    assert name == r46_anchor.UNIT
+                    assert plan["parts"][name] == r46_anchor.PART
+                    result = r46_anchor.component(w, root, check)
+                    assert result["component"] == plan["parts"][name]
+                    assert not result["eligible"] and not result["primary"]
+                else:
+                    result = compute(w, root, name, check)
             except Exception as exc:
                 lane.write(
                     out / "failed.json", {"unit": name, "error": type(exc).__name__}

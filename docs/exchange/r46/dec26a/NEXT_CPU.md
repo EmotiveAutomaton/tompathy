@@ -2,6 +2,8 @@
 
 ## Workstation
 
+After extraction releases, the next workstation block also includes the [CaSiNo opening comparison](GLASS_PLAN.md#independent-check-of-the-conflict-direction) at the end of the queue. It writes a separate private component receipt. Check it against the pinned source, features and forecasts before using it. Leave TP271-anchors open for the remaining measures.
+
 At noon, a check of the planned inputs caught a packaging difference. TP58 holds compact model files and the frozen heads. It omits encoder metadata and shares the base encoder with the need reader. The next worker uses the full original encoder folders from the November 22 registration and checks each file against that inventory, including the tokenizers. The three encoders, heads, Q21 receipt, appraisal parameters and Wikipedia pair keys passed this check. No test predictions were computed.
 
 The current extraction owns its lane until normal release. Reconcile its script and receipt hashes, check the native process and release, and verify the 12,316 private outputs before using them. Keep the original failed voice decision. The next work uses the same counted scheduler. There is no time or compute cutoff.
@@ -14,9 +16,9 @@ The current extraction owns its lane until normal release. Reconcile its script 
 
 ## Spark
 
-The [Spark CPU block](SPARK_CPU_PLAN.md) started on December 26 at 15:54 Pacific after release and verification of TP271-spark. TP271-ext-room comes first, then TP268-human and TP269-human. The latter two fit and verify prediction on recorded responses. They neither wait on nor inspect ongoing GPU output. The policy comparison using those models remains conditional on both GPU receipts and the [order checks](JUDGE_CHECKS.md).
+The GPU worker released its lease at 04:16 Pacific on December 27. The [ledger check](../../../../scripts/r46_reconcile.py) matched all 18,184 calls and both models’ release records. The [first-reply imbalance passed](JUDGE_CHECKS.md#verified-on-december-27). The [recorded-response comparisons](SPARK_CPU_PLAN.md) and the room sensitivity check are filed.
 
-Keep the shared GPU owner through the full Q105 and G86 sequence. After exact terminal release, [the ledger check](../../../../scripts/r46_reconcile.py) reconstructs each request digest and checks all saved calls against both ledgers. It emits aggregate counts and digests only. The separately leased CPU can finish its reference-direction comparisons without access to GPU case outputs. A release marker with no eligible package does not open either external extension.
+Finish the current group of small-model prompts and verify the CPU lease release and both component receipts. Next run the [two paired policy comparisons and their sensitivity checks](POLICY_CONTRASTS.md) on Spark CPU. The blind 122B check needs both Spark leases together and its own memory admission. Resume small-model generation from verified prompts only. Preserve the original rosters and length stops. The workstation GPU stays reserved.
 
 ## Before filing TP271
 

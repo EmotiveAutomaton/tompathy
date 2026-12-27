@@ -12,7 +12,18 @@ A model can favor whichever answer appears first even when every policy gets equ
 
 Count missing candidates first, then incomplete pairs among the remaining prompts. Keep length stops visible. Never turn an invalid rating into zero. Compare complete menus only, retain the full registered denominators and recheck source eligibility before reporting. A paired order check cannot substitute for evidence from human responses.
 
-The [constructed tests](../../../../scripts/test_r46_reconcile.py) include a perfectly balanced design with a half-scale first-slot advantage. The policy average is zero while the mirror gap is 0.50. They also cover the exact 3% boundary, common drift, malformed panels, repeated cases, ordinal codes, changed requests and a mismatched release. These are software checks. No live G86 estimate has been read.
+The [constructed tests](../../../../scripts/test_r46_reconcile.py) include a perfectly balanced design with a half-scale first-slot advantage. The policy average is zero while the mirror gap is 0.50. They also cover the exact 3% boundary, common drift, malformed panels, repeated cases, ordinal codes, changed requests and a mismatched release. These software checks preceded the first G86 estimate.
+
+### Verified on December 27
+
+[Q105](../../r48/R46-Q105.md) returned text for all 12,522 requests. The 1,437 answers that reached the token limit remain in their original menus. [G86](../../r48/R46-G86.md) rated all 2,831 menus in both orders, with no invalid or capped presentation. The two models unloaded in sequence. The independent audit matched every request, answer slot and receipt to the released worker.
+
+| Panel | Complete pairs | Peak policy imbalance | Peak mirrored position gap |
+| --- | ---: | ---: | ---: |
+| First replies | 1,198 | .00683 | .08431 |
+| Safety | 1,633 | .00704 | .07073 |
+
+The first-reply imbalance passed the .03 screen. The safety row is descriptive. Averages across policies can obscure position effects. For example, the largest first-reply contrast between mirrored slots was .08431 on the normalized scale. This measures a difference in ratings. The fraction of decisions that changed needs a separate count. Preserve both orders for the policy comparisons and apply the registered selection below to the blind check.
 
 ## Which judgments change when the answers trade places?
 
