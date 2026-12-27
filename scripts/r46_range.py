@@ -109,6 +109,27 @@ def chain(folder, cases):
     return h.hexdigest()
 
 
+class _VerificationVocabulary:
+    """Cache only the size of the pinned tokenizer during one record check."""
+
+    def __init__(self, tokenizer):
+        self.size = len(tokenizer)
+        self.decode = tokenizer.decode
+
+    def __len__(self):
+        return self.size
+
+
+def verify_record(record, spec, key, n, index, requests, ids, tok):
+    # On Spark get_vocab_size(with_added_tokens=True) is expensive per token.
+    # Keep the frozen verifier's exact ID, decoding, completion and hash checks.
+    vocab = _VerificationVocabulary(tok)
+    counts = tr.verify_menu(record, spec, key, n, index, requests, ids, vocab)
+    if len(tok) != vocab.size:
+        raise ValueError("Tokenizer size changed during verification")
+    return counts
+
+
 def materialize(folder, base, n, key, spec, tok, chosen, check, progress, audit):
     """Advance through previously unseen IDs. Audit mode cannot load weights or write."""
     model = None
@@ -147,10 +168,10 @@ def materialize(folder, base, n, key, spec, tok, chosen, check, progress, audit)
                 "values": values,
                 "seconds": time.monotonic() - start,
             }
-            tr.verify_menu(record, spec, key, n, index, requests, ids, tok)
+            verify_record(record, spec, key, n, index, requests, ids, tok)
             lane.write(path, record)
         record = lane.read(path)
-        part = tr.verify_menu(record, spec, key, n, index, requests, ids, tok)
+        part = verify_record(record, spec, key, n, index, requests, ids, tok)
         counts = [x + y for x, y in zip(counts, part, strict=True)]
         seconds += record["seconds"]
         if not audit:

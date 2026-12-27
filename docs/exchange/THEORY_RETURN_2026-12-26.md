@@ -1,4 +1,4 @@
-Both CPU lanes and the Spark GPU had work at 21:40 Pacific. Spark CPU was between blocks from 16:31 to 16:39 for verification and setup. The workstation GPU stays reserved.
+At 00:11 Pacific on December 27 the workstation CPU and Spark GPU were running. Spark CPU released the timing block at 00:09 and is verifying its saved answers. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
@@ -53,6 +53,22 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 27 · 00:11 Pacific
+
+The Spark CPU worker finished both timing samples and released its lease at 00:09:37. The owner, source files and receipt hashes matched. The [independent checks](r46/dec26a/JUDGE_CHECKS.md) on the saved answers are underway. The next group of prompts depends on those checks. Neither sample adds a filed unit.
+
+Q105 had saved 2,615 of 2,831 prompts and 11,567 of 12,522 calls, with zero missing. The observed generation rate suggests about 69 minutes to the model handoff. G86 has no timing yet. The workstation had saved 11,171 of 12,316 recordings, with about a day left at the recent rate. The archive release list was unchanged.
+
+### December 27 · 00:06 Pacific
+
+At 00:06 Pacific on December 27, the same workers held all three leases. Qwen had saved 19 of 20 prompts on TP269, up from 18 at 23:59. There were 53 length stops and no empty outputs in 76 calls. Both timing components still await release and verification. Q105 had 2,599 of 2,831 prompts and 11,497 of 12,522 calls with zero missing, leaving about 74 minutes of generation at the observed pace. The workstation had saved 11,171 of 12,316 recordings, leaving roughly a day of extraction. The nine archive releases were unchanged.
+
+### 23:30 Pacific
+
+All three workers advanced under their original leases. Q105 had saved 2,491 of 2,831 prompts and 11,018 of 12,522 calls with none missing. At the observed rate about 1.8 hours remained before unload and the G86 handoff. The workstation had saved 11,141 of 12,316 recordings. The most recent 90 took about 111 minutes, suggesting roughly 24 hours left for extraction. The archive still had nine verified releases.
+
+The Spark CPU timing block reached its last model and study. On TP269, Qwen had saved 13 of 20 prompts with 52 calls, 42 length stops and no missing calls. The remaining seven prompts would take about 38 minutes at that pace. The next block passed an offline check against 43 committed scripts. It awaits release and verification of the current block. These timing components add no study results.
 
 ### 21:40 Pacific
 

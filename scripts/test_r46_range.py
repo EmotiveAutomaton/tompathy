@@ -166,3 +166,50 @@ def test_actual_prefix_to_tail_reuses_saved_menu_and_refuses_corruption(
     (p / "00000.json").write_text("changed fixture")
     with pytest.raises(AssertionError):
         rr.run(tmp_path, unit, plan, check)
+
+
+def test_frozen_verifier_matches_at_full_length_and_still_rejects_bad_data():
+    class Counted(Tokenizer):
+        calls = 0
+        changing = False
+
+        def __len__(self):
+            self.calls += 1
+            return super().__len__() + int(self.changing and self.calls > 1)
+
+    tok = Counted()
+    spec = {"eos": 0}
+    requests, ids = tr.encode(tok, 27, 269, {"text": "fixture"}, False)
+    values = {}
+    for k, tokens in zip(
+        requests, ([15] * tr.LIMIT, [2, 0], [0], [7, 6, 0]), strict=True
+    ):
+        values[k] = {"ids": tokens, "textPin": lane.string_pin(tr.decoded(tok, tokens))}
+    rec = {
+        "binding": g.h(spec),
+        "index": 27,
+        "tokensIn": g.h(ids),
+        "requests": g.h(list(requests.items())),
+        "lengths": dict.fromkeys(requests, 2),
+        "values": values,
+        "seconds": 1.0,
+    }
+    args = (rec, spec, "smol", 269, 27, requests, ids, tok)
+    expected = tr.verify_menu(*args)
+    assert tok.calls == tr.LIMIT + 6
+    tok.calls = 0
+    assert rr.verify_record(*args) == expected == (0, 4, 1, 1, tr.LIMIT + 6)
+    assert tok.calls == 2
+    tok.calls, tok.changing = 0, True
+    with pytest.raises(ValueError, match="Tokenizer size changed"):
+        rr.verify_record(*args)
+    tok.changing = False
+    first = next(iter(values.values()))
+    for bad_id in (-1, 16, True):
+        first["ids"][0] = bad_id
+        with pytest.raises(AssertionError):
+            rr.verify_record(*args)
+    first["ids"][0] = 15
+    first["textPin"] = "wrong"
+    with pytest.raises(AssertionError):
+        rr.verify_record(*args)

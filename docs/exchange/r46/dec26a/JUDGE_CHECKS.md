@@ -35,3 +35,9 @@ After the timing block exits and releases its lease, verify each saved menu agai
 Process the next 20 prompts in each study on both models in the original order. A block ends at a matched group boundary so that a newly eligible primary comparison can go first at the next admission. Use the remaining prompts in the last group, even when fewer than 20 remain. After all 1,198 first-response prompts are covered, continue the safety study alone through prompt 1,633. Every prompt remains in scope. Counts refer to complete groups of candidate policies, including recorded context exclusions. There is no time or compute cutoff.
 
 The [constructed tests](../../../../scripts/test_r46_range.py) check exact coverage through both final groups, reject a missing scale or mismatched release, and resume a synthetic prefix without generating a saved answer twice. Neither timing nor a completed group is a transfer result. Retain capped generations as recorded and report the stop counts separately from empty replies.
+
+### Vocabulary checks on December 27
+
+The original verifier requested the tokenizer’s vocabulary size for each generated token. Ten requests on Spark took 0.050 seconds for SmolLM2 and 0.412 seconds for Qwen. The first timing block retains its original verifier. For later groups, the [range verifier](../../../../scripts/r46_range.py) reads the size once per record and checks it again at the end. It still checks every token, decoded answer and digest against the frozen inputs.
+
+A 346-token fixture gave identical counts with two size requests instead of 346. It rejected a changing vocabulary size, invalid token IDs and a changed text digest. All 13 targeted tests passed. The effect on total run time has yet to be measured.
