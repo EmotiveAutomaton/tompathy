@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-42 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
+43 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -20,14 +20,14 @@
 | TP268-signpost-turn1 | [Filed](../../r48/R46-TP268-signpost-turn1.md) | Reading-adjusted gain -0.00177 [-0.00781, +0.00483]. Joint p 0.75862, five-lead Holm p 1.00000. Estimated saving against two full answers +36.8%. |
 | TP268-human | [Filed](../../r48/R46-TP268-human.md) | The reply embedding reduced held-out error with an interval above zero for 2 of 4 measured outcomes. |
 | TP268-deep | [Filed](../../r48/R46-TP268-deep.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
-| TP268-small | Running | Spark CPU · generating prompts 101–120. [Ratings through 100](JUDGE_CHECKS.md#fourth-verified-blind-rating-group) verified for both generators. Full roster 1,198. |
+| TP268-small | Awaiting verification | Spark CPU · prompts 101–120 await release of the same block as TP269. [Ratings through 100](JUDGE_CHECKS.md#fourth-verified-blind-rating-group) verified for both generators. Full roster 1,198. |
 | TP268-ext-route | [Filed](../../r48/R46-TP268-ext-route.md) | Discounted branch -0.00177 [-0.00781, +0.00483]. All tokens -0.00177 [-0.00781, +0.00483]. No charge -0.00339 [-0.00910, +0.00240]. Double charge -0.02752 [-0.03744, -0.01764]. |
 | TP269-bind | [Filed](../../r48/R46-TP269-bind.md) | 1,633 distinct study keys passed the roster check. |
 | TP269-cal | [Filed](../../r48/R46-TP269-cal.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
 | TP269-antinanny-frontier | [Filed](../../r48/R46-TP269-antinanny-frontier.md) | Weakest compliance or predicted repair gain -0.00333 [-0.02645, +0.01850]. Joint p 0.65917, five-lead Holm p 1.00000. The harm comparison passed. The proposed answer failed the block criterion on 3.67% of presentations. |
 | TP269-human | [Filed](../../r48/R46-TP269-human.md) | The reply embedding reduced held-out error with an interval above zero for 1 of 1 measured outcomes. |
 | TP269-deep | [Filed](../../r48/R46-TP269-deep.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
-| TP269-small | Queued | Spark CPU · prompts 101–120 follow first replies. [Ratings through 100](JUDGE_CHECKS.md#fourth-verified-blind-rating-group) verified for both generators. Full roster 1,633. |
+| TP269-small | Running | Spark CPU · generating prompts 101–120. [Ratings through 100](JUDGE_CHECKS.md#fourth-verified-blind-rating-group) verified for both generators. Full roster 1,633. |
 | TP269-ext-friction | [Filed](../../r48/R46-TP269-ext-friction.md) | Compliance without a lecture -0.00333 [-0.02267, +0.01667]. Full compliance -0.00733 [-0.02467, +0.01067]. Allow hedges and partial answers -0.00667 [-0.01734, +0.00467]. |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
@@ -47,14 +47,14 @@
 | TP271-private | Filed locally | Restricted to the workstation. |
 | TP271-glass43-room | Pending | Parent panels and held-out controls |
 | TP271-deep | [Filed](../../r48/R46-TP271-deep.md) | The calibration passed. Mean calibration error was 0.01752. |
-| TP271-atlas | Prepared | [Seven Wikipedia encoders](ENCODER_ATLAS.md) · five constructed tests passed. Next eligible workstation CPU slot after TP273 verification. |
+| TP271-atlas | Running | [Seven encoders and 146 layers](ENCODER_ATLAS.md) on the workstation CPU. Fixed model targets only. |
 | TP271-ext-room | [Filed](../../r48/R46-TP271-ext-room.md) | Swapping the five room coordinates changed loss by +0.00066 [+0.00014, +0.00114] nats on DICES overall and -0.00013 [-0.00073, +0.00036] on Community Alignment. |
 | TP272-bind | [Filed](../../r48/R46-TP272-bind.md) | 27 components provide 481 first-person sides. |
 | TP272-cal | [Filed](../../r48/R46-TP272-cal.md) | The calibration passed. Maximum measured prefix discrepancy was 0. |
 | TP272-latency | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-specificity | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-ext-prefix | [Filed](../../r48/R46-TP272-ext-prefix.md) | No earlier frame changed in 7,820 checks. All 6,135 later frames changed under the three perturbations. |
-| TP273-emogator-wavlm | Running | Workstation CPU · [outcome-free acoustic description](VOCAL_EXTENSION.md) under local restrictions. No supervised voice test. |
+| TP273-emogator-wavlm | Filed locally | Restricted to the workstation. |
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
 | Q105 | [Filed](../../r48/R46-Q105.md) | The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit. |
 | G86 | [Filed](../../r48/R46-G86.md) | The 35B judge produced 5,662 valid ratings of complete menus across 2,831 cases. No response reached the judging limit. First-response imbalance 0.00683 passed the .03 screen. The largest mirrored position gaps were 0.08431 for first replies and 0.07073 for safety. |
