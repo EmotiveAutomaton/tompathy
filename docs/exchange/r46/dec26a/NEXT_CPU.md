@@ -47,6 +47,8 @@ The [122B check](../../r48/R46-G86-tiebreak.md) released both leases at 12:14:29
 
 After B15 exits, verify its exact release, model files, receipts and saved replies in place. Advance generation to positions 141–160 and [rate only 121–140](SMALL_RATINGS.md) under the shared GPU lock. Keep the workstation GPU reserved.
 
+Once the CPU releases positions 141–160 and their audit passes, use its next slot for the [QuestBench input check](QUEST_BINDING.md). The [operator](../../../../scripts/r46_quest.py) checks 38,883 expected rows across four tables. It separates permitted choices from sufficient answers and withholds ambiguous matches. The [seven constructed tests](../../../../scripts/test_r46_quest.py) passed, along with 13 generation and rating checks. On Windows the first fixture wrote carriage returns twice. Writing the fixture bytes directly corrected that problem while preserving strict row checks. No QuestBench study result has been measured. Resume generation from the verified 160-prompt prefix independently of the benchmark outcome.
+
 ## Verification for TP271
 
 The [text verifier](../../../../scripts/r46_textproof.py) checks each closed block's owner, plan, receipt, all encoder batch hashes, the feature bank and each forecast file on the source host. It checks that groups stay in one fold and recomputes mean loss, paired gain and calibration error directly from saved forecasts. Two constructed tests cover the shared encoder path and reject changed chunks, logits and group assignments. No live job was evaluated by this check.

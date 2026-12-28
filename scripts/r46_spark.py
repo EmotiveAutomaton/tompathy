@@ -68,7 +68,13 @@ def run(root, block):
         import r46_policy_eval
 
         r46_policy_eval.validate(root, plan)
-    if ratings:
+    quest = component == "quest-bind-v1"
+    if quest or "quest" in plan or "TP274-r48-external-bench" in plan["units"]:
+        import r46_quest
+
+        registered = lane.read(root / "registration.json")["units"]
+        r46_quest.validate(plan, registered)
+    elif ratings:
         import r46_smalljudge
 
         require(
@@ -191,6 +197,8 @@ def run(root, block):
                         res = r46_policy_eval.compute(
                             w, root, plan["policy"], unit, controls.check
                         )
+                    elif quest:
+                        res = r46_quest.run(plan, registered, controls.check)
                     elif component == "small-range-v1":
                         res = r46_range.run(root, unit, plan, controls.check)
                     elif component is not None:
