@@ -2,6 +2,10 @@
 
 ## Workstation
 
+At 22:35:14 Pacific on December 27 the counted workstation CPU began [TP273](VOCAL_EXTENSION.md) as `dec26a-w09`. It passed the memory and lease checks. The exact worker, both leases, single queue entry and 152 frozen files matched plan `5516d7768e7776c64dcb9621335a5956f850829267bbfe8b4357c6253f86f923`. The [new tests](../../../../scripts/test_r46_vocal.py) and the geometry tests passed in 19 cases. The workstation GPU remains reserved. Verify the ordered artifact indexes, signatures, model and feature hashes, native exit and both lease releases before filing locally. Keep all numerical results on this host.
+
+### Earlier blocks
+
 On December 27 at 20:11:57 Pacific, the workstation started block `dec26a-w07` with Wikipedia. The counted scheduler admitted one CPU worker. Its native identity, local and shared leases, all 151 frozen files and all seven queue entries matched the [registered work](REGISTRATION.md). The plan digest is `7263102ba56db775acb81c85d4cca4e593176d0cce2fbe05c2822fef692fa2d3`. There is no time or compute cutoff.
 
 At 22:04:00 Pacific, the first three receipts were intact and the worker had exited and released both leases. The offline geometry step stopped at its first CREMA-D filename. The code expected four digits. The approved archive replaces those digits with an opaque actor token. The [repair](../../../../scripts/r46_geometry.py) uses the complete token, with no label or later information. The assertion fired before any fit on these recordings. The [nine tests](../../../../scripts/test_r46_geometry.py) passed, and the archive indexes gave exactly 91 CREMA-D actors and 24 RAVDESS actors across speech and song. No audio was extracted again.
@@ -18,6 +22,8 @@ At noon, a check of the planned inputs caught a packaging difference. TP58 holds
 * **TP267-ext-floor** takes bounds directly from the saved pressure arrays, with no re-scoring of room choices.
 * **TP272-ext-prefix** varies all future audio and words separately and together in 200 constructed streams. Compare the event bytes, two-second audio window and tokens to both the original and the truncated prefix. Require a detectable change in later events. This tests the existing research frame writer and prefix boundary only. The learned latency target remains unmeasured.
 * **TP271-anchors** closes the queue with only the [CaSiNo opening comparison](GLASS_PLAN.md#independent-check-of-the-conflict-direction). Check its separate private receipt against the pinned source, features and forecasts. The other measures remain open.
+
+At 22:11:41 Pacific, W08 released after completing the four remaining entries. Verification covered native exit, both matching releases, all 151 frozen files and all four receipts. The [acoustic densities](../../r48/R46-TP270-basins.md), [pressure bounds](../../r48/R46-TP267-ext-floor.md) and [prefix check](../../r48/R46-TP272-ext-prefix.md) are filed. The opening comparison passed its private integrity check. It contributes no separate filing to the unit count.
 
 ## Spark
 

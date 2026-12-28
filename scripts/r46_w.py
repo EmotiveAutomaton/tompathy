@@ -55,6 +55,12 @@ def run(block, units):
         },
     }
     assert len(set(units)) == len(units)
+    if "TP273-emogator-wavlm" in units:
+        assert units == ["TP273-emogator-wavlm"]
+        plan["vocal"] = {
+            "source": lane.pin(root / "tp273-plan.json"),
+            "rules": lane.pin(Path("docs/exchange/r46/dec26a/VOCAL_EXTENSION.md")),
+        }
     if "TP271-anchors" in units:
         plan["parts"] = {"TP271-anchors": "casino-opening-D3-v1"}
         assert not any(root.glob("dec26a-w*/components/TP271-anchors.json"))
@@ -89,6 +95,7 @@ def run(block, units):
         "TP270-atlas",
         "TP271-atlas",
         "TP272-latency",
+        "TP273-emogator-wavlm",
     )
     with lease(
         sl,

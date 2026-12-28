@@ -1,0 +1,54 @@
+{
+  "unit": "TP272-ext-prefix",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w08",
+  "queuePin": "1f665254d76a8441a61d60d82269e3bee2dc8ce9ecdaeacb05c1d885b7b0329b",
+  "sourceReceiptPin": "e7b54d0be4b944f80ac36a5bd75b46a0156440fc873de9c03094b1ce5e1b1543",
+  "seconds": 13.023320198059082,
+  "aggregate": {
+    "changedLater": 6135,
+    "clockMs": 250,
+    "cutPositions": 19,
+    "earlyChanges": 0,
+    "learned": false,
+    "prefixComparisons": 7820,
+    "streams": 200,
+    "windowMs": 2000
+  },
+  "sheet": {
+    "question": "Can a change to later input alter an earlier display frame?",
+    "prediction": "Changing only the future should leave earlier events unchanged.",
+    "source": "Deterministic constructed streams with 250 ms frames. Vary future words, audio and both together, or truncate at the cut.",
+    "size": "200 streams of 20 frames. Each stream uses one of 19 cut positions.",
+    "columns": [
+      "Check",
+      "Frame comparisons",
+      "Changes"
+    ],
+    "rows": [
+      [
+        "Through cut including truncation",
+        7820,
+        0
+      ],
+      [
+        "After cut excluding truncation",
+        6135,
+        6135
+      ]
+    ],
+    "headline": "No earlier frame changed in 7,820 checks. All 6,135 later frames changed under the three perturbations.",
+    "prior": "A constant emitter could appear to respect the boundary. Requiring changes after each cut tests that explanation.",
+    "decision": "Keep the frame writer for research. The voice gate stays closed.",
+    "limit": "This constructed test covers the writer and window logic. It measures neither latency nor a learned reader. Repeated frames within a stream are dependent.",
+    "verdict": "Description",
+    "gate": "Require identical event bytes, two-second waveform windows and token history up to the cut. This is an exact implementation check with no statistical interval.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

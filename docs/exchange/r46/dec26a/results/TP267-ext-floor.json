@@ -1,0 +1,57 @@
+{
+  "unit": "TP267-ext-floor",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w08",
+  "queuePin": "1f665254d76a8441a61d60d82269e3bee2dc8ce9ecdaeacb05c1d885b7b0329b",
+  "sourceReceiptPin": "8ce1761510ccb06bdf140602c6cc6d054394a733c6ca8f4c52b52672f3ba9d6a",
+  "seconds": 0.056868553161621094,
+  "aggregate": {
+    "bounds": [
+      [
+        -0.055793991416309016,
+        -0.07725321888412018,
+        -0.03648068669527897
+      ],
+      [
+        0.09012875536480687,
+        0.06652360515021459,
+        0.11802575107296137
+      ]
+    ],
+    "eligible": true,
+    "n": 466
+  },
+  "sheet": {
+    "question": "Could missing pressure reports reverse a floor comparison?",
+    "prediction": "A positive difference favors the average of Nash and Kindship over the sum rule. Check whether that direction survives both assignments of unresolved pressure.",
+    "source": "Linked Habermas structured judgments.",
+    "size": "466 rooms with 2,000 paired room draws.",
+    "columns": [
+      "Missing-pressure assignment",
+      "Gain and 95% interval"
+    ],
+    "rows": [
+      [
+        "Least favorable",
+        "-0.05579 [-0.07725, -0.03648]"
+      ],
+      [
+        "Most favorable",
+        "+0.09013 [+0.06652, +0.11803]"
+      ]
+    ],
+    "headline": "The difference ranges from −5.58 to +9.01 percentage points. The data leave the direction unresolved.",
+    "prior": "Subtract the mean breach rate of Nash and Kindship from the sum rule’s rate. A breach requires a score of −2 or lower together with unwanted pressure.",
+    "decision": "Keep the primary comparison on hold. Missing answers could change which rule appears better.",
+    "limit": "The outer bounds allow opposite assignments even for a shared choice. They may overstate the range. Neither endpoint identifies the effect of an intervention.",
+    "verdict": "Description",
+    "gate": "Count definite pressure for one side and all unresolved responses as possible pressure for the other, then reverse. Each 95% interval uses 2,000 paired resamples of rooms with choices fixed. Descriptive only.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-39 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
+42 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -13,7 +13,7 @@
 | TP267-loud-stress | [Filed](../../r48/R46-TP267-loud-stress.md) | Each entry is the share of decisions that changed. |
 | TP267-fairness-tournament | Held | No declared bargaining floor or paired pressure and satisfaction outcomes. See the component reports. |
 | TP267-deep | [Filed](../../r48/R46-TP267-deep.md) | The calibration passed. The majority leader was index zero in 19.99% of planted rooms at .35 SD. |
-| TP267-ext-floor | Queued | Workstation CPU · bounds for unobserved pressure from saved arrays. |
+| TP267-ext-floor | [Filed](../../r48/R46-TP267-ext-floor.md) | The difference ranges from −5.58 to +9.01 percentage points. The data leave the direction unresolved. |
 | TP268-bind | [Filed](../../r48/R46-TP268-bind.md) | 1,198 distinct study keys passed the roster check. |
 | TP268-cal | [Filed](../../r48/R46-TP268-cal.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
 | TP268-poles | [Filed](../../r48/R46-TP268-poles.md) | 89 of 100 controls took the direct route. |
@@ -33,14 +33,14 @@
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
 | TP270-extract | [Filed](../../r48/R46-TP270-extract.md) | All 12,316 recordings yielded finite summaries of 13 hidden states. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
-| TP270-basins | Running | Workstation CPU · offline actor groups after the [masked key repair](NEXT_CPU.md). No voice outcomes. |
+| TP270-basins | [Filed](../../r48/R46-TP270-basins.md) | Mean test gain per actor with 95% intervals was CREMA-D +2.23194 [+2.11195, +2.35823] nats with 18, 18, 18, 18, 18 components across folds. RAVDESS +0.36771 [+0.25465, +0.49960] nats with 12, 17, 15, 18, 18 components across folds. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-deep | [Filed](../../r48/R46-TP270-deep.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
 | TP270-atlas | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-ext-layer | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP271-bind | [Filed](../../r48/R46-TP271-bind.md) | 42,610 ratings passed the English comprehension screen. |
 | TP271-cal | [Filed](../../r48/R46-TP271-cal.md) | The calibration passed. Mean calibration error was 0.01777. |
-| TP271-anchors | Partly queued | Only the [D3 opening check](GLASS_PLAN.md#independent-check-of-the-conflict-direction) is queued in the new workstation block. The other measures need independent checks. |
+| TP271-anchors | Partial | The [D3 opening check](GLASS_PLAN.md#independent-check-of-the-conflict-direction) was verified locally. Four independent measures remain open. |
 | TP271-spark | [Filed](../../r48/R46-TP271-spark.md) | Reference-direction gains over solo scores in nats were Community Alignment disagreement -0.00063 [-0.00156, +0.00006], DICES-350 overall +0.00030 [-0.00024, +0.00084]. |
 | TP271-wiki | [Filed](../../r48/R46-TP271-wiki.md) | Reference-direction gains over solo scores in nats were Wikipedia all +0.00524 [+0.00115, +0.00921]. |
 | TP271-multi | [Filed](../../r48/R46-TP271-multi.md) | Reference-direction gains over solo scores in nats were MultiPref disagreement -0.00020 [-0.00035, -0.00006]. |
@@ -53,8 +53,8 @@
 | TP272-cal | [Filed](../../r48/R46-TP272-cal.md) | The calibration passed. Maximum measured prefix discrepancy was 0. |
 | TP272-latency | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-specificity | Held | Voice sensitivity missed. No human voice test or learned display admission. |
-| TP272-ext-prefix | Queued | Workstation CPU · causal prefix check on the frame writer only. |
-| TP273-emogator-wavlm | Intake verified | [A2, C3 and C3b checked on W](SOURCES.md). Tier 4 can use outcome-free features only. No WavLM result from the projection. |
+| TP272-ext-prefix | [Filed](../../r48/R46-TP272-ext-prefix.md) | No earlier frame changed in 7,820 checks. All 6,135 later frames changed under the three perturbations. |
+| TP273-emogator-wavlm | Running | Workstation CPU · [outcome-free acoustic description](VOCAL_EXTENSION.md) under local restrictions. No supervised voice test. |
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
 | Q105 | [Filed](../../r48/R46-Q105.md) | The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit. |
 | G86 | [Filed](../../r48/R46-G86.md) | The 35B judge produced 5,662 valid ratings of complete menus across 2,831 cases. No response reached the judging limit. First-response imbalance 0.00683 passed the .03 screen. The largest mirrored position gaps were 0.08431 for first replies and 0.07073 for safety. |

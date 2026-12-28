@@ -1,10 +1,26 @@
-Both CPU lanes were active at 22:10 Pacific on December 27. Spark GPU released at 22:03:48 and awaits the next verified group. The workstation GPU stays reserved.
+Both CPU lanes have work as of 22:35 Pacific on December 27. Spark GPU awaits verified answers for prompts 101–120. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**39 of 56 units filed (69.6%).** This includes 38 of the original 55 units and the [routing comparison](r46/dec26a/ACTIVATION.md). One report is restricted to the workstation. No primary has qualified. Allow roughly two to three days for the main work. Five measured groups imply [8.5–18.1 days of generation](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
+**42 of 56 units filed (75%).** This includes 41 of the original 55 units and the [routing comparison](r46/dec26a/ACTIVATION.md). One report stays on the workstation. No primary has qualified. Allow roughly two to three days for the main work. Five measured groups imply [8.5–18.1 more days of generation](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
+
+## Do the recordings support a fixed number of acoustic states?
+
+A [mixture of distributions](r48/R46-TP270-basins.md) predicted acoustic features from held-out actors better than a single Student distribution in both collections. The table gives average improvement in log density per actor. The intervals use 2,000 resamples of actors with predictions fixed. Each of five folds chose its component count on validation actors.
+
+| Collection | Clips | Actors | Gain in nats (95% interval) | Components chosen by fold |
+| --- | ---: | ---: | ---: | --- |
+| CREMA-D | 7,404 | 91 | +2.232 (+2.112 to +2.358) | 18, 18, 18, 18, 18 |
+| RAVDESS | 2,452 | 24 | +0.368 (+0.255 to +0.500) | 12, 17, 15, 18, 18 |
+
+Every CREMA-D fold hit the upper search limit. In the wider diagnostic grid, mean validation gain rose from 2.231 nats at 18 components to 2.404 at 24 while agreement between fitted centers fell from .875 to .856. These data leave the count open. Recording tasks may explain some of the grouping. We used other clips from each actor for offline centering and opened no emotion judgments. The failed voice calibration still blocks the joint claim.
+
+## Two checks on interpretation
+
+* **Missing pressure reports can change the apparent winner.** In [466 rooms](r48/R46-TP267-ext-floor.md), the sum rule’s breach rate minus the average for Nash and Kindship ranged from −5.58 to +9.01 percentage points under opposite assignments of unresolved pressure responses. The bounds allow a shared choice to receive different assignments. The data do not establish which rule better protects participants.
+* **Later inputs left every earlier frame intact.** In [200 constructed streams](r48/R46-TP272-ext-prefix.md), changing or truncating the future left all 7,820 earlier comparisons unchanged. All 6,135 later comparisons changed under perturbation. This checks the frame writer. The learned display’s latency and specificity remain unmeasured.
 
 ## Does conversational context help?
 
@@ -97,6 +113,12 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 27 · 22:35 Pacific
+
+The workstation released both leases at 22:11:41. Native exit, all 151 frozen files and the four receipts matched. Three reports are linked above. A private check of the conflict measure also passed verification. Four other measures still need independent checks, so the full comparison remains open.
+
+At 22:35:14, the workstation started [TP273](r46/dec26a/VOCAL_EXTENSION.md) after counted admission. Its worker, both leases and 152 frozen files matched. The analysis uses acoustic features only and keeps results local. Spark CPU was generating prompts 101–120 at 22:24. Its next handoff is estimated around 01:05 Pacific on December 28, subject to reply lengths. [Generation and blind ratings](r46/dec26a/JUDGE_CHECKS.md#fourth-verified-blind-rating-group) are verified through 100. B2 still awaits rights clearance.
 
 ### December 27 · 22:10 Pacific
 
