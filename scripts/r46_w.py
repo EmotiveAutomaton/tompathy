@@ -55,6 +55,8 @@ def run(block, units):
         },
     }
     assert len(set(units)) == len(units)
+    if units == ["TP271-ext-training"]:
+        plan["training"] = lane.read(root / (block + "-training.json"))
     if "TP271-atlas" in units:
         assert units == ["TP271-atlas"]
         plan["atlas"] = lane.pin(root / "tp271-atlas-plan.json")
@@ -68,7 +70,9 @@ def run(block, units):
         plan["parts"] = {"TP271-anchors": "casino-opening-D3-v1"}
         assert not any(root.glob("dec26a-w*/components/TP271-anchors.json"))
     for name in units:
-        assert name in lane.read(root / "registration.json")["units"]
+        assert name in lane.read(root / "registration.json")["units"] or (
+            name == "TP271-ext-training" and "training" in plan
+        )
         assert not (root / "results" / (name + ".json")).exists()
     snap = out / "snapshot"
     snap.mkdir()
@@ -124,6 +128,10 @@ def run(block, units):
                     result = r46_anchor.component(w, root, check)
                     assert result["component"] == plan["parts"][name]
                     assert not result["eligible"] and not result["primary"]
+                elif name == "TP271-ext-training":
+                    import r46_training
+
+                    result = r46_training.run(root, check)
                 else:
                     result = compute(w, root, name, check)
             except Exception as exc:
