@@ -5,6 +5,11 @@ import word_table_lane as lane
 
 def compute(w, root, host, name, check, prior):
     head, tail = name.split("-", 1)
+    if name == "TP271-atlas":
+        assert host == "W"
+        from r46_atlas import run
+
+        return run(root, check)
     if name == "TP273-emogator-wavlm":
         assert host == "W"
         from r46_vocal import run

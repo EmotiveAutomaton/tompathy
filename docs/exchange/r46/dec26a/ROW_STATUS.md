@@ -47,7 +47,7 @@
 | TP271-private | Filed locally | Restricted to the workstation. |
 | TP271-glass43-room | Pending | Parent panels and held-out controls |
 | TP271-deep | [Filed](../../r48/R46-TP271-deep.md) | The calibration passed. Mean calibration error was 0.01752. |
-| TP271-atlas | Pending | Parent panels and held-out controls |
+| TP271-atlas | Prepared | [Seven Wikipedia encoders](ENCODER_ATLAS.md) · five constructed tests passed. Next eligible workstation CPU slot after TP273 verification. |
 | TP271-ext-room | [Filed](../../r48/R46-TP271-ext-room.md) | Swapping the five room coordinates changed loss by +0.00066 [+0.00014, +0.00114] nats on DICES overall and -0.00013 [-0.00073, +0.00036] on Community Alignment. |
 | TP272-bind | [Filed](../../r48/R46-TP272-bind.md) | 27 components provide 481 first-person sides. |
 | TP272-cal | [Filed](../../r48/R46-TP272-cal.md) | The calibration passed. Maximum measured prefix discrepancy was 0. |

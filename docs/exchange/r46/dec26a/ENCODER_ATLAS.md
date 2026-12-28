@@ -1,0 +1,17 @@
+# TP271-atlas · Which model scores travel between encoders?
+
+This Tier 3 description asks whether one can reconstruct the 38 individual text scores and the five fixed room scores from each of seven encoders. It uses only stored features. The target is a frozen model reading. Human judgments, later attacks, the private forum and the unfinished independent room measures play no part. A good reconstruction cannot establish that a score measures what its name suggests. This unit cannot qualify the primary comparison or change the five decisions.
+
+## Frozen comparisons
+
+Use the [Wikipedia grid](../../r45/dec23a/WIKI_GRID.md) and [reference scores](GLASS_PLAN.md) in their original order. Check the old and new receipts, feature bank, matched pair indices, fold assignments, model identities and batch digests before fitting. Preserve every earlier artifact. Use all 146 layers across MiniLM, the base encoder, Qwen, Smol and the achievement, affiliation and power encoders. Use the five original pair folds on all 1,714 pairs. Fit anew on the 445 pairs whose speakers appeared in only one pair, preserving their fold assignments. The larger panel shares speakers across folds. Keep the smaller panel separate.
+
+Average each conversation’s opening two turn vectors, then subtract the second conversation from the first. Use that same difference for the 38 mean solo scores and the five projections of the mean base vector onto the [registered directions](../../../../scripts/r46_features.py). This fixes the target across all encoders. The older vectors use up to 64 tokens per turn, compared with 384 for the target scores. The base representation that supplies the room directions is also one of the inputs under study. Overlap and truncation can both affect reconstruction. Never mount a learned head on another encoder’s coordinates.
+
+## Test and checks
+
+At each depth, predict all 43 differences by ridge regression through zero. Reversing a pair reverses the sign of every input and target. Scale each input by its training root mean square with a floor of 1e-8. Select a separate penalty for each score using the other four folds in turn for validation inside the training partition. Minimize total squared error, breaking ties toward greater shrinkage. Use powers of ten from 0.1 through 100,000. Refit on the four training folds, preserving predictions only for the outer fold. Do not select a depth, encoder or panel using the resulting scores.
+
+Report the fraction of squared error removed relative to predicting zero difference. For the solo and room summaries, first divide each held error and target by the training root mean square of that target with the same floor. Then sum their squares separately over pairs and coordinates. Retain all individual score fractions, marking a zero denominator unavailable. Negative values indicate a loss relative to predicting zero. Draw 2,000 sets of pairs with replacement within each panel using common weights across layers. Give pointwise 95% intervals for both summaries with predictions fixed. No claim of simultaneous coverage or generalization to new writers.
+
+Verify a known linear target, a target with no predictable signal, pair reversal, separation of held targets from fitting, and agreement with direct linear solves on either side of the width boundary. Store forecasts and input signatures by layer on W. Verify the saved statistics and full hash chain after release. No new embedding calls and no additional study credit for the two panel summaries.

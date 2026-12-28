@@ -4,6 +4,10 @@
 
 At 22:35:14 Pacific on December 27 the counted workstation CPU began [TP273](VOCAL_EXTENSION.md) as `dec26a-w09`. It passed the memory and lease checks. The exact worker, both leases, single queue entry and 152 frozen files matched plan `5516d7768e7776c64dcb9621335a5956f850829267bbfe8b4357c6253f86f923`. The [new tests](../../../../scripts/test_r46_vocal.py) and the geometry tests passed in 19 cases. The workstation GPU remains reserved. Verify the ordered artifact indexes, signatures, model and feature hashes, native exit and both lease releases before filing locally. Keep all numerical results on this host.
 
+### Next eligible workstation study
+
+[TP271-atlas](ENCODER_ATLAS.md) is prepared for the next counted CPU slot after TP273 exits, releases both leases and passes verification. The [operator](../../../../scripts/r46_atlas.py) uses the seven archived Wikipedia encoders and the verified reference scores. All five [constructed tests](../../../../scripts/test_r46_atlas.py) passed. The registration checks matched the seven depth counts, 146 layers in total, and the pinned feature and pair plans. Recheck every encoder batch inside the admitted worker. No new predictions have been made.
+
 ### Earlier blocks
 
 On December 27 at 20:11:57 Pacific, the workstation started block `dec26a-w07` with Wikipedia. The counted scheduler admitted one CPU worker. Its native identity, local and shared leases, all 151 frozen files and all seven queue entries matched the [registered work](REGISTRATION.md). The plan digest is `7263102ba56db775acb81c85d4cca4e593176d0cce2fbe05c2822fef692fa2d3`. There is no time or compute cutoff.

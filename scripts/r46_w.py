@@ -55,6 +55,9 @@ def run(block, units):
         },
     }
     assert len(set(units)) == len(units)
+    if "TP271-atlas" in units:
+        assert units == ["TP271-atlas"]
+        plan["atlas"] = lane.pin(root / "tp271-atlas-plan.json")
     if "TP273-emogator-wavlm" in units:
         assert units == ["TP273-emogator-wavlm"]
         plan["vocal"] = {
