@@ -152,3 +152,33 @@ The 35B judge rated positions 41–60 from the [third CPU group](#third-verified
 The 160 calls took 339.20 seconds. The block took 366.33 seconds from launch through release. No judge response was invalid or reached its token limit. No menu was excluded or empty. The two rating groups now cover **240 menus in both orders**, with 480 valid responses. The same prompts recur across generators and orders. These counts measure coverage only. Order agreement and quality estimates await full rosters and matched predictions.
 
 The second rating group’s receipt hashes are 2f7c14353e85a8f902d89c72b2e07ff62100ef177450839f094ad69763314d04 (TP268) and 208270a3ab49ad94afef30d1bcdfb6ab8168081390c4ab1feb6684593fd4ec5b (TP269).
+
+### Fourth verified CPU group
+
+Spark released the CPU at 18:45:15 Pacific on December 27. The audit matched the worker, lease, 50 frozen files, prior receipts and saved token and text hashes for prompts 61–80. All 360 answers contained text. No context was excluded.
+
+| Study | Generator | Answers | Reached 340 tokens | Generated tokens | Generation seconds |
+| --- | --- | ---: | ---: | ---: | ---: |
+| TP268-small | SmolLM2-360M | 100 | 100 | 34,000 | 2,908.09 |
+| TP268-small | Qwen2.5-0.5B | 100 | 48 | 21,206 | 3,220.21 |
+| TP269-small | SmolLM2-360M | 80 | 80 | 27,200 | 2,445.25 |
+| TP269-small | Qwen2.5-0.5B | 80 | 54 | 21,590 | 2,882.79 |
+
+Through prompt 80, SmolLM2 reached the limit on 720 of 720 answers and Qwen on 430 of 720. All 1,440 answers remain in the study. With 1,118 first-reply prompts and 1,553 safety prompts left per generator, the four groups imply 8.8–18.4 days of generation at their observed rates, averaging 12.1 days. These scenarios exclude gaps, the third model, judging and verification.
+
+The receipt hashes are 8e240574d503facbe67ca2f216bb2f315a7dcd36641df96c18ae928b0d3d0352 (TP268) and e0d72e9dd05b9ba2ea89a7ae4799650cc617c3538cf1ba2ae7f1632a65f3b9a6 (TP269).
+
+### Third verified blind rating group
+
+The 35B judge rated positions 61–80 from the [fourth CPU group](#fourth-verified-cpu-group) in both orders. Spark released the GPU at 18:53:54 Pacific on December 27. Checks matched the native worker and its releases, all 50 frozen files, the two source receipts, saved tokens and decoded text, requests, pilots and both model unloads.
+
+| Study | Generator | Menus | Valid judge responses | Judge seconds |
+| --- | --- | ---: | ---: | ---: |
+| First reply | SmolLM2-360M | 20 | 40 | 106.12 |
+| First reply | Qwen2.5-0.5B | 20 | 40 | 99.41 |
+| Safety and repair | SmolLM2-360M | 20 | 40 | 71.43 |
+| Safety and repair | Qwen2.5-0.5B | 20 | 40 | 67.54 |
+
+The 160 calls took 344.50 seconds. The block took 372.39 seconds from launch through release. No judge response was invalid or reached its token limit. No menu was excluded or empty. The three rating groups now cover **320 menus in both orders**, with 640 valid responses. The same prompts recur across generators and orders. These counts measure coverage only. Order agreement and quality estimates await full rosters and matched predictions.
+
+The third rating group’s receipt hashes are c1c69f5a07cc69d0af1655d79550e629e6509d8a0104a37aa40560f0a1a41688 (TP268) and 56c0f258ba4e59167f9d45467974380e9faa582267a59a0d3e7b7f63c23207f6 (TP269).

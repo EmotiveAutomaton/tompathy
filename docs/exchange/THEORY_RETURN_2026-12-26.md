@@ -1,10 +1,10 @@
-Both CPUs were active at 15:41 Pacific on December 27. Spark released its GPU at 15:40:33 and awaits the next verified group. The workstation GPU stays reserved.
+Both CPUs were active at 18:54 Pacific on December 27. Spark released its GPU at 18:53:54 and awaits the next verified group. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**35 of 56 units filed (62.5%).** That covers 34 of the 55 original units and the [exploratory routing comparison](r46/dec26a/ACTIVATION.md). No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#third-verified-cpu-group) have roughly 9–19 days of generation left at the three observed rates. Judging can overlap generation once a group is verified. The third model, verification and remaining permissions make a final date uncertain. There is no cutoff.
+**35 of 56 units filed (62.5%).** That covers 34 of the 55 original units and the [exploratory routing comparison](r46/dec26a/ACTIVATION.md). No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#fourth-verified-cpu-group) have roughly 9–18 days of generation left at the four observed rates. Judging can overlap generation once a group is verified. The third model, verification and remaining permissions make a final date uncertain. There is no cutoff.
 
 ## Does the larger judge settle disputed decisions?
 
@@ -83,6 +83,14 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 27 · 18:54 Pacific
+
+Spark verified [360 more answers](r46/dec26a/JUDGE_CHECKS.md#fourth-verified-cpu-group) and [160 blind judge responses](r46/dec26a/JUDGE_CHECKS.md#third-verified-blind-rating-group) for positions 61–80. Both studies now cover 80 prompts per generator. Of the 1,440 generated answers, 1,150 reached the length limit. All were retained. All 640 judge responses passed the format check. These counts do not establish answer quality or agreement between orders.
+
+At 18:47:15 the CPU started positions 81–100. The 35B judge ran from 18:47:42 through 18:53:54 on the preceding group. Verification matched both leases and 50 frozen files per worker. The next ratings await release and verification of the new CPU group.
+
+The workstation CPU reported 12,231 of 12,316 recordings saved at its latest checkpoint. The last 85 would take about 70–100 minutes at recent rates. No voice outcomes were opened. The archive release list was unchanged.
 
 ### December 27 · 15:41 Pacific
 
