@@ -1,10 +1,10 @@
-Both CPUs were active at 18:54 Pacific on December 27. Spark released its GPU at 18:53:54 and awaits the next verified group. The workstation GPU stays reserved.
+Both CPU lanes are active. The workstation began the Wikipedia comparison at 20:11 Pacific on December 27. Spark GPU awaits the next verified generation group. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**35 of 56 units filed (62.5%).** That covers 34 of the 55 original units and the [exploratory routing comparison](r46/dec26a/ACTIVATION.md). No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#fourth-verified-cpu-group) have roughly 9–18 days of generation left at the four observed rates. Judging can overlap generation once a group is verified. The third model, verification and remaining permissions make a final date uncertain. There is no cutoff.
+**36 of 56 units filed (64.3%).** That covers 35 of the 55 original units and the [exploratory routing comparison](r46/dec26a/ACTIVATION.md). No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#fourth-verified-cpu-group) have roughly 9–18 days of generation left at the four observed rates. Judging can overlap generation once a group is verified. The third model, verification and remaining permissions make a final date uncertain. There is no cutoff.
 
 ## Does the larger judge settle disputed decisions?
 
@@ -83,6 +83,14 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 27 · 20:12 Pacific
+
+The workstation finished [offline audio extraction](r48/R46-TP270-extract.md) at 20:05 Pacific. All **12,316 recordings** passed the individual file checks, including 9,856 saved before the [archive reader repair](r46/dec26a/ACOUSTIC_SCOPE.md) and 2,460 added since. The resumed block took 31 hours 30 minutes. Its worker exited, both leases were released and all 132 frozen files matched.
+
+For each recording, verification matched the source key and digest and checked finite acoustic frames and three summaries of each of 13 WavLM states. These features use the whole recording. They support an offline comparison of acoustic patterns among actors. They cannot establish how well a live display works or what a pattern means. No voice outcomes were opened. [The original calibration](r48/R46-TP270-cal.md) detected the planted voice effect in 136 of 200 trials and [the larger check](r48/R46-TP270-deep.md) in 641 of 1,000. Both missed their targets.
+
+The [next workstation block](r46/dec26a/NEXT_CPU.md) started at 20:11:57 on the Wikipedia panel. Its seven entries, worker, two leases and 151 frozen files matched the saved plan. Spark CPU had reached 12 of 20 Qwen first-reply prompts for positions 81–100 at 20:06. Safety prompts follow. The 35B reader waits for both sets to finish and pass verification. The archive release list was unchanged.
 
 ### December 27 · 18:54 Pacific
 

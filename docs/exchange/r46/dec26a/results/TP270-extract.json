@@ -1,0 +1,81 @@
+{
+  "unit": "TP270-extract",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w06",
+  "queuePin": "025f0cae5de7dd11f52ec57ce6854566cdf25d4d64345a30213d825f634858a8",
+  "sourceReceiptPin": "868b14bdd4d1ab8939578f595beaaa6200e7e20b6cdd25254ad82c8012b78cf3",
+  "seconds": 113377.52008366585,
+  "aggregate": {
+    "artifact": "be48137179d7da0c8e358d1bda8822308f70095fb49dcdf7fede1e830ef96919",
+    "counts": {
+      "care": 808,
+      "crema": 7404,
+      "seamless": 1652,
+      "song": 1012,
+      "speech": 1440
+    },
+    "eligible": true,
+    "features": [
+      13,
+      3,
+      768
+    ],
+    "idsArchive": "fdce7c629b87130970fee22da286cbcaa3c10b66140e39af966675c3169bb06b",
+    "idsReader": "5f0cf26a2d7da113dec69359a4eceb2ba07632d2e91206662a05a85f8ac7193d",
+    "labels": false,
+    "model": "3bb273a6ace99408b50cfc81afdbb7ef2de02da2eab0234e18db608ce692fe51",
+    "operator": "3a91717129325ea78f0e470a35013d8622bcaa8f24b828a0a0c18a83cc0bb05a",
+    "prefix": {
+      "block": "dec26a-w05",
+      "chain": "ac140ec4889ccdf434ddd0b80c1f4ee57e3aebe93c5942b950003406b5987f62",
+      "operator": "58ac23fd70c24f0036b1b252f2afef71d3cabe075c5394b541c5a37a9f801c35",
+      "plan": "08e373384703d4bf3343218e45d89afe840fc64de6b1b5998f9b346b42a11f1e",
+      "rows": 9856
+    }
+  },
+  "sheet": {
+    "question": "Which recordings passed the offline feature checks?",
+    "prediction": "Every named member should yield a verifiable private artifact.",
+    "source": "CREMA-D, RAVDESS, Hilton-Moser vocalizations and Seamless sides. Only the bound WAV members entered.",
+    "size": "12,316 recordings across four collections. Speech and song are separate parts of RAVDESS.",
+    "columns": [
+      "Collection",
+      "Recordings"
+    ],
+    "rows": [
+      [
+        "CREMA-D",
+        7404
+      ],
+      [
+        "RAVDESS speech",
+        1440
+      ],
+      [
+        "RAVDESS song",
+        1012
+      ],
+      [
+        "Hilton-Moser",
+        808
+      ],
+      [
+        "Seamless",
+        1652
+      ]
+    ],
+    "headline": "All 12,316 recordings yielded finite summaries of 13 hidden states.",
+    "prior": "Inventory counts, model digest and the ordered artifact hash must match. Each member uses its own source key.",
+    "decision": "Retain the summaries only for the independent offline check of geometry. Keep the failed voice decision.",
+    "limit": "The summaries include later frames. They cannot establish causal latency, channel meaning or speaker specificity. AMI remains separate.",
+    "verdict": "Description",
+    "gate": "Each output needs 13 states, three summaries and width 768, plus finite 26-column acoustic frames. No inferential interval applies.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

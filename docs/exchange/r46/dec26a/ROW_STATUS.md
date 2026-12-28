@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-35 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
+36 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -13,7 +13,7 @@
 | TP267-loud-stress | [Filed](../../r48/R46-TP267-loud-stress.md) | Each entry is the share of decisions that changed. |
 | TP267-fairness-tournament | Held | No declared bargaining floor or paired pressure and satisfaction outcomes. See the component reports. |
 | TP267-deep | [Filed](../../r48/R46-TP267-deep.md) | The calibration passed. The majority leader was index zero in 19.99% of planted rooms at .35 SD. |
-| TP267-ext-floor | Prepared | W after the current block. Keep unobserved pressure bounded. |
+| TP267-ext-floor | Queued | Workstation CPU · bounds for unobserved pressure from saved arrays. |
 | TP268-bind | [Filed](../../r48/R46-TP268-bind.md) | 1,198 distinct study keys passed the roster check. |
 | TP268-cal | [Filed](../../r48/R46-TP268-cal.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
 | TP268-poles | [Filed](../../r48/R46-TP268-poles.md) | 89 of 100 controls took the direct route. |
@@ -31,20 +31,20 @@
 | TP269-ext-friction | [Filed](../../r48/R46-TP269-ext-friction.md) | Compliance without a lecture -0.00333 [-0.02267, +0.01667]. Full compliance -0.00733 [-0.02467, +0.01067]. Allow hedges and partial answers -0.00667 [-0.01734, +0.00467]. |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
-| TP270-extract | Running | W CPU · dec26a-w06. At 18:54 Pacific on December 27, the latest checkpoint showed 12,231 of 12,316 recordings saved, including 1,567 Seamless. No outcomes. |
+| TP270-extract | [Filed](../../r48/R46-TP270-extract.md) | All 12,316 recordings yielded finite summaries of 13 hidden states. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
-| TP270-basins | Prepared | W after extraction. Outcome-free Student mixture and 6 through 24 stability only. |
+| TP270-basins | Queued | Workstation CPU · label-free Student mixture and stability from 6 to 24 components. The voice decision stands. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-deep | [Filed](../../r48/R46-TP270-deep.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
 | TP270-atlas | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-ext-layer | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP271-bind | [Filed](../../r48/R46-TP271-bind.md) | 42,610 ratings passed the English comprehension screen. |
 | TP271-cal | [Filed](../../r48/R46-TP271-cal.md) | The calibration passed. Mean calibration error was 0.01777. |
-| TP271-anchors | Partly prepared | [D3 opening check](GLASS_PLAN.md#independent-check-of-the-conflict-direction) prepared for the next W block. Other room measures still need independent checks. |
+| TP271-anchors | Partly queued | Only the [D3 opening check](GLASS_PLAN.md#independent-check-of-the-conflict-direction) is in the workstation queue. Other room measures need independent checks. |
 | TP271-spark | [Filed](../../r48/R46-TP271-spark.md) | Reference-direction gains over solo scores in nats were Community Alignment disagreement -0.00063 [-0.00156, +0.00006], DICES-350 overall +0.00030 [-0.00024, +0.00084]. |
-| TP271-wiki | Prepared | W after extraction. [Pair order and swap checks](GLASS_PLAN.md) prepared before fitting. |
-| TP271-multi | Prepared | W after extraction. Frozen encoder inventories and heads verified. |
-| TP271-private | Prepared | W only after the Wikipedia feature bank and source checks. All outputs and estimates stay local. |
+| TP271-wiki | Running | Workstation CPU · Wikipedia started at 20:11 Pacific on December 27 under the [text protocol](GLASS_PLAN.md). |
+| TP271-multi | Queued | Workstation CPU · MultiPref follows Wikipedia with the verified encoder files. |
+| TP271-private | Queued | Workstation only. All outputs and estimates stay local. |
 | TP271-glass43-room | Pending | Parent panels and held-out controls |
 | TP271-deep | [Filed](../../r48/R46-TP271-deep.md) | The calibration passed. Mean calibration error was 0.01752. |
 | TP271-atlas | Pending | Parent panels and held-out controls |
@@ -53,7 +53,7 @@
 | TP272-cal | [Filed](../../r48/R46-TP272-cal.md) | The calibration passed. Maximum measured prefix discrepancy was 0. |
 | TP272-latency | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-specificity | Held | Voice sensitivity missed. No human voice test or learned display admission. |
-| TP272-ext-prefix | Prepared | W · engineering check on the frame writer. No learned latency claim. |
+| TP272-ext-prefix | Queued | Workstation CPU · causal prefix check on the frame writer only. |
 | TP273-emogator-wavlm | Intake verified | [A2, C3 and C3b checked on W](SOURCES.md). Tier 4 can use outcome-free features only. No WavLM result from the projection. |
 | TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
 | Q105 | [Filed](../../r48/R46-Q105.md) | The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit. |
