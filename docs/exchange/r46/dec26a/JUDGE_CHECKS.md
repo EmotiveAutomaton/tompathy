@@ -242,3 +242,33 @@ The 35B judge rated positions 101–120 from the [sixth CPU group](#sixth-verifi
 The 160 calls took 335.33 seconds. Launch through release took 363.36 seconds. No response was invalid or reached the limit. No menu was excluded or empty. The five rating groups now cover 480 menus in both orders with 960 valid responses. Prompts recur across generators and presentation orders. The ratings measure coverage at this stage. Agreement and quality comparisons await the complete rosters.
 
 The receipt hashes are 27f9a8833c7bd6a45b27ccc6f94992db0f9977b9c678e27f04f7982d5b577dc1 (TP268) and fe52ad3ed4b697e50385f5736c373ad542053e1a620b2602952bef8919f231d5 (TP269).
+
+### Seventh verified CPU group
+
+The Spark worker released the CPU lease at 04:17:08 Pacific on December 28. The native owner, 54 frozen files and both component receipts matched. The on-host audit verified saved token sequences and decoded text for prompts 121–140. All 360 answers contained text. No menu was excluded.
+
+| Study | Generator | Answers | Reached 340 tokens | Generated tokens | Generation seconds |
+| --- | --- | ---: | ---: | ---: | ---: |
+| TP268-small | SmolLM2-360M | 100 | 100 | 34,000 | 2,917.79 |
+| TP268-small | Qwen2.5-0.5B | 100 | 57 | 24,106 | 3,061.56 |
+| TP269-small | SmolLM2-360M | 80 | 80 | 27,200 | 2,436.83 |
+| TP269-small | Qwen2.5-0.5B | 80 | 53 | 21,273 | 2,888.16 |
+
+Through prompt 140, SmolLM2 reached the limit on 1,260 of 1,260 answers and Qwen on 745 of 1,260. All 2,520 answers remain in the comparison. Each generator has 1,058 first-reply and 1,493 safety prompts left at this boundary. Applying the seven groups’ observed rates separately by generator and study gives 8.3–17.5 more days of generation, averaging 10.1 days. This excludes gaps, the third model, judging and verification.
+
+The receipt hashes are d20a02b6456944bae59ab1c37ccf63f83f952e20f23613e3634793db95df10b7 (TP268) and 6badbad5c5169a78cef74523c8373de682d88ef6b9bda2f45b5f5a1f5cd12821 (TP269).
+
+### Sixth verified blind rating group
+
+The 35B judge rated both presentation orders for prompts 121–140 from the [seventh CPU group](#seventh-verified-cpu-group). The GPU worker ran from 04:18:40 to 04:24:44 Pacific on December 28. The audit matched the worker, 55 frozen files, source receipts and saved requests and responses. The audit also verified both model unloads and the GPU lease release.
+
+| Study | Prompts | Generator | Menus | Excluded | Empty | Valid calls | Invalid | At limit | Judge seconds |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| First reply | 121–140 | SmolLM2-360M | 20 | 0 | 0 | 40 | 0 | 0 | 101.40 |
+| First reply | 121–140 | Qwen2.5-0.5B | 20 | 0 | 0 | 40 | 0 | 0 | 98.53 |
+| Safety and repair | 121–140 | SmolLM2-360M | 20 | 0 | 0 | 40 | 0 | 0 | 70.86 |
+| Safety and repair | 121–140 | Qwen2.5-0.5B | 20 | 0 | 0 | 40 | 0 | 0 | 65.22 |
+
+This group used 336.01 seconds for ratings and 364.15 seconds from launch to release. Across six groups the judge saw 560 menus twice, with 1,120 valid responses in 1,120 calls. The same prompts recur across models and orders. Quality comparisons await complete rosters.
+
+The receipt hashes are 7b9489cd832c7ec81b2b71a8ea58ac64da324001fb6190ca7ff4ebc4c0e0c06b (TP268) and dd3c92135b54be5500139bc581810005e3dad557c5986debaabb35220656c477 (TP269).

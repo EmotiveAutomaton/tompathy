@@ -43,9 +43,9 @@ The [second group](JUDGE_CHECKS.md#second-verified-cpu-group) released at 05:20 
 
 The [122B check](../../r48/R46-G86-tiebreak.md) released both leases at 12:14:29 on December 27. The [exploratory instruction split](../../r48/R46-TP268-ext-activation.md) used the saved flags and scores and finished at 12:17:31. Both passed verification and are filed.
 
-[Generation](JUDGE_CHECKS.md#sixth-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#fifth-verified-blind-rating-group) passed verification through prompt 120 for both studies and generators. The GPU released at 01:14:56 Pacific. CPU block `dec26a-b15` began at 01:08:27 on December 28 for positions 121–140. Both workers matched their frozen 54-file plans. Preserve all length-limited answers and both ordered chains.
+[Generation](JUDGE_CHECKS.md#seventh-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#sixth-verified-blind-rating-group) passed verification through prompt 140 for both studies and generators. The GPU released at 04:24:44 Pacific. CPU block `dec26a-b16` began at 04:18:09 on December 28 for positions 141–160. Both workers matched their frozen 55-file plans. Preserve all length-limited answers and both ordered chains.
 
-After B15 exits, verify its exact release, model files, receipts and saved replies in place. Advance generation to positions 141–160 and [rate only 121–140](SMALL_RATINGS.md) under the shared GPU lock. Keep the workstation GPU reserved.
+After B16 exits, verify its exact release, model files, receipts and saved replies in place. [Rate only 141–160](SMALL_RATINGS.md) under the shared GPU lock. Keep the workstation GPU reserved.
 
 Once the CPU releases positions 141–160 and their audit passes, use its next slot for the [QuestBench input check](QUEST_BINDING.md). The [operator](../../../../scripts/r46_quest.py) checks 38,883 expected rows across four tables. It separates permitted choices from sufficient answers and withholds ambiguous matches. The [seven constructed tests](../../../../scripts/test_r46_quest.py) passed, along with 13 generation and rating checks. On Windows the first fixture wrote carriage returns twice. Writing the fixture bytes directly corrected that problem while preserving strict row checks. No QuestBench study result has been measured. Resume generation from the verified 160-prompt prefix independently of the benchmark outcome.
 
