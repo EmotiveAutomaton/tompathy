@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-43 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
+45 of 57 units have a verified report. The original 55 include held units. We added the [routing check](ACTIVATION.md) on December 27 and the [matched training comparison](TRAINING_COMPARISON.md) on December 28. Both are exploratory. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -47,7 +47,7 @@
 | TP271-private | Filed locally | Restricted to the workstation. |
 | TP271-glass43-room | Pending | Parent panels and held-out controls |
 | TP271-deep | [Filed](../../r48/R46-TP271-deep.md) | The calibration passed. Mean calibration error was 0.01752. |
-| TP271-atlas | Running | [Seven encoders and 146 layers](ENCODER_ATLAS.md) on the workstation CPU. Fixed model targets only. |
+| TP271-atlas | [Filed](../../r48/R46-TP271-atlas.md) | At the final layer, the fraction of squared error removed for the five room scores ranged from +0.2494 to +0.7807 (7 encoders) across all pairs and +0.1560 to +0.6541 (7 encoders) across isolated pairs. |
 | TP271-ext-room | [Filed](../../r48/R46-TP271-ext-room.md) | Swapping the five room coordinates changed loss by +0.00066 [+0.00014, +0.00114] nats on DICES overall and -0.00013 [-0.00073, +0.00036] on Community Alignment. |
 | TP272-bind | [Filed](../../r48/R46-TP272-bind.md) | 27 components provide 481 first-person sides. |
 | TP272-cal | [Filed](../../r48/R46-TP272-cal.md) | The calibration passed. Maximum measured prefix discrepancy was 0. |
@@ -55,8 +55,9 @@
 | TP272-specificity | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-ext-prefix | [Filed](../../r48/R46-TP272-ext-prefix.md) | No earlier frame changed in 7,820 checks. All 6,135 later frames changed under the three perturbations. |
 | TP273-emogator-wavlm | Filed locally | Restricted to the workstation. |
-| TP274-r48-external-bench | Partial intake | [B1, B3, B4 and B6 on Spark](SOURCES.md). B5 and C4 stay on W. Tier 4 can use verified sources. B2 awaits rights clearance. |
+| TP274-r48-external-bench | Running component | [Next-turn comparison](EXTERNAL_TURNS.md) on the workstation CPU. B5 and C4 stay local. [Four Spark sources](SOURCES.md) passed intake. B2 still needs rights clearance. |
 | Q105 | [Filed](../../r48/R46-Q105.md) | The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit. |
 | G86 | [Filed](../../r48/R46-G86.md) | The 35B judge produced 5,662 valid ratings of complete menus across 2,831 cases. No response reached the judging limit. First-response imbalance 0.00683 passed the .03 screen. The largest mirrored position gaps were 0.08431 for first replies and 0.07073 for safety. |
 | G86-tiebreak | [Filed](../../r48/R46-G86-tiebreak.md) | TP268 stable 0.41876 [0.38840, 0.44978], stable and matched either original decision 0.20502 [0.17795, 0.23094]. TP269 stable 0.38323 [0.35326, 0.41118], stable and matched either original decision 0.17583 [0.15316, 0.19799]. |
 | TP268-ext-activation | [Filed](../../r48/R46-TP268-ext-activation.md) | Net difference from ordinary replies when two drafts were requested -0.00492 [-0.03347, +0.02589], otherwise -0.00155 [-0.00649, +0.00344]. The difference between these gains was -0.00337 [-0.03229, +0.02709]. |
+| TP271-ext-training | [Filed](../../r48/R46-TP271-ext-training.md) | On the same 445 pairs, broader training improved reconstruction of the five room scores by 8.0% to 12.2% of the zero predictor’s squared error across seven encoders. All seven intervals for changing only the test pairs included zero. |

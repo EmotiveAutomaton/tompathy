@@ -1,10 +1,24 @@
-Both CPU lanes had work at 00:10 Pacific on December 28. Spark GPU awaits verified answers for prompts 101–120. The workstation GPU stays reserved.
+Both CPU lanes have work. The workstation started a conversation study at 00:43 Pacific on December 28. Spark was generating safety replies at 00:25. Its GPU awaits verified answers for prompts 101–120. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**43 of 56 units filed (76.8%).** This includes 42 of the original 55 units and the [routing comparison](r46/dec26a/ACTIVATION.md). Two reports stay on the workstation. No primary has qualified. Allow roughly two to three days for the main work. Five measured groups imply [8.5–18.1 more days of generation](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
+**45 of 57 units filed (78.9%).** Of the original 55, 43 are filed. The [routing check](r46/dec26a/ACTIVATION.md) and the new [training comparison](r46/dec26a/TRAINING_COMPARISON.md) add two exploratory units. Two filings stay on the workstation. No primary has qualified. Five measured groups imply [8.5–18.1 more days of generation](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
+
+## Why did reconstruction fall on isolated speakers?
+
+The [encoder atlas](r48/R46-TP271-atlas.md) tested whether seven encoders could reproduce the same 43 model scores from the opening of a discussion. At their final layers, all seven removed less squared error for the five room scores on the 445 pairs whose speakers appeared in only one pair. That comparison changed the training data and the test pairs together.
+
+The [matched comparison](r48/R46-TP271-ext-training.md) held the 445 test pairs and scoring scale fixed. **Training on the broader set improved reconstruction by 8.0 to 12.2 percentage points** across the seven encoders. The reference is the error from always predicting zero difference. Each pointwise interval for the training comparison was above zero. When only the test pairs changed, all seven intervals included zero.
+
+| Fraction of squared error removed | MiniLM | Range across seven encoders |
+| --- | ---: | ---: |
+| All 1,714 pairs, full training folds | 78.1% | 24.9–78.1% |
+| Isolated 445 pairs, isolated training folds | 65.4% | 15.6–65.4% |
+| Gain from broader training on identical isolated pairs and scale | 12.2 points | 8.0–12.2 points |
+
+MiniLM shares the reference representation. The larger training folds changed sample size, composition and possibly the selected penalty. The comparison cannot distinguish these explanations or establish an effect of repeated speakers. Intervals use 2,000 stratified resamples of pairs with forecasts fixed. The larger panel shares speakers across folds. Independent measures are still needed to decide what the scores capture.
 
 ## Do the recordings support a fixed number of acoustic states?
 
@@ -113,6 +127,12 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 28 · 00:44 Pacific
+
+The workstation verified [all 292 atlas files](r46/dec26a/ENCODER_ATLAS.md). A separate check of the 14 final-layer files reproduced both endpoints and the contributions of training, test pairs and scale. No model was refit for this check. Both workers exited and released their leases. The new [TP274 component](r46/dec26a/EXTERNAL_TURNS.md) asks whether the first two turns help predict a change to a third speaker. Both collections and all outputs stay on the workstation. The component receives no separate credit.
+
+Spark CPU was on the last generator for prompts 101–120 at 00:25. The next generation group and blind rating pass depend on exit, release and verification. Ratings remain verified through 100. B2 still awaits rights clearance.
 
 ### December 28 · 00:10 Pacific
 

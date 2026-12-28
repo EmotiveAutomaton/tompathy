@@ -2,9 +2,13 @@
 
 ## Workstation
 
-[TP271-atlas](ENCODER_ATLAS.md) started on the workstation CPU at 00:10:33 Pacific on December 28 as `dec26a-w10`. The shared scheduler admitted the worker. The native identity, local and shared leases, queue and all 153 frozen files matched plan `bb7c8b9513fb73cc57da91d1a2a783d54bc8e0dce09ca3897d260422668cedfe`. The workstation GPU remains reserved.
+The [next-turn component](EXTERNAL_TURNS.md) of TP274 began at 00:43:53 Pacific on December 28 as `dec26a-w12`. Native identity, counted and local leases, the single queue entry and all 155 frozen files matched. Six [constructed checks](../../../../scripts/test_r46_multiparty.py) and five anchor checks passed. The [operator](../../../../scripts/r46_multiparty.py) keeps the two collections separate and scores games held out from fitting. After exit and release, verify the sources, group order, model batches, score files and fixed-forecast summaries on the workstation. Keep every adaptation, figure and report there. This is one component of TP274. The workstation GPU stays reserved.
 
-The [operator](../../../../scripts/r46_atlas.py) uses the seven archived Wikipedia encoders and the verified reference scores. All five [constructed tests](../../../../scripts/test_r46_atlas.py) passed. Check all 292 layer and panel files against saved predictions, intervals and source digests after native exit and release of both leases. The atlas measures reconstruction of model scores. It supplies no human outcome or independent room measurement.
+The [Wikipedia atlas](../../r48/R46-TP271-atlas.md) finished in 558 seconds. Native exit and both releases were verified for `dec26a-w10` at 00:19:51. The [operator](../../../../scripts/r46_atlas.py) and all 153 frozen files matched the plan. All 292 layer and panel files passed the forecast, interval and hash checks. No human outcome was used.
+
+The separate [matched comparison](TRAINING_COMPARISON.md) added one exploratory unit. It reused 14 final-layer files without refitting. Five new [constructed checks](../../../../scripts/test_r46_training.py) and five atlas checks passed. Block `dec26a-w11` took 0.91 seconds. Its native process exited and both leases were released at 00:32:52. All 154 frozen files matched. An independent calculation reproduced 112 point estimates including both parent endpoints. The [result](../../r48/R46-TP271-ext-training.md) separates training, evaluation pairs and scale. Distinguishing sample size from training composition would require new matched training samples.
+
+The [DeliData archive](https://convokit.cornell.edu/documentation/deli.html#data-license) does not provide a verified pre-discussion roster of individual choices for the proposed independent check of mutual dependence. Timestamps are empty and the stored message order alone cannot establish when a choice became available. This was a schema check only. Keep the four unverified measures open.
 
 ### Earlier blocks
 
