@@ -43,7 +43,9 @@ The [second group](JUDGE_CHECKS.md#second-verified-cpu-group) released at 05:20 
 
 The [122B check](../../r48/R46-G86-tiebreak.md) released both leases at 12:14:29 on December 27. The [exploratory instruction split](../../r48/R46-TP268-ext-activation.md) used the saved flags and scores and finished at 12:17:31. Both passed verification and are filed.
 
-[Generation](JUDGE_CHECKS.md#fifth-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#fourth-verified-blind-rating-group) passed verification through prompt 100 for each study and generator. CPU generation for 101–120 began at 21:57:15 Pacific. After release and verification, advance CPU generation to 121–140 and [rate only 101–120](SMALL_RATINGS.md) on the GPU. Preserve both chains separately. Keep the workstation GPU reserved.
+[Generation](JUDGE_CHECKS.md#sixth-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#fifth-verified-blind-rating-group) passed verification through prompt 120 for both studies and generators. The GPU released at 01:14:56 Pacific. CPU block `dec26a-b15` began at 01:08:27 on December 28 for positions 121–140. Both workers matched their frozen 54-file plans. Preserve all length-limited answers and both ordered chains.
+
+After B15 exits, verify its exact release, model files, receipts and saved replies in place. Advance generation to positions 141–160 and [rate only 121–140](SMALL_RATINGS.md) under the shared GPU lock. Keep the workstation GPU reserved.
 
 ## Verification for TP271
 

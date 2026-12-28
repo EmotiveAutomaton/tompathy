@@ -1,10 +1,10 @@
-The workstation CPU finished its available work at 00:48 Pacific on December 28. Spark CPU was generating replies at 00:56. Its GPU awaits verified answers for prompts 101–120. The workstation GPU stays reserved.
+Spark CPU is generating prompts 121–140. Its GPU finished the preceding group at 01:14 Pacific on December 28 and awaits the next verified batch. The workstation CPU finished its available work at 00:48. Its GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**45 of 57 units filed (78.9%).** Of the original 55, 43 are filed. The [routing check](r46/dec26a/ACTIVATION.md) and the new [training comparison](r46/dec26a/TRAINING_COMPARISON.md) add two exploratory units. Two filings stay on the workstation. No primary has qualified. Five measured groups imply [8.5–18.1 more days of generation](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
+**45 of 57 units filed (78.9%).** Of the original 55, 43 are filed. The [routing check](r46/dec26a/ACTIVATION.md) and [training comparison](r46/dec26a/TRAINING_COMPARISON.md) add two exploratory units. Two filings stay on the workstation. No primary has qualified. Six measured groups imply [8.4–17.8 more days of generation](r46/dec26a/JUDGE_CHECKS.md#sixth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
 
 ## Why did reconstruction fall on isolated speakers?
 
@@ -127,6 +127,12 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 28 · 01:15 Pacific
+
+Spark verified [all 360 answers in the sixth generation group](r46/dec26a/JUDGE_CHECKS.md#sixth-verified-cpu-group). The 340-token limit affected 290 of them. Across prompts 1–120 in each study, all 1,080 SmolLM2 answers and 635 of 1,080 Qwen answers reached that limit. All remain in the comparison. The difference in how often answers reached the limit matters when interpreting the eventual results.
+
+The [35B reader](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-blind-rating-group) returned 160 valid ratings in both orders combined, bringing the total to 960 for 480 menus. This establishes coverage only. No rating was missing or cut short. The CPU started the next group at 01:08:27. Both studies must finish generation on that group and pass verification before the next GPU pass.
 
 ### December 28 · 00:56 Pacific
 
