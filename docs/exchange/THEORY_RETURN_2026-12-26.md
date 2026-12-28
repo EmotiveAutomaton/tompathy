@@ -1,4 +1,4 @@
-Both CPU lanes have work. The workstation started a conversation study at 00:43 Pacific on December 28. Spark was generating safety replies at 00:25. Its GPU awaits verified answers for prompts 101–120. The workstation GPU stays reserved.
+The workstation CPU finished its available work at 00:48 Pacific on December 28. Spark CPU was generating replies at 00:56. Its GPU awaits verified answers for prompts 101–120. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
@@ -127,6 +127,12 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 28 · 00:56 Pacific
+
+The workstation completed the two [next-turn panels](r46/dec26a/EXTERNAL_TURNS.md) of TP274. Both reports passed verification and stay local. They are parts of one unfinished study. The other released benchmarks need the Spark CPU, and the archive team is still checking B2 rights. The independent room measures and voice calibration remain separate constraints.
+
+The final Spark generator had finished 16 of 20 safety prompts in this group. The two studies share a worker, so both sets of replies await its release and verification. Blind ratings remain verified through prompt 100. The next CPU group starts at 121 and the next GPU group starts at 101.
 
 ### December 28 · 00:44 Pacific
 

@@ -55,7 +55,7 @@
 | TP272-specificity | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP272-ext-prefix | [Filed](../../r48/R46-TP272-ext-prefix.md) | No earlier frame changed in 7,820 checks. All 6,135 later frames changed under the three perturbations. |
 | TP273-emogator-wavlm | Filed locally | Restricted to the workstation. |
-| TP274-r48-external-bench | Running component | [Next-turn comparison](EXTERNAL_TURNS.md) on the workstation CPU. B5 and C4 stay local. [Four Spark sources](SOURCES.md) passed intake. B2 still needs rights clearance. |
+| TP274-r48-external-bench | Partial | [Workstation component](EXTERNAL_TURNS.md) filed locally. [Four Spark sources](SOURCES.md) passed intake. B2 still needs rights clearance. |
 | Q105 | [Filed](../../r48/R46-Q105.md) | The 9B generator returned text for all 12,522 requests. 1,437 answers (11.48%) reached the length limit. |
 | G86 | [Filed](../../r48/R46-G86.md) | The 35B judge produced 5,662 valid ratings of complete menus across 2,831 cases. No response reached the judging limit. First-response imbalance 0.00683 passed the .03 screen. The largest mirrored position gaps were 0.08431 for first replies and 0.07073 for safety. |
 | G86-tiebreak | [Filed](../../r48/R46-G86-tiebreak.md) | TP268 stable 0.41876 [0.38840, 0.44978], stable and matched either original decision 0.20502 [0.17795, 0.23094]. TP269 stable 0.38323 [0.35326, 0.41118], stable and matched either original decision 0.17583 [0.15316, 0.19799]. |

@@ -2,7 +2,9 @@
 
 ## Workstation
 
-The [next-turn component](EXTERNAL_TURNS.md) of TP274 began at 00:43:53 Pacific on December 28 as `dec26a-w12`. Native identity, counted and local leases, the single queue entry and all 155 frozen files matched. Six [constructed checks](../../../../scripts/test_r46_multiparty.py) and five anchor checks passed. The [operator](../../../../scripts/r46_multiparty.py) keeps the two collections separate and scores games held out from fitting. After exit and release, verify the sources, group order, model batches, score files and fixed-forecast summaries on the workstation. Keep every adaptation, figure and report there. This is one component of TP274. The workstation GPU stays reserved.
+The [next-turn component](EXTERNAL_TURNS.md) of TP274 ran as `dec26a-w12` from 00:43:53 to 00:48:14 Pacific on December 28. Native exit, both lease releases, the single queue entry and all 155 frozen files matched. The post-run audit verified sources, game order, saved forecasts, model batches and summaries. Both seven-part reports and all derived material stay on the workstation. They do not complete the parent study.
+
+Six [constructed checks](../../../../scripts/test_r46_multiparty.py) and five anchor checks passed. The [operator](../../../../scripts/r46_multiparty.py) keeps the two collections separate and scores games held out from fitting. W has no further eligible panel in this component. Keep its GPU reserved. Continue with [individually released Spark sources](SOURCES.md) on the appropriate lane. B2 remains on hold.
 
 The [Wikipedia atlas](../../r48/R46-TP271-atlas.md) finished in 558 seconds. Native exit and both releases were verified for `dec26a-w10` at 00:19:51. The [operator](../../../../scripts/r46_atlas.py) and all 153 frozen files matched the plan. All 292 layer and panel files passed the forecast, interval and hash checks. No human outcome was used.
 
