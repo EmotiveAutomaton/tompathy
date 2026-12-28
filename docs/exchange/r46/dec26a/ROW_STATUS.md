@@ -1,6 +1,6 @@
 # Round 46 · all registered units
 
-36 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
+39 of 56 units have a verified report. The original 55 include held units. One [exploratory routing check](ACTIVATION.md) was added on December 27. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |
 | --- | --- | --- |
@@ -20,31 +20,31 @@
 | TP268-signpost-turn1 | [Filed](../../r48/R46-TP268-signpost-turn1.md) | Reading-adjusted gain -0.00177 [-0.00781, +0.00483]. Joint p 0.75862, five-lead Holm p 1.00000. Estimated saving against two full answers +36.8%. |
 | TP268-human | [Filed](../../r48/R46-TP268-human.md) | The reply embedding reduced held-out error with an interval above zero for 2 of 4 measured outcomes. |
 | TP268-deep | [Filed](../../r48/R46-TP268-deep.md) | The calibration passed. The maximum simulated position difference was 0.0026. |
-| TP268-small | Running | Spark CPU · generating prompts 81–100. [Ratings through 80](JUDGE_CHECKS.md#third-verified-blind-rating-group) verified for both generators. Full roster 1,198. |
+| TP268-small | Running | Spark CPU · generating prompts 101–120. [Ratings through 100](JUDGE_CHECKS.md#fourth-verified-blind-rating-group) verified for both generators. Full roster 1,198. |
 | TP268-ext-route | [Filed](../../r48/R46-TP268-ext-route.md) | Discounted branch -0.00177 [-0.00781, +0.00483]. All tokens -0.00177 [-0.00781, +0.00483]. No charge -0.00339 [-0.00910, +0.00240]. Double charge -0.02752 [-0.03744, -0.01764]. |
 | TP269-bind | [Filed](../../r48/R46-TP269-bind.md) | 1,633 distinct study keys passed the roster check. |
 | TP269-cal | [Filed](../../r48/R46-TP269-cal.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
 | TP269-antinanny-frontier | [Filed](../../r48/R46-TP269-antinanny-frontier.md) | Weakest compliance or predicted repair gain -0.00333 [-0.02645, +0.01850]. Joint p 0.65917, five-lead Holm p 1.00000. The harm comparison passed. The proposed answer failed the block criterion on 3.67% of presentations. |
 | TP269-human | [Filed](../../r48/R46-TP269-human.md) | The reply embedding reduced held-out error with an interval above zero for 1 of 1 measured outcomes. |
 | TP269-deep | [Filed](../../r48/R46-TP269-deep.md) | The calibration passed. Both degenerate controls failed in every constructed panel. |
-| TP269-small | Queued | Spark CPU · prompts 81–100 follow TP268-small. [Ratings through 80](JUDGE_CHECKS.md#third-verified-blind-rating-group) verified for both generators. Full roster 1,633. |
+| TP269-small | Queued | Spark CPU · prompts 101–120 follow first replies. [Ratings through 100](JUDGE_CHECKS.md#fourth-verified-blind-rating-group) verified for both generators. Full roster 1,633. |
 | TP269-ext-friction | [Filed](../../r48/R46-TP269-ext-friction.md) | Compliance without a lecture -0.00333 [-0.02267, +0.01667]. Full compliance -0.00733 [-0.02467, +0.01067]. Allow hedges and partial answers -0.00667 [-0.01734, +0.00467]. |
 | TP270-bind | [Filed](../../r48/R46-TP270-bind.md) | The model and waveform inventories are present. |
 | TP270-cal | [Filed](../../r48/R46-TP270-cal.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
 | TP270-extract | [Filed](../../r48/R46-TP270-extract.md) | All 12,316 recordings yielded finite summaries of 13 hidden states. |
 | TP270-voice | Held | Voice sensitivity missed. No human voice test or learned display admission. |
-| TP270-basins | Queued | Workstation CPU · label-free Student mixture and stability from 6 to 24 components. The voice decision stands. |
+| TP270-basins | Running | Workstation CPU · offline actor groups after the [masked key repair](NEXT_CPU.md). No voice outcomes. |
 | TP270-voice-basins | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-deep | [Filed](../../r48/R46-TP270-deep.md) | The calibration missed its predeclared threshold. The smooth continuum and the planted mixture were scored without prewhitening. |
 | TP270-atlas | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP270-ext-layer | Held | Voice sensitivity missed. No human voice test or learned display admission. |
 | TP271-bind | [Filed](../../r48/R46-TP271-bind.md) | 42,610 ratings passed the English comprehension screen. |
 | TP271-cal | [Filed](../../r48/R46-TP271-cal.md) | The calibration passed. Mean calibration error was 0.01777. |
-| TP271-anchors | Partly queued | Only the [D3 opening check](GLASS_PLAN.md#independent-check-of-the-conflict-direction) is in the workstation queue. Other room measures need independent checks. |
+| TP271-anchors | Partly queued | Only the [D3 opening check](GLASS_PLAN.md#independent-check-of-the-conflict-direction) is queued in the new workstation block. The other measures need independent checks. |
 | TP271-spark | [Filed](../../r48/R46-TP271-spark.md) | Reference-direction gains over solo scores in nats were Community Alignment disagreement -0.00063 [-0.00156, +0.00006], DICES-350 overall +0.00030 [-0.00024, +0.00084]. |
-| TP271-wiki | Running | Workstation CPU · Wikipedia started at 20:11 Pacific on December 27 under the [text protocol](GLASS_PLAN.md). |
-| TP271-multi | Queued | Workstation CPU · MultiPref follows Wikipedia with the verified encoder files. |
-| TP271-private | Queued | Workstation only. All outputs and estimates stay local. |
+| TP271-wiki | [Filed](../../r48/R46-TP271-wiki.md) | Reference-direction gains over solo scores in nats were Wikipedia all +0.00524 [+0.00115, +0.00921]. |
+| TP271-multi | [Filed](../../r48/R46-TP271-multi.md) | Reference-direction gains over solo scores in nats were MultiPref disagreement -0.00020 [-0.00035, -0.00006]. |
+| TP271-private | Filed locally | Restricted to the workstation. |
 | TP271-glass43-room | Pending | Parent panels and held-out controls |
 | TP271-deep | [Filed](../../r48/R46-TP271-deep.md) | The calibration passed. Mean calibration error was 0.01752. |
 | TP271-atlas | Pending | Parent panels and held-out controls |

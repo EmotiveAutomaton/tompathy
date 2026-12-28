@@ -1,10 +1,24 @@
-Both CPU lanes are active. The workstation began the Wikipedia comparison at 20:11 Pacific on December 27. Spark GPU awaits the next verified generation group. The workstation GPU stays reserved.
+Both CPU lanes were active at 22:10 Pacific on December 27. Spark GPU released at 22:03:48 and awaits the next verified group. The workstation GPU stays reserved.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**36 of 56 units filed (64.3%).** That covers 35 of the 55 original units and the [exploratory routing comparison](r46/dec26a/ACTIVATION.md). No primary has qualified. Allow roughly two to three more days for the main wave. The [two small models](r46/dec26a/JUDGE_CHECKS.md#fourth-verified-cpu-group) have roughly 9–18 days of generation left at the four observed rates. Judging can overlap generation once a group is verified. The third model, verification and remaining permissions make a final date uncertain. There is no cutoff.
+**39 of 56 units filed (69.6%).** This includes 38 of the original 55 units and the [routing comparison](r46/dec26a/ACTIVATION.md). One report is restricted to the workstation. No primary has qualified. Allow roughly two to three days for the main work. Five measured groups imply [8.5–18.1 days of generation](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
+
+## Does conversational context help?
+
+The additional scores describe five aspects of an exchange, including power differences and conflicting goals. We tested whether adding those scores and their interactions to the individual text scores improved predictions on held-out groups. Positive values below mean lower prediction loss with the additional scores. The intervals use 2,000 paired resamples of groups with predictions fixed.
+
+| Outcome | Held-out groups | Reduction in log loss, nats [95% interval] |
+| --- | ---: | ---: |
+| [Later attack on Wikipedia](r48/R46-TP271-wiki.md) | 1,714 | +0.00524 [+0.00115, +0.00921] |
+| Wikipedia, speaker-isolated subset | 445 | +0.00490 [−0.00573, +0.01540] |
+| [Disagreement between two MultiPref raters](r48/R46-TP271-multi.md) | 5,323 | −0.00020 [−0.00035, −0.00006] |
+
+The Wikipedia result has two limits. The smaller subset remains compatible with either improvement or deterioration. On all 1,714 pairs, a model using the full embedding did better than the interaction model by 0.01024 nats [0.00292, 0.01735]. The gain from adding interactions to the main effects alone was 0.00085 [−0.00062, 0.00229]. The comparison cannot isolate the contribution of interactions.
+
+MultiPref covers 10,461 menus. The small change there favored the individual scores. These outcomes answer different questions. Neither panel showed complete agreement in the direction of changes when recomputing the residual. The [constructed check](r48/R46-TP271-cal.md) recovered 200 of 200 effects at both 0.30 and 0.35 SD, with zero calls in either null set. The [independent real-world measures](r46/dec26a/GLASS_PLAN.md) still need verification before a primary decision.
 
 ## Does the larger judge settle disputed decisions?
 
@@ -83,6 +97,12 @@ The additional wording helped predict preferences in both panels and the balance
 The [context swap](r48/R46-TP271-ext-room.md) held the wording and individual scores fixed. It replaced five room scores with another group's scores in the same length range. Across 200 donor assignments, DICES overall loss rose by .00066 nats [+.00014, +.00114]. The estimate is smaller than the .005-nat primary threshold and answers a different question. The intervals for ChangeMyView, Community Alignment and PRISM include zero. Every eligible case was swapped except the 2.63% of PRISM cases without a suitable donor. The secondary DICES content increase was larger at .00618 [+.00350, +.00864]. Topic or style could still explain this pattern. The original reference comparison stands.
 
 ## Active work
+
+### December 27 · 22:10 Pacific
+
+The workstation verified 430 Wikipedia feature batches and two forecast tables, then 1,500 MultiPref batches and one forecast table. A separate restricted report was filed locally. At 22:04 the block released after an actor-key assertion stopped the next unit before fitting. The [archive correction](r46/dec26a/NEXT_CPU.md) preserved the three completed units and all 12,316 earlier recordings. Only the four unfinished entries went into the new block at 22:10:10. The voice gate remains closed.
+
+Spark verified [360 new answers](r46/dec26a/JUDGE_CHECKS.md#fifth-verified-cpu-group) and [160 judge responses](r46/dec26a/JUDGE_CHECKS.md#fourth-verified-blind-rating-group). The judge saw both orders of each menu. Verification covers 100 prompts per study and generator. The first attempt to record the judge release paused because the workstation receipts had arrived together. The same check passed after those reports were filed. No calls were repeated. Spark CPU started prompts 101–120 at 21:57:15. The archive release list was unchanged.
 
 ### December 27 · 20:12 Pacific
 

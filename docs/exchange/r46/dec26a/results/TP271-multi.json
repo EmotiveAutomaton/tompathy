@@ -1,0 +1,283 @@
+{
+  "unit": "TP271-multi",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w07",
+  "queuePin": "7263102ba56db775acb81c85d4cca4e593176d0cce2fbe05c2822fef692fa2d3",
+  "sourceReceiptPin": "961278697bd78becdfd6b8e4903f0d1999ecd211d0acb8ccbd228a34ff30d0d0",
+  "seconds": 4851.928672790527,
+  "aggregate": {
+    "fixture": "held target invariance, exact infinity limit, seven complete arms, projection and four clamps passed",
+    "instrument": "fixed opposing reference directions only",
+    "panels": {
+      "multi": {
+        "models": {
+          "features": "341cc9e3cbc547f3e19bb210f2c59cc4da5ab1348b0c4e15471e70b8d658df8f",
+          "pins": {
+            "base": "e86b0963e04271cf307111dd2a78347e7ac7e5431339f2ad2a6e692918bb9ff7",
+            "need": "e86b0963e04271cf307111dd2a78347e7ac7e5431339f2ad2a6e692918bb9ff7",
+            "worry": "dd09e0b302ff192bd8cbf302df1156847a2536731b164250ec0e0afc524ae625"
+          },
+          "signature": "83c534640fa88e17fa2e38014638353fe20dd5f9d25c6a2d10ad688d77a87789",
+          "strings": 23987
+        },
+        "scores": {
+          "preference-main": {
+            "allSameSign": false,
+            "arms": [
+              "plain",
+              "solo",
+              "roomOnly",
+              "room",
+              "svd43",
+              "full",
+              "hybrid"
+            ],
+            "clamps": [
+              "RAGE",
+              "CARE",
+              "PLAY",
+              "D3"
+            ],
+            "cov": 5.185128037216938e-15,
+            "ece": [
+              0.009877593557172229,
+              0.008028256647851189,
+              0.008049489252980425,
+              0.01026408872416977,
+              0.0065201566941236605,
+              0.008496744887373177,
+              0.009371386320819011
+            ],
+            "features": "341cc9e3cbc547f3e19bb210f2c59cc4da5ab1348b0c4e15471e70b8d658df8f",
+            "folds": [
+              2032,
+              2066,
+              2054,
+              2131,
+              2178
+            ],
+            "gain": [
+              [
+                -0.00039639433058799074,
+                -0.0009297257779036133,
+                0.00013939024582606044
+              ],
+              [
+                -0.00019757060573933426,
+                -0.00034815036053983185,
+                -5.6957476820451575e-05
+              ],
+              [
+                -0.00015514251589368534,
+                -0.0003012370337032184,
+                -2.0302821978022455e-05
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0004915452304802274,
+                -0.0001963435346122549,
+                0.0012512442304653017
+              ],
+              [
+                0.00030754315084756157,
+                -0.0003461101795866377,
+                0.0010260466998603746
+              ],
+              [
+                -0.00030141773475145895,
+                -0.0006469036938431519,
+                6.850804473000688e-05
+              ]
+            ],
+            "groups": 5323,
+            "n": 10461,
+            "nats": [
+              0.638402699354056,
+              0.6386015230789084,
+              0.638643951168751,
+              0.6387990936846456,
+              0.6392906389151255,
+              0.6391066368354907,
+              0.6384976759498908
+            ],
+            "pin": "7bb2343b15b049175a8fd449bc19e50c66dacb4245e7b972cc25081f10fd10ba",
+            "selection": [
+              {
+                "indices": [
+                  18,
+                  68,
+                  68,
+                  68,
+                  58,
+                  80,
+                  523
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  30,
+                  68,
+                  68,
+                  68,
+                  32,
+                  80,
+                  524
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  30,
+                  68,
+                  68,
+                  68,
+                  57,
+                  80,
+                  523
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  18,
+                  68,
+                  68,
+                  79,
+                  58,
+                  80,
+                  524
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  30,
+                  68,
+                  68,
+                  68,
+                  6,
+                  80,
+                  523
+                ],
+                "lambdaPerp": "100000.0"
+              }
+            ],
+            "shift": [
+              [
+                0.010816964238827711,
+                0.00805967077309894,
+                0.968645444986139
+              ],
+              [
+                -0.008250935535314042,
+                -0.004782155280480839,
+                0.8431316317751649
+              ],
+              [
+                -0.0018687503539039747,
+                -0.0007689416191173627,
+                0.9336583500621356
+              ],
+              [
+                -0.002097742999156307,
+                -0.007741070723788001,
+                0.7257432367842462
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "primary": false
+  },
+  "sheet": {
+    "question": "Do five room directions and their interactions improve prediction beyond solo text scores?",
+    "prediction": "The room terms should reduce loss relative to solo scores. The controls assess whether information outside them can reverse the direction of a fitted change.",
+    "source": "MultiPref. The outcome is the chance that two distinct raters disagree on a menu.",
+    "size": "MultiPref disagreement 10,461 rows in 5,323 groups. Each of five outer folds held out complete groups.",
+    "columns": [
+      "Panel",
+      "Model",
+      "Loss in nats",
+      "Loss minus room with interactions [95% interval]",
+      "Calibration error",
+      "Hybrid sign agreement"
+    ],
+    "rows": [
+      [
+        "MultiPref disagreement",
+        "Plain",
+        "0.63840",
+        "-0.00040 [-0.00093, +0.00014]",
+        "0.00988",
+        "—"
+      ],
+      [
+        "MultiPref disagreement",
+        "Solo",
+        "0.63860",
+        "-0.00020 [-0.00035, -0.00006]",
+        "0.00803",
+        "—"
+      ],
+      [
+        "MultiPref disagreement",
+        "Solo plus room",
+        "0.63864",
+        "-0.00016 [-0.00030, -0.00002]",
+        "0.00805",
+        "—"
+      ],
+      [
+        "MultiPref disagreement",
+        "Room with interactions",
+        "0.63880",
+        "+0.00000 [+0.00000, +0.00000]",
+        "0.01026",
+        "—"
+      ],
+      [
+        "MultiPref disagreement",
+        "Rank 43",
+        "0.63929",
+        "+0.00049 [-0.00020, +0.00125]",
+        "0.00652",
+        "—"
+      ],
+      [
+        "MultiPref disagreement",
+        "Full",
+        "0.63911",
+        "+0.00031 [-0.00035, +0.00103]",
+        "0.00850",
+        "—"
+      ],
+      [
+        "MultiPref disagreement",
+        "Hybrid",
+        "0.63850",
+        "-0.00030 [-0.00065, +0.00007]",
+        "0.00937",
+        "96.86% / 84.31% / 93.37% / 72.57%"
+      ]
+    ],
+    "headline": "Reference-direction gains over solo scores in nats were MultiPref disagreement -0.00020 [-0.00035, -0.00006].",
+    "prior": "Plain language features, calibrated solo scores, main effects, a rank-43 representation and a full embedding test competing explanations. The hybrid adds a training-orthogonal residual.",
+    "decision": "Keep these reference estimates separate from the independently anchored room test. There is no primary decision from this panel.",
+    "limit": "A reference direction can encode subject or length. The four percentages compare fixed and recomputed residuals after raising RAGE, CARE, PLAY and conflict in that order. Neither a zero effect nor a sign reversal counts as agreement. The analysis conditions on observed raters. It does not identify a causal intervention.",
+    "verdict": "Description",
+    "gate": "Loss is binary cross-entropy, including fractional outcomes for disagreement. Positive contrasts favor the room interaction model. Intervals use 2,000 paired draws of held groups with forecasts fixed. Calibration uses ten equal-count bins.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -83,6 +83,22 @@ def fixture():
     return "Group isolation, non-fixed count, permutation-invariant matching and positive constructed gain passed."
 
 
+def actor_key(tag, member):
+    """Keep released actor tokens intact. Speech and song share RAVDESS actors."""
+    stem = Path(member).stem
+    if tag == "crema":
+        # The workstation archive replaces the original actor number with
+        # an opaque prefix. Only that prefix may determine group membership.
+        token, sep, rest = stem.partition("_")
+        if sep and rest and re.fullmatch(r"[A-Za-z][a-f0-9]{24}", token):
+            return "crema", token
+    elif tag in ("speech", "song"):
+        rest, sep, token = stem.rpartition("-")
+        if sep and rest and re.fullmatch(r"[0-9]{2}", token):
+            return "ravdess", token
+    raise ValueError("Unrecognized actor key in the bound audio inventory")
+
+
 def feature_matrix(w, root, proof, check):
     from r46_audio import operator_at, streams
 
@@ -99,15 +115,7 @@ def feature_matrix(w, root, proof, check):
         # from a session id, a language, a file position or an emotion code.
         if tag not in ("crema", "speech", "song"):
             continue
-        stem = Path(member).stem
-        if tag == "crema":
-            person = stem.split("_")[0]
-            assert re.fullmatch(r"\d{4}", person)
-            source = "crema"
-        else:
-            person = stem.split("-")[-1]
-            assert re.fullmatch(r"\d{2}", person)
-            source = "ravdess"
+        source, person = actor_key(tag, member)
         with np.load(f, allow_pickle=False) as z:
             op = operator_at(proof["operator"], proof.get("prefix"), i)
             sig = hashlib.sha256(

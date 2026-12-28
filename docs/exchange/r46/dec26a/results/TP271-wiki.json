@@ -1,0 +1,531 @@
+{
+  "unit": "TP271-wiki",
+  "pacificDate": "2026-12-27",
+  "baseCommit": "6a56569f6b5536f9302bf7d96891a6229dc91c70",
+  "packetPin": "62ce9e89f064f8905d8ed20b214ce453223ad4a870bfe797def42252d3891935",
+  "reviewPin": "b2cf9f85debc776afe86f4a20734512fd052c6a5866e080662c68bf46ba31c46",
+  "block": "dec26a-w07",
+  "queuePin": "7263102ba56db775acb81c85d4cca4e593176d0cce2fbe05c2822fef692fa2d3",
+  "sourceReceiptPin": "1b79a2d920cef330f2cac5c09107b338995c812ec5faf2d5393563da23601f58",
+  "seconds": 642.6770806312561,
+  "aggregate": {
+    "fixture": "held target invariance, exact infinity limit, seven complete arms, projection and four clamps passed",
+    "instrument": "fixed opposing reference directions only",
+    "pairedFixture": {
+      "full": {
+        "above80": true,
+        "correct": 2257,
+        "swapError": 1.7763568394002505e-15,
+        "test": 2568,
+        "train": 1714,
+        "trainingCov": 2.0858784685234307e-16
+      },
+      "small": {
+        "above80": false,
+        "correct": 102,
+        "swapError": 8.881784197001252e-16,
+        "test": 130,
+        "train": 480,
+        "trainingCov": 5.760066391008725e-16
+      },
+      "transfer": {
+        "equalForecastGain": 0,
+        "hybridAccuracy": 0.81875,
+        "invariant": true
+      }
+    },
+    "panels": {
+      "wiki": {
+        "models": {
+          "features": "d1ca405cbfae021279e9f0dd6288f7719697ce24b2bcc9cae016aec0c2940bef",
+          "pins": {
+            "base": "0c00cb634a8408d548bfdc613cf5687d7d625ee5c1641a323bbaed85e6370068",
+            "need": "0c00cb634a8408d548bfdc613cf5687d7d625ee5c1641a323bbaed85e6370068",
+            "worry": "492ad3b98edc7374222c490ca289b5a0f33a9764a6bbbec6d078bfccb19fe417"
+          },
+          "signature": "dbcdfbedc03f95e21bda5b7f768955f311a15a41d3ebe3d550849358be6f2ccb",
+          "strings": 6861
+        },
+        "scores": {
+          "attack-isolated": {
+            "allSameSign": false,
+            "arms": [
+              "plain",
+              "solo",
+              "roomOnly",
+              "room",
+              "svd43",
+              "full",
+              "hybrid"
+            ],
+            "clamps": [
+              "RAGE",
+              "CARE",
+              "PLAY",
+              "D3"
+            ],
+            "cov": 2.6617977228752726e-15,
+            "ece": [
+              0.0858209866787149,
+              0.053068029748939566,
+              0.059775327345191503,
+              0.060064861568200546,
+              0.0994701278962902,
+              0.07837170881372492,
+              0.04497419056002313
+            ],
+            "features": "d1ca405cbfae021279e9f0dd6288f7719697ce24b2bcc9cae016aec0c2940bef",
+            "folds": [
+              91,
+              90,
+              91,
+              80,
+              93
+            ],
+            "gain": [
+              [
+                0.01839080120663581,
+                -0.002592553244150255,
+                0.03980208243780208
+              ],
+              [
+                0.004898092901927734,
+                -0.00573369485919141,
+                0.015399558251068635
+              ],
+              [
+                -0.0016526558041035633,
+                -0.006207662201144022,
+                0.002751531226108696
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.022925160491488173,
+                0.0006090044414892526,
+                0.044395115608201
+              ],
+              [
+                0.005473927671757778,
+                -0.014424084796109255,
+                0.025272755251260635
+              ],
+              [
+                0.000934234886519964,
+                -0.0008868337410631319,
+                0.0029229289830364027
+              ]
+            ],
+            "groups": 445,
+            "n": 445,
+            "nats": [
+              0.6876119865463324,
+              0.6741192782416235,
+              0.6675685295355926,
+              0.6692211853396961,
+              0.6921463458311845,
+              0.6746951130114537,
+              0.670155420226216
+            ],
+            "pin": "73faede51a9b63e509f0d6a66f8e6999e211e3bfa953f46a0d637d9e7f042e35",
+            "selection": [
+              {
+                "indices": [
+                  56,
+                  66,
+                  57,
+                  57,
+                  56,
+                  67,
+                  447
+                ],
+                "lambdaPerp": "inf"
+              },
+              {
+                "indices": [
+                  45,
+                  66,
+                  66,
+                  66,
+                  78,
+                  78,
+                  534
+                ],
+                "lambdaPerp": "inf"
+              },
+              {
+                "indices": [
+                  55,
+                  66,
+                  56,
+                  56,
+                  67,
+                  78,
+                  446
+                ],
+                "lambdaPerp": "inf"
+              },
+              {
+                "indices": [
+                  55,
+                  66,
+                  56,
+                  56,
+                  79,
+                  78,
+                  433
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  56,
+                  66,
+                  56,
+                  66,
+                  78,
+                  78,
+                  521
+                ],
+                "lambdaPerp": "100000.0"
+              }
+            ],
+            "shift": [
+              [
+                0.028105979683393106,
+                0.02639448920244487,
+                0.9573033707865168
+              ],
+              [
+                -0.015656118649067994,
+                -0.019456885739631113,
+                1.0
+              ],
+              [
+                0.03524679547933553,
+                0.033288002960488124,
+                0.9910112359550561
+              ],
+              [
+                -0.03714035052806705,
+                -0.038880012479307266,
+                1.0
+              ]
+            ]
+          },
+          "attack-main": {
+            "allSameSign": false,
+            "arms": [
+              "plain",
+              "solo",
+              "roomOnly",
+              "room",
+              "svd43",
+              "full",
+              "hybrid"
+            ],
+            "clamps": [
+              "RAGE",
+              "CARE",
+              "PLAY",
+              "D3"
+            ],
+            "cov": 1.6635412251505283e-15,
+            "ece": [
+              0.06393978042425554,
+              0.06782067691503033,
+              0.05663158477002192,
+              0.0588507369163537,
+              0.055821785193941466,
+              0.05525433043640586,
+              0.06326079730225102
+            ],
+            "features": "d1ca405cbfae021279e9f0dd6288f7719697ce24b2bcc9cae016aec0c2940bef",
+            "folds": [
+              370,
+              332,
+              341,
+              319,
+              352
+            ],
+            "gain": [
+              [
+                0.012909745681167381,
+                0.004709723381678043,
+                0.021347890718720213
+              ],
+              [
+                0.005238654523637509,
+                0.0011483879546127286,
+                0.00920608900233675
+              ],
+              [
+                0.0008521583835285105,
+                -0.0006198457468859107,
+                0.0022899571225148637
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.00614795492083308,
+                -0.01389239679629546,
+                0.0012888962448188662
+              ],
+              [
+                -0.010237611131039628,
+                -0.01734689516376603,
+                -0.0029153872225439648
+              ],
+              [
+                0.0013400577612803076,
+                -0.004042468674914206,
+                0.007118700486315472
+              ]
+            ],
+            "groups": 1714,
+            "n": 1714,
+            "nats": [
+              0.6936246134929795,
+              0.6859535223354463,
+              0.6815670261953379,
+              0.6807148678118106,
+              0.6745669128909776,
+              0.6704772566807699,
+              0.68205492557309
+            ],
+            "pin": "777153510a8c391b64cb2ebcbe4b09db6e112d31eb962548c8b11f5cbc4037d7",
+            "selection": [
+              {
+                "indices": [
+                  90,
+                  78,
+                  68,
+                  78,
+                  69,
+                  79,
+                  523
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  11,
+                  78,
+                  67,
+                  67,
+                  69,
+                  79,
+                  522
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  79,
+                  78,
+                  78,
+                  78,
+                  69,
+                  79,
+                  611
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  8,
+                  78,
+                  78,
+                  78,
+                  68,
+                  79,
+                  522
+                ],
+                "lambdaPerp": "100000.0"
+              },
+              {
+                "indices": [
+                  10,
+                  78,
+                  78,
+                  78,
+                  68,
+                  79,
+                  522
+                ],
+                "lambdaPerp": "100000.0"
+              }
+            ],
+            "shift": [
+              [
+                0.034936303814905804,
+                0.026767691609830557,
+                0.9894982497082847
+              ],
+              [
+                -0.026085502233138613,
+                -0.0294181891405407,
+                0.9457409568261377
+              ],
+              [
+                0.012690603205369546,
+                0.010742509962444016,
+                0.911318553092182
+              ],
+              [
+                0.028479577788986334,
+                0.027816254696216028,
+                0.9941656942823804
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "primary": false
+  },
+  "sheet": {
+    "question": "Do five room directions and their interactions improve prediction beyond solo text scores?",
+    "prediction": "The room terms should reduce loss relative to solo scores. The controls assess whether information outside them can reverse the direction of a fitted change.",
+    "source": "Cornell ConvoKit Wikipedia Conversations Gone Awry. Matched opening exchanges and the speaker-isolated subset.",
+    "size": "Wikipedia isolated 445 rows in 445 groups. Wikipedia all 1,714 rows in 1,714 groups. Each of five outer folds held out complete groups.",
+    "columns": [
+      "Panel",
+      "Model",
+      "Loss in nats",
+      "Loss minus room with interactions [95% interval]",
+      "Calibration error",
+      "Hybrid sign agreement"
+    ],
+    "rows": [
+      [
+        "Wikipedia isolated",
+        "Plain",
+        "0.68761",
+        "+0.01839 [-0.00259, +0.03980]",
+        "0.08582",
+        "—"
+      ],
+      [
+        "Wikipedia isolated",
+        "Solo",
+        "0.67412",
+        "+0.00490 [-0.00573, +0.01540]",
+        "0.05307",
+        "—"
+      ],
+      [
+        "Wikipedia isolated",
+        "Solo plus room",
+        "0.66757",
+        "-0.00165 [-0.00621, +0.00275]",
+        "0.05978",
+        "—"
+      ],
+      [
+        "Wikipedia isolated",
+        "Room with interactions",
+        "0.66922",
+        "+0.00000 [+0.00000, +0.00000]",
+        "0.06006",
+        "—"
+      ],
+      [
+        "Wikipedia isolated",
+        "Rank 43",
+        "0.69215",
+        "+0.02293 [+0.00061, +0.04440]",
+        "0.09947",
+        "—"
+      ],
+      [
+        "Wikipedia isolated",
+        "Full",
+        "0.67470",
+        "+0.00547 [-0.01442, +0.02527]",
+        "0.07837",
+        "—"
+      ],
+      [
+        "Wikipedia isolated",
+        "Hybrid",
+        "0.67016",
+        "+0.00093 [-0.00089, +0.00292]",
+        "0.04497",
+        "95.73% / 100.00% / 99.10% / 100.00%"
+      ],
+      [
+        "Wikipedia all",
+        "Plain",
+        "0.69362",
+        "+0.01291 [+0.00471, +0.02135]",
+        "0.06394",
+        "—"
+      ],
+      [
+        "Wikipedia all",
+        "Solo",
+        "0.68595",
+        "+0.00524 [+0.00115, +0.00921]",
+        "0.06782",
+        "—"
+      ],
+      [
+        "Wikipedia all",
+        "Solo plus room",
+        "0.68157",
+        "+0.00085 [-0.00062, +0.00229]",
+        "0.05663",
+        "—"
+      ],
+      [
+        "Wikipedia all",
+        "Room with interactions",
+        "0.68071",
+        "+0.00000 [+0.00000, +0.00000]",
+        "0.05885",
+        "—"
+      ],
+      [
+        "Wikipedia all",
+        "Rank 43",
+        "0.67457",
+        "-0.00615 [-0.01389, +0.00129]",
+        "0.05582",
+        "—"
+      ],
+      [
+        "Wikipedia all",
+        "Full",
+        "0.67048",
+        "-0.01024 [-0.01735, -0.00292]",
+        "0.05525",
+        "—"
+      ],
+      [
+        "Wikipedia all",
+        "Hybrid",
+        "0.68205",
+        "+0.00134 [-0.00404, +0.00712]",
+        "0.06326",
+        "98.95% / 94.57% / 91.13% / 99.42%"
+      ]
+    ],
+    "headline": "Reference-direction gains over solo scores in nats were Wikipedia all +0.00524 [+0.00115, +0.00921].",
+    "prior": "Plain language features, calibrated solo scores, main effects, a rank-43 representation and a full embedding test competing explanations. The hybrid adds a training-orthogonal residual.",
+    "decision": "Keep these reference estimates separate from the independently anchored room test. There is no primary decision from this panel.",
+    "limit": "A reference direction can encode subject or length. The four percentages compare fixed and recomputed residuals after raising RAGE, CARE, PLAY and conflict in that order. Neither a zero effect nor a sign reversal counts as agreement. The analysis conditions on observed raters. It does not identify a causal intervention.",
+    "verdict": "Description",
+    "gate": "Loss is binary cross-entropy, including fractional outcomes for disagreement. Positive contrasts favor the room interaction model. Intervals use 2,000 paired draws of held groups with forecasts fixed. Calibration uses ten equal-count bins.",
+    "files": [
+      "docs/exchange/r46/dec26a/REGISTRATION.md",
+      "docs/exchange/r46/dec26a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
