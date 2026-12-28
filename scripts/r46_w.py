@@ -69,6 +69,11 @@ def run(block, units):
     if "TP271-anchors" in units:
         plan["parts"] = {"TP271-anchors": "casino-opening-D3-v1"}
         assert not any(root.glob("dec26a-w*/components/TP271-anchors.json"))
+    if "TP274-r48-external-bench" in units:
+        assert units == ["TP274-r48-external-bench"]
+        plan["parts"] = {units[0]: "local-next-turn-v1"}
+        plan["turns"] = lane.pin(root / "tp274-turns.json")
+        assert not any(root.glob("dec26a-w*/components/TP274-r48-external-bench.json"))
     for name in units:
         assert name in lane.read(root / "registration.json")["units"] or (
             name == "TP271-ext-training" and "training" in plan
@@ -103,6 +108,7 @@ def run(block, units):
         "TP271-atlas",
         "TP272-latency",
         "TP273-emogator-wavlm",
+        "TP274-r48-external-bench",
     )
     with lease(
         sl,
@@ -120,7 +126,15 @@ def run(block, units):
             t = time.time()
             lane.write(out / "active.json", {"unit": name, "started": t})
             try:
-                if name in plan.get("parts", {}):
+                if name == "TP274-r48-external-bench":
+                    import r46_multiparty as turns
+
+                    assert name == turns.UNIT and plan["parts"][name] == turns.PART
+                    assert plan["turns"] == lane.pin(root / "tp274-turns.json")
+                    result = turns.component(w, root, check)
+                    assert result["component"] == turns.PART and result["localOnly"]
+                    assert not result["eligible"] and not result["primary"]
+                elif name in plan.get("parts", {}):
                     import r46_anchor
 
                     assert name == r46_anchor.UNIT
