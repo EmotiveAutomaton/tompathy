@@ -43,11 +43,13 @@ The [second group](JUDGE_CHECKS.md#second-verified-cpu-group) released at 05:20 
 
 The [122B check](../../r48/R46-G86-tiebreak.md) released both leases at 12:14:29 on December 27. The [exploratory instruction split](../../r48/R46-TP268-ext-activation.md) used the saved flags and scores and finished at 12:17:31. Both passed verification and are filed.
 
-[Generation](JUDGE_CHECKS.md#seventh-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#sixth-verified-blind-rating-group) passed verification through prompt 140 for both studies and generators. The GPU released at 04:24:44 Pacific. CPU block `dec26a-b16` began at 04:18:09 on December 28 for positions 141–160. Both workers matched their frozen 55-file plans. Preserve all length-limited answers and both ordered chains.
+[Generation](JUDGE_CHECKS.md#tenth-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#ninth-verified-blind-rating-group) passed verification through prompt 200 for both studies and generators. On December 28 the Spark CPU released B19 at 13:43:04 Pacific. Block `dec26a-b20` began at 13:44:18 for positions 201–220, continuing from B19. The GPU rated only B19 and released at 13:50:47. Both workers matched their 55-file plans. Preserve all length-limited answers and both ordered chains.
 
-After B16 exits, verify its exact release, model files, receipts and saved replies in place. [Rate only 141–160](SMALL_RATINGS.md) under the shared GPU lock. Keep the workstation GPU reserved.
+After B20 exits, verify its exact release, model files, receipts and saved replies in place. Resume generation at position 221 and [rate only 201–220](SMALL_RATINGS.md) under the shared GPU lock. Keep the workstation GPU reserved.
 
-Once the CPU releases positions 141–160 and their audit passes, use its next slot for the [QuestBench input check](QUEST_BINDING.md). The [operator](../../../../scripts/r46_quest.py) checks 38,883 expected rows across four tables. It separates permitted choices from sufficient answers and withholds ambiguous matches. The [seven constructed tests](../../../../scripts/test_r46_quest.py) passed, along with 13 generation and rating checks. On Windows the first fixture wrote carriage returns twice. Writing the fixture bytes directly corrected that problem while preserving strict row checks. No QuestBench study result has been measured. Resume generation from the verified 160-prompt prefix independently of the benchmark outcome.
+The [QuestBench input check](QUEST_BINDING.md) ran separately as `dec26a-b17` between B16 and B18. It released at 07:21:37 Pacific. The [operator](../../../../scripts/r46_quest.py) checked all 38,883 expected rows. An in-place audit reproduced the counts and the separate digests for menus, answers and groups. Preserve every exclusion. Review the secondary answer field in GSM-Q, the single group in GSME-Q and the unmatched keys in Logic-Q and Planning-Q. The provider’s definitions alone do not resolve the mismatches. Hold scoring until the field representations and grouping keys are verified.
+
+The [seven constructed tests](../../../../scripts/test_r46_quest.py) passed, along with 13 generation and rating checks. On Windows the first fixture wrote carriage returns twice. Writing the fixture bytes directly corrected that problem while preserving strict row checks.
 
 ## Verification for TP271
 
