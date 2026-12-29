@@ -2,6 +2,10 @@
 
 
 def compute(w, root, name, check):
+    if name == "TP275-ext-near":
+        from r47_near import run as nearest
+
+        return nearest(root, check)
     if name == "TP275-panels":
         from r47_multi import run as multi
 

@@ -74,6 +74,14 @@ def run(block, units):
         )
         plan["supplement"] = digest
         additions.add("TP277-ext-edge")
+    if "TP275-ext-near" in units:
+        assert units == ["TP275-ext-near"]
+        plan["supplement"] = lane.pin(public / "NEAR_ADDENDUM.md")
+        assert (
+            plan["supplement"]
+            == "7cc334228161deb53f192141722c8c559eb17a869e57b38075f37096cb45db63"
+        )
+        additions.add("TP275-ext-near")
     if "TP275-panels" in units:
         assert units == ["TP275-panels"]
         plan["panelProtocol"] = lane.pin(public / "PANEL_W.md")
@@ -93,6 +101,7 @@ def run(block, units):
             (
                 "TP275-bind",
                 "TP275-panels",
+                "TP275-ext-near",
                 "TP275-opt-dices990",
                 "TP277-",
                 "TP278-",
