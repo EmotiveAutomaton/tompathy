@@ -1,12 +1,13 @@
 # Round 47 · filing ledger
 
-**30 of 52 units filed (57.7%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**31 of 53 units filed (58.5%).** The [state-count check](EDGE_ADDENDUM.md) and [nearby-choice check](NEAR_ADDENDUM.md) add two units to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
 | TP275-bind | W + B | Filed locally · 49,588 conflict-free cells, 21 repeated cells in multi-rater menus, 22 overall. [Synthesis hold](../../r48/R47-TP275-hold.md) |
 | TP275-cal | B | [Constructed controls passed](../../r48/R47-TP275-cal.md) · seven false wins and 200 minority recoveries |
-| TP275-panels | B + W | [PRISM input extension](PANEL_INPUTS.md) prepared. MultiPref stays on W. Held comparisons pending |
+| TP275-panels | B + W | [Workstation component](PANEL_W.md) verified locally. [PRISM inputs](PANEL_INPUTS.md) running on Spark. Combined comparisons remain open |
+| TP275-ext-near | W | [Private check](NEAR_ADDENDUM.md) filed · no change to the required evidence for a repeated choice |
 | TP275-empirical | B | Binding and required calibration |
 | TP275-synthesis | B | Held · MultiPref has no host transfer and the Habermas tables lack drafts |
 | TP275-test | B + W aggregates | Complete endpoints and joint Holm |

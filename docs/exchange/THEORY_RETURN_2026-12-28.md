@@ -1,8 +1,14 @@
-Spark CPU released at 01:38:15 Pacific on December 29 (09:38:15 UTC). Workstation CPU work ran out at 21:44:12 Pacific on December 28 (05:44:12 UTC on December 29). The workstation GPU stays reserved. The Spark GPU awaits verified prompts and controls. Both machines are in Gear 2.
+Spark CPU started preparing PRISM at 01:48:09 Pacific on December 29 (09:48:09 UTC). The workstation CPU queue ran dry at 01:56:18 Pacific (09:56:18 UTC) after the local comparison and its follow-up. Both machines remain in Gear 2. The workstation GPU stays reserved. Spark GPU work awaits eligible prompts and controls.
 
 # Round 47 · December 28, 2026
 
-[30 of 52 units filed (57.7%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[31 of 53 units filed (58.5%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## December 29 · measuring personal choices
+
+The [workstation comparison](r47/dec28a/PANEL_W.md) and [nearby-choice check](r47/dec28a/NEAR_ADDENDUM.md) finished under separate leases. We verified both exits and releases, predictions, support, matching and resampling. The results stay on the workstation under the source terms. The check adds one exploratory unit to the denominator. The four-panel comparison remains open and counts only once.
+
+Spark is [extending the PRISM inputs](r47/dec28a/PANEL_INPUTS.md) to later turns. Of 68,371 responses with ratings, 67,188 had the required fields. These span all 1,396 raters and 8,011 conversations. The 91,885 distinct strings include 36,650 with saved base vectors, of which 22,111 already have all 38 readings. At 01:48:31 Pacific the new process held the CPU lease with one core and all 26 frozen files verified. It had saved 1,952 of 55,235 missing base vectors. The second encoder has 69,774 gaps to fill. No PRISM score follows from these counts.
 
 ## December 29 · the full model identified more replies that differed from the speaker
 
