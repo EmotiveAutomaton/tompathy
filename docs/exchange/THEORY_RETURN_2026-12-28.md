@@ -1,8 +1,18 @@
-Spark’s question comparison released at 23:55:11 Pacific on December 28 (07:55:11 UTC on December 29). Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
+Spark’s extended controls released at 00:00:24 Pacific on December 29 (08:00:24 UTC). The blind survey comparison is next. Workstation CPU work ran out at 21:44:12 Pacific on December 28 (05:44:12 UTC on December 29) pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
 
 # Round 47 · December 28, 2026
 
-[28 of 52 units filed (53.8%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[29 of 52 units filed (55.8%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## December 29 · fewer interruptions, with a trade-off
+
+The [larger check](r48/R47-TP279-deep.md) found six unnecessary questions among 1,000 fully specified planning panels. All six came from the 800 added panels. These controls reuse the original forecasts.
+
+In a separate exploratory test, the system tried to anticipate the kind of clue in a second message by reading only the opening. It chose to ask in 125 of 535 tasks. The next message contained a matching cue in 122. It also stayed silent in many cases where the second message had a cue. A repeated number or phrase can earn credit without helping anyone.
+
+The candidate screen found 250 distinct openings in the [unequal design](r47/dec28a/QUEST_SCORE.md), including all five qualifying PRISM openings. The original balanced design remains infeasible. There are 200 separate potential safety controls. The screening pass neither verified two distinct goals per prompt nor evaluated model safety. No interactive generation has begun.
+
+The next [survey comparison](r47/dec28a/SURVEY.md) asks whether 38 readings of a text can distinguish options that echo the speaker from those that differ. We keep related survey items together and compare to a model using the full 384 numbers of the text representation. Disagreement alone does not establish good advice.
 
 ## Which clarifications would resolve the problem?
 

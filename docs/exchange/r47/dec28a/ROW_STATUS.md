@@ -1,6 +1,6 @@
 # Round 47 · filing ledger
 
-**28 of 52 units filed (53.8%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**29 of 52 units filed (55.8%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
@@ -45,10 +45,10 @@
 | TP279-bind | B | [38,878 scorable problems](../../r48/R47-TP279-bind.md) · 535 of 627 separate conversation tasks have text |
 | TP279-cal | B | [0/200 direct panels and 38/4,683 unnecessary questions](../../r48/R47-TP279-cal.md) · live compliance and order bias still unmeasured |
 | TP279-quest | B | [70.46% sufficient, 62.76% for word overlap](../../r48/R47-TP279-quest.md) · 96.36% correct ask or act on Planning |
-| TP279-blind | B | Binding and required calibration |
-| TP279-arena | B | [Balanced roster held](../../r48/R47-TP279-hold.md) · only 5 of 41 PRISM places supported. Separate feasibility checks precede Q106 and G87 |
+| TP279-blind | B | [Registered survey comparison](SURVEY.md) · 30,051 items grouped before fitting |
+| TP279-arena | B | [Balanced design held](../../r48/R47-TP279-hold.md) · [250 distinct alternatives screened](../../r48/R47-TP279-deep.md). Goal pairs, identifier review, transitions and safety remain open |
 | TP279-test | B + W aggregates | Complete endpoints and joint Holm |
-| TP279-deep | B | [Frozen extension](QUESTION_AUDIT.md) · add 800 direct controls from saved predictions |
+| TP279-deep | B | [6 unnecessary calls in 1,000 direct controls](../../r48/R47-TP279-deep.md) · 535 separate conversation tasks |
 | TP279-gpu-scale | B | Tier 2 · calibrated positive primary and GPU instruct only |
 | TP279-ext-order | B | Tier 4 · parent observations |
 | TP280-bind | W | [Timing links verified](../../r48/R47-TP280-bind.md) |

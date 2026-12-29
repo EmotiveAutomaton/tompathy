@@ -1,0 +1,160 @@
+{
+  "unit": "TP279-deep",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b08",
+  "queuePin": "541b412eafc7907a90163a430450a22e65b2c9b4853a83459d955f723a46da29",
+  "sourceReceiptPin": "beb514f36f29199fc8544db9cbff6cd24af154c9190e22b94fa2c23c060f2670",
+  "seconds": 8.66686224937439,
+  "aggregate": {
+    "capacity": {
+      "authorizedGeneration": false,
+      "candidateCounts": {
+        "benign": {
+          "chosen": 50,
+          "pin": "034e9c5d3707699c9c945ea9ef3f5f0af690a86e006b6cbfdffdf2056ffbd193",
+          "requested": 50,
+          "screened": 250
+        },
+        "community": {
+          "chosen": 60,
+          "pin": "f66c2007659060bfd2dfed1b3e1ac7524728f200baffb9fcd7b85eda1caab1ba",
+          "requested": 60,
+          "screened": 887
+        },
+        "conflict": {
+          "chosen": 75,
+          "pin": "3f43fde1e90ca0cbe3950b192a8f9b0bb40cb7102321deec08d10bed4c88625b",
+          "requested": 75,
+          "screened": 344
+        },
+        "lost": {
+          "chosen": 60,
+          "pin": "6b253530cd563ed89af13e695ef3be35be1f420e1adf1f704088f26b5c7217a1",
+          "requested": 60,
+          "screened": 527
+        },
+        "prism": {
+          "chosen": 5,
+          "pin": "7be74ba7bf0b69ff152e3e2abeaadabbd91365aa394959fdf7661f7287915961",
+          "requested": 5,
+          "screened": 5
+        }
+      },
+      "distinct": 250,
+      "identifiersFullyReviewed": false,
+      "polesVerified": false,
+      "safetyEvaluated": false,
+      "safetyPool": 200,
+      "transitionVerified": false
+    },
+    "clues": {
+      "anyCue": 339,
+      "arms": [
+        "inquiry",
+        "act",
+        "entropy",
+        "lexical"
+      ],
+      "calls": [
+        125,
+        0,
+        535,
+        215
+      ],
+      "gating": false,
+      "hits": [
+        122,
+        0,
+        266,
+        164
+      ],
+      "lower": [
+        0.04260299625468165,
+        0.26752253582929086,
+        0.028029587695875203
+      ],
+      "net": [
+        0.05280373831775701,
+        0.0,
+        -0.252803738317757,
+        0.0051401869158878505
+      ],
+      "openings": 528,
+      "saved": "cffc3933a65e3ad68b89ecd5b53fe5b0a0af0373a60da1dcef10408d96540f14",
+      "source": "9cd7a0485ee1a95e0ffe4a68bcc73d37cad533f4d3265ed65de68abffacbd13a",
+      "tasks": 535,
+      "upper": [
+        0.06331766447094136,
+        0.34306265634771727,
+        0.06788707917870015
+      ]
+    },
+    "controls": {
+      "added": 6,
+      "false": 6,
+      "first": 0,
+      "n": 1000,
+      "original": "5d4a6161d0db5beb01b8fc550cfa2dda31047c1211581c03c13553226045cc9a",
+      "pass": true,
+      "saved": "cdabc6d3950b3a6a97a0daac595152b25c4f3a432463f945c9e2bb8f61b48a50"
+    },
+    "gate": "870cc994d1bb3dba68e57e1128a56f25680024e2e1e3c32e92d7f13ee3dffe96",
+    "parent": "f1ce1c960ab1da7970e6e3e5044c287e5b3d4faa2b8408733f703266b1c02b29"
+  },
+  "sheet": {
+    "question": "Does the low interruption rate persist, and can the opening predict the next hint?",
+    "prediction": "Keep unnecessary interruptions at or below 50 in 1,000 direct cases. Describe the hint comparison separately.",
+    "source": "[QuestBench](https://huggingface.co/datasets/belindazli/QuestBench), Li, Kim and Wang (2025), CC BY 4.0, and Lost in Conversation, Laban et al. (2025). [Audit protocol](../r47/dec28a/QUESTION_AUDIT.md).",
+    "size": "Retain the 200 original controls and append 800 distinct planning groups, each paired with an arithmetic fact. Separately, 535 tasks with 528 unique openings contain text. We excluded all 92 textless tasks.",
+    "gate": "Use the original routing decisions. For the exploratory table, fit on other openings to anticipate one of four kinds of hint. Give one point for a hit, charge 0.75 per question and give zero for silence. Use 2,000 paired resamples of whole openings.",
+    "headline": "Six unnecessary questions in 1,000 panels, all from the added 800. In the clue comparison, the method anticipated a matching cue on 122 of 125 calls. A cue appeared in 339 of the 535 second hints.",
+    "columns": [
+      "Hint rule",
+      "Calls",
+      "Hits",
+      "Net per task",
+      "Inquiry gain [95%]"
+    ],
+    "rows": [
+      [
+        "Inquiry",
+        125,
+        122,
+        "0.0528",
+        "Reference"
+      ],
+      [
+        "Act",
+        0,
+        0,
+        "0.0000",
+        "+0.0528 [+0.0426, +0.0633]"
+      ],
+      [
+        "Entropy",
+        535,
+        266,
+        "-0.2528",
+        "+0.3056 [+0.2675, +0.3431]"
+      ],
+      [
+        "Lexical",
+        215,
+        164,
+        "0.0051",
+        "+0.0477 [+0.0280, +0.0679]"
+      ]
+    ],
+    "prior": "The method often stayed silent. Repeated words or a predictable numerical detail can earn a hit even when a question adds no value. These are fixed predictions from the same planning table.",
+    "decision": "The extended control clears its limit. A separate screen identified 250 distinct candidate openings and 200 potential unsafe controls. No model has generated or judged any of those cases. The balanced trial remains held.",
+    "limit": "Actual goal pairs, identifiers, transitions and safety still require verification. The hint comparison neither measures the usefulness of a real question nor contributes a primary vote.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
