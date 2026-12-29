@@ -231,6 +231,10 @@ def links(files, check):
 
 
 def compute(root, plan, unit, check):
+    if unit == "TP276-rooms-b" and plan.get("phase") == "room-inputs":
+        from r47_room_inputs import run
+
+        return run(root, plan, check)
     if unit == "TP275-ext-slot" and plan.get("phase") == "slot":
         from r47_slot import run
 

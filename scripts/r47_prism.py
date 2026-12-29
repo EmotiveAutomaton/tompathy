@@ -131,7 +131,7 @@ def infer(path):
     return call
 
 
-def worry(dest, texts, encoder, check, *, audit):
+def worry(dest, texts, encoder, check, *, audit, panel=PANEL):
     stage = time.monotonic()
     sig = natural.signature(texts, natural.CURRENT)
     chain = hashlib.sha256()
@@ -159,7 +159,7 @@ def worry(dest, texts, encoder, check, *, audit):
             lane.write(
                 dest.parent / "progress.json",
                 {
-                    "cohort": PANEL,
+                    "cohort": panel,
                     "stage": "worry",
                     "done": i + len(batch),
                     "total": len(texts),
@@ -169,7 +169,7 @@ def worry(dest, texts, encoder, check, *, audit):
     return result, {"signature": sig, "chunks": chain.hexdigest(), "rows": len(texts)}
 
 
-def complete(w, root, dest, texts, full, check, *, audit):
+def complete(w, root, dest, texts, full, check, *, audit, panel=PANEL):
     folder, encoders, files, primary = features.pins(w, root, "B", check)
     assert all(
         files[k] == files.get(k.replace("base/", "need/", 1))
@@ -179,7 +179,7 @@ def complete(w, root, dest, texts, full, check, *, audit):
     ix = np.array([i for i, t in enumerate(texts) if t not in full], int)
     assert len(ix) > 0
     fresh = [texts[i] for i in ix]
-    values, meta = worry(dest, fresh, encoders["worry"], check, audit=audit)
+    values, meta = worry(dest, fresh, encoders["worry"], check, audit=audit, panel=panel)
     check()
     with np.load(dest / "inputs.npz", allow_pickle=False) as z:
         x = z["base"][ix]
