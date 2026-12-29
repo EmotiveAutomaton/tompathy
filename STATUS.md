@@ -1,6 +1,6 @@
 # ToMpathy status
 
-**December 28 · [Round 47](docs/exchange/THEORY_RETURN_2026-12-28.md).** [51 units registered](docs/exchange/r47/dec28a/ROW_STATUS.md), including conditionals. The final inherited CPU slice on Spark covers positions 241–260. No further CPU generation is authorized. Workstation GPU reserved.
+**December 28 · [Round 47](docs/exchange/THEORY_RETURN_2026-12-28.md).** [2 of 51 units filed](docs/exchange/r47/dec28a/ROW_STATUS.md). The [speech calibration](docs/exchange/r48/R47-TP277-cal.md) detected 173 of 200 planted effects, below 185. Keep the supervised speech and live display tests closed. Unlabelled geometry can proceed. The final inherited CPU slice on Spark covers positions 241–260. No further CPU generation is authorized. Workstation GPU reserved.
 
 **December 28 · [Round 46](docs/exchange/THEORY_RETURN_2026-12-26.md).** [45 of 57 units filed](docs/exchange/r46/dec26a/ROW_STATUS.md) (78.9%). Spark verified [4,320 answers](docs/exchange/r46/dec26a/JUDGE_CHECKS.md#twelfth-verified-cpu-group) and [1,920 blind ratings](docs/exchange/r46/dec26a/JUDGE_CHECKS.md#eleventh-verified-blind-rating-group) through prompt 240 in both studies. We kept all 3,400 answers that reached the 340-token limit. Quality comparisons await complete rosters. Spark CPU is generating answers for prompts 241–260. Its GPU awaits the next verified group. Both [workstation panels](docs/exchange/r46/dec26a/EXTERNAL_TURNS.md) are filed locally. The workstation GPU stays reserved. No primary has qualified.
 

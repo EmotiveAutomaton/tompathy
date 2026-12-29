@@ -1,0 +1,60 @@
+{
+  "unit": "TP277-bind",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w01",
+  "queuePin": "5b0a1567a691d8b3188bbe1e09fa220d483c195b9d5645c662cd552092c02852",
+  "sourceReceiptPin": "0ab8c90b64858af5a3b68a84ff908f5d47f79b9e603c0b2302896458f8b0fb96",
+  "seconds": 150.47857570648193,
+  "aggregate": {
+    "first": 12316,
+    "shape": [
+      13,
+      3,
+      768
+    ],
+    "rawDecodes": 0,
+    "ordered": "be48137179d7da0c8e358d1bda8822308f70095fb49dcdf7fede1e830ef96919",
+    "supervised": false
+  },
+  "sheet": {
+    "question": "Can the saved speech features support a new calibration?",
+    "prediction": "Every cached array must match its original digest and have the expected shape.",
+    "source": "CREMA-D, RAVDESS speech and song, Hilton–Moser and Seamless. Separate restricted indexes were audited on the workstation.",
+    "size": "The original extraction contains 12,316 files. All restricted source measurements stay on the workstation.",
+    "gate": "Check the ordered file hash chain, indexed digests, finite values and the dimensions of every saved array.",
+    "headline": "The complete inventory passed the consistency checks. No recording was decoded again.",
+    "columns": [
+      "Original cache check",
+      "Observed"
+    ],
+    "rows": [
+      [
+        "Files",
+        12316
+      ],
+      [
+        "Dimensions",
+        "13 × 3 × 768"
+      ],
+      [
+        "Acoustic columns",
+        26
+      ],
+      [
+        "Raw audio decodes",
+        0
+      ]
+    ],
+    "prior": "An intact cache confirms the inputs, without establishing a link to conversational behavior.",
+    "decision": "Admit the constructed calibration. Keep the label and live checks sealed.",
+    "limit": "No outcome or speaker-level observation is reported.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

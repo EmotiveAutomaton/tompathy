@@ -1,0 +1,65 @@
+{
+  "unit": "TP277-cal",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w01",
+  "queuePin": "5b0a1567a691d8b3188bbe1e09fa220d483c195b9d5645c662cd552092c02852",
+  "sourceReceiptPin": "e01c83724c37749fc32682789c57adb3ce485ec3e8dd98d3d4114816dc773d39",
+  "seconds": 21.328001976013184,
+  "aggregate": {
+    "bank": "c350dbe3a60ff1e68e345f47b3eebd50eee3ef89f3d6174b372906516201cbe4",
+    "continuumUnion": 2,
+    "geometric": 1,
+    "panels": 200,
+    "passed": false,
+    "pitch": 1,
+    "planted": 173,
+    "smooth": 1,
+    "supervised": false
+  },
+  "sheet": {
+    "question": "Can the revised speech test recover a small planted effect?",
+    "prediction": "The test was expected to detect at least 190 of 200 injected effects.",
+    "source": "Constructed panels with the previous heavy-tailed generator. Each panel has 300 speakers and eight samples per speaker.",
+    "size": "200 training speakers and 100 separate test speakers in each panel. No exclusions.",
+    "gate": "At least 185 detections at a quarter standard deviation. Each null permits eight calls, with 14 allowed in total.",
+    "headline": "The test detected 173 of 200 effects (86.5%), 12 below the requirement. Both false-call checks passed.",
+    "columns": [
+      "Check",
+      "Calls",
+      "Required"
+    ],
+    "rows": [
+      [
+        "Injected effect",
+        "173/200",
+        "At least 185"
+      ],
+      [
+        "Pitch and gain",
+        "1/200",
+        "At most 8"
+      ],
+      [
+        "Continuum, either control",
+        "2/200",
+        "At most 8"
+      ],
+      [
+        "Nulls combined",
+        "3/400",
+        "At most 14"
+      ]
+    ],
+    "prior": "The preceding test detected 136 of 200 in its own control bank. Different draws preclude a paired improvement claim. One false call came from the smooth control and one from the continuous geometry check.",
+    "decision": "Keep supervised speech prediction, live display and the expanded calibration closed. Continue unlabelled geometry and the limited timing description.",
+    "limit": "The simulation contains numerical blocks and a conditioning space. It cannot establish that real transformer layers separate words from tone.",
+    "verdict": "Missed",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

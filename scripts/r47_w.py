@@ -66,6 +66,9 @@ def run(block, units):
     ):
         assert reg[key] == lane.pin(public / filename)
     plan["registration"] = lane.pin(root / "registration.json")
+    control = lane.read(root / "continuation.json")["gearControl"]
+    assert control["workstation"] == control["spark"] == 2 and control["ownerReserved"]
+    plan["gearControl"] = control
     hold = w / "workstation-gpu-hold.json"
     plan["reservation"] = lane.pin(hold)
     assert (
