@@ -1,0 +1,149 @@
+{
+  "unit": "TP277-ext-edge",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w11",
+  "queuePin": "c2a51ca50a53c50d1365d81ec4487b470439a04881faad827822a2d7b7848cab",
+  "sourceReceiptPin": "437c6540b9bec9bccddc5c3ef6166b4ff587ca973e492004588189a382273712",
+  "seconds": 55.62119746208191,
+  "aggregate": {
+    "parent": "66baa04efd3048e56c2c1d32bc62fe4422ea19637ed0bdeef064b7c60bc697ab",
+    "primary": false,
+    "sources": {
+      "crema": {
+        "actors": 91,
+        "clips": 7404,
+        "delta": [
+          -0.003766141657716252,
+          -0.015988881206859304,
+          0.007997755908781311
+        ],
+        "folds": [
+          [
+            62,
+            0.0,
+            0.9177690920024053
+          ],
+          [
+            62,
+            0.0,
+            0.9255885198323122
+          ],
+          [
+            62,
+            0.0,
+            0.9163421093628291
+          ],
+          [
+            62,
+            0.0,
+            0.9184709571449903
+          ],
+          [
+            62,
+            0.0,
+            0.9246094995218361
+          ]
+        ],
+        "frames": 71892,
+        "gain": [
+          8.38169710487826e-17,
+          7.099806573861621e-17,
+          9.763977063005622e-17
+        ],
+        "pin": "8b988e1f74fca8a011bd8f6a638a3d6eea51800ac97657812d982df719bd8c9f"
+      },
+      "ravdess": {
+        "actors": 24,
+        "clips": 2452,
+        "delta": [
+          -0.0689236619153102,
+          -0.09364310335675131,
+          -0.044220849208592566
+        ],
+        "folds": [
+          [
+            62,
+            0.5,
+            0.8269887441507525
+          ],
+          [
+            62,
+            0.5,
+            0.8425096030729834
+          ],
+          [
+            62,
+            0.5,
+            0.8175201799655948
+          ],
+          [
+            62,
+            0.5,
+            0.8101786220584066
+          ],
+          [
+            62,
+            0.5,
+            0.8253891050583657
+          ]
+        ],
+        "frames": 38948,
+        "gain": [
+          0.1813335502975686,
+          0.14177877315911544,
+          0.22276277263940905
+        ],
+        "pin": "9ac05e9fb49024b7e96cbb4ac005fa66533e71859c4428f133c612201accadfc"
+      }
+    },
+    "supervised": false
+  },
+  "sheet": {
+    "question": "Does the benefit of frame memory persist with more acoustic states?",
+    "prediction": "If a coarse state space drove the earlier gain, the advantage could shrink in a larger search.",
+    "source": "CREMA-D and RAVDESS, matched actors and the same cached 250 ms acoustic windows.",
+    "size": "Five actor folds per collection. All earlier scores remain fixed. No clip supplies frames across a partition.",
+    "gate": "Exploratory comparison after every earlier fold selected 22 states. Test 26, 34, 46 and 62 only. Choose state count and persistence using development actors.",
+    "headline": "Gain compares memory with independent states at the new resolution. Change subtracts the earlier gain for each actor. Units are nats per frame with 2,000 paired actor resamples.",
+    "columns": [
+      "Source",
+      "Actors",
+      "Selected counts",
+      "Gain",
+      "Change",
+      "Low",
+      "High"
+    ],
+    "rows": [
+      [
+        "crema",
+        "91",
+        "62, 62, 62, 62, 62",
+        "+0.000000",
+        "-0.003766",
+        "-0.015989",
+        "+0.007998"
+      ],
+      [
+        "ravdess",
+        "24",
+        "62, 62, 62, 62, 62",
+        "+0.181334",
+        "-0.068924",
+        "-0.093643",
+        "-0.044221"
+      ]
+    ],
+    "prior": "The two fits have different emissions and a common variance within each fit. More states can capture acoustic detail that is unrelated to emotion.",
+    "decision": "End the count search here. Treat any maximum at the upper edge as unresolved.",
+    "limit": "This exploratory comparison cannot reopen the missed supervised calibration. See the separately frozen edge addendum.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

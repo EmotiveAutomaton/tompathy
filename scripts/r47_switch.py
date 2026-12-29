@@ -26,19 +26,21 @@ def predictive(loge, starts, sticky):
     return scores
 
 
-def fit(x, train, dev, test, starts, tag, fold, check):
+def fit(x, train, dev, test, starts, tag, fold, check, *, wider=False):
     mu = x[train].mean(0)
     scale = x[train].std(0).clip(1e-8)
     z = np.clip((x - mu) / scale, -6, 6)
     best = None
-    for k in (6, 10, 14, 18, 22):
+    prefix = "TP277-ext-edge" if wider else "TP277-switch"
+    grid = (26, 34, 46, 62) if wider else (6, 10, 14, 18, 22)
+    for k in grid:
         check()
         means = (
             KMeans(
                 n_clusters=k,
                 n_init=2,
                 max_iter=60,
-                random_state=seed(f"TP277-switch:{tag}:{fold}:{k}") % (2**32),
+                random_state=seed(f"{prefix}:{tag}:{fold}:{k}") % (2**32),
             )
             .fit(z[train])
             .cluster_centers_
@@ -57,7 +59,7 @@ def fit(x, train, dev, test, starts, tag, fold, check):
     return k, a, gain, float(flips.sum() / max(1, (~starts[test]).sum()))
 
 
-def run(root, check):
+def run(root, check, *, wider=False):
     import os
 
     from r47_cone import inventory
@@ -90,10 +92,23 @@ def run(root, check):
         actor = np.full(len(ids), np.nan)
         log = []
         for j in range(5):
+            if wider:
+                lane.write(
+                    Path(__file__).resolve().parents[1] / "progress.json",
+                    {"unit": "TP277-ext-edge", "source": tag, "fold": j},
+                )
             test = folds == j
             dev = folds == (j + 1) % 5
             k, persistence, gain, changes = fit(
-                x, ~(test | dev), dev, test, np.array(starts), tag, j, check
+                x,
+                ~(test | dev),
+                dev,
+                test,
+                np.array(starts),
+                tag,
+                j,
+                check,
+                wider=wider,
             )
             for key in np.unique(g[test]):
                 actor[key] = gain[g[test] == key].mean()
@@ -106,6 +121,8 @@ def run(root, check):
             "folds": log,
             "gain": summarize(actor[:, None], "switch:" + tag)[0],
         }
-        lane.write(root / ("switch-" + tag + ".json"), actor.tolist())
-        out[tag]["pin"] = lane.pin(root / ("switch-" + tag + ".json"))
+        dest = root / (("switch-edge-" if wider else "switch-") + tag + ".json")
+        assert not dest.exists()
+        lane.write(dest, actor.tolist())
+        out[tag]["pin"] = lane.pin(dest)
     return {"sources": out, "supervised": False, "primary": False}

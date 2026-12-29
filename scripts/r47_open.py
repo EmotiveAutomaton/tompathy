@@ -181,6 +181,10 @@ def links(files, check):
 
 
 def compute(root, plan, unit, check):
+    if unit == "TP275-cal":
+        from r47_consistency import run as consistency
+
+        return consistency(root, check)
     if unit == "TP275-bind":
         v = {"dices": dice(check), "prism": prism(check), "community": community(check)}
         check()

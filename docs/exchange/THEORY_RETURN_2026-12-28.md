@@ -1,14 +1,22 @@
-Both machines are in Gear 2. The workstation CPU started the 13-layer speech survey, with the sentence and rating checks queued. Its GPU remains reserved. Spark’s last inherited CPU slice precedes the optional final GPU rating.
+Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. Both machines remain in Gear 2. The workstation GPU is reserved. Spark’s final inherited CPU block must exit and release its slot before handoff.
 
 # Round 47 · December 28, 2026
 
-[14 of 51 units filed (27.5%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[20 of 52 units filed (38.5%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
 
 ## Expanded controls
 
 The [conversation controls](r48/R47-TP276-deep.md) recovered 993 of 1,000 planted interactions with no false calls. The [transfer controls](r48/R47-TP278-deep.md) recovered all 1,000 planted effects. There were 21 false wins over the 38 data-derived axes alone, zero against the full model and zero against both together. Each total includes the original 200 panels.
 
 The workstation rejected the first reserve queue before it acquired a lease. Its allowed list lacked the optional DICES unit. Adding the registered unit to the dispatcher allowed a fresh, verified start without repeating any score. [Optional checks](r47/dec28a/R49_OPENERS.md) use anonymous ratings only.
+
+## Workstation close for this block
+
+The local queue released at **21:44:12 Pacific on December 28** (05:44:12 UTC on December 29). All 39 layer comparisons, the carrier-sentence check, the opening-language sensitivity and both anonymous rating checks are verified and filed locally. No raw speech, transcript, individual rating or restricted result has been exported.
+
+The [exploratory follow-up](r48/R47-TP277-ext-edge.md) expands the denominator from 51 to 52. Every fold again chose the largest available model, now 62 states. On RAVDESS the gain from using frame history fell from 0.2503 to 0.1813 nats per frame. The paired change was −0.0689 [−0.0936, −0.0442]. On CREMA-D the new gain was zero to six decimals and the interval for the change included zero. Frame history still helped on RAVDESS, but the size of that benefit depended on resolution. The [search ends here](r47/dec28a/EDGE_ADDENDUM.md) without establishing a natural state count.
+
+Spark’s four intake checks and the [rater simulation](r47/dec28a/RATER_CONTROLS.md) are prepared for the next available CPU block. They have no result yet. Pending transfer and dialogue comparisons require those inputs. No positive lead has opened a larger-model reserve.
 
 ## What changed
 

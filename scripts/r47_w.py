@@ -66,6 +66,14 @@ def run(block, units):
     ):
         assert reg[key] == lane.pin(public / filename)
     plan["registration"] = lane.pin(root / "registration.json")
+    additions = set()
+    if {"TP277-ext-edge", "TP276-ext-shock"}.intersection(units):
+        digest = lane.pin(public / "EDGE_ADDENDUM.md")
+        assert (
+            digest == "67e9c3ac855e8893109580415f5fb61905ba47edd9290b9f392b5b738c899e1a"
+        )
+        plan["supplement"] = digest
+        additions.add("TP277-ext-edge")
     control = lane.read(root / "continuation.json")["gearControl"]
     assert control["workstation"] == control["spark"] == 2 and control["ownerReserved"]
     plan["gearControl"] = control
@@ -76,7 +84,7 @@ def run(block, units):
         == "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e"
     )
     for name in units:
-        assert name in reg["units"] and name.startswith(
+        assert (name in reg["units"] or name in additions) and name.startswith(
             ("TP275-bind", "TP275-opt-dices990", "TP277-", "TP278-", "TP280-", "TP276-")
         )
         assert not (root / "results" / (name + ".json")).exists()

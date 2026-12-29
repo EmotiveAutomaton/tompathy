@@ -2,6 +2,10 @@
 
 
 def compute(w, root, name, check):
+    if name in {"TP277-ext-edge", "TP276-ext-shock"}:
+        from r47_edge import run as followup
+
+        return followup(root, name, check)
     if name in {"TP275-opt-dices990", "TP280-opt-multipico"}:
         from r47_ratings import run as ratings
 

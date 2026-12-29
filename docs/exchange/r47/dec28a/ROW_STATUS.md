@@ -1,11 +1,11 @@
 # Round 47 · filing ledger
 
-**14 of 51 units filed (27.5%).** Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**20 of 52 units filed (38.5%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
-| TP275-bind | W + B | W counts verified. Spark panel census remains. [Synthesis sources](../../r48/R47-TP275-hold.md) |
-| TP275-cal | B | Verified binding |
+| TP275-bind | W + B | W verified · Spark census waits for exact release. [Synthesis hold](../../r48/R47-TP275-hold.md) |
+| TP275-cal | B | [Control implementation](RATER_CONTROLS.md) prepared, subject to verified census |
 | TP275-panels | B | Binding and required calibration |
 | TP275-empirical | B | Binding and required calibration |
 | TP275-synthesis | B | Held · MultiPref has no host transfer and the Habermas tables lack drafts |
@@ -13,7 +13,7 @@
 | TP275-deep | B | Tier 1 · initial calibration pass |
 | TP275-gpu-scale | B | Held · no positive parent |
 | TP275-ext-scale | B | Tier 4 · parent observations |
-| TP275-opt-dices990 | W | W10 · anonymous projection, verified overlap map |
+| TP275-opt-dices990 | W | Filed locally · anonymous projection, separate edition |
 | TP276-bind | W + B | W banks and splits verified · B component remains |
 | TP276-cal | W | [197/200 recovered, zero calls on both controls](../../r48/R47-TP276-cal.md) |
 | TP276-anchors | W + B | W component verified · exit contrast lacks independent support. B label checks remain |
@@ -21,18 +21,19 @@
 | TP276-rooms-b | B | Binding and required calibration |
 | TP276-test | B + W aggregates | Complete endpoints and joint Holm |
 | TP276-deep | W | [993/1,000 recoveries](../../r48/R47-TP276-deep.md) |
-| TP276-ext-shock | B | Tier 4 · parent observations |
+| TP276-ext-shock | W | Filed locally · response sensitivity to emphatic openings, saved predictions only |
 | TP277-bind | W | [Verified cache](../../r48/R47-TP277-bind.md) |
 | TP277-cal | W | [Missed · 173/200](../../r48/R47-TP277-cal.md) |
 | TP277-cone | W | Filed locally · five collections, outcome labels sealed |
 | TP277-switch | W | [Timing description](../../r48/R47-TP277-switch.md) · search boundary in both sets |
+| TP277-ext-edge | W | [Larger state counts](../../r48/R47-TP277-ext-edge.md) · exploratory only |
 | TP277-beta | W | Filed locally · radius comparison only. Intensity labels held |
 | TP277-action | W | Held · TP277-cal missed |
 | TP277-hud | W | Held · TP277-cal missed, live head sealed |
 | TP277-test | W | Held · supervised components unavailable |
 | TP277-deep | W | Closed · initial calibration missed |
-| TP277-layer-cone-atlas | W | W10 · 13 layers, no labels or audio decoding |
-| TP277-ext-carrier | W | W10 · after atlas, repeated sentence check |
+| TP277-layer-cone-atlas | W | Filed locally · 39 layer panels, 195 actor folds, no labels or audio decoding |
+| TP277-ext-carrier | W | Filed locally · 50 overlapping sentence comparisons |
 | TP278-bind | W + B | W cache verified · B sources and polarity remain |
 | TP278-cal | W | [Joint calibration passed](../../r48/R47-TP278-cal.md) · rank-only caveat retained |
 | TP278-transport | W | [995/1,330 sign agreement](../../r48/R47-TP278-transport.md) · below 95% |
@@ -54,6 +55,6 @@
 | TP280-cal | W | [Constructed nulls](../../r48/R47-TP280-cal.md) |
 | TP280-laughter-pragmatics | W | [Timing only](../../r48/R47-TP280-laughter-pragmatics.md) · [hold](../../r48/R47-TP280-hold.md) |
 | TP280-ext-delay | W | Held · only five groups with explicit markers |
-| TP280-opt-multipico | W | W10 · local irony ratings only |
+| TP280-opt-multipico | W | Filed locally · conversation-grouped anonymous ratings |
 
 Q106 and G87 wait for a complete authorized roster for each eligible family and the shared GPU. Both require instruct checkpoints. No CPU substitute.
