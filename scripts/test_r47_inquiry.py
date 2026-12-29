@@ -6,6 +6,29 @@ import r47_inquiry as q
 
 
 class Tests(unittest.TestCase):
+    def test_textless_slots_keep_their_positions(self):
+        def make(*pieces):
+            return q.portions(
+                {
+                    "task": "test",
+                    "task_id": "x",
+                    "shards": [
+                        {"shard_id": i, "shard": x} for i, x in enumerate(pieces)
+                    ],
+                }
+            )
+
+        a = make("  ", "later")
+        self.assertEqual(a[1], (None, "later"))
+        self.assertEqual(
+            q.prefix_audit([a])["blindFirst"],
+            q.prefix_audit([make("", "changed")])["blindFirst"],
+        )
+        self.assertEqual(q.prefix_audit([make(" ", "")])["allBlank"], 1)
+        self.assertFalse(q.prefix_audit([a])["eligible"])
+        with self.assertRaises(ValueError):
+            make("ok", None)
+
     def test_planning(self):
         p = {
             "conditions": "given",

@@ -1,10 +1,10 @@
-Spark CPU is generating answers for prompts 241–260. Its GPU finished the preceding group at 20:11 Pacific on December 28 and awaits the next verified batch. The workstation CPU finished its available study work at 00:48. Its GPU stays reserved.
+Round 46 retired at the verified December 28 checkpoint. Spark released its CPU slot at 23:18:29 Pacific and its GPU lock at 23:26:01. [Round 47](THEORY_RETURN_2026-12-28.md) is active.
 
 # Round 46 · December 26
 
 [Registration](r46/dec26a/REGISTRATION.md) · [Preflight](r46/dec26a/GPT_PREFLIGHT_REVIEW.md) · [Full queue](r46/dec26a/ROW_STATUS.md) · [Five primary decisions](r46/dec26a/HOLM.json)
 
-**45 of 57 units filed (78.9%).** Of the original 55, 43 are filed. The [routing check](r46/dec26a/ACTIVATION.md) and [training comparison](r46/dec26a/TRAINING_COMPARISON.md) add two exploratory units. Two filings stay on the workstation. No primary has qualified. Twelve measured groups imply [7.3–16.2 more days of generation](r46/dec26a/JUDGE_CHECKS.md#twelfth-verified-cpu-group) for the two small models. The third model, verification and remaining permissions make the overall finish uncertain. There is no cutoff.
+**45 of 57 units filed (78.9%).** Of the original 55, 43 are filed. The [routing check](r46/dec26a/ACTIVATION.md) and [training comparison](r46/dec26a/TRAINING_COMPARISON.md) add two exploratory units. Two filings stay on the workstation. No primary has qualified. Amendment MH ends generation after [13 groups](r46/dec26a/JUDGE_CHECKS.md#thirteenth-verified-cpu-group). Both generators cover 260 prompts per study. The final audit verified [2,080 ratings](r46/dec26a/JUDGE_CHECKS.md#twelfth-verified-blind-rating-group) in both presentation orders, including all 160 in the final group. Both runs stop with partial rosters and no full-roster verdict.
 
 ## Why did reconstruction fall on isolated speakers?
 

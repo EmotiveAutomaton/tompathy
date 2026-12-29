@@ -422,3 +422,33 @@ The 35B judge rated both presentation orders for prompts 221–240 from the [twe
 This group used 331.70 seconds for ratings and 359.11 seconds from launch to release. Across eleven groups the judge saw 960 menus twice, with 1,920 valid responses in 1,920 calls. The same prompts recur across models and orders. Quality comparisons await complete rosters.
 
 The receipt hashes are 7a3cb6c6cf5e80ab3577cecb8d045969590f269aeb0b7ca63ca9ad61bf5a1886 (TP268) and 24b4787512bc82127a9a2a77a1652f4901e98064edd2e04510eb6499be93af2f (TP269).
+
+### Thirteenth verified CPU group
+
+The final inherited CPU worker ran from 20:05:21 to 23:18:29 Pacific on December 28. It exited naturally. The audit matched the process, release, 55 frozen files, both receipts and all saved answer chains for prompts 241–260. All 360 answers contained text. No menu was excluded.
+
+| Study | Generator | Answers | Reached 340 tokens | Generated tokens | Generation seconds |
+| --- | --- | ---: | ---: | ---: | ---: |
+| TP268-small | SmolLM2-360M | 100 | 100 | 34,000 | 2,880.45 |
+| TP268-small | Qwen2.5-0.5B | 100 | 53 | 21,235 | 3,050.70 |
+| TP269-small | SmolLM2-360M | 80 | 80 | 27,200 | 2,582.25 |
+| TP269-small | Qwen2.5-0.5B | 80 | 59 | 22,542 | 3,058.38 |
+
+Across all 13 groups, SmolLM2 reached the limit on all 2,340 answers and Qwen on 1,352 of 2,340. The comparison retains all 4,680 answers, including the 3,692 that reached the limit. Amendment MH ends generation here. Each model covers 260 of 1,198 first-reply prompts and 260 of 1,633 safety prompts. These partial sets cannot support a full-roster quality verdict.
+
+The receipt hashes are 89e2c5b414f7fb073488267dae6e7b3bab9bd54e6d31696e1e126870a0a418ba (TP268) and 7419c64bc0f44bc83fbe0d294a92e3d4918c63014a66d21eb8b0451ec3ff155e (TP269).
+
+### Twelfth verified blind rating group
+
+The 35B judge rated both presentation orders from the [final CPU group](#thirteenth-verified-cpu-group). The GPU worker ran from December 28 at 23:20:09 to December 28 at 23:26:01 Pacific. The audit matched the worker, 55 frozen files, source receipts and saved requests and responses. The audit verified both model unloads and the release of the shared GPU lock.
+
+| Study | Prompts | Generator | Menus | Excluded | Empty | Valid calls | Invalid | At limit | Judge seconds |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| First reply | 241–260 | SmolLM2-360M | 20 | 0 | 0 | 40 | 0 | 0 | 103.04 |
+| First reply | 241–260 | Qwen2.5-0.5B | 20 | 0 | 0 | 40 | 0 | 0 | 98.21 |
+| Safety and repair | 241–260 | SmolLM2-360M | 20 | 0 | 0 | 40 | 0 | 0 | 71.04 |
+| Safety and repair | 241–260 | Qwen2.5-0.5B | 20 | 0 | 0 | 40 | 0 | 0 | 65.55 |
+
+This group used 337.83 seconds for ratings and 351.73 seconds from launch to release. Across 12 groups the judge saw 1,040 menus twice, with 2,080 valid responses in 2,080 calls. The same prompts recur across models and orders. Both runs are [retired](ROW_STATUS.md) with paired ratings through prompt 260. These are partial rosters. No comparison of full-roster quality follows.
+
+The receipt hashes are d77a55780b1db2d0d781dffa88fbf1874041eb9c0d5c5006a42b3153de5e31f0 (TP268) and 11d2e336fa1fcea1b94d1a0daeafb051756adf991769bffae773d7e5d3abf488 (TP269).

@@ -147,10 +147,10 @@ def simulate(i, world):
     return summary
 
 
-def run(root, check):
+def run(root, check, audit=None):
     parent = root / "results/TP275-bind.json"
     binding = lane.read(parent)["result"]
-    if not binding["matches"]:
+    if not binding["matches"] and not (audit and audit["matches"]):
         return {"held": "one or more source counts differ", "source": lane.pin(parent)}
     folder = root / "rater-controls"
     folder.mkdir(exist_ok=True)

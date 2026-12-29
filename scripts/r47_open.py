@@ -70,6 +70,55 @@ def community(check):
     }
 
 
+def repeated_pairs(rows, check):
+    """Independently reconcile repeated cells with the previous conflict-free census."""
+    cells = defaultdict(lambda: defaultdict(list))
+    for i, (who, p, a, r, c, d, v) in enumerate(rows):
+        if i % 2048 == 0:
+            check()
+        if all(t.strip() for t in (who, p, a, r, c, d, v)):
+            cells[digest([p, a, r, c, d])][who].append(v)
+    n = Counter()
+    judges = set()
+    bank = hashlib.sha256()
+    for k, menu in sorted(cells.items()):
+        if len(menu) < 2:
+            continue
+        keypress(bank, [k, sorted(menu)])
+        n["distinct"] += len(menu)
+        n["repeatCells"] += sum(len(v) > 1 for v in menu.values())
+        n["extraRows"] += sum(len(v) - 1 for v in menu.values())
+        keep = [g for g, v in menu.items() if len(set(v)) == 1]
+        n["conflicts"] += len(menu) - len(keep)
+        if len(keep) >= 2:
+            n["conflictFree"] += len(keep)
+            n["menus"] += 1
+            judges.update(keep)
+    return {**n, "raters": len(judges), "order": bank.hexdigest()}
+
+
+def reconcile(binding, check):
+    fields = [
+        "annotator_id",
+        "first_turn_prompt",
+        *["first_turn_response_" + i for i in "abcd"],
+        "first_turn_preferred_response",
+    ]
+    f = b.staged("community-alignment", "source.csv")
+    out = repeated_pairs(src.project(f, fields), check)
+    ref = binding["panels"]["community"]
+    assert out["order"] == ref["order"]
+    assert out["distinct"] == ref["distinct"] and out["extraRows"] == ref["repeats"]
+    out["matches"] = (
+        out["raters"] == ref["raters"] == 2877
+        and out["menus"] == ref["menus"] == 2928
+        and out["conflictFree"] == 49588
+        and out["repeatCells"] == 22
+        and all(binding["panels"][k]["matches"] for k in ("prism", "dices"))
+    )
+    return out
+
+
 def prism(check):
     source = next(f for f in src.checked("prism") if f.stem == "utterances")
     turns = Counter()
@@ -182,9 +231,15 @@ def links(files, check):
 
 def compute(root, plan, unit, check):
     if unit == "TP275-cal":
+        import word_table_lane as lane
         from r47_consistency import run as consistency
 
-        return consistency(root, check)
+        f = root / "results/TP275-bind.json"
+        lane_pin = lane.pin(f)
+        assert lane_pin == plan["parents"]["TP275-bind"]
+        binding = lane.read(f)["result"]
+        audit = reconcile(binding, check)
+        return {**consistency(root, check, audit), "censusAudit": audit}
     if unit == "TP275-bind":
         v = {"dices": dice(check), "prism": prism(check), "community": community(check)}
         check()

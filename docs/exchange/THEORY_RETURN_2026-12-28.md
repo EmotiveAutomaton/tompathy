@@ -1,4 +1,4 @@
-Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. Both machines remain in Gear 2. The workstation GPU is reserved. Spark’s final inherited CPU block must exit and release its slot before handoff.
+Spark completed the final Round 46 ratings and started the Round 47 intake at 23:26:59 Pacific. Workstation CPU work ran out at 21:44:12 pending Spark inputs. Both machines remain in Gear 2. The workstation GPU is reserved.
 
 # Round 47 · December 28, 2026
 
@@ -16,7 +16,7 @@ The local queue released at **21:44:12 Pacific on December 28** (05:44:12 UTC on
 
 The [exploratory follow-up](r48/R47-TP277-ext-edge.md) expands the denominator from 51 to 52. Every fold again chose the largest available model, now 62 states. On RAVDESS the gain from using frame history fell from 0.2503 to 0.1813 nats per frame. The paired change was −0.0689 [−0.0936, −0.0442]. On CREMA-D the new gain was zero to six decimals and the interval for the change included zero. Frame history still helped on RAVDESS, but the size of that benefit depended on resolution. The [search ends here](r47/dec28a/EDGE_ADDENDUM.md) without establishing a natural state count.
 
-Spark’s four intake checks and the [rater simulation](r47/dec28a/RATER_CONTROLS.md) are prepared for the next available CPU block. They have no result yet. Pending transfer and dialogue comparisons require those inputs. No positive lead has opened a larger-model reserve.
+Spark saved the rater census, then stopped at 23:27:28 Pacific on a textless input. The worker released normally. The [binding audit](r47/dec28a/BINDING_AUDIT.md) records how the repaired parser preserves missing slots and how to check repeated answers before [calibration](r47/dec28a/RATER_CONTROLS.md). No calibration or reader verdict follows from intake.
 
 ## What changed
 
@@ -33,4 +33,6 @@ The Round 49 release is now available. The checked overlap map shares 350 item n
 
 ## Handoff
 
-The packet named Spark block B21. Its answers and ratings through prompt 240 had already been verified. B22 began at 20:05:21 Pacific before the handoff and covers prompts 241–260. Allow it to exit naturally. Require saved completion, exact process exit, release and a verified inventory before retirement. Preserve the 45 earlier reports. No further CPU language generation.
+The packet named Spark block B21, already verified through prompt 240. The final inherited worker B22 exited naturally and released its CPU slot at 23:18:29 Pacific. The [checked answer chains](r46/dec26a/JUDGE_CHECKS.md#thirteenth-verified-cpu-group) cover 4,680 answers through prompt 260. Of these, 3,692 reached the length limit and remain included. No further CPU language generation.
+
+The 35-billion-parameter judge supplied [160 valid ratings](r46/dec26a/JUDGE_CHECKS.md#twelfth-verified-blind-rating-group) for the last group, reaching 2,080 in total. The final audit matched both model unloads, 55 frozen files, the worker’s exit and the GPU lock release at 23:26:01 Pacific. Both smaller runs [retired at prompt 260](r46/dec26a/ROW_STATUS.md). All 45 earlier reports are intact. The partial rosters cannot establish which model would have won on the full set.

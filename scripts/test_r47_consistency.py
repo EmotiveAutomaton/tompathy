@@ -7,6 +7,19 @@ import r47_consistency as c
 
 
 class Profiles(unittest.TestCase):
+    def test_repeat_units_and_disagreement(self):
+        from r47_open import repeated_pairs
+
+        menu = ("p", "a", "b", "c", "d")
+        rows = [(g, *menu, v) for g, v in zip("aaabbc", "AAABAC", strict=True)]
+        counts = repeated_pairs(rows, lambda: None)
+        self.assertEqual(counts["distinct"], 3)
+        self.assertEqual(counts["extraRows"], 3)
+        self.assertEqual(counts["repeatCells"], 2)
+        self.assertEqual(counts["conflicts"], 1)
+        self.assertEqual(counts["conflictFree"], 2)
+        self.assertEqual(counts, repeated_pairs(reversed(rows), lambda: None))
+
     def test_scale_and_swaps(self):
         r = np.random.default_rng(2461)
         x = r.normal(size=(240, 5))

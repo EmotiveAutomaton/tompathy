@@ -253,7 +253,35 @@ def portions(record):
     assert isinstance(parts, list) and len(parts) >= 2
     order = [m["shard_id"] for m in parts]
     assert len(set(order)) == len(order)
-    return key, tuple(canonical(m["shard"]) for m in parts)
+    # Blank document slots remain in position. Never slide a later hint into turn 1.
+    values = []
+    for part in parts:
+        text = part["shard"]
+        if type(text) is not str:
+            raise ValueError("unexpected shard representation")
+        values.append(canonical(text) if text.strip() else None)
+    return key, tuple(values)
+
+
+def prefix_audit(data):
+    n = sum(len(parts) for _, parts in data)
+    out = {
+        "tasks": len(data),
+        "shards": n,
+        "groups": len({k for k, _ in data}),
+        "blindFirst": digest([(k, z[0]) for k, z in data]),
+        "blankSlots": sum(x is None for _, z in data for x in z),
+        "blankFirst": sum(z[0] is None for _, z in data),
+        "allBlank": sum(not any(z) for _, z in data),
+        "textTasks": sum(all(z) for _, z in data),
+    }
+    out["eligible"] = (
+        out["tasks"] == out["groups"] == 627
+        and n == 3742
+        and out["blankFirst"] == out["allBlank"] == 0
+        and out["textTasks"] == out["tasks"]
+    )
+    return out
 
 
 def bind(plan, check):
@@ -265,13 +293,7 @@ def bind(plan, check):
     f = staged("B3", proof["B3"])["raw/lost_in_conversation.json"]
     rows = json.loads(Path(f).read_bytes())
     data = [portions(r) for r in rows]
-    b3 = {
-        "tasks": len(data),
-        "shards": sum(len(z) for k, z in data),
-        "groups": len({k for k, _ in data}),
-        "blindFirst": digest([(k, z[0]) for k, z in data]),
-    }
-    b3["eligible"] = b3["tasks"] == b3["groups"] == 627 and b3["shards"] == 3742
+    b3 = prefix_audit(data)
     return {
         "quest": b4,
         "survey": b1,
