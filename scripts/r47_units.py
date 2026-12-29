@@ -2,6 +2,10 @@
 
 
 def compute(w, root, name, check):
+    if name == "TP275-panels":
+        from r47_multi import run as multi
+
+        return multi(root, check)
     if name in {"TP277-ext-edge", "TP276-ext-shock"}:
         from r47_edge import run as followup
 

@@ -74,6 +74,11 @@ def run(block, units):
         )
         plan["supplement"] = digest
         additions.add("TP277-ext-edge")
+    if "TP275-panels" in units:
+        assert units == ["TP275-panels"]
+        plan["panelProtocol"] = lane.pin(public / "PANEL_W.md")
+        plan["panelControl"] = lane.pin(public / "results/TP275-cal.json")
+        plan["panelSource"] = lane.pin(root / "results/TP275-bind.json")
     control = lane.read(root / "continuation.json")["gearControl"]
     assert control["workstation"] == control["spark"] == 2 and control["ownerReserved"]
     plan["gearControl"] = control
@@ -85,7 +90,15 @@ def run(block, units):
     )
     for name in units:
         assert (name in reg["units"] or name in additions) and name.startswith(
-            ("TP275-bind", "TP275-opt-dices990", "TP277-", "TP278-", "TP280-", "TP276-")
+            (
+                "TP275-bind",
+                "TP275-panels",
+                "TP275-opt-dices990",
+                "TP277-",
+                "TP278-",
+                "TP280-",
+                "TP276-",
+            )
         )
         assert not (root / "results" / (name + ".json")).exists()
     snap = out / "snapshot"
