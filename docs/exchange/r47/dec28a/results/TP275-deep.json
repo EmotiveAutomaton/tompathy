@@ -1,0 +1,117 @@
+{
+  "unit": "TP275-deep",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b05",
+  "queuePin": "6759c927171202be2dd794882b5b4620296b544385389c0db0fb8f2d0f4872eb",
+  "sourceReceiptPin": "679f89f9723643149fa0e2620943433420fc976303c8e3cce3fc96279e7b568f",
+  "seconds": 49.050214767456055,
+  "aggregate": {
+    "parent": "474bf6ab3f32dba2910246eab87d4805c187b04327877caf718725bab4748ff3",
+    "passed": true,
+    "perWorld": 1000,
+    "primary": false,
+    "source": "4f40954212d16482c267d06f9ddec2582c1e685a6dee7e7255d02d7b9f6f0220",
+    "worlds": {
+      "fifteen": {
+        "changed": 0,
+        "changedMembers": 0,
+        "hijack": 0,
+        "loudHijack": 0,
+        "modeDelta": 0.0,
+        "modes": 1550,
+        "pin": "25fe4d29162eec3f995d4307590efbd53fd163f8019e83d3e0abada0222db0b8",
+        "retained": 97073,
+        "retainedNoise": 79
+      },
+      "minority": {
+        "breach": 1000,
+        "compromise": 1000,
+        "modes": 2313,
+        "pin": "f25df1a6698228ca750413e639063f1afa2828e237380e501392c81ded672fb1",
+        "recovered": 1000,
+        "retained": 103106
+      },
+      "scalar": {
+        "gain": -0.7890089119494151,
+        "modes": 1533,
+        "pin": "ae3f1cb5ad3e93eeaddccfc7491138a1b13a6de79c1ec58d9995eabf524538c3",
+        "retained": 87287,
+        "win": 49
+      },
+      "ten": {
+        "changed": 0,
+        "changedMembers": 0,
+        "hijack": 0,
+        "loudHijack": 0,
+        "modeDelta": 0.0,
+        "modes": 1506,
+        "pin": "7c87d863650194f7879e5ee7a308a5e0d3d4a2225d6d1a5af85854fcce8c731d",
+        "retained": 103044,
+        "retainedNoise": 51
+      }
+    }
+  },
+  "sheet": {
+    "question": "Does the minority recovery repeat on 800 fresh panels?",
+    "prediction": "Preserve the planted minority, with few spurious wins when everyone shares one preference.",
+    "source": "Constructed groups of 114 judges. We kept all 800 original panels and added 3,200 new panels in four conditions.",
+    "size": "Each of the four conditions uses 1,000 panels. Both the original files and the operator matched their frozen hashes.",
+    "gate": "Use the original rates. At most 50 false wins, at least 925 recoveries, at least 900 compromises and at most 30 reversals per random mixture.",
+    "headline": "The method found the minority on all 1,000 panels. It also claimed 49 wins in 1,000 panels with no second preference, just below the limit of 50.",
+    "columns": [
+      "Event",
+      "Original 200",
+      "Next 800",
+      "All 1,000"
+    ],
+    "rows": [
+      [
+        "False win",
+        7,
+        42,
+        49
+      ],
+      [
+        "Recovered minority",
+        200,
+        800,
+        1000
+      ],
+      [
+        "Met both floors",
+        200,
+        800,
+        1000
+      ],
+      [
+        "Pooled floor breach",
+        200,
+        800,
+        1000
+      ],
+      [
+        "Random reversal, 11 judges",
+        0,
+        0,
+        0
+      ],
+      [
+        "Random reversal, 17 judges",
+        0,
+        0,
+        0
+      ]
+    ],
+    "prior": "Among the new panels alone, the false-win rate was 5.25%. The combined 4.9% is close to the threshold. A favorable point estimate alone is weak evidence.",
+    "decision": "The expanded simulation passes the registered rates. Keep the original result separate. No synthesis or personal prediction follows.",
+    "limit": "Nine judges consistently valued a different attribute. They are a constructed group with extensive repeated observations. The comparison cannot establish that real users form such groups.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

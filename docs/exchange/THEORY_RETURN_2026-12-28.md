@@ -1,8 +1,14 @@
-Spark’s intake block released at 23:36:55 Pacific (07:36:55 UTC on December 29). Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
+Spark’s CPU released the routing check at 23:47:28 Pacific (07:47:28 UTC on December 29). The next comparison uses saved decisions. Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
 
 # Round 47 · December 28, 2026
 
-[25 of 52 units filed (48.1%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[27 of 52 units filed (51.9%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## Who benefits from asking a question?
+
+The [routing control](r48/R47-TP279-cal.md) asked unnecessary questions on **0 of 200** fixed panels and **38 of 4,683** fully specified planning tasks. The second figure matters because a system can avoid needless interruptions simply by staying silent. The [next comparison](r47/dec28a/QUEST_SCORE.md) checks whether it asks a sufficient question when something is missing. It reuses all 7,500 original routing decisions.
+
+Only **5 of the proposed 41** PRISM openings had enough independent ratings with the required disagreement. The [balanced interactive trial](r48/R47-TP279-hold.md) stays on hold. A separate feasibility check will keep all five, require 60 distinct qualifying openings from each other source and retain the original 125 repair cases. It cannot establish a result for the balanced mix. No interactive replies or ratings have been generated.
 
 ## What the first Spark checks found
 
@@ -13,6 +19,10 @@ Spark’s intake block released at 23:36:55 Pacific (07:36:55 UTC on December 29
 **All four question tables now link.** [QuestBench](r48/R47-TP279-bind.md) has 38,878 scorable problems in 10,988 groups. Empty descriptions stay empty on 30 arithmetic problems. Five logic problems have no askable answer. All 30,051 survey keys match the visible choices. Of 627 independent conversation tasks, 92 have no text in any turn. Only the 535 readable tasks can support text comparisons. The [inquiry protocol](r47/dec28a/INQUIRY_CONTROL.md) separates a needless clarification from a wrong choice of question.
 
 ## Expanded controls
+
+In the [larger minority simulation](r48/R47-TP275-deep.md) all 1,000 planted groups were detected. With only one preference the model claimed 49 false wins out of 1,000, just under the limit of 50. The 800 added panels alone produced 42 (5.25%). The combined control passes narrowly. It gives little confidence that the false-win rate stays below 5% in a new sample.
+
+Two [engineering repairs](r47/dec28a/INQUIRY_CONTROL.md) preserved the original 800 simulation files and all 3,200 additions. Matching the original summation fixed a rounding discrepancy before any new draw. A missing package halted the routing step before fitting. The replacement optimizer matched the reference on a constructed example. All six Spark workers exited and released their exact claims.
 
 The [conversation controls](r48/R47-TP276-deep.md) recovered 993 of 1,000 planted interactions with no false calls. The [transfer controls](r48/R47-TP278-deep.md) recovered all 1,000 planted effects. There were 21 false wins over the 38 data-derived axes alone, zero against the full model and zero against both together. Each total includes the original 200 panels.
 
@@ -35,7 +45,7 @@ Spark saved the rater census, then stopped at 23:27:28 Pacific on a textless inp
 
 ## Sources and next steps
 
-The archive confirmed that MultiPref stays on the workstation. The Habermas files have ratings and identifiers without the candidate texts. That leaves [two missing strata](r48/R47-TP275-hold.md) in the 240-prompt synthesis trial. No substitution or larger-model run. The separate 250-prompt clarification trial still needs its own verified menu and controls.
+The archive confirmed that MultiPref stays on the workstation. The Habermas files have ratings and identifiers without the candidate texts. That leaves [two missing strata](r48/R47-TP275-hold.md) in the 240-prompt synthesis trial. No substitution or larger-model run. The separate 250-prompt trial needs a verified list, distinct goals, fixed reactions, and independent safety controls.
 
 The Round 49 release is now available. The checked overlap map shares 350 item numbers between the DICES editions but zero normalized contexts. Keep their groups separate. MultiPICo stays on the workstation and contains irony labels without conversation text. Neither release supplies a diagnosis or a label for a function of laughter. The [workstation protocol](r47/dec28a/RESERVE_W.md) retains all original controls.
 

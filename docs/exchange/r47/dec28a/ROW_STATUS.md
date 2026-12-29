@@ -1,6 +1,6 @@
 # Round 47 · filing ledger
 
-**25 of 52 units filed (48.1%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**27 of 52 units filed (51.9%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | TP275-empirical | B | Binding and required calibration |
 | TP275-synthesis | B | Held · MultiPref has no host transfer and the Habermas tables lack drafts |
 | TP275-test | B + W aggregates | Complete endpoints and joint Holm |
-| TP275-deep | B | [Frozen prefix](INQUIRY_CONTROL.md) · 800 fresh panels per world eligible |
+| TP275-deep | B | [1,000/1,000 recoveries](../../r48/R47-TP275-deep.md) · 49 false wins in 1,000 control panels |
 | TP275-gpu-scale | B | Held · no positive parent |
 | TP275-ext-scale | B | [No change in 400 paired tests](../../r48/R47-TP275-ext-scale.md) · signs fix scale |
 | TP275-opt-dices990 | W | Filed locally · anonymous projection, separate edition |
@@ -43,10 +43,10 @@
 | TP278-7encoder-transfer | W | Tier 3 · cache and parent dispositions |
 | TP278-ext-angle | W | Tier 4 · parent observations |
 | TP279-bind | B | [38,878 scorable problems](../../r48/R47-TP279-bind.md) · 535 of 627 separate conversation tasks have text |
-| TP279-cal | B | [Direct-action and interaction controls](INQUIRY_CONTROL.md) ready. Live order bias and header compliance need a qualifying roster |
-| TP279-quest | B | Binding and required calibration |
+| TP279-cal | B | [0/200 direct panels and 38/4,683 unnecessary questions](../../r48/R47-TP279-cal.md) · live compliance and order bias still unmeasured |
+| TP279-quest | B | [Independent comparison ready](QUEST_SCORE.md) · preserve the 7,500 held-out routing decisions |
 | TP279-blind | B | Binding and required calibration |
-| TP279-arena | B | Eligible prompts, Q106 and G87 |
+| TP279-arena | B | [Balanced roster held](../../r48/R47-TP279-hold.md) · only 5 of 41 PRISM places supported. Separate feasibility checks precede Q106 and G87 |
 | TP279-test | B + W aggregates | Complete endpoints and joint Holm |
 | TP279-deep | B | Tier 1 · initial calibration pass |
 | TP279-gpu-scale | B | Tier 2 · calibrated positive primary and GPU instruct only |

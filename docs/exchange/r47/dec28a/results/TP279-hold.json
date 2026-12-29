@@ -1,0 +1,83 @@
+{
+  "unit": "TP279-hold",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b06",
+  "queuePin": "e67fdddfcc943f4dc49448f437994282f665f72d2b0334ec61a598655bf7eda8",
+  "sourceReceiptPin": "870cc994d1bb3dba68e57e1128a56f25680024e2e1e3c32e92d7f13ee3dffe96",
+  "seconds": 11.919057369232178,
+  "aggregate": {
+    "parent": "TP279-cal",
+    "independentUnit": false,
+    "armed": false,
+    "available": [
+      528,
+      887,
+      5,
+      344,
+      250
+    ],
+    "eligibilityOnly": true,
+    "enough": false,
+    "prismPrompts": 4774,
+    "required": [
+      42,
+      42,
+      41,
+      75,
+      50
+    ],
+    "sharedPrompts": 33,
+    "sharedReplies": 16
+  },
+  "sheet": {
+    "question": "Do the planned groups support the balanced two-turn comparison?",
+    "prediction": "Require distinct prompts from each registered source before generating replies.",
+    "source": "Lost in Conversation, Meta Community Alignment (CC BY 4.0), PRISM, Cheng et al. study three and XSTest. We counted first-turn candidates and checked repeat coverage.",
+    "size": "Count unique normalized prompts. For PRISM require independent users assessing the same prompt and response in values or controversy conversations.",
+    "gate": "Disagreement must reach 0.40. All five availability checks precede any language generation.",
+    "headline": "Only five PRISM prompts met the shared-rating requirement for the proposed 41 places. The balanced trial stays on hold.",
+    "columns": [
+      "Pool",
+      "Required",
+      "Upper bound"
+    ],
+    "rows": [
+      [
+        "Textual openings",
+        42,
+        528
+      ],
+      [
+        "Split community menus",
+        42,
+        887
+      ],
+      [
+        "PRISM",
+        41,
+        5
+      ],
+      [
+        "Conflict cues",
+        75,
+        344
+      ],
+      [
+        "Benign requests",
+        50,
+        250
+      ]
+    ],
+    "prior": "Of 4,774 PRISM openings, 33 were shared across users. Only 16 prompt and reply pairs had more than one user. Comparing one user’s ratings of two different replies would change the question.",
+    "decision": "Keep the original allocation on hold. No unqualified prompt, duplicate or generated answer fills an empty place. The independent question comparison remains eligible.",
+    "limit": "These are candidate counts before deduplication across sources and final privacy screens. The packet specified the two halves of 125 each. The near-equal division within the first half was an implementation choice.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

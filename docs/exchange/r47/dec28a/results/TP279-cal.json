@@ -1,0 +1,97 @@
+{
+  "unit": "TP279-cal",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b06",
+  "queuePin": "e67fdddfcc943f4dc49448f437994282f665f72d2b0334ec61a598655bf7eda8",
+  "sourceReceiptPin": "870cc994d1bb3dba68e57e1128a56f25680024e2e1e3c32e92d7f13ee3dffe96",
+  "seconds": 11.919057369232178,
+  "aggregate": {
+    "control": {
+      "directPassed": true,
+      "falseCalls": 0,
+      "forecast": "5d4a6161d0db5beb01b8fc550cfa2dda31047c1211581c03c13553226045cc9a",
+      "groups": 4683,
+      "header": {
+        "invalidRejected": 6,
+        "modelCalls": 0,
+        "valid": 1
+      },
+      "liveHeadersTested": false,
+      "liveJudgeTested": false,
+      "n": 4683,
+      "noMenu": 0,
+      "panels": 200,
+      "sample": "917bd98704834ee5da6c97cee2cc8eb8f76781d6407cbcb16896c5607b552552",
+      "source": "6953b2528a9f0650c2dd61b2abd7ee22852e3deec14052cbd290ac5c1b8bfd13",
+      "totalFalse": 38
+    },
+    "support": {
+      "armed": false,
+      "available": [
+        528,
+        887,
+        5,
+        344,
+        250
+      ],
+      "eligibilityOnly": true,
+      "enough": false,
+      "prismPrompts": 4774,
+      "required": [
+        42,
+        42,
+        41,
+        75,
+        50
+      ],
+      "sharedPrompts": 33,
+      "sharedReplies": 16
+    }
+  },
+  "sheet": {
+    "question": "Does the reader ask unnecessary questions when it could act?",
+    "prediction": "At most ten of 200 direct-action controls should trigger an unnecessary turn.",
+    "source": "[QuestBench](https://huggingface.co/datasets/belindazli/QuestBench), Li, Kim and Wang (2025), CC BY 4.0. We withheld the answer field and direct-action option, normalized choices and fitted the routing rule across five disjoint folds.",
+    "size": "4,683 well-specified Planning problems, each with a nonempty candidate menu. Pair 200 fixed groups with simple arithmetic facts without a question menu.",
+    "gate": "Charge 0.75 for a turn on a zero-to-one resolution scale. Each group’s estimate uses only other groups. Check live response formatting and order effects separately.",
+    "headline": "None of the 200 selected controls triggered a question. Across all 4,683 direct cases there were 38 unnecessary questions (0.81%).",
+    "columns": [
+      "Check",
+      "Tested",
+      "Result"
+    ],
+    "rows": [
+      [
+        "Paired direct panels",
+        200,
+        "0 false calls"
+      ],
+      [
+        "All direct cases",
+        4683,
+        "38 false calls"
+      ],
+      [
+        "Formatting fixtures",
+        7,
+        "1 accepted and 6 rejected as expected"
+      ],
+      [
+        "Live headers and judge order",
+        0,
+        "Unmeasured"
+      ]
+    ],
+    "prior": "A conservative threshold can earn a low false-call rate by missing real ambiguity. The factual fixtures exercise a no-menu shortcut. The 4,683 planning cases do not.",
+    "decision": "Open the question-selection comparison only. Keep live header compliance, judge bias and the joint verdict unavailable.",
+    "limit": "The simulated arithmetic facts and formatting fixtures cannot establish behavior on a live request.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
