@@ -7,6 +7,11 @@ import r47_consistency as original
 import word_table_lane as lane
 
 
+def totals(rows, acc):
+    # Match the parent operator's built-in sum, including Python 3.12 float handling.
+    return {"pin": acc.hexdigest(), **{k: sum(z[k] for z in rows) for k in rows[0]}}
+
+
 def expand(root, plan, check):
     src = root / "dec28a-b03"
     prev = src / "components/TP275-cal.json"
@@ -23,7 +28,7 @@ def expand(root, plan, check):
     stats = {}
     for world in ("scalar", "ten", "fifteen", "minority"):
         acc = hashlib.sha256()
-        totals = {}
+        rows = []
         for i in range(1000):
             if i % 10 == 0:
                 check()
@@ -41,16 +46,15 @@ def expand(root, plan, check):
             z = lane.read(f)
             assert z["code"] == code and z["world"] == world and z["i"] == i
             acc.update(lane.pin(f).encode())
-            for name, x in z["row"].items():
-                totals[name] = totals.get(name, 0) + x
+            rows.append(z["row"])
             if i == 199:
-                assert {**totals, "pin": acc.hexdigest()} == verified["worlds"][world]
+                assert totals(rows, acc) == verified["worlds"][world]
             if i % 50 == 49:
                 lane.write(
                     root / plan["block"] / "progress.json",
                     {"unit": "TP275-deep", "world": world, "count": i + 1},
                 )
-        stats[world] = {**totals, "pin": acc.hexdigest()}
+        stats[world] = totals(rows, acc)
     m = stats["minority"]
     ok = (
         stats["scalar"]["win"] <= 50

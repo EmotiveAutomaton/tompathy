@@ -7,6 +7,18 @@ import r47_consistency as c
 
 
 class Profiles(unittest.TestCase):
+    def test_prefix_uses_original_float_reduction(self):
+        import hashlib
+
+        from r47_rater_deep import totals
+
+        rows = [{"gain": x, "win": x > 0} for x in [1e16, 1.0, -1e16]]
+        acc = hashlib.sha256(b"original")
+        self.assertEqual(
+            totals(rows, acc),
+            {"pin": acc.hexdigest(), "gain": sum(x["gain"] for x in rows), "win": 2},
+        )
+
     def test_repeat_units_and_disagreement(self):
         from r47_open import repeated_pairs
 

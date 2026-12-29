@@ -19,3 +19,5 @@ For the branched answer require five nonempty structured fields, two different g
 ## TP275 Tier 1
 
 The first 200 panels per world passed the constructed control. Keep their full hashes and original operator. Append indices 200–999, with the same four worlds and thresholds expressed as rates. This is a precision check only. It cannot change the roster hold or authorize model synthesis.
+
+The first extension attempt stopped before adding a draw. On Python 3.12.3, repeated addition differed from the original built-in sum by −5.55 × 10⁻¹⁷ on the first 200 gain values. The original sum and file hashes matched exactly. The repair uses the original summation procedure on both portions and retains exact equality. All 800 original files remain unchanged. No forecast had started.
