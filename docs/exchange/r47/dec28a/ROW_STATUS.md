@@ -1,6 +1,6 @@
 # Round 47 · filing ledger
 
-**34 of 54 units filed (63.0%).** The [state-count check](EDGE_ADDENDUM.md), [nearby-choice check](NEAR_ADDENDUM.md) and [answer-frequency check](SLOT_ADDENDUM.md) add three units to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**35 of 54 units filed (64.8%).** The [state-count check](EDGE_ADDENDUM.md), [nearby-choice check](NEAR_ADDENDUM.md) and [answer-frequency check](SLOT_ADDENDUM.md) add three units to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
@@ -18,9 +18,9 @@
 | TP275-opt-dices990 | W | Filed locally · anonymous projection, separate edition |
 | TP276-bind | W + B | Filed locally · 133 AnnoMI transcripts plus workstation game panels. No independent anchor verdict |
 | TP276-cal | W | [197/200 recovered, zero calls on both controls](../../r48/R47-TP276-cal.md) |
-| TP276-anchors | W + B | [Initial checks](ANCHOR_B.md) verified. [Task checks](TASK_CHECKS.md) in progress |
+| TP276-anchors | W + B | [Filed](../../r48/R47-TP276-anchors.md) · sign reversed within Lost. Workstation checks remain local |
 | TP276-rooms-w | W | Filed locally · all five comparisons and exact-length sensitivity verified |
-| TP276-rooms-b | B | [AnnoMI and Cheng inputs](ROOM_INPUTS.md) verified. Community paths, grouping and matched comparisons remain open |
+| TP276-rooms-b | B | [Community inputs](COMMUNITY_INPUTS.md) running. [AnnoMI and Cheng inputs](ROOM_INPUTS.md) verified. Matched comparisons remain open |
 | TP276-test | B + W aggregates | [Held](../../r48/R47-TP276-hold.md) · standing and voluntary exit lack support. At most three checks can pass and four are required |
 | TP276-deep | W | [993/1,000 recoveries](../../r48/R47-TP276-deep.md) |
 | TP276-ext-shock | W | Filed locally · response sensitivity to emphatic openings, saved predictions only |

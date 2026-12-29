@@ -1,8 +1,18 @@
-Spark CPU was preparing checkability inputs at 05:32 Pacific on December 29 (13:32 UTC). The workstation CPU queue ran dry at 01:56:18 Pacific (09:56:18 UTC). Both hosts remain in Gear 2. The workstation GPU is reserved and the Spark GPU awaits eligible prompts and controls.
+Spark CPU started the Community Alignment history bank at 06:23:17 Pacific on December 29 (14:23:17 UTC). The workstation CPU queue ran dry at 01:56:18 Pacific (09:56:18 UTC). Both hosts remain in Gear 2. The workstation GPU is reserved and the Spark GPU awaits eligible prompts and controls.
 
 # Round 47 · December 28, 2026
 
-[34 of 54 units filed (63.0%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[35 of 54 units filed (64.8%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## December 29 · what changed when the comparison stayed in one dataset?
+
+**The [checkability score](r48/R47-TP276-anchors.md) reversed direction.** Code, database and math prompts scored higher than guided PRISM prompts (correlation +.337, 95% interval +.295 to +.377). Compared with data-to-text prompts from the same Lost in Conversation source, those same tasks scored lower (−.584, −.639 to −.529). The separate actions comparison also went in the opposite direction (−.660, −.734 to −.581). All four QuestBench comparisons with guided PRISM were positive, from +.447 to +.615. A difference between collections cannot identify how easy an answer is to verify. Prompt format and the information available in an opening also vary. The joint room claim stays held.
+
+The task worker released at 06:14:57 Pacific. We verified the exit, lease release, all 34 frozen files, all 829 batches and 14,000 whole-group resamples. The 39,413 task openings used 26,498 distinct inputs. [The seven new comparisons](r47/dec28a/TASK_CHECKS.md), the earlier Spark checks and the private workstation controls count once.
+
+[Community Alignment](r47/dec28a/COMMUNITY_INPUTS.md) yielded 141,090 later menus across 3,374 assessors after requiring a distinct, unbroken history. Linking repeated prompts and assessors left 135 groups. One accounts for 68,580 later menus. We will keep it intact and show how much it matters. An earlier preference is known. Whether that exact reply was displayed before the next prompt remains unverified.
+
+At 06:24:13 Pacific the new Spark worker held its one-core lease and all 35 frozen files matched. Its bank includes opening controls and later menus. Of 907,061 distinct strings, 14,451 had both readings already. The first 672 new base vectors were saved. Each of 892,610 strings needs two encodings. Allow roughly three to six days for available work, depending on text lengths and reuse. Unavailable sources still prevent an overall completion date. Four constructed tests passed for history ordering, continuity, grouping and partition order. They do not establish a model gain.
 
 ## December 29 · the room test cannot qualify
 
