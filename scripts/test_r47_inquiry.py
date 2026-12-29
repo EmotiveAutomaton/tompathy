@@ -67,6 +67,12 @@ class Tests(unittest.TestCase):
         a = q.visible("GSM-Q", p)
         self.assertEqual(a.definitions, (("X", "distance"),))
         self.assertEqual(q.key("GSM-Q", p, a)[0], ("X",))
+        blank = dict(p, Variables='{"X":" "}')
+        self.assertEqual(q.visible("GSM-Q", blank).definitions, (("X", ""),))
+        self.assertEqual(
+            q.visible("GSM-Q", blank),
+            q.visible("GSM-Q", dict(blank, **{"GT Question": "unused"})),
+        )
         g = q.Joined()
         for c, t in (("a", "first"), ("a", "next"), ("b", "next"), ("c", "test")):
             g.link("GSME-Q", dict(p, CSP=c, **{"Full Problem": t}), a)

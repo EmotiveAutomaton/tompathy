@@ -93,7 +93,14 @@ def run(root, block):
             with lane.core.Guard(out, 0, deadline=float("inf")) as thermal:
                 for unit in plan["units"]:
                     controls.check()
-                    dest = root / "results" / (unit + ".json")
+                    if plan.get("component"):
+                        require(
+                            plan["component"] == "pre-score-audit", "component binding"
+                        )
+                        dest = out / "components" / (unit + ".json")
+                        dest.parent.mkdir(exist_ok=True)
+                    else:
+                        dest = root / "results" / (unit + ".json")
                     require(not dest.exists(), "Completed unit")
                     begin = time.time()
                     lane.write(
@@ -107,6 +114,9 @@ def run(root, block):
                     )
                     import r47_open
 
+                    for name, pin in plan.get("parents", {}).items():
+                        require(name in registered["units"], "unregistered dependency")
+                        rapid_gpu.require_pin(root / "results" / (name + ".json"), pin)
                     res = r47_open.compute(root, plan, unit, controls.check)
                     controls.check()
                     lane.write(

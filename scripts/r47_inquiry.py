@@ -61,7 +61,13 @@ def visible(name, p):
         if not isinstance(v, dict) or any(not isinstance(t, str) for t in v.values()):
             raise ValueError("missing symbol descriptions")
         context = (canonical(p["Rewritten Problem"]),)
-        defs = tuple(sorted((canonical(k), canonical(t)) for k, t in v.items()))
+        # The symbol still exists when the provider left the gloss empty.
+        # Preserve that empty string and never infer it from a solution field.
+        defs = tuple(
+            sorted(
+                (canonical(k), canonical(t) if t.strip() else "") for k, t in v.items()
+            )
+        )
         raw = literal(p["Possible Questions"])
     else:
         fields = {
@@ -128,6 +134,9 @@ def quest(files, check):
                 assert None not in p
                 try:
                     q = visible(name, p)
+                    summary["missingGloss"] += any(
+                        not gloss for _, gloss in q.definitions
+                    )
                     if (
                         name == "GSM-Q"
                         and p["Rewritten Problem Answer"].strip() != "Unclear"

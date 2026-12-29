@@ -82,6 +82,7 @@ def repeated_pairs(rows, check):
     judges = set()
     bank = hashlib.sha256()
     for k, menu in sorted(cells.items()):
+        n["allRepeatedCells"] += sum(len(v) > 1 for v in menu.values())
         if len(menu) < 2:
             continue
         keypress(bank, [k, sorted(menu)])
@@ -230,6 +231,10 @@ def links(files, check):
 
 
 def compute(root, plan, unit, check):
+    if plan.get("component") == "pre-score-audit":
+        from r47_supplement import compute as supplemental
+
+        return supplemental(root, plan, unit, check)
     if unit == "TP275-cal":
         import word_table_lane as lane
         from r47_consistency import run as consistency

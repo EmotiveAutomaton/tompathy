@@ -137,12 +137,16 @@ def simulate(i, world):
     else:
         bad = order >= n - noise
         loud = y * np.where(bad, 10, 1)[:, None, None]
-        louder = fit(x, loud)[0]
+        louder, amplified, _, _, _ = fit(x, loud)
         summary.update(
             hijack=select(dirs) != 0,
             loudHijack=select(louder) != 0,
             changed=select(louder) != select(dirs),
             retainedNoise=int(sum((cluster >= 0) & bad)),
+            changedMembers=int(np.sum(cluster != amplified)),
+            modeDelta=float(np.max(np.abs(dirs - louder)))
+            if dirs.shape == louder.shape
+            else 2.0,
         )
     return summary
 
@@ -152,6 +156,12 @@ def run(root, check, audit=None):
     binding = lane.read(parent)["result"]
     if not binding["matches"] and not (audit and audit["matches"]):
         return {"held": "one or more source counts differ", "source": lane.pin(parent)}
+    return simulation_bank(root, check)
+
+
+def simulation_bank(root, check):
+    """Constructed controls only. No human forecasts and no census override."""
+    parent = root / "results/TP275-bind.json"
     folder = root / "rater-controls"
     folder.mkdir(exist_ok=True)
     out = {}
