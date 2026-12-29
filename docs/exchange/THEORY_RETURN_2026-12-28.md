@@ -1,8 +1,16 @@
-Spark’s CPU released the routing check at 23:47:28 Pacific (07:47:28 UTC on December 29). The next comparison uses saved decisions. Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
+Spark’s question comparison released at 23:55:11 Pacific on December 28 (07:55:11 UTC on December 29). Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
 
 # Round 47 · December 28, 2026
 
-[27 of 52 units filed (51.9%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[28 of 52 units filed (53.8%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## Which clarifications would resolve the problem?
+
+Across 34,195 problems that needed a question, the [selector](r48/R47-TP279-quest.md) chose a sufficient one **70.46%** of the time. Matching words scored **62.76%**. The gain was 7.70 percentage points with a 95% interval of 6.07 to 9.32 points. Three tables always need a question, so the pooled 99.30% routing accuracy gives an inflated impression of the ability to know when to ask.
+
+Only the planning table mixes complete and incomplete problems. On those 7,500 tasks the system chose correctly between asking and acting **96.36%** of the time. It missed 235 needed questions and asked 38 unnecessary ones. Logic was harder. Only 25.59% of the chosen answers were sufficient there. These results concern fixed alternatives. They do not establish that a two-turn conversation would go better.
+
+All four saved files, 38,878 decisions, 10,988 groups and the original planning forecasts passed an independent check. The [next audit](r47/dec28a/QUESTION_AUDIT.md) examines the later 800 controls, textual hints in conversations and input availability for the alternative interactive design.
 
 ## Who benefits from asking a question?
 

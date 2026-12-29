@@ -40,6 +40,10 @@ def compute(root, plan, unit, check):
     def prior(u):
         return lane.read(root / "results" / (u + ".json"))["result"]
 
+    if unit == "TP279-deep":
+        from r47_inquiry_deep import run
+
+        return run(root, plan, check)
     if unit == "TP279-quest":
         from r47_questions import run
 
