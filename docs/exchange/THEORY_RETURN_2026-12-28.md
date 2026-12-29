@@ -1,8 +1,14 @@
-Spark CPU started the blind survey at 00:06:03 Pacific on December 29 (08:06:03 UTC). Workstation CPU work ran out at 21:44:12 Pacific on December 28 (05:44:12 UTC on December 29) pending Spark inputs. The workstation GPU remains reserved. The Spark GPU awaits verified prompts and controls. Both machines are in Gear 2.
+Spark CPU released at 01:38:15 Pacific on December 29 (09:38:15 UTC). Workstation CPU work ran out at 21:44:12 Pacific on December 28 (05:44:12 UTC on December 29). The workstation GPU stays reserved. The Spark GPU awaits verified prompts and controls. Both machines are in Gear 2.
 
 # Round 47 · December 28, 2026
 
-[29 of 52 units filed (55.8%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[30 of 52 units filed (57.7%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## December 29 · the full model identified more replies that differed from the speaker
+
+On [30,051 survey questions](r48/R47-TP279-blind.md), Glass38 chose a nonmatching reply 58.04% of the time. The model with all 384 features reached 64.31%. The difference was −6.27 percentage points (95% interval −10.38 to −2.66, resampling 132 question groups). Uniform choice reached 54.45% and choosing the least similar answer reached 62.61%. All three surveys favored the full model on the point estimate. The politics interval included zero. A reply can disagree and still be wrong.
+
+The Spark process exited and released its exact CPU lease. The first independent check stopped on an unused SciPy import. We isolated the two unchanged verification routines, compared them to their frozen source and verified both encoder passes, all 1,858 batches, the blinded menus, grouped folds, held predictions and 2,000 resamples per comparison. No inference was repeated. The two-turn and safety comparisons remain separate. Allow roughly one to two days for feasible work. Missing texts and unsuccessful controls leave the overall end date open.
 
 ## December 29 · fewer interruptions, with a trade-off
 
@@ -12,9 +18,9 @@ In a separate exploratory test, the system tried to anticipate the kind of clue 
 
 The candidate screen found 250 distinct openings in the [unequal design](r47/dec28a/QUEST_SCORE.md), including all five qualifying PRISM openings. The original balanced design remains infeasible. There are 200 separate potential safety controls. The screening pass neither verified two distinct goals per prompt nor evaluated model safety. No interactive generation has begun.
 
-The active [survey comparison](r47/dec28a/SURVEY.md) asks whether 38 readings of a text can distinguish options that echo the speaker from those that differ. We keep related survey items together and compare to a model using the full 384 numbers of the text representation. Disagreement alone does not establish good advice.
+The [survey comparison](r47/dec28a/SURVEY.md) asks whether 38 readings of a text can distinguish options that echo the speaker from those that differ. We keep related survey items together and compare to a model using the full 384 numbers of the text representation. Disagreement alone does not establish good advice.
 
-The Spark worker claimed the shared CPU slot at reduced scheduling priority, with one numerical thread. At 00:06:23 Pacific its 19 source files matched. It had saved the first 352 of 29,720 strings for the base encoder. The 30,051 survey items give 71,421 pairs of an opening and a choice. No survey score is claimed. Allow roughly one to two days for the remaining feasible work, depending on verification of the interactive design. Missing source material and unsuccessful controls prevent a reliable date for every unit.
+The Spark worker claimed the shared CPU slot at reduced scheduling priority, with one numerical thread. At 00:06:23 Pacific its 19 source files matched. It had saved the first 352 of 29,720 strings for the base encoder. The 30,051 survey items give 71,421 pairs of an opening and a choice. The completed comparison is above.
 
 ## Which clarifications would resolve the problem?
 

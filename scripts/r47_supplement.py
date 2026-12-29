@@ -40,6 +40,10 @@ def compute(root, plan, unit, check):
     def prior(u):
         return lane.read(root / "results" / (u + ".json"))["result"]
 
+    if unit == "TP275-panels":
+        from r47_prism import run
+
+        return run(root, plan, check)
     if unit == "TP279-blind":
         from r47_survey import run
 

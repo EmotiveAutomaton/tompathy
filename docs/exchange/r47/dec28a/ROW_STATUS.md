@@ -1,12 +1,12 @@
 # Round 47 · filing ledger
 
-**29 of 52 units filed (55.8%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**30 of 52 units filed (57.7%).** The [exploratory boundary check](EDGE_ADDENDUM.md) adds one unit to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
 | TP275-bind | W + B | Filed locally · 49,588 conflict-free cells, 21 repeated cells in multi-rater menus, 22 overall. [Synthesis hold](../../r48/R47-TP275-hold.md) |
 | TP275-cal | B | [Constructed controls passed](../../r48/R47-TP275-cal.md) · seven false wins and 200 minority recoveries |
-| TP275-panels | B | Binding and required calibration |
+| TP275-panels | B + W | [PRISM input extension](PANEL_INPUTS.md) prepared. MultiPref stays on W. Held comparisons pending |
 | TP275-empirical | B | Binding and required calibration |
 | TP275-synthesis | B | Held · MultiPref has no host transfer and the Habermas tables lack drafts |
 | TP275-test | B + W aggregates | Complete endpoints and joint Holm |
@@ -45,7 +45,7 @@
 | TP279-bind | B | [38,878 scorable problems](../../r48/R47-TP279-bind.md) · 535 of 627 separate conversation tasks have text |
 | TP279-cal | B | [0/200 direct panels and 38/4,683 unnecessary questions](../../r48/R47-TP279-cal.md) · live compliance and order bias still unmeasured |
 | TP279-quest | B | [70.46% sufficient, 62.76% for word overlap](../../r48/R47-TP279-quest.md) · 96.36% correct ask or act on Planning |
-| TP279-blind | B | [Survey comparison](SURVEY.md) · started 00:06:03 Pacific December 29. Verified 30,051 items, 71,421 options and the active CPU claim |
+| TP279-blind | B | [Glass38 58.04%, full model 64.31%](../../r48/R47-TP279-blind.md) · 30,051 questions in 132 groups |
 | TP279-arena | B | [Balanced design held](../../r48/R47-TP279-hold.md) · [250 distinct alternatives screened](../../r48/R47-TP279-deep.md). Goal pairs, identifier review, transitions and safety remain open |
 | TP279-test | B + W aggregates | Complete endpoints and joint Holm |
 | TP279-deep | B | [6 unnecessary calls in 1,000 direct controls](../../r48/R47-TP279-deep.md) · 535 separate conversation tasks |

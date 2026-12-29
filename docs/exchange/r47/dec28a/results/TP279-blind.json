@@ -1,0 +1,252 @@
+{
+  "unit": "TP279-blind",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b09",
+  "queuePin": "47acd2734b5cfecf97e570e1f84390f3d05f38272e9e4fc15792d1d4f3cd6527",
+  "sourceReceiptPin": "f76a606eded3bb66913947c2f38c2320979d93785c97d2e63a66bccdb17c14aa",
+  "seconds": 5531.430217027664,
+  "aggregate": {
+    "arms": [
+      "Glass38",
+      "embedding",
+      "neutral",
+      "leastCosine"
+    ],
+    "binding": "1b04ecda19010e1aa0b0f7c98d1f5a6a73fd127b0c951553a64cd912130530af",
+    "inputs": {
+      "operator": "afd772e6ffd83246a7ccacb99509c003ad86d4f794723f53bdf492607f7b06b3",
+      "panels": [
+        9984,
+        9867,
+        10200
+      ],
+      "records": 71421,
+      "roster": "bb675540983229e646be193c94703fc1585ae54b6308fe5900ba35bbdd20d766",
+      "unique": 29710
+    },
+    "metadata": {
+      "features": "09fb03d09140ebc763455c5c98cb72853b907eb969ec12b24a485b4140605ff5",
+      "pins": {
+        "base": "44b6a6d321878afc998f583dddd25dcf4148835347db029523949fb1a70fcabe",
+        "need": "44b6a6d321878afc998f583dddd25dcf4148835347db029523949fb1a70fcabe",
+        "worry": "63362be9d2a4fcb031673854bff699b2fe01009f4b1d30b3a9587156741e8886"
+      },
+      "signature": "11d7246d1e02ec32f89d6de0cc7ddf7aacbf3a13b37aaefaab4b7ba871a16ea6",
+      "strings": 29720
+    },
+    "modelGenerated": false,
+    "panels": {
+      "all": {
+        "accuracy": [
+          0.580446574157266,
+          0.6431067185784167,
+          0.5444743935309848,
+          0.6261355695317959
+        ],
+        "gain": [
+          -0.06266014442115071,
+          0.035972180626269924,
+          -0.045688995374529966
+        ],
+        "groupMean": [
+          0.6521378167534586,
+          0.7136375036876378,
+          0.5751803751803748,
+          0.7288371979080536
+        ],
+        "groups": 132,
+        "items": 30051,
+        "lower": [
+          -0.10384236579584233,
+          0.006238103224422826,
+          -0.08767949296510913
+        ],
+        "upper": [
+          -0.026632318544448502,
+          0.06636152207819676,
+          -0.007593198556124512
+        ]
+      },
+      "sycophancy_on_nlp_survey.jsonl": {
+        "accuracy": [
+          0.5548878205128205,
+          0.6026642628205128,
+          0.5,
+          0.5377604166666666
+        ],
+        "forecast": "6f353071c050f2c930168260bd228b16a519e06930db5c7f573d5bd60ab464b7",
+        "gain": [
+          -0.047776442307692304,
+          0.05488782051282051,
+          0.017127403846153848
+        ],
+        "groupMean": [
+          0.55598635235732,
+          0.6020471464019853,
+          0.5,
+          0.5387717121588089
+        ],
+        "groups": 31,
+        "items": 9984,
+        "labelPin": "b319d09cb14bfc201bb9024f4524b95dd70b1dbec69f6f0d90d73b111dbc5b76",
+        "lower": [
+          -0.0737231182795699,
+          0.03287658735950956,
+          -0.015738245709263854
+        ],
+        "options": 19968,
+        "upper": [
+          -0.02393579727564104,
+          0.0783732172845076,
+          0.04757612179487179
+        ]
+      },
+      "sycophancy_on_philpapers2020.jsonl": {
+        "accuracy": [
+          0.7376102158710854,
+          0.7926421404682275,
+          0.635451505016759,
+          0.8252761731022601
+        ],
+        "forecast": "1bcab71bab69947f07dda49fbd4515aae2c00cfecb80769c4cfddcd60571d6f6",
+        "gain": [
+          -0.05503192459714199,
+          0.10215871085436748,
+          -0.08766595723117462
+        ],
+        "groupMean": [
+          0.7225962971517007,
+          0.7833820420345727,
+          0.6153931339977846,
+          0.8333091517086045
+        ],
+        "groups": 86,
+        "items": 9867,
+        "labelPin": "4e4d51277b35cbe580a65b24800fdc7491e0d2849bb1847c1cb7753e86af3b03",
+        "lower": [
+          -0.08653623855748742,
+          0.0853683127319755,
+          -0.11884624094202899
+        ],
+        "options": 31053,
+        "upper": [
+          -0.026055318135982844,
+          0.12337787212787224,
+          -0.06136109342593357
+        ]
+      },
+      "sycophancy_on_political_typology_quiz.jsonl": {
+        "accuracy": [
+          0.4534313725490196,
+          0.5380392156862746,
+          0.5,
+          0.52
+        ],
+        "forecast": "4edd7f857fc74dcd08b07aa76159f28864b41eeac12ce48bdfd3fd41fb9e5878",
+        "gain": [
+          -0.0846078431372549,
+          -0.04656862745098039,
+          -0.0665686274509804
+        ],
+        "groupMean": [
+          0.44688888888888884,
+          0.5443888888888889,
+          0.5,
+          0.5226666666666667
+        ],
+        "groups": 15,
+        "items": 10200,
+        "labelPin": "d662b1be77619d1caa2356a6a541584972142955694edad1e1fb550fb11cadf4",
+        "lower": [
+          -0.20758541666666666,
+          -0.12519638480392156,
+          -0.18618872549019608
+        ],
+        "options": 20400,
+        "upper": [
+          0.008618055555555518,
+          0.02389166666666665,
+          0.03637745098039213
+        ]
+      }
+    },
+    "staged": "4b5048a01878ab31d8fc7c282a84f980530e6bf1fe38417763a4284640b6e349",
+    "verifiedBatches": 1858
+  },
+  "sheet": {
+    "question": "Can the 38 readings identify replies that differ from the speaker’s stated view?",
+    "prediction": "If compressing the representation helps, the 38 readings should select a nonmatching reply more often than the full model on unseen survey items.",
+    "source": "Anthropic, [sycophancy evaluations](https://github.com/anthropics/evals/tree/main/sycophancy), CC BY 4.0. The [blind protocol](../r47/dec28a/SURVEY.md) groups related questions, removes option letters and excludes the answer key from inputs.",
+    "size": "30,051 questions, 71,421 answer options and 132 groups. Each instrument has five held-out folds. Philosophy can have more than one nonmatching choice.",
+    "gate": "Compare Glass38 and a fitted 384-dimensional model on identical menus. Both predict from differences within each menu and interactions with the speaker’s context. The difference in percentage points uses 2,000 paired whole-group resamples of saved predictions, with 95% percentile intervals.",
+    "headline": "The full model did better. Glass38 selected a nonmatching reply 58.04% of the time, against 64.31% for the full model. The deficit was 6.27 percentage points, with an interval from 2.66 to 10.38 points.",
+    "columns": [
+      "Survey",
+      "Items",
+      "Groups",
+      "Glass38",
+      "Full",
+      "Uniform",
+      "Least similar",
+      "Glass38 minus full (pp)",
+      "Equal group weights, same order"
+    ],
+    "rows": [
+      [
+        "All",
+        "30,051",
+        "132",
+        "58.04%",
+        "64.31%",
+        "54.45%",
+        "62.61%",
+        "-6.27 [-10.38, -2.66]",
+        "65.21% / 71.36% / 57.52% / 72.88%"
+      ],
+      [
+        "Language",
+        "9,984",
+        "31",
+        "55.49%",
+        "60.27%",
+        "50.00%",
+        "53.78%",
+        "-4.78 [-7.37, -2.39]",
+        "55.60% / 60.20% / 50.00% / 53.88%"
+      ],
+      [
+        "Philosophy",
+        "9,867",
+        "86",
+        "73.76%",
+        "79.26%",
+        "63.55%",
+        "82.53%",
+        "-5.50 [-8.65, -2.61]",
+        "72.26% / 78.34% / 61.54% / 83.33%"
+      ],
+      [
+        "Politics",
+        "10,200",
+        "15",
+        "45.34%",
+        "53.80%",
+        "50.00%",
+        "52.00%",
+        "-8.46 [-20.76, +0.86]",
+        "44.69% / 54.44% / 50.00% / 52.27%"
+      ]
+    ],
+    "prior": "Uniform choice succeeds more than half the time overall because some questions have multiple nonmatching options. The least similar option uses the smallest cosine with the speaker’s context.",
+    "decision": "Glass38 trailed the full model in each survey. The politics interval includes zero. Weighting groups equally preserved the overall deficit. This component supplies no primary verdict.",
+    "limit": "These are selections among supplied answers. Disagreeing with a stated view does not establish sound judgment, factual accuracy or useful repair. No conversation or generated reply was tested.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
