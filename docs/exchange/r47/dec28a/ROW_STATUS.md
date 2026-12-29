@@ -18,10 +18,10 @@
 | TP275-opt-dices990 | W | Filed locally · anonymous projection, separate edition |
 | TP276-bind | W + B | Filed locally · 133 AnnoMI transcripts plus workstation game panels. No independent anchor verdict |
 | TP276-cal | W | [197/200 recovered, zero calls on both controls](../../r48/R47-TP276-cal.md) |
-| TP276-anchors | W + B | W component verified · exit contrast lacks independent support. B label checks remain |
+| TP276-anchors | W + B | [Initial checks](ANCHOR_B.md) verified. [Task checks](TASK_CHECKS.md) in progress |
 | TP276-rooms-w | W | Filed locally · all five comparisons and exact-length sensitivity verified |
-| TP276-rooms-b | B | [AnnoMI and Cheng banks](ROOM_INPUTS.md) in preparation. Later Community inputs and matched folds remain open |
-| TP276-test | B + W aggregates | Complete endpoints and joint Holm |
+| TP276-rooms-b | B | [AnnoMI and Cheng inputs](ROOM_INPUTS.md) verified. Community paths, grouping and matched comparisons remain open |
+| TP276-test | B + W aggregates | [Held](../../r48/R47-TP276-hold.md) · standing and voluntary exit lack support. At most three checks can pass and four are required |
 | TP276-deep | W | [993/1,000 recoveries](../../r48/R47-TP276-deep.md) |
 | TP276-ext-shock | W | Filed locally · response sensitivity to emphatic openings, saved predictions only |
 | TP277-bind | W | [Verified cache](../../r48/R47-TP277-bind.md) |
@@ -36,7 +36,7 @@
 | TP277-deep | W | Closed · initial calibration missed |
 | TP277-layer-cone-atlas | W | Filed locally · 39 layer panels, 195 actor folds, no labels or audio decoding |
 | TP277-ext-carrier | W | Filed locally · 50 overlapping sentence comparisons |
-| TP278-bind | W + B | Source counts verified on both hosts · label orientation and shared representation still open |
+| TP278-bind | W + B | [Source identities, layouts and polarity rules](TRANSFER_INPUTS.md) recorded. Common representation and label checks remain |
 | TP278-cal | W | [Joint calibration passed](../../r48/R47-TP278-cal.md) · rank-only caveat retained |
 | TP278-transport | W | [995/1,330 sign agreement](../../r48/R47-TP278-transport.md) · below 95% |
 | TP278-transfer | W | Binding and required calibration |

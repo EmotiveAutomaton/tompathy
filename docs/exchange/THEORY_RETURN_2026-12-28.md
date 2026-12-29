@@ -1,8 +1,30 @@
-Spark CPU started [AnnoMI and Cheng input preparation](r47/dec28a/ROOM_INPUTS.md) at 05:10:51 Pacific on December 29 (13:10:51 UTC). The workstation CPU queue ran dry at 01:56:18 Pacific (09:56:18 UTC). Both hosts remain in Gear 2. The workstation GPU is reserved and the Spark GPU awaits eligible prompts and controls.
+Spark CPU was preparing checkability inputs at 05:32 Pacific on December 29 (13:32 UTC). The workstation CPU queue ran dry at 01:56:18 Pacific (09:56:18 UTC). Both hosts remain in Gear 2. The workstation GPU is reserved and the Spark GPU awaits eligible prompts and controls.
 
 # Round 47 · December 28, 2026
 
 [34 of 54 units filed (63.0%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## December 29 · the room test cannot qualify
+
+**[Two of five independent checks are unavailable](r48/R47-TP276-hold.md).** Even if all three others succeeded, the joint claim needs four. The workstation lacked an independent test of voluntary exit. The Spark comparison found a difference between roles, but the standing score did not reliably distinguish advice from options within the same conversation. We keep the descriptive comparisons and leave the primary test unscored.
+
+For the [first seven checks](r47/dec28a/ANCHOR_B.md), each transcript or connected group received equal weight. Intervals use 2,000 whole-group draws. The paired difference is in raw score units. All other estimates are correlations.
+
+| Comparison | Observations | Groups | Estimate [95% interval] |
+| --- | ---: | ---: | --- |
+| AnnoMI therapist versus client | 9,699 | 133 | .062 [.029, .095] |
+| Advice versus negotiation or options | 316 | 89 | .324 [.191, .447] |
+| Advice minus options within a transcript | 116 | 21 | .0079 [−.0206, .0361] |
+| Cheng boundary cues, authority versus peer | 25 | 1 | Held. No authority group. |
+| PRISM unguided versus guided | 7,992 | 1,200 | .292 [.269, .315] |
+| Factual cues in unguided openings versus guided | 4,975 | 1,150 | .101 [.066, .134] |
+| Factual versus subjective cues within unguided | 655 | 474 | .047 [−.035, .125] |
+
+Nineteen of 8,011 PRISM openings fell outside the connected comparison. The broad contrast weakens within a single prompt type. These cues do not independently establish that an answer can be checked. The [remaining task checks](r47/dec28a/TASK_CHECKS.md) started at 05:29:51 Pacific. At 05:32 the Spark worker had saved 4,512 of 26,498 distinct inputs for 38,878 QuestBench problems and 535 Lost in Conversation openings. All 34 frozen files and its one-core lease matched. This is progress on inputs only.
+
+Spark released the input and first comparison jobs at 05:15:47 and 05:26:38 Pacific. We verified all 289 input batches, the 32 files of the comparison run, and all 12,000 resamples from the six estimable comparisons. The hold adds no separate unit. The [transfer input review](r47/dec28a/TRANSFER_INPUTS.md) distinguished the 6,369 Winning Arguments replies from the private workstation comparison. No transfer result yet.
+
+Requiring a complete history in Community Alignment leaves 82,596, 40,241 and 19,191 usable prefixes at turns two, three and four. The earlier screen checked adjacent turns only. The 710,175 distinct later strings below remain a workload estimate. Selected paths and connected groups still require verification.
 
 ## December 29 · measuring personal choices
 
