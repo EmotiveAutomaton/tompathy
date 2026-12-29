@@ -6,6 +6,7 @@ import json
 import math
 import re
 from collections import Counter, defaultdict
+from itertools import pairwise
 
 import numpy as np
 import r45_sources as src
@@ -88,20 +89,55 @@ def feature(problem):
 def act(probability, available):
     if not math.isfinite(probability) or not 0 <= probability <= 1:
         raise ValueError("invalid probability")
-    return bool(available) and probability > 0.75
+    return bool(available) and bool(probability > 0.75)
+
+
+def bag(texts, dimensions=2**15):
+    from scipy.sparse import csr_matrix
+
+    data, columns, offsets = [], [], [0]
+    for text in texts:
+        words = re.findall(r"(?u)\b\w+\b", text.lower())
+        grams = words + [a + " " + b for a, b in pairwise(words)]
+        row = Counter()
+        for gram, count in Counter(grams).items():
+            k = int.from_bytes(hashlib.sha256(gram.encode()).digest()[:8], "big")
+            row[k % dimensions] += count if k >> 63 else -count
+        norm = math.sqrt(sum(v * v for v in row.values())) or 1
+        for i, v in sorted(row.items()):
+            columns.append(i)
+            data.append(v / norm)
+        offsets.append(len(data))
+    return csr_matrix((data, columns, offsets), shape=(len(texts), dimensions))
+
+
+def logistic(x, y):
+    from scipy.optimize import minimize
+    from scipy.special import expit
+
+    def objective(w):
+        z = x @ w
+        loss = np.logaddexp(0, z).sum() - y @ z + 0.5 * (w @ w)
+        return loss, x.T @ (expit(z) - y) + w
+
+    result = minimize(
+        objective,
+        np.zeros(x.shape[1]),
+        method="L-BFGS-B",
+        jac=True,
+        options={"ftol": 1e-12, "gtol": 1e-7, "maxiter": 1000},
+    )
+    if not result.success or not np.all(np.isfinite(result.x)):
+        raise ValueError("action model convergence")
+    return result.x
 
 
 def forecast(problems, groups, missing, check):
     from scipy.sparse import csr_matrix, hstack
-    from sklearn.feature_extraction.text import HashingVectorizer
-    from sklearn.linear_model import LogisticRegression
-    from sklearn.preprocessing import StandardScaler
+    from scipy.special import expit
 
     texts, attrs = zip(*(feature(v) for v in problems), strict=True)
-    h = HashingVectorizer(
-        n_features=2**15, ngram_range=(1, 2), token_pattern=r"(?u)\b\w+\b"
-    )
-    words = h.transform(texts)
+    words = bag(texts)
     z = np.asarray(attrs, dtype=float)
     groups = np.asarray(groups)
     folds = np.array([seed("TP279-cal:group:" + str(i)) % 5 for i in groups])
@@ -111,19 +147,14 @@ def forecast(problems, groups, missing, check):
         check()
         train = folds != k
         assert not set(groups[train]) & set(groups[~train])
+        scale = z[train].std(0)
+        scaled = (z - z[train].mean(0)) / np.where(scale > 0, scale, 1.0)
         features = hstack(
-            (words, csr_matrix(StandardScaler().fit(z[train]).transform(z))),
+            (words, csr_matrix(np.column_stack((scaled, np.ones(len(z)))))),
             format="csr",
         )
-        model = LogisticRegression(
-            C=1,
-            solver="liblinear",
-            random_state=seed("TP279-cal:fit:" + str(k)) % (2**31),
-            max_iter=1000,
-        )
-        model.fit(features[train], y[train])
-        assert model.n_iter_.max() < 1000 and set(model.classes_) == {0, 1}
-        out[~train] = model.predict_proba(features[~train])[:, 1]
+        assert set(y[train]) == {0, 1}
+        out[~train] = expit(features[~train] @ logistic(features[train], y[train]))
     assert np.isfinite(out).all()
     return out, folds
 

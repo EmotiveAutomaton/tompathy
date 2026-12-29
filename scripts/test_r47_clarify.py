@@ -6,6 +6,21 @@ import r47_inquiry as q
 
 
 class Control(unittest.TestCase):
+    def test_logistic_equivalence(self):
+        from scipy.sparse import hstack
+        from scipy.special import expit
+        from sklearn.linear_model import LogisticRegression
+
+        x = c.bag(["a b", "b c", "a a", "c c", "a b", "c a", "b", "a"])
+        y = np.array([0, 1, 0, 1, 1, 0, 0, 1])
+        ref = LogisticRegression(C=1, solver="liblinear", tol=1e-9, random_state=7).fit(
+            x, y
+        )
+        full = hstack([x, np.ones((len(y), 1))], format="csr")
+        np.testing.assert_allclose(
+            expit(full @ c.logistic(full, y)), ref.predict_proba(x)[:, 1], atol=1e-6
+        )
+
     def test_display(self):
         assert c.fixtures() == {"valid": 1, "invalidRejected": 6, "modelCalls": 0}
 
@@ -29,10 +44,15 @@ class Control(unittest.TestCase):
         assert not c.eligible_votes([0, 0, 0, 1]) and c.eligible_votes([0, 1, 2, 3])
 
     def test_fold(self):
+        import json
+
         groups = np.repeat(np.arange(80), 2)
         cases = [q.Problem((f"thing({i})", "a(b)"), ("a", "b"), ()) for i in groups]
         labels = np.arange(len(groups)) % 2
         p, f = c.forecast(cases, groups, labels, lambda: None)
+        self.assertEqual(
+            json.loads(json.dumps([c.act(x, 1) for x in p])), [False] * len(cases)
+        )
         assert np.allclose(p, 0.5, atol=1.0e-5) and (f[::2] == f[1::2]).all()
         other = labels.copy()
         other[f == 1] = 1
