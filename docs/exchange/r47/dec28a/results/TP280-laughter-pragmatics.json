@@ -1,0 +1,70 @@
+{
+  "unit": "TP280-laughter-pragmatics",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w04",
+  "queuePin": "34851233aba32e607beea2088f20157d16889e761e124e73a4dee4ef2f7c1001",
+  "sourceReceiptPin": "24b02c044c6f2339d54d845f5d4e968183d151d17d43daeea03ef018a8221050",
+  "seconds": 31.657204151153564,
+  "aggregate": {
+    "unmarked": {
+      "groups": 27,
+      "n": 16925,
+      "rates": [
+        [
+          0.2040768094534712,
+          0.1928201140040348,
+          0.26155543565246614
+        ],
+        [
+          0.19036927621861152,
+          0.15746166161014333,
+          0.22393677329185183
+        ]
+      ]
+    },
+    "markers": 19,
+    "markerComponents": 5,
+    "censored": 745,
+    "supervised": false,
+    "primary": false
+  },
+  "sheet": {
+    "question": "Can explicit laughter markers distinguish partner responses across conversations?",
+    "prediction": "The planned comparison uses five contexts. With speech supervision closed, only marked language and response times are available.",
+    "source": "Seamless Interaction. The data contain 481 sides with previously verified spans. Read transcript segments and partner voice-activity clocks only.",
+    "size": "17,689 valid transcript segments before censoring. Exclude 745 segments without an observable partner interval continuing past the segment end.",
+    "gate": "Both constructed controls passed. Each rate needs at least eleven connected components. The speech prediction control failed, so no acoustic or psychological classifier was fitted.",
+    "headline": "Only 19 of 16,944 observed segments contained an explicit laughter marker. They came from five components. Neither their response rate nor a five-way contrast is supported. The two rates below refer only to segments without markers.",
+    "columns": [
+      "Unmarked segments across 27 components",
+      "Observed",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "Partner already speaking",
+        0.20408,
+        0.19282,
+        0.26156
+      ],
+      [
+        "New onset within one second",
+        0.19037,
+        0.15746,
+        0.22394
+      ]
+    ],
+    "prior": "The transcripts may omit laughter or refer to laughter in ordinary words. Missing markers cannot identify absence of audible laughter.",
+    "decision": "Withhold subtype and social-function interpretations. Keep the original calibration and the sparse marker result.",
+    "limit": "These are timing proportions with 2,000 connected-component resamples. Partner speech can coincide with several segments. No subtype accuracy was measured.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

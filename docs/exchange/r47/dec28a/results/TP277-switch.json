@@ -1,0 +1,138 @@
+{
+  "unit": "TP277-switch",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w03",
+  "queuePin": "d5b19cb0a81d7754f6ad08b75dfc16a58b918d4fcb289a894bd8d62c463222b9",
+  "sourceReceiptPin": "66baa04efd3048e56c2c1d32bc62fe4422ea19637ed0bdeef064b7c60bc697ab",
+  "seconds": 42.67609429359436,
+  "aggregate": {
+    "primary": false,
+    "sources": {
+      "crema": {
+        "actors": 91,
+        "clips": 7404,
+        "folds": [
+          [
+            22,
+            0.0,
+            0.8335838845460012
+          ],
+          [
+            22,
+            0.0,
+            0.8459367945823928
+          ],
+          [
+            22,
+            0.5,
+            0.8358778625954199
+          ],
+          [
+            22,
+            0.0,
+            0.8403016275944453
+          ],
+          [
+            22,
+            0.5,
+            0.8281797896079056
+          ]
+        ],
+        "frames": 71892,
+        "gain": [
+          0.0037661416577163364,
+          -0.007839176602314302,
+          0.01689670938235046
+        ],
+        "pin": "912672b54d2cc07dbeb56d35bc191dae49d25cf2ff3c95b63e18edd5f0d61b07"
+      },
+      "ravdess": {
+        "actors": 24,
+        "clips": 2452,
+        "folds": [
+          [
+            22,
+            0.5,
+            0.7442772227140508
+          ],
+          [
+            22,
+            0.5,
+            0.7560819462227913
+          ],
+          [
+            22,
+            0.5,
+            0.7246261744078338
+          ],
+          [
+            22,
+            0.5,
+            0.6821661468670258
+          ],
+          [
+            22,
+            0.5,
+            0.7336251621271076
+          ]
+        ],
+        "frames": 38948,
+        "gain": [
+          0.25025721221287883,
+          0.20820494496269984,
+          0.29308767317300155
+        ],
+        "pin": "c63d579520b3bf90daabaf79b813aa7be8a4c1a808ef6881213408af583893d3"
+      }
+    },
+    "supervised": false
+  },
+  "sheet": {
+    "question": "Does persistence improve prediction of the next acoustic frame?",
+    "prediction": "An acoustic state may persist between adjacent quarter-second windows.",
+    "source": "CREMA-D and RAVDESS speech and song. Same actors remain together. No emotion labels.",
+    "size": "First 22 acoustic measurements per frame. Reset the hidden state at every clip boundary.",
+    "gate": "Unlabelled description after the supervised control miss. Choose 6–22 emission states and four persistence settings on development actors. Compare the same emissions with and without memory on separate test actors.",
+    "headline": "The gain was clear on RAVDESS. The interval included zero on CREMA-D. Both sets selected 22 states at the search boundary in every fold.",
+    "columns": [
+      "Set",
+      "Actors",
+      "Clips",
+      "Frames",
+      "Gain in nats per frame",
+      "95% low",
+      "95% high"
+    ],
+    "rows": [
+      [
+        "crema",
+        91,
+        7404,
+        71892,
+        0.003766,
+        -0.007839,
+        0.016897
+      ],
+      [
+        "ravdess",
+        24,
+        2452,
+        38948,
+        0.250257,
+        0.208205,
+        0.293088
+      ]
+    ],
+    "prior": "Temporal continuity may reflect articulation, music or recording conditions. Boundary selection prevents an inference about the number of states.",
+    "decision": "Keep this as an offline description. No live permission follows.",
+    "limit": "Each actor counts equally. The bands use 2,000 resamples of whole actors. The switch model describes acoustic observations only.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

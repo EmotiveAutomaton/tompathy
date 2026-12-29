@@ -77,7 +77,7 @@ def run(block, units):
     )
     for name in units:
         assert name in reg["units"] and name.startswith(
-            ("TP277-", "TP278-", "TP280-", "TP276-")
+            ("TP275-bind", "TP275-opt-dices990", "TP277-", "TP278-", "TP280-", "TP276-")
         )
         assert not (root / "results" / (name + ".json")).exists()
     snap = out / "snapshot"
@@ -100,8 +100,11 @@ def run(block, units):
         guard()
 
     large_units = (
+        "TP276-rooms",
+        "TP278-transport",
         "TP277-cone",
         "TP277-layer",
+        "TP277-ext-carrier",
         "TP277-hud",
         "TP278-transfer",
         "TP278-7encoder",

@@ -1,0 +1,301 @@
+{
+  "unit": "TP278-transport",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w07",
+  "queuePin": "4646dca4901f18eee21bd61b260b5127beaf0bfe20cf9ad867bf8cf97462ddff",
+  "sourceReceiptPin": "7112bf6a029c35c6afad749d0feaeb227f80168c8512d2e1b89d4a0d2cdbd74a",
+  "seconds": 46.010056257247925,
+  "aggregate": {
+    "pooledInterval": [
+      0.6721804511278195,
+      0.7759398496240602
+    ],
+    "primary": false,
+    "rawAudio": false,
+    "readout": "linear surrogate",
+    "views": {
+      "achievement": {
+        "clampSame": 145,
+        "depth": "last",
+        "drawPin": "cfdfb2d143457223ba6f12e3e1d208604a114189bafbe7bade8be938bacfedac",
+        "eligible": 190,
+        "interval": [
+          0.6736842105263158,
+          0.8210526315789474
+        ],
+        "maxLeak": 7.105427357601002e-15,
+        "pin": "1acfdd52fccf35e430fed790befcbd453894db1919e8d43b9fadcab5d7f8c65b",
+        "ranks": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ],
+        "same": 151,
+        "supported": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ]
+      },
+      "affiliation": {
+        "clampSame": 138,
+        "depth": "last",
+        "drawPin": "0c47ce2b301ced7b74f1324febb0601375cffa87ac9d630a07fc5bcaaef07aee",
+        "eligible": 190,
+        "interval": [
+          0.631578947368421,
+          0.7894736842105263
+        ],
+        "maxLeak": 3.552713678800501e-15,
+        "pin": "cca0204286559f1fd419acee769b524803a5895bc926de0cf56c9a8d94d9c988",
+        "ranks": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ],
+        "same": 146,
+        "supported": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ]
+      },
+      "base": {
+        "clampSame": 141,
+        "depth": "last",
+        "drawPin": "f3dd191898d6f4890b5fca387cebb4f91fa252acdf8f7f8beb71de9c150df39c",
+        "eligible": 190,
+        "interval": [
+          0.6263157894736842,
+          0.7842105263157895
+        ],
+        "maxLeak": 1.1102230246251565e-15,
+        "pin": "e105c3602aab1cb599bcf93b415a1bad31337ebd9e2837928ba465de84c1e306",
+        "ranks": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ],
+        "same": 137,
+        "supported": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ]
+      },
+      "minilm": {
+        "clampSame": 131,
+        "depth": "last",
+        "drawPin": "4b195d5d1849c95aa1de26cf12469561f78091ccc356b24ac19d26ed8cc1380a",
+        "eligible": 190,
+        "interval": [
+          0.6473684210526316,
+          0.8052631578947368
+        ],
+        "maxLeak": 2.6645352591003757e-15,
+        "pin": "98cbfd865546e124ed6142427d8172b62562367e4ce9977c507da49fb98c665e",
+        "ranks": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ],
+        "same": 139,
+        "supported": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ]
+      },
+      "power": {
+        "clampSame": 127,
+        "depth": "last",
+        "drawPin": "25e34fcbdf546f837b30bb06bfd31379b65ae139f881dff2bcca30b882f42903",
+        "eligible": 190,
+        "interval": [
+          0.6368421052631579,
+          0.7894736842105263
+        ],
+        "maxLeak": 3.552713678800501e-15,
+        "pin": "959218ef69b9e047cf3263256218d62afae1a2685c024b9dd7e79209e2f25279",
+        "ranks": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ],
+        "same": 134,
+        "supported": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ]
+      },
+      "qwen": {
+        "clampSame": 136,
+        "depth": "last",
+        "drawPin": "e2c958a136e10a84c07d323eb775319dc18af9faa7ab8bc1f8e3d7f2802606b2",
+        "eligible": 190,
+        "interval": [
+          0.6525000000000001,
+          0.8
+        ],
+        "maxLeak": 7.105427357601002e-15,
+        "pin": "61e7a9352acf949f032cfd2035da852e72a97fa99a9d40844c57bf1719695820",
+        "ranks": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ],
+        "same": 144,
+        "supported": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ]
+      },
+      "smol": {
+        "clampSame": 139,
+        "depth": "last",
+        "drawPin": "5dd1e728bd9699f05d6d7575ce848d24f2597227fab67b14bbfde45c6c6fd50d",
+        "eligible": 190,
+        "interval": [
+          0.6631578947368421,
+          0.8157894736842105
+        ],
+        "maxLeak": 7.105427357601002e-15,
+        "pin": "afa5c8c4ec386ae82745ecb638caf7752ba53cb863ce257514b9a3765601db9c",
+        "ranks": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ],
+        "same": 144,
+        "supported": [
+          38,
+          38,
+          38,
+          38,
+          38
+        ]
+      }
+    }
+  },
+  "sheet": {
+    "question": "Does preserving unrelated features also preserve the direction of a prediction?",
+    "prediction": "Moving only the requested coordinate should preserve the orthogonal remainder and reach 95% sign agreement.",
+    "source": "Wikipedia talk-page pairs from Conversations Gone Awry, ConvoKit. Seven saved final-layer encoders and training-only linear approximations of 38 named readings.",
+    "size": "1,714 matched pairs. Each row has 190 coordinate comparisons across five folds and five anger comparisons. The same pairs enter all seven encoders.",
+    "gate": "Numerical change below 1e-12 and empirical agreement of at least 95%. The transfer test is separate.",
+    "headline": "Agreement rose from 957/1330 to 995/1330 (74.8%). Anger changed from 15/35 to 15/35. Maximum perpendicular change was 7.11e-15.",
+    "columns": [
+      "Encoder",
+      "Clamp",
+      "Transport",
+      "Anger clamp",
+      "Anger transport",
+      "Median readout R²",
+      "Max change"
+    ],
+    "rows": [
+      [
+        "achievement",
+        "145",
+        "151",
+        "4",
+        "4",
+        "-0.568",
+        "7.1e-15"
+      ],
+      [
+        "affiliation",
+        "138",
+        "146",
+        "2",
+        "1",
+        "-0.523",
+        "3.6e-15"
+      ],
+      [
+        "base",
+        "141",
+        "137",
+        "2",
+        "1",
+        "-0.106",
+        "1.1e-15"
+      ],
+      [
+        "minilm",
+        "131",
+        "139",
+        "1",
+        "2",
+        "0.478",
+        "2.7e-15"
+      ],
+      [
+        "power",
+        "127",
+        "134",
+        "3",
+        "2",
+        "-0.535",
+        "3.6e-15"
+      ],
+      [
+        "qwen",
+        "136",
+        "144",
+        "2",
+        "3",
+        "-0.309",
+        "7.1e-15"
+      ],
+      [
+        "smol",
+        "139",
+        "144",
+        "1",
+        "2",
+        "-0.106",
+        "7.1e-15"
+      ]
+    ],
+    "prior": "A clamp moves the named reading while holding the original representation fixed. Transport moves the representation too, leaving its perpendicular part in place. All 35 fitted maps had rank 38.",
+    "decision": "The numerical check passed. Empirical sign stability fell short. The conditional interval was 67.2% to 77.6% from 2,000 paired linearized resamples.",
+    "limit": "The approximation holds the readout and scaling fixed. Correlated coordinates, imperfect reconstruction and a new outcome fit can still change slopes. The estimate cannot establish causal steering or cross-domain success.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

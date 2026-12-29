@@ -1,0 +1,54 @@
+{
+  "unit": "TP280-cal",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w03",
+  "queuePin": "d5b19cb0a81d7754f6ad08b75dfc16a58b918d4fcb289a894bd8d62c463222b9",
+  "sourceReceiptPin": "69bea782b443a13d3bc127dbbb44815cfefa56e1d51b8e3df23881ce6ed595aa",
+  "seconds": 0.29047608375549316,
+  "aggregate": {
+    "counts": [
+      0,
+      0
+    ],
+    "panels": 200,
+    "passed": true,
+    "pin": "49193061552be19fabbb9e52a8d1672fcffdefc14ac372bdea8e4e48168b9284",
+    "primary": false
+  },
+  "sheet": {
+    "question": "How often do extra context indicators win in two null worlds?",
+    "prediction": "Each control permits at most ten false wins out of 200.",
+    "source": "Constructed Gaussian responses, 27 separate conversation components per panel and 32 utterances per component.",
+    "size": "200 panels per control. A mismatched partner comes from a different component.",
+    "gate": "Compare a single continuous predictor to that predictor plus a five-level context. Require gain above 1.96 standard errors across held components for a positive call.",
+    "headline": "Neither control produced a false call.",
+    "columns": [
+      "Control",
+      "Positive calls",
+      "Panels"
+    ],
+    "rows": [
+      [
+        "Single axis",
+        0,
+        200
+      ],
+      [
+        "Different component",
+        0,
+        200
+      ]
+    ],
+    "prior": "The larger model pays an estimation cost. Few false calls provide no estimate of sensitivity to actual laughter.",
+    "decision": "Proceed only with the timing and language description permitted by the voice calibration.",
+    "limit": "No real laughter subtype or social function was tested.",
+    "verdict": "Control passed",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

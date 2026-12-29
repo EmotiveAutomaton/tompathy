@@ -1,0 +1,50 @@
+{
+  "unit": "TP275-hold",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w05",
+  "queuePin": "233f597ff764641bca6d73a41025e0cbce6ef3d63b14b835146fa8569e729e13",
+  "sourceReceiptPin": "5ec4c85bd264482013d12931800c445dd4ef1155bca0db8f16667b4e67f00f78",
+  "seconds": 18.325428009033203,
+  "aggregate": {
+    "parent": "TP275-bind",
+    "disposition": "held",
+    "independentUnit": false
+  },
+  "sheet": {
+    "question": "Can all three sets of prompts enter the synthesis test?",
+    "prediction": "All 240 prompts must be available to the same generation and evaluation protocol.",
+    "source": "MultiPref from the Allen Institute for AI and contributors, ODC-BY 1.0. Habermas Machine numeric tables and Cheng study three.",
+    "size": "Three strata of 80. The first two strata lack eligible prompt text on Spark.",
+    "gate": "Source location and permission precede generation. No model was run for this check.",
+    "headline": "The registered 240-prompt comparison cannot currently run.",
+    "columns": [
+      "Requirement",
+      "State"
+    ],
+    "rows": [
+      [
+        "MultiPref",
+        "Workstation only"
+      ],
+      [
+        "Habermas Machine",
+        "Four numeric tables, no drafts"
+      ],
+      [
+        "Cheng",
+        "Separate stratum, no replacement sampling"
+      ]
+    ],
+    "prior": "Access to ratings does not supply the words needed to write a new option.",
+    "decision": "Keep the full synthesis lead and its larger model reserve closed. Preserve independent local preference and human-rating work.",
+    "limit": "This is a source disposition. It says nothing about whether a third reply could satisfy both sides.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "unit": "TP276-cal",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w05",
+  "queuePin": "233f597ff764641bca6d73a41025e0cbce6ef3d63b14b835146fa8569e729e13",
+  "sourceReceiptPin": "4b6ac55e83e4cfbd8bc23b4e85f472b383ebbe667cd76334c007efd20c0bf5e0",
+  "seconds": 65.87458634376526,
+  "aggregate": {
+    "openingMax": 0.0,
+    "panels": 200,
+    "passed": true,
+    "pin": "60993b0c2b2483773828531a7ace8f943389b22d06f360580093eac3845a9867",
+    "planted": 197,
+    "solo": 0,
+    "yoked": 0
+  },
+  "sheet": {
+    "question": "Can five room signals recover a planted response to a partner?",
+    "prediction": "A quarter-standard-deviation dependence should survive testing in new rooms without false opening effects.",
+    "source": "Constructed groups of eight turns with a separate random intercept per room.",
+    "size": "200 panels with 1,200 training rooms and 800 test rooms each.",
+    "gate": "At most 10 false calls per control, at most 18 combined, at least 190 recoveries and zero first-turn coupling.",
+    "headline": "The planted effect was detected in 197 panels. Both controls gave zero false calls.",
+    "columns": [
+      "World",
+      "Calls",
+      "Panels"
+    ],
+    "rows": [
+      [
+        "Solo only",
+        "0",
+        "200"
+      ],
+      [
+        "Partner rotated",
+        "0",
+        "200"
+      ],
+      [
+        "Planted effect",
+        "197",
+        "200"
+      ]
+    ],
+    "prior": "The synthetic test asks whether a dependency could be detected at a known size.",
+    "decision": "Proceed to the observational checks with the independent anchor requirements intact.",
+    "limit": "The response here is continuous and constructed. Real conversations can differ in both noise and available information.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

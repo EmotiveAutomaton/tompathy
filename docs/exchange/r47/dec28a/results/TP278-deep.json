@@ -1,0 +1,89 @@
+{
+  "unit": "TP278-deep",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w08",
+  "queuePin": "a7f269a7cd0746e105d28ac43c2f4244a281101a7cd8ceadcea8af7ef77f6cea",
+  "sourceReceiptPin": "c0a65e789c505cddcd0c602093020880d82b3828893a232a5a0f744d6c207ad1",
+  "seconds": 87.76614093780518,
+  "aggregate": {
+    "added": [
+      0,
+      14,
+      0,
+      800
+    ],
+    "bank": "dfaceaa78aa5a29eef5e26deaa5d70414ac497d09bcf17051908e7bbc8da3325",
+    "n": 1000,
+    "names": [
+      "jointNull",
+      "rankNull",
+      "fullNull",
+      "planted"
+    ],
+    "operator": "6513a4115ba7f097f536057de9d0d0ec3d39df803885bc9af1fdddb60863abf8",
+    "original": [
+      0,
+      7,
+      0,
+      200
+    ],
+    "parent": "ecf491a6db265da0d0978c588242a8e14a4b2c52c03ec9671b737018a05ba12d",
+    "total": [
+      0,
+      21,
+      0,
+      1000
+    ]
+  },
+  "sheet": {
+    "question": "Does the transfer control result persist over 800 additional panels?",
+    "prediction": "The planted contrast should remain detectable and false positives should remain uncommon.",
+    "source": "The original generator, operators and first 200 panels with 800 additional indices.",
+    "size": "1,000 synthetic panels per condition. Prefix and appended receipts verified separately.",
+    "gate": "Preserve the first calibration decision. These counts describe operating characteristics over more draws.",
+    "headline": "Detected 1,000 of 1,000 planted shifts. The named model beat the derived axes alone in 21 null panels, never both rivals together.",
+    "columns": [
+      "Comparison",
+      "First 200",
+      "Next 800",
+      "All 1,000"
+    ],
+    "rows": [
+      [
+        "jointNull",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "rankNull",
+        "7",
+        "14",
+        "21"
+      ],
+      [
+        "fullNull",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "planted",
+        "200",
+        "800",
+        "1000"
+      ]
+    ],
+    "prior": "The extra draws reduce simulation uncertainty under this particular generator.",
+    "decision": "Keep the original calibration and every observational requirement in force.",
+    "limit": "The original 200 panels are included in the total. This is no independent replication on human data.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

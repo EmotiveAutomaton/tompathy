@@ -1,0 +1,99 @@
+{
+  "unit": "TP278-cal",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-w06",
+  "queuePin": "5db843d066c9bbe599e9bc12adf467c79cd3eb2e500863676f38310da030dfb9",
+  "sourceReceiptPin": "ecf491a6db265da0d0978c588242a8e14a4b2c52c03ec9671b737018a05ba12d",
+  "seconds": 22.976770877838135,
+  "aggregate": {
+    "bank": "fb1dec0a128546ff8c3e8e87201f9c100a081203ade529894915b1ca4312bfe0",
+    "intervalWins": [
+      [
+        7,
+        0
+      ],
+      [
+        200,
+        200
+      ]
+    ],
+    "jointFalse": 0,
+    "maxLeak": 2.220446049250313e-15,
+    "maxTargetError": 1.9984014443252818e-15,
+    "meanGains": [
+      [
+        -0.014842804091119377,
+        -0.3400553767911012
+      ],
+      [
+        0.4945261168528085,
+        0.198476693661862
+      ]
+    ],
+    "panels": 200,
+    "passed": true,
+    "pointWins": [
+      [
+        47,
+        0
+      ],
+      [
+        200,
+        200
+      ]
+    ],
+    "recovered": 200,
+    "shifts": 10000
+  },
+  "sheet": {
+    "question": "Do named coordinates win when only the background changes?",
+    "prediction": "The named coordinates should help when only unrelated features rotate. They should lack a joint advantage on random directions.",
+    "source": "Constructed 384-dimensional responses with matched training support.",
+    "size": "Two sets of 200 panels and 10,000 single-coordinate shifts.",
+    "gate": "Zero false wins against both controls together, 190 planted wins and maximum error below 1e-12.",
+    "headline": "The named model won all 200 planted comparisons against the 38 data-derived axes. It never beat both controls together in the null world.",
+    "columns": [
+      "World",
+      "Rival",
+      "Positive estimates",
+      "Positive lower bounds"
+    ],
+    "rows": [
+      [
+        "Random",
+        "38 derived axes",
+        "47",
+        "7"
+      ],
+      [
+        "Random",
+        "Full ridge",
+        "0",
+        "0"
+      ],
+      [
+        "Rotated",
+        "38 derived axes",
+        "200",
+        "200"
+      ],
+      [
+        "Rotated",
+        "Full ridge",
+        "200",
+        "200"
+      ]
+    ],
+    "prior": "Independent coordinate changes left the orthogonal part fixed to within 2.22e-15. Maximum shift error was 2e-15.",
+    "decision": "The registered joint control passed. The stronger reading that each rival must tie or win every null panel fails. Seven intervals favored the named model over the derived axes alone.",
+    "limit": "These controls test numerical behavior. They establish no advantage on real transfers.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

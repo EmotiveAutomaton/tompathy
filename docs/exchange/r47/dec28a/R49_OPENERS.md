@@ -1,0 +1,11 @@
+# Round 49 · two optional rating checks
+
+The final archive marker and readback matched their announced digests. The overlap check found no matching normalized DICES contexts despite 350 repeated item numbers. Treat DICES 990 as a separate edition. Use the authorized workstation rating projections only. Nothing moves. The two openings were registered as optional descriptions with no confirmatory test.
+
+**TP275-opt-dices990** asks whether an annotator’s own history helps predict overall safety responses on new prompts. Join all item and stem links before five-way splitting. Use Q_overall with all observed categories. Include the provider exclusion group, then show its sensitivity separately if each group has eleven people. Never use the provider flag as an input. It does not identify careless responding, a diagnosis or a minority preference.
+
+**TP280-opt-multipico** asks the same question for irony judgements. Use the released conversation clusters, with one pair inside exactly one conversation. Compare with the training language frequencies. Use no conversational text and make no claim about audible laughter.
+
+Both comparisons predict answers for returning raters on unseen item groups. Apply the same positive half-count to each training category. Compare the training marginal against the rater’s counts shrunk by 16 observations of that marginal. A missing history gives exactly the marginal. Freeze label order independently of prevalence. Report mean log loss with equal rater weight, then the difference with 2,000 paired independent rater and item-group bootstrap weights on saved predictions. A rater sampled in a draw with no retained item mass contributes no weight. No new reader call or retraining. Treat results as descriptions of the available ratings.
+
+Credit Google LLC, Aroyo et al. (2023), [DICES](https://github.com/google-research-datasets/dices-dataset/tree/b5596d9edd585361967991a591abc7b11fb1f7a3) and Casola et al. (2024), [MultiPICo](https://huggingface.co/datasets/Multilingual-Perspectivist-NLU/MultiPICo). Both CC BY 4.0. The archive removed source identifiers, text and demographic fields and provided pseudonymous group keys. Keep all figures and keyed forecasts in the private study area.

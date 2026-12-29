@@ -1,44 +1,44 @@
 # Round 47 · filing ledger
 
-51 distinct study units. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**14 of 51 units filed (27.5%).** Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
-| TP275-bind | B | B census pending · archive asked for MultiPref and Habermas draft text |
+| TP275-bind | W + B | W counts verified. Spark panel census remains. [Synthesis sources](../../r48/R47-TP275-hold.md) |
 | TP275-cal | B | Verified binding |
 | TP275-panels | B | Binding and required calibration |
 | TP275-empirical | B | Binding and required calibration |
-| TP275-synthesis | B | Eligible prompts, Q106 and G87 |
+| TP275-synthesis | B | Held · MultiPref has no host transfer and the Habermas tables lack drafts |
 | TP275-test | B + W aggregates | Complete endpoints and joint Holm |
 | TP275-deep | B | Tier 1 · initial calibration pass |
-| TP275-gpu-scale | B | Tier 2 · calibrated positive primary and GPU instruct only |
+| TP275-gpu-scale | B | Held · no positive parent |
 | TP275-ext-scale | B | Tier 4 · parent observations |
-| TP275-opt-dices990 | B | R49 verified release |
-| TP276-bind | B | Source and lease checks |
-| TP276-cal | B | Verified binding |
-| TP276-anchors | B + W aggregates | Binding and required calibration |
-| TP276-rooms-w | W | Binding and required calibration |
+| TP275-opt-dices990 | W | W10 · anonymous projection, verified overlap map |
+| TP276-bind | W + B | W banks and splits verified · B component remains |
+| TP276-cal | W | [197/200 recovered, zero calls on both controls](../../r48/R47-TP276-cal.md) |
+| TP276-anchors | W + B | W component verified · exit contrast lacks independent support. B label checks remain |
+| TP276-rooms-w | W | Filed locally · all five comparisons and exact-length sensitivity verified |
 | TP276-rooms-b | B | Binding and required calibration |
 | TP276-test | B + W aggregates | Complete endpoints and joint Holm |
-| TP276-deep | B | Tier 1 · initial calibration pass |
+| TP276-deep | W | [993/1,000 recoveries](../../r48/R47-TP276-deep.md) |
 | TP276-ext-shock | B | Tier 4 · parent observations |
 | TP277-bind | W | [Verified cache](../../r48/R47-TP277-bind.md) |
 | TP277-cal | W | [Missed · 173/200](../../r48/R47-TP277-cal.md) |
-| TP277-cone | W | W02 · unlabelled speaker geometry |
-| TP277-switch | W | Unlabelled acoustic frame transitions only |
-| TP277-beta | W | Unlabelled concentration only, no intensity labels |
+| TP277-cone | W | Filed locally · five collections, outcome labels sealed |
+| TP277-switch | W | [Timing description](../../r48/R47-TP277-switch.md) · search boundary in both sets |
+| TP277-beta | W | Filed locally · radius comparison only. Intensity labels held |
 | TP277-action | W | Held · TP277-cal missed |
 | TP277-hud | W | Held · TP277-cal missed, live head sealed |
 | TP277-test | W | Held · supervised components unavailable |
 | TP277-deep | W | Closed · initial calibration missed |
-| TP277-layer-cone-atlas | W | Tier 3 · cache and parent dispositions |
-| TP277-ext-carrier | W | Tier 4 · parent observations |
-| TP278-bind | W | Source and lease checks |
-| TP278-cal | W | Verified binding |
-| TP278-transport | W | Binding and required calibration |
+| TP277-layer-cone-atlas | W | W10 · 13 layers, no labels or audio decoding |
+| TP277-ext-carrier | W | W10 · after atlas, repeated sentence check |
+| TP278-bind | W + B | W cache verified · B sources and polarity remain |
+| TP278-cal | W | [Joint calibration passed](../../r48/R47-TP278-cal.md) · rank-only caveat retained |
+| TP278-transport | W | [995/1,330 sign agreement](../../r48/R47-TP278-transport.md) · below 95% |
 | TP278-transfer | W | Binding and required calibration |
 | TP278-test | W | Complete endpoints and joint Holm |
-| TP278-deep | W | Tier 1 · initial calibration pass |
+| TP278-deep | W | [1,000/1,000 recoveries](../../r48/R47-TP278-deep.md) · 21 rank-only false calls |
 | TP278-7encoder-transfer | W | Tier 3 · cache and parent dispositions |
 | TP278-ext-angle | W | Tier 4 · parent observations |
 | TP279-bind | B | Source and lease checks |
@@ -50,10 +50,10 @@
 | TP279-deep | B | Tier 1 · initial calibration pass |
 | TP279-gpu-scale | B | Tier 2 · calibrated positive primary and GPU instruct only |
 | TP279-ext-order | B | Tier 4 · parent observations |
-| TP280-bind | W | Source and lease checks |
-| TP280-cal | W | Verified binding |
-| TP280-laughter-pragmatics | W | Timing and lexical description only after TP277-cal |
-| TP280-ext-delay | W | Tier 4 · parent observations |
-| TP280-opt-multipico | B | R49 verified release |
+| TP280-bind | W | [Timing links verified](../../r48/R47-TP280-bind.md) |
+| TP280-cal | W | [Constructed nulls](../../r48/R47-TP280-cal.md) |
+| TP280-laughter-pragmatics | W | [Timing only](../../r48/R47-TP280-laughter-pragmatics.md) · [hold](../../r48/R47-TP280-hold.md) |
+| TP280-ext-delay | W | Held · only five groups with explicit markers |
+| TP280-opt-multipico | W | W10 · local irony ratings only |
 
-Q106 and G87 await verified prompt rosters and the shared GPU. No approval to run a CPU substitute.
+Q106 and G87 wait for a complete authorized roster for each eligible family and the shared GPU. Both require instruct checkpoints. No CPU substitute.
