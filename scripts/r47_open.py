@@ -231,6 +231,10 @@ def links(files, check):
 
 
 def compute(root, plan, unit, check):
+    if unit == "TP275-empirical" and plan.get("phase") == "edit-links":
+        from r47_edits import run
+
+        return run(root, plan, check)
     if unit == "TP275-panels" and plan.get("phase") == "crossed":
         from r47_crossed import run
 
