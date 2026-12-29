@@ -1,4 +1,4 @@
-Spark’s extended controls released at 00:00:24 Pacific on December 29 (08:00:24 UTC). The blind survey comparison is next. Workstation CPU work ran out at 21:44:12 Pacific on December 28 (05:44:12 UTC on December 29) pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
+Spark CPU started the blind survey at 00:06:03 Pacific on December 29 (08:06:03 UTC). Workstation CPU work ran out at 21:44:12 Pacific on December 28 (05:44:12 UTC on December 29) pending Spark inputs. The workstation GPU remains reserved. The Spark GPU awaits verified prompts and controls. Both machines are in Gear 2.
 
 # Round 47 · December 28, 2026
 
@@ -12,7 +12,9 @@ In a separate exploratory test, the system tried to anticipate the kind of clue 
 
 The candidate screen found 250 distinct openings in the [unequal design](r47/dec28a/QUEST_SCORE.md), including all five qualifying PRISM openings. The original balanced design remains infeasible. There are 200 separate potential safety controls. The screening pass neither verified two distinct goals per prompt nor evaluated model safety. No interactive generation has begun.
 
-The next [survey comparison](r47/dec28a/SURVEY.md) asks whether 38 readings of a text can distinguish options that echo the speaker from those that differ. We keep related survey items together and compare to a model using the full 384 numbers of the text representation. Disagreement alone does not establish good advice.
+The active [survey comparison](r47/dec28a/SURVEY.md) asks whether 38 readings of a text can distinguish options that echo the speaker from those that differ. We keep related survey items together and compare to a model using the full 384 numbers of the text representation. Disagreement alone does not establish good advice.
+
+The Spark worker claimed the shared CPU slot at reduced scheduling priority, with one numerical thread. At 00:06:23 Pacific its 19 source files matched. It had saved the first 352 of 29,720 strings for the base encoder. The 30,051 survey items give 71,421 pairs of an opening and a choice. No survey score is claimed. Allow roughly one to two days for the remaining feasible work, depending on verification of the interactive design. Missing source material and unsuccessful controls prevent a reliable date for every unit.
 
 ## Which clarifications would resolve the problem?
 

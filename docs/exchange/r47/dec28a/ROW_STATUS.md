@@ -45,7 +45,7 @@
 | TP279-bind | B | [38,878 scorable problems](../../r48/R47-TP279-bind.md) · 535 of 627 separate conversation tasks have text |
 | TP279-cal | B | [0/200 direct panels and 38/4,683 unnecessary questions](../../r48/R47-TP279-cal.md) · live compliance and order bias still unmeasured |
 | TP279-quest | B | [70.46% sufficient, 62.76% for word overlap](../../r48/R47-TP279-quest.md) · 96.36% correct ask or act on Planning |
-| TP279-blind | B | [Registered survey comparison](SURVEY.md) · 30,051 items grouped before fitting |
+| TP279-blind | B | [Survey comparison](SURVEY.md) · started 00:06:03 Pacific December 29. Verified 30,051 items, 71,421 options and the active CPU claim |
 | TP279-arena | B | [Balanced design held](../../r48/R47-TP279-hold.md) · [250 distinct alternatives screened](../../r48/R47-TP279-deep.md). Goal pairs, identifier review, transitions and safety remain open |
 | TP279-test | B + W aggregates | Complete endpoints and joint Holm |
 | TP279-deep | B | [6 unnecessary calls in 1,000 direct controls](../../r48/R47-TP279-deep.md) · 535 separate conversation tasks |
