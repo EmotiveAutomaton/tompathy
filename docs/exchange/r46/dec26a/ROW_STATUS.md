@@ -1,5 +1,7 @@
 # Round 46 · all registered units
 
+December 28 · Amendment MH makes B22 the final CPU slice. The small-model studies await its natural exit and release audit. [Successor registration](../../r47/dec28a/REGISTRATION.md). Earlier results remain frozen.
+
 45 of 57 units have a verified report. The original 55 include held units. We added the [routing check](ACTIVATION.md) on December 27 and the [matched training comparison](TRAINING_COMPARISON.md) on December 28. Both are exploratory. No primary has qualified.
 
 | Unit | Status | Evidence or dependency |

@@ -45,7 +45,7 @@ The [122B check](../../r48/R46-G86-tiebreak.md) released both leases at 12:14:29
 
 [Generation](JUDGE_CHECKS.md#twelfth-verified-cpu-group) and [blind rating](JUDGE_CHECKS.md#eleventh-verified-blind-rating-group) passed verification through prompt 240 for both studies and generators. On December 28 the Spark CPU worker released B21 at 20:03:49 Pacific. Block `dec26a-b22` began at 20:05:21 for positions 241–260, continuing from B21. The GPU rated only B21 from 20:05:46 to 20:11:45. Both workers matched their 55-file plans. Preserve all length-limited answers and both ordered chains.
 
-After B22 exits, verify its exact release, model files, receipts and saved replies in place. Resume generation at position 261 and [rate only 241–260](SMALL_RATINGS.md) under the shared GPU lock. Keep the workstation GPU reserved.
+Amendment MH supersedes the remaining queue. B22 is final. After natural exit, verify its exact release, model files, receipts and saved replies in place. The only optional remaining GPU job may [rate 241–260](SMALL_RATINGS.md) under the shared GPU lock. No new Round 46 CPU job may start. Keep the workstation GPU reserved.
 
 The [QuestBench input check](QUEST_BINDING.md) ran separately as `dec26a-b17` between B16 and B18. It released at 07:21:37 Pacific. The [operator](../../../../scripts/r46_quest.py) checked all 38,883 expected rows. An in-place audit reproduced the counts and the separate digests for menus, answers and groups. Preserve every exclusion. Review the secondary answer field in GSM-Q, the single group in GSME-Q and the unmatched keys in Logic-Q and Planning-Q. The provider’s definitions alone do not resolve the mismatches. Hold scoring until the field representations and grouping keys are verified.
 
