@@ -1,16 +1,17 @@
 # Round 47 · filing ledger
 
-**31 of 53 units filed (58.5%).** The [state-count check](EDGE_ADDENDUM.md) and [nearby-choice check](NEAR_ADDENDUM.md) add two units to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
+**34 of 54 units filed (63.0%).** The [state-count check](EDGE_ADDENDUM.md), [nearby-choice check](NEAR_ADDENDUM.md) and [answer-frequency check](SLOT_ADDENDUM.md) add three units to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
 | --- | --- | --- |
 | TP275-bind | W + B | Filed locally · 49,588 conflict-free cells, 21 repeated cells in multi-rater menus, 22 overall. [Synthesis hold](../../r48/R47-TP275-hold.md) |
 | TP275-cal | B | [Constructed controls passed](../../r48/R47-TP275-cal.md) · seven false wins and 200 minority recoveries |
-| TP275-panels | B + W | [Workstation component](PANEL_W.md) verified locally. [PRISM inputs](PANEL_INPUTS.md) running on Spark. Combined comparisons remain open |
+| TP275-panels | B + W | [Matched forecasts](../../r48/R47-TP275-panels.md) · no supported training group on the three Spark panels. [Workstation component](PANEL_W.md) verified privately |
 | TP275-ext-near | W | [Private check](NEAR_ADDENDUM.md) filed · no change to the required evidence for a repeated choice |
-| TP275-empirical | B | Binding and required calibration |
+| TP275-ext-slot | B | [Answer-frequency control](../../r48/R47-TP275-ext-slot.md) · favored frequencies on DICES and personalized text on Community and PRISM |
+| TP275-empirical | B | [Revision audit](../../r48/R47-TP275-empirical.md) · three direct pairs in training, none in validation. No complete comparison |
 | TP275-synthesis | B | Held · MultiPref has no host transfer and the Habermas tables lack drafts |
-| TP275-test | B + W aggregates | Complete endpoints and joint Holm |
+| TP275-test | B + W aggregates | Held · no estimable minority tail or complete synthesis trial |
 | TP275-deep | B | [1,000/1,000 recoveries](../../r48/R47-TP275-deep.md) · 49 false wins in 1,000 control panels |
 | TP275-gpu-scale | B | Held · no positive parent |
 | TP275-ext-scale | B | [No change in 400 paired tests](../../r48/R47-TP275-ext-scale.md) · signs fix scale |
@@ -19,7 +20,7 @@
 | TP276-cal | W | [197/200 recovered, zero calls on both controls](../../r48/R47-TP276-cal.md) |
 | TP276-anchors | W + B | W component verified · exit contrast lacks independent support. B label checks remain |
 | TP276-rooms-w | W | Filed locally · all five comparisons and exact-length sensitivity verified |
-| TP276-rooms-b | B | Binding and required calibration |
+| TP276-rooms-b | B | [AnnoMI and Cheng banks](ROOM_INPUTS.md) in preparation. Later Community inputs and matched folds remain open |
 | TP276-test | B + W aggregates | Complete endpoints and joint Holm |
 | TP276-deep | W | [993/1,000 recoveries](../../r48/R47-TP276-deep.md) |
 | TP276-ext-shock | W | Filed locally · response sensitivity to emphatic openings, saved predictions only |
