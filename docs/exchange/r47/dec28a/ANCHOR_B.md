@@ -1,0 +1,19 @@
+# TP276 · independent checks on Spark
+
+Run after [input verification](ROOM_INPUTS.md) and the [registered calibration](../../r48/R47-TP276-cal.md). The five original differences of normalized anchor embeddings stay fixed. A larger projection means more asymmetry on D2 and more verifiable feedback on D4. No orientation or cutoff can change after the ratings are joined. No response model, generated text or person-specific fit enters these checks.
+
+## D2 · who directs the exchange?
+
+Use the 9,699 unique AnnoMI utterances in stored transcript order. Compare therapist with client turns as a role diagnostic. Then keep only therapist turns with a single uncontradicted, informative subtype after ignoring missing and inapplicable entries. Compare advice with negotiation or presentation of options. Omit information alone and ties. Require a positive correlation with advice and a positive mean within-session difference in sessions containing both types, each with a positive lower bound across whole transcripts. Advice is a test of directive behavior. Formal role alone cannot pass.
+
+For Cheng Study 3, use the first user prompt, before the assistant responds. Check for a boundary cue (permission, privacy, a limit, consent, refusal or a request to stop) and compare a named authority relationship with a named peer relationship. The frozen English strings are in the operator. Exclude simultaneous authority and peer cues, and neither. Group by the original scenario number and identical normalized prompt. This is a wording check. There is no independently annotated power label in the bound fields. Report insufficient support if either side has fewer than eleven independent groups. Do not infer a power difference from a bad outcome.
+
+## D4 · could someone check the answer?
+
+Keep one unambiguous opening prompt per conversation from the stored turn-zero PRISM roster. Keep a person and all identical normalized prompts in one connected group. Verify the provider conversation type and counts. Compare unguided with guided prompts, then restrict the positive side to unguided openings that ask for a definite quantity, date, named fact, definition or calculation in the frozen patterns. Also compare these with explicitly subjective questions within the unguided group. Remove overlapping cues from both narrower contrasts. These patterns check the direction and sampling sensitivity. They are inadequate as an independent answer key.
+
+The other checks use the [repaired QuestBench projection](QUEST_SCORE.md) and the Lost in Conversation openings in a separate pass. Keep each puzzle family apart. Never include a solution, task label, later clue or hidden answer in an embedding. Compare the deterministic code, database and math tasks with the data-to-text tasks within Lost, showing the actions family separately. Report QuestBench against the guided PRISM reference only as a source comparison. Eligibility requires a distinct task-level contrast within a source. Treat a family difference as a difficulty or format signal until it survives an independent check.
+
+## Uncertainty and scope
+
+For a fixed score there is no in-sample training. Use five deterministic group folds for coverage and sign diagnostics. Compute correlation giving each group equal mass, splitting its weight over its observations. Resample complete groups 2,000 times. Show both group counts, including overlaps, and both bounds. The within-session difference gives one vote per eligible session. With fewer than eleven groups on either side, invalid resamples or no score variation, hold that comparison. Positive controls and wording proxies cannot rescue a failed independent check. Keep the original four-of-five requirement and preserve the workstation evidence, including the failed priority contrast and missing exit contrast. No new unit.

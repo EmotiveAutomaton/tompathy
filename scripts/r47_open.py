@@ -231,6 +231,10 @@ def links(files, check):
 
 
 def compute(root, plan, unit, check):
+    if unit == "TP276-anchors" and plan.get("phase") == "anchor-audit":
+        from r47_anchor_b import run
+
+        return run(root, plan, check)
     if unit == "TP276-rooms-b" and plan.get("phase") == "room-inputs":
         from r47_room_inputs import run
 
