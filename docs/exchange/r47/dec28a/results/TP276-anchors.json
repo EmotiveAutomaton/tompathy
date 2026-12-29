@@ -1,0 +1,356 @@
+{
+  "unit": "TP276-anchors",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b16",
+  "queuePin": "7043144a5c3000056ec193f2507568094b3f463ab10c97fa7b120db92623cfae",
+  "sourceReceiptPin": "93f2d860c1783e1c3dfc6f4e5af8cc1ba03aa3b46a9ea1e1fa7224e872ef6a5f",
+  "seconds": 2705.25515127182,
+  "aggregate": {
+    "inputs": {
+      "cached": 0,
+      "order": "2d9726347d78339ec2cf97a0391064903e8b3a519cee657cc566a671a4ade273",
+      "rows": 39413,
+      "types": {
+        "GSM-Q": 23642,
+        "GSME-Q": 6591,
+        "Logic-Q": 1145,
+        "Planning-Q": 7500,
+        "actions": 105,
+        "code": 100,
+        "data2text": 120,
+        "database": 107,
+        "math": 103
+      },
+      "unique": 26498
+    },
+    "comparisons": {
+      "D2-boundary": {
+        "rows": 25,
+        "groups": 1,
+        "support": [
+          1,
+          0
+        ],
+        "held": "insufficient groups",
+        "paired": false
+      },
+      "D2-directive": {
+        "rows": 316,
+        "groups": 89,
+        "support": [
+          60,
+          50
+        ],
+        "stat": [
+          0.3236316098825681,
+          0.19110526093008093,
+          0.44691310829461417
+        ],
+        "paired": false
+      },
+      "D2-role": {
+        "rows": 9699,
+        "groups": 133,
+        "support": [
+          133,
+          133
+        ],
+        "stat": [
+          0.06189547968919021,
+          0.02861456204811718,
+          0.09520425319433275
+        ],
+        "paired": false
+      },
+      "D2-within": {
+        "rows": 116,
+        "groups": 21,
+        "support": [
+          21,
+          21
+        ],
+        "stat": [
+          0.007875049519120478,
+          -0.020552624524693155,
+          0.036093943815325984
+        ],
+        "paired": true
+      },
+      "D4-design": {
+        "rows": 7992,
+        "groups": 1200,
+        "support": [
+          1143,
+          1187
+        ],
+        "stat": [
+          0.2915351515984016,
+          0.2690135473419436,
+          0.3146194850440845
+        ],
+        "paired": false
+      },
+      "D4-fact": {
+        "rows": 4975,
+        "groups": 1150,
+        "support": [
+          1143,
+          78
+        ],
+        "stat": [
+          0.10131376138202564,
+          0.06628917287854323,
+          0.13445463383638978
+        ],
+        "paired": false
+      },
+      "D4-within": {
+        "rows": 655,
+        "groups": 474,
+        "support": [
+          415,
+          78
+        ],
+        "stat": [
+          0.04736177388262453,
+          -0.03455834780634035,
+          0.12500394263774267
+        ],
+        "paired": false
+      },
+      "GSM-Q": {
+        "rows": 28527,
+        "groups": 1900,
+        "support": [
+          1143,
+          757
+        ],
+        "stat": [
+          0.4469611997373544,
+          0.4233460776544915,
+          0.47061120025891046
+        ],
+        "paired": false
+      },
+      "GSME-Q": {
+        "rows": 11476,
+        "groups": 2803,
+        "support": [
+          1143,
+          1660
+        ],
+        "stat": [
+          0.6147485728087664,
+          0.5999516235417568,
+          0.6286046425567113
+        ],
+        "paired": false
+      },
+      "Logic-Q": {
+        "rows": 6030,
+        "groups": 2270,
+        "support": [
+          1143,
+          1127
+        ],
+        "stat": [
+          0.6131567951308409,
+          0.5957291989483184,
+          0.6295987887222153
+        ],
+        "paired": false
+      },
+      "Lost": {
+        "rows": 5195,
+        "groups": 1450,
+        "support": [
+          1143,
+          307
+        ],
+        "stat": [
+          0.3368107428794995,
+          0.2947151300484423,
+          0.37665871981117177
+        ],
+        "paired": false
+      },
+      "Lost-actions": {
+        "rows": 225,
+        "groups": 221,
+        "support": [
+          118,
+          103
+        ],
+        "stat": [
+          -0.66005079837169,
+          -0.7339906201245654,
+          -0.5808596206657602
+        ],
+        "paired": false
+      },
+      "Lost-internal": {
+        "rows": 430,
+        "groups": 425,
+        "support": [
+          118,
+          307
+        ],
+        "stat": [
+          -0.5835991331283332,
+          -0.6385027150412927,
+          -0.5290092352162151
+        ],
+        "paired": false
+      },
+      "Planning-Q": {
+        "rows": 12385,
+        "groups": 8587,
+        "support": [
+          1143,
+          7444
+        ],
+        "stat": [
+          0.4752497644701125,
+          0.46107512003495943,
+          0.4888746143287771
+        ],
+        "paired": false
+      }
+    },
+    "primary": false,
+    "prior": "3dbcc21e23014beee8cbbe674c4e7c2bb61a4ec4c141e742a0075c28458f2077",
+    "protocols": [
+      "e83f39e3b56e2f90e40666699f642d8a1fa3701d0bcdbf42231e279d3fc739b2",
+      "b6a401eeef5a6af16b947e466233646fd93fce42af1b0c5d66ec306f774c3536"
+    ],
+    "required": 4,
+    "disposition": "Joint test held",
+    "drawsPerEstimate": 2000
+  },
+  "sheet": {
+    "question": "Does the checkability score distinguish tasks when the source stays the same?",
+    "prediction": "Higher scores should identify more readily checked tasks. Four of five independent behavioral checks must pass before testing the joint room claim.",
+    "source": "QuestBench, Lost in Conversation, PRISM, AnnoMI and Cheng et al. Study 3. The workstation game and negotiation results remain private.",
+    "size": "38,878 QuestBench problems after five exclusions and 535 textual Lost openings after 92 exclusions. The five cross-source checks share 4,885 guided PRISM prompts. PRISM contributed 7,992 connected openings overall. The counselor checks cover 133 transcripts.",
+    "gate": "Each connected group has equal weight. Show correlations except for the raw difference. Intervals use 2,000 whole-group draws per estimate. Support counts groups with the first and second label respectively and can overlap.",
+    "headline": "The same code, database and math questions scored higher than guided prompts but lower than data-to-text prompts from their own source.",
+    "columns": [
+      "Comparison",
+      "Rows",
+      "Groups",
+      "Support",
+      "Estimate [95% interval]"
+    ],
+    "rows": [
+      [
+        "Therapist versus client",
+        "9699",
+        "133",
+        "133 / 133",
+        "+0.0619 [+0.0286, +0.0952]"
+      ],
+      [
+        "Advice versus options",
+        "316",
+        "89",
+        "50 / 60",
+        "+0.3236 [+0.1911, +0.4469]"
+      ],
+      [
+        "Advice minus options within transcript, raw difference",
+        "116",
+        "21",
+        "21 / 21",
+        "+0.0079 [-0.0206, +0.0361]"
+      ],
+      [
+        "Authority versus peer, boundary cues",
+        "25",
+        "1",
+        "0 / 1",
+        "Insufficient groups"
+      ],
+      [
+        "Unguided versus guided",
+        "7992",
+        "1200",
+        "1187 / 1143",
+        "+0.2915 [+0.2690, +0.3146]"
+      ],
+      [
+        "Factual cues versus guided",
+        "4975",
+        "1150",
+        "78 / 1143",
+        "+0.1013 [+0.0663, +0.1345]"
+      ],
+      [
+        "Factual versus subjective cues within unguided",
+        "655",
+        "474",
+        "78 / 415",
+        "+0.0474 [-0.0346, +0.1250]"
+      ],
+      [
+        "GSM-Q versus guided",
+        "28527",
+        "1900",
+        "757 / 1143",
+        "+0.4470 [+0.4233, +0.4706]"
+      ],
+      [
+        "GSME-Q versus guided",
+        "11476",
+        "2803",
+        "1660 / 1143",
+        "+0.6147 [+0.6000, +0.6286]"
+      ],
+      [
+        "Logic-Q versus guided",
+        "6030",
+        "2270",
+        "1127 / 1143",
+        "+0.6132 [+0.5957, +0.6296]"
+      ],
+      [
+        "Planning-Q versus guided",
+        "12385",
+        "8587",
+        "7444 / 1143",
+        "+0.4752 [+0.4611, +0.4889]"
+      ],
+      [
+        "Code, database and math versus guided",
+        "5195",
+        "1450",
+        "307 / 1143",
+        "+0.3368 [+0.2947, +0.3767]"
+      ],
+      [
+        "Code, database and math versus data-to-text",
+        "430",
+        "425",
+        "307 / 118",
+        "-0.5836 [-0.6385, -0.5290]"
+      ],
+      [
+        "Actions versus data-to-text",
+        "225",
+        "221",
+        "103 / 118",
+        "-0.6601 [-0.7340, -0.5809]"
+      ]
+    ],
+    "prior": "The guided and unguided prompts also differ in format. Among unguided prompts alone the interval for factual versus subjective cues spans zero.",
+    "decision": "Keep the joint claim on hold. Directive behavior did not separate reliably within transcripts. Voluntary exit lacked a usable comparison. The workstation priority contrast was inconclusive and the shortfall signal alone is insufficient. Checkability earns no independent credit.",
+    "limit": "The reversed ordering inside Lost may reflect task format, difficulty or information in the opening. These tests cannot establish which caused it. Do not infer a general measure of verifiability, change a score’s sign or qualify a larger model.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -231,6 +231,10 @@ def links(files, check):
 
 
 def compute(root, plan, unit, check):
+    if unit == "TP276-rooms-b" and plan.get("phase") == "history-inputs":
+        from r47_history import run
+
+        return run(root, plan, check)
     if unit == "TP276-anchors" and plan.get("phase") == "objective":
         from r47_objective import run
 

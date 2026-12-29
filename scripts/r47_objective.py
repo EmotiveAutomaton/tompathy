@@ -80,10 +80,18 @@ def prefixes(files, ref):
     return out
 
 
-def known(root, plan, texts, check):
+def known(root, plan, texts, check, *, full=None):
     wanted = set(texts)
     seen = {}
     pins = {}
+
+    def capture(name, entries, values, pin):
+        assert values.shape == (len(entries), 38)
+        pins[name + "-heads"] = pin
+        for i, text in enumerate(entries):
+            if text in wanted and text not in full:
+                assert text in seen
+                full[text] = values[i].copy()
 
     def retain(name, entries, values, pin):
         assert len(entries) == len(values) and values.shape[1] == 384
@@ -113,6 +121,11 @@ def known(root, plan, texts, check):
     assert natural.signature(keys, natural.CURRENT) == meta["base"]["ordered"]
     with np.load(p, allow_pickle=False) as z:
         retain("rooms", keys, z["base"], meta["base"]["inputs"])
+        if full is not None:
+            f = p.with_name("readings.npz")
+            assert lane.pin(f) == meta["readings"]
+            with np.load(f, allow_pickle=False) as g:
+                capture("rooms", keys, g["glass"], meta["readings"])
     p, meta = anchors.get_table(root, plan, "dec28a-b10", "TP275-panels", prism.PANEL)
     f = next(p for p in src.checked("prism") if p.stem == "utterances")
     with f.open("rb") as fd:
@@ -122,6 +135,11 @@ def known(root, plan, texts, check):
     assert natural.signature(keys, natural.CURRENT) == meta["base"]["ordered"]
     with np.load(p, allow_pickle=False) as z:
         retain("prism", keys, z["base"], meta["base"]["inputs"])
+        if full is not None:
+            f = p.with_name("readings.npz")
+            assert lane.pin(f) == meta["readings"]
+            with np.load(f, allow_pickle=False) as g:
+                capture("prism", keys, g["glass"], meta["readings"])
     del pairs, keys
     previous = root / "dec28a-b09/components/TP279-blind.json"
     assert lane.pin(previous) == plan["b09"]
@@ -139,6 +157,8 @@ def known(root, plan, texts, check):
             == natural.signature(keys, natural.CURRENT)
         )
         retain("survey", keys, z["base"], survey_record["metadata"]["features"])
+        if full is not None:
+            capture("survey", keys, z["glass"], survey_record["metadata"]["features"])
     del rows, keys
     old = root.parents[1] / "r46/dec26a"
     previous = old / "results/TP271-spark.json"
@@ -166,6 +186,8 @@ def known(root, plan, texts, check):
         )
         with np.load(f, allow_pickle=False) as z:
             retain("old-" + name, keys, z["base"], prior["features"])
+            if full is not None:
+                capture("old-" + name, keys, z["glass"], prior["features"])
     return seen, pins, directions
 
 
