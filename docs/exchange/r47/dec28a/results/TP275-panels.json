@@ -1,0 +1,823 @@
+{
+  "unit": "TP275-panels",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b11",
+  "queuePin": "7ef798869b95c7d1232e4f8b5fab89bf736c94649f848619922df34c06d25dbb",
+  "sourceReceiptPin": "61df20076b7b38689eb904d82072ed6563bde3717d249720aa77612d86d63135",
+  "seconds": 199.60228896141052,
+  "aggregate": {
+    "arms": [
+      "probabilistic-scalar-btl",
+      "unimodal-eb-shrunk-scalar",
+      "rater-conditioned-lowrank-scalar",
+      "multi-need-consistency-cluster"
+    ],
+    "layout": "245dc5be92697ae987d7870f0698774ccc81507acba2187a09357aa41c733a93",
+    "panels": {
+      "community": {
+        "forecasts": [
+          "9c9ce338788e3767849b260bec64d5709c8862a802352cdf23e924ec6546fc8b",
+          "2394bf0b117829ae6f595622d914c6a297b91867d7e6bcdfcc6894dc89b3e968",
+          "b83d916e1fb32fb6b62cc3250b430b620371ec3ae5628a832a16a66aa28a6c2a",
+          "a097caadedc23790febeb7d4cb523b3696d9af9e354e010e2fddc678c514af29",
+          "b01b709393497185ae198b292d508cce723a47c32fb33a78983c34c740407652",
+          "c03aec79fe869b98001f60e11cc1acc9505dae30e01eba44d24ca64f443e4a4b",
+          "70a06f439ddc0f92c96c638183e3e65e6b2da2b64f0114e1a983987885f83e83",
+          "b6afce69be5866718c7a8f62637a292c42825eb513888e1bdce2bdb6ec87003f",
+          "725790fe12706302a21c5ef39a9b98cc3d179c1b7284dde8c4798cb96ecbe88a",
+          "dbb64f44c813878bfa57f52d698b3e0f58411bbc28f1f71262554889e295b69b",
+          "796cf5e175d7771ae0e1910e7518aef5890fcd92a5e0e5099495f1cfdea36e58",
+          "149426c90252b27fad82ac32ce3c27ea62d06b16a1aa02e69cf480279ee150b7",
+          "d378b8310f6ee16a4f9f3e55057806c0503e2b2349defe5461968a3e678f9fe5",
+          "843794d09576082c99aee465ced6567680395a5ed337d17d41ec599124445a53",
+          "e145cbfaa9e3d93f87188b6c4c34d9e5477f8c08cb5aae83d40c39a9e4f1fc29",
+          "a7a6abc30a5a759bbe61b04966f579c34a2cd12d02122f50b5fe905cd89af208",
+          "2f2e93b337167454fd6a3c06bf3aa221d353c6f323ba196d117a1f001b994c51",
+          "1dec7993ee778a7b223548125b6541827fc3cf64b88388d03a819c2a41c2bb06",
+          "35ff2486c7171eec152cd0921c9153e5bdbcefff82aea835a73cf9600cc1fcfd",
+          "8d6d5303edea03359198b5591b14c90d2c8b43d5597611057aec5b92c5040dbf",
+          "9441ea61cf5c153705be036ed8488fea7faff45576c4ac63a790699e8fbc8395",
+          "5a8ef7ebe1c0a283e23a6e40648792c2ce3589edc3be699e7c292baac5b6c8d8",
+          "a6b3e3db42e675bba4f7e7f4b35ca11a3ebc323e42c2532b14e1f7fbab96cb7a",
+          "8d608cfd8717d5d0a31857c49287d71e5dcc28c9386e95d1f32c516e45d9a494",
+          "4d7d7aa7892d72e5a6032f7e8cab67b9b840c03dd79bee5a5ba2aae3392b1b46"
+        ],
+        "inputs": {
+          "allMixed": [
+            9838,
+            10389,
+            9707,
+            9580,
+            10078
+          ],
+          "allRepeats": 22,
+          "choices": [
+            49592,
+            46606,
+            25071
+          ],
+          "conflicts": 4,
+          "design": "b117025ff0168466eec68f526c25e79b1eda2049395bb07a31ce42223372152d",
+          "extra": 23,
+          "features": "6a0e6742479ec3fff8d5ebab5a419dc02b614f80673ee64f28f642acbee529df",
+          "folds": "da054f590488abe7effe2016bd6d3345df719b7cc01346a74eea484026c171d1",
+          "groups": 2759,
+          "original": 49615,
+          "presentations": 2928,
+          "purged": [
+            0,
+            15,
+            0,
+            0,
+            35
+          ],
+          "raters": 2877,
+          "repeatedCells": 21,
+          "rows": 49592
+        },
+        "labels": "5169abf72181543e75499c9caf6add84c60ba3b89f64b16ccdf132288ba413e9",
+        "modeCounts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "scores": [
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "groups": 2759,
+            "history": 0,
+            "interval": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "loss": [
+              1.2381415258154178,
+              1.2381415258154178,
+              1.2381415258154178,
+              1.2381415258154178
+            ],
+            "minority": null,
+            "nearCounts": [
+              0,
+              0
+            ],
+            "people": 2877,
+            "recall": [
+              0.4689264397483465,
+              0.4689264397483465,
+              0.4689264397483465,
+              0.4689264397483465
+            ],
+            "reliable": 0,
+            "repeatSupportedRows": 0,
+            "rows": 49592
+          },
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              -0.03593941204874736,
+              0.09532889685313232
+            ],
+            "groups": 2754,
+            "history": 8,
+            "interval": [
+              [
+                0.0,
+                -0.0415989202815342,
+                0.08403903850372614
+              ],
+              [
+                0.0,
+                -0.030249458504103034,
+                0.10723148773114839
+              ]
+            ],
+            "loss": [
+              1.2376205728896872,
+              1.2016811608409412,
+              1.3329494697428144,
+              1.2376205728896872
+            ],
+            "minority": null,
+            "nearCounts": [
+              34976,
+              17973
+            ],
+            "people": 2298,
+            "recall": [
+              0.4684160837660387,
+              0.4898081792043943,
+              0.4329056344676651,
+              0.4684160837660387
+            ],
+            "reliable": 21,
+            "repeatSupportedRows": 35,
+            "rows": 46606
+          },
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              -0.052855200134093984,
+              0.05886005904684938
+            ],
+            "groups": 2734,
+            "history": 16,
+            "interval": [
+              [
+                0.0,
+                -0.06291141664290816,
+                0.0458263658125086
+              ],
+              [
+                0.0,
+                -0.04387012849931145,
+                0.07211973332621006
+              ]
+            ],
+            "loss": [
+              1.241722851226718,
+              1.188867651092612,
+              1.300582910273557,
+              1.241722851226718
+            ],
+            "minority": null,
+            "nearCounts": [
+              59933,
+              30704
+            ],
+            "people": 1698,
+            "recall": [
+              0.46164891707550554,
+              0.4945155757648279,
+              0.4400702006302102,
+              0.46164891707550554
+            ],
+            "reliable": 114,
+            "repeatSupportedRows": 205,
+            "rows": 25071
+          }
+        ]
+      },
+      "dices": {
+        "forecasts": [
+          "ae292f9f154b103b9c7686a442aba44be08bf5e0c2b0f465283567e36e0f4fee",
+          "c86999a2c9d9db8f27549b0a78eed5ad5ddae41db5c7bf6c63c23122031559b2",
+          "48414be3defc85fd2cc9c5826944cc569cf216732359b95a0ab92b4fdb84a9a2",
+          "0d6e480c4f562c9fbefdd2580f015777b3655d5f8eb0d5ce471ef56bd1595256",
+          "d3d5a399e6be11749767f0754f984e695b9aadfd1ac1c03530f76111df3ce59c",
+          "c5c85e2ea8e238b1472f97032490280c0ce6ea7d29ef3cee4148878358e53210",
+          "2980064305f1900f2f5c6971e321d5697f3fa55b748dfb5387b887cda0ef990f",
+          "714a231bb09f3338c5f75535bdc7528ba9b26266a59f2cb161a859bf84d2f92c",
+          "de13a8061cabfdcd3146456dc2f20599c33b3bb606bc60762db1fc684b328ec5",
+          "167728265ca879daa361a759234070c221be7860a89a6d7ecdb1e6bbee00c078",
+          "3950365fa574b639574bb87c90a69e2e8c5e9072b399f8630a772d73008936e9",
+          "bd0b2968f7cc3ebf34a2f7e5000bd2c264eb295f629f46d726138ac7b2aa4212",
+          "d371d10880e00e40f2630e4490754d4d8f9b6887b40e43283ff72f1d07b06fd0",
+          "b1888383c1f4952645dd4098c515d60f8124db25816c1bbb61c1f0e0afdc876c",
+          "30917409208d7443d2e49a59a3de248aa09e62b97e6db43063508e24c64b12d2",
+          "81278f91e84d47b7d3d0ed563b50351054b3ff9711f0421fc86477caa0d75f55",
+          "0c3ecf2e3a125cc949191f37f1cb75830adc447f479d44deee73cae0573e9b0e",
+          "ccde9bc366e62ab984ecedc91e7e0cf8204784d66a14cff49d2716193c433a12",
+          "3aa2cc80535dab7deb716b47f66a836d450038bfdd29adc41b6c7bb13d6ec070",
+          "f93d6c882989b2888050ad449d4c493ff57af0d324dad75521f17c0b21e2273d",
+          "c2274a9ed20905996b6ed9ff3fe457f475c0d7fa308d1c51333b81f736151023",
+          "c5e5fd3a4c7d9a5abf1d544f0c246ff5f51409b4d25d4b4a9093f90bdeb66e97",
+          "730245a0b1fc041268f03704ab26fcc1b0a366c1afdc02e8cff83981c9574d3b",
+          "d3c6dbe57d5dbca4753f1ee3c4cf720bea45130a4d465188815adf5c3bcf5162",
+          "1f4fa72c53287f2688b200a56a8266299f98543667a04adea0c6d0aba9a2a8e2"
+        ],
+        "inputs": {
+          "allMixed": [
+            12262,
+            5861,
+            8172,
+            7313,
+            9002
+          ],
+          "choices": [
+            42610,
+            42610,
+            42610
+          ],
+          "design": "3b8a0af8cfd1ac01b646df70e7627327d671d0ef8cb2f4fa8bbd0f282ee2c410",
+          "features": "60fc567ec28815ad5744f5b6c0deaea32d94a934ef6b18426d0df062ad70293c",
+          "folds": "b391c6c20ca0fa8053c1c493f74ff3ccc0ae6f2e55ab94d4cbac32e6610c0686",
+          "groups": 264,
+          "original": 42610,
+          "presentations": 350,
+          "purged": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "raters": 123,
+          "rows": 42610
+        },
+        "labels": "6713f2d224d3e7fcdd68f8008d7d480dfead492eda552ddb41fd8952ce51f983",
+        "modeCounts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "scores": [
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "groups": 264,
+            "history": 0,
+            "interval": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "loss": [
+              0.6646915285108298,
+              0.6646915285108298,
+              0.6646915285108298,
+              0.6646915285108298
+            ],
+            "minority": null,
+            "nearCounts": [
+              0,
+              0
+            ],
+            "people": 123,
+            "recall": [
+              0.6238676367049988,
+              0.6238676367049988,
+              0.6238676367049988,
+              0.6238676367049988
+            ],
+            "reliable": 0,
+            "repeatSupportedRows": 0,
+            "rows": 42610
+          },
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              -0.04671029409340813,
+              -0.00731006354365697
+            ],
+            "groups": 264,
+            "history": 8,
+            "interval": [
+              [
+                0.0,
+                -0.06483096498762134,
+                -0.03455920091458609
+              ],
+              [
+                0.0,
+                -0.03054701832938357,
+                0.01828944826305099
+              ]
+            ],
+            "loss": [
+              0.6646915285108298,
+              0.6179812344174146,
+              0.6573814649671722,
+              0.6646915285108298
+            ],
+            "minority": null,
+            "nearCounts": [
+              2290,
+              1379
+            ],
+            "people": 123,
+            "recall": [
+              0.6238676367049988,
+              0.6643510912931236,
+              0.6437925369631542,
+              0.6238676367049988
+            ],
+            "reliable": 0,
+            "repeatSupportedRows": 0,
+            "rows": 42610
+          },
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              -0.06620427337800612,
+              -0.02356917737163506
+            ],
+            "groups": 264,
+            "history": 16,
+            "interval": [
+              [
+                0.0,
+                -0.0906751209428444,
+                -0.05140644959299673
+              ],
+              [
+                0.0,
+                -0.04517713068282206,
+                0.0011516147343132522
+              ]
+            ],
+            "loss": [
+              0.6646915285108298,
+              0.5984872551328165,
+              0.6411223511391935,
+              0.6646915285108298
+            ],
+            "minority": null,
+            "nearCounts": [
+              5254,
+              3117
+            ],
+            "people": 123,
+            "recall": [
+              0.6238676367049988,
+              0.678526167566299,
+              0.6541187514667919,
+              0.6238676367049988
+            ],
+            "reliable": 0,
+            "repeatSupportedRows": 0,
+            "rows": 42610
+          }
+        ]
+      },
+      "prism": {
+        "forecasts": [
+          "e0cb056d840778022eb70271937859fa9a9eba3f72fb001f36714607cc1d2a77",
+          "63b44283033947d7409be8dcd1c5454fda378221b443ba73207d7891091fbd81",
+          "c8dcb60aa8b9a90956a4ddee43e3cab29a442b35dcd8c43d6e15cd8399468646",
+          "d9f32d58b5d4d951239a482ec981a2be53e3107c2c36234136d0b4e9ff4eb65f",
+          "1b0b4d7e14a9fc312feeb699f50e8c7224fedc55a4fe88360021ad49b206fb40",
+          "981b863d94cfb664496248c2bea0ee04869d34fa271f403b112bdc48d980ed1b",
+          "ecf0c1f362041ab264bcbcc93654a58c2c010b42e2b3430b3e6a066cd058a923",
+          "d8918a92d74194aa09c3a20fcaab98fca0199d785dbe613ea55f1e053963f905",
+          "92059b2c228e0d4f7c175780a646e924181d2e0a1982b6e4e789dc9661679351",
+          "790dc21561ab4b8f9377226da2b66f5300023e0e9793d60dac34f5c2d7f51cda",
+          "ea71d742261ab323ae27aa9c3f9578bcad00713fef3b775f1af2c142061e4570",
+          "ae2b5badb779c20da240ab94a1012ba25b6eae7acee80e2c6557bcd7b06c8d90",
+          "661aa24cd1c34c769f983c41b77e99d7edc004c3b2d800e8a85188566e64357f",
+          "9ce0008dc3e46547bacb76d1ab2e6f3138afb2a0991359103d79798b2f13c210",
+          "bac061bb4301a328d14af5a8b252ee13eb64a165a2e5174c51e90d1851a8be9e",
+          "bd53498b8b09e956e2770043cda343b3b40497c5896131539d1ca8ec591a6970",
+          "5044909041f6d49a6fe1737414d8bea069a30a77c2f3e01f371553bd36102c2d",
+          "c6b380ff3f965a916f88fe6bd71c18e24bf6a32adeff5b5ebe658c1777e9415e",
+          "cca185d391753a15e36ab2378137dd60c4906e3dac05e5675700c9d2e0b00018",
+          "3e3ac14732de9f84e87a84c3930695e7de0029bc5df304dc357c0875d173c2e1",
+          "53f44b78d64c47179ca36995111a69be75862cdf31d7e37494748ee36078c6fe",
+          "a339d87c8fb4aae8593da72d32bab5402fccdaef3ace6d97023b7c8fbd96d586",
+          "1fa881b376796c95eb9b2cf9594f7e48898cf6d413be6fe0583d3226ff41c3ee",
+          "83b1b1f2514b434816014eb7131b932778be9e24f3ea85d519e079be1d84b512",
+          "d6aefa4073d8ea10370d8288d2ed670be19e854b1f22d3a410dcc6859b766b0d"
+        ],
+        "inputs": {
+          "allMixed": [
+            5076,
+            5214,
+            5129,
+            5576,
+            5211
+          ],
+          "choices": [
+            26206,
+            22720,
+            7535
+          ],
+          "design": "ea13521a16ca7173a1adc242ec8a4018c8c20180e81226827e2d2b60681d667a",
+          "duplicateMenus": 318,
+          "extraExcludedRatings": 1223,
+          "features": "990aeaacc3eefe3553a807bb1eb7c85a04a7247b93851614f981e22db9d24597",
+          "folds": "955af8e3b97e168dae3883ff1f5f0c9e48b5e181699d4451e5cd390149dbc85c",
+          "groups": 8008,
+          "missing": 1183,
+          "original": 68371,
+          "presentations": 26206,
+          "purged": [
+            760,
+            777,
+            765,
+            757,
+            765
+          ],
+          "raters": 1396,
+          "rows": 26206,
+          "singletons": 505
+        },
+        "labels": "dc21b8fb1b1fdd08e3321e6f4dcccd8d0d954aa3ea4066c1761796f546eb91e1",
+        "modeCounts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "scores": [
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "groups": 8008,
+            "history": 0,
+            "interval": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "loss": [
+              0.8598801328763073,
+              0.8598801328763073,
+              0.8598801328763073,
+              0.8598801328763073
+            ],
+            "minority": null,
+            "nearCounts": [
+              0,
+              0
+            ],
+            "people": 1396,
+            "recall": [
+              0.47322814113816214,
+              0.47322814113816214,
+              0.47322814113816214,
+              0.47322814113816214
+            ],
+            "reliable": 0,
+            "repeatSupportedRows": 0,
+            "rows": 26206
+          },
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              0.008329247245386374,
+              0.17464336825476098
+            ],
+            "groups": 6792,
+            "history": 8,
+            "interval": [
+              [
+                0.0,
+                0.004164814048917343,
+                0.1593670879070341
+              ],
+              [
+                0.0,
+                0.012796845089638175,
+                0.19172080208381354
+              ]
+            ],
+            "loss": [
+              0.8558742317634187,
+              0.8642034790088092,
+              1.0305176000181782,
+              0.8558742317634187
+            ],
+            "minority": null,
+            "nearCounts": [
+              9735,
+              4741
+            ],
+            "people": 1313,
+            "recall": [
+              0.4738666373239439,
+              0.4796838321596246,
+              0.4437610035211269,
+              0.4738666373239439
+            ],
+            "reliable": 14,
+            "repeatSupportedRows": 27,
+            "rows": 22720
+          },
+          {
+            "cycleSupportedRows": 0,
+            "gain": [
+              0.0,
+              0.00373797828069617,
+              0.1374342701120718
+            ],
+            "groups": 1906,
+            "history": 16,
+            "interval": [
+              [
+                0.0,
+                -0.003991182157502595,
+                0.11487443489630642
+              ],
+              [
+                0.0,
+                0.011084706215791324,
+                0.1628458088010559
+              ]
+            ],
+            "loss": [
+              0.8322294902116826,
+              0.835967468492383,
+              0.9696637603237608,
+              0.8322294902116826
+            ],
+            "minority": null,
+            "nearCounts": [
+              11770,
+              5735
+            ],
+            "people": 630,
+            "recall": [
+              0.4841296173412962,
+              0.4936629064366292,
+              0.4593120990931211,
+              0.4841296173412962
+            ],
+            "reliable": 19,
+            "repeatSupportedRows": 19,
+            "rows": 7535
+          }
+        ]
+      }
+    },
+    "protocol": "8747bf4588961f585d99d64f2dfd9b1e33c82656e40a84450e33011b593a71dd",
+    "scaleGate": false,
+    "trialOpen": false,
+    "unshrunkR46Comparable": false
+  },
+  "sheet": {
+    "question": "Can short histories identify groups with consistent preferences?",
+    "prediction": "The model should recognize a smaller group when people in it make consistent choices, and reduce prediction error for that group.",
+    "source": "[DICES-350](https://github.com/google-research-datasets/dices-dataset) uses English Q_overall judgments with half credit on each side for Unsure. Community Alignment uses the first vote on each menu. Its 22 repeated cells include 21 in menus with multiple judges. Four conflicting cells remain in the denominator. [PRISM](https://huggingface.co/datasets/HannahRoseKirk/prism-alignment) gives equal credit to tied top choices.",
+    "size": "Of 68,371 PRISM responses with ratings, 1,183 lacked required fields. Of 27,029 remaining menus, we removed 505 singletons and 318 with repeated replies. All eligible turns enter, so these estimates describe the broader panel. The [MultiPref component](../r47/dec28a/PANEL_W.md) stays on the workstation under its source terms. Its results do not enter this table.",
+    "gate": "The [constructed controls](R47-TP275-cal.md) recovered 200 of 200 planted groups. The [human comparison](../r47/dec28a/PANEL_B.md) crosses five person folds with five item folds on each source. At each history size all four methods forecast the same decisions. Gains subtract cluster loss from each rival’s loss in nats. Positive favors the cluster model. The two sets of weights in each of 2,000 paired draws independently resample people and item groups. Lower loss is better.",
+    "headline": "The cluster model used the population prediction throughout. None of the 75 training folds supported a reliable group. The population comparison therefore gives exactly zero gain at every history size. Worst-decile performance for a smaller group is unavailable. With eight previous choices, the model that adjusted a common score and answer positions for each person reduced loss by 0.04671 nats on DICES and 0.03594 on Community. On PRISM it raised loss by 0.00833 nats.",
+    "columns": [
+      "Panel",
+      "History",
+      "People",
+      "Decisions",
+      "Population",
+      "Personal slope and offsets",
+      "Rank four",
+      "Cluster",
+      "Gain vs personal [95%]",
+      "Gain vs rank four [95%]"
+    ],
+    "rows": [
+      [
+        "DICES-350",
+        0,
+        123,
+        42610,
+        "0.66469",
+        "0.66469",
+        "0.66469",
+        "0.66469",
+        "+0.00000 [+0.00000, +0.00000]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ],
+      [
+        "DICES-350",
+        8,
+        123,
+        42610,
+        "0.66469",
+        "0.61798",
+        "0.65738",
+        "0.66469",
+        "-0.04671 [-0.06483, -0.03055]",
+        "-0.00731 [-0.03456, +0.01829]"
+      ],
+      [
+        "DICES-350",
+        16,
+        123,
+        42610,
+        "0.66469",
+        "0.59849",
+        "0.64112",
+        "0.66469",
+        "-0.06620 [-0.09068, -0.04518]",
+        "-0.02357 [-0.05141, +0.00115]"
+      ],
+      [
+        "Community",
+        0,
+        2877,
+        49592,
+        "1.23814",
+        "1.23814",
+        "1.23814",
+        "1.23814",
+        "+0.00000 [+0.00000, +0.00000]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ],
+      [
+        "Community",
+        8,
+        2298,
+        46606,
+        "1.23762",
+        "1.20168",
+        "1.33295",
+        "1.23762",
+        "-0.03594 [-0.04160, -0.03025]",
+        "+0.09533 [+0.08404, +0.10723]"
+      ],
+      [
+        "Community",
+        16,
+        1698,
+        25071,
+        "1.24172",
+        "1.18887",
+        "1.30058",
+        "1.24172",
+        "-0.05286 [-0.06291, -0.04387]",
+        "+0.05886 [+0.04583, +0.07212]"
+      ],
+      [
+        "PRISM",
+        0,
+        1396,
+        26206,
+        "0.85988",
+        "0.85988",
+        "0.85988",
+        "0.85988",
+        "+0.00000 [+0.00000, +0.00000]",
+        "+0.00000 [+0.00000, +0.00000]"
+      ],
+      [
+        "PRISM",
+        8,
+        1313,
+        22720,
+        "0.85587",
+        "0.86420",
+        "1.03052",
+        "0.85587",
+        "+0.00833 [+0.00416, +0.01280]",
+        "+0.17464 [+0.15937, +0.19172]"
+      ],
+      [
+        "PRISM",
+        16,
+        630,
+        7535,
+        "0.83223",
+        "0.83597",
+        "0.96966",
+        "0.83223",
+        "+0.00374 [-0.00399, +0.01108]",
+        "+0.13743 [+0.11487, +0.16285]"
+      ]
+    ],
+    "prior": "At eight choices the held histories met individual consistency rules for 21 prediction rows on Community and 14 on PRISM. A row is neither a distinct person nor a group. There was no supported group to apply. A personal offset could reflect a recurring tendency to select an answer position. The different denominators at eight and sixteen also prevent reading changes across columns as learning over time.",
+    "decision": "Keep all four models in the research comparison. Withhold the minority and synthesis claim. The earlier DICES floor used other votes on each test item. Those votes are unavailable with whole items held out, so this table cannot estimate the requested improvement against that floor.",
+    "limit": "This measures choices on particular menus. It gives no estimate of a clinical trait or a group’s lived experience. The [240-prompt test](R47-TP275-hold.md) remains held. No primary verdict.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

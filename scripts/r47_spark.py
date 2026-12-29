@@ -29,10 +29,21 @@ def run(root, block):
     for f, h in plan["scripts"].items():
         rapid_gpu.require_pin(out / f, h)
     registered = lane.read(root / "registration.json")
+    allowed = set(registered["units"])
+    if plan["units"] == ["TP275-ext-slot"]:
+        require(
+            plan.get("audit")
+            == "67c17af9bae2280ecd5acd351a6fb42ca07bc13c11f0742dcbf25de32f252683"
+            and plan.get("phase") == "slot"
+            and plan.get("parents", {}).get("TP275-panels")
+            == "61df20076b7b38689eb904d82072ed6563bde3717d249720aa77612d86d63135",
+            "Missing or altered slot protocol or parent",
+        )
+        allowed.add("TP275-ext-slot")
     require(
         plan["lane"] == "cpu"
         and plan["units"]
-        and set(plan["units"]) <= set(registered["units"]),
+        and set(plan["units"]) <= allowed,
         "Unregistered CPU work",
     )
     require(

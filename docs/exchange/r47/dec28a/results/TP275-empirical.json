@@ -1,0 +1,233 @@
+{
+  "unit": "TP275-empirical",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b12",
+  "queuePin": "00f1151985747d6575cc98d1fcf8792dca30cd5f49f31569b278afc94f3f22a7",
+  "sourceReceiptPin": "399278093b1b7d8d2f2de2a06fc58cef62877939d71eaee2af40b0032c528913",
+  "seconds": 12.078280925750732,
+  "aggregate": {
+    "habermasDrafts": false,
+    "manifest": "7619f63542daa1eec715def77f20f9c0c5bd04788260fca24fdac378fb0b2bbc",
+    "primary": false,
+    "protocol": "e35ff3c20afa4e06208c481b362977b6df139a97520b84d194b9d7278a427939",
+    "splits": {
+      "train": {
+        "census": {
+          "bothPresent": 223,
+          "duplicate": 4810,
+          "edits": 13740,
+          "linkedOriginal": 4842,
+          "originalWithFeedback": 4928,
+          "preferenceEntries": 113674,
+          "unchanged": 0
+        },
+        "complete": 0,
+        "completeContexts": 0,
+        "contexts": 8583,
+        "evidence": {
+          "all": {
+            "adherence": {
+              "contexts": 1850,
+              "estimate": 1.0,
+              "interval": [
+                1.0,
+                1.0
+              ]
+            },
+            "ambiguousOrientation": 0,
+            "bad": 0,
+            "conflicting": 0,
+            "edits": 8930,
+            "good": 1893,
+            "losses": 0,
+            "missingVotes": 0,
+            "pairs": 8930,
+            "preference": {
+              "contexts": 3,
+              "estimate": 1.0,
+              "interval": null
+            },
+            "ratedPairs": 3,
+            "ties": 0,
+            "unlinked": 7037,
+            "wins": 9
+          },
+          "critique": {
+            "adherence": {
+              "contexts": 4,
+              "estimate": 1.0,
+              "interval": null
+            },
+            "ambiguousOrientation": 0,
+            "bad": 0,
+            "conflicting": 0,
+            "edits": 732,
+            "good": 4,
+            "losses": 0,
+            "missingVotes": 0,
+            "pairs": 732,
+            "preference": {
+              "contexts": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "ratedPairs": 0,
+            "ties": 0,
+            "unlinked": 728,
+            "wins": 0
+          }
+        },
+        "qualityRows": 3111,
+        "triads": 1893
+      },
+      "validation": {
+        "census": {
+          "bothPresent": 0,
+          "duplicate": 19,
+          "edits": 721,
+          "linkedOriginal": 25,
+          "originalWithFeedback": 26,
+          "preferenceEntries": 5950,
+          "unchanged": 0
+        },
+        "complete": 0,
+        "completeContexts": 0,
+        "contexts": 701,
+        "evidence": {
+          "all": {
+            "adherence": {
+              "contexts": 7,
+              "estimate": 1.0,
+              "interval": null
+            },
+            "ambiguousOrientation": 0,
+            "bad": 0,
+            "conflicting": 0,
+            "edits": 702,
+            "good": 7,
+            "losses": 0,
+            "missingVotes": 0,
+            "pairs": 702,
+            "preference": {
+              "contexts": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "ratedPairs": 0,
+            "ties": 0,
+            "unlinked": 695,
+            "wins": 0
+          },
+          "critique": {
+            "adherence": {
+              "contexts": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "ambiguousOrientation": 0,
+            "bad": 0,
+            "conflicting": 0,
+            "edits": 7,
+            "good": 0,
+            "losses": 0,
+            "missingVotes": 0,
+            "pairs": 7,
+            "preference": {
+              "contexts": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "ratedPairs": 0,
+            "ties": 0,
+            "unlinked": 7,
+            "wins": 0
+          }
+        },
+        "qualityRows": 163,
+        "triads": 7
+      }
+    },
+    "synthesisAvailable": false
+  },
+  "sheet": {
+    "question": "Did people directly compare a revision with the answer it changed?",
+    "prediction": "An observed remedy for conflicting preferences requires evidence for the same original, the criticism and the revision.",
+    "source": "NVIDIA [HelpSteer3](https://huggingface.co/datasets/nvidia/HelpSteer3), CC BY 4.0, from the staged preference, feedback, edit and edit-quality files. The [annotation methods](https://arxiv.org/abs/2503.04378) distinguish following feedback from general improvement.",
+    "size": "Training had 13,740 edits with 4,810 repeated combinations of context, original, feedback and revision. Validation had 721 edits with 19 repeats. We kept one copy of each combination within each split. The separate quality tables had 3,111 and 163 pairs. The [Habermas tables](R47-TP275-hold.md) lack drafts.",
+    "gate": "The [exact joins](../r47/dec28a/EDIT_LINKS.md) require both answers in one comparison. Positive means the second response won before orienting to the edit. The narrower rows require an identical ordered feedback list in the separate feedback table. Four constructed checks covered reversals, missing votes, wrong critiques, duplicates and conflicts. A second implementation checked all eight source files and 9,632 distinct edits.",
+    "headline": "Only 3 training pairs and no validation pair had a direct comparison. All nine votes favored the revision, across just three contexts. None of those comparisons linked the same feedback. No complete three-way comparison was available. Good and bad below indicate how faithfully a revision followed the supplied instructions. Unlinked means no matching quality label.",
+    "columns": [
+      "Split",
+      "Scope",
+      "Edits",
+      "Good",
+      "Bad",
+      "Unlinked",
+      "Direct pairs",
+      "Edit wins",
+      "Ties",
+      "Losses"
+    ],
+    "rows": [
+      [
+        "train",
+        "All",
+        8930,
+        1893,
+        0,
+        7037,
+        3,
+        9,
+        0,
+        0
+      ],
+      [
+        "train",
+        "Same feedback",
+        732,
+        4,
+        0,
+        728,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "validation",
+        "All",
+        702,
+        7,
+        0,
+        695,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "validation",
+        "Same feedback",
+        7,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "prior": "The original and revision appeared somewhere in the training preferences for 223 edit rows. Other responses served as the opponent in most cases. All 1,893 matched training quality labels and seven validation labels favored the supplied edit by construction of these linked tables. The training context average is 1.00 [1.00, 1.00] across 1,850 contexts in 2,000 resamples. The other nonempty groups have fewer than eleven contexts. No interval is given for them.",
+    "decision": "Keep the observed labels as evidence about coverage. Withhold the comparison of competing compromises and the worst-standpoint claim. The [active trial](R47-TP275-hold.md) remains held.",
+    "limit": "Presence in both files cannot establish a head-to-head win. Selection into the edit table makes the perfect overlap score uninformative about a new system’s performance. No model generated a revision here.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

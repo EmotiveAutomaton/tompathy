@@ -231,6 +231,10 @@ def links(files, check):
 
 
 def compute(root, plan, unit, check):
+    if unit == "TP275-ext-slot" and plan.get("phase") == "slot":
+        from r47_slot import run
+
+        return run(root, plan, check)
     if unit == "TP275-empirical" and plan.get("phase") == "edit-links":
         from r47_edits import run
 
