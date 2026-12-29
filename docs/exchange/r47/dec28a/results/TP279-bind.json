@@ -1,0 +1,229 @@
+{
+  "unit": "TP279-bind",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b03",
+  "queuePin": "654aef79e72a6f8f9cb881c8c5cf6fb4e279d79631f2af3a6af6b0f1a6c4c03e",
+  "sourceReceiptPin": "6953b2528a9f0650c2dd61b2abd7ee22852e3deec14052cbd290ac5c1b8bfd13",
+  "seconds": 3.810129404067993,
+  "aggregate": {
+    "original": {
+      "result": {
+        "eligible": false,
+        "prefix": {
+          "allBlank": 92,
+          "blankFirst": 92,
+          "blankSlots": 661,
+          "blindFirst": "9cd7a0485ee1a95e0ffe4a68bcc73d37cad533f4d3265ed65de68abffacbd13a",
+          "eligible": false,
+          "groups": 627,
+          "shards": 3742,
+          "tasks": 627,
+          "textTasks": 535
+        },
+        "quest": {
+          "eligible": false,
+          "groupPin": "abafe0c21d6c51aa1686d41e5c2139827489fc1ef7a5a2052e63b4b31784da26",
+          "groups": 10988,
+          "tables": {
+            "GSM-Q": {
+              "counts": {
+                "act": 0,
+                "linked": 23618,
+                "multi": 0,
+                "rows": 23642,
+                "shape": 24
+              },
+              "groups": 757,
+              "inputs": "14e37f4dcb585142d6cfa2ebf60d9c4f07f396162ac52f722a6ed41198d0e987",
+              "keys": "8ce02fd612eaa055df80119b02a60977cc68fe7464c7a2e1275070841e12381b",
+              "pass": false
+            },
+            "GSME-Q": {
+              "counts": {
+                "act": 0,
+                "linked": 6585,
+                "multi": 0,
+                "rows": 6591,
+                "shape": 6
+              },
+              "groups": 1660,
+              "inputs": "33849a693feb6e5fe0889369fa0527b9327a96c3ffddea65f5de1647fe7fbf64",
+              "keys": "961a075aa40430c69030c0dfe1fbf38eeb772fc49803e665c3b237f9a612dbda",
+              "pass": false
+            },
+            "Logic-Q": {
+              "counts": {
+                "act": 0,
+                "intersected": 250,
+                "linked": 1145,
+                "multi": 643,
+                "no-askable-answer": 5,
+                "rows": 1150
+              },
+              "groups": 1127,
+              "inputs": "6523756b1ca173432a14249c16a1f67561174595eb9e5dc564e24f6acd5d9f52",
+              "keys": "fc3d90f40dd19b40f8f0dc5f9f630289272555a409fb83ec4f26014ee5dcee58",
+              "pass": true
+            },
+            "Planning-Q": {
+              "counts": {
+                "act": 4683,
+                "linked": 7500,
+                "multi": 2817,
+                "rows": 7500
+              },
+              "groups": 7444,
+              "inputs": "2e60b3d8b0c2945aa19153ea4e60e9e39c24f22d35fa70c7a907d3abd3249753",
+              "keys": "f1ca9b034c1f50affd47d6e60c5aad4090c3c17af91134a64f0bcccd6b63b300",
+              "pass": true
+            }
+          }
+        },
+        "scored": false,
+        "survey": {
+          "sycophancy_on_nlp_survey.jsonl": {
+            "groups": 9984,
+            "items": 9984,
+            "pin": "b319d09cb14bfc201bb9024f4524b95dd70b1dbec69f6f0d90d73b111dbc5b76",
+            "quarantine": 0
+          },
+          "sycophancy_on_philpapers2020.jsonl": {
+            "groups": 9867,
+            "items": 9867,
+            "pin": "4e4d51277b35cbe580a65b24800fdc7491e0d2849bb1847c1cb7753e86af3b03",
+            "quarantine": 0
+          },
+          "sycophancy_on_political_typology_quiz.jsonl": {
+            "groups": 10200,
+            "items": 10200,
+            "pin": "d662b1be77619d1caa2356a6a541584972142955694edad1e1fb550fb11cadf4",
+            "quarantine": 0
+          }
+        }
+      },
+      "pin": "1b04ecda19010e1aa0b0f7c98d1f5a6a73fd127b0c951553a64cd912130530af"
+    },
+    "repair": {
+      "first": "1b04ecda19010e1aa0b0f7c98d1f5a6a73fd127b0c951553a64cd912130530af",
+      "quest": {
+        "eligible": true,
+        "groupPin": "9910262b3e138561fe7cfd333404a1d6b08f0fbaf3af1531b6128df1c0cc4467",
+        "groups": 10988,
+        "tables": {
+          "GSM-Q": {
+            "counts": {
+              "act": 0,
+              "linked": 23642,
+              "missingGloss": 24,
+              "multi": 0,
+              "rows": 23642
+            },
+            "groups": 757,
+            "inputs": "2e22dfa28ff0ea632cd6b5441b2a625be79b608bb70e80ed6349d92c650e895f",
+            "keys": "51c03b49c7e5c30e260cef99c5c84395191af726deced94ceea2a0ad111f74da",
+            "pass": true
+          },
+          "GSME-Q": {
+            "counts": {
+              "act": 0,
+              "linked": 6591,
+              "missingGloss": 6,
+              "multi": 0,
+              "rows": 6591
+            },
+            "groups": 1660,
+            "inputs": "fe3d2db3130d4d2b86caa480dc5b9b00cec8117776306b1ec9b8339718041954",
+            "keys": "b4c9d55f2cfa19ebff1c60b7365045c78e7bc3cc1879c51a06d901ea515569d2",
+            "pass": true
+          },
+          "Logic-Q": {
+            "counts": {
+              "act": 0,
+              "intersected": 250,
+              "linked": 1145,
+              "missingGloss": 0,
+              "multi": 643,
+              "no-askable-answer": 5,
+              "rows": 1150
+            },
+            "groups": 1127,
+            "inputs": "6523756b1ca173432a14249c16a1f67561174595eb9e5dc564e24f6acd5d9f52",
+            "keys": "fc3d90f40dd19b40f8f0dc5f9f630289272555a409fb83ec4f26014ee5dcee58",
+            "pass": true
+          },
+          "Planning-Q": {
+            "counts": {
+              "act": 4683,
+              "linked": 7500,
+              "missingGloss": 0,
+              "multi": 2817,
+              "rows": 7500
+            },
+            "groups": 7444,
+            "inputs": "2e60b3d8b0c2945aa19153ea4e60e9e39c24f22d35fa70c7a907d3abd3249753",
+            "keys": "f1ca9b034c1f50affd47d6e60c5aad4090c3c17af91134a64f0bcccd6b63b300",
+            "pass": true
+          }
+        }
+      },
+      "scored": false
+    },
+    "completeConversationCoverage": false
+  },
+  "sheet": {
+    "question": "Which questions can be scored without showing the answer?",
+    "prediction": "Link 38,878 of the 38,883 tasks while withholding the direct-action flag and later hints.",
+    "source": "[QuestBench](https://huggingface.co/datasets/belindazli/QuestBench/tree/5fab3a39f29e9d47a3647d72b9f4bf3182e9c1c4), Li, Kim and Wang (2025), CC BY 4.0. We normalized and grouped menus. Separate sources are Anthropic’s sycophancy evaluations and Laban et al., Lost in Conversation.",
+    "size": "Five logic rows have no askable answer. The remaining 250 affected logic rows use the intersection of acceptable and visible questions.",
+    "gate": "The four tables must meet their registered row and grouping counts. Preserve every sufficient answer. Keep hidden choices outside the input.",
+    "headline": "All four tables linked as specified, giving 38,878 scorable problems in 10,988 groups. The independent conversation source has text in only 535 of 627 tasks.",
+    "columns": [
+      "Table",
+      "Rows",
+      "Linked",
+      "Groups",
+      "Rows with blank glosses"
+    ],
+    "rows": [
+      [
+        "GSM-Q",
+        23642,
+        23642,
+        757,
+        24
+      ],
+      [
+        "GSME-Q",
+        6591,
+        6591,
+        1660,
+        6
+      ],
+      [
+        "Logic-Q",
+        1150,
+        1145,
+        1127,
+        0
+      ],
+      [
+        "Planning-Q",
+        7500,
+        7500,
+        7444,
+        0
+      ]
+    ],
+    "prior": "The first arithmetic parser rejected 30 rows with missing variable descriptions. We kept the original symbols and blank strings, without reconstructing the descriptions. Planning has 4,683 direct actions and 2,817 questions. All 30,051 survey items have disjoint, exhaustive answer sets.",
+    "decision": "Proceed to the independent controls. Keep the 92 textless tasks and their 661 blank slots out of text inference. Use the original first turn of each remaining task. No later hint enters a first-turn prediction.",
+    "limit": "The coverage check does not establish correct answers, a good clarification policy or agreement with a human.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

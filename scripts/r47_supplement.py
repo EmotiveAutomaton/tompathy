@@ -40,6 +40,16 @@ def compute(root, plan, unit, check):
     def prior(u):
         return lane.read(root / "results" / (u + ".json"))["result"]
 
+    if unit == "TP275-deep":
+        from r47_rater_deep import expand
+
+        return expand(root, plan, check)
+    if unit == "TP279-cal":
+        from r47_clarify import control, support
+
+        calibration = control(root, plan, check)
+        return {"control": calibration, "support": support(plan, check)}
+
     if unit == "TP279-bind":
         old = prior(unit)
         assert not old["scored"] and not old["quest"]["eligible"]

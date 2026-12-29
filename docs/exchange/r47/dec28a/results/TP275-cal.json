@@ -1,0 +1,123 @@
+{
+  "unit": "TP275-cal",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b03",
+  "queuePin": "654aef79e72a6f8f9cb881c8c5cf6fb4e279d79631f2af3a6af6b0f1a6c4c03e",
+  "sourceReceiptPin": "474bf6ab3f32dba2910246eab87d4805c187b04327877caf718725bab4748ff3",
+  "seconds": 23.426240921020508,
+  "aggregate": {
+    "census": {
+      "allRepeatedCells": 22,
+      "conflictFree": 49588,
+      "conflicts": 4,
+      "distinct": 49592,
+      "extraRows": 23,
+      "matches": false,
+      "menus": 2928,
+      "order": "21b8895b19788463e7de55069f15903812792169f33fde490cce98615e3278dd",
+      "raters": 2877,
+      "repeatCells": 21
+    },
+    "first": "b08854afa03f92bf1cb37205dac6ac0bb0ebcc27eb81a4e2583e4a7a477f2bcc",
+    "humanTestOpened": false,
+    "languageGeneration": false,
+    "passed": true,
+    "perWorld": 200,
+    "source": "4f40954212d16482c267d06f9ddec2582c1e685a6dee7e7255d02d7b9f6f0220",
+    "worlds": {
+      "fifteen": {
+        "changed": 0,
+        "changedMembers": 0,
+        "hijack": 0,
+        "loudHijack": 0,
+        "modeDelta": 0.0,
+        "modes": 290,
+        "pin": "fea348b5e59512a72a51846bc58ad1929ae422604f5c440054189c20217edeb9",
+        "retained": 19425,
+        "retainedNoise": 27
+      },
+      "minority": {
+        "breach": 200,
+        "compromise": 200,
+        "modes": 458,
+        "pin": "080c324c014a9d50ecd1bd7d3c7c92062cef4f2488d22b805c2d7c30a59db049",
+        "recovered": 200,
+        "retained": 20626
+      },
+      "scalar": {
+        "gain": -0.17846384047897557,
+        "modes": 305,
+        "pin": "d47f20d8edcc2a103060ec8375ce93674956cec448b5d915e44788cdfec93216",
+        "retained": 17550,
+        "win": 7
+      },
+      "ten": {
+        "changed": 0,
+        "changedMembers": 0,
+        "hijack": 0,
+        "loudHijack": 0,
+        "modeDelta": 0.0,
+        "modes": 299,
+        "pin": "d6eb3a4cdc4a02da2bebc035f4c55d1dbbf0fedcd2140400cf5537223e9677ca",
+        "retained": 20614,
+        "retainedNoise": 14
+      }
+    }
+  },
+  "sheet": {
+    "question": "Can a repeatability check preserve a small consistent group?",
+    "prediction": "Recognize a second direction when it recurs. Limit spurious gains in a one-direction world.",
+    "source": "Four constructed populations of 114 judges, each with 96 pairs of repeated choices. Independent seeds were fixed before scoring.",
+    "size": "200 panels per population. The minority world has nine consistent minority judges, 94 majority judges and 11 low-signal judges.",
+    "gate": "Require 185 minority recoveries, 180 compromises, over 120 pooled failures, at most 10 false wins and at most six noise-driven reversals per mixture.",
+    "headline": "The model recovered the small group and selected the available compromise on all 200 planted panels. It also recorded seven false wins in 200 one-direction panels.",
+    "columns": [
+      "Test",
+      "Observed",
+      "Required"
+    ],
+    "rows": [
+      [
+        "False wins",
+        "7/200",
+        "≤10"
+      ],
+      [
+        "11 random judges, changed decision",
+        "0/200",
+        "≤6"
+      ],
+      [
+        "17 random judges, changed decision",
+        "0/200",
+        "≤6"
+      ],
+      [
+        "Minority recovered",
+        "200/200",
+        "≥185"
+      ],
+      [
+        "Both floors met",
+        "200/200",
+        "≥180"
+      ],
+      [
+        "Pooled model missed a floor",
+        "200/200",
+        ">120"
+      ]
+    ],
+    "prior": "The menu already contained a compromise. Repeated evidence was abundant, and the planted group was orthogonal to the majority. An eight-choice history gives much less information.",
+    "decision": "The constructed control passed. Extend the simulations with fresh seeds. The initial Community repeat-count hold remains in the record. This control did not fit human responses.",
+    "limit": "The test concerns synthetic behavior. It cannot identify clinical groups or show that a model can write an acceptable compromise.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,8 +1,16 @@
-Spark completed the final Round 46 ratings and started the Round 47 intake at 23:26:59 Pacific. Workstation CPU work ran out at 21:44:12 pending Spark inputs. Both machines remain in Gear 2. The workstation GPU is reserved.
+Spark’s intake block released at 23:36:55 Pacific (07:36:55 UTC on December 29). Workstation CPU work ran out at 21:44:12 Pacific pending Spark inputs. The workstation GPU remains reserved. Both machines are in Gear 2.
 
 # Round 47 · December 28, 2026
 
-[20 of 52 units filed (38.5%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+[25 of 52 units filed (48.1%)](r47/dec28a/ROW_STATUS.md). [Registration](r47/dec28a/REGISTRATION.md) · [Pre-score review](r47/dec28a/GPT_PREFLIGHT_REVIEW.md) · [Five primary tests](r47/dec28a/HOLM.json).
+
+## What the first Spark checks found
+
+**A consistent minority survived in 200 of 200 constructed groups.** The [simulation](r48/R47-TP275-cal.md) planted nine people with a different preference among 114 judges. When a compromise was available, the model selected it every time. In a world with one common preference it recorded seven false wins in 200 panels. The [tenfold-scale check](r48/R47-TP275-ext-scale.md) left all 400 decisions unchanged because the model uses the direction of a vote. These tests cannot tell us how well it works on real people or whether it could write a new compromise.
+
+**The repeat counts refer to different groups.** In Community Alignment, 49,592 distinct menu and rater combinations include four with conflicting answers. Removing those four reproduces 49,588. Twenty-one combinations repeat on menus with multiple raters. The 22nd belongs to a menu with one rater. The earlier within-menu requirement stays unmet. [The supplement](r47/dec28a/INTAKE_SUPPLEMENT.md) separates that limitation from the synthetic check.
+
+**All four question tables now link.** [QuestBench](r48/R47-TP279-bind.md) has 38,878 scorable problems in 10,988 groups. Empty descriptions stay empty on 30 arithmetic problems. Five logic problems have no askable answer. All 30,051 survey keys match the visible choices. Of 627 independent conversation tasks, 92 have no text in any turn. Only the 535 readable tasks can support text comparisons. The [inquiry protocol](r47/dec28a/INQUIRY_CONTROL.md) separates a needless clarification from a wrong choice of question.
 
 ## Expanded controls
 
@@ -16,7 +24,7 @@ The local queue released at **21:44:12 Pacific on December 28** (05:44:12 UTC on
 
 The [exploratory follow-up](r48/R47-TP277-ext-edge.md) expands the denominator from 51 to 52. Every fold again chose the largest available model, now 62 states. On RAVDESS the gain from using frame history fell from 0.2503 to 0.1813 nats per frame. The paired change was −0.0689 [−0.0936, −0.0442]. On CREMA-D the new gain was zero to six decimals and the interval for the change included zero. Frame history still helped on RAVDESS, but the size of that benefit depended on resolution. The [search ends here](r47/dec28a/EDGE_ADDENDUM.md) without establishing a natural state count.
 
-Spark saved the rater census, then stopped at 23:27:28 Pacific on a textless input. The worker released normally. The [binding audit](r47/dec28a/BINDING_AUDIT.md) records how the repaired parser preserves missing slots and how to check repeated answers before [calibration](r47/dec28a/RATER_CONTROLS.md). No calibration or reader verdict follows from intake.
+Spark saved the rater census, then stopped at 23:27:28 Pacific on a textless input. The worker released normally. The [first repair](r47/dec28a/BINDING_AUDIT.md) preserved every empty slot. The second retained the original arithmetic symbols with blank descriptions. Both earlier receipts remain intact. No score was retried.
 
 ## What changed
 

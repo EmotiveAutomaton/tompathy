@@ -1,0 +1,69 @@
+{
+  "unit": "TP275-ext-scale",
+  "pacificDate": "2026-12-28",
+  "baseCommit": "146081d8086666c602e0502ef13468bf83612ddf",
+  "packetPin": "d3010ad5b99e9a81d47aa91486930c88980d82c7fda9459391594de6fcdda258",
+  "reviewPin": "13382b61012da067e8f65c7187c2dc6c6103d3c2de00691fbd11abb903ffdbc2",
+  "block": "dec28a-b03",
+  "queuePin": "654aef79e72a6f8f9cb881c8c5cf6fb4e279d79631f2af3a6af6b0f1a6c4c03e",
+  "sourceReceiptPin": "a330c1519b5aaec15648b7c148c24f4adab2f13f9a6cbe007a80083dbcdfa2ef",
+  "seconds": 0.02972126007080078,
+  "aggregate": {
+    "matched": {
+      "fifteen": {
+        "changed": 0,
+        "maxShift": 0.0,
+        "panels": 200,
+        "people": 0,
+        "retainedNoise": 27
+      },
+      "ten": {
+        "changed": 0,
+        "maxShift": 0.0,
+        "panels": 200,
+        "people": 0,
+        "retainedNoise": 14
+      }
+    },
+    "parent": "474bf6ab3f32dba2910246eab87d4805c187b04327877caf718725bab4748ff3"
+  },
+  "sheet": {
+    "question": "Can a tenfold reporting scale change who counts?",
+    "prediction": "Keep the same random decisions and multiply only the noisy judges’ reported magnitudes by ten.",
+    "source": "Matched observations from the two random-clicker populations in TP275-cal.",
+    "size": "200 panels with eleven noisy judges and 200 with seventeen. No new fits or new subjects in this comparison.",
+    "gate": "Compare the two saved assignments, directions and decisions on each panel. Report retained random judges.",
+    "headline": "No fitted direction, membership or selected reply changed across 400 matched panels.",
+    "columns": [
+      "Noisy judges",
+      "Retained random profiles",
+      "Changed memberships",
+      "Changed decisions",
+      "Largest direction change"
+    ],
+    "rows": [
+      [
+        11,
+        "14/2200",
+        0,
+        0,
+        0
+      ],
+      [
+        17,
+        "27/3400",
+        0,
+        0,
+        0
+      ]
+    ],
+    "prior": "The first step keeps only a choice’s sign. Multiplying by any positive number preserves the sign, so exact agreement follows from the design.",
+    "decision": "Treat this as an implementation check. Random profiles passed the filter 14 times in 2,200 and 27 times in 3,400 attempts.",
+    "limit": "This comparison cannot establish robustness to changed preferences, correlated mistakes or strategic switching.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r47/dec28a/REGISTRATION.md",
+      "docs/exchange/r47/dec28a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
