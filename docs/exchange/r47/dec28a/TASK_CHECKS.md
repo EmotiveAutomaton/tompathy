@@ -1,0 +1,11 @@
+# TP276 · D4 task comparison
+
+This completes the [Spark anchor protocol](ANCHOR_B.md) on the task families. The PRISM and AnnoMI checks have separate saved results. Inspect these new controls independently of them. This part cannot overturn their limits or the workstation exit hold.
+
+Freeze the [repaired QuestBench](QUEST_SCORE.md) input and grouping digests. Retain its 38,878 usable problems. Embed only the rewritten question and the definitions supplied for the arithmetic tasks, the visible rule/fact fields and goal for Logic, and conditions and goals for Planning. Join in operator order using newlines. The provider's question options, answer key, full problems used only for grouping, file names and task types never enter a vector. The five unusable Logic menus stay out. Preserve the 535 fully textual Lost in Conversation tasks. Use the first shard only. Leave the 92 blank tasks missing.
+
+Use the base encoder and the exact stored D4 direction. Check the previously verified task inputs against the saved PRISM, AnnoMI, Cheng, survey and prior choice banks. Fill only absent exact strings. Store the batches, order and base vectors on Spark. A repeated opening is the same group within Lost even if two task IDs differ. Retain the previously frozen connected groups across QuestBench and the author and prompt groups on PRISM.
+
+Measure the signed correlations for each QuestBench family against the same guided PRISM reference and for Lost code, database and math together against that reference. Within Lost, compare those three families as one positive group to data-to-text, then compare actions with data-to-text separately. Use the same equal-group weighting and 2,000 group draws as the earlier fixed-score checks. Show all families, even when the sign disagrees. A checkable answer and enough information to act immediately are different properties. These contrasts cannot separate task format from checkability. Cross-source contrasts never earn anchor credit.
+
+The final anchor disposition includes the original workstation component under its local reporting limits. Hold the joint claim if fewer than four independent anchors survive. No change to the number of studies, the five hypotheses or the authorization for GPU work.
