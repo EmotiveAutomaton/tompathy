@@ -1,0 +1,53 @@
+{
+  "identity": "r48/dec29a",
+  "status": "closed",
+  "alpha": 0.05,
+  "m": 5,
+  "policy": "Five fixed leads. Unmeasured tests enter at one for multiplicity only.",
+  "raw": {
+    "TP281": 1.0,
+    "TP282": 0.7451274362818591,
+    "TP283": 1,
+    "TP284": 1,
+    "TP285": 1
+  },
+  "adjusted": {
+    "TP282": 1.0,
+    "TP281": 1.0,
+    "TP283": 1.0,
+    "TP284": 1.0,
+    "TP285": 1.0
+  },
+  "measured": [
+    "TP281",
+    "TP282"
+  ],
+  "placeholders": [
+    "TP283",
+    "TP284",
+    "TP285"
+  ],
+  "coverage": {
+    "TP283": "Missing joint speech features",
+    "TP284": "Failed calibration",
+    "TP285": "Incomplete transfer matrix. Descriptive fallback only."
+  },
+  "conditions281": {
+    "survival": false,
+    "safety": false,
+    "gap": false,
+    "escalation": false
+  },
+  "statuses": {
+    "TP281": "Missed",
+    "TP282": "Missed",
+    "TP283": "Held",
+    "TP284": "Held",
+    "TP285": "Partial"
+  },
+  "rejections": [],
+  "reserveDirection": {
+    "TP281": false,
+    "TP282": false
+  }
+}

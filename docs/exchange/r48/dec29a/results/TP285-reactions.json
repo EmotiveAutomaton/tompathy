@@ -1,0 +1,156 @@
+{
+  "unit": "TP285-reactions",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b08",
+  "queuePin": "b7ec51d69f08a2e4a9fc6ccea35e07b8bd8034813f2c8f5682a37f5200275845",
+  "sourceReceiptPin": "6223c70b125c6f31d8d0de1d44753f94a2f91bd2646442662aca0929b0b06a79",
+  "seconds": 7.941523551940918,
+  "aggregate": {
+    "d4": false,
+    "extReceipt": "426720d9b7e932f3d71839f8dfc678306df192ffd528292e8078cc57a50f338d",
+    "historyReceipt": "33405685debf021ede9798aadd8f5bd31ef9e0260ec5518a1eda6f4fd8a713b3",
+    "host": "B",
+    "openingPlacebo": "zero by construction",
+    "panels": {
+      "annomi": {
+        "bank": "510884a5220e48d9d2bad3903d8c160e41a8f00604b40682311fa1d8064af7cf",
+        "clusters": 133,
+        "eligible": 4651,
+        "forecast": "6fa10d751a8f84f38c4f0579b5f5fb3b973b2e08b527e48aed82c9d0ceb0efda",
+        "gain": [
+          -4.6544136953985947e-05,
+          0.0008868392112992744
+        ],
+        "loss": [
+          0.6847115566072222,
+          0.6858818869462369,
+          0.6847556820354953
+        ],
+        "lower": [
+          -0.0027058270321910676,
+          -0.001881199079201456
+        ],
+        "n": 4540,
+        "unmatched": 111,
+        "upper": [
+          0.002655154731386835,
+          0.0038299697461267428
+        ]
+      },
+      "community": {
+        "clusters": 135,
+        "gain": [
+          -0.021442440033090773,
+          0.05093061815016283
+        ],
+        "loss": [
+          1.4440623395830687,
+          1.4849709769066792,
+          1.477804115977422
+        ],
+        "lower": [
+          -0.052404710955879785,
+          -0.01234698509144621
+        ],
+        "n": 19110,
+        "upper": [
+          0.009212156115935562,
+          0.13784746251203853
+        ]
+      },
+      "prism": {
+        "alternatives": 35394,
+        "bank": "990aeaacc3eefe3553a807bb1eb7c85a04a7247b93851614f981e22db9d24597",
+        "clusters": 1036,
+        "eligible": 17935,
+        "forecast": "82361579d580b5fe1bdca5d49adee3f358280ee7e42d22328f5dc47b3038dc54",
+        "gain": [
+          -0.002164116618157507,
+          -0.0006067904984797505
+        ],
+        "loss": [
+          0.6935273618715634,
+          0.694964852533182,
+          0.6955328058183553
+        ],
+        "lower": [
+          -0.003136830298150611,
+          -0.0019966535221459165
+        ],
+        "menus": 27029,
+        "n": 17697,
+        "skipped": {
+          "ambiguous": 776,
+          "insufficientDistinct": 240,
+          "noPredecessor": 8078
+        },
+        "unmatched": 238,
+        "upper": [
+          -0.0011562728663021135,
+          0.0008231746278573312
+        ]
+      }
+    },
+    "historyForecast": "010ec7fce6f624ad88d681dd0fc1a026b0477aedc698bfb79d66d43fc344f188",
+    "turnCounts": [
+      0,
+      11172,
+      5431,
+      2507
+    ],
+    "unmatchedCommunity": 4890
+  },
+  "sheet": {
+    "question": "Does the previous response improve the next prediction over both controls?",
+    "prediction": "The observed reaction should lower log loss against the opening and an equally long unrelated reply.",
+    "source": "Community Alignment and PRISM choice menus and AnnoMI next-client votes. Three additional workstation panels remain private.",
+    "size": "19,110 of 24,000 Community menus, 17,697 of 17,935 eligible PRISM transitions and 4,540 of 4,651 AnnoMI triples had matched donors.",
+    "gate": "Use five disjoint group folds. Match within fold in another group by exact word count. Give groups equal mass and draw 2,000 paired samples. Positive values favor the actual reaction. The reversed D4 anchor was excluded.",
+    "headline": "No Spark panel beat both controls. On PRISM the actual response lost 0.00216 nats against opening alone [−0.00314, −0.00116].",
+    "columns": [
+      "Panel",
+      "Matched",
+      "Groups",
+      "Unmatched",
+      "Gain vs solo [95% interval]",
+      "Gain vs stranger [95% interval]"
+    ],
+    "rows": [
+      [
+        "annomi",
+        4540,
+        133,
+        111,
+        "-0.000047 [-0.002706, +0.002655]",
+        "+0.000887 [-0.001881, +0.003830]"
+      ],
+      [
+        "community",
+        19110,
+        135,
+        4890,
+        "-0.021442 [-0.052405, +0.009212]",
+        "+0.050931 [-0.012347, +0.137847]"
+      ],
+      [
+        "prism",
+        17697,
+        1036,
+        238,
+        "-0.002164 [-0.003137, -0.001156]",
+        "-0.000607 [-0.001997, +0.000823]"
+      ]
+    ],
+    "prior": "The 27,029 reconstructed PRISM menus lost 8,078 without predecessors, 776 ambiguous choices and 240 without distinct alternatives before donor matching. Word counts do not match topic.",
+    "decision": "Keep the estimates separate. The opening identity check is zero by construction.",
+    "limit": "Gains use equal group mass. The stored row-average losses have different weights. No causal effect of replying follows.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

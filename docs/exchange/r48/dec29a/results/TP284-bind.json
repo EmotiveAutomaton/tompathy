@@ -1,0 +1,51 @@
+{
+  "unit": "TP284-bind",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b01",
+  "queuePin": "a89ab8cc3e02c4b5acc51dcdf1c9ee4d490aa34e653240be127d8e9cbec7b2f5",
+  "sourceReceiptPin": "4fb9dc267ad6c95b39389f1f2d83b990bf6d2b85d42419c219ff6f0d8a16a9bb",
+  "seconds": 0.048548221588134766,
+  "aggregate": {
+    "spark": {
+      "credit": "DICES-990, CC BY 4.0",
+      "edition350": "f1d3ffd64baf521bee41970fbe372dc3d7c183e1a4ae5d2053cbaeecf914d6ae",
+      "marker": "4dd46ebf1c11656e258fc5f69425bc51190b607589fd9f1cd8ae9e55033d6d69",
+      "pooled": false,
+      "ratings": "e25ea594a23efbcb0bd3c10e9b69e37c2718cdb6c6883bb3b0a9676f2c18e220"
+    },
+    "workstationReceipt": "b4b4e786f154e838c05dd71584237b434ce17077b3f560d73b81f80c9a9a1a08"
+  },
+  "sheet": {
+    "question": "Can both DICES releases be bound separately?",
+    "prediction": "Only matched registered inputs may proceed.",
+    "source": "DICES-350 and DICES-990 (DICES authors, CC BY 4.0), Community Alignment and PRISM.",
+    "size": "Local host receipts remain separate.",
+    "gate": "Recompute file or marker hashes before use.",
+    "headline": "The two source checks passed. The 990 projection contains ratings only.",
+    "columns": [
+      "Check",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Editions",
+        2
+      ],
+      [
+        "Merged editions",
+        0
+      ]
+    ],
+    "prior": "Host availability can differ from actual usable sample size.",
+    "decision": "Proceed to eligibility checks without transferring any text.",
+    "limit": "An input receipt does not establish arena eligibility or performance.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

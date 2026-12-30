@@ -1,0 +1,61 @@
+{
+  "unit": "TP283-cal",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-w02",
+  "queuePin": "e2960c59ef5da6bc2dbad1ef81c7c96eeed7ad31c78140d88ccee09e882aca59",
+  "sourceReceiptPin": "4d0aba0398526bb94096d202f705dce58ddb136a8e751f9137113b9fc69476dd",
+  "seconds": 25.040935516357422,
+  "aggregate": {
+    "bank": "44890880f018b6bdf1ca7223469deabfc1c12680016d6f7fb74e09c3da4e093b",
+    "continuumUnion": 0,
+    "geometric": 0,
+    "operator": "c73e8a5dfb60d2c04cf47afe5d0b36bac805f413d4520bbfb61c24604a256f25",
+    "panels": 200,
+    "passed": true,
+    "pitch": 0,
+    "planted": 198,
+    "smooth": 0,
+    "supervised": false
+  },
+  "sheet": {
+    "question": "Does coordinate shrinkage recover the planted speech signal?",
+    "prediction": "At least 185 of 200 panels should recover the quarter-SD addition.",
+    "source": "Constructed heavy-tailed speaker panels.",
+    "size": "Each panel holds out 100 groups of eight.",
+    "gate": "Both null counts must stay at or below eight and their sum at or below fourteen.",
+    "headline": "The model recovered 198 of 200 planted signals with zero calls on either null.",
+    "columns": [
+      "Check",
+      "Calls",
+      "Panels"
+    ],
+    "rows": [
+      [
+        "Pitch",
+        0,
+        200
+      ],
+      [
+        "Smooth or continuum",
+        0,
+        200
+      ],
+      [
+        "Planted",
+        198,
+        200
+      ]
+    ],
+    "prior": "The added signal occupies a few coordinates. Real vocal cues may be diffuse.",
+    "decision": "Open the 800-panel extension and carrier diagnostic.",
+    "limit": "Synthetic recovery alone does not establish speech transfer or live suitability.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

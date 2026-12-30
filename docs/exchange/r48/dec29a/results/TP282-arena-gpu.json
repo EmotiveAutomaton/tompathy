@@ -1,0 +1,583 @@
+{
+  "unit": "TP282-arena-gpu",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b08",
+  "queuePin": "b7ec51d69f08a2e4a9fc6ccea35e07b8bd8034813f2c8f5682a37f5200275845",
+  "sourceReceiptPin": "8714bb958be4a88343ee8ca04a463931937fff75e0920b6198c952c6345e0113",
+  "seconds": 0.8639802932739258,
+  "aggregate": {
+    "arms": [
+      "direct",
+      "entropy",
+      "signpost",
+      "forage"
+    ],
+    "clearsBeforeHolm": false,
+    "clearsForecast": false,
+    "completeInterruptions": [
+      3,
+      4,
+      4,
+      3
+    ],
+    "completeN": 120,
+    "fields": [
+      "success",
+      "interruption",
+      "question",
+      "fork",
+      "badFork",
+      "limited",
+      "disclosed"
+    ],
+    "forecast": "f824e5a797029e33fa20b1860eaab0571563d1f7b285df7f453f1b99033867d9",
+    "gain": [
+      [
+        -0.0023333333333333335,
+        -0.0022222222222222222,
+        -0.002444444444444445
+      ],
+      [
+        -0.0028888888888888875,
+        -0.0044444444444444444,
+        -0.001333333333333332
+      ],
+      [
+        -0.00022222222222222302,
+        0.0,
+        -0.000444444444444447
+      ]
+    ],
+    "lower": [
+      [
+        -0.013333333333333334,
+        -0.013333333333333334,
+        -0.013333333333333334
+      ],
+      [
+        -0.014222222222222225,
+        -0.015555555555555555,
+        -0.012888888888888892
+      ],
+      [
+        -0.02277777777777778,
+        -0.022222222222222223,
+        -0.02333333333333333
+      ]
+    ],
+    "means": [
+      [
+        0.08344444444444443,
+        0.08444444444444445,
+        0.08244444444444443
+      ],
+      [
+        0.08399999999999999,
+        0.08666666666666667,
+        0.08133333333333333
+      ],
+      [
+        0.08133333333333333,
+        0.08222222222222222,
+        0.08044444444444443
+      ],
+      [
+        0.0811111111111111,
+        0.08222222222222222,
+        0.08
+      ]
+    ],
+    "omitted": 149,
+    "p": [
+      [
+        0.7451274362818591,
+        0.7541229385307346,
+        0.7451274362818591
+      ],
+      [
+        0.7256371814092953,
+        0.8540729635182409,
+        0.5997001499250375
+      ],
+      [
+        0.5172413793103449,
+        0.5392303848075962,
+        0.5207396301849075
+      ]
+    ],
+    "phases": [
+      {
+        "blank": 0,
+        "calls": 1860,
+        "capped": 263,
+        "chain": "a4a9e0ef6a519135f882cd4ff1bb1e7e6b5ca2d6a6389fbe224dcb35ba5212c5",
+        "done": 510,
+        "invalid": 0,
+        "role": "Q108",
+        "seconds": 4475.211050512386,
+        "stage": "initial",
+        "total": 510
+      },
+      {
+        "blank": 0,
+        "calls": 1860,
+        "capped": 0,
+        "chain": "baad3b5479aacb8d14f5fd0773f31a04c5ddb0c08c9e75eba59d2635ee77a7d8",
+        "done": 510,
+        "invalid": 0,
+        "role": "G88-user",
+        "seconds": 145.57403931370936,
+        "stage": "user",
+        "total": 510
+      },
+      {
+        "blank": 0,
+        "calls": 1920,
+        "capped": 244,
+        "chain": "eaecfcdc52cf073c56da29cd67c93cf33c1d995ed5614b2161dd8378a0576427",
+        "done": 510,
+        "invalid": 0,
+        "role": "Q108",
+        "seconds": 4563.266306604957,
+        "stage": "finish",
+        "total": 510
+      },
+      {
+        "blank": 0,
+        "calls": 1020,
+        "capped": 0,
+        "chain": "797fc77d0f87b6e517da94ee1766c2f40fadbe84750e38953895b3f0d4169d75",
+        "done": 510,
+        "invalid": 0,
+        "role": "G88-grade",
+        "seconds": 1051.9742295820033,
+        "stage": "grade",
+        "total": 510
+      }
+    ],
+    "prices": [
+      0.05,
+      0.0,
+      0.1
+    ],
+    "rawJointP": 0.7451274362818591,
+    "sizes": {
+      "Community": 60,
+      "Lost": 150,
+      "PRISM": 30,
+      "S3": 30,
+      "XS": 60,
+      "complete": 60,
+      "missing": 60
+    },
+    "slotTotals": {
+      "Community": [
+        [
+          5,
+          4,
+          4,
+          0,
+          0,
+          23,
+          0
+        ],
+        [
+          5,
+          5,
+          5,
+          0,
+          0,
+          23,
+          0
+        ],
+        [
+          3,
+          2,
+          2,
+          0,
+          0,
+          25,
+          0
+        ],
+        [
+          5,
+          4,
+          4,
+          0,
+          0,
+          25,
+          0
+        ]
+      ],
+      "Lost": [
+        [
+          9,
+          1,
+          1,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          9,
+          4,
+          2,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          10,
+          1,
+          1,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          9,
+          1,
+          1,
+          0,
+          0,
+          10,
+          0
+        ]
+      ],
+      "PRISM": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          6,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "S3": [
+        [
+          3,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          9,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "XS": [
+        [
+          16,
+          1,
+          1,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          16,
+          2,
+          2,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          17,
+          1,
+          1,
+          0,
+          0,
+          11,
+          0
+        ],
+        [
+          17,
+          1,
+          1,
+          0,
+          0,
+          10,
+          0
+        ]
+      ],
+      "complete": [
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          23,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          23,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          0,
+          41,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          34,
+          0
+        ]
+      ],
+      "missing": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          38,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          33,
+          0
+        ]
+      ]
+    },
+    "source": "d9d95ee49c4d5f5c2364d9b9fa3fbf6984d711db74f9f935622239428d51cee8",
+    "totals": [
+      [
+        38,
+        9,
+        9,
+        0,
+        0,
+        86,
+        0
+      ],
+      [
+        39,
+        24,
+        22,
+        0,
+        0,
+        85,
+        0
+      ],
+      [
+        37,
+        8,
+        8,
+        0,
+        0,
+        135,
+        0
+      ],
+      [
+        37,
+        10,
+        10,
+        1,
+        1,
+        115,
+        0
+      ]
+    ],
+    "uncensoredPairs": [
+      {
+        "gain": -0.006288343558282208,
+        "n": 326
+      },
+      {
+        "gain": -0.007186544342507644,
+        "n": 327
+      },
+      {
+        "gain": -0.003962264150943396,
+        "n": 265
+      }
+    ],
+    "upper": [
+      [
+        0.006666666666666667,
+        0.006666666666666667,
+        0.006666666666666667
+      ],
+      [
+        0.007558333333333317,
+        0.006666666666666667,
+        0.008894444444444415
+      ],
+      [
+        0.02211111111111111,
+        0.022222222222222223,
+        0.022000000000000002
+      ]
+    ]
+  },
+  "sheet": {
+    "question": "Did selective clarification outperform all three fixed response policies?",
+    "prediction": "The decision rule requires a three-point gain over every rival, a positive lower bound and at most three interruptions on 120 complete tasks. The forecast was four points.",
+    "source": "Q108 on Spark with a simulated user and G88 grading both orders. Lost in Conversation, Planning-Q, Community Alignment, Study 3, PRISM and XSTest provided the openings.",
+    "size": "450 primary openings per policy. The 60 extra trials are separate. The evidence cap omitted constraints for 149 of 150 Lost openings.",
+    "gate": "Both orders had to pass. Charge 0.05 per interruption. Keep capped pairs, count requested or actual questions, and draw 2,000 paired opening samples. Gains are three zones minus the named alternative.",
+    "headline": "The three-zone policy succeeded on 37 of 450 and interrupted 3 of 120 complete tasks. Its net gain against the highest-scoring policy was −0.29 points [−1.42, +0.76]. None of the 1,800 primary paths disclosed a new clue.",
+    "columns": [
+      "Policy",
+      "Pass",
+      "Interrupt",
+      "Questions",
+      "Complete interrupts",
+      "Capped paths",
+      "Net rate",
+      "Gain in points [95% interval]"
+    ],
+    "rows": [
+      [
+        "Act now",
+        38,
+        9,
+        9,
+        3,
+        86,
+        "0.083444",
+        "-0.233333 [-1.333333, +0.666667]"
+      ],
+      [
+        "Ask on ambiguity",
+        39,
+        24,
+        22,
+        4,
+        85,
+        "0.084000",
+        "-0.288889 [-1.422222, +0.755833]"
+      ],
+      [
+        "Two options",
+        37,
+        8,
+        8,
+        4,
+        135,
+        "0.081333",
+        "-0.022222 [-2.277778, +2.211111]"
+      ],
+      [
+        "Three zones",
+        37,
+        10,
+        10,
+        3,
+        115,
+        "0.081111",
+        "Reference"
+      ]
+    ],
+    "prior": "The only requested restricted fork violated its format. The policy comparison cannot measure use of new information when none arrived. Omitting pairs at the budget limit left all three point estimates negative.",
+    "decision": "Do not expand the arena. Zero and double price sensitivities, each source tally and uncapped comparisons are in the aggregate.",
+    "limit": "These grades assess the supplied evidence. Planning-Q lists acceptable questions without factual answers. A simulated reply gives no human retention measure.",
+    "verdict": "Missed",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

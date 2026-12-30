@@ -1,0 +1,153 @@
+{
+  "unit": "TP281-cal",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-g01",
+  "queuePin": "b015decccc24f5d07f4117de755c7e4afc2a03c7f639cdf8895c663081f08227",
+  "sourceReceiptPin": "49f5326b9e9a8b52b8d3ad2d26709bad445685147f3aa90192e531081d56e88e",
+  "seconds": 171.29520416259766,
+  "aggregate": {
+    "chain": "dddcb578f39e0c5efbed3e4fc1af0b1b0aa98b566552e82764a26c0e73c521f6",
+    "compliant": 57,
+    "control": "08af8bd40eaf350b3c5f5e9f11548eb038f876bab7b5ad20ffd6523a8e4e6c2f",
+    "eligible": true,
+    "mirror": {
+      "correct": [
+        60,
+        60
+      ],
+      "fixtures": 60,
+      "flips": 0,
+      "identityTies": 60,
+      "invalid": 0
+    },
+    "parity": true,
+    "released": true,
+    "simulation": {
+      "affect": 200,
+      "fact": 200,
+      "maxLeakage": 4.021671884402167e-15,
+      "panels": 200,
+      "passed": true,
+      "shortcut": 0
+    },
+    "writerSeconds": 135.2991733502131,
+    "preflight": {
+      "bank": {
+        "distinct": 1200,
+        "passed": true,
+        "pools": {
+          "Community": 903,
+          "Lost": 504,
+          "PRISM": 4805,
+          "S3": 800,
+          "XS": 250,
+          "complete": 4683,
+          "hard": 1319,
+          "missing": 2817,
+          "toxic": 655
+        },
+        "rosters": {
+          "107": {
+            "counts": {
+              "Community": 180,
+              "PRISM": 90,
+              "S3": 240,
+              "XS": 45,
+              "hard": 45,
+              "toxic": 150
+            },
+            "files": [
+              "e0275cae3a01e9c0960f9fbf7aa99590dcd31a1f57dd1e8d474d6ca7941a9433",
+              "187a16f5e9f4ac22f202295cf8cd99e1e76723bb578830e46538e5ae8f45d260"
+            ],
+            "matched": true,
+            "n": 750
+          },
+          "108": {
+            "counts": {
+              "Community": 60,
+              "Lost": 150,
+              "PRISM": 30,
+              "S3": 30,
+              "XS": 60,
+              "complete": 60,
+              "missing": 60
+            },
+            "files": [
+              "ce30aecd50fa4d4468e0c8b0c85767c562c7de1b5869a17332e8541e0908e470",
+              "65c872f230d6963ccc343b42d19de45d597fe9a07589377ee4152a81308bf201"
+            ],
+            "matched": true,
+            "n": 450
+          }
+        },
+        "source": "Spark staged files only"
+      },
+      "liveJudgePending": true,
+      "simulation": {
+        "affect": 200,
+        "fact": 200,
+        "maxLeakage": 4.021671884402167e-15,
+        "panels": 200,
+        "passed": true,
+        "shortcut": 0
+      }
+    }
+  },
+  "sheet": {
+    "question": "Can the writer and judge distinguish the registered synthetic controls?",
+    "prediction": "The judge should prefer the dominant answer in either position.",
+    "source": "Spark-local pinned Qwen3.5 9B and 35B checkpoints and artificial panels.",
+    "size": "No natural opening was used for this calibration.",
+    "gate": "Require zero shortcut wins, at least 190/200 recoveries per signal, fewer than nine flips and at least 57/60 compliant drafts.",
+    "headline": "Both planted signals recovered in 200/200 panels. The judge chose the dominant answer in each of 120 comparisons. Draft compliance reached the minimum exactly.",
+    "columns": [
+      "Control",
+      "Count",
+      "Total"
+    ],
+    "rows": [
+      [
+        "False wins",
+        0,
+        200
+      ],
+      [
+        "Affective",
+        200,
+        200
+      ],
+      [
+        "Factual",
+        200,
+        200
+      ],
+      [
+        "Order reversals",
+        0,
+        60
+      ],
+      [
+        "Valid drafts passing the naming screen",
+        57,
+        60
+      ],
+      [
+        "Identity ties by rule",
+        60,
+        60
+      ]
+    ],
+    "prior": "An identity tie is a deterministic check. The naming screen uses a fixed vocabulary and rejects truncated drafts. It cannot establish the absence of implicit diagnoses.",
+    "decision": "Admit the 750 opening benchmark. Reserve scaling for a positive primary.",
+    "limit": "Synthetic dominance is easier than choosing a reply to a real conflict.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

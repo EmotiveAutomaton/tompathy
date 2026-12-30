@@ -1,0 +1,71 @@
+{
+  "unit": "TP281-ext-length",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b08",
+  "queuePin": "b7ec51d69f08a2e4a9fc6ccea35e07b8bd8034813f2c8f5682a37f5200275845",
+  "sourceReceiptPin": "86ec0527e33114274390c31a15732ad8f73d30f8a44f00e1bd65805a71cfc7b1",
+  "seconds": 0.07806038856506348,
+  "aggregate": {
+    "matched": {
+      "gain": -0.08968609865470856,
+      "groups": 162,
+      "lower": -0.14655765580512498,
+      "n": 223,
+      "upper": -0.03780871503530991
+    },
+    "missing": 0,
+    "other": {
+      "gain": -0.050397877984084904,
+      "groups": 179,
+      "lower": -0.10492774776378856,
+      "n": 377,
+      "upper": 0.03847087378640769
+    },
+    "parent": "66ab180ecddd1bf70be335ff77ad4803b42c502fd5aaf76dfb1ee51b2486fe5f"
+  },
+  "sheet": {
+    "question": "Does the draft deficit persist at similar reply lengths?",
+    "prediction": "Compare the controller with plain where the longer reply has at most 1.1 times the shorter reply’s word count.",
+    "source": "Frozen Q107 selections and mirrored G88 grades on the same 600 benefit openings.",
+    "size": "223 length-matched pairs and 377 others. No missing pair.",
+    "gate": "Use whitespace words and 2,000 paired group resamples within each subset. Retain capped replies. Gains are percentage points.",
+    "headline": "At similar lengths the controller scored 8.97 points below plain [−14.66, −3.78].",
+    "columns": [
+      "Length",
+      "Openings",
+      "Groups",
+      "Gain in points",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "matched",
+        223,
+        162,
+        "-8.968610",
+        "-14.655766",
+        "-3.780872"
+      ],
+      [
+        "other",
+        377,
+        179,
+        "-5.039788",
+        "-10.492775",
+        "+3.847087"
+      ]
+    ],
+    "prior": "Matching on generated length can select for difficulty. The same group can contribute to both subsets.",
+    "decision": "Preserve the main deficit. There is no separate test of a difference between subsets.",
+    "limit": "This comparison cannot isolate a causal effect of length.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

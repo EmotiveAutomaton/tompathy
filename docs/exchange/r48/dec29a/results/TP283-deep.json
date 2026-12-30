@@ -1,0 +1,61 @@
+{
+  "unit": "TP283-deep",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-w03",
+  "queuePin": "383b236dd4ddbf64832fa73d8ff707d10623c29bdf31100160b25e49cbb00361",
+  "sourceReceiptPin": "2b23bce131fb3bef4587f577e1c0ab99ed4744e1540c4cc3ae4f6870962d3a4e",
+  "seconds": 94.755375623703,
+  "aggregate": {
+    "bank": "92dc7dce2dc37f5cb3bd4b026ff9a7ba9cab9bd6ffd01b06a8ba099889c324ad",
+    "continuumUnion": 2,
+    "geometric": 2,
+    "operator": "c73e8a5dfb60d2c04cf47afe5d0b36bac805f413d4520bbfb61c24604a256f25",
+    "panels": 1000,
+    "passed": true,
+    "pitch": 0,
+    "planted": 994,
+    "smooth": 0,
+    "supervised": false
+  },
+  "sheet": {
+    "question": "Does the speech calibration persist across a thousand panels?",
+    "prediction": "A stable operator should keep both null counts low.",
+    "source": "Constructed t(6) speaker panels.",
+    "size": "The first 200 panels are included once with 800 fresh draws.",
+    "gate": "The original 200-panel gate cleared. The extension keeps its operator fixed.",
+    "headline": "Recovery was 994/1,000 with 0 pitch and 2 continuum calls.",
+    "columns": [
+      "Arm",
+      "Calls",
+      "Panels"
+    ],
+    "rows": [
+      [
+        "Pitch",
+        0,
+        1000
+      ],
+      [
+        "Smooth or continuum",
+        2,
+        1000
+      ],
+      [
+        "Quarter-SD signal",
+        994,
+        1000
+      ]
+    ],
+    "prior": "A sparse constructed alternative can be easier to detect than natural prosody.",
+    "decision": "Proceed to the real carrier check.",
+    "limit": "This bank contains no human outcome tests.",
+    "verdict": "Calibration extended",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "unit": "TP285-bind",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b01",
+  "queuePin": "a89ab8cc3e02c4b5acc51dcdf1c9ee4d490aa34e653240be127d8e9cbec7b2f5",
+  "sourceReceiptPin": "f88d1a6549f8f2a26ed6313b3106412d5f5f48d3b50111afb585fab956226325",
+  "seconds": 40.199074506759644,
+  "aggregate": {
+    "spark": {
+      "annomi": [
+        "3b60fec5e9d83cbb18ade0e412fb9afaef3b81724748a5d715f844bdd7432c9f"
+      ],
+      "bank": "6a153793274da6e5e577253a752154ca324de9cf05092e356d6070e705d63ce0",
+      "baseReuse": 9505,
+      "components": 135,
+      "count": 24000,
+      "d4": false,
+      "digest": "98aec364af937a62f4605a19fc9d8629b6b92cf71fe8a87d441145e785616dae",
+      "fitted": false,
+      "glassReuse": 4556,
+      "joinedBase": 47091,
+      "largest": 5667,
+      "previousGlass": 14451,
+      "rawCapMet": false,
+      "required": 138869,
+      "source": "0ede9d9e3933641a05d9f7ed85ff4b7fd76dc00422a419f91d617128c3bac1a5",
+      "turns": [
+        14041,
+        6764,
+        3195
+      ],
+      "weight": 0.007407407407407408,
+      "winning": "d7fcd4250b32904fbe07113c7795137fd758d192c00e11ccda0173ef690c4050"
+    },
+    "workstationReceipt": "d868abf6eccfef25b5352f1c396814a4ce47f36ae90da5cfccbb53a4ebb1a740"
+  },
+  "sheet": {
+    "question": "Can later menus retain all available histories under the component rule?",
+    "prediction": "Only matched registered inputs may proceed.",
+    "source": "Community Alignment, AnnoMI and Winning Arguments.",
+    "size": "Local host receipts remain separate.",
+    "gate": "Recompute file or marker hashes before use.",
+    "headline": "The roster retains 24,000 later menus across 135 components.",
+    "columns": [
+      "Check",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Turn 2",
+        14041
+      ],
+      [
+        "Turn 3",
+        6764
+      ],
+      [
+        "Turn 4",
+        3195
+      ],
+      [
+        "Earlier and retired vectors joined",
+        47091
+      ],
+      [
+        "Distinct strings needed",
+        138869
+      ],
+      [
+        "Base vectors reused",
+        9505
+      ],
+      [
+        "Full readings reused",
+        4556
+      ],
+      [
+        "Largest retained component",
+        5667
+      ]
+    ],
+    "prior": "Host availability can differ from actual usable sample size.",
+    "decision": "Proceed to eligibility checks without transferring any text.",
+    "limit": "The smallest feasible common row cap was 5,667. All 135 components have equal total weight (0.741% each). The raw share exceeds 15%. The packet controls effective weight. Cache membership does not imply use in a prediction.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

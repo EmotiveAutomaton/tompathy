@@ -1,0 +1,61 @@
+{
+  "unit": "TP282-test",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-wclose01",
+  "queuePin": "c92471b0dcf883e63d04e05e7b6695f5299d1c66846f66ce0cde9f27934be96f",
+  "sourceReceiptPin": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+  "seconds": 0.04435110092163086,
+  "aggregate": {
+    "lead": "TP282",
+    "measured": true,
+    "status": "Missed",
+    "familySize": 5,
+    "alpha": 0.05,
+    "rawP": 0.7451274362818591,
+    "holmP": 1.0,
+    "placeholder": false,
+    "accepted": false,
+    "holmPin": "4096dd22adcaeb0a469e68cb22c8a49a5a7462fa888288205f8b3799758ba630"
+  },
+  "sheet": {
+    "question": "Did asking selectively resolve more tasks after charging for interruptions?",
+    "prediction": "Require a three-point advantage with positive lower limit against every rival and at most 2.5% interruptions on complete tasks.",
+    "source": "Q108 compared four policies with G88 grading both orders. Each interruption costs 0.05.",
+    "size": "450 primary openings including 120 complete tasks. The 60 paired secondary trials remain separate.",
+    "gate": "Use the largest one-sided p across rivals and Holm across five leads. Intervals use 2,000 paired opening samples.",
+    "headline": "The three-zone policy passed 37 of 450. Its 3 interruptions in 120 complete tasks met the ceiling. Every net gain was negative. Joint p was 0.7451 and adjusted p was 1.",
+    "columns": [
+      "Three zones versus",
+      "Gain in percentage points",
+      "95% interval"
+    ],
+    "rows": [
+      [
+        "Act immediately",
+        "−0.23",
+        "−1.33 to +0.67"
+      ],
+      [
+        "Ask on ambiguity",
+        "−0.29",
+        "−1.42 to +0.76"
+      ],
+      [
+        "Offer two options",
+        "−0.02",
+        "−2.28 to +2.21"
+      ]
+    ],
+    "prior": "No path supplied a new clue. On 600 paths with an eligible clue, only one of five actual questions matched and the simulator declined it.",
+    "decision": "Do not expand the GPU comparison. Record the comparison of policies separately from use of new information.",
+    "limit": "There is no estimate of response to a disclosed clue or of human willingness to stay.",
+    "verdict": "Missed",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

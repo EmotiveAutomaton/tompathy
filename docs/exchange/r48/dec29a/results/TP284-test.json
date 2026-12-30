@@ -1,0 +1,56 @@
+{
+  "unit": "TP284-test",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-wclose01",
+  "queuePin": "c92471b0dcf883e63d04e05e7b6695f5299d1c66846f66ce0cde9f27934be96f",
+  "sourceReceiptPin": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+  "seconds": 0.04435110092163086,
+  "aggregate": {
+    "lead": "TP284",
+    "measured": false,
+    "status": "Held",
+    "familySize": 5,
+    "alpha": 0.05,
+    "rawP": null,
+    "holmP": null,
+    "placeholder": true,
+    "accepted": false,
+    "holmPin": "4096dd22adcaeb0a469e68cb22c8a49a5a7462fa888288205f8b3799758ba630"
+  },
+  "sheet": {
+    "question": "Can eight targeted choices reveal reproducible preferences beyond button habits?",
+    "prediction": "Recover a known minority while protecting a single population from spurious splitting.",
+    "source": "Constructed panels with alarm, extremity and midpoint habits, with random responding.",
+    "size": "The first 200 panels are part of the 1,000-panel bank. No empirical groups were fitted.",
+    "gate": "Test the single-population control before applying the selector to held-out menus.",
+    "headline": "The estimator split a single population over half the time at both checkpoints.",
+    "columns": [
+      "Panels",
+      "False splits",
+      "Maximum"
+    ],
+    "rows": [
+      [
+        200,
+        113,
+        6
+      ],
+      [
+        "1,000",
+        526,
+        35
+      ]
+    ],
+    "prior": "Even a useful active selection rule can mistake noisy responses for a distinct group.",
+    "decision": "Hold the empirical and order comparisons. Enter one for multiplicity only.",
+    "limit": "The control failure gives no estimate of how many groups exist among people.",
+    "verdict": "Held",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

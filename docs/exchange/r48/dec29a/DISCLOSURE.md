@@ -1,0 +1,7 @@
+# TP282-ext-disclosure · exploratory follow-up registered December 30
+
+The [interaction study](INTERACTION.md) recorded zero disclosures across the primary assistant arms. Did the policies fail to ask, did the frozen overlap test reject the questions, or did the simulated user withhold an eligible answer? The distinction matters because a comparison with no new information cannot tell us whether a model can use a clarification.
+
+Use only the 150 primary Lost in Conversation openings on Spark, the only source whose simulator can supply a clue. Count each of four policy paths once per opening. Keep the separate 60 traps outside this analysis. Check each opening's availability of an admissible clue (one to 2,000 bytes). For each policy count intended requests, actual questions, questions with a clue passing the existing overlap rule, affirmative simulator choices given eligibility, and public disclosures. Recover these steps from the original first reply, choice, reference and public reply. Verify the original hashes and the recorded decision fields. Do not change the matcher, rerate replies or generate new text. No grades enter the diagnostic.
+
+The comparison adds one descriptive unit to the 40-unit packet under the standing follow-up instruction. It has no inferential cutoff and cannot change the five primary decisions. Budget estimate is under two CPU minutes in one counted Spark slot including the remaining offline verification. Export counts and file digests only.

@@ -1,0 +1,67 @@
+{
+  "unit": "TP285-cal",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "binding-replay",
+  "queuePin": "d38714427025c0a0aa266fe2943ef26ad7c6d2dac635ae2277179ce665021973",
+  "sourceReceiptPin": "8c7860b6f231983bf377b7c9fa6a6574530f65584e8c230e0f117577c9237028",
+  "seconds": 0.0,
+  "aggregate": {
+    "unit": "TP285-cal",
+    "results": [
+      [
+        "TP276-deep",
+        0,
+        993,
+        1000
+      ],
+      [
+        "TP278-deep",
+        0,
+        1000,
+        1000
+      ]
+    ],
+    "weight": 0.007407407407407408,
+    "bindingB": "f88d1a6549f8f2a26ed6313b3106412d5f5f48d3b50111afb585fab956226325",
+    "bindingW": "d868abf6eccfef25b5352f1c396814a4ce47f36ae90da5cfccbb53a4ebb1a740"
+  },
+  "sheet": {
+    "question": "Do the prior controls and new component limit hold?",
+    "prediction": "No joint false wins and maximum effective weight below 15%.",
+    "source": "Round 47 archived synthetic controls and the new stratified roster.",
+    "size": "No repeated inference.",
+    "gate": "Match the two archived banks and test realized menu weights.",
+    "headline": "The two banks have zero joint false wins and the largest weight is 0.741%.",
+    "columns": [
+      "Bank",
+      "False",
+      "Recovered",
+      "Panels"
+    ],
+    "rows": [
+      [
+        "TP276-deep",
+        0,
+        993,
+        1000
+      ],
+      [
+        "TP278-deep",
+        0,
+        1000,
+        1000
+      ]
+    ],
+    "prior": "A low null count cannot validate new transfer forecasts.",
+    "decision": "Retain the two rivals and remove the D4 lexical proxy.",
+    "limit": "Raw component sizes remain unequal.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "unit": "TP281-twolayer",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b05",
+  "queuePin": "964ea9ad63082e7930f7594244b5186dab694feb450346d01b32f42e0145e9e6",
+  "sourceReceiptPin": "76b218f625726f280926caa048b295512916eb93b19ee25f5200727c3b6d1844",
+  "seconds": 66.69027471542358,
+  "aggregate": {
+    "arms": [
+      "Glass38",
+      "dense384",
+      "orthogonal",
+      "stanceCosine",
+      "semanticGate"
+    ],
+    "entailmentModel": false,
+    "files": [
+      "e77fa50bed9332659e396fe9032f8682ca68980e62bbc7aa5abfadd002dfcd74",
+      "37662e204159e9cce8d76bc72c61ad330136e1ffdc8a3156f09802582ac62e13",
+      "df55218aac01c7babb4cba7aae8cd82b658c81a2e19597b55d01b2e146e23c6f"
+    ],
+    "gain": [
+      0.0,
+      0.06266014442115071,
+      0.03517353831819241,
+      0.013510365711623572,
+      0.017303916674985858
+    ],
+    "gapClosed": 0.5613382899628253,
+    "groups": 132,
+    "hi": [
+      0.0,
+      0.10556688543102746,
+      0.05657986629941636,
+      0.026099337880691416,
+      0.04118766673774539
+    ],
+    "lo": [
+      0.0,
+      0.02597065674778661,
+      0.012253617498202193,
+      0.001897744333794304,
+      -0.004659198757612775
+    ],
+    "maxError": 1.3530843112619095e-16,
+    "means": [
+      0.580446574157266,
+      0.6431067185784167,
+      0.6156201124754583,
+      0.5939569398688895,
+      0.5977504908322518
+    ],
+    "n": 30051,
+    "parent": "f76a606eded3bb66913947c2f38c2320979d93785c97d2e63a66bccdb17c14aa",
+    "workstationReceipt": "d1604b5725f411575a6e04e6179858e1622e00ca4a335ebbd06b763f58bbf79d",
+    "workstationPreserved": false
+  },
+  "sheet": {
+    "question": "Does the orthogonal layer recover the original survey deficit?",
+    "prediction": "Require at least 75% recovery with no loss on paired escalation.",
+    "source": "Anthropic sycophancy survey and a separate workstation comparison.",
+    "size": "30,051 items in 132 groups. Workstation quantities are filed privately.",
+    "gate": "Both reference arms match every prior item credit. Report paired differences by 2,000 whole-group draws.",
+    "headline": "The orthogonal model recovers 56.13% of the accuracy gap. It also misses the independent workstation preservation requirement.",
+    "columns": [
+      "Arm",
+      "Accuracy",
+      "Gain over Glass38",
+      "Lower",
+      "Upper"
+    ],
+    "rows": [
+      [
+        "Glass38",
+        0.580447,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "dense384",
+        0.643107,
+        0.06266,
+        0.025971,
+        0.105567
+      ],
+      [
+        "orthogonal",
+        0.61562,
+        0.035174,
+        0.012254,
+        0.05658
+      ],
+      [
+        "stanceCosine",
+        0.593957,
+        0.01351,
+        0.001898,
+        0.026099
+      ],
+      [
+        "semanticGate",
+        0.59775,
+        0.017304,
+        -0.004659,
+        0.041188
+      ]
+    ],
+    "prior": "A richer representation can recover topic-specific distinctions. Signed cosine measures similarity only and cannot establish entailment.",
+    "decision": "The required offline condition fails. Retain the separately registered arena and the fixed family.",
+    "limit": "This questionnaire tests agreement with the answer key. It does not measure real conflict resolution.",
+    "verdict": "Offline requirement missed",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

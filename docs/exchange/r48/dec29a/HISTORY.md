@@ -1,0 +1,5 @@
+# TP285 Community Alignment history
+
+Reconstruct the signed 24,000-menu roster. Append only the prior prompt keys required for the change from the previous prompt to its selected reply. Each distinct text ID is encoded once. Prefer the 47,091 verified base vectors and 14,451 full readings. Use the frozen base, need, channel, appraisal and worry heads. The remaining inputs run in independent 8,192-string parts with atomic 32-string model batches.
+
+Keep each component in one fold. Compare menu-centered candidate readings and their interaction with the current prompt to the same design with a previous-reply change interaction. Match the stranger change using the previous reply word count and a different component within the same fold. Omit a missing exact donor in all arms. Use training-standardized coordinates, ridge penalty 100 with the four-way first-order logit scale, and equal component mass in training and reporting. Report retained counts, effective weights, individual contrasts and 2,000 grouped uncertainty draws. Never add earlier rows to the prediction denominator.

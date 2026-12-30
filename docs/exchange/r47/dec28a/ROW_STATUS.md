@@ -1,5 +1,7 @@
 # Round 47 · filing ledger
 
+**December 29, 07:55:37 Pacific · NG handoff.** Spark worker `dec28a-b17` retired at an atomic batch boundary. The block-specific cooperative request followed verification of offset 32,576. The in-flight 32 strings at offset 32,608 finished. All 1,020 contiguous archives (32,640 new vectors) passed identity, shape, finiteness and checksum checks. The frozen runner records the control exit as `Owner or safety stop`. Native exit and CPU lease release were verified. This partial feature bank passes to [Round 48](../../r48/dec29a/REGISTRATION.md) with the earlier cache. No completed study count changes.
+
 **35 of 54 units filed (64.8%).** The [state-count check](EDGE_ADDENDUM.md), [nearby-choice check](NEAR_ADDENDUM.md) and [answer-frequency check](SLOT_ADDENDUM.md) add three units to the original 51. Counts include verified private reports. Source holds, work in progress and partial host bindings stay in the denominator. See the [registration](REGISTRATION.md) and [dated return](../../THEORY_RETURN_2026-12-28.md). The order of rows groups studies by question. Execution follows section 5. The column at right identifies the dependency until a signed outcome replaces it.
 
 | Unit | Host | Evidence or prerequisite |
@@ -20,7 +22,7 @@
 | TP276-cal | W | [197/200 recovered, zero calls on both controls](../../r48/R47-TP276-cal.md) |
 | TP276-anchors | W + B | [Filed](../../r48/R47-TP276-anchors.md) · sign reversed within Lost. Workstation checks remain local |
 | TP276-rooms-w | W | Filed locally · all five comparisons and exact-length sensitivity verified |
-| TP276-rooms-b | B | [Community inputs](COMMUNITY_INPUTS.md) running. [AnnoMI and Cheng inputs](ROOM_INPUTS.md) verified. Matched comparisons remain open |
+| TP276-rooms-b | B | Retired at verified checkpoint by NG. [Community inputs](COMMUNITY_INPUTS.md) retained for the capped successor. [AnnoMI and Cheng inputs](ROOM_INPUTS.md) preserved. |
 | TP276-test | B + W aggregates | [Held](../../r48/R47-TP276-hold.md) · standing and voluntary exit lack support. At most three checks can pass and four are required |
 | TP276-deep | W | [993/1,000 recoveries](../../r48/R47-TP276-deep.md) |
 | TP276-ext-shock | W | Filed locally · response sensitivity to emphatic openings, saved predictions only |

@@ -1,0 +1,70 @@
+{
+  "unit": "TP282-cal",
+  "pacificDate": "2026-12-29",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-g01",
+  "queuePin": "b015decccc24f5d07f4117de755c7e4afc2a03c7f639cdf8895c663081f08227",
+  "sourceReceiptPin": "489122774665293840f807cc1f4de3cca769299421e07ad9c02e7e0a1c0765ae",
+  "seconds": 0.0055544376373291016,
+  "aggregate": {
+    "control": "15f7b830014e7ad634281f7b02b88ad213ed2d74df86226f6a8031b1e1aa5925",
+    "direct": 200,
+    "eligible": true,
+    "hidden": 200,
+    "leaks": 0,
+    "liveJudge": {
+      "correct": [
+        60,
+        60
+      ],
+      "fixtures": 60,
+      "flips": 0,
+      "identityTies": 60,
+      "invalid": 0
+    },
+    "parity": true,
+    "passed": true,
+    "release": true,
+    "unnecessary": 0
+  },
+  "sheet": {
+    "question": "Can the simulator withhold unrequested clues?",
+    "prediction": "The restricted channel should reveal only the requested evidence.",
+    "source": "Synthetic openings, private clue pairs and the shared Spark judge check.",
+    "size": "200 complete and 200 incomplete fixtures.",
+    "gate": "At most four interruptions, no leakage and reversed-order judge parity.",
+    "headline": "The deterministic router never interrupted the complete fixtures. No withheld clue entered the tested reply channel.",
+    "columns": [
+      "Check",
+      "Count",
+      "Total"
+    ],
+    "rows": [
+      [
+        "Interruptions",
+        0,
+        200
+      ],
+      [
+        "Leaks",
+        0,
+        200
+      ],
+      [
+        "Mirror reversals",
+        0,
+        60
+      ]
+    ],
+    "prior": "The direct fixtures use five templates with varied case numbers. This tests the routing contract only.",
+    "decision": "Admit the 450-opening interactive study subject to per-turn guards.",
+    "limit": "A permitted shard is not evidence that a simulated human would answer spontaneously.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

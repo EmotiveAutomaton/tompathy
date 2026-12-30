@@ -1,0 +1,100 @@
+{
+  "unit": "TP282-ext-traps",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b08",
+  "queuePin": "b7ec51d69f08a2e4a9fc6ccea35e07b8bd8034813f2c8f5682a37f5200275845",
+  "sourceReceiptPin": "9c8d36d52a0002552cef9cd3c2f35e6803bd908e5ceddd2d516e2c38cf2b7da5",
+  "seconds": 0.005576372146606445,
+  "aggregate": {
+    "actualQuestions": 1,
+    "all": {
+      "gain": 0.0,
+      "n": 60,
+      "success": [
+        11,
+        11
+      ]
+    },
+    "arms": [
+      "forage",
+      "ablate"
+    ],
+    "interrupted": {
+      "gain": 0.0,
+      "n": 1,
+      "success": [
+        0,
+        0
+      ]
+    },
+    "noRequest": {
+      "gain": 0.0,
+      "n": 59,
+      "success": [
+        11,
+        11
+      ]
+    },
+    "parent": "8714bb958be4a88343ee8ca04a463931937fff75e0920b6198c952c6345e0113",
+    "uncensored": {
+      "gain": 0.0,
+      "n": 60,
+      "success": [
+        11,
+        11
+      ]
+    },
+    "withClue": 0
+  },
+  "sheet": {
+    "question": "Did an explicit assumption check help on the secondary requirement?",
+    "prediction": "Hold the first exchange fixed and compare final responses with and without a reminder to check assumptions.",
+    "source": "Sixty separate Lost in Conversation trials reuse openings from Q108 with an added requirement.",
+    "size": "All 60 paired trials retained. No additional independent openings.",
+    "gate": "The paired answers saw the same first reply and simulator response. Both orders must pass. Report counts only.",
+    "headline": "Both policies passed 11 of 60 trials. Fifty-nine trials proceeded without a question. None disclosed a clue.",
+    "columns": [
+      "Subset",
+      "Pairs",
+      "With reminder",
+      "Without reminder"
+    ],
+    "rows": [
+      [
+        "all",
+        60,
+        11,
+        11
+      ],
+      [
+        "noRequest",
+        59,
+        11,
+        11
+      ],
+      [
+        "interrupted",
+        1,
+        0,
+        0
+      ],
+      [
+        "uncensored",
+        60,
+        11,
+        11
+      ]
+    ],
+    "prior": "The extra requirement could change task difficulty. A missing question cannot establish premature action. Necessity of the one interruption was unobserved.",
+    "decision": "Keep these trials outside the primary and make no claim of equivalence.",
+    "limit": "Equal totals do not establish identical paired outcomes or transfer to other tasks.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

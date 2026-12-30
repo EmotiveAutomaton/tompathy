@@ -1,0 +1,8 @@
+# TP285 · independent-group check before fitting
+
+On December 30, the final unit of dec29a-b08 stopped in the Cheng Study 3 input check. The connected components of scenario numbers and normalized openings fell below the implementation's 11-group minimum. This happened before any direction was fitted. The preceding six unit receipts, original code, failure and release are retained.
+
+Keep the exact graph and the minimum. Count the groups using the frozen input order. If Study 3 remains ineligible, hold every direction involving it, as either source or target. Continue only Winning Arguments to AnnoMI and the reverse under [the original procedure](TRANSFER_B.md). The other matrix checks, outcome ranges, target folds, adaptation budgets and model comparisons stay fixed. A missing source is never a zero effect. No held direction qualifies for the primary.
+
+For the packet's partial-host description, combine signed evidence only for estimates available on both hosts. Within a panel, keep paired samples and give the independent groups equal weight. For reactions compare both alternatives separately. For transfer compare both dense rivals separately at zero and 32 shots. Report an equal-weight Stouffer summary across independent hosts for each contrast. Because source panels within a host can overlap, divide the sum of their signed scores by the panel count within that host before combining hosts. Use the bootstrap interval width divided by 3.92 for an approximate standard error where no draw-level standard error is available. Mark flat or missing estimates unavailable. This descriptive sensitivity cannot reconstruct the unobserved directions or replace the registered joint test.
+

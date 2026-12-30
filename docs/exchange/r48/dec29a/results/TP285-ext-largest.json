@@ -1,0 +1,101 @@
+{
+  "unit": "TP285-ext-largest",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-b08",
+  "queuePin": "b7ec51d69f08a2e4a9fc6ccea35e07b8bd8034813f2c8f5682a37f5200275845",
+  "sourceReceiptPin": "426720d9b7e932f3d71839f8dfc678306df192ffd528292e8078cc57a50f338d",
+  "seconds": 0.1773061752319336,
+  "aggregate": {
+    "donorsFixed": true,
+    "excluded": 5565,
+    "forecastPin": "010ec7fce6f624ad88d681dd0fc1a026b0477aedc698bfb79d66d43fc344f188",
+    "frozenTraining": true,
+    "largestTies": 2,
+    "parentPin": "33405685debf021ede9798aadd8f5bd31ef9e0260ec5518a1eda6f4fd8a713b3",
+    "primaryReplay": {
+      "clusters": 135,
+      "gain": [
+        -0.02144244003309077,
+        0.05093061815016287
+      ],
+      "loss": [
+        1.444062339583069,
+        1.4849709769066792,
+        1.477804115977422
+      ],
+      "lower": [
+        -0.0524047109558798,
+        -0.012346985091446196
+      ],
+      "n": 19110,
+      "upper": [
+        0.009212156115935576,
+        0.13784746251203855
+      ]
+    },
+    "rosterExcluded": 5667,
+    "sensitivity": {
+      "clusters": 134,
+      "gain": [
+        -0.02141106803964506,
+        0.05121602302307645
+      ],
+      "loss": [
+        1.4491668344691702,
+        1.4911338222146326,
+        1.4862346645820934
+      ],
+      "lower": [
+        -0.05146996044551597,
+        -0.014438641525154727
+      ],
+      "n": 13545,
+      "upper": [
+        0.010791220000299168,
+        0.14063452999530657
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Does omitting the largest Community group change the reaction result?",
+    "prediction": "Recompute both contrasts on fixed predictions without the largest group by original menu count.",
+    "source": "The component-capped Community Alignment test on Spark.",
+    "size": "19,110 matched observations across 135 groups before omission. Remove 5,565 matched observations from one group.",
+    "gate": "Reconstruct each loss, donor and interval before removing the group. Keep fitted models and donor assignments fixed. Resample 2,000 times with equal group weight.",
+    "headline": "Both intervals still include zero. The estimated gain against opening alone changed from −0.02144 to −0.02141 nats.",
+    "columns": [
+      "Sample",
+      "Menus",
+      "Groups",
+      "Gain vs solo [95% interval]",
+      "Gain vs stranger [95% interval]"
+    ],
+    "rows": [
+      [
+        "primaryReplay",
+        19110,
+        135,
+        "-0.021442 [-0.052405, +0.009212]",
+        "+0.050931 [-0.012347, +0.137847]"
+      ],
+      [
+        "sensitivity",
+        13545,
+        134,
+        "-0.021411 [-0.051470, +0.010791]",
+        "+0.051216 [-0.014439, +0.140635]"
+      ]
+    ],
+    "prior": "The group includes many rows but received only one of 135 equal weights.",
+    "decision": "The largest evaluation group alone does not explain the result.",
+    "limit": "This check leaves its original training influence in place.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

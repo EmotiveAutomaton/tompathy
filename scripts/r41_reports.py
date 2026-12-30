@@ -159,5 +159,5 @@ def reports(store, report, *, root=ROOT, prefix="R41-"):
             ),
             P_LIMIT,
             files,
-            **({"details": sheet} if prefix in ("R44-", "R45-", "R46-", "R47-") else {}),
+            **({"details": sheet} if prefix in ("R44-", "R45-", "R46-", "R47-", "R48-") else {}),
         )

@@ -1,0 +1,77 @@
+{
+  "unit": "TP285-test",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "9a47b8fe0fcc48c57c32b05eb16b896dc4e2835b",
+  "packetPin": "1da09f9bbe196e8793d650342d4f211ecd16051761a8fddd109b6985fa80ede6",
+  "reviewPin": "9bc0439170094dec18f7d8b75dfef4aff00c8c36af338ed68e7d4f184ee4f494",
+  "block": "dec29a-wclose01",
+  "queuePin": "c92471b0dcf883e63d04e05e7b6695f5299d1c66846f66ce0cde9f27934be96f",
+  "sourceReceiptPin": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+  "seconds": 0.04435110092163086,
+  "aggregate": {
+    "lead": "TP285",
+    "measured": false,
+    "status": "Partial",
+    "familySize": 5,
+    "alpha": 0.05,
+    "rawP": null,
+    "holmP": null,
+    "placeholder": true,
+    "accepted": false,
+    "holmPin": "4096dd22adcaeb0a469e68cb22c8a49a5a7462fa888288205f8b3799758ba630",
+    "descriptiveZ": {
+      "solo": -1.881761554923693,
+      "stranger": 1.230503480968433,
+      "rank-0": -4.635996484945316,
+      "full-0": 1.8685078452492363,
+      "rank-32": -7.2841792083373,
+      "full-32": -4.249220081667771
+    }
+  },
+  "sheet": {
+    "question": "Do compact features transfer and do actual partner replies improve predictions?",
+    "prediction": "Require both transfer gains over the stronger dense rival and reaction gains over both controls.",
+    "source": "Independent workstation and Spark summaries. The reversed D4 anchor was excluded.",
+    "size": "Four of 20 directions and six reaction panels. The Cheng graph connected 800 rows into one group. Twelve dense transfers cross the host boundary.",
+    "gate": "Use the registered partial comparison. Divide each gain by the paired interval width divided by 3.92, average within host, then combine the two averages by Stouffer’s rule. Positive favors Glass38 or the observed reply.",
+    "headline": "The rank-based alternative led at both budgets. No reaction panel beat both controls. The incomplete joint test has no empirical p-value.",
+    "columns": [
+      "Contrast",
+      "Approximate descriptive Z"
+    ],
+    "rows": [
+      [
+        "Reply vs solo",
+        "-1.882"
+      ],
+      [
+        "Reply vs unrelated",
+        "+1.231"
+      ],
+      [
+        "Glass vs rank at 0",
+        "-4.636"
+      ],
+      [
+        "Glass vs full at 0",
+        "+1.869"
+      ],
+      [
+        "Glass vs rank at 32",
+        "-7.284"
+      ],
+      [
+        "Glass vs full at 32",
+        "-4.249"
+      ]
+    ],
+    "prior": "Topic and task difficulty vary. The same component can affect several summaries. Removing the largest Community group did not resolve either interval.",
+    "decision": "Retain the partial description. Enter one for multiplicity only. No transfer or reaction claim qualifies.",
+    "limit": "These signed scores describe eligible comparisons only. Their magnitudes cannot support significance tests or fill missing directions.",
+    "verdict": "Partial",
+    "files": [
+      "docs/exchange/r48/dec29a/REGISTRATION.md",
+      "docs/exchange/r48/dec29a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

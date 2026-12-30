@@ -112,7 +112,7 @@ class Report:
             if self.code in ("R43-TP244", "R44-TP248-menu-demo")
             else ""
         )
-        if self.code.startswith(("R44-", "R45-", "R46-", "R47-")):
+        if self.code.startswith(("R44-", "R45-", "R46-", "R47-", "R48-")):
             sheet = self.details
             return f"""{preamble}# {self.code} · {self.question}
 
@@ -1762,7 +1762,97 @@ def group_links_report(s, linear=False):
     )
 
 
+# December's Round 48 inputs share a directory with the earlier R48 report archive.
+DEC29 = FOLDER + "dec29a/"
+DEC29_RECEIPTS = {
+    "TP281-bind": "27eeb896c6d7bfcd3cbbc7f8909dc265566a8d082ad1a662e6eadfba9aa5d692",
+    "TP281-cal": "49f5326b9e9a8b52b8d3ad2d26709bad445685147f3aa90192e531081d56e88e",
+    "TP281-twolayer": "76b218f625726f280926caa048b295512916eb93b19ee25f5200727c3b6d1844",
+    "TP282-bind": "72c664a346bbdd7dd04300130d139f3ec5d140f798723990e630f7ece5ecedbd",
+    "TP282-cal": "489122774665293840f807cc1f4de3cca769299421e07ad9c02e7e0a1c0765ae",
+    "TP282-empathy-forage": "afd02ec81aed42b6e826ed0d43e78f8bf9db44265ed80890055ef666f094b54e",
+    "TP283-cal": "4d0aba0398526bb94096d202f705dce58ddb136a8e751f9137113b9fc69476dd",
+    "TP283-deep": "2b23bce131fb3bef4587f577e1c0ab99ed4744e1540c4cc3ae4f6870962d3a4e",
+    "TP284-bind": "4fb9dc267ad6c95b39389f1f2d83b990bf6d2b85d42419c219ff6f0d8a16a9bb",
+    "TP284-cal": "17f16359061fb17f0095e98b0b63deec4548eff0d93aa0b3d18c1092e157777f",
+    "TP284-deep": "0f48ea12c842aec19b75f185a2646f188cffc6fcefdfa85917abd056b9d364b4",
+    "TP285-bind": "f88d1a6549f8f2a26ed6313b3106412d5f5f48d3b50111afb585fab956226325",
+    "TP285-cal": "8c7860b6f231983bf377b7c9fa6a6574530f65584e8c230e0f117577c9237028",
+    "TP281-ext-length": "86ec0527e33114274390c31a15732ad8f73d30f8a44f00e1bd65805a71cfc7b1",
+    "TP281-prosthetic-gpu": "66ab180ecddd1bf70be335ff77ad4803b42c502fd5aaf76dfb1ee51b2486fe5f",
+    "TP282-arena-gpu": "8714bb958be4a88343ee8ca04a463931937fff75e0920b6198c952c6345e0113",
+    "TP282-ext-traps": "9c8d36d52a0002552cef9cd3c2f35e6803bd908e5ceddd2d516e2c38cf2b7da5",
+    "TP285-ext-largest": "426720d9b7e932f3d71839f8dfc678306df192ffd528292e8078cc57a50f338d",
+    "TP285-reactions": "6223c70b125c6f31d8d0de1d44753f94a2f91bd2646442662aca0929b0b06a79",
+    "TP285-transfer": "4e69b7445bf9babd2377036cd28b08da4bfaf279c9a13c4b353d7a7f11190931",
+    "TP282-ext-disclosure": "7b2d9dfd286ef646b168e39af0b35eb4bcf23f518cc7fac68c927a2e844ebe4f",
+    "TP281-test": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+    "TP282-test": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+    "TP283-test": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+    "TP284-test": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+    "TP285-test": "fc02df7470d60005d66a45d5ca202e41597b1d5165a5ae80f631b9b18dbcfd58",
+}
+
+
+def dec29_inputs(s):
+    names = s.files(DEC29)
+    if not names:
+        return set()
+    docs = {
+        DEC29 + name for name in (
+            "ARENA.md", "CARRIER.md", "CARRIER_SCHEMA.md", "GPT_PREFLIGHT_REVIEW.md",
+            "HISTORY.md", "HOLM.json", "INTERACTION.md", "JOINT.md", "LARGEST.md",
+            "PROTOCOL_NOTES.md", "REACTIONS.md", "REGISTRATION.md", "ROW_STATUS.md",
+            "TRANSFER_B.md", "TRANSFER_HOLD.md", "TRANSFER_W.md", "TWO_LAYER.md",
+            "UNITS.json", "DISCLOSURE.md",
+        )
+    }
+    inventory = json.loads(s.read(DEC29 + "UNITS.json"))
+    if inventory["identity"] != "r48/dec29a":
+        raise ValueError("Unexpected December 29 identity")
+    for key, pin in DEC29_RECEIPTS.items():
+        path = f"{DEC29}results/{key}.json"
+        item = json.loads(s.read(path))
+        if (
+            item["unit"] != key
+            or key not in [*inventory["units"], "TP282-ext-disclosure"]
+            or item["sourceReceiptPin"] != pin
+            or item["packetPin"] != inventory["packet"]
+        ):
+            raise ValueError(f"Unbound December 29 aggregate: {key}")
+        docs.add(path)
+    if names - docs:
+        raise ValueError("Unregistered December 29 input")
+    return docs
+
+
+def dec29_hold(s):
+    first, full = (
+        json.loads(s.read(f"{DEC29}results/TP284-{unit}.json"))["aggregate"]
+        for unit in ("cal", "deep")
+    )
+    if first["passed"] or full["passed"] or first["loud"] or full["loud"]:
+        raise ValueError("Inconsistent TP284 disposition")
+    return f"""# R48-TP284-hold · Active preference inference withheld
+
+**1. Question and registration.** Can eight selective comparisons identify a small coherent group?
+
+**2. Sample and exclusions.** The [first 200](R48-TP284-cal.md) and [full thousand](R48-TP284-deep.md) are synthetic panels. The latter includes the former.
+
+**3. Calibration.** Limits were six and 35 false splits respectively.
+
+**4. Result.** **Held.** False splits numbered {first["false"]} and {full["false"]}. Active recovery was {first["active"]} of 200 against 190 required. Passive recovery was {first["passive"]} of 200. Tenfold amplitude caused zero takeovers.
+
+**5. Competing explanations.** A split can be produced by sampling noise and threshold differences under a single population.
+
+**6. Engine decision.** Keep the active-versus-passive human comparison and derived claims closed. Retain all controls.
+
+**7. Scope.** The check concerns one operator on synthetic data. It cannot decide whether a minority population exists.
+"""
+
+
 def build(s):
+    current = dec29_inputs(s)
     from day_author_reports import reports as author_reports
     from day_history import reports as history_reports
     from day_standing_reports import reports as standing_reports
@@ -1807,6 +1897,7 @@ def build(s):
             *round41_reports(s, Report, root="docs/exchange/r45/", prefix="R45-"),
             *round41_reports(s, Report, root="docs/exchange/r46/", prefix="R46-"),
             *round41_reports(s, Report, root="docs/exchange/r47/", prefix="R47-"),
+            *round41_reports(s, Report, root=DEC29, prefix="R48-"),
             *blog_sentence_report(s),
             feature_delivery(s),
         ],
@@ -1945,6 +2036,8 @@ def build(s):
         "The source is Gjurković et al. (2021). [Retained clauses, editions and credits]"
         "(https://github.com/EmotiveAutomaton/sounding-line/blob/18708a8f11e17e33bcd8717a21e330a8257bb2cd/docs/design/stage-15/R48_SOURCE_TERMS.md)\n"
     )
+    if current:
+        outputs[FOLDER + "R48-TP284-hold.md"] = dec29_hold(s)
     return outputs
 
 
@@ -1962,7 +2055,7 @@ def main():
         parser.error("revision checks require --check and a full commit ID")
     s = Store(args.revision)
     wanted = build(s)
-    extra = s.files(FOLDER) - wanted.keys()
+    extra = s.files(FOLDER) - wanted.keys() - dec29_inputs(s)
     if extra:
         raise SystemExit("Unregistered R48 output: " + ", ".join(sorted(extra)))
     for name, content in wanted.items():
