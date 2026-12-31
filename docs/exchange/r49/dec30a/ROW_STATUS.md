@@ -1,8 +1,8 @@
-# Round 49 · fourth block · December 30, 2026
+# Round 49 · fifth block · December 31, 2026
 
-At 20:15 Pacific the workstation CPU continued extracting speech under its verified leases. Both Spark lanes are free because no remaining Spark job has met its prerequisites. The workstation GPU remains reserved.
+At 02:10 Pacific the workstation CPU continued extracting speech under both verified leases. Both Spark lanes are free because no remaining Spark job has met its prerequisites. The workstation GPU remains reserved.
 
-**13 of 40 units have filed measurements or binding evidence (32.5%).** Three primary and two companion reports record withheld comparisons separately. No primary has a measured effect. At the observed rate the remaining extraction should take roughly 21–24 hours. Verification and the later speech checks determine the packet finish.
+**13 of 40 units have filed measurements or binding evidence (32.5%).** Three primary and two companion reports record withheld comparisons separately. No primary has a measured effect. At the observed rate the remaining extraction should take roughly 13–16 hours. Verification and the later speech checks determine the packet finish.
 
 [Registration](REGISTRATION.md) · [Upfront review](GPT_PREFLIGHT_REVIEW.md) · [Family](HOLM.json) · [Returns](../../THEORY_RETURN_2026-12-30.md)
 
@@ -16,12 +16,12 @@ At 20:15 Pacific the workstation CPU continued extracting speech under its verif
 | [TP286-test](../../r48/R49-TP286-test.md) | B CPU | Withheld | Both tracks missed their independent controls. Pilot costs are filed. |
 | [TP286-ext-length](../../r48/R49-TP286-ext-length.md) | B CPU | Withheld | No primary outputs to match. |
 | [TP287-bind](../../r48/R49-TP287-bind.md) | W | Filed | Archive receipt verified. No eligible EmoGator waveform, complete aligned AMI release or aligned MOSEI media. The verified studio core and Seamless remain available. |
-| TP287-extract | W CPU | Running | At 20:15 Pacific, 19,150/23,197 clips including 405/1,652 Seamless recordings. Six completed source indexes. Terminal checks still pending. |
+| TP287-extract | W CPU | Running | At 02:10 Pacific, 19,520/23,197 recordings including 775/1,652 Seamless sides. Six source indexes complete. Terminal checks pending. |
 | [TP287-cal](../../r48/R49-TP287-cal.md) | W CPU | Filed · passed | 198/200 planted, 0/400 false calls without isotropic whitening. |
 | [TP287-supportgate-cal](../../r48/R49-TP287-supportgate-cal.md) | W CPU | Filed · passed | 200/200 planted, 0/200 false calls in known coordinates using unselected ticks. |
 | TP287-swap-cal | W CPU | Waiting | Full bank check and [200 matched stranger controls](PARTNER.md) built. Require verified local exit and final extraction receipt. |
 | TP287-infoloss-audit | W CPU | Waiting | [Four offline comparisons](SCRUB.md) built and tested on constructed data. Require extraction and file verification. Stranger calibration gates the partner subset. Fusion still needs empirical support. |
-| TP287-cones-and-words | W CPU | Waiting | [Direction search and controls](DISCOVERY.md) tested on fixtures. Complete integration and qualify the full search on constructed panels. Require unselected real ticks against both rivals before distillation. |
+| TP287-cones-and-words | W CPU | Waiting | [Direction search](DISCOVERY.md) and [held-speech comparison](TEMPORAL.md) integrated and tested on fixtures. After the offline audit, require both learned control banks and the unselected Seamless comparison before choosing a projection. |
 | TP287-live-demo | W CPU | Waiting | Requires a qualified causal path and exact prefix tests. Offline windows cannot establish latency. |
 | TP287-test | W CPU | Waiting | Partner, transcript and smooth-control contrasts remain open. |
 | TP287-ext-formants | W CPU | Waiting | [Movement comparison](SCRUB.md) built to reuse forecasts for held speakers and held scripts. No refit. |

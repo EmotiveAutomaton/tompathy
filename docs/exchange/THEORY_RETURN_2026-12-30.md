@@ -1,5 +1,19 @@
 # Round 49 · December 30, 2026
 
+## December 31 · 02:10 Pacific checkpoint
+
+**The workstation CPU is extracting speech. Spark has no eligible job on either lane. The workstation GPU stays reserved.** [13 of 40 units](r49/dec30a/ROW_STATUS.md) have evidence (32.5%). TP286, TP288 and TP289 remain withheld. The five primary comparisons are still open as a family.
+
+The workstation saved **19,520 of 23,197 recordings (84.15%)**, up 370 since the previous checkpoint. It reached 775 of 1,652 Seamless sides and 1,044,080 complete quarter seconds in that source. The recorded process still held both leases and its frozen files matched. This progress count precedes the full array check.
+
+Of the 99.4 GB of Seamless audio, 50.1 GB took 13.3 hours. The remaining 49.3 GB would take 13.1 hours at the cumulative rate or 11.8 hours at the recent rate. Allow **13–16 hours for the rest of extraction** including 2,800 TESS clips. The verification time and conditional speech comparisons keep the packet finish uncertain.
+
+The [held-speech test](r49/dec30a/TEMPORAL.md) now checks the saved [direction search](r49/dec30a/DISCOVERY.md), draws complete intervals before inspecting acoustics and replays every held prediction. The same speakers receive the same resampling weights across the two script halves. Only a verified result on spontaneous speech can open a projection. A calibration failure or an inconclusive finding leaves both routes closed.
+
+All 24 constructed checks passed, including a five-fold cache replay with no refit. The 200 null and 200 planted searches, the actual speech comparison, distillation and causal latency test remain unrun. Next come the full file check, [stranger controls](r49/dec30a/PARTNER.md) and [offline audit](r49/dec30a/SCRUB.md), each after the preceding worker releases its slot.
+
+The 02:10 check arrived. One check is scheduled for 08:05 Pacific on December 31. Delivery is pending.
+
 ## 20:15 Pacific checkpoint
 
 **Workstation CPU extraction continues. Both Spark lanes are free, with no eligible job. The workstation GPU stays reserved.** [13 of 40 units](r49/dec30a/ROW_STATUS.md) have evidence (32.5%). Three primary tests remain withheld. No scientific gate was rerun.
@@ -8,7 +22,7 @@ The verified workstation process has saved 19,150 of 23,197 recordings (82.6%). 
 
 The [learned direction control](r49/dec30a/DISCOVERY.md) now has 24 estimators at five candidate sizes, two continuous comparison models and a sampler that chooses complete ticks before inspecting the signal. A constructed check exposed two pairs of identical direction sets. Changing the starting radius and the determinant calculation distinguished all 24 sets on that fixture. Twelve mechanical checks passed. The 200 paired calibration worlds and the real-speech test remain unrun. Neither speech-to-text training nor live display qualification has started.
 
-The 20:15 checkpoint arrived. One check is scheduled for December 31 at 02:10 Pacific. Its delivery remains unverified.
+The 20:15 checkpoint arrived. The December 31 check scheduled for 02:10 Pacific subsequently arrived.
 
 ## 14:20 Pacific checkpoint
 

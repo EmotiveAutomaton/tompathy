@@ -112,4 +112,7 @@ def compute(w, root, name, check):
     if name in {"TP287-infoloss-audit", "TP287-ext-formants"}:
         from r49_scrub import run
         return run(root,check,companion=name=="TP287-ext-formants")
+    if name=="TP287-cones-and-words":
+        from r49_temporal import run
+        return run(root,check)
     raise ValueError("Not an eligible W unit")
