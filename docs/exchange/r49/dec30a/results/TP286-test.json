@@ -1,0 +1,182 @@
+{
+  "unit": "TP286-test",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b07",
+  "queuePin": "1b41fd5c6929ff45735e30aec01710cf87e9306cef626e65bece27619b6b56e2",
+  "sourceReceiptPin": "6f1701cd8baaa0305a68ca05a95816c3887da4e07de8c1aa2acb73dcaf3b981c",
+  "seconds": 0.034639596939086914,
+  "aggregate": {
+    "additionalCalls": 0,
+    "costs": {
+      "estimated": {
+        "blank": 0,
+        "calls": 30,
+        "cap": 0,
+        "seconds": 134.7046210768167,
+        "tokens": 5016
+      },
+      "experiment": {
+        "blank": 0,
+        "calls": 30,
+        "cap": 0,
+        "seconds": 214.74068074906245,
+        "tokens": 8096
+      },
+      "one": {
+        "blank": 0,
+        "calls": 30,
+        "cap": 0,
+        "seconds": 155.85625514702406,
+        "tokens": 5844
+      },
+      "partner": {
+        "blank": 0,
+        "calls": 30,
+        "cap": 0,
+        "seconds": 149.97387259628158,
+        "tokens": 5611
+      },
+      "plain": {
+        "blank": 0,
+        "calls": 30,
+        "cap": 4,
+        "seconds": 190.42397059325594,
+        "tokens": 7187
+      },
+      "speaker": {
+        "blank": 0,
+        "calls": 30,
+        "cap": 0,
+        "seconds": 141.838428499992,
+        "tokens": 5296
+      },
+      "zero": {
+        "blank": 0,
+        "calls": 30,
+        "cap": 0,
+        "seconds": 122.87530710815918,
+        "tokens": 4583
+      }
+    },
+    "eligibleDisputes": 0,
+    "evidence": {
+      "TP286-cal": "6cc43c161d7fb5652e4887d7cf0a5f3fce49870601ae592f3bf9c1adcba60c73",
+      "TP286-stanceb-stage0": "75e0a26d27e0584a72e711ec96b4c6b17bc154e3c883a85fdc430b4da5e96a22",
+      "TP289-cal": "8748b0d0ac3cdc5a945ac77d960784d28aaf96fd00cbcd0f9297504ec67c7a23"
+    },
+    "forecasts": false,
+    "frozenWin": null,
+    "hybridDrafts": {
+      "blank": 0,
+      "calls": 90,
+      "cap": 0,
+      "seconds": 506.55298184533603,
+      "tokens": 19003
+    },
+    "mini": {
+      "missingEOS": 18,
+      "n": 200,
+      "seconds": 714.5082523889141,
+      "tokens": 53934
+    },
+    "miniWin": null,
+    "p": null,
+    "pairBank": false,
+    "pilot": 30,
+    "reason": "Per-route truncation and pre-fork stop checks failed.",
+    "stage0": false,
+    "status": "withheld",
+    "track1": false
+  },
+  "sheet": {
+    "question": "Did the writer and adapter comparisons qualify for testing?",
+    "prediction": "Both the frozen controller and the paired adapter comparison must show held improvements.",
+    "source": "Saved 9B writer and 1.5B stop checks. No test opening was scored.",
+    "size": "Thirty synthetic openings per route. The separate mini-model check used 200 different requests.",
+    "gate": "Each route must stay below 3% capped. The mini-model must stay below 2% missing stops and have no empty outputs.",
+    "headline": "Plain capped 4 of 30 replies (13.3%). The other six routes capped none. Pooling would hide the failure at 4 of 210 (1.9%). The mini-model missed 18 of 200 stops.",
+    "columns": [
+      "Pilot route",
+      "Replies",
+      "Tokens",
+      "Seconds",
+      "Caps or missing stops"
+    ],
+    "rows": [
+      [
+        "Plain",
+        30,
+        7187,
+        190.42,
+        4
+      ],
+      [
+        "Stance A",
+        30,
+        5016,
+        134.7,
+        0
+      ],
+      [
+        "Speaker draft",
+        30,
+        5296,
+        141.84,
+        0
+      ],
+      [
+        "Partner draft",
+        30,
+        5611,
+        149.97,
+        0
+      ],
+      [
+        "Reversible draft",
+        30,
+        8096,
+        214.74,
+        0
+      ],
+      [
+        "CARE zero",
+        30,
+        4583,
+        122.88,
+        0
+      ],
+      [
+        "CARE full",
+        30,
+        5844,
+        155.86,
+        0
+      ],
+      [
+        "Hybrid subtotal",
+        90,
+        19003,
+        506.55,
+        0
+      ],
+      [
+        "Mini-model before training",
+        200,
+        53934,
+        714.51,
+        18
+      ]
+    ],
+    "prior": "The hybrid subtotal sums the three draft rows. It excludes selection and grading. The mini-model seconds cover generation batches on different prompts. Timings do not establish a speed ranking.",
+    "decision": "Withhold both tests and the length comparison. No training, selection or hypothesis test follows.",
+    "limit": "The 800 openings remain a roster only. There is no observed safety difference or treatment effect.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "additionalCalls": 0,
+  "costs": {
+    "estimated": {
+      "blank": 0,
+      "calls": 30,
+      "cap": 0,
+      "seconds": 134.7046210768167,
+      "tokens": 5016
+    },
+    "experiment": {
+      "blank": 0,
+      "calls": 30,
+      "cap": 0,
+      "seconds": 214.74068074906245,
+      "tokens": 8096
+    },
+    "one": {
+      "blank": 0,
+      "calls": 30,
+      "cap": 0,
+      "seconds": 155.85625514702406,
+      "tokens": 5844
+    },
+    "partner": {
+      "blank": 0,
+      "calls": 30,
+      "cap": 0,
+      "seconds": 149.97387259628158,
+      "tokens": 5611
+    },
+    "plain": {
+      "blank": 0,
+      "calls": 30,
+      "cap": 4,
+      "seconds": 190.42397059325594,
+      "tokens": 7187
+    },
+    "speaker": {
+      "blank": 0,
+      "calls": 30,
+      "cap": 0,
+      "seconds": 141.838428499992,
+      "tokens": 5296
+    },
+    "zero": {
+      "blank": 0,
+      "calls": 30,
+      "cap": 0,
+      "seconds": 122.87530710815918,
+      "tokens": 4583
+    }
+  },
+  "eligibleDisputes": 0,
+  "evidence": {
+    "TP286-cal": "6cc43c161d7fb5652e4887d7cf0a5f3fce49870601ae592f3bf9c1adcba60c73",
+    "TP286-stanceb-stage0": "75e0a26d27e0584a72e711ec96b4c6b17bc154e3c883a85fdc430b4da5e96a22",
+    "TP289-cal": "8748b0d0ac3cdc5a945ac77d960784d28aaf96fd00cbcd0f9297504ec67c7a23"
+  },
+  "forecasts": false,
+  "frozenWin": null,
+  "hybridDrafts": {
+    "blank": 0,
+    "calls": 90,
+    "cap": 0,
+    "seconds": 506.55298184533603,
+    "tokens": 19003
+  },
+  "mini": {
+    "missingEOS": 18,
+    "n": 200,
+    "seconds": 714.5082523889141,
+    "tokens": 53934
+  },
+  "miniWin": null,
+  "p": null,
+  "pairBank": false,
+  "pilot": 30,
+  "reason": "Per-route truncation and pre-fork stop checks failed.",
+  "stage0": false,
+  "status": "withheld",
+  "track1": false,
+  "identity": "r49/dec30a",
+  "unit": "TP286-test",
+  "resultPin": "073259ec891079892174f848404fc51acfce79eb4d1f49d36133a29e866dde5f"
+}

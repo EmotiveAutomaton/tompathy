@@ -1,0 +1,5 @@
+# Paired evidence for the verifier
+
+Use cross-encoder/nli-MiniLM2-L6-H768 at revision `b95119ce93d3e065de6214e38cd4a97b0f2f2c6d`, Apache 2.0. Check the tokenizer, safetensors, configuration, direction and label order before assigning scores. This is a local classifier with no autoregressive generation. Fit no parameters on controls. Record high-confidence direct entailment, direct contradiction and unrelated sentence checks. A failed directional check blocks use of that model.
+
+Use eight fixed coordinates per pair. For opening-to-draft and draft-to-opening separately, take mean contradiction, entailment and neutral probabilities across all contiguous window pairs plus maximum contradiction. Split long sides at 250 tokens and keep both tails. These features measure textual consistency. Neither direction is a welfare label. Apply the compact paired features alongside frozen interaction features in the verifier, with training-only scaling and no held judgment input. Freeze the selected route and its prediction before joining the held score in each fold.

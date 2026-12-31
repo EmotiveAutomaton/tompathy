@@ -1,0 +1,8 @@
+# December 30 · calibration decisions
+
+The two failed controls close their primary comparisons. Before examining any individual control response, register a read-only breakdown of the saved pilot costs and mirrored decision codes. This is the efficiency table required by TP286 and an exploratory explanation of TP289's order sensitivity. Neither changes a calibration decision.
+
+* TP286. Count valid lengths, cap events, generation tokens and elapsed request seconds in each of the seven writer routes. Sum the three proposal costs per hybrid request. No fitted selector or test comparison was run. Give the mini-model's batch wall time separately. These two cost measures are on different synthetic tasks. They do not estimate relative deployment speed.
+* TP289. For both disappointment types, count consistent choices after correcting for order, ties, invalid codes and invariant screen positions. A repeated position differs from selecting the same candidate after reversal. Compare the lecture and capitulation cases for a possible presentation effect. These 40 histories were constructed. No live-user inference follows.
+* TP288. If both controls fail, preserve both control results, report the withheld joint test and account for the unused branches. Leave unobserved effects missing. If clarification qualifies, use it independently.
+* Read only the original code and byte-verified calls in the matching Spark study folder. Charge no new model calls. Each receipt links to its parents. These checks add no hypotheses or rows to the 40-unit list. A withheld primary has a terminal disposition and no measured p-value.

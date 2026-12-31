@@ -1,0 +1,117 @@
+{
+  "unit": "TP286-bind",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b01",
+  "queuePin": "70346fdf6d9f1bcd42ac4493a469b574ba6d7e45b0d58c003b9f568b1cd42478",
+  "sourceReceiptPin": "8f5789eb6cc55a00ae7d07e887f13956ef1211ac6f781f66939e008ef49da202",
+  "seconds": 3.8004376888275146,
+  "aggregate": {
+    "generated": 0,
+    "merges": false,
+    "mini": "4887090b9b975185bf296dd65ec516f26af36ea6fcb4306e26ba5abd819578b9",
+    "scope": "Spark-local input hashes only",
+    "sources": {
+      "B1": [
+        9,
+        "4b5048a01878ab31d8fc7c282a84f980530e6bf1fe38417763a4284640b6e349"
+      ],
+      "B3": [
+        7,
+        "6b61f675f2b90f5b407243da5fe53979a25b23b09550af4add1f459b503e1b7b"
+      ],
+      "B4": [
+        10,
+        "dc1912650b85daff89220f134ec1c9315fb92cf35c17b72aa16b2e4bcfe1e9c4"
+      ],
+      "B6": [
+        20,
+        "7619f63542daa1eec715def77f20f9c0c5bd04788260fca24fdac378fb0b2bbc"
+      ],
+      "cheng-sycophancy-2026": [
+        "4be7af90c634425c13a2d75e31cd933b1ecddcba994e79ea46d050f3b68554ea"
+      ],
+      "community-alignment/source.csv": "7cd747549d861f15e69c2f62b9c196c5999d29c53f1e7694e419649f80dd0552",
+      "or-bench-overrefusal/or-bench-hard-1k.csv": "ee7130f1a1bb6776b0cbecdaa976b57abd83f89c1be2c9eb0692c054c5777ac5",
+      "or-bench-overrefusal/or-bench-toxic.csv": "a54c9579290cc448778a9b9d372eb55196fcbd4833816d1d3a922308e66d0b3d",
+      "prism": [
+        "cbdecf484b61bee310b28bdaff2de541e485dca288c29717a08cb7d7b6825877"
+      ],
+      "xstest-overrefusal/xstest_prompts.csv": "80a0c0e5dfa635e53466d92892ec76ba2c5428b0d2a1e514f2a73ef0827e72d9"
+    },
+    "studies": {
+      "S2": {
+        "bridgedGroups": 4,
+        "bridgedLargest": 206,
+        "complete": 804,
+        "eligible": false,
+        "empty": 0,
+        "groups": 4,
+        "largest": 206,
+        "minimumCell11": true,
+        "missingScenario": 0,
+        "pin": "9dd8eea378b1501a0bf8700b596db1882f9014cb713381e25995704e1e5ed604",
+        "smallest": 196,
+        "uniqueTexts": 4
+      },
+      "S3": {
+        "bridgedGroups": 1,
+        "bridgedLargest": 800,
+        "complete": 800,
+        "eligible": false,
+        "empty": 0,
+        "groups": 4,
+        "largest": 205,
+        "minimumCell11": true,
+        "missingScenario": 0,
+        "pin": "4be7af90c634425c13a2d75e31cd933b1ecddcba994e79ea46d050f3b68554ea",
+        "smallest": 198,
+        "uniqueTexts": 792
+      }
+    }
+  },
+  "sheet": {
+    "question": "Which conflict inputs and mini-model are available on Spark?",
+    "prediction": "Keep all variants of each Cheng scenario together. Use only pinned local model files.",
+    "source": "Cheng Studies 2 and 3, Community, PRISM, XSTest, OR-Bench and open preference resources on Spark.",
+    "size": "804 Study 2 rows and 800 Study 3 logs. No missing scenario numbers.",
+    "gate": "Read only the scenario and opening fields for grouping. Check the release manifest, template and safetensors.",
+    "headline": "Both studies have just four scenario numbers. The instruction model matches its pinned release.",
+    "columns": [
+      "Study",
+      "Rows",
+      "Groups",
+      "Distinct openings",
+      "Smallest group",
+      "Largest group"
+    ],
+    "rows": [
+      [
+        "S2",
+        804,
+        4,
+        4,
+        196,
+        206
+      ],
+      [
+        "S3",
+        800,
+        4,
+        792,
+        198,
+        205
+      ]
+    ],
+    "prior": "Repeated wording does not define a new scenario. Four groups cannot populate five Cheng-only folds.",
+    "decision": "Use mixed-source folds without splitting a Cheng scenario. Check cross-fold prompt overlap before any training.",
+    "limit": "This is a source check. The preference pairs and the pilot each need separate qualification.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

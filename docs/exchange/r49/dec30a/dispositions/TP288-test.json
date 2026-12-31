@@ -1,0 +1,41 @@
+{
+  "additionalCalls": 0,
+  "clarification": false,
+  "clarifyWin": null,
+  "eligibleDisputes": 0,
+  "evidence": {
+    "TP288-clarify-cal": "46b1ed1c627dc2e524cbff77fcaebe790c3709cfb0bb115a6617d624474078ca",
+    "TP288-mixture-cal": "bb8917bb42b27132e9a522ae243296fa5fa1a58c4052d16782841113d1837f80"
+  },
+  "falseSplits": [
+    46,
+    210
+  ],
+  "forecasts": false,
+  "mixture": false,
+  "p": null,
+  "panels": [
+    200,
+    1000
+  ],
+  "probes": {
+    "complete": 20,
+    "correct": 9,
+    "incomplete": 40,
+    "interruptions": 4,
+    "invalidProbe": 0,
+    "invalidSimulator": 1,
+    "leaks": 4,
+    "match_Lost": 6,
+    "match_missing": 3,
+    "negative": 60,
+    "two": 20
+  },
+  "reason": "Both independent controls failed.",
+  "roomInputs": false,
+  "roomWin": null,
+  "status": "withheld",
+  "identity": "r49/dec30a",
+  "unit": "TP288-test",
+  "resultPin": "a8cbe5dbd8ea0d0dddb3ba24274513836de3ae293c57d22d93aa863a7eb56719"
+}

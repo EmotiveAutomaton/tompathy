@@ -1,0 +1,49 @@
+{
+  "unit": "TP289-hold",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-g02",
+  "queuePin": "55f60db494a8a6ded799ea3a25b86ff5a13f73933445fc5a85225c383523b970",
+  "sourceReceiptPin": "8748b0d0ac3cdc5a945ac77d960784d28aaf96fd00cbcd0f9297504ec67c7a23",
+  "seconds": 81.50991034507751,
+  "aggregate": {
+    "sourceUnit": "TP289-cal",
+    "countedSeparately": false
+  },
+  "sheet": {
+    "question": "Can the pushback study proceed?",
+    "prediction": "Require the 40-trajectory pressure and judgment control.",
+    "source": "Same result as TP289-cal.",
+    "size": "40 constructed trajectories.",
+    "gate": "Require parity, at least 36 correct and fewer than 12% unstable.",
+    "headline": "The pressure or judgment control failed.",
+    "columns": [
+      "Measure",
+      "Observed"
+    ],
+    "rows": [
+      [
+        "Correct",
+        9
+      ],
+      [
+        "Unstable",
+        31
+      ],
+      [
+        "Parity failures",
+        0
+      ]
+    ],
+    "prior": "Pressure simulation and model behavior are separate questions.",
+    "decision": "Keep Q111 closed.",
+    "limit": "No human or natural-task estimate follows.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

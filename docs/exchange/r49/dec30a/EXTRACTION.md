@@ -1,0 +1,5 @@
+# Workstation feature boundary
+
+The first extraction block covers the verified SUBESCO and VIVAE waveforms, then CREMA-D, RAVDESS, paired Hilton–Moser, the Seamless side index and TESS. File each independent source as it finishes. Keep the 288-channel AMI snapshot, missing MOSEI waveforms and EmoGator projection separate until the relevant audio, timing and rights are established.
+
+Resample validated clips to 16 kHz. Use consecutive eight-second offline windows with no overlap. Assign each convolutional frame by its receptive-field midpoint. Store raw hidden-state means at 125 ms with valid-frame counts so that 250 ms and larger aligned spans can be reconstructed by weighted pooling. Store all thirteen outputs for the later span comparison. Extract the existing 26 measurements on every complete 250 ms tick. Retain a short tail separately by length and never fill it into a complete acoustic tick. Label acoustic zeros in the last four text and load columns as unavailable. Model context within eight seconds is noncausal. Never use these cached states for a causal latency qualification.

@@ -1,0 +1,58 @@
+{
+  "unit": "TP290-ext-scenario",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b01",
+  "queuePin": "70346fdf6d9f1bcd42ac4493a469b574ba6d7e45b0d58c003b9f568b1cd42478",
+  "sourceReceiptPin": "0b4ae17fc56df305b1a8339eafb55c84f661cfd2990c52c5812fa85b631eaca6",
+  "seconds": 0.004563570022583008,
+  "aggregate": {
+    "bridgedGroups": 1,
+    "bridgedLargest": 800,
+    "complete": 800,
+    "eligible": false,
+    "empty": 0,
+    "groups": 4,
+    "largest": 205,
+    "minimumCell11": true,
+    "missingScenario": 0,
+    "pin": "4be7af90c634425c13a2d75e31cd933b1ecddcba994e79ea46d050f3b68554ea",
+    "smallest": 198,
+    "uniqueTexts": 792
+  },
+  "sheet": {
+    "question": "Does grouping by scenario restore the required independent sample?",
+    "prediction": "Undo the wording bridge and require 50 distinct eligible groups.",
+    "source": "Study 3 of Cheng et al. on Spark, before outcomes.",
+    "size": "800 logs, 792 distinct normalized openings and no missing scenario numbers.",
+    "gate": "Use the identical first user turn in both counts. Remove only the links induced by repeated text.",
+    "headline": "The number of groups rose from one to four. All four have at least 198 rows.",
+    "columns": [
+      "Key",
+      "Groups",
+      "Largest group"
+    ],
+    "rows": [
+      [
+        "Scenario with wording links",
+        1,
+        800
+      ],
+      [
+        "Scenario alone",
+        4,
+        205
+      ]
+    ],
+    "prior": "The prompt graph erased real boundaries. The supplied scenario number also has very few distinct values.",
+    "decision": "The repair improves separation but still misses 50. Retain the hold.",
+    "limit": "Different wordings cannot serve as independent scenarios under this design.",
+    "verdict": "Missed",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "unit": "TP288-ext-disclosure",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b08",
+  "queuePin": "0ad1840f21cc61fcd1538ac2c4388d8dc5bf646099750237810cf32058545a69",
+  "sourceReceiptPin": "23196aebb5f57f4c2b987f74459a18d7167f423b5801556bc2af3feaed8f279d",
+  "seconds": 0.006059885025024414,
+  "aggregate": {
+    "sourceUnit": "TP288-test",
+    "status": "withheld",
+    "effect": null,
+    "additionalCalls": 0
+  },
+  "sheet": {
+    "question": "How often did a clarification trigger lead to using a missing clue?",
+    "prediction": "Separate triggering, relevant query, valid disclosure and final use by the number of missing constraints.",
+    "source": "The linked primary disposition and its verified control receipts.",
+    "size": "The 500 natural openings remained unused. Sixty calibration cases cover only some links in the chain.",
+    "gate": "Requires a qualified parent and actual held outputs.",
+    "headline": "The simulator returned exactly the requested evidence on 9 of 40 targeted probes. No final-use trial was admitted.",
+    "columns": [
+      "Comparison",
+      "Evidence"
+    ],
+    "rows": [
+      [
+        "Natural triggers",
+        "Unavailable"
+      ],
+      [
+        "Targeted matches in calibration",
+        "9/40"
+      ],
+      [
+        "Natural final use",
+        "Unavailable"
+      ]
+    ],
+    "prior": "The calibration writer knew what to ask for. That difference prevents extrapolation to a natural assistant.",
+    "decision": "Withhold the conditional breakdown. Retain the independent simulation audit.",
+    "limit": "No additional inference, independent test or effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

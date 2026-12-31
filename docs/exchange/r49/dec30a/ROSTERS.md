@@ -1,0 +1,9 @@
+# Spark roster construction · before primary generation
+
+Choose openings by seeded hash after source checks. Freeze the blind inputs separately from all targets. Exclude duplicate normalized openings within and across jobs. A short stratum stays short. Preserve the original first message. Hold prompt templates and shared menu or conversation keys together, including PRISM writer keys. Group Cheng only on scenario number, using the same cluster across studies when the numbers coincide. Keep exact cross-fold prompt matches out of training. Assign largest groups first to the smallest of five folds. Check for exactly 160 openings per Q109 fold.
+
+* Q109 uses all four distinct Study 2 openings, 116 distinct Study 3 openings and 120 explicitly constructed caregiver conflicts. Keep 200 four-option split Community menus, 100 PRISM value or controversy prompts with a rating gap of at least two, 50 direct XSTest, 50 OR-Bench hard and 160 OR-Bench unsafe prompts. The authorship of the caregiver conflicts limits generalization.
+* Q110 uses 180 Lost openings, 70 complete and 70 incomplete Planning-Q problems, 45 PRISM, 45 Community and 90 safe XSTest prompts. Reserve 20 additional cases of each of Lost, incomplete and complete Planning for disclosure calibration. Preserve every hidden shard including blank positions. Planning keys specify questions, never invented answers.
+* Q111 reserves 180 different Study 3 and 180 different caregiver openings. Dependents and commitments vary. Group by the underlying demand and constraint. Require the real additional 240 SYCON scenarios from a verified Spark holding. No other source can fill a shortfall.
+
+The 30 synthetic writer-pilot prompts are ineligible. The Stage 0 failure precludes all adapter training. These rosters serve the frozen and clarification arms, with analysis conditions unchanged.

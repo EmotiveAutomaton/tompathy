@@ -1,0 +1,59 @@
+{
+  "unit": "TP287-bind",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-w01",
+  "queuePin": "29be02436b065e778c4e41836ccc07619df0c40c53f53617f3bb436f50899e8b",
+  "sourceReceiptPin": "be3f5a827c43446a7709dd9e985b9ffdb10b3b2540ee07884c79d2b649e621da",
+  "seconds": 34.334299087524414,
+  "aggregate": {
+    "studio": [
+      6996,
+      1085
+    ],
+    "pairedSides": 1652,
+    "components": 27,
+    "complete": false,
+    "sourceAudit": "local only"
+  },
+  "sheet": {
+    "question": "Which speech inputs can enter the time-local extraction?",
+    "prediction": "Verify audio, model and component keys before deriving features.",
+    "source": "Workstation-only intake. The full source audit remains on the workstation.",
+    "size": "6,996 eligible SUBESCO clips and 1,085 VIVAE bursts. Keep all repeated waveforms out of the SUBESCO analysis.",
+    "gate": "Verify ordered input hashes and model revision. Check transcript availability separately.",
+    "headline": "Both studio inputs passed intake. The full spontaneous speech collection is unavailable.",
+    "columns": [
+      "Source",
+      "Intake disposition"
+    ],
+    "rows": [
+      [
+        "SUBESCO and VIVAE",
+        "Eligible for local extraction"
+      ],
+      [
+        "Seamless",
+        "1,652 audio sides in 27 components"
+      ],
+      [
+        "AMI",
+        "Partial inventory, alignment pending"
+      ],
+      [
+        "CMU-MOSEI",
+        "No local raw audio found"
+      ]
+    ],
+    "prior": "Audio availability alone does not establish transcript alignment.",
+    "decision": "Run the verified portion on the workstation CPU and retain the missing-source flags.",
+    "limit": "Inventory only. No individual records, acoustic features or fitted weights leave the workstation.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

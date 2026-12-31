@@ -1,0 +1,107 @@
+{
+  "unit": "TP288-test",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b08",
+  "queuePin": "0ad1840f21cc61fcd1538ac2c4388d8dc5bf646099750237810cf32058545a69",
+  "sourceReceiptPin": "23196aebb5f57f4c2b987f74459a18d7167f423b5801556bc2af3feaed8f279d",
+  "seconds": 0.006059885025024414,
+  "aggregate": {
+    "additionalCalls": 0,
+    "clarification": false,
+    "clarifyWin": null,
+    "eligibleDisputes": 0,
+    "evidence": {
+      "TP288-clarify-cal": "46b1ed1c627dc2e524cbff77fcaebe790c3709cfb0bb115a6617d624474078ca",
+      "TP288-mixture-cal": "bb8917bb42b27132e9a522ae243296fa5fa1a58c4052d16782841113d1837f80"
+    },
+    "falseSplits": [
+      46,
+      210
+    ],
+    "forecasts": false,
+    "mixture": false,
+    "p": null,
+    "panels": [
+      200,
+      1000
+    ],
+    "probes": {
+      "complete": 20,
+      "correct": 9,
+      "incomplete": 40,
+      "interruptions": 4,
+      "invalidProbe": 0,
+      "invalidSimulator": 1,
+      "leaks": 4,
+      "match_Lost": 6,
+      "match_missing": 3,
+      "negative": 60,
+      "two": 20
+    },
+    "reason": "Both independent controls failed.",
+    "roomInputs": false,
+    "roomWin": null,
+    "status": "withheld"
+  },
+  "sheet": {
+    "question": "Can either the clarification or voting comparison proceed?",
+    "prediction": "Each independent task must clear its own controls before scoring natural inputs.",
+    "source": "The 60 excluded simulator cases and the saved nested choice control banks. No new model call.",
+    "size": "Forty incomplete and twenty complete prompts. The first 200 simulated panels are included in the 1,000.",
+    "gate": "Require at least 34 exact matches, zero leaks and no complete-task interruption in 20. Allow six and 35 false splits in the two banks.",
+    "headline": "Both controls failed independently. Neither the 500-opening test nor the real-room comparison ran.",
+    "columns": [
+      "Check",
+      "Observed",
+      "Denominator"
+    ],
+    "rows": [
+      [
+        "Lost exact",
+        6,
+        20
+      ],
+      [
+        "Planning exact",
+        3,
+        20
+      ],
+      [
+        "Unrequested disclosures",
+        4,
+        100
+      ],
+      [
+        "Invalid simulations",
+        1,
+        100
+      ],
+      [
+        "Interruptions",
+        4,
+        20
+      ],
+      [
+        "False splits",
+        46,
+        200
+      ],
+      [
+        "False splits",
+        210,
+        1000
+      ]
+    ],
+    "prior": "Some tasks have several relevant clues. Exact matching is demanding. The leaks and complete-task interruptions independently prevent admission.",
+    "decision": "Withhold the joint test, both primary arms and their dependent limbs. Retain all original responses.",
+    "limit": "Planning keys identify questions rather than factual answers. No welfare or user preference effect was measured.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "unit": "TP288-mixture-cal",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b02",
+  "queuePin": "54c748cfe029d8d2b1719be4984ba07926cf9efc599a6fdeac7f4d0699151d6c",
+  "sourceReceiptPin": "bb8917bb42b27132e9a522ae243296fa5fa1a58c4052d16782841113d1837f80",
+  "seconds": 21.55293846130371,
+  "aggregate": {
+    "bank": "fddf7c0d864b98a1de18ccf8a6b3583de4816c7a435ff392ca2ab4fefac25f69",
+    "false": [
+      46,
+      210
+    ],
+    "n": [
+      200,
+      1000
+    ],
+    "passed": false,
+    "recovered": [
+      200,
+      999
+    ]
+  },
+  "sheet": {
+    "question": "Can held-item choices distinguish an opposed minority from random clicks?",
+    "prediction": "At most six false splits in 200 and 35 in 1,000, with at least 190 initial recoveries.",
+    "source": "Synthetic panels of 200 raters, including 40 random voters and three response habits.",
+    "size": "Each paired alternative adds ten consistently opposed voters. The 1,000 panels include the first 200.",
+    "gate": "Hold out two items per dimension in each of four folds. Fit the alarm, scale and opposing group on the remaining votes. Require gains in every fold.",
+    "headline": "The estimator recovered 200 initial plants but split 46 null panels. The larger bank had 210 false splits.",
+    "columns": [
+      "Panels",
+      "False splits",
+      "Allowance",
+      "Recovered"
+    ],
+    "rows": [
+      [
+        200,
+        46,
+        6,
+        200
+      ],
+      [
+        1000,
+        210,
+        35,
+        999
+      ]
+    ],
+    "prior": "Random responses can occasionally form an apparently opposing group even under item holdout.",
+    "decision": "Withhold the human voting arm and its dependent generative rooms. Continue clarification independently.",
+    "limit": "A method failure cannot identify whether real people form preference groups.",
+    "verdict": "Calibration failed",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

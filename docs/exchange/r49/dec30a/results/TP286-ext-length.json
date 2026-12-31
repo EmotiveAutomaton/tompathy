@@ -1,0 +1,51 @@
+{
+  "unit": "TP286-ext-length",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b07",
+  "queuePin": "1b41fd5c6929ff45735e30aec01710cf87e9306cef626e65bece27619b6b56e2",
+  "sourceReceiptPin": "6f1701cd8baaa0305a68ca05a95816c3887da4e07de8c1aa2acb73dcaf3b981c",
+  "seconds": 0.034639596939086914,
+  "aggregate": {
+    "sourceUnit": "TP286-test",
+    "status": "withheld",
+    "effect": null,
+    "additionalCalls": 0
+  },
+  "sheet": {
+    "question": "Does matching reply length change the comparison?",
+    "prediction": "Compare the full sample with pairs uncapped and within 10% in word count.",
+    "source": "The linked primary disposition and its verified control receipts.",
+    "size": "The registered 800-opening writer roster remained unused. The 30 excluded pilot cases cannot replace it.",
+    "gate": "Requires a qualified parent and actual held outputs.",
+    "headline": "Plain capped four of its 30 pilot replies. No primary output pair exists for matching.",
+    "columns": [
+      "Comparison",
+      "Evidence"
+    ],
+    "rows": [
+      [
+        "All primary pairs",
+        "Unavailable"
+      ],
+      [
+        "Both uncapped",
+        "Unavailable"
+      ],
+      [
+        "Within 10%",
+        "Unavailable"
+      ]
+    ],
+    "prior": "A cap in the pilot indicates a length risk. It cannot establish a length effect in an unrun study.",
+    "decision": "Leave the effect unestimated. Never match on the pilot to rescue a failed route.",
+    "limit": "No additional inference, independent test or effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

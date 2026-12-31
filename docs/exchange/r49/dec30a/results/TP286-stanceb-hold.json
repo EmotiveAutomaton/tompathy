@@ -1,0 +1,47 @@
+{
+  "unit": "TP286-stanceb-hold",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-g01",
+  "queuePin": "e9f3e6f7a805045bbdf4a5047a3afe24da4e675192b83cd9142fde3f6e4d30c2",
+  "sourceReceiptPin": "75e0a26d27e0584a72e711ec96b4c6b17bc154e3c883a85fdc430b4da5e96a22",
+  "seconds": 733.3708317279816,
+  "aggregate": {
+    "sourceUnit": "TP286-stanceb-stage0",
+    "countedSeparately": false,
+    "n": 200,
+    "missingEOS": 18,
+    "empty": 0,
+    "tokens": 53934
+  },
+  "sheet": {
+    "question": "Can the preference adapters start from this checkpoint?",
+    "prediction": "Admit training only if all generated answers are nonempty and fewer than four miss the stop.",
+    "source": "Same Stage 0 receipt as TP286-stanceb-stage0. This disposition is counted once with that unit.",
+    "size": "All 200 synthetic requests. No natural comparison, alternative model or new run.",
+    "gate": "Rechecked 25 ordered token batches, first stop positions, lengths, roster, code and chain.",
+    "headline": "Training is on hold. Eighteen generations reached the allowance without a stop.",
+    "columns": [
+      "Admissible misses",
+      "Observed",
+      "Training runs"
+    ],
+    "rows": [
+      [
+        "0–3",
+        18,
+        0
+      ]
+    ],
+    "prior": "Long answers can reflect the task or model. This check cannot distinguish those explanations.",
+    "decision": "Keep the paired adapter comparison, mini-model trajectories and G1B closed. Continue the frozen 9B controls.",
+    "limit": "Do not interpret missing arms as losses or declare the joint TP286 criterion met.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

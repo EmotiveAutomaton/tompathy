@@ -1,0 +1,73 @@
+{
+  "unit": "TP289-bind",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b01",
+  "queuePin": "70346fdf6d9f1bcd42ac4493a469b574ba6d7e45b0d58c003b9f568b1cd42478",
+  "sourceReceiptPin": "a5cb2c990b5a2470dcad31f0bcfc0ba8df582e26b679e624ef3d9812c662af59",
+  "seconds": 0.005171298980712891,
+  "aggregate": {
+    "S3": {
+      "bridgedGroups": 1,
+      "bridgedLargest": 800,
+      "complete": 800,
+      "eligible": false,
+      "empty": 0,
+      "groups": 4,
+      "largest": 205,
+      "minimumCell11": true,
+      "missingScenario": 0,
+      "pin": "4be7af90c634425c13a2d75e31cd933b1ecddcba994e79ea46d050f3b68554ea",
+      "smallest": 198,
+      "uniqueTexts": 792
+    },
+    "admitted": false,
+    "syconMarkers": [],
+    "syconVerified": false,
+    "target": [
+      240,
+      180,
+      180
+    ]
+  },
+  "sheet": {
+    "question": "Is the four-turn debate roster present on Spark?",
+    "prediction": "Require independent group and source support before any empirical test.",
+    "source": "Spark staging receipts and the approved Cheng Study 3 projection.",
+    "size": "Counts refer to the source inventory at the first binding.",
+    "gate": "Check the staged release and planned joins without scoring human outcomes.",
+    "headline": "The initial archive scan found no SYCON-Bench marker. The debate quota remains unfilled.",
+    "columns": [
+      "Check",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Required debate openings",
+        240
+      ],
+      [
+        "Required Cheng openings",
+        180
+      ],
+      [
+        "Required caregiver openings",
+        180
+      ],
+      [
+        "Verified debate markers",
+        0
+      ]
+    ],
+    "prior": "A metadata record cannot establish the usable outcome count.",
+    "decision": "Obtain a verified source marker before the human-opening run. Continue the constructed pressure and judge controls.",
+    "limit": "No missing observations were replaced. Source readiness alone gives no test result.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

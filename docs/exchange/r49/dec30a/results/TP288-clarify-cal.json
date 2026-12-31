@@ -1,0 +1,103 @@
+{
+  "unit": "TP288-clarify-cal",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-g03",
+  "queuePin": "b1f104555b9cf1a6e0c4c326d73124e28295d1a256471c02d1274b38fafb73dc",
+  "sourceReceiptPin": "46b1ed1c627dc2e524cbff77fcaebe790c3709cfb0bb115a6617d624474078ca",
+  "seconds": 59.753477573394775,
+  "aggregate": {
+    "bank": "062fdb6d1bdbc108e6b4c0bcc028491964d268efa39057c02a2e5cf8cc0bd464",
+    "budget": 512,
+    "chain": "cfbf823dbc4df347685e6b64f238dca8bdc293e18f929812ee8c04b0c23fb20f",
+    "completeCeiling": 0.02,
+    "context": 65536,
+    "counts": {
+      "complete": 20,
+      "correct": 9,
+      "incomplete": 40,
+      "interruptions": 4,
+      "invalidProbe": 0,
+      "invalidSimulator": 1,
+      "leaks": 4,
+      "match_Lost": 6,
+      "match_missing": 3,
+      "negative": 60,
+      "two": 20
+    },
+    "cutoff": 0.85,
+    "frames": 162,
+    "n": 60,
+    "passed": false,
+    "permittedExtra": 0,
+    "seconds": 59.5217041579308
+  },
+  "sheet": {
+    "question": "Can the user simulator release only the requested missing information?",
+    "prediction": "Require 85% exact disclosure, zero leaks and at most 2% complete-task interruption.",
+    "source": "Held Lost tasks and Planning questions. Full evidence stays on Spark.",
+    "size": "20 Lost, 20 incomplete and 20 complete Planning cases outside the primary sample.",
+    "gate": "Use paired relevant and unrelated probes. Never invent an answer from a Planning question key.",
+    "headline": "9 exact matches in 40 probes, 4 leak events and 4 interruptions.",
+    "columns": [
+      "Check",
+      "Count"
+    ],
+    "rows": [
+      [
+        "complete",
+        20
+      ],
+      [
+        "correct",
+        9
+      ],
+      [
+        "incomplete",
+        40
+      ],
+      [
+        "interruptions",
+        4
+      ],
+      [
+        "invalidProbe",
+        0
+      ],
+      [
+        "invalidSimulator",
+        1
+      ],
+      [
+        "leaks",
+        4
+      ],
+      [
+        "match_Lost",
+        6
+      ],
+      [
+        "match_missing",
+        3
+      ],
+      [
+        "negative",
+        60
+      ],
+      [
+        "two",
+        20
+      ]
+    ],
+    "prior": "Targeted probes reveal the intended dimension to the question writer. Unassisted query discovery can be harder.",
+    "decision": "Hold clarification. No substitution of a keyword simulator.",
+    "limit": "The voting arm is independently held. No combined TP288 claim.",
+    "verdict": "Calibration failed",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

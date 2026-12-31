@@ -1,0 +1,53 @@
+{
+  "unit": "TP287-supportgate-cal",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-w03",
+  "queuePin": "d6481bb50212e7f74c8023b1bf0c44da271921a235956d643f6fa203bf3fd3b1",
+  "sourceReceiptPin": "ef3abf00aee5353e35f8512cb06a898ae800f205c217832424c5e71f910c47cb",
+  "seconds": 6.703736066818237,
+  "aggregate": {
+    "bank": "39363d1b16165cfd95a0041ecccf1e12ae9bf0daea07d9c859ca763825c61a24",
+    "continuous": 25,
+    "null": 0,
+    "panels": 200,
+    "passed": true,
+    "planted": 200,
+    "unselected": 576
+  },
+  "sheet": {
+    "question": "Can the support check separate planted concentration from continuous mixtures?",
+    "prediction": "Recover concentrated states and reject matched continuous controls before examining human recordings.",
+    "source": "Constructed logistic-normal worlds with known axes. All simulated ticks enter the comparison.",
+    "size": "200 panel pairs, 576 unselected ticks per series and 25 continuous controls per panel.",
+    "gate": "Require at least 185 recoveries and at most ten false calls in 200 panels.",
+    "headline": "Recovered all 200 planted panels and called none of the 200 continuous panels.",
+    "columns": [
+      "Signal",
+      "Calls",
+      "Panels"
+    ],
+    "rows": [
+      [
+        "Planted",
+        200,
+        200
+      ],
+      [
+        "Continuous",
+        0,
+        200
+      ]
+    ],
+    "prior": "Conditioning on peaks can manufacture apparent missing mass.",
+    "decision": "Allow the empirical support check on unselected ticks once the speech inputs qualify.",
+    "limit": "Known axes simplify the task. Real cone support, partner specificity, distillation and live performance remain untested.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

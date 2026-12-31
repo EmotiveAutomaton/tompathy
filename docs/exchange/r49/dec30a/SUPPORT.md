@@ -1,0 +1,7 @@
+# TP287 support calibration
+
+Use disjoint constructed speaker panels with 12 sentence offsets. Generate independent training and test ticks in an eleven-dimensional contrast basis for twelve rays. Training peaks identify a cyclic orientation. Never pick or filter test ticks by amplitude or activity. Fit the mean and full-rank covariance on all training log-ratios. Generate 25 independent continuous reference clouds of the same size as the held sample. Keep every observed tick in each statistic.
+
+Measure maximum cosine to a unit ray, the base-two log ratio of adjacent to opposite nearest-pair rates corrected for the two adjacent directions, and the excess probability that three or more coordinates exceed 0.15 relative to independent draws at the observed marginal rates. Larger excess cosine, a larger void and less simultaneous occupation must all beat the 95th percentile of the corresponding references. Require a void of more than 0.35 bits. Smooth panels include full-rank continuous variation and sentence offsets. Plants include single rays and splits between adjacent rays. Count a recovery only for a joint call.
+
+This is a control of the support rule in known coordinates. It does not qualify an estimator that learns axes from speech. Use training folds only to learn and align those axes and repeat selection inside null checks before any empirical conclusion. Keep continuous subspace fallback separate from calibration failure.
