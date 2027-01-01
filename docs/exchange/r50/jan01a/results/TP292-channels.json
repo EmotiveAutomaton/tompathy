@@ -1,0 +1,285 @@
+{
+  "unit": "TP292-channels",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "108e13ea481cbb3e70abefe350ec8162deffcfc5",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "5f2876239cca47aa15d18bda23cead2b7e728f0293de9fa9545fab57dc35f668",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w13",
+  "queuePin": "095df53ed0872af117d0905d50eda76eb3fc4acf2539b295acfd153d42f2e6d8",
+  "sourceReceiptPin": "5b1eb2c3536e72ea08619b36541bc4618eb1c5ef3123a6c28399b35a4a737e37",
+  "seconds": 31.95885133743286,
+  "aggregate": {
+    "panels": {
+      "C3": {
+        "pain": {
+          "auc": [
+            0.5284234234234234,
+            0.49050750750750755
+          ],
+          "loss": {
+            "ci": [
+              [
+                0.4416915477796618,
+                0.45294837595836107,
+                -0.027802803127551807
+              ],
+              [
+                0.4940098755365079,
+                0.5155380174621099,
+                -0.0027010087978562715
+              ]
+            ],
+            "groups": 11,
+            "mean": [
+              0.4691323099971258,
+              0.48468137923434196,
+              -0.015549069237216193
+            ],
+            "n": 1085,
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312,
+              0.9945027486256871
+            ]
+          },
+          "omitted": 0,
+          "positive": 185
+        },
+        "pleasure": {
+          "auc": [
+            0.5256943587903524,
+            0.507361268403171
+          ],
+          "loss": {
+            "ci": [
+              [
+                0.46705958162396316,
+                0.4760401629196248,
+                -0.04488406788875873
+              ],
+              [
+                0.5375616494978852,
+                0.5781691338346566,
+                -0.0035031476474622876
+              ]
+            ],
+            "groups": 11,
+            "mean": [
+              0.4997188350757927,
+              0.5240430171764756,
+              -0.02432418210068291
+            ],
+            "n": 1085,
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312,
+              0.9910044977511244
+            ]
+          },
+          "omitted": 0,
+          "positive": 202
+        },
+        "relief": null
+      },
+      "C3b": {
+        "surprise": {
+          "auc": [
+            0.6361022348232155,
+            0.6328987658438959
+          ],
+          "loss": {
+            "ci": [
+              [
+                0.38532719558980083,
+                0.3861198534140433,
+                -0.011921522124855732
+              ],
+              [
+                0.41086170254081295,
+                0.4176021947561084,
+                0.003607867232880677
+              ]
+            ],
+            "groups": 20,
+            "mean": [
+              0.39829925268285576,
+              0.40211475214274284,
+              -0.0038154994598870334
+            ],
+            "n": 6996,
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312,
+              0.8215892053973014
+            ]
+          },
+          "omitted": 0,
+          "positive": 1000
+        }
+      },
+      "speech": {
+        "calm": {
+          "auc": [
+            0.6812149439102565,
+            0.7299262152777778
+          ],
+          "loss": {
+            "ci": [
+              [
+                0.3519950159419269,
+                0.3271295247603419,
+                -0.017135695315887302
+              ],
+              [
+                0.4102118949788121,
+                0.3952832316677775,
+                0.05325540223796193
+              ]
+            ],
+            "groups": 24,
+            "mean": [
+              0.38089935099443933,
+              0.3612641798009456,
+              0.019635171193493874
+            ],
+            "n": 1440,
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312,
+              0.12893553223388307
+            ]
+          },
+          "omitted": 0,
+          "positive": 192
+        },
+        "surprise": {
+          "auc": [
+            0.7274096888354701,
+            0.7954268496260684
+          ],
+          "loss": {
+            "ci": [
+              [
+                0.3226579567147867,
+                0.30247915488028687,
+                -0.002027438362159022
+              ],
+              [
+                0.39775822577482156,
+                0.35699321780891635,
+                0.0623799275110243
+              ]
+            ],
+            "groups": 24,
+            "mean": [
+              0.3596346633835383,
+              0.3292334285005131,
+              0.030401234883025163
+            ],
+            "n": 1440,
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312,
+              0.03248375812093953
+            ]
+          },
+          "omitted": 0,
+          "positive": 192
+        }
+      }
+    },
+    "pins": {
+      "C3-pain": "8d1414fd23b525eac7e188f89c4dda701a970567875f14d9ffa6a2d60ef099fc",
+      "C3-pleasure": "450b5772b0edbc0df70f8e7081947809233d3b01d712a2e5015423d495691460",
+      "C3b-surprise": "574da531faad10078cbe5f31d658cf0e4b06a50bd5dd530f2f8dab35cf897746",
+      "speech-calm": "6eb3d7064686765024d8d52d6d170c5961859f18be6c02bd5df4f687cc57800b",
+      "speech-surprise": "d2f569f7128faa16b772d48726daf6f7005eaf4a77a73102f44e56a85c6922db"
+    },
+    "source": "a8b0a4f1fc3cba8b0f52ebf919c9a98ec29b94592c32fef53247f9be94410e9b"
+  },
+  "sheet": {
+    "question": "Do additional directions improve recognition of the elicited vocal categories?",
+    "prediction": "The larger chart should improve surprise and pain classification on unseen speakers if its additional directions represent those labels.",
+    "source": "SUBESCO, VIVAE and RAVDESS speech. Compare elicitation labels with the same two fixed maps on the original test folds.",
+    "size": "9,521 distinct recordings across 55 speakers. VIVAE has no separate relief label in this projection. Pleasure is kept separate.",
+    "gate": "Fit equal-actor-weighted logistic probes on mean and peak assignments. Hold speakers out and cross scripts where present. Use 2,000 whole-speaker draws, without multiple-comparison claims.",
+    "headline": "Both RAVDESS estimates favor thirteen with intervals spanning zero. SUBESCO surprise has no clear gain. VIVAE pain and pleasure log losses increased under thirteen.",
+    "columns": [
+      "Collection",
+      "Elicitation",
+      "Positive / total",
+      "Actors",
+      "AUC 10 / 13",
+      "Loss 10 / 13",
+      "Loss reduction [95%]"
+    ],
+    "rows": [
+      [
+        "VIVAE",
+        "pain",
+        "185/1085",
+        "11",
+        "0.5284 / 0.4905",
+        "0.46913 / 0.48468",
+        "-0.015549 [-0.027803, -0.002701]"
+      ],
+      [
+        "VIVAE",
+        "pleasure",
+        "202/1085",
+        "11",
+        "0.5257 / 0.5074",
+        "0.49972 / 0.52404",
+        "-0.024324 [-0.044884, -0.003503]"
+      ],
+      [
+        "VIVAE",
+        "relief",
+        "unavailable",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "SUBESCO",
+        "surprise",
+        "1000/6996",
+        "20",
+        "0.6361 / 0.6329",
+        "0.39830 / 0.40211",
+        "-0.003815 [-0.011922, +0.003608]"
+      ],
+      [
+        "RAVDESS speech",
+        "calm",
+        "192/1440",
+        "24",
+        "0.6812 / 0.7299",
+        "0.38090 / 0.36126",
+        "+0.019635 [-0.017136, +0.053255]"
+      ],
+      [
+        "RAVDESS speech",
+        "surprise",
+        "192/1440",
+        "24",
+        "0.7274 / 0.7954",
+        "0.35963 / 0.32923",
+        "+0.030401 [-0.002027, +0.062380]"
+      ]
+    ],
+    "prior": "The larger map can improve density fit without providing more useful features for these elicitation categories. Its probe also has more coefficients.",
+    "decision": "Keep continuous coordinates anonymous. Withhold a relief comparison where that label is absent.",
+    "limit": "Recognition of acted sounds does not establish a felt state or a one-to-one mapping between a category and a direction.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_DIAGNOSTICS.md"
+    ]
+  }
+}

@@ -1,10 +1,10 @@
-**January 1 · 14:20 Pacific.** Workstation CPU running the speech comparison. Spark CPU dry since 14:15 after the room comparisons. Spark GPU generating Q112. Workstation GPU reserved.
+**January 1 · 14:46 Pacific.** Workstation CPU on partner timing and text alignment. Spark CPU dry since 14:15 after the room comparisons. Spark GPU generating Q112. Workstation GPU reserved.
 
 # Round 50 · first empirical results
 
-**26 of 53 units filed (49.1%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
+**30 of 53 units filed (56.6%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
 
-The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. None of the five primary decisions has been released. No fitted live projection or adapter has qualified.
+The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The five-position adjustment awaits the other four. No fitted live projection or adapter has qualified.
 
 ## Does including both parties improve predictions?
 
@@ -25,6 +25,17 @@ Study 2 lost to surface cues, predicted approval and the lexical control. The lo
 
 [All 55 training searches](r48/R50-TP292-search.md) favored the largest size tested. This ceiling does not establish a count. The fixed ten- and thirteen-direction fits both survived every split. All 2,361,086 projected quarters and 21,620 external TESS quarters reconcile with the signed 2,382,706. The full spontaneous set has 32 connected groups. The 27-group count refers to the subset with first-person markers. [Held comparison](r50/jan01a/SPEECH_SELECTION.md) uses both smooth references on every eligible tick. No raw audio was processed again.
 
+[The held comparison](r50/jan01a/SPEECH_MARGINS.md) went against the discrete interpretation. Only the cavity statistic cleared both smooth references on both sets. Concentration and exclusion failed. The largest required one-sided p was 1. One group contributed 73.1% of conversation time. Removing it left the decision unchanged.
+
+| Held log-score gain for thirteen over ten, nats per quarter | All quarters | Equal use of each direction [95%] |
+| --- | ---: | ---: |
+| Studio speech | +0.429895 | +0.412059 [+0.391961, +0.434174] |
+| Conversation | +0.583404 | +0.540169 [+0.325578, +0.601714] |
+
+[Matching](r48/R50-TP292-ext-count.md) retained common observations in all 55 splits. Better density prediction did not translate into reliable [elicitation recognition](r48/R50-TP292-channels.md). Surprise intervals included zero in both collections. The larger model did worse on VIVAE pain and pleasure. The held table contains no separate relief label. [A resting offset](r48/R50-TP292-tonic.md) did not clearly beat zero. No independent SEEKING reference or paired rest labels were available.
+
+[Partner prediction](r50/jan01a/DUAL_CLOCK.md) therefore uses continuous trajectories. Rebuild maps for the exact 27-group split to prevent reuse of a test speaker in training. The closed-window clock retains 4,982 eligible partner turns from 26 groups. This delayed forecast cannot qualify the live path.
+
 ## Qualification record
 
 - With known directions, planted effects recovered 200/200 at each count. The [stricter discovery check](r50/jan01a/RANK_CONTROL.md) recovered 190/200 for ten and 185/200 for thirteen, just meeting the latter minimum. All smooth false counts were zero. The 193/200 result at the second-largest reference remains in the record.
@@ -36,4 +47,4 @@ Study 2 lost to surface cues, predicted approval and the lexical control. The lo
 
 ## Timing and next work
 
-At 14:04 Spark had saved 85 of 13,600 Q112 drafts in about 20 minutes. A straight-line estimate is about 52 hours of drafting at that rate. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep the single checkpoint near the next workstation handoff. Preserve the original failures and apply each reserve trigger separately.
+At 14:30 Spark had completed 272 of 13,600 drafts in whole prompts with 278 individual draft files saved. Allow roughly 36–52 hours for drafting at the observed rates. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep the single checkpoint near the next workstation handoff. Preserve the original failures and apply each reserve trigger separately.

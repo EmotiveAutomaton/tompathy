@@ -1,6 +1,6 @@
 # Round 50 · January 1, 2027
 
-**26/53 filed (49.1%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [All five Holm positions](HOLM.json) await primary decisions.
+**30/53 filed (56.6%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [Five Holm positions](HOLM.json) remain fixed. TP292 has a raw p of 1. Four comparisons and the family adjustment remain open. Allow roughly one to two weeks, subject to GPU and judge rates.
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
@@ -8,15 +8,15 @@
 | [TP292-cal](../../r48/R50-TP292-cal.md) | Filed | Known directions 200/200 at both counts. [Discovered directions](RANK_CONTROL.md) 190 and 185. |
 | [TP292-cal-tonic](../../r48/R50-TP292-cal-tonic.md) | Filed | Verified aggregate |
 | [TP292-search](../../r48/R50-TP292-search.md) | Filed | 55/55 inner choices at 18. [All fixed candidates retained](SPEECH_SELECTION.md). |
-| TP292-test | Running | W11, held support against both continuous references. |
-| TP292-channels | Pending | Fitted speech panels, held speakers and control references |
-| TP292-tonic | Pending | Fitted speech panels, held speakers and control references |
-| TP292-ext-count | Pending | Fitted speech panels, held speakers and control references |
+| [TP292-test](../../r48/R50-TP292-test.md) | Filed · Against | [Not discrete](SPEECH_MARGINS.md). Dropping the largest group left the decision unchanged. |
+| [TP292-channels](../../r48/R50-TP292-channels.md) | Filed | No systematic label gain. No separate relief label. |
+| [TP292-tonic](../../r48/R50-TP292-tonic.md) | Filed | Anonymous reconstruction only. No identified SEEKING baseline. |
+| [TP292-ext-count](../../r48/R50-TP292-ext-count.md) | Filed | Matched 55/55 charts. Higher held density at 13. |
 | [TP293-bind](../../r48/R50-TP293-bind.md) | Filed | Verified aggregate |
 | [TP293-cal](../../r48/R50-TP293-cal.md) | Filed | Verified aggregate |
 | [TP293-cal-stream](../../r48/R50-TP293-cal-stream.md) | Filed | Verified aggregate |
-| TP293-dual | Pending | Qualified speech inputs and separate causal checks |
-| TP293-distill | Pending | Eligible TP292 teacher and leakage check |
+| TP293-dual | In progress | [Continuous alternative](DUAL_CLOCK.md). Bind the 4,982 safe prefixes and the full 12,444 transcript rows separately. |
+| TP293-distill | Pending | Continuous trajectories conditional on carrier checks |
 | TP293-live | Pending | Qualified speech inputs and separate causal checks |
 | TP293-test | Pending | Qualified speech inputs and separate causal checks |
 | [TP294-bind](../../r48/R50-TP294-bind.md) | Filed | Verified aggregate |

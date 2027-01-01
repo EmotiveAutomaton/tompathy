@@ -1,0 +1,149 @@
+{
+  "unit": "TP292-tonic",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "108e13ea481cbb3e70abefe350ec8162deffcfc5",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "5f2876239cca47aa15d18bda23cead2b7e728f0293de9fa9545fab57dc35f668",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w13",
+  "queuePin": "095df53ed0872af117d0905d50eda76eb3fc4acf2539b295acfd153d42f2e6d8",
+  "sourceReceiptPin": "67d4b777d281081c948d08326c26c1c1f41bad177a97a2caa95cf3edb08f72ea",
+  "seconds": 8.71985411643982,
+  "aggregate": {
+    "namedEffect": null,
+    "panels": {
+      "all": {
+        "ci": [
+          [
+            0.2429476705965491,
+            0.2434997311772025,
+            0.2385411510915805,
+            -0.000829690730303365,
+            -0.0058652338120068065
+          ],
+          [
+            0.25690762154126867,
+            0.25690543701492086,
+            0.25118975433152296,
+            6.348162238348517e-05,
+            -0.004761540115964912
+          ]
+        ],
+        "groups": 32,
+        "mean": [
+          0.24567176005852928,
+          0.24634380269616576,
+          0.24140717973998407,
+          -0.0006720426376360766,
+          -0.004936622956179155
+        ],
+        "n": 2070861,
+        "p": [
+          0.0004997501249375312,
+          0.0004997501249375312,
+          0.0004997501249375312,
+          1.0,
+          1.0
+        ]
+      },
+      "lower": {
+        "ci": [
+          [
+            0.046128466304598534,
+            0.04536429143351475,
+            0.0424384745677908,
+            -0.0003296741402874698,
+            -0.002981188158651811
+          ],
+          [
+            0.06800200018167263,
+            0.06853486931014179,
+            0.06618173785280902,
+            0.0007830828679647436,
+            -0.0023620975293835804
+          ]
+        ],
+        "groups": 32,
+        "mean": [
+          0.05599744496447776,
+          0.05543054301342911,
+          0.05274089417435673,
+          0.0005669019510486512,
+          -0.002689648839072319
+        ],
+        "n": 174276,
+        "p": [
+          0.0004997501249375312,
+          0.0004997501249375312,
+          0.0004997501249375312,
+          0.0004997501249375312,
+          1.0
+        ]
+      }
+    },
+    "pins": {
+      "tonic-0.npz": "810d1c7c5b1f2925e426a7754315c5d3b71a6a4f4f68ad185bb1d5f5931cc9f0",
+      "tonic-1.npz": "1626153ace6069ee2e42c8e1e86b5ea11a49017ec3e0d26dcf191d87ed1b2dc4",
+      "tonic-2.npz": "bd92383b95d8010b204afcecd8ac509585377226cc687986ea99c998f05ae401",
+      "tonic-3.npz": "0d533cce2e442f879122718263bcada1b5405b605abb38fd0e8df473bceeac2f",
+      "tonic-4.npz": "f986995f1c4ba9cdf892cf8e46de199d15b8bd1176f470ef15824e10e9db4017"
+    },
+    "shift": 1.9984014443252818e-15,
+    "source": "7702364f8e9cb0f937e634021ae9414e04737cf40733773c347891d28f488d45",
+    "terms": [
+      "zero",
+      "rest",
+      "extra",
+      "zero-rest",
+      "extra-rest"
+    ]
+  },
+  "sheet": {
+    "question": "Does a fitted resting origin improve held conversation reconstruction?",
+    "prediction": "A shifted origin should reduce error relative to both zero origin and a separate direction.",
+    "source": "Seamless Interaction. Frozen training and held quarter-second representations from the five conversation splits.",
+    "size": "2,070,861 quarters across 32 connected groups, including 174,276 below training motion cutoffs.",
+    "gate": "Compare squared error per split coordinate across three fits. Positive differences favor a resting origin. Use 2,000 whole-group draws. A constructed constant offset vanished under centering to within 1e-12.",
+    "headline": "No clear gain over zero emerged. An extra direction had lower error than the shifted origin on both sets. The named tonic effect is unidentifiable.",
+    "columns": [
+      "Motion",
+      "Quarters",
+      "Zero",
+      "Shifted",
+      "Extra",
+      "Zero minus shifted [95%]",
+      "Extra minus shifted [95%]"
+    ],
+    "rows": [
+      [
+        "All",
+        "2070861",
+        "0.245672",
+        "0.246344",
+        "0.241407",
+        "-0.000672 [-0.000830, +0.000063]",
+        "-0.004937 [-0.005865, -0.004762]"
+      ],
+      [
+        "Low motion",
+        "174276",
+        "0.055997",
+        "0.055431",
+        "0.052741",
+        "+0.000567 [-0.000330, +0.000783]",
+        "-0.002690 [-0.002981, -0.002362]"
+      ]
+    ],
+    "prior": "The extra direction adds capacity. A generic low-motion interval cannot establish disengagement.",
+    "decision": "Withhold the SEEKING effect and t statistic. No boredom detector is admitted.",
+    "limit": "There is no independently oriented direction or paired attentive and bored rest label. Centering removes absolute baselines. The anonymous fits can only compare reconstruction.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_DIAGNOSTICS.md"
+    ]
+  }
+}

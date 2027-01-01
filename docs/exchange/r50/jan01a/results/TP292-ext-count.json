@@ -1,0 +1,630 @@
+{
+  "unit": "TP292-ext-count",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "108e13ea481cbb3e70abefe350ec8162deffcfc5",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "5f2876239cca47aa15d18bda23cead2b7e728f0293de9fa9545fab57dc35f668",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w13",
+  "queuePin": "095df53ed0872af117d0905d50eda76eb3fc4acf2539b295acfd153d42f2e6d8",
+  "sourceReceiptPin": "58044b46ca528cf497d25bf191b408e35b70e3b4a12933454fce8b12841f99bd",
+  "seconds": 6.13195013999939,
+  "aggregate": {
+    "panels": {
+      "C3": {
+        "held": {
+          "ci": [
+            [
+              -2.6117024246315244,
+              -2.218245465091411,
+              0.3399914038162382
+            ],
+            [
+              -2.3634369470995775,
+              -1.928436824718981,
+              0.5105249940256671
+            ]
+          ],
+          "groups": 11,
+          "mean": [
+            -2.4871593100628577,
+            -2.0658161573037357,
+            0.42134315275912215
+          ],
+          "n": 1950,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        },
+        "sizes": [
+          [
+            618,
+            390
+          ],
+          [
+            775,
+            520
+          ],
+          [
+            584,
+            260
+          ],
+          [
+            696,
+            260
+          ],
+          [
+            706,
+            520
+          ]
+        ]
+      },
+      "C3b": {
+        "held": {
+          "ci": [
+            [
+              -2.8372150764615367,
+              -2.4340179166707707,
+              0.3610065421317215
+            ],
+            [
+              -2.53601164706055,
+              -2.11422498924074,
+              0.4585129080479824
+            ]
+          ],
+          "groups": 20,
+          "mean": [
+            -2.6899187526867325,
+            -2.281490135373336,
+            0.4084286173133968
+          ],
+          "n": 75660,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        },
+        "sizes": [
+          [
+            11216,
+            6500
+          ],
+          [
+            11206,
+            7670
+          ],
+          [
+            11171,
+            7670
+          ],
+          [
+            11179,
+            8320
+          ],
+          [
+            11165,
+            7020
+          ],
+          [
+            11161,
+            7930
+          ],
+          [
+            11081,
+            7800
+          ],
+          [
+            11142,
+            7410
+          ],
+          [
+            11122,
+            8060
+          ],
+          [
+            11099,
+            7280
+          ]
+        ]
+      },
+      "care": {
+        "held": {
+          "ci": [
+            [
+              -2.3374066264250843,
+              -1.9224893920053996,
+              0.3970067143800928
+            ],
+            [
+              -2.2791238364809674,
+              -1.8672019208365538,
+              0.4302089245427649
+            ]
+          ],
+          "groups": 404,
+          "mean": [
+            -2.3098504304675784,
+            -1.8960039368141504,
+            0.41384649365342624
+          ],
+          "n": 57200,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        },
+        "sizes": [
+          [
+            13160,
+            11960
+          ],
+          [
+            13757,
+            12090
+          ],
+          [
+            12753,
+            11050
+          ],
+          [
+            11802,
+            10660
+          ],
+          [
+            12992,
+            11440
+          ]
+        ]
+      },
+      "crema": {
+        "held": {
+          "ci": [
+            [
+              -2.409491801398248,
+              -2.0252625175584886,
+              0.3626083138652145
+            ],
+            [
+              -2.344775184979832,
+              -1.9445138330982323,
+              0.4226652166548058
+            ]
+          ],
+          "groups": 91,
+          "mean": [
+            -2.377194679146319,
+            -1.9834750815925104,
+            0.39371959755380903
+          ],
+          "n": 54340,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        },
+        "sizes": [
+          [
+            6848,
+            5330
+          ],
+          [
+            7099,
+            5460
+          ],
+          [
+            7065,
+            6110
+          ],
+          [
+            7178,
+            5460
+          ],
+          [
+            7069,
+            4810
+          ],
+          [
+            7154,
+            5460
+          ],
+          [
+            7115,
+            5850
+          ],
+          [
+            7170,
+            6240
+          ],
+          [
+            7522,
+            4810
+          ],
+          [
+            7672,
+            4810
+          ]
+        ]
+      },
+      "seamless": {
+        "held": {
+          "ci": [
+            [
+              -2.7560177242554604,
+              -2.3671592144706866,
+              0.3255780185274496
+            ],
+            [
+              -2.332965173317069,
+              -1.734062030704095,
+              0.601714053026754
+            ]
+          ],
+          "groups": 32,
+          "mean": [
+            -2.3852067015714464,
+            -1.8450376134547763,
+            0.5401690881166491
+          ],
+          "n": 1442610,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        },
+        "sizes": [
+          [
+            1513080,
+            1030900
+          ],
+          [
+            191351,
+            152360
+          ],
+          [
+            205659,
+            136760
+          ],
+          [
+            77336,
+            56160
+          ],
+          [
+            83435,
+            66430
+          ]
+        ]
+      },
+      "song": {
+        "held": {
+          "ci": [
+            [
+              -2.66633086281511,
+              -2.259416722891803,
+              0.3101114944961555
+            ],
+            [
+              -2.44029195693057,
+              -2.0161692077097224,
+              0.5167128682335392
+            ]
+          ],
+          "groups": 23,
+          "mean": [
+            -2.548834822787037,
+            -2.1324863347342737,
+            0.41634848805276276
+          ],
+          "n": 11570,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        },
+        "sizes": [
+          [
+            2034,
+            1430
+          ],
+          [
+            2003,
+            910
+          ],
+          [
+            2004,
+            1170
+          ],
+          [
+            1998,
+            1300
+          ],
+          [
+            1961,
+            1430
+          ],
+          [
+            1966,
+            1430
+          ],
+          [
+            1596,
+            910
+          ],
+          [
+            1580,
+            910
+          ],
+          [
+            1598,
+            1040
+          ],
+          [
+            1596,
+            1040
+          ]
+        ]
+      },
+      "speech": {
+        "held": {
+          "ci": [
+            [
+              -2.732118108576319,
+              -2.2357341013536716,
+              0.4163000555045201
+            ],
+            [
+              -2.486085697519645,
+              -2.00545801311903,
+              0.5695730559124095
+            ]
+          ],
+          "groups": 24,
+          "mean": [
+            -2.6089488299796746,
+            -2.1178409491388077,
+            0.4911078808408658
+          ],
+          "n": 14560,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        },
+        "sizes": [
+          [
+            2198,
+            1560
+          ],
+          [
+            2154,
+            1300
+          ],
+          [
+            2198,
+            1690
+          ],
+          [
+            2151,
+            1690
+          ],
+          [
+            2142,
+            1430
+          ],
+          [
+            2147,
+            1430
+          ],
+          [
+            2090,
+            1560
+          ],
+          [
+            2073,
+            1430
+          ],
+          [
+            1743,
+            1300
+          ],
+          [
+            1716,
+            1170
+          ]
+        ]
+      },
+      "studio": {
+        "held": {
+          "ci": [
+            [
+              -2.5510024281761683,
+              -2.1415003314751333,
+              0.39196143519202165
+            ],
+            [
+              -2.434268094234133,
+              -2.0194237780703603,
+              0.43417446800665854
+            ]
+          ],
+          "groups": 550,
+          "mean": [
+            -2.492051013376669,
+            -2.0799917062886277,
+            0.4120593070880411
+          ],
+          "n": 203710,
+          "p": [
+            1.0,
+            1.0,
+            0.0004997501249375312
+          ]
+        }
+      }
+    },
+    "pins": [
+      "e4ef183c443c850c2025d95a9c9c5bc8e5cc45072da173f32d2338a52603443c",
+      "e5ca1543b250a98774c78dbf251b4b43cdc19c912abed0e9463e72ba4983b222",
+      "60d9e247c287bd2f8b75e2548429bac168cb3d00327b9218e5dbd94c70df482b",
+      "c65c3466c061e5dfe919a77673348873171ca87011bcd7f923ee2245376eddfb",
+      "4d53ff63b703eb18a2e785cd89121499ce46caaa1cf5fa30f3245133beed5e25",
+      "74a408cd92508e3f620a7c9a9596a3f54ddb38b3d5428b6fda8df5a1fb3ba7d7",
+      "27cef1eb5b8524f1133b499b207113400ee81b78dfebf6a5a21480a56fb27cf4",
+      "bbe037cc7ecda7484d9fa50374f2c511fa034aace65b99438f101207a914783e",
+      "ac72416360db9fbcb4dad88131bee6ef3130aaeb8fbc1f7266ea6b6599da5844",
+      "40f99e5566bbd5195104b6edd2628085173bcf7a2d46eb1b4636251aa1ceac59",
+      "45d30d8fe1df59a2639ca3e137230e72db1bdcaac472f28b2116d7e047f066b4",
+      "5affa8604fa8402076b971d55468671ee9b378be63cc962982b4b58352393d7a",
+      "7fb123aaf92e3c0c8ebbac469820dc9935f7e8702a52a8799ff3e32fa7eb7c93",
+      "d196d2d3db98572d00df9b8cd2f077d376d139dfaafd24b17b81b0dfe1136f8c",
+      "a4cb7b048220f7f87c9410d7e8c04071d86f73cb3a539d57a582c4729c9c9cfa",
+      "0a7dfdfbde18ba7b472b291b69a92e27ec79f3f569e850a0203cb3379a3d098c",
+      "caffe972edbc2f244456cdad51d37471bc6a8b96984e92d2a01c515c9638ca0a",
+      "fac6c2f91983196c106d0739adb44c67767e91af7143272e263eaa24ca9d41b3",
+      "89a3143069d87855c22ccd4020ca1c1299f0b94e9c9a0a043f9cffc3777ca888",
+      "42b1e6b9d5a8b7bcb41dd496bb6bb7cc1b097053a7f0abd42bdaa19e196ab985",
+      "a284cd8d46a25f7896294b3a4e86f2da684ac30e85c82bbc6dbd5196f5c00380",
+      "ee37c60bade966711e3f085a7e9fdfbb4ed231d3932dccdb98aa1c54d109f4b6",
+      "6e3c467717a9f4475a25a8f17b5d0936012b89fa10f96f152b2b057f9ec616ca",
+      "47d8e0edf998a446519bd8b347c5c32749d06f80bcac25d8503a569e0c0e06a1",
+      "e40befef6da8524907571252d5889ab9820e3edc015c54c20c6c6777f0f9005e",
+      "dc665ab2d297447f683ec57544fad6221f02e635b4d52508b324ab878b68924d",
+      "365e0bd75d92c486ccb05d1ae72e977a5ee4228837a214fa999aa1fe7af28437",
+      "91fce3b4e0606d3fe453ab21edadd899bf10380f1b3326b446bc9dbb8908b1de",
+      "181bd923af6938d1e1766726621f407362110c544e84372d9d347b1b99b73def",
+      "8ebcdc0f200def509c24e8d59e900207a0b5a00717bcde200c5d52b69b7717af",
+      "b9de94823a632e5f709c5e6ad75e980c24ec17c1f6467f2fd8e6fe61eb9ca47b",
+      "910ce4cf2c4b9d0495985198a13abd891152a5117a8aa928972b9c7bd7eea408",
+      "9752794837a1bab5e3930b9c653ff5636e1d46edfb1a0790eebad671bf593ca4",
+      "0605c4024551131167ed2e8c72096a1c8133c652ec7f254c63dc2e0d9eb18490",
+      "7b3e5a71dd52a1c99ddf356b9fc55d3978eae0ac5d497e9e634795cf355f9e65",
+      "cbb649c59ae096f478f445d1c0cf6dc453d6de66f6eab24082d34cc28294c129",
+      "f9f7955d85603888d536f17d032f677cfe3a7883581f1b005d33d025e737b840",
+      "c4d62c619b1d4ca8c73558b1d81b763683e94730d1cdb3e1a5d88a77e92383b2",
+      "b79ed9f9493b35c1929ca09449e333a121df91216c251b17c20df218f383de02",
+      "fb524ce33a9ad808178ba4bd9640a7b458ad0e347dc161603dd5f480a5e80d28",
+      "cb0d1a5b96ef91f89d864b06efe419b452cf49cc2942f8e8a7b86870b217ec0f",
+      "4cdec60e0043252d6c6ef536f80c62d2559abb1919ea8b7f6b577b64c62073e3",
+      "a903e261e4a93b85892914170d348cc24952a80968adb93374158e8804c4868f",
+      "11ab7c495999296069308d7f2faf80dd8ff5d86f469b5ac427fce070f058f98c",
+      "4f648de4f1a257da7d804bbb3c10b4dd3cc949b0b7710c196835192d61384fa3",
+      "d9a40555e05957ea3e2501ce08a67f68b9690f9c70e3714694d92acac1ce0c2d",
+      "a6b3b0e9e83203419ffdf17c99c6096a3c73537100fd4cb6f99100d7a3d77bfc",
+      "319d3dcbe97df8e7017eb52842df80ec886a18932cb76c08a93e43476c88fd0b",
+      "f051218ce3beb6771b964fafd8ab6a4845563f95724c192f41072b11a31073fb",
+      "3351bcd2a16562f45359fb9a8b6c4807eeb1d4007dec52be34e0047479cf0c31",
+      "d3b3df241df037fc9fcdee6ac8bcb668019bf6b14de852dcdddb1492595d193c",
+      "bbfe17e1d0682a25afde5c342a46aa232509381c2be51743f481d3f836e366bb",
+      "a1645b702950d3c4e08143d07e9f01dc9a56da0736134a18b49cd1efbe0a789f",
+      "73fc8da2ccb9f9b7f23370f1f04f77e7b2bc04245644b38e5c381719e7d7f528",
+      "89693034455fea07756b46ab302b12d2d1f6d5c243316166bbc0398b62ce0435"
+    ],
+    "source": "7702364f8e9cb0f937e634021ae9414e04737cf40733773c347891d28f488d45",
+    "terms": [
+      "ten",
+      "thirteen",
+      "difference"
+    ]
+  },
+  "sheet": {
+    "question": "Does thirteen still score better when each direction is equally common?",
+    "prediction": "An advantage caused only by unequal use of directions should disappear under the match.",
+    "source": "The same held quarters in each fixed pair of fitted maps, stratified by recording collection.",
+    "size": "55 of 55 charts admit exact joint balancing. Studio 203,710 of 271,889 quarters, conversation 1,442,610 of 2,070,861, song 11,570 of 18,336.",
+    "gate": "Match equal occupancy within each model by integer flow before comparing the two saved log scores. Intervals use 2,000 whole-group draws conditional on matched rows.",
+    "headline": "The thirteen-direction fit gained 0.412059 nats per studio quarter and 0.540169 per conversation quarter after matching. The intervals exclude zero.",
+    "columns": [
+      "Bank",
+      "Quarters",
+      "Groups",
+      "Ten",
+      "Thirteen",
+      "Thirteen minus ten [95%]"
+    ],
+    "rows": [
+      [
+        "Studio pooled",
+        "203710",
+        "550",
+        "-2.492051",
+        "-2.079992",
+        "+0.412059 [+0.391961, +0.434174]"
+      ],
+      [
+        "Conversation",
+        "1442610",
+        "32",
+        "-2.385207",
+        "-1.845038",
+        "+0.540169 [+0.325578, +0.601714]"
+      ],
+      [
+        "VIVAE",
+        "1950",
+        "11",
+        "-2.487159",
+        "-2.065816",
+        "+0.421343 [+0.339991, +0.510525]"
+      ],
+      [
+        "SUBESCO",
+        "75660",
+        "20",
+        "-2.689919",
+        "-2.281490",
+        "+0.408429 [+0.361007, +0.458513]"
+      ],
+      [
+        "Adult and infant-directed",
+        "57200",
+        "404",
+        "-2.309850",
+        "-1.896004",
+        "+0.413846 [+0.397007, +0.430209]"
+      ],
+      [
+        "CREMA-D",
+        "54340",
+        "91",
+        "-2.377195",
+        "-1.983475",
+        "+0.393720 [+0.362608, +0.422665]"
+      ],
+      [
+        "Song",
+        "11570",
+        "23",
+        "-2.548835",
+        "-2.132486",
+        "+0.416348 [+0.310111, +0.516713]"
+      ],
+      [
+        "RAVDESS speech",
+        "14560",
+        "24",
+        "-2.608949",
+        "-2.117841",
+        "+0.491108 [+0.416300, +0.569573]"
+      ]
+    ],
+    "prior": "Matching removes unequal counts within each map but leaves differences in flexibility and the dependence of the selected sample on both maps.",
+    "decision": "Keep the advantage as a comparison of predictive densities. It does not establish a count of discrete channels.",
+    "limit": "The intervals condition on this matching. Crossing scripts or adding a pooled row does not create new participants.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_DIAGNOSTICS.md"
+    ]
+  }
+}
