@@ -37,6 +37,8 @@ def check_gear(control, hold_pin):
 def compute(root, out, component, check):
     if component=="quarters":
         from r50_quarters import run
+    elif component=="support":
+        from r50_outer import run
     elif component=="search":
         from r50_fit import run
     else:
@@ -56,11 +58,18 @@ def run(block, units):
     lock.check(root, block, [w])
     reg=lane.read(root/"STAGE1")
     assert reg["phase"]=="stage1" and reg["end"] is None
-    assert set(units)<=set(reg["allowed"]) and units==["TP292-search"]
+    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"])
     assert lane.pin(root/"qualification.json")==lane.read(root/"continuation.json")["qualification"]
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
+    if request["component"]=="support":
+        assert units==["TP292-test"] and request["audit"]==lane.pin(root/"jan01a-w10-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w10-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/SPEECH_SELECTION.md"))
+        assert lane.pin(Path("engine/cones/support.py"))=="e45962ca3f7723ba74dbddad92f0a5b3904859f26b40d23bfbf4fb3ad4b48f82"
+    else:
+        assert units==["TP292-search"]
     assert lane.pin(root/"results/TP292-bind.json")==reg["parents"]["TP292-bind"]
     assert lane.pin(root/"results/TP292-cal.json")==reg["parents"]["TP292-cal"]
     control = lane.read(root / "continuation.json")["gearControl"]
@@ -149,7 +158,7 @@ def run(block, units):
         assert lane.pin(hold) == plan["reservation"]
         guard()
 
-    large_units = ("TP292-search", "TP293-distill")
+    large_units = ("TP292-search", "TP292-test", "TP293-distill")
     with lease(
         sl,
         out,
