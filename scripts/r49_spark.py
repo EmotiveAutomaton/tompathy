@@ -24,6 +24,7 @@ QUEUES = {
     "q109": ("gpu",["TP286-q109"]),
     "closed_pilots": ("cpu",["TP286-test","TP289-test"]),
     "closed_clarification": ("cpu",["TP288-test"]),
+    "sealed_replay": ("cpu",["TP291-limb-B1"]),
 }
 
 
@@ -47,6 +48,8 @@ def compute(root, plan, unit, controls):
         from r49_pilot import compute as run
     elif stage in {"closed_pilots","closed_clarification"}:
         from r49_disposition import compute as run
+    elif stage == "sealed_replay":
+        from check_r49_replay import compute as run
     elif stage == "q109":
         from r49_writer import compute as run
     elif stage == "disclosure":
