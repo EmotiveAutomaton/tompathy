@@ -1,0 +1,13 @@
+# TP296 · allocation analysis, January 1
+
+Keep two CaSiNo studies separate. The complete release contains 1,030 dialogue keys, 1,005 accepted deals and 25 walkaways. Both sides have satisfaction and liking codes throughout. No selector for 840 non-aborted dialogues was found. The 840-dialogue target remains unresolved. Do not take the first 840, use annotations as a substitute or choose by response. The narrow arm is identifiable. Of 396 strategy-annotated dialogues, 389 ended in acceptance and seven in walkaway.
+
+## Check before estimating
+
+Select those 389 accepted negotiations on W. Use the last submitted offer immediately before acceptance. Check submitter, recipient, the three items of each resource and the 5/4/3 point totals against both saved payoffs. Report inconsistencies and exclude them only from deal-dependent estimates. Use the original opening pair and the earlier signed feature bank. Treat each side's partner as the response source for its predicted rating. Both sides always share a fold. Retain the published five levels of satisfaction and liking. No name, demographic or worker key enters.
+
+## Pre-specified signs and controls
+
+Define a breach as receiving zero units of one's top resource. Set the orientation indicator to one for prosocial and zero for proself, omitting unclassified respondents only for this association. This is a measured orientation proxy. Estimate the change in own satisfaction associated with the product of own orientation and a partner breach. Include both main effects, own points, both opening warmth cues and joint points. The sum and own-payoff controls together also span the partner payoff. Use least squares, 2,000 paired whole-negotiation bootstrap draws and the centered one-sided negative-tail test at .025. Report the interaction as unidentified when no such breach occurs or the model is rank deficient. Show the two nested comparisons with own payoff and warmth and then with joint points. The later allocations do not enter text forecasts.
+
+Predict satisfaction, liking and joint points from the two opening messages with the [four comparison models](C1_SPARK.md), using [external approval](C1_APPROVAL.md) and independent five-fold dialogue splits. Use training-SD standardized half squared error. Average the two opening directions inside each deal. Keep joint points distinct from an efficient allocation. Count Pareto-efficient accepted deals by enumerating all 64 legal resource splits at the observed rankings. Show these estimates as descriptions of the 389 deals only. No assignment to the 840-dialogue weight. No causal inference.
