@@ -1,0 +1,178 @@
+{
+  "unit": "TP296-cal-B",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b03",
+  "queuePin": "7fb65e823fde77d9733a3337668869fc80319546c7763ce5b21304fa3ff66a5e",
+  "sourceReceiptPin": "97d985ca8c646db941be47423482370c8d7a5c6b0fd963ea5837b665faa77aec",
+  "seconds": 3.439986228942871,
+  "aggregate": {
+    "cells": {
+      "S2": {
+        "chain": "6848605146a1fe5a9134f6e06eede4236bd4ccfa7ec609a2726e0784b466d8a0",
+        "confounded": 0,
+        "foldSizes": [
+          205,
+          197,
+          206,
+          196
+        ],
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.21452384881070474,
+          0.1683943892215756,
+          0.17049996193608416
+        ],
+        "recovered": 200,
+        "rows": 804,
+        "units": 804,
+        "variance": 0.0006250702343901706
+      },
+      "S3": {
+        "chain": "dc395bb225f2289b684f910e77883058845f2d9b1140a97d6d37ac22e8b42faa",
+        "confounded": 0,
+        "foldSizes": [
+          205,
+          198,
+          199,
+          198
+        ],
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.21724456915702192,
+          0.16988795177186627,
+          0.17190654238215192
+        ],
+        "recovered": 200,
+        "rows": 800,
+        "units": 800,
+        "variance": 0.0006048657272148137
+      },
+      "annomi": {
+        "chain": "ff0680bdc74623f550f5b7f4da292d93439e67f795d431abfe56c7b69c4fa85d",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.22393061497685948,
+          0.17793586345690796,
+          0.18663463259643825
+        ],
+        "recovered": 199,
+        "rows": 4651,
+        "units": 133,
+        "variance": 0.003745083344019183
+      },
+      "prism": {
+        "chain": "ac1a0554c83587caea88e8b3a0e60721a4d6d3f56f07471def24fd958b21a89b",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.21407445459749164,
+          0.16674896851296406,
+          0.16828184254758718
+        ],
+        "recovered": 200,
+        "rows": 1269,
+        "units": 1269,
+        "variance": 0.0004040932668868037
+      },
+      "winning": {
+        "chain": "461074228e3a8d93679bf0b3ef7b85147ebfeaf18f0439fcf185344653290d11",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.21771069022420547,
+          0.17141387687239285,
+          0.17219169643607285
+        ],
+        "recovered": 200,
+        "rows": 6369,
+        "units": 1418,
+        "variance": 0.00026149985289918297
+      }
+    },
+    "design": "synthetic equal-cluster Gaussian loss",
+    "perCell": 200,
+    "rivals": [
+      "surface",
+      "approval",
+      "matched rank"
+    ]
+  },
+  "sheet": {
+    "question": "Can the grouped loss comparison recover an added partner signal?",
+    "prediction": "Both primary comparisons must improve.",
+    "source": "Constructed continuous cluster means. The simulation preserves declared row counts and standardizes the response scale.",
+    "size": "Each layout has 200 permutations, 200 surface and approval confounds, and 200 planted cases.",
+    "gate": "At most 10 false calls per null and 18 combined. Require 185 recoveries per layout.",
+    "headline": "Every synthetic layout passed the grouped comparison.",
+    "columns": [
+      "Layout",
+      "Rows",
+      "Groups",
+      "Permuted",
+      "Confound",
+      "Recovered"
+    ],
+    "rows": [
+      [
+        "S2",
+        804,
+        804,
+        0,
+        0,
+        200
+      ],
+      [
+        "S3",
+        800,
+        800,
+        0,
+        0,
+        200
+      ],
+      [
+        "annomi",
+        4651,
+        133,
+        0,
+        0,
+        199
+      ],
+      [
+        "prism",
+        1269,
+        1269,
+        0,
+        0,
+        200
+      ],
+      [
+        "winning",
+        6369,
+        1418,
+        0,
+        0,
+        200
+      ]
+    ],
+    "prior": "These are Gaussian loss controls. Group sizes outside Cheng are designed. A real connected component or skewed binary response may change the comparison.",
+    "decision": "Keep the real connectivity and endpoint checks separate. The equal-rank lexical control is secondary.",
+    "limit": "Cheng uses participant units within four fixed scenario folds. Counts in other rows describe simulations only. The check uses no held human response. It cannot establish an effect on people.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

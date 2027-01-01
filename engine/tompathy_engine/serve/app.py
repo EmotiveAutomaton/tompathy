@@ -199,7 +199,7 @@ def create_app(
     async def authenticate(request: Request, call_next):
         origin = request.headers.get("origin")
         # Only the opt-in local player may post from its own loopback origin.
-        hud = research_hud and request.url.path == "/v1/hud/stream"
+        hud = research_hud and request.url.path in ("/v1/hud/stream", "/v1/undertoms/stream")
         if hud and request.client and request.client.host not in ("127.0.0.1", "::1"):
             return JSONResponse({"detail": "Local player only"}, status_code=403)
         same_player = (

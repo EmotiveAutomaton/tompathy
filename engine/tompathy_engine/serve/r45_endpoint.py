@@ -10,7 +10,7 @@ import numpy as np
 from fastapi import HTTPException, Request
 from fastapi.responses import StreamingResponse
 
-from .r45_voice import Stream
+from undertoms import Stream
 
 
 def decode(obj):
@@ -83,6 +83,7 @@ def install(app):
     states = {}
     busy = set()
 
+    @app.post("/v1/undertoms/stream")
     @app.post("/v1/hud/stream")
     async def hud(request: Request):
         if request.client is None or request.client.host not in ("127.0.0.1", "::1"):

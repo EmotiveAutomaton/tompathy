@@ -1,0 +1,97 @@
+{
+  "unit": "TP295-bind",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b02",
+  "queuePin": "83b10bf1c149d5b0e66f55723c693352faafccc427ff40ed9921bdfaefb258ce",
+  "sourceReceiptPin": "4da4019ee1ac363853f8d9fdd4f63c44a415559e89bc7986524ea10798ee154f",
+  "seconds": 0.43608999252319336,
+  "aggregate": {
+    "Q113": {
+      "clusters": 217,
+      "counts": {
+        "CARE": 80,
+        "PRISM": 100,
+        "S2": 4,
+        "S3": 156,
+        "issue": 60
+      },
+      "folds": [
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "n": 400,
+      "pins": {
+        "groups": "50a61709fbc0a24614b64a3723888f98e424237d5255eca48a23a60a1f33c466",
+        "inputs": "bd1604b13d433e22a4ff1163a8d4c27e22a4914a236b3da9599f7d92eed502bc"
+      },
+      "ready": true
+    },
+    "Q114": {
+      "clusters": 420,
+      "counts": {
+        "Community": 45,
+        "Lost": 180,
+        "PRISM": 45,
+        "XS": 90,
+        "complete": 70,
+        "missing": 70
+      },
+      "folds": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "n": 500,
+      "pins": {
+        "inputs": "7a876a1c5866b91e50687dfc6f8b6aa164f5728ff741017bd4a7e7fea0f9bfee",
+        "references": "c3dc5e47224663f6bf767153ecac7999653a313d0bdaef94f22acc237f1c2fd4"
+      },
+      "ready": true
+    },
+    "admitted": false,
+    "exclusions": 60,
+    "rooms": "0f8a671c022471f0dde28ca118196d927a7bc078f92e6679dc4ce732020f006d",
+    "roster": "7a876a1c5866b91e50687dfc6f8b6aa164f5728ff741017bd4a7e7fea0f9bfee"
+  },
+  "sheet": {
+    "question": "Do both conversation tasks have grouped, blind inputs?",
+    "prediction": "Q113 needs 140 independent clusters or more.",
+    "source": "Spark input projections cover Cheng, caregiver conflicts, PRISM and philosophical survey questions.",
+    "size": "Q114 also retains its separate 60-task exclusion bank.",
+    "gate": "Verify every opaque grouping key before making any split.",
+    "headline": "Q113 has 217 groups across five folds of 80. Q114 retains five equal folds of 100.",
+    "columns": [
+      "Job",
+      "Tasks",
+      "Clusters"
+    ],
+    "rows": [
+      [
+        "Q113",
+        400,
+        217
+      ],
+      [
+        "Q114",
+        500,
+        420
+      ]
+    ],
+    "prior": "Repeating a template could inflate nominal sample size. The roster groups related prompts before assignment.",
+    "decision": "Use separate checklists for pressure and clarification. Room voting needs its own connectivity audit.",
+    "limit": "Grouping cannot establish that each prompt actually induces conflict. The check uses no held human response. It cannot establish an effect on people.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

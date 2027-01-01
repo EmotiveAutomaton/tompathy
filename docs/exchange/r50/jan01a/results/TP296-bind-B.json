@@ -1,0 +1,85 @@
+{
+  "unit": "TP296-bind-B",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b02",
+  "queuePin": "83b10bf1c149d5b0e66f55723c693352faafccc427ff40ed9921bdfaefb258ce",
+  "sourceReceiptPin": "931745a0e484c8ca9d11bd368896a3e3bbb3c19f01ccd2f4731d7cfea4f5849e",
+  "seconds": 0.15955877304077148,
+  "aggregate": {
+    "annomi": [
+      "3b60fec5e9d83cbb18ade0e412fb9afaef3b81724748a5d715f844bdd7432c9f"
+    ],
+    "outcomes": false,
+    "sessionKeys": 133,
+    "split": "scenarioNum",
+    "studies": {
+      "S2": {
+        "folds": "34eac934061f498156cb636a8511601fd438691653a348260232e5f4493a58c3",
+        "groups": 4,
+        "n": 804,
+        "pin": "9dd8eea378b1501a0bf8700b596db1882f9014cb713381e25995704e1e5ed604",
+        "sizes": [
+          205,
+          197,
+          206,
+          196
+        ]
+      },
+      "S3": {
+        "folds": "16db677b4743ef84fca1a7093437d030a8db68bdfa13409961a1f68ef3b0cc2d",
+        "groups": 4,
+        "n": 800,
+        "pin": "4be7af90c634425c13a2d75e31cd933b1ecddcba994e79ea46d050f3b68554ea",
+        "sizes": [
+          205,
+          198,
+          199,
+          198
+        ]
+      }
+    },
+    "winning": "d7fcd4250b32904fbe07113c7795137fd758d192c00e11ccda0173ef690c4050"
+  },
+  "sheet": {
+    "question": "Can Cheng use four independent scenario folds in each study?",
+    "prediction": "Hold out one scenario at a time.",
+    "source": "Spark projected scenario numbers and checked Winning Arguments and AnnoMI source signatures.",
+    "size": "Study 2 has 804 rows and Study 3 has 800. AnnoMI has 133 session keys.",
+    "gate": "Require four complete strata per study. Participant overlap must be checked again before fitting.",
+    "headline": "Each study has four groups. Wording does not merge the scenarios.",
+    "columns": [
+      "Study",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "rows": [
+      [
+        "S2",
+        205,
+        197,
+        206,
+        196
+      ],
+      [
+        "S3",
+        205,
+        198,
+        199,
+        198
+      ]
+    ],
+    "prior": "Repeated language could still carry information across prompts. Report that overlap separately.",
+    "decision": "Use the four fixed strata and a conditional participant bootstrap.",
+    "limit": "Four scenarios do not support broad scenario inference.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

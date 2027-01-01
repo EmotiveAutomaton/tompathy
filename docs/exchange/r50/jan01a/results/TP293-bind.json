@@ -1,0 +1,75 @@
+{
+  "unit": "TP293-bind",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w01",
+  "queuePin": "e7e045a9d02704c02cb7f0a6299da707f98ac250c008850ed316278e4b9fd53a",
+  "sourceReceiptPin": "a724a61eb5f9560a4e408d04fdb0aeb9ee76c790f8bab686c07670e5591a3fb5",
+  "seconds": 0.026598453521728516,
+  "aggregate": {
+    "causalFeatures": false,
+    "clock": "7547aa20e3cc3e037fb6877f003abc51cc66b0e5a05a8787efcd123fb9a2c508",
+    "components": 27,
+    "counts": {
+      "censored": 745,
+      "filterEdge": 3,
+      "overlap": 3455,
+      "short": 1042,
+      "used": 12444
+    },
+    "foldSizes": [
+      649,
+      5336,
+      5576,
+      481,
+      402
+    ],
+    "matched": "927ec2ea06afa91268f06c01b9b6f968ef6a539afd4367a71484e0533baab224",
+    "n": 12444,
+    "timingLabelCountPending": true
+  },
+  "sheet": {
+    "question": "Are the speech pair groups disjoint?",
+    "prediction": "A speaker component belongs to only one outer fold.",
+    "source": "Seamless matching index and signed forecast clock.",
+    "size": "12,444 eligible segments across 27 connected components.",
+    "gate": "Verify the parent file and clock pins. Read only the group and fold arrays.",
+    "headline": "All components keep a single fold. Fold sizes are uneven.",
+    "columns": [
+      "Fold",
+      "Segments"
+    ],
+    "rows": [
+      [
+        1,
+        649
+      ],
+      [
+        2,
+        5336
+      ],
+      [
+        3,
+        5576
+      ],
+      [
+        4,
+        481
+      ],
+      [
+        5,
+        402
+      ]
+    ],
+    "prior": "Two folds contain most segments. Resample components and report fold sensitivity.",
+    "decision": "Separate the timing forecast roster before outcome scoring.",
+    "limit": "The 12,444 segments cannot stand in for the 4,982 timing examples.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

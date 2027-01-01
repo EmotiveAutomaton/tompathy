@@ -1,0 +1,60 @@
+{
+  "unit": "TP295-cal-C",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b02",
+  "queuePin": "83b10bf1c149d5b0e66f55723c693352faafccc427ff40ed9921bdfaefb258ce",
+  "sourceReceiptPin": "36e7e9f2c3c3edb861b075242eac7cbdf459bca68e22f119eb6ad0db1f803401",
+  "seconds": 10.257487773895264,
+  "aggregate": {
+    "bank": "141ff5be22c8cb5c57ba39b750c3aa9de9bb397a4ab2051c421e9671c806914a",
+    "false": [
+      0,
+      0
+    ],
+    "n": [
+      200,
+      1000
+    ],
+    "passed": true,
+    "recovered": [
+      200,
+      1000
+    ]
+  },
+  "sheet": {
+    "question": "Does the minority test reject random opposition?",
+    "prediction": "Require gains over both majority and indifferent slopes on unseen items.",
+    "source": "Round 49 synthetic seeds, 200 people per panel, 40 random responders and three response habits.",
+    "size": "The first 200 are a subset of 1,000. Ten majority members change sides in the planted condition.",
+    "gate": "Allow at most 6 and 35 false calls respectively. Require at least 190 recoveries in the first 200.",
+    "headline": "Every planted minority was recovered. Neither null bank produced a split.",
+    "columns": [
+      "Panels",
+      "False splits",
+      "Recovered"
+    ],
+    "rows": [
+      [
+        200,
+        0,
+        200
+      ],
+      [
+        1000,
+        0,
+        1000
+      ]
+    ],
+    "prior": "The planted group has a strong direction. Weak, intermittent opposition may be harder to find.",
+    "decision": "Carry forward the two rival checks and four held-item folds.",
+    "limit": "The check uses no held human response. It cannot establish an effect on people.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "unit": "TP296-bind-W",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w01",
+  "queuePin": "e7e045a9d02704c02cb7f0a6299da707f98ac250c008850ed316278e4b9fd53a",
+  "sourceReceiptPin": "c71ee53d6c495d42c12b51e999f804684c96f3a3a40a37fe82fa35e1d46775c5",
+  "seconds": 0.311718225479126,
+  "aggregate": {
+    "awry": "43ea110ce6633b82ea434aac30f84bce828fa2d90e70feb36b51126d3b771871",
+    "casino": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+    "outcomes": false,
+    "roomCandidates": 494,
+    "scope": "source pins only",
+    "sources": {
+      "habermas-machine-2024": {
+        "CARD.md": "becc9c5d05d1b4d83cb0c1ee792f0efafb3db825f21da5d2fab410ea75bf05e4",
+        "MANIFEST.json": "9a99479b4e702e03e27635abba6732bae1f8b107cc2ac8b5a631b81e9a61c886",
+        "READY.json": "73a94ea889e5df1dc73b51d54996086220601ba7b096b7749a049a3be8528baa",
+        "SCHEMA.json": "5aeb503551a6057303c1e0bda0b1cfa691c488ca6049984cc822c483a3a6dea6",
+        "SOURCE.json": "b38e9d1a13bb2c0eba66230db100af6d6152fd4adbba67e1085d7e085fa3f5ae"
+      },
+      "multipico-perspectivist": {
+        "CARD.md": "7f1d0339dbe18c15ddedc9bb2779af872b34e7b381b70f9ba128d5ddb028bb34",
+        "MANIFEST.json": "955f34e2af1076ead4883c37cc1e8f3b49487de8e649486777bbbc09524c85ed",
+        "SCHEMA.json": "1760b24d00c8100eafed70b2f9ae4d939d93932b344f93225d5c5fd6a509c924",
+        "SOURCE.json": "eb28572881f5325c59819e0b96b53ccba5d63bf201086a5730c7a72a8efa454c"
+      },
+      "multipref": {
+        "CARD.md": "579be5b22b632c14c15ce6ce89f794e79eb1660b91ac786daa02b3bd01043d8e",
+        "MANIFEST.json": "282f85332650a0bf48b0d027713784b5601a87755dd5ad7f8752e8ff14fab86a",
+        "READY.json": "8e7f1e31cec5cb42cd07ddd244f5e9f5b2d022eaf8ecc47d3a8ae0139f854e26",
+        "SCHEMA.json": "c734072386953800234cb41cac0f60514de21ebda4c5a5bbc6d438f8aa7873bf",
+        "SOURCE.json": "d6ba95f8ad2b2ff375b05752ce441354de72e19a50381b32fa705e429f1cf2e6"
+      }
+    }
+  },
+  "sheet": {
+    "question": "Which workstation input records remain intact?",
+    "prediction": "Use source manifests and prior bindings without outcome fields.",
+    "source": "Three source folders, the CaSiNo file and the earlier Awry receipt.",
+    "size": "Habermas previously had 494 candidates before the narrower 446-room restriction.",
+    "gate": "Match the existing records byte for byte. Do not treat a candidate count as a scoring cohort.",
+    "headline": "The five source checks matched.",
+    "columns": [
+      "Source",
+      "Binding"
+    ],
+    "rows": [
+      [
+        "MultiPICo",
+        "metadata"
+      ],
+      [
+        "MultiPref",
+        "metadata"
+      ],
+      [
+        "Habermas",
+        "metadata"
+      ],
+      [
+        "CaSiNo",
+        "file digest"
+      ],
+      [
+        "Awry",
+        "prior receipt"
+      ]
+    ],
+    "prior": "Availability does not establish independent graph components or complete ratings.",
+    "decision": "Verify every eligible key before using the corresponding response.",
+    "limit": "The check uses no held human response. It cannot establish an effect on people.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

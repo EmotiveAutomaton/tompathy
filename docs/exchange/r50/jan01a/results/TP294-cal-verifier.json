@@ -1,0 +1,63 @@
+{
+  "unit": "TP294-cal-verifier",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b02",
+  "queuePin": "83b10bf1c149d5b0e66f55723c693352faafccc427ff40ed9921bdfaefb258ce",
+  "sourceReceiptPin": "afd6c7d12214d3427d4f2c75a9a499da553d6d0577458dfbca577c577d0609f4",
+  "seconds": 43.421260356903076,
+  "aggregate": {
+    "errors": 0,
+    "folds": 5,
+    "forecast": "46fc797b94e1673e3894b9872083782dda86fe8e403ff17f7dbad27678f9f77a",
+    "inputs": {
+      "base": "b3e6f1c058711bc1aa484adadad19aeaf954978bfddefefea926b08bf60ec4fb",
+      "cachedBase": 0,
+      "cachedGlass": 0,
+      "distinct": 832,
+      "glass": "49b6895fd6ad6eff206573584abd6916ad6b9c39800762fa7ee8e8a7df4505ae",
+      "rows": 1000
+    },
+    "legacyErrors": 200,
+    "n": 200,
+    "passed": true,
+    "recovered": 200,
+    "targets": 4,
+    "texts": "7d3583ef6740d629964173e67fb7feebe8ab0384fd37c2f16eea13a9ffd558d7"
+  },
+  "sheet": {
+    "question": "Does the verifier reject the one-sided response?",
+    "prediction": "Recover the feasible two-person option.",
+    "source": "Constructed time-sharing problems in 20 settings.",
+    "size": "200 items. Hold out settings by fold.",
+    "gate": "Allow at most 10 incorrect choices out of 200 in the two-option test.",
+    "headline": "The verifier selected the feasible option on every item.",
+    "columns": [
+      "Rule",
+      "One-sided choices",
+      "Feasible"
+    ],
+    "rows": [
+      [
+        "Older selector",
+        200,
+        0
+      ],
+      [
+        "Verifier",
+        0,
+        200
+      ]
+    ],
+    "prior": "The same response templates recur in different settings. A superficial pattern may separate them.",
+    "decision": "Keep the independent writer, mini-model and judge checks.",
+    "limit": "The check uses no held human response. It cannot establish an effect on people.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

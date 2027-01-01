@@ -36,3 +36,13 @@ The strongest alternative explanation for a win is shared evaluation style. Comp
 | TP296-ext-scenario | Display each Cheng scenario's signed contribution and four leave-one-contribution-out summaries per study. | Identifies concentration of evidence among the four fixed strata. Reuse predictions without refitting. |
 
 All four are secondary. None changes the fixed five-member family. Use the original question even if a smaller test yields a better result. Keep all five TP297 branches independently routed after the seal. No time or compute cutoff applies.
+
+## Outcome-blind implementation notes, January 1
+
+The [original signed review](REVIEW_AT_LAUNCH.md) remains byte-identical to the review pinned at dispatch. This section records subsequent engineering decisions. No Stage 1 seal has been made.
+
+- The first Spark CPU attempt bound Q112 but failed projecting a grouping key for Q113. The original parser treated a brace in quoted text as a boundary. The replacement projects only an opaque key and one cluster number, verifies complete coverage, and preserves the first result. The new 400-row roster has 217 groups and five equally sized folds.
+- TP293 uses the actual 4,982 timing indices, which contribute 26 of the original 27 components. The first simulation averaged component means. In [the per-turn correction](TP293_ESTIMAND.md) each resampled component contributes all its turns. Reproducing every original synthetic panel before changing its denominator preserved the 173/200 sensitivity miss alongside 200/200 per-turn recoveries. Both had zero false calls. No signal strength, fit, yoke, fold, seed, threshold or resample changed.
+- The [discovery control](SEARCH_CONTROL.md) separates finding the directions from testing known coordinates. It records the excluded fixtures, conditioning screen, energy matching and the change from relative margins to a ray and chord likelihood. These fixes precede the 0–199 discovery bank.
+- The live stream is an explicitly unqualified cue projection. Test the two endpoints with the same opt-in, loopback, authorization and frame-order controls. Measure the complete in-process response separately from real microphone or model latency.
+- TP296's eleven constructed layouts check the paired loss calculation. Only Cheng uses observed scenario counts. Other cluster sizes are designed. Preserve the source-specific connectivity and binary-outcome tests before interpreting a real comparison. No human outcome contributed to this review.

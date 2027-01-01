@@ -1,0 +1,57 @@
+{
+  "unit": "TP293-cal-stream",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w06",
+  "queuePin": "038737d1143652dcc888ee419430933fd37a96b4ddf5d6a23ce8aaf7fce47fb5",
+  "sourceReceiptPin": "1ba362b372e76abb806235e23166e028a9e7bbfb5da9fa4388ba2ad1c496b910",
+  "seconds": 18.585476636886597,
+  "aggregate": {
+    "dropped": 0,
+    "empirical": false,
+    "leaks": 0,
+    "maximum": 0.0,
+    "medianMs": 3.0766,
+    "over50": 1,
+    "p95Ms": 4.14627,
+    "passed": true,
+    "pin": "0259d2c032697965efb567e5dbfd436c357d7a1004cbd619003e92416ac8ed47",
+    "prefix": 7820,
+    "timing": 1000,
+    "transport": "ASGI in-process, synthetic signal"
+  },
+  "sheet": {
+    "question": "Can a local demonstration return a causal reading in under 50 milliseconds?",
+    "prediction": "A completed 250 ms frame must agree with an independent prefix calculation.",
+    "source": "Synthetic signals and word timestamps, an opt-in authenticated ASGI application and CPU feature projection.",
+    "size": "391 sequences of 20 frames each, then 100 sessions with 10 timed requests each.",
+    "gate": "At most 1e-12 projection difference. Require p95 below 50 ms with no dropped frame and no channel label in the compiled instruction.",
+    "headline": "All prefixes matched. One call reached or exceeded 50 ms. The 95th percentile cleared the target.",
+    "columns": [
+      "Max difference",
+      "Median ms",
+      "p95 ms",
+      "Dropped",
+      "Prompt leaks"
+    ],
+    "rows": [
+      [
+        0.0,
+        3.0766,
+        4.14627,
+        0,
+        0
+      ]
+    ],
+    "prior": "The test includes encoding, feature changes, projection and receipt of the whole event in memory. It excludes a real microphone, network, speech recognition and trained teacher inference.",
+    "decision": "Keep the stream behind explicit research opt-in. Both URLs serve the same unqualified fixture. Stress and body cues stay unavailable.",
+    "limit": "Only the timing mechanism passed. A simulated projection cannot validate a channel, assign a feeling or qualify a live reader.",
+    "verdict": "Fixture passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

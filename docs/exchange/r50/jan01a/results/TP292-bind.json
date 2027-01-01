@@ -1,0 +1,136 @@
+{
+  "unit": "TP292-bind",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w01",
+  "queuePin": "e7e045a9d02704c02cb7f0a6299da707f98ac250c008850ed316278e4b9fd53a",
+  "sourceReceiptPin": "05714dd2fea31492b1945442c1afb2b02ee7336e1ebd31501e6209b607bc0f16",
+  "seconds": 0.24445533752441406,
+  "aggregate": {
+    "causal": false,
+    "extractions": 0,
+    "inputs": 23197,
+    "panels": {
+      "C3": {
+        "index": "578c0f0546eac40ec21af26b033ac988fe7a6c0dd8f50782ee1ea7198460eb9f",
+        "rows": 1085,
+        "seconds": 317.42833400005475,
+        "ticks": 3379
+      },
+      "C3b": {
+        "index": "d1cccab966186e3d7898743289989139b09c7f9f7e030baa7963c7e96fa09891",
+        "rows": 6996,
+        "seconds": 6709.453891900019,
+        "ticks": 111542
+      },
+      "care": {
+        "index": "d2a3d730ce93f20f65dff5eb4f17325cce19ae2c14e7ae1564d7f09db59d77bf",
+        "rows": 808,
+        "seconds": 3656.5928325999994,
+        "ticks": 64464
+      },
+      "crema": {
+        "index": "3a186ec132a30d05c3e8326e04648f399483ba090d2b9be49d9837e1f9bac822",
+        "rows": 7404,
+        "seconds": 4429.153787999996,
+        "ticks": 71892
+      },
+      "seamless": {
+        "index": "97d2fd6b648ddb6bf440e2575b936ca03e35e30baf39389a2a8434646d6d5303",
+        "rows": 1652,
+        "seconds": 96188.88174549997,
+        "ticks": 2070861
+      },
+      "song": {
+        "index": "bfb3d0a0168266b053542f5ba23a41a6921ce09d8b4284773280761104605d3e",
+        "rows": 1012,
+        "seconds": 1087.3885958999745,
+        "ticks": 18336
+      },
+      "speech": {
+        "index": "eb12a1d5b81c15c703a13a6812938aafa96d3fe6c515aff1920ce3ea7d6b08da",
+        "rows": 1440,
+        "seconds": 1191.9994475000422,
+        "ticks": 20612
+      },
+      "tess": {
+        "index": "7d5a2f2db6cb0d2964b998ecb10e30555dfbc15e541a54c3943449949884a436",
+        "rows": 2800,
+        "seconds": 1069.8277969000046,
+        "ticks": 21620
+      }
+    },
+    "proof": {
+      "chain": "f7d7fd9fda972cf76294e2792c1ba6b7a97554bc80f0b3a619daf8111c41ecd7",
+      "inputs": 23197,
+      "receipt": "100d3bbdc025091e33a6f2a93525e7064a139f32a3544ca09c208813a1764b10"
+    },
+    "scope": "index chain and file counts against verified extraction",
+    "ticks": 2382706
+  },
+  "sheet": {
+    "question": "Do the saved speech indexes match the extraction proof?",
+    "prediction": "Reuse every full quarter second.",
+    "source": "Eight workstation indexes, with song kept separate.",
+    "size": "23,197 recordings. Partial final ticks stay out.",
+    "gate": "Compare the ordered chain of indexed hashes with the verified extraction and compare file counts.",
+    "headline": "All 2,382,706 intervals are indexed. No audio or WavLM feature was extracted again.",
+    "columns": [
+      "Panel",
+      "Files",
+      "Quarter seconds"
+    ],
+    "rows": [
+      [
+        "C3",
+        1085,
+        3379
+      ],
+      [
+        "C3b",
+        6996,
+        111542
+      ],
+      [
+        "care",
+        808,
+        64464
+      ],
+      [
+        "crema",
+        7404,
+        71892
+      ],
+      [
+        "seamless",
+        1652,
+        2070861
+      ],
+      [
+        "song",
+        1012,
+        18336
+      ],
+      [
+        "speech",
+        1440,
+        20612
+      ],
+      [
+        "tess",
+        2800,
+        21620
+      ]
+    ],
+    "prior": "A matching index cannot detect later changes to a feature file. Check each payload hash before consumption.",
+    "decision": "Use the original order and retain the external word holdout.",
+    "limit": "Cached bidirectional representations cannot qualify a causal stream.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

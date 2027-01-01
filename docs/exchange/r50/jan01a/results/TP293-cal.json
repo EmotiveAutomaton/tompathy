@@ -1,0 +1,91 @@
+{
+  "unit": "TP293-cal",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w05",
+  "queuePin": "66217cc872a53960cd787456f0f79ea12c27de79b14b345704203ebd34f17920",
+  "sourceReceiptPin": "c6107f0d0578821b0ec5920b9c93a28c2fd5a561c4863f30ff62ce253d48e80d",
+  "seconds": 6.637332916259766,
+  "aggregate": {
+    "chain": "fdef3abc4f28d65d6b43f542347767d0d13775ee7b7fb714d4bf08acfc8c868c",
+    "components": 26,
+    "false": 0,
+    "folds": [
+      241,
+      2212,
+      2169,
+      202,
+      158
+    ],
+    "leakage": 0.04721347343323628,
+    "original": {
+      "chain": "052d29f8b5864be6fed858e4d012c130a2ee0e8221f0c396b54fe972e4221e2a",
+      "components": 26,
+      "false": 0,
+      "folds": [
+        241,
+        2212,
+        2169,
+        202,
+        158
+      ],
+      "leakage": 0.04721347343323628,
+      "panels": 200,
+      "passed": false,
+      "recovered": 173,
+      "rows": 4982,
+      "selected": [
+        1000
+      ],
+      "source": "6e7bd7f10da55978a1d0d15f417ec5c4f8fe176b807b6e6a117184749cc4175a"
+    },
+    "panels": 200,
+    "passed": true,
+    "priorPin": "a311fb455af11fcbf421d35070f9362bebc655bcfc40813055070372b5eda203",
+    "recovered": 200,
+    "rows": 4982,
+    "selected": [
+      1000
+    ],
+    "source": "6e7bd7f10da55978a1d0d15f417ec5c4f8fe176b807b6e6a117184749cc4175a"
+  },
+  "sheet": {
+    "question": "Can a model identify a planted benefit from a partner’s voice?",
+    "prediction": "Estimate held-out gains per turn against words alone and words with a different speaker.",
+    "source": "Made signals use the original timing roster’s group and fold numbers only.",
+    "size": "Of 12,444 segments in 27 groups, 4,982 closed-prefix examples in 26 groups supply the layout. Five test folds contain 241, 2,212, 2,169, 202 and 158 turns.",
+    "gate": "Allow eight false gains and require 188 recoveries per 200. Each fit chooses S2 or S3 without held outcomes. Both paired lower bounds must exceed zero on 2,000 whole-component resamples.",
+    "headline": "The per-turn control passed. The original equal-component sensitivity missed power. The correction reproduced every original fold selection, leakage reading and interval before changing the denominator.",
+    "columns": [
+      "Average over",
+      "False gains",
+      "Recoveries",
+      "Decision"
+    ],
+    "rows": [
+      [
+        "Components",
+        0,
+        173,
+        "Miss"
+      ],
+      [
+        "Turns",
+        0,
+        200,
+        "Pass"
+      ]
+    ],
+    "prior": "Seven contributing groups had fewer than 11 turns. Giving every group the same weight emphasizes sparse groups. S2 won all 1,000 selections. The largest squared word correlation was .04722 rounded upward.",
+    "decision": "Carry both summaries forward. Use the packet’s gain per turn, with each sampled group contributing all of its turns. The hypotheses concern different populations.",
+    "limit": "Both calculations used the same synthetic evidence. No participant outcome entered this test. Leakage in real speech still requires a training-only check.",
+    "verdict": "Per-turn calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md",
+      "docs/exchange/r50/jan01a/TP293_ESTIMAND.md"
+    ]
+  }
+}

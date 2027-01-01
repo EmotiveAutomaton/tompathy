@@ -1,0 +1,49 @@
+{
+  "unit": "TP292-cal-tonic",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w02",
+  "queuePin": "3e188ad1c7aec2e06547ec99d8f32f59d60710df6d7a990990b7c951c1d9d76b",
+  "sourceReceiptPin": "e3b9d64fec63954251e74a9440de43416fcd20a1bbea3768a90ce314dc243756",
+  "seconds": 2.032538890838623,
+  "aggregate": {
+    "chain": "b75dbbb55ce49f61724c1edda537e08d7eac8187acb9e95867db7536c3bf93ca",
+    "counts": {
+      "tonic": {
+        "off": 200,
+        "zero": 1
+      }
+    },
+    "discovery": false,
+    "passed": true,
+    "perCell": 200
+  },
+  "sheet": {
+    "question": "Can a decline along the resting direction be distinguished from orthogonal motion?",
+    "prediction": "Use an independent reference.",
+    "source": "Synthetic rest and lull sequences with separate calibration bursts.",
+    "size": "200 null and 200 planted panels.",
+    "gate": "Require positive rest and decline bounds, beating an independent orthogonal direction. Allow ten false calls and require 185 recoveries.",
+    "headline": "One null call and 200 planted recoveries.",
+    "columns": [
+      "Zero baseline",
+      "Planted decline"
+    ],
+    "rows": [
+      [
+        1,
+        200
+      ]
+    ],
+    "prior": "A labelled synthetic reference supplies a direction that could be unidentified in natural speech.",
+    "decision": "Do not name an inferred axis without independent anchors.",
+    "limit": "The check uses no held human response. It cannot establish an effect on people.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

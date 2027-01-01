@@ -103,7 +103,7 @@ def run(block, units):
     public = Path("docs/exchange/r50/jan01a")
     assert reg["packet"] == lane.pin(Path("TOMPATHY_0.3_ENGINE_PACKET_2027-01-01.md"))
     for key, filename in (
-        ("review", "GPT_PREFLIGHT_REVIEW.md"),
+        ("review", "REVIEW_AT_LAUNCH.md"),
         ("protocol", "STAGE0.md"),
         ("inventory", "UNITS.json"),
     ):
@@ -111,8 +111,21 @@ def run(block, units):
     plan["registration"] = lane.pin(root / "qualification.json")
     plan["gearControl"] = control
     plan["reservation"] = reservation
+    destination=root/"results"
+    if "TP292-cal" in units and (destination/"TP292-cal.json").is_file():
+        assert units==["TP292-cal"]
+        plan["search"]=lane.pin(public/"SEARCH_CONTROL.md")
+        plan["prior"]=lane.pin(destination/"TP292-cal.json")
+        destination=out/"components"
+        destination.mkdir()
+    if "TP293-cal" in units:
+        assert units==["TP293-cal"]
+        plan["correction"]=lane.pin(public/"TP293_ESTIMAND.md")
+        plan["prior"]=lane.pin(destination/"TP293-cal.json")
+        destination=out/"components"
+        destination.mkdir()
     for name in units:
-        assert not (root/"results"/(name+".json")).exists()
+        assert not (destination/(name+".json")).exists()
     snap = out / "snapshot"
     snap.mkdir()
     for f, h in plan["scripts"].items():
@@ -129,6 +142,13 @@ def run(block, units):
             plan["scripts"][name]=lane.pin(source)
             shutil.copyfile(source,snap/name)
             assert lane.pin(snap/name)==plan["scripts"][name]
+    for filename in ("r45_endpoint.py", "r45_voice.py", "app.py"):
+        source=Path("engine/tompathy_engine/serve")/filename
+        name="serve/"+filename
+        (snap/"serve").mkdir(exist_ok=True)
+        plan["scripts"][name]=lane.pin(source)
+        shutil.copyfile(source,snap/name)
+        assert lane.pin(snap/name)==plan["scripts"][name]
     sys.path.insert(0, str(snap))
     lane.write(out / "plan.json", plan)
     lease = runpy.run_path(str(snap / "engine-two-day-job.py"))["lease"]
@@ -149,12 +169,20 @@ def run(block, units):
     ):
         for name in units:
             check()
-            dest = root / "results" / (name+".json")
+            dest = destination / (name+".json")
             assert not dest.exists()
             t = time.time()
             lane.write(out / "active.json", {"unit": name, "started": t})
             try:
-                result=compute(w,root,name,check)
+                if "search" in plan:
+                    from r50_discovery import calibrate
+                    result=calibrate(root,check)
+                else:
+                    result=compute(w,root,name,check)
+                if name=="TP293-cal-stream":
+                    for f,h in plan["scripts"].items():
+                        if f.startswith("serve/"):
+                            assert lane.pin(Path("engine/tompathy_engine")/f)==h
             except Exception as exc:
                 lane.write(
                     out / "failed.json", {"unit": name, "error": type(exc).__name__}

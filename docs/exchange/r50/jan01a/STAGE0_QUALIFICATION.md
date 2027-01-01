@@ -19,3 +19,25 @@
 ## Before starting
 
 The previous round is closed. Workstation admission saw three of eight slots occupied. Its GPU reservation matched. Spark reported both leases available, 118.47 GiB available RAM and zero resident readers. These observations do not confer ownership. Acquire the counted leases again at dispatch. Pin each run independently under the stage-zero identity. No paid service, workstation GPU, CPU generation or copied private rows.
+
+## January 1 · verified CPU record
+
+All six binding units and eight calibration units across the two CPUs have aggregate records. The existing [clicker comparison](../../r48/R50-TP295-ext-clickers.md) adds one secondary unit. The stage remains open. No human outcomes were used.
+
+| Control | Observed | Scope |
+| --- | --- | --- |
+| [Speech support](../../r48/R50-TP292-cal.md) | 0/200 false calls per null at each K and 200/200 recoveries at each K | Known coordinates only. The separate [blinded search](SEARCH_CONTROL.md) measures selection error. |
+| [Resting direction](../../r48/R50-TP292-cal-tonic.md) | 1/200 false calls and 200/200 recoveries | Reference bursts supply the synthetic direction. |
+| [Partner swap](../../r48/R50-TP293-cal.md) | Per turn 0/200 false and 200/200 recovered. Per component 0 and 173. S2 selected on 1,000 inner folds, maximum leakage .047214 rounded up. | [Correction](TP293_ESTIMAND.md) preserves both estimands. The first used a mean of component means. The second divides summed gains by summed turns within the same 2,000 resamples. All original selections and intervals reproduced before the correction. |
+| [Stream](../../r48/R50-TP293-cal-stream.md) | 7,820 exact prefix matches. Median 3.077 ms, p95 4.146 ms, one call at or above 50 ms and zero dropped from 1,000. No label leaks. | Local in-process synthetic microphone fixture, both authenticated opt-in routes. No empirical projection or deployment. |
+| [Verifier](../../r48/R50-TP294-cal-verifier.md) | Zero false picks out of 200. Earlier selector 200/200. | Repeated templates can favor the verifier. |
+| [Minority check](../../r48/R50-TP295-cal-C.md) | 0/200 and 0/1,000 false splits. 200/200 and 1,000/1,000 recoveries. | The first 200 are included in 1,000. No random responder survived the magnitude check. |
+| [Spark layouts](../../r48/R50-TP296-cal-B.md) and [workstation layouts](../../r48/R50-TP296-cal-W.md) | Both null banks gave zero calls on every layout. AnnoMI recovered 199/200. All other layouts recovered 200/200. | Standardized Gaussian loss checks. Four actual scenario sizes per Cheng study, 840 × 2 simulated CaSiNo ratings. Designed cluster sizes elsewhere. Check endpoint coding and connected units before empirical fits. |
+
+The initial Spark CPU process filed the Q112 roster before a grouping parser failed. Its exact exit and release were verified. The classifier now uses opaque object keys and checks every cluster assignment. A second process started with Q113. The 800-row Q112 roster was retained without reconstruction. No running GPU job was interrupted.
+
+Selection controls use [the documented excluded construction checks](SEARCH_CONTROL.md). A relative-margin selector rewarded underspecification. A pure single-ray likelihood could promote a chord to an extra ray. The pre-bank selector permits singles and pairwise chords and screens numerical instability. See the [review log](GPT_PREFLIGHT_REVIEW.md).
+
+## GPU controls in progress
+
+The 9B writer returned 210 answers over seven routes with no caps or blanks at 1,024. The 35B judge retained 55/60 dominance wins, 30/30 identity ties, five order flips and no invalid calls. These aggregates match the saved file chains. Terminal release and final reports remain pending. The smaller writer and subsequent standalone checklist and disclosure tests are separate.

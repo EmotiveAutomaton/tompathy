@@ -1,0 +1,192 @@
+{
+  "unit": "TP296-cal-W",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w03",
+  "queuePin": "b4c060ab8331a696ffc93524376436fc6ad1c201a6f45127634c3371fa9bd240",
+  "sourceReceiptPin": "715be6caba031f0c80a857f67649402e42a5eb12f7a5d17457cb7f7dd8c3bf44",
+  "seconds": 5.224132776260376,
+  "aggregate": {
+    "cells": {
+      "awry-cmv": {
+        "chain": "f9f214ba23a454f28c942a74d12345ab4dafbebfbe1c14a598bd5ec124c3ac4b",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.21447073181821585,
+          0.16771780680764967,
+          0.16832419218632935
+        ],
+        "recovered": 200,
+        "rows": 2568,
+        "units": 2568,
+        "variance": 0.0001851964987761901
+      },
+      "awry-wiki": {
+        "chain": "98f7f4130c3a86e4e61f8d4fe45a9f81a24283d7370192a2459600ebc8a987ba",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.2152579837932377,
+          0.16847725721023415,
+          0.16932261107533783
+        ],
+        "recovered": 200,
+        "rows": 1714,
+        "units": 1714,
+        "variance": 0.0002498677543783233
+      },
+      "casino": {
+        "chain": "2a60bd1a3899a5301d6b17aa060962a4efeaa10908f96a5a72d6a1f87b081a36",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.26741502107278337,
+          0.1725811213362651,
+          0.1740257101669374
+        ],
+        "recovered": 200,
+        "rows": 1680,
+        "units": 840,
+        "variance": 0.0006250857411542421
+      },
+      "casino-deal": {
+        "chain": "70a45ecfdf5453dca956e88ca380946105f84c079fe37f865fd0f7bd8a126f9a",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.27013400020222955,
+          0.1768224690174091,
+          0.18165881884460192
+        ],
+        "recovered": 200,
+        "rows": 389,
+        "units": 389,
+        "variance": 0.00170844881150311
+      },
+      "habermas": {
+        "chain": "57095881aa26f45f98ee9144c4378541e0e10e616fb2adba719e276b50062f10",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.2136405159180107,
+          0.16749795362169528,
+          0.1713399288097115
+        ],
+        "recovered": 200,
+        "rows": 446,
+        "units": 446,
+        "variance": 0.001320574866031961
+      },
+      "multipico": {
+        "chain": "40b71dff7c295c7a9f8de5d61432e29b6bbb5b29ce9fd971ac123cbaa634ebc8",
+        "confounded": 0,
+        "foldSizes": null,
+        "passed": true,
+        "permuted": 0,
+        "plantedGain": [
+          0.21521549799847503,
+          0.17005749854769253,
+          0.17242784892250212
+        ],
+        "recovered": 200,
+        "rows": 94342,
+        "units": 506,
+        "variance": 0.0007193855164321014
+      }
+    },
+    "design": "synthetic equal-cluster Gaussian loss",
+    "perCell": 200,
+    "rivals": [
+      "surface",
+      "approval",
+      "matched rank"
+    ]
+  },
+  "sheet": {
+    "question": "Can the grouped loss comparison recover an added partner signal?",
+    "prediction": "Both primary comparisons must improve.",
+    "source": "Constructed continuous cluster means. The simulation preserves declared row counts and standardizes the response scale.",
+    "size": "Each layout has 200 permutations, 200 surface and approval confounds, and 200 planted cases.",
+    "gate": "At most 10 false calls per null and 18 combined. Require 185 recoveries per layout.",
+    "headline": "Every synthetic layout passed the grouped comparison.",
+    "columns": [
+      "Layout",
+      "Rows",
+      "Groups",
+      "Permuted",
+      "Confound",
+      "Recovered"
+    ],
+    "rows": [
+      [
+        "awry-cmv",
+        2568,
+        2568,
+        0,
+        0,
+        200
+      ],
+      [
+        "awry-wiki",
+        1714,
+        1714,
+        0,
+        0,
+        200
+      ],
+      [
+        "casino",
+        1680,
+        840,
+        0,
+        0,
+        200
+      ],
+      [
+        "casino-deal",
+        389,
+        389,
+        0,
+        0,
+        200
+      ],
+      [
+        "habermas",
+        446,
+        446,
+        0,
+        0,
+        200
+      ],
+      [
+        "multipico",
+        94342,
+        506,
+        0,
+        0,
+        200
+      ]
+    ],
+    "prior": "These are Gaussian loss controls. Group sizes outside Cheng are designed. A real connected component or skewed binary response may change the comparison.",
+    "decision": "Keep the real connectivity and endpoint checks separate. The equal-rank lexical control is secondary.",
+    "limit": "Cheng uses participant units within four fixed scenario folds. Counts in other rows describe simulations only. The check uses no held human response. It cannot establish an effect on people.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

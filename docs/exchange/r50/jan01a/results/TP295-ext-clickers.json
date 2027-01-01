@@ -1,0 +1,79 @@
+{
+  "unit": "TP295-ext-clickers",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b02",
+  "queuePin": "83b10bf1c149d5b0e66f55723c693352faafccc427ff40ed9921bdfaefb258ce",
+  "sourceReceiptPin": "a5262c193fec8288d1219c166130a2ef2c01b30964760b8f2ae8c76ce15d9a8e",
+  "seconds": 0.5488555431365967,
+  "aggregate": {
+    "chain": "141ff5be22c8cb5c57ba39b750c3aa9de9bb397a4ab2051c421e9671c806914a",
+    "clickers": 40,
+    "folds": 4,
+    "null": [
+      8259,
+      0,
+      0,
+      0
+    ],
+    "panels": 1000,
+    "plant": [
+      8259,
+      0,
+      0,
+      0
+    ],
+    "source": "36e7e9f2c3c3edb861b075242eac7cbdf459bca68e22f119eb6ad0db1f803401",
+    "stages": [
+      "direction",
+      "norm",
+      "majority",
+      "indifferent"
+    ]
+  },
+  "sheet": {
+    "question": "Which check removes random opposition?",
+    "prediction": "Separate direction, magnitude and the two likelihood tests.",
+    "source": "Existing TP295 control traces.",
+    "size": "Each bank includes 160,000 random responder-fold opportunities over 1,000 panels.",
+    "gate": "Verify the parent trace hash and reuse all four held-item folds.",
+    "headline": "The magnitude screen removed all 8,259 direction-selected random responses in each bank before likelihood testing.",
+    "columns": [
+      "Screen",
+      "Null survivors",
+      "Planted survivors"
+    ],
+    "rows": [
+      [
+        "direction",
+        8259,
+        8259
+      ],
+      [
+        "norm",
+        0,
+        0
+      ],
+      [
+        "majority",
+        0,
+        0
+      ],
+      [
+        "indifferent",
+        0,
+        0
+      ]
+    ],
+    "prior": "No random responder remained for the final check. These controls cannot isolate a benefit from the zero-slope comparison.",
+    "decision": "Keep both likelihood rivals. Report this attribution limit alongside calibration.",
+    "limit": "Counts include repeated appearances in different folds. They are not counts of independent people.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
