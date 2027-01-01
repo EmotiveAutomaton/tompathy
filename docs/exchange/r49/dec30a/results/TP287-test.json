@@ -1,0 +1,73 @@
+{
+  "unit": "TP287-test",
+  "pacificDate": "2026-12-31",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-w07",
+  "queuePin": "396fbd0b8e089b5ecbacff1f14ee7ed43c00f7dedd505ab0b88e816cc21acbdb",
+  "sourceReceiptPin": "be020f27fb18464006433fd0cbdd058d698d1741b219a56fcb0aeb7ce2dedb7a",
+  "seconds": 167.1510775089264,
+  "aggregate": {
+    "sourceUnit": "TP287-cones-and-words",
+    "status": "withheld",
+    "additionalCalls": 0,
+    "p": null,
+    "effect": null,
+    "reason": "The learned search recovered 167 of 200 planted cases. It needed 185. It made no false calls in 200 smooth cases.",
+    "evidence": {
+      "TP287-cones-and-words": "b3b2446ce0fb3648f8473ad57eca8045566ee5497310b363a89ce6f29ef4c5e2",
+      "TP287-cal": "f529090a2836d2fd6d0bc26c0cffe363a1d8a9e5db9073857775e78804e7609a",
+      "TP287-supportgate-cal": "8d51985bdd05956403ad7f799f0707ee5b12cfaad889a96637d5eea12d3a26f5",
+      "TP287-swap-cal": "5d5d4b128f7e1bba09969cd7e76537e03ff033381fda2a1210459748960cc0bc",
+      "TP287-infoloss-audit": "54d989432c2c3045232861978694214e82a6092e1343b5d4c363c4eada96fe7a"
+    },
+    "forecasts": false,
+    "eligibleDisputes": 0,
+    "knownCoordinates": true,
+    "learnedCalibration": false,
+    "sparseCalibration": true,
+    "supportCalibration": false,
+    "temporalBank": true,
+    "supportWin": null,
+    "speechQualified": false
+  },
+  "sheet": {
+    "question": "Do speech directions improve partner prediction beyond the transcript?",
+    "prediction": "Require both smooth comparisons, a positive held partner gain and the stranger control.",
+    "source": "Verified TP287-cones-and-words receipt. The run date and duration refer to the parent check.",
+    "size": "Four hundred synthetic worlds tested the search. No held speaker entered the primary comparison.",
+    "gate": "The learned search recovered 167 of 200 planted cases. It needed 185. It made no false calls in 200 smooth cases.",
+    "headline": "The known-coordinate check passed. The search lost 33 planted cases when it had to learn the directions.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      [
+        "Planted, coordinates supplied",
+        "200/200"
+      ],
+      [
+        "Planted, directions learned",
+        "167/200"
+      ],
+      [
+        "Smooth false calls, learned",
+        "0/200"
+      ],
+      [
+        "Held partner gain",
+        "Unavailable"
+      ]
+    ],
+    "prior": "A conservative detector can miss true structure. The control gives no verdict on real speech.",
+    "decision": "Withhold the primary. Neither discrete features nor the continuous fallback qualified.",
+    "limit": "Dependency decision only. This row adds no observations or independent effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

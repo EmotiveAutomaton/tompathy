@@ -284,7 +284,7 @@ def external(tag, table, external, directory, link, check):
         transfer=measure(rec["logp"], external["y"][show], word, tag + ":transfer"),
         fit=int(keep.sum()),
         excluded=int((~show).sum()),
-        forecasts=lane.pin(f),
+        transferForecasts=lane.pin(f),
     )
 
 
@@ -399,7 +399,10 @@ def run(root, check, companion=False):
     for tag in TAGS[:2]:
         table, pin = load(tag)
         row = studio(tag, table, directory, pin, check)
-        row.update(external(tag, table, ext, directory, pin + extpin, check))
+        transfer = external(tag, table, ext, directory, pin + extpin, check)
+        if row.keys() & transfer.keys():
+            raise ValueError("studio and external receipt fields overlap")
+        row.update(transfer)
         row.update(summary=pin, tailLoss=data["panels"][tag]["rows"] - len(table["y"]))
         studios[tag] = row
         del table

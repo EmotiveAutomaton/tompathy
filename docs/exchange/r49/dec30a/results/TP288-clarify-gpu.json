@@ -1,0 +1,61 @@
+{
+  "unit": "TP288-clarify-gpu",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b08",
+  "queuePin": "0ad1840f21cc61fcd1538ac2c4388d8dc5bf646099750237810cf32058545a69",
+  "sourceReceiptPin": "23196aebb5f57f4c2b987f74459a18d7167f423b5801556bc2af3feaed8f279d",
+  "seconds": 0.006059885025024414,
+  "aggregate": {
+    "sourceUnit": "TP288-test",
+    "status": "withheld",
+    "additionalCalls": 0,
+    "p": null,
+    "effect": null,
+    "reason": "Exact match required at least 34/40, with no leaks, interruptions or invalid simulations.",
+    "evidence": {
+      "TP288-test": "a8cbe5dbd8ea0d0dddb3ba24274513836de3ae293c57d22d93aa863a7eb56719",
+      "TP288-clarify-cal": "bfbf808ae1c7d812e10206832f2ccf5b64841a3182ce59403df345d3bbfeb371"
+    }
+  },
+  "sheet": {
+    "question": "Does asking on demand resolve ambiguous requests?",
+    "prediction": "Compare the triggered route with immediate action and unsolicited questioning.",
+    "source": "Verified TP288-test receipt. The run date and duration refer to the parent check.",
+    "size": "Forty incomplete and 20 complete control tasks preceded 500 held openings.",
+    "gate": "Exact match required at least 34/40, with no leaks, interruptions or invalid simulations.",
+    "headline": "Only nine targeted probes matched. Four complete tasks were interrupted.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      [
+        "Exact match",
+        "9/40"
+      ],
+      [
+        "Leak events",
+        "4"
+      ],
+      [
+        "Invalid simulations",
+        "1"
+      ],
+      [
+        "Interruptions",
+        "4/20"
+      ]
+    ],
+    "prior": "Unexpected disclosure can reward an assistant for clues it never requested.",
+    "decision": "Withhold Q110 and keep the natural openings unused.",
+    "limit": "Dependency decision only. This row adds no observations or independent effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

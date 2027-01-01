@@ -1,6 +1,6 @@
 {
   "identity": "r49/dec30a",
-  "status": "open",
+  "status": "sealed",
   "m": 5,
   "alpha": 0.05,
   "raw": {
@@ -10,6 +10,19 @@
     "TP289-test": null,
     "TP290-test": null
   },
+  "adjusted": {
+    "TP286-test": null,
+    "TP287-test": null,
+    "TP288-test": null,
+    "TP289-test": null,
+    "TP290-test": null
+  },
   "rejections": [],
-  "policy": "One entry per fixed primary. Unavailable entries consume a place at one when closed and have no measured effect."
+  "sourcePins": {
+    "TP286-test": "310adf181fafee32f480240c71df2b015158b7821327e17add47721b1b051a07",
+    "TP287-test": "137f356bfa7c1f8284ab285583a93f56abe5037d4cd82b611f63eb447e514180",
+    "TP288-test": "95fe5b98654592f61fb069d37b005a58c5c67bc4f826910eb537d5bb7c7b354d",
+    "TP289-test": "1bb1c0025cdfbf72663afaf62fd8e3987b365e867cb9b9aefa81af1f800b9426",
+    "TP290-test": "693532d13c0bba8e6adaeb06fb338c3d65664ff067f1509c88a50822650bcc79"
+  }
 }

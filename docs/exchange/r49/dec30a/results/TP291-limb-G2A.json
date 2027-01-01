@@ -1,0 +1,60 @@
+{
+  "unit": "TP291-limb-G2A",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b08",
+  "queuePin": "0ad1840f21cc61fcd1538ac2c4388d8dc5bf646099750237810cf32058545a69",
+  "sourceReceiptPin": "23196aebb5f57f4c2b987f74459a18d7167f423b5801556bc2af3feaed8f279d",
+  "seconds": 0.006059885025024414,
+  "aggregate": {
+    "sourceUnit": "TP288-test",
+    "status": "withheld",
+    "additionalCalls": 0,
+    "p": null,
+    "effect": null,
+    "reason": "Uniform rooms split 210/1,000 times. Only 9/40 targeted requests matched.",
+    "evidence": {
+      "TP288-test": "a8cbe5dbd8ea0d0dddb3ba24274513836de3ae293c57d22d93aa863a7eb56719",
+      "TP288-clarify-cal": "bfbf808ae1c7d812e10206832f2ccf5b64841a3182ce59403df345d3bbfeb371",
+      "TP288-mixture-cal": "d33edad07614ebe60e635e899a07774547040aef4257fb83749fd6779e6b3480"
+    },
+    "arms": {
+      "rooms": "hold",
+      "blindspot": "hold"
+    },
+    "sealPin": "b1a06edaff638bf598e25ee9395475b1c3d64807ac009a3329e74c1c3c700532",
+    "treePin": "7747524c06e87cb4398efa604abec704e4a53c2aae39c6418d622e8872adf4d2"
+  },
+  "sheet": {
+    "question": "Can room synthesis or hidden constraints improve joint outcomes?",
+    "prediction": "Judge each route on its own controls.",
+    "source": "Verified TP288-test receipt. The run date and duration refer to the parent check.",
+    "size": "Eligibility review of the sealed primary family. No new sample was drawn.",
+    "gate": "Uniform rooms split 210/1,000 times. Only 9/40 targeted requests matched.",
+    "headline": "Hold both paths separately.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      [
+        "rooms",
+        "Withheld"
+      ],
+      [
+        "blindspot",
+        "Withheld"
+      ]
+    ],
+    "prior": "Artificial factions and unsolicited clues could independently distort the task.",
+    "decision": "Preserve the source controls. This decision leaves other branches independent.",
+    "limit": "Dependency decision only. This row adds no observations or independent effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

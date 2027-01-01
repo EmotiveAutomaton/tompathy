@@ -1,0 +1,169 @@
+{
+  "unit": "TP287-ext-formants",
+  "pacificDate": "2026-12-31",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-w06",
+  "queuePin": "96ab35e8a26b2d8cacce57ffa771f7a04bbe6116105f7a5288fb244fb6f8133a",
+  "sourceReceiptPin": "fa26d84dd639f211abf2e2c57d5d86e92a18837b2c9ce27b94922b912e73a20f",
+  "seconds": 0.04046988487243652,
+  "aggregate": {
+    "comparisons": {
+      "C3b": {
+        "above": {
+          "ci95": [
+            [
+              0.014849614806099328,
+              0.0046595470197855525
+            ],
+            [
+              0.04091826673839912,
+              0.08272627181012704
+            ]
+          ],
+          "gain": [
+            0.028208970863593703,
+            0.046871197539847406
+          ],
+          "groups": 20,
+          "n": 3479
+        },
+        "absent": 0,
+        "atOrBelow": {
+          "ci95": [
+            [
+              0.01729292918913648,
+              0.054355521563533224
+            ],
+            [
+              0.05828729867588974,
+              0.11907616147201917
+            ]
+          ],
+          "gain": [
+            0.03626127858880775,
+            0.08637851432456857
+          ],
+          "groups": 20,
+          "n": 3517
+        }
+      },
+      "crema": {
+        "above": {
+          "ci95": [
+            [
+              0.03306905978553017,
+              0.07440438649692441
+            ],
+            [
+              0.06220089635541251,
+              0.12940028279508403
+            ]
+          ],
+          "gain": [
+            0.04763181367558698,
+            0.10310509992983173
+          ],
+          "groups": 91,
+          "n": 3690
+        },
+        "absent": 0,
+        "atOrBelow": {
+          "ci95": [
+            [
+              0.0492606970230366,
+              0.1105731201006088
+            ],
+            [
+              0.08380517972692413,
+              0.14282447064294354
+            ]
+          ],
+          "gain": [
+            0.06643203890147789,
+            0.12684817466005996
+          ],
+          "groups": 91,
+          "n": 3714
+        }
+      }
+    },
+    "parent": "5d913eae3c6909c7e1e9ab7913aed4765d6a5f7625a1e0505725a18d0a0f3176",
+    "refit": false
+  },
+  "sheet": {
+    "question": "Does removing formants change predictions more in clips with greater formant movement?",
+    "prediction": "Compare upper-only minus full removal in two movement strata on jointly held actors and scripts.",
+    "source": "Saved CREMA-D and SUBESCO forecasts with the training fold's median threshold. See [the protocol](../r49/dec30a/SCRUB.md).",
+    "size": "Count unavailable movement separately. Keep all other clips within their original actor groups.",
+    "gate": "Both forecast hashes verified independently of the external TESS predictions. Use 2,000 paired actor draws.",
+    "headline": "Positive gains favor retaining formants. Each reported interval describes its own stratum.",
+    "columns": [
+      "Source",
+      "Motion",
+      "Clips",
+      "Actors",
+      "Accuracy gain [95%]",
+      "Log gain [95%]"
+    ],
+    "rows": [
+      [
+        "CREMA-D",
+        "At or below",
+        3714,
+        91,
+        "+0.0664 [+0.0493, +0.0838]",
+        "+0.1268 [+0.1106, +0.1428]"
+      ],
+      [
+        "CREMA-D",
+        "Above",
+        3690,
+        91,
+        "+0.0476 [+0.0331, +0.0622]",
+        "+0.1031 [+0.0744, +0.1294]"
+      ],
+      [
+        "CREMA-D",
+        "Missing movement",
+        0,
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "SUBESCO",
+        "At or below",
+        3517,
+        20,
+        "+0.0363 [+0.0173, +0.0583]",
+        "+0.0864 [+0.0544, +0.1191]"
+      ],
+      [
+        "SUBESCO",
+        "Above",
+        3479,
+        20,
+        "+0.0282 [+0.0148, +0.0409]",
+        "+0.0469 [+0.0047, +0.0827]"
+      ],
+      [
+        "SUBESCO",
+        "Missing movement",
+        0,
+        "—",
+        "—",
+        "—"
+      ]
+    ],
+    "prior": "Motion also varies with utterance duration and phonetic content. Separate intervals do not test the interaction.",
+    "decision": "Retain the contrast as descriptive. Preserve the original word-removal comparison.",
+    "limit": "No refitting or causal effect of vowel tension. The comparison carries no primary verdict.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

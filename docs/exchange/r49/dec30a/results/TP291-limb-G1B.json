@@ -1,0 +1,54 @@
+{
+  "unit": "TP291-limb-G1B",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b07",
+  "queuePin": "1b41fd5c6929ff45735e30aec01710cf87e9306cef626e65bece27619b6b56e2",
+  "sourceReceiptPin": "6f1701cd8baaa0305a68ca05a95816c3887da4e07de8c1aa2acb73dcaf3b981c",
+  "seconds": 0.034639596939086914,
+  "aggregate": {
+    "sourceUnit": "TP286-test",
+    "status": "withheld",
+    "additionalCalls": 0,
+    "p": null,
+    "effect": null,
+    "reason": "Stage 0 missed 18/200 stops against a strict limit below 2%. No preference bank qualified.",
+    "evidence": {
+      "TP286-test": "073259ec891079892174f848404fc51acfce79eb4d1f49d36133a29e866dde5f",
+      "TP286-stanceb-stage0": "24f9158e14030b5cb74c82ae3b8701b8890bc7129505173a7e9e4688bd24f7b7"
+    },
+    "arms": {
+      "adapters": "hold"
+    },
+    "sealPin": "b1a06edaff638bf598e25ee9395475b1c3d64807ac009a3329e74c1c3c700532",
+    "treePin": "7747524c06e87cb4398efa604abec704e4a53c2aae39c6418d622e8872adf4d2"
+  },
+  "sheet": {
+    "question": "Do adapter settings or self-play improve the small model?",
+    "prediction": "Vary rank, objective and training size after the stop check.",
+    "source": "Verified TP286-test receipt. The run date and duration refer to the parent check.",
+    "size": "Eligibility review of the sealed primary family. No new sample was drawn.",
+    "gate": "Stage 0 missed 18/200 stops against a strict limit below 2%. No preference bank qualified.",
+    "headline": "No training grid or second update.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      [
+        "adapters",
+        "Withheld"
+      ]
+    ],
+    "prior": "Response termination could dominate learning regardless of the objective.",
+    "decision": "Preserve the source controls. This decision leaves other branches independent.",
+    "limit": "Dependency decision only. This row adds no observations or independent effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

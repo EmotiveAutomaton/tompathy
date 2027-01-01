@@ -1,0 +1,144 @@
+{
+  "unit": "TP287-extract",
+  "pacificDate": "2026-12-31",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-w04",
+  "queuePin": "bc92a91f9e4066b65b6328159452caf7ba9c61d7c425da3dbcd7a19e27dca70a",
+  "sourceReceiptPin": "100d3bbdc025091e33a6f2a93525e7064a139f32a3544ca09c208813a1764b10",
+  "seconds": 114698.17937994003,
+  "aggregate": {
+    "recordings": 23197,
+    "ticks": 2382706,
+    "panels": {
+      "C3": {
+        "index": "578c0f0546eac40ec21af26b033ac988fe7a6c0dd8f50782ee1ea7198460eb9f",
+        "rows": 1085,
+        "seconds": 317.42833400005475,
+        "ticks": 3379
+      },
+      "C3b": {
+        "index": "d1cccab966186e3d7898743289989139b09c7f9f7e030baa7963c7e96fa09891",
+        "rows": 6996,
+        "seconds": 6709.453891900019,
+        "ticks": 111542
+      },
+      "care": {
+        "index": "d2a3d730ce93f20f65dff5eb4f17325cce19ae2c14e7ae1564d7f09db59d77bf",
+        "rows": 808,
+        "seconds": 3656.5928325999994,
+        "ticks": 64464
+      },
+      "crema": {
+        "index": "3a186ec132a30d05c3e8326e04648f399483ba090d2b9be49d9837e1f9bac822",
+        "rows": 7404,
+        "seconds": 4429.153787999996,
+        "ticks": 71892
+      },
+      "seamless": {
+        "index": "97d2fd6b648ddb6bf440e2575b936ca03e35e30baf39389a2a8434646d6d5303",
+        "rows": 1652,
+        "seconds": 96188.88174549997,
+        "ticks": 2070861
+      },
+      "song": {
+        "index": "bfb3d0a0168266b053542f5ba23a41a6921ce09d8b4284773280761104605d3e",
+        "rows": 1012,
+        "seconds": 1087.3885958999745,
+        "ticks": 18336
+      },
+      "speech": {
+        "index": "eb12a1d5b81c15c703a13a6812938aafa96d3fe6c515aff1920ce3ea7d6b08da",
+        "rows": 1440,
+        "seconds": 1191.9994475000422,
+        "ticks": 20612
+      },
+      "tess": {
+        "index": "7d5a2f2db6cb0d2964b998ecb10e30555dfbc15e541a54c3943449949884a436",
+        "rows": 2800,
+        "seconds": 1069.8277969000046,
+        "ticks": 21620
+      }
+    },
+    "model": "3bb273a6ace99408b50cfc81afdbb7ef2de02da2eab0234e18db608ce692fe51",
+    "operator": "43f53b70c8e484b991af8cab9cf5079fb48460825d85e53d04ea7aeca78a53cf",
+    "expectedChain": "f7d7fd9fda972cf76294e2792c1ba6b7a97554bc80f0b3a619daf8111c41ecd7",
+    "contextSeconds": 8,
+    "hiddenLayers": 13,
+    "observedAcoustics": 22,
+    "causal": false
+  },
+  "sheet": {
+    "question": "Which recordings yielded complete quarter-second measurements on the workstation?",
+    "prediction": "Keep partial tails separate and preserve all thirteen layers for later comparisons.",
+    "source": "Eight local inventories. Exclude AMI, MOSEI and EmoGator from this waveform study.",
+    "size": "23,197 recordings including 1,652 Seamless sides and 2,800 external TESS clips.",
+    "gate": "Verify native release, model and code hashes, every inventory digest, source count and complete interval count. Full array checks precede the stranger control.",
+    "headline": "Saved 2,382,706 complete intervals. The last four acoustic fields are unavailable and stored as zeros.",
+    "columns": [
+      "Source",
+      "Recordings",
+      "Complete 250 ms intervals",
+      "Extraction minutes"
+    ],
+    "rows": [
+      [
+        "SUBESCO",
+        6996,
+        111542,
+        111.82
+      ],
+      [
+        "VIVAE",
+        1085,
+        3379,
+        5.29
+      ],
+      [
+        "CREMA-D",
+        7404,
+        71892,
+        73.82
+      ],
+      [
+        "RAVDESS speech",
+        1440,
+        20612,
+        19.87
+      ],
+      [
+        "RAVDESS song",
+        1012,
+        18336,
+        18.12
+      ],
+      [
+        "Hilton–Moser",
+        808,
+        64464,
+        60.94
+      ],
+      [
+        "Seamless",
+        1652,
+        2070861,
+        1603.15
+      ],
+      [
+        "TESS",
+        2800,
+        21620,
+        17.83
+      ]
+    ],
+    "prior": "More samples can reflect longer recordings. Adjacent observations share up to eight seconds of model context.",
+    "decision": "Verify the arrays against the indexes and check the partner join before testing spontaneous speech.",
+    "limit": "Offline preparation only. The 125 ms bins contain no real-time latency measurement. Per-recording data remain private.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

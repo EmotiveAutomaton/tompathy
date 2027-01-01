@@ -145,6 +145,15 @@ class CheckOffline(unittest.TestCase):
             result = audit.external("crema", t, external, p, "new", noop)
             self.assertEqual(result["transfer"]["groups"], 200)
             self.assertEqual(result["transfer"]["n"], 2400)
+            self.assertFalse(a.keys() & result.keys())
+            merged = {**a, **result}
+            self.assertEqual(
+                merged["forecasts"], audit.lane.pin(p / "crema-forecast.npz")
+            )
+            self.assertEqual(
+                merged["transferForecasts"], audit.lane.pin(p / "transfer-crema.npz")
+            )
+            self.assertNotEqual(merged["forecasts"], merged["transferForecasts"])
 
     def test_partner_same_rows(self):
         n = 450

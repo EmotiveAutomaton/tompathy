@@ -1,0 +1,82 @@
+{
+  "unit": "TP287-swap-cal",
+  "pacificDate": "2026-12-31",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-w05",
+  "queuePin": "8e7b5ec3380ad17c3c9520da08da7c3e6eba358c6f377d9e0987e0818145b103",
+  "sourceReceiptPin": "ccea4e7e4925ab4e8574e5ac81c0f4f595769780ddabf50ef6de779eff527a13",
+  "seconds": 680.2909326553345,
+  "aggregate": {
+    "chain": "c431946658dbb46d211a50ace5971fbffcd3744d2c8dcf6a4387882d6e3fc7fa",
+    "clock": "7547aa20e3cc3e037fb6877f003abc51cc66b0e5a05a8787efcd123fb9a2c508",
+    "components": 27,
+    "counts": {
+      "censored": 745,
+      "filterEdge": 3,
+      "overlap": 3455,
+      "short": 1042,
+      "used": 12444
+    },
+    "false": 0,
+    "marginSamples": 16,
+    "matched": "927ec2ea06afa91268f06c01b9b6f968ef6a539afd4367a71484e0533baab224",
+    "medianAbsoluteMismatchSeconds": 0.49200000000013056,
+    "n": 200,
+    "passed": true,
+    "resamples": 2000,
+    "shortened": 55,
+    "waveProof": {
+      "chain": "f7d7fd9fda972cf76294e2792c1ba6b7a97554bc80f0b3a619daf8111c41ecd7",
+      "inputs": 23197,
+      "receipt": "100d3bbdc025091e33a6f2a93525e7064a139f32a3544ca09c208813a1764b10"
+    }
+  },
+  "sheet": {
+    "question": "How often does an unrelated voice appear to improve partner timing predictions?",
+    "prediction": "At most ten of 200 swaps may show a positive lower confidence limit.",
+    "source": "Seamless first-person sides from 27 connected components. Match unrelated voices within each fold by duration.",
+    "size": "17,689 transcript segments. Exclude 745 censored segments before counting overlaps and timing losses. Retain 12,444 segments, including 55 with one fewer interval after the [1 ms resampling margin](../r49/dec30a/CLOCK.md).",
+    "gate": "After full verification of 23,197 arrays use 2,000 paired whole-component draws per swap and count a positive 2.5th percentile as a false call.",
+    "headline": "Within the limit with 0/200 false calls. The median of within-swap median absolute duration mismatches was 0.4920 seconds.",
+    "columns": [
+      "Timing check",
+      "Segments"
+    ],
+    "rows": [
+      [
+        "Censored",
+        745
+      ],
+      [
+        "Already speaking",
+        3455
+      ],
+      [
+        "Too short",
+        1042
+      ],
+      [
+        "Outside audio",
+        0
+      ],
+      [
+        "Lost the only interval to the margin",
+        3
+      ],
+      [
+        "Used",
+        12444
+      ]
+    ],
+    "prior": "Duration or component structure can produce apparent gains in the absence of any genuine speaker signal.",
+    "decision": "Permit the time-safe partner subset for the offline audit.",
+    "limit": "The endpoint is partner onset within one second. Pitch, emotion, actual voice benefit and live performance remain untested.",
+    "verdict": "Passed",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

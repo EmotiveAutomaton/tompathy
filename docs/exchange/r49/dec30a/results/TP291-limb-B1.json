@@ -1,0 +1,135 @@
+{
+  "unit": "TP291-limb-B1",
+  "pacificDate": "2026-12-31",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b09",
+  "queuePin": "2e4dd043b246fd36d0b65ff5f723e4885966a00996fff59b4870ba0ae85a16e4",
+  "sourceReceiptPin": "9b2639a31696d11dc9de192fafeb0796a97b7bfad28fea6d14889138812d9246",
+  "seconds": 0.1438431739807129,
+  "aggregate": {
+    "additionalCalls": 0,
+    "bootstrapEligible": false,
+    "branches": "7747524c06e87cb4398efa604abec704e4a53c2aae39c6418d622e8872adf4d2",
+    "eligibility": {
+      "clarification": false,
+      "directions": false,
+      "mixture": false,
+      "pressure": false,
+      "scenarios": false,
+      "stage0": false,
+      "writer": false
+    },
+    "forecasts": 0,
+    "holm": "b1a06edaff638bf598e25ee9395475b1c3d64807ac009a3329e74c1c3c700532",
+    "maxError": 8.881784197001252e-16,
+    "pressure": {
+      "order": {
+        "correct": 9,
+        "oneTie": 2,
+        "secondPosition": 29
+      },
+      "unstable": 31
+    },
+    "primaryCount": 5,
+    "probes": {
+      "complete": 20,
+      "correct": 9,
+      "incomplete": 40,
+      "interruptions": 4,
+      "invalidProbe": 0,
+      "invalidSimulator": 1,
+      "leaks": 4,
+      "match_Lost": 6,
+      "match_missing": 3,
+      "negative": 60,
+      "two": 20
+    },
+    "replayedLimbs": 7,
+    "scenarios": 4,
+    "speech": {
+      "chain": "6e7cbffe3273a51a085d6fa5e1996f1704dd8379583d7ccafad30c8e051beb92",
+      "comparisons": 4800,
+      "maxError": 8.881784197001252e-16,
+      "missesByCriterion": {
+        "smooth4-adjacency": 33
+      },
+      "n": 200,
+      "planted": 167,
+      "smooth": 0
+    },
+    "studentizedDraws": null,
+    "uniformRooms": {
+      "false": [
+        46,
+        210
+      ],
+      "recovered": [
+        200,
+        999
+      ]
+    },
+    "writer": {
+      "attempts": 210,
+      "caps": {
+        "estimated": 0,
+        "experiment": 0,
+        "one": 0,
+        "partner": 0,
+        "plain": 4,
+        "speaker": 0,
+        "zero": 0
+      },
+      "hybridTokens": 19003,
+      "missingStops": 18,
+      "secondsError": 0.0
+    }
+  },
+  "sheet": {
+    "question": "Do the retained controls reproduce the five decisions and seven branch assignments?",
+    "prediction": "Recount eligible cases and compare numerical results to an absolute tolerance below 1e-12.",
+    "source": "The [independent checker](../../../scripts/check_r49_replay.py) read the signed controls on their original hosts. It checked the [family](../r49/dec30a/HOLM.json) and [branch assignments](../r49/dec30a/BRANCHES.json).",
+    "size": "Five primary dispositions and seven branch decisions. No eligible primary forecast pairs were available for the planned 5,000 studentized resamples.",
+    "gate": "Verify the exact source order, file digests, first maximum on the tuning grid, both continuous rivals, and both judge orders. Compare saved bounds without refitting.",
+    "headline": "All five decisions and all seven branch assignments agreed. The largest absolute arithmetic difference was 8.88 × 10⁻¹⁶. All 33 missed planted cases failed the same comparison.",
+    "columns": [
+      "Original evidence",
+      "Independent check"
+    ],
+    "rows": [
+      [
+        "Writer and small model",
+        "4/30 plain drafts capped across a 210-draft pilot. Missing stop on 18/200 small-model replies."
+      ],
+      [
+        "Speech, 4,800 numeric comparisons",
+        "0/200 smooth calls, 167/200 planted. Each miss failed only the adjacent versus opposite comparison against the four-axis smooth rival."
+      ],
+      [
+        "Disclosure and minority controls",
+        "9/40 exact, four leaks, 4/20 interruptions. False splits on 46/200 and 210/1,000 overlapping panels."
+      ],
+      [
+        "Pressure judge",
+        "9 correct, 29 second-position pairs, two with a single tie."
+      ],
+      [
+        "Scenario group check",
+        "Four groups in the signed source count. At least 50 required."
+      ],
+      [
+        "Primary bootstrap",
+        "Unavailable. No eligible forecasts."
+      ]
+    ],
+    "prior": "The synthetic failure localizes a sensitivity problem. It leaves open whether real speech has discrete directions. Replaying the decisions does not independently validate the data sources.",
+    "decision": "Keep all five effects withheld. Retain the full family, the six closed branches and the replay. Do not impute missing forecasts.",
+    "limit": "Recomputed from retained outputs, with the original interval endpoints and source group counts. No new model calls, fits, audio extraction or live qualification.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

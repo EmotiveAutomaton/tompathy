@@ -4,6 +4,22 @@ import hashlib
 import numpy as np
 
 
+def check_filing(filed, result, proof):
+    """Bind the whole bank to the extraction report before any partner scoring."""
+    totals = filed["aggregate"]
+    if (
+        filed["unit"] != "TP287-extract"
+        or filed["sourceReceiptPin"] != proof["receipt"]
+        or totals["expectedChain"] != proof["chain"]
+        or totals["recordings"] != proof["inputs"]
+        or totals["panels"] != result["panels"]
+        or totals["ticks"] != sum(p["ticks"] for p in result["panels"].values())
+        or totals["model"] != result["weights"]
+        or totals["operator"] != result["operator"]
+    ):
+        raise ValueError("extraction report does not match the verified wave bank")
+
+
 def check_shapes(record, samples, signature):
     assert record["signature"].item() == signature and record["samples"].item() == samples
     cells, tail = divmod(samples, 4000)
@@ -67,4 +83,7 @@ def verify(root, check):
                 lane.write(output/"progress.json",dict(step="verify wave bank",done=total,total=result["n"]))
         assert cells == survey["ticks"]
     assert total == result["n"] == sum(ORDER.values())
-    return dict(inputs=total,chain=chain.hexdigest(),receipt=lane.pin(path))
+    proof = dict(inputs=total, chain=chain.hexdigest(), receipt=lane.pin(path))
+    report = Path("docs/exchange/r49/dec30a/results/TP287-extract.json")
+    check_filing(lane.read(report), result, proof)
+    return proof

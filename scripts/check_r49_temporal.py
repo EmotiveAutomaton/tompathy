@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 import numpy as np
 import r49_cones as cones
+import r49_evidence as evidence
 import r49_temporal as temporal
 from r49_units import compute
 
@@ -241,6 +242,25 @@ class Temporal(unittest.TestCase):
                     cones, "estimate", side_effect=AssertionError("unexpected refit")
                 ):
                     self.assertEqual(original, temporal.panel(*args))
+                    replayed = evidence.replay_panel(
+                        root, "fixture", original, "fixture", check
+                    )
+                    self.assertEqual(replayed["contrasts"], original["contrasts"])
+                    for key, value in (
+                        ("status", "forged"),
+                        ("uniqueTicks", 399),
+                        ("addresses", "bad-address"),
+                        ("chunks", ["bad-chunk"]),
+                        ("folds", {**original["folds"], "0-None": "bad-fit"}),
+                    ):
+                        with self.subTest(key=key), self.assertRaises(ValueError):
+                            evidence.replay_panel(
+                                root,
+                                "fixture",
+                                {**original, key: value},
+                                "fixture",
+                                check,
+                            )
                 materialize.assert_called_once()
                 path.write_text("[]")
                 with self.assertRaisesRegex(ValueError, "unsigned"):

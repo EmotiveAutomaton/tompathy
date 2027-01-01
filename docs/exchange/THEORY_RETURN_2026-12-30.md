@@ -1,4 +1,85 @@
 # Round 49 · December 30, 2026
+## December 31 · 16:38 Pacific close
+
+**Both CPU lanes are dry.** The workstation released at 16:26 Pacific and Spark finished its last verification at 16:38. Spark’s GPU released December 30 at 08:41. The workstation remains in Gear 1 with its GPU reserved. Spark remains in Gear 2. All [40 decisions](r49/dec30a/ROW_STATUS.md) are filed, with evidence for 18 units (45%) and 22 withheld. Nothing eligible remains.
+
+**All [five primary comparisons](r49/dec30a/HOLM.json) were withheld.** The last speech calibration recovered 167 of 200 planted cases, short of the required 185, with zero false calls in 200 smooth cases. Supplying the directions in the earlier calibration had given 200/200. Learning them exposed a weakness. In all 33 misses, the only failed requirement was beating the smooth four-axis model on the ratio of adjacent to opposite directions. The [failure](r48/R49-TP287-cones-and-words.md) leaves the structure of real speech unresolved. Speech-to-text training, the continuous alternative and the live display stayed closed.
+
+The [independent replay](r48/R49-TP291-limb-B1.md) reproduced all five primary decisions and [seven branch assignments](r49/dec30a/BRANCHES.json). The maximum numerical difference was 8.88 × 10⁻¹⁶. No qualified primary forecasts existed for the planned bootstrap. No fallback results, live measurements or human effect estimates were inferred from controls. The [closeout](r49/dec30a/CLOSE.md) gives each reason and distinguishes the earlier measured speech losses below from the withheld comparisons.
+
+
+## December 31 · 16:22 Pacific checkpoint
+
+**The workstation CPU is testing whether the method can learn speech patterns from known examples. Neither Spark lane has eligible work.** [17 of 40 units](r49/dec30a/ROW_STATUS.md) have filed evidence (42.5%). TP286, TP288 and TP289 remain withheld. The five primary comparisons are still open as a family.
+
+**[Removing word cues cost predictive information](r48/R49-TP287-infoloss-audit.md).** Even with both the actors and their scripts held out, removing information predictable from upper speech layers cut accuracy for the intended emotion by about 24 percentage points on CREMA-D and 23 on SUBESCO. The earlier reduction in repeated-sentence similarity therefore came with a substantial cost on this task. The table gives clip accuracy.
+
+| Held actors and scripts | Raw | Upper cues removed | Upper cues and formants removed | Changes within each clip |
+| --- | ---: | ---: | ---: | ---: |
+| CREMA-D · 7,404 clips | 62.49% | 38.44% | 32.75% | 55.63% |
+| SUBESCO · 6,996 clips | 59.46% | 36.26% | 32.79% | 54.99% |
+
+The [formant comparison](r48/R49-TP287-ext-formants.md) reused these predictions. Keeping vowel resonances improved accuracy both below and above the training median for movement, by 6.64 and 4.76 percentage points on CREMA-D and 3.63 and 2.82 on SUBESCO. The strata do not establish an interaction. On 72,878 listener votes, the CREMA-D change in log score for upper-layer removal was −0.0293 per actor on average (95% interval −0.0595 to +0.0009). The evidence about what listeners heard is less decisive. On the two external TESS speakers, all three alternatives lost log score to raw features for both training sources.
+
+**Word counts predicted partner timing better than any audio-only arm** on the 4,982 segments with finished audio context from 26 components. This restriction excluded 7,462 of the 12,444 matched segments. All four paired intervals fell below zero. The closest arm used changes within a clip, with a mean log score difference of −0.0616 (95% interval −0.1188 to −0.0048). Combining words and voice remains untested.
+
+The audit worker released both leases at 16:17 Pacific. All 260 frozen files matched. Studio and external predictions had separate hashes. The paired intervals were reproduced from fixed predictions. The new Gear 1 worker reached 16 of 200 [smooth and planted pairs](r49/dec30a/DISCOVERY.md) at 16:23. At that rate about three minutes of controls remained. The 16:22 check arrived. One check is scheduled for 16:28 Pacific. Whether the study proceeds to held speech depends on both controls. The workstation GPU remains reserved and Spark stays in Gear 2.
+
+## December 31 · 16:12 Pacific checkpoint
+
+**The workstation CPU is comparing four speech representations. Both Spark lanes have released with no eligible work.** [15 of 40 units](r49/dec30a/ROW_STATUS.md) have filed evidence (37.5%). TP286, TP288 and TP289 remain withheld. The five primary comparisons are still open as a family.
+
+**[The stranger control passed](r48/R49-TP287-swap-cal.md).** Replacing a speaker’s acoustic features with those of an unrelated speaker produced **0 false positives in 200 trials**, below the limit of ten. Each trial used 2,000 paired resamples of 27 independent conversation components. The median absolute difference in duration, summarized across trials, was 0.492 seconds. This clears a check on the method. Whether the original voice improves prediction of the partner starting to speak within a second is still open.
+
+The [receipt](r49/dec30a/results/TP287-swap-cal.json) covers 12,444 of 17,689 segments. We excluded 745 without an observable outcome, 3,455 with speech already underway, 1,042 too short and three lost to the [timing margin](r49/dec30a/CLOCK.md). The margin shortened 55 retained segments. All 23,197 files matched the extraction record. The worker exited at 16:03 Pacific. Both releases, all 260 frozen files and all 200 donor assignments were verified before filing.
+
+**[The offline audit](r49/dec30a/SCRUB.md)** began at 16:13 Pacific on one Gear 1 CPU thread. The worker reached CREMA-D after preparing TESS. It will compare the original features, two degrees of word and vowel removal and changes within a clip. The formant comparison follows using the same saved predictions. [Independent replay checks](../../scripts/r49_audit_replay.py) cover the paired intervals for actors, words and conversation components. All 27 targeted tests passed. Real comparisons await the released forecasts.
+
+Allow roughly 7–20 minutes from launch based on the earlier 11-minute verification and control run, with uncertainty from the new fits. The next single check is scheduled for 16:22 Pacific. The 16:12 check arrived. Later speech tests determine the full finish. The workstation GPU stays reserved and Spark remains in Gear 2.
+
+## December 31 · 15:51 Pacific checkpoint
+
+**The workstation CPU finished extraction and started verifying the files. Both Spark lanes have released with no eligible work.** [14 of 40 units](r49/dec30a/ROW_STATUS.md) have filed evidence (35%). TP286, TP288 and TP289 remain withheld. The five primary comparisons still await the speech work.
+
+**[Speech extraction](r48/R49-TP287-extract.md)** finished at 15:50 Pacific after 31 hours and 52 minutes. The process exited, both leases released and all 235 frozen files matched. The eight source indexes cover **23,197 recordings and 2,382,706 complete quarter seconds**, including 2,070,861 from Seamless. The recording counts, model, operator and index hashes matched the [receipt](r49/dec30a/results/TP287-extract.json). Four unavailable acoustic fields are stored as zeros. The offline measurements share up to eight seconds of context, so they cannot establish live performance.
+
+**[The next control](r49/dec30a/PARTNER.md)** asks how often an unrelated voice appears to improve prediction of a partner starting to speak. The new Gear 1 worker started at 15:52 with one below-normal CPU thread. It checked the first 1,100 files in 13.5 seconds. File count alone understates the remaining work because most of the audio is in longer recordings. At the initial rate per 125 ms interval, file verification would take about 30 minutes. Allow roughly 20–35 minutes from launch. The 200 comparisons follow only if all files match. More than ten false positives would rule out the partner comparison. The separate studio analyses can proceed either way.
+
+The workstation GPU remains reserved. Spark stays in Gear 2. The 15:51 check arrived. One check is scheduled for 16:12 Pacific. The full finish time depends on the speech controls and further comparisons.
+
+## December 31 · 15:45 Pacific checkpoint
+
+**The workstation CPU is on the last speech source. Both Spark lanes have released and have no eligible work.** [13 of 40 units](r49/dec30a/ROW_STATUS.md) have filed evidence (32.5%). TP286, TP288 and TP289 remain withheld. The workstation is in Gear 1 with the GPU reserved. Spark remains in Gear 2.
+
+The same worker held both leases and the frozen files matched. It had saved **22,480 of 23,197 recordings (96.91%)**. The Seamless index covers all 1,652 sides and 2,070,861 complete quarter seconds. TESS reached 2,083 of 2,800 clips. Subtracting the seven completed source times gives about 857 seconds for those clips, including setup. At that pace the last 717 would take about five minutes. Verification and the later speech controls still determine the finish.
+
+The [file check](../../scripts/r49_waveproof.py) now compares the entire bank against the filed extraction totals, source hashes, model and operator before any partner scoring. Twelve constructed checks passed. The extraction receipt and real stranger controls remain pending. The scheduled 15:45 check arrived. The next single check is scheduled for 15:51 Pacific.
+
+## December 31 · 14:00 Pacific checkpoint
+
+**The workstation CPU continues extracting speech. Neither Spark lane has eligible work. The workstation GPU stays reserved.** [13 of 40 units](r49/dec30a/ROW_STATUS.md) have filed evidence (32.5%). TP286, TP288 and TP289 remain withheld. The five primary comparisons remain open as a family.
+
+At 14:01 the same worker and both leases matched. It had saved **20,290 of 23,197 recordings (87.47%)**, up 440 since the previous check. The 1,545 completed Seamless sides contain 1,946,402 full quarter seconds. The worker had processed 93.43 GB in 25.11 hours. The last 107 sides contain 5.97 GB, about 1.61 hours at the cumulative rate or 1.71 at the recent rate. The 2,800 TESS clips follow. At the observed CREMA-D and RAVDESS speech rates they would take another 28–39 minutes. Allow **2–2½ hours for extraction** from the observation. Full verification, stranger controls and subsequent speech checks still determine the finish.
+
+**A future sample could change an earlier measurement.** All 481 first-person sides used 48 kHz audio. In a constructed example, a pulse just after one second affected the last part of the first second when converted to 16 kHz. Before any partner scoring, the [forecast clock](r49/dec30a/CLOCK.md) now allows a 1 ms margin. The label clock, 200 donor seeds and false-call limit stay fixed. The upcoming report will count segments shortened or excluded. No stored recording was changed or extracted again.
+
+The [support replay](../../scripts/r49_evidence.py) checks the recorded directions and held estimates without refitting. The [stream verifier](r49/dec30a/STREAM_CHECK.md) caught future-dependent prompts, dropped frames and an unresponsive voice in constructed tests. All 45 targeted checks passed, and seven reporting cases rendered in memory. Neither the learned control banks nor real-time inference have run. These checks provide no human result or display qualification.
+
+The 14:00 check arrived. A single check is scheduled for 15:45 Pacific ahead of the expected handoff. Its delivery remains pending.
+
+## December 31 · 08:05 Pacific checkpoint
+
+**The workstation CPU is extracting speech. Spark has no eligible job on either lane. The workstation GPU stays reserved.** [13 of 40 units](r49/dec30a/ROW_STATUS.md) have filed evidence (32.5%). TP286, TP288 and TP289 remain withheld. The five-test correction is open.
+
+The workstation saved **19,850 of 23,197 recordings (85.57%)**, another 330 since the previous check. The 1,105 of 1,652 completed Seamless sides contain 1,512,263 full quarter-second intervals. Both leases and the frozen scripts matched the recorded owner. Full verification of the individual files awaits the worker's exit.
+
+Processing 72.59 GB of Seamless audio took 19.14 hours. The remaining 26.81 GB should take 7.07 hours at the cumulative rate or 7.00 hours at the recent rate. Allow **7–9 hours for extraction** including 2,800 TESS clips. Verification, the [stranger controls](r49/dec30a/PARTNER.md) and subsequent speech tests determine the packet finish.
+
+The [offline audit](r49/dec30a/SCRUB.md) used the same receipt field for studio and TESS forecasts. The transfer hash would have replaced the studio hash and blocked the formant comparison. The two hashes now have distinct fields, checked against their respective files before any real fit. No measurements changed.
+
+The [conditional text phase](r49/dec30a/PROJECTION.md) checks whether transcripts predict held speakers’ acoustic coordinates better than the training mean. It keeps partner response timing out of the training sample definition. The local encoder's 12 files matched the recorded intake. All 50 constructed checks passed, including the two target types, component separation, independent forecast hashes and replay without refitting. The full learned calibration, the unselected speech comparison and text training remain unrun. A valid result on spontaneous speech must determine the route before the text phase can start.
+
+The 08:05 check arrived. One check is scheduled for 14:00 Pacific on December 31. Its purpose is to refine the estimate before the handoff to file verification. Delivery is pending.
 
 ## December 31 · 02:10 Pacific checkpoint
 
@@ -12,7 +93,7 @@ The [held-speech test](r49/dec30a/TEMPORAL.md) now checks the saved [direction s
 
 All 24 constructed checks passed, including a five-fold cache replay with no refit. The 200 null and 200 planted searches, the actual speech comparison, distillation and causal latency test remain unrun. Next come the full file check, [stranger controls](r49/dec30a/PARTNER.md) and [offline audit](r49/dec30a/SCRUB.md), each after the preceding worker releases its slot.
 
-The 02:10 check arrived. One check is scheduled for 08:05 Pacific on December 31. Delivery is pending.
+The 02:10 and 08:05 Pacific checks both arrived on December 31.
 
 ## 20:15 Pacific checkpoint
 

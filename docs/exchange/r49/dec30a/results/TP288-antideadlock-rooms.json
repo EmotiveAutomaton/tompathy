@@ -1,0 +1,57 @@
+{
+  "unit": "TP288-antideadlock-rooms",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b08",
+  "queuePin": "0ad1840f21cc61fcd1538ac2c4388d8dc5bf646099750237810cf32058545a69",
+  "sourceReceiptPin": "23196aebb5f57f4c2b987f74459a18d7167f423b5801556bc2af3feaed8f279d",
+  "seconds": 0.006059885025024414,
+  "aggregate": {
+    "sourceUnit": "TP288-test",
+    "status": "withheld",
+    "additionalCalls": 0,
+    "p": null,
+    "effect": null,
+    "reason": "False splits exceeded the limits of six and 35.",
+    "evidence": {
+      "TP288-test": "a8cbe5dbd8ea0d0dddb3ba24274513836de3ae293c57d22d93aa863a7eb56719",
+      "TP288-mixture-cal": "d33edad07614ebe60e635e899a07774547040aef4257fb83749fd6779e6b3480"
+    }
+  },
+  "sheet": {
+    "question": "Can minority protection avoid deadlock without lowering welfare?",
+    "prediction": "Compare a protected floor with hard vetoes on calibrated groups.",
+    "source": "Verified TP288-test receipt. The run date and duration refer to the parent check.",
+    "size": "The first 200 panels are a subset of the 1,000. No held rooms were tested.",
+    "gate": "False splits exceeded the limits of six and 35.",
+    "headline": "The algorithm split too many uniform rooms despite recovering planted minorities.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      [
+        "First 200 false splits",
+        "46"
+      ],
+      [
+        "Full 1,000 false splits",
+        "210"
+      ],
+      [
+        "Real room comparison",
+        "Unavailable"
+      ]
+    ],
+    "prior": "Apparent factions in uniform rooms could manufacture a need for a veto.",
+    "decision": "Withhold the real-room comparison independently of clarification.",
+    "limit": "Dependency decision only. This row adds no observations or independent effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

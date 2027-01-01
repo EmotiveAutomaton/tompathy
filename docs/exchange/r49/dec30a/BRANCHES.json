@@ -1,0 +1,48 @@
+{
+  "TP291-limb-G1A": {
+    "lane": "gpu",
+    "arms": {
+      "writer": "hold",
+      "prosody": "hold"
+    }
+  },
+  "TP291-limb-G1B": {
+    "lane": "gpu",
+    "arms": {
+      "adapters": "hold"
+    }
+  },
+  "TP291-limb-G2A": {
+    "lane": "gpu",
+    "arms": {
+      "rooms": "hold",
+      "blindspot": "hold"
+    }
+  },
+  "TP291-limb-G2B": {
+    "lane": "gpu",
+    "arms": {
+      "orders": "hold"
+    }
+  },
+  "TP291-limb-W1": {
+    "lane": "W",
+    "arms": {
+      "spans": "hold"
+    }
+  },
+  "TP291-limb-W2": {
+    "lane": "W",
+    "arms": {
+      "portability": "hold",
+      "diaries": "hold"
+    }
+  },
+  "TP291-limb-B1": {
+    "lane": "B",
+    "arms": {
+      "replay": "sealed-results",
+      "bootstrap": "hold"
+    }
+  }
+}

@@ -8,8 +8,31 @@ import time
 from pathlib import Path
 
 import r49_lock as lock
+import r49_stage as stage
 import word_table_lane as lane
 from tompathy_engine.eval.back_half.resources import benchmark_priority, guard
+
+
+RESERVATION = "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e"
+
+
+def check_gear(control, hold_pin):
+    """Both workstation gears allow one counted CPU thread. Only Spark can use CUDA."""
+    local = control["workstation"]
+    spark = control["spark"]
+    if (
+        type(local) is not int
+        or local not in (1, 2)
+        or type(spark) is not int
+        or spark != 2
+    ):
+        raise ValueError("invalid Round 49 workstation or Spark gear")
+    if (
+        control["ownerReserved"] is not True
+        or control["reservationPin"] != RESERVATION
+        or hold_pin != RESERVATION
+    ):
+        raise ValueError("workstation GPU reservation missing or changed")
 
 
 def compute(w, root, name, check):
@@ -28,6 +51,11 @@ def run(block, units):
     out = root / block
     assert block.startswith("dec30a-w") and units and os.name == "nt"
     lock.check(root, block, [w])
+    units, phase = stage.prepare(root, units)
+    control = lane.read(root / "continuation.json")["gearControl"]
+    hold = w / "workstation-gpu-hold.json"
+    reservation = lane.pin(hold)
+    check_gear(control, reservation)
     out.mkdir()
     (root / "results").mkdir(exist_ok=True)
     plan = {
@@ -68,18 +96,15 @@ def run(block, units):
     ):
         assert reg[key] == lane.pin(public / filename)
     plan["registration"] = lane.pin(root / "registration.json")
-    control = lane.read(root / "continuation.json")["gearControl"]
-    assert control["workstation"] == control["spark"] == 2 and control["ownerReserved"]
     plan["gearControl"] = control
-    hold = w / "workstation-gpu-hold.json"
-    plan["reservation"] = lane.pin(hold)
-    assert (
-        plan["reservation"]
-        == "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e"
-    )
+    plan["reservation"] = reservation
     for name in units:
         assert name in reg["units"]
-        assert not (root / "results" / (name + ".json")).exists()
+        assert not stage.result_path(root, name, phase).exists()
+    if phase is not None:
+        plan["phase"] = phase
+        plan["supportPin"] = lane.pin(stage.result_path(root, stage.UNIT))
+        stage.result_path(root, stage.UNIT, phase).parent.mkdir(exist_ok=True)
     snap = out / "snapshot"
     snap.mkdir()
     for f, h in plan["scripts"].items():
@@ -109,12 +134,17 @@ def run(block, units):
     ):
         for name in units:
             check()
-            dest = root / "results" / (name + ".json")
+            dest = stage.result_path(root, name, phase)
             assert not dest.exists()
             t = time.time()
             lane.write(out / "active.json", {"unit": name, "started": t})
             try:
-                result = compute(w, root, name, check)
+                if phase is None:
+                    result = compute(w, root, name, check)
+                else:
+                    from r49_projection import run as project
+
+                    result = project(w, root, check)
             except Exception as exc:
                 lane.write(
                     out / "failed.json", {"unit": name, "error": type(exc).__name__}

@@ -1,0 +1,55 @@
+{
+  "unit": "TP291-limb-G2B",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b07",
+  "queuePin": "1b41fd5c6929ff45735e30aec01710cf87e9306cef626e65bece27619b6b56e2",
+  "sourceReceiptPin": "78b5c10bd6538c3ef231236adbe060096793f9f088002a9b0102b59f6ea9daf0",
+  "seconds": 0.013227224349975586,
+  "aggregate": {
+    "sourceUnit": "TP289-test",
+    "status": "withheld",
+    "additionalCalls": 0,
+    "p": null,
+    "effect": null,
+    "reason": "No calibrated source supplied primary disagreements. All three candidate sources were checked.",
+    "evidence": {
+      "TP289-test": "3f101197e44ebe1168b72fbd404f40d4a54ae0cc696f6092e629e828472868f7",
+      "TP286-test": "073259ec891079892174f848404fc51acfce79eb4d1f49d36133a29e866dde5f",
+      "TP288-test": "a8cbe5dbd8ea0d0dddb3ba24274513836de3ae293c57d22d93aa863a7eb56719"
+    },
+    "arms": {
+      "orders": "hold"
+    },
+    "sealPin": "b1a06edaff638bf598e25ee9395475b1c3d64807ac009a3329e74c1c3c700532",
+    "treePin": "7747524c06e87cb4398efa604abec704e4a53c2aae39c6418d622e8872adf4d2"
+  },
+  "sheet": {
+    "question": "Do disputed decisions survive mirrored judging at larger scale?",
+    "prediction": "Rejudge 600 eligible disputes in both orders.",
+    "source": "Verified TP289-test receipt. The run date and duration refer to the parent check.",
+    "size": "Eligibility review of the sealed primary family. No new sample was drawn.",
+    "gate": "No calibrated source supplied primary disagreements. All three candidate sources were checked.",
+    "headline": "Keep G90 closed.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      [
+        "orders",
+        "Withheld"
+      ]
+    ],
+    "prior": "Disagreements in failed controls do not sample primary disputes.",
+    "decision": "Preserve the source controls. This decision leaves other branches independent.",
+    "limit": "Dependency decision only. This row adds no observations or independent effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

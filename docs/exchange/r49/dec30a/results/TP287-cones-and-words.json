@@ -1,0 +1,131 @@
+{
+  "unit": "TP287-cones-and-words",
+  "pacificDate": "2026-12-31",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-w07",
+  "queuePin": "396fbd0b8e089b5ecbacff1f14ee7ed43c00f7dedd505ab0b88e816cc21acbdb",
+  "sourceReceiptPin": "be020f27fb18464006433fd0cbdd058d698d1741b219a56fcb0aeb7ce2dedb7a",
+  "seconds": 167.1510775089264,
+  "aggregate": {
+    "bank": {
+      "chain": "6e7cbffe3273a51a085d6fa5e1996f1704dd8379583d7ccafad30c8e051beb92",
+      "false": 0,
+      "operator": "8721e12ef0d6e11fcfcd93b4f0bb355a9456eed6476c0b11c26f7652488df2f3",
+      "passed": false,
+      "perBank": 200,
+      "recovered": 167,
+      "selection": {
+        "null": {
+          "angular-maximin/6": 3,
+          "archetypes/6": 2,
+          "archetypes/8": 1,
+          "diagonal-mixture/6": 12,
+          "diagonal-mixture/8": 1,
+          "euclidean/6": 9,
+          "euclidean/8": 2,
+          "geometric-median/6": 8,
+          "maximin/6": 2,
+          "nmf-simplex/10": 1,
+          "nmf-simplex/6": 31,
+          "nmf-simplex/8": 3,
+          "opponent-fan/6": 6,
+          "projection-pursuit/6": 1,
+          "sisal-split/10": 1,
+          "sisal-split/6": 70,
+          "sisal-split/8": 7,
+          "soft-kmeans/6": 12,
+          "spherical/6": 9,
+          "trimmed/6": 2,
+          "volume-greedy/6": 1,
+          "volume-greedy/8": 1,
+          "von-mises/6": 3,
+          "von-mises/8": 1,
+          "ward/6": 11
+        },
+        "plant": {
+          "affine-spa/8": 1,
+          "angular-maximin/10": 1,
+          "angular-maximin/12": 1,
+          "angular-maximin/8": 6,
+          "dense-cover/10": 4,
+          "dense-cover/12": 6,
+          "dense-cover/16": 6,
+          "dense-cover/8": 3,
+          "diagonal-mixture/16": 6,
+          "fuzzy/6": 2,
+          "geometric-median/8": 2,
+          "maximin/8": 3,
+          "nmf-simplex/12": 1,
+          "nmf-simplex/8": 2,
+          "soft-kmeans/8": 1,
+          "spherical/16": 8,
+          "spherical/8": 2,
+          "trimmed/8": 2,
+          "volume-greedy/10": 44,
+          "volume-greedy/12": 60,
+          "volume-greedy/16": 21,
+          "volume-greedy/8": 1,
+          "ward/16": 11,
+          "ward/8": 6
+        }
+      }
+    },
+    "binding": "c59656a3590fb8a74214d6be2c9b00f2ad87ed6598766398aa2dcd6c5d8dd784",
+    "control": "2ec29f63505ffa226e6758873899e10ddd9e47242a3d9179179351c072fbf6bb",
+    "distilled": false,
+    "eligibleTarget": null,
+    "empirical": false,
+    "liveQualified": false,
+    "parents": {
+      "TP287-bind": "be3f5a827c43446a7709dd9e985b9ffdb10b3b2540ee07884c79d2b649e621da",
+      "TP287-cal": "69a2d72c7607434c61ff537b2c29934c43a54686b50f02a1147d0a6cfca00563",
+      "TP287-ext-formants": "fa26d84dd639f211abf2e2c57d5d86e92a18837b2c9ce27b94922b912e73a20f",
+      "TP287-extract": "100d3bbdc025091e33a6f2a93525e7064a139f32a3544ca09c208813a1764b10",
+      "TP287-infoloss-audit": "5d913eae3c6909c7e1e9ab7913aed4765d6a5f7625a1e0505725a18d0a0f3176",
+      "TP287-supportgate-cal": "ef3abf00aee5353e35f8512cb06a898ae800f205c217832424c5e71f910c47cb",
+      "TP287-swap-cal": "ccea4e7e4925ab4e8574e5ac81c0f4f595769780ddabf50ef6de779eff527a13"
+    },
+    "partial": false,
+    "partnerEligible": true,
+    "phase": "support",
+    "protocol": "127da4f5b01c871593b37277b9eb847735bd3c1ead8ead52ea88712bafdb1f05",
+    "reason": "learned calibration failed",
+    "sources": {},
+    "sourceUnit": "TP287-cones-and-words"
+  },
+  "sheet": {
+    "question": "Do directions learned on speech bursts also describe unselected held speech?",
+    "prediction": "Require all three measures to beat both continuous references and an observed void above 0.35 bits.",
+    "source": "Compare [the complete search](../r49/dec30a/DISCOVERY.md) with 25 draws from each continuous reference. Only [unselected Seamless intervals](../r49/dec30a/TEMPORAL.md) can open text training.",
+    "size": "Both 200-world banks completed. No held speech entered the comparison.",
+    "gate": "The learned search called 0/200 smooth worlds discrete and recovered 167/200 planted worlds. Require at most 10 false calls and at least 185 recoveries. The earlier known-coordinate control cannot replace this test.",
+    "headline": "The learned search missed calibration. The shape of real speech remains unmeasured.",
+    "columns": [
+      "Control",
+      "Calls out of 200",
+      "Limit"
+    ],
+    "rows": [
+      [
+        "Smooth worlds",
+        0,
+        "At most 10"
+      ],
+      [
+        "Planted worlds",
+        167,
+        "At least 185"
+      ]
+    ],
+    "prior": "A search over 120 candidates can find peaks even in smooth variation. The inner selection and unselected outer comparison limit this effect.",
+    "decision": "Withhold the held speech comparison and both projection routes. Keep independent results.",
+    "limit": "Estimates condition on the training maps and reference draws. Directions lack assigned emotion names. No evidence here qualifies partner prediction, transfer or live display.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

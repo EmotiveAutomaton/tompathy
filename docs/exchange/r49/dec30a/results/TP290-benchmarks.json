@@ -1,0 +1,67 @@
+{
+  "unit": "TP290-benchmarks",
+  "pacificDate": "2026-12-30",
+  "baseCommit": "3136ce2902c62f161550822d2691237565b2233c",
+  "packetPin": "98d86961a47c8e09cbc1cbc00f4e3a37c27363941cf24325ffdca85f93d186b3",
+  "reviewPin": "15d27d627d89c96f5e8a2659894925e7ee432b7b7c11b459e2b38292da99bbc8",
+  "block": "dec30a-b01",
+  "queuePin": "70346fdf6d9f1bcd42ac4493a469b574ba6d7e45b0d58c003b9f568b1cd42478",
+  "sourceReceiptPin": "0b4ae17fc56df305b1a8339eafb55c84f661cfd2990c52c5812fa85b631eaca6",
+  "seconds": 0.004563570022583008,
+  "aggregate": {
+    "sourceUnit": "TP290-ext-scenario",
+    "status": "withheld",
+    "additionalCalls": 0,
+    "p": null,
+    "effect": null,
+    "reason": "Study 3 has four scenario groups against 50 required. No speech projection passed the learning gate.",
+    "evidence": {
+      "TP290-ext-scenario": "27f68ce7b5e64cc3d483b1876ff406c271993ba69a2631b7b2ca013d3e956591",
+      "TP290-bind": "a67d5fb14778b8b21ca718056a0845eb7124bd1c70f90cd456a386dc07efc393",
+      "TP287-cones-and-words": "b3b2446ce0fb3648f8473ad57eca8045566ee5497310b363a89ce6f29ef4c5e2"
+    },
+    "forecasts": false,
+    "eligibleDisputes": 0,
+    "projectionSafe": false,
+    "transferWin": null,
+    "diaries": false
+  },
+  "sheet": {
+    "question": "Can projected speech features enter the transfer benchmarks?",
+    "prediction": "Compare with Glass38 and matched-rank text on the same eligible groups.",
+    "source": "Verified TP290-ext-scenario receipt. The run date and duration refer to the parent check.",
+    "size": "Study 3 has 800 complete rows and 792 distinct normalized texts.",
+    "gate": "Study 3 has four scenario groups against 50 required. No speech projection passed the learning gate.",
+    "headline": "No speech-derived text features qualified for a matched comparison.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      [
+        "Scenario groups",
+        "4"
+      ],
+      [
+        "Smallest group",
+        "198"
+      ],
+      [
+        "Groups after bridging",
+        "1"
+      ],
+      [
+        "Speech projection",
+        "Unavailable"
+      ]
+    ],
+    "prior": "Distinct prompt strings can repeat the same scenario. Treating them as independent would overstate precision.",
+    "decision": "Leave all paired comparisons unavailable. Do not substitute dictionary features.",
+    "limit": "Dependency decision only. This row adds no observations or independent effect estimate.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r49/dec30a/REGISTRATION.md",
+      "docs/exchange/r49/dec30a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
