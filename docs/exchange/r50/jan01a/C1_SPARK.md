@@ -8,3 +8,7 @@
 - **Units.** The frozen Winning roster contains 6,369 opening–reply observations, not 6,369 independent contest pairs. Hold out whole threads. On AnnoMI retain only a strictly larger change than sustain vote count or the reverse, record all neutral or tied omissions from 4,651. S2 and S3 each contribute half the Cheng result. Keep each trust and return association descriptive. Retain the four omit-one-scenario summaries as TP296-ext-scenario.
 
 A missing or compromised input holds only its own comparison. Keep the complete composite pending until every required layout is accounted for.
+
+## January 1 · engineering record
+
+The first CPU process exited during import because the offline Spark environment lacks scikit-learn. No source projection, test evaluation or outcome load occurred. The exact native exit and CPU lock release were verified. Preserve the original plan and error. The first repair uses SciPy on the same installed environment. Construct the same lower-case word/bigram TF-IDF features with training document frequency at least two, a 12,000-term frequency ceiling, sublinear term counts, smoothed inverse frequency and row L2 normalization. Lexical ties use term order. Compute the nine leading singular directions by sparse SVD. Optimize binary log loss plus half the squared coefficient norm by L-BFGS, excluding the intercept from the penalty. Retain the original synthetic leakage and convergence checks before any outcome.

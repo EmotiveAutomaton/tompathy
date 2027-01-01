@@ -3,9 +3,11 @@ import itertools
 import re
 
 import numpy as np
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.decomposition import TruncatedSVD
-from sklearn.linear_model import LogisticRegression
+from collections import Counter
+from scipy.optimize import minimize
+from scipy.special import expit
+from scipy.sparse import csr_matrix
+from scipy.sparse.linalg import svds
 
 from r50_lock import seed
 
@@ -49,10 +51,22 @@ def scale(x, tr):
 def regress(x,y,tr,te,binary=False):
     z=scale(x,tr)
     if binary:
-        head=LogisticRegression(C=1.,max_iter=1000,solver="lbfgs",tol=1e-8).fit(z[tr],y[tr])
-        if max(head.n_iter_)==1000:
+        a=np.column_stack([np.ones(len(z)),z])
+        sample=a[tr]
+        truth=y[tr]
+        if set(truth)!={0,1}:
+            raise ValueError("single-label training set")
+        def loss(b):
+            linear=sample@b
+            penalty=b.copy()
+            penalty[0]=0.
+            value=(np.logaddexp(0.,linear)-truth*linear).sum()+.5*(penalty@penalty)
+            return value, sample.T@(expit(linear)-truth)+penalty
+        head=minimize(loss,np.zeros(a.shape[1]),jac=True,method="L-BFGS-B",
+                      options=dict(maxiter=1000,gtol=1e-8,ftol=1e-12))
+        if not head.success:
             raise ArithmeticError("logistic convergence")
-        return head.predict_proba(z[te])[:,1]
+        return expit(a[te]@head.x)
     a=z[tr]
     center=y[tr].mean()
     coeff=np.linalg.solve(a.T@a+np.eye(a.shape[1]),a.T@(y[tr]-center))
@@ -80,13 +94,36 @@ def joint_x(x,tr):
 
 
 def lexical(pairs,tr,width,label):
-    train=[a for (p,a),flag in zip(pairs,tr,strict=True) if flag]
-    tf=TfidfVectorizer(min_df=2,sublinear_tf=True,ngram_range=(1,2),max_features=12000)
-    q=tf.fit_transform(train)
-    if min(q.shape)<=width:
+    # Same lower-case word/bigram, minimum-df, TF, smooth IDF, row normalization and rank.
+    def terms(text):
+        words=re.findall(r"(?u)\b\w\w+\b",text.lower())
+        counts=Counter(words)
+        counts.update(a+" "+b for a,b in zip(words,words[1:]))
+        return counts
+    df=Counter()
+    tf=Counter()
+    for (_,answer),keep in zip(pairs,tr,strict=True):
+        if keep:
+            bag=terms(answer)
+            tf.update(bag)
+            df.update(bag.keys())
+    voc=sorted((w for w,n in df.items() if n>=2),key=lambda w:(-tf[w],w))[:12000]
+    index={w:i for i,w in enumerate(voc)}
+    idf=1+np.log((1+tr.sum())/(1+np.array([df[w] for w in voc])))
+    values,cols,offset=[],[],[0]
+    for _,answer in pairs:
+        entries=[(index[w],n) for w,n in terms(answer).items() if w in index]
+        if entries:
+            j,f=map(list,zip(*entries))
+            v=(1+np.log(f))*idf[j]
+            values.extend(v/np.linalg.norm(v))
+            cols.extend(j)
+        offset.append(len(cols))
+    a=csr_matrix((values,cols,offset),shape=(len(pairs),len(voc)))
+    if min(a[tr].shape)<=width:
         raise ValueError("insufficient lexical rank")
-    svd=TruncatedSVD(n_components=width,random_state=seed(label)%2**32).fit(q)
-    return svd.transform(tf.transform(a for p,a in pairs))
+    _,_,vt=svds(a[tr],k=width,which="LM",random_state=seed(label)%2**32)
+    return a@vt.T
 
 
 def fit(pairs,x,y,fold,label,check,*,returns=None,external=None):
