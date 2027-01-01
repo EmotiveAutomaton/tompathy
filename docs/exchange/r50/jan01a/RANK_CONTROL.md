@@ -1,0 +1,5 @@
+# TP292-cal · finite-reference audit
+
+Run before the Stage 1 seal, with synthetic data only. The original two calibration summaries use the second-largest of 39 generated reference scores. Exceeding that value allows the top two ranks among 40, a 5% upper tail. For the packet's empirical 97.5th percentile use the more conservative finite-sample cutoff, **the largest of 39**. Retain the original controls. Neither aggregate can establish the stricter recovery rate.
+
+Regenerate the identical random arrays and the frozen winning direction fit for each panel without reselecting candidates. Verify the original margins for both control banks to absolute tolerance 1e-12. Use the same 39 scores for each comparison. No extra random draws, new estimator choice or speech data. Retain all panels. For each K and each bank require at most 10/200 per smooth null, 18/400 combined and at least 185/200 planted recoveries under the stricter rule before opening the empirical comparison. Keep a missed threshold as a disposition. No tuning after this audit.

@@ -116,6 +116,9 @@ def run(block, units):
         assert units==["TP292-cal"]
         plan["search"]=lane.pin(public/"SEARCH_CONTROL.md")
         plan["prior"]=lane.pin(destination/"TP292-cal.json")
+        if (public/"SEARCH_CONTROL.json").exists():
+            plan["rank"]=lane.pin(public/"RANK_CONTROL.md")
+            plan["selection"]=lane.pin(public/"SEARCH_CONTROL.json")
         destination=out/"components"
         destination.mkdir()
     if "TP293-cal" in units:
@@ -174,7 +177,10 @@ def run(block, units):
             t = time.time()
             lane.write(out / "active.json", {"unit": name, "started": t})
             try:
-                if "search" in plan:
+                if "rank" in plan:
+                    from r50_rank import replay
+                    result=replay(root,check,plan)
+                elif "search" in plan:
                     from r50_discovery import calibrate
                     result=calibrate(root,check)
                 else:

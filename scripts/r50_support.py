@@ -12,7 +12,7 @@ from r50_lock import seed
 import word_table_lane as lane
 
 
-def control(i,k,kind):
+def control(i,k,kind,*,assess=qualify):
     rng=np.random.default_rng(seed(f"TP292:coords:{i}:{k}:{kind}"))
     n=1728
     if kind=="chord":
@@ -34,7 +34,7 @@ def control(i,k,kind):
         factors=rng.normal(size=(n,r))*rng.uniform(.65,1.65,r)
         p=(factors@axes.T+rng.normal(0,.43,(n,k-1)))@h
     x=softmax(p,axis=1)
-    hit,gaps=qualify(x[:1152],x[1152:],rng)
+    hit,gaps=assess(x[:1152],x[1152:],rng)
     return dict(hit=hit,gaps=gaps.tolist())
 
 

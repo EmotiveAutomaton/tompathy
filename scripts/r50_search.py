@@ -121,7 +121,7 @@ def directional(x,k,space):
     return prob.T@x
 
 
-def search(train,part,burst,tune,rng,check):
+def search(train,part,burst,tune,rng,check,*,retain=None):
     mu=train.mean(0)
     scale=np.maximum(train.std(0),1e-8)
     z=(train-mu)/scale
@@ -136,6 +136,8 @@ def search(train,part,burst,tune,rng,check):
     for k in SIZES:
         check()
         for name in METHODS:
+            if retain is not None and (k,name) not in retain:
+                continue
             if name=="dtm-persistence":
                 grid.append([k,name,persistence(unit(x),k)])
                 continue
@@ -166,5 +168,5 @@ def search(train,part,burst,tune,rng,check):
             grid.append([k,name,skill])
             if winner is None or skill>winner[0]:
                 winner=skill,name,rays
-    assert len(grid)==90
+    assert len(grid)==(90 if retain is None else len(retain))
     return winner,mu,scale,grid

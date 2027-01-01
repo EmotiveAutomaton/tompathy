@@ -1,0 +1,64 @@
+{
+  "unit": "TP292-cal",
+  "block": "jan01a-w07",
+  "plan": "5de3c93dd12e2fdaad47e6c544f636e219f646aba63b1bb5020bacf1aa1d2bfc",
+  "sourceReceiptPin": "d15f5df4af7ff36a57c1cedecfbc3c89d89bf15c6203a0439ab200dc3f624f54",
+  "design": "150b6b24eca3c63b2e26024a7bac65d3988bc9bf7fb653da1c9485a08537156b",
+  "seconds": 625.8045501708984,
+  "result": {
+    "chain": "181694c893afe7387429e29515fd71c7633c4f89f6c68461730bb344c98697a8",
+    "counts": {
+      "10": {
+        "chord": 190,
+        "full": 0,
+        "selectedK": {
+          "10": 190,
+          "11": 7,
+          "12": 2,
+          "16": 1
+        },
+        "smooth4": 0
+      },
+      "13": {
+        "chord": 193,
+        "full": 0,
+        "selectedK": {
+          "13": 193,
+          "14": 6,
+          "16": 1
+        },
+        "smooth4": 0
+      }
+    },
+    "discovery": true,
+    "operator": "8ed3cb259aedad4c11ce22a712a4cea1584ef29c5364e83b6219c08ee53b9b3b",
+    "original": {
+      "chain": "3750cc05bffd4d738b7eaca340ba58837f315fbcf2af6c3c6cb021e811f7b443",
+      "counts": {
+        "10": {
+          "chord": 200,
+          "full": 0,
+          "smooth4": 0
+        },
+        "13": {
+          "chord": 200,
+          "full": 0,
+          "smooth4": 0
+        }
+      },
+      "discovery": false,
+      "passed": true,
+      "perCell": 200
+    },
+    "passed": true,
+    "selected": {
+      "affine-spa": 1,
+      "l1": 580,
+      "permutation-contrast": 82,
+      "sisal": 88,
+      "vmf": 443,
+      "xray": 6
+    },
+    "source": "6f2e319a2c46d18f6e9e50674c249a759a541f24a14119294cba8388b78eb592"
+  }
+}

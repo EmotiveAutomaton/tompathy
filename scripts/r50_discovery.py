@@ -12,7 +12,7 @@ from r50_search import search
 import word_table_lane as lane
 
 
-def world(i,k,kind,check):
+def world(i,k,kind,check,*,retain=None,assess=qualify):
     rng=np.random.default_rng(seed(f"R50-discovery:{i}:{k}:{kind}"))
     rotation=np.linalg.qr(rng.normal(size=(20,20)))[0]
     graph=np.column_stack(np.triu_indices(k,1))
@@ -48,13 +48,13 @@ def world(i,k,kind,check):
     tune,_=speakers(8)
     test,_=speakers(12)
     burst=np.linalg.norm(train,axis=1)+rng.normal(0,.25,len(train))
-    best,mu,sd,grid=search(train,part,burst,tune,rng,check)
+    best,mu,sd,grid=search(train,part,burst,tune,rng,check,retain=retain)
     if best is None:
         return dict(grid=grid,hit=False,selected=0,operator="none")
     skill,operator,rays=best
     def transform(x):
         return softmax(((x-mu)/sd)@rays.T,axis=1)
-    hit,gaps=qualify(transform(train),transform(test),rng)
+    hit,gaps=assess(transform(train),transform(test),rng)
     return dict(grid=grid,skill=skill,hit=hit,selected=len(rays),operator=operator,gaps=gaps.tolist())
 
 
