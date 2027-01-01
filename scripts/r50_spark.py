@@ -15,6 +15,8 @@ QUEUES = {
                       "TP295-cal-A91","TP295-cal-A92","TP295-cal-B"]),
     "bind": ("cpu", ["TP294-bind","TP295-bind","TP296-bind-B","TP295-cal-C",
                      "TP295-ext-clickers","TP294-cal-verifier"]),
+    "rebind": ("cpu", ["TP295-bind","TP296-bind-B","TP295-cal-C",
+                       "TP295-ext-clickers","TP294-cal-verifier"]),
     "layouts": ("cpu", ["TP296-cal-B"]),
 }
 

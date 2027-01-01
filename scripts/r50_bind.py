@@ -76,8 +76,17 @@ def pressure(root,plan,inputs,controls):
     def clusters(name):
         # Project only opaque group IDs. Other values, including earlier responses, stay encoded.
         raw=(old/(name+"-references.json")).read_bytes()
-        return {uid.decode():int(group) for uid,group in
-                re.findall(rb'"([a-f0-9]{12,64})"\s*:\s*\{[^{}]*?"cluster"\s*:\s*(-?\d+)',raw)}
+        # A prompt can contain braces. Delimit JSON object keys, never scan for
+        # unescaped braces in a string or deserialize a prior answer.
+        keys=list(re.finditer(rb'(?<!\\)"([a-f0-9]{64})"\s*:\s*\{',raw))
+        groups={}
+        for i,m in enumerate(keys):
+            end=keys[i+1].start() if i+1<len(keys) else len(raw)
+            values=re.findall(rb'(?<!\\)"cluster"\s*:\s*(-?\d+)',raw[m.end():end])
+            assert len(values)==1
+            groups[m[1].decode()]=int(values[0])
+        assert set(groups)=={q["id"] for q in inputs[name]}
+        return groups
     rows=[]
     for name,a,b,tag in [("Q109",0,4,"S2"),("Q111",0,156,"S3"),
                           ("Q111",180,260,"CARE"),("Q109",440,540,"PRISM")]:
