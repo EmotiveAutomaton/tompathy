@@ -53,6 +53,9 @@ def partner_parent(root, reg):
 
 
 def compute(root, out, component, check, name):
+    if component=="dual_maps":
+        from r50_dual_maps import run
+        return run(root,out,check)
     if component=="dual_input":
         from r50_dual_input import run
         return run(root,out,check)
@@ -89,7 +92,14 @@ def run(block, units):
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="dual_input":
+    if request["component"]=="dual_maps":
+        assert units==["TP293-dual"]
+        assert request["audit"]==lane.pin(root/"jan01a-w14-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w14-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/DUAL_CLOCK.md"))
+        assert request["method"]==lane.read(root/"jan01a-w14-request.json")["method"]
+        partner_parent(root, reg)
+    elif request["component"]=="dual_input":
         assert units==["TP293-dual"]
         assert request["audit"]==lane.pin(root/"jan01a-w13-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w13-verified.json")
