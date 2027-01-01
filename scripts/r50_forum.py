@@ -120,10 +120,41 @@ def panel(root, out, name, head, check):
     assert set(y) == {0, 1} and (y[::2] + y[1::2] == 1).all()
     groups, fold = folds(keys, label)
     old = root.parents[1] / "r46/dec26a"
-    glass, _, pin = cache(old, name, rows)
+    glass, _, pin = cache(old, "private-forum" if name == "cmv" else name, rows)
     x = geometry(rows, glass)
-    pred = fit(rows, x, y, fold, label, check, external=apply(head, approval_x(x)))
-    result, draws = summary(pred, groups, label, check)
+    if name == "wiki":
+        receipt = root / "jan01a-w19-verified.json"
+        assert (
+            lane.pin(receipt)
+            == "b357c549a659b8a0c757419eee16f6dad8b1aecb6fda1a7b1e8c0751e0163324"
+        )
+        previous = lane.read(receipt)
+        assert previous["nativeExited"] and not previous["ok"]
+        assert previous["plan"]["scripts"]["r50_c1.py"] == lane.pin(
+            Path(__file__).with_name("r50_c1.py")
+        )
+        source = root / "jan01a-w19/awry-wiki.npz"
+        assert (
+            lane.pin(source)
+            == "2a40c1945653d3f4b74bbedd8705018eab8c7ba50587d670be69f9c32467dd0b"
+        )
+        with np.load(source, allow_pickle=False) as z:
+            for k, arr in (("fold", fold), ("y", y), ("groups", groups)):
+                assert np.array_equal(z[k], arr)
+            pred = {k: z[k] for k in ("y", "pred", "proxy", "fold", "loss", "scale")}
+            assert np.isfinite(pred["pred"]).all() and pred["pred"].shape == (3428, 4)
+            np.testing.assert_allclose(
+                pred["proxy"], apply(head, approval_x(x)), rtol=0, atol=1e-12
+            )
+            result, draws = summary(pred, groups, label, check)
+            assert np.array_equal(draws, z["draws"])
+        result["pin"] = lane.pin(source)
+        result["block"] = "jan01a-w19"
+    else:
+        pred = fit(rows, x, y, fold, label, check, external=apply(head, approval_x(x)))
+        result, draws = summary(pred, groups, label, check)
+        result["pin"] = save(out, label, pred, groups, draws)
+        result["block"] = out.name
     margin = (pred["pred"][::2] - pred["pred"][1::2]) * (y[::2] * 2 - 1)[:, None]
     result.update(
         pairs=len(margin),
@@ -132,7 +163,6 @@ def panel(root, out, name, head, check):
         features=pin,
         concordance=(0.5 + 0.5 * np.sign(margin)).mean(0).tolist(),
     )
-    result["pin"] = save(out, label, pred, groups, draws)
     return result
 
 
