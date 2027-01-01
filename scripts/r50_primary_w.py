@@ -53,6 +53,9 @@ def partner_parent(root, reg):
 
 
 def compute(root, out, component, check, name):
+    if component=="local_rooms":
+        from r50_local_rooms import run
+        return run(root,out,name,check)
     if component=="forum":
         from r50_forum import run
         return run(root,out,check)
@@ -99,12 +102,22 @@ def run(block, units):
     lock.check(root, block, [w])
     reg=lane.read(root/"STAGE1")
     assert reg["phase"]=="stage1" and reg["end"] is None
-    assert set(units)<=set(reg["allowed"]) and units in (["TP296-awry"], ["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-test","TP296-C2"], ["TP293-live"], ["TP293-dual"], ["TP293-dual", "TP293-distill"])
+    assert set(units)<=set(reg["allowed"]) and units in (["TP296-multipico","TP295-rooms","TP296-rooms"], ["TP296-awry"], ["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-test","TP296-C2"], ["TP293-live"], ["TP293-dual"], ["TP293-dual", "TP293-distill"])
     assert lane.pin(root/"qualification.json")==lane.read(root/"continuation.json")["qualification"]
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="forum":
+    if request["component"]=="local_rooms":
+        assert units==["TP296-multipico","TP295-rooms","TP296-rooms"]
+        assert request["audit"]==lane.pin(root/"jan01a-w20-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w20-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/ROOM_WORKSTATION.md"))
+        assert request["vote"]==lane.pin(root/"jan01a-b02-verified.json")
+        for parent in ("TP296-bind-W","TP296-cal-W"):
+            assert lane.pin(root/"results"/(parent+".json"))==reg["parents"][parent]
+        cells=lane.read(root/"results/TP296-cal-W.json")["result"]["cells"]
+        assert all(cells[k]["passed"] for k in ("multipico","habermas"))
+    elif request["component"]=="forum":
         assert units==["TP296-awry"]
         assert request["audit"]==lane.pin(root/"jan01a-w18-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w18-verified.json")
@@ -256,7 +269,7 @@ def run(block, units):
         assert lane.pin(hold) == plan["reservation"]
         guard()
 
-    large_units = ("TP296-awry", "TP292-search", "TP292-test", "TP293-distill", "TP293-dual", "TP293-live", *DIAGNOSTICS)
+    large_units = ("TP295-rooms", "TP296-awry", "TP292-search", "TP292-test", "TP293-distill", "TP293-dual", "TP293-live", *DIAGNOSTICS)
     with lease(
         sl,
         out,
