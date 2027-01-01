@@ -36,7 +36,26 @@ def check_gear(control, hold_pin):
 DIAGNOSTICS = ["TP292-ext-count","TP292-channels","TP292-tonic"]
 
 
+def partner_parent(root, reg):
+    for item in ("TP293-bind","TP293-cal-stream"):
+        assert lane.pin(root/"results"/(item+".json"))==reg["parents"][item]
+    prior = root/"results/TP293-cal.json"
+    item = "TP293-cal"
+    v = lane.read(root/"jan01a-w05-verified.json")
+    row, pin = v["results"][item]
+    assert v["ok"] and v["nativeExited"]
+    saved = root/"jan01a-w05/components/TP293-cal.json"
+    assert pin==reg["parents"][item]==lane.pin(saved) and row==lane.read(saved)
+    a = row["result"]
+    assert a["priorPin"]==lane.pin(prior) and a["original"]==lane.read(prior)["result"]
+    assert a["passed"] and a["panels"]==200 and a["false"]<=8 and a["recovered"]>=188 and a["leakage"]<.15
+    assert lane.pin(Path("docs/exchange/r50/jan01a/TP293_ESTIMAND.md"))=="082df0e5df95e08b4d6ea9811cc4b859b27896129a3f5bfb7a88668dd8673634"
+
+
 def compute(root, out, component, check, name):
+    if component=="dual_input":
+        from r50_dual_input import run
+        return run(root,out,check)
     if component=="diagnostics":
         from r50_diagnostics import run
         return run(root,out,name,check)
@@ -65,12 +84,18 @@ def run(block, units):
     lock.check(root, block, [w])
     reg=lane.read(root/"STAGE1")
     assert reg["phase"]=="stage1" and reg["end"] is None
-    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"], DIAGNOSTICS)
+    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-dual"])
     assert lane.pin(root/"qualification.json")==lane.read(root/"continuation.json")["qualification"]
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="diagnostics":
+    if request["component"]=="dual_input":
+        assert units==["TP293-dual"]
+        assert request["audit"]==lane.pin(root/"jan01a-w13-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w13-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/DUAL_CLOCK.md"))
+        partner_parent(root, reg)
+    elif request["component"]=="diagnostics":
         assert units==DIAGNOSTICS
         assert request["audit"]==lane.pin(root/"jan01a-w12-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w12-verified.json")
@@ -176,7 +201,7 @@ def run(block, units):
         assert lane.pin(hold) == plan["reservation"]
         guard()
 
-    large_units = ("TP292-search", "TP292-test", "TP293-distill", *DIAGNOSTICS)
+    large_units = ("TP292-search", "TP292-test", "TP293-distill", "TP293-dual", *DIAGNOSTICS)
     with lease(
         sl,
         out,
