@@ -11,7 +11,6 @@ import r50_primary_lock as lock
 import word_table_lane as lane
 from tompathy_engine.eval.back_half.resources import benchmark_priority, guard
 
-
 RESERVATION = "fd8e24d6c6d7c93e7748bd8c19f43a2b1434bd699a16c8a4ff68cbb5d5a3170e"
 
 
@@ -34,7 +33,13 @@ def check_gear(control, hold_pin):
         raise ValueError("workstation GPU reservation missing or changed")
 
 
-def compute(root, out, component, check):
+DIAGNOSTICS = ["TP292-ext-count","TP292-channels","TP292-tonic"]
+
+
+def compute(root, out, component, check, name):
+    if component=="diagnostics":
+        from r50_diagnostics import run
+        return run(root,out,name,check)
     if component=="quarters":
         from r50_quarters import run
     elif component=="sensitivity":
@@ -60,12 +65,17 @@ def run(block, units):
     lock.check(root, block, [w])
     reg=lane.read(root/"STAGE1")
     assert reg["phase"]=="stage1" and reg["end"] is None
-    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"])
+    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"], DIAGNOSTICS)
     assert lane.pin(root/"qualification.json")==lane.read(root/"continuation.json")["qualification"]
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="sensitivity":
+    if request["component"]=="diagnostics":
+        assert units==DIAGNOSTICS
+        assert request["audit"]==lane.pin(root/"jan01a-w12-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w12-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/SPEECH_DIAGNOSTICS.md"))
+    elif request["component"]=="sensitivity":
         assert units==["TP292-test"]
         assert request["audit"]==lane.pin(root/"jan01a-w11-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w11-verified.json")
@@ -166,7 +176,7 @@ def run(block, units):
         assert lane.pin(hold) == plan["reservation"]
         guard()
 
-    large_units = ("TP292-search", "TP292-test", "TP293-distill")
+    large_units = ("TP292-search", "TP292-test", "TP293-distill", *DIAGNOSTICS)
     with lease(
         sl,
         out,
@@ -180,7 +190,7 @@ def run(block, units):
             t = time.time()
             lane.write(out / "active.json", {"unit": name, "started": t})
             try:
-                result=compute(root,out,plan["component"],check)
+                result=compute(root,out,plan["component"],check,name)
             except Exception as exc:
                 lane.write(
                     out / "failed.json", {"unit": name, "error": type(exc).__name__}
