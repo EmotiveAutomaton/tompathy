@@ -37,6 +37,8 @@ def check_gear(control, hold_pin):
 def compute(root, out, component, check):
     if component=="quarters":
         from r50_quarters import run
+    elif component=="sensitivity":
+        from r50_sensitivity import run
     elif component=="support":
         from r50_outer import run
     elif component=="search":
@@ -63,7 +65,13 @@ def run(block, units):
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="support":
+    if request["component"]=="sensitivity":
+        assert units==["TP292-test"]
+        assert request["audit"]==lane.pin(root/"jan01a-w11-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w11-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/SPEECH_CLUSTER_CHECK.md"))
+        assert request["operators"]["r50_outer.py"]==lane.read(root/"jan01a-w11/plan.json")["scripts"]["r50_outer.py"]
+    elif request["component"]=="support":
         assert units==["TP292-test"] and request["audit"]==lane.pin(root/"jan01a-w10-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w10-verified.json")
         assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/SPEECH_SELECTION.md"))
