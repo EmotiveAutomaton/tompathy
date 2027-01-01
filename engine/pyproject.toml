@@ -28,7 +28,7 @@ bayes = ["numpyro>=0.16,<1", "jax[cpu]>=0.4,<1"]
 tompathy-engine = "tompathy_engine.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["tompathy_engine*"]
+include = ["tompathy_engine*", "cones", "tompathy", "undertoms"]
 
 [tool.setuptools.package-data]
 tompathy_engine = ["transcribe/questions.yaml", "preview/receipts/*.json"]
