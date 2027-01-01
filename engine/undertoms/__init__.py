@@ -27,10 +27,11 @@ def project(current, previous):
     return signal, delta, activation(cues + delta, 10)
 
 
-def frame(raw, recent):
+def frame(raw, recent, trajectory=None):
     """Read the current quarter-second and at most three completed frames."""
     previous = recent[-1][0] if recent else None
-    signal, delta, p = project(raw, previous)
+    projector = project if trajectory is None else trajectory.project
+    signal, delta, p = projector(raw, previous)
     current = (signal, p)
     window = np.array([q for _, q in (*recent, current)])
     rest = float(window[:-1, 0].mean()) if recent else None
@@ -45,19 +46,27 @@ def frame(raw, recent):
         seekingRest=rest, seekingDrop=None if rest is None else float(max(0, rest - p[0])),
         upstream=prompt,
     )
+    if trajectory is not None:
+        reading.update(
+            kind="experimental continuous speech trajectory",
+            channelOrder=[f"direction-{j+1}" for j in range(10)],
+            seekingRest=None,
+            seekingDrop=None,
+        )
     return current, reading
 
 
 class Stream(CueStream):
-    def __init__(self):
+    def __init__(self, trajectory=None):
         super().__init__()
+        self.trajectory = trajectory
         self.recent = deque(maxlen=3)
 
     def step(self, x, rate, words):
         event = super().step(x, rate, words)
         prefix, data = event.split(b"data: ", 1)
         raw = json.loads(data)
-        state, raw["undertoms"] = frame(raw, self.recent)
+        state, raw["undertoms"] = frame(raw, self.recent, self.trajectory)
         self.recent.append(state)
         return prefix + b"data: " + json.dumps(
             raw, separators=(",", ":"), sort_keys=True, allow_nan=False

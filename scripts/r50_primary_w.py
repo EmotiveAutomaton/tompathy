@@ -53,6 +53,9 @@ def partner_parent(root, reg):
 
 
 def compute(root, out, component, check, name):
+    if component=="live_transfer":
+        from r50_live_transfer import run
+        return run(root,out,check)
     if component=="dual_score":
         from r50_dual_score import run
         return run(root,out,name,check)
@@ -90,12 +93,21 @@ def run(block, units):
     lock.check(root, block, [w])
     reg=lane.read(root/"STAGE1")
     assert reg["phase"]=="stage1" and reg["end"] is None
-    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-dual"], ["TP293-dual", "TP293-distill"])
+    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-live"], ["TP293-dual"], ["TP293-dual", "TP293-distill"])
     assert lane.pin(root/"qualification.json")==lane.read(root/"continuation.json")["qualification"]
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="dual_score":
+    if request["component"]=="live_transfer":
+        assert units==["TP293-live"]
+        assert request["audit"]==lane.pin(root/"jan01a-w15-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w15-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/STREAM_TRANSFER.md"))
+        assert lane.read(root/"jan01a-w15-audit.json")["qualified"]
+        assert lane.read(root/"results/TP293-cal-stream.json")["result"]["passed"]
+        assert all(lane.pin(Path("engine")/key)==h for key,h in request["engine"].items())
+        partner_parent(root, reg)
+    elif request["component"]=="dual_score":
         assert units==["TP293-dual", "TP293-distill"]
         assert request["audit"]==lane.pin(root/"jan01a-w15-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w15-verified.json")
@@ -222,7 +234,7 @@ def run(block, units):
         assert lane.pin(hold) == plan["reservation"]
         guard()
 
-    large_units = ("TP292-search", "TP292-test", "TP293-distill", "TP293-dual", *DIAGNOSTICS)
+    large_units = ("TP292-search", "TP292-test", "TP293-distill", "TP293-dual", "TP293-live", *DIAGNOSTICS)
     with lease(
         sl,
         out,

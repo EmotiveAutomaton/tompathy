@@ -96,7 +96,7 @@ def install(app):
         for key, (_, stamp) in list(states.items()):
             if now - stamp > 60:
                 del states[key]
-        stream = Stream()
+        stream = Stream(trajectory=getattr(app.state, "undertoms_trajectory", None))
         if sid is not None:
             if (
                 sid in busy
