@@ -1,10 +1,18 @@
-**January 1 · 14:46 Pacific.** Workstation CPU on partner timing and text alignment. Spark CPU dry since 14:15 after the room comparisons. Spark GPU generating Q112. Workstation GPU reserved.
+**January 1 · 15:21 Pacific.** Workstation CPU between studies since 15:18 after the forum forecasts. Spark CPU dry since 15:14 after deriving the approval coefficients. Spark GPU drafting Q112. Workstation GPU reserved.
 
 # Round 50 · first empirical results
 
-**30 of 53 units filed (56.6%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
+**36 of 53 units filed (67.9%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
 
-The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The five-position adjustment awaits the other four. No fitted live projection or adapter has qualified.
+The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The second primary missed on partner timing and text transfer. The five-position adjustment awaits three more comparisons. No fitted live projection or adapter has qualified.
+
+## What does the voice add?
+
+[Partner timing](r48/R50-TP293-dual.md) saw 949 responses within one second among 4,982 eligible turns. Adding voice to words reduced prediction accuracy at both sizes. Relative to words alone, the changes in log score were −.009836 and −.006962. Neither the words nor the matched-stranger comparisons showed a reliable improvement. The [combined test](r48/R50-TP293-test.md) missed with raw p .974513.
+
+[Text transfer](r48/R50-TP293-distill.md) beat the existing Glass38 comparison, but neither projection beat the training mean on KL loss. With 13 directions, matched KL p was .014925 against .005. [C2](r48/R50-TP296-C2.md) remains withheld. Neither projection was exported.
+
+[Streaming](r48/R50-TP293-live.md) met the speed target on 1,000 synthetic audio requests. UnderToMs and HUD took 3.83 and 3.88 ms at the 95th percentile, with no drops. The causal model lost to the training mean on both fidelity measures. No live display was enabled.
 
 ## Does including both parties improve predictions?
 
@@ -16,6 +24,8 @@ The first results give no clear gain. A positive number means the joint model re
 | [Willingness to repair, Cheng Study 3](r48/R50-TP296-cheng.md) | 800 study rows, 4 scenarios | +0.008293 | −0.004900 to +0.021007 |
 | [Winning Arguments](r48/R50-TP296-winning.md) | 6,369 replies in 1,418 threads | +0.000255 | −0.001799 to +0.002288 |
 | [AnnoMI](r48/R50-TP296-annomi.md) | 1,769 transitions in 122 sessions | +0.008075 | −0.002993 to +0.019003 |
+| [Wikipedia attacks](r48/R50-TP296-awry.md) | 1,714 pairs on 1,517 pages | +0.002636 | −0.001071 to +0.006084 |
+| [ChangeMyView removals](r48/R50-TP296-awry.md) | 2,568 linked pairs | −0.000257 | −0.002281 to +0.001713 |
 
 Study 2 lost to surface cues, predicted approval and the lexical control. The loss against approval appeared in [all four scenarios](r48/R50-TP296-ext-scenario.md). Study 3 favored the joint predictor in three. Both directions survived omission of any single scenario. Participant resampling conditions on those four scenarios. The same 2,000-draw design resamples whole threads and sessions for the other endpoints. The seven-benchmark combination awaits workstation results. The independent audit verified saved forecasts, losses, intervals and binary concordances. The [Spark repair](r50/jan01a/C1_SPARK.md) preceded any outcome access. The verification environment used average ranks for tied scores.
 
@@ -34,7 +44,7 @@ Study 2 lost to surface cues, predicted approval and the lexical control. The lo
 
 [Matching](r48/R50-TP292-ext-count.md) retained common observations in all 55 splits. Better density prediction did not translate into reliable [elicitation recognition](r48/R50-TP292-channels.md). Surprise intervals included zero in both collections. The larger model did worse on VIVAE pain and pleasure. The held table contains no separate relief label. [A resting offset](r48/R50-TP292-tonic.md) did not clearly beat zero. No independent SEEKING reference or paired rest labels were available.
 
-[Partner prediction](r50/jan01a/DUAL_CLOCK.md) therefore uses continuous trajectories. Rebuild maps for the exact 27-group split to prevent reuse of a test speaker in training. The closed-window clock retains 4,982 eligible partner turns from 26 groups. This delayed forecast cannot qualify the live path.
+[Partner prediction](r50/jan01a/DUAL_CLOCK.md) used continuous trajectories. The maps were rebuilt on the exact 27-group split. The largest carrier leakage measure was .08475 against .15. The closed-window clock retains 4,982 eligible partner turns from 26 groups. This delayed forecast cannot qualify the live path.
 
 ## Qualification record
 
@@ -45,6 +55,10 @@ Study 2 lost to surface cues, predicted approval and the lexical control. The lo
 - [35B](r48/R50-TP295-cal-A91.md) and [122B](r48/R50-TP295-cal-A92.md) each separated 40/40 good histories from their rivals. Only 7 versus 40 good histories respectively earned all five checks. Retain both scales. [Clarification](r48/R50-TP295-cal-B.md) recovered only 14 of 40 complete concept sets against 34 required. All calls parsed. No retry or release of Q114.
 - The minority control found all planted groups and issued no false calls in the 1,000-panel bank. [The magnitude check](r48/R50-TP295-ext-clickers.md) removed the simulated random responders before the zero-slope comparison. This bank alone cannot establish the added value of the final comparison.
 
+The [forum continuation](r50/jan01a/REPAIR_FORUM.md) restored the Wikipedia forecast file after a cache lookup failed before the ChangeMyView fit. Both panels passed independent checks. The [approval head](r50/jan01a/C1_APPROVAL.md) uses only aggregate coefficients from open training data. All individual records stayed on their source hosts.
+
+The negotiation release has 1,005 accepted deals and 25 walkaways with complete paired outcomes. No rule for selecting the listed 840 was found. The 389 annotated deals match the separate allocation test exactly.
+
 ## Timing and next work
 
-At 14:30 Spark had completed 272 of 13,600 drafts in whole prompts with 278 individual draft files saved. Allow roughly 36–52 hours for drafting at the observed rates. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep the single checkpoint near the next workstation handoff. Preserve the original failures and apply each reserve trigger separately.
+At 14:56 Spark had completed 493 of 13,600 drafts in whole prompts with 500 individual draft files saved. Allow roughly 31–45 hours for drafting at the observed rates. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep the single checkpoint near the next workstation handoff. Preserve the original failures and apply each reserve trigger separately.

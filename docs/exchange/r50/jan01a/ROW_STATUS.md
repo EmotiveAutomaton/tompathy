@@ -1,6 +1,6 @@
 # Round 50 · January 1, 2027
 
-**30/53 filed (56.6%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [Five Holm positions](HOLM.json) remain fixed. TP292 has a raw p of 1. Four comparisons and the family adjustment remain open. Allow roughly one to two weeks, subject to GPU and judge rates.
+**36/53 filed (67.9%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [Five Holm positions](HOLM.json) remain fixed. TP292 has a raw p of 1. TP293 missed with raw p .974513. Three comparisons and the family adjustment remain open. Allow roughly one to two weeks, subject to GPU and judge rates.
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
@@ -15,10 +15,10 @@
 | [TP293-bind](../../r48/R50-TP293-bind.md) | Filed | Verified aggregate |
 | [TP293-cal](../../r48/R50-TP293-cal.md) | Filed | Verified aggregate |
 | [TP293-cal-stream](../../r48/R50-TP293-cal-stream.md) | Filed | Verified aggregate |
-| TP293-dual | In progress | [Continuous alternative](DUAL_CLOCK.md). Bind the 4,982 safe prefixes and the full 12,444 transcript rows separately. |
-| TP293-distill | Pending | Continuous trajectories conditional on carrier checks |
-| TP293-live | Pending | Qualified speech inputs and separate causal checks |
-| TP293-test | Pending | Qualified speech inputs and separate causal checks |
+| [TP293-dual](../../r48/R50-TP293-dual.md) | Filed | The joint forecast lost to words at both sizes. |
+| [TP293-distill](../../r48/R50-TP293-distill.md) | Filed | Thirteen-direction KL missed the matched test. Neither size beat training-mean KL. |
+| [TP293-live](../../r48/R50-TP293-live.md) | Filed | 3.83 and 3.88 ms p95. Acoustic fidelity lost to the mean. No activation. |
+| [TP293-test](../../r48/R50-TP293-test.md) | Filed | Missed. Raw p .974513. No speech projection. |
 | [TP294-bind](../../r48/R50-TP294-bind.md) | Filed | Verified aggregate |
 | [TP294-cal-writer](../../r48/R50-TP294-cal-writer.md) | Filed | Verified aggregate |
 | [TP294-cal-verifier](../../r48/R50-TP294-cal-verifier.md) | Filed | Verified aggregate |
@@ -45,11 +45,11 @@
 | [TP296-cheng](../../r48/R50-TP296-cheng.md) | Filed | Study 2 worse against all three rivals. No clear gain in Study 3. |
 | [TP296-winning](../../r48/R50-TP296-winning.md) | Filed | No clear improvement across 1,418 threads. |
 | [TP296-annomi](../../r48/R50-TP296-annomi.md) | Filed | No clear improvement across 122 sessions. |
-| TP296-awry | Eligible on W | C1 is independent of speech. Retain separate benchmark controls. |
-| TP296-casino | Eligible on W | C1 is independent of speech. Retain separate benchmark controls. |
+| [TP296-awry](../../r48/R50-TP296-awry.md) | Filed | Both intervals versus approval include zero. Preserve the original Wikipedia fit. |
+| TP296-casino | Partially eligible | 389 annotated deals confirmed. The release contains 1,005 accepted deals. No selector for the stated 840 identified. |
 | TP296-multipico | Eligible on W | C1 is independent of speech. Retain separate benchmark controls. |
 | TP296-rooms | Partial | [No shared PRISM votes](ROOM_SUPPORT.md). Habermas on W remains eligible. |
-| TP296-C2 | Pending | Qualified TP293 export |
+| [TP296-C2](../../r48/R50-TP296-C2.md) | Filed | Withheld after TP293. No fit, comparison or transfer. |
 | TP296-test | Pending | C1 is independent of speech. Retain separate benchmark controls. |
 | [TP296-ext-scenario](../../r48/R50-TP296-ext-scenario.md) | Filed | Direction retained when omitting any one scenario. |
 | TP297-limb-G1 | Pending | Eligible primary disposition and branch checks |

@@ -1,0 +1,221 @@
+{
+  "unit": "TP293-live",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "6fd8cac1b949f91e983fd72e816a0b17145dba63",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "5369d89f618e5e2335a8e0680240f10b727a435e0503f2869bb6d5c94845bcb7",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w17",
+  "queuePin": "bb71b5be2996183a4e628f22b0fa8d924c38bbd7ea9fb923b8d85493177b3f00",
+  "sourceReceiptPin": "f0f2192820039a392fb55658cf39b83a187bce9c7cd3e3dadb6a5a1b44bf7d81",
+  "seconds": 65.04877758026123,
+  "aggregate": {
+    "clock": "16 kHz CPU, synthetic PCM, fitted fold zero, local ASGI, no network or device capture",
+    "named": false,
+    "service": false,
+    "student": {
+      "data": "2f525d49c89eaeb3eaa2adc55598aff67d13385d7d828a0ea6d590c40d224da8",
+      "heads": [
+        "5abcf37de1efb1a3199b870a787903fa48602c0e8978dc9d288c2c3d56434be0",
+        "2e29ce3e61332128d770a8e9fb5a40b4cc4e9b8fb7608b19f9e5e71b805a1d28",
+        "a7951d3b0ff0cd230cedadb49c1c0d5ea0ecb77373a731d720e7e3f6c338cc63",
+        "694524acfa419e477e3c026ee83fb6a172d191ed7770b3b51a2b399689305883",
+        "85f975a4c17df7f8bcf5d0e26c7ee09e9407b5235afead5d40c63ee52c191835",
+        "b0112c1dcf44279669cc9c76ba19d9e0b8d1ef490870b91290e67ef256cf3115",
+        "7d96ea65e3b163df08f2ed3a77a4907e42904e1195ca1abf633c1dc8f8220277",
+        "2ae71a9a4500747723aefcb0f51877e3a783d0bc96ddeb1ad54b50304e856b17",
+        "e8547c5697109d7a59deb80ae99cda5443fa0688e5f69b935e6c521a57fcaa64",
+        "0e10f9f51a4ebf37582731143c3b45b76747a69568616dcd653c26c47a414a04"
+      ],
+      "scores": [
+        {
+          "gain": {
+            "components": 26,
+            "n": 4982,
+            "primary": {
+              "ci": [
+                [
+                  -0.03691170320569183,
+                  -0.021518838858937406
+                ],
+                [
+                  -0.009348366749407509,
+                  -0.006050786078267668
+                ]
+              ],
+              "mean": [
+                -0.023759277545374873,
+                -0.014057533518681041
+              ],
+              "p": [
+                0.9995002498750625,
+                1.0
+              ]
+            },
+            "sensitivity": {
+              "ci": [
+                [
+                  -0.07729436979834339,
+                  -0.039493638721835686
+                ],
+                [
+                  -0.00972973112270603,
+                  -0.008538714681179135
+                ]
+              ],
+              "mean": [
+                -0.037936485046781945,
+                -0.02238328918130824
+              ],
+              "p": [
+                0.9710144927536232,
+                0.9950024987506247
+              ]
+            }
+          },
+          "k": 10,
+          "loss": [
+            [
+              0.49145673712243104,
+              0.707360101397805
+            ],
+            [
+              0.5152160146678064,
+              0.6933025678791233
+            ]
+          ]
+        },
+        {
+          "gain": {
+            "components": 26,
+            "n": 4982,
+            "primary": {
+              "ci": [
+                [
+                  -0.03124064003883683,
+                  -0.017435087596306485
+                ],
+                [
+                  -0.007870428566881377,
+                  -0.009731902529378597
+                ]
+              ],
+              "mean": [
+                -0.023888942636989128,
+                -0.014198875588153699
+              ],
+              "p": [
+                1.0,
+                1.0
+              ]
+            },
+            "sensitivity": {
+              "ci": [
+                [
+                  -0.06498303254162868,
+                  -0.04269117628049861
+                ],
+                [
+                  -0.008721038193317461,
+                  -0.010951907249431136
+                ]
+              ],
+              "mean": [
+                -0.033629636930149476,
+                -0.025106815122278827
+              ],
+              "p": [
+                0.9820089955022488,
+                0.9970014992503748
+              ]
+            }
+          },
+          "k": 13,
+          "loss": [
+            [
+              0.5266867963471042,
+              0.6856837780181266
+            ],
+            [
+              0.5505757389840942,
+              0.6714849024299755
+            ]
+          ]
+        }
+      ]
+    },
+    "transport": {
+      "archive": "d01fa8f6e16efd99c9f12687ce5cea565b674d536b6e71f960937b95aa20e5f5",
+      "atLeast50": 0,
+      "drops": 0,
+      "frames": 1000,
+      "leaks": 0,
+      "maxError": 7.216449660063518e-16,
+      "median": 2.7835,
+      "p95": [
+        3.82637,
+        3.879455
+      ],
+      "passed": true,
+      "prefixes": 7820,
+      "routes": [
+        "/v1/undertoms/stream",
+        "/v1/hud/stream"
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Can a causal acoustic predictor match speech trajectories within the streaming limit?",
+    "prediction": "The causal path must run below 50 ms p95, match the independent prefix calculation within 1e-12 and drop no frames. Measure fidelity separately against the training mean.",
+    "source": "Saved quarter-second speech features. A separate timing trial used synthetic PCM in the authenticated in-process service.",
+    "size": "4,982 held closing quarters from 26 independent groups. Timing used 1,000 frames. Prefix agreement used 7,820 checks.",
+    "gate": "Both routes met the timing target. The causal predictor lost to the training mean on both measures at both sizes. Positive gains would favor the predictor.",
+    "headline": "UnderToMs and HUD took 3.826 and 3.879 ms p95, with zero dropped frames and zero leaks. Maximum numerical discrepancy was 7.22e-16.",
+    "columns": [
+      "Directions",
+      "Measure",
+      "Gain",
+      "Group 95% interval"
+    ],
+    "rows": [
+      [
+        "10",
+        "KL reduction",
+        "-0.023759",
+        "[-0.036912, -0.009348]"
+      ],
+      [
+        "10",
+        "cosine gain",
+        "-0.014058",
+        "[-0.021519, -0.006051]"
+      ],
+      [
+        "13",
+        "KL reduction",
+        "-0.023889",
+        "[-0.031241, -0.007870]"
+      ],
+      [
+        "13",
+        "cosine gain",
+        "-0.014199",
+        "[-0.017435, -0.009732]"
+      ]
+    ],
+    "prior": "Predict only from the current quarter and its preceding difference. Training and evaluation hold connected speakers together. Intervals resample whole groups 2,000 times.",
+    "decision": "Keep the fitted path disabled. The two routes can process these requests quickly, but the acoustic estimates do not recover the offline trajectories reliably.",
+    "limit": "One local stream with synthetic audio cannot establish live accuracy, concurrent throughput or named emotional readings.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/TP293_ESTIMAND.md",
+      "docs/exchange/r50/jan01a/DUAL_CLOCK.md",
+      "docs/exchange/r50/jan01a/PARTNER_SCORE.md",
+      "docs/exchange/r50/jan01a/STREAM_TRANSFER.md"
+    ]
+  }
+}

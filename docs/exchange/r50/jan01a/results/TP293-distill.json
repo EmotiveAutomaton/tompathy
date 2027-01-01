@@ -1,0 +1,509 @@
+{
+  "unit": "TP293-distill",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "9cde5d6ddcfb497b3d1a496625db597de5d9d3ae",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "c838378a5abcc6118d5c2b5c5c7292e3afe80d5dcd81b05f81596f59ee9eaf09",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w16",
+  "queuePin": "4622931d41c19d8877776f8325d83497518726fcb14f7f07760311a32ec39131",
+  "sourceReceiptPin": "97700ec3e427ba2d1b12bbcdf66d654da667e7176ad84eaf9a51a24b29e2c1d1",
+  "seconds": 270.6340308189392,
+  "aggregate": {
+    "arms": [
+      "constant",
+      "Glass38",
+      "text"
+    ],
+    "contrasts": [
+      "KL constant-text",
+      "KL Glass-text",
+      "cosine text-Glass",
+      "phase MSE constant-text",
+      "phase MSE Glass-text"
+    ],
+    "exported": false,
+    "fidelity": [
+      "KL",
+      "cosine"
+    ],
+    "inputs": "4c8deb69e9a09370704f26f1aca56aca8b9cb8b47725c630387f70d46100ec16",
+    "maps": "68c0e176bc3b33be6133faa2402acc268ede0559e94ff77d0b22640c3f4817b7",
+    "maxP": 0.03698150924537731,
+    "minLower": 4.048625541785591e-05,
+    "minSupport": 0.005,
+    "panels": {
+      "10": {
+        "archive": "4ae8a80857e45635c11e2906f13c0fdcbeced6afe20133a00ac15fd9a486a160",
+        "estimates": {
+          "components": 27,
+          "n": 12444,
+          "primary": {
+            "ci": [
+              [
+                -0.0033690374640225934,
+                0.0020945475635661204,
+                0.001955743062240383,
+                7.05901403378223e-05,
+                0.0002000492774913067
+              ],
+              [
+                -0.0014274196642725834,
+                0.007554512145653614,
+                0.006599340898024127,
+                0.009718308249158139,
+                0.004974304396575237
+              ]
+            ],
+            "mean": [
+              -0.0020619596955806694,
+              0.004686632395133821,
+              0.004201203789146732,
+              0.005004827429226183,
+              0.0019991241205876767
+            ],
+            "p": [
+              0.9975012493753124,
+              0.0014992503748125937,
+              0.0004997501249375312,
+              0.011494252873563218,
+              0.08545727136431784
+            ]
+          },
+          "sensitivity": {
+            "ci": [
+              [
+                -0.0036601019443126444,
+                0.0010113238380622435,
+                0.0021008869037313525,
+                0.005685481539445052,
+                0.0027477025769680557
+              ],
+              [
+                -0.0009058599377419296,
+                0.008764390438273244,
+                0.00749765914415843,
+                0.021458244416246736,
+                0.010849455878592358
+              ]
+            ],
+            "mean": [
+              -0.002259057342154782,
+              0.005201115197602195,
+              0.004905621646163615,
+              0.013099927622563986,
+              0.0065613519574202524
+            ],
+            "p": [
+              0.9995002498750625,
+              0.0014992503748125937,
+              0.0004997501249375312,
+              0.0029985007496251873,
+              0.001999000499750125
+            ]
+          }
+        },
+        "meanLoss": [
+          [
+            0.11088701353859236,
+            0.9161500077088055
+          ],
+          [
+            0.11763560562930753,
+            0.9098673752681039
+          ],
+          [
+            0.11294897323417372,
+            0.9140685790572494
+          ]
+        ],
+        "paired": {
+          "components": 27,
+          "n": 12444,
+          "primary": {
+            "ci": [
+              [
+                0.0011718946645754868,
+                0.0009431394094336302
+              ],
+              [
+                0.0024065732524945053,
+                0.001707400908705998
+              ]
+            ],
+            "mean": [
+              0.0017678042417436429,
+              0.0013203888651959054
+            ],
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312
+            ]
+          },
+          "sensitivity": {
+            "ci": [
+              [
+                0.0009440501376946008,
+                0.0007844193227903052
+              ],
+              [
+                0.002281186348768363,
+                0.0018226570827774714
+              ]
+            ],
+            "mean": [
+              0.0016270037631567803,
+              0.00131441558535724
+            ],
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312
+            ]
+          }
+        },
+        "switchMSE": [
+          0.05889775166637383,
+          0.05589204835773714,
+          0.05389292423714945
+        ],
+        "yokeP": [
+          0.004975124378109453,
+          0.004975124378109453
+        ]
+      },
+      "13": {
+        "archive": "81aeeec96cb5b1577000ea4adec29ba88115a54d33e6bdbee76a93139950afbe",
+        "estimates": {
+          "components": 27,
+          "n": 12444,
+          "primary": {
+            "ci": [
+              [
+                -0.0029132958395347865,
+                0.0028791149329582253,
+                0.002657017379556252,
+                0.001776994918692995,
+                0.001127738986529217
+              ],
+              [
+                -0.0010606472219108864,
+                0.00844396955361143,
+                0.007231427945083029,
+                0.010106296202081299,
+                0.004703483927726038
+              ]
+            ],
+            "mean": [
+              -0.0017476783352473558,
+              0.005380356915665136,
+              0.004849808403371675,
+              0.0059725408953648085,
+              0.002348640005362744
+            ],
+            "p": [
+              0.9980009995002499,
+              0.0009995002498750624,
+              0.0004997501249375312,
+              0.0014992503748125937,
+              0.025987006496751622
+            ]
+          },
+          "sensitivity": {
+            "ci": [
+              [
+                -0.0033882002229289276,
+                0.0019245489305449168,
+                0.0027906177505394505,
+                0.004494836513149458,
+                0.0027649992732417163
+              ],
+              [
+                -0.00040851742286396125,
+                0.008829445688498284,
+                0.007796322134204639,
+                0.02237636648117896,
+                0.01054875985598908
+              ]
+            ],
+            "mean": [
+              -0.0020025611786266646,
+              0.005658194843037704,
+              0.005374148031710422,
+              0.012739789798676326,
+              0.00651594990997824
+            ],
+            "p": [
+              0.9985007496251874,
+              0.0014992503748125937,
+              0.0004997501249375312,
+              0.004997501249375313,
+              0.001999000499750125
+            ]
+          }
+        },
+        "meanLoss": [
+          [
+            0.11934821504769141,
+            0.9083220207052212
+          ],
+          [
+            0.1264762502986042,
+            0.9017052798829973
+          ],
+          [
+            0.12109589338293912,
+            0.9065550882863708
+          ]
+        ],
+        "paired": {
+          "components": 27,
+          "n": 12444,
+          "primary": {
+            "ci": [
+              [
+                4.048625541785591e-05,
+                0.00011889416152465512
+              ],
+              [
+                0.0020247351794104276,
+                0.0014206729643044401
+              ]
+            ],
+            "mean": [
+              0.0010013235849312143,
+              0.0007461680423582916
+            ],
+            "p": [
+              0.03698150924537731,
+              0.0024987506246876563
+            ]
+          },
+          "sensitivity": {
+            "ci": [
+              [
+                0.00044172771351099713,
+                0.0002963266816353658
+              ],
+              [
+                0.001447195550536851,
+                0.0010223312976324805
+              ]
+            ],
+            "mean": [
+              0.0009518655030097708,
+              0.0006548684253696031
+            ],
+            "p": [
+              0.0004997501249375312,
+              0.0004997501249375312
+            ]
+          }
+        },
+        "switchMSE": [
+          0.058251162656029205,
+          0.05462726176602828,
+          0.05227862176066597
+        ],
+        "yokeP": [
+          0.014925373134328358,
+          0.004975124378109453
+        ]
+      }
+    },
+    "projections": [
+      "5ccde47cfc1e5826176f3a1e47d1a9e0ecf4cd355f290933f3f9ee173f6ccd03",
+      "270327ffcfcf55b45848b6f06f9096a41148b37be6a8b79a28ff1af84c322a81",
+      "56491ca572ff8e0da110590aedd594043574083c5f38a948ef6218d1b3b4679c",
+      "804b98b2d41fc9e58ba4949875430e382bf10fce1d4a858d03296166babdbec2",
+      "2e7864ee7c4898ef997eee65da79b43ae40eeca78e6bd1cc4ea995ca83f8c5a6",
+      "7bb2652d7a1eec6936037e7dcbb0dd9a96020e30e1f01da1f0fbc1759c9bade8",
+      "4932bd389e21330bc0aed6a1c120b35b576b389a98097d972b176b3837b37528",
+      "1bba1ecf555313bdd4721b88073ff0e9e269326dee7c040404c95b5fd519e82c",
+      "4785b0b2b67e38941d84a5f909150858e9a6faa60f194a7d095abfec6b03b883",
+      "45998d65f34dc352b973b221e1ed69ea9ba3b16ecfc21a61a468a1b4960af621",
+      "199bb33eb11b03dc0c190c4cd392c51a1b16757e60b7b12981d4027329dcf363",
+      "c85077a87b7a4b857606a24c31e315025cbf7b1cf071e2973e58c187e3899b84",
+      "d5dbacd109c8ceda80a28701315e60a39c11176152a3032784ff4d90cae8aa87",
+      "bf704ed3dab0260907d9cf2fb3a44fb56bc0b11b17e74f0a772cc30105d525b8",
+      "5e7210a89b3c0a4f1c527e3a59e83757ec310c05b24a206613987e3b9474c439",
+      "9e2852cc0b623e45db641e5eebe903ca867cedd36b892005b995fe3d1503ca3d",
+      "615ce5c41d16aec24f83cc88b9b8a11345f23a964053d43994c2b6ea3a6f15d7",
+      "00149e644524854a28a6fa5176fc4c3dfa1da2d8fc2267095544f492b2f6e40f",
+      "60a147423f4f1e99193c313b19539055bd140efd38062ab7844de3867ce3e00b",
+      "a79b3a34d43b7739e09550dede3961184c01c283b2ceb5434006f53a9e963629"
+    ],
+    "reader": {
+      "parts": [
+        "756992838e1e4c77c8c7a20b8414f73fc01780a1f3239ab6850be212ce4a50bd",
+        "a925a90f1d48236cb567ce09e8eb8b3da248b3dda4257fd3b8c05b69d7edcc68",
+        "6727b44706a71863f6ec6c159ecc6aae62acd05e09f5fe46ed9263b3b975e520",
+        "cdbc2030099657125e1a07ea6e9828a6da8544daa1acb708d2b0e66e3afa21f4",
+        "28d1ed3949203aff30db4f8cd550d89184c978ba17ecf0d6d1f9c60ca4a2891f",
+        "27be18eee297c16581d1f169702ccc2efe431826a0bad02c93849b45561676d4",
+        "ca110194f49b7be95637dd0f22cb5f52c042522e83e6f45e1d63e26ba19225cb",
+        "34da2eb9507328395895c1688202d58ae333663056c99a50e794b60a8a075781",
+        "fcef92cb3fd727fde7b8a88960c57a66b30f42ef86335b386262de6f94ae355e",
+        "2e08e39c2bc07198cf8e6adc469321f1d7d9df4f59a028b1e05df4bf2153c84d",
+        "de6279f1383fcbcdc33ba33e630f8377dbfe7667b8879887c0e8b3bb028bf09f",
+        "08855f95a3f950c5470f58e98301f221d83a12f69b25e37c47a77a2bd1f69e53",
+        "75c57c420ab03042c5eb569f3fc182d89f8ebcc4ed342837afd551c6f677bda6",
+        "a2f97d11cc3284a88ca2d2bd215feeb5129e08456d7cc6b0203f5820d1c080dc",
+        "2efb5b149404e80e131b0bb268abc0d91b3bddb620b6f7fd978dc25ad8262c53",
+        "43f7a3c84df35194629afa16f55d2a268f16e6f80fe6a9634792b3552adf5c24",
+        "da8635fe11e3ee259d9bf910355086b74ba244b35795a755c4621435fa3b1536",
+        "81ef9f5fb5130b9a54f921aac6760cb629c22eaf44c3b923101d776d9585d406",
+        "60bb5360a620827a9cc160336251b756499dd24135b4e558c1986f8e214d1dcc",
+        "0576702b32ffc859df5c3c9165dbade000e91f203138e983704f5504b763b1c6",
+        "a6987f47201823d0dc28ff0994c25f8015efff78cf3c6edd020ead931d5a7c3c",
+        "01ea503f097ee5550b7c4d8aba7c94ad16738d50cf1822b3745c45da53b570d4",
+        "ce55b0b3333eff4bbef2edf63b9d53c6cb6a2548ab4c1fda58fa605948b08176",
+        "2848ebd8f78508293cf685a81c17522da5c00f956dc31d699642966dcf9425bb",
+        "2b50b208dd870236b0a4e2788aa97e36b515cdd2e0b9dd6624fdd44b07752290",
+        "cf167b0b6e39bc1cca8f4a3088463cbd15c1a3600b7312f7c3fee654b36e4f86",
+        "f33dfc13fbcfa302728b7b7878f4f74c10d1594e08a78f41c18618e1e98f6c76",
+        "901f05d8c592ec41650c055b32c5696641dc8a20565d544114eb720377a6ab5c",
+        "e5269f22f4a154e3c04fabe452a6314b1464aab6868a75c07313c9995de658f5",
+        "4bdd8a25c96d93822a160a800e71e09806b363af45501143e7098c5fcd91016b",
+        "5f85a525995a0f978d208361fb305b01ea6785ef071bbf3a3a1f8574ced7a334",
+        "ee40676902a135f3aa64f5cf4af496de22b292c8fa250b64853f9b4faefa6297",
+        "5704c4ca1eba8f23a93693e3100b380b52758aa7932ea42402ca4481ccfa965e",
+        "1868501134b22f0d6c9c8fe69b5d37f140f72aafb671ddef4dc85687da1a7f7c",
+        "231fe7b49a1b1abeb6ff96ab3bb3f23d2feddb669fc112fa18b976e9eceea63b",
+        "794c99a0121320f6bc2ad0016aa6943d73408c5e7f3cc757ba428c2c09346bdd",
+        "a1cac82015a28822ecc5b165189089af6c436d6de49148dfbf3f9abcfd254bb2",
+        "143372b0f690851bf8500ab04e4fdb9853cd3ac4dcf14232de77af10285e9c0f",
+        "44ea3cb63fd34111191e6042caa8e5c7e5b7ea50038b8c3bbd1cecce4048a79b",
+        "6b0c8afedb69ac3705a124ba9a1e60e62ac42f1f370996737383d42e47812c56",
+        "9aa778db4740acea5257386a09da0eeeed20336c23a236ceb91484181c561e91",
+        "87c9d33504c65c94e3cf393160e82dac9a599dfaefaf0a66dba7ee6f93f003a5",
+        "f55ffed3cbde64ad5840d7fa91c5330f15cb7cdc28c8db0624b5c463b6200a0e",
+        "8f3b5d0c9b2340d30989b29d01f7c4ad01765d4e08c65ded37aca737a1b16b15",
+        "1ec2b2a08394a6626dc7efc0a759e1ccd13c6f82d4160b4e2bee0b1b4f113a04",
+        "b98c6275d024170cfa668e77b9f22edaf3fd0f222748204f2b1d9f755f199cab",
+        "6ab04457160d95ff1f2e69f4a421f5a2b134f331f7195fa4f0dfab456022dfdd",
+        "8ee5bd40c2ae43424ac8c3b6cb358b850a558c975ba05c4e0957e8e3e2260ad9",
+        "0631871c6c310cd050b3f2b392f63d54679860cbfaf37a3add6585811b0c2fa4"
+      ],
+      "signed": "f1640f87fcaec463ae9aee236a0394d5a28bb5c66526c1e0fed0dd44870d3a3e",
+      "worry": "4250c91e06fd7eba3f79728a034f01eb1e691d5b9d7a5cb5548f2f4c9ed31ceb"
+    },
+    "yokes": 200,
+    "checks": {
+      "files": 73,
+      "timing": 4982,
+      "texts": 12444,
+      "schedules": 200,
+      "receipts": {
+        "TP293-dual": "db8afcf1d8b445a028237235ca9f0a1ba0a40be8d514f634c1d324c2615c73c4",
+        "TP293-distill": "97700ec3e427ba2d1b12bbcdf66d654da667e7176ad84eaf9a51a24b29e2c1d1"
+      }
+    },
+    "mapChecks": {
+      "receipt": "68c0e176bc3b33be6133faa2402acc268ede0559e94ff77d0b22640c3f4817b7",
+      "qualified": true,
+      "files": 10,
+      "selected": [
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "maxHeld": [
+        0.052140701746896,
+        0.07013456151004971,
+        0.048102505281945485,
+        0.0847487705708333,
+        0.07559416218566195
+      ]
+    },
+    "inputChecks": {
+      "receipt": "4c8deb69e9a09370704f26f1aca56aca8b9cb8b47725c630387f70d46100ec16",
+      "text": 12444,
+      "eligible": 4982,
+      "over512": 0,
+      "prefix": 80675,
+      "checked": 51,
+      "donorSchedules": 200
+    }
+  },
+  "sheet": {
+    "question": "How precisely do words recover a continuous speech trajectory?",
+    "prediction": "Both resolutions should beat duration-matched stranger assignments for KL and cosine with positive lower bounds and matched p at most .005.",
+    "source": "Seamless Interaction aligned transcripts and anonymous speech assignments. Compare training mean, frozen Glass38 and MiniLM text projection, in that order.",
+    "size": "12,444 utterances in 27 connected components across five folds. No transcript exceeded the 512-position limit. All 200 duration-matched schedules remained within fold.",
+    "gate": "Hold out connected speakers. Symmetrize paired swaps, add one to the count and denominator, and resample 2,000 whole components. Lower KL and mean squared error are better. Higher cosine is better.",
+    "headline": "At ten directions both matched p values were .004975. At thirteen the KL value was .014925, above .005. Text beat Glass38 on both fidelity metrics but its KL loss exceeded the training mean at both sizes.",
+    "columns": [
+      "Size",
+      "Metric",
+      "Mean / Glass38 / text",
+      "Matched gain [95%]",
+      "Equal group gain [95%]",
+      "Matched p"
+    ],
+    "rows": [
+      [
+        "10",
+        "KL reduction",
+        "0.1108870 / 0.1176356 / 0.1129490",
+        "+0.0017678 [+0.0011719, +0.0024066]",
+        "+0.0016270 [+0.0009441, +0.0022812]",
+        "0.0049751"
+      ],
+      [
+        "10",
+        "Cosine gain",
+        "0.9161500 / 0.9098674 / 0.9140686",
+        "+0.0013204 [+0.0009431, +0.0017074]",
+        "+0.0013144 [+0.0007844, +0.0018227]",
+        "0.0049751"
+      ],
+      [
+        "10",
+        "Switch MSE",
+        "0.0588978 / 0.0558920 / 0.0538929",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "13",
+        "KL reduction",
+        "0.1193482 / 0.1264763 / 0.1210959",
+        "+0.0010013 [+0.0000405, +0.0020247]",
+        "+0.0009519 [+0.0004417, +0.0014472]",
+        "0.0149254"
+      ],
+      [
+        "13",
+        "Cosine gain",
+        "0.9083220 / 0.9017053 / 0.9065551",
+        "+0.0007462 [+0.0001189, +0.0014207]",
+        "+0.0006549 [+0.0002963, +0.0010223]",
+        "0.0049751"
+      ],
+      [
+        "13",
+        "Switch MSE",
+        "0.0582512 / 0.0546273 / 0.0522786",
+        "—",
+        "—",
+        "—"
+      ]
+    ],
+    "prior": "Small paired gains can coexist with worse absolute calibration. The switching predictor reduced squared error against both controls at both sizes. The 13-direction KL bootstrap p was .036982 and its lower bound barely positive.",
+    "decision": "Withhold both projections from C2. Keep the individual favorable comparisons alongside the combined miss. No weights were exported.",
+    "limit": "These matched controls are structured schedules. They do not support a claim about a person’s feelings. Switching measures uncertainty in the trajectory only.",
+    "verdict": "Missed",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/TP293_ESTIMAND.md",
+      "docs/exchange/r50/jan01a/DUAL_CLOCK.md",
+      "docs/exchange/r50/jan01a/PARTNER_SCORE.md"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "unit": "TP296-C2",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "a93af30b5162124c91b162a438ab29abf5a8bbc3",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "dae10ba631be984c737864992caef35d827c67fb182278ff6d357e0d62a6c51f",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w18",
+  "queuePin": "d3a1a2ab2113a6e7dbd01c2ac67030cdab1b366f8212f9b41bb5ea06a1618109",
+  "sourceReceiptPin": "8b26af0be12e7e61ae8635aeed281c43cb1fed52510e6ef754583b3f08c59aca",
+  "seconds": 0.012488842010498047,
+  "aggregate": {
+    "adapter": false,
+    "comparisons": 0,
+    "independent": "C1",
+    "speech": "9bc9bf438f8fe7f10a0b36afbbcc64ce16e6909bbd9229a44612e36ff8fd8e72",
+    "status": "withheld",
+    "transfer": false,
+    "weights": false
+  },
+  "sheet": {
+    "question": "Was the speech-derived adapter eligible for an external human comparison?",
+    "prediction": "The second comparison requires a qualified speech-to-text projection.",
+    "source": "Signed TP293 decision and the unchanged adapter eligibility rule.",
+    "size": "One prerequisite decision. No held person or study row entered C2.",
+    "gate": "Require the speech projection to qualify before fitting or comparing an adapter.",
+    "headline": "C2 remains withheld because the projection missed its gate.",
+    "columns": [
+      "Dependency",
+      "Outcome"
+    ],
+    "rows": [
+      [
+        "TP293",
+        "Missed"
+      ],
+      [
+        "C2 comparisons",
+        "None run"
+      ]
+    ],
+    "prior": "The independent C1 comparison uses frozen inputs and can continue.",
+    "decision": "No adapter was fitted or transferred. Keep the C1 measurements separate.",
+    "limit": "This is a disposition. There is no estimate of a C2 effect.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/TP293_ESTIMAND.md",
+      "docs/exchange/r50/jan01a/DUAL_CLOCK.md",
+      "docs/exchange/r50/jan01a/PARTNER_SCORE.md"
+    ]
+  }
+}

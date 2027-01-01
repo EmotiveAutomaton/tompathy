@@ -1,0 +1,266 @@
+{
+  "unit": "TP293-dual",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "9cde5d6ddcfb497b3d1a496625db597de5d9d3ae",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "c838378a5abcc6118d5c2b5c5c7292e3afe80d5dcd81b05f81596f59ee9eaf09",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w16",
+  "queuePin": "4622931d41c19d8877776f8325d83497518726fcb14f7f07760311a32ec39131",
+  "sourceReceiptPin": "db8afcf1d8b445a028237235ca9f0a1ba0a40be8d514f634c1d324c2615c73c4",
+  "seconds": 3.870975971221924,
+  "aggregate": {
+    "archive": "9841f69c1784e27d00702ffddc7b210c96d2ce5a622faee9e1f07243fd5acffe",
+    "arms": [
+      "words",
+      "voice",
+      "yoked",
+      "dual"
+    ],
+    "estimates": {
+      "10": {
+        "components": 26,
+        "n": 4982,
+        "primary": {
+          "ci": [
+            [
+              -0.021518999989230878,
+              -0.25156694740697066,
+              -0.02144144556060393
+            ],
+            [
+              0.005103548536605963,
+              -0.035995876994387596,
+              0.02026592028492468
+            ]
+          ],
+          "mean": [
+            -0.009835851320300208,
+            -0.1425994111990292,
+            -0.0062527138543416565
+          ],
+          "p": [
+            0.9295352323838081,
+            1.0,
+            0.7536231884057971
+          ]
+        },
+        "sensitivity": {
+          "ci": [
+            [
+              -0.018422638145031547,
+              -0.11286392161966052,
+              -0.00813828656928375
+            ],
+            [
+              0.010645184870924638,
+              0.00160989604993364,
+              0.027927028123939483
+            ]
+          ],
+          "mean": [
+            -0.0032833775136692127,
+            -0.055911701226023305,
+            0.009200251660200677
+          ],
+          "p": [
+            0.6661669165417291,
+            0.9730134932533733,
+            0.1504247876061969
+          ]
+        }
+      },
+      "13": {
+        "components": 26,
+        "n": 4982,
+        "primary": {
+          "ci": [
+            [
+              -0.01392527894712359,
+              -0.24129661675802164,
+              -0.010613327156427372
+            ],
+            [
+              0.0045730947800415285,
+              -0.03673532771014862,
+              0.02406661024430189
+            ]
+          ],
+          "mean": [
+            -0.006961939596525473,
+            -0.13905610695688497,
+            -0.001307976258343371
+          ],
+          "p": [
+            0.974512743628186,
+            1.0,
+            0.6366816591704147
+          ]
+        },
+        "sensitivity": {
+          "ci": [
+            [
+              -0.016737242141247884,
+              -0.11377896143447444,
+              -0.01820364791641667
+            ],
+            [
+              0.010350579089198996,
+              0.005897010345340625,
+              0.02452559971289676
+            ]
+          ],
+          "mean": [
+            -0.0022893314987151364,
+            -0.05434174136420708,
+            0.0019957057940893207
+          ],
+          "p": [
+            0.6351824087956022,
+            0.9615192403798101,
+            0.42828585707146427
+          ]
+        }
+      }
+    },
+    "events": 949,
+    "inputs": "4c8deb69e9a09370704f26f1aca56aca8b9cb8b47725c630387f70d46100ec16",
+    "live": false,
+    "loss": [
+      [
+        0.6322612780695125,
+        0.4994977181907819,
+        0.6358444155354674,
+        0.6420971293898102
+      ],
+      [
+        0.6322612780695125,
+        0.5001671107091505,
+        0.6379152414076944,
+        0.6392232176660377
+      ]
+    ],
+    "maps": "68c0e176bc3b33be6133faa2402acc268ede0559e94ff77d0b22640c3f4817b7",
+    "maxP": 0.974512743628186,
+    "minLower": -0.021518999989230878,
+    "minimum": -0.009835851320300208,
+    "outcome": "927ec2ea06afa91268f06c01b9b6f968ef6a539afd4367a71484e0533baab224",
+    "checks": {
+      "files": 73,
+      "timing": 4982,
+      "texts": 12444,
+      "schedules": 200,
+      "receipts": {
+        "TP293-dual": "db8afcf1d8b445a028237235ca9f0a1ba0a40be8d514f634c1d324c2615c73c4",
+        "TP293-distill": "97700ec3e427ba2d1b12bbcdf66d654da667e7176ad84eaf9a51a24b29e2c1d1"
+      }
+    },
+    "mapChecks": {
+      "receipt": "68c0e176bc3b33be6133faa2402acc268ede0559e94ff77d0b22640c3f4817b7",
+      "qualified": true,
+      "files": 10,
+      "selected": [
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "maxHeld": [
+        0.052140701746896,
+        0.07013456151004971,
+        0.048102505281945485,
+        0.0847487705708333,
+        0.07559416218566195
+      ]
+    },
+    "inputChecks": {
+      "receipt": "4c8deb69e9a09370704f26f1aca56aca8b9cb8b47725c630387f70d46100ec16",
+      "text": 12444,
+      "eligible": 4982,
+      "over512": 0,
+      "prefix": 80675,
+      "checked": 51,
+      "donorSchedules": 200
+    }
+  },
+  "sheet": {
+    "question": "Does adding the speaker’s voice predict when the other person will answer?",
+    "prediction": "Adding the voice should save at least .008 nats per turn over words alone and over words with a matched stranger.",
+    "source": "Seamless Interaction, first-person segments. Predict partner voice onset within one second after a non-overlapping utterance. Use complete encoder windows and a resampler margin.",
+    "size": "4,982 eligible turns with 949 prompt replies in 26 connected components. The full inventory had 12,444 usable intervals in 27 components.",
+    "gate": "Five component-disjoint folds. The worst held carrier value was .084749 against .15. Positive values favor combining the actual voice and words. Use 2,000 whole-component draws, weighted by turns and equally by component.",
+    "headline": "At ten directions, adding voice cost .009836 nats per turn versus words. At thirteen it cost .006962. Both intervals included zero. The joint predictor also lost to voice alone at both sizes.",
+    "columns": [
+      "Size",
+      "Rival",
+      "Rival loss",
+      "Joint loss",
+      "Per-turn gain [95%]",
+      "Equal group gain [95%]"
+    ],
+    "rows": [
+      [
+        "10",
+        "Words",
+        "0.6322613",
+        "0.6420971",
+        "-0.0098359 [-0.0215190, +0.0051035]",
+        "-0.0032834 [-0.0184226, +0.0106452]"
+      ],
+      [
+        "10",
+        "Voice",
+        "0.4994977",
+        "0.6420971",
+        "-0.1425994 [-0.2515669, -0.0359959]",
+        "-0.0559117 [-0.1128639, +0.0016099]"
+      ],
+      [
+        "10",
+        "Words + stranger",
+        "0.6358444",
+        "0.6420971",
+        "-0.0062527 [-0.0214414, +0.0202659]",
+        "+0.0092003 [-0.0081383, +0.0279270]"
+      ],
+      [
+        "13",
+        "Words",
+        "0.6322613",
+        "0.6392232",
+        "-0.0069619 [-0.0139253, +0.0045731]",
+        "-0.0022893 [-0.0167372, +0.0103506]"
+      ],
+      [
+        "13",
+        "Voice",
+        "0.5001671",
+        "0.6392232",
+        "-0.1390561 [-0.2412966, -0.0367353]",
+        "-0.0543417 [-0.1137790, +0.0058970]"
+      ],
+      [
+        "13",
+        "Words + stranger",
+        "0.6379152",
+        "0.6392232",
+        "-0.0013080 [-0.0106133, +0.0240666]",
+        "+0.0019957 [-0.0182036, +0.0245256]"
+      ]
+    ],
+    "prior": "The sign against the stranger changes with component weighting. Equal-group sensitivity had 173 of 200 recoveries in calibration versus 200 for the turn target. Voice alone has fewer fitted coefficients.",
+    "decision": "Record a miss against both required rivals. Preserve the registered comparison and the alternative weighting.",
+    "limit": "The original windows can delay a forecast by several seconds. This outcome cannot establish interruption, repair, a speaker’s intent or immediate feedback performance.",
+    "verdict": "Missed",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/TP293_ESTIMAND.md",
+      "docs/exchange/r50/jan01a/DUAL_CLOCK.md",
+      "docs/exchange/r50/jan01a/PARTNER_SCORE.md"
+    ]
+  }
+}

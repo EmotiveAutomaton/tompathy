@@ -1,0 +1,215 @@
+{
+  "unit": "TP296-awry",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "9234460de78bcdb6060eb8aeb13af6208fa7b366",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "16d947fb3d3fff0aa865c51650b00664d4cd6fef4041ad9c2f547cccecf0256b",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w20",
+  "queuePin": "a37ce0f79e50984244a76c27cae03aaf8b882edb5590a46c74ba2a1ed4d21be5",
+  "sourceReceiptPin": "d15d519459810236db2e9c315347141fbec1ab7d0355531441f0b27a7f38fba2",
+  "seconds": 18.437183618545532,
+  "aggregate": {
+    "approval": "35a95cac10fd33d6ea1675301aa62644c62ac6067fdce9e2bdab8718e80efbc6",
+    "columns": [
+      "surface",
+      "approval",
+      "lexical",
+      "joint"
+    ],
+    "panels": {
+      "cmv": {
+        "block": "jan01a-w20",
+        "ci": [
+          [
+            -0.0024155230409439264,
+            0.0017357452798322146
+          ],
+          [
+            -0.0022805504674373667,
+            0.0017125489962711946
+          ],
+          [
+            -0.004310509737834151,
+            1.5822748783527358e-05
+          ]
+        ],
+        "clusters": 2568,
+        "concordance": [
+          0.5029205607476636,
+          0.5101246105919003,
+          0.5514018691588785,
+          0.5315420560747663
+        ],
+        "features": "53a012e7f165033619f7dd75f0fd4d4b5dcb46a38fe86d9114a97b8c412d2a9d",
+        "folds": [
+          1028,
+          1028,
+          1028,
+          1026,
+          1026
+        ],
+        "gain": [
+          -0.0002724126592909735,
+          -0.000256800424284839,
+          -0.0021624989741233585
+        ],
+        "loss": [
+          0.6930271382056291,
+          0.6930427504406352,
+          0.6911370518907967,
+          0.6932995508649201
+        ],
+        "p": [
+          0.600199900049975,
+          0.592703648175912,
+          0.9760119940029985
+        ],
+        "pairs": 2568,
+        "pin": "f27d36280f429c6fee2bb734b39b1ac6fc2ffc6929cfb7519c3200921b36b792",
+        "resamples": 2000,
+        "rows": 5136,
+        "sourceKeys": 5136
+      },
+      "wiki": {
+        "block": "jan01a-w19",
+        "ci": [
+          [
+            -0.001187324188348297,
+            0.006007560435716884
+          ],
+          [
+            -0.0010708311101172653,
+            0.006083510709181328
+          ],
+          [
+            -0.0021865325849620525,
+            0.005525353601990565
+          ]
+        ],
+        "clusters": 1517,
+        "concordance": [
+          0.5078763127187864,
+          0.5075845974329055,
+          0.543757292882147,
+          0.5490081680280047
+        ],
+        "features": "d1ca405cbfae021279e9f0dd6288f7719697ce24b2bcc9cae016aec0c2940bef",
+        "folds": [
+          668,
+          702,
+          684,
+          688,
+          686
+        ],
+        "gain": [
+          0.00259297408737177,
+          0.002635511209218338,
+          0.0016838991988208818
+        ],
+        "loss": [
+          0.6933606617711873,
+          0.6934031988930338,
+          0.6924515868826363,
+          0.6907676876838156
+        ],
+        "p": [
+          0.07446276861569215,
+          0.063968015992004,
+          0.191904047976012
+        ],
+        "pairs": 1714,
+        "pin": "2a40c1945653d3f4b74bbedd8705018eab8c7ba50587d670be69f9c32467dd0b",
+        "resamples": 2000,
+        "rows": 3428,
+        "sourceKeys": 1517
+      }
+    }
+  },
+  "sheet": {
+    "question": "Do joint cues improve early warnings of an attack or removal?",
+    "prediction": "The joint model should lower log loss relative to surface cues and predicted approval.",
+    "source": "Conversations Gone Awry, Wikipedia Talk and ChangeMyView. Use the opening and first reply only. Labels describe a later attack or final-comment removal.",
+    "size": "1,714 Wikipedia pairs on 1,517 pages. 2,568 ChangeMyView pairs with 5,136 released conversation keys.",
+    "gate": "Five grouped folds, four models on identical rows. Average conversation losses within connected groups. Resample groups 2,000 times. Favorable gains are positive.",
+    "headline": "No interval excluded zero. Against approval the gains were +.002636 on Wikipedia and −.000257 on ChangeMyView.",
+    "columns": [
+      "Panel",
+      "Model",
+      "Log loss",
+      "Joint gain [95%]",
+      "Pair concordance"
+    ],
+    "rows": [
+      [
+        "Wikipedia",
+        "surface",
+        "0.693361",
+        "+0.002593 [-0.001187, +0.006008]",
+        "0.5079"
+      ],
+      [
+        "Wikipedia",
+        "approval",
+        "0.693403",
+        "+0.002636 [-0.001071, +0.006084]",
+        "0.5076"
+      ],
+      [
+        "Wikipedia",
+        "lexical",
+        "0.692452",
+        "+0.001684 [-0.002187, +0.005525]",
+        "0.5438"
+      ],
+      [
+        "Wikipedia",
+        "joint",
+        "0.690768",
+        "reference",
+        "0.5490"
+      ],
+      [
+        "ChangeMyView",
+        "surface",
+        "0.693027",
+        "-0.000272 [-0.002416, +0.001736]",
+        "0.5029"
+      ],
+      [
+        "ChangeMyView",
+        "approval",
+        "0.693043",
+        "-0.000257 [-0.002281, +0.001713]",
+        "0.5101"
+      ],
+      [
+        "ChangeMyView",
+        "lexical",
+        "0.691137",
+        "-0.002162 [-0.004311, +0.000016]",
+        "0.5514"
+      ],
+      [
+        "ChangeMyView",
+        "joint",
+        "0.693300",
+        "reference",
+        "0.5315"
+      ]
+    ],
+    "prior": "Joint predictions ranked the positive conversation higher in 54.9% of Wikipedia pairs and 53.2% on ChangeMyView. The lexical control reached 55.1% on the latter.",
+    "decision": "Retain both estimates under one Awry weight. The five-position adjustment waits for the other comparisons.",
+    "limit": "The CMV projection identifies conversations. It cannot establish independence across unseen parent posts. Matched pairs cannot estimate population prevalence. A removal is a moderator action.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/C1_SPARK.md",
+      "docs/exchange/r50/jan01a/C1_APPROVAL.md",
+      "docs/exchange/r50/jan01a/C1_FORUM.md",
+      "docs/exchange/r50/jan01a/REPAIR_FORUM.md"
+    ]
+  }
+}
