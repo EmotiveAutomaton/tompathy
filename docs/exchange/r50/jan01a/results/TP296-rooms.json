@@ -1,0 +1,85 @@
+{
+  "unit": "TP296-rooms",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "52fe01811b44fc781c0cfdc723f55ff8d2a67b0d",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "6bc4cfb7334dbcdae386390da00d74aaf0e501f6e463a89276c1a000756ef37a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w21",
+  "queuePin": "d3f5931cc17e973a89a390938ffb90d9798de14480eb1c6a134fe6ac5ec65a4d",
+  "sourceReceiptPin": "e5c6a41ab726cab270764509c3b1db391ad01c1e97003b538d8d3116ace07592",
+  "seconds": 0.11801958084106445,
+  "aggregate": {
+    "candidateTexts": false,
+    "eligible": false,
+    "explanation": "Numeric ranks alone cannot provide four text-based predictions.",
+    "prismShared": 0,
+    "rooms": 444,
+    "seats": 2005,
+    "votes": "ca1c933f0d0feadce0a0ef9daf177437e1470fdc5a0c576193040bf04f81b877",
+    "spark": {
+      "parent": "73b7b8532e0f55981d3dfd573ee8349a5b18490191551cd491c4aa2c5d58eb25",
+      "postDeliberationKey": false,
+      "prism": {
+        "chats": 8011,
+        "common": 0,
+        "components": 0,
+        "folds": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "largest": 0,
+        "menus": 27010,
+        "multiRaterChats": 0,
+        "multipleCandidates": 26235,
+        "pin": "cbdecf484b61bee310b28bdaff2de541e485dca288c29717a08cb7d7b6825877",
+        "raters": 1396,
+        "repeatAcrossFolds": 0,
+        "threeOrMore": 0,
+        "withEight": 0
+      },
+      "scored": false
+    },
+    "sparkPin": "33d3d35fbd14b0a68699a8c6b1b34be4c0d90e7ad00c7239a21091e0b6644159"
+  },
+  "sheet": {
+    "question": "Can text models predict the worst final vote on a shared menu?",
+    "prediction": "Require aligned candidate text, independent rooms and at least three people scoring the same alternatives.",
+    "source": "PRISM menus and the numeric Habermas Machine release. Preserve the separate numerical vote comparison.",
+    "size": "27,010 PRISM menus and 446 selected Habermas rooms.",
+    "gate": "Compare all text models on identical eligible rooms. A missing comparator cannot become a zero effect.",
+    "headline": "No PRISM menu had enough common seats. Habermas supplied final votes in 444 rooms but no corresponding candidate text.",
+    "columns": [
+      "Study",
+      "Available",
+      "Missing"
+    ],
+    "rows": [
+      [
+        "PRISM",
+        "26,235 menus with several candidates",
+        "Shared voters"
+      ],
+      [
+        "Habermas",
+        "2,005 voters in 444 complete rooms",
+        "Text features"
+      ]
+    ],
+    "prior": "Earlier numerical agreement supports a separate voting-rule comparison in TP295.",
+    "decision": "Withhold this text endpoint. Retain its weight as unavailable.",
+    "limit": "These limits concern the available projections. Neither is evidence against human agreement.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/ROOM_WORKSTATION.md",
+      "docs/exchange/r50/jan01a/ROOM_SUPPORT.md",
+      "docs/exchange/r50/jan01a/ROOM_RESULT_B.md"
+    ]
+  }
+}

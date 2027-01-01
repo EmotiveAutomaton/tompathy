@@ -1,10 +1,16 @@
-**January 1 · 15:21 Pacific.** Workstation CPU between studies since 15:18 after the forum forecasts. Spark CPU dry since 15:14 after deriving the approval coefficients. Spark GPU drafting Q112. Workstation GPU reserved.
+**January 1 · 15:32 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU dry since 15:14 after preparing the approval comparison. Spark GPU generating Q112. Workstation GPU reserved.
 
 # Round 50 · first empirical results
 
-**36 of 53 units filed (67.9%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
+**39 of 53 units filed (73.6%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
 
-The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The second primary missed on partner timing and text transfer. The five-position adjustment awaits three more comparisons. No fitted live projection or adapter has qualified.
+The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The second primary missed on partner timing and text transfer. The five-position adjustment awaits three more dispositions. No fitted live projection or adapter has qualified.
+
+## Who benefits from a veto?
+
+[Soft veto](r48/R50-TP295-rooms.md) produced a decision in every eligible room. On the worst-voter measure its gain over majority was **zero** in 444 Habermas rooms and **−0.019 percentage points** across 10,458 MultiPref pairs, with the latter interval including zero. Raw veto blocked decisions in 48.4% and 76.0% respectively. An always-select rule avoids that by design. The pressure test remains open.
+
+[MultiPICo](r48/R50-TP296-multipico.md) has 94,342 ratings. Connecting shared annotators and items produces **one group**, so a five-fold split cannot be made. The [text comparison on room ranks](r48/R50-TP296-rooms.md) also lacks a required input. Keep the weights visible. No complete seven-benchmark result is available.
 
 ## What does the voice add?
 
@@ -57,8 +63,8 @@ Study 2 lost to surface cues, predicted approval and the lexical control. The lo
 
 The [forum continuation](r50/jan01a/REPAIR_FORUM.md) restored the Wikipedia forecast file after a cache lookup failed before the ChangeMyView fit. Both panels passed independent checks. The [approval head](r50/jan01a/C1_APPROVAL.md) uses only aggregate coefficients from open training data. All individual records stayed on their source hosts.
 
-The negotiation release has 1,005 accepted deals and 25 walkaways with complete paired outcomes. No rule for selecting the listed 840 was found. The 389 annotated deals match the separate allocation test exactly.
+The negotiation release has 1,005 accepted deals and 25 walkaways with complete paired outcomes. No rule for selecting the listed 840 was found. All [389 annotated agreements](r50/jan01a/ALLOCATION_RESULT.md) reproduced the saved points. The predicted extra satisfaction penalty for prosocial negotiators was uncertain (−0.135, 95% interval −1.147 to +0.786). There were just 22 partner breaches. Approval beat joint cues on all three opening forecasts in this subset. The full rating comparison awaits a roster decision.
 
 ## Timing and next work
 
-At 14:56 Spark had completed 493 of 13,600 drafts in whole prompts with 500 individual draft files saved. Allow roughly 31–45 hours for drafting at the observed rates. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep the single checkpoint near the next workstation handoff. Preserve the original failures and apply each reserve trigger separately.
+At 14:56 Spark had completed 493 of 13,600 drafts in whole prompts with 500 individual draft files saved. Allow roughly 31–45 hours for drafting at the observed rates. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep one checkpoint within six hours. Preserve the original failures and apply each reserve trigger separately.

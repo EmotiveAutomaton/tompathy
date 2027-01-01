@@ -1,0 +1,62 @@
+{
+  "unit": "TP296-multipico",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "52fe01811b44fc781c0cfdc723f55ff8d2a67b0d",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "6bc4cfb7334dbcdae386390da00d74aaf0e501f6e463a89276c1a000756ef37a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w21",
+  "queuePin": "d3f5931cc17e973a89a390938ffb90d9798de14480eb1c6a134fe6ac5ec65a4d",
+  "sourceReceiptPin": "b7a4c72a88904657a665bb36fc1ee5407bc9269987032a2cd11b3463b3dcc993",
+  "seconds": 1.635005235671997,
+  "aggregate": {
+    "annotators": 506,
+    "classes": 2,
+    "components": 1,
+    "distinctTargets": false,
+    "held": true,
+    "items": 18778,
+    "keys": "fd3f66e0469b4f00d32b68d4ca1da6c9c3744e809e003114b3744550a63cf5c0",
+    "largest": 94342,
+    "mixed": 11900,
+    "rows": 94342,
+    "source": "3a529f7f0ebbe44cae97857c272f62d59becb5c2ff66bca7d9de46bcaf4b0ace",
+    "text": false
+  },
+  "sheet": {
+    "question": "Can distinct irony mechanisms be tested while holding out raters and items together?",
+    "prediction": "The registered comparison needs disjoint components and cues separating affiliative play from mockery.",
+    "source": "Casola et al. (2024), [MultiPICo](https://huggingface.co/datasets/Multilingual-Perspectivist-NLU/MultiPICo), CC BY 4.0. Approved local rating projection only.",
+    "size": "94,342 ratings from 506 annotators across 18,778 items.",
+    "gate": "Connect all ratings sharing a rater, pair or linked conversation. Require at least five independent components.",
+    "headline": "All ratings are in a single component. The two rating codes do not identify the two proposed mechanisms.",
+    "columns": [
+      "Measure",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Items with both labels",
+        "11900"
+      ],
+      [
+        "Items with a single label",
+        "6878"
+      ],
+      [
+        "Independent components",
+        "1"
+      ]
+    ],
+    "prior": "Item disagreement is descriptive. No valid five-fold comparison is possible on this graph.",
+    "decision": "Withhold the predictive comparison. Preserve the original benchmark weight and show the missing estimate.",
+    "limit": "A rating code alone cannot reveal mockery, affiliation or an annotator’s personal needs.",
+    "verdict": "Withheld",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md",
+      "docs/exchange/r50/jan01a/ROOM_WORKSTATION.md"
+    ]
+  }
+}

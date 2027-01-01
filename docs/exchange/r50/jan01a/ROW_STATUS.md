@@ -1,6 +1,6 @@
 # Round 50 · January 1, 2027
 
-**36/53 filed (67.9%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [Five Holm positions](HOLM.json) remain fixed. TP292 has a raw p of 1. TP293 missed with raw p .974513. Three comparisons and the family adjustment remain open. Allow roughly one to two weeks, subject to GPU and judge rates.
+**39/53 filed (73.6%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [Five Holm positions](HOLM.json) remain fixed. TP292 has a raw p of 1. TP293 missed with raw p .974513. Three comparisons and the family adjustment remain open. Allow roughly one to two weeks, subject to GPU and judge rates.
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
@@ -35,7 +35,7 @@
 | [TP295-cal-C](../../r48/R50-TP295-cal-C.md) | Filed | Verified aggregate |
 | TP295-q113 | Eligible | Follows CUDA work, separate checklists by scale. |
 | TP295-q114 | Withheld | TP295-cal-B failed. No generation or primary substitution. |
-| TP295-rooms | Partial | [Spark comparison verified](ROOM_RESULT_B.md). Workstation votes and ranks pending. |
+| [TP295-rooms](../../r48/R50-TP295-rooms.md) | Filed | Worst-seat support did not clearly improve over majority. The pressure test is separate. |
 | TP295-test | Pending | Pressure transcripts. Q114 withheld independently. |
 | [TP295-ext-clickers](../../r48/R50-TP295-ext-clickers.md) | Filed | Verified aggregate |
 | [TP296-bind-B](../../r48/R50-TP296-bind-B.md) | Filed | Verified aggregate |
@@ -46,11 +46,11 @@
 | [TP296-winning](../../r48/R50-TP296-winning.md) | Filed | No clear improvement across 1,418 threads. |
 | [TP296-annomi](../../r48/R50-TP296-annomi.md) | Filed | No clear improvement across 122 sessions. |
 | [TP296-awry](../../r48/R50-TP296-awry.md) | Filed | Both intervals versus approval include zero. Preserve the original Wikipedia fit. |
-| TP296-casino | Partially eligible | 389 annotated deals confirmed. The release contains 1,005 accepted deals. No selector for the stated 840 identified. |
-| TP296-multipico | Eligible on W | C1 is independent of speech. Retain separate benchmark controls. |
-| TP296-rooms | Partial | [No shared PRISM votes](ROOM_SUPPORT.md). Habermas on W remains eligible. |
+| TP296-casino | Partial | [389 deals](ALLOCATION_RESULT.md) verified. Interaction missed. The curator was asked for the 840-row selector or approval of the 1,005 accepted deals. |
+| [TP296-multipico](../../r48/R50-TP296-multipico.md) | Filed | Withheld. One connected group and no separate targets. |
+| [TP296-rooms](../../r48/R50-TP296-rooms.md) | Filed | Withheld. Numeric ranks and votes cannot supply the text-model comparison. |
 | [TP296-C2](../../r48/R50-TP296-C2.md) | Filed | Withheld after TP293. No fit, comparison or transfer. |
-| TP296-test | Pending | C1 is independent of speech. Retain separate benchmark controls. |
+| TP296-test | Pending | Preserve fixed weights. Missing cohorts prevent a complete seven-benchmark result. Await negotiation resolution and final coverage audit. |
 | [TP296-ext-scenario](../../r48/R50-TP296-ext-scenario.md) | Filed | Direction retained when omitting any one scenario. |
 | TP297-limb-G1 | Pending | Eligible primary disposition and branch checks |
 | TP297-limb-G2 | Pending | Eligible primary disposition and branch checks |
