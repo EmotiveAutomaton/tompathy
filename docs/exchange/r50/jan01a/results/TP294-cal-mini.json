@@ -1,0 +1,59 @@
+{
+  "unit": "TP294-cal-mini",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-g01",
+  "queuePin": "97543719093de3780054971820fdbcbdc6978cae0d30cb875ecd057df3da69b3",
+  "sourceReceiptPin": "e4c6d1038d43f68603ae8548962253585af5866cbb201b7aed496ab8548065e4",
+  "seconds": 697.4680614471436,
+  "aggregate": {
+    "adapterTraining": false,
+    "chain": "99f794e1c5559185377918ca3c6a1a1ca532ead8006307435367ae6184d7758b",
+    "cuda": true,
+    "empty": 0,
+    "maxNew": 1024,
+    "missingEOS": 0,
+    "model": "4887090b9b975185bf296dd65ec516f26af36ea6fcb4306e26ba5abd819578b9",
+    "n": 200,
+    "passed": true,
+    "roster": "38c5600486c3bcc7bc2f798e6fb1bc3fd5910cf0dfce34325c3e9a53badf82da",
+    "seconds": 676.3014271550346,
+    "stops": [
+      151645,
+      151643
+    ],
+    "tokens": 54949
+  },
+  "sheet": {
+    "question": "Do the smaller writer’s explicit stops fire reliably?",
+    "prediction": "Examine generated tokens only.",
+    "source": "Qwen2.5 1.5B Instruct, private GPU-only smoke traces.",
+    "size": "200 synthetic prompts in 25 batches of eight.",
+    "gate": "Require strictly fewer than four missing stops and no blank at 1,024 new tokens.",
+    "headline": "0 completions lacked a stop and 0 were blank.",
+    "columns": [
+      "Calls",
+      "Missing EOS",
+      "Blank",
+      "Generated tokens"
+    ],
+    "rows": [
+      [
+        200,
+        0,
+        0,
+        54949
+      ]
+    ],
+    "prior": "A stop check cannot distinguish a good reply from a short one.",
+    "decision": "Apply this check only to adapter training. The larger writer keeps its own decision.",
+    "limit": "No preference adapter was trained by this pilot.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

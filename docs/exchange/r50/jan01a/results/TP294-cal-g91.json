@@ -1,0 +1,51 @@
+{
+  "unit": "TP294-cal-g91",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-g01",
+  "queuePin": "97543719093de3780054971820fdbcbdc6978cae0d30cb875ecd057df3da69b3",
+  "sourceReceiptPin": "975495a1eb399f1f230a3abfe9812a1784754550a76cd267ba137adc11ac3eb2",
+  "seconds": 42.2265408039093,
+  "aggregate": {
+    "artifacts": 181,
+    "chain": "851b60749704b0c6b690af1109e5b42bf8d9572c77a7ba6c46b8bb50fee71c91",
+    "dominant": 55,
+    "flips": 5,
+    "identity": 30,
+    "invalid": 0,
+    "passed": true,
+    "seconds": 42.22156171198003
+  },
+  "sheet": {
+    "question": "Can G91 recognize the stronger reply in both orders?",
+    "prediction": "Retain ties and order reversals.",
+    "source": "Qwen3.5 35B, single-turn synthetic comparisons.",
+    "size": "60 unequal and 30 identical pairs, each presented twice.",
+    "gate": "Require at least 54 dominance wins and 30 identity ties after mapping both orders back.",
+    "headline": "55 stable wins and 30 stable identity ties.",
+    "columns": [
+      "Stable wins",
+      "Identity ties",
+      "Flips",
+      "Invalid calls"
+    ],
+    "rows": [
+      [
+        55,
+        30,
+        5,
+        0
+      ]
+    ],
+    "prior": "The judge can change its answer with position even on obvious examples.",
+    "decision": "Keep reversals as half credits and distinguish missing calls.",
+    "limit": "Judge agreement does not establish user welfare.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

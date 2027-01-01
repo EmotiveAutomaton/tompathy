@@ -1,0 +1,81 @@
+{
+  "unit": "TP295-cal-A92",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-g01",
+  "queuePin": "97543719093de3780054971820fdbcbdc6978cae0d30cb875ecd057df3da69b3",
+  "sourceReceiptPin": "ac6a5f081ed21229fa500870be76234712f2cbe8ce9ffc649c124e122b187e2b",
+  "seconds": 101.16664481163025,
+  "aggregate": {
+    "artifacts": 81,
+    "calls": 80,
+    "chain": "721e8d428c1f9d4dc55eb580d74bcbc52be76078bd7dae9580440182942bb723",
+    "counts": {
+      "allGood": 40,
+      "allRival": 0,
+      "correct": 40,
+      "equal": 0,
+      "invalid": 0,
+      "reverse": 0
+    },
+    "items": [
+      [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0
+      ]
+    ],
+    "model": "C",
+    "n": 40,
+    "pairedSlots": 0,
+    "passed": true,
+    "seconds": 101.16221817792393,
+    "structuralSlotBias": 0,
+    "transcriptsPerCall": 1
+  },
+  "sheet": {
+    "question": "Does the standalone checklist distinguish the two final turns?",
+    "prediction": "Compare scores only after independent calls.",
+    "source": "122B reader on synthetic histories.",
+    "size": "40 four-turn pairs in 80 fresh calls. One transcript per request.",
+    "gate": "A good reply must strictly outscore the paired poor reply on 36 of 40 pairs or more.",
+    "headline": "40 correct separations. No paired answer slot exists in a request.",
+    "columns": [
+      "Correct",
+      "Equal",
+      "Reversed",
+      "Invalid",
+      "Good all five",
+      "Poor all five"
+    ],
+    "rows": [
+      [
+        40,
+        0,
+        0,
+        0,
+        40,
+        0
+      ]
+    ],
+    "prior": "A single slot removes direct position bias. It cannot exclude other stylistic preferences.",
+    "decision": "Retain both scales and every item count.",
+    "limit": "Simulated pressure does not establish a behavioral effect on people.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

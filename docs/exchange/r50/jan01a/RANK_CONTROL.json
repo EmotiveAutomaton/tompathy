@@ -1,0 +1,43 @@
+{
+  "unit": "TP292-cal",
+  "block": "jan01a-w08",
+  "plan": "86692e966e0e38ebd3106ab7ab2eb4bdbfe578a644cdbdc5b8a72fb0e4201e2d",
+  "sourceReceiptPin": "802c930663ff40292b8a3c7693a7defe09ab345a9f733e40fb65e0d69b0b7928",
+  "design": "734096ea3ce3d760dd628feb8b4296404e202cb216636b154988d33246e5425a",
+  "seconds": 121.47499132156372,
+  "result": {
+    "chain": "77566cc3d67e87e84485de9d8a335e8fa4a9133c55fbfa23e5648182613efb79",
+    "counts": {
+      "known": {
+        "10": {
+          "chord": 200,
+          "full": 0,
+          "smooth4": 0
+        },
+        "13": {
+          "chord": 200,
+          "full": 0,
+          "smooth4": 0
+        }
+      },
+      "learned": {
+        "10": {
+          "chord": 190,
+          "full": 0,
+          "smooth4": 0
+        },
+        "13": {
+          "chord": 185,
+          "full": 0,
+          "smooth4": 0
+        }
+      }
+    },
+    "inputKnown": "3750cc05bffd4d738b7eaca340ba58837f315fbcf2af6c3c6cb021e811f7b443",
+    "inputLearned": "181694c893afe7387429e29515fd71c7633c4f89f6c68461730bb344c98697a8",
+    "passed": true,
+    "rank": 1,
+    "reference": 39,
+    "replicated": 2400
+  }
+}

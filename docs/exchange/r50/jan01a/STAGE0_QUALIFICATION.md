@@ -1,6 +1,6 @@
 # Stage 0 · Round 50 · January 1, 2027
 
-**Outcome lock closed.** Stage 0 uses synthetic worlds, excluded pilot inputs and structural projections only. No Stage 1 registration or empirical decision exists. Record mechanical corrections with their original attempt. A failed scientific gate keeps its own result and blocks its dependent contrast only. [Review](GPT_PREFLIGHT_REVIEW.md) · [Inventory](UNITS.json)
+**Qualification complete.** Twenty Stage 0 units and one secondary check have verified dispositions. No held human outcome was used. The only scientific hold is the clarification comparison under TP295. The [review](GPT_PREFLIGHT_REVIEW.md) and [inventory](UNITS.json) preserve the preceding plan.
 
 | Unit | Requirement before an eligible Stage 1 contrast |
 | --- | --- |
@@ -22,7 +22,7 @@ The previous round is closed. Workstation admission saw three of eight slots occ
 
 ## January 1 · verified CPU record
 
-All six binding units and eight calibration units across the two CPUs have aggregate records. The existing [clicker comparison](../../r48/R50-TP295-ext-clickers.md) adds one secondary unit. The stage remains open. No human outcomes were used.
+All six binding units and eight calibration units across the two CPUs have aggregate records. The existing [clicker comparison](../../r48/R50-TP295-ext-clickers.md) adds one secondary unit. No human outcomes were used.
 
 | Control | Observed | Scope |
 | --- | --- | --- |
@@ -38,6 +38,24 @@ The initial Spark CPU process filed the Q112 roster before a grouping parser fai
 
 Selection controls use [the documented excluded construction checks](SEARCH_CONTROL.md). A relative-margin selector rewarded underspecification. A pure single-ray likelihood could promote a chord to an extra ray. The pre-bank selector permits singles and pairwise chords and screens numerical instability. See the [review log](GPT_PREFLIGHT_REVIEW.md).
 
-## GPU controls in progress
+## January 1 · verified GPU record
 
-The 9B writer returned 210 answers over seven routes with no caps or blanks at 1,024. The 35B judge retained 55/60 dominance wins, 30/30 identity ties, five order flips and no invalid calls. These aggregates match the saved file chains. Terminal release and final reports remain pending. The smaller writer and subsequent standalone checklist and disclosure tests are separate.
+The six Spark controls exited together. The owner and release matched, the shared GPU lock was free, and each file chain reproduced. No raw answer left Spark.
+
+| Control | Observed | Disposition |
+| --- | --- | --- |
+| [9B writer](../../r48/R50-TP294-cal-writer.md) | 210/210 responses, no caps or blanks on any route | Use 1,024 on all routes. No escalation needed. |
+| [35B mirrored judge](../../r48/R50-TP294-cal-g91.md) | 55/60 dominance, 30/30 identity ties, five flips and zero invalid | Eligible. Keep the flips as ties. |
+| [Mini writer](../../r48/R50-TP294-cal-mini.md) | Zero missing stops and zero blanks in 200 | Eligible for a separate pair audit. No adapters fitted. |
+| [35B](../../r48/R50-TP295-cal-A91.md) and [122B](../../r48/R50-TP295-cal-A92.md) | Each separated 40/40 in 80 standalone calls with no invalids or equal scores. Perfect five-bit scores on the good side were 7 and 40. | Eligible separately. The paired position is absent by design. These scales do not share a level threshold in practice. |
+| [Clarification](../../r48/R50-TP295-cal-B.md) | **14/40** exact sets against 34 required, six extra disclosures, 0/60 unrelated disclosures, 0/20 interruptions, zero invalid calls | **Hold Q114**. Keep the other two arenas open. |
+
+The independent count on the frozen 146 groups found all requested groups in 8/20 Lost and 6/20 Planning tasks. At the group level these are 15/30 and 11/30 hits. Empty disclosures accounted for 6 and 13 tasks respectively. Allowing extra groups does not raise the complete-recall count. The direct-or-fork response schema disallows asking on complete tasks. Its zero interruption count is a structural control. All 40 probes parsed, so there is no basis for a parser retry. Preserve the question and simulator as a joint failure.
+
+The [blinded search](SEARCH_RESULT.md) recovered 190/200 and 193/200 with no false calls in the four null banks. The [finite-rank check](RANK_CONTROL.md) retains the old rank and audits the stricter reference threshold separately.
+
+## Final finite-reference verification
+
+The [rank receipt](RANK_CONTROL.json) reproduces every original margin on 2,400 synthetic panels to within 1e-12 and ties the result to the two existing input chains. W08 took 121.5 seconds. Its native exit, two releases, full snapshot and 1,200 paired records were verified. At the maximum of 39 references all smooth false counts remained zero. Known directions recovered 200/200 for both counts. Discovered directions recovered **190/200 for ten** and **185/200 for thirteen**. The latter meets the minimum exactly. Use this stricter rule for the empirical comparison. Preserve the original 193/200 at the second-largest reference.
+
+The outcome lock held throughout these controls. Authorize only a new, separately signed primary plan. No serving, causal or clinical claim follows from these decisions.

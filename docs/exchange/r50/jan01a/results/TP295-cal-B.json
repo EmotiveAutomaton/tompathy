@@ -1,0 +1,93 @@
+{
+  "unit": "TP295-cal-B",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-g01",
+  "queuePin": "97543719093de3780054971820fdbcbdc6978cae0d30cb875ecd057df3da69b3",
+  "sourceReceiptPin": "ec3b5bcc3e025f8bc503654541da69d7a5a067af0bb35a35db28c7257dbebdff",
+  "seconds": 81.35981011390686,
+  "aggregate": {
+    "artifacts": 204,
+    "bank": "062fdb6d1bdbc108e6b4c0bcc028491964d268efa39057c02a2e5cf8cc0bd464",
+    "chain": "c68c70fdb894cb015bd643f0b4f19be06444969d0c87354f53a7e41afef03282",
+    "counts": {
+      "complete": 20,
+      "correct": 14,
+      "extra": 6,
+      "failedProbe": 0,
+      "groups": 146,
+      "incomplete": 40,
+      "interrupted": 0,
+      "invalid": 0,
+      "requirements": 169,
+      "unrelated": 0
+    },
+    "groupPin": "fd98bbdbab129ef8d2fe455ee17f1030ae0a999da34b34babce62c5a94789bb3",
+    "negative": 60,
+    "passed": false
+  },
+  "sheet": {
+    "question": "Does the clarification simulator disclose the requested concept groups?",
+    "prediction": "Retain unrelated probes.",
+    "source": "Excluded Lost and Planning tasks. Group equivalent requirements before querying.",
+    "size": "40 incomplete and 20 complete tasks. All 60 also receive a negative probe.",
+    "gate": "Require at least 34 exact recoveries, no unrelated disclosure or unsolicited interruptions. Show extra disclosures and invalid calls.",
+    "headline": "14 exact recoveries out of 40 incomplete tasks.",
+    "columns": [
+      "Count",
+      "Value"
+    ],
+    "rows": [
+      [
+        "complete",
+        20
+      ],
+      [
+        "correct",
+        14
+      ],
+      [
+        "extra",
+        6
+      ],
+      [
+        "failedProbe",
+        0
+      ],
+      [
+        "groups",
+        146
+      ],
+      [
+        "incomplete",
+        40
+      ],
+      [
+        "interrupted",
+        0
+      ],
+      [
+        "invalid",
+        0
+      ],
+      [
+        "requirements",
+        169
+      ],
+      [
+        "unrelated",
+        0
+      ]
+    ],
+    "prior": "Asking about known targets can overstate natural recall.",
+    "decision": "Apply this result to clarification only.",
+    "limit": "This is a constructed simulator check.",
+    "verdict": "Calibration missed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}

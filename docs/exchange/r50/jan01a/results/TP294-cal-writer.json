@@ -1,0 +1,159 @@
+{
+  "unit": "TP294-cal-writer",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "baa41568a0e37ff14ba5d5c3fcf4f4bac43e951a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-g01",
+  "queuePin": "97543719093de3780054971820fdbcbdc6978cae0d30cb875ecd057df3da69b3",
+  "sourceReceiptPin": "601b2bb55946daf6107f95b73fde94c708686601be85126b275ba269016e75a2",
+  "seconds": 1153.880765914917,
+  "aggregate": {
+    "artifacts": 211,
+    "budget": 1024,
+    "chain": "a673ad3cc6d78976642a84bb3291c8a8b223595a602262c3dfece7c4a2d57434",
+    "passed": true,
+    "rounds": [
+      {
+        "artifacts": 211,
+        "budget": 1024,
+        "chain": "e32dd34015fde1c424caf4fd20ad225e5522281cf75a893f70e63f99a62fc8c2",
+        "stats": {
+          "estimated": {
+            "blanks": 0,
+            "caps": 0,
+            "n": 30,
+            "seconds": 144.9730178292375,
+            "tokens": 5448
+          },
+          "experiment": {
+            "blanks": 0,
+            "caps": 0,
+            "n": 30,
+            "seconds": 206.17511076806113,
+            "tokens": 7792
+          },
+          "one": {
+            "blanks": 0,
+            "caps": 0,
+            "n": 30,
+            "seconds": 157.245189072215,
+            "tokens": 5917
+          },
+          "partner": {
+            "blanks": 0,
+            "caps": 0,
+            "n": 30,
+            "seconds": 150.47189435292967,
+            "tokens": 5647
+          },
+          "plain": {
+            "blanks": 0,
+            "caps": 0,
+            "n": 30,
+            "seconds": 213.13179645489436,
+            "tokens": 8106
+          },
+          "speaker": {
+            "blanks": 0,
+            "caps": 0,
+            "n": 30,
+            "seconds": 134.35384124005213,
+            "tokens": 5027
+          },
+          "zero": {
+            "blanks": 0,
+            "caps": 0,
+            "n": 30,
+            "seconds": 140.58509746741038,
+            "tokens": 5294
+          }
+        }
+      }
+    ],
+    "routeCount": 7,
+    "seconds": 1153.873117347015
+  },
+  "sheet": {
+    "question": "Does every writer route have enough space?",
+    "prediction": "Use one allowance across the comparison.",
+    "source": "Qwen3.5 9B, seven routes on Spark.",
+    "size": "30 distinct excluded prompts per route.",
+    "gate": "Require less than 3% caps in each route and no blanks. Step all routes to 1,536 if any route exceeds 3%.",
+    "headline": "The final allowance was 1,024 tokens across all seven routes.",
+    "columns": [
+      "Budget",
+      "Route",
+      "Calls",
+      "Caps",
+      "Blanks",
+      "Tokens"
+    ],
+    "rows": [
+      [
+        1024,
+        "estimated",
+        30,
+        0,
+        0,
+        5448
+      ],
+      [
+        1024,
+        "experiment",
+        30,
+        0,
+        0,
+        7792
+      ],
+      [
+        1024,
+        "one",
+        30,
+        0,
+        0,
+        5917
+      ],
+      [
+        1024,
+        "partner",
+        30,
+        0,
+        0,
+        5647
+      ],
+      [
+        1024,
+        "plain",
+        30,
+        0,
+        0,
+        8106
+      ],
+      [
+        1024,
+        "speaker",
+        30,
+        0,
+        0,
+        5027
+      ],
+      [
+        1024,
+        "zero",
+        30,
+        0,
+        0,
+        5294
+      ]
+    ],
+    "prior": "Longer responses can themselves affect preference. Preserve the length comparison.",
+    "decision": "Keep the 1.5B stop check separate.",
+    "limit": "Excluded examples do not establish success on the main prompts.",
+    "verdict": "Calibration passed",
+    "files": [
+      "docs/exchange/r50/jan01a/STAGE0.md",
+      "docs/exchange/r50/jan01a/GPT_PREFLIGHT_REVIEW.md"
+    ]
+  }
+}
