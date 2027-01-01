@@ -53,6 +53,9 @@ def partner_parent(root, reg):
 
 
 def compute(root, out, component, check, name):
+    if component=="dual_score":
+        from r50_dual_score import run
+        return run(root,out,name,check)
     if component=="dual_maps":
         from r50_dual_maps import run
         return run(root,out,check)
@@ -87,12 +90,20 @@ def run(block, units):
     lock.check(root, block, [w])
     reg=lane.read(root/"STAGE1")
     assert reg["phase"]=="stage1" and reg["end"] is None
-    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-dual"])
+    assert set(units)<=set(reg["allowed"]) and units in (["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-dual"], ["TP293-dual", "TP293-distill"])
     assert lane.pin(root/"qualification.json")==lane.read(root/"continuation.json")["qualification"]
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="dual_maps":
+    if request["component"]=="dual_score":
+        assert units==["TP293-dual", "TP293-distill"]
+        assert request["audit"]==lane.pin(root/"jan01a-w15-audit.json")
+        assert request["verification"]==lane.pin(root/"jan01a-w15-verified.json")
+        assert request["method"]==lane.pin(Path("docs/exchange/r50/jan01a/PARTNER_SCORE.md"))
+        assert lane.read(root/"jan01a-w15-audit.json")["qualified"]
+        assert lane.read(root/"jan01a-w15-request.json")["method"]==lane.pin(Path("docs/exchange/r50/jan01a/DUAL_CLOCK.md"))
+        partner_parent(root, reg)
+    elif request["component"]=="dual_maps":
         assert units==["TP293-dual"]
         assert request["audit"]==lane.pin(root/"jan01a-w14-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w14-verified.json")

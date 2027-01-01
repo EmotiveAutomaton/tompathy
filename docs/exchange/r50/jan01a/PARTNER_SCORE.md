@@ -1,0 +1,17 @@
+# Partner forecasts and word transfer · January 1, 2027
+
+All five continuous maps passed the [carrier screen](DUAL_CLOCK.md) before opening the new forecasts. S2 was selected in folds 0, 1, 3 and 4 and S3 in fold 2. Their largest test or external values were .052141, .070135, .048103, .084749 and .075594, respectively, all below .15. The audit verified the five transforms and five target archives. The correction for the [per-turn estimand](TP293_ESTIMAND.md) and its failed component-mean calibration both stand.
+
+## Partner timing
+
+Keep the three training folds, separate tuning fold and test fold used to learn each map. No retraining on tuning data. Use both 10 and 13 continuous coordinates. Fit the calibrated ridge with penalty 10 on the binary response within one second minus .5, multiply fitted scores by four, then compute logistic log loss. Include an intercept column. Standardize nonconstant inputs from training only. Use precisely the same words, cues and plain control for words, dual and yoked models. Show voice alone. Use the first saved duration-match schedule as the fixed control as in each calibration world. Its fit, tune and test assignments are unchanged. Test the direction per eligible turn against both words and matched strangers, at each resolution. Report the .008 nats per turn prediction separately from the positive lower-bound decision. Keep the equal-component sensitivity. No claim for excluded intervals, interruptions or repair.
+
+## Text transfer
+
+Use all 12,444 utterances and the corresponding fold-local target vectors. Hold out the same connected components. Predict continuous simplex assignments with the archived soft-target KL solver (temperature 1.5, penalty .001, equal total training weight per component). The solver's softmax flag is an optimization choice only. Compare a constant training mean, 384-dimensional MiniLM and the frozen 38-feature reader. The latter reuses saved MiniLM, including the identical need encoder. Only its distinct worry encoder requires a new local pass. For the switching rate, use a separate ridge with the same component weighting and penalty, clipping predictions to [0,1]. Compare squared errors with the training mean. Switching provides an uncertainty proxy only.
+
+Use the original 200 duration-rank yokes, within fold and between components. Keep test targets fixed and exchange held text forecasts. For each recipient and donor, average the matched advantage over **both** directions of that exchange. This cancels marginal differences when a donor is reused. Give the mean reduction in KL and rise in cosine over schedules. Report the fraction of schedules with nonpositive gain with a plus-one correction. These are structured controls, not unrestricted random permutations. Require the predeclared .005 prediction threshold for both readouts at both resolutions before any downstream transfer. Retain the head weights locally pending qualification. Fold-specific coordinates cannot be averaged as if their bases were identical.
+
+## Uncertainty and release
+
+Use 2,000 whole-component draws of saved paired gains, dividing by resampled row count. Also show means over equally weighted components. Require positive lower bounds on both partner comparisons at both resolutions and on text transfer. Use the largest required one-sided p in the reserved family position. Keep all failures. No single held result releases the joint decision, an export or a live model. Report timing of the actual streaming path independently.
