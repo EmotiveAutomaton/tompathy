@@ -11,7 +11,7 @@ import rapid_gpu
 import word_table_lane as lane
 
 UNITS = ["TP295-rooms"]
-QUEUES = {"vote": ("cpu", UNITS)}
+QUEUES = {"vote": ("cpu", UNITS), "approval": ("cpu", ["TP296-awry"])}
 SEAL = "a11f52dad307e587b2a8a48fd8be00c71202ca524a5d009a2ba4c54416d8068c"
 
 
@@ -26,7 +26,7 @@ def permit(root, plan):
     require(
         plan["request"] == lane.pin(path)
         and plan["lane"] == "cpu"
-        and plan["job"] == "vote",
+        and plan["job"] == plan["step"] in QUEUES,
         "request",
     )
     request = lane.read(path)
@@ -40,15 +40,19 @@ def permit(root, plan):
         "authorization",
     ):
         require(request[key] == plan[key], "request mismatch")
+    approval = plan["job"] == "approval"
+    parents = {"TP296-bind-B", "TP296-cal-B"}
+    if not approval:
+        parents.update(("TP295-bind", "TP295-cal-C"))
     require(
-        request["component"] == "room-choices"
-        and set(request["parents"])
-        == {"TP296-bind-B", "TP296-cal-B", "TP295-bind", "TP295-cal-C"},
+        request["component"] == ("approval-head" if approval else "room-choices")
+        and set(request["parents"]) == parents,
         "bindings",
     )
     require(
-        set(plan["units"]) <= set(reg["allowed"]) and plan["units"] == UNITS,
-        "room components only",
+        set(plan["units"]) <= set(reg["allowed"])
+        and plan["units"] == QUEUES[plan["step"]][1],
+        "wrong component",
     )
     for k, h in request["parents"].items():
         require(
@@ -59,6 +63,9 @@ def permit(root, plan):
         require(plan["scripts"][k] == h, "component operator")
     require(request["scripts"]["r50_primary_lock.py"] == reg["lock"], "lock")
     cells = lane.read(root / "results/TP296-cal-B.json")["result"]["cells"]
+    if approval:
+        require(all(cells[k]["passed"] for k in ("S2", "S3")), "approval controls")
+        return reg
     require(
         cells["prism"]["passed"]
         and lane.read(root / "results/TP295-cal-C.json")["result"]["passed"],
@@ -74,7 +81,10 @@ def permit(root, plan):
 
 
 def compute(root, plan, unit, controls):
-    from r50_vote import run
+    if plan["job"] == "approval":
+        from r50_approval import run
+    else:
+        from r50_vote import run
 
     return run(root, plan, unit, controls)
 

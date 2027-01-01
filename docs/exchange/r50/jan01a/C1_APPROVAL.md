@@ -1,0 +1,5 @@
+# TP296 · portable approval comparison
+
+The C1 comparisons outside Cheng use the external training rule from the [Spark component](C1_SPARK.md). Use only the two pinned, already evaluated Cheng training matrices in study order on Spark. Pool eligible training returns, require 22 columns in the approved order, and standardize and clip as in the original regression. Solve the same unit-penalty ridge and absorb the centered training design into the intercept. Check equivalence on 24 constructed probes including a saturated vector to absolute error 1e-11.
+
+The workstation needs only the trained aggregate coefficients to predict approval on its own inputs. Check the schema, finite values, 22 centers, 22 scales, 22 slopes and one intercept, canonical digest and a 2,400-byte maximum before use. Keep this aggregate head in the local study folders. No training or test row, individual feature, transcript, outcome or prediction crosses machines. No hearing or voice projection enters this comparison. This prerequisite does not complete the forum benchmark or add another outcome.
