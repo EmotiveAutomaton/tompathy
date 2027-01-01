@@ -1,0 +1,249 @@
+{
+  "unit": "TP296-ext-scenario",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "45dbb16f04b66cf9888795731be5edbd79ad59ac",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "dd6b1ed0228943cbd97e7a512079a9ae857d71a9d5ac3e011cf5572e61530b4a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b05",
+  "queuePin": "a7748f74866b765802bc964a5ff6411af746469b640972573808c44cf6a828a5",
+  "sourceReceiptPin": "30e392a1b249cd8aa1b9457b29f74065a4f0cb11c61579938ee09b06c8588d0f",
+  "seconds": 0.005499839782714844,
+  "aggregate": {
+    "S2": {
+      "byScenario": [
+        [
+          -0.16841609410758057,
+          -0.1706619520051862,
+          -0.1800916042225928
+        ],
+        [
+          -0.777113481369343,
+          -0.7323782667635449,
+          -0.6003927137087051
+        ],
+        [
+          -1.1784177972814376,
+          -1.1876718136039353,
+          -0.6187212149103797
+        ],
+        [
+          -0.5665738213048337,
+          -0.587998998926329,
+          0.02818499643887371
+        ]
+      ],
+      "exactP": [
+        1.0,
+        1.0,
+        0.9375
+      ],
+      "omit": [
+        [
+          -0.8462335409774359,
+          -0.8417140499906337,
+          -0.4010178223207577
+        ],
+        [
+          -0.6397493154988098,
+          -0.650566552805658,
+          -0.2616986652967883
+        ],
+        [
+          -0.49944000685211026,
+          -0.49249502090809716,
+          -0.2502874317127544
+        ],
+        [
+          -0.7078465811871558,
+          -0.6972444281511385,
+          -0.4648893318055668
+        ]
+      ],
+      "pin": "7973e673f8fabe1f993bd3e2148cfcc61fc8aa9688a88f723aa12acd37633317",
+      "sizes": [
+        205,
+        197,
+        206,
+        196
+      ]
+    },
+    "S3": {
+      "byScenario": [
+        [
+          0.01713663883160931,
+          0.010014702973972509,
+          -0.01768048576646862
+        ],
+        [
+          -0.015998949664852782,
+          -0.00591689008042026,
+          0.007041468545415726
+        ],
+        [
+          0.02063050566375064,
+          0.017402490174064065,
+          0.010251712344416873
+        ],
+        [
+          0.015695840001999858,
+          0.011563928684785424,
+          0.00044567046232929096
+        ]
+      ],
+      "exactP": [
+        0.1875,
+        0.125,
+        0.5625
+      ],
+      "omit": [
+        [
+          0.006799083888809243,
+          0.007699511240845467,
+          0.005920242487516759
+        ],
+        [
+          0.017817704166050264,
+          0.012966391252310014,
+          -0.0024853257043951985
+        ],
+        [
+          0.0057454163847504664,
+          0.005276418890729896,
+          -0.0035641365367596566
+        ],
+        [
+          0.007393172016487435,
+          0.007216886077043028,
+          -0.00031594361062258365
+        ]
+      ],
+      "pin": "be296baeb75d36d641782983cc2048db393ad624c57e67df12d0433390871a00",
+      "sizes": [
+        205,
+        198,
+        199,
+        198
+      ]
+    }
+  },
+  "sheet": {
+    "question": "Can one omitted scenario explain the direction of the repair result?",
+    "prediction": "Use each held-out loss once. Omit a contribution without refitting.",
+    "source": "Same two Cheng cohorts as TP296-cheng, in the original sorted scenario order.",
+    "size": "Eight held-out folds and 1,604 participant rows. Each within-study omission retains three strata.",
+    "gate": "Reconcile all eight contributions with the original forecasts. Enumerate the 16 sign flips of the four residual sums in each study. The smallest possible one-sided p is .0625.",
+    "headline": "Relative to approval, Study 2 lost in four of four scenarios. Study 3 gained in three of four. No omission reversed either study’s pooled direction against approval. Exact one-sided sign probabilities for surface, approval and lexical were 1, 1 and .9375 in Study 2 and .1875, .125 and .5625 in Study 3.",
+    "columns": [
+      "Study",
+      "Scenario",
+      "Rows",
+      "Surface",
+      "Approval",
+      "Lexical",
+      "Omit vs surface",
+      "Omit vs approval",
+      "Omit vs lexical"
+    ],
+    "rows": [
+      [
+        "S2",
+        1,
+        205,
+        "-0.168416",
+        "-0.170662",
+        "-0.180092",
+        "-0.846234",
+        "-0.841714",
+        "-0.401018"
+      ],
+      [
+        "S2",
+        2,
+        197,
+        "-0.777113",
+        "-0.732378",
+        "-0.600393",
+        "-0.639749",
+        "-0.650567",
+        "-0.261699"
+      ],
+      [
+        "S2",
+        3,
+        206,
+        "-1.178418",
+        "-1.187672",
+        "-0.618721",
+        "-0.499440",
+        "-0.492495",
+        "-0.250287"
+      ],
+      [
+        "S2",
+        4,
+        196,
+        "-0.566574",
+        "-0.587999",
+        "0.028185",
+        "-0.707847",
+        "-0.697244",
+        "-0.464889"
+      ],
+      [
+        "S3",
+        1,
+        205,
+        "0.017137",
+        "0.010015",
+        "-0.017680",
+        "0.006799",
+        "0.007700",
+        "0.005920"
+      ],
+      [
+        "S3",
+        2,
+        198,
+        "-0.015999",
+        "-0.005917",
+        "0.007041",
+        "0.017818",
+        "0.012966",
+        "-0.002485"
+      ],
+      [
+        "S3",
+        3,
+        199,
+        "0.020631",
+        "0.017402",
+        "0.010252",
+        "0.005745",
+        "0.005276",
+        "-0.003564"
+      ],
+      [
+        "S3",
+        4,
+        198,
+        "0.015696",
+        "0.011564",
+        "0.000446",
+        "0.007393",
+        "0.007217",
+        "-0.000316"
+      ]
+    ],
+    "prior": "Reliance on four scenarios limits generalization. Positive cells favor joint predictions.",
+    "decision": "Retain all scenarios and the original primary weights.",
+    "limit": "These sensitivity summaries add no independent test to the Holm family.",
+    "verdict": "Direction preserved versus approval",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/C1_SPARK.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md"
+    ]
+  }
+}

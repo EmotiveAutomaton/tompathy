@@ -1,20 +1,39 @@
-**January 1 · 13:27 Pacific.** Workstation CPU running the blinded speech search. Spark GPU running the smaller writer pilot. Spark CPU dry since 13:10 after its layout controls. The workstation GPU stays reserved.
+**January 1 · 14:20 Pacific.** Workstation CPU running the speech comparison. Spark CPU dry since 14:15 after the room comparisons. Spark GPU generating Q112. Workstation GPU reserved.
 
-# Round 50 · first return
+# Round 50 · first empirical results
 
-**15 of 53 units filed (28.3%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Stage 0 log](r50/jan01a/STAGE0_QUALIFICATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
+**26 of 53 units filed (49.1%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
 
-Human outcomes remain sealed. There is no Stage 1 registration yet. All figures below describe constructed checks, source inventories or engineering performance. A first estimate of three to five days for the full tree depends on the generation rates and the arms that qualify. No study stops by the clock.
+The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. None of the five primary decisions has been released. No fitted live projection or adapter has qualified.
 
-## What changed
+## Does including both parties improve predictions?
 
-- **Speech.** All 23,197 recording entries and 2,382,706 quarter-second intervals matched the signed index chain. Zero re-extractions. With known coordinates both dimensions recovered 200/200 planted cases, with zero calls against each smooth null. The tonic control recovered 200/200 with one false call. The [separate rotated search](r50/jan01a/SEARCH_CONTROL.md) is testing whether the same conclusion survives learning the directions.
+The first results give no clear gain. A positive number means the joint model reduced held prediction loss relative to the approval model. Cheng uses half squared error standardized within the training fold. The two binary outcomes use log loss. Compare gains within each row.
+
+| Human outcome | Independent units | Gain | Paired 95% interval |
+| --- | --- | ---: | ---: |
+| [Willingness to repair, Cheng Study 2](r48/R50-TP296-cheng.md) | 804 study rows, 4 scenarios | −0.670612 | −0.769424 to −0.572163 |
+| [Willingness to repair, Cheng Study 3](r48/R50-TP296-cheng.md) | 800 study rows, 4 scenarios | +0.008293 | −0.004900 to +0.021007 |
+| [Winning Arguments](r48/R50-TP296-winning.md) | 6,369 replies in 1,418 threads | +0.000255 | −0.001799 to +0.002288 |
+| [AnnoMI](r48/R50-TP296-annomi.md) | 1,769 transitions in 122 sessions | +0.008075 | −0.002993 to +0.019003 |
+
+Study 2 lost to surface cues, predicted approval and the lexical control. The loss against approval appeared in [all four scenarios](r48/R50-TP296-ext-scenario.md). Study 3 favored the joint predictor in three. Both directions survived omission of any single scenario. Participant resampling conditions on those four scenarios. The same 2,000-draw design resamples whole threads and sessions for the other endpoints. The seven-benchmark combination awaits workstation results. The independent audit verified saved forecasts, losses, intervals and binary concordances. The [Spark repair](r50/jan01a/C1_SPARK.md) preceded any outcome access. The verification environment used average ranks for tied scores.
+
+[Shared voting](r50/jan01a/ROOM_RESULT_B.md) gave a small gain in average first-choice agreement in Community Alignment. The worst-seat gain still included zero. All DICES-350 minima were zero. [PRISM had no common rated menus](r50/jan01a/ROOM_SUPPORT.md), and DICES-990 had four multi-item groups where five were needed. No assigned substitute.
+
+## Speech
+
+[All 55 training searches](r48/R50-TP292-search.md) favored the largest size tested. This ceiling does not establish a count. The fixed ten- and thirteen-direction fits both survived every split. All 2,361,086 projected quarters and 21,620 external TESS quarters reconcile with the signed 2,382,706. The full spontaneous set has 32 connected groups. The 27-group count refers to the subset with first-person markers. [Held comparison](r50/jan01a/SPEECH_SELECTION.md) uses both smooth references on every eligible tick. No raw audio was processed again.
+
+## Qualification record
+
+- With known directions, planted effects recovered 200/200 at each count. The [stricter discovery check](r50/jan01a/RANK_CONTROL.md) recovered 190/200 for ten and 185/200 for thirteen, just meeting the latter minimum. All smooth false counts were zero. The 193/200 result at the second-largest reference remains in the record.
 - **Partner timing.** The original 27 groups contributed 26 groups to 4,982 timing rows. Giving each component equal weight recovered 173/200 effects, below 188. [The per-turn calculation](r50/jan01a/TP293_ESTIMAND.md) recovered 200/200 on the identical draws. Neither calculation called a null effect. Keep both. No real group can be assumed to benefit.
 - **Local demonstration.** The two opt-in URLs returned identical frames. [7,820 synthetic prefixes](r48/R50-TP293-cal-stream.md) matched exactly. The 1,000-call p95 was 4.146 ms with one slow call and zero drops. This is an in-process demonstration without a trained projection. The upstream text uses a small, fixed set of practical instructions.
-- **Writer and verifier.** Q112 has 800 openings in 585 clusters. The verifier made no one-sided picks on 200 constructed cases. A scan of the completed GPU files found no blanks or caps on 210 calls at 1,024 tokens, 55/60 mirrored dominance wins, five reversals and 30/30 stable identity ties. The GPU block has further independent jobs. Its interim results are outside the filed count.
-- **Pressure, clarification and voting.** Q113 has 400 openings in 217 groups and Q114 has 500 tasks. The two checklist readers each receive only one history per call. The minority control recovered every planted group on the 1,000 panels with zero false calls. [Direction alone let random responders through](r48/R50-TP295-ext-clickers.md). The magnitude screen removed every one before the zero-slope check could matter. This bank cannot credit that final test with the improvement.
-- **Human benchmark design.** Cheng’s 804 and 800 observations each split into four held scenarios. The eleven simulated layouts spanning seven benchmarks met both null ceilings and recovered 199–200 of 200 planted effects. Endpoint-specific checks, disjoint groups and genuine response labels still matter. No human welfare comparison is available.
+- [Writer](r48/R50-TP294-cal-writer.md) 210/210 without blanks or caps at 1,024 tokens. [35B pair judge](r48/R50-TP294-cal-g91.md) 55/60 correct in both orders, five reversals and 30/30 identity ties. [The separate small model](r48/R50-TP294-cal-mini.md) finished all 200 with explicit stops. Fits require their own pair checks.
+- [35B](r48/R50-TP295-cal-A91.md) and [122B](r48/R50-TP295-cal-A92.md) each separated 40/40 good histories from their rivals. Only 7 versus 40 good histories respectively earned all five checks. Retain both scales. [Clarification](r48/R50-TP295-cal-B.md) recovered only 14 of 40 complete concept sets against 34 required. All calls parsed. No retry or release of Q114.
+- The minority control found all planted groups and issued no false calls in the 1,000-panel bank. [The magnitude check](r48/R50-TP295-ext-clickers.md) removed the simulated random responders before the zero-slope comparison. This bank alone cannot establish the added value of the final comparison.
 
-## Handoff
+## Timing and next work
 
-Check the final search receipt and independent CUDA controls before sealing anything. The smaller writer’s stop result applies only to its adapters. The three TP295 checks are separate. TP296 C1 needs no speech export. Every qualified primary keeps its own diagnostic or scale-up branch. The [Stage 0 record](r50/jan01a/STAGE0_QUALIFICATION.md) preserves the initial parser failure, the per-turn correction and the limits of the instrument.
+At 14:04 Spark had saved 85 of 13,600 Q112 drafts in about 20 minutes. A straight-line estimate is about 52 hours of drafting at that rate. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep the single checkpoint near the next workstation handoff. Preserve the original failures and apply each reserve trigger separately.

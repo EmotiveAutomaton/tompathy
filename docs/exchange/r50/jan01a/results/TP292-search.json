@@ -1,0 +1,157 @@
+{
+  "unit": "TP292-search",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "636a5e211c169d9b7268c40aa4cd7ff63a3a3970",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "6791cac2f77b18634fa23873de6c3bc80f8f220cf5f430bdf73dd1c19ae2b085",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-w10",
+  "queuePin": "5e3cdb7b3da13f19a1a5c567e36e74870efdd7280e32d6841e0a8d35b9b84ec0",
+  "sourceReceiptPin": "41a36c251ef897c859f61371cc7cc533961cf2e8bce58345749b5cf2a24757ab",
+  "seconds": 435.1482894420624,
+  "aggregate": {
+    "panels": {
+      "C3b": {
+        "ticks": 111542,
+        "folds": 10,
+        "joint": 10,
+        "eligible": 810,
+        "groups": 20
+      },
+      "C3": {
+        "ticks": 3379,
+        "folds": 5,
+        "joint": 5,
+        "eligible": 405,
+        "groups": 11
+      },
+      "crema": {
+        "ticks": 71892,
+        "folds": 10,
+        "joint": 10,
+        "eligible": 810,
+        "groups": 91
+      },
+      "speech": {
+        "ticks": 20612,
+        "folds": 10,
+        "joint": 10,
+        "eligible": 810,
+        "groups": 24
+      },
+      "song": {
+        "ticks": 18336,
+        "folds": 10,
+        "joint": 10,
+        "eligible": 810,
+        "groups": 23
+      },
+      "care": {
+        "ticks": 64464,
+        "folds": 5,
+        "joint": 5,
+        "eligible": 405,
+        "groups": 404
+      },
+      "seamless": {
+        "ticks": 2070861,
+        "folds": 5,
+        "joint": 5,
+        "eligible": 405,
+        "groups": 32
+      }
+    },
+    "operators": {
+      "vmf": 26,
+      "l1": 26,
+      "tonic-nmf": 2,
+      "permutation-contrast": 1
+    },
+    "sizes": {
+      "18": 55
+    },
+    "receipt": "41a36c251ef897c859f61371cc7cc533961cf2e8bce58345749b5cf2a24757ab",
+    "verified": "30d013a28c86c8971e7137f0b1968d242a4ec16c7e36926ac3e88b4f83c9c9cb",
+    "selection": true,
+    "heldScored": false,
+    "external": 21620,
+    "parent": "a8b0a4f1fc3cba8b0f52ebf919c9a98ec29b94592c32fef53247f9be94410e9b",
+    "chain": "7b5bba9ba86969e66e36cf20374fefb3745443cc40f2e32c88508143b11d56aa"
+  },
+  "sheet": {
+    "question": "How many directions did the training search prefer?",
+    "prediction": "Keep the two fixed counts alongside the free fit. All three must share held ticks.",
+    "source": "Workstation TP287 extraction. Group by actor, recording pair or connected conversation. Cross eligible scripts.",
+    "size": "2,361,086 complete quarters for outer projection plus 21,620 reserved for TESS. No new waveform extraction.",
+    "gate": "Verified 55 fold manifests and 55 feature archives, including every outer recording and tick address, feature shape and selected candidate. All folds retain both fixed counts.",
+    "headline": "All 55 inner searches chose 18, the largest available count. Spherical mixture won 26 times, sparse coding 26, tonic NMF twice and permutation contrast once. There are 32 full conversation groups and only 27 with the required first-person markers.",
+    "columns": [
+      "Source",
+      "Groups",
+      "Fits",
+      "Projected quarters",
+      "Both fixed counts"
+    ],
+    "rows": [
+      [
+        "SUBESCO",
+        20,
+        10,
+        111542,
+        10
+      ],
+      [
+        "VIVAE",
+        11,
+        5,
+        3379,
+        5
+      ],
+      [
+        "CREMA-D",
+        91,
+        10,
+        71892,
+        10
+      ],
+      [
+        "RAVDESS speech",
+        24,
+        10,
+        20612,
+        10
+      ],
+      [
+        "RAVDESS song",
+        23,
+        10,
+        18336,
+        10
+      ],
+      [
+        "Hilton–Moser",
+        404,
+        5,
+        64464,
+        5
+      ],
+      [
+        "Seamless",
+        32,
+        5,
+        2070861,
+        5
+      ]
+    ],
+    "prior": "More rays can better cover a continuous cloud. Shared speakers across script checks make fit counts dependent.",
+    "decision": "Keep the original grid. Compare against both smooth rivals before making a support claim.",
+    "limit": "Inner selection cannot establish eighteen discrete emotional channels, a resting reference or live causality.",
+    "verdict": "Description",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/SPEECH_SELECTION.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md"
+    ]
+  }
+}

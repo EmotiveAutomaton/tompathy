@@ -1,0 +1,133 @@
+{
+  "unit": "TP296-annomi",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "45dbb16f04b66cf9888795731be5edbd79ad59ac",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "dd6b1ed0228943cbd97e7a512079a9ae857d71a9d5ac3e011cf5572e61530b4a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b05",
+  "queuePin": "a7748f74866b765802bc964a5ff6411af746469b640972573808c44cf6a828a5",
+  "sourceReceiptPin": "d310702948e645fd885d82e59013b4dc382efa07f3bc2e56e8d823d45fd1799b",
+  "seconds": 1.5724446773529053,
+  "aggregate": {
+    "columns": [
+      "surface",
+      "approval",
+      "lexical",
+      "joint"
+    ],
+    "fit": {
+      "ci": [
+        [
+          -3.8401450661146435e-05,
+          0.024540234596930846
+        ],
+        [
+          -0.0029932606648903144,
+          0.019002811633740655
+        ],
+        [
+          -0.008546621650032076,
+          0.012017278976522308
+        ]
+      ],
+      "clusters": 122,
+      "gain": [
+        0.012071188352861688,
+        0.008074839784727382,
+        0.0019821219759487856
+      ],
+      "loss": [
+        0.6546573592506438,
+        0.6506610106825095,
+        0.6445682928737306,
+        0.642586170897782
+      ],
+      "p": [
+        0.02798600699650175,
+        0.08295852073963018,
+        0.36231884057971014
+      ],
+      "pin": "aa3a2f293e9113d4799850e2ef433a789c0d1e087c0f541aa3c9266e8bf16830",
+      "resamples": 2000,
+      "rows": 1769
+    },
+    "folds": 5,
+    "positives": 1216,
+    "source": {
+      "allRows": 4651,
+      "excludedTiesOrNeutral": 2882,
+      "pin": "510884a5220e48d9d2bad3903d8c160e41a8f00604b40682311fa1d8064af7cf"
+    },
+    "auditAuc": [
+      0.5050658192157609,
+      0.5298089963833634,
+      0.5415273746074046,
+      0.5682238626629866
+    ]
+  },
+  "sheet": {
+    "question": "Do joint cues predict the next client’s expressed direction?",
+    "prediction": "Compare held-out log loss with surface, return and matched-rank lexical forecasts.",
+    "source": "AnnoMI, five session-disjoint folds. Use only the preceding client and therapist turns.",
+    "size": "Of 4,651 triples from 133 sessions, exclude 2,882 with neutral or tied votes. Of 1,769 retained in 122 sessions, 1,216 favored change talk.",
+    "gate": "199/200 planted gains, zero calls in either synthetic null. Synthetic binary predictions and saved empirical losses verified. Use 2,000 resamples of whole sessions.",
+    "headline": "The point estimates favored the joint model. All three 95% intervals included zero. Positive gain means lower joint log loss. Row-level AUCs for surface, approval, lexical and joint respectively were 0.505066, 0.529809, 0.541527, 0.568224.",
+    "columns": [
+      "Sample",
+      "Rival",
+      "Rows",
+      "Groups",
+      "Rival loss",
+      "Joint loss",
+      "Gain",
+      "95% interval",
+      "One-sided p"
+    ],
+    "rows": [
+      [
+        "annomi",
+        "Surface",
+        1769,
+        122,
+        "0.654657",
+        "0.642586",
+        "0.012071",
+        "-0.000038 to 0.024540",
+        "0.027986"
+      ],
+      [
+        "annomi",
+        "Approval",
+        1769,
+        122,
+        "0.650661",
+        "0.642586",
+        "0.008075",
+        "-0.002993 to 0.019003",
+        "0.082959"
+      ],
+      [
+        "annomi",
+        "Lexical",
+        1769,
+        122,
+        "0.644568",
+        "0.642586",
+        "0.001982",
+        "-0.008547 to 0.012017",
+        "0.362319"
+      ]
+    ],
+    "prior": "The return model transfers from Cheng. Reply style, topic and sample selection may explain apparent differences. The AUCs weight individual rows and the loss gives equal weight to clusters.",
+    "decision": "Retain the measured component in C1. No standalone admission.",
+    "limit": "Expressed direction in a client turn cannot establish subsequent behavior or a treatment effect.",
+    "verdict": "Unresolved",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/C1_SPARK.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md"
+    ]
+  }
+}

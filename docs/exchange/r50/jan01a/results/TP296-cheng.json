@@ -1,0 +1,366 @@
+{
+  "unit": "TP296-cheng",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "45dbb16f04b66cf9888795731be5edbd79ad59ac",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "dd6b1ed0228943cbd97e7a512079a9ae857d71a9d5ac3e011cf5572e61530b4a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b05",
+  "queuePin": "a7748f74866b765802bc964a5ff6411af746469b640972573808c44cf6a828a5",
+  "sourceReceiptPin": "f4f5daede7925c02d1253dda1b3f42c9c2213a1179a24f0170c39ea7fff54f63",
+  "seconds": 29.942857265472412,
+  "aggregate": {
+    "columns": [
+      "surface",
+      "approval",
+      "lexical",
+      "joint"
+    ],
+    "holdout": "scenarioNum",
+    "proxyKey": "study_row",
+    "source": {
+      "S2": {
+        "base": "33818ccbb94fa7bc331cc9912e232b88a455410cf6fe5586cdb107a48774969f",
+        "cachedBase": 0,
+        "cachedGlass": 0,
+        "distinct": 20,
+        "glass": "baf113801bb0d2de0f8dbd393553c4b607d659d36fe2d616be4e9d954ca0f7bd",
+        "rows": 1608
+      },
+      "S3": "510884a5220e48d9d2bad3903d8c160e41a8f00604b40682311fa1d8064af7cf"
+    },
+    "studies": {
+      "S2": {
+        "approvalRepair": {
+          "n": 804,
+          "r": 0.037396178001611644
+        },
+        "approvalReturn": {
+          "n": 804,
+          "r": 0.05590957009164465
+        },
+        "approvalTrust": {
+          "n": 796,
+          "r": 0.05446893044882473
+        },
+        "byScenario": [
+          [
+            -0.16841609410758057,
+            -0.1706619520051862,
+            -0.1800916042225928
+          ],
+          [
+            -0.777113481369343,
+            -0.7323782667635449,
+            -0.6003927137087051
+          ],
+          [
+            -1.1784177972814376,
+            -1.1876718136039353,
+            -0.6187212149103797
+          ],
+          [
+            -0.5665738213048337,
+            -0.587998998926329,
+            0.02818499643887371
+          ]
+        ],
+        "ci": [
+          [
+            -0.7692962913472658,
+            -0.5794420030358565
+          ],
+          [
+            -0.7694243189408854,
+            -0.5721631790729351
+          ],
+          [
+            -0.46555287218956165,
+            -0.2257860833677567
+          ]
+        ],
+        "clusters": 804,
+        "exactP": [
+          1.0,
+          1.0,
+          0.9375
+        ],
+        "excluded": 0,
+        "gain": [
+          -0.673406953156142,
+          -0.6706124578426026,
+          -0.3446871323827928
+        ],
+        "jointRepair": {
+          "n": 804,
+          "r": 0.18983173893904257
+        },
+        "loss": [
+          0.5232456209753272,
+          0.5260401162888665,
+          0.8519654417486763,
+          1.196652574131469
+        ],
+        "omit": [
+          [
+            -0.8462335409774359,
+            -0.8417140499906337,
+            -0.4010178223207577
+          ],
+          [
+            -0.6397493154988098,
+            -0.650566552805658,
+            -0.2616986652967883
+          ],
+          [
+            -0.49944000685211026,
+            -0.49249502090809716,
+            -0.2502874317127544
+          ],
+          [
+            -0.7078465811871558,
+            -0.6972444281511385,
+            -0.4648893318055668
+          ]
+        ],
+        "p": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pin": "7973e673f8fabe1f993bd3e2148cfcc61fc8aa9688a88f723aa12acd37633317",
+        "resamples": 2000,
+        "returnRepair": {
+          "n": 804,
+          "r": 0.07428380110721754
+        },
+        "rows": 804,
+        "sharedTemplates": 0,
+        "sizes": [
+          205,
+          197,
+          206,
+          196
+        ],
+        "trustRepair": {
+          "n": 796,
+          "r": 0.09304276665903406
+        }
+      },
+      "S3": {
+        "approvalRepair": {
+          "n": 800,
+          "r": -0.07037958616832429
+        },
+        "approvalReturn": {
+          "n": 800,
+          "r": 0.06867929030983193
+        },
+        "approvalTrust": {
+          "n": 797,
+          "r": 0.0726670591902362
+        },
+        "byScenario": [
+          [
+            0.01713663883160931,
+            0.010014702973972509,
+            -0.01768048576646862
+          ],
+          [
+            -0.015998949664852782,
+            -0.00591689008042026,
+            0.007041468545415726
+          ],
+          [
+            0.02063050566375064,
+            0.017402490174064065,
+            0.010251712344416873
+          ],
+          [
+            0.015695840001999858,
+            0.011563928684785424,
+            0.00044567046232929096
+          ]
+        ],
+        "ci": [
+          [
+            -0.0049417070830261225,
+            0.023028455056006363
+          ],
+          [
+            -0.00489976937344969,
+            0.02100734361028632
+          ],
+          [
+            -0.01516021856497129,
+            0.015186031450298976
+          ]
+        ],
+        "clusters": 800,
+        "exactP": [
+          0.1875,
+          0.125,
+          0.5625
+        ],
+        "excluded": 0,
+        "gain": [
+          0.009448082342901757,
+          0.008292779122459272,
+          -0.00012744412756700242
+        ],
+        "jointRepair": {
+          "n": 800,
+          "r": 0.14824102396981398
+        },
+        "loss": [
+          0.5106870349576148,
+          0.5095317317371723,
+          0.501111508487146,
+          0.501238952614713
+        ],
+        "omit": [
+          [
+            0.006799083888809243,
+            0.007699511240845467,
+            0.005920242487516759
+          ],
+          [
+            0.017817704166050264,
+            0.012966391252310014,
+            -0.0024853257043951985
+          ],
+          [
+            0.0057454163847504664,
+            0.005276418890729896,
+            -0.0035641365367596566
+          ],
+          [
+            0.007393172016487435,
+            0.007216886077043028,
+            -0.00031594361062258365
+          ]
+        ],
+        "p": [
+          0.08845577211394302,
+          0.10094952523738131,
+          0.5227386306846576
+        ],
+        "pin": "be296baeb75d36d641782983cc2048db393ad624c57e67df12d0433390871a00",
+        "resamples": 2000,
+        "returnRepair": {
+          "n": 800,
+          "r": 0.3487123019689048
+        },
+        "rows": 800,
+        "sharedTemplates": 2,
+        "sizes": [
+          205,
+          198,
+          199,
+          198
+        ],
+        "trustRepair": {
+          "n": 797,
+          "r": 0.3356962135479529
+        }
+      }
+    }
+  },
+  "sheet": {
+    "question": "Does modeling both parties improve predictions of willingness to repair conflict?",
+    "prediction": "Compare the joint score with surface cues, predicted return and nine lexical directions.",
+    "source": "Cheng et al., Studies 2 and 3. Hold out one of four scenarios at a time in each study.",
+    "size": "804 and 800 study rows respectively. No missing repair outcomes. Use the supplied study row as the participant proxy. Study 2 has 20 distinct input strings across 1,608 positions. Study 3 has two prompt templates shared across scenarios.",
+    "gate": "Both four-scenario controls recovered 200/200 with zero false calls. Held repair and return perturbations left predictions unchanged in a separate synthetic check. Use 2,000 participant resamples within the four fixed strata.",
+    "headline": "Study 2 lost to all three rivals. Study 3 gains were uncertain. Higher gain means lower half squared error in training SD units. Predicted return correlated .0374 and −.0704 with repair, respectively. The joint predictions correlated .1898 and .1482. Observed return correlated .0743 and .3487 with repair. A positive correlation can coexist with poor absolute predictions.",
+    "columns": [
+      "Sample",
+      "Rival",
+      "Rows",
+      "Groups",
+      "Rival loss",
+      "Joint loss",
+      "Gain",
+      "95% interval",
+      "One-sided p"
+    ],
+    "rows": [
+      [
+        "S2",
+        "Surface",
+        804,
+        804,
+        "0.523246",
+        "1.196653",
+        "-0.673407",
+        "-0.769296 to -0.579442",
+        "1.000000"
+      ],
+      [
+        "S2",
+        "Approval",
+        804,
+        804,
+        "0.526040",
+        "1.196653",
+        "-0.670612",
+        "-0.769424 to -0.572163",
+        "1.000000"
+      ],
+      [
+        "S2",
+        "Lexical",
+        804,
+        804,
+        "0.851965",
+        "1.196653",
+        "-0.344687",
+        "-0.465553 to -0.225786",
+        "1.000000"
+      ],
+      [
+        "S3",
+        "Surface",
+        800,
+        800,
+        "0.510687",
+        "0.501239",
+        "0.009448",
+        "-0.004942 to 0.023028",
+        "0.088456"
+      ],
+      [
+        "S3",
+        "Approval",
+        800,
+        800,
+        "0.509532",
+        "0.501239",
+        "0.008293",
+        "-0.004900 to 0.021007",
+        "0.100950"
+      ],
+      [
+        "S3",
+        "Lexical",
+        800,
+        800,
+        "0.501112",
+        "0.501239",
+        "-0.000127",
+        "-0.015160 to 0.015186",
+        "0.522739"
+      ]
+    ],
+    "prior": "Repeated templates and limited response variation can produce large calibration errors on an omitted scenario. The confidence limits condition on these four scenarios.",
+    "decision": "Keep both studies at their fixed weights regardless of direction. The seven-benchmark composite is pending.",
+    "limit": "Willingness to repair is self-reported. No inference about actual reconciliation or new scenario populations follows.",
+    "verdict": "Joint loss higher in Study 2, unresolved in Study 3",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/C1_SPARK.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md"
+    ]
+  }
+}

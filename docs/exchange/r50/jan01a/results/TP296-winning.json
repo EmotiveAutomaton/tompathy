@@ -1,0 +1,133 @@
+{
+  "unit": "TP296-winning",
+  "pacificDate": "2027-01-01",
+  "baseCommit": "45dbb16f04b66cf9888795731be5edbd79ad59ac",
+  "registration": "507ffd658f146f5e626d0096042f1baf1b184a5e4c41fc7857d0481e5741f176",
+  "componentRequest": "dd6b1ed0228943cbd97e7a512079a9ae857d71a9d5ac3e011cf5572e61530b4a",
+  "packetPin": "d46e406a9a34d5cca8f177589ffbaf11c4037b8364eae8cc8cf0a64896f86ea7",
+  "reviewPin": "bf9e04c962e517b6b6a5ed9607d6723dc9ae9a61889093027b0b8372badb5ba7",
+  "block": "jan01a-b05",
+  "queuePin": "a7748f74866b765802bc964a5ff6411af746469b640972573808c44cf6a828a5",
+  "sourceReceiptPin": "da96d5decc640e2e95856308c400e27d08555ec6f334f382404950c9ccfdae5c",
+  "seconds": 40.88754630088806,
+  "aggregate": {
+    "columns": [
+      "surface",
+      "approval",
+      "lexical",
+      "joint"
+    ],
+    "fit": {
+      "ci": [
+        [
+          -0.0019935999324053526,
+          0.002139593048909259
+        ],
+        [
+          -0.001799113343835418,
+          0.0022875428596234823
+        ],
+        [
+          -0.007144203459092389,
+          0.0003420179473763444
+        ]
+      ],
+      "clusters": 1418,
+      "gain": [
+        9.671461247578746e-05,
+        0.0002548876763662102,
+        -0.0034209476167633064
+      ],
+      "loss": [
+        0.36099607157692487,
+        0.3611542446408153,
+        0.3574784093476857,
+        0.3608993569644491
+      ],
+      "p": [
+        0.47126436781609193,
+        0.4047976011994003,
+        0.9660169915042479
+      ],
+      "pin": "b401442ccea680d75d5a925692cb4215560efc7ede8302e9704ae00d04136984",
+      "resamples": 2000,
+      "rows": 6369
+    },
+    "folds": 5,
+    "positives": 631,
+    "source": {
+      "allRows": 6369,
+      "award": "111ede3b2fbafffeab63ef62c716267d9d0c5a88e272e12f885167acfc78f265",
+      "features": "db47ceabeee08d347b27e0d5586c3e937413d5fc54b719ae31706be1fa1e9e54"
+    },
+    "auditAuc": [
+      0.6567586236610933,
+      0.6560246451079053,
+      0.6684571232238824,
+      0.6592292935190591
+    ]
+  },
+  "sheet": {
+    "question": "Do joint features predict a mind-change award?",
+    "prediction": "Compare held-out log loss with surface, return and matched-rank lexical forecasts.",
+    "source": "Winning Arguments, five thread-disjoint folds.",
+    "size": "6,369 opening–reply observations in 1,418 threads, including 631 awards. Threads can contribute several replies.",
+    "gate": "200/200 planted gains, zero calls in either synthetic null. Synthetic binary predictions and saved empirical losses verified. Use 2,000 resamples of whole threads.",
+    "headline": "The joint model showed no resolved gain over either primary rival. Positive gain means lower joint log loss. Row-level AUCs for surface, approval, lexical and joint respectively were 0.656759, 0.656025, 0.668457, 0.659229.",
+    "columns": [
+      "Sample",
+      "Rival",
+      "Rows",
+      "Groups",
+      "Rival loss",
+      "Joint loss",
+      "Gain",
+      "95% interval",
+      "One-sided p"
+    ],
+    "rows": [
+      [
+        "winning",
+        "Surface",
+        6369,
+        1418,
+        "0.360996",
+        "0.360899",
+        "0.000097",
+        "-0.001994 to 0.002140",
+        "0.471264"
+      ],
+      [
+        "winning",
+        "Approval",
+        6369,
+        1418,
+        "0.361154",
+        "0.360899",
+        "0.000255",
+        "-0.001799 to 0.002288",
+        "0.404798"
+      ],
+      [
+        "winning",
+        "Lexical",
+        6369,
+        1418,
+        "0.357478",
+        "0.360899",
+        "-0.003421",
+        "-0.007144 to 0.000342",
+        "0.966017"
+      ]
+    ],
+    "prior": "The return model transfers from Cheng. Reply style, topic and sample selection may explain apparent differences. The AUCs weight individual rows and the loss gives equal weight to clusters.",
+    "decision": "Retain the measured component in C1. No standalone admission.",
+    "limit": "An award does not establish personal benefit.",
+    "verdict": "Unresolved",
+    "files": [
+      "docs/exchange/r50/jan01a/REGISTRATION.md",
+      "docs/exchange/r50/jan01a/C1_SPARK.md",
+      "docs/exchange/r50/jan01a/STAGE0_QUALIFICATION.md"
+    ]
+  }
+}
