@@ -18,6 +18,7 @@ QUEUES = {
     "training": ("cpu", ["TP294-track2"]),
     "relations": ("cpu", ["TP294-track2"]),
     "pressure": ("cpu", ["TP295-q113"]),
+    "Q113": ("gpu", ["TP295-q113"]),
 }
 SEAL = "a11f52dad307e587b2a8a48fd8be00c71202ca524a5d009a2ba4c54416d8068c"
 
@@ -32,8 +33,8 @@ def permit(root, plan):
     )
     require(
         plan["request"] == lane.pin(path)
-        and plan["lane"] == "cpu"
-        and plan["job"] == plan["step"] in QUEUES,
+        and plan["job"] == plan["step"] in QUEUES
+        and plan["lane"] == QUEUES[plan["step"]][0],
         "request",
     )
     request = lane.read(path)
@@ -52,6 +53,10 @@ def permit(root, plan):
         "vote": (
             "room-choices",
             {"TP296-bind-B", "TP296-cal-B", "TP295-bind", "TP295-cal-C"},
+        ),
+        "Q113": (
+            "primary-histories",
+            {"TP295-bind", "TP294-cal-writer", "TP295-cal-A91", "TP295-cal-A92"},
         ),
         "pressure": (
             "pressure-audit",
@@ -97,6 +102,11 @@ def permit(root, plan):
     for k, h in request["scripts"].items():
         require(plan["scripts"][k] == h, "component operator")
     require(request["scripts"]["r50_primary_lock.py"] == reg["lock"], "lock")
+    if plan["job"] == "Q113":
+        from r50_histories import permit_writer
+
+        permit_writer(root, reg, request, plan)
+        return reg
     if plan["job"] in {"pairs", "pressure", "training", "relations"}:
         for filename in (
             "r50_contest.py",
@@ -134,7 +144,9 @@ def permit(root, plan):
 
 
 def compute(root, plan, unit, controls):
-    if plan["job"] == "relations":
+    if plan["job"] == "Q113":
+        from r50_histories import run
+    elif plan["job"] == "relations":
         from r50_relations import run
     elif plan["job"] == "training":
         from r50_training import run
@@ -173,7 +185,7 @@ def run(root, block):
         plan["lane"] in ("cpu", "gpu")
         and plan["units"]
         and set(plan["units"]) <= allowed,
-        "Unregistered CPU work",
+        "Unregistered component",
     )
     require(
         plan["gear"] == 2 and plan["identity"] == registered["identity"],
@@ -233,12 +245,12 @@ def run(root, block):
                 raise lane.Busy("Spark RAM floor")
 
     controls = Controls()
-    # Compare votes offline. A busy CPU lock leaves the incumbent in place.
+    # Acquire only the registered lane. An incumbent keeps its lease.
     with lane.lease(shared):
         require(not (out / "owner.json").exists(), "Block already ran")
         lane.write(out / "owner.json", owner)
         try:
-            if host.available() < 14:
+            if host.available() < 14 or (gpu and host.c_resident()):
                 raise lane.Busy("Spark admission")
             with lane.core.Guard(out, 0, deadline=float("inf")) as thermal:
                 queue = plan

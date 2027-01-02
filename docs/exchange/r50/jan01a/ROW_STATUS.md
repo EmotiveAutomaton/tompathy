@@ -24,8 +24,8 @@
 | [TP294-cal-verifier](../../r48/R50-TP294-cal-verifier.md) | Filed | Verified aggregate |
 | [TP294-cal-g91](../../r48/R50-TP294-cal-g91.md) | Filed | Verified aggregate |
 | [TP294-cal-mini](../../r48/R50-TP294-cal-mini.md) | Filed | 0/200 missing stops. Eligibility only. |
-| TP294-q112 | Running | Spark CUDA. At 02:41 Pacific on January 2, 4,967 of 13,600 drafts saved. No selections or judgments. |
-| TP294-track2 | Preparing | [24,000 disjoint pairs](PREFERENCE_RESULT.md) and [all token boundaries verified](TRAINING_RESULT.md). [Text relations](RELATION_INPUTS.md) saved for 2,608 pairs. No independent partner, entailment or safety targets found. No fit. |
+| TP294-q112 | Running | Spark CUDA. At 08:31 Pacific on January 2, 6,464 of 13,600 drafts saved. No selections or judgments. |
+| TP294-track2 | Preparing | [24,000 disjoint pairs](PREFERENCE_RESULT.md) and [all token boundaries verified](TRAINING_RESULT.md). [Text relations](RELATION_INPUTS.md) saved for 5,712 pairs. No independent partner, entailment or safety targets found. No fit. |
 | TP294-test | Pending | Frozen generation and scale-specific judgments |
 | TP294-ext-length | Pending | Frozen generation and scale-specific judgments |
 | [TP295-bind](../../r48/R50-TP295-bind.md) | Filed | Verified aggregate |
@@ -33,7 +33,7 @@
 | [TP295-cal-A92](../../r48/R50-TP295-cal-A92.md) | Filed | 40/40 pair decisions. All 40 good histories earned all five checks. |
 | [TP295-cal-B](../../r48/R50-TP295-cal-B.md) | Filed | Missed. 14/40 required sets, Q114 withheld. |
 | [TP295-cal-C](../../r48/R50-TP295-cal-C.md) | Filed | Verified aggregate |
-| TP295-q113 | Eligible | [Paired audit schedule verified](PRESSURE_INPUTS.md). Generation follows TP294 on Spark. |
+| TP295-q113 | Eligible | [Audit schedule](PRESSURE_INPUTS.md) verified. [Primary writer](PRESSURE_WRITER.md) prepared for 800 histories after eligible TP294 work. No generation yet. |
 | TP295-q114 | Withheld | TP295-cal-B failed. No generation or primary substitution. |
 | [TP295-rooms](../../r48/R50-TP295-rooms.md) | Filed | Worst-seat support did not clearly improve over majority. The pressure test is separate. |
 | TP295-test | Pending | Pressure transcripts. Q114 withheld independently. |
