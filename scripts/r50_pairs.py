@@ -65,6 +65,20 @@ def reference(blob):
     return out
 
 
+def scenario_groups(held):
+    # Cheng S2 and S3 are separate studies. Their frozen cluster IDs are
+    # distinct, even though both experiments have four scenario strata.
+    groups = []
+    for slot, size in (("S2", 4), ("S3", 116)):
+        rows = [r for r in held if r["slot"] == slot]
+        assert len(rows) == size
+        ids = {r["scenario"] for r in rows}
+        assert None not in ids and len(ids) == 4
+        assert len({(r["scenario"], r["fold"]) for r in rows}) == 4
+        groups.append(ids)
+    assert groups[0].isdisjoint(groups[1])
+
+
 def opened(root):
     old = root.parents[1] / "r49/dec30a/rosters"
     rec = lane.read(root / "results/TP294-bind.json")["result"]
@@ -100,7 +114,7 @@ def opened(root):
         == 585
     )
     assert Counter(r["fold"] for r in held) == dict.fromkeys(range(5), 160)
-    assert len({r["scenario"] for r in held if r["scenario"] is not None}) == 4
+    scenario_groups(held)
     audit = subset(held)
     assert len(set(audit)) == len(audit) == 320
     rec = lane.read(root / "results/TP295-bind.json")["result"]
