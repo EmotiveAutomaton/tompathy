@@ -1,0 +1,8 @@
+# TP294 · Training inputs before fitting
+
+This step reads the [five fixed sets](PREFERENCE_RESULT.md) on Spark only. It prepares the qualified small model's inputs without a model call. It cannot start training, choose a held answer or change any fold.
+
+1. Verify the B10 receipt and six saved files. Rejoin only its 24,000 selected row positions, checking the prompt, all four options, the ordered pair and the observed choice. Preserve B10 order within each fold. Check the source schema for explicit option-level partner, entailment and safety labels. Neither the observed choice nor an explanation of that choice can serve as an independent answer key on those dimensions.
+2. With the signed local tokenizer, apply the qualified user template and assistant prefix once per opening. Keep the entire prefix, both response sequences and the end marker. Tokenize the prompt and response separately so the response loss starts at the exact saved boundary. Treat literal control strings in supplied text as ordinary text. Verify that no extra role or stop marker enters the content.
+3. Write private arrays of integer token IDs and offsets in batches of 100 pairs. Never clip, replace or discard a pair. The 1,024 limit applies to new generation. Record long training answers separately, check the full model context and leave actual batch memory admission to the CUDA job. Flag any collision after tokenization.
+4. Require full order, source identity, length and stop checks on readback. Report only counts, lengths and digests. Files stay on Spark. This does not admit a joint preference model or substitute predicted approval for another person's welfare.

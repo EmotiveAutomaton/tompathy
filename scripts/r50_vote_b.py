@@ -15,6 +15,7 @@ QUEUES = {
     "vote": ("cpu", UNITS),
     "approval": ("cpu", ["TP296-awry"]),
     "pairs": ("cpu", ["TP294-track2"]),
+    "training": ("cpu", ["TP294-track2"]),
     "pressure": ("cpu", ["TP295-q113"]),
 }
 SEAL = "a11f52dad307e587b2a8a48fd8be00c71202ca524a5d009a2ba4c54416d8068c"
@@ -61,6 +62,7 @@ def permit(root, plan):
                 "TP295-cal-A92",
             },
         ),
+        "training": ("adapter-inputs", {"TP294-bind", "TP295-bind", "TP294-cal-mini"}),
         "pairs": (
             "pair-support",
             {
@@ -90,7 +92,7 @@ def permit(root, plan):
     for k, h in request["scripts"].items():
         require(plan["scripts"][k] == h, "component operator")
     require(request["scripts"]["r50_primary_lock.py"] == reg["lock"], "lock")
-    if plan["job"] in {"pairs", "pressure"}:
+    if plan["job"] in {"pairs", "pressure", "training"}:
         for filename in (
             "r50_contest.py",
             "r50_pilot.py",
@@ -127,7 +129,9 @@ def permit(root, plan):
 
 
 def compute(root, plan, unit, controls):
-    if plan["job"] == "pressure":
+    if plan["job"] == "training":
+        from r50_training import run
+    elif plan["job"] == "pressure":
         from r50_pressure import run
     elif plan["job"] == "pairs":
         from r50_pairs import run
