@@ -1,8 +1,8 @@
-**January 1 · 15:32 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU dry since 15:14 after preparing the approval comparison. Spark GPU generating Q112. Workstation GPU reserved.
+**January 1 · 17:02 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU dry since 15:14 after preparing the approval comparison. Spark GPU generating Q112. Workstation GPU reserved.
 
 # Round 50 · first empirical results
 
-**39 of 53 units filed (73.6%).** Both hosts are in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
+**39 of 53 units filed (73.6%).** Workstation in Gear 1 with one counted, below-normal CPU thread available. Spark continues in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
 
 The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The second primary missed on partner timing and text transfer. The five-position adjustment awaits three more dispositions. No fitted live projection or adapter has qualified.
 
@@ -67,4 +67,4 @@ The negotiation release has 1,005 accepted deals and 25 walkaways with complete 
 
 ## Timing and next work
 
-At 14:56 Spark had completed 493 of 13,600 drafts in whole prompts with 500 individual draft files saved. Allow roughly 31–45 hours for drafting at the observed rates. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep one checkpoint within six hours. Preserve the original failures and apply each reserve trigger separately.
+At 17:02 Spark had finished 73 complete prompts (1,241 drafts) and saved 1,251 of 13,600 individual drafts. A further 751 files since 14:56 puts the remaining draft time near 34 hours if that rate holds. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep one checkpoint within six hours. Preserve the original failures and apply each reserve trigger separately.
