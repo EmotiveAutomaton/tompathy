@@ -24,8 +24,8 @@
 | [TP294-cal-verifier](../../r48/R50-TP294-cal-verifier.md) | Filed | Verified aggregate |
 | [TP294-cal-g91](../../r48/R50-TP294-cal-g91.md) | Filed | Verified aggregate |
 | [TP294-cal-mini](../../r48/R50-TP294-cal-mini.md) | Filed | 0/200 missing stops. Eligibility only. |
-| TP294-q112 | Running | Spark CUDA, G02. Shared plain and separate guided drafts. Judging follows. |
-| TP294-track2 | Pending | [24,000 disjoint pairs](PREFERENCE_RESULT.md) and [all token boundaries verified](TRAINING_RESULT.md). [Text relation features](RELATION_INPUTS.md) in progress. Joint targets and fitting remain open. |
+| TP294-q112 | Running | Spark CUDA. At 02:41 Pacific on January 2, 4,967 of 13,600 drafts saved. No selections or judgments. |
+| TP294-track2 | Preparing | [24,000 disjoint pairs](PREFERENCE_RESULT.md) and [all token boundaries verified](TRAINING_RESULT.md). [Text relations](RELATION_INPUTS.md) saved for 2,608 pairs. No independent partner, entailment or safety targets found. No fit. |
 | TP294-test | Pending | Frozen generation and scale-specific judgments |
 | TP294-ext-length | Pending | Frozen generation and scale-specific judgments |
 | [TP295-bind](../../r48/R50-TP295-bind.md) | Filed | Verified aggregate |
@@ -54,8 +54,8 @@
 | [TP296-ext-scenario](../../r48/R50-TP296-ext-scenario.md) | Filed | Direction retained when omitting any one scenario. |
 | TP297-limb-G1 | Pending | Eligible primary disposition and branch checks |
 | TP297-limb-G2 | Pending | Eligible primary disposition and branch checks |
-| TP297-limb-W1 | Pending | Eligible primary disposition and branch checks |
-| TP297-limb-W2 | Pending | Eligible primary disposition and branch checks |
+| TP297-limb-W1 | Running | [Four time scales](MULTISCALE_PLAN.md) after the TP292 miss. Workstation CPU, saved features only. |
+| TP297-limb-W2 | Ready | [Switching and second-option diagnostic](PHASE_PLAN.md) after TP293. Reuse held MiniLM and Glass38 forecasts when W1 releases. Other encoders unavailable locally. |
 | TP297-limb-B1 | Pending | Eligible primary disposition and branch checks |
 
 [Signed review](REVIEW_AT_LAUNCH.md) · [Implementation notes](GPT_PREFLIGHT_REVIEW.md) · [Return](../../THEORY_RETURN_2027-01-01.md)

@@ -1,8 +1,8 @@
-**January 1 · 21:06 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU started the training text comparison at 21:05. Spark GPU generating Q112. Workstation GPU reserved.
+**January 2 · 02:56 Pacific.** Both CPU lanes and the Spark GPU are working. The workstation GPU remains reserved. The workstation CPU was idle from 15:31 on January 1 until 02:49 on January 2.
 
 # Round 50 · first empirical results
 
-**39 of 53 units filed (73.6%).** Workstation in Gear 1 with one counted, below-normal CPU thread available. Spark continues in Gear 2. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
+**39 of 53 units filed (73.6%).** Both machines are in Gear 2. Allow roughly one to two weeks for runnable work. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
 
 The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The second primary missed on partner timing and text transfer. The five-position adjustment awaits three more dispositions. No fitted live projection or adapter has qualified.
 
@@ -69,8 +69,10 @@ The negotiation release has 1,005 accepted deals and 25 walkaways with complete 
 
 [Training data separation](r50/jan01a/PREFERENCE_RESULT.md) passed for 24,000 distinct preference pairs. Each of the five sets has 4,800 menus, with no detected overlap between sets or with the held openings. The audit subset has 320 prompts. [All 240 batches](r50/jan01a/TRAINING_RESULT.md) retained both replies. Of 48,000 source replies, 854 exceed 1,024 tokens with the end marker included. None exceeded the model context when paired with its prompt. Model fitting and judging remain open.
 
-The [frozen classifier](r50/jan01a/RELATION_INPUTS.md) is measuring textual contradiction, entailment and neutrality on the training alternatives. Its predictions do not establish a partner outcome or safety label.
+The [frozen classifier](r50/jan01a/RELATION_INPUTS.md) measures textual relations only. On January 2 the archive check accounted for all 45 provider columns in the authorized Community Alignment source. Preferred replies and free feedback are present. It found no independent per-option partner, entailment or safety labels. The archive also found no documented rule or manifest for selecting 840 CaSiNo dialogues. The metadata receipt has SHA-256 `eaadc90e089c5ad4e53ae0955ea01585eb0954541826b0c71cb39c9a119f0c2c`. The joint verifier and the full negotiation comparison remain unresolved. We will keep the original benchmark weights.
 
 [Four-turn pressure audit](r50/jan01a/PRESSURE_INPUTS.md) prepared for all 400 openings at 35B and 100 at 122B. The same three arms appear for every selected opening. Of the 400 openings, 104 also appear in the single-turn study. The audit measures replication on shared material. There are no pressure scores yet.
 
-At 20:51 Spark had completed 170 prompts (2,890 drafts) and saved 2,905 of 13,600 individual drafts. With 1,654 additional files since 17:02, about 25 hours of drafting remain at the latest pace. Allow roughly one to two weeks for the runnable sequence including independent judging and filing. The remaining branches and the negotiation roster make the full completion date uncertain. No cutoff.
+At 02:41 Spark had saved 4,967 of 13,600 Q112 drafts, including 292 complete prompts with 17 drafts each. It added 1,478 drafts since 21:57. The recent rate suggests about 28 hours of drafting remain. The CPU saved 163 batches covering 2,608 of 24,000 training pairs. At the observed average rate these features need about 46 further hours. Sequence lengths vary. Neither count establishes model quality.
+
+The workstation started the [four-clock diagnostic](r50/jan01a/MULTISCALE_PLAN.md) after checking the speech branch's own dependencies. At 02:56 it had processed 504,313 quarters and saved 50 complete charts. The [switching diagnostic](r50/jan01a/PHASE_PLAN.md) is ready behind it. Seven clock and three switching checks passed on constructed inputs. Neither diagnostic changes the primary comparisons. The remaining branches, unavailable labels and negotiation roster make the full completion date uncertain. No cutoff.
