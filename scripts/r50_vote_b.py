@@ -11,7 +11,11 @@ import rapid_gpu
 import word_table_lane as lane
 
 UNITS = ["TP295-rooms"]
-QUEUES = {"vote": ("cpu", UNITS), "approval": ("cpu", ["TP296-awry"])}
+QUEUES = {
+    "vote": ("cpu", UNITS),
+    "approval": ("cpu", ["TP296-awry"]),
+    "pairs": ("cpu", ["TP294-track2"]),
+}
 SEAL = "a11f52dad307e587b2a8a48fd8be00c71202ca524a5d009a2ba4c54416d8068c"
 
 
@@ -40,13 +44,26 @@ def permit(root, plan):
         "authorization",
     ):
         require(request[key] == plan[key], "request mismatch")
-    approval = plan["job"] == "approval"
-    parents = {"TP296-bind-B", "TP296-cal-B"}
-    if not approval:
-        parents.update(("TP295-bind", "TP295-cal-C"))
+    component, parents = {
+        "approval": ("approval-head", {"TP296-bind-B", "TP296-cal-B"}),
+        "vote": (
+            "room-choices",
+            {"TP296-bind-B", "TP296-cal-B", "TP295-bind", "TP295-cal-C"},
+        ),
+        "pairs": (
+            "pair-support",
+            {
+                "TP294-bind",
+                "TP295-bind",
+                "TP294-cal-mini",
+                "TP294-cal-verifier",
+                "TP294-cal-writer",
+                "TP294-cal-g91",
+            },
+        ),
+    }[plan["job"]]
     require(
-        request["component"] == ("approval-head" if approval else "room-choices")
-        and set(request["parents"]) == parents,
+        request["component"] == component and set(request["parents"]) == parents,
         "bindings",
     )
     require(
@@ -62,8 +79,26 @@ def permit(root, plan):
     for k, h in request["scripts"].items():
         require(plan["scripts"][k] == h, "component operator")
     require(request["scripts"]["r50_primary_lock.py"] == reg["lock"], "lock")
+    if plan["job"] == "pairs":
+        for filename in (
+            "r50_contest.py",
+            "r50_pilot.py",
+            "r50_cuda.py",
+            "r50_lock.py",
+        ):
+            require(
+                request["scripts"][filename] == reg["scripts"][filename],
+                "registered pair controls",
+            )
+        for key in parents:
+            if "-cal-" in key:
+                require(
+                    lane.read(root / "results" / (key + ".json"))["result"]["passed"],
+                    "qualification",
+                )
+        return reg
     cells = lane.read(root / "results/TP296-cal-B.json")["result"]["cells"]
-    if approval:
+    if plan["job"] == "approval":
         require(all(cells[k]["passed"] for k in ("S2", "S3")), "approval controls")
         return reg
     require(
@@ -81,7 +116,9 @@ def permit(root, plan):
 
 
 def compute(root, plan, unit, controls):
-    if plan["job"] == "approval":
+    if plan["job"] == "pairs":
+        from r50_pairs import run
+    elif plan["job"] == "approval":
         from r50_approval import run
     else:
         from r50_vote import run
