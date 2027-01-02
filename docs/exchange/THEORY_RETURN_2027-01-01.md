@@ -1,8 +1,8 @@
-**January 2 · 02:56 Pacific.** Both CPU lanes and the Spark GPU are working. The workstation GPU remains reserved. The workstation CPU was idle from 15:31 on January 1 until 02:49 on January 2.
+**January 2 · 03:11 Pacific.** The workstation CPU exhausted its ready work at 03:11. The negotiation sample still needs a selection rule. The workstation GPU remains reserved. At the 02:41 Spark check, the GPU was drafting and the CPU was computing text features.
 
 # Round 50 · first empirical results
 
-**39 of 53 units filed (73.6%).** Both machines are in Gear 2. Allow roughly one to two weeks for runnable work. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
+**41 of 53 units filed (77.4%).** Both machines are in Gear 2. Allow roughly one to two weeks for runnable work. [All units](r50/jan01a/ROW_STATUS.md) · [Review](r50/jan01a/GPT_PREFLIGHT_REVIEW.md) · [Qualification](r50/jan01a/STAGE0_QUALIFICATION.md) · [Registration](r50/jan01a/REGISTRATION.md) · [Fixed test family](r50/jan01a/HOLM.json)
 
 The first qualification wave is closed. Stage 1 was signed before any human comparison. **Clarification job Q114 is withheld.** The independent production and room studies remain eligible. The first primary went against discreteness. The second primary missed on partner timing and text transfer. The five-position adjustment awaits three more dispositions. No fitted live projection or adapter has qualified.
 
@@ -19,6 +19,21 @@ The first qualification wave is closed. Stage 1 was signed before any human comp
 [Text transfer](r48/R50-TP293-distill.md) beat the existing Glass38 comparison, but neither projection beat the training mean on KL loss. With 13 directions, matched KL p was .014925 against .005. [C2](r48/R50-TP296-C2.md) remains withheld. Neither projection was exported.
 
 [Streaming](r48/R50-TP293-live.md) met the speed target on 1,000 synthetic audio requests. UnderToMs and HUD took 3.83 and 3.88 ms at the 95th percentile, with no drops. The causal model lost to the training mean on both fidelity measures. No live display was enabled.
+
+### What changed when we matched the speech samples?
+
+[TP297-W1](r48/R50-TP297-limb-W1.md) tested the prediction that speakers would lower their voices on disgust lines. The recorded signal went the other way in both acted collections. Within actor and sentence, disgust exceeded neutral by **5.35 dB** on SUBESCO (95% interval 4.12 to 6.62) and **2.14 dB** on normal-intensity RAVDESS (0.46 to 3.86). VIVAE had no separate disgust, gag or retch label for the burst comparison. Happy lines exceeded calm ones by 7.70 dB on RAVDESS, with 37.5% overlap in 2 dB bins. Recording practice can affect all of these contrasts.
+
+On Seamless, the strongest of ten directions repeated more often than chance by 13.87 percentage points between adjacent 125 ms windows. With the gap held at one second on the same 452,363 pairs, the excess was only 0.64 points for 125 ms windows and 5.67 points for one-second windows. Both elapsed time and averaging matter. Empty pairs of directions cannot establish emotional inhibition.
+
+[TP297-W2](r48/R50-TP297-limb-W2.md) checked whether text could identify turns that warrant a second reading. Across 12,444 segments the observed switching rate went from 69.7% in MiniLM’s lowest predicted fifth to 94.4% in its highest on the ten-direction map. But 670 segments had no opportunity to switch. Pairing high and low forecasts within the same connected group and exact turn length gave a different picture.
+
+| Directions | Pairs | Predicted gap | Observed gap (95% interval) | Extra coverage from targeting the second direction, high minus low (95% interval) |
+| --- | ---: | ---: | ---: | ---: |
+| 10 | 5,595 | +14.43 pp | +0.13 pp (−0.36 to +1.51) | +0.12 pp (−0.02 to +0.50) |
+| 13 | 5,593 | +14.00 pp | +0.26 pp (−0.14 to +0.67) | +0.12 pp (−0.05 to +0.39) |
+
+Gaps are percentage points. Extra coverage compares the second prediction with a random remaining direction. Neither map showed clear evidence that this advantage was greater on turns predicted to switch more. The matching controls for both group and duration, so it cannot isolate either explanation. The targets are model coordinates. The data lack grief and conflict labels and an independent measure of how useful two options are to a person. The live display stays unchanged.
 
 ## Does including both parties improve predictions?
 
@@ -75,4 +90,4 @@ The [frozen classifier](r50/jan01a/RELATION_INPUTS.md) measures textual relation
 
 At 02:41 Spark had saved 4,967 of 13,600 Q112 drafts, including 292 complete prompts with 17 drafts each. It added 1,478 drafts since 21:57. The recent rate suggests about 28 hours of drafting remain. The CPU saved 163 batches covering 2,608 of 24,000 training pairs. At the observed average rate these features need about 46 further hours. Sequence lengths vary. Neither count establishes model quality.
 
-The workstation started the [four-clock diagnostic](r50/jan01a/MULTISCALE_PLAN.md) after checking the speech branch's own dependencies. At 02:56 it had processed 504,313 quarters and saved 50 complete charts. The [switching diagnostic](r50/jan01a/PHASE_PLAN.md) is ready behind it. Seven clock and three switching checks passed on constructed inputs. Neither diagnostic changes the primary comparisons. The remaining branches, unavailable labels and negotiation roster make the full completion date uncertain. No cutoff.
+The workstation completed [four time scales](r50/jan01a/MULTISCALE_PLAN.md) at 03:04 and [matched switching](r50/jan01a/PHASE_PLAN.md) at 03:11. The two runs took 925.35 and 2.60 seconds on a single CPU thread with no extra allowance, inference or training. Both exited and released their leases. Independent checks covered 56 charts and four forecast archives. Seven clock and three switching checks passed on constructed inputs. BGE and GTE were unavailable locally, so the three-encoder comparison remains unmeasured. Independent context labels and additional pinned encoders would permit a more informative test. Neither diagnostic changes the five primary positions. Missing labels and the negotiation roster leave the full completion date uncertain. No cutoff.

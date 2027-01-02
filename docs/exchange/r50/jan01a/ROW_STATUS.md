@@ -1,6 +1,6 @@
 # Round 50 · January 1, 2027
 
-**39/53 filed (73.6%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [Five Holm positions](HOLM.json) remain fixed. TP292 has a raw p of 1. TP293 missed with raw p .974513. Three comparisons and the family adjustment remain open. Allow roughly one to two weeks, subject to GPU and judge rates.
+**41/53 filed (77.4%).** [Stage 1](REGISTRATION.md) is registered. One study unit can include several components. Retries, hosts, independent verifications and diagnostic calculations do not add units. Withheld jobs stay in the denominator. [Five Holm positions](HOLM.json) remain fixed. TP292 has a raw p of 1. TP293 missed with raw p .974513. Three comparisons and the family adjustment remain open. Allow roughly one to two weeks, subject to GPU and judge rates.
 
 | Unit | State | Evidence or dependency |
 | --- | --- | --- |
@@ -54,8 +54,8 @@
 | [TP296-ext-scenario](../../r48/R50-TP296-ext-scenario.md) | Filed | Direction retained when omitting any one scenario. |
 | TP297-limb-G1 | Pending | Eligible primary disposition and branch checks |
 | TP297-limb-G2 | Pending | Eligible primary disposition and branch checks |
-| TP297-limb-W1 | Running | [Four time scales](MULTISCALE_PLAN.md) after the TP292 miss. Workstation CPU, saved features only. |
-| TP297-limb-W2 | Ready | [Switching and second-option diagnostic](PHASE_PLAN.md) after TP293. Reuse held MiniLM and Glass38 forecasts when W1 releases. Other encoders unavailable locally. |
+| [TP297-limb-W1](../../r48/R50-TP297-limb-W1.md) | Filed | [Four time scales](MULTISCALE_PLAN.md) on all 2,382,706 quarters. Both acted disgust contrasts went against the predicted drop. VIVAE lacked the burst labels. |
+| [TP297-limb-W2](../../r48/R50-TP297-limb-W2.md) | Filed | [Matched switching](PHASE_PLAN.md) showed no clear increase in the value of a targeted second direction. MiniLM and Glass38 only. Two encoders and context labels unavailable. |
 | TP297-limb-B1 | Pending | Eligible primary disposition and branch checks |
 
 [Signed review](REVIEW_AT_LAUNCH.md) · [Implementation notes](GPT_PREFLIGHT_REVIEW.md) · [Return](../../THEORY_RETURN_2027-01-01.md)
