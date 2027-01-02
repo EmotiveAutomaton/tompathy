@@ -53,6 +53,9 @@ def partner_parent(root, reg):
 
 
 def compute(root, out, component, check, name):
+    if component == "multiscale":
+        from r50_multiscale import run
+        return run(root, out, check)
     if component=="deal_subset":
         from r50_deals import run
         return run(root,out,check)
@@ -105,12 +108,25 @@ def run(block, units):
     lock.check(root, block, [w])
     reg=lane.read(root/"STAGE1")
     assert reg["phase"]=="stage1" and reg["end"] is None
-    assert set(units)<=set(reg["allowed"]) and units in (["TP296-casino"], ["TP296-multipico","TP295-rooms","TP296-rooms"], ["TP296-awry"], ["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-test","TP296-C2"], ["TP293-live"], ["TP293-dual"], ["TP293-dual", "TP293-distill"])
+    assert set(units)<=set(reg["allowed"]) and units in (["TP297-limb-W1"], ["TP296-casino"], ["TP296-multipico","TP295-rooms","TP296-rooms"], ["TP296-awry"], ["TP292-search"], ["TP292-test"], DIAGNOSTICS, ["TP293-test","TP296-C2"], ["TP293-live"], ["TP293-dual"], ["TP293-dual", "TP293-distill"])
     assert lane.pin(root/"qualification.json")==lane.read(root/"continuation.json")["qualification"]
     assert lane.read(root/"continuation.json")["primary"]==lane.pin(root/"STAGE1")
     request = lane.read(root/(block+"-request.json"))
     assert request["authorization"]==lane.pin(root/"STAGE1") and request["units"]==units
-    if request["component"]=="deal_subset":
+    assert (request["component"] == "multiscale") == (units == ["TP297-limb-W1"])
+    if request["component"] == "multiscale":
+        assert units == ["TP297-limb-W1"]
+        assert request["audit"] == lane.pin(root/"jan01a-w12-audit.json")
+        assert request["verification"] == lane.pin(root/"jan01a-w11-verified.json")
+        assert request["method"] == lane.pin(Path("docs/exchange/r50/jan01a/MULTISCALE_PLAN.md"))
+        assert request["operators"]["r50_multiscale.py"] == lane.pin(Path("scripts/r50_multiscale.py"))
+        assert lane.pin(root/"results/TP293-bind.json") == reg["parents"]["TP293-bind"]
+        filed = lane.read(root/"continuation.json")
+        assert "TP297-limb-W1" not in filed["filed"]
+        assert filed["decisions"]["TP292-test"]["verdict"] == "Against"
+        assert filed["decisions"]["TP292-test"]["source"] == request["parent"]
+        assert lane.read(root/"jan01a-w11-verified.json")["results"]["TP292-test"][1] == request["parent"]
+    elif request["component"]=="deal_subset":
         assert units==["TP296-casino"]
         assert request["audit"]==lane.pin(root/"jan01a-w21-audit.json")
         assert request["verification"]==lane.pin(root/"jan01a-w21-verified.json")
@@ -281,7 +297,7 @@ def run(block, units):
         assert lane.pin(hold) == plan["reservation"]
         guard()
 
-    large_units = ("TP296-casino", "TP295-rooms", "TP296-awry", "TP292-search", "TP292-test", "TP293-distill", "TP293-dual", "TP293-live", *DIAGNOSTICS)
+    large_units = ("TP297-limb-W1", "TP296-casino", "TP295-rooms", "TP296-awry", "TP292-search", "TP292-test", "TP293-distill", "TP293-dual", "TP293-live", *DIAGNOSTICS)
     with lease(
         sl,
         out,
