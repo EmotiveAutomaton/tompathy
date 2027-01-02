@@ -1,4 +1,4 @@
-**January 1 · 17:02 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU dry since 15:14 after preparing the approval comparison. Spark GPU generating Q112. Workstation GPU reserved.
+**January 1 · 17:13 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU dry since 17:12 after verifying training splits. Spark GPU generating Q112. Workstation GPU reserved.
 
 # Round 50 · first empirical results
 
@@ -66,5 +66,7 @@ The [forum continuation](r50/jan01a/REPAIR_FORUM.md) restored the Wikipedia fore
 The negotiation release has 1,005 accepted deals and 25 walkaways with complete paired outcomes. No rule for selecting the listed 840 was found. All [389 annotated agreements](r50/jan01a/ALLOCATION_RESULT.md) reproduced the saved points. The predicted extra satisfaction penalty for prosocial negotiators was uncertain (−0.135, 95% interval −1.147 to +0.786). There were just 22 partner breaches. Approval beat joint cues on all three opening forecasts in this subset. The full rating comparison awaits a roster decision.
 
 ## Timing and next work
+
+[Training data separation](r50/jan01a/PREFERENCE_RESULT.md) passed for 24,000 distinct preference pairs. Each of the five sets has 4,800 menus, with no detected overlap between sets or with the held openings. The audit subset has 320 prompts. Model fitting and judging remain open.
 
 At 17:02 Spark had finished 73 complete prompts (1,241 drafts) and saved 1,251 of 13,600 individual drafts. A further 751 files since 14:56 puts the remaining draft time near 34 hours if that rate holds. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep one checkpoint within six hours. Preserve the original failures and apply each reserve trigger separately.

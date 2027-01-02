@@ -25,7 +25,7 @@
 | [TP294-cal-g91](../../r48/R50-TP294-cal-g91.md) | Filed | Verified aggregate |
 | [TP294-cal-mini](../../r48/R50-TP294-cal-mini.md) | Filed | 0/200 missing stops. Eligibility only. |
 | TP294-q112 | Running | Spark CUDA, G02. Shared plain and separate guided drafts. Judging follows. |
-| TP294-track2 | Pending | Mini-model stopping gate and disjoint training pairs |
+| TP294-track2 | Pending | [24,000 disjoint training pairs verified](PREFERENCE_RESULT.md). Joint targets and model fitting remain open. |
 | TP294-test | Pending | Frozen generation and scale-specific judgments |
 | TP294-ext-length | Pending | Frozen generation and scale-specific judgments |
 | [TP295-bind](../../r48/R50-TP295-bind.md) | Filed | Verified aggregate |
