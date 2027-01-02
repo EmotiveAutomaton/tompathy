@@ -1,0 +1,13 @@
+# TP297-limb-W2 · Does switching uncertainty identify a useful second reading?
+
+January 2, 2027. This is the independent diagnostic after the [TP293 miss](PARTNER_SCORE.md). It cannot qualify the projection, reopen C2 or change a live prompt. Keep the full set of 12,444 matched segments, 27 connected groups and both frozen 10 and 13 direction maps. Reuse held MiniLM and Glass38 forecasts without reading texts or producing new predictions. The workstation's registered model directories and local model cache contain MiniLM. No staged, pinned BGE-small-en-v1.5 or GTE-small is available there. Leave the three-encoder comparison open to a separate authorized release. No human data cross machines.
+
+## Comparisons fixed before computing
+
+An uncertain text should predict a faster change of the strongest direction in the voice. If a second option helps particularly on those turns, the next most likely direction should capture more of the target than a randomly chosen second direction would. These are tests of the saved numerical proxy. There is no independently observed decision about a user-facing signpost and no grief or conflict annotation on this panel.
+
+Use the saved predicted switch fraction, with no tuning. Show calibration in five equal-count rank groups and mean squared error on the full sample. A single quarter cannot switch. For the paired comparison, require at least two quarters. Within each connected group and exact number of quarters, rank by predicted switching fraction. Pair the largest with the smallest, second largest with second smallest and so on. Break ordering ties by a deterministic hash of row position. Omit any pair tied in prediction and any unpaired middle segment. No segment appears twice in a comparison.
+
+For each predictor, compare the high and low sides on predicted and observed switching, absolute calibration error, KL error, and target mass missed by its first direction. Also give target mass on its second direction and the excess over the average of all directions except the first. Average over exact ties in either rank. The last contrast controls the mechanical gain in coverage from listing any additional option. A higher switch rate alone cannot show a better second option.
+
+Report high minus low with 2,000 whole-component resamples, recomputing the denominator, on each resolution and predictor. Give counts and show the fraction of the target excluded by matching. The comparisons are exploratory and do not release a family position. Keep prediction arrays, component keys and pair membership private. Reuse the frozen Stage 1 dispatcher and one workstation CPU after W1 releases. No GPU, model loading, training or generation.
