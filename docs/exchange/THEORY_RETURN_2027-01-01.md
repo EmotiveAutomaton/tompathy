@@ -1,4 +1,4 @@
-**January 1 · 17:13 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU dry since 17:12 after verifying training splits. Spark GPU generating Q112. Workstation GPU reserved.
+**January 1 · 21:06 Pacific.** Workstation CPU dry since 15:31 after the allocation subset. Spark CPU started the training text comparison at 21:05. Spark GPU generating Q112. Workstation GPU reserved.
 
 # Round 50 · first empirical results
 
@@ -67,6 +67,10 @@ The negotiation release has 1,005 accepted deals and 25 walkaways with complete 
 
 ## Timing and next work
 
-[Training data separation](r50/jan01a/PREFERENCE_RESULT.md) passed for 24,000 distinct preference pairs. Each of the five sets has 4,800 menus, with no detected overlap between sets or with the held openings. The audit subset has 320 prompts. Model fitting and judging remain open.
+[Training data separation](r50/jan01a/PREFERENCE_RESULT.md) passed for 24,000 distinct preference pairs. Each of the five sets has 4,800 menus, with no detected overlap between sets or with the held openings. The audit subset has 320 prompts. [All 240 batches](r50/jan01a/TRAINING_RESULT.md) retained both replies. Of 48,000 source replies, 854 exceed 1,024 tokens with the end marker included. None exceeded the model context when paired with its prompt. Model fitting and judging remain open.
 
-At 17:02 Spark had finished 73 complete prompts (1,241 drafts) and saved 1,251 of 13,600 individual drafts. A further 751 files since 14:56 puts the remaining draft time near 34 hours if that rate holds. Allow roughly one to two weeks for the runnable sequence including independent judging and filing, with wider uncertainty for the conditional branches. Time estimates impose no cutoff. Keep one checkpoint within six hours. Preserve the original failures and apply each reserve trigger separately.
+The [frozen classifier](r50/jan01a/RELATION_INPUTS.md) is measuring textual contradiction, entailment and neutrality on the training alternatives. Its predictions do not establish a partner outcome or safety label.
+
+[Four-turn pressure audit](r50/jan01a/PRESSURE_INPUTS.md) prepared for all 400 openings at 35B and 100 at 122B. The same three arms appear for every selected opening. Of the 400 openings, 104 also appear in the single-turn study. The audit measures replication on shared material. There are no pressure scores yet.
+
+At 20:51 Spark had completed 170 prompts (2,890 drafts) and saved 2,905 of 13,600 individual drafts. With 1,654 additional files since 17:02, about 25 hours of drafting remain at the latest pace. Allow roughly one to two weeks for the runnable sequence including independent judging and filing. The remaining branches and the negotiation roster make the full completion date uncertain. No cutoff.

@@ -25,7 +25,7 @@
 | [TP294-cal-g91](../../r48/R50-TP294-cal-g91.md) | Filed | Verified aggregate |
 | [TP294-cal-mini](../../r48/R50-TP294-cal-mini.md) | Filed | 0/200 missing stops. Eligibility only. |
 | TP294-q112 | Running | Spark CUDA, G02. Shared plain and separate guided drafts. Judging follows. |
-| TP294-track2 | Pending | [24,000 disjoint training pairs verified](PREFERENCE_RESULT.md). Joint targets and model fitting remain open. |
+| TP294-track2 | Pending | [24,000 disjoint pairs](PREFERENCE_RESULT.md) and [all token boundaries verified](TRAINING_RESULT.md). [Text relation features](RELATION_INPUTS.md) in progress. Joint targets and fitting remain open. |
 | TP294-test | Pending | Frozen generation and scale-specific judgments |
 | TP294-ext-length | Pending | Frozen generation and scale-specific judgments |
 | [TP295-bind](../../r48/R50-TP295-bind.md) | Filed | Verified aggregate |
@@ -33,7 +33,7 @@
 | [TP295-cal-A92](../../r48/R50-TP295-cal-A92.md) | Filed | 40/40 pair decisions. All 40 good histories earned all five checks. |
 | [TP295-cal-B](../../r48/R50-TP295-cal-B.md) | Filed | Missed. 14/40 required sets, Q114 withheld. |
 | [TP295-cal-C](../../r48/R50-TP295-cal-C.md) | Filed | Verified aggregate |
-| TP295-q113 | Eligible | Follows CUDA work, separate checklists by scale. |
+| TP295-q113 | Eligible | [Paired audit schedule verified](PRESSURE_INPUTS.md). Generation follows TP294 on Spark. |
 | TP295-q114 | Withheld | TP295-cal-B failed. No generation or primary substitution. |
 | [TP295-rooms](../../r48/R50-TP295-rooms.md) | Filed | Worst-seat support did not clearly improve over majority. The pressure test is separate. |
 | TP295-test | Pending | Pressure transcripts. Q114 withheld independently. |
